@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-12 21:24:11 UTC",
+  "total_files": 1,
+  "present": 0,
+  "partial": 0,
+  "missing": 1,
+  "verses": 0,
+  "hadiths": 0,
+  "items": [
+    {
+      "file": "reports/sync_audit.json",
+      "title": "sync_audit",
+      "status": "missing_or_empty",
+      "chars": 0
+    }
+  ]
+}
