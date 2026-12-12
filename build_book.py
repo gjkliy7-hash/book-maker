@@ -1,39 +1,44 @@
-import os
-import re
-import json
+from pathlib import Path
 from datetime import datetime
-
-RAW_DIR = "raw_transcripts"
-OUT_DIR = "built_books"
-REVIEW_DIR = "review_notes"
-
-# قاموس مبدئي لتخريج الآيات والأحاديث الشائعة في نفس النص (قابل للتوسيع حسب الحاجة)
-KNOWN_QURAN_VERSES = {
-    "ان مع العسر يسرا": "سورة الشرح: 6",
-    "إن مع العسر يسرا": "سورة الشرح: 6",
-    "ومن يتق الله يجعل له مخرجا": "سورة الطلاق: 2",
-    "واذكر ربك اذا نسيت": "سورة الكهف: 24",
-    "واذكر ربك إذا نسيت": "سورة الكهف: 24",
-}
-
-KNOWN_HADITHS = {
-    "انما الاعمال بالنيات": "متفق عليه: البخاري (1) ومسلم (1907)",
-    "إنما الأعمال بالنيات": "متفق عليه: البخاري (1) ومسلم (1907)",
-    "الدين النصيحة": "رواه مسلم (55)",
-}
-
-# كلمات وألفاظ دارجة/عامية شائعة تُرصد للمراجعة اليدوية ولا تُستبدل تلقائياً
-COLLOQUIAL_CANDIDATES = [
-    "عشان", "كذا", "مره", "مرة", "مره ثانيه", "شوي", "الحين", "ذلحين",
-    "يبغى", "يبغا", "تبي", "ابغى", "أبغى", "طيب", "زين", "تمام", "مرره",
-    "موب", "مو", "مافيه", "ما فيه", "وش", "ايش", "ليش", "ليه", "عندي",
-    "عندنا", "تروح", "يروح", "نروح", "بس", "يلا", "ياخي", "ياخوي"
-]
-
-ARABIC_DIACRITICS_RE = re.compile(r"[\u064B-\u065F\u0670]")
+import re
 
 
-def normalize_for_match(text: str) -> str:
-    text = ARABIC_DIACRITICS_RE.sub("", text)
-    text = re.sub(r"[إأآا]", "ا", text)
-    text = re.sub(r"
+RAW_DIR = Path("raw_transcripts")
+OUT_DIR = Path("built_books")
+NOTES_DIR = Path("review_notes")
+
+
+def clean_line(line: str) -> str:
+    text = line.strip()
+    text = re.sub(r"\s+", " ", text)
+    return text
+
+
+def main() -> None:
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    NOTES_DIR.mkdir(parents=True, exist_ok=True)
+
+    source_files = sorted(RAW_DIR.glob("*.txt")) if RAW_DIR.exists() else []
+    book_parts = ["# الكتاب المجمع\n"]
+    notes_parts = [f"# ملاحظات المراجعة ({datetime.utcnow().isoformat()}Z)\n"]
+
+    if not source_files:
+        book_parts.append("لم يتم العثور على ملفات نصوص خام داخل مجلد raw_transcripts بعد.\n")
+        notes_parts.append("- لا توجد ملفات .txt داخل raw_transcripts لمعالجتها.\n")
+    else:
+        for file_path in source_files:
+            raw_text = file_path.read_text(encoding="utf-8", errors="replace")
+            lines = [clean_line(ln) for ln in raw_text.splitlines() if clean_line(ln)]
+
+            book_parts.append(f"## {file_path.stem}\n")
+            book_parts.extend(f"{ln}\n\n" for ln in lines)
+
+            notes_parts.append(f"- تمت معالجة الملف `{file_path.name}` ({len(lines)} سطر).\n")
+
+    (OUT_DIR / "book.md").write_text("\n".join(book_parts), encoding="utf-8")
+    (NOTES_DIR / "review.md").write_text("\n".join(notes_parts), encoding="utf-8")
+    print("Build completed successfully.")
+
+
+if __name__ == "__main__":
+    main()
