@@ -1,192 +1,84 @@
 import json
-import re
-from datetime import datetime, timezone
-from pathlib import Path
+import os
+import time
+import urllib.error
+import urllib.request
 
-SOURCE_DIRS = [Path("raw_transcripts"), Path("transcripts"), Path("sources"), Path(".")]
-OUT_BOOK = Path("built_books/كتاب_النشر.md")
-OUT_NOTES = Path("ملاحظات_المراجعة/ملاحظات_والعامية.md")
-OUT_REPORT_MD = Path("تقارير/تقرير_شامل.md")
-OUT_REPORT_JSON = Path("تقارير/تقرير_شامل.json")
-
-COLLOQUIAL = [
-    "عشان", "كذا", "بس", "مرة", "يعني", "طيب", "الحين", "وش", "إيش",
-    "ليش", "مو", "مافي", "أبغى", "يبغى", "تبي", "يبي", "صراحة", "شوي",
-    "كده", "عادي", "تمام", "خلاص", "زينا", "زي", "حق", "حقت", "حقه",
-]
-
-QURAN_RE = re.compile(r"﴿[^﴾]+﴾|\[[^\]]+\]")
-HADITH_RE = re.compile(r"(قال رسول الله|صلى الله عليه وسلم|رواه\s+\S+|متفق عليه|حديث\s+[^\n.]+)")
+BASE_URL = "https://faqieh.com/api/v1"
+TEST_LIMIT = 10  # فحص سريع لأول 10 مواد فقط لمعرفة شكل التفريغ
 
 
-def clean_text(text: str) -> str:
-    text = text.replace("\r\n", "\n").replace("\r", "\n")
-    text = re.sub(r"[ \t]+", " ", text)
-    text = re.sub(r"\n{3,}", "\n\n", text)
-    return text.strip()
+def fetch_json(url: str):
+    req = urllib.request.Request(
+        url,
+        headers={
+            "Accept": "application/json",
+            "User-Agent": "book-maker-debug/1.0",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            raw = resp.read().decode("utf-8", errors="replace")
+            return resp.status, json.loads(raw)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", errors="replace")
+        return e.code, {"error": body[:300]}
+    except Exception as e:
+        return 0, {"error": str(e)}
 
 
-def diacritize_light(text: str) -> str:
-    lines = []
-    for line in text.splitlines():
-        s = line.strip()
-        if not s or s.startswith("#") or s.startswith("-"):
-            lines.append(line)
-            continue
-        s = re.sub(r"\bالله\b", "اللَّهُ", s)
-        s = re.sub(r"\bالرحمن\b", "الرَّحْمَنُ", s)
-        s = re.sub(r"\bالرحيم\b", "الرَّحِيمُ", s)
-        lines.append(s)
-    return "\n".join(lines)
-
-
-def scan_files() -> list[Path]:
-    skip_names = {"build_book.py", "fetch_and_prepare.py", "readme.md"}
-    skip_dirs = {".git", ".github", "built_books", "ملاحظات_المراجعة", "تقارير", "review_notes"}
-    result = []
-    seen = set()
-    for base in SOURCE_DIRS:
-        if not base.exists():
-            continue
-        for p in sorted(base.rglob("*")):
-            if not p.is_file() or p.name.lower() in skip_names:
-                continue
-            if any(part in skip_dirs for part in p.parts):
-                continue
-            if p.suffix.lower() in {".txt", ".md", ".json"}:
-                rp = p.resolve()
-                if rp not in seen:
-                    seen.add(rp)
-                    result.append(p)
-    return result
-
-
-def parse_file(path: Path) -> tuple[str, str, str]:
-    raw = path.read_text(encoding="utf-8", errors="replace").strip()
-    if not raw:
-        return path.stem, "", "missing_or_empty"
-    if path.suffix.lower() == ".json":
-        try:
-            data = json.loads(raw)
-        except Exception:
-            return path.stem, "", "invalid_json"
+def extract_items(payload):
+    if isinstance(payload, dict):
+        data = payload.get("data", payload)
         if isinstance(data, list):
-            parts = []
-            missing_seen = False
-            for item in data:
-                if isinstance(item, dict):
-                    t = str(item.get("title") or item.get("medium_id") or path.stem).strip()
-                    txt = str(item.get("transcript") or item.get("text") or item.get("content") or "").strip()
-                    if txt:
-                        parts.append(f"## {t}\n\n{txt}")
-                    elif str(item.get("transcript_status", "")).lower() == "missing_transcript" or int(item.get("char_count", 0) or 0) == 0:
-                        missing_seen = True
-            joined = "\n\n".join(parts).strip()
-            if joined and not missing_seen:
-                return path.stem, joined, "present"
-            if joined and missing_seen:
-                return path.stem, joined, "partial_missing"
-            return path.stem, "", "missing_or_empty"
+            return data
         if isinstance(data, dict):
-            t = str(data.get("title") or path.stem).strip()
-            txt = str(data.get("transcript") or data.get("text") or data.get("content") or "").strip()
-            return t, txt, ("present" if txt else "missing_or_empty")
-    return path.stem, raw, "present"
+            for k in ("items", "results", "media", "data"):
+                if isinstance(data.get(k), list):
+                    return data[k]
+                if isinstance(data.get(k), dict) and isinstance(data[k].get("results"), list):
+                    return data[k]["results"]
+    return []
 
 
-def main() -> None:
-    for out_file in (OUT_BOOK, OUT_NOTES, OUT_REPORT_MD, OUT_REPORT_JSON):
-        out_file.parent.mkdir(parents=True, exist_ok=True)
+def main():
+    os.makedirs("raw_transcripts", exist_ok=True)
+    os.makedirs("تقارير", exist_ok=True)
 
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
-    files = scan_files()
+    status, payload = fetch_json(f"{BASE_URL}/media?per_page={TEST_LIMIT}&page=1")
+    items = extract_items(payload)[:TEST_LIMIT]
+    print(f"Media list status={status}, got {len(items)} items")
 
-    book = ["# الكتاب المعدّ للنشر\n", f"_تاريخ التوليد: {now}_\n"]
-    notes = ["# ملاحظات المراجعة والألفاظ العامية\n", f"_تاريخ الفحص: {now}_\n"]
-    rows = []
+    debug_rows = []
+    ready = 0
 
-    present_c = 0
-    partial_c = 0
-    missing_c = 0
-    verses_c = 0
-    hadiths_c = 0
+    for idx, item in enumerate(items, start=1):
+        mid = item.get("id") or item.get("medium_id")
+        title = item.get("title") or f"medium_{mid}"
+        t_status, t_data = fetch_json(f"{BASE_URL}/media/{mid}/transcripts?per_page=100")
 
-    for f in files:
-        title, content, status = parse_file(f)
-        cleaned = clean_text(content)
-        if not cleaned:
-            missing_c += 1
-            notes.append(f"## {title} (`{f.name}`)\n- الحالة: مفقود أو فارغ\n")
-            rows.append({"file": str(f), "title": title, "status": status, "chars": 0})
-            continue
+        # محاولة استخراج أي نص ظاهر أو معرفة شكل الرد
+        sample = json.dumps(t_data, ensure_ascii=False)[:400] if t_data else ""
+        has_text = bool(sample and any(k in sample for k in ['"text"', '"transcript"', '"content"', '"body"']))
 
-        if status == "partial_missing":
-            partial_c += 1
-        else:
-            present_c += 1
+        if has_text:
+            ready += 1
+            with open(f"raw_transcripts/{mid}.txt", "w", encoding="utf-8") as f:
+                f.write(sample)
 
-        formatted = diacritize_light(cleaned)
-        verses = [m.group(0).strip() for m in QURAN_RE.finditer(formatted)]
-        hadiths = [m.group(0).strip() for m in HADITH_RE.finditer(formatted)]
-        verses_c += len(verses)
-        hadiths_c += len(hadiths)
-
-        book.append(f"## {title}\n\n{formatted}\n")
-        if verses:
-            book.append("### الآيات المستخرجة\n" + "\n".join(f"- {v}" for v in verses) + "\n")
-        if hadiths:
-            book.append("### الأحاديث المستخرجة\n" + "\n".join(f"- {h}" for h in hadiths) + "\n")
-
-        colloq = []
-        for w in COLLOQUIAL:
-            cnt = len(re.findall(rf"(?<!\w){re.escape(w)}(?!\w)", cleaned))
-            if cnt:
-                colloq.append(f"- «{w}»: {cnt}")
-
-        notes.append(f"## {title} (`{f.name}`)\n- الحالة: {status}\n- الأحرف: {len(cleaned)}\n")
-        if colloq:
-            notes.append("- ألفاظ عامية:\n" + "\n".join(f"  {c}" for c in colloq) + "\n")
-
-        rows.append({
-            "file": str(f),
+        print(f"[{idx}] id={mid} | title={title[:30]} | t_status={t_status} | sample={sample[:140]}")
+        debug_rows.append({
+            "id": mid,
             "title": title,
-            "status": status,
-            "chars": len(cleaned),
-            "verses": len(verses),
-            "hadiths": len(hadiths),
+            "t_status": t_status,
+            "sample": sample,
         })
+        time.sleep(0.2)
 
-    if present_c == 0 and partial_c == 0:
-        book.append("## تنبيه\n\nلا توجد تفريغات مكتملة بعد. راجع التقرير الشامل.\n")
+    with open("تقارير/فحص_سريع.json", "w", encoding="utf-8") as f:
+        json.dump({"ready": ready, "rows": debug_rows}, f, ensure_ascii=False, indent=2)
 
-    OUT_BOOK.write_text("\n".join(book), encoding="utf-8")
-    OUT_NOTES.write_text("\n".join(notes), encoding="utf-8")
-
-    payload = {
-        "generated_at": now,
-        "total_files": len(files),
-        "present": present_c,
-        "partial": partial_c,
-        "missing": missing_c,
-        "verses": verses_c,
-        "hadiths": hadiths_c,
-        "items": rows,
-    }
-    OUT_REPORT_JSON.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    md = [
-        "# التقرير الشامل\n",
-        f"- إجمالي الملفات: {len(files)}",
-        f"- موجود ومكتمل: {present_c}",
-        f"- ناقص جزئياً: {partial_c}",
-        f"- مفقود أو فارغ: {missing_c}",
-        f"- إجمالي الآيات المستخرجة: {verses_c}",
-        f"- إجمالي الأحاديث المستخرجة: {hadiths_c}\n",
-    ]
-    for r in rows:
-        md.append(f"- **{r['title']}** (`{r['file']}`): الحالة=`{r['status']}`، الأحرف=`{r['chars']}`")
-    OUT_REPORT_MD.write_text("\n".join(md), encoding="utf-8")
-    print("Build finished cleanly.")
+    print(f"Quick test done: ready={ready}/{len(items)}")
 
 
 if __name__ == "__main__":
