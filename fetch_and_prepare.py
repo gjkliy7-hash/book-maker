@@ -1,22 +1,27 @@
-import os
 import json
+import os
 import time
-import urllib.request
 import urllib.error
 import urllib.parse
+import urllib.request
 
 BASE_URL = "https://faqieh.com/api/v1"
 
-# ضع هنا أرقام المواد (medium_id) التي تريد سحبها، مثال: 71870
-MEDIUM_IDS = [
+# أرقام مواد إضافية اختيارية
+MEDIUM_IDS: list[int] = [
     71870,
 ]
 
 # أو ضع رقم قائمة التشغيل (playlist_id) إذا أردت سحب موادها تلقائياً
-PLAYLIST_ID = None
+PLAYLIST_ID: int | None = None
 
 # أو اكتب كلمة بحث (3 أحرف فأكثر) إذا أردت البحث تلقائياً
-SEARCH_QUERY = None
+SEARCH_QUERY: str | None = None
+
+# تفعيل سحب كل مواد المنصة عبر الصفحات
+FETCH_ALL_PLATFORM_MEDIA: bool = True
+MAX_PAGES: int = 300
+PER_PAGE: int = 100
 
 
 def fetch_json(url: str, retries: int = 2):
@@ -24,7 +29,7 @@ def fetch_json(url: str, retries: int = 2):
         url,
         headers={
             "Accept": "application/json",
-            "User-Agent": "book-maker-v1/1.0",
+            "User-Agent": "book-maker-v2/1.0",
         },
     )
     for attempt in range(retries + 1):
@@ -34,9 +39,9 @@ def fetch_json(url: str, retries: int = 2):
                 return resp.status, json.loads(raw)
         except urllib.error.HTTPError as e:
             if e.code == 429 and attempt < retries:
-                retry_after = int(e.headers.get("Retry-After", "60"))
-                print(f"Rate limit hit. Waiting {retry_after} seconds...")
-                time.sleep(retry_after)
+                retry_after = int(e.headers.get("Retry-After", "30"))
+                print(f"Rate limit hit. Waiting {retry_after}s...")
+                time.sleep(min(retry_after, 60))
                 continue
             body = e.read().decode("utf-8", errors="replace")
             return e.code, {"error": body}
@@ -44,29 +49,76 @@ def fetch_json(url: str, retries: int = 2):
             return 0, {"error": str(e)}
 
 
+def extract_items_list(payload) -> list[dict]:
+    if not isinstance(payload, dict):
+        return []
+    data = payload.get("data", payload)
+    if isinstance(data, list):
+        return [x for x in data if isinstance(x, dict)]
+    if isinstance(data, dict):
+        for key in ("items", "results", "media", "data"):
+            val = data.get(key)
+            if isinstance(val, list):
+                return [x for x in val if isinstance(x, dict)]
+            if isinstance(val, dict) and isinstance(val.get("results"), list):
+                return [x for x in val["results"] if isinstance(x, dict)]
+    return []
+
+
 def collect_medium_ids() -> list[int]:
-    ids = list(dict.fromkeys(MEDIUM_IDS))
+    ids: list[int] = list(dict.fromkeys(int(x) for x in MEDIUM_IDS if x))
 
     if PLAYLIST_ID:
         status, payload = fetch_json(f"{BASE_URL}/playlists/{PLAYLIST_ID}")
-        if status == 200 and isinstance(payload, dict):
-            data = payload.get("data", payload)
-            for item in (data.get("media") or data.get("items") or []):
-                if isinstance(item, dict) and item.get("id"):
-                    mid = int(item["id"])
-                    if mid not in ids:
-                        ids.append(mid)
+        if status == 200:
+            for item in extract_items_list(payload):
+                mid = item.get("id") or item.get("medium_id")
+                if mid and int(mid) not in ids:
+                    ids.append(int(mid))
 
     if SEARCH_QUERY and len(SEARCH_QUERY.strip()) >= 3:
         q = urllib.parse.quote(SEARCH_QUERY.strip())
-        status, payload = fetch_json(f"{BASE_URL}/search?q={q}&types=media&per_page=100")
-        if status == 200 and isinstance(payload, dict):
-            media_section = (payload.get("data") or {}).get("media") or {}
-            for item in (media_section.get("results") or []):
-                if isinstance(item, dict) and item.get("id"):
-                    mid = int(item["id"])
-                    if mid not in ids:
-                        ids.append(mid)
+        for page in range(1, MAX_PAGES + 1):
+            status, payload = fetch_json(
+                f"{BASE_URL}/search?q={q}&types=media&per_page={PER_PAGE}&page={page}"
+            )
+            if status != 200:
+                break
+            items = extract_items_list(payload)
+            if not items:
+                break
+            added = 0
+            for item in items:
+                mid = item.get("id") or item.get("medium_id")
+                if mid and int(mid) not in ids:
+                    ids.append(int(mid))
+                    added += 1
+            if added == 0 or len(items) < PER_PAGE:
+                break
+            time.sleep(0.3)
+
+    if FETCH_ALL_PLATFORM_MEDIA:
+        for page in range(1, MAX_PAGES + 1):
+            status, payload = fetch_json(
+                f"{BASE_URL}/media?per_page={PER_PAGE}&page={page}"
+            )
+            if status != 200:
+                print(f"Page {page}: HTTP {status}, stopping pagination.")
+                break
+            items = extract_items_list(payload)
+            if not items:
+                print(f"Page {page}: no more items.")
+                break
+            added = 0
+            for item in items:
+                mid = item.get("id") or item.get("medium_id")
+                if mid and int(mid) not in ids:
+                    ids.append(int(mid))
+                    added += 1
+            print(f"Page {page}: fetched {len(items)} items (total unique IDs: {len(ids)})")
+            if added == 0 or len(items) < PER_PAGE:
+                break
+            time.sleep(0.3)
 
     return ids
 
@@ -100,13 +152,19 @@ def extract_transcript_text(payload) -> str:
 def main():
     os.makedirs("raw_transcripts", exist_ok=True)
     os.makedirs("reports", exist_ok=True)
+    os.makedirs("تقارير", exist_ok=True)
 
     ids = collect_medium_ids()
     audit_report = []
 
-    for mid in ids:
+    ready_count = 0
+    missing_count = 0
+
+    for idx, mid in enumerate(ids, start=1):
         m_status, m_data = fetch_json(f"{BASE_URL}/media/{mid}")
         media_obj = m_data.get("data", m_data) if isinstance(m_data, dict) else {}
+        if not isinstance(media_obj, dict):
+            media_obj = {}
 
         title = media_obj.get("title") or f"medium_{mid}"
         source_url = media_obj.get("source_url") or media_obj.get("url")
@@ -115,10 +173,14 @@ def main():
         t_status, t_data = fetch_json(f"{BASE_URL}/media/{mid}/transcripts?per_page=100")
         transcript_text = extract_transcript_text(t_data) if t_status == 200 else ""
 
-        status_label = "ready" if transcript_text else "missing_transcript"
         if transcript_text:
+            status_label = "ready"
+            ready_count += 1
             with open(os.path.join("raw_transcripts", f"{mid}.txt"), "w", encoding="utf-8") as f:
                 f.write(transcript_text)
+        else:
+            status_label = "missing_transcript"
+            missing_count += 1
 
         audit_report.append(
             {
@@ -134,12 +196,28 @@ def main():
             }
         )
 
-        time.sleep(1.1)
+        if idx % 25 == 0 or idx == len(ids):
+            print(f"Progress: {idx}/{len(ids)} | ready={ready_count} | missing={missing_count}")
+
+        time.sleep(0.25)
 
     with open("reports/sync_audit.json", "w", encoding="utf-8") as f:
         json.dump(audit_report, f, ensure_ascii=False, indent=2)
 
-    print(f"Done. Checked {len(ids)} items -> reports/sync_audit.json")
+    with open("تقارير/سجل_السحب.json", "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "total_checked": len(ids),
+                "ready_transcripts": ready_count,
+                "missing_transcripts": missing_count,
+                "items": audit_report,
+            },
+            f,
+            ensure_ascii=False,
+            indent=2,
+        )
+
+    print(f"Done. Checked {len(ids)} items | ready={ready_count} | missing={missing_count}")
 
 
 if __name__ == "__main__":
