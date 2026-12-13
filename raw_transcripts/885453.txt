@@ -1,0 +1,1583 @@
+# 064-توجيهات الشيخ السدحان لطلبة العلم لفضيلة الشيخ عبدالعزيز بن محمد السدحان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/885453/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/885453/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/885453/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 885453,
+    "segments": [
+      {
+        "content": "وعلى آله وصحبه أجمعين أما بعد ففي هذا اليوم الثلاثاء السابع",
+        "end_time": 8.848,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24281414,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/885453?t=0.0"
+      },
+      {
+        "content": "والعشرين من الشهر الخامس للعام التاسع والثلاثين بعد المئه الرابعه والألف للهجره النبويه على صاحبها أتم الصلاه والتسليم أشكر الله تعالى الذي يسر ما كان عسيرا وقرر",
+        "end_time": 28.56,
+        "formatted_timestamp": "0:08",
+        "highlighted_content": null,
+        "id": 24281415,
+        "start_time": 8.848,
+        "url": "https://faqieh.com/ar/media/885453?t=8.848"
+      },
+      {
+        "content": "ما كان بعيدا وهيئ لنا جميعا من امورنا رشدا ثم اشكر هذا المعهد وعلي راسه او علي راس هرمه مدير المعهد الشيخ سعد جليمي",
+        "end_time": 43.578,
+        "formatted_timestamp": "0:28",
+        "highlighted_content": null,
+        "id": 24281416,
+        "start_time": 28.56,
+        "url": "https://faqieh.com/ar/media/885453?t=28.56"
+      },
+      {
+        "content": "وأشكر وكيل أهل الشيخ محمد بن راشد الحبشان وجميع الإخوة الأكارم من وكلاء الأقسام والمعلمين والمراقبين وجميع من يعمل في هذا المعهد",
+        "end_time": 60.72,
+        "formatted_timestamp": "0:43",
+        "highlighted_content": null,
+        "id": 24281417,
+        "start_time": 43.718,
+        "url": "https://faqieh.com/ar/media/885453?t=43.718"
+      },
+      {
+        "content": "كما أشكر الأبناء الطلاب على حرصهم وأخلاقهم ولا أنسى أن أشكر الشيخ عاصم موسى الذي تكرم و...",
+        "end_time": 75.354,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 24281418,
+        "start_time": 60.72,
+        "url": "https://faqieh.com/ar/media/885453?t=60.72"
+      },
+      {
+        "content": "كان سببا في الوصيله بيني وبين هذا المعهد الكريم في ان اتي ازور هذا المعهد",
+        "end_time": 84.256,
+        "formatted_timestamp": "1:15",
+        "highlighted_content": null,
+        "id": 24281419,
+        "start_time": 75.398,
+        "url": "https://faqieh.com/ar/media/885453?t=75.398"
+      },
+      {
+        "content": "وكما قال المقدم المفروض اني انا الذي ارحب بكم في هذا المعهد فانتم الضيوف وانا صاحب المعهد اذا اخذنا بالمعادله الزمنيه او المعادله",
+        "end_time": 96.976,
+        "formatted_timestamp": "1:24",
+        "highlighted_content": null,
+        "id": 24281420,
+        "start_time": 84.256,
+        "url": "https://faqieh.com/ar/media/885453?t=84.256"
+      },
+      {
+        "content": "النظامية فهذا المعهد أنا قبلكم فيه بل أنا في هذا المعهد قبل أن يولد أكثر الطلاب أو كل الطلاب",
+        "end_time": 108.538,
+        "formatted_timestamp": "1:36",
+        "highlighted_content": null,
+        "id": 24281421,
+        "start_time": 96.976,
+        "url": "https://faqieh.com/ar/media/885453?t=96.976"
+      },
+      {
+        "content": "فكما قد المقدم مثابه الله تعالى درست السنة التوجيهية الثالثة التوجيهي في معهد الإياب طبعا في المبنى القديم",
+        "end_time": 119.76,
+        "formatted_timestamp": "1:48",
+        "highlighted_content": null,
+        "id": 24281422,
+        "start_time": 108.806,
+        "url": "https://faqieh.com/ar/media/885453?t=108.806"
+      },
+      {
+        "content": "وقد سألت الشيخ محمد حفشان عن المدرسين الذين كانوا في المعهد السابق فما ذكر أو أن أكثرهم قد تقاعد أو انتقل",
+        "end_time": 132.16,
+        "formatted_timestamp": "1:59",
+        "highlighted_content": null,
+        "id": 24281423,
+        "start_time": 119.76,
+        "url": "https://faqieh.com/ar/media/885453?t=119.76"
+      },
+      {
+        "content": "رحم الله من مات وشفا الله من مرض وبارك فيمن كان موجودا اا كلمتي هي عباره عن نقاط ساتحدث عنها باختصار",
+        "end_time": 148.25,
+        "formatted_timestamp": "2:12",
+        "highlighted_content": null,
+        "id": 24281424,
+        "start_time": 132.16,
+        "url": "https://faqieh.com/ar/media/885453?t=132.16"
+      },
+      {
+        "content": "لا يجمعها عنوان اللهم الا انها او قلت قاسم مشترك توجيه لي ولكل من يسمعني وخصوصا ابناء الطلاب. ايها الاحبه انتم اليوم طلاب وابناء.",
+        "end_time": 168.122,
+        "formatted_timestamp": "2:29",
+        "highlighted_content": null,
+        "id": 24281425,
+        "start_time": 149.03,
+        "url": "https://faqieh.com/ar/media/885453?t=149.03"
+      },
+      {
+        "content": "وغدا المعلمون وآباء، وأنتم ينظر لكم المجتمع بأنكم مثال القدوة، في سمتهم، في تعليمهم.",
+        "end_time": 182.624,
+        "formatted_timestamp": "2:48",
+        "highlighted_content": null,
+        "id": 24281426,
+        "start_time": 168.358,
+        "url": "https://faqieh.com/ar/media/885453?t=168.358"
+      },
+      {
+        "content": "فكونوا عند أحسن من ظن الناس بكم فينبغي أن تستشعرون هذا الأمر فطالب المعهد العلمي خطأه ليس كخطأ طالب في غير المعهد أيا كان الحمد لله",
+        "end_time": 197.664,
+        "formatted_timestamp": "3:02",
+        "highlighted_content": null,
+        "id": 24281427,
+        "start_time": 182.624,
+        "url": "https://faqieh.com/ar/media/885453?t=182.624"
+      },
+      {
+        "content": "الخيريه عامه لكن التميز العلمي ايضا يبين او يرفع صاحبه اكثر من غيره فترى الناس بطبيعتهم يحترمون او يحترم المسلم كونه مسلم لكن",
+        "end_time": 217.424,
+        "formatted_timestamp": "3:17",
+        "highlighted_content": null,
+        "id": 24281428,
+        "start_time": 197.664,
+        "url": "https://faqieh.com/ar/media/885453?t=197.664"
+      },
+      {
+        "content": "التمايز صاحب العلم يوقر ويحترم، حافظ القرآن يوقر ويحترم وهكذا.",
+        "end_time": 226.01,
+        "formatted_timestamp": "3:37",
+        "highlighted_content": null,
+        "id": 24281429,
+        "start_time": 217.424,
+        "url": "https://faqieh.com/ar/media/885453?t=217.424"
+      },
+      {
+        "content": "فقلت هذا الكلام في صدر توجيهي لكم لتستشعروا أن الناس ينظرون لكم بأنكم قدوات في سمتكم وصمتكم ونطقكم، هذا أولا",
+        "end_time": 241.466,
+        "formatted_timestamp": "3:46",
+        "highlighted_content": null,
+        "id": 24281430,
+        "start_time": 226.278,
+        "url": "https://faqieh.com/ar/media/885453?t=226.278"
+      },
+      {
+        "content": "الأمر أو هذه توقيع لما سأقول هناك أمور سأحب أن أتحدث عنها بإختصار الأمر الأول هناك عبارة في النت أو في الجوالات",
+        "end_time": 257.456,
+        "formatted_timestamp": "4:01",
+        "highlighted_content": null,
+        "id": 24281431,
+        "start_time": 241.894,
+        "url": "https://faqieh.com/ar/media/885453?t=241.894"
+      },
+      {
+        "content": "تنتشر وينشر ما بعدها وهي قولهم انشر تؤجر هذه الجمله ليست آيه ولا حديث وليست صوابا على اطلاقها",
+        "end_time": 275.866,
+        "formatted_timestamp": "4:17",
+        "highlighted_content": null,
+        "id": 24281432,
+        "start_time": 257.456,
+        "url": "https://faqieh.com/ar/media/885453?t=257.456"
+      },
+      {
+        "content": "بل قد تكون ضد صاحبها، فيقال: انشر تؤزر. لا تنشر كل ما يأتيك حتى تتأكد مما تنشر. فقد تنشر ما يضر ولا ينفع.",
+        "end_time": 291.674,
+        "formatted_timestamp": "4:36",
+        "highlighted_content": null,
+        "id": 24281433,
+        "start_time": 276.326,
+        "url": "https://faqieh.com/ar/media/885453?t=276.326"
+      },
+      {
+        "content": "وأنت تعلم أن المعصية تختلف أو يختلف أثرها باختلاف ما حثها من القرائن، فمثلا الغيبة محرمة، فإذا كبت",
+        "end_time": 312.826,
+        "formatted_timestamp": "4:53",
+        "highlighted_content": null,
+        "id": 24281434,
+        "start_time": 293.382,
+        "url": "https://faqieh.com/ar/media/885453?t=293.382"
+      },
+      {
+        "content": "أحد قرابتك فقد جمعت بين الغيبة وقطيعة الرحم معنوية فإذا كانت الغيبة لأحد أبويك فقد جمعت بين قبح الغيبة وبين عقوق الوالدين المعنوية فالحذر من هذه العبارة لا تنشر كل ما يأتيك فقط تنشر وتؤزر هذا أولا",
+        "end_time": 339.514,
+        "formatted_timestamp": "5:13",
+        "highlighted_content": null,
+        "id": 24281435,
+        "start_time": 313.062,
+        "url": "https://faqieh.com/ar/media/885453?t=313.062"
+      },
+      {
+        "content": "الأمر الثاني احذروا الإشاعات وسائل التقنية المرئية والمقروءة والمسموعة اختزلت الزمن وجمعت المتفرق",
+        "end_time": 357.082,
+        "formatted_timestamp": "5:39",
+        "highlighted_content": null,
+        "id": 24281436,
+        "start_time": 339.942,
+        "url": "https://faqieh.com/ar/media/885453?t=339.942"
+      },
+      {
+        "content": "بضغطة زر ترسل إلى مئات أو ألف فلا تنشر أي إشاعة والإشاعات أنواع",
+        "end_time": 369.626,
+        "formatted_timestamp": "5:57",
+        "highlighted_content": null,
+        "id": 24281437,
+        "start_time": 357.382,
+        "url": "https://faqieh.com/ar/media/885453?t=357.382"
+      },
+      {
+        "content": "من قبيحها ما يتعلق بتشويه سمعة البلد سمعة المملكة هناك حسابات مشهورة معروفة وظيفتها من ألفها بيائها التشويه",
+        "end_time": 387.034,
+        "formatted_timestamp": "6:11",
+        "highlighted_content": null,
+        "id": 24281438,
+        "start_time": 371.654,
+        "url": "https://faqieh.com/ar/media/885453?t=371.654"
+      },
+      {
+        "content": "وضعفاء النفوس والجهال ومع الأسف وبعض الطلاب في علوم المدارس",
+        "end_time": 395.418,
+        "formatted_timestamp": "6:27",
+        "highlighted_content": null,
+        "id": 24281439,
+        "start_time": 387.558,
+        "url": "https://faqieh.com/ar/media/885453?t=387.558"
+      },
+      {
+        "content": "اما بدافع الفضول او بدافع الغرابة ينشر ويشيع ويبني احكاما وكلاما على هذه الاشاعات فالحذر كل الحذر من هذه الاشاعات",
+        "end_time": 414.394,
+        "formatted_timestamp": "6:35",
+        "highlighted_content": null,
+        "id": 24281440,
+        "start_time": 395.718,
+        "url": "https://faqieh.com/ar/media/885453?t=395.718"
+      },
+      {
+        "content": "ليست سبيل نصح لا شرعي ولا عقلي ولا اجتماعي بل حتى ولا عرفي، وإنما سبب لإرجاف",
+        "end_time": 426.048,
+        "formatted_timestamp": "6:54",
+        "highlighted_content": null,
+        "id": 24281441,
+        "start_time": 414.822,
+        "url": "https://faqieh.com/ar/media/885453?t=414.822"
+      },
+      {
+        "content": "والتخذيل والتثبيت، وأنت تعلم أن الإرجاف من أعظم الذنوب، لئن لم ينته المنافقون والذين في قلوبهم مرض والمرجفون، الرجفة هزة",
+        "end_time": 442.8,
+        "formatted_timestamp": "7:06",
+        "highlighted_content": null,
+        "id": 24281442,
+        "start_time": 426.048,
+        "url": "https://faqieh.com/ar/media/885453?t=426.048"
+      },
+      {
+        "content": "والمرجف يجعل القلوب في اضطراب والنفوس في تأزق. فلننتبه إلى هذا. الأمر الثالث، نحن أيها الشباب، أيها الطلاب، دولة من دول العالم،",
+        "end_time": 460.864,
+        "formatted_timestamp": "7:22",
+        "highlighted_content": null,
+        "id": 24281443,
+        "start_time": 442.8,
+        "url": "https://faqieh.com/ar/media/885453?t=442.8"
+      },
+      {
+        "content": "نقرأ عن الآخرين ويقرأ الآخرون عنا ونسمع أخبار الآخرين ويسمع الآخرون أخبارنا",
+        "end_time": 469.338,
+        "formatted_timestamp": "7:40",
+        "highlighted_content": null,
+        "id": 24281444,
+        "start_time": 460.864,
+        "url": "https://faqieh.com/ar/media/885453?t=460.864"
+      },
+      {
+        "content": "وبلادنا والحمد لله بشهادة العدو والصديق والمحب والمبغض. المبغض والعدو وإن جحد لسانه فقلبه يعلم علم اليقين أن هذه البلاد الآن خير بلاد الدنيا.",
+        "end_time": 488.09,
+        "formatted_timestamp": "7:50",
+        "highlighted_content": null,
+        "id": 24281445,
+        "start_time": 470.758,
+        "url": "https://faqieh.com/ar/media/885453?t=470.758"
+      },
+      {
+        "content": "ومن أعظم المظاهر التوحيد، التوحيد ليس الكمال، لكن ظهور التوحيد، انظر المقابر، قبور واحدة،",
+        "end_time": 508.058,
+        "formatted_timestamp": "8:11",
+        "highlighted_content": null,
+        "id": 24281446,
+        "start_time": 491.43,
+        "url": "https://faqieh.com/ar/media/885453?t=491.43"
+      },
+      {
+        "content": "أنظر المساجد لا أضرحة ولا مزارات، أنظر الخطبة جمعة لا شركيات ولا توسل غير مشروع، الاستشراق",
+        "end_time": 525.114,
+        "formatted_timestamp": "8:28",
+        "highlighted_content": null,
+        "id": 24281447,
+        "start_time": 508.134,
+        "url": "https://faqieh.com/ar/media/885453?t=508.134"
+      },
+      {
+        "content": "يقول أعظم وسيلة نذل ونستضعف واستعمرنا فيها بلاد المسلمين ما تتوقعه، سلاح قوة سلاحهم يعني سلاح العدل وضعف المسلمين لا.",
+        "end_time": 541.69,
+        "formatted_timestamp": "8:45",
+        "highlighted_content": null,
+        "id": 24281448,
+        "start_time": 525.638,
+        "url": "https://faqieh.com/ar/media/885453?t=525.638"
+      },
+      {
+        "content": "هناك أمور ثلاثة: استشراق، استعمار، وتنصير أو تبشير. الاستشراق يدرس المجتمع دراسة اجتماعية، يعرف العادات، يعرف الطبائع.",
+        "end_time": 561.626,
+        "formatted_timestamp": "9:03",
+        "highlighted_content": null,
+        "id": 24281449,
+        "start_time": 543.014,
+        "url": "https://faqieh.com/ar/media/885453?t=543.014"
+      },
+      {
+        "content": "يعرف ماذا يغيظهم ماذا يفرحهم دراسه معروفه عند اهل الجيوش وعن الحروب قال وجدنا ان اقوى هزيمه للمسلمين اضعاف العقيده",
+        "end_time": 581.946,
+        "formatted_timestamp": "9:22",
+        "highlighted_content": null,
+        "id": 24281450,
+        "start_time": 562.182,
+        "url": "https://faqieh.com/ar/media/885453?t=562.182"
+      },
+      {
+        "content": "وفي بروتوكولات حكماء صهيون أحد البنود إسقاط رجال العقيدة رجال الدين على مصطلحهم إذا ضعفت العقيدة في نفوس الناس انتهى الأمر يهزمون شر هزيمة حتى قال بعض",
+        "end_time": 601.402,
+        "formatted_timestamp": "9:43",
+        "highlighted_content": null,
+        "id": 24281451,
+        "start_time": 583.494,
+        "url": "https://faqieh.com/ar/media/885453?t=583.494"
+      },
+      {
+        "content": "ضباط الجيش الفرنسي المستعمر لبعض دول المغرب العربي وجدنا ان شيخ طريقه الصوفيه درويش مخرف يؤثر عندنا اكثر من الف مدفع ليش يهدي النفوس",
+        "end_time": 617.92,
+        "formatted_timestamp": "10:01",
+        "highlighted_content": null,
+        "id": 24281452,
+        "start_time": 601.894,
+        "url": "https://faqieh.com/ar/media/885453?t=601.894"
+      },
+      {
+        "content": "فهذه البلد أمهاتنا وآباؤنا وضعنا بعد الفطرة منهم لبان التوحيد",
+        "end_time": 626.618,
+        "formatted_timestamp": "10:17",
+        "highlighted_content": null,
+        "id": 24281453,
+        "start_time": 617.92,
+        "url": "https://faqieh.com/ar/media/885453?t=617.92"
+      },
+      {
+        "content": "والمسلمون العقلاء الأصل يغلطون التوحيد عندنا أما أهل البدع والأهواء والمخرفون هؤلاء نسأل الله تعالى أن يهديهم سواء السبيل",
+        "end_time": 646.234,
+        "formatted_timestamp": "10:30",
+        "highlighted_content": null,
+        "id": 24281454,
+        "start_time": 630.15,
+        "url": "https://faqieh.com/ar/media/885453?t=630.15"
+      },
+      {
+        "content": "فتشويه سمعة البلد تشويه لدعوة التوحيد تشويه السنة فالحذر من هذه الإشاعات المغرضة أمر أيضا آخر",
+        "end_time": 662.362,
+        "formatted_timestamp": "10:46",
+        "highlighted_content": null,
+        "id": 24281455,
+        "start_time": 646.246,
+        "url": "https://faqieh.com/ar/media/885453?t=646.246"
+      },
+      {
+        "content": "نحن الآن في أمن وأمان ننام في أمن ونستيقظ في أمن ولو اختل الأمن لم نهنا بنوم ولا بأكل ولا بشرب أكثركم لم يكن مولودا وقت حرب الخليج",
+        "end_time": 684.154,
+        "formatted_timestamp": "11:04",
+        "highlighted_content": null,
+        "id": 24281456,
+        "start_time": 664.39,
+        "url": "https://faqieh.com/ar/media/885453?t=664.39"
+      },
+      {
+        "content": "عندما كنا نسمع صفارات الإنذار كان الناس في هلع وبعضهم غادر الرياض لماذا؟ ما تعودنا على حروب فتخيل وأنت لا يمكن تسمع صفارات الإنذار الأمن",
+        "end_time": 704.954,
+        "formatted_timestamp": "11:25",
+        "highlighted_content": null,
+        "id": 24281457,
+        "start_time": 685.286,
+        "url": "https://faqieh.com/ar/media/885453?t=685.286"
+      },
+      {
+        "content": "نعم من الله وتفضل الله به وذكره اذا يذكر الله النعم عموما ويخص بعضها بعظيم شانها ولهذا قال تعالى وان تعدوا نعمت الله لا تحصروها لكن جاء في بعض الايات اطعمهم من جوع وامنهم من خوف",
+        "end_time": 727.034,
+        "formatted_timestamp": "11:45",
+        "highlighted_content": null,
+        "id": 24281458,
+        "start_time": 705.094,
+        "url": "https://faqieh.com/ar/media/885453?t=705.094"
+      },
+      {
+        "content": "فالأمن من أعظم النعم وأنتم الآن آمنون تدرسون. سافرت إلى بلد قبل قرابة عشرين سنة ألقيت محاضرة",
+        "end_time": 746.554,
+        "formatted_timestamp": "12:10",
+        "highlighted_content": null,
+        "id": 24281459,
+        "start_time": 730.918,
+        "url": "https://faqieh.com/ar/media/885453?t=730.918"
+      },
+      {
+        "content": "الانتقال من السكن إلى المسجد كان معي بسيارة 6 كله مع رشاش وفي المحاضرة أمامك",
+        "end_time": 759.098,
+        "formatted_timestamp": "12:27",
+        "highlighted_content": null,
+        "id": 24281460,
+        "start_time": 747.206,
+        "url": "https://faqieh.com/ar/media/885453?t=747.206"
+      },
+      {
+        "content": "ثمان معهم سلاحهم ابواب المسجد عليها اسلحه يخشون انت ضيف عليهم يخشون عليك انت هنا تذهب وتاتي وتسافر في امن وامان",
+        "end_time": 772.474,
+        "formatted_timestamp": "12:39",
+        "highlighted_content": null,
+        "id": 24281461,
+        "start_time": 759.942,
+        "url": "https://faqieh.com/ar/media/885453?t=759.942"
+      },
+      {
+        "content": "من أسباب هذا الأمن بعد توفيق الله تعالى الجنود المرابطون على الحدود وخاصة الآن الحد الجنوبي اجعلوا لهم نصيبًا من دعائكم ادعوا لهم",
+        "end_time": 787.29,
+        "formatted_timestamp": "12:53",
+        "highlighted_content": null,
+        "id": 24281462,
+        "start_time": 773.254,
+        "url": "https://faqieh.com/ar/media/885453?t=773.254"
+      },
+      {
+        "content": "هم بحاجة للدعاء، بعض أولادهم معكم، أبوه في هناك له أشهر ما رآه إلا بمكالمات، من حقهم أن ندعو له فينبغي التنبه إلى هذا.",
+        "end_time": 803.61,
+        "formatted_timestamp": "13:07",
+        "highlighted_content": null,
+        "id": 24281463,
+        "start_time": 787.302,
+        "url": "https://faqieh.com/ar/media/885453?t=787.302"
+      },
+      {
+        "content": "أيضاً احذروا من وسائل الأخبار المثبطة تضخيم أي منكر تضخيماً يتعدى الحد الشرعي، نعم المنكر ينكر ويقر بالأساليب الشرعية",
+        "end_time": 822.208,
+        "formatted_timestamp": "13:24",
+        "highlighted_content": null,
+        "id": 24281464,
+        "start_time": 804.646,
+        "url": "https://faqieh.com/ar/media/885453?t=804.646"
+      },
+      {
+        "content": "لكن تضخيم المنكرات وتصوير مجتمع بأنه فاسد، هذا وسائل مخذلة ما يفعلها أو ما ينشرها إلا أحد أناس إما جاهل",
+        "end_time": 837.786,
+        "formatted_timestamp": "13:42",
+        "highlighted_content": null,
+        "id": 24281465,
+        "start_time": 822.208,
+        "url": "https://faqieh.com/ar/media/885453?t=822.208"
+      },
+      {
+        "content": "أو يحاكي من يقرأ أو من يماشي، وإلا صاحب فكر خبيث يريد إثارة البلبلة.",
+        "end_time": 855.962,
+        "formatted_timestamp": "13:58",
+        "highlighted_content": null,
+        "id": 24281466,
+        "start_time": 838.662,
+        "url": "https://faqieh.com/ar/media/885453?t=838.662"
+      },
+      {
+        "content": "نعم عندنا في بلد ماهي معصومة حتى مكة شرها الله",
+        "end_time": 861.664,
+        "formatted_timestamp": "14:16",
+        "highlighted_content": null,
+        "id": 24281467,
+        "start_time": 856.262,
+        "url": "https://faqieh.com/ar/media/885453?t=856.262"
+      },
+      {
+        "content": "بل في عهد الرسول صلى الله عليه وسلم كما يقول الشراح في عهد الرسول صلى الله عليه وسلم وقع حد الحرادة وقع حد شرب الخمر وقع حد الزنا وقع حد السرقة العصر الذهبي أطهر عصر وضع الكون عصر النبوة",
+        "end_time": 877.92,
+        "formatted_timestamp": "14:21",
+        "highlighted_content": null,
+        "id": 24281468,
+        "start_time": 861.664,
+        "url": "https://faqieh.com/ar/media/885453?t=861.664"
+      },
+      {
+        "content": "ما كان وقع في أمور حكمة من الله وابتلاه. فقضية تصوير المجتمع والنظرة التشاؤمية، لا.",
+        "end_time": 889.664,
+        "formatted_timestamp": "14:37",
+        "highlighted_content": null,
+        "id": 24281469,
+        "start_time": 877.92,
+        "url": "https://faqieh.com/ar/media/885453?t=877.92"
+      },
+      {
+        "content": "لا تنظر، قال عليه الصلاه والسلام: من قال هلك الناس عفوا، من قال هلك الناس فهو اهلكهم، وفي لفظ فهو اهلكهم، فهو اهلكهم لانه قنطهم، فهو اهلكهم لانه زكى نفسه وذم غيره فلينتبه الى",
+        "end_time": 909.36,
+        "formatted_timestamp": "14:49",
+        "highlighted_content": null,
+        "id": 24281470,
+        "start_time": 889.664,
+        "url": "https://faqieh.com/ar/media/885453?t=889.664"
+      },
+      {
+        "content": "فالذي اوصيكم اي اوصيكم به الحذر من هذه الاشاعات المغلوطه",
+        "end_time": 920.784,
+        "formatted_timestamp": "15:09",
+        "highlighted_content": null,
+        "id": 24281471,
+        "start_time": 909.36,
+        "url": "https://faqieh.com/ar/media/885453?t=909.36"
+      },
+      {
+        "content": "حتى لو قال لك هذا منكر وقع تقول صحيح هذا منكر وقع لكن الناس في الخير الحمد لله الخيريه في علوم المجتمع الحمد لله لاحظ الناس في رمضان مواليد الافطار لاحظ في بيتك وعن والديك",
+        "end_time": 939.45,
+        "formatted_timestamp": "15:20",
+        "highlighted_content": null,
+        "id": 24281472,
+        "start_time": 920.784,
+        "url": "https://faqieh.com/ar/media/885453?t=920.784"
+      },
+      {
+        "content": "الصلاة، الذهاب إلى مكة، الذهاب إلى المدينة، الصدقات. نحن في خير ولسنا كمًّا لابد يأتي الإنسان نقص في بيته في بلده في دولته لكن ينبغي دائمًا الدعاء.",
+        "end_time": 959.232,
+        "formatted_timestamp": "15:39",
+        "highlighted_content": null,
+        "id": 24281473,
+        "start_time": 939.974,
+        "url": "https://faqieh.com/ar/media/885453?t=939.974"
+      },
+      {
+        "content": "ثم احذروا أخيرا من الغيبة، والغيبة أنواع، هناك التعصب القبلي،",
+        "end_time": 971.642,
+        "formatted_timestamp": "15:59",
+        "highlighted_content": null,
+        "id": 24281474,
+        "start_time": 959.232,
+        "url": "https://faqieh.com/ar/media/885453?t=959.232"
+      },
+      {
+        "content": "التعصب القبلي وذم القبائل الأخرى وذم الناس هذه غيبة محرمة وخصرة جاهلية والتعصب الإقليمي يذم الأقاليم الأخرى هذه غيبة لهم",
+        "end_time": 987.834,
+        "formatted_timestamp": "16:12",
+        "highlighted_content": null,
+        "id": 24281475,
+        "start_time": 972.358,
+        "url": "https://faqieh.com/ar/media/885453?t=972.358"
+      },
+      {
+        "content": "حتى قال صلى الله عليه وسلم: أعظم الناس جنما شاعر هجا رجلا فهجا القبيلة بأسرها ينسحب عليه حكم من اغتاب إقليما كاملا تهكر به أو اغتاب بلدا",
+        "end_time": 1005.536,
+        "formatted_timestamp": "16:28",
+        "highlighted_content": null,
+        "id": 24281476,
+        "start_time": 988.006,
+        "url": "https://faqieh.com/ar/media/885453?t=988.006"
+      },
+      {
+        "content": "أرضينا لولاة الأمور، والتفكه والتندر عليهم، هذا لا يجوز، أمرنا بالدعاء لهم",
+        "end_time": 1016.378,
+        "formatted_timestamp": "16:45",
+        "highlighted_content": null,
+        "id": 24281477,
+        "start_time": 1005.536,
+        "url": "https://faqieh.com/ar/media/885453?t=1005.536"
+      },
+      {
+        "content": "بمناصحتهم المناصحة الشرعية، ادعو لهم واكتب، وناصح بالأسلوب الشرعي. لا إفراط ولا تفريط، أما نقل المقاطع وفي اليوتيوب صور مدنسة، لا تصدقوا فيما ينشر",
+        "end_time": 1038.65,
+        "formatted_timestamp": "16:56",
+        "highlighted_content": null,
+        "id": 24281478,
+        "start_time": 1016.55,
+        "url": "https://faqieh.com/ar/media/885453?t=1016.55"
+      },
+      {
+        "content": "الآن في المحاكم إذا أتي أحد الخصمين بشريط مصور ما يقبل إلا بضوابط أن يمر على رجال تفحص هل هذا مزور أو مدبلج أو حقيقي",
+        "end_time": 1054.682,
+        "formatted_timestamp": "17:18",
+        "highlighted_content": null,
+        "id": 24281479,
+        "start_time": 1038.694,
+        "url": "https://faqieh.com/ar/media/885453?t=1038.694"
+      },
+      {
+        "content": "فلا تغترون بكل ما ينشر التقنيه تخدع زوروا العمله النقديه وهي اصعب ما يزور زورت فالحذر كل الحذر",
+        "end_time": 1065.562,
+        "formatted_timestamp": "17:34",
+        "highlighted_content": null,
+        "id": 24281480,
+        "start_time": 1054.758,
+        "url": "https://faqieh.com/ar/media/885453?t=1054.758"
+      },
+      {
+        "content": "والغيبة ليست فقط بالقول وهذا ينبغي أن نتنبه له، الغيبة على أربعة أقسام الغيبة القومية هي السواد أو الأكثر",
+        "end_time": 1083.162,
+        "formatted_timestamp": "17:47",
+        "highlighted_content": null,
+        "id": 24281481,
+        "start_time": 1067.686,
+        "url": "https://faqieh.com/ar/media/885453?t=1067.686"
+      },
+      {
+        "content": "أن تقول فلان في كذا كذا الغيبة الفعلية أن تقلده في حركاته حركات عينيه حركات رأسه مشيه بقصد إضحاك الآخرين وتنقص هذا المغتاب",
+        "end_time": 1099.322,
+        "formatted_timestamp": "18:03",
+        "highlighted_content": null,
+        "id": 24281482,
+        "start_time": 1083.622,
+        "url": "https://faqieh.com/ar/media/885453?t=1083.622"
+      },
+      {
+        "content": "ما تجوز، قد تكون أقبح من القول لأنها تضحك. النوع الثالث من الغيبة أن تضمم الغيبة بصيغة الدعاء، كيف ذلك؟ يمر ذكر أحد الناس",
+        "end_time": 1119.482,
+        "formatted_timestamp": "18:19",
+        "highlighted_content": null,
+        "id": 24281483,
+        "start_time": 1099.718,
+        "url": "https://faqieh.com/ar/media/885453?t=1099.718"
+      },
+      {
+        "content": "حاكم او محكوم استاذ او طالب يمر ذكره فتقول اتركوه اتركوه عفا الله عنه اتركوه الله يستر عليه هذا هذا الغيبه وغلفتها الان بغلاف الدعاء هذا الدعاء تاتم به لا توجب لانك ما ذكرت من باب الدعاء",
+        "end_time": 1141.264,
+        "formatted_timestamp": "18:41",
+        "highlighted_content": null,
+        "id": 24281484,
+        "start_time": 1121.51,
+        "url": "https://faqieh.com/ar/media/885453?t=1121.51"
+      },
+      {
+        "content": "الخيرية لا إنما بلاد اللمز والهمز وإسقاط والإسقاط عليه النوع الرابع الغيبة الكتابية في النت فالحذر كل الحذر",
+        "end_time": 1157.498,
+        "formatted_timestamp": "19:01",
+        "highlighted_content": null,
+        "id": 24281485,
+        "start_time": 1141.264,
+        "url": "https://faqieh.com/ar/media/885453?t=1141.264"
+      },
+      {
+        "content": "ختاما الله تعالى أسأل أن يوفق الجميع لكل خير وأن يسند هذا المعهد والقائمين عليه إدارة وطلابا إلى ما فيه خير الدين والدنيا والبرزق والآخرة",
+        "end_time": 1182.522,
+        "formatted_timestamp": "19:23",
+        "highlighted_content": null,
+        "id": 24281486,
+        "start_time": 1163.59,
+        "url": "https://faqieh.com/ar/media/885453?t=1163.59"
+      },
+      {
+        "content": "وقبل الأسئلة أذكر من اللطائف في هذا المعهد إذا قلت هذا المعهد قصدي المعهد السابق",
+        "end_time": 1195.13,
+        "formatted_timestamp": "19:43",
+        "highlighted_content": null,
+        "id": 24281487,
+        "start_time": 1183.014,
+        "url": "https://faqieh.com/ar/media/885453?t=1183.014"
+      },
+      {
+        "content": "أذكر أنني كنت في الفصل في الصف الأول ليس لأني مجتهد لكن هو المكان الشاغل فدخل علينا أستاذ كثيف البصر",
+        "end_time": 1209.754,
+        "formatted_timestamp": "19:55",
+        "highlighted_content": null,
+        "id": 24281488,
+        "start_time": 1195.75,
+        "url": "https://faqieh.com/ar/media/885453?t=1195.75"
+      },
+      {
+        "content": "وأعجبتني حركته أو نباهته وضع يديه على ناصته فقال السلام عليكم. كان درسه الثالث. الحين الفسحه بعد الدرس الثاني حتى الان نفس النظام. الفسحه عندكم بعد الدرس الثاني. فكان درسه الدرس الثالث. فسلم.",
+        "end_time": 1239.674,
+        "formatted_timestamp": "20:11",
+        "highlighted_content": null,
+        "id": 24281489,
+        "start_time": 1211.942,
+        "url": "https://faqieh.com/ar/media/885453?t=1211.942"
+      },
+      {
+        "content": "فردت السلام ثم قال السلام عليكم رفع صوته قلت وعليكم السلام ثم رد ثالثا السلام يا شيخ تسلم على مقام الرسول لا لا أحيانا",
+        "end_time": 1256.218,
+        "formatted_timestamp": "20:39",
+        "highlighted_content": null,
+        "id": 24281490,
+        "start_time": 1239.814,
+        "url": "https://faqieh.com/ar/media/885453?t=1239.814"
+      },
+      {
+        "content": "سمعنا السلام قال قم يا عبد العزيز قم نادي الطلاب الذين في الخارج ما كان فصل الا ثلاث طلاب معي او طالبان فقلت يا شيخ من الذي ادراك",
+        "end_time": 1272.826,
+        "formatted_timestamp": "20:56",
+        "highlighted_content": null,
+        "id": 24281491,
+        "start_time": 1256.294,
+        "url": "https://faqieh.com/ar/media/885453?t=1256.294"
+      },
+      {
+        "content": "وكثرت، قال أنا أتعمد أعيد السلام بصوت عالي، فإذا كان في صدأ فصل",
+        "end_time": 1282.752,
+        "formatted_timestamp": "21:14",
+        "highlighted_content": null,
+        "id": 24281492,
+        "start_time": 1274.086,
+        "url": "https://faqieh.com/ar/media/885453?t=1274.086"
+      },
+      {
+        "content": "هذا الدليل من الفصل من يرون فارغ فارغ بالفعل كان بقرابة أكثر من 25 طالب في خارج الفصل هذا يذكرني بالشيخ ابن رسول رحمه الله ما درسني بس كان في المعهد أو في الكلية",
+        "end_time": 1301.04,
+        "formatted_timestamp": "21:22",
+        "highlighted_content": null,
+        "id": 24281493,
+        "start_time": 1282.752,
+        "url": "https://faqieh.com/ar/media/885453?t=1282.752"
+      },
+      {
+        "content": "كان الطلاب يسمعون الفقه عندكم الفقه الشيخ عبد الله حفظ الفقه يسمعونه كان الفقه الزاد",
+        "end_time": 1316.176,
+        "formatted_timestamp": "21:41",
+        "highlighted_content": null,
+        "id": 24281494,
+        "start_time": 1301.04,
+        "url": "https://faqieh.com/ar/media/885453?t=1301.04"
+      },
+      {
+        "content": "يعطي الأستاذ مثلا كتاب مثلا الأذان أو باب الأذان يحفظونه والدرس القادم يسمعونه كل الطلاب ثم يبدأ الشرح",
+        "end_time": 1330.202,
+        "formatted_timestamp": "21:56",
+        "highlighted_content": null,
+        "id": 24281495,
+        "start_time": 1316.176,
+        "url": "https://faqieh.com/ar/media/885453?t=1316.176"
+      },
+      {
+        "content": "شيخ محمد انا بذكر طريقه بس تسعد علي الغش ان نغش المطرقه مسموح",
+        "end_time": 1339.802,
+        "formatted_timestamp": "22:12",
+        "highlighted_content": null,
+        "id": 24281496,
+        "start_time": 1332.134,
+        "url": "https://faqieh.com/ar/media/885453?t=1332.134"
+      },
+      {
+        "content": "كانوا الطلاب كل واحد يسمع احد الطلاب مسكين ما حفظ لكن ملكية وعنده نوع من الدهاء المذموم فقال لشخص الشخص اللي امامه",
+        "end_time": 1361.242,
+        "formatted_timestamp": "22:21",
+        "highlighted_content": null,
+        "id": 24281497,
+        "start_time": 1341.606,
+        "url": "https://faqieh.com/ar/media/885453?t=1341.606"
+      },
+      {
+        "content": "أنا ما حفظت والشيخ كفيف قال طيب قال افتح الكتاب وحطه خلف ظهرك هو وراء ورائي أبغى أسأل الطالب لا قال أفعل هكذا",
+        "end_time": 1378.106,
+        "formatted_timestamp": "22:41",
+        "highlighted_content": null,
+        "id": 24281498,
+        "start_time": 1361.286,
+        "url": "https://faqieh.com/ar/media/885453?t=1361.286"
+      },
+      {
+        "content": "وانا بقرا الكتاب الشيخ كثير ما يدري عن شيء اتفق هؤلاء الاثنان على هذه الطريقه في الشيخ الله يرحمه توفي كل ما جاء يسمع الطالب ياتي عند ماستر",
+        "end_time": 1398.138,
+        "formatted_timestamp": "22:58",
+        "highlighted_content": null,
+        "id": 24281499,
+        "start_time": 1378.246,
+        "url": "https://faqieh.com/ar/media/885453?t=1378.246"
+      },
+      {
+        "content": "حتى لا يضع الكتاب، واضح؟ طيب، المهم لما وصل للطالب هذا الغشاش، الطالب ما شاء الله قال المؤلف رحمه الله تعالى والأذان والإقامة ما شاء الله يعني يقرأ",
+        "end_time": 1418.266,
+        "formatted_timestamp": "23:18",
+        "highlighted_content": null,
+        "id": 24281500,
+        "start_time": 1398.502,
+        "url": "https://faqieh.com/ar/media/885453?t=1398.502"
+      },
+      {
+        "content": "الشيخ ماذا فعل؟ حط إيده على الناصة والثانية على ظهر الطالب الأمامه خلاص وقعت الواقعة الطالب الرشاش قال يا شيخ اطردني رسبني عاقبني بس ما الذي دراك؟",
+        "end_time": 1438.106,
+        "formatted_timestamp": "23:40",
+        "highlighted_content": null,
+        "id": 24281501,
+        "start_time": 1420.102,
+        "url": "https://faqieh.com/ar/media/885453?t=1420.102"
+      },
+      {
+        "content": "الطالب اللي أمامه زميلنا ما علمنا الأسئلة ولا أحد من الطلاب أشر قال أخبرني يا أستاذ يا شيخ من من يخبرك وأنا أتقبل عقوبة أيا كانت حسية أو معنوية",
+        "end_time": 1457.562,
+        "formatted_timestamp": "23:59",
+        "highlighted_content": null,
+        "id": 24281502,
+        "start_time": 1439.846,
+        "url": "https://faqieh.com/ar/media/885453?t=1439.846"
+      },
+      {
+        "content": "صارت خيرا للطلاب تكلم بكلام مؤثر قال يا اولاد او يا طلاب اذا اخذ الله جانحه من العبد اول جانحه واحيانا في قرائن تدل قال كيف يا شيخ",
+        "end_time": 1472.346,
+        "formatted_timestamp": "24:17",
+        "highlighted_content": null,
+        "id": 24281503,
+        "start_time": 1457.606,
+        "url": "https://faqieh.com/ar/media/885453?t=1457.606"
+      },
+      {
+        "content": "قال المتر اليوم من أصعب اليوتيوب، والطلاب المجتهدين أخطأ، وأنت من الطلاب الضعفاء.",
+        "end_time": 1482.682,
+        "formatted_timestamp": "24:32",
+        "highlighted_content": null,
+        "id": 24281504,
+        "start_time": 1472.582,
+        "url": "https://faqieh.com/ar/media/885453?t=1472.582"
+      },
+      {
+        "content": "والطازج يقرأ المتن الصعب ما ادري عندكم علم علم النفس عندكم؟ في علم النفس والسلوك ان الانسان اذا كان يقرأ شيء صعب ينظر لتحت حتى يجمع تفكيره ما وانت ما شاء الله صوتك راح فوق وتقرأ تراها بسرعه",
+        "end_time": 1502.528,
+        "formatted_timestamp": "24:42",
+        "highlighted_content": null,
+        "id": 24281505,
+        "start_time": 1482.694,
+        "url": "https://faqieh.com/ar/media/885453?t=1482.694"
+      },
+      {
+        "content": "فأيقنت أنك لا لست ذاك الذكي أو النجيب بل أن في الأمر حيلة وما فيه أنك تقرأ من كتاب خاصة صوتك لا يحفوك إذا الكتاب مرتب عنك وكان الشيخ كما قال أصاب.",
+        "end_time": 1520.09,
+        "formatted_timestamp": "25:02",
+        "highlighted_content": null,
+        "id": 24281506,
+        "start_time": 1502.528,
+        "url": "https://faqieh.com/ar/media/885453?t=1502.528"
+      },
+      {
+        "content": "مرة في المعهد كان يدرسها الشيخ عبدالله التويجري حفظه الله وخلاه ويعطي الطلاب فرصة تدريس يعني يا فلان غدا تحضر الآيات وتشرح",
+        "end_time": 1536.528,
+        "formatted_timestamp": "25:21",
+        "highlighted_content": null,
+        "id": 24281507,
+        "start_time": 1521.126,
+        "url": "https://faqieh.com/ar/media/885453?t=1521.126"
+      },
+      {
+        "content": "أو تفسر، يستحب بعض أهل العلم أن لا يقال التفسير شرح",
+        "end_time": 1542.65,
+        "formatted_timestamp": "25:36",
+        "highlighted_content": null,
+        "id": 24281508,
+        "start_time": 1536.528,
+        "url": "https://faqieh.com/ar/media/885453?t=1536.528"
+      },
+      {
+        "content": "ما يقال شرح الآيات يقال تفسير الآيات والأمر واسع فأذكر أنني كان الموقف اللي شرح اللي فسرته أو نقلت كلام المتفسرين عند قوله تعالى الله ولي الذين آمنوا في سورة أي سورة؟ البقرة",
+        "end_time": 1561.178,
+        "formatted_timestamp": "25:43",
+        "highlighted_content": null,
+        "id": 24281509,
+        "start_time": 1543.206,
+        "url": "https://faqieh.com/ar/media/885453?t=1543.206"
+      },
+      {
+        "content": "أنا سألت الطلاب سؤالا عام 403 الآن بعد 36 سنة هذا السؤال أسأله طلاب معهد الرياض العلمي والذي يجيب له مني جائزة الجائزة",
+        "end_time": 1579.61,
+        "formatted_timestamp": "26:01",
+        "highlighted_content": null,
+        "id": 24281510,
+        "start_time": 1561.83,
+        "url": "https://faqieh.com/ar/media/885453?t=1561.83"
+      },
+      {
+        "content": "أعطيه بطاقة تسوق من أسواق السلحفاة مجانية ب 100 ريال. وأعطيه مكافأة مالية 50 ريال. سم..",
+        "end_time": 1599.578,
+        "formatted_timestamp": "26:20",
+        "highlighted_content": null,
+        "id": 24281511,
+        "start_time": 1580.102,
+        "url": "https://faqieh.com/ar/media/885453?t=1580.102"
+      },
+      {
+        "content": "محمد تسمح لي ها مستعدون لكن الذي يرفع يده شوف انا اعطيه ما اعطيه فلوس اعطيه 100 ريال بطاقة تسوق",
+        "end_time": 1618.714,
+        "formatted_timestamp": "26:39",
+        "highlighted_content": null,
+        "id": 24281512,
+        "start_time": 1599.782,
+        "url": "https://faqieh.com/ar/media/885453?t=1599.782"
+      },
+      {
+        "content": "وأعطيه هو وأمه أو أبوه مقعدين عمره ذهاباً إياب تم حمله واضح وأعطيه خمسة ريال يا الله زيادة لكن إذا صار في فوضى أبقطع الكلام",
+        "end_time": 1637.786,
+        "formatted_timestamp": "26:59",
+        "highlighted_content": null,
+        "id": 24281513,
+        "start_time": 1619.174,
+        "url": "https://faqieh.com/ar/media/885453?t=1619.174"
+      },
+      {
+        "content": "الذي يجيب بفائدة، أنا أختار، يأتي هنا ويجيب، أعطيه البطاقة الآن، والمبلغ الآن 50 ريال، أخذها 100 ريال، يلا استعمل.",
+        "end_time": 1657.04,
+        "formatted_timestamp": "27:18",
+        "highlighted_content": null,
+        "id": 24281514,
+        "start_time": 1638.534,
+        "url": "https://faqieh.com/ar/media/885453?t=1638.534"
+      },
+      {
+        "content": "مع العمر وإذا أخطأ يدفعني به فئة، لا تقول ما يجوز، يجوز، طبع الفقه ما شاء الله، هذا بهذا العلم، السؤال",
+        "end_time": 1673.85,
+        "formatted_timestamp": "27:37",
+        "highlighted_content": null,
+        "id": 24281515,
+        "start_time": 1657.04,
+        "url": "https://faqieh.com/ar/media/885453?t=1657.04"
+      },
+      {
+        "content": "سألت الطلاب في قوله تعالى: «الله ولي الذين آمنوا يخرجهم من الظلمات إلى النور»، واضح؟ الله ولي الذين آمنوا.",
+        "end_time": 1687.258,
+        "formatted_timestamp": "27:54",
+        "highlighted_content": null,
+        "id": 24281516,
+        "start_time": 1674.246,
+        "url": "https://faqieh.com/ar/media/885453?t=1674.246"
+      },
+      {
+        "content": "يخرجهم من الظلمات ظلمات الشرك الى نور الايمان واضح؟ ركزوا والذين كفروا اوليائهم الطاغوت يخرجونهم من النور الى الظلمات اي بلد كانوا فيه لا لا يتكلم احد",
+        "end_time": 1707.12,
+        "formatted_timestamp": "28:07",
+        "highlighted_content": null,
+        "id": 24281517,
+        "start_time": 1687.59,
+        "url": "https://faqieh.com/ar/media/885453?t=1687.59"
+      },
+      {
+        "content": "من تكلم أفسد على الإخوان أعيد السؤال سألت طلاب المعهد العلمي زملائي في عام 403 الله ولي الذين آمنوا يخرجهم من الظلمات إلى النور",
+        "end_time": 1722.234,
+        "formatted_timestamp": "28:27",
+        "highlighted_content": null,
+        "id": 24281518,
+        "start_time": 1707.12,
+        "url": "https://faqieh.com/ar/media/885453?t=1707.12"
+      },
+      {
+        "content": "ظلمات الشرك وذات الأصنام والأوثان، وَالَّذِينَ كَفَرُوا أَوْلِيَاؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُمْ مِنَ النُّورِ إِلَى الظُّلُمَاتِ، هم كفار، أي نور كانوا فيه حتى يخرجوا منه",
+        "end_time": 1738.586,
+        "formatted_timestamp": "28:43",
+        "highlighted_content": null,
+        "id": 24281519,
+        "start_time": 1723.398,
+        "url": "https://faqieh.com/ar/media/885453?t=1723.398"
+      },
+      {
+        "content": "1 2 3 ما شاء الله 4 5 ما شاء الله تبارك الله طيب الشرط تدفع 100 ريال",
+        "end_time": 1761.85,
+        "formatted_timestamp": "29:03",
+        "highlighted_content": null,
+        "id": 24281520,
+        "start_time": 1743.462,
+        "url": "https://faqieh.com/ar/media/885453?t=1743.462"
+      },
+      {
+        "content": "مستعدين تسوي ثياب ؟ أنا أول واحد يرفع ، تعال أنت ، تعال",
+        "end_time": 1770.17,
+        "formatted_timestamp": "29:23",
+        "highlighted_content": null,
+        "id": 24281521,
+        "start_time": 1763.014,
+        "url": "https://faqieh.com/ar/media/885453?t=1763.014"
+      },
+      {
+        "content": "السلام ورحمة الله. السلام عليكم. اسمك ايش؟ عبد الرحمن الصويلح. عبد الرحمن الصويلح. من شخراء. صح؟ حياك الله. من شخراء ما شاء الله، حياك الله. تو تكلم عن التعصب التقليدي. لكن لكل ساعه الشواذ.",
+        "end_time": 1796.506,
+        "formatted_timestamp": "29:36",
+        "highlighted_content": null,
+        "id": 24281522,
+        "start_time": 1776.518,
+        "url": "https://faqieh.com/ar/media/885453?t=1776.518"
+      },
+      {
+        "content": "لحظة لحظة لحظة عسى معي بس الجائزة حتى ما انساها شيخ الجائزة الكتب يا شيخ لا تستاهل هذا شيخ الكتب درس معي طيب هذه بطاقة هذه واحدة",
+        "end_time": 1814.81,
+        "formatted_timestamp": "29:59",
+        "highlighted_content": null,
+        "id": 24281523,
+        "start_time": 1799.462,
+        "url": "https://faqieh.com/ar/media/885453?t=1799.462"
+      },
+      {
+        "content": "لحظة لا حتى انا عيب اني اتاخر في الاعطاء خلني ابادر",
+        "end_time": 1823.002,
+        "formatted_timestamp": "30:15",
+        "highlighted_content": null,
+        "id": 24281524,
+        "start_time": 1815.622,
+        "url": "https://faqieh.com/ar/media/885453?t=1815.622"
+      },
+      {
+        "content": "وهذه رعاك الله 100 ريال. معك 100 ريال انت؟ لا ما يصلح؟ من يكفلك؟ مؤجله لا ما هي مؤجله. لا والله هذا الصعب إذا ما في عمره فيه جائزتين 100 ريال نقدا وبطاقة تسوق وكتب الحقيقة",
+        "end_time": 1842.112,
+        "formatted_timestamp": "30:23",
+        "highlighted_content": null,
+        "id": 24281525,
+        "start_time": 1823.078,
+        "url": "https://faqieh.com/ar/media/885453?t=1823.078"
+      },
+      {
+        "content": "خلاص كتبت مكتبه ان شاء الله تاخذ منهم اعطيك انا كتبانك اعطيها الشيخ عاصم يعطيها اخو علي يعطيها طيب هذه الان جائزتها اعطها الشيخ محمد يقدمها له",
+        "end_time": 1860.666,
+        "formatted_timestamp": "30:42",
+        "highlighted_content": null,
+        "id": 24281526,
+        "start_time": 1842.112,
+        "url": "https://faqieh.com/ar/media/885453?t=1842.112"
+      },
+      {
+        "content": "انا عارف السؤال طيب يلا الجواب كما ورد في الحديث بن معاذ ان الله عز وجل قال خلقت عبادي من الثار اشتريتهم بالشياطين فالجواب ان اللوم والفطره ما شاء الله فيخرجون من الفطره الى لومه الشرك ما شاء الله انت الان ذكرت دليل",
+        "end_time": 1884.08,
+        "formatted_timestamp": "31:02",
+        "highlighted_content": null,
+        "id": 24281527,
+        "start_time": 1862.854,
+        "url": "https://faqieh.com/ar/media/885453?t=1862.854"
+      },
+      {
+        "content": "وتعليم تستاهل جزء ثاني ان شاء الله طيب خذوا جزاء سلم على شيخ محمد بيض الله وجهكم بيض الله وجهكم سلمت الجواب الجواب",
+        "end_time": 1903.664,
+        "formatted_timestamp": "31:24",
+        "highlighted_content": null,
+        "id": 24281528,
+        "start_time": 1884.08,
+        "url": "https://faqieh.com/ar/media/885453?t=1884.08"
+      },
+      {
+        "content": "ما شاء الله عليك اجاب السويده بتعليم ودليل انا ما ذكرت ما ذكرت الدليل الطلاب ذاك الوقت",
+        "end_time": 1914.032,
+        "formatted_timestamp": "31:43",
+        "highlighted_content": null,
+        "id": 24281529,
+        "start_time": 1903.664,
+        "url": "https://faqieh.com/ar/media/885453?t=1903.664"
+      },
+      {
+        "content": "النور الذي كانوا فيه نور الفطره اني خلقت عبادي حنفاء فاجتالتهم الشياطين كانوا في نور الفطره فالشياطين اخذتهم من نور الفطره الى ظلمه الشرك كم ساعه اشخاص",
+        "end_time": 1933.978,
+        "formatted_timestamp": "31:54",
+        "highlighted_content": null,
+        "id": 24281530,
+        "start_time": 1914.032,
+        "url": "https://faqieh.com/ar/media/885453?t=1914.032"
+      },
+      {
+        "content": "طيب صويلح ارمك سلف 100 ريال طيب اسال الله الجميع التوفيق والسداد وشكرا للشيخ محمد وادارته واشكر مدير الغائب الشيخ سعد زينب",
+        "end_time": 1954.352,
+        "formatted_timestamp": "32:15",
+        "highlighted_content": null,
+        "id": 24281531,
+        "start_time": 1935.558,
+        "url": "https://faqieh.com/ar/media/885453?t=1935.558"
+      },
+      {
+        "content": "وجميع الطلاب وأوصيكم كنت والله أذكر دخل علينا أستاذ في آخر محاضرة في كلية الشريعة آخر محاضرة آخر محاضرة وقال كلمة ما أنساها قال أنتم الآن تقول سنرتاح من الدراسة",
+        "end_time": 1971.322,
+        "formatted_timestamp": "32:34",
+        "highlighted_content": null,
+        "id": 24281532,
+        "start_time": 1954.352,
+        "url": "https://faqieh.com/ar/media/885453?t=1954.352"
+      },
+      {
+        "content": "لا بحوث لا واجبات لا تحضير لا امتحانات ولكن ستحنون بهذه المقاعد اي والله ان الواحد اذا تذكر ايام الدراسه والطلب ولا زال طالبا تذكر الزملاء وتذكر ذيك الايام يحن لها فاستغلوا وجودكم لطلب العلم.",
+        "end_time": 1991.168,
+        "formatted_timestamp": "32:51",
+        "highlighted_content": null,
+        "id": 24281533,
+        "start_time": 1971.334,
+        "url": "https://faqieh.com/ar/media/885453?t=1971.334"
+      },
+      {
+        "content": "أستغل وجودكم بالاستفادة من المعلمين وهنا عند المعلمين فيها ظاهرة مع الأسف غيبة المعلمين وبالتحديد في الامتحانات",
+        "end_time": 2008.768,
+        "formatted_timestamp": "33:11",
+        "highlighted_content": null,
+        "id": 24281534,
+        "start_time": 1991.168,
+        "url": "https://faqieh.com/ar/media/885453?t=1991.168"
+      },
+      {
+        "content": "طالب ما أجاب يجعل الأستاذ مظلم في لسانه لماذا لماذا الطلاب الآخر لماذا بقية الطلاب ما تكلم أحد ذاكروا فبعض الطلاب حشفا وسوء سوء إيش لا هذا خطأ كيد",
+        "end_time": 2025.914,
+        "formatted_timestamp": "33:28",
+        "highlighted_content": null,
+        "id": 24281535,
+        "start_time": 2008.768,
+        "url": "https://faqieh.com/ar/media/885453?t=2008.768"
+      },
+      {
+        "content": "يجمع بين عدم المذاكره وبين غيبه المعلم لا تغتاب المعلم ابدا لو كان المعلم هو هو الوالد لك واغتابها الطلاب ما ترضى ما تتاثر اذا لا تغتاب المعلم والله الواحد يتمنى الان يتمنى ان في",
+        "end_time": 2045.904,
+        "formatted_timestamp": "33:46",
+        "highlighted_content": null,
+        "id": 24281536,
+        "start_time": 2026.15,
+        "url": "https://faqieh.com/ar/media/885453?t=2026.15"
+      },
+      {
+        "content": "اناس درسوه حتى يردوا جميله من محبته حبيب مما يعني حقيقه بذلوا لنا من التعليم والتاديب والتوجيه فاوصيكم بعدم وهيمه المعلمين خصوصا انكم طلاب علم طلاب معهد كما اوصيكم جميعا",
+        "end_time": 2065.472,
+        "formatted_timestamp": "34:05",
+        "highlighted_content": null,
+        "id": 24281537,
+        "start_time": 2045.904,
+        "url": "https://faqieh.com/ar/media/885453?t=2045.904"
+      },
+      {
+        "content": "عدم التشاحن واذا سالت ايها الطالب اذا سمعت ان بين اثنين من زملائك شحناء اصلح بينهما اصلح بينهما من اسباب محبه الملك لا ترضى ان زملائك انهم يتخاصمون يتشاحنون وانت اذا احد اخطا عليك طلب السطح بهذا المصطلح",
+        "end_time": 2085.04,
+        "formatted_timestamp": "34:25",
+        "highlighted_content": null,
+        "id": 24281538,
+        "start_time": 2065.472,
+        "url": "https://faqieh.com/ar/media/885453?t=2065.472"
+      },
+      {
+        "content": "ولا تكن دقيقه تحاسب على كل صغيره وكبيره. هذا والحمد لله الذي بنعمتكم الصالحات، شكر الله لكم حسن بساطتكم وأشكر الاداره واكارم المعلمين والداريين والسلام عليكم ورحمه الله وبركاته.",
+        "end_time": 2104.56,
+        "formatted_timestamp": "34:45",
+        "highlighted_content": null,
+        "id": 24281539,
+        "start_time": 2085.04,
+        "url": "https://faqieh.com/ar/media/885453?t=2085.04"
+      },
+      {
+        "content": "الله خيرا شكرا جزيلا. وبودي لو طال بنا الوقت لتجنب بعض المواقف وبعض القواعد سنذكرها من بعد. فضلت في الشيخ ابنائي من طلاب العلم بعض الاسئله تردون عنها على وظيفتكم علمتكم تكرمون بالاجابه عليها.",
+        "end_time": 2124.08,
+        "formatted_timestamp": "35:04",
+        "highlighted_content": null,
+        "id": 24281540,
+        "start_time": 2104.56,
+        "url": "https://faqieh.com/ar/media/885453?t=2104.56"
+      },
+      {
+        "content": "السؤال الأول يقول صاحبه قرأته في بعض الكتب أن من القيمة من هو اليائس أو غائب كالمتظلم وكذلك يحب البيع فما رأي صغيركم في هذا؟ المنهج إذا ذكرت الغيمة يذكر الأصل العام أنها محرمة لكن",
+        "end_time": 2143.6,
+        "formatted_timestamp": "35:24",
+        "highlighted_content": null,
+        "id": 24281541,
+        "start_time": 2124.08,
+        "url": "https://faqieh.com/ar/media/885453?t=2124.08"
+      },
+      {
+        "content": "إذا جاء التفصيل يقال هناك حالات يجب يجب فيها الغيبة والشوكان له رسالة رفع الريبة فيما يجوز وما لا يجوز من القيمة",
+        "end_time": 2160.506,
+        "formatted_timestamp": "35:43",
+        "highlighted_content": null,
+        "id": 24281542,
+        "start_time": 2143.6,
+        "url": "https://faqieh.com/ar/media/885453?t=2143.6"
+      },
+      {
+        "content": "ذكر والذن ليس بغيبة في ستة يعني مثلا البخاري يقول: والله ما غتبت أحدا مذ علمت أن الغيبة حرام، ويقول فلان منكر الحديث، فلان كذا، الإمام أحمد",
+        "end_time": 2176.698,
+        "formatted_timestamp": "36:00",
+        "highlighted_content": null,
+        "id": 24281543,
+        "start_time": 2160.518,
+        "url": "https://faqieh.com/ar/media/885453?t=2160.518"
+      },
+      {
+        "content": "يقول ابن معين قم نغتاب الناس من هو الرواه نبين فرواه الحديث تقول هذا الراوي كذاب هذا الراوي نظاع هذا وجوب عليك لانه انكار منكر وامر معروف في موضع ثاني عند القاضي الخصم",
+        "end_time": 2196.986,
+        "formatted_timestamp": "36:17",
+        "highlighted_content": null,
+        "id": 24281544,
+        "start_time": 2177.126,
+        "url": "https://faqieh.com/ar/media/885453?t=2177.126"
+      },
+      {
+        "content": "ما جاء الطرف الثاني فيقول القاضي ماذا تدعي؟ قال ادعي ان رجل لمام رجل حقود رجل كذا اجاركم الله والمتكلم وجميع الحاضرين الموضع الثالث عند استشاره ولي",
+        "end_time": 2214.746,
+        "formatted_timestamp": "36:36",
+        "highlighted_content": null,
+        "id": 24281545,
+        "start_time": 2196.998,
+        "url": "https://faqieh.com/ar/media/885453?t=2196.998"
+      },
+      {
+        "content": "المتقدم لها، أو استشارة الخاطب لأحد في أهل البنت والبنت.",
+        "end_time": 2222.33,
+        "formatted_timestamp": "36:54",
+        "highlighted_content": null,
+        "id": 24281546,
+        "start_time": 2214.79,
+        "url": "https://faqieh.com/ar/media/885453?t=2214.79"
+      },
+      {
+        "content": "لابد تقول اعرف عنه كذا اعرف عنه كذا اعرف عنه كذا حتى يقدم الخاطب او يحجب او يحجب ولا يسمى غيبه هذا نصح قال عليه الصلاه والسلام لما سالته فاطمه بنت قيس رضي الله عنها ذكرت رجلين من الصحابه فقال عليه السلام اما الاول فصعلوك لابد",
+        "end_time": 2242.992,
+        "formatted_timestamp": "37:03",
+        "highlighted_content": null,
+        "id": 24281547,
+        "start_time": 2223.238,
+        "url": "https://faqieh.com/ar/media/885453?t=2223.238"
+      },
+      {
+        "content": "هذه فقيري، وأن الثلث الثلث الضراب للنساء، قيل ضراب كثير الضرب والعقاب، وقيل كثير السفر والترحاب، انكحي أسامة، قال فنكحت أسامة فلقيت منه خيرا كثيرا، فهناك مواضع مستثناة، نعم نعم يا شيخ.",
+        "end_time": 2262.106,
+        "formatted_timestamp": "37:22",
+        "highlighted_content": null,
+        "id": 24281548,
+        "start_time": 2242.992,
+        "url": "https://faqieh.com/ar/media/885453?t=2242.992"
+      },
+      {
+        "content": "سلام عليكم هذا السؤال يسأل فيقول هل انتشار الغنم والمعاصي والمنتجات من أسباب عدم نزول المطر؟ أي نعم نعم لكن قد يكون عدم نزول المطر",
+        "end_time": 2281.04,
+        "formatted_timestamp": "37:42",
+        "highlighted_content": null,
+        "id": 24281549,
+        "start_time": 2262.502,
+        "url": "https://faqieh.com/ar/media/885453?t=2262.502"
+      },
+      {
+        "content": "ابتلاء من الله أو رفعة للناس أو كفارة في عهد الصحابة في عهد عمر بن الخطاب عملوا رمادة أكلوا الجنود من الجوع وفيه أقهر الناس بعد الأنبياء أفضل البشر الأنبياء",
+        "end_time": 2297.21,
+        "formatted_timestamp": "38:01",
+        "highlighted_content": null,
+        "id": 24281550,
+        "start_time": 2281.04,
+        "url": "https://faqieh.com/ar/media/885453?t=2281.04"
+      },
+      {
+        "content": "بعدهم فضيلة الصديق ثم عمر ثم بقية العشر ثم الصحابة فقد تكون خذوها فائدة المصيبة إذا نزلت لها أبواب مثل ما روى",
+        "end_time": 2315.162,
+        "formatted_timestamp": "38:18",
+        "highlighted_content": null,
+        "id": 24281551,
+        "start_time": 2298.054,
+        "url": "https://faqieh.com/ar/media/885453?t=2298.054"
+      },
+      {
+        "content": "إما أن تكون كفارة لذنوب السالفة قال أمنا عائشة رضي الله عنها قال عليه السلام: ما يصيب المسلم من نصب ولا وصب ولا هم ولا غم ولا حزن حتى الشوكة يشاكها إلا كفر الله من خطاياه",
+        "end_time": 2331.584,
+        "formatted_timestamp": "38:35",
+        "highlighted_content": null,
+        "id": 24281552,
+        "start_time": 2315.206,
+        "url": "https://faqieh.com/ar/media/885453?t=2315.206"
+      },
+      {
+        "content": "الباب الثاني أن تكون المصيبة عقوبة معجلة: أولما أصابتكم مصيبة قد أصبتم مثلها قلتم أن هذا قل هو من عند أنفسكم",
+        "end_time": 2343.002,
+        "formatted_timestamp": "38:51",
+        "highlighted_content": null,
+        "id": 24281553,
+        "start_time": 2331.584,
+        "url": "https://faqieh.com/ar/media/885453?t=2331.584"
+      },
+      {
+        "content": "وقد تكون بسبب الفساد ظهر الفساد في البر والبحر والبدع أعظم من المعاصي المعصية وإن كانت البدع معصية لكن عند اجتماعها المعصية قد تكون في أمور الشهوات",
+        "end_time": 2359.482,
+        "formatted_timestamp": "39:04",
+        "highlighted_content": null,
+        "id": 24281554,
+        "start_time": 2344.326,
+        "url": "https://faqieh.com/ar/media/885453?t=2344.326"
+      },
+      {
+        "content": "غيبة ذميمة حسد كلها ما يجوز طبعا البدع لا مزاحمة الدين بدع علاقة دينية اعظمها نعم",
+        "end_time": 2368.89,
+        "formatted_timestamp": "39:19",
+        "highlighted_content": null,
+        "id": 24281555,
+        "start_time": 2359.59,
+        "url": "https://faqieh.com/ar/media/885453?t=2359.59"
+      },
+      {
+        "content": "السلام عليكم. هذا سؤال يسأل عن الطريقة الشرعية في نص كل هذه الأمور. أنا أعجبني في المعرض قبل لقائي مع الشيخ محمد في حقيقة بعض النقولات الجميلة الطيبة السديدة",
+        "end_time": 2388.346,
+        "formatted_timestamp": "39:29",
+        "highlighted_content": null,
+        "id": 24281556,
+        "start_time": 2369.574,
+        "url": "https://faqieh.com/ar/media/885453?t=2369.574"
+      },
+      {
+        "content": "النصح لكل أحد يجب عليك أن تنصح من كنت قادرا على نصحه، إلا أن النصح مقامات، أنت حتى الدعاء، حتى الدعاء، أنا أسألك سؤالا",
+        "end_time": 2407.066,
+        "formatted_timestamp": "39:49",
+        "highlighted_content": null,
+        "id": 24281557,
+        "start_time": 2389.318,
+        "url": "https://faqieh.com/ar/media/885453?t=2389.318"
+      },
+      {
+        "content": "كلمة الله يصلحك أليست دعاء صح ولا لا طيب إذا خاطبت أخوك الصغير",
+        "end_time": 2417.818,
+        "formatted_timestamp": "40:07",
+        "highlighted_content": null,
+        "id": 24281558,
+        "start_time": 2407.782,
+        "url": "https://faqieh.com/ar/media/885453?t=2407.782"
+      },
+      {
+        "content": "تقول أصلحك الله أليس كذلك؟ طيب لو تخاطب أباك تقول العبارة هذه هي دعاء تعالي يا أبوي تعالي يا والدي أصلحك الله ما الكلام هذا؟ دعاء",
+        "end_time": 2434.202,
+        "formatted_timestamp": "40:17",
+        "highlighted_content": null,
+        "id": 24281559,
+        "start_time": 2417.958,
+        "url": "https://faqieh.com/ar/media/885453?t=2417.958"
+      },
+      {
+        "content": "لكن لكل مقام مقام دعاء صحيح لكن وعد أمور مواضعها أنت إذا أخطأ أخوك الصغير أكل باليسار أكل باليمين يا ولد صح ولا لا؟ لو أكل أبوك اليسار",
+        "end_time": 2452.602,
+        "formatted_timestamp": "40:34",
+        "highlighted_content": null,
+        "id": 24281560,
+        "start_time": 2434.598,
+        "url": "https://faqieh.com/ar/media/885453?t=2434.598"
+      },
+      {
+        "content": "شيخنا كان يعلم أن اليمين يصبح بالشمال صحيح صح ولا لا؟ لكل مقام مقال قال عليه الصلاة والسلام الدين النصيحة",
+        "end_time": 2467.258,
+        "formatted_timestamp": "40:52",
+        "highlighted_content": null,
+        "id": 24281561,
+        "start_time": 2452.87,
+        "url": "https://faqieh.com/ar/media/885453?t=2452.87"
+      },
+      {
+        "content": "ثم قال أو قالوا منهم إلى أن قال أئمة المسلمين وعبدتهم نصحوا الولاة بالسجن",
+        "end_time": 2478.01,
+        "formatted_timestamp": "41:10",
+        "highlighted_content": null,
+        "id": 24281562,
+        "start_time": 2470.598,
+        "url": "https://faqieh.com/ar/media/885453?t=2470.598"
+      },
+      {
+        "content": "الدعاء لهم نصح لهم الكتابة لهم نصح لهم فليأخذ بيده ولا ينصح وجهه لأن هذا فيه تجرؤ على مقام السلطة ليس أنه ماء مقدس لا لكن هذا مصلحة للمصالح العامة كبرى",
+        "end_time": 2496.816,
+        "formatted_timestamp": "41:18",
+        "highlighted_content": null,
+        "id": 24281563,
+        "start_time": 2478.374,
+        "url": "https://faqieh.com/ar/media/885453?t=2478.374"
+      },
+      {
+        "content": "يا أخي أنت الآن ما ترضى تنصح أو ما تقول للناس أخطأ والدي وفعل سالني على أمي اليوم ما حد يقول الشي هذا لماذا؟ حتى لا تسوء العلاقة بينك وبين أبيك ولا أيضا تكون سببا في تجبر الناس على والدك",
+        "end_time": 2515.552,
+        "formatted_timestamp": "41:36",
+        "highlighted_content": null,
+        "id": 24281564,
+        "start_time": 2496.816,
+        "url": "https://faqieh.com/ar/media/885453?t=2496.816"
+      },
+      {
+        "content": "كلامك هذا سيزيد الشق اتساعا أو الخرق النصح الناس ثلاثة في ولاية الأمور ناس عصمة يقدسونها تقديسا معصومون هذا ليس بصحيح هذا يضرهم وناس لا",
+        "end_time": 2531.936,
+        "formatted_timestamp": "41:55",
+        "highlighted_content": null,
+        "id": 24281565,
+        "start_time": 2515.552,
+        "url": "https://faqieh.com/ar/media/885453?t=2515.552"
+      },
+      {
+        "content": "غلو في القدح، نظرة السوداوية، والنظرة الشرعية، حفظ مكانتهم والدعاء لهم، قال البربهاري",
+        "end_time": 2542.202,
+        "formatted_timestamp": "42:11",
+        "highlighted_content": null,
+        "id": 24281566,
+        "start_time": 2531.936,
+        "url": "https://faqieh.com/ar/media/885453?t=2531.936"
+      },
+      {
+        "content": "وإذا رأيت الرجل يدعو للسلطان فاعلم انه صاحب سنة وإذا رأيت الرجل يدعو على السلطان فاعلم انه صاحب بدع يدعى لهم مع النصح بالطريقة الشرعية كما قلت لك بالسر تكذب من فتخفي عقله ودينه كما قال الشيخ مسعود اكتبوا أذكر شخص",
+        "end_time": 2562.016,
+        "formatted_timestamp": "42:22",
+        "highlighted_content": null,
+        "id": 24281567,
+        "start_time": 2542.246,
+        "url": "https://faqieh.com/ar/media/885453?t=2542.246"
+      },
+      {
+        "content": "هذا الكلام قبل 20 سنة، شخص فعل خطأ منكر، ظهرت، هو مؤلف أو كاتب مع امرأة متبرجة،",
+        "end_time": 2578.49,
+        "formatted_timestamp": "42:42",
+        "highlighted_content": null,
+        "id": 24281568,
+        "start_time": 2562.016,
+        "url": "https://faqieh.com/ar/media/885453?t=2562.016"
+      },
+      {
+        "content": "فأتاني شاب أظن ذاك الوقت كان في الأولى ثانوي وكاتب رسالة أنا قرأتها قبل أن يرسلها الرسالة هذه نصيحة لذلك الشخص المشهور كاتب فيها والدي فلان",
+        "end_time": 2598.394,
+        "formatted_timestamp": "42:58",
+        "highlighted_content": null,
+        "id": 24281569,
+        "start_time": 2578.822,
+        "url": "https://faqieh.com/ar/media/885453?t=2578.822"
+      },
+      {
+        "content": "حفظك الله تعالى، أنا أحد أبنائك رايت صورتك كذا وكذا وقد تكلم الناس فيك. واما انا فدعوت لك وارجو يا والدي الكريم والله يا احبتي رساله مؤثره مبكيه ملسوما. ارجو يا والدي الكريم الا يكون هذا الامر منك مره اخرى حتى يسلم عرضك وتبقى لنا محبوبا.",
+        "end_time": 2623.034,
+        "formatted_timestamp": "43:19",
+        "highlighted_content": null,
+        "id": 24281570,
+        "start_time": 2599.302,
+        "url": "https://faqieh.com/ar/media/885453?t=2599.302"
+      },
+      {
+        "content": "فقلت أرسل له الكاتب هذا هو يؤلف رسالة سيف حاد",
+        "end_time": 2628.672,
+        "formatted_timestamp": "43:43",
+        "highlighted_content": null,
+        "id": 24281571,
+        "start_time": 2623.334,
+        "url": "https://faqieh.com/ar/media/885453?t=2623.334"
+      },
+      {
+        "content": "وقلم حاد العدد الاخر من المجله كتب جاءت لي رسائل من سفهاء احلام ومن كذا عبره لكن رساله وصلتني من فلان الرمزي امكتني وانا اقراها وانا اقول لهذا الشاب ولهذا الابن",
+        "end_time": 2648.24,
+        "formatted_timestamp": "43:48",
+        "highlighted_content": null,
+        "id": 24281572,
+        "start_time": 2628.672,
+        "url": "https://faqieh.com/ar/media/885453?t=2628.672"
+      },
+      {
+        "content": "يا بني اعاهد الله ثم اعاهدك انني لن اعود مره اخرى. الاسلوب كيف غيره؟ كتابه طيبه جرد قلم منك او رفع كف الضواعر في اخر الليل قد يغير مجرى التاريخ. نعم. اسال الله اليكم.",
+        "end_time": 2667.584,
+        "formatted_timestamp": "44:08",
+        "highlighted_content": null,
+        "id": 24281573,
+        "start_time": 2648.24,
+        "url": "https://faqieh.com/ar/media/885453?t=2648.24"
+      },
+      {
+        "content": "هذا سائل من الطلاب يقول ما هي الكتب التي يبدا بها طالب العلم المبتدع؟ في كتاب للشيخ العثيمين رحمه الله تعالى عدم طلب العلم وانا انصح الاخوه الابناء جميعا في قوله تعالى ولكن كونوا ربان",
+        "end_time": 2687.248,
+        "formatted_timestamp": "44:27",
+        "highlighted_content": null,
+        "id": 24281574,
+        "start_time": 2667.584,
+        "url": "https://faqieh.com/ar/media/885453?t=2667.584"
+      },
+      {
+        "content": "قال ابن عباس العالم الرباني الذي يعلم الناس صغار العلم قبل كباره قس عليه وانا اقول قياسا والطالب وطالب العلم الرباني الذي يبدا بصغار العلم قبل كباره اقرا الكتب اليسيره المختصره سهر الطهاره والصلاه للشيخ ابن باز عقيده اهل السنه",
+        "end_time": 2706.768,
+        "formatted_timestamp": "44:47",
+        "highlighted_content": null,
+        "id": 24281575,
+        "start_time": 2687.248,
+        "url": "https://faqieh.com/ar/media/885453?t=2687.248"
+      },
+      {
+        "content": "الشيخ العثيمين اداب المشي الى الصلاه شرح كتاب التوحيد الشيخ بن قاسم حاشيه الكتب الصغيره هي العلم مراحل ترحليه او امور ترحليه لا تبدا بالكبير تضعه",
+        "end_time": 2726.464,
+        "formatted_timestamp": "45:06",
+        "highlighted_content": null,
+        "id": 24281576,
+        "start_time": 2706.768,
+        "url": "https://faqieh.com/ar/media/885453?t=2706.768"
+      },
+      {
+        "content": "اكتب الميسره هذه اسمك نعم يا شيخ. استغفر الله اليكم يقول قرات قبل ايام كلام احد الاطباء النفسانيين يقول فيه ان العاده السحريه يائسه او لا تنفع او لا شيء فيها. قال",
+        "end_time": 2746.16,
+        "formatted_timestamp": "45:26",
+        "highlighted_content": null,
+        "id": 24281577,
+        "start_time": 2726.464,
+        "url": "https://faqieh.com/ar/media/885453?t=2726.464"
+      },
+      {
+        "content": "الله تعالى والذين من وجههم حافظون الا على ازواجهم او ما ملكت ايمانهم ذكر الله دوائين الزواج تيسر يوكل يمين جاء دواء ثلاث سنوات يا معشر الشباب من يستطاع بكل داء فليتزوج فانه غض البصر واحسن الفرج",
+        "end_time": 2765.824,
+        "formatted_timestamp": "45:46",
+        "highlighted_content": null,
+        "id": 24281578,
+        "start_time": 2746.16,
+        "url": "https://faqieh.com/ar/media/885453?t=2746.16"
+      },
+      {
+        "content": "فإن لم يستطع فعليه بالصوم، إذا علم الله منك أنك",
+        "end_time": 2773.114,
+        "formatted_timestamp": "46:05",
+        "highlighted_content": null,
+        "id": 24281579,
+        "start_time": 2765.824,
+        "url": "https://faqieh.com/ar/media/885453?t=2765.824"
+      },
+      {
+        "content": "يعني غلبتها شهوتك فاستحي من الله قبل كل شيء ثم صم بنية التقرب وأن يكسب عدة الشهوة سترى من الله تعالى ما يسرك",
+        "end_time": 2785.85,
+        "formatted_timestamp": "46:13",
+        "highlighted_content": null,
+        "id": 24281580,
+        "start_time": 2773.126,
+        "url": "https://faqieh.com/ar/media/885453?t=2773.126"
+      },
+      {
+        "content": "واما هؤلاء الاطباء النفسانيون هؤلاء اطباء نفس ليسوا علماء شرع والفتوى ما تؤخذ عن هؤلاء قد يكون عندنا علم لكن مثل هؤلاء لا تؤخذ عنهم الفتاوي الشرعيه عندنا علماء والحمد لله ماتت اشخاصهم وبقيت اوصافهم بقيت علومهم بقت مؤلفاتهم والان",
+        "end_time": 2806.448,
+        "formatted_timestamp": "46:26",
+        "highlighted_content": null,
+        "id": 24281581,
+        "start_time": 2786.694,
+        "url": "https://faqieh.com/ar/media/885453?t=2786.694"
+      },
+      {
+        "content": "الحمد لله تستطيع استخراج ما تريد في لحظات السؤال الاخير",
+        "end_time": 2812.56,
+        "formatted_timestamp": "46:46",
+        "highlighted_content": null,
+        "id": 24281582,
+        "start_time": 2806.448,
+        "url": "https://faqieh.com/ar/media/885453?t=2806.448"
+      },
+      {
+        "content": "يقول صاحبه هل اذا رايت منكرا اعرض عنه ام اقول الناس منه خير قد علم بالهدايه قال عليه الصلاه والسلام من رايكم منكرا فليغيره بيده فان لم يستطع فلسانه فان لم يستطع بقلبه على قدر ما تستطيع بشرط",
+        "end_time": 2832.24,
+        "formatted_timestamp": "46:52",
+        "highlighted_content": null,
+        "id": 24281583,
+        "start_time": 2812.56,
+        "url": "https://faqieh.com/ar/media/885453?t=2812.56"
+      },
+      {
+        "content": "ليس كل من يغير محمود قد يكون مذموم قد يكون تغيير انظر قائل الضابط هذا قد يكون تغيير منكر محرما قد يكون تغيير منكر منكرا اخر متى اذا اقدم الانسان على تغيير المنكر",
+        "end_time": 2852.762,
+        "formatted_timestamp": "47:12",
+        "highlighted_content": null,
+        "id": 24281584,
+        "start_time": 2832.24,
+        "url": "https://faqieh.com/ar/media/885453?t=2832.24"
+      },
+      {
+        "content": "وليس عنده علم، إما أن تتكلم بعلم أو أن تسقط بحلم",
+        "end_time": 2860.384,
+        "formatted_timestamp": "47:33",
+        "highlighted_content": null,
+        "id": 24281585,
+        "start_time": 2853.03,
+        "url": "https://faqieh.com/ar/media/885453?t=2853.03"
+      },
+      {
+        "content": "عن الغيره والاندفاع بدون علم لا تغير دع المنكر يبقى قد تنكر منكرا بجهاله فيزيد المنكر وتتحمل انت آثام من تداخل او آثام توسع هذا المنكر",
+        "end_time": 2876.186,
+        "formatted_timestamp": "47:40",
+        "highlighted_content": null,
+        "id": 24281586,
+        "start_time": 2860.384,
+        "url": "https://faqieh.com/ar/media/885453?t=2860.384"
+      },
+      {
+        "content": "شكرا لكم وللاخ الاستاذ المقدم تابع الله وتعالي خير السلام عليكم ورحمه الله وبركاته نسال الله السلامه عليك اعداد توزيع السلامه",
+        "end_time": 2885.613,
+        "formatted_timestamp": "47:56",
+        "highlighted_content": null,
+        "id": 24281587,
+        "start_time": 2876.294,
+        "url": "https://faqieh.com/ar/media/885453?t=2876.294"
+      }
+    ],
+    "segments_count": 174,
+    "url": "https://faqieh.com/ar/media/885453"
+  }
+}

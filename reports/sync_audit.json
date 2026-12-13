@@ -1,8 +1,34 @@
 {
-  "raw_transcripts_count": 34,
-  "saved_this_run": 34,
-  "newly_short_skipped": 2,
-  "newly_empty_skipped": 0,
-  "cached_no_transcript": 0,
-  "cached_short_transcript": 2
+  "generated_at": "2026-12-13 11:49:07 UTC",
+  "raw_files_found": 63,
+  "lessons_included": 61,
+  "skipped_live": 2,
+  "skipped_empty": 0,
+  "books_created_count": 4,
+  "books": [
+    {
+      "book_number": 1,
+      "file": "كتب_جاهزة/الكتاب_01_من_تفريغات_فقيه.md",
+      "lessons_count": 20,
+      "total_chars": 1904192
+    },
+    {
+      "book_number": 2,
+      "file": "كتب_جاهزة/الكتاب_02_من_تفريغات_فقيه.md",
+      "lessons_count": 20,
+      "total_chars": 1518611
+    },
+    {
+      "book_number": 3,
+      "file": "كتب_جاهزة/الكتاب_03_من_تفريغات_فقيه.md",
+      "lessons_count": 20,
+      "total_chars": 1640712
+    },
+    {
+      "book_number": 4,
+      "file": "كتب_جاهزة/الكتاب_04_من_تفريغات_فقيه.md",
+      "lessons_count": 1,
+      "total_chars": 27779
+    }
+  ]
 }
