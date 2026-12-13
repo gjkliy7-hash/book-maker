@@ -1,0 +1,58 @@
+name: سحب تفريغات فقيه
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "اسم القناة أو رقمها (Channel ID)"
+        required: true
+        type: string
+      format:
+        description: "صيغة التفريغ"
+        required: true
+        default: "txt"
+        type: choice
+        options:
+          - txt
+          - srt
+          - pdf
+
+permissions:
+  contents: write
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+
+    steps:
+      - name: جلب ملفات المستودع
+        uses: actions/checkout@v4
+
+      - name: إعداد Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: تشغيل أداة السحب
+        run: |
+          python3 faqieh_downloader.py --channel "${{ github.event.inputs.channel }}" --format "${{ github.event.inputs.format }}" --max-minutes 320
+
+      - name: حفظ الملفات والتقدم في المستودع
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add downloads/ || true
+          if ! git diff --staged --quiet; then
+            git commit -m "تحديث التفريغات: ${{ github.event.inputs.channel }}"
+            git push
+          else
+            echo "لا توجد ملفات جديدة للحفظ."
+          fi
+
+      - name: تجهيز ملف مضغوط للتحميل
+        uses: actions/upload-artifact@v4
+        with:
+          name: faqieh-transcripts
+          path: downloads/
+          if-no-files-found: warn
