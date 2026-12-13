@@ -6,13 +6,13 @@ import urllib.error
 import urllib.request
 
 BASE_URL = "https://faqieh.com/api/v1"
-MAX_ITEMS = 50          # عدد المواد في الدفعة الواحدة (يمكن رفعه تدريجياً مثلاً إلى 100 أو 200)
+MAX_ITEMS = 50
 PER_PAGE = 50
 TIMEOUT_SEC = 15
 INCLUDE_META_FALLBACK = True
 
-RAW_TRANSCRIPTS_DIR = "raw_transcripts"
-META_FALLBACK_DIR = "meta_notes"
+RAW_DIR = "raw_transcripts"
+META_DIR = "meta_notes"
 REPORTS_DIR = "تقارير"
 
 
@@ -58,8 +58,10 @@ def extract_items(payload):
                 val = data.get(key)
                 if isinstance(val, list):
                     return [x for x in val if isinstance(x, dict)]
-                if isinstance(val, dict) and isinstance(val.get("results"), list):
-                    return [x for x in val["results"] if isinstance(x, dict)]
+                if isinstance(val, dict):
+                    res = val.get("results")
+                    if isinstance(res, list):
+                        return [x for x in res if isinstance(x, dict)]
     return []
 
 
@@ -71,7 +73,6 @@ def clean_text(text: str) -> str:
 
 
 def extract_transcript_only(t_data) -> str:
-    """يستخرج التفريغ فقط إذا كانت استجابة /transcripts تحتوي فعلاً على بيانات غير فارغة."""
     if not isinstance(t_data, dict):
         return ""
     data = t_data.get("data")
@@ -79,8 +80,8 @@ def extract_transcript_only(t_data) -> str:
         return ""
 
     chunks = []
-    preferred_keys = {"text", "transcript", "content", "body", "subtitle", "caption", "line"}
-    blocked_keys = {"id", "media_id", "medium_id", "language", "lang", "start", "end", "duration", "url", "link"}
+    preferred = {"text", "transcript", "content", "body", "subtitle", "caption", "line"}
+    blocked = {"id", "media_id", "medium_id", "language", "lang", "start", "end", "duration", "url", "link"}
 
     def walk(node):
         if isinstance(node, str):
@@ -93,9 +94,9 @@ def extract_transcript_only(t_data) -> str:
         elif isinstance(node, dict):
             for k, v in node.items():
                 kl = str(k).lower()
-                if kl in blocked_keys:
+                if kl in blocked:
                     continue
-                if kl in preferred_keys or isinstance(v, (dict, list)):
+                if kl in preferred or isinstance(v, (dict, list)):
                     walk(v)
 
     walk(data)
@@ -115,15 +116,16 @@ def collect_media_items(limit: int) -> list[dict]:
     per_page = min(PER_PAGE, max(1, limit))
 
     while len(collected) < limit:
-        status, payload = fetch_json(f"{BASE_URL}/media?per_page={per_page}&page={page}")
+        url = f"{BASE_URL}/media?per_page={per_page}&page={page}"
+        status, payload = fetch_json(url)
         if status != 200:
-            print(f"Warning: media list page={page} returned status={status}")
+            print(f"Warning: media list page={page} status={status}")
             break
         items = extract_items(payload)
         if not items:
             break
 
-        added_in_page = 0
+        added = 0
         for it in items:
             mid = str(it.get("id") or it.get("medium_id") or "").strip()
             if not mid or mid in seen_ids:
@@ -134,11 +136,11 @@ def collect_media_items(limit: int) -> list[dict]:
                 "title": clean_text(str(it.get("title") or f"مادة_{mid}")),
                 "description": clean_text(str(it.get("description") or "")),
             })
-            added_in_page += 1
+            added += 1
             if len(collected) >= limit:
                 break
 
-        if added_in_page == 0:
+        if added == 0:
             break
         page += 1
         time.sleep(0.1)
@@ -147,12 +149,12 @@ def collect_media_items(limit: int) -> list[dict]:
 
 
 def main():
-    os.makedirs(RAW_TRANSCRIPTS_DIR, exist_ok=True)
-    os.makedirs(META_FALLBACK_DIR, exist_ok=True)
+    os.makedirs(RAW_DIR, exist_ok=True)
+    os.makedirs(META_DIR, exist_ok=True)
     os.makedirs(REPORTS_DIR, exist_ok=True)
 
     items = collect_media_items(MAX_ITEMS)
-    print(f"Collected {len(items)} unique media items (MAX_ITEMS={MAX_ITEMS})")
+    print(f"Collected {len(items)} items (MAX_ITEMS={MAX_ITEMS})")
 
     transcripts_count = 0
     meta_count = 0
@@ -164,10 +166,10 @@ def main():
         title = item["title"]
         desc = item["description"]
 
-        t_status, t_data = fetch_json(f"{BASE_URL}/media/{mid}/transcripts?per_page=100")
+        t_url = f"{BASE_URL}/media/{mid}/transcripts?per_page=100"
+        t_status, t_data = fetch_json(t_url)
         transcript_text = extract_transcript_only(t_data) if t_status == 200 else ""
 
-        # جلب تفاصيل المادة فقط إذا احتجنا لتحديث العنوان/الوصف
         if not title or not desc:
             m_status, m_data = fetch_json(f"{BASE_URL}/media/{mid}")
             if m_status == 200 and isinstance(m_data, dict):
@@ -176,7 +178,62 @@ def main():
                     title = clean_text(str(m_obj.get("title") or title))
                     desc = clean_text(str(m_obj.get("description") or desc))
 
-        t_path = os.path.join(RAW_TRANSCRIPTS_DIR, f"{mid}.txt")
-        m_path = os.path.join(META_FALLBACK_DIR, f"{mid}.txt")
+        t_path = os.path.join(RAW_DIR, f"{mid}.txt")
+        m_path = os.path.join(META_DIR, f"{mid}.txt")
 
-        if
+        if transcript_text:
+            transcripts_count += 1
+            with open(t_path, "w", encoding="utf-8") as f:
+                f.write(f"# {title}\n\n{transcript_text}\n")
+            if os.path.exists(m_path):
+                os.remove(m_path)
+            status_label = "transcript"
+        elif INCLUDE_META_FALLBACK and (title or desc):
+            meta_count += 1
+            body = f"# {title}\n\n{desc}".strip()
+            with open(m_path, "w", encoding="utf-8") as f:
+                f.write(body + "\n")
+            if os.path.exists(t_path):
+                os.remove(t_path)
+            status_label = "meta_only"
+        else:
+            missing_count += 1
+            status_label = "missing"
+
+        summary_rows.append({
+            "id": mid,
+            "title": title,
+            "status": status_label,
+            "t_http_status": t_status,
+        })
+
+        if idx % 10 == 0 or idx == len(items):
+            print(
+                f"Progress: {idx}/{len(items)} | "
+                f"transcripts={transcripts_count} | "
+                f"meta_only={meta_count} | "
+                f"missing={missing_count}"
+            )
+        time.sleep(0.1)
+
+    report = {
+        "total_checked": len(items),
+        "transcripts": transcripts_count,
+        "meta_only": meta_count,
+        "missing": missing_count,
+        "items": summary_rows,
+    }
+    report_path = os.path.join(REPORTS_DIR, "ملخص_السحب.json")
+    with open(report_path, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"Done. total={len(items)} | "
+        f"transcripts={transcripts_count} | "
+        f"meta_only={meta_count} | "
+        f"missing={missing_count}"
+    )
+
+
+if __name__ == "__main__":
+    main()
