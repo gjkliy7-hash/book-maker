@@ -17,13 +17,25 @@ SEARCH_QUERIES = [
     "الحديث",
     "السيرة",
     "الأصول",
+    "القرآن",
+    "التوحيد",
+    "درس",
+    "كتاب",
+    "متن",
+    "مجلس",
+    "محاضرة",
+    "فتاوى",
+    "النحو",
+    "التجويد",
+    "في",
+    "من",
 ]
 
-MIN_CHARS = 3000          # الدروس الطويلة فقط (استبعاد المقاطع القصيرة)
-MAX_PAGES_PER_QUERY = 5   # حد الصفحات لكل كلمة بحث في التشغيل الواحد
-MAX_SAVED_PER_RUN = 100   # سقف آمن لكل تشغيل
-MAX_RUNTIME_SEC = 210     # خروج آمن قبل انتهاء وقت الجوب
-SLEEP_SEC = 0.2
+MIN_CHARS = 3000            # الدروس الطويلة فقط (اجعلها 0 إذا أردت سحب الدروس القصيرة أيضاً)
+MAX_PAGES_PER_QUERY = 1000  # سحب كل الصفحات المتاحة لكل كلمة بحث
+MAX_SAVED_PER_RUN = 100000  # بدون سقف فعلي (سحب الكل دفعة واحدة)
+MAX_RUNTIME_SEC = 18000     # 5 ساعات كحد أقصى للتشغيل الواحد
+SLEEP_SEC = 0.02
 
 
 def run(cmd: list[str]) -> tuple[int, str, str]:
@@ -150,7 +162,7 @@ def main():
     newly_short = 0
     newly_empty = 0
 
-    for mid, title, q in candidates:
+    for idx, (mid, title, q) in enumerate(candidates, start=1):
         if saved_now >= MAX_SAVED_PER_RUN or (time.monotonic() - start_ts > MAX_RUNTIME_SEC):
             break
 
@@ -161,20 +173,20 @@ def main():
         if code_t != 0 or not clean_body:
             cache["no_transcript"].append(mid)
             newly_empty += 1
-            continue
-
-        if len(clean_body) < MIN_CHARS:
+        elif len(clean_body) < MIN_CHARS:
             cache["short_transcript"].append(mid)
             newly_short += 1
-            continue
+        else:
+            out_path = os.path.join(RAW_DIR, f"{mid}.txt")
+            with open(out_path, "w", encoding="utf-8") as f:
+                f.write(f"# {title}\n\n{clean_body}\n")
 
-        out_path = os.path.join(RAW_DIR, f"{mid}.txt")
-        with open(out_path, "w", encoding="utf-8") as f:
-            f.write(f"# {title}\n\n{clean_body}\n")
+            existing_ids.add(mid)
+            saved_now += 1
+            print(f"[{saved_now}/{MAX_SAVED_PER_RUN}] ({q}) Saved {mid} ({len(clean_body)} chars) - {title[:65]}")
 
-        existing_ids.add(mid)
-        saved_now += 1
-        print(f"[{saved_now}/{MAX_SAVED_PER_RUN}] ({q}) Saved {mid} ({len(clean_body)} chars) - {title[:65]}")
+        if idx % 25 == 0:
+            save_cache(cache)
 
     save_cache(cache)
 
