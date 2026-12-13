@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13 13:47:58 UTC",
+  "generated_at": "2026-12-13 14:12:38 UTC",
   "environment_status": {
     "docx_ok": true,
     "weasyprint_ok": true,
     "amiri_font_path": null
   },
-  "raw_files_found": 130,
-  "lessons_included": 128,
-  "json_transcripts_converted": 128,
-  "skipped_live": 2,
+  "raw_files_found": 161,
+  "lessons_included": 158,
+  "json_transcripts_converted": 158,
+  "skipped_live": 3,
   "skipped_empty": 0,
-  "books_created_count": 7,
+  "books_created_count": 8,
   "books": [
     {
       "book_number": 1,
@@ -21,8 +21,8 @@
       "notes_file": "كتب_جاهزة/الكتاب_01_من_تفريغات_فقيه_ملاحظات_وتدقيق.md",
       "notes_ok": true,
       "lessons_count": 20,
-      "total_chars": 876079,
-      "colloquial_hits_total": 2668
+      "total_chars": 812634,
+      "colloquial_hits_total": 2223
     },
     {
       "book_number": 2,
@@ -33,8 +33,8 @@
       "notes_file": "كتب_جاهزة/الكتاب_02_من_تفريغات_فقيه_ملاحظات_وتدقيق.md",
       "notes_ok": true,
       "lessons_count": 20,
-      "total_chars": 671327,
-      "colloquial_hits_total": 1645
+      "total_chars": 688042,
+      "colloquial_hits_total": 2021
     },
     {
       "book_number": 3,
@@ -45,8 +45,8 @@
       "notes_file": "كتب_جاهزة/الكتاب_03_من_تفريغات_فقيه_ملاحظات_وتدقيق.md",
       "notes_ok": true,
       "lessons_count": 20,
-      "total_chars": 620042,
-      "colloquial_hits_total": 973
+      "total_chars": 721687,
+      "colloquial_hits_total": 1289
     },
     {
       "book_number": 4,
@@ -57,8 +57,8 @@
       "notes_file": "كتب_جاهزة/الكتاب_04_من_تفريغات_فقيه_ملاحظات_وتدقيق.md",
       "notes_ok": true,
       "lessons_count": 20,
-      "total_chars": 602335,
-      "colloquial_hits_total": 1091
+      "total_chars": 548833,
+      "colloquial_hits_total": 844
     },
     {
       "book_number": 5,
@@ -69,8 +69,8 @@
       "notes_file": "كتب_جاهزة/الكتاب_05_من_تفريغات_فقيه_ملاحظات_وتدقيق.md",
       "notes_ok": true,
       "lessons_count": 20,
-      "total_chars": 971874,
-      "colloquial_hits_total": 1866
+      "total_chars": 736119,
+      "colloquial_hits_total": 1048
     },
     {
       "book_number": 6,
@@ -81,8 +81,8 @@
       "notes_file": "كتب_جاهزة/الكتاب_06_من_تفريغات_فقيه_ملاحظات_وتدقيق.md",
       "notes_ok": true,
       "lessons_count": 20,
-      "total_chars": 721897,
-      "colloquial_hits_total": 1218
+      "total_chars": 902599,
+      "colloquial_hits_total": 2044
     },
     {
       "book_number": 7,
@@ -92,9 +92,21 @@
       "pdf_ok": true,
       "notes_file": "كتب_جاهزة/الكتاب_07_من_تفريغات_فقيه_ملاحظات_وتدقيق.md",
       "notes_ok": true,
-      "lessons_count": 8,
-      "total_chars": 282459,
-      "colloquial_hits_total": 764
+      "lessons_count": 20,
+      "total_chars": 756023,
+      "colloquial_hits_total": 1231
+    },
+    {
+      "book_number": 8,
+      "docx_file": "كتب_جاهزة/الكتاب_08_من_تفريغات_فقيه.docx",
+      "docx_ok": true,
+      "pdf_file": "كتب_جاهزة/الكتاب_08_من_تفريغات_فقيه.pdf",
+      "pdf_ok": true,
+      "notes_file": "كتب_جاهزة/الكتاب_08_من_تفريغات_فقيه_ملاحظات_وتدقيق.md",
+      "notes_ok": true,
+      "lessons_count": 18,
+      "total_chars": 573806,
+      "colloquial_hits_total": 1503
     }
   ]
 }
