@@ -1,0 +1,89 @@
+# ما أولى العلوم التي يبدأ بها طالب العلم وهل يقدم علم العربية على غير؟
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/529779/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/529779/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/529779/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 529779,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمه الله وبركاته وعليكم السلام ورحمه الله وبركاته احسن الله اليكم امين واليكم هل اولى ما يبدا به طالب العلم العلوم الاليه او علوم الاله يعني وهل يقدم العربيه على غيره يعني ينبغي الانسان ان يجمع بين هذا وخصوصا اذا في بدايه طالب طالب العلم كان اهل العلم يبداون",
+        "end_time": 19.568,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24596382,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/529779?t=0.0"
+      },
+      {
+        "content": "الصغار بكتاب الله سبحانه وتعالى ويعلم شيئا من امور التوحيد والعقيده هذا لا ينافي ان الانسان يتعلم شيء من القران ويبدا بحفظ القران ويتعلم شيء من امور التوحيد والعقيده ولا ينافي ان يتعلم شيء من علوم الاله ف",
+        "end_time": 38.544,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 24596383,
+        "start_time": 19.568,
+        "url": "https://faqieh.com/ar/media/529779?t=19.568"
+      },
+      {
+        "content": "التأصيل في هذا في باب التوحيد والعقيدة وشيء من السنة وحفظ شيء من كتاب الله وشيء من كتاب الله ثم بعد ذلك يكون في قراءة",
+        "end_time": 54.72,
+        "formatted_timestamp": "0:38",
+        "highlighted_content": null,
+        "id": 24596384,
+        "start_time": 38.544,
+        "url": "https://faqieh.com/ar/media/529779?t=38.544"
+      },
+      {
+        "content": "شيء من علوم العربيه وشيء من علوم الاله هذا لا يضر ولا بأس يدرس العلم يعني كثير حتى ان بعض الناس حتى في هذه البلاد في بلادنا يعني كثير من اهل العلم يكون دراسه العلوم الاله على شيخه عن طريق حضور مجالسه يعني هو حينما يحضر مجالسه في الفقه",
+        "end_time": 74.352,
+        "formatted_timestamp": "0:54",
+        "highlighted_content": null,
+        "id": 24596385,
+        "start_time": 54.72,
+        "url": "https://faqieh.com/ar/media/529779?t=54.72"
+      },
+      {
+        "content": "شيخه خاصه في اصول الفقه حينما يقرر العلم تجده مثلا يتعرض في المج في المج في وهذا مشاهد في الدرس الواحد الى قواعد اصوليه كثيره الى قواعد فقهيه كثيره وهذه يعني يجمع بين دراسة",
+        "end_time": 93.904,
+        "formatted_timestamp": "1:14",
+        "highlighted_content": null,
+        "id": 24596386,
+        "start_time": 74.352,
+        "url": "https://faqieh.com/ar/media/529779?t=74.352"
+      },
+      {
+        "content": "دراسة الفقه وهذه هي الدراسة النافعة يعني كونه يدرس أصول الفقه وحدها مجردة خاصة كتب الفقه أصول الفقه في الغالب تخلو من الأمثلة الفقهية والأحكام الفقهية يعني في كثير منها دون بعضها مثلا بعضها قد يشتمل على شيء من هذا",
+        "end_time": 113.536,
+        "formatted_timestamp": "1:33",
+        "highlighted_content": null,
+        "id": 24596387,
+        "start_time": 93.904,
+        "url": "https://faqieh.com/ar/media/529779?t=93.904"
+      },
+      {
+        "content": "مثل شرح الروضه للطوفي مثلا لكن كونه مثلا يقرر هذا او يدرس هذا العلم عن طريق عن شيخه وهو يقرر مسائل الفقه ويشرح له مثلا كتاب مثل كزاد مثلا او يشرح في كتب الحديث واذا شرح في كتب الحديث يقرر له مسائل",
+        "end_time": 133.168,
+        "formatted_timestamp": "1:53",
+        "highlighted_content": null,
+        "id": 24596388,
+        "start_time": 113.536,
+        "url": "https://faqieh.com/ar/media/529779?t=113.536"
+      },
+      {
+        "content": "مصطلح لا شك أن بهذا يحصل علوم الآلة، هذا واقع في دروس كثيرة، في دروس كثيرة ممن يتلقى هذه العلوم عن شيء عن",
+        "end_time": 146.603,
+        "formatted_timestamp": "2:13",
+        "highlighted_content": null,
+        "id": 24596389,
+        "start_time": 133.168,
+        "url": "https://faqieh.com/ar/media/529779?t=133.168"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/529779"
+  }
+}

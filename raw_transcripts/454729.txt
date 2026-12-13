@@ -1,0 +1,71 @@
+# ما فائدة علم المبهمات ؟ وما أثره في التفسير ؟
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/454729/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/454729/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/454729/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 454729,
+    "segments": [
+      {
+        "content": "ما فائدة هذا العلم وما اثره في التفسير وهذي اهم مسألة. ما فائدة هذا العلم؟ لماذا ندرسه وما اثره في التفسير اولا حتى نعرف ان هذا هو نوع من تفسير القرآن بالقرآن",
+        "end_time": 17.3,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 14728174,
+        "start_time": 0.05,
+        "url": "https://faqieh.com/ar/media/454729?t=0.05"
+      },
+      {
+        "content": "يعني احيانا القرآن يفسر مثل مثل قوله تعالى وتلقى ادم من ربه كلمات. وش الكلمات ربنا ظلمنا انفسنا. فسرت القرآن بالقرآن. اذا هو نوع من تفسير القرآن بالقرآن. نوع من تفسير القرآن بالسنة. نوع من تفسير القرآن باقوال الصحابة",
+        "end_time": 35.05,
+        "formatted_timestamp": "0:17",
+        "highlighted_content": null,
+        "id": 14728175,
+        "start_time": 17.85,
+        "url": "https://faqieh.com/ar/media/454729?t=17.85"
+      },
+      {
+        "content": "اذا هو نوع من انواع التفسير هو جزء من من التفسير جزء من التفسير المبهمات جزء من التفسير فعناية العلماء به والمفسرون لانه والمفسرين لانه جزء ان يرجع الى الى الائمة الى القرآن او الى السنة او الى اقوال الصحابة والتابعين",
+        "end_time": 53.85,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 14728176,
+        "start_time": 35.05,
+        "url": "https://faqieh.com/ar/media/454729?t=35.05"
+      },
+      {
+        "content": "فاهمية تبرز بانه نوع من انواع التفاسير بل هو اخص انواع التفاسير وافضلها اذا قلنا انهم يعني في القرآن والسنة واقوال الصحابة والتابعين اه الطريق دراسة هذا العلم وفائدته اننا نعرف نميز بينما نقبله وما نرده. انت الان لو سألك واحد وقال لك هل تقبل",
+        "end_time": 76.8,
+        "formatted_timestamp": "0:53",
+        "highlighted_content": null,
+        "id": 14728177,
+        "start_time": 53.9,
+        "url": "https://faqieh.com/ar/media/454729?t=53.9"
+      },
+      {
+        "content": "او تردها اذا ما تعرف علمك اه هذا العلم ولم تدرسه ما تستطيع ان تقبل او ترد. فهذا معنى عد القبول او الرد ولا يعني انه لم يكتب فيه متقدما لا لا ينقص من قيمته",
+        "end_time": 94.1,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 14728178,
+        "start_time": 76.8,
+        "url": "https://faqieh.com/ar/media/454729?t=76.8"
+      },
+      {
+        "content": "طيب اذا عرفنا باختصار اهمية هذا العلم وعرفنا ايضا باختصار يعني موقف اه او اثر هذا العلم في التفسير",
+        "end_time": 104.571,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 14728179,
+        "start_time": 94.45,
+        "url": "https://faqieh.com/ar/media/454729?t=94.45"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/454729"
+  }
+}

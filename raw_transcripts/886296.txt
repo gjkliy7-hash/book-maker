@@ -1,0 +1,1484 @@
+# مادة تفسير جزء تبارك - البناء العلمي (1) لفضيلة الشيخ عبدالعزيز بن محمد السدحان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/886296/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/886296/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/886296/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 886296,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته الحمد لله رب العالمين والصلاة والسلام على أشرف الأنبياء والمرسلين نبينا محمد وعلى آله وصحبه أجمعين أما بعد",
+        "end_time": 14.672,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24316575,
+        "start_time": 0.23,
+        "url": "https://faqieh.com/ar/media/886296?t=0.23"
+      },
+      {
+        "content": "ففي هذا اليوم الثالث عشر من الشهر الاول للعام التاسع والثلاثين بعد المئه الرابعه والألف للهجره النبويه على صاحبها أتم الصلاه والتسليم. ومن ضمن برامج الأكاديمية الإسلامية المفتوحة",
+        "end_time": 34.416,
+        "formatted_timestamp": "0:14",
+        "highlighted_content": null,
+        "id": 24316576,
+        "start_time": 14.672,
+        "url": "https://faqieh.com/ar/media/886296?t=14.672"
+      },
+      {
+        "content": "برنامج البناء العلمي وبعد الترحيب بالمشاهدين الاكارم والحاضرين الاكارم",
+        "end_time": 42.81,
+        "formatted_timestamp": "0:34",
+        "highlighted_content": null,
+        "id": 24316577,
+        "start_time": 34.416,
+        "url": "https://faqieh.com/ar/media/886296?t=34.416"
+      },
+      {
+        "content": "وقبل ذلك اشكر الله تعالى الذي يسر ما كان عسيرا وقرب ما كان بعيدا وهيئ لنا جميعا من امورنا رشدا ثم اشكر القائمين على هذه الاكاديميه المباركه التي تعني بنشر العلم",
+        "end_time": 60.448,
+        "formatted_timestamp": "0:42",
+        "highlighted_content": null,
+        "id": 24316578,
+        "start_time": 42.854,
+        "url": "https://faqieh.com/ar/media/886296?t=42.854"
+      },
+      {
+        "content": "وتفقيه الناس وعلى راس القائمين كما بلغني الشيخ راشد بن عثمان الزهراني والاخوه الاكارم الذين يعملون تحت ادارته فشكر الله للجميع وبارك الله في جهود الجميع واحيي الاخوه الاكارم الحاضرين",
+        "end_time": 80.144,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 24316579,
+        "start_time": 60.448,
+        "url": "https://faqieh.com/ar/media/886296?t=60.448"
+      },
+      {
+        "content": "حياكم الله تعالى وبياكم. وسيكون الكلام ان شاء الله تعالى متعلقا بتفسير جزء تبارك. واحب ان اطرح مقدمات قبل ان انقل بعض كلام اهل العلم.",
+        "end_time": 99.536,
+        "formatted_timestamp": "1:20",
+        "highlighted_content": null,
+        "id": 24316580,
+        "start_time": 80.144,
+        "url": "https://faqieh.com/ar/media/886296?t=80.144"
+      },
+      {
+        "content": "عن تفسير هذا الجزء وعن صوره أحب أن أقول بأن العلم له فضل وفضائل وصاحب العلم له رفعتان رفعة عامة ورفعة خاصة",
+        "end_time": 116.09,
+        "formatted_timestamp": "1:39",
+        "highlighted_content": null,
+        "id": 24316581,
+        "start_time": 99.536,
+        "url": "https://faqieh.com/ar/media/886296?t=99.536"
+      },
+      {
+        "content": "الرفعة العامة والخاصة اجتمعت كما قال بعض أهل العلم في قوله تعالى: يرفع الله الذين آمنوا منكم والذين أوتوا العلم درجات فأهل الإيمان رفعتهم عامة على غيرهم ممن ليسوا من المؤمنين",
+        "end_time": 134.842,
+        "formatted_timestamp": "1:56",
+        "highlighted_content": null,
+        "id": 24316582,
+        "start_time": 116.326,
+        "url": "https://faqieh.com/ar/media/886296?t=116.326"
+      },
+      {
+        "content": "والرفعة الخاصة رفعة أهل العلم على سائر أهل الإيمان ممن ليسوا من أهل العلم",
+        "end_time": 144.634,
+        "formatted_timestamp": "2:15",
+        "highlighted_content": null,
+        "id": 24316583,
+        "start_time": 135.046,
+        "url": "https://faqieh.com/ar/media/886296?t=135.046"
+      },
+      {
+        "content": "وإذا كان الأمر كذلك فإن شرف العلم من شرف المعلوم وأعظم العلوم ما كان متعلقا بكتاب الله تعالى وسنة نبيه صلى الله عليه وسلم ويعلم الجميع عظم شأن التفسير",
+        "end_time": 163.162,
+        "formatted_timestamp": "2:25",
+        "highlighted_content": null,
+        "id": 24316584,
+        "start_time": 145.158,
+        "url": "https://faqieh.com/ar/media/886296?t=145.158"
+      },
+      {
+        "content": "ومما يدل على عظيم شأن هذا العلم الشريف كثرة التصانيف في التفسير",
+        "end_time": 170.01,
+        "formatted_timestamp": "2:43",
+        "highlighted_content": null,
+        "id": 24316585,
+        "start_time": 163.43,
+        "url": "https://faqieh.com/ar/media/886296?t=163.43"
+      },
+      {
+        "content": "من المخطوط والمطبوع والمفقود وما يتعلق بالتفسير من العلوم الاخري علوم الناسخ والمنسوخ وعلم اسباب النزول وعلم غريب القران وما يتبع ذلك",
+        "end_time": 184.218,
+        "formatted_timestamp": "2:50",
+        "highlighted_content": null,
+        "id": 24316586,
+        "start_time": 170.214,
+        "url": "https://faqieh.com/ar/media/886296?t=170.214"
+      },
+      {
+        "content": "وقد ذكر اهل العلم في تعريف التفسير تعاريف كثيره قال بعضهم بان التفسير في اللغه ماخوذ من التفسره. التفسره اله يجس بها الطبيب بدل المريض فيعرف باذن الله تعالى مكمن",
+        "end_time": 203.584,
+        "formatted_timestamp": "3:04",
+        "highlighted_content": null,
+        "id": 24316587,
+        "start_time": 184.326,
+        "url": "https://faqieh.com/ar/media/886296?t=184.326"
+      },
+      {
+        "content": "دائه وعلته وقيل مأخوذ من المسفرة لانها تسفر عن وجه الارض كما ان التفسره تبين مكان العله كذلك التفسير يصل القارئ للتفسير الى المقصد والحكم والاحكام التي تضمنتها الايات وقيل ماخوذ من الاسفار وهو الاظهار فالتفسير يظهر ما يخفى من",
+        "end_time": 228.144,
+        "formatted_timestamp": "3:23",
+        "highlighted_content": null,
+        "id": 24316588,
+        "start_time": 203.584,
+        "url": "https://faqieh.com/ar/media/886296?t=203.584"
+      },
+      {
+        "content": "معاني او من حكم احكام الايات للناس وذكر اخرون في تعريف التفسير اصطلاحا او شرعا بانه علم يفهم به كتاب الله",
+        "end_time": 241.658,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 24316589,
+        "start_time": 228.144,
+        "url": "https://faqieh.com/ar/media/886296?t=228.144"
+      },
+      {
+        "content": "المنزل على محمد صلى الله عليه وسلم ويستخرج من ذلك حكمه واحكامه ويستمد من علوم اللغه والنحو وما يتبع ذلك من",
+        "end_time": 257.68,
+        "formatted_timestamp": "4:02",
+        "highlighted_content": null,
+        "id": 24316590,
+        "start_time": 242.246,
+        "url": "https://faqieh.com/ar/media/886296?t=242.246"
+      },
+      {
+        "content": "كتب اسباب النزول والناسخ والمنسوخ وقبل ذلك من سنه النبي صلى الله عليه وسلم هذا العلم من اعظم العلوم",
+        "end_time": 270.138,
+        "formatted_timestamp": "4:17",
+        "highlighted_content": null,
+        "id": 24316591,
+        "start_time": 257.68,
+        "url": "https://faqieh.com/ar/media/886296?t=257.68"
+      },
+      {
+        "content": "وقد أقول ما أدري هل سبقت بأن هذا العلم أسميه أنا أبو العلوم لأن فيه علم الاعتقاد وفيه علم الفقه وفيه علم السلوك والرقائق وفيه علم النحو فالقرآن الكريم جامعة لجميع أنواع العلوم.",
+        "end_time": 290.458,
+        "formatted_timestamp": "4:30",
+        "highlighted_content": null,
+        "id": 24316592,
+        "start_time": 270.47,
+        "url": "https://faqieh.com/ar/media/886296?t=270.47"
+      },
+      {
+        "content": "ولهذا ترى كتب التفسير في بحال زاخرة بالفوائد المتنوعة وتنوع العلوم وتنوع طرق التفسير وتنوع ذات التفسير",
+        "end_time": 304.896,
+        "formatted_timestamp": "4:50",
+        "highlighted_content": null,
+        "id": 24316593,
+        "start_time": 290.726,
+        "url": "https://faqieh.com/ar/media/886296?t=290.726"
+      },
+      {
+        "content": "من أهمية هذا العلم أنه يزيد الإنسان بصيرة بكلام الله تعالى وإن مما يؤسف له أيها الأكارم أن ترى أناسا لا أقول من عامة الناس بل من القراء",
+        "end_time": 319.418,
+        "formatted_timestamp": "5:04",
+        "highlighted_content": null,
+        "id": 24316594,
+        "start_time": 304.896,
+        "url": "https://faqieh.com/ar/media/886296?t=304.896"
+      },
+      {
+        "content": "ممن يحفظون القران الكريم بالقراءات المتواتره وعندهم علم شمولي بالقراءات الشاذه وعندهم اجازات هم وغيرهم كثير ولا اقول ان شاء الله من باب التشاؤم لكن اقول بان كثيرا من سواد المسلمين وبالاخص من بعض القراء",
+        "end_time": 338.17,
+        "formatted_timestamp": "5:19",
+        "highlighted_content": null,
+        "id": 24316595,
+        "start_time": 319.654,
+        "url": "https://faqieh.com/ar/media/886296?t=319.654"
+      },
+      {
+        "content": "يقرؤون القران الكريم يتقنون تلاوته يعنون باحكام التجويد يحرصون على الاجازات علم الوقوفات والمدود الى اخره لكن لو سالت احدا منهم",
+        "end_time": 351.77,
+        "formatted_timestamp": "5:38",
+        "highlighted_content": null,
+        "id": 24316596,
+        "start_time": 338.342,
+        "url": "https://faqieh.com/ar/media/886296?t=338.342"
+      },
+      {
+        "content": "او من عامه المسلمين عموما قلت له انا لو كنت اتكلم في كلامي ذكرت وفي كلامي ذكرت مفرده غريبه مثل انت يا شيخ صهيب سعيد وسفيان انا من بلد وانتم من بلد فلو ذكرت كلمه او",
+        "end_time": 371.856,
+        "formatted_timestamp": "5:52",
+        "highlighted_content": null,
+        "id": 24316597,
+        "start_time": 352.102,
+        "url": "https://faqieh.com/ar/media/886296?t=352.102"
+      },
+      {
+        "content": "أو أنتم تكلمتم معي وذكرتم كلمه قد تكون عندكم في بلدكم شائعه انا ما اعرفها تكون هذه الكلمه قطعت علي فهم الحديث فبعض الناس او كثير من المسلمين وبعض القراء تقول له الان انت تقرا قصار السور دع عنك طوال السور",
+        "end_time": 392.314,
+        "formatted_timestamp": "6:11",
+        "highlighted_content": null,
+        "id": 24316598,
+        "start_time": 371.856,
+        "url": "https://faqieh.com/ar/media/886296?t=371.856"
+      },
+      {
+        "content": "ما معنى الصمد؟ ما معنى كفوا؟ سوره الفلق ما معنى ومن شر غاسق اذا وقب؟ ما معنى غاسق؟ ما معنى وقب؟ ما معنى الخناس؟ ايضا ما معنى تبت؟",
+        "end_time": 412.122,
+        "formatted_timestamp": "6:32",
+        "highlighted_content": null,
+        "id": 24316599,
+        "start_time": 392.486,
+        "url": "https://faqieh.com/ar/media/886296?t=392.486"
+      },
+      {
+        "content": "ما معنى ابابيل ما معنى والعاديات ضبحا ما معنى الموريات قدحا المغيرات صبحا سوره التكوير ما معنى فلا اقسم بالخنس الجوار الكنس",
+        "end_time": 427.354,
+        "formatted_timestamp": "6:52",
+        "highlighted_content": null,
+        "id": 24316600,
+        "start_time": 412.582,
+        "url": "https://faqieh.com/ar/media/886296?t=412.582"
+      },
+      {
+        "content": "سورة المدثر فرت من قسوره اذا ترقيت السور الطويله ما جعل الله من بحيره ولا وصيله ولا سائبه ولا حام ما معنى الكلام اذا علمت معناه",
+        "end_time": 445.306,
+        "formatted_timestamp": "7:07",
+        "highlighted_content": null,
+        "id": 24316601,
+        "start_time": 427.558,
+        "url": "https://faqieh.com/ar/media/886296?t=427.558"
+      },
+      {
+        "content": "ثم سمعت الآية أو قرأتها تتلذذ بسماعها أو بقراءتها لأنك عرفت معناها فلو قال لك قائل مثلا ومن شر غاسق إذا وقب",
+        "end_time": 458.842,
+        "formatted_timestamp": "7:25",
+        "highlighted_content": null,
+        "id": 24316602,
+        "start_time": 445.318,
+        "url": "https://faqieh.com/ar/media/886296?t=445.318"
+      },
+      {
+        "content": "الغاسق هو الليل إذا اشتد ظلامه ويكون سلطان وأمرنا بالتعوذ منه لأن سلطان الشيطان في الليل",
+        "end_time": 468.538,
+        "formatted_timestamp": "7:39",
+        "highlighted_content": null,
+        "id": 24316603,
+        "start_time": 459.334,
+        "url": "https://faqieh.com/ar/media/886296?t=459.334"
+      },
+      {
+        "content": "اقوى من سلطانه في النهار قد جاء في الحديث اذا انتشرت او جاءت فحمه العشاء فكفوا صبيانكم فانها ساعه تنتشر فيها الشياطين الشاهد ان هذه الكلمات اذا فهمناها اصبحت",
+        "end_time": 486.01,
+        "formatted_timestamp": "7:48",
+        "highlighted_content": null,
+        "id": 24316604,
+        "start_time": 468.55,
+        "url": "https://faqieh.com/ar/media/886296?t=468.55"
+      },
+      {
+        "content": "أصبحت تلاوة الآية تتشنف له الآذان تتلذذ بسماع ما تفهم لكن يقرأ الإمام أو تقرأ أنت أو تسمع في المذياع تسمع يقرأ لا مثلا فلا يقسم بالخنس الجوار الكنس ما معنى الخنس ما معنى الجوار ما معنى الكنس",
+        "end_time": 507.13,
+        "formatted_timestamp": "8:06",
+        "highlighted_content": null,
+        "id": 24316605,
+        "start_time": 486.278,
+        "url": "https://faqieh.com/ar/media/886296?t=486.278"
+      },
+      {
+        "content": "اظن واضح مقصوده فهذا مما يعين علي كشفه علم التفسير بل من اهميته افرد العلماء له مصنفات سموها علم غريب القران ويسمى علم معاني القران ويسميه بعضهم علم مجاز القران",
+        "end_time": 525.69,
+        "formatted_timestamp": "8:27",
+        "highlighted_content": null,
+        "id": 24316606,
+        "start_time": 507.334,
+        "url": "https://faqieh.com/ar/media/886296?t=507.334"
+      },
+      {
+        "content": "فيعنى بهذا المسلم ويحرص على فهم كلام الله تعالى هناك طريقه انصح نفسي واياكم بها تعين او ترسخ فهم الايات في الذهن",
+        "end_time": 543.258,
+        "formatted_timestamp": "8:46",
+        "highlighted_content": null,
+        "id": 24316607,
+        "start_time": 526.022,
+        "url": "https://faqieh.com/ar/media/886296?t=526.022"
+      },
+      {
+        "content": "أول أمر في هذه القضية وفي كل قضية الدعاء أن تدعو الله تعالى",
+        "end_time": 551.898,
+        "formatted_timestamp": "9:06",
+        "highlighted_content": null,
+        "id": 24316608,
+        "start_time": 546.278,
+        "url": "https://faqieh.com/ar/media/886296?t=546.278"
+      },
+      {
+        "content": "ان يرزقك العلم النافع والعلم والعمل الصالح. فمثلا شخص يحب التفسير ويريد ان يفهم التفسير او تفسير كلام الله تعالى. يقال ولكل من اراد امرا عليك بلزوم الضراعة الى الله جل وعلا. الامر الثاني ان تقرا السوره وليكن",
+        "end_time": 571.888,
+        "formatted_timestamp": "9:12",
+        "highlighted_content": null,
+        "id": 24316609,
+        "start_time": 552.134,
+        "url": "https://faqieh.com/ar/media/886296?t=552.134"
+      },
+      {
+        "content": "مثلا سورة تبارك مثلا تقرأها أكثر من مرة تعيد قراءتها لأن التكرار يزيد رسوخ الألفاظ ومن ثم يزداد الإنسان تشوقا إلى فهم تلك الألفاظ",
+        "end_time": 588.634,
+        "formatted_timestamp": "9:31",
+        "highlighted_content": null,
+        "id": 24316610,
+        "start_time": 571.888,
+        "url": "https://faqieh.com/ar/media/886296?t=571.888"
+      },
+      {
+        "content": "الأمر الثالث: أن ترى الألفاظ الغريبة في السورة التي لابد أن ترجع لكتب التفسير أو اللغة، هذه تجعلها على حِدَة، تجعلها في زاوية في الورقة وتكتب: غريب ألفاظ السورة.",
+        "end_time": 607.386,
+        "formatted_timestamp": "9:50",
+        "highlighted_content": null,
+        "id": 24316611,
+        "start_time": 590.95,
+        "url": "https://faqieh.com/ar/media/886296?t=590.95"
+      },
+      {
+        "content": "الأمر الرابع أن تأخذ الآية الأولى تقرأ فيها ثم تحاول",
+        "end_time": 618.618,
+        "formatted_timestamp": "10:09",
+        "highlighted_content": null,
+        "id": 24316612,
+        "start_time": 609.958,
+        "url": "https://faqieh.com/ar/media/886296?t=609.958"
+      },
+      {
+        "content": "وتشحذ الذهن ان تذكر فوائد من الايات هذه ليس المقام مقام فتيا او قول الله بلا علم انت الان تقرا وقلت تقول استفدت هذه الفائده وهذه فائده وهذه فائده ثم هكذا الى اخر السوره",
+        "end_time": 638.042,
+        "formatted_timestamp": "10:19",
+        "highlighted_content": null,
+        "id": 24316613,
+        "start_time": 619.014,
+        "url": "https://faqieh.com/ar/media/886296?t=619.014"
+      },
+      {
+        "content": "ثم تعيد القراءة مرة أخرى لعلك تزيد فائده او تبعد فائده غير وارده في الموضع بعد ما تنتهي تاتي الطريقه التي بعدها تاخذ التفاسير طريقه ترحليه الاقصر فالاطول مثلا تبدا في تفسير الشيخ ابن سعدي رحمه الله تعالى",
+        "end_time": 661.786,
+        "formatted_timestamp": "10:39",
+        "highlighted_content": null,
+        "id": 24316614,
+        "start_time": 639.046,
+        "url": "https://faqieh.com/ar/media/886296?t=639.046"
+      },
+      {
+        "content": "سوف تقرأ كلامه عن الآية الأولى وترى الفوائد التي استنبطتها هل استنباطك خاطئ أم صائب إن كان الاستنباط خاطئا فاحمد الله على أن دلك على الصواب",
+        "end_time": 678.874,
+        "formatted_timestamp": "11:01",
+        "highlighted_content": null,
+        "id": 24316615,
+        "start_time": 661.83,
+        "url": "https://faqieh.com/ar/media/886296?t=661.83"
+      },
+      {
+        "content": "وان كان صائبا فاحمد الله على ان وفقك للصواب ف",
+        "end_time": 685.12,
+        "formatted_timestamp": "11:19",
+        "highlighted_content": null,
+        "id": 24316616,
+        "start_time": 679.494,
+        "url": "https://faqieh.com/ar/media/886296?t=679.494"
+      },
+      {
+        "content": "ذكر مثلا الشيخ عبد الرحمن السعدي فائده انت ذكرت فائدتين وذكر الشيخ خمس فوائد او ست فوائد قد يكون ذكر ما ذكرته فتزيد الفوائد التي ذكرها في كتابك هذا او في اوراقك هذه وهكذا ثم تعيد قراءتها مرات",
+        "end_time": 704.986,
+        "formatted_timestamp": "11:25",
+        "highlighted_content": null,
+        "id": 24316617,
+        "start_time": 685.12,
+        "url": "https://faqieh.com/ar/media/886296?t=685.12"
+      },
+      {
+        "content": "ومن اسباب رسوخ الفهم ان تقرا في السوره في صلاتك لهذا جاء في الحديث من قرا القران وقام به بالليل لم ينسه بالنهار قرا بتدبر وتفهم وايضا مما يعين على بقاء الفهم ورسوخه ان تعلم غيرك",
+        "end_time": 728.346,
+        "formatted_timestamp": "11:45",
+        "highlighted_content": null,
+        "id": 24316618,
+        "start_time": 705.894,
+        "url": "https://faqieh.com/ar/media/886296?t=705.894"
+      },
+      {
+        "content": "الهدية انواع واعظم الهدية هديه العلم وكان الصحابه رضي الله تعالى عنهم يسمون الفائده العلميه هديه جاء في الحديث الا اهديك هديه يقول الصحابي فعلمه الصلاه علي النبي صلى الله عليه وسلم هذه اا يعني بعض الطرق المقترحه",
+        "end_time": 750.688,
+        "formatted_timestamp": "12:09",
+        "highlighted_content": null,
+        "id": 24316619,
+        "start_time": 729.478,
+        "url": "https://faqieh.com/ar/media/886296?t=729.478"
+      },
+      {
+        "content": "ولعل من يسمعني او انتم يا كارم ادري مني بما اقول مما او ادري بكثير مما قلت لكم. ااا سوره ايضا مما يتعلق ب اا تفسير الارقام الفائده من او ترسيخ فهم ال",
+        "end_time": 770.288,
+        "formatted_timestamp": "12:30",
+        "highlighted_content": null,
+        "id": 24316620,
+        "start_time": 750.688,
+        "url": "https://faqieh.com/ar/media/886296?t=750.688"
+      },
+      {
+        "content": "السورة يذكر أيضا ترجع إلى كتب علوم القرآن تعنى بأسماء السور فتكتب مثلا من أسماء السورة",
+        "end_time": 784.73,
+        "formatted_timestamp": "12:50",
+        "highlighted_content": null,
+        "id": 24316621,
+        "start_time": 770.288,
+        "url": "https://faqieh.com/ar/media/886296?t=770.288"
+      },
+      {
+        "content": "سوره تبارك لا اكثر من اسم ثم ايضا تكتب من فضائل السوره يعني هل لها فضل مستقل او فضل تابع مع سوره اخري ثم من مواضع قراءه السوره",
+        "end_time": 798.496,
+        "formatted_timestamp": "13:05",
+        "highlighted_content": null,
+        "id": 24316622,
+        "start_time": 785.062,
+        "url": "https://faqieh.com/ar/media/886296?t=785.062"
+      },
+      {
+        "content": "هل لها مواضع تقرا فيه ليليه نهاريه بعد الصلاه الى اخره هذه تجعل الانسان باذن الله يحيط بكثير مما يتعلق بالسوره ف سوره تبارك اولا",
+        "end_time": 817.882,
+        "formatted_timestamp": "13:18",
+        "highlighted_content": null,
+        "id": 24316623,
+        "start_time": 798.496,
+        "url": "https://faqieh.com/ar/media/886296?t=798.496"
+      },
+      {
+        "content": "من اسمائها لها اسماء كثيره وقبل ايها الكارم ذكر الاسماء لو قال لكم قائل هل اسماء السور توقيفيه يعني بالوحي او اجتهاديه من الصحابه رضي الله تعالى عنهم",
+        "end_time": 837.466,
+        "formatted_timestamp": "13:37",
+        "highlighted_content": null,
+        "id": 24316624,
+        "start_time": 817.926,
+        "url": "https://faqieh.com/ar/media/886296?t=817.926"
+      },
+      {
+        "content": "صهيب ما عندك نعم دكتور جزاكم الله خير اسماء السوره ليست توقيفية ممكن نقول بعضها توقيفية وبعضها اجتهاد من الصحابه هذا هو الجواب الصحيح فيه اشياء",
+        "end_time": 854.426,
+        "formatted_timestamp": "13:57",
+        "highlighted_content": null,
+        "id": 24316625,
+        "start_time": 837.862,
+        "url": "https://faqieh.com/ar/media/886296?t=837.862"
+      },
+      {
+        "content": "جاءت مسماه بالوحي واشياء من الصحابه حتى قال بعض المفسرين ومن التابعين واتباع التابعين حتى في ان بعض السور يكون لها اكثر من عشرين اسما وقد تشترك سورتان او ثلاث سور في اسم واحد كالفاتحه",
+        "end_time": 873.264,
+        "formatted_timestamp": "14:14",
+        "highlighted_content": null,
+        "id": 24316626,
+        "start_time": 854.502,
+        "url": "https://faqieh.com/ar/media/886296?t=854.502"
+      },
+      {
+        "content": "والإخلاص والكافرون يسميها بعضهم سورة الإخلاص وسورة الإيمان سورة الأساس ف وبعض السور جاءت تسميتها بالنص الشرعي قال عليه الصلاة والسلام اقرأوا الزهروين ما هما",
+        "end_time": 889.818,
+        "formatted_timestamp": "14:33",
+        "highlighted_content": null,
+        "id": 24316627,
+        "start_time": 873.264,
+        "url": "https://faqieh.com/ar/media/886296?t=873.264"
+      },
+      {
+        "content": "البقرة وآل عمران وأيضا جاء في الحديث من قرأ سورة يوم الجمعة سورة الكهف جاء النص عليها",
+        "end_time": 903.162,
+        "formatted_timestamp": "14:50",
+        "highlighted_content": null,
+        "id": 24316628,
+        "start_time": 890.214,
+        "url": "https://faqieh.com/ar/media/886296?t=890.214"
+      },
+      {
+        "content": "فيقال السور أسماؤها تارة تكون بالوحي وتارة تكون توقيفية",
+        "end_time": 910.714,
+        "formatted_timestamp": "15:03",
+        "highlighted_content": null,
+        "id": 24316629,
+        "start_time": 903.558,
+        "url": "https://faqieh.com/ar/media/886296?t=903.558"
+      },
+      {
+        "content": "ولهذا من اللطائف واسالكم عنه قال بعضهم جاءت سور باسماء الانبياء سوره محمد سوره نوح ابراهيم يوسف يونس هود",
+        "end_time": 925.562,
+        "formatted_timestamp": "15:10",
+        "highlighted_content": null,
+        "id": 24316630,
+        "start_time": 910.918,
+        "url": "https://faqieh.com/ar/media/886296?t=910.918"
+      },
+      {
+        "content": "قال بعضهم: أكثر الأنبياء ذكرا في القرآن من هو؟ أخباره وقصصه؟",
+        "end_time": 934.49,
+        "formatted_timestamp": "15:26",
+        "highlighted_content": null,
+        "id": 24316631,
+        "start_time": 926.63,
+        "url": "https://faqieh.com/ar/media/886296?t=926.63"
+      },
+      {
+        "content": "سعيد جزاكم الله خيرا نبي الله موسى عليه السلام موسى عليه السلام في سؤال لطيف قال بعض المفسرين هناك سوره تسمى سوره موسى لكنها اشتهرت باسم اخر ما هي او ما تلك السوره",
+        "end_time": 953.018,
+        "formatted_timestamp": "15:34",
+        "highlighted_content": null,
+        "id": 24316632,
+        "start_time": 934.662,
+        "url": "https://faqieh.com/ar/media/886296?t=934.662"
+      },
+      {
+        "content": "طه ما شاء الله نعم سوره طه احسنت هنا فائده سوره كلمه طه يظن بعضهم انها من اسماء النبي عليه الصلاه والسلام وكذلك اا ياسين والسبب الضمير",
+        "end_time": 970.234,
+        "formatted_timestamp": "15:53",
+        "highlighted_content": null,
+        "id": 24316633,
+        "start_time": 953.094,
+        "url": "https://faqieh.com/ar/media/886296?t=953.094"
+      },
+      {
+        "content": "طه ما انزلنا عليك ياسين والقران الحكيم انك والصواب ان طه وياسين",
+        "end_time": 978.64,
+        "formatted_timestamp": "16:10",
+        "highlighted_content": null,
+        "id": 24316634,
+        "start_time": 970.598,
+        "url": "https://faqieh.com/ar/media/886296?t=970.598"
+      },
+      {
+        "content": "ليست من اسماء الرسول صلى الله عليه وسلم بل هما من جمله الحروف المقطعه كا ط س الم وهلم جره سوره تبارك لها اسماء كثيره تسمى تبارك والملك وهذان الاسمان هما اشهر الاسماء",
+        "end_time": 997.018,
+        "formatted_timestamp": "16:18",
+        "highlighted_content": null,
+        "id": 24316635,
+        "start_time": 978.64,
+        "url": "https://faqieh.com/ar/media/886296?t=978.64"
+      },
+      {
+        "content": "وتسمى تبارك الملك لماذا؟ بعض السور يكون البدء فيها بلفظ واحد",
+        "end_time": 1007.034,
+        "formatted_timestamp": "16:37",
+        "highlighted_content": null,
+        "id": 24316636,
+        "start_time": 997.126,
+        "url": "https://faqieh.com/ar/media/886296?t=997.126"
+      },
+      {
+        "content": "فلا يعرف السوره تعرف السوره من اختها الا بالتمييز فمثلا يقال الم تنزيل السجده اذا نعرف ان هذا الان في سور كثيره ب الم لكن المراد قالوا تبارك الملك",
+        "end_time": 1023.258,
+        "formatted_timestamp": "16:47",
+        "highlighted_content": null,
+        "id": 24316637,
+        "start_time": 1007.078,
+        "url": "https://faqieh.com/ar/media/886296?t=1007.078"
+      },
+      {
+        "content": "احترازا من سوره ماذا سعيد سوره الفرقان سوره الفرقان انها تبدا بكلمه تبارك وتسمى المانعه والمنجيه والمجادله والواقيه",
+        "end_time": 1042.458,
+        "formatted_timestamp": "17:03",
+        "highlighted_content": null,
+        "id": 24316638,
+        "start_time": 1023.622,
+        "url": "https://faqieh.com/ar/media/886296?t=1023.622"
+      },
+      {
+        "content": "والمناعه هذه الاسماء الخمسه اخذت من نص نبوي احد منكم يعرف هذا النص؟ هذه السوره الكريمه لها اسماء قلت لكم المانعه والمناعه",
+        "end_time": 1061.632,
+        "formatted_timestamp": "17:22",
+        "highlighted_content": null,
+        "id": 24316639,
+        "start_time": 1042.534,
+        "url": "https://faqieh.com/ar/media/886296?t=1042.534"
+      },
+      {
+        "content": "والمنجية والمجادلة والواقية النص كما يقول الرسول صلى الله عليه وسلم لا استحضره باللفظ ولكن من قرا سوره تبارك في ليله واتت هذه الالفاظ احسنت اول شيء انت قلت النص لا استحضره ولكن بمعنى هذا كلام طيب كان بعض السلف كما ذكر الخطيب البغدادي",
+        "end_time": 1087.12,
+        "formatted_timestamp": "17:41",
+        "highlighted_content": null,
+        "id": 24316640,
+        "start_time": 1061.632,
+        "url": "https://faqieh.com/ar/media/886296?t=1061.632"
+      },
+      {
+        "content": "إذا ساق الحديث قال: أو كما قال صلى الله عليه وسلم اللهم علمه كشكله الحديث في أن سورة جادلت عن صاحبها",
+        "end_time": 1100.634,
+        "formatted_timestamp": "18:07",
+        "highlighted_content": null,
+        "id": 24316641,
+        "start_time": 1087.12,
+        "url": "https://faqieh.com/ar/media/886296?t=1087.12"
+      },
+      {
+        "content": "ومنعته من عذاب القبر او كما قال صلى الله عليه وسلم وهي سوره تبارك انا استميح للمشاهدين والحاضرين عذرا بسم الله هذه السوره نزولها مكي",
+        "end_time": 1119.61,
+        "formatted_timestamp": "18:21",
+        "highlighted_content": null,
+        "id": 24316642,
+        "start_time": 1101.094,
+        "url": "https://faqieh.com/ar/media/886296?t=1101.094"
+      },
+      {
+        "content": "وللفائدة أيها الأكارم هناك ضوابط وضعها بعض أهل العلم من علماء علوم القرآن تعرف بها السور المكية",
+        "end_time": 1132.416,
+        "formatted_timestamp": "18:40",
+        "highlighted_content": null,
+        "id": 24316643,
+        "start_time": 1120.358,
+        "url": "https://faqieh.com/ar/media/886296?t=1120.358"
+      },
+      {
+        "content": "من المدنية يعني علامات ليس يعني كل العلامات لكن بعض العلامات تجزم بأن هذه السورة مكية قالوا كل سورة فيها سجدة فهي مكية",
+        "end_time": 1148.282,
+        "formatted_timestamp": "18:52",
+        "highlighted_content": null,
+        "id": 24316644,
+        "start_time": 1132.416,
+        "url": "https://faqieh.com/ar/media/886296?t=1132.416"
+      },
+      {
+        "content": "فمتى ما مررت بسورة فيها سجدة فهي مكية العلامة الثانية كل سورة فيها لفظ كلا فهي مكية ولهذا قال الناظم",
+        "end_time": 1168.73,
+        "formatted_timestamp": "19:09",
+        "highlighted_content": null,
+        "id": 24316645,
+        "start_time": 1149.926,
+        "url": "https://faqieh.com/ar/media/886296?t=1149.926"
+      },
+      {
+        "content": "وَلَمْ تَنْزِلَنْ كَلَّا بِيَثْرِبَ فَاعْلَمَنَ وليست من القرآن في نصفه الاعلى، اسألكم انا عن الشطر الثاني. الشطر الاول ولم تنزلن كلا بيثرب فاعلمن. يعني في المدينه. وليست من القرآن في نصفه الاعلى. ما المراد بالشطر الثاني يا سعيد؟",
+        "end_time": 1193.152,
+        "formatted_timestamp": "19:28",
+        "highlighted_content": null,
+        "id": 24316646,
+        "start_time": 1168.774,
+        "url": "https://faqieh.com/ar/media/886296?t=1168.774"
+      },
+      {
+        "content": "عفوا صهيب ايوه النصف الاعلى هو من من البقره الى الكهف او الاسراء احسنت يعني يقول ان كلمه كلا لم تنزل في سوره مدنيه البته ولو قرات القران",
+        "end_time": 1211.162,
+        "formatted_timestamp": "19:53",
+        "highlighted_content": null,
+        "id": 24316647,
+        "start_time": 1193.152,
+        "url": "https://faqieh.com/ar/media/886296?t=1193.152"
+      },
+      {
+        "content": "من أوله إلى نصفه نصفه الكهف وقرأت في كتاب قديما يقول أن نصف القرآن بالحروف هو الحرف الثاني من قوله تعالى اللام الثانية وليتلطف",
+        "end_time": 1228.794,
+        "formatted_timestamp": "20:11",
+        "highlighted_content": null,
+        "id": 24316648,
+        "start_time": 1211.27,
+        "url": "https://faqieh.com/ar/media/886296?t=1211.27"
+      },
+      {
+        "content": "على كل حال لم تنزل كلا في سوره مدنيه وذكر بعضهم ان كل سوره فيها قصه آدم وإبليس فهي مكيه باستثناء البقره وآل عمران",
+        "end_time": 1247.962,
+        "formatted_timestamp": "20:28",
+        "highlighted_content": null,
+        "id": 24316649,
+        "start_time": 1228.87,
+        "url": "https://faqieh.com/ar/media/886296?t=1228.87"
+      },
+      {
+        "content": "فيما أذكر، أو البقرة وسور الخلق، وأبو الأعراف، الأعراف مكية.",
+        "end_time": 1255.802,
+        "formatted_timestamp": "20:48",
+        "highlighted_content": null,
+        "id": 24316650,
+        "start_time": 1248.07,
+        "url": "https://faqieh.com/ar/media/886296?t=1248.07"
+      },
+      {
+        "content": "لا اشكال فيها على كل حال هذه فائده احب ان اذكرها لكم سوره تبارك من فضائلها كما تقدم قبل قليل انها سوره دافعت عن صاحبها",
+        "end_time": 1270.458,
+        "formatted_timestamp": "20:55",
+        "highlighted_content": null,
+        "id": 24316651,
+        "start_time": 1255.91,
+        "url": "https://faqieh.com/ar/media/886296?t=1255.91"
+      },
+      {
+        "content": "حتى أنجدت من عذاب القبر وقال بعض شراح الحديث أن المراد ليس فقط قراءتها بل القراءة والعلم والعمل بها ولهذا لما قيل لوهب أو لغيره قيل أليس لا إله إلا الله مفتاح الجنة",
+        "end_time": 1287.984,
+        "formatted_timestamp": "21:10",
+        "highlighted_content": null,
+        "id": 24316652,
+        "start_time": 1270.566,
+        "url": "https://faqieh.com/ar/media/886296?t=1270.566"
+      },
+      {
+        "content": "قال: بلى، ولكن إذا أتيت بمفتاح له أسنان فتح لك بمعنى الأعمال، أعمال القلوب، أعمال الجوارح، من مواضع قراءة هذه السورة",
+        "end_time": 1301.722,
+        "formatted_timestamp": "21:27",
+        "highlighted_content": null,
+        "id": 24316653,
+        "start_time": 1287.984,
+        "url": "https://faqieh.com/ar/media/886296?t=1287.984"
+      },
+      {
+        "content": "يعني سور القران الكريم جاء في بعض لبعضها مواضع تقرا فيه مثلا الكاف متى تقرا؟ يوم الجمعه من السنه الف لام ممتزج السجده متى تقرا من السنه؟ في فجر في فجر الجمعه يوم الجمعه نعم سوره الغاشيه",
+        "end_time": 1321.552,
+        "formatted_timestamp": "21:41",
+        "highlighted_content": null,
+        "id": 24316654,
+        "start_time": 1301.798,
+        "url": "https://faqieh.com/ar/media/886296?t=1301.798"
+      },
+      {
+        "content": "في الجمعه في الجمعه اعطي اللاقطه سفيان ايه الكرسي تقرا في مواضع مثل يا سفيان ايه الكرسي نعم",
+        "end_time": 1333.786,
+        "formatted_timestamp": "22:01",
+        "highlighted_content": null,
+        "id": 24316655,
+        "start_time": 1321.552,
+        "url": "https://faqieh.com/ar/media/886296?t=1321.552"
+      },
+      {
+        "content": "بعد الصلاه طيب تقرا ادبار الصلوات المكتوبه وهكذا هذه السوره التي جاءت في بعض الاحاديث ان النبي عليه السلام كان يقراها عند النوم هي وسوره الزمر كذلك كان يقراها عند النوم",
+        "end_time": 1351.962,
+        "formatted_timestamp": "22:13",
+        "highlighted_content": null,
+        "id": 24316656,
+        "start_time": 1333.958,
+        "url": "https://faqieh.com/ar/media/886296?t=1333.958"
+      },
+      {
+        "content": "الايه الاولى تبارك الذي بيده الملك تبارك تعاظم وتقدس قيل من كثرت بركته وعظمت خيراته واعظم البركه والخيرات خيرات الله تعالى وبركاته",
+        "end_time": 1377.168,
+        "formatted_timestamp": "22:37",
+        "highlighted_content": null,
+        "id": 24316657,
+        "start_time": 1357.702,
+        "url": "https://faqieh.com/ar/media/886296?t=1357.702"
+      },
+      {
+        "content": "وهي تشمل مصالح الناس في حياتهم وفي برزخهم وفي آخرتهم فما أرسل الله من الرسل",
+        "end_time": 1390.106,
+        "formatted_timestamp": "22:57",
+        "highlighted_content": null,
+        "id": 24316658,
+        "start_time": 1377.168,
+        "url": "https://faqieh.com/ar/media/886296?t=1377.168"
+      },
+      {
+        "content": "وأزن الكتب فهو من بركته وخيراته وما وفق الناس في القيام",
+        "end_time": 1397.69,
+        "formatted_timestamp": "23:10",
+        "highlighted_content": null,
+        "id": 24316659,
+        "start_time": 1390.31,
+        "url": "https://faqieh.com/ar/media/886296?t=1390.31"
+      },
+      {
+        "content": "دعوه الرسل كذلك من توفيق من بركه الله وخيراته وهذه الارزاق التي نعيشها ونستشعرها الحسيه والمعنويه كلها من بركات الله تعالى وخيراته",
+        "end_time": 1412.384,
+        "formatted_timestamp": "23:17",
+        "highlighted_content": null,
+        "id": 24316660,
+        "start_time": 1397.862,
+        "url": "https://faqieh.com/ar/media/886296?t=1397.862"
+      },
+      {
+        "content": "وانا ساختصر اولا لقله علمي وثانيا لقله او الوقت عفوا قال بعضهم بان من اسماء الله تعالى المبارك اخذا من هذه الايه",
+        "end_time": 1429.562,
+        "formatted_timestamp": "23:32",
+        "highlighted_content": null,
+        "id": 24316661,
+        "start_time": 1412.384,
+        "url": "https://faqieh.com/ar/media/886296?t=1412.384"
+      },
+      {
+        "content": "ولكن أسماء الله توقيفية، فما جاء في النص القرآني أنه اسم، أو جاء في الخبر النبوي فنعم.",
+        "end_time": 1439.536,
+        "formatted_timestamp": "23:49",
+        "highlighted_content": null,
+        "id": 24316662,
+        "start_time": 1429.606,
+        "url": "https://faqieh.com/ar/media/886296?t=1429.606"
+      },
+      {
+        "content": "وما سوى ذلك فلا الذي بيده الملك وهو على كل شيء قدير ملك الله تعالى كامل قال بعضهم من الملوك من يملك لكن ما يدبر يدبر غيره",
+        "end_time": 1456.538,
+        "formatted_timestamp": "23:59",
+        "highlighted_content": null,
+        "id": 24316663,
+        "start_time": 1439.536,
+        "url": "https://faqieh.com/ar/media/886296?t=1439.536"
+      },
+      {
+        "content": "ومنهم من يدبر لكن ما يملك، ومنهم من يملك ويدبر لكن في تدبيره نقص، ويعتريه الخلل من المرض والنسيان",
+        "end_time": 1470.586,
+        "formatted_timestamp": "24:17",
+        "highlighted_content": null,
+        "id": 24316664,
+        "start_time": 1457.606,
+        "url": "https://faqieh.com/ar/media/886296?t=1457.606"
+      },
+      {
+        "content": "والنوم والموت اما ملك الله تعالى فهو ملك تام كامل قد بلغ في الحسن اعلاه وفي الكمال منتهاه لا يعتريه نقص ولا خلل وهو على كل شيء قدير",
+        "end_time": 1488.634,
+        "formatted_timestamp": "24:31",
+        "highlighted_content": null,
+        "id": 24316665,
+        "start_time": 1471.334,
+        "url": "https://faqieh.com/ar/media/886296?t=1471.334"
+      },
+      {
+        "content": "قالوا هذا من تمام الملك يملك ملك التام ولا يمتنع عليه فعل اي شيء بل هو على كل شيء قدير وكل شيء عليه يسير ماذا نستفيد من هذه الايه دائما ربط الايات بالتوحيد هو المطلب الاسمى والاكمل",
+        "end_time": 1509.722,
+        "formatted_timestamp": "24:49",
+        "highlighted_content": null,
+        "id": 24316666,
+        "start_time": 1489.958,
+        "url": "https://faqieh.com/ar/media/886296?t=1489.958"
+      },
+      {
+        "content": "هذه الآية نأخذ منها توحيد العبادة توحيد الألوهية أن من كان بهذا الشأن فهو المستحق العبادة لا معبود بحق إلا هو بركاته عامة",
+        "end_time": 1527.034,
+        "formatted_timestamp": "25:09",
+        "highlighted_content": null,
+        "id": 24316667,
+        "start_time": 1509.798,
+        "url": "https://faqieh.com/ar/media/886296?t=1509.798"
+      },
+      {
+        "content": "وبيده الملك وهو على كل شيء قدير اذا فالله تعالى هو المستحق للعباده لا معمود بحق الا الله ودائما ايها الاكارم دائما في قراءتنا للقران الكريم السنه النبويه وفي اعمالنا دائما نحاول ربط جميع امورنا بالتوحيد بتوحيد",
+        "end_time": 1546.896,
+        "formatted_timestamp": "25:27",
+        "highlighted_content": null,
+        "id": 24316668,
+        "start_time": 1527.142,
+        "url": "https://faqieh.com/ar/media/886296?t=1527.142"
+      },
+      {
+        "content": "عند الله تعالى فذلك يزيد الايمان ويزيد حب الله جل وعلا في قلوب في قلوب العبد في او في قلب العبد الايه الثانيه الذي خلق الموت والحياه قدم الموت",
+        "end_time": 1565.344,
+        "formatted_timestamp": "25:46",
+        "highlighted_content": null,
+        "id": 24316669,
+        "start_time": 1546.896,
+        "url": "https://faqieh.com/ar/media/886296?t=1546.896"
+      },
+      {
+        "content": "لانه ادعى للتاثر وادعى الاقبال على الطاعه والموت اكراه الانسان بطبيعه الحال ولهذا في الحديث القدسي يكره الموت واكره اساءته فتقديمه على الحياه من باب",
+        "end_time": 1584.634,
+        "formatted_timestamp": "26:05",
+        "highlighted_content": null,
+        "id": 24316670,
+        "start_time": 1565.344,
+        "url": "https://faqieh.com/ar/media/886296?t=1565.344"
+      },
+      {
+        "content": "شحذ الهمم والاجتهاد في العمل خلق الموت والحياة لحكمة والقاعدة كل أفعال الله لحكمة",
+        "end_time": 1598.106,
+        "formatted_timestamp": "26:24",
+        "highlighted_content": null,
+        "id": 24316671,
+        "start_time": 1584.838,
+        "url": "https://faqieh.com/ar/media/886296?t=1584.838"
+      },
+      {
+        "content": "كل ما كل ما خلق الله عز وجل وامر به ونهى عنه فهو لحكمه هذه الحكمه قد تظهر وقد تخفى ان ظهرت فالحمد لله وان لم تظهر فالحمد لله لا يسال عما يفعل وهم وهم يسالون",
+        "end_time": 1617.722,
+        "formatted_timestamp": "26:38",
+        "highlighted_content": null,
+        "id": 24316672,
+        "start_time": 1598.31,
+        "url": "https://faqieh.com/ar/media/886296?t=1598.31"
+      },
+      {
+        "content": "ليبلوكم يعني هذه من حكم خلق الموت والحياة ليبلوكم الدنيا دار بلاء وابتلاء ومن كمال عدل الله وحكمته أنه أقام الحجة وأوضح المحجة",
+        "end_time": 1637.498,
+        "formatted_timestamp": "26:59",
+        "highlighted_content": null,
+        "id": 24316673,
+        "start_time": 1619.814,
+        "url": "https://faqieh.com/ar/media/886296?t=1619.814"
+      },
+      {
+        "content": "فكان الابتلاء بعدل، أرسل الرسل، وأنزل الكتب، وأوضح السبل، ورتب ورتب للطائع اجرا وثوابا وللعاصي وزن وعقابا يعطي من يشاء بفضله ويمنع من يشاء بعدله ولا يظلم ربنا احدا ليبلوكم ايكم احسن عملا نستفيد",
+        "end_time": 1665.146,
+        "formatted_timestamp": "27:17",
+        "highlighted_content": null,
+        "id": 24316674,
+        "start_time": 1637.99,
+        "url": "https://faqieh.com/ar/media/886296?t=1637.99"
+      },
+      {
+        "content": "من هذه عفوا قبل ذلك ليبلوكم ايكم احسن عملا ليس المراد كثره العمل انما المراد حسن العمل قبل كل شيء ولهذا ذكر بعض",
+        "end_time": 1681.786,
+        "formatted_timestamp": "27:45",
+        "highlighted_content": null,
+        "id": 24316675,
+        "start_time": 1665.862,
+        "url": "https://faqieh.com/ar/media/886296?t=1665.862"
+      },
+      {
+        "content": "المفسرين أثرا عن الفوضي بن عياض رحمه الله تعالى أنه قال: أحسن عملا ما كان صوابا خالصا فالخالص أن يكون لله تعالى",
+        "end_time": 1701.242,
+        "formatted_timestamp": "28:02",
+        "highlighted_content": null,
+        "id": 24316676,
+        "start_time": 1682.47,
+        "url": "https://faqieh.com/ar/media/886296?t=1682.47"
+      },
+      {
+        "content": "والصواب أن يكون على هدي سنة النبي صلى الله عليه وسلم، وهو العزيز الغفور، عزيز في أحكامه",
+        "end_time": 1714.746,
+        "formatted_timestamp": "28:21",
+        "highlighted_content": null,
+        "id": 24316677,
+        "start_time": 1701.926,
+        "url": "https://faqieh.com/ar/media/886296?t=1701.926"
+      },
+      {
+        "content": "وغفور لمن اطاعه ولمن عصاه اذا تاب توبه نصوحه يغفر ذنوب الطائعين السالفه بطاعتهم ويغفر ذنوب المسيئين اذا تابوا توبه نصوحه بعز الانسان في الحياه قد يعفو او يتنازل عن حقه",
+        "end_time": 1734.842,
+        "formatted_timestamp": "28:35",
+        "highlighted_content": null,
+        "id": 24316678,
+        "start_time": 1715.238,
+        "url": "https://faqieh.com/ar/media/886296?t=1715.238"
+      },
+      {
+        "content": "وهو ذليل يخشى العقوبة لو لم يتنازل لكن الله تعالى يصفح ويغفر",
+        "end_time": 1744.73,
+        "formatted_timestamp": "28:55",
+        "highlighted_content": null,
+        "id": 24316679,
+        "start_time": 1735.75,
+        "url": "https://faqieh.com/ar/media/886296?t=1735.75"
+      },
+      {
+        "content": "وهو بعزة وحكمة. { ليبلوكم أيكم أحسن عملا} نستفيد من هذه الآية أن كثرة العمل لا يمدح بها صاحبها",
+        "end_time": 1758.266,
+        "formatted_timestamp": "29:04",
+        "highlighted_content": null,
+        "id": 24316680,
+        "start_time": 1744.806,
+        "url": "https://faqieh.com/ar/media/886296?t=1744.806"
+      },
+      {
+        "content": "ولا تشفع له الا اذا كان العمل كما تقدم انفا خالصا لله تعالى موافقا لهدي النبي عليه الصلاه والسلام وهنا ننبه على او اذكر لكم حديث النفر الثلاثه",
+        "end_time": 1777.85,
+        "formatted_timestamp": "29:18",
+        "highlighted_content": null,
+        "id": 24316681,
+        "start_time": 1758.406,
+        "url": "https://faqieh.com/ar/media/886296?t=1758.406"
+      },
+      {
+        "content": "رضي الله عنهم من شباب الصحابه جاؤوا الى بيت النبي عليه الصلاه والسلام فسالوا عن عبادته فكانهم تقالوها قالوا هو رسول الله صلى الله عليه وسلم قد غفر الله له ما تقدم انما ما تاخر فقال احدهم اما انا",
+        "end_time": 1796.442,
+        "formatted_timestamp": "29:38",
+        "highlighted_content": null,
+        "id": 24316682,
+        "start_time": 1778.374,
+        "url": "https://faqieh.com/ar/media/886296?t=1778.374"
+      },
+      {
+        "content": "فأصوم ولا أفطر وقال الاخر وأما انا فأقوم الليل ولا انام عفوا وقال الاخر وأما انا فلا اتزوج النساء ولا اكل اللحم",
+        "end_time": 1808.378,
+        "formatted_timestamp": "29:56",
+        "highlighted_content": null,
+        "id": 24316683,
+        "start_time": 1796.742,
+        "url": "https://faqieh.com/ar/media/886296?t=1796.742"
+      },
+      {
+        "content": "قصدهم رضي الله عنهم الحرص على التعبد فلما بلغ ذلك النبي صلى الله عليه وسلم جمع الناس وجمع الناس لا يكون إلى أمر مهم فلما جمع الناس قال لهم",
+        "end_time": 1824.922,
+        "formatted_timestamp": "30:08",
+        "highlighted_content": null,
+        "id": 24316684,
+        "start_time": 1808.614,
+        "url": "https://faqieh.com/ar/media/886296?t=1808.614"
+      },
+      {
+        "content": "حدثهم عن النفر الثلاثه ثم قال اما والله لاحظ القسم ان تأكيد اتقاكم وان اعلمكم وان اخشاكم لله لانا",
+        "end_time": 1841.05,
+        "formatted_timestamp": "30:25",
+        "highlighted_content": null,
+        "id": 24316685,
+        "start_time": 1825.254,
+        "url": "https://faqieh.com/ar/media/886296?t=1825.254"
+      },
+      {
+        "content": "أما والله قسم ثاني إني تأكيد لأصوم وأفطر وأنام وأقوم وأكل اللحم وأتزوج النساء ثم قال فمن رغب",
+        "end_time": 1854.682,
+        "formatted_timestamp": "30:41",
+        "highlighted_content": null,
+        "id": 24316686,
+        "start_time": 1841.926,
+        "url": "https://faqieh.com/ar/media/886296?t=1841.926"
+      },
+      {
+        "content": "عن سنتي فليس مني يقول الشاطبي رحمه الله تعالى في الاعتصام وهذه الجمله هي ابلغ كلمه في الزجر كثره العمل لا تنفع الا اذا كان صاحبها على بصيره من عمله",
+        "end_time": 1872.986,
+        "formatted_timestamp": "30:54",
+        "highlighted_content": null,
+        "id": 24316687,
+        "start_time": 1854.758,
+        "url": "https://faqieh.com/ar/media/886296?t=1854.758"
+      },
+      {
+        "content": "لهذا لا نغتر بما نقرأ في بعض الكتب من أخبار بعض الزهاد كان يفعل وكان يفعل حتى تعرض عمله على الكتاب والسنة ولهذا لما قيل لسفيان رأينا إنسانا يطير ويسير على ماء البحر",
+        "end_time": 1891.098,
+        "formatted_timestamp": "31:14",
+        "highlighted_content": null,
+        "id": 24316688,
+        "start_time": 1874.086,
+        "url": "https://faqieh.com/ar/media/886296?t=1874.086"
+      },
+      {
+        "content": "من عبادته ومن صلاحه فقال عضوا عمله على الكتاب والسنه ولما قيل هذا الخبر للشافعي قال الشافعي نظما اذا رايت انسانا يطير او فوق ماء البحر قد يسير ولم يقف عند نصوص الشرع فاعلم انه مستدرج وبدعي اذا",
+        "end_time": 1911.568,
+        "formatted_timestamp": "31:31",
+        "highlighted_content": null,
+        "id": 24316689,
+        "start_time": 1891.814,
+        "url": "https://faqieh.com/ar/media/886296?t=1891.814"
+      },
+      {
+        "content": "ليبلوكم أيكم أحسن عملا نستفيد ان العمل لا يكون حسنا الا اذا كان خالصا لله تعالى وهذا بين العبد بين ربه متبعا في عمله النبي عليه السلام ولهذا في السورة الاخرى اليه يصعد الكلم الطيب والعمل لاحظ وصف وموصوف",
+        "end_time": 1932.864,
+        "formatted_timestamp": "31:51",
+        "highlighted_content": null,
+        "id": 24316690,
+        "start_time": 1911.568,
+        "url": "https://faqieh.com/ar/media/886296?t=1911.568"
+      },
+      {
+        "content": "الكلم لا بد ان يكون طيبا والعمل لا بد ان يكون ولا يكون طيبا وصالحا الا اذا كان حسنا يعني موافقا للهدي النبوي والعامل فيه مخلصا لله تعالى",
+        "end_time": 1948.794,
+        "formatted_timestamp": "32:12",
+        "highlighted_content": null,
+        "id": 24316691,
+        "start_time": 1932.864,
+        "url": "https://faqieh.com/ar/media/886296?t=1932.864"
+      },
+      {
+        "content": "الذي خلق سبع سماوات طباقا ما ترى في خلق الرحمن من تفاوت فارجع البصر هل ترى من فطور. هذه الآية الكريمة تضمنت ذكرى خلق السماوات",
+        "end_time": 1969.626,
+        "formatted_timestamp": "32:31",
+        "highlighted_content": null,
+        "id": 24316692,
+        "start_time": 1951.398,
+        "url": "https://faqieh.com/ar/media/886296?t=1951.398"
+      },
+      {
+        "content": "وفي آية أخرى السماوات والأرض. ما ترى في خلق الرحمن من ليس في خلق الرحمن خلل بل خلق الرحمن كمال في جميع الأحوال خلق الإنسان خلق الحيوان خلق السماء خلق الأرض.",
+        "end_time": 1989.882,
+        "formatted_timestamp": "32:50",
+        "highlighted_content": null,
+        "id": 24316693,
+        "start_time": 1970.47,
+        "url": "https://faqieh.com/ar/media/886296?t=1970.47"
+      },
+      {
+        "content": "هنا في آخر الآية { فَارْجِعِ الْبَصَرَ هَلْ تَرَى مِنْ فُطُورٍ} [الفطور: الشقوق {ارجع البصر } {أعد البصر} نستفيد فضل التأمل والتفكر في خلق الله تعالى",
+        "end_time": 2006.554,
+        "formatted_timestamp": "33:09",
+        "highlighted_content": null,
+        "id": 24316694,
+        "start_time": 1989.99,
+        "url": "https://faqieh.com/ar/media/886296?t=1989.99"
+      },
+      {
+        "content": "ولهذا جاء الأمر بالنظر في آيات كثيرة ويتفكرون في خلق السماوات والارض ربنا ما خلقت هذا باطلا سبحانك فقنا عذاب النار نستفيد ان النظر في مخلوقات الله تعالى وملكوته يزيد العبد وجلا من الله وخشيه منه وحبا له وطمعا في مرضاته واجتنابا",
+        "end_time": 2032.464,
+        "formatted_timestamp": "33:27",
+        "highlighted_content": null,
+        "id": 24316695,
+        "start_time": 2007.398,
+        "url": "https://faqieh.com/ar/media/886296?t=2007.398"
+      },
+      {
+        "content": "فرارا من سخطه ومعاصيه وقد جاء في الحديث تفكروا في الله لا تف تفكروا في الاء الله ولا تفكروا في الله تفكروا في خلق الله ولا تفكروا في الله تفكروا في الاء الله",
+        "end_time": 2050.202,
+        "formatted_timestamp": "33:52",
+        "highlighted_content": null,
+        "id": 24316696,
+        "start_time": 2032.464,
+        "url": "https://faqieh.com/ar/media/886296?t=2032.464"
+      },
+      {
+        "content": "ما معنى الاء فبأي الاء ربكما تكذبان سوره الرحمن تكررت كثيرا وفي سوره النجم فبأي الاء ربك تتمارى الالاء جمع الى اي نعم الله وآيات آيات الله وعظم مخلوقات الله تعالى",
+        "end_time": 2067.93,
+        "formatted_timestamp": "34:10",
+        "highlighted_content": null,
+        "id": 24316697,
+        "start_time": 2050.278,
+        "url": "https://faqieh.com/ar/media/886296?t=2050.278"
+      },
+      {
+        "content": "فالنظر في السماوات وفي الآيات الكونية يزيد العبد إيمانا بالله نحن في هذه الليلة",
+        "end_time": 2077.786,
+        "formatted_timestamp": "34:28",
+        "highlighted_content": null,
+        "id": 24316698,
+        "start_time": 2068.198,
+        "url": "https://faqieh.com/ar/media/886296?t=2068.198"
+      },
+      {
+        "content": "ليله الرابع عشر من الشهر اليس كذلك؟ شهر الله المحرم يقال افصح ان يقال شهر الله المحرم او شهر المحرم وليقال شهر محرم هكذا سميته الشاهد اننا في هذه الليله ليله الرابع عشر",
+        "end_time": 2094.97,
+        "formatted_timestamp": "34:38",
+        "highlighted_content": null,
+        "id": 24316699,
+        "start_time": 2078.438,
+        "url": "https://faqieh.com/ar/media/886296?t=2078.438"
+      },
+      {
+        "content": "ربطا بهذه الايه وان النظر في ايات الله العظيمه وايات الله والتغيرات الكونيه يزيد العبد ايمانا بالله كما في في ال عمران ربنا ما خلقت هذا باطلا سبحانك لاحظ هذا الدعاء",
+        "end_time": 2113.082,
+        "formatted_timestamp": "34:56",
+        "highlighted_content": null,
+        "id": 24316700,
+        "start_time": 2096.07,
+        "url": "https://faqieh.com/ar/media/886296?t=2096.07"
+      },
+      {
+        "content": "لما رأوا الآيات وعظم خلق مخلوقات الله فخالقه هو العظيم الكامل العظمة هذه الليلة فيها آية كونية",
+        "end_time": 2126.106,
+        "formatted_timestamp": "35:13",
+        "highlighted_content": null,
+        "id": 24316701,
+        "start_time": 2113.542,
+        "url": "https://faqieh.com/ar/media/886296?t=2113.542"
+      },
+      {
+        "content": "والنبي عليه الصلاة والسلام دائما يربي أصحابه رضي الله تعالى عنهم على ربط التغيرات الكونية بالأمور الأخروية أن يزدادوا طاعة لله تعالى أليس القمر",
+        "end_time": 2144.282,
+        "formatted_timestamp": "35:27",
+        "highlighted_content": null,
+        "id": 24316702,
+        "start_time": 2127.046,
+        "url": "https://faqieh.com/ar/media/886296?t=2127.046"
+      },
+      {
+        "content": "هذه الليلة مكتملة؟ طيب قال عليه الصلاة والسلام يخاطب أصحابه حتى نستفيد من النظر بعين البصيرة لأن النظر تارة يكون بعين البصر المجرد وتارة يكون بعين البصيرة",
+        "end_time": 2161.178,
+        "formatted_timestamp": "35:44",
+        "highlighted_content": null,
+        "id": 24316703,
+        "start_time": 2144.55,
+        "url": "https://faqieh.com/ar/media/886296?t=2144.55"
+      },
+      {
+        "content": "يقول ابن القيم رحمه الله تعالى في كلام له نظر البصيره يشترك فيه المسلم والكافر والحيوان والطائر اما نظر البصيره خاص باهل الايمان جعل الله من يشاهد ويسمع من اولئك قال عليه الصلاه والسلام هل تضارون",
+        "end_time": 2181.21,
+        "formatted_timestamp": "36:01",
+        "highlighted_content": null,
+        "id": 24316704,
+        "start_time": 2161.222,
+        "url": "https://faqieh.com/ar/media/886296?t=2161.222"
+      },
+      {
+        "content": "وفي لفظ هل تضامون يصيبكم ضرر أو زحام في رؤية القمر ليلة البدر ليس دونه سحاب الاستفهام يجعل توطئة الكلام أبلغ في النفس",
+        "end_time": 2197.658,
+        "formatted_timestamp": "36:21",
+        "highlighted_content": null,
+        "id": 24316705,
+        "start_time": 2181.318,
+        "url": "https://faqieh.com/ar/media/886296?t=2181.318"
+      },
+      {
+        "content": "والقرآن الكريم من أساليبه الحاقة والحاقة القارعة والقارعة قالوا لا يا رسول الله قال كذلك ترون ربكم يوم القيامة",
+        "end_time": 2207.2,
+        "formatted_timestamp": "36:38",
+        "highlighted_content": null,
+        "id": 24316706,
+        "start_time": 2198.118,
+        "url": "https://faqieh.com/ar/media/886296?t=2198.118"
+      },
+      {
+        "content": "جعل الله جميعا من يرى من من تقر اعينه الله تعالى اذا فارجع البصر تامل في مخلوقات الله حتى ذكر بعض المفسرين او بعض اهل الحديث ان من السنه اذا قام الانسان من الليل ان ينظر في السماء",
+        "end_time": 2223.568,
+        "formatted_timestamp": "36:47",
+        "highlighted_content": null,
+        "id": 24316707,
+        "start_time": 2207.2,
+        "url": "https://faqieh.com/ar/media/886296?t=2207.2"
+      },
+      {
+        "content": "في حديث ميمون رسول الله صلى الله عليه وسلم قام توضا ورفع بصره ثم تلا الايات الاخيره من سوره ال عمران يتفكرون في خلق السماوات والارض",
+        "end_time": 2236.464,
+        "formatted_timestamp": "37:03",
+        "highlighted_content": null,
+        "id": 24316708,
+        "start_time": 2223.568,
+        "url": "https://faqieh.com/ar/media/886296?t=2223.568"
+      },
+      {
+        "content": "ثم ارجع البصر كرتين أعد البصر من رأى من أعاد البصر التفكر في خلق الله تعالى سيستفيد أمور عظيمة كمال خلق الله تعالى لهذه المخلوقات",
+        "end_time": 2254.17,
+        "formatted_timestamp": "37:16",
+        "highlighted_content": null,
+        "id": 24316709,
+        "start_time": 2236.464,
+        "url": "https://faqieh.com/ar/media/886296?t=2236.464"
+      },
+      {
+        "content": "تزيده خوفا ومحبة لله تعالى، يزيد تعظيم الله تعالى في قلبه",
+        "end_time": 2263.194,
+        "formatted_timestamp": "37:35",
+        "highlighted_content": null,
+        "id": 24316710,
+        "start_time": 2255.398,
+        "url": "https://faqieh.com/ar/media/886296?t=2255.398"
+      },
+      {
+        "content": "فالانسان اذا رفع بصر السماء او راى هذا القمر البهي في نصف الشهر مكتملا ثم بقدره الله يتنقل في منازله حتى يعود هلالا وهلم جرا هذا التفكر والنظر اذا كان على بصيره يجد العبد ايمانا ينقلب اليك البصر",
+        "end_time": 2283.728,
+        "formatted_timestamp": "37:43",
+        "highlighted_content": null,
+        "id": 24316711,
+        "start_time": 2263.974,
+        "url": "https://faqieh.com/ar/media/886296?t=2263.974"
+      },
+      {
+        "content": "خاسئا وهو حسير البلاغه القرآنيه لو أراد الإنسان ينظر في هذا الملكوت مهما بحث عن عيب فليجد عيبا مهما فعل لماذا لأن تبارك الله أحسن",
+        "end_time": 2300.25,
+        "formatted_timestamp": "38:03",
+        "highlighted_content": null,
+        "id": 24316712,
+        "start_time": 2283.728,
+        "url": "https://faqieh.com/ar/media/886296?t=2283.728"
+      },
+      {
+        "content": "الخالقين أحسن كل شيء خلقه ثم هدى والبصر يرجع خاسئا أن صاحبه مهما فعل ومهما نظر لن يجد في خلق الله خلا ولا فتورا",
+        "end_time": 2315.258,
+        "formatted_timestamp": "38:20",
+        "highlighted_content": null,
+        "id": 24316713,
+        "start_time": 2300.294,
+        "url": "https://faqieh.com/ar/media/886296?t=2300.294"
+      },
+      {
+        "content": "الآية الخامسة ولقد زينا السماء الدنيا بمصابيح النجوم السماء مهابة خلقها عظيم سبع سماوات طباقة كما",
+        "end_time": 2335.834,
+        "formatted_timestamp": "38:36",
+        "highlighted_content": null,
+        "id": 24316714,
+        "start_time": 2316.582,
+        "url": "https://faqieh.com/ar/media/886296?t=2316.582"
+      },
+      {
+        "content": "جاء في الآية، ولو كانت السماء يعني سادة ليس فيها مصابيح فيها عظيمة، لكن زاد من عظمها وشأنها وجود هذه الكواكب",
+        "end_time": 2351.674,
+        "formatted_timestamp": "38:55",
+        "highlighted_content": null,
+        "id": 24316715,
+        "start_time": 2335.91,
+        "url": "https://faqieh.com/ar/media/886296?t=2335.91"
+      },
+      {
+        "content": "ولقد زينا السماء الدنيا بمصابيح هي النجوم وهذه النجوم كما ذكر الله تعالى وجعلناها رجوما للشياطين كما أنها زينة في ذاتها للسماء",
+        "end_time": 2369.722,
+        "formatted_timestamp": "39:12",
+        "highlighted_content": null,
+        "id": 24316716,
+        "start_time": 2352.518,
+        "url": "https://faqieh.com/ar/media/886296?t=2352.518"
+      },
+      {
+        "content": "فهي أيضا رجوم الشياطين، وقد أُثر عن قتادة -رحمه الله تعالى- قتادة التابعي، قتادة بن دعامة السدوسي يقول: خلق الله النجوم لثلاث",
+        "end_time": 2387.098,
+        "formatted_timestamp": "39:29",
+        "highlighted_content": null,
+        "id": 24316717,
+        "start_time": 2369.894,
+        "url": "https://faqieh.com/ar/media/886296?t=2369.894"
+      },
+      {
+        "content": "زينة كما في هذه الآية السمع ورجوم أيضا للشياطين كما في هذه الآية ما الحكمة الثالثة؟ نعم يا سعيد",
+        "end_time": 2403.322,
+        "formatted_timestamp": "39:48",
+        "highlighted_content": null,
+        "id": 24316718,
+        "start_time": 2388.454,
+        "url": "https://faqieh.com/ar/media/886296?t=2388.454"
+      },
+      {
+        "content": "كما قال الله تعالى علامات وبالنجم وهم يهتدون. علامات وبالنجم يهتدون للمسافرين. المسافرون إذا سافروا في الصحراء",
+        "end_time": 2415.2,
+        "formatted_timestamp": "40:03",
+        "highlighted_content": null,
+        "id": 24316719,
+        "start_time": 2403.334,
+        "url": "https://faqieh.com/ar/media/886296?t=2403.334"
+      },
+      {
+        "content": "يهتدون الى طرقهم باذن فضل الله تعالى ثم بمعرفه منازل النجوم ثم قال قتاده ايضا فمن زاد على هذه الامور فقد تعدى وظلم فبعض الناس قد يجعل هذه النجوم ومنازلها",
+        "end_time": 2433.85,
+        "formatted_timestamp": "40:15",
+        "highlighted_content": null,
+        "id": 24316720,
+        "start_time": 2415.2,
+        "url": "https://faqieh.com/ar/media/886296?t=2415.2"
+      },
+      {
+        "content": "يربطها بانها سبب التغيرات مطرنا بنوء كذا ونوء كذا وهذا لا شك كما جاء في الحديث الصحيح زيد بن خالد",
+        "end_time": 2443.002,
+        "formatted_timestamp": "40:33",
+        "highlighted_content": null,
+        "id": 24316721,
+        "start_time": 2433.894,
+        "url": "https://faqieh.com/ar/media/886296?t=2433.894"
+      },
+      {
+        "content": "اصبح من عبادي القبر القدسي مؤمن بي وكان من كوكب ومما ينبه عليه في هذا المقام ايضا ما يسمي بابراج الحظ الجوزاء والجدي و",
+        "end_time": 2458.832,
+        "formatted_timestamp": "40:43",
+        "highlighted_content": null,
+        "id": 24316722,
+        "start_time": 2443.078,
+        "url": "https://faqieh.com/ar/media/886296?t=2443.078"
+      },
+      {
+        "content": "اسد وسنبله لها علاقه في الامور هذي وهذي كلها من طلاسم ومن الشعوذه ومن الاعيب الشيطان",
+        "end_time": 2468.954,
+        "formatted_timestamp": "40:58",
+        "highlighted_content": null,
+        "id": 24316723,
+        "start_time": 2458.832,
+        "url": "https://faqieh.com/ar/media/886296?t=2458.832"
+      },
+      {
+        "content": "بعدها ولذ وللذين كفروا بربهم عذاب جهنم وبئس المصير ما يظلم ربنا احدا وهؤلاء الكفار قامت عليهم الحجه وضعت المحجه عليهم وجاء الوعيد",
+        "end_time": 2492.282,
+        "formatted_timestamp": "41:13",
+        "highlighted_content": null,
+        "id": 24316724,
+        "start_time": 2473.286,
+        "url": "https://faqieh.com/ar/media/886296?t=2473.286"
+      },
+      {
+        "content": "عذاب جهنم. جهنم من أسماء النار وقالوا كثرة الأسماء تدل على عظم شأن المسمى إما مدحا أو ذما وجهنم والنار أسماء كثيرة لظاء والحطمة وجهنم.",
+        "end_time": 2510.714,
+        "formatted_timestamp": "41:32",
+        "highlighted_content": null,
+        "id": 24316725,
+        "start_time": 2492.646,
+        "url": "https://faqieh.com/ar/media/886296?t=2492.646"
+      },
+      {
+        "content": "فهؤلاء الكفار لهم عذاب جهنم عدل من الله تعالى لهذا قالت قال اهل العلم في باعتقاد يعطي الله من يشاء بفضله او ينعم الله ويعطي من يشاء بفضله ويعذب ويمنع من يشاء بعدله ولا يظلم ربك احدا ولهذا يقال ان احدهم قال اللهم عاملنا بعدلك",
+        "end_time": 2535.93,
+        "formatted_timestamp": "41:51",
+        "highlighted_content": null,
+        "id": 24316726,
+        "start_time": 2511.174,
+        "url": "https://faqieh.com/ar/media/886296?t=2511.174"
+      },
+      {
+        "content": "فقال آخر: لا تقل هكذا، ولكن قل: اللهم عملنا بفضلك، وليؤاخذ الله الناس بما كسبوا، وما ترك. وبئس المصير.",
+        "end_time": 2552.89,
+        "formatted_timestamp": "42:16",
+        "highlighted_content": null,
+        "id": 24316727,
+        "start_time": 2536.934,
+        "url": "https://faqieh.com/ar/media/886296?t=2536.934"
+      },
+      {
+        "content": "أبأس مصير من كان مصير النار إذا ألقوا إذا ألقوا فيها سمعوا لها شهيقا وهي تفور من شدة العذاب والنكال أنه لو عذب الإنسان بصمت عذاب لكن إذا كان فيه",
+        "end_time": 2571.418,
+        "formatted_timestamp": "42:32",
+        "highlighted_content": null,
+        "id": 24316728,
+        "start_time": 2552.966,
+        "url": "https://faqieh.com/ar/media/886296?t=2552.966"
+      },
+      {
+        "content": "أصوات مزعجة وضوضاء يجتمع عليه زيادة في العذاب، سمعوا لها شهيقاً وهي تفر، والآيات التي بعدها تكاد تميز من الغيظ.",
+        "end_time": 2589.072,
+        "formatted_timestamp": "42:52",
+        "highlighted_content": null,
+        "id": 24316729,
+        "start_time": 2572.006,
+        "url": "https://faqieh.com/ar/media/886296?t=2572.006"
+      },
+      {
+        "content": "يعني شناعه في الفعل فعل النار تتفرق تتقطع من غيظها واصوات شهيقه وبئس المصير فنعوذ بالله من حال النار حال اهل النار ونسال الله ان يبعدنا واياكم عن النار وعن اسباب دخول النار",
+        "end_time": 2607.552,
+        "formatted_timestamp": "43:09",
+        "highlighted_content": null,
+        "id": 24316730,
+        "start_time": 2589.072,
+        "url": "https://faqieh.com/ar/media/886296?t=2589.072"
+      },
+      {
+        "content": "كلما ألقي فيها فوج سألهم خزنتها ألم يأتك نذير من بأنه الله تعالى جعل هذا السؤال حتى تنقطع المعاذير",
+        "end_time": 2618.554,
+        "formatted_timestamp": "43:27",
+        "highlighted_content": null,
+        "id": 24316731,
+        "start_time": 2607.552,
+        "url": "https://faqieh.com/ar/media/886296?t=2607.552"
+      },
+      {
+        "content": "والا فالله تعالى ولو عذبهم بدون حساب ما ظلمهم لكن ليهلك من هلك عن بينه الم ياتكم نذير استفهام لا مجال للانكار قالوا بلى لابد من الاعتراف ما يستطيعون قالوا بلى قد جاءنا نذير ثم بينوا سبب اعراضهم",
+        "end_time": 2638.752,
+        "formatted_timestamp": "43:38",
+        "highlighted_content": null,
+        "id": 24316732,
+        "start_time": 2618.854,
+        "url": "https://faqieh.com/ar/media/886296?t=2618.854"
+      },
+      {
+        "content": "فكذبنا وقلنا ما نزل الله من شيء ان انتم يعني الرسل واتباع الرسل الا في ضلال كبير كل هذه يرسلونها انها من عدل الله تعالى ورحمته انه لا يعذب من اطاعه",
+        "end_time": 2652.496,
+        "formatted_timestamp": "43:58",
+        "highlighted_content": null,
+        "id": 24316733,
+        "start_time": 2638.752,
+        "url": "https://faqieh.com/ar/media/886296?t=2638.752"
+      },
+      {
+        "content": "وان من عصى وكفر وعاند الله تعالى فلا يجني جان الا على نفسه اقف عند هذا الحد والله تعالى اسال التوفيق للجميع وان يرزقنا واياكم العلم النافع والعمل الصالح واوصيكم كما اوصي نفسي قبلكم بالعنايه",
+        "end_time": 2672.24,
+        "formatted_timestamp": "44:12",
+        "highlighted_content": null,
+        "id": 24316734,
+        "start_time": 2652.496,
+        "url": "https://faqieh.com/ar/media/886296?t=2652.496"
+      },
+      {
+        "content": "بكتاب الله تعالي وايضا اوصيكم وانتم احراف في الطريقه التي ذكرتها لكم ان الانسان اذا قرا السوره يعيد قراءتها ثم يتامل في اللفظ الغريب يعزله ثم يبدا في قراءه الايه ويكون معه قلم ورقه ويكتب فوائد ليس المقام مقام فتي ولا تقل لاحد هذه فوائد حتى تتاكد",
+        "end_time": 2698.608,
+        "formatted_timestamp": "44:32",
+        "highlighted_content": null,
+        "id": 24316735,
+        "start_time": 2672.24,
+        "url": "https://faqieh.com/ar/media/886296?t=2672.24"
+      },
+      {
+        "content": "هل هي كما ذكر العلماء يعني في مكانها الصحيح او ان فيها فهم خطا فاذا كتبت الفوائد ونحتت الذهن ثم رجعت لكتب التفسير واستقيت الفوائد فتحمد الله على الاصابه انك اصبت وتحمد الله على الخطا انك عرفت خطاك تلك الساعه",
+        "end_time": 2718.128,
+        "formatted_timestamp": "44:58",
+        "highlighted_content": null,
+        "id": 24316736,
+        "start_time": 2698.608,
+        "url": "https://faqieh.com/ar/media/886296?t=2698.608"
+      },
+      {
+        "content": "يزداد العلم نسوقا في ذهن صاحبه وسامعه وناقله اخيرا السلام عليكم ورحمه الله وبركاته",
+        "end_time": 2727.555,
+        "formatted_timestamp": "45:18",
+        "highlighted_content": null,
+        "id": 24316737,
+        "start_time": 2718.128,
+        "url": "https://faqieh.com/ar/media/886296?t=2718.128"
+      }
+    ],
+    "segments_count": 163,
+    "url": "https://faqieh.com/ar/media/886296"
+  }
+}

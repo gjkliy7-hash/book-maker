@@ -1,0 +1,3266 @@
+# #مباشر04 ( مدخل إلى كتاب الإنصاف للمرداوي ) أ.د.خالد بن محمد عروس | الأحد 13-01-1448 بعد العصر
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/864618/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/864618/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/864618/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 864618,
+    "segments": [
+      {
+        "content": "الله الله أكبر موسوعة النابلسي للعلوم الإسلامية السلام عليكم ورحمة الله وبركاته. بسم الله الرحمن الرحيم",
+        "end_time": 174.49,
+        "formatted_timestamp": "0:02",
+        "highlighted_content": null,
+        "id": 25505445,
+        "start_time": 2.31,
+        "url": "https://faqieh.com/ar/media/864618?t=2.31"
+      },
+      {
+        "content": "الحمد لله رب العالمين وأصلي وأسلم على المبعوث رحمة للعالمين وعلى آله وصحبه أجمعين أما بعد فحياكم الله وبياكم إلى هذه الدورة العلمية الصيفية",
+        "end_time": 194.352,
+        "formatted_timestamp": "2:54",
+        "highlighted_content": null,
+        "id": 25505446,
+        "start_time": 174.598,
+        "url": "https://faqieh.com/ar/media/864618?t=174.598"
+      },
+      {
+        "content": "المباركة التي تحرص رئاسة الشؤون الدينية على إقامتها كل عام",
+        "end_time": 203.514,
+        "formatted_timestamp": "3:14",
+        "highlighted_content": null,
+        "id": 25505447,
+        "start_time": 194.352,
+        "url": "https://faqieh.com/ar/media/864618?t=194.352"
+      },
+      {
+        "content": "ومقصود هذه الدورة، كما لا يخفى من خلال عنوانها، هو البناء الفقهي والأصولي، بمعنى",
+        "end_time": 214.778,
+        "formatted_timestamp": "3:24",
+        "highlighted_content": null,
+        "id": 25505448,
+        "start_time": 204.326,
+        "url": "https://faqieh.com/ar/media/864618?t=204.326"
+      },
+      {
+        "content": "أن يعطي طالب العلم وكذلك يعطي من له عناية بهذا العلم الشرعي أساسيات ما يبنى عليه الفقه والأصول.",
+        "end_time": 231.834,
+        "formatted_timestamp": "3:35",
+        "highlighted_content": null,
+        "id": 25505449,
+        "start_time": 215.142,
+        "url": "https://faqieh.com/ar/media/864618?t=215.142"
+      },
+      {
+        "content": "وهذه الدورة المباركة قد وزعت مواضيعها على أصحاب الفضيلة وكان من نصيب أخيكم أن أتعرض لكتاب عظيم من كتب الفقه",
+        "end_time": 252.858,
+        "formatted_timestamp": "3:52",
+        "highlighted_content": null,
+        "id": 25505450,
+        "start_time": 232.87,
+        "url": "https://faqieh.com/ar/media/864618?t=232.87"
+      },
+      {
+        "content": "‫وهو كتاب الإنصاف في معرفة الراجح من الخلاف لعلاء الدين المرداوي. وأحسب أن سائلا يسأل فيقول: هلا اختير",
+        "end_time": 271.136,
+        "formatted_timestamp": "4:12",
+        "highlighted_content": null,
+        "id": 25505451,
+        "start_time": 252.87,
+        "url": "https://faqieh.com/ar/media/864618?t=252.87"
+      },
+      {
+        "content": "مثلا من كتب الاسلام الشائعه الذائعه المعروفه كالمغني مثلا او التعليقه للقاضي ابي يعله او رؤوس المسائل لابي الخطاب او نحوها من كبائر من من كبار اهل",
+        "end_time": 290.704,
+        "formatted_timestamp": "4:31",
+        "highlighted_content": null,
+        "id": 25505452,
+        "start_time": 271.136,
+        "url": "https://faqieh.com/ar/media/864618?t=271.136"
+      },
+      {
+        "content": "من كبار علماء المذهب ونحوها ولو تأملت إلى العنوان لأجيب على هذا السؤال، فإن هذه الدورة يراد بها البناء الأصولي والفقهي فيما يتعلق بالخلاف ونحوه، وبلا مدافعة",
+        "end_time": 317.328,
+        "formatted_timestamp": "4:50",
+        "highlighted_content": null,
+        "id": 25505453,
+        "start_time": 290.704,
+        "url": "https://faqieh.com/ar/media/864618?t=290.704"
+      },
+      {
+        "content": "اعظم كتاب الف في هذا الباب هو كتاب الانصاف للامام المرداوي كما سياتي ان شاء الله تعالى بيانه بعد قليل فاخواننا في اللجنه العلميه وفقوا ايما توفيق في اخت",
+        "end_time": 336.912,
+        "formatted_timestamp": "5:17",
+        "highlighted_content": null,
+        "id": 25505454,
+        "start_time": 317.328,
+        "url": "https://faqieh.com/ar/media/864618?t=317.328"
+      },
+      {
+        "content": "اختيار هذا الكتاب الذي يناسب عنوان هذه الدورة، الدورة العلمية",
+        "end_time": 345.242,
+        "formatted_timestamp": "5:36",
+        "highlighted_content": null,
+        "id": 25505455,
+        "start_time": 336.912,
+        "url": "https://faqieh.com/ar/media/864618?t=336.912"
+      },
+      {
+        "content": "التي كما اسلفنا تعنى بالبناء الفقهي الاصولي وسياتي ان شاء الله تعالى في ثنايا الكلام ما يتعلق بما اورده المرداوي رحمه الله تعالى في هذه المسائل والقاعده التي وضعها",
+        "end_time": 365.168,
+        "formatted_timestamp": "5:45",
+        "highlighted_content": null,
+        "id": 25505456,
+        "start_time": 345.414,
+        "url": "https://faqieh.com/ar/media/864618?t=345.414"
+      },
+      {
+        "content": "في هذا الباب هذه أولاها يعني أحببنا أن نبينها ثم ثانيا أيضا رب قائل يقول هذه في مذهب الإمام أحمد",
+        "end_time": 381.744,
+        "formatted_timestamp": "6:05",
+        "highlighted_content": null,
+        "id": 25505457,
+        "start_time": 365.168,
+        "url": "https://faqieh.com/ar/media/864618?t=365.168"
+      },
+      {
+        "content": "نقول: وإن كان هذا الكتاب الذي يتعلق بمسائل الخلاف وتحريرها وتصحيحها هو في مذهب الإمام أحمد، لكن فائدته تشمل كل المذاهب؛ لأن السبيل الذي سلكه",
+        "end_time": 401.722,
+        "formatted_timestamp": "6:21",
+        "highlighted_content": null,
+        "id": 25505458,
+        "start_time": 381.744,
+        "url": "https://faqieh.com/ar/media/864618?t=381.744"
+      },
+      {
+        "content": "علاء الدين المرداوي رحمه الله تعالى في تصحيح الخلاف في المذهب هو سبيل سلكه كل علماء المذاهب من غير استثناء سواء كان مذهب ابي حنيفه او مذهب الشافعي او مذهب مالك ف",
+        "end_time": 422.352,
+        "formatted_timestamp": "6:42",
+        "highlighted_content": null,
+        "id": 25505459,
+        "start_time": 402.598,
+        "url": "https://faqieh.com/ar/media/864618?t=402.598"
+      },
+      {
+        "content": "لذلك إذا تعرضنا أو استعرضنا ما يذكر في هذا المقام وما ينقله وما وضعه المرداوي رحمه الله تعالى من قواعد للترجيح يستفيد منها ايضا كل طالب علم ايا كان مذهبه فانها كما اسلفنا",
+        "end_time": 446.592,
+        "formatted_timestamp": "7:02",
+        "highlighted_content": null,
+        "id": 25505460,
+        "start_time": 422.352,
+        "url": "https://faqieh.com/ar/media/864618?t=422.352"
+      },
+      {
+        "content": "ما مسائل التصحيح هذه عنيت أو عني بها كل علماء المذاهب، نحن نتكلم عن مذاهب بقيت قرون،",
+        "end_time": 461.882,
+        "formatted_timestamp": "7:26",
+        "highlighted_content": null,
+        "id": 25505461,
+        "start_time": 446.592,
+        "url": "https://faqieh.com/ar/media/864618?t=446.592"
+      },
+      {
+        "content": "تتحدر كتبها ومسائلها وفقهها لابد وان ياتي زمن ينبري او يتصدي لهذه الروايات امام من الائمه او بعض الائمه فيتصدي لهذه الروايات وهذه النقول وهذه الاوجه ونحوها التي نقلت عن",
+        "end_time": 488.336,
+        "formatted_timestamp": "7:42",
+        "highlighted_content": null,
+        "id": 25505462,
+        "start_time": 462.342,
+        "url": "https://faqieh.com/ar/media/864618?t=462.342"
+      },
+      {
+        "content": "إمام المذهب يتصدى لها فيبين الراجح من المرجوح والصحيح من الضعيف حتى تأتي هذه المذاهب على أحسن ما يكون لذلك ما سنتعرض له اليوم إن شاء الله تعالى سيكون أيضا ردا",
+        "end_time": 508.09,
+        "formatted_timestamp": "8:08",
+        "highlighted_content": null,
+        "id": 25505463,
+        "start_time": 488.336,
+        "url": "https://faqieh.com/ar/media/864618?t=488.336"
+      },
+      {
+        "content": "على المتهوكين الذين يغمزون في شأن هذه المذاهب لا سيما إذا قيل بأن هذا المذهب أو هذا القول ينسب للإمام أحمد، أو هذا القول ينسب للشافعي، أو هذا القول ونحوه، فربما غمزوا من من هذه النسبة",
+        "end_time": 534.906,
+        "formatted_timestamp": "8:28",
+        "highlighted_content": null,
+        "id": 25505464,
+        "start_time": 508.134,
+        "url": "https://faqieh.com/ar/media/864618?t=508.134"
+      },
+      {
+        "content": "وظنوا أن هذه النسبة إنما جاءت هكذا بينما كما أسلفنا الأمر استغرق ومن غير مبالغة قرونا يعني بمعنى مئات السنين فمثلا المرداوي توفي في القرن التاسع",
+        "end_time": 555.184,
+        "formatted_timestamp": "8:55",
+        "highlighted_content": null,
+        "id": 25505465,
+        "start_time": 535.206,
+        "url": "https://faqieh.com/ar/media/864618?t=535.206"
+      },
+      {
+        "content": "بمعنى أنه بدأ التصحيح تصحيح المذهب بعد قرون كذلك إذا نظرنا في مذهب الشافعي رحمه الله تعالى فإن الذي تصدى لتصحيحه هو الرافعي والنووي وهما متوفيان في القرن السابع",
+        "end_time": 575.056,
+        "formatted_timestamp": "9:15",
+        "highlighted_content": null,
+        "id": 25505466,
+        "start_time": 555.184,
+        "url": "https://faqieh.com/ar/media/864618?t=555.184"
+      },
+      {
+        "content": "معنى ذلك ان هذه النقول وهذه الاقوال وهذه المذاهب بقيت قرونا تنقل في بطون الكتب وعلى السنه العلماء حتى تصدى لها هؤلاء فبينوا الصحيح من الضعيف وقس على ذلك ايضا مذهب ابي حنيفه",
+        "end_time": 594.704,
+        "formatted_timestamp": "9:35",
+        "highlighted_content": null,
+        "id": 25505467,
+        "start_time": 575.056,
+        "url": "https://faqieh.com/ar/media/864618?t=575.056"
+      },
+      {
+        "content": "ومذهب مالك رحمهم الله تعالى جميعا لذلك اذا ذكرنا في هذا المقام نقول في هذا رد لكل متهوك يتنقص من شأن اهل العلم وارباب المذاهب",
+        "end_time": 614.224,
+        "formatted_timestamp": "9:54",
+        "highlighted_content": null,
+        "id": 25505468,
+        "start_time": 594.704,
+        "url": "https://faqieh.com/ar/media/864618?t=594.704"
+      },
+      {
+        "content": "واتباع المذاهب وربما تشدق وقال لا احنا والله نتبع الكتاب والسنه يا عدو نفسك وهل كان الشافعي ومالك واحمد وابو حنيفه هل كانت مشكاتهم الا الكتاب والسنه؟",
+        "end_time": 633.978,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 25505469,
+        "start_time": 614.224,
+        "url": "https://faqieh.com/ar/media/864618?t=614.224"
+      },
+      {
+        "content": "يقول لا نحن ناخذ من الكتاب والسنه ولا شان لنا بهذا وساتبين ان شاء الله تعالى بعد قليل ما يتعلق بهذا لا سيما قاعده التصحيح التي اوردها المرداوي رحمه الله تعالى في هذا المقام فانها بلا يعني بلا رد",
+        "end_time": 653.776,
+        "formatted_timestamp": "10:34",
+        "highlighted_content": null,
+        "id": 25505470,
+        "start_time": 634.022,
+        "url": "https://faqieh.com/ar/media/864618?t=634.022"
+      },
+      {
+        "content": "طيب في بعض مواضيعها أو في بعض نقاطها كأنه يزن الأقوال والمسائل بميزان الذهب ميزان الإلكتروني هذا ميزان إلكتروني هذا ولو نفخت فيه لبين لك أثر هذه النفخة وهذا الهواء",
+        "end_time": 673.472,
+        "formatted_timestamp": "10:53",
+        "highlighted_content": null,
+        "id": 25505471,
+        "start_time": 653.776,
+        "url": "https://faqieh.com/ar/media/864618?t=653.776"
+      },
+      {
+        "content": "الذي نفخته بعض المسائل او بعض القواعد التي وضعها في التصحيح امر عجيب وقد ذكر الشيخ في هذا المقام انه يعني لم يسبق اليه على هذا النحو بمعنى التدوين على هذا النحو وايضا سياتي بيانه",
+        "end_time": 693.168,
+        "formatted_timestamp": "11:13",
+        "highlighted_content": null,
+        "id": 25505472,
+        "start_time": 673.472,
+        "url": "https://faqieh.com/ar/media/864618?t=673.472"
+      },
+      {
+        "content": "ان شاء الله تعالى. وقد قسمت هذه المحاضره على نقاط ما اردت ان اسميها مباحث لانها دون المباحث فان المباحث شانها شان الابحاث العلميه التي تكتب لكن في لقاء يجمعني باحبابي واخواني وابنائي",
+        "end_time": 712.688,
+        "formatted_timestamp": "11:33",
+        "highlighted_content": null,
+        "id": 25505473,
+        "start_time": 693.168,
+        "url": "https://faqieh.com/ar/media/864618?t=693.168"
+      },
+      {
+        "content": "ونحوها انما اسميها نقاطا وجعلتها من مقدمه او من تمهيد وخمسه نقاط",
+        "end_time": 723.856,
+        "formatted_timestamp": "11:52",
+        "highlighted_content": null,
+        "id": 25505474,
+        "start_time": 712.688,
+        "url": "https://faqieh.com/ar/media/864618?t=712.688"
+      },
+      {
+        "content": "اولاها التمهيد يتعلق بترجمه موجزه لصاحب الانصاف علاء الدين المرداوي وكذلك لاصل المتن وهو المقنع لموفق الدين ابن قدامه المقدسي وستكون ان شاء الله تعالى ترجمه",
+        "end_time": 743.536,
+        "formatted_timestamp": "12:03",
+        "highlighted_content": null,
+        "id": 25505475,
+        "start_time": 723.856,
+        "url": "https://faqieh.com/ar/media/864618?t=723.856"
+      },
+      {
+        "content": "موجزه ثم النقاط التي سنتناولها ان شاء الله تعالى ايضا سنراعي الوقت ما امكننا مراعاته النقطه الاولى سبب تاليف الكتاب يعني بمعنى ما الذي حدا",
+        "end_time": 763.29,
+        "formatted_timestamp": "12:23",
+        "highlighted_content": null,
+        "id": 25505476,
+        "start_time": 743.536,
+        "url": "https://faqieh.com/ar/media/864618?t=743.536"
+      },
+      {
+        "content": "بابن بل علي الدين المرداوي رحمه الله تعالى الى تاليف هذا الكتاب ثم ثانيا النقطه الثانيه تتعلق بمكانه هذا الكتاب وهو الانصاف وترتيبه",
+        "end_time": 783.648,
+        "formatted_timestamp": "12:43",
+        "highlighted_content": null,
+        "id": 25505477,
+        "start_time": 763.846,
+        "url": "https://faqieh.com/ar/media/864618?t=763.846"
+      },
+      {
+        "content": "في مراحل التأليف أو التدوين المذهبي -أي في مذهب الإمام أحمد-",
+        "end_time": 792.026,
+        "formatted_timestamp": "13:03",
+        "highlighted_content": null,
+        "id": 25505478,
+        "start_time": 783.648,
+        "url": "https://faqieh.com/ar/media/864618?t=783.648"
+      },
+      {
+        "content": "والنقطه الثالثه تتعلق بمصادر الكتاب ومراجعه التي عاد اليها رحمه الله تعالى وقيمه هذا الكتاب العلميه بين الاصحاب اي اصحابه الحنابله",
+        "end_time": 812.464,
+        "formatted_timestamp": "13:12",
+        "highlighted_content": null,
+        "id": 25505479,
+        "start_time": 792.71,
+        "url": "https://faqieh.com/ar/media/864618?t=792.71"
+      },
+      {
+        "content": "وكذلك عند اهل العلم والنقطه الخامسه وهي منهج المرداوي رحمه الله تعالى في تصحيح المذاهب او في تصحيح المذهب ومقدمته التي ذكرها في اول الكتاب وال",
+        "end_time": 831.984,
+        "formatted_timestamp": "13:32",
+        "highlighted_content": null,
+        "id": 25505480,
+        "start_time": 812.464,
+        "url": "https://faqieh.com/ar/media/864618?t=812.464"
+      },
+      {
+        "content": "المقدمة التي أو القاعدة التي ذكرها في آخر الكتاب فروعها كثيرة يصعب حصرها وقراءتها في لقاء واحد لذلك كنت اقترحت قديما على بعض الإخوان",
+        "end_time": 848.384,
+        "formatted_timestamp": "13:51",
+        "highlighted_content": null,
+        "id": 25505481,
+        "start_time": 831.984,
+        "url": "https://faqieh.com/ar/media/864618?t=831.984"
+      },
+      {
+        "content": "أن تجمع هذه القواعد وذكر قاعدة في مقدمة الكتاب تتعلق بالتصحيح تصحيح المذهب والضوابط التي توضع لتصحيح الأقوال ونحوها وذكر في آخر الكتاب ما يتعلق",
+        "end_time": 868.112,
+        "formatted_timestamp": "14:08",
+        "highlighted_content": null,
+        "id": 25505482,
+        "start_time": 848.384,
+        "url": "https://faqieh.com/ar/media/864618?t=848.384"
+      },
+      {
+        "content": "بمصطلحات المذهب وكذلك في حال التعارض وكيف اذا تعارضت الاقوال اقوال الاصحاب السبيل الى الترجيح بالاضافه الى ربما ذكر تراجم لاصحاب او لمن كتب او اخذ عن الامام احمد",
+        "end_time": 887.808,
+        "formatted_timestamp": "14:28",
+        "highlighted_content": null,
+        "id": 25505483,
+        "start_time": 868.112,
+        "url": "https://faqieh.com/ar/media/864618?t=868.112"
+      },
+      {
+        "content": "أو سأله في مسائل ونحوها، كنت اقترحت أن تجمع في كتيب وتشرح",
+        "end_time": 898,
+        "formatted_timestamp": "14:47",
+        "highlighted_content": null,
+        "id": 25505484,
+        "start_time": 887.808,
+        "url": "https://faqieh.com/ar/media/864618?t=887.808"
+      },
+      {
+        "content": "بمعنى ان يتصدى لها طالب علم على درايه يعني بالمذهب ان يتصدى ايضا لشرحها وتطبع وحتى وان لم تشرح فانه لا باس بجمعها على ان تكون مدخلا لمذهب الامام احمد",
+        "end_time": 917.584,
+        "formatted_timestamp": "14:58",
+        "highlighted_content": null,
+        "id": 25505485,
+        "start_time": 898,
+        "url": "https://faqieh.com/ar/media/864618?t=898.0"
+      },
+      {
+        "content": "احمد ان تكون مدخل لان كتاب الانصاف الان المطبوع في حوالي 25 مجلد وطبع الطبعه الموجوده عندي الان يعني مع الشرح الشرح الكبير لعبد الرحمن بن قدامه المقدسي وربما لو طبع منفردا ربما جاء في",
+        "end_time": 937.104,
+        "formatted_timestamp": "15:17",
+        "highlighted_content": null,
+        "id": 25505486,
+        "start_time": 917.584,
+        "url": "https://faqieh.com/ar/media/864618?t=917.584"
+      },
+      {
+        "content": "سبعه اجزاء او سته اجزاء لكن القاعده التي اعتمد عليها يعني ذكرها في اول الكتاب والتي ذكرها في اخر الكتاب ربما ما لا تتجاوز ثلاثين او خمس وثلاثين صفحه حق على على",
+        "end_time": 956.624,
+        "formatted_timestamp": "15:37",
+        "highlighted_content": null,
+        "id": 25505487,
+        "start_time": 937.104,
+        "url": "https://faqieh.com/ar/media/864618?t=937.104"
+      },
+      {
+        "content": "لا ال اصحاب المكتبات لو افردت بالطبع وجعلت كمدخل لمذهب الامام احمد فان هذا لا ريب فيه فائده عظيمه لطلاب العلم ثم النقطه الخامسه وهي التي تتعلق بالقاعده ال ال",
+        "end_time": 976.144,
+        "formatted_timestamp": "15:56",
+        "highlighted_content": null,
+        "id": 25505488,
+        "start_time": 956.624,
+        "url": "https://faqieh.com/ar/media/864618?t=956.624"
+      },
+      {
+        "content": "الملحقه باخر الكتاب وربما اشكل علي انا يعني لم لم يجعل كل القواعد في اول الكتاب ذكر اولا ما قاعده التصحيح ثم الف كتابه حتى انتهى ثم ذكر او ختم الكتاب بقاعده اخرى ايضا",
+        "end_time": 995.664,
+        "formatted_timestamp": "16:16",
+        "highlighted_content": null,
+        "id": 25505489,
+        "start_time": 976.144,
+        "url": "https://faqieh.com/ar/media/864618?t=976.144"
+      },
+      {
+        "content": "هذه مما اشكل علي ولعلنا يعني استعين يعني باخواني وابناء طلاب العلم في تجليه ما يتعلق يعني بهذا التفريق بمعنى ان يذكر القاعده قاعده التي تتعلق بالتصحيح في اول الكتاب والقاعده الاخرى في",
+        "end_time": 1015.184,
+        "formatted_timestamp": "16:35",
+        "highlighted_content": null,
+        "id": 25505490,
+        "start_time": 995.664,
+        "url": "https://faqieh.com/ar/media/864618?t=995.664"
+      },
+      {
+        "content": "نبدا بالتمهيد وهو ما يتعلق بترجمه بترجمه الامام وهذه لهشت بها كثيرا فمن سمعها مني فليعذرني لتكرارها واحسب ان طائفه اخري او كثيرين لم يس",
+        "end_time": 1034.704,
+        "formatted_timestamp": "16:55",
+        "highlighted_content": null,
+        "id": 25505491,
+        "start_time": 1015.184,
+        "url": "https://faqieh.com/ar/media/864618?t=1015.184"
+      },
+      {
+        "content": "اسمعوها مني وهي ان التراجم اذا قلنا ترجمه نترجم لفلان",
+        "end_time": 1043.072,
+        "formatted_timestamp": "17:14",
+        "highlighted_content": null,
+        "id": 25505492,
+        "start_time": 1034.704,
+        "url": "https://faqieh.com/ar/media/864618?t=1034.704"
+      },
+      {
+        "content": "خذها تدينا بمعنى اجعلها قربة لله عز وجل ما تجعلها يعني كما يقال من قواعد البحث العلمي ان اترجم لا اجعلها ديانة تتقرب بها الى الله عز وجل",
+        "end_time": 1062.816,
+        "formatted_timestamp": "17:23",
+        "highlighted_content": null,
+        "id": 25505493,
+        "start_time": 1043.072,
+        "url": "https://faqieh.com/ar/media/864618?t=1043.072"
+      },
+      {
+        "content": "يقول قائل أنت لك سلف يعني في هذا الكلام أقول نعم لي سلف أبو الوفاء القرشي رحمه الله تعالى وهو متوفي في أول القرن الثامن ألف",
+        "end_time": 1079.424,
+        "formatted_timestamp": "17:42",
+        "highlighted_content": null,
+        "id": 25505494,
+        "start_time": 1062.816,
+        "url": "https://faqieh.com/ar/media/864618?t=1062.816"
+      },
+      {
+        "content": "كتابا في تراجم الحنفية سماه الجواهر المضية في تراجم الحنفية فذكر في مقدمة كتابه ما حداه إلى أو ما حمله إلى هذا",
+        "end_time": 1096.384,
+        "formatted_timestamp": "17:59",
+        "highlighted_content": null,
+        "id": 25505495,
+        "start_time": 1079.424,
+        "url": "https://faqieh.com/ar/media/864618?t=1079.424"
+      },
+      {
+        "content": "ذكر من ضمن ذلك انه يقصد بها التقرب الى الله عز وجل ثم استدل نقلا عن السلف باستدلال طيب فقال في قوله تعالى الا بذكر الله تطمئن القلوب فنقل عن السلف وهذا موجود ايضا في تفسير",
+        "end_time": 1115.984,
+        "formatted_timestamp": "18:16",
+        "highlighted_content": null,
+        "id": 25505496,
+        "start_time": 1096.384,
+        "url": "https://faqieh.com/ar/media/864618?t=1096.384"
+      },
+      {
+        "content": "سير القرطبي في تفسير الطبري قال ألا بذكر الله تطمئن القلوب قال هي سيرة أصحاب النبي صلى الله عليه وسلم ذكر الله ذكر سيرة أصحاب النبي صلى الله عليه وسلم وهذه نقلت",
+        "end_time": 1135.504,
+        "formatted_timestamp": "18:35",
+        "highlighted_content": null,
+        "id": 25505497,
+        "start_time": 1115.984,
+        "url": "https://faqieh.com/ar/media/864618?t=1115.984"
+      },
+      {
+        "content": "في تفسير هذا قال اذا كان الامر يتعلق به فكذلك كل من اتبع اصحاب النبي صلى الله عليه وسلم من اهل العلم والفقه والفضل فان دراسه",
+        "end_time": 1155.024,
+        "formatted_timestamp": "18:55",
+        "highlighted_content": null,
+        "id": 25505498,
+        "start_time": 1135.504,
+        "url": "https://faqieh.com/ar/media/864618?t=1135.504"
+      },
+      {
+        "content": "سيرتهم لا ريب انها تلحق بسيره اصحاب النبي صلى الله عليه وسلم وتكون قربة لله عز وجل اذا استوعبت ذلك",
+        "end_time": 1170.48,
+        "formatted_timestamp": "19:15",
+        "highlighted_content": null,
+        "id": 25505499,
+        "start_time": 1155.024,
+        "url": "https://faqieh.com/ar/media/864618?t=1155.024"
+      },
+      {
+        "content": "أغلق باب الجدل الذي تسمعونه في المناقشات العلمية الدكتوراه والماجستير حين يقول أترجم للمشهورين فيعترض يقول يلا أنت قل لي مين هم المشهورين؟ من هم المشهورين عندك ويدخل في جدل مشهور وهذه قواعد",
+        "end_time": 1190.064,
+        "formatted_timestamp": "19:30",
+        "highlighted_content": null,
+        "id": 25505500,
+        "start_time": 1170.48,
+        "url": "https://faqieh.com/ar/media/864618?t=1170.48"
+      },
+      {
+        "content": "يعني وضعها يعني الباحثون من غير ولا لا باس بها لا اقصد يعني وضعها يعني هذه القواعد بمعنى ان يترجم لهؤلاء المعروف وغير المعروف والمشهور وغير المشهور من لم يكن من اهل من اهل هذه الشريعه",
+        "end_time": 1209.664,
+        "formatted_timestamp": "19:50",
+        "highlighted_content": null,
+        "id": 25505501,
+        "start_time": 1190.064,
+        "url": "https://faqieh.com/ar/media/864618?t=1190.064"
+      },
+      {
+        "content": "لذلك لو رجعت إلى كتب الحديث شراح الحديث اذا شرحوا الحديث من يلتزم منهم بالتراجم ما يترك لا معروف ولا غير معروف بل من يسمون بالمعروف كالخلفاء لما يقول انا ما اترجم للمعروفين المشهورين كالخلفاء الاربعه تجد اهل الحديث اذا الفوا",
+        "end_time": 1235.952,
+        "formatted_timestamp": "20:09",
+        "highlighted_content": null,
+        "id": 25505502,
+        "start_time": 1209.664,
+        "url": "https://faqieh.com/ar/media/864618?t=1209.664"
+      },
+      {
+        "content": "أو شرح الأحاديث اعتنوا بذكر التراجم، لا سيما كبار الصحابة من الخلفاء الأربعة،",
+        "end_time": 1249.21,
+        "formatted_timestamp": "20:35",
+        "highlighted_content": null,
+        "id": 25505503,
+        "start_time": 1235.952,
+        "url": "https://faqieh.com/ar/media/864618?t=1235.952"
+      },
+      {
+        "content": "والعشر المبشرين وبقية المبشرين بالجنة فابن الملقن مثلا في شرحه على عمدة الأحكام لما ترجم لعمر بن الخطاب وهو يعتبر من المشهورين في يعني فيما يسمى بضوابط البحث العلمي",
+        "end_time": 1269.36,
+        "formatted_timestamp": "20:49",
+        "highlighted_content": null,
+        "id": 25505504,
+        "start_time": 1249.574,
+        "url": "https://faqieh.com/ar/media/864618?t=1249.574"
+      },
+      {
+        "content": "لكنه ترجم له في اكثر من 20 صفحه وما صنع ذلك الا تقربا لله عز وجل لانك اذا ترجمت لاهل العلم تستجلب لهم الرحمات فانت اذا سمعت رحمه الله تعالى وكذلك ربما يعني حتى في هذه",
+        "end_time": 1288.912,
+        "formatted_timestamp": "21:09",
+        "highlighted_content": null,
+        "id": 25505505,
+        "start_time": 1269.36,
+        "url": "https://faqieh.com/ar/media/864618?t=1269.36"
+      },
+      {
+        "content": "إن كانت يسيرة الترجمة، وإن كانت يسيرة تتذكره، وتذكر إخوانك به، وتترحم عليه،",
+        "end_time": 1300.192,
+        "formatted_timestamp": "21:28",
+        "highlighted_content": null,
+        "id": 25505506,
+        "start_time": 1288.912,
+        "url": "https://faqieh.com/ar/media/864618?t=1288.912"
+      },
+      {
+        "content": "وكذلك ربما بعض المواقف التي اذا ذكرتها كانت فيها اثر طيب في قلوب الناس حين يسمعونها فلذلك يعتني المؤمن دائما بذكر يعني اذا اراد ان يترجم ان لا يفرق لا بين غير المشهورين وغيره وغيره",
+        "end_time": 1319.888,
+        "formatted_timestamp": "21:40",
+        "highlighted_content": null,
+        "id": 25505507,
+        "start_time": 1300.192,
+        "url": "https://faqieh.com/ar/media/864618?t=1300.192"
+      },
+      {
+        "content": "غير المشهورين الترتيب المنطقي اذا اردنا في الترجمه هنا ان نبدا بترجمه علاء الدين المرداوي باعتبار انه صاحب الكتاب هذا الترتيب المنطقي لانه اسم الكتاب وهو له لكن المقام ايضا هناك مقام ادب",
+        "end_time": 1339.408,
+        "formatted_timestamp": "21:59",
+        "highlighted_content": null,
+        "id": 25505508,
+        "start_time": 1319.888,
+        "url": "https://faqieh.com/ar/media/864618?t=1319.888"
+      },
+      {
+        "content": "وَمَقَامُ كَذَلِكَ عِلْمٍ وَفَضْلٍ وَلَا رَيْبَ أَنَّ الإِمَامَ القدوة العلامة موفق الدين ابن قدامة المقدسي هو من هو يعني في العلم والفضل فلذا لعلنا نبدأ بترجمته باعتبار انه هو صاحب المقنع المقنع",
+        "end_time": 1367.066,
+        "formatted_timestamp": "22:19",
+        "highlighted_content": null,
+        "id": 25505509,
+        "start_time": 1339.408,
+        "url": "https://faqieh.com/ar/media/864618?t=1339.408"
+      },
+      {
+        "content": "الذي تتبع الشيخ علاء الدين المرداوي رواياته، فصحح المطلق منها",
+        "end_time": 1381.562,
+        "formatted_timestamp": "22:48",
+        "highlighted_content": null,
+        "id": 25505510,
+        "start_time": 1368.23,
+        "url": "https://faqieh.com/ar/media/864618?t=1368.23"
+      },
+      {
+        "content": "وكذلك بين الصحيح من الضعيف من الاقوال هو ابن قدامه فلذلك لعلنا نبدا بترجمته ثم نعرج بعد ذلك على ترجمه علاء الدين المرداوي وكما اسلفت ستكون الترجمه مختصره",
+        "end_time": 1401.744,
+        "formatted_timestamp": "23:01",
+        "highlighted_content": null,
+        "id": 25505511,
+        "start_time": 1381.99,
+        "url": "https://faqieh.com/ar/media/864618?t=1381.99"
+      },
+      {
+        "content": "مراعاة للوقت فالإمام موفق الدين ابن قدامة رحمه الله تعالى كنيته واسمه ونسبه قالوا أنه أبو محمد",
+        "end_time": 1419.194,
+        "formatted_timestamp": "23:21",
+        "highlighted_content": null,
+        "id": 25505512,
+        "start_time": 1401.744,
+        "url": "https://faqieh.com/ar/media/864618?t=1401.744"
+      },
+      {
+        "content": "هذه كنيته: موفق الدين، هذا لقبه: عبد الله بن أحمد بن محمد بن قدامة بن مقدام بن نصر بن عبد الله،",
+        "end_time": 1434.688,
+        "formatted_timestamp": "23:40",
+        "highlighted_content": null,
+        "id": 25505513,
+        "start_time": 1420.07,
+        "url": "https://faqieh.com/ar/media/864618?t=1420.07"
+      },
+      {
+        "content": "ابن حذيفة بن محمد بن يعقوب بن القاسم بن إبراهيم بن إسماعيل بن يحيى شوفوا نهاية النسب بن يحيى بن محمد بن سالم بن عبد الله",
+        "end_time": 1452.634,
+        "formatted_timestamp": "23:54",
+        "highlighted_content": null,
+        "id": 25505514,
+        "start_time": 1434.688,
+        "url": "https://faqieh.com/ar/media/864618?t=1434.688"
+      },
+      {
+        "content": "عمر بن الخطاب رضي الله عنه المقدسي ثم الدمشقي الصالح فيعود نسبه رحمه الله تعالى إلى عمر بن الخطاب رضي الله تعالى عنه",
+        "end_time": 1468.602,
+        "formatted_timestamp": "24:12",
+        "highlighted_content": null,
+        "id": 25505515,
+        "start_time": 1452.774,
+        "url": "https://faqieh.com/ar/media/864618?t=1452.774"
+      },
+      {
+        "content": "والمقدسي نسبة إلى مولده فإنه ولد ونشأ أيضا في أول صباه، في قرية تسمى جماعيل -جماعيل- وتسمى الآن جماعين، وهي قرب المقدسي، فينسب إليها، فيقال المقدسي.",
+        "end_time": 1494.33,
+        "formatted_timestamp": "24:29",
+        "highlighted_content": null,
+        "id": 25505516,
+        "start_time": 1469.67,
+        "url": "https://faqieh.com/ar/media/864618?t=1469.67"
+      },
+      {
+        "content": "النسبة الثانية هذه العجيبة الصالحي الصالحي وهي نسبة إلى حي",
+        "end_time": 1509.946,
+        "formatted_timestamp": "24:56",
+        "highlighted_content": null,
+        "id": 25505517,
+        "start_time": 1496.262,
+        "url": "https://faqieh.com/ar/media/864618?t=1496.262"
+      },
+      {
+        "content": "وهذه النسبه الصالحه ايضا ينتسب لها كثير من علماء الحنابله منهم صاحب الانصاف علاء الدين المرداوي كما سياتي ووجه العجب ان النسبه الغالب تكون للبلدان للمدن دمشق الشام",
+        "end_time": 1530.832,
+        "formatted_timestamp": "25:11",
+        "highlighted_content": null,
+        "id": 25505518,
+        "start_time": 1511.078,
+        "url": "https://faqieh.com/ar/media/864618?t=1511.078"
+      },
+      {
+        "content": "المصري لكن ان يكون حي حيا من الاحياء العجب ان العلم احيا هذا الحي",
+        "end_time": 1541.914,
+        "formatted_timestamp": "25:30",
+        "highlighted_content": null,
+        "id": 25505519,
+        "start_time": 1530.832,
+        "url": "https://faqieh.com/ar/media/864618?t=1530.832"
+      },
+      {
+        "content": "فجعل من يسكن فيه يفخر بالنسبه اليه فينتسب اليه قليل ما اعرف والله انا اذا يعني النسبه الى البلدان كثيره والنسبه الى المدن كثيره لكن حي من الاحياء يسمى حي الصالحيه ينسب",
+        "end_time": 1562.928,
+        "formatted_timestamp": "25:43",
+        "highlighted_content": null,
+        "id": 25505520,
+        "start_time": 1543.174,
+        "url": "https://faqieh.com/ar/media/864618?t=1543.174"
+      },
+      {
+        "content": "ابن قدامة وكذلك ينسب لها علاء الدين المرداوي وغيرهم من علماء الحنابلة وذلك ان هذا الحي",
+        "end_time": 1576.794,
+        "formatted_timestamp": "26:02",
+        "highlighted_content": null,
+        "id": 25505521,
+        "start_time": 1562.928,
+        "url": "https://faqieh.com/ar/media/864618?t=1562.928"
+      },
+      {
+        "content": "الذي أقامه هو والد موفق الدين فإنه قد نزح من فلسطين",
+        "end_time": 1587.328,
+        "formatted_timestamp": "26:16",
+        "highlighted_content": null,
+        "id": 25505522,
+        "start_time": 1576.934,
+        "url": "https://faqieh.com/ar/media/864618?t=1576.934"
+      },
+      {
+        "content": "من قرية جماعيل حين تسلط الصليبيون على أرض فلسطين فنزحوا ونزح معهم مع والده موفق الدين فأنشأ هذا الحي الذي يسمى حي الصالحية",
+        "end_time": 1607.226,
+        "formatted_timestamp": "26:27",
+        "highlighted_content": null,
+        "id": 25505523,
+        "start_time": 1587.328,
+        "url": "https://faqieh.com/ar/media/864618?t=1587.328"
+      },
+      {
+        "content": "ثُمَّ صَارَ مَوْطِنًا وَمَوْئِلًا لِأَهْلِ الْعِلْمِ صار كالجامع كالازهر يقول الازهري هو حي لكن لما استوطنه كبار الائمه وكبار العلماء صار كل من يستوطن ويسكن يقال فلان من الصالح اي نسبه نسبه الى هذا الحي",
+        "end_time": 1634.426,
+        "formatted_timestamp": "26:47",
+        "highlighted_content": null,
+        "id": 25505524,
+        "start_time": 1607.462,
+        "url": "https://faqieh.com/ar/media/864618?t=1607.462"
+      },
+      {
+        "content": "فالذي أنشأه هو الشيخ أحمد بن قدامة المقدسي والد موفق الدين",
+        "end_time": 1644.09,
+        "formatted_timestamp": "27:15",
+        "highlighted_content": null,
+        "id": 25505525,
+        "start_time": 1635.462,
+        "url": "https://faqieh.com/ar/media/864618?t=1635.462"
+      },
+      {
+        "content": "الشيخ علي الطنطاوي لعلكم تعرفونه فإنه يلقب بأديب الفقهاء وفقيه الأدباء فإنه كان شاميًا دمشقيًا -رحمه الله تعالى- توفي قبل عش -30 سنه أو نحوها",
+        "end_time": 1664.41,
+        "formatted_timestamp": "27:24",
+        "highlighted_content": null,
+        "id": 25505526,
+        "start_time": 1644.422,
+        "url": "https://faqieh.com/ar/media/864618?t=1644.422"
+      },
+      {
+        "content": "يقول: وهذا في كتاب سماه الذكريات، يقول: وقد أولعت يعني حين كان في دمشق، قال بتتبع من سكن هذا الحي، اي حي الصالحية،",
+        "end_time": 1682.138,
+        "formatted_timestamp": "27:44",
+        "highlighted_content": null,
+        "id": 25505527,
+        "start_time": 1664.454,
+        "url": "https://faqieh.com/ar/media/864618?t=1664.454"
+      },
+      {
+        "content": "فتتبعت عالماتها العالمات لا العلماء، علماء كثير، قال فوجدت من نسائها العالمات في الصالحية بضع وعشرين عالمة، كلُّهن كانت تعدُّ إذا عُدّ مشائخ البلد،",
+        "end_time": 1712.858,
+        "formatted_timestamp": "28:03",
+        "highlighted_content": null,
+        "id": 25505528,
+        "start_time": 1683.078,
+        "url": "https://faqieh.com/ar/media/864618?t=1683.078"
+      },
+      {
+        "content": "إذا قلت والله الشيخ فلان، قيل له: والشيخة فلانة. قال: لما عددت تتبعت، وقال: وجدت إحدى وعشرين عالمة سكنا في هذا الحي.",
+        "end_time": 1726.202,
+        "formatted_timestamp": "28:32",
+        "highlighted_content": null,
+        "id": 25505529,
+        "start_time": 1712.998,
+        "url": "https://faqieh.com/ar/media/864618?t=1712.998"
+      },
+      {
+        "content": "قال ثم ضاعت مني هذه المسا اظن جمعها في مسودات قال ثم يعني ما تتبع لكن لما قال وجدت اكثر من من 21 امرأه او او او عالمة سكننا هذا الحي",
+        "end_time": 1747.29,
+        "formatted_timestamp": "28:47",
+        "highlighted_content": null,
+        "id": 25505530,
+        "start_time": 1727.718,
+        "url": "https://faqieh.com/ar/media/864618?t=1727.718"
+      },
+      {
+        "content": "واعذروني على الاستطراد، فإن المراد يعني أيضا ذكر وبث الفوائد فيما يتعلق بهذا المقام.",
+        "end_time": 1759.824,
+        "formatted_timestamp": "29:08",
+        "highlighted_content": null,
+        "id": 25505531,
+        "start_time": 1748.07,
+        "url": "https://faqieh.com/ar/media/864618?t=1748.07"
+      },
+      {
+        "content": "لذلك الصالح ودمشق على على وجه العموم والصالحية أو حي الصالحية على وجه الخصوص قد استوطنه أكثر علماء الحنابلة",
+        "end_time": 1775.674,
+        "formatted_timestamp": "29:19",
+        "highlighted_content": null,
+        "id": 25505532,
+        "start_time": 1759.824,
+        "url": "https://faqieh.com/ar/media/864618?t=1759.824"
+      },
+      {
+        "content": "ولا أدري، يعني هذه النسبة ربما بالغ فيها الشيخ الشيخ علي الطنطاوي يقول: تتبعت سير علمائه قال إذا تتبعت سير علماء الحنابلة وجدت أن أربعة أخماسهم هم من ديار الشام يعني كانوا في الشام في فلسطين وفي الشام",
+        "end_time": 1803.45,
+        "formatted_timestamp": "29:36",
+        "highlighted_content": null,
+        "id": 25505533,
+        "start_time": 1776.134,
+        "url": "https://faqieh.com/ar/media/864618?t=1776.134"
+      },
+      {
+        "content": "قال: هم الذين نشروا المذهب، ووطدوا أركانه، وألفوا كتبه، ثم قال: وعلى رأسهم ابن قدامة المقدسي صاحب المغني،",
+        "end_time": 1819.808,
+        "formatted_timestamp": "30:03",
+        "highlighted_content": null,
+        "id": 25505534,
+        "start_time": 1803.974,
+        "url": "https://faqieh.com/ar/media/864618?t=1803.974"
+      },
+      {
+        "content": "هذا قديما، ثم تكر السنون والأعوام حتى جاء ابن بدران الدمشقي وله كتاب يعرفه طلاب علم الحنابلة",
+        "end_time": 1837.056,
+        "formatted_timestamp": "30:19",
+        "highlighted_content": null,
+        "id": 25505535,
+        "start_time": 1819.808,
+        "url": "https://faqieh.com/ar/media/864618?t=1819.808"
+      },
+      {
+        "content": "وهو المدخل إلى مذهب الإمام أحمد بن حنبل. وهو قد توفي قبل 100 عام، توفي سنة 1346 فيحكي حال دمشق والشام بعد دروس العلم",
+        "end_time": 1856.986,
+        "formatted_timestamp": "30:37",
+        "highlighted_content": null,
+        "id": 25505536,
+        "start_time": 1837.056,
+        "url": "https://faqieh.com/ar/media/864618?t=1837.056"
+      },
+      {
+        "content": "قال: ربما يمضي علي الشهر، قال: بل الأعوام ولا أرى أحدًا يسألني عن مسألة في مذهبنا -يعني مذهب الإمام أحمد- قال لانقراض أهله في بلادنا، واشتكى أولًا من دروس العلم",
+        "end_time": 1884.752,
+        "formatted_timestamp": "30:58",
+        "highlighted_content": null,
+        "id": 25505537,
+        "start_time": 1858.662,
+        "url": "https://faqieh.com/ar/media/864618?t=1858.662"
+      },
+      {
+        "content": "وأيضا من عزوف طلابه ونحوه لكن اشتكى على وجه الخصوص من عزوف او من قله يعني حين كان كانت ارض الشام موئلا ومناره يعني لعلماء مذهب الامام احمد قال والله",
+        "end_time": 1904.464,
+        "formatted_timestamp": "31:24",
+        "highlighted_content": null,
+        "id": 25505538,
+        "start_time": 1884.752,
+        "url": "https://faqieh.com/ar/media/864618?t=1884.752"
+      },
+      {
+        "content": "الان قال يمضي علي الشهور قال بل الاعوام والله لا اجد احدا يسال يسالني في مساله تتعلق بمذهب الامام احمد قال لانقراض اهله في بلادنا اي في الشام وتقلص ظله",
+        "end_time": 1924.218,
+        "formatted_timestamp": "31:44",
+        "highlighted_content": null,
+        "id": 25505539,
+        "start_time": 1904.464,
+        "url": "https://faqieh.com/ar/media/864618?t=1904.464"
+      },
+      {
+        "content": "ثم يقول هذا قبل مائة سنة طبعا قال: وأملي بنفع سكان جزيرة العرب من الحنابلة قال: لا سيما وخصوصا أهل نجد",
+        "end_time": 1940.32,
+        "formatted_timestamp": "32:04",
+        "highlighted_content": null,
+        "id": 25505540,
+        "start_time": 1924.422,
+        "url": "https://faqieh.com/ar/media/864618?t=1924.422"
+      },
+      {
+        "content": "فهم الان الذين يبذلون النفس والنفيس بطبع كتب المذهب ويحيون رفاء رفات رفات الكتب المندرسه من مذهب الامام احمد وهكذا كان سبحان الله",
+        "end_time": 1959.92,
+        "formatted_timestamp": "32:20",
+        "highlighted_content": null,
+        "id": 25505541,
+        "start_time": 1940.32,
+        "url": "https://faqieh.com/ar/media/864618?t=1940.32"
+      },
+      {
+        "content": "انتقل بعد ان كانت يعني ارض الشام هي موئل ومجمع علماء الحنابلة أصحى بعد ذلك المملكة العربية السعودية لا سيما نجد بعلمائها هم الذين اعتنوا أشد العناية يعني بمذهب الإمام أحمد",
+        "end_time": 1983.322,
+        "formatted_timestamp": "32:39",
+        "highlighted_content": null,
+        "id": 25505542,
+        "start_time": 1959.92,
+        "url": "https://faqieh.com/ar/media/864618?t=1959.92"
+      },
+      {
+        "content": "ثم قيض الله تعالى أيضا الحكومة السعودية أن تبنت هذا المذهب",
+        "end_time": 1992.064,
+        "formatted_timestamp": "33:03",
+        "highlighted_content": null,
+        "id": 25505543,
+        "start_time": 1983.782,
+        "url": "https://faqieh.com/ar/media/864618?t=1983.782"
+      },
+      {
+        "content": "لذلك انتعش مذهب الإمام أحمد لا سيما في الأربعين أو الخمسين سنة الأخيرة هذه انتعاشا عظيما لأنه يا أحبة المذاهب",
+        "end_time": 2006.256,
+        "formatted_timestamp": "33:12",
+        "highlighted_content": null,
+        "id": 25505544,
+        "start_time": 1992.064,
+        "url": "https://faqieh.com/ar/media/864618?t=1992.064"
+      },
+      {
+        "content": "تقوى وتنتشر اذا تبنتها الدول اذا تبنتها دوله لذلك مذهب ابي حنيفه رحمه الله تعالى انتشاره لما كانت الدوله العثمانيه تتبناه وكذلك اذا نظرت يعني",
+        "end_time": 2025.872,
+        "formatted_timestamp": "33:26",
+        "highlighted_content": null,
+        "id": 25505545,
+        "start_time": 2006.256,
+        "url": "https://faqieh.com/ar/media/864618?t=2006.256"
+      },
+      {
+        "content": "في انتشار مذهب مالك في المغرب العربي وإذا رأيت كذلك انتشار مذهب الشافعي في بعض الأقطار فلذلك لما تبنت الدولة السعودية يعني مذهب الحنابلة مذهب الإمام أحمد وأصبح",
+        "end_time": 2045.392,
+        "formatted_timestamp": "33:45",
+        "highlighted_content": null,
+        "id": 25505546,
+        "start_time": 2025.872,
+        "url": "https://faqieh.com/ar/media/864618?t=2025.872"
+      },
+      {
+        "content": "حتى القضاء الذي يقضي به يعتمد فيه على الصحيح من مذهب الامام احمد انتش انتشر المذهب بعد ذلك ثم لما فتحت ايضا ابواب الجامعات السعوديه ايضا لطلاب",
+        "end_time": 2067.088,
+        "formatted_timestamp": "34:05",
+        "highlighted_content": null,
+        "id": 25505547,
+        "start_time": 2045.392,
+        "url": "https://faqieh.com/ar/media/864618?t=2045.392"
+      },
+      {
+        "content": "المنح من شتى الدول فكان ذلك ايضا مدعاة الى ان ياخذوا هذا المذهب وينشروه في بقيه اصقاع المعموره وهذه فوائد ذكرناها في هذا المقام ثم",
+        "end_time": 2085.85,
+        "formatted_timestamp": "34:27",
+        "highlighted_content": null,
+        "id": 25505548,
+        "start_time": 2067.088,
+        "url": "https://faqieh.com/ar/media/864618?t=2067.088"
+      },
+      {
+        "content": "لعلنا نشير أيضا في هذا الموضع أيضا إلى أن الشيخ موفق الدين رحمه الله تعالى",
+        "end_time": 2095.322,
+        "formatted_timestamp": "34:45",
+        "highlighted_content": null,
+        "id": 25505549,
+        "start_time": 2085.862,
+        "url": "https://faqieh.com/ar/media/864618?t=2085.862"
+      },
+      {
+        "content": "قد كان كثير الترحال، فإنه رحل إلى بغداد، وجاء إلى مكة أيضا،",
+        "end_time": 2106.426,
+        "formatted_timestamp": "34:56",
+        "highlighted_content": null,
+        "id": 25505550,
+        "start_time": 2096.326,
+        "url": "https://faqieh.com/ar/media/864618?t=2096.326"
+      },
+      {
+        "content": "رحل إلى بغداد مرتين، واستوطن دمشق، وجاء إلى مكة. ولذلك كانت حياته -رحمه الله تعالى- كلها في طلب العلم. يقول عنه أبو شامة:",
+        "end_time": 2123.002,
+        "formatted_timestamp": "35:06",
+        "highlighted_content": null,
+        "id": 25505551,
+        "start_time": 2106.534,
+        "url": "https://faqieh.com/ar/media/864618?t=2106.534"
+      },
+      {
+        "content": "وهذا من ثناء بعض أهل العلم عليه، قال: كان إمام عصره في علم العربية والنحو واللغة، قال: ولم أتمكن من الإكثار من مجالسته، والتعلم منه، قال: لكثرة من يجالسه.",
+        "end_time": 2142.768,
+        "formatted_timestamp": "35:23",
+        "highlighted_content": null,
+        "id": 25505552,
+        "start_time": 2123.014,
+        "url": "https://faqieh.com/ar/media/864618?t=2123.014"
+      },
+      {
+        "content": "ويزدحمون عليه ويقول الذهبي - وهو إمام شافعي- قال: كان إمام، كان موفق الدين إماما، متفننا، مصنفا، ذا فنون، بحرا لا ينزف،",
+        "end_time": 2163.61,
+        "formatted_timestamp": "35:42",
+        "highlighted_content": null,
+        "id": 25505553,
+        "start_time": 2142.768,
+        "url": "https://faqieh.com/ar/media/864618?t=2142.768"
+      },
+      {
+        "content": "لا ينتهي، انتهت إليه معرفة مذهب الإمام أحمد، ولم يكن في وقته أعلم أو أفقه منه في سائر المذاهب،",
+        "end_time": 2177.658,
+        "formatted_timestamp": "36:04",
+        "highlighted_content": null,
+        "id": 25505554,
+        "start_time": 2164.614,
+        "url": "https://faqieh.com/ar/media/864618?t=2164.614"
+      },
+      {
+        "content": "ومصنفاته كثيرة، فإنه ألف في العقيدة كتابا سماه ذم التأويل، وأيضا رسالة",
+        "end_time": 2191.834,
+        "formatted_timestamp": "36:18",
+        "highlighted_content": null,
+        "id": 25505555,
+        "start_time": 2178.022,
+        "url": "https://faqieh.com/ar/media/864618?t=2178.022"
+      },
+      {
+        "content": "في لمعة الإعتقاد ذكر فيها مذهب أهل السنة والجماعة، لكن لا ريب أن شامة مؤلفاته",
+        "end_time": 2206.554,
+        "formatted_timestamp": "36:33",
+        "highlighted_content": null,
+        "id": 25505556,
+        "start_time": 2193.574,
+        "url": "https://faqieh.com/ar/media/864618?t=2193.574"
+      },
+      {
+        "content": "هي التي كانت في الفقه كتبه الاربعه اولاها عمده المبتدئين ولاحظ انه تقصد تسميتها بمعنى ان يبدا بالمبتدئ ثم هكذا ثم هكذا وهو الذي شرع",
+        "end_time": 2227.76,
+        "formatted_timestamp": "36:48",
+        "highlighted_content": null,
+        "id": 25505557,
+        "start_time": 2208.006,
+        "url": "https://faqieh.com/ar/media/864618?t=2208.006"
+      },
+      {
+        "content": "عده عن كثير من اهل العلم ومن ضمن شروحها التي نقوم الان بقراءتها وشرح شيخ الاسلام ابن تيميه على على على العمده ثم الف وذكر في العمده روايه واحده عن الامام احمد",
+        "end_time": 2247.408,
+        "formatted_timestamp": "37:07",
+        "highlighted_content": null,
+        "id": 25505558,
+        "start_time": 2227.76,
+        "url": "https://faqieh.com/ar/media/864618?t=2227.76"
+      },
+      {
+        "content": "أو ما ترجح عنده بمعنى أنه مختصر ثم بعد ذلك ألف المقنع لاحظ المقنع قال حتى يقتنع طالب العلم حتى يكون مقنعا لطالب العلم فذكر في هذا الكتاب أيضا",
+        "end_time": 2267.184,
+        "formatted_timestamp": "37:27",
+        "highlighted_content": null,
+        "id": 25505559,
+        "start_time": 2247.408,
+        "url": "https://faqieh.com/ar/media/864618?t=2247.408"
+      },
+      {
+        "content": "روايات المذهب والاحتمالات والوجوه ثم ترقى بعد ذلك إلى كتاب سماه الكافي بمعنى يكفيك يا طالب العلم",
+        "end_time": 2283.098,
+        "formatted_timestamp": "37:47",
+        "highlighted_content": null,
+        "id": 25505560,
+        "start_time": 2267.184,
+        "url": "https://faqieh.com/ar/media/864618?t=2267.184"
+      },
+      {
+        "content": "فأضاف إليه الدليل، بمعنى أن يذكر الأدلة ثم الكتاب الرابع لم يكن شامة لمذهب الإمام أحمد فقط، بل كان شامة في كتب الإسلام قاطبة، وهو كتاب المغني",
+        "end_time": 2306.458,
+        "formatted_timestamp": "38:03",
+        "highlighted_content": null,
+        "id": 25505561,
+        "start_time": 2283.238,
+        "url": "https://faqieh.com/ar/media/864618?t=2283.238"
+      },
+      {
+        "content": "الذي جمع فيه اقوال اهل العلم وقارنها باقوال الامام احمد وذكر الادله العقليه النقليه والعقليه فجاء الكتاب على ابدع ما يكون وحسبنا",
+        "end_time": 2326.32,
+        "formatted_timestamp": "38:26",
+        "highlighted_content": null,
+        "id": 25505562,
+        "start_time": 2306.566,
+        "url": "https://faqieh.com/ar/media/864618?t=2306.566"
+      },
+      {
+        "content": "في هذا المقام شهادة عز الدين بن عبد السلام الشافعي رحمه الله تعالى حين يقول قال ما طابت لي الفتيا",
+        "end_time": 2339.12,
+        "formatted_timestamp": "38:46",
+        "highlighted_content": null,
+        "id": 25505563,
+        "start_time": 2326.32,
+        "url": "https://faqieh.com/ar/media/864618?t=2326.32"
+      },
+      {
+        "content": "حتى تحصلت على كتاب المغني لابن قدامة لكثرة فوائده... هذا ما يتعلق... هذا ما يتعلق...",
+        "end_time": 2355.93,
+        "formatted_timestamp": "38:59",
+        "highlighted_content": null,
+        "id": 25505564,
+        "start_time": 2339.12,
+        "url": "https://faqieh.com/ar/media/864618?t=2339.12"
+      },
+      {
+        "content": "بترجمة الإمام ابن قدامة رحمه الله تعالى ولعلنا ننقل بعد ننتقل بعد ذلك إلى ترجمة صاحب الكتاب وهو",
+        "end_time": 2374.65,
+        "formatted_timestamp": "39:16",
+        "highlighted_content": null,
+        "id": 25505565,
+        "start_time": 2356.102,
+        "url": "https://faqieh.com/ar/media/864618?t=2356.102"
+      },
+      {
+        "content": "الإنصاف في معرفة الخلاف لعلاء الدين المرداوي، فقالوا في ترجمته:",
+        "end_time": 2385.434,
+        "formatted_timestamp": "39:35",
+        "highlighted_content": null,
+        "id": 25505566,
+        "start_time": 2375.622,
+        "url": "https://faqieh.com/ar/media/864618?t=2375.622"
+      },
+      {
+        "content": "في نسبه ولقبه وكنيته، قالوا هو علاء الدين أبو الحسن علي بن سليمان بن أحمد بن محمد المرداوي السعدي الصالحي الحنبلي.",
+        "end_time": 2404.506,
+        "formatted_timestamp": "39:45",
+        "highlighted_content": null,
+        "id": 25505567,
+        "start_time": 2385.83,
+        "url": "https://faqieh.com/ar/media/864618?t=2385.83"
+      },
+      {
+        "content": "بمعنى أيضا ينتسب إلى هذا الحي وهو حي الصالحية في دمشق. السعدي وما تبين لي يعني هذه النسبة هل ينتسب إلى السعدي وهم يعني فخذ",
+        "end_time": 2423.802,
+        "formatted_timestamp": "40:04",
+        "highlighted_content": null,
+        "id": 25505568,
+        "start_time": 2404.678,
+        "url": "https://faqieh.com/ar/media/864618?t=2404.678"
+      },
+      {
+        "content": "من قبيلة بني تميم ومنهم ينتسب الشيخ عبد الرحمن السعدي رحمه الله تعالى",
+        "end_time": 2434.234,
+        "formatted_timestamp": "40:24",
+        "highlighted_content": null,
+        "id": 25505569,
+        "start_time": 2424.422,
+        "url": "https://faqieh.com/ar/media/864618?t=2424.422"
+      },
+      {
+        "content": "ما تبين أو وربما هذا الذي أميل إليه أكثر أن السعدي هو نسبة إلى الأشراف السعديين قالوا أنهم كانوا يستوطنون الشام فهو بهذا الاعتبار يعتبر من الأشراف",
+        "end_time": 2455.056,
+        "formatted_timestamp": "40:35",
+        "highlighted_content": null,
+        "id": 25505570,
+        "start_time": 2435.238,
+        "url": "https://faqieh.com/ar/media/864618?t=2435.238"
+      },
+      {
+        "content": "وإذا حرر أحدكم شيئا فليعلمني به قال قالوا في ترجمته يعني من ألقابه يطلق عليه المتأخرون",
+        "end_time": 2474.618,
+        "formatted_timestamp": "40:55",
+        "highlighted_content": null,
+        "id": 25505571,
+        "start_time": 2455.056,
+        "url": "https://faqieh.com/ar/media/864618?t=2455.056"
+      },
+      {
+        "content": "كالحجّاوي صاحب الإقناع وصاحب المنتهى ابن النجار يطلقون عليه، إما لقب القاضي وأكثر لقب علّق به.",
+        "end_time": 2494.298,
+        "formatted_timestamp": "41:14",
+        "highlighted_content": null,
+        "id": 25505572,
+        "start_time": 2474.758,
+        "url": "https://faqieh.com/ar/media/864618?t=2474.758"
+      },
+      {
+        "content": "هو لقب المنقح، خلاص إذا يعني عند المتاح إذا قيل المنقح تعرف أنه يراد به علاء الدين المرداوي لأنه هو الذي نقح المذهب",
+        "end_time": 2508.666,
+        "formatted_timestamp": "41:34",
+        "highlighted_content": null,
+        "id": 25505573,
+        "start_time": 2494.342,
+        "url": "https://faqieh.com/ar/media/864618?t=2494.342"
+      },
+      {
+        "content": "وأنا والله ما أعرف يعني هذا اللقب، طبعا الألقاب تشترك في المذاهب بمعنى وصف يوصف به العلم ثم مع تكراره يصار يعرف به فإذا أطلق خلاص لا يعرف إلا فلان فمثلا الإمام",
+        "end_time": 2529.434,
+        "formatted_timestamp": "41:49",
+        "highlighted_content": null,
+        "id": 25505574,
+        "start_time": 2509.446,
+        "url": "https://faqieh.com/ar/media/864618?t=2509.446"
+      },
+      {
+        "content": "عندنا الإمام يعني في في المذاهب لكن مثلا عند عند الأصوليين أن الإمام إذا أطلق يراد به الإمام فخر الدين الرازي",
+        "end_time": 2543.418,
+        "formatted_timestamp": "42:10",
+        "highlighted_content": null,
+        "id": 25505575,
+        "start_time": 2530.022,
+        "url": "https://faqieh.com/ar/media/864618?t=2530.022"
+      },
+      {
+        "content": "ويراد به في الفقه عند الشافعيه مثلا امام الحرمين اذا قيل القاضي هكذا اطلق القاضي ابو بكر الباقلاني عند الاصوليين عند عند الحنابله القاضي ابو يعلى عند المتقدمين ونحو",
+        "end_time": 2563.984,
+        "formatted_timestamp": "42:24",
+        "highlighted_content": null,
+        "id": 25505576,
+        "start_time": 2544.23,
+        "url": "https://faqieh.com/ar/media/864618?t=2544.23"
+      },
+      {
+        "content": "لكن المنقح ما وجدت هذا اللقب في مذهب من المذاهب الا في مذهب الامام احمد اطلق على شيخنا علاء الدين المرداوي",
+        "end_time": 2578.768,
+        "formatted_timestamp": "42:43",
+        "highlighted_content": null,
+        "id": 25505577,
+        "start_time": 2563.984,
+        "url": "https://faqieh.com/ar/media/864618?t=2563.984"
+      },
+      {
+        "content": "وسمي بذلك لأنه سمى كتابه الذي اقتبسه او اختصره من الانصاف ولعلنا سنشير اليه بعد قليل وهو كتاب التنقيح المشبع فسمي بعد ذلك بالمنقح فإذا قيل المنقح يعرف به أن أنه يراد به المرداوي",
+        "end_time": 2598.65,
+        "formatted_timestamp": "42:58",
+        "highlighted_content": null,
+        "id": 25505578,
+        "start_time": 2578.768,
+        "url": "https://faqieh.com/ar/media/864618?t=2578.768"
+      },
+      {
+        "content": "ولد رحمه الله تعالى سنة ثمانمائة وسبعة عشر بمردى لأنه نسبة إلى مرداوي مردى، وقيل هي قرية في نابلس في فلسطين، هي قرية قال صاحب تاج العروس",
+        "end_time": 2623.898,
+        "formatted_timestamp": "43:19",
+        "highlighted_content": null,
+        "id": 25505579,
+        "start_time": 2599.558,
+        "url": "https://faqieh.com/ar/media/864618?t=2599.558"
+      },
+      {
+        "content": "الزبيدي قال هي مقصوره او ممدوده يقول مرداء او مردى لكن قال مردى هي الشائعه الاكثر فذكر الزبيدي في في ذلك الموضع قال هذه مردى قال خرج منها",
+        "end_time": 2642.97,
+        "formatted_timestamp": "43:44",
+        "highlighted_content": null,
+        "id": 25505580,
+        "start_time": 2624.134,
+        "url": "https://faqieh.com/ar/media/864618?t=2624.134"
+      },
+      {
+        "content": "الفقهاء والمحدثون يعني عرفت يعني هذه البلدة بأعلامها وعلمائها وفقهائها ومحدثيها ثم ذكر من قال منهم العلامه قاضي القضاه جمال الدين يوسف بن محمد بن عبد الله المرداوي الحنبلي مؤلف الاحكام وابو عبد الله موسى بن محمد بن ابي بكر بن سالم",
+        "end_time": 2673.232,
+        "formatted_timestamp": "44:03",
+        "highlighted_content": null,
+        "id": 25505581,
+        "start_time": 2643.494,
+        "url": "https://faqieh.com/ar/media/864618?t=2643.494"
+      },
+      {
+        "content": "بن سلمان المرداوي الفقيه الحنبلي من شيوخ التقي السبكي الشافعي",
+        "end_time": 2682.202,
+        "formatted_timestamp": "44:33",
+        "highlighted_content": null,
+        "id": 25505582,
+        "start_time": 2673.232,
+        "url": "https://faqieh.com/ar/media/864618?t=2673.232"
+      },
+      {
+        "content": "فذكر أن هذه البلدة يعني ذا شاء خرج منها طوائف من الفقهاء والمحدثين ومنهم إمامنا وشيخنا علاء الدين المرداوي",
+        "end_time": 2695.738,
+        "formatted_timestamp": "44:42",
+        "highlighted_content": null,
+        "id": 25505583,
+        "start_time": 2682.374,
+        "url": "https://faqieh.com/ar/media/864618?t=2682.374"
+      },
+      {
+        "content": "مؤلفاته له مؤلفات كثيرة يعني منها كتاب الأدعية المطلقة المأثورة لكن لا ريب أن أعظمها",
+        "end_time": 2715.482,
+        "formatted_timestamp": "44:57",
+        "highlighted_content": null,
+        "id": 25505584,
+        "start_time": 2697.286,
+        "url": "https://faqieh.com/ar/media/864618?t=2697.286"
+      },
+      {
+        "content": "يعني في الفقه في فقه الامام احمد هي هذه الثلاثه كتب التي ساذكرها والاربعه التي سياتي ذكرها في هذا المقام اولاها الانصاف الذي نحن بصدده اليوم ان شاء الله تعالى بلا مجادله وبلا مدافعه",
+        "end_time": 2737.818,
+        "formatted_timestamp": "45:15",
+        "highlighted_content": null,
+        "id": 25505585,
+        "start_time": 2715.974,
+        "url": "https://faqieh.com/ar/media/864618?t=2715.974"
+      },
+      {
+        "content": "هو أعظم كتاب أُلف في تحرير الخلاف في مذهب الإمام أحمد، وعول عليه كل من جاء بعد المرداوي في تصحيح المذهب،",
+        "end_time": 2752.41,
+        "formatted_timestamp": "45:38",
+        "highlighted_content": null,
+        "id": 25505586,
+        "start_time": 2738.278,
+        "url": "https://faqieh.com/ar/media/864618?t=2738.278"
+      },
+      {
+        "content": "ويأتي كذلك كتابه تصحيح الفروع والفروع لابن مفلح ثم يأتي كتاب ثالث الذي يتعلق بالفقه أيضا كتاب اقتبسه من الإنصاف سماه التنقيح المشبع في تحرير أحكام المقنع",
+        "end_time": 2774.426,
+        "formatted_timestamp": "45:53",
+        "highlighted_content": null,
+        "id": 25505587,
+        "start_time": 2753.158,
+        "url": "https://faqieh.com/ar/media/864618?t=2753.158"
+      },
+      {
+        "content": "وله كتاب في الأصول بديع لطالما أحببته لأنه ألفه رحمه الله تعالى على طريقة أهل الحديث، وهو كتاب التحبير في شرح مختصر التحريم، مختصر التحريم في أصول الفقه، ثم شرحه في ثماني مجلدات أتى فيه بالمفائل",
+        "end_time": 2803.376,
+        "formatted_timestamp": "46:15",
+        "highlighted_content": null,
+        "id": 25505588,
+        "start_time": 2775.014,
+        "url": "https://faqieh.com/ar/media/864618?t=2775.014"
+      },
+      {
+        "content": "وبالعجائب كتاب يعني طبع يعني لم يطبع قديما انما طبع ربما قبل 25 سنه لكن لما طبع اثرى ولا ريب المكتبه الاصوليه بعد شح فيها لا سيما في المطولات فان المطولات في كتب الاصول قليله",
+        "end_time": 2831.834,
+        "formatted_timestamp": "46:43",
+        "highlighted_content": null,
+        "id": 25505589,
+        "start_time": 2803.376,
+        "url": "https://faqieh.com/ar/media/864618?t=2803.376"
+      },
+      {
+        "content": "فلذلك أم لما ظهر كتاب البحر المحيط للزركشي وأيضا من المطولات الزركشي الشافعي ثم ظهر بعده التحبير للمرداوي ثم جاء بعضه أيضا شرح الألفية للبرماوي",
+        "end_time": 2849.466,
+        "formatted_timestamp": "47:12",
+        "highlighted_content": null,
+        "id": 25505590,
+        "start_time": 2832.838,
+        "url": "https://faqieh.com/ar/media/864618?t=2832.838"
+      },
+      {
+        "content": "أثريت بعد ذلك المكتبة الأصولية هذه طبعا وربما لا بأس أن أن أن",
+        "end_time": 2864.736,
+        "formatted_timestamp": "47:29",
+        "highlighted_content": null,
+        "id": 25505591,
+        "start_time": 2849.51,
+        "url": "https://faqieh.com/ar/media/864618?t=2849.51"
+      },
+      {
+        "content": "يعني أن نذكر أيضا ال ال المهام التي تولاها فإن يعني من ألقابه رحمه الله تعالى القاضي فإنه تولى القضاء رحمه الله تعالى ولذلك عند المتأخرين",
+        "end_time": 2881.52,
+        "formatted_timestamp": "47:44",
+        "highlighted_content": null,
+        "id": 25505592,
+        "start_time": 2864.736,
+        "url": "https://faqieh.com/ar/media/864618?t=2864.736"
+      },
+      {
+        "content": "يعني كالحجاوي ونحو اذا قيل القاضي فانه يراد به المرداوي لكن من سبقه فان القاضي اذا اطلق في كتب الحنابل فانه يراد به القاضي ابو يعلى هذه يا احبه ترجمه موجزه لهذين العلمين",
+        "end_time": 2901.136,
+        "formatted_timestamp": "48:01",
+        "highlighted_content": null,
+        "id": 25505593,
+        "start_time": 2881.52,
+        "url": "https://faqieh.com/ar/media/864618?t=2881.52"
+      },
+      {
+        "content": "وكما اسلفنا كان الترتيب المنطقي يقتضي ان نبدا يعني بترجمه للمرداوي لكننا اثرنا تادبا وانزالا لموفق الدين ابن قدامه منزله ان نبدا بترجمته",
+        "end_time": 2920.89,
+        "formatted_timestamp": "48:21",
+        "highlighted_content": null,
+        "id": 25505594,
+        "start_time": 2901.136,
+        "url": "https://faqieh.com/ar/media/864618?t=2901.136"
+      },
+      {
+        "content": "نبدأ بأولى نقاط هذا الكتاب او ما يتعلق بهذا الكتاب وهو سبب التاليف لابد ان يكون ثمة حافز يحمل المؤلف على تاليف الكتب ذلك الطلاب اللي يعني في الماجستير والدكتوراه دائما عندنا من من",
+        "end_time": 2944.784,
+        "formatted_timestamp": "48:41",
+        "highlighted_content": null,
+        "id": 25505595,
+        "start_time": 2921.862,
+        "url": "https://faqieh.com/ar/media/864618?t=2921.862"
+      },
+      {
+        "content": "ضمن وربما اخذت من اسلافنا سبب اختيار الموضوع اليس كذلك؟ قال سبب اختيار الموضوع اذا اختار موضوعا ليكتب لابد والا ما ما تكتب هكذا الا لابد ان يكون ثم ثمه سبب حملك على ذلك، احنا ذكرنا ان الاصل",
+        "end_time": 2964.538,
+        "formatted_timestamp": "49:04",
+        "highlighted_content": null,
+        "id": 25505596,
+        "start_time": 2944.784,
+        "url": "https://faqieh.com/ar/media/864618?t=2944.784"
+      },
+      {
+        "content": "هو المقنع لابن قدامة. والمقنع لابن قدامة من عيون كتب الفقه في المذهب كما أسلفنا. من عيون كتب الفقه في مذهب الإمام أحمد",
+        "end_time": 2981.85,
+        "formatted_timestamp": "49:24",
+        "highlighted_content": null,
+        "id": 25505597,
+        "start_time": 2964.71,
+        "url": "https://faqieh.com/ar/media/864618?t=2964.71"
+      },
+      {
+        "content": "ومن يعرف طريقة الإمام موفق الدين في التأليف لا سيما في الفقه يأتي بالعبارة الحلوة الرائقة الجزلة على أحسن ما يكون",
+        "end_time": 3001.952,
+        "formatted_timestamp": "49:42",
+        "highlighted_content": null,
+        "id": 25505598,
+        "start_time": 2982.662,
+        "url": "https://faqieh.com/ar/media/864618?t=2982.662"
+      },
+      {
+        "content": "سبحان من أعطاه هذا القلم. لذلك لما تقرأ كأنك تقرأ قطعة أدبية بحلاوتها وحسن سبكها وكتاب المقنع ربما فاتنا أن نذكر قبل قليل في ترجمة علاء المرداوي علاء الدين المرداوي",
+        "end_time": 3021.68,
+        "formatted_timestamp": "50:01",
+        "highlighted_content": null,
+        "id": 25505599,
+        "start_time": 3001.952,
+        "url": "https://faqieh.com/ar/media/864618?t=3001.952"
+      },
+      {
+        "content": "انه قراه على مشائخ على ثلاثه من المشايخ ثلاث مرات ولذلك تضلعه ها مدارسه الاقدمين بمعنى ان يجلس يضع ركبته على ركبه شيخه ويدارسه فدارس مشايخه هذا",
+        "end_time": 3041.2,
+        "formatted_timestamp": "50:21",
+        "highlighted_content": null,
+        "id": 25505600,
+        "start_time": 3021.68,
+        "url": "https://faqieh.com/ar/media/864618?t=3021.68"
+      },
+      {
+        "content": "الكتاب ثلاث مرات وربما كان هذا حامله او دافعه لاختيار هذا الكتاب حتى يسلك هذا المسلك فقال في مقدمته عن كتاب المقنع قال كتاب المقنع",
+        "end_time": 3060.954,
+        "formatted_timestamp": "50:41",
+        "highlighted_content": null,
+        "id": 25505601,
+        "start_time": 3041.2,
+        "url": "https://faqieh.com/ar/media/864618?t=3041.2"
+      },
+      {
+        "content": "للإمام موفق الدين ابن قدامة من أعظم الكتب نفعا، وأكثرها جمعا، وأغزرها علما،",
+        "end_time": 3073.53,
+        "formatted_timestamp": "51:01",
+        "highlighted_content": null,
+        "id": 25505602,
+        "start_time": 3061.414,
+        "url": "https://faqieh.com/ar/media/864618?t=3061.414"
+      },
+      {
+        "content": "وأحسنها تفصيلا، وأجمعها تقسيمًا وتنويعا، فقد حوى غالب أمهات مسائل المذهب،",
+        "end_time": 3088.122,
+        "formatted_timestamp": "51:13",
+        "highlighted_content": null,
+        "id": 25505603,
+        "start_time": 3073.958,
+        "url": "https://faqieh.com/ar/media/864618?t=3073.958"
+      },
+      {
+        "content": "لكن، وهنا سبب اختيارهم، لكن على هذه القيمة العظيمة للكتاب",
+        "end_time": 3097.392,
+        "formatted_timestamp": "51:29",
+        "highlighted_content": null,
+        "id": 25505604,
+        "start_time": 3089.03,
+        "url": "https://faqieh.com/ar/media/864618?t=3089.03"
+      },
+      {
+        "content": "فان كثيرا من مسائله مطلقه وسياتي بعد قليل بيان ما المقصود بالمسائل المطلقه فقال الا انه رحمه الله تعالى اطلق في بعض مسائله الخلاف من غير ترجيح",
+        "end_time": 3115.088,
+        "formatted_timestamp": "51:37",
+        "highlighted_content": null,
+        "id": 25505605,
+        "start_time": 3097.392,
+        "url": "https://faqieh.com/ar/media/864618?t=3097.392"
+      },
+      {
+        "content": "فاشتبه على الناظر فيه الضعيف من الصحيح فأحببت إن يسر الله تعالى أن أبين الصحيح من المذهب والمشهور والمعمول عليه والمنصور وما اعتمده أكثر الأصحاب وذهبوا إليه ولم يعرجوا على غيره ولم يعولوا على",
+        "end_time": 3141.36,
+        "formatted_timestamp": "51:55",
+        "highlighted_content": null,
+        "id": 25505606,
+        "start_time": 3115.088,
+        "url": "https://faqieh.com/ar/media/864618?t=3115.088"
+      },
+      {
+        "content": "عليه ولم يعولوا عليه، فإنه قد حوى هذا الكتاب على جل مسائل الإمام أحمد",
+        "end_time": 3152.986,
+        "formatted_timestamp": "52:21",
+        "highlighted_content": null,
+        "id": 25505607,
+        "start_time": 3141.36,
+        "url": "https://faqieh.com/ar/media/864618?t=3141.36"
+      },
+      {
+        "content": "لكنها مسائل مطلقه بمعنى ما بين ما بين فيها الصحيح من الضعيف نضرب مثالا لطلاب العلم اذا قلت كيف مساله مطلقه؟ اقول على سبيل المثال",
+        "end_time": 3173.072,
+        "formatted_timestamp": "52:33",
+        "highlighted_content": null,
+        "id": 25505608,
+        "start_time": 3153.126,
+        "url": "https://faqieh.com/ar/media/864618?t=3153.126"
+      },
+      {
+        "content": "ابن قدامة في المقنع يقول: إن استاك من السواك إن استاك بإصبعه أو بخرقة فهل يصيب السنة؟ قال: على وجهين أطلق. على وجهين طيب أيهما أصح؟ فهذه مطلقة",
+        "end_time": 3199.546,
+        "formatted_timestamp": "52:53",
+        "highlighted_content": null,
+        "id": 25505609,
+        "start_time": 3173.072,
+        "url": "https://faqieh.com/ar/media/864618?t=3173.072"
+      },
+      {
+        "content": "ويذكر المذهب قال اذا استاك بخرقه ولا باصبع ولا هل يكون قد اصاب السنه قال وجهين في المذهب وجهين بمعنى وجه انه اصاب السنه ووجه انه لم يصب السنه فاطلق ولم يبين ايهما الصحيح من الضعيف",
+        "end_time": 3219.77,
+        "formatted_timestamp": "53:19",
+        "highlighted_content": null,
+        "id": 25505610,
+        "start_time": 3199.782,
+        "url": "https://faqieh.com/ar/media/864618?t=3199.782"
+      },
+      {
+        "content": "فهذه موجودة في كتابه وطالب العلم يحتاج ان يعرف المذهب ايهما اصح طيب وجهين ايهما صحيح هل اصاب السنة ام لا وربما قيدها في مواضع ايضا من كتابه",
+        "end_time": 3238.202,
+        "formatted_timestamp": "53:40",
+        "highlighted_content": null,
+        "id": 25505611,
+        "start_time": 3220.006,
+        "url": "https://faqieh.com/ar/media/864618?t=3220.006"
+      },
+      {
+        "content": "مثالها في باب الذبح قال: إن ذبح بآلة مغصوبة يعني غصب سكينا أو نحوها",
+        "end_time": 3250.842,
+        "formatted_timestamp": "53:59",
+        "highlighted_content": null,
+        "id": 25505612,
+        "start_time": 3239.078,
+        "url": "https://faqieh.com/ar/media/864618?t=3239.078"
+      },
+      {
+        "content": "قال: إن ذبح بآلة مغصوبة صحّ الذبح في أصح الوجهين، إذن هذه مقيدة، بمعنى بيَّن فيها",
+        "end_time": 3262.992,
+        "formatted_timestamp": "54:11",
+        "highlighted_content": null,
+        "id": 25505613,
+        "start_time": 3251.046,
+        "url": "https://faqieh.com/ar/media/864618?t=3251.046"
+      },
+      {
+        "content": "في وجهين في المذهب لكن الأصح أن الذبح يصح ها أن الذبح يصح فأراد رحمه الله تعالى تتبع هذه الروايات والأوجه",
+        "end_time": 3279.376,
+        "formatted_timestamp": "54:22",
+        "highlighted_content": null,
+        "id": 25505614,
+        "start_time": 3262.992,
+        "url": "https://faqieh.com/ar/media/864618?t=3262.992"
+      },
+      {
+        "content": "والأقوال فما أطلقه يبين فيها الراجحة مو بس كذا ما هو أصحب ما هو أصعب وذكره في مقدمته",
+        "end_time": 3295.546,
+        "formatted_timestamp": "54:39",
+        "highlighted_content": null,
+        "id": 25505615,
+        "start_time": 3279.376,
+        "url": "https://faqieh.com/ar/media/864618?t=3279.376"
+      },
+      {
+        "content": "يقول: أحيانا يأتي في بعض المواضع ما يرجح، يقول وجهين الصحيح كذا الصحيح الاول ضعيف والثاني قوي او الاول صحيح والثاني ضعيف لكن ما يبين ايهما وهذه اشد صعوبه من اولاها نضرب ايضا مثلا عليها",
+        "end_time": 3324.922,
+        "formatted_timestamp": "54:56",
+        "highlighted_content": null,
+        "id": 25505616,
+        "start_time": 3296.326,
+        "url": "https://faqieh.com/ar/media/864618?t=3296.326"
+      },
+      {
+        "content": "قال رحمه الله تعالى: ائتمام المفترض بالمتنفل؛ يعني صاحب الفريضة إذا صلى وراء من يصلي النافلة",
+        "end_time": 3341.712,
+        "formatted_timestamp": "55:25",
+        "highlighted_content": null,
+        "id": 25505617,
+        "start_time": 3325.798,
+        "url": "https://faqieh.com/ar/media/864618?t=3325.798"
+      },
+      {
+        "content": "ومن يصلي الظهر بمن يصلي العصر انظروا ايضا مطلقه لكن في تقديم وتاخير قال يصح في احدى الروايتين والاخرى لا يصح ايضا هذه مطلقه تعتبر لكن قال يصح احد",
+        "end_time": 3361.424,
+        "formatted_timestamp": "55:41",
+        "highlighted_content": null,
+        "id": 25505618,
+        "start_time": 3341.712,
+        "url": "https://faqieh.com/ar/media/864618?t=3341.712"
+      },
+      {
+        "content": "الروايتين والأخرى لا تصح الشيخ علاء الدين المرداوي يقول بعض ما ما ما ذكر اسمه يقول بعض العلماء او بعض المصنفين يقولون ان الشيخ اذا ذكر فان الاول هو الراجح اذا ابتدا به فهو الراجح فهو الصحيح",
+        "end_time": 3387.162,
+        "formatted_timestamp": "56:01",
+        "highlighted_content": null,
+        "id": 25505619,
+        "start_time": 3361.424,
+        "url": "https://faqieh.com/ar/media/864618?t=3361.424"
+      },
+      {
+        "content": "فمثلا هذه يصح في احدى الروايتين والاخرى لا يصح هي مطلقه لكن لما قدم الروايه الاولى قالوا معنى ذلك انها ان الشيخ صححها لكن شوف دقه الشيخ يقول وقد تتبعتها قال كثير منها هذه",
+        "end_time": 3410.768,
+        "formatted_timestamp": "56:27",
+        "highlighted_content": null,
+        "id": 25505620,
+        "start_time": 3387.974,
+        "url": "https://faqieh.com/ar/media/864618?t=3387.974"
+      },
+      {
+        "content": "التي يقال انها تصحيح ما فيها يعني ما يعني لم يرد بها تصحيحا",
+        "end_time": 3418.618,
+        "formatted_timestamp": "56:50",
+        "highlighted_content": null,
+        "id": 25505621,
+        "start_time": 3410.768,
+        "url": "https://faqieh.com/ar/media/864618?t=3410.768"
+      },
+      {
+        "content": "تتبعت كثيرا منها ووجدت انه لم يرد انما يحكي صحيح وغير صحيح لكن في فرق بين يقول اصح هذه الاصح او هذه الاولى او هذه الاظهر هذا تصحيح لكن يقول صحيح وغير صحيح لم يكن تصحيح فقل تتبعتها",
+        "end_time": 3438.746,
+        "formatted_timestamp": "56:58",
+        "highlighted_content": null,
+        "id": 25505622,
+        "start_time": 3418.758,
+        "url": "https://faqieh.com/ar/media/864618?t=3418.758"
+      },
+      {
+        "content": "ولم أجد الأمر كذلك قال نعم ربما يستشف في بعض المواضع يعني في بعض المواضع أن فيها ميلا ما إذا قدم شيء يكون فيها لكنها ليست قاعدة مضطردة",
+        "end_time": 3457.306,
+        "formatted_timestamp": "57:18",
+        "highlighted_content": null,
+        "id": 25505623,
+        "start_time": 3438.758,
+        "url": "https://faqieh.com/ar/media/864618?t=3438.758"
+      },
+      {
+        "content": "لذلك ما نزل رحمه الله تعالى على ما قيل ترى الشيخ إذا ذكر الرواية الأولى هي الصحيحة عنده قال والله أنا تتبعتها ما وجدت هذه القاعدة تستقيم",
+        "end_time": 3471.28,
+        "formatted_timestamp": "57:37",
+        "highlighted_content": null,
+        "id": 25505624,
+        "start_time": 3457.446,
+        "url": "https://faqieh.com/ar/media/864618?t=3457.446"
+      },
+      {
+        "content": "ما تستقيم هذا وجد مسائل كثيره يذكر الاولى ولا تكون هي الصحيحه في المذهب لذلك حتى هذه عني الشيخ بتتبعها وتصحيحها وبيان الراي علاء الدين المرداي بتتبعها",
+        "end_time": 3490.864,
+        "formatted_timestamp": "57:51",
+        "highlighted_content": null,
+        "id": 25505625,
+        "start_time": 3471.28,
+        "url": "https://faqieh.com/ar/media/864618?t=3471.28"
+      },
+      {
+        "content": "وبيان الصحيح فيها ورب قائل يقول طيب هذا كتاب واحد من ضمن مئات عشرات او مئات الكتب في المذهب صحح كتابا واحدا وكانه هذا ترى يرد طيب يعني كتاب المقنع في بقيه الكتب واجاب",
+        "end_time": 3516.794,
+        "formatted_timestamp": "58:10",
+        "highlighted_content": null,
+        "id": 25505626,
+        "start_time": 3490.864,
+        "url": "https://faqieh.com/ar/media/864618?t=3490.864"
+      },
+      {
+        "content": "يعني عما يرد من إشكال في ذهن القارئ قال: تبيين الصحيح من المذهب الذي ذكر في مقدمته هو المقصود والمطلوب من هذا التصنيف",
+        "end_time": 3534.458,
+        "formatted_timestamp": "58:36",
+        "highlighted_content": null,
+        "id": 25505627,
+        "start_time": 3516.838,
+        "url": "https://faqieh.com/ar/media/864618?t=3516.838"
+      },
+      {
+        "content": "قال: وغير هذا التصنيف داخل تبع وهذا هو الذي حداني.",
+        "end_time": 3544.154,
+        "formatted_timestamp": "58:55",
+        "highlighted_content": null,
+        "id": 25505628,
+        "start_time": 3535.078,
+        "url": "https://faqieh.com/ar/media/864618?t=3535.078"
+      },
+      {
+        "content": "الى جمع هذا الكتاب اي الانصاف لمسيس الحاجه اليه تامل هذه العباره الاتي قال وهو في الحقيقه تصحيح لكل ما في معناه من المختصرات فان اكثرها",
+        "end_time": 3564.218,
+        "formatted_timestamp": "59:04",
+        "highlighted_content": null,
+        "id": 25505629,
+        "start_time": 3544.23,
+        "url": "https://faqieh.com/ar/media/864618?t=3544.23"
+      },
+      {
+        "content": "بل والمطولات لا تخلو من اطلاق الخلاف. لانه ابن قدامه هو من هو ومتاخر نسبيا معنى ذلك انه اطلع على روايات المذهب فلذلك اذا قيل صحح كتاب المقنع نقول تصحيحه تصحيح",
+        "end_time": 3584.336,
+        "formatted_timestamp": "59:24",
+        "highlighted_content": null,
+        "id": 25505630,
+        "start_time": 3564.582,
+        "url": "https://faqieh.com/ar/media/864618?t=3564.582"
+      },
+      {
+        "content": "المرداوي لكتاب المقنع معناه انه صحح كثيرا من كتب المذهب لان كل كتب المذهب تجمع هذه المسائل فكانه يقول ترى تصحيحي لهذا الكتاب يعني ذلك اني قد صححت كثيرا من هذه الروايات",
+        "end_time": 3603.856,
+        "formatted_timestamp": "59:44",
+        "highlighted_content": null,
+        "id": 25505631,
+        "start_time": 3584.336,
+        "url": "https://faqieh.com/ar/media/864618?t=3584.336"
+      },
+      {
+        "content": "آيات التي تجدها في المختصرات بل وفي المطولات النقطة الثانية مكانة الكتاب وترتيبه في مراحل التدوين المذهبي بسم الله",
+        "end_time": 3623.546,
+        "formatted_timestamp": "1:00:03",
+        "highlighted_content": null,
+        "id": 25505632,
+        "start_time": 3603.856,
+        "url": "https://faqieh.com/ar/media/864618?t=3603.856"
+      },
+      {
+        "content": "احنا لعلنا ذكرنا في او المعنا في لقاء سابق في دوره سابقه عن مراحل التدوين يعني في مذهب الامام هذه المراحل موجوده في كل المذاهب لا يخلو منها مذهب والله يا احبه",
+        "end_time": 3649.498,
+        "formatted_timestamp": "1:00:30",
+        "highlighted_content": null,
+        "id": 25505633,
+        "start_time": 3630.054,
+        "url": "https://faqieh.com/ar/media/864618?t=3630.054"
+      },
+      {
+        "content": "كم يعز في نفسي يعني حين أرى بعض من ينتسب أو يظن أنه ينتسب إلى يعني إلى هذا العلم وأهله ثم يتنقص من هذه المذاهب",
+        "end_time": 3669.786,
+        "formatted_timestamp": "1:00:50",
+        "highlighted_content": null,
+        "id": 25505634,
+        "start_time": 3650.054,
+        "url": "https://faqieh.com/ar/media/864618?t=3650.054"
+      },
+      {
+        "content": "هو لو كان أتباع هذا المذهب اثنين ثلاثة، والله أقول، أتباعه يا بني مئات من أهل العلم والفضل والدين والفقه والورع والزهد،",
+        "end_time": 3689.306,
+        "formatted_timestamp": "1:01:10",
+        "highlighted_content": null,
+        "id": 25505635,
+        "start_time": 3670.95,
+        "url": "https://faqieh.com/ar/media/864618?t=3670.95"
+      },
+      {
+        "content": "كل هؤلاء ما كذا ما تبينوا ما تبين لهم الذي تبين لك انت اللي جيت كذا الان تنبهت والله كتب",
+        "end_time": 3704.41,
+        "formatted_timestamp": "1:01:30",
+        "highlighted_content": null,
+        "id": 25505636,
+        "start_time": 3690.822,
+        "url": "https://faqieh.com/ar/media/864618?t=3690.822"
+      },
+      {
+        "content": "تظل تتحدر جيلا بعد جيل يتلقاها أهل العلم بالنظر والتمحيص والتنقيب والتصحيح والتدوين مئات السنين، وأهل العلم يتداولونها شرحا.",
+        "end_time": 3722.128,
+        "formatted_timestamp": "1:01:45",
+        "highlighted_content": null,
+        "id": 25505637,
+        "start_time": 3705.51,
+        "url": "https://faqieh.com/ar/media/864618?t=3705.51"
+      },
+      {
+        "content": "وتحشية وتصحيحا، بعد مرور قرون ثمانية ويجيني واحد من الآن من هؤلاء المتهوكين فيغمز إلى هذا المذهب،",
+        "end_time": 3735.61,
+        "formatted_timestamp": "1:02:02",
+        "highlighted_content": null,
+        "id": 25505638,
+        "start_time": 3722.128,
+        "url": "https://faqieh.com/ar/media/864618?t=3722.128"
+      },
+      {
+        "content": "ويتنقص من هذا المذهب، ويقول: إيش دراهم أن هذا رأي الإمام أحمد؟ سبحان ربي العظيم!",
+        "end_time": 3745.306,
+        "formatted_timestamp": "1:02:15",
+        "highlighted_content": null,
+        "id": 25505639,
+        "start_time": 3735.846,
+        "url": "https://faqieh.com/ar/media/864618?t=3735.846"
+      },
+      {
+        "content": "مئات العلماء هذا كلهم ما يعرفوا انت اللي تعرف فلذلك يا احبه مثل هذا هذه القراءه انا استفدت منها اول من ومن يستفيد منها ويسمعها لتعلم مقدار الجهد",
+        "end_time": 3764.698,
+        "formatted_timestamp": "1:02:25",
+        "highlighted_content": null,
+        "id": 25505640,
+        "start_time": 3745.734,
+        "url": "https://faqieh.com/ar/media/864618?t=3745.734"
+      },
+      {
+        "content": "والوقت الذي بذله أهل العلم من أعمارهم، ومن أقواتهم، ومن أرزاقهم، حتى يوصلوا لنا هذا العلم. فلنتقي الله في أئمتنا.",
+        "end_time": 3781.882,
+        "formatted_timestamp": "1:02:45",
+        "highlighted_content": null,
+        "id": 25505641,
+        "start_time": 3765.158,
+        "url": "https://faqieh.com/ar/media/864618?t=3765.158"
+      },
+      {
+        "content": "ذكرنا في دورة سابقة مراحل التدوين. ذكرنا أربعة مراحل في مذهب الإمام أحمد. المرحلة الأولى هي مرحلة التدوين، تدوين المذهب.",
+        "end_time": 3795.536,
+        "formatted_timestamp": "1:03:01",
+        "highlighted_content": null,
+        "id": 25505642,
+        "start_time": 3781.894,
+        "url": "https://faqieh.com/ar/media/864618?t=3781.894"
+      },
+      {
+        "content": "وذلك يعني أحيانا ربما يقال والله الإمام أحمد ما كتب يعني ليس له كتب التي ألفها صنفها قليلا نقول لا صحيح لكن الذي الذين كتبوا عنه ودونوا مسائله كثيرين",
+        "end_time": 3812.09,
+        "formatted_timestamp": "1:03:15",
+        "highlighted_content": null,
+        "id": 25505643,
+        "start_time": 3795.536,
+        "url": "https://faqieh.com/ar/media/864618?t=3795.536"
+      },
+      {
+        "content": "لما جمعهم المرداء في آخر كتابه بلغوا أكثر من ثلاثمائة",
+        "end_time": 3820.858,
+        "formatted_timestamp": "1:03:33",
+        "highlighted_content": null,
+        "id": 25505644,
+        "start_time": 3813.958,
+        "url": "https://faqieh.com/ar/media/864618?t=3813.958"
+      },
+      {
+        "content": "من اهل العلم من العلماء بعضهم بلغ رتبه الاجتهاد مثل ابو داوود صاحب السنن كبار الائمه دونوا يكانوا يسالونه حتى من ضمن اللطائف ان احدهم ربما نسيت قالوا كانوا يضجر",
+        "end_time": 3840.624,
+        "formatted_timestamp": "1:03:40",
+        "highlighted_content": null,
+        "id": 25505645,
+        "start_time": 3820.87,
+        "url": "https://faqieh.com/ar/media/864618?t=3820.87"
+      },
+      {
+        "content": "يحبه يحبه لكن قالوا كان يضجره طفش من كثره الاسئله يا خلاص يا ابن الحلال وهكذا من كثره ما فدونت هذه المسائل لذلك لما",
+        "end_time": 3857.946,
+        "formatted_timestamp": "1:04:00",
+        "highlighted_content": null,
+        "id": 25505646,
+        "start_time": 3840.624,
+        "url": "https://faqieh.com/ar/media/864618?t=3840.624"
+      },
+      {
+        "content": "جمعها ابو بكر الخلال يعني ارتحل وهي المرحله الثانيه التي تاتي وهي مراحل مرحله جمع هذه المسائل واول من تصدى لها ابو بكر الخلال رحمه الله تعالى يعني",
+        "end_time": 3878.234,
+        "formatted_timestamp": "1:04:18",
+        "highlighted_content": null,
+        "id": 25505647,
+        "start_time": 3858.662,
+        "url": "https://faqieh.com/ar/media/864618?t=3858.662"
+      },
+      {
+        "content": "طاف في البلدان يجمع قالوا جمع أربعين مجلدا يقول ابن تيميه وفاته شيء كثير",
+        "end_time": 3888,
+        "formatted_timestamp": "1:04:38",
+        "highlighted_content": null,
+        "id": 25505648,
+        "start_time": 3878.63,
+        "url": "https://faqieh.com/ar/media/864618?t=3878.63"
+      },
+      {
+        "content": "من مسائل الامام نقول هو ما الف لكنه سئل ودونت مسائله وكذلك وهي المرحله الثانيه وهي مرحله الجمع والمرحله الثالثه قلنا انها مرحله التقعيد والتخريج",
+        "end_time": 3906.544,
+        "formatted_timestamp": "1:04:48",
+        "highlighted_content": null,
+        "id": 25505649,
+        "start_time": 3888,
+        "url": "https://faqieh.com/ar/media/864618?t=3888.0"
+      },
+      {
+        "content": "خلص لما وصلت المسائل وجمعت مسائل الامام احمد وفقهه وفتاواه اخذ اهل العلم بعد ذلك في التفريع عليها وفي التاصيل وربما كان فرسان هذه المرحله القاضي ابو يعلى وابو الخطاب الكلوذان",
+        "end_time": 3929.2,
+        "formatted_timestamp": "1:05:06",
+        "highlighted_content": null,
+        "id": 25505650,
+        "start_time": 3906.544,
+        "url": "https://faqieh.com/ar/media/864618?t=3906.544"
+      },
+      {
+        "content": "وابن عقيل، وأيضا يأتي يلحق بهم، أبو البركات بن تيميه مجد الدين جد شيخ الإسلام ابن تيميه وكذلك يلحق بهم موفق الدين بن قدامه خلاص الفقه وصل والمسائل فيبدأ مرحله التفريع والتقعيد وذكر الروايات والأوجه والاحتمال",
+        "end_time": 3955.952,
+        "formatted_timestamp": "1:05:29",
+        "highlighted_content": null,
+        "id": 25505651,
+        "start_time": 3929.2,
+        "url": "https://faqieh.com/ar/media/864618?t=3929.2"
+      },
+      {
+        "content": "تأتي المرحلة الرابعة وهي المرحلة التي كان فارسها إمامنا وشيخنا علاء الدين المرداوي وهي التي تسمى بمرحلة التصحيح والترجيح والتنقيح قرون مئات السنين",
+        "end_time": 3975.504,
+        "formatted_timestamp": "1:05:55",
+        "highlighted_content": null,
+        "id": 25505652,
+        "start_time": 3955.952,
+        "url": "https://faqieh.com/ar/media/864618?t=3955.952"
+      },
+      {
+        "content": "وأهل العلم يفرعون، ويؤصلون، ويقعدون، ويخرجون، ويذكرون الروايات، مع هذا الكم الزاخر،",
+        "end_time": 3987.642,
+        "formatted_timestamp": "1:06:15",
+        "highlighted_content": null,
+        "id": 25505653,
+        "start_time": 3975.504,
+        "url": "https://faqieh.com/ar/media/864618?t=3975.504"
+      },
+      {
+        "content": "لا ريب أن طلاب العلم المتمكن يستطيعوا معرفة، لكن يتكلم عن طلاب علم مبتدئين مثل حالنا، لابد أن يتصدى يعني لهذه الروايات وهذه الأوجه بالتنقيح والبيان.",
+        "end_time": 4007.344,
+        "formatted_timestamp": "1:06:27",
+        "highlighted_content": null,
+        "id": 25505654,
+        "start_time": 3987.814,
+        "url": "https://faqieh.com/ar/media/864618?t=3987.814"
+      },
+      {
+        "content": "فتصدى لها أول من تصدى هو ابن مفلح في كتاب الفروض، لكنه كتاب على جلالته وعلى فضله هو الذي مهد",
+        "end_time": 4022.522,
+        "formatted_timestamp": "1:06:47",
+        "highlighted_content": null,
+        "id": 25505655,
+        "start_time": 4007.344,
+        "url": "https://faqieh.com/ar/media/864618?t=4007.344"
+      },
+      {
+        "content": "لكن لا ريب أن فارس هذه المرحلة هو الإمام الشيخ العلامة علاء الدين المرداوي في كتابه الإنصاف فهو الذي وضع قواعد الترجيح",
+        "end_time": 4039.792,
+        "formatted_timestamp": "1:07:03",
+        "highlighted_content": null,
+        "id": 25505656,
+        "start_time": 4023.046,
+        "url": "https://faqieh.com/ar/media/864618?t=4023.046"
+      },
+      {
+        "content": "كما سياتي ان شاء الله تعالى بيانها بعد قليل وتاتي المرحله الاخيره وهي مر مرحله الثبات والاستقرار خلاص بعد ان صحح في هذه الكتب كتاب الانصاف وفي كتاب تصحيح الفروع وفي كتاب التنقيح المشبع جاء بعد ذلك من دون",
+        "end_time": 4059.472,
+        "formatted_timestamp": "1:07:19",
+        "highlighted_content": null,
+        "id": 25505657,
+        "start_time": 4039.792,
+        "url": "https://faqieh.com/ar/media/864618?t=4039.792"
+      },
+      {
+        "content": "وأنا ما جمعه شيخ، فاستقر المذهب في كتابين، في كتاب الإقناع للحجاوي وكتاب منتهى الإرادات لابن النجار الحنبلي،",
+        "end_time": 4072.474,
+        "formatted_timestamp": "1:07:39",
+        "highlighted_content": null,
+        "id": 25505658,
+        "start_time": 4059.472,
+        "url": "https://faqieh.com/ar/media/864618?t=4059.472"
+      },
+      {
+        "content": "فنقول هذه مرحلة الاستقرار والثبات. واعذروني على الاستطراد أيضا. لو تأملت هذه كل مذهب له ميزه اذا يعني اذا ذكرنا يعني ميزه او منقبه لمذهب الامام احمد ما نقصد يعني تنقصا من مذهب اخر لكن هذه ميزه ومنقبه لمذهب الامام احمد دون غيره وربما",
+        "end_time": 4103.984,
+        "formatted_timestamp": "1:07:52",
+        "highlighted_content": null,
+        "id": 25505659,
+        "start_time": 4072.806,
+        "url": "https://faqieh.com/ar/media/864618?t=4072.806"
+      },
+      {
+        "content": "وايضا في بقيه المذاهب لهم مناقب ما توجد في غيرها من المذاهب هذه يستفيد منها طلاب الفقه او طلاب الاصولي والفقهي التباين بين",
+        "end_time": 4120.608,
+        "formatted_timestamp": "1:08:23",
+        "highlighted_content": null,
+        "id": 25505660,
+        "start_time": 4103.984,
+        "url": "https://faqieh.com/ar/media/864618?t=4103.984"
+      },
+      {
+        "content": "المدون والمذكور في كتب الفروع احيانا يختلف عن المدون والمذكور في كتب الاصول في المذهب الواحد هذا يعرفه اهل الاصول واهل الفقه لذلك اختلاف الفقهاء والاصوليين كنا اقترحنا قديما على بعض الطلاب",
+        "end_time": 4140.208,
+        "formatted_timestamp": "1:08:40",
+        "highlighted_content": null,
+        "id": 25505661,
+        "start_time": 4120.608,
+        "url": "https://faqieh.com/ar/media/864618?t=4120.608"
+      },
+      {
+        "content": "قلت له ابحث فيها ترى احيانا الفقهاء في المذهب الواحد يعني بمعنى في مذهب الشافعي ومذهب ابي حنيفه يكون لهم اختيارات تخالف او يخرجون على قواعد",
+        "end_time": 4157.818,
+        "formatted_timestamp": "1:09:00",
+        "highlighted_content": null,
+        "id": 25505662,
+        "start_time": 4140.208,
+        "url": "https://faqieh.com/ar/media/864618?t=4140.208"
+      },
+      {
+        "content": "ذكرها لم يذكرها اهل الاصول من ابناء مذهبهم. لكن مذهب الامام احمد وان وجد لكنه اقل المذاهب. ليش؟ لانك لو تاملت ان",
+        "end_time": 4178.394,
+        "formatted_timestamp": "1:09:19",
+        "highlighted_content": null,
+        "id": 25505663,
+        "start_time": 4159.014,
+        "url": "https://faqieh.com/ar/media/864618?t=4159.014"
+      },
+      {
+        "content": "أصحاب الوجوه وأصحاب الترجيح في الأصول هم أصحاب الوجوه وأصحاب الترجي وأصحاب الترجيح في الفقه منذ بدأ مرحلة التقعيد والتأصيل مع القاضي أبو يعلى و",
+        "end_time": 4198.586,
+        "formatted_timestamp": "1:09:38",
+        "highlighted_content": null,
+        "id": 25505664,
+        "start_time": 4178.982,
+        "url": "https://faqieh.com/ar/media/864618?t=4178.982"
+      },
+      {
+        "content": "وأبو الخطاب الكلوذاني فانهم وكذلك ابن عقيب فانهم ما سطروه في كتب الاصول هو المعتمد وما سطروه في كتب الفقه هو المعتمد في العده للقاضي ابي يعلى التمهيد لابي الخطاب الكلوذاني وكذلك في",
+        "end_time": 4223.248,
+        "formatted_timestamp": "1:10:00",
+        "highlighted_content": null,
+        "id": 25505665,
+        "start_time": 4200.39,
+        "url": "https://faqieh.com/ar/media/864618?t=4200.39"
+      },
+      {
+        "content": "التعليقه الكبرى في الفقه للقاضي لذلك تجد في كتب الفروع كتب الفقه التخريج في في الفقه يعتمد على قول القاضي ابي يعلى وابي الخطاب",
+        "end_time": 4241.114,
+        "formatted_timestamp": "1:10:23",
+        "highlighted_content": null,
+        "id": 25505666,
+        "start_time": 4223.248,
+        "url": "https://faqieh.com/ar/media/864618?t=4223.248"
+      },
+      {
+        "content": "وكذلك في الأصول تجدهم يعتمدون على الثقافة، ثم تأتي المرحلة التي تليها موفق الدين بن قدامة",
+        "end_time": 4252.378,
+        "formatted_timestamp": "1:10:41",
+        "highlighted_content": null,
+        "id": 25505667,
+        "start_time": 4241.702,
+        "url": "https://faqieh.com/ar/media/864618?t=4241.702"
+      },
+      {
+        "content": "ومجد الدين بن تيمية، كذلك هم من أصحاب الوجوه والترجيح، فأقوالهم",
+        "end_time": 4263.68,
+        "formatted_timestamp": "1:10:53",
+        "highlighted_content": null,
+        "id": 25505668,
+        "start_time": 4253.478,
+        "url": "https://faqieh.com/ar/media/864618?t=4253.478"
+      },
+      {
+        "content": "في الأصول هي المعتمدة، ابن قدامة في روضة الناظر، وكذلك أقوالهم في الفقه هي المعتمدة، إذا جئت كذلك إلى بعد ذلك ابن تيمية،",
+        "end_time": 4278.928,
+        "formatted_timestamp": "1:11:03",
+        "highlighted_content": null,
+        "id": 25505669,
+        "start_time": 4263.68,
+        "url": "https://faqieh.com/ar/media/864618?t=4263.68"
+      },
+      {
+        "content": "ابن تيميه وزين الدين بن رجب فانهم في الاصول في قواعد الفقهيه ابن رجب كان قوله مقدما وابن تيميه كذلك في اختياراته الاصوليه وفي اختياراته الفقهيه وهكذا الى اخره وهو المرداوي بل ولا ابن",
+        "end_time": 4298.512,
+        "formatted_timestamp": "1:11:18",
+        "highlighted_content": null,
+        "id": 25505670,
+        "start_time": 4278.928,
+        "url": "https://faqieh.com/ar/media/864618?t=4278.928"
+      },
+      {
+        "content": "تجار الحنبلي فصار الفقه والاصول يسيران في درب واحد بخلاف بقيه المذاهب فان اصحاب الوجوه واصحاب الترجيح في الفقه غير اصحاب اصحاب الاصول مذهب مذهب الشافعي الترجيح",
+        "end_time": 4321.952,
+        "formatted_timestamp": "1:11:38",
+        "highlighted_content": null,
+        "id": 25505671,
+        "start_time": 4298.512,
+        "url": "https://faqieh.com/ar/media/864618?t=4298.512"
+      },
+      {
+        "content": "استقر عند الرافعي والنووي لكنه في الفقه، لكن في الأصول في الأصول أصحاب الترجيح الآمدي وكذلك فخر الدين الرازي",
+        "end_time": 4340.09,
+        "formatted_timestamp": "1:12:01",
+        "highlighted_content": null,
+        "id": 25505672,
+        "start_time": 4321.952,
+        "url": "https://faqieh.com/ar/media/864618?t=4321.952"
+      },
+      {
+        "content": "فتجد ثمه يعني تباينا بين الاصول وبين الفقه لذلك تجد احيانا المسطور في كتب وكذلك في مذهب مالك فان المعتمد على ما ذكره خليل لكن في الاصول المعتمد على ما ذكره",
+        "end_time": 4359.984,
+        "formatted_timestamp": "1:12:20",
+        "highlighted_content": null,
+        "id": 25505673,
+        "start_time": 4340.23,
+        "url": "https://faqieh.com/ar/media/864618?t=4340.23"
+      },
+      {
+        "content": "ذكره شهاب الدين القرافي كذلك اذا رجعت الي مذهب ابي حنيفه وان كان يعني ال ال",
+        "end_time": 4370.016,
+        "formatted_timestamp": "1:12:39",
+        "highlighted_content": null,
+        "id": 25505674,
+        "start_time": 4359.984,
+        "url": "https://faqieh.com/ar/media/864618?t=4359.984"
+      },
+      {
+        "content": "قد اشبه مذهب الامام احمد في اوله لكن بعد ذلك في القرون الاخيره بدا التباين بين ما يذكر في كتب الفقه وكتب الاصول الهدايه للمرغناني هو المعتمد في الفقه",
+        "end_time": 4389.274,
+        "formatted_timestamp": "1:12:50",
+        "highlighted_content": null,
+        "id": 25505675,
+        "start_time": 4370.016,
+        "url": "https://faqieh.com/ar/media/864618?t=4370.016"
+      },
+      {
+        "content": "ومن رينان فقيه في ذلك الهداية هو الذي طار به الحنفية، وألفوا فيه وشرحوه، لذلك من ضمن ما أذكره الخلاف",
+        "end_time": 4407.12,
+        "formatted_timestamp": "1:13:10",
+        "highlighted_content": null,
+        "id": 25505676,
+        "start_time": 4390.534,
+        "url": "https://faqieh.com/ar/media/864618?t=4390.534"
+      },
+      {
+        "content": "في مساله مفهوم العدد ومفهوم الغايه. الحنفيه لا يقولون بالمفهوم اصول اهل الاصول يقولون ابدا المفهوم مردود مطلقا عنده لكن المرغناني في الهدايه ذكر في مواضع ما يفيد ان مفهوم العدد",
+        "end_time": 4426.864,
+        "formatted_timestamp": "1:13:27",
+        "highlighted_content": null,
+        "id": 25505677,
+        "start_time": 4407.12,
+        "url": "https://faqieh.com/ar/media/864618?t=4407.12"
+      },
+      {
+        "content": "يُقْبَلُ في حديث خمس يقتلن في الحل والحرم العقرب والحدات فلذلك يعني كان بعض اهل الفقه يحتار في هذا الموضع يقول لا يعني اهل اصول من المعروف ان امامنا لا يقول بالمفهوم الشاهد في هذا هذه مساله احببنا ان",
+        "end_time": 4449.264,
+        "formatted_timestamp": "1:13:46",
+        "highlighted_content": null,
+        "id": 25505678,
+        "start_time": 4426.864,
+        "url": "https://faqieh.com/ar/media/864618?t=4426.864"
+      },
+      {
+        "content": "أن نذكرها يعني في هذا المقام وهذه لا ريب انها ميزه في مذهب الامام احمد لذلك تجد التباين بين المذكور في كتب الفقه وكتب الاول والاصول قليل مقارنه بغيرها من المذاهب. ثالث النقطه الثالثه مصادر الكتاب ومراجعه",
+        "end_time": 4472.72,
+        "formatted_timestamp": "1:14:09",
+        "highlighted_content": null,
+        "id": 25505679,
+        "start_time": 4449.264,
+        "url": "https://faqieh.com/ar/media/864618?t=4449.264"
+      },
+      {
+        "content": "وقيمة الكتاب العلمية. أنا لا ريب إذا أردت أن تعرف قيمة الكتاب",
+        "end_time": 4484.474,
+        "formatted_timestamp": "1:14:32",
+        "highlighted_content": null,
+        "id": 25505680,
+        "start_time": 4472.72,
+        "url": "https://faqieh.com/ar/media/864618?t=4472.72"
+      },
+      {
+        "content": "ارجع إلى مراجعه شوف هي مراجع حتى احنا بين الآن يعني في المناقشات العلمية ونحوها إذا جاءتنا إرسال ننظر شوف المراجع التي رجع إليها",
+        "end_time": 4499.706,
+        "formatted_timestamp": "1:14:44",
+        "highlighted_content": null,
+        "id": 25505681,
+        "start_time": 4484.774,
+        "url": "https://faqieh.com/ar/media/864618?t=4484.774"
+      },
+      {
+        "content": "هل هي مراجع أصيلة؟ ويتبين وكذلك في حالة إمامنا أبي العلاء المرداوي رحمه الله تعالى وإذا قلنا",
+        "end_time": 4516.73,
+        "formatted_timestamp": "1:14:59",
+        "highlighted_content": null,
+        "id": 25505682,
+        "start_time": 4499.75,
+        "url": "https://faqieh.com/ar/media/864618?t=4499.75"
+      },
+      {
+        "content": "يعني ال ال ال يعني المراجع وقيمته العلميه ما اقصد القيمه العلميه فقط في التصحيح لكن اقصد القيمه العلميه كذلك في فوائده ولطائفه وغرائبه التي ياتي بها",
+        "end_time": 4536.474,
+        "formatted_timestamp": "1:15:16",
+        "highlighted_content": null,
+        "id": 25505683,
+        "start_time": 4516.934,
+        "url": "https://faqieh.com/ar/media/864618?t=4516.934"
+      },
+      {
+        "content": "والكتاب وان كان في الفقه لكن حوى من لطائف مسائل الاصول الا هو كتاب فقهي لكن نزعته نزعه شيخ عنده نزعه اصوليه فياتي بلطائف مسائل الاصول لذلك الشيخ يقول في مقدمه كتابه",
+        "end_time": 4557.456,
+        "formatted_timestamp": "1:15:37",
+        "highlighted_content": null,
+        "id": 25505684,
+        "start_time": 4537.702,
+        "url": "https://faqieh.com/ar/media/864618?t=4537.702"
+      },
+      {
+        "content": "يقول للقارئ: قال فظن بهذا التصنيف خيرا، فربما عثرت فيه بمسائل وفوائد وغرائب،",
+        "end_time": 4574.554,
+        "formatted_timestamp": "1:15:57",
+        "highlighted_content": null,
+        "id": 25505685,
+        "start_time": 4557.456,
+        "url": "https://faqieh.com/ar/media/864618?t=4557.456"
+      },
+      {
+        "content": "ونكت كثيرة لم تظفره بمجموعها في غير هذا الكتاب. فإني نقلت فيه من كتب كثيرة من كتب الأصحاب والمطولات من المتون والشروح ثم قال فمما",
+        "end_time": 4594.704,
+        "formatted_timestamp": "1:16:14",
+        "highlighted_content": null,
+        "id": 25505686,
+        "start_time": 4574.95,
+        "url": "https://faqieh.com/ar/media/864618?t=4574.95"
+      },
+      {
+        "content": "ما نقلت منه فذكر أسماء الكتب التي نقل إلي منها وعددتها فزادت على المئة وعشرة",
+        "end_time": 4606.144,
+        "formatted_timestamp": "1:16:34",
+        "highlighted_content": null,
+        "id": 25505687,
+        "start_time": 4594.704,
+        "url": "https://faqieh.com/ar/media/864618?t=4594.704"
+      },
+      {
+        "content": "من المختصرات والمطولات ونعم وقال مما نقلت منها لانه لما ذكرها يعني اذكرها حال استحضاره لكن احيانا اثناء البحث ويعرف الباحثون ذلك لان حين الجمع احيانا والله يفوتك بعض الكتب قد رجعت اليها ونسيتها",
+        "end_time": 4625.904,
+        "formatted_timestamp": "1:16:46",
+        "highlighted_content": null,
+        "id": 25505688,
+        "start_time": 4606.144,
+        "url": "https://faqieh.com/ar/media/864618?t=4606.144"
+      },
+      {
+        "content": "لكنه يقول مما نقلته فرجع الى مائه الى اكثر من 110 من من الكتب من المختصرات والمطولات لا في كتب الفقه بل من كل المظان التي يظن ان فيها ما يفيد او ما",
+        "end_time": 4645.456,
+        "formatted_timestamp": "1:17:05",
+        "highlighted_content": null,
+        "id": 25505689,
+        "start_time": 4625.904,
+        "url": "https://faqieh.com/ar/media/864618?t=4625.904"
+      },
+      {
+        "content": "ما ينقله شيخه من الفوائد والغرائب واللطائف من كتب الاصول فانه نقل من كتب الفوائد الاصوليه لابن اللحام شيخه ونقل من القواعد الفقهيه",
+        "end_time": 4665.136,
+        "formatted_timestamp": "1:17:25",
+        "highlighted_content": null,
+        "id": 25505690,
+        "start_time": 4645.456,
+        "url": "https://faqieh.com/ar/media/864618?t=4645.456"
+      },
+      {
+        "content": "ونقل من كتب الطبقات. ولعلنا سنشير بعد قليل الى بعض الفوائد الاصوليه نعرف بعض الطلاب انا احب الاصول واعرف ان بعض الطلاب كذلك يحب الاصول ننقل ان شاء الله تعالى بعض بعض هذه الفوائد. فهذا مائه مائه",
+        "end_time": 4684.816,
+        "formatted_timestamp": "1:17:45",
+        "highlighted_content": null,
+        "id": 25505691,
+        "start_time": 4665.136,
+        "url": "https://faqieh.com/ar/media/864618?t=4665.136"
+      },
+      {
+        "content": "عشره كتاب كان يعددها رحمه الله تعالى في التصحيح فاذا جاءت مساله يقول وقال فلان في كذا وقال فلان في كذا سبحان الله العظيم يعني يعني انت لما ترى هذا الجهد الذي بذله",
+        "end_time": 4703.45,
+        "formatted_timestamp": "1:18:04",
+        "highlighted_content": null,
+        "id": 25505692,
+        "start_time": 4684.816,
+        "url": "https://faqieh.com/ar/media/864618?t=4684.816"
+      },
+      {
+        "content": "لابد أن يكون ثمة أمر آخر غير الجهد العلمي والجهد البدني. وإلا والله من يستطيع.",
+        "end_time": 4713.888,
+        "formatted_timestamp": "1:18:23",
+        "highlighted_content": null,
+        "id": 25505693,
+        "start_time": 4703.59,
+        "url": "https://faqieh.com/ar/media/864618?t=4703.59"
+      },
+      {
+        "content": "يعني عندك مئات الكتب، كل مسألة لابد أن ترجع لها إلى مرجعها وتتأكد منها أن قائلها كذا وكذا. أي زمان وأي وقت؟ لولا أن الله تعالى بارك في أوقاتهم، وبارك في أعمالهم،",
+        "end_time": 4733.536,
+        "formatted_timestamp": "1:18:33",
+        "highlighted_content": null,
+        "id": 25505694,
+        "start_time": 4713.888,
+        "url": "https://faqieh.com/ar/media/864618?t=4713.888"
+      },
+      {
+        "content": "والا لو اردت ان تاخذها كذا يعني بالتقسيم الزمني والوقت اقول لك والله ما يستطيع مئات الكتب فين يرجع لها وكل مساله طيب عنده مشاغل وعنده اولاد وعنده اهل وعنده كذا ايضا لكن لذلك وصدق",
+        "end_time": 4753.072,
+        "formatted_timestamp": "1:18:53",
+        "highlighted_content": null,
+        "id": 25505695,
+        "start_time": 4733.536,
+        "url": "https://faqieh.com/ar/media/864618?t=4733.536"
+      },
+      {
+        "content": "أو برَّ رحمه الله تعالى، كل مسألة فقهية كان يرجع لها إلى أمهاته في هذه الكتب ثم يصححها.",
+        "end_time": 4763.642,
+        "formatted_timestamp": "1:19:13",
+        "highlighted_content": null,
+        "id": 25505696,
+        "start_time": 4753.072,
+        "url": "https://faqieh.com/ar/media/864618?t=4753.072"
+      },
+      {
+        "content": "لعلنا يعني ننقل هذه والله قراءة قديمة يا أحبة سبحان الله حتى تعرف يعني أحيانا التدوين أنا دائما أقول لطلاب إخواننا الطلاب لا تقرأ كتابا إلا قلم الرصاص معك",
+        "end_time": 4783.322,
+        "formatted_timestamp": "1:19:25",
+        "highlighted_content": null,
+        "id": 25505697,
+        "start_time": 4765.382,
+        "url": "https://faqieh.com/ar/media/864618?t=4765.382"
+      },
+      {
+        "content": "حتى لو كتاب في الشعر لا شان له يعني حتى لو كتاب في الادب في الشعر خلي قلم رصاص ولا تخلي واحد قلم خلي كذا رزمه تصير تخلي لهذا الكتاب وهذا الكتاب تدوين الفوائد كذا واللطائفي",
+        "end_time": 4801.626,
+        "formatted_timestamp": "1:19:44",
+        "highlighted_content": null,
+        "id": 25505698,
+        "start_time": 4784.454,
+        "url": "https://faqieh.com/ar/media/864618?t=4784.454"
+      },
+      {
+        "content": "والله ياتي زمان فسبحان الله تجد تضعها على ظهري او على الغلاف بصفحتها هذه قراءه قديمه شرعت فيها لكن كعادتنا في الكسل سليمان يظن قرات سته او سبعه اجزاء ثم توقفت لكن لما جاء كذا",
+        "end_time": 4819.472,
+        "formatted_timestamp": "1:20:02",
+        "highlighted_content": null,
+        "id": 25505699,
+        "start_time": 4802.118,
+        "url": "https://faqieh.com/ar/media/864618?t=4802.118"
+      },
+      {
+        "content": "اوانها وزمانها فاذا انا في الجزء الاول فقط دونت بعض الفوائد الاصوليه التي كان يذكرها الشيخ الكتاب فقهي فاذا قلنا فوائد اصوليه معنى ذلك انك اخذت شيئا من غير مظانه هذه ثلاثه وهي خمسه او سته وجدتها معنى ذلك",
+        "end_time": 4839.152,
+        "formatted_timestamp": "1:20:19",
+        "highlighted_content": null,
+        "id": 25505700,
+        "start_time": 4819.472,
+        "url": "https://faqieh.com/ar/media/864618?t=4819.472"
+      },
+      {
+        "content": "الجزء الثاني والثالث ربما لذلك ما اعرف والله هل بحث ام لا لكني ازعم انها تصلح ان تكون رساله علميه يعني ماجستير او دكتوراه اذا اراد يعني الطالب ان ان يبحث في ان يستخرج منها مسائل اصوليه",
+        "end_time": 4858.768,
+        "formatted_timestamp": "1:20:39",
+        "highlighted_content": null,
+        "id": 25505701,
+        "start_time": 4839.152,
+        "url": "https://faqieh.com/ar/media/864618?t=4839.152"
+      },
+      {
+        "content": "وهذه من لطائفها طبعا ال.. عندنا شيء يسمى مفهوم مفهوم المخالفة مفهوم المخالفة",
+        "end_time": 4875.968,
+        "formatted_timestamp": "1:20:58",
+        "highlighted_content": null,
+        "id": 25505702,
+        "start_time": 4858.768,
+        "url": "https://faqieh.com/ar/media/864618?t=4858.768"
+      },
+      {
+        "content": "المفهوم أكثر أهل العلم على القول به لكن هل للمفهوم عموم؟ حتى القائلون بالمفهوم يقول لأ هو له مفهوم لكن لا عموم للمفهوم",
+        "end_time": 4890.65,
+        "formatted_timestamp": "1:21:15",
+        "highlighted_content": null,
+        "id": 25505703,
+        "start_time": 4875.968,
+        "url": "https://faqieh.com/ar/media/864618?t=4875.968"
+      },
+      {
+        "content": "لذلك الشيخ في الشيخ ابن قدامه يعني في موضع من كتابه قال ان اشتبه الماء الطاهر بالنجس ان اشتبه الماء الطاهر بالنجس لم يتحر فيه ما على الصحيح من المذهب ويتيمم",
+        "end_time": 4909.53,
+        "formatted_timestamp": "1:21:30",
+        "highlighted_content": null,
+        "id": 25505704,
+        "start_time": 4890.79,
+        "url": "https://faqieh.com/ar/media/864618?t=4890.79"
+      },
+      {
+        "content": "لم يتحرَّ على الصحيح من المذهب ويتيمَّم، إذن مفهوم الكلام على غير الصحيح،",
+        "end_time": 4922.016,
+        "formatted_timestamp": "1:21:49",
+        "highlighted_content": null,
+        "id": 25505705,
+        "start_time": 4909.83,
+        "url": "https://faqieh.com/ar/media/864618?t=4909.83"
+      },
+      {
+        "content": "أنه إذا اشتبه الطاهر بالنجس يتحرك، لكن هنا إشكال إذا أخذنا بالمفهوم.",
+        "end_time": 4930.624,
+        "formatted_timestamp": "1:22:02",
+        "highlighted_content": null,
+        "id": 25505706,
+        "start_time": 4922.016,
+        "url": "https://faqieh.com/ar/media/864618?t=4922.016"
+      },
+      {
+        "content": "لانهم يقولون اذا اخذنا بعموم المفهوم معنى ذلك انه يتحرى يعني اذا اذا يعني في في القول غير الصحيح في المذهب او القول المرجوح يتحرى سواء كان عدد النجس مساويا لعدد الطاهر",
+        "end_time": 4950.448,
+        "formatted_timestamp": "1:22:10",
+        "highlighted_content": null,
+        "id": 25505707,
+        "start_time": 4930.624,
+        "url": "https://faqieh.com/ar/media/864618?t=4930.624"
+      },
+      {
+        "content": "أو كثر عدد النجس، وبالاتفاق في المذهب على الصحيح والضعيف، أنه إذا استويا",
+        "end_time": 4960.912,
+        "formatted_timestamp": "1:22:30",
+        "highlighted_content": null,
+        "id": 25505708,
+        "start_time": 4950.448,
+        "url": "https://faqieh.com/ar/media/864618?t=4950.448"
+      },
+      {
+        "content": "عدد الطاهر والنجس أو كثر عدد النجس على الطاهر ما يتحرى لا يتحرى بل يتيمم فلذلك قالوا طيب المفهوم فالشيخ يجيب",
+        "end_time": 4974.842,
+        "formatted_timestamp": "1:22:40",
+        "highlighted_content": null,
+        "id": 25505709,
+        "start_time": 4960.912,
+        "url": "https://faqieh.com/ar/media/864618?t=4960.912"
+      },
+      {
+        "content": "قال: وجوابه أن ابن قدامة لا يقول بعموم المفهوم أن المفهوم لا عموم له",
+        "end_time": 4981.818,
+        "formatted_timestamp": "1:22:54",
+        "highlighted_content": null,
+        "id": 25505710,
+        "start_time": 4974.982,
+        "url": "https://faqieh.com/ar/media/864618?t=4974.982"
+      },
+      {
+        "content": "فاذا قلنا بالمفهوم وانما يكفي فيه صوره واحده فلذلك اذا اخذنا انه يتحري بمعنى انه يتحري اذا زاد عدد الطاهر على النجس اما الصورتان الاخريان ما تدخلان لانها من عموم المفهوم والشيخ لا يقول",
+        "end_time": 5002.256,
+        "formatted_timestamp": "1:23:02",
+        "highlighted_content": null,
+        "id": 25505711,
+        "start_time": 4982.502,
+        "url": "https://faqieh.com/ar/media/864618?t=4982.502"
+      },
+      {
+        "content": "بعموم المفهوم وانما يكفى يكتفى فيه بصوره بصوره واحده ثم زاد قال وهذا هو المقرر عند علمائنا ذكر ابن تيميه وذكر ابن عقيل ان المفهوم لا عموم له هذه من اللطائف",
+        "end_time": 5022.01,
+        "formatted_timestamp": "1:23:22",
+        "highlighted_content": null,
+        "id": 25505712,
+        "start_time": 5002.256,
+        "url": "https://faqieh.com/ar/media/864618?t=5002.256"
+      },
+      {
+        "content": "كذلك مسألة أخرى، يعني من مسائل الأصول، مسألة المكره إذا أُكره",
+        "end_time": 5033.626,
+        "formatted_timestamp": "1:23:42",
+        "highlighted_content": null,
+        "id": 25505713,
+        "start_time": 5022.662,
+        "url": "https://faqieh.com/ar/media/864618?t=5022.662"
+      },
+      {
+        "content": "إذا أكره على شيء، هل المكره مكلف أم لا؟ هل هو مكلف أم لا؟ فذكر صاحب الفروع ابن مفلح قال",
+        "end_time": 5052.986,
+        "formatted_timestamp": "1:23:55",
+        "highlighted_content": null,
+        "id": 25505714,
+        "start_time": 5035.494,
+        "url": "https://faqieh.com/ar/media/864618?t=5035.494"
+      },
+      {
+        "content": "\"أكره أو أكره من يصب عليه الماء أو يوضيه على وضوئه لم يصح\". إذا أكرهه لم يصح.",
+        "end_time": 5069.082,
+        "formatted_timestamp": "1:24:15",
+        "highlighted_content": null,
+        "id": 25505715,
+        "start_time": 5055.462,
+        "url": "https://faqieh.com/ar/media/864618?t=5055.462"
+      },
+      {
+        "content": "فابن اللحام صاحب القواعد والفوائد الأصولية استشكلها: فحمل المكره ها هنا على المتوضئ الذي يتوضا يعني بمعنى اكره على ان يتوضا قال هذه مشكله عندنا يعني فيها اشكال في المذهب فان عندنا في المذهب ان المكره اذا",
+        "end_time": 5093.338,
+        "formatted_timestamp": "1:24:29",
+        "highlighted_content": null,
+        "id": 25505716,
+        "start_time": 5069.638,
+        "url": "https://faqieh.com/ar/media/864618?t=5069.638"
+      },
+      {
+        "content": "التزم العبادة بداعي الشرع صحت صحت صحت عبادته لكن إذا أتى بها يعني وفق الإكراه ما تصح وهذا يتصور يا أحبة يعني بمعنى",
+        "end_time": 5111.002,
+        "formatted_timestamp": "1:24:53",
+        "highlighted_content": null,
+        "id": 25505717,
+        "start_time": 5093.862,
+        "url": "https://faqieh.com/ar/media/864618?t=5093.862"
+      },
+      {
+        "content": "من لا يصلي أصلا ثم أرغم قال صلي والا ضربناك فصلى هذا ممكن يصلي لانه اكره على ذلك لكن واحد يصلي احيانا وما يصلي لكن الزم قال قوم صلي العصر والا ضربناك هذا الغالب انه اذا صلى نعم اكره على الصلاه لكن يصلي بداعشه لانه يعني يترك الصلاه احيانا",
+        "end_time": 5134.608,
+        "formatted_timestamp": "1:25:11",
+        "highlighted_content": null,
+        "id": 25505718,
+        "start_time": 5111.462,
+        "url": "https://faqieh.com/ar/media/864618?t=5111.462"
+      },
+      {
+        "content": "ويصلي فلذلك استشكلها ابن اللحامي فقال المكره عندنا إذا فعل ما أكره عليه لداعية الشرع صح",
+        "end_time": 5149.776,
+        "formatted_timestamp": "1:25:34",
+        "highlighted_content": null,
+        "id": 25505719,
+        "start_time": 5134.608,
+        "url": "https://faqieh.com/ar/media/864618?t=5134.608"
+      },
+      {
+        "content": "لكن إذا فعلها لداعية الإكراه لم تصح. وابن مفلح هنا يقول لا تصح. شو المرداوي يتعقب شيخه. قال والذي يظهر أن مراد صاحب الفروع اي ابن مفلح بالإكراه",
+        "end_time": 5169.376,
+        "formatted_timestamp": "1:25:49",
+        "highlighted_content": null,
+        "id": 25505720,
+        "start_time": 5149.776,
+        "url": "https://faqieh.com/ar/media/864618?t=5149.776"
+      },
+      {
+        "content": "إكراه من يصب عليه الوضوء لا المتوضئ بمعنى انه اكره هذا الذي قلت صبا صبا للوضوء والا ضربتك والا قتلتك او نحت فصار يصب له الوضوء هذه الصوره التي ارادها صاحب الفروض ولم يرد بالمكره الم",
+        "end_time": 5189.04,
+        "formatted_timestamp": "1:26:09",
+        "highlighted_content": null,
+        "id": 25505721,
+        "start_time": 5169.376,
+        "url": "https://faqieh.com/ar/media/864618?t=5169.376"
+      },
+      {
+        "content": "المتوضئ نفسه لكن الذي يوضئ غيره هذا الذي اراده صاحب الفروع قال بدليل السياق والسباق ودعمه او ايده بقول صاحب الرعايه قال وكذلك قال صاحب الرعايه قالوا بذلك يرتفع الاشكال ما في اشكال ها هنا يعني اذا حملت",
+        "end_time": 5214.352,
+        "formatted_timestamp": "1:26:29",
+        "highlighted_content": null,
+        "id": 25505722,
+        "start_time": 5189.04,
+        "url": "https://faqieh.com/ar/media/864618?t=5189.04"
+      },
+      {
+        "content": "المكرهون على ان متوضئ نفس على المتوضئ صحيح في اشكال لكن اذا حملت على الذي يوضئ غيره يصح هذا التخريج واخرها هي ايضا من اللطائف يعني من المعلوم ان خروج الريح لا يوجب الاستنجاء",
+        "end_time": 5234.106,
+        "formatted_timestamp": "1:26:54",
+        "highlighted_content": null,
+        "id": 25505723,
+        "start_time": 5214.352,
+        "url": "https://faqieh.com/ar/media/864618?t=5214.352"
+      },
+      {
+        "content": "خروج الريح ما يوجب الاستنجاء لكن التعليل العلة لم لا يجب الاستنجاء فنقل",
+        "end_time": 5248.122,
+        "formatted_timestamp": "1:27:14",
+        "highlighted_content": null,
+        "id": 25505724,
+        "start_time": 5234.726,
+        "url": "https://faqieh.com/ar/media/864618?t=5234.726"
+      },
+      {
+        "content": "رحمه الله تعالى - والله نسيت أن أدون - صاحب المبهج - شو التعليل - قال: لا يجب الاستنجاء لأنها عرض بإجماع الأصوليين",
+        "end_time": 5263.162,
+        "formatted_timestamp": "1:27:28",
+        "highlighted_content": null,
+        "id": 25505725,
+        "start_time": 5248.262,
+        "url": "https://faqieh.com/ar/media/864618?t=5248.262"
+      },
+      {
+        "content": "هذا التقسيم تقسيم الشيء الى عرض وجوهر الاصوليين لعله اراد اصول الدين واصول الفقه يعني مباحثها العرض هو الذي لا يبقى زمانين الذي لا يبقى زمانين بخلاف الجوهر هو الذي يبقى فهذا علله ها هنا على الريح هذه عرض",
+        "end_time": 5283.312,
+        "formatted_timestamp": "1:27:43",
+        "highlighted_content": null,
+        "id": 25505726,
+        "start_time": 5263.558,
+        "url": "https://faqieh.com/ar/media/864618?t=5263.558"
+      },
+      {
+        "content": "اظن فلذلك ما ما يستنجى منها ثم نقل عن صاحب الفروع بن فول قال قال ابن فول كذا قال وهذه طريقه ابن مفلح في الاعتراض كذا قال لكن ما بين وجه الاعتراض هل وجه الاعتراض على التعليل بمعنى التعليل انا يعني تقصي",
+        "end_time": 5302.832,
+        "formatted_timestamp": "1:28:03",
+        "highlighted_content": null,
+        "id": 25505727,
+        "start_time": 5283.312,
+        "url": "https://faqieh.com/ar/media/864618?t=5283.312"
+      },
+      {
+        "content": "سيمه الى عرض وجه انه عرض او اعتراضه على اجماع الاجماع الذي ذكره معنى الاجماع هذا ما هو صحيح ما تبين لكن طلاب العلم لا باس ان يعودوا ان يعودوا اليها",
+        "end_time": 5318.064,
+        "formatted_timestamp": "1:28:22",
+        "highlighted_content": null,
+        "id": 25505728,
+        "start_time": 5302.832,
+        "url": "https://faqieh.com/ar/media/864618?t=5302.832"
+      },
+      {
+        "content": "وأيضا والله فوائد هنا يعني أحب ذكرها أيضا تتعلق بالمنهج ونحوه طبعا الشيخ الكتب التي رجع رجع إليه كثير من هذه الكتب هي أجزاء من كتب بمعنى ما أكملت بعد لم تكمل",
+        "end_time": 5337.978,
+        "formatted_timestamp": "1:28:38",
+        "highlighted_content": null,
+        "id": 25505729,
+        "start_time": 5318.064,
+        "url": "https://faqieh.com/ar/media/864618?t=5318.064"
+      },
+      {
+        "content": "كشرح الطوفي على مختصر الخرق ما أكمله، شرح جزء منه،",
+        "end_time": 5344.976,
+        "formatted_timestamp": "1:28:58",
+        "highlighted_content": null,
+        "id": 25505730,
+        "start_time": 5338.022,
+        "url": "https://faqieh.com/ar/media/864618?t=5338.022"
+      },
+      {
+        "content": "ابن رجب شرح جزءا من صحيح البخاري ما أكمله. ابن تيميه شرح جزءا من عمدة الفقه ما أكمله، لكنه، لكن الشيخ جعلها مرجعا من المراجع.",
+        "end_time": 5364.688,
+        "formatted_timestamp": "1:29:04",
+        "highlighted_content": null,
+        "id": 25505731,
+        "start_time": 5344.976,
+        "url": "https://faqieh.com/ar/media/864618?t=5344.976"
+      },
+      {
+        "content": "لذلك بعضهم يزهد أحيانا في طباعة الكتب أو في تحقيق يقول لك ما هو كامل سبحان ربي العظيم أنت الكلام على العالم نفسه إذا كان هذا العلم",
+        "end_time": 5380.72,
+        "formatted_timestamp": "1:29:24",
+        "highlighted_content": null,
+        "id": 25505732,
+        "start_time": 5364.688,
+        "url": "https://faqieh.com/ar/media/864618?t=5364.688"
+      },
+      {
+        "content": "ولو الف صفحات قليله رساله من 20 صفحه والله تجد فيها من الفوائد والنفائس، طيب اذا الف جزءا تجد فيها من النفائس فلذلك يحرص حل وكذلك الاقسام الاقسام العلميه في الجامعات ينبغي كذلك الا تزهد لانه احيانا بعض الاقسام يزهدون",
+        "end_time": 5400.432,
+        "formatted_timestamp": "1:29:40",
+        "highlighted_content": null,
+        "id": 25505733,
+        "start_time": 5380.72,
+        "url": "https://faqieh.com/ar/media/864618?t=5380.72"
+      },
+      {
+        "content": "هنا في تحقيق يقول لك لا هذا جزء من الكتاب لا انظر من هو مؤلفه اذا كان مؤلفه ذا يعني صاحب فنون ويرجى من هذا الكتاب ان يكون فيه نفع لا حققه حققه واصحاب المكتبات واصحاب وحسبنا ان علماءنا",
+        "end_time": 5419.952,
+        "formatted_timestamp": "1:30:00",
+        "highlighted_content": null,
+        "id": 25505734,
+        "start_time": 5400.432,
+        "url": "https://faqieh.com/ar/media/864618?t=5400.432"
+      },
+      {
+        "content": "ما زهدوا فيه، وجعلوه من ضمن مراجعهم التي يرجع إليها، ثم نذكر هنا",
+        "end_time": 5432.506,
+        "formatted_timestamp": "1:30:19",
+        "highlighted_content": null,
+        "id": 25505735,
+        "start_time": 5419.952,
+        "url": "https://faqieh.com/ar/media/864618?t=5419.952"
+      },
+      {
+        "content": "وهذه وبيت القصيد ولعلنا أطلنا ونختصر إن شاء الله تعالى نذكر القاعدة ثم نذكر بعد ذلك نختم إن شاء الله تعالى أنا أظن جاوزنا الساعة ولا لا؟ جاوزنا الساعة طيب لكن هذه مهمة بسم الله",
+        "end_time": 5450.554,
+        "formatted_timestamp": "1:30:32",
+        "highlighted_content": null,
+        "id": 25505736,
+        "start_time": 5432.902,
+        "url": "https://faqieh.com/ar/media/864618?t=5432.902"
+      },
+      {
+        "content": "تأمل يا حفظك الله وحين قلت أن الميزان الذي يزن به كميزان الذهب والله ما يعني ليس ببعيد مثل المنخل شفت المنخل كذا",
+        "end_time": 5472.368,
+        "formatted_timestamp": "1:30:53",
+        "highlighted_content": null,
+        "id": 25505737,
+        "start_time": 5453.254,
+        "url": "https://faqieh.com/ar/media/864618?t=5453.254"
+      },
+      {
+        "content": "ينخل هذا هذه الأقوال ثم ينخل هذه ثم ينخل هذا حتى يصل إلى أدق المسائل أو أدق ما ينخل فقال",
+        "end_time": 5485.21,
+        "formatted_timestamp": "1:31:12",
+        "highlighted_content": null,
+        "id": 25505738,
+        "start_time": 5472.368,
+        "url": "https://faqieh.com/ar/media/864618?t=5472.368"
+      },
+      {
+        "content": "رحمه الله تعالى اعلم ان طريقتي في هذا الكتاب وفقني الله وإياك النقل عن الإمام أحمد والأصحاب",
+        "end_time": 5494.336,
+        "formatted_timestamp": "1:31:25",
+        "highlighted_content": null,
+        "id": 25505739,
+        "start_time": 5485.35,
+        "url": "https://faqieh.com/ar/media/864618?t=5485.35"
+      },
+      {
+        "content": "اعزو الى كل كتاب ما نقلت منه وصدق وبر رحمه الله تعالى كل كتاب تجد انه يذكره باسمه وباسم مؤلفه احيانا والله مساله واحده اكثر من 30 كتابا يرجع اليه حتى يصحح المساله",
+        "end_time": 5514.202,
+        "formatted_timestamp": "1:31:34",
+        "highlighted_content": null,
+        "id": 25505740,
+        "start_time": 5494.336,
+        "url": "https://faqieh.com/ar/media/864618?t=5494.336"
+      },
+      {
+        "content": "ثم قال: إنا تأتي مرحلة التصحيح على مرحلة، المرحلة الأولى قال: إذا كان المذهب ظاهرا مشهورا",
+        "end_time": 5527.802,
+        "formatted_timestamp": "1:31:54",
+        "highlighted_content": null,
+        "id": 25505741,
+        "start_time": 5514.214,
+        "url": "https://faqieh.com/ar/media/864618?t=5514.214"
+      },
+      {
+        "content": "او اختاره جمهور الاصحاب اكثر الاصحاب وجعلوه منصورا فهذا لا اشكال فيه عندي خلاص وانت تعرف يعرف اهل الاصول ان من قواعد الترجيح",
+        "end_time": 5547.232,
+        "formatted_timestamp": "1:32:08",
+        "highlighted_content": null,
+        "id": 25505742,
+        "start_time": 5528.166,
+        "url": "https://faqieh.com/ar/media/864618?t=5528.166"
+      },
+      {
+        "content": "أن من قواعد الترجيح إذا قال به أكثر أهل العلم أو قال به الجمهور حتى علمائنا الآن ما زالوا يقولوا وقال الجمهور أو هذا مذهب الجمهور كذلك هنا قال ترى أنا أنظر المسألة إذا كانت مشهورة معروفة وقال بها الأصحاب هذه والله لا إشكال فيها عندي خلاص هي",
+        "end_time": 5566.896,
+        "formatted_timestamp": "1:32:27",
+        "highlighted_content": null,
+        "id": 25505743,
+        "start_time": 5547.232,
+        "url": "https://faqieh.com/ar/media/864618?t=5547.232"
+      },
+      {
+        "content": "المذهب ما اتعب نفسي ولا اتعبكم في البحث وكذا والتصحيح اكثر الاصحاب قال وان كان بعض بعض الاصحاب يدعي خلافه يعني يعني جمهور الاصحاب على كذا لكن بعضهم يخالفها لكن العبره بالاغلب او بالاكثر فتكون",
+        "end_time": 5586.432,
+        "formatted_timestamp": "1:32:46",
+        "highlighted_content": null,
+        "id": 25505744,
+        "start_time": 5566.896,
+        "url": "https://faqieh.com/ar/media/864618?t=5566.896"
+      },
+      {
+        "content": "هي المذهب فلذلك قال ذكر الخلافيه قال يعني تطويل بلا فائده هذه المرحله الاولى تاتي المرحله الثانيه اذا كان الاختلاف او الترجيح مختلف فيه بين الاصحاب",
+        "end_time": 5606.33,
+        "formatted_timestamp": "1:33:06",
+        "highlighted_content": null,
+        "id": 25505745,
+        "start_time": 5586.432,
+        "url": "https://faqieh.com/ar/media/864618?t=5586.432"
+      },
+      {
+        "content": "هذه مسألة رواية وجه احتمال والله اختلف الأصحاب في الترجيح قال فإني أعتمد على هؤلاء المذكورين آت وعلل الاختيار",
+        "end_time": 5621.12,
+        "formatted_timestamp": "1:33:26",
+        "highlighted_content": null,
+        "id": 25505746,
+        "start_time": 5606.342,
+        "url": "https://faqieh.com/ar/media/864618?t=5606.342"
+      },
+      {
+        "content": "قال فالاعتماد على ابن قدامة موفق الدين ومجد الدين بن تيمية جد شيخ الاسلام وعبد الرحمن بن قدامة ابن اخي موفق الدين صاحب الشرح الكبير شرح فيه المقنع وهو ابن اخي",
+        "end_time": 5640.784,
+        "formatted_timestamp": "1:33:41",
+        "highlighted_content": null,
+        "id": 25505747,
+        "start_time": 5621.12,
+        "url": "https://faqieh.com/ar/media/864618?t=5621.12"
+      },
+      {
+        "content": "وَابْنُ مُفْلِحٍ وابن رجب والحسين بن السري البغدادي في الوجيز وابن حمدان في الرعاية الكبرى ومحمد بن عبد القوي المرداوي وهو الذي نظم مفردات المذهب وابن المنجى في الخلاصة",
+        "end_time": 5663.898,
+        "formatted_timestamp": "1:34:00",
+        "highlighted_content": null,
+        "id": 25505748,
+        "start_time": 5640.784,
+        "url": "https://faqieh.com/ar/media/864618?t=5640.784"
+      },
+      {
+        "content": "وشيخ الإسلام ابن تيمية وابن عبدوس في التذكيرة قال: أرجعوا إلى هؤلاء علله بقول قال: فهؤلاء المذكورين",
+        "end_time": 5680.122,
+        "formatted_timestamp": "1:34:24",
+        "highlighted_content": null,
+        "id": 25505749,
+        "start_time": 5664.038,
+        "url": "https://faqieh.com/ar/media/864618?t=5664.038"
+      },
+      {
+        "content": "هم الذين استوعبوا كلام المتقدمين، ومهدوا قواعد المذهب بيقين. أرجع إلى هؤلاء.",
+        "end_time": 5692.25,
+        "formatted_timestamp": "1:34:40",
+        "highlighted_content": null,
+        "id": 25505750,
+        "start_time": 5680.294,
+        "url": "https://faqieh.com/ar/media/864618?t=5680.294"
+      },
+      {
+        "content": "فإذا اتفقوا خلاص كان هذا هو المذهب وأحسب كذلك إذا كان الأكثر أكثرهم على الاختيار أيضا يختاره طب إذا اختلف هؤلاء العشرة",
+        "end_time": 5707.712,
+        "formatted_timestamp": "1:34:53",
+        "highlighted_content": null,
+        "id": 25505751,
+        "start_time": 5693.798,
+        "url": "https://faqieh.com/ar/media/864618?t=5693.798"
+      },
+      {
+        "content": "معنى اختلاف قوي بينهم يكون اربعه منهم او سته ذهبوا الى كذا وست منهم هم اظن اكثر من عشره مثلا النصف او زاد قليلا او نقص قليلا قال اذا اختلفوا فارجعوا",
+        "end_time": 5726.704,
+        "formatted_timestamp": "1:35:07",
+        "highlighted_content": null,
+        "id": 25505752,
+        "start_time": 5707.712,
+        "url": "https://faqieh.com/ar/media/864618?t=5707.712"
+      },
+      {
+        "content": "إلى كلام ابن مفلح في الفروع وهذه ربما خالفه فيها ابن عبد الهادي تلميذه عند هذه النقطه قال انا ما اوافق الشيخ لكن كلام المرداوي ارتضاه كل من جاء بعده لكن يعني وجد مخالفه لا سيما ابن عبد الهادي قال ابن عبد الهادي لا خلاص نرجع الى كلام الموفق ومجد الدين لكن",
+        "end_time": 5752.784,
+        "formatted_timestamp": "1:35:26",
+        "highlighted_content": null,
+        "id": 25505753,
+        "start_time": 5726.704,
+        "url": "https://faqieh.com/ar/media/864618?t=5726.704"
+      },
+      {
+        "content": "ها هنا، أقول أنا أرجع إلى كلام ابن مفلح في الفروع، لذلك صاحب الفروع بن مفلح، وأثنى عليه ابن القيم ثناء عظيما،",
+        "end_time": 5769.626,
+        "formatted_timestamp": "1:35:52",
+        "highlighted_content": null,
+        "id": 25505754,
+        "start_time": 5752.784,
+        "url": "https://faqieh.com/ar/media/864618?t=5752.784"
+      },
+      {
+        "content": "والمقام ها هنا بمعنى استوعب لما قال هؤلاء لا بمعنى انهم قال لكن هم الذين تاخروا وعرفوا المذهب واستقرؤوه واستوعبوه فرأى ان ابن مفلح هو الذي تميز من هؤلاء باستيعابه قال فارجعوا الى تصحيحه",
+        "end_time": 5789.392,
+        "formatted_timestamp": "1:36:09",
+        "highlighted_content": null,
+        "id": 25505755,
+        "start_time": 5769.638,
+        "url": "https://faqieh.com/ar/media/864618?t=5769.638"
+      },
+      {
+        "content": "وهذا الذي شهد له ايضا الشيخ موسى الحجاوي ذكره في في في حواشي التنقيح يقول عن عن عن علاء الدين عن علاء الدين المرداوي قال والمنقح يقصد به علاء الدين المرداوي قال اذا وجدك",
+        "end_time": 5808.912,
+        "formatted_timestamp": "1:36:29",
+        "highlighted_content": null,
+        "id": 25505756,
+        "start_time": 5789.392,
+        "url": "https://faqieh.com/ar/media/864618?t=5789.392"
+      },
+      {
+        "content": "كلام الفروع لا يعرج على غيره خلاص يرتضيه ويجعله هو الأساس",
+        "end_time": 5818.778,
+        "formatted_timestamp": "1:36:48",
+        "highlighted_content": null,
+        "id": 25505757,
+        "start_time": 5808.912,
+        "url": "https://faqieh.com/ar/media/864618?t=5808.912"
+      },
+      {
+        "content": "طيب اذا طبعا يعني ذكرنا ان صاحب الفروع كثير اطلق كثير من المسائل بمعنى ما ذكر الراجح فيها قال فان اطلق صاحب الفروع الخلاف بمعنى ما ما قيده ما رجحه",
+        "end_time": 5835.162,
+        "formatted_timestamp": "1:36:58",
+        "highlighted_content": null,
+        "id": 25505758,
+        "start_time": 5818.886,
+        "url": "https://faqieh.com/ar/media/864618?t=5818.886"
+      },
+      {
+        "content": "تأمل، يعود إلى أصل القائمة التي ذكرها، قال: فأرجع إلى ما اتفق عليه الشيخان، وهما",
+        "end_time": 5849.648,
+        "formatted_timestamp": "1:37:16",
+        "highlighted_content": null,
+        "id": 25505759,
+        "start_time": 5836.102,
+        "url": "https://faqieh.com/ar/media/864618?t=5836.102"
+      },
+      {
+        "content": "ابن قدامة ومجد الدين بن تيمية، أو وافق أحدهما الآخر، فإذا اتفقا خلاص.",
+        "end_time": 5860.282,
+        "formatted_timestamp": "1:37:29",
+        "highlighted_content": null,
+        "id": 25505760,
+        "start_time": 5849.648,
+        "url": "https://faqieh.com/ar/media/864618?t=5849.648"
+      },
+      {
+        "content": "أو وافق أحدهما قال: وهذا ليس على إطلاقه، لكنه في الغالب. طيب إذا اختلف ترجيح ابن قدامة وترجيح مجد الدين ابن تيمية",
+        "end_time": 5877.338,
+        "formatted_timestamp": "1:37:42",
+        "highlighted_content": null,
+        "id": 25505761,
+        "start_time": 5862.47,
+        "url": "https://faqieh.com/ar/media/864618?t=5862.47"
+      },
+      {
+        "content": "قال: فأرجع بعد ذلك إلى ما وافقه ابن تيمية وزين الدين بن رجب، نشوف ماذا يا في اختيارهم.",
+        "end_time": 5891.898,
+        "formatted_timestamp": "1:37:58",
+        "highlighted_content": null,
+        "id": 25505762,
+        "start_time": 5878.086,
+        "url": "https://faqieh.com/ar/media/864618?t=5878.086"
+      },
+      {
+        "content": "إذا ما وجدنا عندهما قال رجعنا إلى الأصل وهو ابن قدامة قال لا سيما في الكافي ثم المجد مجد الدين ابن تيمية ولاحظ أن مجد الدين ابن تيمية وكأنه يعتذر لما يعني جعله في أكثر من مرة هما المرجح يعني هما المرجحان",
+        "end_time": 5918.816,
+        "formatted_timestamp": "1:38:14",
+        "highlighted_content": null,
+        "id": 25505763,
+        "start_time": 5894.278,
+        "url": "https://faqieh.com/ar/media/864618?t=5894.278"
+      },
+      {
+        "content": "فذكر كلاما لابن رجب يعني قال ابن رجب في الطبقات في ترجمه ابن المني قال واهل زماننا ومن قبلهم انما يرجعون في الفقه من جهه الشيوخ والكتب الى الشيخين الموفق والمجد",
+        "end_time": 5938.384,
+        "formatted_timestamp": "1:38:38",
+        "highlighted_content": null,
+        "id": 25505764,
+        "start_time": 5918.816,
+        "url": "https://faqieh.com/ar/media/864618?t=5918.816"
+      },
+      {
+        "content": "طيب إذا لم يكن لهما أو لأحدهما تصحيح قال وهذا قليل خلاص النخل باقي خلاص يعني ما بقي قال لكن أحيانا يبقى القليل هذه لا بد قال وهذا قليل جدا",
+        "end_time": 5958.074,
+        "formatted_timestamp": "1:38:58",
+        "highlighted_content": null,
+        "id": 25505765,
+        "start_time": 5938.384,
+        "url": "https://faqieh.com/ar/media/864618?t=5938.384"
+      },
+      {
+        "content": "فنرجع إلى أصل قاهرة فنشوف نبحث عن زين الدين بن الرجب هل رجح شيئا قال ثم صاحب الوجيز الحسين بن السري البغدادي",
+        "end_time": 5972.56,
+        "formatted_timestamp": "1:39:18",
+        "highlighted_content": null,
+        "id": 25505766,
+        "start_time": 5958.182,
+        "url": "https://faqieh.com/ar/media/864618?t=5958.182"
+      },
+      {
+        "content": "ثم صاحب الرعايتين الكبرى والصغرى، ابن حمدان، شوف حتى من دقته قال واذا اختلفت الصغرى والكبرى له كتابان الصغرى الرعايه الصغرى قال اذا اختلف الكتابان فالمعول على ما في الكبرى قال ثم الناظم رجع الى اصل القائمه ثم ابن المنجى في الخلاصه ثم تذكرة",
+        "end_time": 5998.576,
+        "formatted_timestamp": "1:39:32",
+        "highlighted_content": null,
+        "id": 25505767,
+        "start_time": 5972.56,
+        "url": "https://faqieh.com/ar/media/864618?t=5972.56"
+      },
+      {
+        "content": "ابن عبدوس هذه كذا البارح لاحظتها طبعا رجع الى اصل القائمه لكن خلا",
+        "end_time": 6008.986,
+        "formatted_timestamp": "1:39:58",
+        "highlighted_content": null,
+        "id": 25505768,
+        "start_time": 5998.576,
+        "url": "https://faqieh.com/ar/media/864618?t=5998.576"
+      },
+      {
+        "content": "من عبد الرحمن بن قدامه المقدسي ورجع لهم واحدا واحدا ليه ما ذكرهم ها؟ اي لان يعني عبد الرحمن ابن اخيه في الغالب لا يخرج عن قول شيخه",
+        "end_time": 6026.72,
+        "formatted_timestamp": "1:40:09",
+        "highlighted_content": null,
+        "id": 25505769,
+        "start_time": 6009.446,
+        "url": "https://faqieh.com/ar/media/864618?t=6009.446"
+      },
+      {
+        "content": "عمه لذلك الشرح الكبير في الجمله وذكر في المقدمه قال فاني في الجمله هو صار الشرح المقنع قال في الجمله انقل ما قاله الامام موفق الدين فلذلك لما رجع يعني خلاص اذا ذكر ابن قدامه فقد ذكر ابن اخيه عبد الرحمن هو المذكور",
+        "end_time": 6046.618,
+        "formatted_timestamp": "1:40:26",
+        "highlighted_content": null,
+        "id": 25505770,
+        "start_time": 6026.72,
+        "url": "https://faqieh.com/ar/media/864618?t=6026.72"
+      },
+      {
+        "content": "ثم قال: جعل ضابطا أخيرا، قال: وهذا الذي قلناه هو من حيث الجملة والغالب، إلا... وإلا فلا يضطرد في كل المسائل،",
+        "end_time": 6064.954,
+        "formatted_timestamp": "1:40:47",
+        "highlighted_content": null,
+        "id": 25505771,
+        "start_time": 6047.558,
+        "url": "https://faqieh.com/ar/media/864618?t=6047.558"
+      },
+      {
+        "content": "فقد يكون المذهب ما قاله أحدهم في مسألة، ويكون المذهب ما قاله الآخر في أخرى، وهذا باعتبار النصوص والأدلة والموافق له من الأصحاب، تأمل.",
+        "end_time": 6084.24,
+        "formatted_timestamp": "1:41:05",
+        "highlighted_content": null,
+        "id": 25505772,
+        "start_time": 6065.798,
+        "url": "https://faqieh.com/ar/media/864618?t=6065.798"
+      },
+      {
+        "content": "وهذه الطريقه يعني الفرق بين يعني ما ذكره الشيخ وبقيه ان بقيه المذاهب ما ذكرت مكتوبه يعني بمعنى يعني من اراد تصحيح المذاهب لابد وان يسلك مثل هذه القواعد حتى يصحح المذهب",
+        "end_time": 6104.154,
+        "formatted_timestamp": "1:41:24",
+        "highlighted_content": null,
+        "id": 25505773,
+        "start_time": 6084.24,
+        "url": "https://faqieh.com/ar/media/864618?t=6084.24"
+      },
+      {
+        "content": "لذلك ذكر الشيخ... ذكر الشيخ في هذا المقام طيبة يعني أيضا قاعدة تتعلق",
+        "end_time": 6116.57,
+        "formatted_timestamp": "1:41:45",
+        "highlighted_content": null,
+        "id": 25505774,
+        "start_time": 6105.03,
+        "url": "https://faqieh.com/ar/media/864618?t=6105.03"
+      },
+      {
+        "content": "يعني إذا قلنا المذهب المصطلح عليه خلاص اللي في المنتهى والإقناع طب أحيانا يكون هو وجه يختاره ابن تيميه شيخ الإسلام ابن تيميه أحيانا والله حتى من المعاصرين الشيخ بن العثيمين يختار قولا من الحنابله يختار",
+        "end_time": 6136.73,
+        "formatted_timestamp": "1:41:56",
+        "highlighted_content": null,
+        "id": 25505775,
+        "start_time": 6116.742,
+        "url": "https://faqieh.com/ar/media/864618?t=6116.742"
+      },
+      {
+        "content": "وكأن الشيخ يطمئنك، يقول: قال الترجيح إنما يكون لقوة الأدلة،",
+        "end_time": 6147.578,
+        "formatted_timestamp": "1:42:16",
+        "highlighted_content": null,
+        "id": 25505776,
+        "start_time": 6136.838,
+        "url": "https://faqieh.com/ar/media/864618?t=6136.838"
+      },
+      {
+        "content": "وكل من قال بتلك المقالة إمام يعني بالمعنى يعني الوجوه إذا ذكر وجه لكن هذا الراجح والوجه الآخر قال الوجه الآخر أيضا قال قال به قال به إمام يقتدى به فيجوز تقليده والعمل به",
+        "end_time": 6167.904,
+        "formatted_timestamp": "1:42:28",
+        "highlighted_content": null,
+        "id": 25505777,
+        "start_time": 6148.038,
+        "url": "https://faqieh.com/ar/media/864618?t=6148.038"
+      },
+      {
+        "content": "ويكون ذلك في الغالب مذهبا لإمامه، لأن الخلاف إنما إن كان للإمام أحمد فواضح، وإن كان بين الأصحاب فهو مقيس على قواعده وأصوله ونصوصه، وقد علم أن الوجه يجوز الفتيا به.",
+        "end_time": 6187.536,
+        "formatted_timestamp": "1:42:47",
+        "highlighted_content": null,
+        "id": 25505778,
+        "start_time": 6167.904,
+        "url": "https://faqieh.com/ar/media/864618?t=6167.904"
+      },
+      {
+        "content": "انا ما نتكلم عن الاوجه الوضعيفه احيانا يذكر هذا وجه ضعيف ساقط هذه لا التفات لها كذا يقول يعني خلاف قوي لكن هذا الاظهر الارجح الاصح بمعنى الثاني ظاهر صحيح واضح قد تاخذ به قال به ابن تيميه",
+        "end_time": 6207.056,
+        "formatted_timestamp": "1:43:07",
+        "highlighted_content": null,
+        "id": 25505779,
+        "start_time": 6187.536,
+        "url": "https://faqieh.com/ar/media/864618?t=6187.536"
+      },
+      {
+        "content": "قال به ابن القيم، قال عن الوجوه الأخرى كلها مخرجة على قواعد الامام فانه قد قالها امام يقتدى به فلذلك يجوز الفتيا به طبعا في المصطلح في مصطلح يعني الابحاث المعاصر المعاصره الان يعني التوثيق لا بد ان يكون من كتب",
+        "end_time": 6235.216,
+        "formatted_timestamp": "1:43:27",
+        "highlighted_content": null,
+        "id": 25505780,
+        "start_time": 6207.056,
+        "url": "https://faqieh.com/ar/media/864618?t=6207.056"
+      },
+      {
+        "content": "من كتب المعتمدة الآن ما يصح يعني الآن في إذا ناقشنا يعني جاء مثلا فوثق مسألة",
+        "end_time": 6248.352,
+        "formatted_timestamp": "1:43:55",
+        "highlighted_content": null,
+        "id": 25505781,
+        "start_time": 6235.216,
+        "url": "https://faqieh.com/ar/media/864618?t=6235.216"
+      },
+      {
+        "content": "من زاد المستقنع نقول لا هذا ما يصح خلاص استقر المذهب في المنتهى او في الاقناع ما تتجاوز هذا من حيث الاصطلاح لكن انا اتكلم من حيث العلم من حيث الفقه من حيث الفتيا اذا كان من اهل الفتيا فنقول",
+        "end_time": 6267.984,
+        "formatted_timestamp": "1:44:08",
+        "highlighted_content": null,
+        "id": 25505782,
+        "start_time": 6248.352,
+        "url": "https://faqieh.com/ar/media/864618?t=6248.352"
+      },
+      {
+        "content": "القول الاخر هذا قول قوي لانه القول الاخر اقوى منه قول الاخر صحيح لان القول الاخر اللي في المذهب هو الاصح فلذلك اذا اخذت به ما يخرجك يعني عن المذهب ويجوز الفتيا به احنا قلنا خمس نقاط لكن اكتفي",
+        "end_time": 6287.504,
+        "formatted_timestamp": "1:44:27",
+        "highlighted_content": null,
+        "id": 25505783,
+        "start_time": 6267.984,
+        "url": "https://faqieh.com/ar/media/864618?t=6267.984"
+      },
+      {
+        "content": "باربعه اختمها يعني بهذا بهذه يعني هو ذكر مصطلحات ذكر مصطلحات المعنى لها في في في في لقائنا السابق في الدوره السابقه من اراد فليعود يعد اليها يستفيد منها",
+        "end_time": 6307.024,
+        "formatted_timestamp": "1:44:47",
+        "highlighted_content": null,
+        "id": 25505784,
+        "start_time": 6287.504,
+        "url": "https://faqieh.com/ar/media/864618?t=6287.504"
+      },
+      {
+        "content": "وحتى طلاب طلاب بقيه المذاهب يعني لا يشترط ان يكون حنبليا لانه كثير من هذه المصطلحات اذا قلنا الوجوه والروايات والاوجه والاحتمالات والاقوال كلها ترى تجدها يعني على وفق المصطلح الا على على اختلاف يسير في فلذلك",
+        "end_time": 6326.544,
+        "formatted_timestamp": "1:45:07",
+        "highlighted_content": null,
+        "id": 25505785,
+        "start_time": 6307.024,
+        "url": "https://faqieh.com/ar/media/864618?t=6307.024"
+      },
+      {
+        "content": "طالب العلم يستفيد منها لكن ما يهمني في هذا المقام وهو انه خطا شائع ذائع وجدت ان حتى من طلاب العلم من يقع فيه فاحنا اذا قلنا الروايه الروايه في اللغه",
+        "end_time": 6345.69,
+        "formatted_timestamp": "1:45:26",
+        "highlighted_content": null,
+        "id": 25505786,
+        "start_time": 6326.544,
+        "url": "https://faqieh.com/ar/media/864618?t=6326.544"
+      },
+      {
+        "content": "واصطلاحي يعني اصطلاح اللغويين والمحدثين هو القول المنقول أليس كذلك؟ لذلك في الشعر يقول راوية شعر بمعنى نقله",
+        "end_time": 6359.28,
+        "formatted_timestamp": "1:45:46",
+        "highlighted_content": null,
+        "id": 25505787,
+        "start_time": 6346.182,
+        "url": "https://faqieh.com/ar/media/864618?t=6346.182"
+      },
+      {
+        "content": "راوية الحديث معنا نقله روى الحديث بمعنى رواه نقله لكن الاصطلاح في المذاهب إذا قلنا روايات عن المذهب",
+        "end_time": 6372.96,
+        "formatted_timestamp": "1:45:59",
+        "highlighted_content": null,
+        "id": 25505788,
+        "start_time": 6359.28,
+        "url": "https://faqieh.com/ar/media/864618?t=6359.28"
+      },
+      {
+        "content": "ليس بالضروره ان تكون اقوالا للامام احمد. لذلك لما نقول ترى فيها ثلاث روايات او ثلاث روايات عن الامام احمد يقول لك يا اخي هي روايه واحده التي نص عليها يقول لك لا انت لا انت فرق بين النص وبين الروايه.",
+        "end_time": 6392.656,
+        "formatted_timestamp": "1:46:12",
+        "highlighted_content": null,
+        "id": 25505789,
+        "start_time": 6372.96,
+        "url": "https://faqieh.com/ar/media/864618?t=6372.96"
+      },
+      {
+        "content": "من الروايه التي تكون مخرجه لذلك الشيخ يقول هذه في اخر قال الروايات في المذهب هي المخرجه المخرجه بمعنى التي تقاس قال هي المخرجه للامام احمد ومنقوله من نصوصه الى ما يشبهها هي قياس",
+        "end_time": 6412.506,
+        "formatted_timestamp": "1:46:32",
+        "highlighted_content": null,
+        "id": 25505790,
+        "start_time": 6392.656,
+        "url": "https://faqieh.com/ar/media/864618?t=6392.656"
+      },
+      {
+        "content": "في المسائل فهي مذهب له إن قلنا أن ما قيس على كلامه مذهب له",
+        "end_time": 6419.962,
+        "formatted_timestamp": "1:46:52",
+        "highlighted_content": null,
+        "id": 25505791,
+        "start_time": 6412.614,
+        "url": "https://faqieh.com/ar/media/864618?t=6412.614"
+      },
+      {
+        "content": "لذلك ما ما تختلط عليك. فإذا قيل ثلاثه مذاهب قد تكون احداها نصا لكن الاخرى اثنين بمعنى مقيسه على، طيب ليه تسموها روايه؟ لانها تنسب للامام احمد القياس ينسب. لذلك عندنا في الشريعه",
+        "end_time": 6441.104,
+        "formatted_timestamp": "1:47:01",
+        "highlighted_content": null,
+        "id": 25505792,
+        "start_time": 6421.35,
+        "url": "https://faqieh.com/ar/media/864618?t=6421.35"
+      },
+      {
+        "content": "الاصل الرابع ايش هو القياس انا لو قلت ان الافيون والحشيش محرم حرمته الشريعه صحت هذه النسبه نسبتها الى الشريعه لان القياس واضح جلي ها هنا فكذلك اذا قلنا روايات بمعنى انها",
+        "end_time": 6460.624,
+        "formatted_timestamp": "1:47:21",
+        "highlighted_content": null,
+        "id": 25505793,
+        "start_time": 6441.104,
+        "url": "https://faqieh.com/ar/media/864618?t=6441.104"
+      },
+      {
+        "content": "مقيسه لذلك ما يختلط عليك لا يختلط عليك حين يقول لا والله روايه نقول الروايات ترى في المذهب اذا قيل الروايات في مذهب الشافعي الروايات لا يراد بها ما يروى ما ينقل تلك نص نص عليه مع",
+        "end_time": 6480.144,
+        "formatted_timestamp": "1:47:40",
+        "highlighted_content": null,
+        "id": 25505794,
+        "start_time": 6460.624,
+        "url": "https://faqieh.com/ar/media/864618?t=6460.624"
+      },
+      {
+        "content": "أنا قالها لكن الروايه قد تكون نصا وقد تكون تخريجا واختم بهذه التي ذكرها الشيخ في اخر كلامه قال هذا اخر ما قصدنا جمعه كلام طيب نختم به هذا",
+        "end_time": 6501.2,
+        "formatted_timestamp": "1:48:00",
+        "highlighted_content": null,
+        "id": 25505795,
+        "start_time": 6480.144,
+        "url": "https://faqieh.com/ar/media/864618?t=6480.144"
+      },
+      {
+        "content": "لهذا اللقاء الطيب المبارك. قال هذا اخر ما قصدنا جمعه. فلله الحمد والمنه. فما كان صحيحا صوابا فمن فضل الله تعالى علينا وتوفيقه. وما كان",
+        "end_time": 6520.72,
+        "formatted_timestamp": "1:48:21",
+        "highlighted_content": null,
+        "id": 25505796,
+        "start_time": 6501.2,
+        "url": "https://faqieh.com/ar/media/864618?t=6501.2"
+      },
+      {
+        "content": "خطأ فمني ومن الشيطان قال: فإن جامعه الذي جمع هذا الكتاب معترف بتقصيره وعجزه",
+        "end_time": 6535.098,
+        "formatted_timestamp": "1:48:40",
+        "highlighted_content": null,
+        "id": 25505797,
+        "start_time": 6520.72,
+        "url": "https://faqieh.com/ar/media/864618?t=6520.72"
+      },
+      {
+        "content": "وبضاعته في العلم مزجاة المرداوي يقول هذا الكلام وهؤلاء الذين ينفخون انفسهم ها قرأ كتابين او ثلاثة ظن انه وحيد عصري قال فإن بضاعتي او بضاعت بضاعتي في العلم مزجاة",
+        "end_time": 6555.792,
+        "formatted_timestamp": "1:48:56",
+        "highlighted_content": null,
+        "id": 25505798,
+        "start_time": 6536.038,
+        "url": "https://faqieh.com/ar/media/864618?t=6536.038"
+      },
+      {
+        "content": "مزجاة لا سيما وقد سلك وقد سلكت طريقا في في التاليف لم يتقدمني فيه احد من الاصحاب يعني هذه الطريقه في التصحيح قال انا والله ما تقدمني فيها احد من",
+        "end_time": 6575.312,
+        "formatted_timestamp": "1:49:15",
+        "highlighted_content": null,
+        "id": 25505799,
+        "start_time": 6555.792,
+        "url": "https://faqieh.com/ar/media/864618?t=6555.792"
+      },
+      {
+        "content": "قال فالمؤلف إذا صنف شيئا قد سبق إليه سهل عليه تعاطي ما يشبهه يعني ألف هذه في الشرح يسهل أن أن قال بخلاف إذا صنف شيئا مبتكر",
+        "end_time": 6594.832,
+        "formatted_timestamp": "1:49:35",
+        "highlighted_content": null,
+        "id": 25505800,
+        "start_time": 6575.312,
+        "url": "https://faqieh.com/ar/media/864618?t=6575.312"
+      },
+      {
+        "content": "ابتكرا فيحصل مشقه منه والمطلوب هذه لي ولك والمطلوب ممن طالع الكتاب او نظر فيه او استفاد منه ان يدعو له بالمغفره وال",
+        "end_time": 6614.352,
+        "formatted_timestamp": "1:49:54",
+        "highlighted_content": null,
+        "id": 25505801,
+        "start_time": 6594.832,
+        "url": "https://faqieh.com/ar/media/864618?t=6594.832"
+      },
+      {
+        "content": "العفو فانه قد كفاه مؤونه الطلب والتعب في جميع نقولات ومسائل لعلها لم تجتمع في كتاب سواه والحمد لله وحده وصلى الله وسلم على",
+        "end_time": 6633.872,
+        "formatted_timestamp": "1:50:14",
+        "highlighted_content": null,
+        "id": 25505802,
+        "start_time": 6614.352,
+        "url": "https://faqieh.com/ar/media/864618?t=6614.352"
+      },
+      {
+        "content": "سيدنا محمد وعلى آله وصحبه أسأل الله تعالى العظيم رب العرش العظيم أن يرحم وأن يغفر للإمام أبي العلاء الإمام المرداوي",
+        "end_time": 6650.97,
+        "formatted_timestamp": "1:50:33",
+        "highlighted_content": null,
+        "id": 25505803,
+        "start_time": 6633.872,
+        "url": "https://faqieh.com/ar/media/864618?t=6633.872"
+      },
+      {
+        "content": "وأن يشمله برحمته وأن يدخله فسيح جناته وأن يرحمنا برحمته وأن يلحقنا به في جنة النعيم هذا والله أعلم وصلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين",
+        "end_time": 6671.12,
+        "formatted_timestamp": "1:50:51",
+        "highlighted_content": null,
+        "id": 25505804,
+        "start_time": 6651.366,
+        "url": "https://faqieh.com/ar/media/864618?t=6651.366"
+      },
+      {
+        "content": "أجمعين \"ماضي\"",
+        "end_time": 6674.33,
+        "formatted_timestamp": "1:51:11",
+        "highlighted_content": null,
+        "id": 25505805,
+        "start_time": 6671.12,
+        "url": "https://faqieh.com/ar/media/864618?t=6671.12"
+      }
+    ],
+    "segments_count": 361,
+    "url": "https://faqieh.com/ar/media/864618"
+  }
+}

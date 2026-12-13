@@ -1,0 +1,80 @@
+# من أفضل كتب شروح الأمثال
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/859182/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/859182/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/859182/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 859182,
+    "segments": [
+      {
+        "content": "ثم ذكر قول النبي صلى الله عليه وسلم في المثل الذي ضربه للاسلام والقران فقال قول النبي صلى الله عليه وسلم ضرب الله مثلا صراطا مستقيما وعلى جنبتي الصراط سور فيه ابواب مفتوحه",
+        "end_time": 23.13,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25219818,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/859182?t=0.0"
+      },
+      {
+        "content": "وعلى تلك الابواب ستور مرخاه وعلى راس الصراط داع يقول ادخلوا الصراط ولا تعوجوا يعني لا تلتفتوا قال ابو عبيد الصراط الاسلام والستور حدود الله والابواب المفتحه محا",
+        "end_time": 43.216,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 25219819,
+        "start_time": 23.462,
+        "url": "https://faqieh.com/ar/media/859182?t=23.462"
+      },
+      {
+        "content": "محارم الله وذلك الداعي هو القرآن فلاحظ النبي صلى الله عليه وسلم حتى يقرب للناس معنى الاستقامه على الاسلام والحذر من الشهوات والشبهات والاستجابه لداعي الله في القرآن بهذا المثل قال مثلا",
+        "end_time": 62.736,
+        "formatted_timestamp": "0:43",
+        "highlighted_content": null,
+        "id": 25219820,
+        "start_time": 43.216,
+        "url": "https://faqieh.com/ar/media/859182?t=43.216"
+      },
+      {
+        "content": "الصراط والصراط هو الخط المستقيم والصراط المستقيم هو كتاب الله وهو الاسلام وهو الاستقامه عليها والنبي عليه الصلاه والسلام في حديث اخر قد ضرب مثلا فخط خطا في التراب وقال هذا صراط الله",
+        "end_time": 82.288,
+        "formatted_timestamp": "1:02",
+        "highlighted_content": null,
+        "id": 25219821,
+        "start_time": 62.736,
+        "url": "https://faqieh.com/ar/media/859182?t=62.736"
+      },
+      {
+        "content": "وخط خطوطا جانبيه قال هذه طرق الشيطان او سبل الشيطان فالشيطان لا يزال بالمسلم حتى يحاول ان يغويه عن هذا الطريق المستقيم فالنبي صلى الله عليه وسلم قد استخدم الامثال وضربها في",
+        "end_time": 101.84,
+        "formatted_timestamp": "1:22",
+        "highlighted_content": null,
+        "id": 25219822,
+        "start_time": 82.288,
+        "url": "https://faqieh.com/ar/media/859182?t=82.288"
+      },
+      {
+        "content": "في السنه النبويه ولذلك ابو عبيد يقول انا جمعت امثال العرب لانني رايت النبي صلى الله عليه وسلم قد تمثل بها والسلف ايضا الكرام قد فعلوا ذلك فصنف كتابه هذا الامثال وشرحه عبد الله بن عبد العزيز البكري المشهور بابي عبيد البكري الاندلسي",
+        "end_time": 121.472,
+        "formatted_timestamp": "1:41",
+        "highlighted_content": null,
+        "id": 25219823,
+        "start_time": 101.84,
+        "url": "https://faqieh.com/ar/media/859182?t=101.84"
+      },
+      {
+        "content": "في كتابه شرح الأمثال أو شرح أمثال أبي عبيد وهو من أروع وأفضل كتب شروح الأمثال",
+        "end_time": 129.466,
+        "formatted_timestamp": "2:01",
+        "highlighted_content": null,
+        "id": 25219824,
+        "start_time": 121.472,
+        "url": "https://faqieh.com/ar/media/859182?t=121.472"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/859182"
+  }
+}

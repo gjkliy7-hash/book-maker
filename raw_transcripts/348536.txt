@@ -1,0 +1,1529 @@
+# 17 - نيل الأرب من قواعد ابن رجب - القاعدة (18) - الجزء (2) - الشيخ سعد بن شايم الحضيري
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/348536/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/348536/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/348536/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 348536,
+    "segments": [
+      {
+        "content": "محمدا عبده ورسوله صلى الله عليه وعلى آله وأصحابه سلم تسليما كثيرا أما بعد اللهم ربنا",
+        "end_time": 15.834,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25430855,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/348536?t=0.0"
+      },
+      {
+        "content": "علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما يا كريم وأعنا وسددنا فإنه لا حول لنا ولا قوة إلا بك إنك أنت العزيز الحكيم",
+        "end_time": 30.97,
+        "formatted_timestamp": "0:15",
+        "highlighted_content": null,
+        "id": 25430856,
+        "start_time": 15.942,
+        "url": "https://faqieh.com/ar/media/348536?t=15.942"
+      },
+      {
+        "content": "وبعد أيها الإخوة، لازلنا في مسائل القاعدة الثامنة عشرة والقاعدة الثامنة عشرة لأجل أن نكمل مسائل اليوم نعيد الكلام عليها بإختصار وعليكم السلام وعليكم السلام",
+        "end_time": 65.146,
+        "formatted_timestamp": "0:31",
+        "highlighted_content": null,
+        "id": 25430857,
+        "start_time": 31.27,
+        "url": "https://faqieh.com/ar/media/348536?t=31.27"
+      },
+      {
+        "content": "فانه يقول رحمه الله اذا اجتمعت عبادتان من جنس ولم تكن احداهما قضاء ولا تبعا للاخرى في الوقت تداخلتا ثم تجزع نيه واحده ان سقطت الثانيه بها والا",
+        "end_time": 85.616,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 25430858,
+        "start_time": 65.862,
+        "url": "https://faqieh.com/ar/media/348536?t=65.862"
+      },
+      {
+        "content": "افلا وقلنا ان المعنى انها اذا اجتمعت عبادتان من جنس واحد في وقت واحد من جنس واحد في وقت واحد كصلاه وصلاه جنسهما صلاه وفي وقت واحد",
+        "end_time": 104.826,
+        "formatted_timestamp": "1:25",
+        "highlighted_content": null,
+        "id": 25430859,
+        "start_time": 85.616,
+        "url": "https://faqieh.com/ar/media/348536?t=85.616"
+      },
+      {
+        "content": "بشرط أن لا تكون إحداهما قضاء كظهر فائتة مع عصر حاضرة الجنس واحد والوقت واحد في وقت واحد لكن إحداهما قضاء فلا يتداخلان.",
+        "end_time": 125.754,
+        "formatted_timestamp": "1:44",
+        "highlighted_content": null,
+        "id": 25430860,
+        "start_time": 104.902,
+        "url": "https://faqieh.com/ar/media/348536?t=104.902"
+      },
+      {
+        "content": "وليست تبعا إحداهما تبعا للأخرى في نفس الوقت، مثالها كالجمع بين الظهر والشهر،",
+        "end_time": 139.962,
+        "formatted_timestamp": "2:06",
+        "highlighted_content": null,
+        "id": 25430861,
+        "start_time": 126.406,
+        "url": "https://faqieh.com/ar/media/348536?t=126.406"
+      },
+      {
+        "content": "والعصر جمع تقديم، إذا اجتمعتا في وقت واحد فلا يتداخلان لأنهما إحداهما تبع الأخرى في الوقت.",
+        "end_time": 154.33,
+        "formatted_timestamp": "2:20",
+        "highlighted_content": null,
+        "id": 25430862,
+        "start_time": 140.774,
+        "url": "https://faqieh.com/ar/media/348536?t=140.774"
+      },
+      {
+        "content": "وكذلك لو كانت تبعا لها في الحكم كالراتب مع الفريضة",
+        "end_time": 167.386,
+        "formatted_timestamp": "2:35",
+        "highlighted_content": null,
+        "id": 25430863,
+        "start_time": 155.078,
+        "url": "https://faqieh.com/ar/media/348536?t=155.078"
+      },
+      {
+        "content": "كسنة الفجر مع فريضة الفجر فإنها تابعة لها مرات ما قبلها فلا تجتمعان فإذا كانت فإذا اجتمعتا ولم تكن إحداهما قضاء ولا تابعا للأخرى",
+        "end_time": 188.496,
+        "formatted_timestamp": "2:48",
+        "highlighted_content": null,
+        "id": 25430864,
+        "start_time": 168.742,
+        "url": "https://faqieh.com/ar/media/348536?t=168.742"
+      },
+      {
+        "content": "فإنهما يتداخلان ومثلنا فيما مضى بايش؟ بتحيه المسجد وسنه الراتب او الفريضه فانهما من جنس واحد ويفعلان في وقت واحد مثلا لكنهما ليست احداهما قضاء عن الاخرى وليس",
+        "end_time": 211.44,
+        "formatted_timestamp": "3:08",
+        "highlighted_content": null,
+        "id": 25430865,
+        "start_time": 188.496,
+        "url": "https://faqieh.com/ar/media/348536?t=188.496"
+      },
+      {
+        "content": "إحداهما تابعا للأخرى فيصح فيتداخلان فيصلي ركعتين ينويهما تحية المسجد وسنة الراتبة مثلا أو سنة الضحى أو سنة الوضوء",
+        "end_time": 226.874,
+        "formatted_timestamp": "3:31",
+        "highlighted_content": null,
+        "id": 25430866,
+        "start_time": 211.44,
+        "url": "https://faqieh.com/ar/media/348536?t=211.44"
+      },
+      {
+        "content": "ثم المسألة الثانية قال: ثم تجزئ نية واحدة إن سقطت الثانية بها",
+        "end_time": 236.752,
+        "formatted_timestamp": "3:46",
+        "highlighted_content": null,
+        "id": 25430867,
+        "start_time": 226.982,
+        "url": "https://faqieh.com/ar/media/348536?t=226.982"
+      },
+      {
+        "content": "تجزئ نية واحدة إن سقطت الثانية يعني لا لا يلزم أن ينوي النيتين أن ينويها سنة المسجد والراتبة مثلا أو الفريضة أو كذا ما يحتاج",
+        "end_time": 256.416,
+        "formatted_timestamp": "3:56",
+        "highlighted_content": null,
+        "id": 25430868,
+        "start_time": 236.752,
+        "url": "https://faqieh.com/ar/media/348536?t=236.752"
+      },
+      {
+        "content": "إذا كانت مما تسقط إحداهما بالأخرى تكفي نية واحدة وإن كانت لا تسقط لا إن كانت لا تسقط إحداهما بالأخرى فلا لا تجزئ نية واحدة",
+        "end_time": 273.082,
+        "formatted_timestamp": "4:16",
+        "highlighted_content": null,
+        "id": 25430869,
+        "start_time": 256.416,
+        "url": "https://faqieh.com/ar/media/348536?t=256.416"
+      },
+      {
+        "content": "طيب، تقدم الكلام على هذا وذكرنا أمثلة مثل ايش؟ اي قصدك انها لا تكفي فيها نية واحدة اي كالغسل للجمعة لا يكفي لإسقاط غسل الجنابة",
+        "end_time": 303.386,
+        "formatted_timestamp": "4:35",
+        "highlighted_content": null,
+        "id": 25430870,
+        "start_time": 275.974,
+        "url": "https://faqieh.com/ar/media/348536?t=275.974"
+      },
+      {
+        "content": "وهو ذاكر إلا إذا كان ناسيا فلأنه طهارة فيقولون نجزي مع النسيان طيب ذكرنا مسائل ووقفنا عند يعني ذكرنا خمسة سور",
+        "end_time": 319.226,
+        "formatted_timestamp": "5:03",
+        "highlighted_content": null,
+        "id": 25430871,
+        "start_time": 303.686,
+        "url": "https://faqieh.com/ar/media/348536?t=303.686"
+      },
+      {
+        "content": "أو أمثلة، وقلنا إننا يعني إن شاء الله أن نذكر يعني صورا كثيرة مما ذكرها ابن رجب في الأصل أو ذكرها غيره ننقلها يعني لأن المقصود هو تفقه بهذه القاعدة",
+        "end_time": 340.538,
+        "formatted_timestamp": "5:20",
+        "highlighted_content": null,
+        "id": 25430872,
+        "start_time": 320.55,
+        "url": "https://faqieh.com/ar/media/348536?t=320.55"
+      },
+      {
+        "content": "وليس المقصود هو المرور على هذا الكتاب فقط لا هو ضبط القاعده والتفقه بها لان كثره الامثله ترسخ القاعده الفهم لها ويعطيك امكانيه لتخريج مسائل اخرى",
+        "end_time": 360.848,
+        "formatted_timestamp": "5:41",
+        "highlighted_content": null,
+        "id": 25430873,
+        "start_time": 341.03,
+        "url": "https://faqieh.com/ar/media/348536?t=341.03"
+      },
+      {
+        "content": "هل تدخل أم لا تدخل؟ إما أنك تستطيع أن تخرج عليها أو أنك تستطيع أن تبحثها تصبح عندك تجعل لك مجال أن هل داخلة أم لا فتراجعها على كلام العلماء.",
+        "end_time": 378.042,
+        "formatted_timestamp": "6:00",
+        "highlighted_content": null,
+        "id": 25430874,
+        "start_time": 360.848,
+        "url": "https://faqieh.com/ar/media/348536?t=360.848"
+      },
+      {
+        "content": "من المسائل التي تدخل في هذه القاعده مساله ذكرها بن رجب في الاصل قال لو نذر الصدقه بنصاب من المال وقت حلول الحول قال لله علي",
+        "end_time": 397.84,
+        "formatted_timestamp": "6:18",
+        "highlighted_content": null,
+        "id": 25430875,
+        "start_time": 378.086,
+        "url": "https://faqieh.com/ar/media/348536?t=378.086"
+      },
+      {
+        "content": "أن أتصدق بنصاب من المال بأربعين شاة مثلا هذا نصاب قال لله علي أن أتصدق بأربعين شاة ها إذا حال الحول",
+        "end_time": 417.05,
+        "formatted_timestamp": "6:37",
+        "highlighted_content": null,
+        "id": 25430876,
+        "start_time": 397.84,
+        "url": "https://faqieh.com/ar/media/348536?t=397.84"
+      },
+      {
+        "content": "إذا حال الحول هنا هذا المال لا زال لم يتصدق به فحال عليه الحول فصار وجبت فيه زكاة",
+        "end_time": 431.248,
+        "formatted_timestamp": "6:57",
+        "highlighted_content": null,
+        "id": 25430877,
+        "start_time": 417.318,
+        "url": "https://faqieh.com/ar/media/348536?t=417.318"
+      },
+      {
+        "content": "إذا حال عليه الحول وهو في ملكه وجبت فيه الزكاة وهو نذر أنه يتصدق فيه إذا حال عليه الحول فحاولن الحول عليه مع وجوب الزكاة اجتمع في وقت واحد",
+        "end_time": 448.73,
+        "formatted_timestamp": "7:11",
+        "highlighted_content": null,
+        "id": 25430878,
+        "start_time": 431.248,
+        "url": "https://faqieh.com/ar/media/348536?t=431.248"
+      },
+      {
+        "content": "وقوع النذر واستقرار الزكاة في ذمته في وقت واحد تأملت هذا الشيء يقول فهل تجب فيه الزكاة",
+        "end_time": 463.824,
+        "formatted_timestamp": "7:28",
+        "highlighted_content": null,
+        "id": 25430879,
+        "start_time": 448.774,
+        "url": "https://faqieh.com/ar/media/348536?t=448.774"
+      },
+      {
+        "content": "على وجهين في المذهب هل تجب فيه الزكاه؟ كيف تجب فيه الزكاه؟ تجب فيه الزكاه اذا قلنا هو في ملكه وجبت فيه الزكاه لان حال الحول لانه حال الحول وهو وهي في ملكه لكن لو تصدق بها قبل حوال",
+        "end_time": 483.44,
+        "formatted_timestamp": "7:43",
+        "highlighted_content": null,
+        "id": 25430880,
+        "start_time": 463.824,
+        "url": "https://faqieh.com/ar/media/348536?t=463.824"
+      },
+      {
+        "content": "الحول خرجت من ملكه أو باعها قبل حولان الحول خرجت من ملكه",
+        "end_time": 493.146,
+        "formatted_timestamp": "8:03",
+        "highlighted_content": null,
+        "id": 25430881,
+        "start_time": 483.44,
+        "url": "https://faqieh.com/ar/media/348536?t=483.44"
+      },
+      {
+        "content": "لكن لما حال الحول استقرت فيها الزكاة ففيها شان الأربعين فيها شان إحنا مثلنا بالأربعين كمثال يعني طيب هل تجب فيها الزكاة؟",
+        "end_time": 510.458,
+        "formatted_timestamp": "8:13",
+        "highlighted_content": null,
+        "id": 25430882,
+        "start_time": 493.158,
+        "url": "https://faqieh.com/ar/media/348536?t=493.158"
+      },
+      {
+        "content": "أم أنه هو أصلا كلها سيخرجها صدقة إذا قلنا تجب فيها الزكاة سيخرجها سيخرج الزكاة ويخرج النذر الزكاة كم يعني يخرج 41",
+        "end_time": 528.25,
+        "formatted_timestamp": "8:30",
+        "highlighted_content": null,
+        "id": 25430883,
+        "start_time": 510.47,
+        "url": "https://faqieh.com/ar/media/348536?t=510.47"
+      },
+      {
+        "content": "لأنها استقر بمثال آخر صورة أخرى نفس المثال لو فرض أن هذا الرجل حال عليه الحول وعنده 40 شاة قلنا وجبت عليك الزكاة ثم أنها تصدق بها كلها",
+        "end_time": 545.936,
+        "formatted_timestamp": "8:49",
+        "highlighted_content": null,
+        "id": 25430884,
+        "start_time": 529.446,
+        "url": "https://faqieh.com/ar/media/348536?t=529.446"
+      },
+      {
+        "content": "قلنا جزاك الله خير مأجور لكن عليك شاهد باقية في ذمتك",
+        "end_time": 552.506,
+        "formatted_timestamp": "9:05",
+        "highlighted_content": null,
+        "id": 25430885,
+        "start_time": 545.936,
+        "url": "https://faqieh.com/ar/media/348536?t=545.936"
+      },
+      {
+        "content": "تأملت هذا الشيء؟ نقول الشاه لماذا؟ لانها وجبت في ذمتك والاربعين انت اخرجتها صدقه. فهذه صدقه مقبوله ان شاء الله والزكاه تخرجها. تأملت هذا الشيء؟ الصوره التي ذكرها وذكروها غيري ذكرها في الانصاف",
+        "end_time": 573.072,
+        "formatted_timestamp": "9:13",
+        "highlighted_content": null,
+        "id": 25430886,
+        "start_time": 553.318,
+        "url": "https://faqieh.com/ar/media/348536?t=553.318"
+      },
+      {
+        "content": "وغيره وفي المغني هو الآن لما حال عليه الحول هل حال وهي ملك له؟",
+        "end_time": 585.658,
+        "formatted_timestamp": "9:33",
+        "highlighted_content": null,
+        "id": 25430887,
+        "start_time": 573.072,
+        "url": "https://faqieh.com/ar/media/348536?t=573.072"
+      },
+      {
+        "content": "أو حالة وهي قد خرجت صارت نصيبا للفقراء هذه هي السورة",
+        "end_time": 597.37,
+        "formatted_timestamp": "9:47",
+        "highlighted_content": null,
+        "id": 25430888,
+        "start_time": 587.206,
+        "url": "https://faqieh.com/ar/media/348536?t=587.206"
+      },
+      {
+        "content": "يقول على وجهين في المذهب قولان ثم قال وعلى القول بالوجوب على القول بالوجوب إذا قلنا أنه يجب عليه الزكاة",
+        "end_time": 609.626,
+        "formatted_timestamp": "9:58",
+        "highlighted_content": null,
+        "id": 25430889,
+        "start_time": 598.086,
+        "url": "https://faqieh.com/ar/media/348536?t=598.086"
+      },
+      {
+        "content": "فهل تجزيه الصدقة به عن النذر والزكاة إذا نواهما؟ هل تجزيه الصدقة به؟",
+        "end_time": 622.554,
+        "formatted_timestamp": "10:10",
+        "highlighted_content": null,
+        "id": 25430890,
+        "start_time": 610.566,
+        "url": "https://faqieh.com/ar/media/348536?t=610.566"
+      },
+      {
+        "content": "بهذا إذا قلنا وجبت عليه الزكاة إذا تصدق بهذا النصاب هل تجزي عن النذر الذي تصدق وعن الزكاة إذا نواهما شيئا واحدا؟",
+        "end_time": 639.642,
+        "formatted_timestamp": "10:22",
+        "highlighted_content": null,
+        "id": 25430891,
+        "start_time": 622.918,
+        "url": "https://faqieh.com/ar/media/348536?t=622.918"
+      },
+      {
+        "content": "هذه صوره المسجد قال ايضا على وجه اذا قلنا بالوجوب نقول استقر في ذمته زكاه",
+        "end_time": 651.802,
+        "formatted_timestamp": "10:40",
+        "highlighted_content": null,
+        "id": 25430892,
+        "start_time": 640.134,
+        "url": "https://faqieh.com/ar/media/348536?t=640.134"
+      },
+      {
+        "content": "يقول واختيار صاحب المغني الاجزاء انها تجب عليه ويجزيه ان يتصدق بهذا النصاب ويكون ايش؟ الزكاه بنيته ما دام نوى هي من هذا لانها وجبت فيه فتكون جزءا منه",
+        "end_time": 672.032,
+        "formatted_timestamp": "10:52",
+        "highlighted_content": null,
+        "id": 25430893,
+        "start_time": 652.134,
+        "url": "https://faqieh.com/ar/media/348536?t=652.134"
+      },
+      {
+        "content": "وخالفه صاحب شرح الهداية شرح الهداية لمن؟ ها؟ لا الهداية للخطابي الشرح لمن؟",
+        "end_time": 685.872,
+        "formatted_timestamp": "11:12",
+        "highlighted_content": null,
+        "id": 25430894,
+        "start_time": 672.032,
+        "url": "https://faqieh.com/ar/media/348536?t=672.032"
+      },
+      {
+        "content": "الخطابي هو تقول الخطابي تقصد ابو الخطاب تقصد ابو الخطاب الخطاب اي ابو الخطاب خذ ايه لأبي الخطاب هو الكلوذاني انت ايقظتنا بعد ما خطابي شافعي ما له علاقه بالمذهب لأبي الخطاب الكلوذاني لكن الشرح لمن؟",
+        "end_time": 705.68,
+        "formatted_timestamp": "11:25",
+        "highlighted_content": null,
+        "id": 25430895,
+        "start_time": 685.872,
+        "url": "https://faqieh.com/ar/media/348536?t=685.872"
+      },
+      {
+        "content": "الشرح لجد الشيخ صاحب المحرر جد شيخ الاسلام مجد الدين عبد السلام شرحها لكنه مات وهي لم تكتمل ولم تنقح لكن يستفيدون منها يعني تصويبات مذهبيه وغيرها",
+        "end_time": 724.432,
+        "formatted_timestamp": "11:45",
+        "highlighted_content": null,
+        "id": 25430896,
+        "start_time": 705.68,
+        "url": "https://faqieh.com/ar/media/348536?t=705.68"
+      },
+      {
+        "content": "لكن الاصح في المذهب انها تجب الزكاه لانها استقرت في ذمته وهو في ملكه قبل ان تجب فيه النذر وكذلك هي الصحيح الاجزاء في الاخراج تداخل",
+        "end_time": 744.144,
+        "formatted_timestamp": "12:04",
+        "highlighted_content": null,
+        "id": 25430897,
+        "start_time": 724.432,
+        "url": "https://faqieh.com/ar/media/348536?t=724.432"
+      },
+      {
+        "content": "قال صاحب الإنصاف: ولو قال علي لله أن أتصدق بهذا النصاب إذا حال الحول",
+        "end_time": 755.738,
+        "formatted_timestamp": "12:24",
+        "highlighted_content": null,
+        "id": 25430898,
+        "start_time": 744.144,
+        "url": "https://faqieh.com/ar/media/348536?t=744.144"
+      },
+      {
+        "content": "وجبت الزكاة على الصحيح من المذهب اختاره المجد في شرحه شرح الهداية وتجزئه الزكاة منه على أصح الوجه",
+        "end_time": 772.09,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 25430899,
+        "start_time": 756.454,
+        "url": "https://faqieh.com/ar/media/348536?t=756.454"
+      },
+      {
+        "content": "وَيَبْرَأُ بِقَدْرِهَا مِنَ الزَّكَاةِ وَالنَّذْرِ إِنَّ نَوَاهُمَا مَعًا ما العله؟ قال لكون الزكاه صدقه هو ما نذر ان يتصدق هو من جنس واحد رجعنا الى القاعده ما هي القاعده؟ اذا كان عبادتان اذا اجتمعت عبادتان من جنس واحد هنا صدقه وصدق الزكاه صدقه ما قال الله خذ",
+        "end_time": 798.816,
+        "formatted_timestamp": "12:52",
+        "highlighted_content": null,
+        "id": 25430900,
+        "start_time": 772.454,
+        "url": "https://faqieh.com/ar/media/348536?t=772.454"
+      },
+      {
+        "content": "خذ من أموالهم صدقة تطهرهم وتزكيهم بها هذه هي وقال إنما الصدقات للفقراء والمساكين الآية هي الزكاة إذا هي صدقة",
+        "end_time": 813.338,
+        "formatted_timestamp": "13:18",
+        "highlighted_content": null,
+        "id": 25430901,
+        "start_time": 798.816,
+        "url": "https://faqieh.com/ar/media/348536?t=798.816"
+      },
+      {
+        "content": "طيب هذا المسألة هذه وذكرها في الإنصاف أنها تجزئ لكن ما هو بشرط إذا نواهما... إذا نواهما",
+        "end_time": 828.538,
+        "formatted_timestamp": "13:35",
+        "highlighted_content": null,
+        "id": 25430902,
+        "start_time": 815.142,
+        "url": "https://faqieh.com/ar/media/348536?t=815.142"
+      },
+      {
+        "content": "والمسألة يعني بعدها ذكرنا السادسة من خمس سابقات وهذه السابعة يقول لو طاف عند خروجه من مكة طوافا واحدا ينوي به الزيارة والوداع",
+        "end_time": 848.442,
+        "formatted_timestamp": "13:50",
+        "highlighted_content": null,
+        "id": 25430903,
+        "start_time": 830.47,
+        "url": "https://faqieh.com/ar/media/348536?t=830.47"
+      },
+      {
+        "content": "زيارة وطواف الركن يسمى طواف الزيارة طواف الإفاضة اي هل يجزي بنية واحدة؟ هذه متكررة عند الناس يسألون عنها كثيرا إذا ودع يؤخر طواف الإفاضة إلى آخر الحج فيقول ايش؟ أنويهما طوافا واحدا",
+        "end_time": 873.754,
+        "formatted_timestamp": "14:08",
+        "highlighted_content": null,
+        "id": 25430904,
+        "start_time": 848.454,
+        "url": "https://faqieh.com/ar/media/348536?t=848.454"
+      },
+      {
+        "content": "هذه المسألة لأن جنس واحد في وقت واحد يفعلهما على القاعدة، طيب، يقول قال الخرقي في شرح المختصر:",
+        "end_time": 890.17,
+        "formatted_timestamp": "14:34",
+        "highlighted_content": null,
+        "id": 25430905,
+        "start_time": 874.534,
+        "url": "https://faqieh.com/ar/media/348536?t=874.534"
+      },
+      {
+        "content": "ما هو قال مو في المختصر في شرح المختصر وهذا كتاب لما اختصر لما الف كتابه المختصر شرحه لكن يقال انه فقد هو مفقود لكن متى فقد؟ هل هو فقد ولم يدركوه او ادركوا بعضه هو فقد لكن ادركه المتقدمون",
+        "end_time": 914.704,
+        "formatted_timestamp": "14:50",
+        "highlighted_content": null,
+        "id": 25430906,
+        "start_time": 890.534,
+        "url": "https://faqieh.com/ar/media/348536?t=890.534"
+      },
+      {
+        "content": "فنقلوا منه بعض المسائل من هذه المسائل يقول فقال الخرقي في شرح المختصر وصاحب المغني في كتاب الصلاة يجزئه عنهما يجزئه عنهما",
+        "end_time": 931.066,
+        "formatted_timestamp": "15:14",
+        "highlighted_content": null,
+        "id": 25430907,
+        "start_time": 914.704,
+        "url": "https://faqieh.com/ar/media/348536?t=914.704"
+      },
+      {
+        "content": "الذي في المغني في الحج يقول: لو طاف الحاج طواف الزيارة عند خروجه من مكة أجزأه عن طواف الوداع.",
+        "end_time": 944.666,
+        "formatted_timestamp": "15:31",
+        "highlighted_content": null,
+        "id": 25430908,
+        "start_time": 931.622,
+        "url": "https://faqieh.com/ar/media/348536?t=931.622"
+      },
+      {
+        "content": "ذكر عفوا في كتاب الصلاة لأن المسألة ذكرها المغني في موضعين ذكرها صاحب المغني ابن قدامة في موضعين في الصلاة كقياس على مسألة وفي الحج نص",
+        "end_time": 964.954,
+        "formatted_timestamp": "15:46",
+        "highlighted_content": null,
+        "id": 25430909,
+        "start_time": 946.47,
+        "url": "https://faqieh.com/ar/media/348536?t=946.47"
+      },
+      {
+        "content": "قال في في الصلاة هذه اللي ذكرناها لكم لو طاف الحاج طواف الزيارة عند خروجه من مكة أجزأه عن طواف الوداع فجعله مجزيا وقال في كتاب الحج المجلد الخامس",
+        "end_time": 981.152,
+        "formatted_timestamp": "16:05",
+        "highlighted_content": null,
+        "id": 25430910,
+        "start_time": 965.222,
+        "url": "https://faqieh.com/ar/media/348536?t=965.222"
+      },
+      {
+        "content": "طبعة التركي يقول طواف الزياره في حق المتمتع كهو في حق القارن والمفرد في انه ركن الحج لا يتم الا به ولا بد من تعيينه بالنيه فلو نوى به طواف الوداع",
+        "end_time": 1000.784,
+        "formatted_timestamp": "16:21",
+        "highlighted_content": null,
+        "id": 25430911,
+        "start_time": 981.152,
+        "url": "https://faqieh.com/ar/media/348536?t=981.152"
+      },
+      {
+        "content": "أو غيره لم يجزه لو نبى به طواف الوداع أو غيره لم يجزه إذن لا بد أن يعينه بالنية فهنا القول الذي فيه",
+        "end_time": 1018.864,
+        "formatted_timestamp": "16:40",
+        "highlighted_content": null,
+        "id": 25430912,
+        "start_time": 1000.784,
+        "url": "https://faqieh.com/ar/media/348536?t=1000.784"
+      },
+      {
+        "content": "في كتاب الزكاه انه يجزي قال لو طواف طواف الزياره عند خروجه من مكه اجزاءه عن طواف الوداع وهذا هو الصحيح لماذا لان طواف الوداع المقصود منه كالمقصود من تحيه المسجد",
+        "end_time": 1037.85,
+        "formatted_timestamp": "16:58",
+        "highlighted_content": null,
+        "id": 25430913,
+        "start_time": 1018.864,
+        "url": "https://faqieh.com/ar/media/348536?t=1018.864"
+      },
+      {
+        "content": "تحية المسجد أو كالمقصود منه منه في طواف القدوم لان المقصود من طواف الوداع هو ان يكون اخر عهد ان اخر ان اخر ان يكون اخر عهدهم بالبيت كما قال النبي صلى الله عليه وسلم في حديث ابن عباس امر الناس ان يكون اخر عهدهم بالبيت كانوا يفيضون",
+        "end_time": 1063.866,
+        "formatted_timestamp": "17:18",
+        "highlighted_content": null,
+        "id": 25430914,
+        "start_time": 1038.022,
+        "url": "https://faqieh.com/ar/media/348536?t=1038.022"
+      },
+      {
+        "content": "من منى لانه اخر ايامهم في منى يرمون الجمره ثم ينفرون على وجوههم اهل نجد الى جهه نهج واهل اليمن جهه يمن واهل الشمال مدينه وكذا يتوجهون لا يدخلون مكه فامروا ان يودعوها بالطواف",
+        "end_time": 1083.93,
+        "formatted_timestamp": "17:43",
+        "highlighted_content": null,
+        "id": 25430915,
+        "start_time": 1063.942,
+        "url": "https://faqieh.com/ar/media/348536?t=1063.942"
+      },
+      {
+        "content": "مثل مثل القدوم، القدوم إذا جاء المتمتع أو المعتمر ماذا يصنع المعتمر إذا دخل مكة يطوف طواف العمرة فقط هل يطوف طوافين طواف للقدوم وطواف العمرة لا طواف واحد",
+        "end_time": 1113.242,
+        "formatted_timestamp": "18:04",
+        "highlighted_content": null,
+        "id": 25430916,
+        "start_time": 1084.742,
+        "url": "https://faqieh.com/ar/media/348536?t=1084.742"
+      },
+      {
+        "content": "تأملت هذا؟ أي أما لو جاء بغير عمرة فيحتاج إلى طواف قدوم استحباب مثل تحية المسجد",
+        "end_time": 1124.384,
+        "formatted_timestamp": "18:34",
+        "highlighted_content": null,
+        "id": 25430917,
+        "start_time": 1114.63,
+        "url": "https://faqieh.com/ar/media/348536?t=1114.63"
+      },
+      {
+        "content": "إذا دخل للفريضة تكفي عن تحية المسجد دخل وأدى سنة الراتبة تكفي عن تحية المسجد فهذا هو الصحيح",
+        "end_time": 1137.264,
+        "formatted_timestamp": "18:44",
+        "highlighted_content": null,
+        "id": 25430918,
+        "start_time": 1124.384,
+        "url": "https://faqieh.com/ar/media/348536?t=1124.384"
+      },
+      {
+        "content": "لأن المقصود بطواف الوداع مثل المقصود بطواف القدوم تلك تحية قدوم وتلك تحية وداع فإذا فعل فرض الركن الحج",
+        "end_time": 1152.698,
+        "formatted_timestamp": "18:57",
+        "highlighted_content": null,
+        "id": 25430919,
+        "start_time": 1137.264,
+        "url": "https://faqieh.com/ar/media/348536?t=1137.264"
+      },
+      {
+        "content": "ودفع منطلق أجزاء بدليل ان عائشه ايضا لما طافت عمرتها عمله لما قالت يرجع الناس بحج وعمره وارجع بحج بلا عمره قال طوافك بالبيت وبين الصفا والمروه اجزاك عن حجك وعمرتك يعني طواف القار لانها قارنه فابت",
+        "end_time": 1177.37,
+        "formatted_timestamp": "19:13",
+        "highlighted_content": null,
+        "id": 25430920,
+        "start_time": 1153.83,
+        "url": "https://faqieh.com/ar/media/348536?t=1153.83"
+      },
+      {
+        "content": "فقال لاخيها عبد الرحمن اذهب باختك الى التنعيم واعمرها اعمرها فجاءت بعمره فلما فرغت من العمره بطواف وسعد خرجت ما جاء عنها انها كانت تطوف للوداع بعد انتهاء العمر لان العمره الان نسك حصل عند الكعبه",
+        "end_time": 1197.69,
+        "formatted_timestamp": "19:37",
+        "highlighted_content": null,
+        "id": 25430921,
+        "start_time": 1177.702,
+        "url": "https://faqieh.com/ar/media/348536?t=1177.702"
+      },
+      {
+        "content": "فهو طواف عمرة مع سعيها وخروج هذا هو المقصود",
+        "end_time": 1206.704,
+        "formatted_timestamp": "19:57",
+        "highlighted_content": null,
+        "id": 25430922,
+        "start_time": 1197.99,
+        "url": "https://faqieh.com/ar/media/348536?t=1197.99"
+      },
+      {
+        "content": "هذا هو الراجح طيب ما الفرق بين بين الصورتين الفرق ان طواف الزياره ركن مقصود يعني لو عكسنا الصوره لو اراد ان يودع ونواه طواف الوداع ولم ينوه طواف الزياره",
+        "end_time": 1226.384,
+        "formatted_timestamp": "20:06",
+        "highlighted_content": null,
+        "id": 25430923,
+        "start_time": 1206.704,
+        "url": "https://faqieh.com/ar/media/348536?t=1206.704"
+      },
+      {
+        "content": "إشارة طواف الزياره ركن لابد ان يؤدي طواف الافاضه فلما جاء وقت الوداع هو اخره ما فعل فدخل ونوى انه يودع وغفل عن طواف ال طواف الزياره ثم لما طاف طواف الوداع وانطلق قال يا جماعه انا نسيت طواف الافاضه",
+        "end_time": 1247.856,
+        "formatted_timestamp": "20:26",
+        "highlighted_content": null,
+        "id": 25430924,
+        "start_time": 1226.384,
+        "url": "https://faqieh.com/ar/media/348536?t=1226.384"
+      },
+      {
+        "content": "نقول ارجع لأنك لن تؤدي الفرض مثل ايش؟ مثل الذي دخل المسجد يريد أن يصلي الفرض",
+        "end_time": 1261.53,
+        "formatted_timestamp": "20:47",
+        "highlighted_content": null,
+        "id": 25430925,
+        "start_time": 1247.856,
+        "url": "https://faqieh.com/ar/media/348536?t=1247.856"
+      },
+      {
+        "content": "فقال فنوى تحية المسجد وغفل عن الفرض لما دخل نسي الفرض ونوى تحية المسجد",
+        "end_time": 1273.952,
+        "formatted_timestamp": "21:02",
+        "highlighted_content": null,
+        "id": 25430926,
+        "start_time": 1262.95,
+        "url": "https://faqieh.com/ar/media/348536?t=1262.95"
+      },
+      {
+        "content": "ثم لما خرج قال يا جماعه انا صليت تحيه المسجد ونسيت الصبح ما نويتها صلاه الفرض اقول له لن تؤديها ما تكفيك ما تكفيك لكن لو العكس",
+        "end_time": 1293.552,
+        "formatted_timestamp": "21:13",
+        "highlighted_content": null,
+        "id": 25430927,
+        "start_time": 1273.952,
+        "url": "https://faqieh.com/ar/media/348536?t=1273.952"
+      },
+      {
+        "content": "يكفي. ما الفرق بينهم؟ الفرق ان الفرض مقصود لذاته. طواف الافاضه عفوا طواف الزياره مقصود لذاته لابد ان يفعل لان الله قال: وليطوفوا بالبيت العتيق. وطواف الوداع مقصود لغيره.",
+        "end_time": 1313.152,
+        "formatted_timestamp": "21:33",
+        "highlighted_content": null,
+        "id": 25430928,
+        "start_time": 1293.552,
+        "url": "https://faqieh.com/ar/media/348536?t=1293.552"
+      },
+      {
+        "content": "وهو توديع البيت فإذا حصل توديع البيت بطواف الزيارة آخر عهدهم بالبيت الطواف حصل المقصود هذا هو الفرق بينهما مثل تحية المسجد مثل ما ذكرنا في تحية المسجد",
+        "end_time": 1330.192,
+        "formatted_timestamp": "21:53",
+        "highlighted_content": null,
+        "id": 25430929,
+        "start_time": 1313.152,
+        "url": "https://faqieh.com/ar/media/348536?t=1313.152"
+      },
+      {
+        "content": "وهذا المثال ذكره ابن قدامه في كتاب الصلاه لقياس تكبيره الاحرام والركوع لمن ادرك الامام في الركوع فكبر تكبيره واحده بقصد الاحرام فانها تجزئ عن تكبيره الركوع كما ستذكر المساله فقال ايش؟",
+        "end_time": 1349.968,
+        "formatted_timestamp": "22:10",
+        "highlighted_content": null,
+        "id": 25430930,
+        "start_time": 1330.192,
+        "url": "https://faqieh.com/ar/media/348536?t=1330.192"
+      },
+      {
+        "content": "تكبيره واحده تكفي هو الان يدرك الايمان سنذكرها ما يحتاج يعني ما يحتاج ان نمثل بها الان لكن المقصود ان ابن قيامه ابن قدامه ذكرها سوره الحج في باب الصلاه من باب يفرع عليها تكبيره الاحرام فجعلها اصلا",
+        "end_time": 1369.648,
+        "formatted_timestamp": "22:29",
+        "highlighted_content": null,
+        "id": 25430931,
+        "start_time": 1349.968,
+        "url": "https://faqieh.com/ar/media/348536?t=1349.968"
+      },
+      {
+        "content": "نظر عليها طيب لفظ الذي في كتاب الحج مع ان المساله قاعده ذكرناها احيانا ان القاعده ان المساله اذا ذكرها مصنف واحد في كتاب واحد في موضع يخالف الموضع الثاني",
+        "end_time": 1388.224,
+        "formatted_timestamp": "22:49",
+        "highlighted_content": null,
+        "id": 25430932,
+        "start_time": 1369.648,
+        "url": "https://faqieh.com/ar/media/348536?t=1369.648"
+      },
+      {
+        "content": "ايهما ناخذ؟ ما كان في بابه التي ذكرها في بابها هي التي لانه لما ذكرها في بابها مستحضر لها ومحرر لها وتلك ذكرها عرضا لانه قد يكون ذكرها من باب التقعيد والقياس لكن لما",
+        "end_time": 1407.824,
+        "formatted_timestamp": "23:08",
+        "highlighted_content": null,
+        "id": 25430933,
+        "start_time": 1388.224,
+        "url": "https://faqieh.com/ar/media/348536?t=1388.224"
+      },
+      {
+        "content": "جاء هنا ذكرها من باب المذهب ذكر المذهب لكن لو تاملنا في كلامه في باب الحج قال طواف الزياره في حق المتمتع كهو في حق القارئ والمفرد يعني ركن قال ان في انه ركن الحج لا يتم الا به",
+        "end_time": 1427.578,
+        "formatted_timestamp": "23:27",
+        "highlighted_content": null,
+        "id": 25430934,
+        "start_time": 1407.824,
+        "url": "https://faqieh.com/ar/media/348536?t=1407.824"
+      },
+      {
+        "content": "هذا ركن ولا بد من تعيينه بالنية فلو نوى به طواف الوداع أو غيره لم يجزي لو نوى به طواف الوداع أو غيره لم يجزي",
+        "end_time": 1444.832,
+        "formatted_timestamp": "23:47",
+        "highlighted_content": null,
+        "id": 25430935,
+        "start_time": 1427.974,
+        "url": "https://faqieh.com/ar/media/348536?t=1427.974"
+      },
+      {
+        "content": "لو نوى به أي بذلك الطواف طواف الوداع لم يجزي كلامه صحيح",
+        "end_time": 1452.122,
+        "formatted_timestamp": "24:04",
+        "highlighted_content": null,
+        "id": 25430936,
+        "start_time": 1444.832,
+        "url": "https://faqieh.com/ar/media/348536?t=1444.832"
+      },
+      {
+        "content": "مثل ما قلنا لكم في تحيه المسجد لو نوى بتحيه المسجد الركعتين نوى دخل ويريد الصلاه ثم غفل عن الفرض ونوى تحيه المسجد فلما انتهى من الركعتين قال خلاص انا اديت ركعتين تجزيني عن الفرض نقول لا ما نويتها",
+        "end_time": 1472.304,
+        "formatted_timestamp": "24:12",
+        "highlighted_content": null,
+        "id": 25430937,
+        "start_time": 1452.55,
+        "url": "https://faqieh.com/ar/media/348536?t=1452.55"
+      },
+      {
+        "content": "لكن لو العكس يجزي المصنف تأملت ذكر في باب الصلاه اقصد المغني ذكر في باب الصلاه قال لو طاف طواف الزياره اجزاه عن طواف الوداع لان الاكبر يدخل فيه الاصغر في باب الحج",
+        "end_time": 1491.824,
+        "formatted_timestamp": "24:32",
+        "highlighted_content": null,
+        "id": 25430938,
+        "start_time": 1472.304,
+        "url": "https://faqieh.com/ar/media/348536?t=1472.304"
+      },
+      {
+        "content": "ذكر العكس لو طاف طواف ونوى به الوداع لا يجزي عن الأكبر لأن ذاك مقصود",
+        "end_time": 1502.96,
+        "formatted_timestamp": "24:51",
+        "highlighted_content": null,
+        "id": 25430939,
+        "start_time": 1491.824,
+        "url": "https://faqieh.com/ar/media/348536?t=1491.824"
+      },
+      {
+        "content": "فيكون كالذي نوى سنة ثم يريد أن تجزيه عن فرض ما يكفي هذا هو المقصود فإذا في النهاية كلامه في الحج لا يناقض كلامه في الصلاة",
+        "end_time": 1521.434,
+        "formatted_timestamp": "25:02",
+        "highlighted_content": null,
+        "id": 25430940,
+        "start_time": 1502.96,
+        "url": "https://faqieh.com/ar/media/348536?t=1502.96"
+      },
+      {
+        "content": "لا يناقض ولكن ابن رجب لما ذكر كلامه الذي في الصلاة لأنه صريح صريح في التداخل صريح في التداخل",
+        "end_time": 1534.778,
+        "formatted_timestamp": "25:21",
+        "highlighted_content": null,
+        "id": 25430941,
+        "start_time": 1521.734,
+        "url": "https://faqieh.com/ar/media/348536?t=1521.734"
+      },
+      {
+        "content": "يقول الشيخ الماتن الشيخ بن عثيمين في شرحه على الاصل يقول هذه المساله لها ثلاث صور مساله الطواف الصوره الاولى ان ينوي بالطواف طواف الزياره والوداع",
+        "end_time": 1555.216,
+        "formatted_timestamp": "25:35",
+        "highlighted_content": null,
+        "id": 25430942,
+        "start_time": 1535.462,
+        "url": "https://faqieh.com/ar/media/348536?t=1535.462"
+      },
+      {
+        "content": "ينوي به طواف الأصل فرض وطواف الركن وطواف الواجب الصورة الثانية أن ينوي به طواف الزيارة فقط",
+        "end_time": 1566.714,
+        "formatted_timestamp": "25:55",
+        "highlighted_content": null,
+        "id": 25430943,
+        "start_time": 1555.216,
+        "url": "https://faqieh.com/ar/media/348536?t=1555.216"
+      },
+      {
+        "content": "والثالثه ان ينوي طواف الوداع فقط واضح الصورتين الصور الثلاثه هذه ها؟ اي فاذا نواهما حصلا الصوره الاولى ان ينوي بنيه طواف افاضه او طواف وداع حصلا حصلا",
+        "end_time": 1586.298,
+        "formatted_timestamp": "26:07",
+        "highlighted_content": null,
+        "id": 25430944,
+        "start_time": 1567.014,
+        "url": "https://faqieh.com/ar/media/348536?t=1567.014"
+      },
+      {
+        "content": "لماذا؟ قال لقول النبي صلى الله عليه وسلم انما الاعمال بالنيات وانما لكل امرئ ما نوى مثل الذي يدخل المسجد وينوي بركعتيه الفريضه وتحيه المسجد يكفي لان نيه الفريضه موجوده",
+        "end_time": 1605.114,
+        "formatted_timestamp": "26:26",
+        "highlighted_content": null,
+        "id": 25430945,
+        "start_time": 1586.598,
+        "url": "https://faqieh.com/ar/media/348536?t=1586.598"
+      },
+      {
+        "content": "قال وإذا نوى طواف الزيارة وهو الإفاضة أجزأه عن الوداع. الصورة الثانية أن ينوي طواف الزيارة فقط. يقول أجزأه عن الوداع لقول النبي صلى الله عليه وسلم لا ينصرف أحد حتى يكون آخر عهده بالبيت.",
+        "end_time": 1625.882,
+        "formatted_timestamp": "26:46",
+        "highlighted_content": null,
+        "id": 25430946,
+        "start_time": 1606.406,
+        "url": "https://faqieh.com/ar/media/348536?t=1606.406"
+      },
+      {
+        "content": "وهذا الرجل كان آخر عهده بالبيت واضحة هذه الثالثة قال وإذا نوى الوداع فقط",
+        "end_time": 1636.954,
+        "formatted_timestamp": "27:06",
+        "highlighted_content": null,
+        "id": 25430947,
+        "start_time": 1626.694,
+        "url": "https://faqieh.com/ar/media/348536?t=1626.694"
+      },
+      {
+        "content": "لم يجزئه عن طواف الإفاضة لقول النبي صلى الله عليه وسلم إنما الأعمال بالنيات وهذا لم ينوي إلا طواف الوداع فلا يجزئه لأنه لم ينوي الركن",
+        "end_time": 1651.68,
+        "formatted_timestamp": "27:17",
+        "highlighted_content": null,
+        "id": 25430948,
+        "start_time": 1637.254,
+        "url": "https://faqieh.com/ar/media/348536?t=1637.254"
+      },
+      {
+        "content": "يقول وقال بعض اهل العلم انه يجزئه عن طواف الافاضه هذا قول انه يجزئه عن طواف الافاضه ووجه ذلك ان طواف الافاضه ركن واذا فعل الانسان شيئا من المناسك وعليه ركن انقلب الى ذلك الركن",
+        "end_time": 1671.578,
+        "formatted_timestamp": "27:31",
+        "highlighted_content": null,
+        "id": 25430949,
+        "start_time": 1651.68,
+        "url": "https://faqieh.com/ar/media/348536?t=1651.68"
+      },
+      {
+        "content": "قالوا مثال ذلك لو أن رجلاً حج تطوعاً وعليه فريضة ينقلب إلى الفريضة وإن لم ينويها ولو أن رجلاً حج لآخر وهو عليه الفريضة انقلبت الحجة إلى فريضته",
+        "end_time": 1693.146,
+        "formatted_timestamp": "27:53",
+        "highlighted_content": null,
+        "id": 25430950,
+        "start_time": 1673.158,
+        "url": "https://faqieh.com/ar/media/348536?t=1673.158"
+      },
+      {
+        "content": "مع انه وان لم ينو مع انه قد نوى غيرها قالوا هذا ايضا مع انه نوى طواف الوداع وعليه طواف الافاضه ينقلب الى طواف الافاضه",
+        "end_time": 1708.506,
+        "formatted_timestamp": "28:14",
+        "highlighted_content": null,
+        "id": 25430951,
+        "start_time": 1694.31,
+        "url": "https://faqieh.com/ar/media/348536?t=1694.31"
+      },
+      {
+        "content": "قال الشيخ: هذا القول قد يكون متعذرا إذا لم يجد الإنسان الوقت لطواف الإفاضة.",
+        "end_time": 1718.906,
+        "formatted_timestamp": "28:29",
+        "highlighted_content": null,
+        "id": 25430952,
+        "start_time": 1709.542,
+        "url": "https://faqieh.com/ar/media/348536?t=1709.542"
+      },
+      {
+        "content": "اما اذا كان ممكن النسخه اللي معك هذه الاول شوف اخاف ان موجود الشيخ ينقل عندي في خطا ها موجود موجود الكلام ايش خلاص موجود عندي المثل من اوله يا شيخ يقول ايش المثل من اوله لا لا",
+        "end_time": 1741.104,
+        "formatted_timestamp": "28:41",
+        "highlighted_content": null,
+        "id": 25430953,
+        "start_time": 1721.35,
+        "url": "https://faqieh.com/ar/media/348536?t=1721.35"
+      },
+      {
+        "content": "كلها في النقطة هذه. قال بعض اهل، قال بعض اهل العلم. وقال بعض اهل العلم انه يجزئه اذا نوى طواف الوداع فقط ولم ينو طواف الافاضة. وقال بعض اهل العلم يجزئه اذا طواف. انه يجزئه اذا نوى طواف الوداع فقط ولم ينو طواف الافاضة. قال لأن طواف الافاضة ركن",
+        "end_time": 1760.624,
+        "formatted_timestamp": "29:01",
+        "highlighted_content": null,
+        "id": 25430954,
+        "start_time": 1741.104,
+        "url": "https://faqieh.com/ar/media/348536?t=1741.104"
+      },
+      {
+        "content": "وإذا فعل الإنسان شيئا من المناسك وعليه ركن انقلب إلى ذلك الركن لحظة لحظة الكلام عندي ما هو؟ يعني أنا أنقل من الحاشية التي على شرح التي حققها مشهورا تقرأ من الطبعة الجديدة هذه نعم يا شيخ اي جميل هذه الطبعة ايش يقول؟ قال أنا عندي قال",
+        "end_time": 1780.144,
+        "formatted_timestamp": "29:20",
+        "highlighted_content": null,
+        "id": 25430955,
+        "start_time": 1760.624,
+        "url": "https://faqieh.com/ar/media/348536?t=1760.624"
+      },
+      {
+        "content": "بعض أهل العلم إنه يجزيء عن طواف الإفاضة. ها؟ إنه يجزيء إذا نوى طواف الوداع فقط.",
+        "end_time": 1786.848,
+        "formatted_timestamp": "29:40",
+        "highlighted_content": null,
+        "id": 25430956,
+        "start_time": 1780.144,
+        "url": "https://faqieh.com/ar/media/348536?t=1780.144"
+      },
+      {
+        "content": "ولم ينوي طواف الافاضه قال لان طواف الافاضه ركن اي نعم واذا فعل الانسان شيئا من المناسك ايوه وعليه ركب انقلب الى ذلك الركن جميل نعم قال مثال ذلك لو ان احدا حج تطوعا وعليه فريضه ينقلب الى فريضه ولو ما نوى",
+        "end_time": 1806.544,
+        "formatted_timestamp": "29:46",
+        "highlighted_content": null,
+        "id": 25430957,
+        "start_time": 1786.848,
+        "url": "https://faqieh.com/ar/media/348536?t=1786.848"
+      },
+      {
+        "content": "ولو ان احدا حج لاخر وهو عليه فريضه انقلبت انقلبت الحجه الى فريضته مع مع انه قد نوي غيره قال هذا ايضا لما نوي طواف الوداع وعلي ايش ايش قال قالوا هذا قال هذا ايضا لما نوي طواف الوداع وعلي",
+        "end_time": 1826.064,
+        "formatted_timestamp": "30:06",
+        "highlighted_content": null,
+        "id": 25430958,
+        "start_time": 1806.544,
+        "url": "https://faqieh.com/ar/media/348536?t=1806.544"
+      },
+      {
+        "content": "لديه طواف الافاضه لما نوي ولا مع انه لما نوي شيخنا اه احيانا نقول في اشكال جميل نعم",
+        "end_time": 1834.874,
+        "formatted_timestamp": "30:26",
+        "highlighted_content": null,
+        "id": 25430959,
+        "start_time": 1826.064,
+        "url": "https://faqieh.com/ar/media/348536?t=1826.064"
+      },
+      {
+        "content": "أما أنه نوى طواف الوداع وعليه طواف الإفاضة وهو ركن ينقلب إلى طواف الإفاضة وهذا القول قد يكون متوجها فيما متوجها",
+        "end_time": 1850.192,
+        "formatted_timestamp": "30:34",
+        "highlighted_content": null,
+        "id": 25430960,
+        "start_time": 1834.982,
+        "url": "https://faqieh.com/ar/media/348536?t=1834.982"
+      },
+      {
+        "content": "فيما لو تعذر اي بس يعني عندك اشكال هنا عندي متعذرا لا مستطيع متوجها ها متوجها فيما لو تعذر اي فيما لو تعذر ان يرجع الانسان ليطوف طواف الافاضه لحظة لحظة تعذر",
+        "end_time": 1870.138,
+        "formatted_timestamp": "30:50",
+        "highlighted_content": null,
+        "id": 25430961,
+        "start_time": 1850.192,
+        "url": "https://faqieh.com/ar/media/348536?t=1850.192"
+      },
+      {
+        "content": "فيما لو تعذر أن يرجع الإنسان ليطوف طواف الإفاضة فيما إذاك",
+        "end_time": 1881.488,
+        "formatted_timestamp": "31:11",
+        "highlighted_content": null,
+        "id": 25430962,
+        "start_time": 1871.814,
+        "url": "https://faqieh.com/ar/media/348536?t=1871.814"
+      },
+      {
+        "content": "متوجها فيما لو تعذر ان يرجع الانسان ليطوف طواف الافاضه اما اذا كان غير متعذر ايوه فان الاولى ان نقول انه لا يجزئه لحديث انما الاعمال بالنيات جميل",
+        "end_time": 1899.642,
+        "formatted_timestamp": "31:21",
+        "highlighted_content": null,
+        "id": 25430963,
+        "start_time": 1881.488,
+        "url": "https://faqieh.com/ar/media/348536?t=1881.488"
+      },
+      {
+        "content": "ضروري هذه النسخه تكون معك. إن شاء الله. اي لأن هنا الكلام فيه خلل واضح. يقول وهذا هذا القول قد يكون النسخه اللي معي متعذرا وهو الصواب أن يكون متوجها فيما لو تعذر ولم يستطع يكون لم يجد وقتا ها؟",
+        "end_time": 1921.882,
+        "formatted_timestamp": "31:41",
+        "highlighted_content": null,
+        "id": 25430964,
+        "start_time": 1901.894,
+        "url": "https://faqieh.com/ar/media/348536?t=1901.894"
+      },
+      {
+        "content": "يعني بمعنى أنه طاف طواف الوداع ونسي طواف الإفاضة ثم ضاق به الوقت تذكر وهو في الطياره والطياره متوجهه الى بلاد بعيده ولا يمكن يرجع الان يقول ممكن يقال به لانها حقيقه المناسك فيها كثير مما اختلفت فيه عن العبادات وراجعوا كلام الشيخ السعدي في الارشاد",
+        "end_time": 1950.906,
+        "formatted_timestamp": "32:03",
+        "highlighted_content": null,
+        "id": 25430965,
+        "start_time": 1923.43,
+        "url": "https://faqieh.com/ar/media/348536?t=1923.43"
+      },
+      {
+        "content": "كتاب الارشاد لما جاء جعل سؤالا فيما يختلف تخالفت فيه المناسك غيرها من العبادات فذكر صورا كثيره مما ذكر ممن اشار الشيخ هذا وهذا ليس ببعيد ليس ببعيد ان يجزئ لكن هذا الكلام الذي ذكره الشيخ خارج",
+        "end_time": 1970.768,
+        "formatted_timestamp": "32:31",
+        "highlighted_content": null,
+        "id": 25430966,
+        "start_time": 1951.014,
+        "url": "https://faqieh.com/ar/media/348536?t=1951.014"
+      },
+      {
+        "content": "المذهب المذهب لا بد ان ينوي عين عين الطواف لكن من جهه الترجيح والفتوي ما هو بعيد القول الثاني",
+        "end_time": 1980.512,
+        "formatted_timestamp": "32:50",
+        "highlighted_content": null,
+        "id": 25430967,
+        "start_time": 1970.768,
+        "url": "https://faqieh.com/ar/media/348536?t=1970.768"
+      },
+      {
+        "content": "ما هو ببعيد لماذا؟ لان العبد عمل عباده من منسكا من المناسك له وبنيته له عباده لله الا انه غفل عن تحديدها فتجزي مثل ايش؟",
+        "end_time": 2000.224,
+        "formatted_timestamp": "33:00",
+        "highlighted_content": null,
+        "id": 25430968,
+        "start_time": 1980.512,
+        "url": "https://faqieh.com/ar/media/348536?t=1980.512"
+      },
+      {
+        "content": "الذين جاؤوا من الصحابة وهم مفردون وقارنون ولم يسوقوا الهدي",
+        "end_time": 2010.01,
+        "formatted_timestamp": "33:20",
+        "highlighted_content": null,
+        "id": 25430969,
+        "start_time": 2000.224,
+        "url": "https://faqieh.com/ar/media/348536?t=2000.224"
+      },
+      {
+        "content": "لعل الشيخ ما ذكرها في الشيء عندك، ما هو ما هو مذكور، من لم يسوق الهدى، وطافوا طواف القدوم.",
+        "end_time": 2020.896,
+        "formatted_timestamp": "33:30",
+        "highlighted_content": null,
+        "id": 25430970,
+        "start_time": 2010.182,
+        "url": "https://faqieh.com/ar/media/348536?t=2010.182"
+      },
+      {
+        "content": "طافوا طواف القدوم ولا ما انتم متصورين الصوره الناس لما جاؤوا في زمن مسلسل كما ذكرت عائشه منهم من احرم بالحج مفردا ومنهم من احرم قالت في الحج وحده ومنهم من احرم بالحج والعمره قارن ومنهم من حج بالعمره احرم بالعمره يعني متمتع",
+        "end_time": 2040.528,
+        "formatted_timestamp": "33:40",
+        "highlighted_content": null,
+        "id": 25430971,
+        "start_time": 2020.896,
+        "url": "https://faqieh.com/ar/media/348536?t=2020.896"
+      },
+      {
+        "content": "ومنهم عائشه لكن الذين احرموا بالحج والعمره قرانا او احرموا بالحج فقط ما الذي يطالبون فيه اذا قدموا مكه طواف القدوم وهو سنه ويجوز ان يقدموا سعي الحج وهو ركن الحج وهذا",
+        "end_time": 2060.048,
+        "formatted_timestamp": "34:00",
+        "highlighted_content": null,
+        "id": 25430972,
+        "start_time": 2040.528,
+        "url": "https://faqieh.com/ar/media/348536?t=2040.528"
+      },
+      {
+        "content": "هذا الذي فعلوه وهذا الذي فعله النبي صلى الله عليه وسلم ثم أمرهم النبي عليه الصلاة والسلام لما انتهوا الذين لم يسوقوا الهدي أن يجعلوها عمرة ويحلوا",
+        "end_time": 2073.008,
+        "formatted_timestamp": "34:20",
+        "highlighted_content": null,
+        "id": 25430973,
+        "start_time": 2060.048,
+        "url": "https://faqieh.com/ar/media/348536?t=2060.048"
+      },
+      {
+        "content": "قالوا اي الحل؟ قال الحل كله كله طيب الان فحلوا قالوا وانت يا رسول الله؟ قال اني سقت الهدي واني لو لم اسق الهدي لحللت معكم الان لما طافوا طواف القدوم ما نيتهم بهذا الطواف؟ طواف",
+        "end_time": 2092.592,
+        "formatted_timestamp": "34:33",
+        "highlighted_content": null,
+        "id": 25430974,
+        "start_time": 2073.008,
+        "url": "https://faqieh.com/ar/media/348536?t=2073.008"
+      },
+      {
+        "content": "قدوم وهو سنه فلما جعلوها عمره تحول الى طواف عمره عمره وهو ركن تأملت هذا الشيء فمثله هذا هذا من حيث الترجيح هذا اظهر هذا القول",
+        "end_time": 2110.272,
+        "formatted_timestamp": "34:52",
+        "highlighted_content": null,
+        "id": 25430975,
+        "start_time": 2092.592,
+        "url": "https://faqieh.com/ar/media/348536?t=2092.592"
+      },
+      {
+        "content": "وحديث إنما العباد بالنيات نقول له هذه من خصوصيات مسائل الحج الكثيرة التي من هذه الصورة طيب",
+        "end_time": 2121.402,
+        "formatted_timestamp": "35:10",
+        "highlighted_content": null,
+        "id": 25430976,
+        "start_time": 2110.272,
+        "url": "https://faqieh.com/ar/media/348536?t=2110.272"
+      },
+      {
+        "content": "انك من كلام الشيخ ما كملت انت ما دام موجود عندك انتهى ولا باقي؟ بقي سطرين ايوه اقرا يقول هذا الرجل ما ما نوى الا الوداع ما نوى طواف الافاضه ولا يلزمه من كون النسك كاملا ينقلب الى الفرض ان يكون ايضا بعض اجزاء النسك ينقلب الى الفرض",
+        "end_time": 2142.192,
+        "formatted_timestamp": "35:22",
+        "highlighted_content": null,
+        "id": 25430977,
+        "start_time": 2122.246,
+        "url": "https://faqieh.com/ar/media/348536?t=2122.246"
+      },
+      {
+        "content": "وعلى كل حال هذه محل اجتهاد ولكن اذا راى الانسان انه من المشقه ان يلزم الانسان بان يرجع ليطوف الافاضه فافتاه بالجواز فان ذلك يسعه ان شاء الله تعالى. ان شاء الله تعالى ان شاء الله تعالى لان هذا حتى هم ترى فرقوا شوف الشيخ شو يقول يقول ولا يلزم",
+        "end_time": 2161.904,
+        "formatted_timestamp": "35:42",
+        "highlighted_content": null,
+        "id": 25430978,
+        "start_time": 2142.192,
+        "url": "https://faqieh.com/ar/media/348536?t=2142.192"
+      },
+      {
+        "content": "من كون النسك كاملا ينقلب الى الفرض ان يكون ايضا بعض اجزاء النسك ينقلب الى الفرض يقول ما يلزم اذا قلنا نقيس على هذه اراد ايش ان يقول القول الثاني له قوه لكن يعني الادله مثل الجزئيه مثل",
+        "end_time": 2181.424,
+        "formatted_timestamp": "36:01",
+        "highlighted_content": null,
+        "id": 25430979,
+        "start_time": 2161.904,
+        "url": "https://faqieh.com/ar/media/348536?t=2161.904"
+      },
+      {
+        "content": "ايش؟ مثلا المثال اللي ذكرناه القارن والمفرد لما نووا طواف القدوم وسعي الحج انقلب كله الذي نواه سنه انقلب الى فرض والذي نواه ركنا للحج انقلب الى ركن للعمره السعي يقصد فالحمد لله",
+        "end_time": 2201.178,
+        "formatted_timestamp": "36:21",
+        "highlighted_content": null,
+        "id": 25430980,
+        "start_time": 2181.424,
+        "url": "https://faqieh.com/ar/media/348536?t=2181.424"
+      },
+      {
+        "content": "لكن على كلنا الانسان ما ياتي ويتساهل في هذه المساله لا هو الكلام على فرضيه لو وقعت لو وقعت اما جهلا واما مثل حال هؤلاء الصحابه الذين جاءهم الامر فيما بعد فهذا الحمد لله ايضا من المسائل التي تخرج على",
+        "end_time": 2221.2,
+        "formatted_timestamp": "36:41",
+        "highlighted_content": null,
+        "id": 25430981,
+        "start_time": 2201.446,
+        "url": "https://faqieh.com/ar/media/348536?t=2201.446"
+      },
+      {
+        "content": "هذه القاعده ذكرها ايضا ابن رجب في الاصل وهي لو ادرك الامام راكعا وهذه اللي كنا ابن قدامه ذكرها لو ادرك الامام راكعا فكبر تكبيره ينوي بها تكبيره الاحرام والركوع فهل يجزئه",
+        "end_time": 2240.72,
+        "formatted_timestamp": "37:01",
+        "highlighted_content": null,
+        "id": 25430982,
+        "start_time": 2221.2,
+        "url": "https://faqieh.com/ar/media/348536?t=2221.2"
+      },
+      {
+        "content": "ذلك هو اذا اذا ادرك الامام راكعا له ثلاث حالات اما ان ينوي تكبيره الركوع يشترط لتكبيره الركوع ان يكون وهو ايش؟ قائم ان ينتبهوا لها تكبيره الاحرام تكبيره الاحرام",
+        "end_time": 2260.304,
+        "formatted_timestamp": "37:20",
+        "highlighted_content": null,
+        "id": 25430983,
+        "start_time": 2240.72,
+        "url": "https://faqieh.com/ar/media/348536?t=2240.72"
+      },
+      {
+        "content": "تكبيره الركوع ان يكون مع انتقاله يكبرها وهو قائم ثم يكمل وهو هاوي للركوع هذا بانه ركوع اما الاحرام لابد وهو قائم الصوره الثانيه ان ينوي بهذه التكبيره اصلا",
+        "end_time": 2279.888,
+        "formatted_timestamp": "37:40",
+        "highlighted_content": null,
+        "id": 25430984,
+        "start_time": 2260.304,
+        "url": "https://faqieh.com/ar/media/348536?t=2260.304"
+      },
+      {
+        "content": "تكبيره الركوع نسي تكبيره ايش؟ الاحرام لانه في باله انه يدرك الامام وهو راكب فيقول الله اكبر للركوع ويركب هذا لم يدخل في الصلاه لان الصلاه تحريمها التكبير كما قال النبي صلى الله عليه وسلم وهذا لم يحرمها تحريم",
+        "end_time": 2299.408,
+        "formatted_timestamp": "37:59",
+        "highlighted_content": null,
+        "id": 25430985,
+        "start_time": 2279.888,
+        "url": "https://faqieh.com/ar/media/348536?t=2279.888"
+      },
+      {
+        "content": "تكبيرة الإحرام الصورة الثالثة أن ينويهما جميعا وهو قائم ينوي هذه التكبيرة عن الإحرام وبالركوع",
+        "end_time": 2312.272,
+        "formatted_timestamp": "38:19",
+        "highlighted_content": null,
+        "id": 25430986,
+        "start_time": 2299.408,
+        "url": "https://faqieh.com/ar/media/348536?t=2299.408"
+      },
+      {
+        "content": "فيكبر ويركع لا يحتاج إلى تكرار التكبير الرابعة أن يكبر للإحرام ثم يكبر للركوع ويركع",
+        "end_time": 2325.146,
+        "formatted_timestamp": "38:32",
+        "highlighted_content": null,
+        "id": 25430987,
+        "start_time": 2312.272,
+        "url": "https://faqieh.com/ar/media/348536?t=2312.272"
+      },
+      {
+        "content": "والفقهاء في المذهب قالوا من ادرك الامام راكعا الواجب عليه تكبيره الركوع تكبيره الاحرام ويقولها في محلها وتسقط عنه تكبيره الركوع ويستحب ان يقولها",
+        "end_time": 2345.696,
+        "formatted_timestamp": "38:45",
+        "highlighted_content": null,
+        "id": 25430988,
+        "start_time": 2325.894,
+        "url": "https://faqieh.com/ar/media/348536?t=2325.894"
+      },
+      {
+        "content": "نصوا على هذا تسقط عنه تكبيرة الركوع ويستحب أن يقولها فيصبح ايش تكبيرة الركوع بالنسبة له سنة واضح هذا فإذا نوى بهذه التكبيرة الأولى",
+        "end_time": 2362.864,
+        "formatted_timestamp": "39:05",
+        "highlighted_content": null,
+        "id": 25430989,
+        "start_time": 2345.696,
+        "url": "https://faqieh.com/ar/media/348536?t=2345.696"
+      },
+      {
+        "content": "التكبيرتين فيكون نوى الواجب ونوى السنة فهل يجزئ أم لا؟ هذه سورته يقول هل يجزئ على روايتين حكاهما أبو الخطاب وغيره",
+        "end_time": 2378.81,
+        "formatted_timestamp": "39:22",
+        "highlighted_content": null,
+        "id": 25430990,
+        "start_time": 2362.864,
+        "url": "https://faqieh.com/ar/media/348536?t=2362.864"
+      },
+      {
+        "content": "واختار القاضي عدم الإجزاء قاضي شيخ أبي الخطاب قاضي أبو أعلم لماذا قال للتشريك بين الركن وغيره",
+        "end_time": 2392.304,
+        "formatted_timestamp": "39:39",
+        "highlighted_content": null,
+        "id": 25430991,
+        "start_time": 2379.654,
+        "url": "https://faqieh.com/ar/media/348536?t=2379.654"
+      },
+      {
+        "content": "كون شرك بهما بتكبيرة واحدة نوى بها وهي لو جر أجريناها على القاعدة أنهما عبادة عبادتان من جنس واحد ها من جنس واحد",
+        "end_time": 2405.946,
+        "formatted_timestamp": "39:52",
+        "highlighted_content": null,
+        "id": 25430992,
+        "start_time": 2392.304,
+        "url": "https://faqieh.com/ar/media/348536?t=2392.304"
+      },
+      {
+        "content": "يقول واخذه من نص احمد في من رفع راسه من الركوع وعطس فقال ربنا لك الحمد ينوي به الواجب وسنه الحمد للعاطس وانه لا يجزيه لما قال سمع الله عن حمده عطس فقال ربنا ولك الحمد نوى بها السنه",
+        "end_time": 2429.232,
+        "formatted_timestamp": "40:09",
+        "highlighted_content": null,
+        "id": 25430993,
+        "start_time": 2409.478,
+        "url": "https://faqieh.com/ar/media/348536?t=2409.478"
+      },
+      {
+        "content": "قال لا يجزئه لكن ممكن ان يقال الامام احمد ما قال هذا لان هذا غير هذا هذا عباده في الصلاه وذاك شيء خارج تاملت هذا الشيء ما هذا خارج الصلاه",
+        "end_time": 2446.394,
+        "formatted_timestamp": "40:29",
+        "highlighted_content": null,
+        "id": 25430994,
+        "start_time": 2429.232,
+        "url": "https://faqieh.com/ar/media/348536?t=2429.232"
+      },
+      {
+        "content": "هذا كلام صاحب الرجب ذكر القولين ها ذكر القولين المذهب أنه لا يجزي المذهب أنه لا يجزي",
+        "end_time": 2462.138,
+        "formatted_timestamp": "40:46",
+        "highlighted_content": null,
+        "id": 25430995,
+        "start_time": 2446.918,
+        "url": "https://faqieh.com/ar/media/348536?t=2446.918"
+      },
+      {
+        "content": "قال في الانصاف ولو انا ولو ولو نوى بالتكبيره الواحده تكبيره الاحرام والركوع لم تنعقد الصلاه على الصحيح من المذهب قل لا تنعقد وعنه تنعقد القول الثاني اختاره ابن شا",
+        "end_time": 2482.128,
+        "formatted_timestamp": "41:02",
+        "highlighted_content": null,
+        "id": 25430996,
+        "start_time": 2462.374,
+        "url": "https://faqieh.com/ar/media/348536?t=2462.374"
+      },
+      {
+        "content": "عقلا والمصنف يعني بن قدامه في صاحب المقنع والمجد والشارح لكنه هذا من باب الاختيار ما هو من باب اختيار المصنف صاحب المقنع وصاحب والمجد من باب الاختيار",
+        "end_time": 2501.648,
+        "formatted_timestamp": "41:22",
+        "highlighted_content": null,
+        "id": 25430997,
+        "start_time": 2482.128,
+        "url": "https://faqieh.com/ar/media/348536?t=2482.128"
+      },
+      {
+        "content": "اختيارهم من باب التصحيح المذهبي لانه لو اجتمع المجد والمصنف والمقنع ها لكان هو المذهب على القاعده لكنهم هنا على بأ سبيل الاختيار قال في الحاوي الكبير وان نواهما بتكبيره واحده اجزاء",
+        "end_time": 2521.168,
+        "formatted_timestamp": "41:41",
+        "highlighted_content": null,
+        "id": 25430998,
+        "start_time": 2501.648,
+        "url": "https://faqieh.com/ar/media/348536?t=2501.648"
+      },
+      {
+        "content": "في ظاهر المذهب نص عليه في رواية منصوصة هذه الرواية ذكرها صالح ذكرها صالح",
+        "end_time": 2534.304,
+        "formatted_timestamp": "42:01",
+        "highlighted_content": null,
+        "id": 25430999,
+        "start_time": 2521.168,
+        "url": "https://faqieh.com/ar/media/348536?t=2521.168"
+      },
+      {
+        "content": "في مسائله قال وسألته صالح بن احمد سألته عن رجل كان يصلي فأراد ان يركع فعطس فلما رفع رأسه من الركوع قال ربنا ولك الحمد ينوي بذلك لما عطس وللركوع",
+        "end_time": 2554.266,
+        "formatted_timestamp": "42:14",
+        "highlighted_content": null,
+        "id": 25431000,
+        "start_time": 2534.304,
+        "url": "https://faqieh.com/ar/media/348536?t=2534.304"
+      },
+      {
+        "content": "قال لا يجزيه إذا عطس في الصلاة يحمد الله في نفسه استفدنا منها فائدتين أنه يعطي يحمد في نفسه والثانية أنها لا تجزي عن الرفع",
+        "end_time": 2572.282,
+        "formatted_timestamp": "42:34",
+        "highlighted_content": null,
+        "id": 25431001,
+        "start_time": 2554.822,
+        "url": "https://faqieh.com/ar/media/348536?t=2554.822"
+      },
+      {
+        "content": "عن ذكر الرفع هذه المسألة يعني سؤال صالح الرواية قال ابن رجب أيضا ومن الأصحاب من قال إن قلنا تكبيرة الركوع سنة",
+        "end_time": 2591.13,
+        "formatted_timestamp": "42:52",
+        "highlighted_content": null,
+        "id": 25431002,
+        "start_time": 2572.646,
+        "url": "https://faqieh.com/ar/media/348536?t=2572.646"
+      },
+      {
+        "content": "أجزأه وحصلت السنه بالنيه تبعا تبعا للواجب وان قلنا واجبه تكبيره الركوع لم يصح التشريك وفيه ضعف هذا القول الثاني يعني من الاصحاب من قال يعني جعلها مبنيه على",
+        "end_time": 2613.104,
+        "formatted_timestamp": "43:11",
+        "highlighted_content": null,
+        "id": 25431003,
+        "start_time": 2591.398,
+        "url": "https://faqieh.com/ar/media/348536?t=2591.398"
+      },
+      {
+        "content": "على مساله تكبيره الركوع هل هي واجبه وتكبيره السجود ام هي سنه؟ تعرفون المساله في المذهب قولا قول الجمهور وهو روايه في المذهب انها سنه التكبيرات الانتقاليه والقول الثاني اللي هو المشهور",
+        "end_time": 2632.624,
+        "formatted_timestamp": "43:33",
+        "highlighted_content": null,
+        "id": 25431004,
+        "start_time": 2613.104,
+        "url": "https://faqieh.com/ar/media/348536?t=2613.104"
+      },
+      {
+        "content": "أشهر من المذهب أنها واجبة فأراد هذا الصاحب الحنبلي أن يخرجه على تلك المسألة فتكون قول تجزئ وقول لا تجزئ طيب",
+        "end_time": 2650.298,
+        "formatted_timestamp": "43:52",
+        "highlighted_content": null,
+        "id": 25431005,
+        "start_time": 2632.624,
+        "url": "https://faqieh.com/ar/media/348536?t=2632.624"
+      },
+      {
+        "content": "في المغني يقول رحمه الله وعليه أن يأتي بالتكبيرة منتصبا وهو من أركان الصلاة الذي يدرك الإمام وهو راكع يقول وعليه أن يأتي بالتكبيرة يعني الإحرام منتصبا",
+        "end_time": 2670.394,
+        "formatted_timestamp": "44:10",
+        "highlighted_content": null,
+        "id": 25431006,
+        "start_time": 2650.406,
+        "url": "https://faqieh.com/ar/media/348536?t=2650.406"
+      },
+      {
+        "content": "ما يقولها اثناء الهويه لانها ما تصلح لابد محلها ايش القيام مع القدره تكبيره الاحرام هذه قيام محلها القيام الا من عاجز العاجز غير",
+        "end_time": 2681.504,
+        "formatted_timestamp": "44:30",
+        "highlighted_content": null,
+        "id": 25431007,
+        "start_time": 2670.438,
+        "url": "https://faqieh.com/ar/media/348536?t=2670.438"
+      },
+      {
+        "content": "قال: وهو من أركان الصلاة ثم يأتي بتكبير... ثم يأتي بتكبيرة أخرى للركوع في حال انحطاطه إليه",
+        "end_time": 2692.474,
+        "formatted_timestamp": "44:41",
+        "highlighted_content": null,
+        "id": 25431008,
+        "start_time": 2681.504,
+        "url": "https://faqieh.com/ar/media/348536?t=2681.504"
+      },
+      {
+        "content": "فالأولى ركن لا تسقط بحال والثانية تكبيرة الركوع والمنصوص عن أحمد أنها تسقط ها هنا هذه قلنا لك المذهب أن أنه إذا أدرك الإمام راكعا تسقط عنه تكبيرة الركوع وتك",
+        "end_time": 2712.368,
+        "formatted_timestamp": "44:52",
+        "highlighted_content": null,
+        "id": 25431009,
+        "start_time": 2692.614,
+        "url": "https://faqieh.com/ar/media/348536?t=2692.614"
+      },
+      {
+        "content": "فيه تكبيره الاحرام ثم يركع بدون تكبير لانه قد لا يدرك ان يطيل قائما يكبر ثم يكبر فيخشى ان الامام يرفع فهو يكبر تكبيره واحده ثم يركع وتسقط عنه تكبيره",
+        "end_time": 2731.888,
+        "formatted_timestamp": "45:12",
+        "highlighted_content": null,
+        "id": 25431010,
+        "start_time": 2712.368,
+        "url": "https://faqieh.com/ar/media/348536?t=2712.368"
+      },
+      {
+        "content": "الركوع قال وعن النصوص عن أحمد أنها تجزئه تسقط ها هنا وتجزئه تكبيرة واحدة نقلها أبو داود وصالح",
+        "end_time": 2744.768,
+        "formatted_timestamp": "45:31",
+        "highlighted_content": null,
+        "id": 25431011,
+        "start_time": 2731.888,
+        "url": "https://faqieh.com/ar/media/348536?t=2731.888"
+      },
+      {
+        "content": "وروى ذلك عن زيد بن ثابت وابن عمر او وروي ذلك عن زيد بن ثابت وابن عمر وسعيد بن المسيب وعطاء والحسن وامامون بن مهران مهران والنخعي والحكم والثوري والشافعي ومالك واصحاب الراي يعني هذا قول ايش؟ الناس الكثير مالك والشافعي",
+        "end_time": 2764.4,
+        "formatted_timestamp": "45:44",
+        "highlighted_content": null,
+        "id": 25431012,
+        "start_time": 2744.768,
+        "url": "https://faqieh.com/ar/media/348536?t=2744.768"
+      },
+      {
+        "content": "وأصحاب الرأي عن الحنفية وأحمد وهو مروي عن زيد وثابت ابن ثابت وابن عمر أنها تسقط في هذه الحال قال ولأنه اجتمع واجبان من جنس واحد انظروا هذه تخريج القاعدة قاعدتنا اجتمع واجبان من جنس",
+        "end_time": 2783.968,
+        "formatted_timestamp": "46:04",
+        "highlighted_content": null,
+        "id": 25431013,
+        "start_time": 2764.4,
+        "url": "https://faqieh.com/ar/media/348536?t=2764.4"
+      },
+      {
+        "content": "في محل واحد واحدهما ركن فسقط به الاخر كما لو طاف الحاج هذه مسالتنا اللي قبل قليل كما لو طاف الحاج طواف الزياره عند خروجه من مكه اجزاه عن طواف الوداع انتهى كلام صاحب المغني",
+        "end_time": 2803.648,
+        "formatted_timestamp": "46:23",
+        "highlighted_content": null,
+        "id": 25431014,
+        "start_time": 2783.968,
+        "url": "https://faqieh.com/ar/media/348536?t=2783.968"
+      },
+      {
+        "content": "ملخصا بهذه المساله. واضح هذا يا اخواننا؟ اي ولاحظ ولاحظ ان صاحب المغني اعادها الى القاعده. اجتمع واجبان من جنس واحد وهذه تمر كثيرا في في الشروح لكن ما ينتبه لها الانسان انها قاعده. جاء ابن رجب رحمه الله ولملمها من",
+        "end_time": 2823.28,
+        "formatted_timestamp": "46:43",
+        "highlighted_content": null,
+        "id": 25431015,
+        "start_time": 2803.648,
+        "url": "https://faqieh.com/ar/media/348536?t=2803.648"
+      },
+      {
+        "content": "كتبهم ها في بضع ليالي العجيب ان هذا الكتاب ابن رجب جمعه في ليالي بضع ليالي لان رجل مستحضر العلم فهو ينقلها حتى يقول بعضهم يقول ابن المبرد او ابن المبرد الاصح",
+        "end_time": 2842.832,
+        "formatted_timestamp": "47:03",
+        "highlighted_content": null,
+        "id": 25431016,
+        "start_time": 2823.28,
+        "url": "https://faqieh.com/ar/media/348536?t=2823.28"
+      },
+      {
+        "content": "يقول استكثروه عليه استكثروه على ابن رجب لماذا استكثروه على ابن رجب؟ وهو من هو في علمه ما حد اكتشف ابن رجب الا ما بعد لان ابن رجب كان منزويا يحب الخمول ويحب العزله",
+        "end_time": 2862.384,
+        "formatted_timestamp": "47:22",
+        "highlighted_content": null,
+        "id": 25431017,
+        "start_time": 2842.832,
+        "url": "https://faqieh.com/ar/media/348536?t=2842.832"
+      },
+      {
+        "content": "وليس مشتهرا بين الناس بها ولذلك استكثروه على لانه ليس كثير البهرج مع كثره المؤلفات الا انها يعني ليست ذات الانتشار على كل نقول لك هذه القواعد لملمها بن رجب من",
+        "end_time": 2881.904,
+        "formatted_timestamp": "47:42",
+        "highlighted_content": null,
+        "id": 25431018,
+        "start_time": 2862.384,
+        "url": "https://faqieh.com/ar/media/348536?t=2862.384"
+      },
+      {
+        "content": "بطون الكتب رحمه الله تعالى طيب هذا بالنسبه للضرب الاول لان معنا كما تقدم ضربان ها احدهما من الذ الذ الذ ذكرنا فيما مضى الضرب الاول",
+        "end_time": 2901.658,
+        "formatted_timestamp": "48:01",
+        "highlighted_content": null,
+        "id": 25431019,
+        "start_time": 2881.904,
+        "url": "https://faqieh.com/ar/media/348536?t=2881.904"
+      },
+      {
+        "content": "قال المصنف الضرب الاول ها ااا لما ذكره ابن رجب ان يحصل له بالفعل الواحد العبادتان جميعا فيشترط ان ينويهما معا على المشهور يحصل له العبادتان مثل هذه الضرب الثاني ان يحصل له احدى العبادتين بنيتها وتسقط",
+        "end_time": 2925.168,
+        "formatted_timestamp": "48:21",
+        "highlighted_content": null,
+        "id": 25431020,
+        "start_time": 2901.702,
+        "url": "https://faqieh.com/ar/media/348536?t=2901.702"
+      },
+      {
+        "content": "عنه الاخرى ذكرنا الضرب الاول حصل له العبادتان جميعا بقي ايش؟ الضرب الثاني ان يحصل له احدى العبادتين بنيتها وتسقط عنه الاخرى هذا الذي ان شاء الله تعالى يكون في الدرس المقبل ولله التوفيق صلى الله على نبينا محمد",
+        "end_time": 2944.8,
+        "formatted_timestamp": "48:45",
+        "highlighted_content": null,
+        "id": 25431021,
+        "start_time": 2925.168,
+        "url": "https://faqieh.com/ar/media/348536?t=2925.168"
+      },
+      {
+        "content": "وعلى آله وصحبه أجمعين والسلام عليكم ورحمة الله وبركاته",
+        "end_time": 2950.002,
+        "formatted_timestamp": "49:04",
+        "highlighted_content": null,
+        "id": 25431022,
+        "start_time": 2944.8,
+        "url": "https://faqieh.com/ar/media/348536?t=2944.8"
+      }
+    ],
+    "segments_count": 168,
+    "url": "https://faqieh.com/ar/media/348536"
+  }
+}

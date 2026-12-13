@@ -1,0 +1,3851 @@
+# 🌿المجلس الأول | الشيخ د. عبدالرحمن البليهد | شرح كتاب الأصول من علم الأصول | المستوى الأول
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/834700/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/834700/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/834700/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 834700,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته بسم الله الرحمن الرحيم الحمد لله رب العالمين وصلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه وسلم تسليما كثيرا",
+        "end_time": 1478.906,
+        "formatted_timestamp": "21:07",
+        "highlighted_content": null,
+        "id": 24722088,
+        "start_time": 1267.942,
+        "url": "https://faqieh.com/ar/media/834700?t=1267.942"
+      },
+      {
+        "content": "إلى يوم الدين أما بعد فحياكم الله أيها الأكارم في هذا اليوم الخامس من شهر ربيع الأول من العام",
+        "end_time": 1497.594,
+        "formatted_timestamp": "24:38",
+        "highlighted_content": null,
+        "id": 24722089,
+        "start_time": 1478.918,
+        "url": "https://faqieh.com/ar/media/834700?t=1478.918"
+      },
+      {
+        "content": "الثامن والأربعين بعد الأربعمائة والألف في جامع الناصر بحي الأندلس بمدينة الرياض نجتمع وإياكم سلام عليكم جزاكم الله خيرا",
+        "end_time": 1517.562,
+        "formatted_timestamp": "24:57",
+        "highlighted_content": null,
+        "id": 24722090,
+        "start_time": 1497.798,
+        "url": "https://faqieh.com/ar/media/834700?t=1497.798"
+      },
+      {
+        "content": "نجتمع وإياكم في مجلس من مجالس العلم ومجالس العلم هي مجالس الآخرة وهي مجالس الأنبياء فبالعلم",
+        "end_time": 1537.69,
+        "formatted_timestamp": "25:18",
+        "highlighted_content": null,
+        "id": 24722091,
+        "start_time": 1518.246,
+        "url": "https://faqieh.com/ar/media/834700?t=1518.246"
+      },
+      {
+        "content": "رفعة الدرجات يقول الله سبحانه وتعالى يرفع الله الذين آمنوا منكم والذين أوتوا العلم درجات",
+        "end_time": 1551.002,
+        "formatted_timestamp": "25:37",
+        "highlighted_content": null,
+        "id": 24722092,
+        "start_time": 1537.702,
+        "url": "https://faqieh.com/ar/media/834700?t=1537.702"
+      },
+      {
+        "content": "ورفعة الدرجات بالعلم ليست فقط في الآخرة بل هي تتحقق للإنسان حتى في الدنيا",
+        "end_time": 1571.258,
+        "formatted_timestamp": "25:58",
+        "highlighted_content": null,
+        "id": 24722093,
+        "start_time": 1558.438,
+        "url": "https://faqieh.com/ar/media/834700?t=1558.438"
+      },
+      {
+        "content": "وإن كان المرء يطلب العلم لأجل الله سبحانه وتعالى لا يطلبه لأجل الدنيا وإنما يرفعه الله سبحانه وتعالى وقد جاء في مسند الإمام أحمد",
+        "end_time": 1589.37,
+        "formatted_timestamp": "26:11",
+        "highlighted_content": null,
+        "id": 24722094,
+        "start_time": 1571.334,
+        "url": "https://faqieh.com/ar/media/834700?t=1571.334"
+      },
+      {
+        "content": "أن عمر بن الخطاب رضي الله عنه لقي نافع بن عبد الحارث بعسفان او عسفان موضع بين مكه والمدينه وكان قد استعمله عمر رضي الله عنه على مكه يعني جعله اميرا",
+        "end_time": 1609.744,
+        "formatted_timestamp": "26:29",
+        "highlighted_content": null,
+        "id": 24722095,
+        "start_time": 1589.99,
+        "url": "https://faqieh.com/ar/media/834700?t=1589.99"
+      },
+      {
+        "content": "على مكة فلما رآه عمر بعسفان قال له من تركت على أهل الوادي بواد غير ذي زرع يعني من جعلت أميرا على مكة",
+        "end_time": 1625.626,
+        "formatted_timestamp": "26:49",
+        "highlighted_content": null,
+        "id": 24722096,
+        "start_time": 1609.744,
+        "url": "https://faqieh.com/ar/media/834700?t=1609.744"
+      },
+      {
+        "content": "فقال: جعلت عليهم ابن أبزى، فقال عمر رضي الله عنه: ومن ابن أبزى؟ قال رجل من الموالي",
+        "end_time": 1640.186,
+        "formatted_timestamp": "27:06",
+        "highlighted_content": null,
+        "id": 24722097,
+        "start_time": 1626.086,
+        "url": "https://faqieh.com/ar/media/834700?t=1626.086"
+      },
+      {
+        "content": "فقال له عمر رضي الله عنه يا نافع جعلت على اهل مكه رجلا من الموالي فقال يا امير المؤمنين انه حافظ لكتاب الله عالم بالفرائض فقال عمر رضي الله عنه",
+        "end_time": 1660.816,
+        "formatted_timestamp": "27:20",
+        "highlighted_content": null,
+        "id": 24722098,
+        "start_time": 1640.934,
+        "url": "https://faqieh.com/ar/media/834700?t=1640.934"
+      },
+      {
+        "content": "سمعت رسول الله صلى الله عليه وسلم يقول إن الله يرفع بهذا الكتاب قوما ويضع به آخرين نسأل الله الكريم من فضله ومن فضائل العلم",
+        "end_time": 1678.778,
+        "formatted_timestamp": "27:40",
+        "highlighted_content": null,
+        "id": 24722099,
+        "start_time": 1660.816,
+        "url": "https://faqieh.com/ar/media/834700?t=1660.816"
+      },
+      {
+        "content": "جريان العمل الصالح للإنسان قال صلى الله عليه وسلم إذا مات ابن آدم انقطع عمله إلا من ثلاث صدقة جارية أو علم ينتفع به أو ولد",
+        "end_time": 1699.216,
+        "formatted_timestamp": "27:59",
+        "highlighted_content": null,
+        "id": 24722100,
+        "start_time": 1679.462,
+        "url": "https://faqieh.com/ar/media/834700?t=1679.462"
+      },
+      {
+        "content": "صالح يدعو له وهو السبيل الموصل إلى الجنة قال صلى الله عليه وسلم كما في حديث أبي هريرة رضي الله عنه من سلك طريقا يلتمس فيه علما سهل الله له به طريقا إلى الجنة",
+        "end_time": 1729.082,
+        "formatted_timestamp": "28:19",
+        "highlighted_content": null,
+        "id": 24722101,
+        "start_time": 1699.216,
+        "url": "https://faqieh.com/ar/media/834700?t=1699.216"
+      },
+      {
+        "content": "أيها الأكارم إن الحديث عن العلم يطول والحديث عن ثمرات العلم يحتاج منا أطول من هذا الوقت",
+        "end_time": 1748.73,
+        "formatted_timestamp": "28:49",
+        "highlighted_content": null,
+        "id": 24722102,
+        "start_time": 1729.19,
+        "url": "https://faqieh.com/ar/media/834700?t=1729.19"
+      },
+      {
+        "content": "ولكن هي إشارة عجلة وإن كان لي من وصية فإني أوصي نفسي وإياكم بتقوى الله سبحانه وتعالى",
+        "end_time": 1758.554,
+        "formatted_timestamp": "29:08",
+        "highlighted_content": null,
+        "id": 24722103,
+        "start_time": 1748.806,
+        "url": "https://faqieh.com/ar/media/834700?t=1748.806"
+      },
+      {
+        "content": "ومعاهد وتعاهد الإخلاص في طلب العلم أيها الأكارم من أهم المهمات لطالب العلم هو هي تعاهد الإخلاص لماذا؟ لأن العلم عبادة",
+        "end_time": 1777.914,
+        "formatted_timestamp": "29:19",
+        "highlighted_content": null,
+        "id": 24722104,
+        "start_time": 1759.558,
+        "url": "https://faqieh.com/ar/media/834700?t=1759.558"
+      },
+      {
+        "content": "ولأن العلم عباده فلا بد لهذه العباده من أمرين الاخلاص لله سبحانه وتعالى ومن متابعه النبي صلى الله عليه وسلم ومما اوصي به",
+        "end_time": 1798.81,
+        "formatted_timestamp": "29:38",
+        "highlighted_content": null,
+        "id": 24722105,
+        "start_time": 1778.822,
+        "url": "https://faqieh.com/ar/media/834700?t=1778.822"
+      },
+      {
+        "content": "ومما أوصي به في بدء هذا الدرس هو الحرص على الجد والاجتهاد",
+        "end_time": 1814.17,
+        "formatted_timestamp": "30:00",
+        "highlighted_content": null,
+        "id": 24722106,
+        "start_time": 1800.07,
+        "url": "https://faqieh.com/ar/media/834700?t=1800.07"
+      },
+      {
+        "content": "والمثابرة في طلب العلم فإن طلب العلم يحتاج من طالبه إلى الجد وإلى الاجتهاد وإلى المثابرة",
+        "end_time": 1830.938,
+        "formatted_timestamp": "30:14",
+        "highlighted_content": null,
+        "id": 24722107,
+        "start_time": 1814.406,
+        "url": "https://faqieh.com/ar/media/834700?t=1814.406"
+      },
+      {
+        "content": "في تحصيل العلم وقد رئي الإمام أحمد وهو كبير يحمل يحمل معه المحبرة",
+        "end_time": 1845.914,
+        "formatted_timestamp": "30:31",
+        "highlighted_content": null,
+        "id": 24722108,
+        "start_time": 1831.142,
+        "url": "https://faqieh.com/ar/media/834700?t=1831.142"
+      },
+      {
+        "content": "أداة الكتابة فقيل له إلى متى يا أبا عبد الله إلى متى تطلب العلم فقال الإمام أحمد من المحبرة إلى المقبرة",
+        "end_time": 1860.186,
+        "formatted_timestamp": "30:46",
+        "highlighted_content": null,
+        "id": 24722109,
+        "start_time": 1846.086,
+        "url": "https://faqieh.com/ar/media/834700?t=1846.086"
+      },
+      {
+        "content": "أيها الأكارم العلم وتحصيل المعلومات هي مظنة هي مظنة للعجب فليحذر طالب العلم فليحذر من أن يتسرب العجب إلى قلبه",
+        "end_time": 1879.706,
+        "formatted_timestamp": "31:00",
+        "highlighted_content": null,
+        "id": 24722110,
+        "start_time": 1860.262,
+        "url": "https://faqieh.com/ar/media/834700?t=1860.262"
+      },
+      {
+        "content": "وليتعاهد نفسه فإن هذا ينافي فإن هذا ينافي أمر الإخلاص وليحذر",
+        "end_time": 1892.89,
+        "formatted_timestamp": "31:20",
+        "highlighted_content": null,
+        "id": 24722111,
+        "start_time": 1880.71,
+        "url": "https://faqieh.com/ar/media/834700?t=1880.71"
+      },
+      {
+        "content": "إذا أكرمه الله جل وعلا بشيء من العلم ليحذر من التكبر ومن رؤية النفس ومن",
+        "end_time": 1904.128,
+        "formatted_timestamp": "31:33",
+        "highlighted_content": null,
+        "id": 24722112,
+        "start_time": 1893.318,
+        "url": "https://faqieh.com/ar/media/834700?t=1893.318"
+      },
+      {
+        "content": "أن يرى أنه أفضل من الآخرين ونحو ذلك من الآفات التي تصيب بعض طلبة العلم نسأل الله السلامة والعافية",
+        "end_time": 1918.362,
+        "formatted_timestamp": "31:44",
+        "highlighted_content": null,
+        "id": 24722113,
+        "start_time": 1904.128,
+        "url": "https://faqieh.com/ar/media/834700?t=1904.128"
+      },
+      {
+        "content": "وإذا حباك الله العلم تواضع لله سبحانه وتعالى",
+        "end_time": 1927.152,
+        "formatted_timestamp": "32:00",
+        "highlighted_content": null,
+        "id": 24722114,
+        "start_time": 1920.806,
+        "url": "https://faqieh.com/ar/media/834700?t=1920.806"
+      },
+      {
+        "content": "وأدن شكر هذه النعمه ولا تفخر على اصحابك واصدقائك اياك اذا رايت من نفسك ان الله قد فتح عليك بشيء من العلم اياك ان ترى ان",
+        "end_time": 1946.832,
+        "formatted_timestamp": "32:07",
+        "highlighted_content": null,
+        "id": 24722115,
+        "start_time": 1927.152,
+        "url": "https://faqieh.com/ar/media/834700?t=1927.152"
+      },
+      {
+        "content": "أنك أفضل من الآخرين ونحو ذلك يقول يحيى بن معين رحمه الله",
+        "end_time": 1957.68,
+        "formatted_timestamp": "32:26",
+        "highlighted_content": null,
+        "id": 24722116,
+        "start_time": 1946.832,
+        "url": "https://faqieh.com/ar/media/834700?t=1946.832"
+      },
+      {
+        "content": "صحبت ابا عبد الله احمد بن حنبل 50 سنه ما افتخر علينا بشيء يحسنه مع ما كان من العلم والتواضع 50 سنه قال ما افتخر علينا بشيء يحسنه مع ما كان من العلم",
+        "end_time": 1977.424,
+        "formatted_timestamp": "32:37",
+        "highlighted_content": null,
+        "id": 24722117,
+        "start_time": 1957.68,
+        "url": "https://faqieh.com/ar/media/834700?t=1957.68"
+      },
+      {
+        "content": "والتواضع نسر الله الكريم من فضله أيها الأكارم في هذا الدرس نبدأ إن شاء الله تعالى التعليق على هذه الرسالة المباركة والتي كتبها سماحة الشيخ",
+        "end_time": 1997.2,
+        "formatted_timestamp": "32:57",
+        "highlighted_content": null,
+        "id": 24722118,
+        "start_time": 1977.424,
+        "url": "https://faqieh.com/ar/media/834700?t=1977.424"
+      },
+      {
+        "content": "الفقيه محمد بن صالح العثيمين رحمه الله تعالى والشيخ محمد بن عثيمين",
+        "end_time": 2010.618,
+        "formatted_timestamp": "33:17",
+        "highlighted_content": null,
+        "id": 24722119,
+        "start_time": 1997.2,
+        "url": "https://faqieh.com/ar/media/834700?t=1997.2"
+      },
+      {
+        "content": "رحمه الله عالم من علماء الأمة وفقيه من فقهاءها آتاه الله جل وعلا حسن البيان في العلم والتيسير في التأليف فيه ومن تآليفه الحسنه ما كتبه مقررا",
+        "end_time": 2037.146,
+        "formatted_timestamp": "33:31",
+        "highlighted_content": null,
+        "id": 24722120,
+        "start_time": 2011.462,
+        "url": "https://faqieh.com/ar/media/834700?t=2011.462"
+      },
+      {
+        "content": "على طلبة الثاني ثانوي في المعاهد العلمية في بلادنا المباركة فقد كتب لهم هذا الكتاب المبارك الأصول من علم الأصول كتبه بأسلوب واضح ميسر ذكر فيه التعريفات وقام بشرحها",
+        "end_time": 2064.016,
+        "formatted_timestamp": "33:57",
+        "highlighted_content": null,
+        "id": 24722121,
+        "start_time": 2037.318,
+        "url": "https://faqieh.com/ar/media/834700?t=2037.318"
+      },
+      {
+        "content": "وإيراد الأمثلة في الأبواب وذكر الفروع والتقاسيم فجاء هذا الكتاب مختصرا",
+        "end_time": 2077.52,
+        "formatted_timestamp": "34:24",
+        "highlighted_content": null,
+        "id": 24722122,
+        "start_time": 2064.016,
+        "url": "https://faqieh.com/ar/media/834700?t=2064.016"
+      },
+      {
+        "content": "ميسرا حاول رحمه الله ان يجمع فيه اطراف علم اصول الفقه برساله مختصره وقد جعل هذا الكتاب في عشرين بابا فهذا الكتاب الذي بين يدينا",
+        "end_time": 2097.2,
+        "formatted_timestamp": "34:37",
+        "highlighted_content": null,
+        "id": 24722123,
+        "start_time": 2077.52,
+        "url": "https://faqieh.com/ar/media/834700?t=2077.52"
+      },
+      {
+        "content": "جاء في عشرين بابا وهذه الأبواب أبواب أصول الفقه",
+        "end_time": 2107.738,
+        "formatted_timestamp": "34:57",
+        "highlighted_content": null,
+        "id": 24722124,
+        "start_time": 2097.2,
+        "url": "https://faqieh.com/ar/media/834700?t=2097.2"
+      },
+      {
+        "content": "تنقسم إلى أربعة أقسام تقريبا وهذا التقسيم للتقريب تنقسم أبواب أصول الفقه تنقسم إلى كم أربعة أقسام",
+        "end_time": 2123.61,
+        "formatted_timestamp": "35:08",
+        "highlighted_content": null,
+        "id": 24722125,
+        "start_time": 2108.87,
+        "url": "https://faqieh.com/ar/media/834700?t=2108.87"
+      },
+      {
+        "content": "مثل علم الفقه علم الفقه ينقسم الى كم قسم يقسمه العلماء الى قسمين العبادات والمعاملات ومنهم من يقسمه الى اربعه اقسام العبادات والمعاملات وفقه الاسره وفقه الجنايات",
+        "end_time": 2144.72,
+        "formatted_timestamp": "35:24",
+        "highlighted_content": null,
+        "id": 24722126,
+        "start_time": 2124.966,
+        "url": "https://faqieh.com/ar/media/834700?t=2124.966"
+      },
+      {
+        "content": "آيات وما يتعلق فيها أما هذا العلم المبارك فهو ينقسم إلى أربعة أقسام تقريبا قد نظمها الناظم بقوله في هذا البيت في بيت واحد",
+        "end_time": 2161.914,
+        "formatted_timestamp": "35:44",
+        "highlighted_content": null,
+        "id": 24722127,
+        "start_time": 2144.72,
+        "url": "https://faqieh.com/ar/media/834700?t=2144.72"
+      },
+      {
+        "content": "قال: الحكم مع أدلة دلالة والاجتهاد فافهم المقالة الحكم مع الأدلة مع دلالات الألفاظ",
+        "end_time": 2178.522,
+        "formatted_timestamp": "36:02",
+        "highlighted_content": null,
+        "id": 24722128,
+        "start_time": 2162.054,
+        "url": "https://faqieh.com/ar/media/834700?t=2162.054"
+      },
+      {
+        "content": "والقسم الرابع باب الاجتهاد وما يتعلق فيه ويدخل فيه التعارض والترجيح الحكم مع ادله دلاله والاجتهاد فافهم المقاله الحكم مع ادله دلاله والاجتهاد فافهم المقاله",
+        "end_time": 2204.224,
+        "formatted_timestamp": "36:20",
+        "highlighted_content": null,
+        "id": 24722129,
+        "start_time": 2180.934,
+        "url": "https://faqieh.com/ar/media/834700?t=2180.934"
+      },
+      {
+        "content": "المقالة هذه هي أبواب علم أصول الفقه هناك مبادئ عشرة",
+        "end_time": 2225.658,
+        "formatted_timestamp": "36:44",
+        "highlighted_content": null,
+        "id": 24722130,
+        "start_time": 2204.224,
+        "url": "https://faqieh.com/ar/media/834700?t=2204.224"
+      },
+      {
+        "content": "يدرسها طالب العلم قبل أية علم يطلبه نظمها الشيخ محمد بن علي الصبان المتوفى سنه 1206 صاحب كتاب مشهور يعرفه طلاب العربية",
+        "end_time": 2247.354,
+        "formatted_timestamp": "37:07",
+        "highlighted_content": null,
+        "id": 24722131,
+        "start_time": 2227.366,
+        "url": "https://faqieh.com/ar/media/834700?t=2227.366"
+      },
+      {
+        "content": "من يعرفه صاحب الحاشية حاشية الصبان على شرح الأشموني على الألفية قال إن مبادئ كل علم عشرة الحد والموضوع ثم الثمرة",
+        "end_time": 2277.69,
+        "formatted_timestamp": "37:28",
+        "highlighted_content": null,
+        "id": 24722132,
+        "start_time": 2248.07,
+        "url": "https://faqieh.com/ar/media/834700?t=2248.07"
+      },
+      {
+        "content": "ونسبة وفضله والواضع والاسم والاستمداد حكم الشارع مسائل والبعض بالبعض اكتفى ومن درى الجميع حاز الشرفا فهذه عشره مبادئ يعرفها طالب العلم اذا عرف",
+        "end_time": 2297.84,
+        "formatted_timestamp": "37:58",
+        "highlighted_content": null,
+        "id": 24722133,
+        "start_time": 2278.086,
+        "url": "https://faqieh.com/ar/media/834700?t=2278.086"
+      },
+      {
+        "content": "فها طالب العلم كان تصوره للعلم الذي يدرسه تصورا سليما الحد",
+        "end_time": 2307.456,
+        "formatted_timestamp": "38:17",
+        "highlighted_content": null,
+        "id": 24722134,
+        "start_time": 2297.84,
+        "url": "https://faqieh.com/ar/media/834700?t=2297.84"
+      },
+      {
+        "content": "والموضوع ثم الثمرة الحد هو التعريف الحد هو التعريف لأنه يحد العلم",
+        "end_time": 2321.408,
+        "formatted_timestamp": "38:27",
+        "highlighted_content": null,
+        "id": 24722135,
+        "start_time": 2307.456,
+        "url": "https://faqieh.com/ar/media/834700?t=2307.456"
+      },
+      {
+        "content": "ويوضحه ويوضح معالمه والموضوع يعني موضوع اصول الفقه اما تعريف اصول الفقه فهو سياتي معنا ان شاء الله تعالى يعرف باعتباره مفردا وباعتباره لقبا لهذا العلم والموضوع موضوع",
+        "end_time": 2341.04,
+        "formatted_timestamp": "38:41",
+        "highlighted_content": null,
+        "id": 24722136,
+        "start_time": 2321.408,
+        "url": "https://faqieh.com/ar/media/834700?t=2321.408"
+      },
+      {
+        "content": "أو علم أصول الفقه يعني الأمر الذي يبحث فيه هذا العلم فعلم أصول الفقه موضوعه الأدلة علم أصول الفقه موضوعه الأدلة ثم الثمرة يعني ثمرة علم أصول الفقه فهذا العلم له ثمرات متعددة",
+        "end_time": 2371.866,
+        "formatted_timestamp": "39:01",
+        "highlighted_content": null,
+        "id": 24722137,
+        "start_time": 2341.04,
+        "url": "https://faqieh.com/ar/media/834700?t=2341.04"
+      },
+      {
+        "content": "من أهمها قدرة المجتهد على استنباط الأحكام الشرعية من الأدلة وأيضا من ثمار هذا العلم فهم أدلة الشريعة",
+        "end_time": 2388.224,
+        "formatted_timestamp": "39:31",
+        "highlighted_content": null,
+        "id": 24722138,
+        "start_time": 2371.878,
+        "url": "https://faqieh.com/ar/media/834700?t=2371.878"
+      },
+      {
+        "content": "ونسبة وفضله والواضع أي نسبة علم أصول الفقه نسبته هو علم من علوم الشريعة",
+        "end_time": 2399.162,
+        "formatted_timestamp": "39:48",
+        "highlighted_content": null,
+        "id": 24722139,
+        "start_time": 2388.224,
+        "url": "https://faqieh.com/ar/media/834700?t=2388.224"
+      },
+      {
+        "content": "وفضله كفضل علم الفقه قال صلى الله عليه وسلم من يرد الله به خيرا يفقهه في الدين والواضع يعني اول من كتب فيه وسياتي معنا وهو الامام محمد بن ادريس الشافعي قال والاسم ل",
+        "end_time": 2419.12,
+        "formatted_timestamp": "39:59",
+        "highlighted_content": null,
+        "id": 24722140,
+        "start_time": 2399.366,
+        "url": "https://faqieh.com/ar/media/834700?t=2399.366"
+      },
+      {
+        "content": "استمداد حكم الشارع الاسم يعني اسم هذا العلم وهذا ظاهر جلي علم اصول الفقه اسمه علم اصول الفقه والاستمداد اصول الفقه يستمد اولا من",
+        "end_time": 2438.874,
+        "formatted_timestamp": "40:19",
+        "highlighted_content": null,
+        "id": 24722141,
+        "start_time": 2419.12,
+        "url": "https://faqieh.com/ar/media/834700?t=2419.12"
+      },
+      {
+        "content": "النصوص وهي الكتاب والسنة النصوص وهي الكتاب والسنة ثانيا من اللغة العربية",
+        "end_time": 2454.042,
+        "formatted_timestamp": "40:39",
+        "highlighted_content": null,
+        "id": 24722142,
+        "start_time": 2439.046,
+        "url": "https://faqieh.com/ar/media/834700?t=2439.046"
+      },
+      {
+        "content": "من اللغة العربية هذه أصول قول الصحابي هذه أصول مذهب الإمام أحمد نحن نتكلم عن أصول الفقه",
+        "end_time": 2465.562,
+        "formatted_timestamp": "40:54",
+        "highlighted_content": null,
+        "id": 24722143,
+        "start_time": 2454.406,
+        "url": "https://faqieh.com/ar/media/834700?t=2454.406"
+      },
+      {
+        "content": "فهذا العلم علم أصول الفقه يستمد من النصوص وهي الكتاب والسنة",
+        "end_time": 2478.458,
+        "formatted_timestamp": "41:05",
+        "highlighted_content": null,
+        "id": 24722144,
+        "start_time": 2465.67,
+        "url": "https://faqieh.com/ar/media/834700?t=2465.67"
+      },
+      {
+        "content": "ويستمد أيضا من علم اللغة العربية ويستمد قبل اللغة العربية من علم أصول الدين وهو علم العقيدة وأيضا يستمد من",
+        "end_time": 2493.904,
+        "formatted_timestamp": "41:19",
+        "highlighted_content": null,
+        "id": 24722145,
+        "start_time": 2479.238,
+        "url": "https://faqieh.com/ar/media/834700?t=2479.238"
+      },
+      {
+        "content": "الأحكام الشرعية أو من الفروع... أو من الفروع قال الاستمداد حكم الشارع حكم تعلم حكم تعلم علم أصول الفقه حكمه فرض كفاية وهو واجب على المجتهد",
+        "end_time": 2515.642,
+        "formatted_timestamp": "41:33",
+        "highlighted_content": null,
+        "id": 24722146,
+        "start_time": 2493.904,
+        "url": "https://faqieh.com/ar/media/834700?t=2493.904"
+      },
+      {
+        "content": "كما قلت لكم اقسام هذا العلم هذا العلم ينقسم الى اربعه اقسام الحكم مع الادله والدلاله ومسائل الاجتهاد الحكم يعني ايش؟ يعني ماذا؟ الحكم الشرعي والحكم الشرعي ينقسم الى قسمين حكم تكليفي",
+        "end_time": 2544.944,
+        "formatted_timestamp": "42:05",
+        "highlighted_content": null,
+        "id": 24722147,
+        "start_time": 2525.19,
+        "url": "https://faqieh.com/ar/media/834700?t=2525.19"
+      },
+      {
+        "content": "وحكم وضعي هذا الحكم الثاني الادله يعني ادله الشريعه سواء الادله المتفق عليها والادله المختلف فيها في الكتاب والسنه الادله المتفق عليها الكتاب والسنه والاجماع والقياس والمختلف فيها قول الصحابي",
+        "end_time": 2569.946,
+        "formatted_timestamp": "42:24",
+        "highlighted_content": null,
+        "id": 24722148,
+        "start_time": 2544.944,
+        "url": "https://faqieh.com/ar/media/834700?t=2544.944"
+      },
+      {
+        "content": "والمصالح المرسله والاستصحاب ونحو ذلك والدلاله اي دلالات الالفاظ كالامر والنهي والعام والخاص والمجمل والمبين والمطلق والمقيد والظ",
+        "end_time": 2590.448,
+        "formatted_timestamp": "42:50",
+        "highlighted_content": null,
+        "id": 24722149,
+        "start_time": 2570.694,
+        "url": "https://faqieh.com/ar/media/834700?t=2570.694"
+      },
+      {
+        "content": "ظاهر والمؤول ونحو ذلك ومسائل الاجتهاد يعني أبواب الاجتهاد والتقليد ويدخل فيها أيضا التعارض والترجيح",
+        "end_time": 2607.674,
+        "formatted_timestamp": "43:10",
+        "highlighted_content": null,
+        "id": 24722150,
+        "start_time": 2590.448,
+        "url": "https://faqieh.com/ar/media/834700?t=2590.448"
+      },
+      {
+        "content": "طبعا ايها الاكارم سيكون التعليق على هذا الكتاب على مقاصده والا فان الكتاب بين يديكم مطبوع بنحو من مائه صفحه وشرح احد يعني المتن وشرح الفاظه",
+        "end_time": 2633.456,
+        "formatted_timestamp": "43:33",
+        "highlighted_content": null,
+        "id": 24722151,
+        "start_time": 2613.702,
+        "url": "https://faqieh.com/ar/media/834700?t=2613.702"
+      },
+      {
+        "content": "في يومين لربما كان متعذرا ولكن سيكون الشرح إن شاء الله تعالى مقاصديا بمعنى مقاصد كل باب من هذه الأبواب كم عدد الأبواب الواردة في الكتاب",
+        "end_time": 2649.248,
+        "formatted_timestamp": "43:53",
+        "highlighted_content": null,
+        "id": 24722152,
+        "start_time": 2633.456,
+        "url": "https://faqieh.com/ar/media/834700?t=2633.456"
+      },
+      {
+        "content": "كم؟ 20 ولا 20؟ 20 نعم تفضل. السلام عليكم بسم الله الرحمن الرحيم، الحمد لله رب العالمين وصلى الله وسلم وبارك على نبينا محمد وعلى اله وصحبه اجمعين. اللهم اغفر لنا ولشيخنا ولوالدنا. نعم. من المسلمين.",
+        "end_time": 2669.04,
+        "formatted_timestamp": "44:09",
+        "highlighted_content": null,
+        "id": 24722153,
+        "start_time": 2649.248,
+        "url": "https://faqieh.com/ar/media/834700?t=2649.248"
+      },
+      {
+        "content": "قال العم داب بن محمد بن صالح الحديبي رحمه الله تعالى في كتابه الاصول بحلم الاصول بسم الله الرحمن الرحيم الحمد لله نحمده ونستعينه ونستغفره ونسال اليه ونعوذ بالله من شرور انفسنا ومن سيئات اعمالنا من اله الا الله فلا مجد لها ومن يضلل فلا هادي له واشهد ان لا اله الا الله وحده لا شريك له واشهد ان محمدا عبد",
+        "end_time": 2688.688,
+        "formatted_timestamp": "44:29",
+        "highlighted_content": null,
+        "id": 24722154,
+        "start_time": 2669.04,
+        "url": "https://faqieh.com/ar/media/834700?t=2669.04"
+      },
+      {
+        "content": "وعبده ورسوله صلى الله عليه وعلى اله واصحابه ومن تبعهم باحسان الى يوم الدين وسلم تسليما. اما بعد فهذه رساله مختصره في اصول الفقه كتبناها على وفد المنهج المقرر للسنه الثالثه الثانويه في المعاهد العلميه وسميناها الاصول من علم الاصول. اسال الله ان يجعل عملنا خالصا نافعا",
+        "end_time": 2708.208,
+        "formatted_timestamp": "44:48",
+        "highlighted_content": null,
+        "id": 24722155,
+        "start_time": 2688.688,
+        "url": "https://faqieh.com/ar/media/834700?t=2688.688"
+      },
+      {
+        "content": "نعم بدا الشيخ رحمه الله في كتابه بالبسمله اقتداء بكتاب الله سبحانه وتعالى وبسنه النبي صلى الله عليه وسلم",
+        "end_time": 2726.138,
+        "formatted_timestamp": "45:08",
+        "highlighted_content": null,
+        "id": 24722156,
+        "start_time": 2708.208,
+        "url": "https://faqieh.com/ar/media/834700?t=2708.208"
+      },
+      {
+        "content": "وذكر انها هذه الرساله كانت مقررا في المعاهد العلميه التي كانت تابعه الى جامعه الامام محمد بن سعود الاسلاميه وهذا من فضل الله جل وعلا",
+        "end_time": 2748.048,
+        "formatted_timestamp": "45:28",
+        "highlighted_content": null,
+        "id": 24722157,
+        "start_time": 2728.294,
+        "url": "https://faqieh.com/ar/media/834700?t=2728.294"
+      },
+      {
+        "content": "وعلا علينا ان رزقنا في بلادنا المباركه هذه المعاهد وهذه الجامعات والكليات الشرعيه التي تنشر العلم وتيسر اسبابه",
+        "end_time": 2767.568,
+        "formatted_timestamp": "45:48",
+        "highlighted_content": null,
+        "id": 24722158,
+        "start_time": 2748.048,
+        "url": "https://faqieh.com/ar/media/834700?t=2748.048"
+      },
+      {
+        "content": "نعم. سلم الله عليكم قال رحمه الله تعالى اصول الفقه تعريفه اصول الفقه اصول الفقه يعرف باعتبارين الاول باعتبار مفرديه باعتبار كلمه اصول وكلمه فقه الاصول جمع اصل وهو ما يبنى عليه غيره ومن ذلك اصل الجدار وهو اساسه واصل الشجره الذي يتبرا منها اغصانها",
+        "end_time": 2787.088,
+        "formatted_timestamp": "46:07",
+        "highlighted_content": null,
+        "id": 24722159,
+        "start_time": 2767.568,
+        "url": "https://faqieh.com/ar/media/834700?t=2767.568"
+      },
+      {
+        "content": "قال الله تعالى: ألم ترى كيف ضرب الله مثلا كلمة طيبة كشجرة طيبة نصفها ثابت وفرعها في السماء والفقه والفقه مثلا فيهم ومنهم قوله تعالى: واحلو العقدة من لساني يفقه قومي واصطلاحا معرفة الاحكام الشرعية العملية",
+        "end_time": 2806.608,
+        "formatted_timestamp": "46:27",
+        "highlighted_content": null,
+        "id": 24722160,
+        "start_time": 2787.088,
+        "url": "https://faqieh.com/ar/media/834700?t=2787.088"
+      },
+      {
+        "content": "أحسنت بدأ الشيخ رحمه الله كتابه بتعريف أصول الفقه باعتبارين الاعتبار الأول باعتبار مفرديه ما معنى باعتبار مفرديه؟",
+        "end_time": 2826.256,
+        "formatted_timestamp": "46:46",
+        "highlighted_content": null,
+        "id": 24722161,
+        "start_time": 2806.608,
+        "url": "https://faqieh.com/ar/media/834700?t=2806.608"
+      },
+      {
+        "content": "أصول وفقه يعني باعتبار مفردة كلمة أصول وكلمة فقه",
+        "end_time": 2837.536,
+        "formatted_timestamp": "47:06",
+        "highlighted_content": null,
+        "id": 24722162,
+        "start_time": 2826.256,
+        "url": "https://faqieh.com/ar/media/834700?t=2826.256"
+      },
+      {
+        "content": "قال الشيخ رحمه الله الأصول جمع أصل يعني في اللغة وهو ما يبنى عليه غيره ويقابل الأصل",
+        "end_time": 2851.802,
+        "formatted_timestamp": "47:17",
+        "highlighted_content": null,
+        "id": 24722163,
+        "start_time": 2837.536,
+        "url": "https://faqieh.com/ar/media/834700?t=2837.536"
+      },
+      {
+        "content": "ما الذي يقابل الأصل؟ الفرع قال الناظم فالأصل ما عليه غيره بني والفرع ما على سواه ينبني الفرع ما ما ما ينبني على غيره",
+        "end_time": 2867.77,
+        "formatted_timestamp": "47:31",
+        "highlighted_content": null,
+        "id": 24722164,
+        "start_time": 2851.846,
+        "url": "https://faqieh.com/ar/media/834700?t=2851.846"
+      },
+      {
+        "content": "نعم، ثم قال والفقه لغة هو الفهم ومنه قوله تعالى: واحلل عقدة من لساني يفقهوا قولي أي يفهموه المؤلف رحمه الله بدأ كتابه بتعريف أصول الفقه",
+        "end_time": 2894.842,
+        "formatted_timestamp": "47:51",
+        "highlighted_content": null,
+        "id": 24722165,
+        "start_time": 2871.302,
+        "url": "https://faqieh.com/ar/media/834700?t=2871.302"
+      },
+      {
+        "content": "لماذا؟ لأنه لا يمكن لك أن تخوض أو أن تشرع أو أن تبدأ في طلب علم ما حتى تتصوره ولا يكون تصورك لهذا العلم صحيحا إلا بفهم",
+        "end_time": 2919.93,
+        "formatted_timestamp": "48:16",
+        "highlighted_content": null,
+        "id": 24722166,
+        "start_time": 2896.742,
+        "url": "https://faqieh.com/ar/media/834700?t=2896.742"
+      },
+      {
+        "content": "حدوده وهي التعاريف والتصور يستفاد من التعاريف قال",
+        "end_time": 2935.706,
+        "formatted_timestamp": "48:40",
+        "highlighted_content": null,
+        "id": 24722167,
+        "start_time": 2920.326,
+        "url": "https://faqieh.com/ar/media/834700?t=2920.326"
+      },
+      {
+        "content": "فالأصول جمع أصل والأصل هو الأساس الأصل هو الأساس وأما الأصل",
+        "end_time": 2950.618,
+        "formatted_timestamp": "48:56",
+        "highlighted_content": null,
+        "id": 24722168,
+        "start_time": 2936.198,
+        "url": "https://faqieh.com/ar/media/834700?t=2936.198"
+      },
+      {
+        "content": "في الاصطلاح الشيخ رحمه الله لم يذكر تعريف الاصل في الاصطلاح لم يذكر تعريف الاصل في الاصطلاح والاصل في الاصطلاح يطلق على عده معاني يطلق على الدليل",
+        "end_time": 2969.85,
+        "formatted_timestamp": "49:11",
+        "highlighted_content": null,
+        "id": 24722169,
+        "start_time": 2951.206,
+        "url": "https://faqieh.com/ar/media/834700?t=2951.206"
+      },
+      {
+        "content": "كأن تقول: الأصل في استحباب كذا قول الله تعالى أو الأصل في كذا قول النبي صلى الله عليه وسلم وتذكر الحديث فالأصل في الاصطلاح يطلق على عدة معاني منها رقم واحد الدليل الدليل",
+        "end_time": 2996.314,
+        "formatted_timestamp": "49:30",
+        "highlighted_content": null,
+        "id": 24722170,
+        "start_time": 2970.022,
+        "url": "https://faqieh.com/ar/media/834700?t=2970.022"
+      },
+      {
+        "content": "منها الدليل الثاني يطلق على الراجح يطلق على الراجح يعني في المسائل الخلافيه فتقول الاصل في الكلام الحقيقه والاصل عدم الاضمار والاصل في الامر الوجوب والاصل في الامر انه على الفور ونحو ذلك يعني الراجح",
+        "end_time": 3033.114,
+        "formatted_timestamp": "50:02",
+        "highlighted_content": null,
+        "id": 24722171,
+        "start_time": 3002.15,
+        "url": "https://faqieh.com/ar/media/834700?t=3002.15"
+      },
+      {
+        "content": "ويطلق ايضا الاصل في الاصطلاح على القاعدة المستمرة يطلق على القاعدة المستمرة ومنه قول الفقهاء الاصل في الاشياء الاباحة يعني قاعدة مستمرة",
+        "end_time": 3057.018,
+        "formatted_timestamp": "50:37",
+        "highlighted_content": null,
+        "id": 24722172,
+        "start_time": 3037.286,
+        "url": "https://faqieh.com/ar/media/834700?t=3037.286"
+      },
+      {
+        "content": "أو الأصل في الثياب الطهارة الأصل في الأرض الطهارة ونحو ذلك الأصل في المياه الطهارة بمعنى القاعدة المستمرة في الشرع ويطلق الأصل في الاصطلاح أيضا على",
+        "end_time": 3079.136,
+        "formatted_timestamp": "50:59",
+        "highlighted_content": null,
+        "id": 24722173,
+        "start_time": 3059.366,
+        "url": "https://faqieh.com/ar/media/834700?t=3059.366"
+      },
+      {
+        "content": "المقيس عليه في باب القياس باب القياس اربعه اركان الاصل والفرع والحكم والعله الاصل والفرع والحكم والعله فيطلق الاصل على المقيس عليه",
+        "end_time": 3098.906,
+        "formatted_timestamp": "51:19",
+        "highlighted_content": null,
+        "id": 24722174,
+        "start_time": 3079.136,
+        "url": "https://faqieh.com/ar/media/834700?t=3079.136"
+      },
+      {
+        "content": "أما الكلمة الثانية الفقه وهي في اللغة الفهم وأما في الاصطلاح قال معرفة الأحكام الشرعية العملية",
+        "end_time": 3122.042,
+        "formatted_timestamp": "51:43",
+        "highlighted_content": null,
+        "id": 24722175,
+        "start_time": 3103.366,
+        "url": "https://faqieh.com/ar/media/834700?t=3103.366"
+      },
+      {
+        "content": "بأدلتها التفصيلية هذا هو تعريف الفقه بالاصطلاح قال معرفة الأحكام الشرعية",
+        "end_time": 3140.954,
+        "formatted_timestamp": "52:02",
+        "highlighted_content": null,
+        "id": 24722176,
+        "start_time": 3122.278,
+        "url": "https://faqieh.com/ar/media/834700?t=3122.278"
+      },
+      {
+        "content": "العملية العملية يدخل فيها ثلاثة أمور العملية يدخل فيها ثلاثة أمور الأمر الأول أقوال العباد أقوال العباد",
+        "end_time": 3156.282,
+        "formatted_timestamp": "52:21",
+        "highlighted_content": null,
+        "id": 24722177,
+        "start_time": 3141.094,
+        "url": "https://faqieh.com/ar/media/834700?t=3141.094"
+      },
+      {
+        "content": "أقوال العباد الثاني أفعال الجوارح أفعال الجوارح ثالثا أعمال القلوب أعمال القلوب",
+        "end_time": 3175.354,
+        "formatted_timestamp": "52:36",
+        "highlighted_content": null,
+        "id": 24722178,
+        "start_time": 3156.39,
+        "url": "https://faqieh.com/ar/media/834700?t=3156.39"
+      },
+      {
+        "content": "قال بأدلتها التفصيلية بأدلتها التفصيلية وسميت الأدلة تفصيلية أخذا",
+        "end_time": 3205.466,
+        "formatted_timestamp": "53:06",
+        "highlighted_content": null,
+        "id": 24722179,
+        "start_time": 3186.502,
+        "url": "https://faqieh.com/ar/media/834700?t=3186.502"
+      },
+      {
+        "content": "من التفصيل وهو البيان قال الله جل وعلا وكذلك نفصل الآيات يعني نبينها",
+        "end_time": 3217.082,
+        "formatted_timestamp": "53:25",
+        "highlighted_content": null,
+        "id": 24722180,
+        "start_time": 3205.734,
+        "url": "https://faqieh.com/ar/media/834700?t=3205.734"
+      },
+      {
+        "content": "والأدلة أيها الأكارم الأدلة نوعان تفصيلية وهي موضوع علم الفقه",
+        "end_time": 3229.37,
+        "formatted_timestamp": "53:40",
+        "highlighted_content": null,
+        "id": 24722181,
+        "start_time": 3220.39,
+        "url": "https://faqieh.com/ar/media/834700?t=3220.39"
+      },
+      {
+        "content": "وإجمالية هي موضوع علم أصول الفقه كما سيأتي معنا إن شاء الله تعالى والفقه يختص بالنوع الأول من الأدلة وهي الأدلة التفصيلية أما الأدلة الإجمالية",
+        "end_time": 3247.93,
+        "formatted_timestamp": "53:49",
+        "highlighted_content": null,
+        "id": 24722182,
+        "start_time": 3229.83,
+        "url": "https://faqieh.com/ar/media/834700?t=3229.83"
+      },
+      {
+        "content": "فإنها موضوع علم أصول الفقه الثاني نعم الثاني قال باعتبار كونه لقبا يعني تعريف أصول الفقه باعتبار كونه لقبا",
+        "end_time": 3267.418,
+        "formatted_timestamp": "54:08",
+        "highlighted_content": null,
+        "id": 24722183,
+        "start_time": 3248.294,
+        "url": "https://faqieh.com/ar/media/834700?t=3248.294"
+      },
+      {
+        "content": "المراد بقولنا معرفه العلم والظن ان ادراك الاحكام الفقهيه قد يكون يقينيا وقد يكون ظنيا كما في كثير من مسائل لا احسن الله اليك لو قلبت الصفحه قال الثاني الاول",
+        "end_time": 3290.736,
+        "formatted_timestamp": "54:34",
+        "highlighted_content": null,
+        "id": 24722184,
+        "start_time": 3274.534,
+        "url": "https://faqieh.com/ar/media/834700?t=3274.534"
+      },
+      {
+        "content": "احسن الله اليكم قال رحمه الله تعالى الثاني باعتبار كونه لقبا بهذا الفن المعين فيعرف بانه علم يبحث عن حديه الفقه الاتمانيه وكيفيه الاسماع. قال باعتبار كونه لقبا اللقب هو ما يشعر بالمدح او الذم اللقب هو ما يشعر بالمدح.",
+        "end_time": 3310.448,
+        "formatted_timestamp": "54:50",
+        "highlighted_content": null,
+        "id": 24722185,
+        "start_time": 3290.736,
+        "url": "https://faqieh.com/ar/media/834700?t=3290.736"
+      },
+      {
+        "content": "أو الذنب ولكنه... ولكنه وهنا طبعا يرجح جانب المدح لدلاله السياق لدلاله السياق نعم. سال الله عليكم قال رحمه الله تعالى وكيفيه الاستفاده منها وحال المستفيد نعم قال علم يبحث عن ادله الفقه الاجماعي",
+        "end_time": 3337.456,
+        "formatted_timestamp": "55:10",
+        "highlighted_content": null,
+        "id": 24722186,
+        "start_time": 3310.448,
+        "url": "https://faqieh.com/ar/media/834700?t=3310.448"
+      },
+      {
+        "content": "مالية الأدلة الإجمالية يعني الأدلة الكلية الأدلة الكلية التي لا تدل على مسألة بعينها مثلا",
+        "end_time": 3351.674,
+        "formatted_timestamp": "55:37",
+        "highlighted_content": null,
+        "id": 24722187,
+        "start_time": 3337.456,
+        "url": "https://faqieh.com/ar/media/834700?t=3337.456"
+      },
+      {
+        "content": "لو قلنا الأصل في الأمر للوجوب هذه قاعدة أصولية فيدخل فيها جميع الأوامر ولكن لو قلنا وأقيموا الصلاة",
+        "end_time": 3367.194,
+        "formatted_timestamp": "55:52",
+        "highlighted_content": null,
+        "id": 24722188,
+        "start_time": 3352.326,
+        "url": "https://faqieh.com/ar/media/834700?t=3352.326"
+      },
+      {
+        "content": "بإقامة الصلاة وأتوا الزكاة هذه في مسألة فرعية والتعريف الذي ذكره الشيخ رحمه الله علم يبحث عن أدلة الفقه الإجمالية هذا رقم واحد",
+        "end_time": 3396.128,
+        "formatted_timestamp": "56:10",
+        "highlighted_content": null,
+        "id": 24722189,
+        "start_time": 3370.31,
+        "url": "https://faqieh.com/ar/media/834700?t=3370.31"
+      },
+      {
+        "content": "هذا رقم واحد أوضعه بين معقوفتين أو قوسين معرفة دلائل معرفة هو علم يبحث عن أدلة الفقه الإجمالية هذا رقم واحد",
+        "end_time": 3410.874,
+        "formatted_timestamp": "56:36",
+        "highlighted_content": null,
+        "id": 24722190,
+        "start_time": 3396.128,
+        "url": "https://faqieh.com/ar/media/834700?t=3396.128"
+      },
+      {
+        "content": "وكيفية الاستفادة منها هذا رقم وعنده رقم اثنين أو اثنان هذا رقم اثنان تكتب الأعلى اثنين",
+        "end_time": 3428.912,
+        "formatted_timestamp": "56:53",
+        "highlighted_content": null,
+        "id": 24722191,
+        "start_time": 3413.478,
+        "url": "https://faqieh.com/ar/media/834700?t=3413.478"
+      },
+      {
+        "content": "الثالث وحال المستفيد هذا القسم الثالث إذا هو مجموع أدلة هو مجموع أدلة الفقه الإجمالية وكيفية الاستفادة منها وحال المستفيد وحال المستفيد",
+        "end_time": 3446.362,
+        "formatted_timestamp": "57:08",
+        "highlighted_content": null,
+        "id": 24722192,
+        "start_time": 3428.912,
+        "url": "https://faqieh.com/ar/media/834700?t=3428.912"
+      },
+      {
+        "content": "والتعريف الذي ذكره الشيخ علم يبحث عن ادله الفقه الاجماليه هذا التعريف قريب من تعريف البيضاوي في منهاج الاصول فان فانه رحمه الله عرف اصول الفقه بقوله معرفه دلائل الفقه",
+        "end_time": 3467.664,
+        "formatted_timestamp": "57:27",
+        "highlighted_content": null,
+        "id": 24722193,
+        "start_time": 3447.91,
+        "url": "https://faqieh.com/ar/media/834700?t=3447.91"
+      },
+      {
+        "content": "الإجمالية وكيفية الاستفادة منها وحال المستفيد الأدلة الإجمالية هي الأدلة الكلية هي الأدلة الكلية الأدلة الإجمالية هي الأدلة الكلية",
+        "end_time": 3487.12,
+        "formatted_timestamp": "57:47",
+        "highlighted_content": null,
+        "id": 24722194,
+        "start_time": 3467.664,
+        "url": "https://faqieh.com/ar/media/834700?t=3467.664"
+      },
+      {
+        "content": "ومعنى الإجمالية سميت الإجمالية بهذا الاسم لأنها تجمع أحكام جزئيات كثيرة",
+        "end_time": 3502.304,
+        "formatted_timestamp": "58:07",
+        "highlighted_content": null,
+        "id": 24722195,
+        "start_time": 3487.12,
+        "url": "https://faqieh.com/ar/media/834700?t=3487.12"
+      },
+      {
+        "content": "كقولنا الأمر المطلق يقتضي الوجوب يدخل فيه كل أمر مطلق وارد في الكتاب أو السنة",
+        "end_time": 3514.234,
+        "formatted_timestamp": "58:22",
+        "highlighted_content": null,
+        "id": 24722196,
+        "start_time": 3502.304,
+        "url": "https://faqieh.com/ar/media/834700?t=3502.304"
+      },
+      {
+        "content": "الجملة الثانية قال وكيفية الاستفادة منها يعني أن علم أصول الفقه يبحث عن طرق استنباط الأحكام الشرعية أن علم أصول الفقه يبحث عن كيفية استنباط الأحكام الشرعية",
+        "end_time": 3541.626,
+        "formatted_timestamp": "58:38",
+        "highlighted_content": null,
+        "id": 24722197,
+        "start_time": 3518.342,
+        "url": "https://faqieh.com/ar/media/834700?t=3518.342"
+      },
+      {
+        "content": "من الأدلة التفصيلية بواسطة الأدلة الإجمالية وكيفية استنباط الأحكام هي جوهر علم أصول الفقه كيفية استنباط الأحكام هي جوهر علم أصول الفقه",
+        "end_time": 3561.562,
+        "formatted_timestamp": "59:02",
+        "highlighted_content": null,
+        "id": 24722198,
+        "start_time": 3542.95,
+        "url": "https://faqieh.com/ar/media/834700?t=3542.95"
+      },
+      {
+        "content": "كيفية الاستفادة منها يعني الطريقة التي يتوصل بها الطريقة التي يتوصل بها إلى استخراج الأحكام الشرعية من من الأدلة لأن علم أصول الفقه",
+        "end_time": 3582.464,
+        "formatted_timestamp": "59:24",
+        "highlighted_content": null,
+        "id": 24722199,
+        "start_time": 3564.07,
+        "url": "https://faqieh.com/ar/media/834700?t=3564.07"
+      },
+      {
+        "content": "لا يقتصر على معرفه الادله فحسب وانما يعينك على كيفيه الاستفاده منها مثلا قول الله جل وعلا واقيموا الصلاه كيف عرفنا ان الصلاه واجبه كيف عرفنا لانه امر",
+        "end_time": 3602.266,
+        "formatted_timestamp": "59:42",
+        "highlighted_content": null,
+        "id": 24722200,
+        "start_time": 3582.464,
+        "url": "https://faqieh.com/ar/media/834700?t=3582.464"
+      },
+      {
+        "content": "والأمر يقتضي الوجوب وهذه قاعدة أصولية أفادتنا الحكم من الدليل أفادتنا الحكم من الدليل قال الله جل وعلا حرمت عليكم الميتة",
+        "end_time": 3622.202,
+        "formatted_timestamp": "1:00:02",
+        "highlighted_content": null,
+        "id": 24722201,
+        "start_time": 3602.534,
+        "url": "https://faqieh.com/ar/media/834700?t=3602.534"
+      },
+      {
+        "content": "كيف عرفنا ان جميع الميتة حرام؟ حرمت اولا لفظ التحريم ثانيا كيف عام؟",
+        "end_time": 3642.65,
+        "formatted_timestamp": "1:00:23",
+        "highlighted_content": null,
+        "id": 24722202,
+        "start_time": 3623.558,
+        "url": "https://faqieh.com/ar/media/834700?t=3623.558"
+      },
+      {
+        "content": "أحسنت أن كلمة الميتة مبدوءة ب ال الاستغراقية فتشمل وتستغرق جميع الميته الا ما استثناه الدليل الا ما استثناه الدليل كقوله صلى الله عليه وسلم عن ماء البحر هو الطهور ماءه الحل ميتته",
+        "end_time": 3671.792,
+        "formatted_timestamp": "1:00:47",
+        "highlighted_content": null,
+        "id": 24722203,
+        "start_time": 3647.782,
+        "url": "https://faqieh.com/ar/media/834700?t=3647.782"
+      },
+      {
+        "content": "نعم قال وحال المستفيد وحال المستفيد والمستفيد هنا من؟ المجتهد المستفيد هو المجتهد لماذا سمي المجتهد بالمستفيد؟ لأنه يستفيد يعني يستنبط الـ",
+        "end_time": 3691.536,
+        "formatted_timestamp": "1:01:11",
+        "highlighted_content": null,
+        "id": 24722204,
+        "start_time": 3671.792,
+        "url": "https://faqieh.com/ar/media/834700?t=3671.792"
+      },
+      {
+        "content": "الأحكام الشرعية من الأدلة وحال المستفيد يعني حال المجتهد بمعنى ان علم اصول الفقه يبحث بصفات المجتهد في الاستنباط ويذكر ايضا ضوابط الاجتهاد وصفات المجتهد لانه ليس كل احد له ان",
+        "end_time": 3717.392,
+        "formatted_timestamp": "1:01:31",
+        "highlighted_content": null,
+        "id": 24722205,
+        "start_time": 3691.536,
+        "url": "https://faqieh.com/ar/media/834700?t=3691.536"
+      },
+      {
+        "content": "ان يستنبط من الادله ما لم يكن من اهل الاجتهاد وتنطبق عليه شروط الاجتهاد نعم قال فائده اصول الفقه احسن الله اليكم قال رحمه الله تعالى فائده اصول الفقه ان اصول الفقه علم جليل القدر بالغ الاهميه وزير الفائده",
+        "end_time": 3737.04,
+        "formatted_timestamp": "1:01:57",
+        "highlighted_content": null,
+        "id": 24722206,
+        "start_time": 3717.392,
+        "url": "https://faqieh.com/ar/media/834700?t=3717.392"
+      },
+      {
+        "content": "فائده التمكن من حصول قدره يستطيع باستنباط الاحكام الشرعيه من ادلتها على اسس سليمه واول من جمع احداث احسنت فائده علم اصول الفقه هو الاداه السليمه لاستنباط الاحكام الشرعيه هذا العلم الجليل هو الاداه السليمه",
+        "end_time": 3756.56,
+        "formatted_timestamp": "1:02:17",
+        "highlighted_content": null,
+        "id": 24722207,
+        "start_time": 3737.04,
+        "url": "https://faqieh.com/ar/media/834700?t=3737.04"
+      },
+      {
+        "content": "لاستنباط الأحكام الشرعية، نعم احسن الله اليكم قال رحمه الله تعالى واول من جمعه في فن مستقل الامام الشافعي محمد بن ادريسي رحمه الله تعالى ثم تابع العلماء العلماء في ذلك الفوا فيه تعريفا متنوعات ما بين منثور ومنظوم ومختصر ومبسوط حتى صار فنا مستقلا له كيانه ومميزاته احسنت اول من",
+        "end_time": 3787.952,
+        "formatted_timestamp": "1:02:36",
+        "highlighted_content": null,
+        "id": 24722208,
+        "start_time": 3756.56,
+        "url": "https://faqieh.com/ar/media/834700?t=3756.56"
+      },
+      {
+        "content": "كتب في علم اصول الفقه ودونه على وجه الاستقلال هو الامام محمد بن ادريس الشافعي المتوفى سنه 204 من الهجره فجمع علم اصول الفقه في كتابه الرساله و",
+        "end_time": 3810.512,
+        "formatted_timestamp": "1:03:07",
+        "highlighted_content": null,
+        "id": 24722209,
+        "start_time": 3787.952,
+        "url": "https://faqieh.com/ar/media/834700?t=3787.952"
+      },
+      {
+        "content": "وسميت الرسالة بهذا الاسم لأنها لأنه أرسلها إلى الإمام عبد الرحمن بن مهدي فقد طلب من الإمام الشافعي عبد الرحمن بن مهدي الإمام عبد الرحمن بن مهدي طلب من الإمام الشافعي أن يضع له كتابا في معاني القرآن والسنة",
+        "end_time": 3835.802,
+        "formatted_timestamp": "1:03:30",
+        "highlighted_content": null,
+        "id": 24722210,
+        "start_time": 3810.512,
+        "url": "https://faqieh.com/ar/media/834700?t=3810.512"
+      },
+      {
+        "content": "فتوقف في ذلك في بادئ أمره ثم حثه عليه علي بن المديني حث الامام الشافعي على اجابه ابن مهدي فالف كتاب الرساله وال ثم قال تابعه العلماء على ذلك ايها الاكارم الامام الشافعي عالم جليل من علماء الامه",
+        "end_time": 3863.264,
+        "formatted_timestamp": "1:03:56",
+        "highlighted_content": null,
+        "id": 24722211,
+        "start_time": 3836.454,
+        "url": "https://faqieh.com/ar/media/834700?t=3836.454"
+      },
+      {
+        "content": "عرف بالعلم والحفظ وله صفه اشار اليها الامام احمد والمح اليها وهي العقل فقد كان وافر العقل رحمه الله تعالى",
+        "end_time": 3882.682,
+        "formatted_timestamp": "1:04:23",
+        "highlighted_content": null,
+        "id": 24722212,
+        "start_time": 3863.264,
+        "url": "https://faqieh.com/ar/media/834700?t=3863.264"
+      },
+      {
+        "content": "ولذلك لما قال أحد أصحاب الإمام أحمد وكان بمكة دعا... دعا الإمام أحمد",
+        "end_time": 3895.648,
+        "formatted_timestamp": "1:04:43",
+        "highlighted_content": null,
+        "id": 24722213,
+        "start_time": 3883.046,
+        "url": "https://faqieh.com/ar/media/834700?t=3883.046"
+      },
+      {
+        "content": "للسماع من احد العلماء فأخبره الامام احمد انه سيذهب الى الشافعي فقال ان الشافعي يعني لم يعرف بعلو اسناد فقال الامام احمد لئن فاتك الحديث بعلو ادركته بنزول",
+        "end_time": 3915.296,
+        "formatted_timestamp": "1:04:55",
+        "highlighted_content": null,
+        "id": 24722214,
+        "start_time": 3895.648,
+        "url": "https://faqieh.com/ar/media/834700?t=3895.648"
+      },
+      {
+        "content": "ولئن فاتك عقل هذا الفتى القرشي فأين تدركه؟ العقل الصفه الثانيه للامام الشافعي البيان ولذلك لما وصف الامام احمد رحمه الله الامام الشافعي قال فإن له بيانا",
+        "end_time": 3934.848,
+        "formatted_timestamp": "1:05:15",
+        "highlighted_content": null,
+        "id": 24722215,
+        "start_time": 3915.296,
+        "url": "https://faqieh.com/ar/media/834700?t=3915.296"
+      },
+      {
+        "content": "فالإمام الشافعي رحمه الله عرف بحسن البيان لذلك الشيخ علي الطنطاوي رحمه الله يقول قرأت كتاب الأم للإمام الشافعي ثمان مرات",
+        "end_time": 3948.41,
+        "formatted_timestamp": "1:05:34",
+        "highlighted_content": null,
+        "id": 24722216,
+        "start_time": 3934.848,
+        "url": "https://faqieh.com/ar/media/834700?t=3934.848"
+      },
+      {
+        "content": "ليس للدراسه الفقهيه فحسب وانما للاستمتاع بالبيان الفقهي فالامام الشافعي كان له بيانا رحمه الله تعالى قال ثم تابعه العلماء على ذلك يعني ان العلماء تابعوا الامام الشافعي بين منظوم",
+        "end_time": 3968.496,
+        "formatted_timestamp": "1:05:48",
+        "highlighted_content": null,
+        "id": 24722217,
+        "start_time": 3948.742,
+        "url": "https://faqieh.com/ar/media/834700?t=3948.742"
+      },
+      {
+        "content": "ومنثور المنظوم يعني قصيده منظومه على بحر الرجز في علم اصول الفقه والمنثور يعني كتابا منثورا في علم اصول الفقه وكتب العلماء واصحاب المذاهب الفقهيه",
+        "end_time": 3988.016,
+        "formatted_timestamp": "1:06:08",
+        "highlighted_content": null,
+        "id": 24722218,
+        "start_time": 3968.496,
+        "url": "https://faqieh.com/ar/media/834700?t=3968.496"
+      },
+      {
+        "content": "في هذا العلم فمثلا الامام ابو بكر الرازي كتب كتابه الفصول في الاصول وكذلك ابو اسحاق الشيرازي كتب كتابه اللمع في اصول الفقه وابو المظفر السمعاني كتب كتابا قواطع الادله",
+        "end_time": 4012.57,
+        "formatted_timestamp": "1:06:28",
+        "highlighted_content": null,
+        "id": 24722219,
+        "start_time": 3988.016,
+        "url": "https://faqieh.com/ar/media/834700?t=3988.016"
+      },
+      {
+        "content": "ثم بعد ذلك الإمام الغزالي كتابه المستصفى من علم الأصول وأما المنظوم التي أشار إليها الشيخ رحمه الله الإمام العمريطي نظم الورقات سماه تسهيل الطرقات",
+        "end_time": 4032.512,
+        "formatted_timestamp": "1:06:52",
+        "highlighted_content": null,
+        "id": 24722220,
+        "start_time": 4012.678,
+        "url": "https://faqieh.com/ar/media/834700?t=4012.678"
+      },
+      {
+        "content": "في لنظم الورقات وهو نظم بديع وكذلك الإمام السيوطي رحمه الله له كتاب الكوكب الساطع نظم جمع الجوامع وكذلك مراقي السعود",
+        "end_time": 4050.746,
+        "formatted_timestamp": "1:07:12",
+        "highlighted_content": null,
+        "id": 24722221,
+        "start_time": 4032.512,
+        "url": "https://faqieh.com/ar/media/834700?t=4032.512"
+      },
+      {
+        "content": "لابن الحاج المالكي ونحو ذلك ثم إن التآليف في علم أصول الفقه نحت",
+        "end_time": 4062.01,
+        "formatted_timestamp": "1:07:31",
+        "highlighted_content": null,
+        "id": 24722222,
+        "start_time": 4051.11,
+        "url": "https://faqieh.com/ar/media/834700?t=4051.11"
+      },
+      {
+        "content": "او كانت على مدرستين او وفق مدرستين يسمونها مدرسه الجمهور وهم المالكيه والشافعيه والحنابله ومدرسه او طريقه الحنفيه او طريقه الفقهاء الاولى يسمونها بطريقه المتكلمين والاخرى",
+        "end_time": 4081.936,
+        "formatted_timestamp": "1:07:42",
+        "highlighted_content": null,
+        "id": 24722223,
+        "start_time": 4062.182,
+        "url": "https://faqieh.com/ar/media/834700?t=4062.182"
+      },
+      {
+        "content": "يسمونها بطريقة الفقهاء ونحو ذلك نعم ثم انتقل الشيخ رحمه الله إلى الباب الثاني وهو باب الأحكام",
+        "end_time": 4096.922,
+        "formatted_timestamp": "1:08:01",
+        "highlighted_content": null,
+        "id": 24722224,
+        "start_time": 4081.936,
+        "url": "https://faqieh.com/ar/media/834700?t=4081.936"
+      },
+      {
+        "content": "احسن الله اليكم قال رحمه الله تعالى الاحكام الاحكام جمع كتب منها هو لغه القضاء واصطلاح ما اقتضاه خطاب الشرع المتعلق بافعال المكلفين من طلب او تقدير او وفق احسنت خطاب الشرع يعني ما ورد عن الله وعن رسوله",
+        "end_time": 4119.056,
+        "formatted_timestamp": "1:08:19",
+        "highlighted_content": null,
+        "id": 24722225,
+        "start_time": 4099.302,
+        "url": "https://faqieh.com/ar/media/834700?t=4099.302"
+      },
+      {
+        "content": "صلى الله عليه وسلم نعم المتعلق بأفعال المكلفين المتعلق صفة لخطاب الشرع أي المرتبط المتعلق بمعنى المرتبط أي خطاب الشرع أي المرتبط بأفعال المكلفين وأفعال المكلفين أي أعمالهم ويشمل",
+        "end_time": 4149.114,
+        "formatted_timestamp": "1:08:39",
+        "highlighted_content": null,
+        "id": 24722226,
+        "start_time": 4119.056,
+        "url": "https://faqieh.com/ar/media/834700?t=4119.056"
+      },
+      {
+        "content": "قول المكلف وفعل المكلف وترك المكلف حتى الترك هو من افعال المكلفين من طلب قراتم التاريخ قراتم التاريخ",
+        "end_time": 4168.602,
+        "formatted_timestamp": "1:09:09",
+        "highlighted_content": null,
+        "id": 24722227,
+        "start_time": 4149.414,
+        "url": "https://faqieh.com/ar/media/834700?t=4149.414"
+      },
+      {
+        "content": "نعم. أحسن الله عليكم قال رحمه الله تعالى واصطلاحا ما اقتضاه خطاب الشرع المتعلق بافعال المكلفين من طلب او تخيير او موقف. احسنت خطاب الشرع اي ما ورد عن الله وعن رسوله صلى الله عليه وسلم بافعال المكلفين",
+        "end_time": 4188.56,
+        "formatted_timestamp": "1:09:28",
+        "highlighted_content": null,
+        "id": 24722228,
+        "start_time": 4168.806,
+        "url": "https://faqieh.com/ar/media/834700?t=4168.806"
+      },
+      {
+        "content": "أي بأعمال المكلفين ويشمل ذلك قول المكلف وفعل المكلف وترك المكلف",
+        "end_time": 4203.226,
+        "formatted_timestamp": "1:09:48",
+        "highlighted_content": null,
+        "id": 24722229,
+        "start_time": 4188.56,
+        "url": "https://faqieh.com/ar/media/834700?t=4188.56"
+      },
+      {
+        "content": "وأفعال المكلفين أي أعمالهم والمكلف والمكلفون المكلفون هم جمع مكلف وهو البالغ العاقل وهو البالغ العاقل",
+        "end_time": 4223.994,
+        "formatted_timestamp": "1:10:04",
+        "highlighted_content": null,
+        "id": 24722230,
+        "start_time": 4204.486,
+        "url": "https://faqieh.com/ar/media/834700?t=4204.486"
+      },
+      {
+        "content": "قال من طلب... الطلب يدخل فيه الأمر والنهي الطلب قال من طلب أو تخيير أو وضع الطلب يدخل فيه الأمر والنهي الطلب هو أربعة أقسام طلب فعل على وجه الإلزام",
+        "end_time": 4251.706,
+        "formatted_timestamp": "1:10:27",
+        "highlighted_content": null,
+        "id": 24722231,
+        "start_time": 4227.686,
+        "url": "https://faqieh.com/ar/media/834700?t=4227.686"
+      },
+      {
+        "content": "وطلب الفعل على وجه الأفضلية وكذلك طلب الترك على وجه الإلزام وطلب الترك على وجه الأفضلية فهذه أربعة أقسام في الطلب قال أو تخيير",
+        "end_time": 4277.37,
+        "formatted_timestamp": "1:10:53",
+        "highlighted_content": null,
+        "id": 24722232,
+        "start_time": 4253.318,
+        "url": "https://faqieh.com/ar/media/834700?t=4253.318"
+      },
+      {
+        "content": "هذه الاحكام التكليفيه الخمسه وهي الواجب والمندوب والمباح والمكروه والمحرم قال او وضع اي الحكم الوضعي نعم قال لو قراتم فالتكليفيه",
+        "end_time": 4297.168,
+        "formatted_timestamp": "1:11:17",
+        "highlighted_content": null,
+        "id": 24722233,
+        "start_time": 4277.414,
+        "url": "https://faqieh.com/ar/media/834700?t=4277.414"
+      },
+      {
+        "content": "ثم الشيخ رحمه الله شرح هذا التعريف ونحن علقنا عليه أوضحناه ننتقل إلى قوله فالتكليفية خمسة",
+        "end_time": 4310.426,
+        "formatted_timestamp": "1:11:37",
+        "highlighted_content": null,
+        "id": 24722234,
+        "start_time": 4297.168,
+        "url": "https://faqieh.com/ar/media/834700?t=4297.168"
+      },
+      {
+        "content": "صلى الله عليكم قال رحمه الله تعالى فالتكليفية خمسه الواجب والمندوب والمحرم والمكروه والمباحث احسنت هنا سؤال ما فائده تقسيم الاحكام الشرعيه الى تكليفيه ووضعيه الفائده الاولى الفائده",
+        "end_time": 4334.224,
+        "formatted_timestamp": "1:11:54",
+        "highlighted_content": null,
+        "id": 24722235,
+        "start_time": 4314.47,
+        "url": "https://faqieh.com/ar/media/834700?t=4314.47"
+      },
+      {
+        "content": "الأولى تمييز خطاب الشرع فالحكم التكليفي خطاب يتضمن الطلب او التخيير كالامر بالصلاه والنهي عن الربا واباحه البيع اما الحكم الوضعي لا يتضمن طلب الحكم التكليفي يتضمن طلب الحكم الوضعي لا يتضمن طلب",
+        "end_time": 4360.944,
+        "formatted_timestamp": "1:12:14",
+        "highlighted_content": null,
+        "id": 24722236,
+        "start_time": 4334.224,
+        "url": "https://faqieh.com/ar/media/834700?t=4334.224"
+      },
+      {
+        "content": "وإنما يبين لك متى يثبت الحكم ومتى ينتفي مثل أو كجعل زوال الشمس سببا لصلاة الظهر",
+        "end_time": 4376.4,
+        "formatted_timestamp": "1:12:40",
+        "highlighted_content": null,
+        "id": 24722237,
+        "start_time": 4360.944,
+        "url": "https://faqieh.com/ar/media/834700?t=4360.944"
+      },
+      {
+        "content": "والطهارة شرط للصلاة ونحو ذلك يفيدنا معرفه هذا التقسيم تفيدنا اولا تمييز الخطاب الشرعي ثانيا يفيد بفهم ارتباط الاحكام باسبابها وشروطها فقد يكون الفعل واجبا لكنه لا لا يجب",
+        "end_time": 4401.328,
+        "formatted_timestamp": "1:12:56",
+        "highlighted_content": null,
+        "id": 24722238,
+        "start_time": 4376.4,
+        "url": "https://faqieh.com/ar/media/834700?t=4376.4"
+      },
+      {
+        "content": "إلا إذا وجد سببه إذا يفيدنا بفهم ارتباط الأحكام الشرعية بأسبابها وشروطها",
+        "end_time": 4417.552,
+        "formatted_timestamp": "1:13:21",
+        "highlighted_content": null,
+        "id": 24722239,
+        "start_time": 4401.328,
+        "url": "https://faqieh.com/ar/media/834700?t=4401.328"
+      },
+      {
+        "content": "الخلاصه ان الحكم التكليفي يبين لك ماذا يطلب الشارع الحكيم منك من المكلف والحكم الوضعي يبين لك متى يثبت الحكم ومتى ينتفي يبين متى يثبت الحكم ومتى ين",
+        "end_time": 4437.2,
+        "formatted_timestamp": "1:13:37",
+        "highlighted_content": null,
+        "id": 24722240,
+        "start_time": 4417.552,
+        "url": "https://faqieh.com/ar/media/834700?t=4417.552"
+      },
+      {
+        "content": "أنت في... قال: فالتكليفية خمسة نتوقف لأجل الأذان، لأننا سنبدأ بالواجب إن شاء الله تعالى",
+        "end_time": 4464.378,
+        "formatted_timestamp": "1:13:57",
+        "highlighted_content": null,
+        "id": 24722241,
+        "start_time": 4437.2,
+        "url": "https://faqieh.com/ar/media/834700?t=4437.2"
+      },
+      {
+        "content": "هنا تنبيه بعض الإخوة كان يتحدث أثناء الأذان النبي صلى الله عليه وسلم يقول إذا سمعتم المؤذن فقولوا مثل ما يقول المؤذن",
+        "end_time": 4605.594,
+        "formatted_timestamp": "1:16:22",
+        "highlighted_content": null,
+        "id": 24722242,
+        "start_time": 4582.502,
+        "url": "https://faqieh.com/ar/media/834700?t=4582.502"
+      },
+      {
+        "content": "ولا يضرك ان رددت الاذان وكسبت الثواب فان الدنيا اتيه والفقهاء يقولون قدم ما يفوت على ما لا يفوت وهذه عباده تفوتك واما الحديث في امور الدنيا هذه لا تفوت تدركها بعد",
+        "end_time": 4625.616,
+        "formatted_timestamp": "1:16:45",
+        "highlighted_content": null,
+        "id": 24722243,
+        "start_time": 4605.862,
+        "url": "https://faqieh.com/ar/media/834700?t=4605.862"
+      },
+      {
+        "content": "بعد الصلاة إن شاء الله تعالى - طيب بسم الله والحمد لله وصلى الله وسلم وبارك على رسول الله وعلى اله وصحبه اجمعين اما بعد توقفنا عند الاحكام الشرعيه وقلنا ان الاحكام الشرعيه تنقسم الى قسمين احكام تكليفيه واحكام وضعيه",
+        "end_time": 4649.904,
+        "formatted_timestamp": "1:17:05",
+        "highlighted_content": null,
+        "id": 24722244,
+        "start_time": 4625.616,
+        "url": "https://faqieh.com/ar/media/834700?t=4625.616"
+      },
+      {
+        "content": "وضعية الأحكام التكليفية خمسة... الأحكام التكليفية خمسة ودليل الحصر هو الاستقراء لأن خطاب الشارع إما طلب فعل أو طلب ترك",
+        "end_time": 4676.346,
+        "formatted_timestamp": "1:17:29",
+        "highlighted_content": null,
+        "id": 24722245,
+        "start_time": 4649.904,
+        "url": "https://faqieh.com/ar/media/834700?t=4649.904"
+      },
+      {
+        "content": "وطلب الفعل إما أن يكون جازما وإما أن يكون غير جازم وكذلك طلب الترك إما أن يكون جازما وإما أن يكون غير جازم والثالث طلب الفعل",
+        "end_time": 4695.706,
+        "formatted_timestamp": "1:17:58",
+        "highlighted_content": null,
+        "id": 24722246,
+        "start_time": 4678.406,
+        "url": "https://faqieh.com/ar/media/834700?t=4678.406"
+      },
+      {
+        "content": "أو الترك أو التخيير وهو المباح وهو المباح",
+        "end_time": 4702.522,
+        "formatted_timestamp": "1:18:16",
+        "highlighted_content": null,
+        "id": 24722247,
+        "start_time": 4696.23,
+        "url": "https://faqieh.com/ar/media/834700?t=4696.23"
+      },
+      {
+        "content": "قال فالواجب، نعم. صلى الله عليه وسلم قال رحمه الله تعالى: الواجب لغة الصادق واللازم، واصطلاح ما أمر به الشارع على وجه الإلزام في الصلوات الخمس، وخرج بقولنا ما أمر به الشارع أحسنت، الواجب هو ما أمر به الشارع على وجه الإلزام.",
+        "end_time": 4722.522,
+        "formatted_timestamp": "1:18:22",
+        "highlighted_content": null,
+        "id": 24722248,
+        "start_time": 4702.534,
+        "url": "https://faqieh.com/ar/media/834700?t=4702.534"
+      },
+      {
+        "content": "ما أمر به الشارع على وجه الإلزام قال كالصلوات الخمس كالصلوات الخمس هنا وقفة",
+        "end_time": 4737.69,
+        "formatted_timestamp": "1:18:45",
+        "highlighted_content": null,
+        "id": 24722249,
+        "start_time": 4725.19,
+        "url": "https://faqieh.com/ar/media/834700?t=4725.19"
+      },
+      {
+        "content": "ثمرات معرفة الواجب بمعنى ما فائدة معرفة الواجب أولا امتثال أمر الله تعالى",
+        "end_time": 4749.92,
+        "formatted_timestamp": "1:18:59",
+        "highlighted_content": null,
+        "id": 24722250,
+        "start_time": 4739.462,
+        "url": "https://faqieh.com/ar/media/834700?t=4739.462"
+      },
+      {
+        "content": "امتثال امر الله سبحانه وتعالى امتثال امر الله تعالى اذ لا يمكن للمسلم ان يؤدي الواجب الا بعد معرفته فاتقوا الله ما استطعتم من ثمرات معرفه الواجب",
+        "end_time": 4769.584,
+        "formatted_timestamp": "1:19:09",
+        "highlighted_content": null,
+        "id": 24722251,
+        "start_time": 4749.92,
+        "url": "https://faqieh.com/ar/media/834700?t=4749.92"
+      },
+      {
+        "content": "تمييز بين الواجب والمندوب بين الفرض والمندوب لئلا يسوى بينهما",
+        "end_time": 4779.552,
+        "formatted_timestamp": "1:19:29",
+        "highlighted_content": null,
+        "id": 24722252,
+        "start_time": 4769.584,
+        "url": "https://faqieh.com/ar/media/834700?t=4769.584"
+      },
+      {
+        "content": "ايضا من ثمرات معرفه الواجب من ثمرات معرفه الواجب السلامه من الاثم كثير من الناس يقع في الاثم لانه لا يعرف الواجب فهذه ثمرات مهمه وبدا الشيخ",
+        "end_time": 4799.216,
+        "formatted_timestamp": "1:19:39",
+        "highlighted_content": null,
+        "id": 24722253,
+        "start_time": 4779.552,
+        "url": "https://faqieh.com/ar/media/834700?t=4779.552"
+      },
+      {
+        "content": "رحمه الله تعالى بالواجب لأنه أعظمها قال: لغة الساقط واللازم",
+        "end_time": 4814.138,
+        "formatted_timestamp": "1:19:59",
+        "highlighted_content": null,
+        "id": 24722254,
+        "start_time": 4799.216,
+        "url": "https://faqieh.com/ar/media/834700?t=4799.216"
+      },
+      {
+        "content": "فإذا وجبت جنوبها يعني سقطت و وجبت الشمس يعني سقطت ومثله عندنا عند العامة يقولون وجب العشاء يعني خلاص",
+        "end_time": 4831.354,
+        "formatted_timestamp": "1:20:14",
+        "highlighted_content": null,
+        "id": 24722255,
+        "start_time": 4814.694,
+        "url": "https://faqieh.com/ar/media/834700?t=4814.694"
+      },
+      {
+        "content": "قال: ما أمر به الشارع على وجه الإلزام ما أمر به يعني ما طلبه على وجه الإلزام أي ما طلب فعله",
+        "end_time": 4848.282,
+        "formatted_timestamp": "1:20:32",
+        "highlighted_content": null,
+        "id": 24722256,
+        "start_time": 4832.134,
+        "url": "https://faqieh.com/ar/media/834700?t=4832.134"
+      },
+      {
+        "content": "على وجه الإلزام به ويعرف الواجب بتعريف آخر يقولون ما يثاب فاعله ويعاقب تاركه",
+        "end_time": 4865.888,
+        "formatted_timestamp": "1:20:49",
+        "highlighted_content": null,
+        "id": 24722257,
+        "start_time": 4849.062,
+        "url": "https://faqieh.com/ar/media/834700?t=4849.062"
+      },
+      {
+        "content": "ما ما يثاب فاعله ويعاقب تاركه وهنا فائده بعض المناطقه يعدون هذا من عيوب التعاريف يقول وعندهم من جمله المردود ان تدخل الاحكام في الحدود ان تدخل الاحكام في الحدود",
+        "end_time": 4885.472,
+        "formatted_timestamp": "1:21:05",
+        "highlighted_content": null,
+        "id": 24722258,
+        "start_time": 4865.888,
+        "url": "https://faqieh.com/ar/media/834700?t=4865.888"
+      },
+      {
+        "content": "لذلك الشيخ رحمه الله قال: ما طلبه الشارع طلبا جازما",
+        "end_time": 4891.866,
+        "formatted_timestamp": "1:21:25",
+        "highlighted_content": null,
+        "id": 24722259,
+        "start_time": 4885.472,
+        "url": "https://faqieh.com/ar/media/834700?t=4885.472"
+      },
+      {
+        "content": "وهنا فائده كيف يعرف الواجب؟ ما هي طرق معرفه الواجب؟ يعني كيف اعرف ان هذا الطلب من الشارع هو للوجوب؟ اولا ان ياتي بالامر الصريح ان ياتي بلفظ الامر الصريح",
+        "end_time": 4914.592,
+        "formatted_timestamp": "1:21:34",
+        "highlighted_content": null,
+        "id": 24722260,
+        "start_time": 4894.63,
+        "url": "https://faqieh.com/ar/media/834700?t=4894.63"
+      },
+      {
+        "content": "كقول ربنا سبحانه وتعالى وأقيموا الصلاة فهذا أمر صريح أيضا",
+        "end_time": 4927.226,
+        "formatted_timestamp": "1:21:54",
+        "highlighted_content": null,
+        "id": 24722261,
+        "start_time": 4914.592,
+        "url": "https://faqieh.com/ar/media/834700?t=4914.592"
+      },
+      {
+        "content": "بالفعل المضارع المقرون بلام الأمر بالفعل المضارع المقرون بلام الأمر",
+        "end_time": 4938.528,
+        "formatted_timestamp": "1:22:09",
+        "highlighted_content": null,
+        "id": 24722262,
+        "start_time": 4929.254,
+        "url": "https://faqieh.com/ar/media/834700?t=4929.254"
+      },
+      {
+        "content": "كقول الله جل وعلا لتؤمنوا بالله ورسوله وكقوله تعالى وليوفوا نذورهم ايضا مما يعرف به الواجب ان يرد باسم",
+        "end_time": 4958.458,
+        "formatted_timestamp": "1:22:18",
+        "highlighted_content": null,
+        "id": 24722263,
+        "start_time": 4938.528,
+        "url": "https://faqieh.com/ar/media/834700?t=4938.528"
+      },
+      {
+        "content": "أو من خلال عده صيغ الصيغه الاولى الامر الصريح الامر الصيغه الثانيه الفعل المضارع المقرون بلام الامر الثالث اسم فعل الامر اسم فعل الامر",
+        "end_time": 4983.514,
+        "formatted_timestamp": "1:22:40",
+        "highlighted_content": null,
+        "id": 24722264,
+        "start_time": 4960.838,
+        "url": "https://faqieh.com/ar/media/834700?t=4960.838"
+      },
+      {
+        "content": "اسم فعل الأمر كقول الله جل وعلا يا أيها الذين آمنوا",
+        "end_time": 4993.626,
+        "formatted_timestamp": "1:23:04",
+        "highlighted_content": null,
+        "id": 24722265,
+        "start_time": 4984.23,
+        "url": "https://faqieh.com/ar/media/834700?t=4984.23"
+      },
+      {
+        "content": "عليكم لا يضركم من ضل إذا اهتديتم أي الزموا أنفسكم وكقول المؤذن حي على الصلاة حي اسم فعل أمر بمعنى بمعنى ماذا",
+        "end_time": 5011.664,
+        "formatted_timestamp": "1:23:14",
+        "highlighted_content": null,
+        "id": 24722266,
+        "start_time": 4994.022,
+        "url": "https://faqieh.com/ar/media/834700?t=4994.022"
+      },
+      {
+        "content": "بمعنى أقبل بمعنى أقبل وفي اللغة العربية صح اسم فعل أمر بمعنى أسكت وغير ذلك",
+        "end_time": 5027.514,
+        "formatted_timestamp": "1:23:31",
+        "highlighted_content": null,
+        "id": 24722267,
+        "start_time": 5011.664,
+        "url": "https://faqieh.com/ar/media/834700?t=5011.664"
+      },
+      {
+        "content": "من صيغ الوجوب أن يرد الدليل بلفظ دال على الوجوب مثل لفظ كتب",
+        "end_time": 5047.706,
+        "formatted_timestamp": "1:23:53",
+        "highlighted_content": null,
+        "id": 24722268,
+        "start_time": 5033.734,
+        "url": "https://faqieh.com/ar/media/834700?t=5033.734"
+      },
+      {
+        "content": "مثل لفظ كتب بمعنى فُرض كتب عليكم الصيام ان ياتي بلفظ الامر ان الله يامركم بالعدل والاحسان ونحو ذلك من الصيغ ونحو ذلك من الصياغ",
+        "end_time": 5068.442,
+        "formatted_timestamp": "1:24:08",
+        "highlighted_content": null,
+        "id": 24722269,
+        "start_time": 5048.454,
+        "url": "https://faqieh.com/ar/media/834700?t=5048.454"
+      },
+      {
+        "content": "انتهينا من تعريف الواجب في اللغة والاصطلاح ومن طرق معرفة الواجب ومن ثمرات معرفة الواجب الأمر الأخير أسماء",
+        "end_time": 5088.24,
+        "formatted_timestamp": "1:24:31",
+        "highlighted_content": null,
+        "id": 24722270,
+        "start_time": 5071.942,
+        "url": "https://faqieh.com/ar/media/834700?t=5071.942"
+      },
+      {
+        "content": "الواجب يسمى فرضا وفريضة وحتما ولازما ونحو ذلك",
+        "end_time": 5096.346,
+        "formatted_timestamp": "1:24:48",
+        "highlighted_content": null,
+        "id": 24722271,
+        "start_time": 5088.24,
+        "url": "https://faqieh.com/ar/media/834700?t=5088.24"
+      },
+      {
+        "content": "فهذه كلها من أسماء الواجب قال ولمن ثم إن الواجب يقسمه العلماء على عدة تقسيمات",
+        "end_time": 5110.49,
+        "formatted_timestamp": "1:24:56",
+        "highlighted_content": null,
+        "id": 24722272,
+        "start_time": 5096.678,
+        "url": "https://faqieh.com/ar/media/834700?t=5096.678"
+      },
+      {
+        "content": "لعدة اعتبارات الاعتبار الأول باعتبار الفعل ذاته باعتبار الفعل ذاته يقولون",
+        "end_time": 5123.994,
+        "formatted_timestamp": "1:25:11",
+        "highlighted_content": null,
+        "id": 24722273,
+        "start_time": 5111.43,
+        "url": "https://faqieh.com/ar/media/834700?t=5111.43"
+      },
+      {
+        "content": "واجب معين وهو ما طلبه الشارع بعينه ما طلبه الشارع بعينه فلا يقوم غيره مقامه",
+        "end_time": 5139.2,
+        "formatted_timestamp": "1:25:27",
+        "highlighted_content": null,
+        "id": 24722274,
+        "start_time": 5127.462,
+        "url": "https://faqieh.com/ar/media/834700?t=5127.462"
+      },
+      {
+        "content": "ما طلبه الشارع بعينه فلا يقوم غيره مقامه مثل صلاة الجماعة كصلاة الجماعة",
+        "end_time": 5150.586,
+        "formatted_timestamp": "1:25:39",
+        "highlighted_content": null,
+        "id": 24722275,
+        "start_time": 5139.2,
+        "url": "https://faqieh.com/ar/media/834700?t=5139.2"
+      },
+      {
+        "content": "الثاني واجب معين الثاني واجب مخير وهو ما طلبه الشارع لا بعينه بل خير بينه وبين أفراد محصورة مثل خصال الكفارة",
+        "end_time": 5170.016,
+        "formatted_timestamp": "1:25:52",
+        "highlighted_content": null,
+        "id": 24722276,
+        "start_time": 5152.55,
+        "url": "https://faqieh.com/ar/media/834700?t=5152.55"
+      },
+      {
+        "content": "يقسم الواجب ايضا باعتبار باعتبار الفاعل له يقولون هو واجب عيني وواجب كفائي والواجب العيني هو ما تحتم اداؤه على المكلف بعينه ما تحتم",
+        "end_time": 5189.712,
+        "formatted_timestamp": "1:26:10",
+        "highlighted_content": null,
+        "id": 24722277,
+        "start_time": 5170.016,
+        "url": "https://faqieh.com/ar/media/834700?t=5170.016"
+      },
+      {
+        "content": "أداؤه على المكلف بعينه ولا تدخله النيابه ولا تدخله النيابه مثل الصلوات الخمس وأما الواجب الكفائي الواجب الكفائي هو ما يتحتم",
+        "end_time": 5209.466,
+        "formatted_timestamp": "1:26:29",
+        "highlighted_content": null,
+        "id": 24722278,
+        "start_time": 5189.712,
+        "url": "https://faqieh.com/ar/media/834700?t=5189.712"
+      },
+      {
+        "content": "أداؤه على مجموعة من المكلفين ويسقط عند فعل البعض مثل صلاة الجنازة ونحو ذلك وأيضا يقسم الواجب باعتبار وقته فيقولون واجب موسع",
+        "end_time": 5231.44,
+        "formatted_timestamp": "1:26:49",
+        "highlighted_content": null,
+        "id": 24722279,
+        "start_time": 5209.702,
+        "url": "https://faqieh.com/ar/media/834700?t=5209.702"
+      },
+      {
+        "content": "و واجب مضيق وأما الواجب الموسع هو ما كان على وقته يزيد ما كان وقته يزيد على فعله",
+        "end_time": 5248.09,
+        "formatted_timestamp": "1:27:11",
+        "highlighted_content": null,
+        "id": 24722280,
+        "start_time": 5231.44,
+        "url": "https://faqieh.com/ar/media/834700?t=5231.44"
+      },
+      {
+        "content": "يعني ما كان وقته أوسع من فعله القسم الثاني واجب مضيق ما تعين وهو ما تعين له وقت",
+        "end_time": 5264.634,
+        "formatted_timestamp": "1:27:28",
+        "highlighted_content": null,
+        "id": 24722281,
+        "start_time": 5248.998,
+        "url": "https://faqieh.com/ar/media/834700?t=5248.998"
+      },
+      {
+        "content": "لا يقبل غيره معه مثل صيام رمضان فإن صيام اليوم لا يمكن أن يوقع الإنسان معه صوما آخر نعم حضرت الإقامة",
+        "end_time": 5284.41,
+        "formatted_timestamp": "1:27:44",
+        "highlighted_content": null,
+        "id": 24722282,
+        "start_time": 5264.806,
+        "url": "https://faqieh.com/ar/media/834700?t=5264.806"
+      },
+      {
+        "content": "حضرة اللقاء، كم بقي؟ بقي عشر دقائق، نعم، قال: والمندوب",
+        "end_time": 5293.818,
+        "formatted_timestamp": "1:28:04",
+        "highlighted_content": null,
+        "id": 24722283,
+        "start_time": 5284.422,
+        "url": "https://faqieh.com/ar/media/834700?t=5284.422"
+      },
+      {
+        "content": "أحسن الله عليك وقال رحمه الله تعالى: والمندوب لغة المدعو اصطلاحا ما أمر به الشارع لعلى وجه الإلزام بالرواتب، قال أحسنت",
+        "end_time": 5307.258,
+        "formatted_timestamp": "1:28:15",
+        "highlighted_content": null,
+        "id": 24722284,
+        "start_time": 5295.43,
+        "url": "https://faqieh.com/ar/media/834700?t=5295.43"
+      },
+      {
+        "content": "قال والمندوب ما أمر به الشارع لا على وجه الإلزام ما أمر به الشارع لا على وجه الإلزام ما أمر به الشارع",
+        "end_time": 5324.064,
+        "formatted_timestamp": "1:28:27",
+        "highlighted_content": null,
+        "id": 24722285,
+        "start_time": 5307.878,
+        "url": "https://faqieh.com/ar/media/834700?t=5307.878"
+      },
+      {
+        "content": "يعني ما أمر به... ما أمر به الشارع يعني ما طلب الشارع فعله وهذا يخرج المحرم والمكروه والمباح",
+        "end_time": 5337.018,
+        "formatted_timestamp": "1:28:44",
+        "highlighted_content": null,
+        "id": 24722286,
+        "start_time": 5324.064,
+        "url": "https://faqieh.com/ar/media/834700?t=5324.064"
+      },
+      {
+        "content": "عفوا ما أمر به الشارع لا على وجه الإلزام وهذا يخرج المحرم ويخرج الواجب ويخرج",
+        "end_time": 5353.21,
+        "formatted_timestamp": "1:28:58",
+        "highlighted_content": null,
+        "id": 24722287,
+        "start_time": 5338.054,
+        "url": "https://faqieh.com/ar/media/834700?t=5338.054"
+      },
+      {
+        "content": "المباح والمكروه أيضا المندوب ويسمى السنة ويسمى التطوع ويسمى النفل",
+        "end_time": 5374.394,
+        "formatted_timestamp": "1:29:14",
+        "highlighted_content": null,
+        "id": 24722288,
+        "start_time": 5354.694,
+        "url": "https://faqieh.com/ar/media/834700?t=5354.694"
+      },
+      {
+        "content": "المندوب مأمور به وهو مذهب جمهور الأصوليين ولقائل أن يقول: ما فائدة معرفة المندوب؟ لماذا نعرف المندوب؟ نعرف المندوب",
+        "end_time": 5397.114,
+        "formatted_timestamp": "1:29:37",
+        "highlighted_content": null,
+        "id": 24722289,
+        "start_time": 5377.03,
+        "url": "https://faqieh.com/ar/media/834700?t=5377.03"
+      },
+      {
+        "content": "ليحرص المسلم على فضائل الأعمال لأن المندوب يثاب فاعله ولا يعاقب تاركه",
+        "end_time": 5408.762,
+        "formatted_timestamp": "1:29:57",
+        "highlighted_content": null,
+        "id": 24722290,
+        "start_time": 5397.798,
+        "url": "https://faqieh.com/ar/media/834700?t=5397.798"
+      },
+      {
+        "content": "ليحرص المسلم على فضائل الأعمال. أيضا من فوائد معرفة المندوب التمييز بين الواجب والمندوب أو المستحب. من فوائد معرفة المندوب تحصيل كمال العبادة.",
+        "end_time": 5430.01,
+        "formatted_timestamp": "1:30:10",
+        "highlighted_content": null,
+        "id": 24722291,
+        "start_time": 5410.022,
+        "url": "https://faqieh.com/ar/media/834700?t=5410.022"
+      },
+      {
+        "content": "فإن النوافل تكمل النقص الطارئ على الفرائض ايضا من فوائد معرفه المندوب قلنا تحصيل كمال العباده من فوائد معرفه المندوب زياده الاجر ورفعه الدرجات فإن ابواب المندوبات واسعه كثيره كقيام الليل والوتر والسنن",
+        "end_time": 5459.568,
+        "formatted_timestamp": "1:30:30",
+        "highlighted_content": null,
+        "id": 24722292,
+        "start_time": 5430.854,
+        "url": "https://faqieh.com/ar/media/834700?t=5430.854"
+      },
+      {
+        "content": "الرواتب والصيام والصدقة وغيرها يعرف المندوب إذا ورد بعدة صيغ منها يعرف المندوب بعدة صيغ",
+        "end_time": 5485.744,
+        "formatted_timestamp": "1:30:59",
+        "highlighted_content": null,
+        "id": 24722293,
+        "start_time": 5459.568,
+        "url": "https://faqieh.com/ar/media/834700?t=5459.568"
+      },
+      {
+        "content": "منها اذا ورد بصيغه الامر المقترن بجواز الترك الامر المقترن بجواز الترك كما جاء في حديث عبد الله بن مغفل المزني رضي الله عنه الذي رواه البخاري قال",
+        "end_time": 5505.392,
+        "formatted_timestamp": "1:31:25",
+        "highlighted_content": null,
+        "id": 24722294,
+        "start_time": 5485.744,
+        "url": "https://faqieh.com/ar/media/834700?t=5485.744"
+      },
+      {
+        "content": "قال رسول الله صلى الله عليه وسلم: صلوا قبل المغرب صلوا قبل المغرب في الثانيه ثم قال في الثالثه لمن شاء لمن شاء فهذا امر اقترن به جواز الترك",
+        "end_time": 5524.944,
+        "formatted_timestamp": "1:31:45",
+        "highlighted_content": null,
+        "id": 24722295,
+        "start_time": 5505.392,
+        "url": "https://faqieh.com/ar/media/834700?t=5505.392"
+      },
+      {
+        "content": "دل على كونه مندوبا فدل على كونه مندوبا الصيغة الثانية أن يرد المندوب أو أن يرد الفعل على صيغة",
+        "end_time": 5544.314,
+        "formatted_timestamp": "1:32:04",
+        "highlighted_content": null,
+        "id": 24722296,
+        "start_time": 5524.944,
+        "url": "https://faqieh.com/ar/media/834700?t=5524.944"
+      },
+      {
+        "content": "يذكر فيها محبة الله للفعل محبة الله للفعل كقول النبي صلى الله عليه وسلم كلمتان",
+        "end_time": 5555.418,
+        "formatted_timestamp": "1:32:24",
+        "highlighted_content": null,
+        "id": 24722297,
+        "start_time": 5544.582,
+        "url": "https://faqieh.com/ar/media/834700?t=5544.582"
+      },
+      {
+        "content": "خفيفتان على اللسان ثقيلتان في الميزان حبيبتان الى الرحمن سبحان الله وبحمده سبحان الله العظيم ان يرد المندوب على صيغه محبه",
+        "end_time": 5576.08,
+        "formatted_timestamp": "1:32:36",
+        "highlighted_content": null,
+        "id": 24722298,
+        "start_time": 5556.262,
+        "url": "https://faqieh.com/ar/media/834700?t=5556.262"
+      },
+      {
+        "content": "على صيغة يذكر فيها محبة الله للفعل الصيغة الثالثة ترتيب الثواب على الفعل من دون ذكر لعقوبة الترك",
+        "end_time": 5593.434,
+        "formatted_timestamp": "1:32:56",
+        "highlighted_content": null,
+        "id": 24722299,
+        "start_time": 5576.08,
+        "url": "https://faqieh.com/ar/media/834700?t=5576.08"
+      },
+      {
+        "content": "من دون ذكر لعقوبة الترك كقول النبي صلى الله عليه وسلم من صلى في يوم وليلة اثنتي عشرة ركعة بنى الله له به بيتا إلى الجنة بنى الله له بيتا في الجنة",
+        "end_time": 5613.722,
+        "formatted_timestamp": "1:33:15",
+        "highlighted_content": null,
+        "id": 24722300,
+        "start_time": 5595.302,
+        "url": "https://faqieh.com/ar/media/834700?t=5595.302"
+      },
+      {
+        "content": "فهذه من صيغ المندوب وقول الشيخ رحمه الله ما أمر به الشارع لا على وجه الإلزام",
+        "end_time": 5629.21,
+        "formatted_timestamp": "1:33:35",
+        "highlighted_content": null,
+        "id": 24722301,
+        "start_time": 5615.366,
+        "url": "https://faqieh.com/ar/media/834700?t=5615.366"
+      },
+      {
+        "content": "يدل على أو يفيد... يفيد بأن المندوب مأمور به وهذا مذهب جمهور الأصوليين",
+        "end_time": 5641.466,
+        "formatted_timestamp": "1:33:50",
+        "highlighted_content": null,
+        "id": 24722302,
+        "start_time": 5630.502,
+        "url": "https://faqieh.com/ar/media/834700?t=5630.502"
+      },
+      {
+        "content": "ودليل مشروعيته قول الله جل وعلا إن الله يأمر بالعدل والإحسان العدل واجب والإحسان مندوب إليه وقد",
+        "end_time": 5659.136,
+        "formatted_timestamp": "1:34:04",
+        "highlighted_content": null,
+        "id": 24722303,
+        "start_time": 5644.614,
+        "url": "https://faqieh.com/ar/media/834700?t=5644.614"
+      },
+      {
+        "content": "أمر الله جل وعلا بهما جميعا فدل على أن المندوب مأمور به نعم حانة الإقامة نعم",
+        "end_time": 5673.248,
+        "formatted_timestamp": "1:34:19",
+        "highlighted_content": null,
+        "id": 24722304,
+        "start_time": 5659.136,
+        "url": "https://faqieh.com/ar/media/834700?t=5659.136"
+      },
+      {
+        "content": "قال والمحرم نسأل الله السلامة على رسول الله قال رحمه الله تعالى والمحرم لقتله ممنوع واصطلاح ما نهى عنه الشارع على وجه الالزام بتقييد عقوق الوارثين أحسنت قال والمحرم ما نهى عنه الشارع على وجه الالزام",
+        "end_time": 5692.848,
+        "formatted_timestamp": "1:34:33",
+        "highlighted_content": null,
+        "id": 24722305,
+        "start_time": 5673.248,
+        "url": "https://faqieh.com/ar/media/834700?t=5673.248"
+      },
+      {
+        "content": "آم بالترك المحرم لغه هو الممنوع لغه هو الممنوع كما قال الشيخ رحمه الله تعالى ومنه قوله تعالى وحرمنا عليه المراضع اي منعناه منهن في القدر وليس المراد به هنا التحريم الشرعي",
+        "end_time": 5715.568,
+        "formatted_timestamp": "1:34:52",
+        "highlighted_content": null,
+        "id": 24722306,
+        "start_time": 5692.848,
+        "url": "https://faqieh.com/ar/media/834700?t=5692.848"
+      },
+      {
+        "content": "لأنه صبي لم يجر عليه قلم التكليف فالمحرم لغة هو الممنوع وفي الاصطلاح ما نهى عنه الشارع على وجه الالزام بالترك والمحرم",
+        "end_time": 5734.746,
+        "formatted_timestamp": "1:35:15",
+        "highlighted_content": null,
+        "id": 24722307,
+        "start_time": 5715.568,
+        "url": "https://faqieh.com/ar/media/834700?t=5715.568"
+      },
+      {
+        "content": "فائده معرفه المحرم او فوائد معرفه المحرم الامتثال لله سبحانه وتعالى باجتنابه يعني نتعرف على المحرم ليمتثل المسلم امر الله سبحانه وتعالى",
+        "end_time": 5757.584,
+        "formatted_timestamp": "1:35:37",
+        "highlighted_content": null,
+        "id": 24722308,
+        "start_time": 5737.83,
+        "url": "https://faqieh.com/ar/media/834700?t=5737.83"
+      },
+      {
+        "content": "ويحذر من ارتكابه قال الله جل وعلا وما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا ايضا من فوائد معرفه المحرم السلامة من الاثم والعقوبه السلامة من الاثم والعقوبه",
+        "end_time": 5777.104,
+        "formatted_timestamp": "1:35:57",
+        "highlighted_content": null,
+        "id": 24722309,
+        "start_time": 5757.584,
+        "url": "https://faqieh.com/ar/media/834700?t=5757.584"
+      },
+      {
+        "content": "عقوبه لان المحرم يثاب تاركه امتثالا ويعاقب فاعله السلامه من الاثم والعقوبه يقول حذيفه رضي الله عنه كان الناس يسالون رسول الله صلى الله عليه وسلم عن الخير وكنت اساله عن الشر",
+        "end_time": 5796.624,
+        "formatted_timestamp": "1:36:17",
+        "highlighted_content": null,
+        "id": 24722310,
+        "start_time": 5777.104,
+        "url": "https://faqieh.com/ar/media/834700?t=5777.104"
+      },
+      {
+        "content": "مخافه ان يدركني رواه مسلم فمعرفه المحرم انما لاجل اتقائه والحذر منه وهذه هي التقوى وهذه هي التقوى والمحرم يعرف بعده صيغ الصيغ",
+        "end_time": 5816.144,
+        "formatted_timestamp": "1:36:36",
+        "highlighted_content": null,
+        "id": 24722311,
+        "start_time": 5796.624,
+        "url": "https://faqieh.com/ar/media/834700?t=5796.624"
+      },
+      {
+        "content": "الصيغه الاولى ان يرد بلفظ التحريم كقول الله جل وعلا حرمت عليكم الميته والدم ان ياتي بصيغه التحريم ايضا الصيغه الثانيه ان يرد بالنهي المطلق كقول الله سبحانه وتعالى",
+        "end_time": 5835.664,
+        "formatted_timestamp": "1:36:56",
+        "highlighted_content": null,
+        "id": 24722312,
+        "start_time": 5816.144,
+        "url": "https://faqieh.com/ar/media/834700?t=5816.144"
+      },
+      {
+        "content": "ولا تقربوا الزنا النهي المطلق الثالث ان يرد بصيغه التصريح بعدم الحل كقول الله جل كقول النبي صلى الله عليه وسلم لا يحل دم امرئ مسلم الا بثلاث",
+        "end_time": 5855.418,
+        "formatted_timestamp": "1:37:15",
+        "highlighted_content": null,
+        "id": 24722313,
+        "start_time": 5835.664,
+        "url": "https://faqieh.com/ar/media/834700?t=5835.664"
+      },
+      {
+        "content": "أيضا من طرق معرفه المحرم ان يرد الفعل بصيغه اللعن او ترتب الحد او العذاب الشديد ونحو ذلك والعلماء يقسمون المحرم الى قسمين العلماء يقسمون",
+        "end_time": 5876.048,
+        "formatted_timestamp": "1:37:36",
+        "highlighted_content": null,
+        "id": 24722314,
+        "start_time": 5856.294,
+        "url": "https://faqieh.com/ar/media/834700?t=5856.294"
+      },
+      {
+        "content": "المحرم إلى قسمين محرم نسأل الله السلامة والعافية محرم لذاته كالشرك والزنا والقتل وشرب الخمر والسرقة وعقوق الوالدين",
+        "end_time": 5900.41,
+        "formatted_timestamp": "1:37:56",
+        "highlighted_content": null,
+        "id": 24722315,
+        "start_time": 5876.048,
+        "url": "https://faqieh.com/ar/media/834700?t=5876.048"
+      },
+      {
+        "content": "ونحوها من المحرمات والكبائر محرم لذاته القسم الثاني محرم لغيره",
+        "end_time": 5911.45,
+        "formatted_timestamp": "1:38:20",
+        "highlighted_content": null,
+        "id": 24722316,
+        "start_time": 5900.55,
+        "url": "https://faqieh.com/ar/media/834700?t=5900.55"
+      },
+      {
+        "content": "محرم لغيره وهو ما كان اصله مشروعا ولكن اقترن به وصف محرم مثل البيع على بيع المسلم مثل البيع على بيع المسلم فان البيع في اصله مباح ولكن اذا اقترن بكونه",
+        "end_time": 5932.442,
+        "formatted_timestamp": "1:38:32",
+        "highlighted_content": null,
+        "id": 24722317,
+        "start_time": 5912.454,
+        "url": "https://faqieh.com/ar/media/834700?t=5912.454"
+      },
+      {
+        "content": "بيع على بيع المسلم فإنه يكون محرما ويطلق المحرم على",
+        "end_time": 5950.234,
+        "formatted_timestamp": "1:38:52",
+        "highlighted_content": null,
+        "id": 24722318,
+        "start_time": 5932.486,
+        "url": "https://faqieh.com/ar/media/834700?t=5932.486"
+      },
+      {
+        "content": "المحظور والممنوع والمعصيه ونحو ذلك واما حكمه حكم المحرم فانه يثاب تاركه امتثالا يثاب تاركه امتثالا",
+        "end_time": 5970.842,
+        "formatted_timestamp": "1:39:10",
+        "highlighted_content": null,
+        "id": 24722319,
+        "start_time": 5950.918,
+        "url": "https://faqieh.com/ar/media/834700?t=5950.918"
+      },
+      {
+        "content": "ويعاقب فاعله هذا المحرم نعم نقف هنا نقف هنا ونسأل الله جل وعلا أن يرزقنا وإياكم الصدق والإخلاص في القول والعمل وأن يسددنا في أقوالنا وأعمالنا والله أعلم وصلى الله وسلم على نبينا محمد وعلى آله وصحبه أجمعين",
+        "end_time": 6009.178,
+        "formatted_timestamp": "1:39:32",
+        "highlighted_content": null,
+        "id": 24722320,
+        "start_time": 5972.966,
+        "url": "https://faqieh.com/ar/media/834700?t=5972.966"
+      },
+      {
+        "content": "ورحمه الله وبركاته. بسم الله الرحمن الرحيم الحمد لله رب العالمين وصلى الله وسلم وبارك على نبينا محمد عليه وعلى اله افضل الصلاه واتم التسليم اما بعد نسال الله جل وعلا ان يرزقنا واياكم الصدق والاخلاص",
+        "end_time": 7351.344,
+        "formatted_timestamp": "2:02:11",
+        "highlighted_content": null,
+        "id": 24722321,
+        "start_time": 7331.43,
+        "url": "https://faqieh.com/ar/media/834700?t=7331.43"
+      },
+      {
+        "content": "وأن يجعلنا من عباد الله الصالحين وأن يغفر لنا زللنا وإسرافنا في أمرنا وأن يديم ستره علينا سبحانه وتعالى أيها الأكارم توقفنا عند",
+        "end_time": 7369.904,
+        "formatted_timestamp": "2:02:31",
+        "highlighted_content": null,
+        "id": 24722322,
+        "start_time": 7351.344,
+        "url": "https://faqieh.com/ar/media/834700?t=7351.344"
+      },
+      {
+        "content": "باب الأحكام وقلنا أن الأحكام الشرعية تنقسم إلى قسمين أحكام تكليفية وهي الواجب والمندوب والمكروه والمحرم والمباح وهي خمسة",
+        "end_time": 7388.784,
+        "formatted_timestamp": "2:02:49",
+        "highlighted_content": null,
+        "id": 24722323,
+        "start_time": 7369.904,
+        "url": "https://faqieh.com/ar/media/834700?t=7369.904"
+      },
+      {
+        "content": "والقسم الثاني أحكام وضعية أحكام وضعية وقلنا إن الحكم",
+        "end_time": 7405.466,
+        "formatted_timestamp": "2:03:08",
+        "highlighted_content": null,
+        "id": 24722324,
+        "start_time": 7388.784,
+        "url": "https://faqieh.com/ar/media/834700?t=7388.784"
+      },
+      {
+        "content": "هو خطاب الله المتعلق بأفعال المكلفين بالاقتضاء أو التخيير أو الوضع",
+        "end_time": 7415.642,
+        "formatted_timestamp": "2:03:26",
+        "highlighted_content": null,
+        "id": 24722325,
+        "start_time": 7406.182,
+        "url": "https://faqieh.com/ar/media/834700?t=7406.182"
+      },
+      {
+        "content": "وقلنا ان ان الاقتضاء يعني الطلب والطلب يكون طلب فعل على وجه الالزام وهو الواجب وطلب الفعل لا على وجه الالزام وهو المندوب والثالث يكون طلب ترك على وجه الالزام",
+        "end_time": 7435.408,
+        "formatted_timestamp": "2:03:35",
+        "highlighted_content": null,
+        "id": 24722326,
+        "start_time": 7415.654,
+        "url": "https://faqieh.com/ar/media/834700?t=7415.654"
+      },
+      {
+        "content": "وهو المحرم وطلب الترك لا على وجه الإلزام وهو المكروه ثم المباح",
+        "end_time": 7448.218,
+        "formatted_timestamp": "2:03:55",
+        "highlighted_content": null,
+        "id": 24722327,
+        "start_time": 7435.408,
+        "url": "https://faqieh.com/ar/media/834700?t=7435.408"
+      },
+      {
+        "content": "والقسم الثاني الحكم الوضعي الحكم الوضعي وتوقفنا عند المكروه أعاذنا الله وإياكم منه",
+        "end_time": 7463.354,
+        "formatted_timestamp": "2:04:08",
+        "highlighted_content": null,
+        "id": 24722328,
+        "start_time": 7448.358,
+        "url": "https://faqieh.com/ar/media/834700?t=7448.358"
+      },
+      {
+        "content": "قال والمكروه أحسن الله عليكم قال رحمه الله تعالى والمكروه لغه المبغض واصطلاحا ما نهى عنه الشارع لا على وجه الالتزام بالترك كالاخذ بالشمال والاعطاء بها أحسنت قال المكروه",
+        "end_time": 7482.65,
+        "formatted_timestamp": "2:04:24",
+        "highlighted_content": null,
+        "id": 24722329,
+        "start_time": 7464.23,
+        "url": "https://faqieh.com/ar/media/834700?t=7464.23"
+      },
+      {
+        "content": "ما نهى عنه الشارع لا على وجه الإلزام بالترك المكروه لغة",
+        "end_time": 7500.25,
+        "formatted_timestamp": "2:04:42",
+        "highlighted_content": null,
+        "id": 24722330,
+        "start_time": 7482.662,
+        "url": "https://faqieh.com/ar/media/834700?t=7482.662"
+      },
+      {
+        "content": "هو المبغض الذي تبغضه النفوس وهو ضد المحبوب والكريه هو القبيح",
+        "end_time": 7512.73,
+        "formatted_timestamp": "2:05:00",
+        "highlighted_content": null,
+        "id": 24722331,
+        "start_time": 7500.966,
+        "url": "https://faqieh.com/ar/media/834700?t=7500.966"
+      },
+      {
+        "content": "وأما في اصطلاح الأصوليين ما نهى عنه الشارع لا على وجه الإلزام بالترك ما نهى عنه الشارع",
+        "end_time": 7530.458,
+        "formatted_timestamp": "2:05:13",
+        "highlighted_content": null,
+        "id": 24722332,
+        "start_time": 7513.318,
+        "url": "https://faqieh.com/ar/media/834700?t=7513.318"
+      },
+      {
+        "content": "ما نهى عنه الشارع لا على وجه الإلزام ما نهى عنه الشارع يخرج الواجب والمندوب فإن الشارع الحكيم قد طلبها",
+        "end_time": 7549.498,
+        "formatted_timestamp": "2:05:33",
+        "highlighted_content": null,
+        "id": 24722333,
+        "start_time": 7533.766,
+        "url": "https://faqieh.com/ar/media/834700?t=7533.766"
+      },
+      {
+        "content": "هنا فائدة أو تنبيه أو إرشاد ما فائدة... ما فائدة معرفتنا للمكروه",
+        "end_time": 7572.378,
+        "formatted_timestamp": "2:05:54",
+        "highlighted_content": null,
+        "id": 24722334,
+        "start_time": 7554.918,
+        "url": "https://faqieh.com/ar/media/834700?t=7554.918"
+      },
+      {
+        "content": "لعلك تقصد لعلك تقصد اجتناب ما يكرهه الله ورسوله الاجتناب يعني ندرس المكروه لاجتناب ما نهى الله عنه ورسوله",
+        "end_time": 7596.112,
+        "formatted_timestamp": "2:06:20",
+        "highlighted_content": null,
+        "id": 24722335,
+        "start_time": 7580.454,
+        "url": "https://faqieh.com/ar/media/834700?t=7580.454"
+      },
+      {
+        "content": "فالمؤمن يحرص على ترك ما يكرهه الله الثاني المكروه لاجتناب ما يكرهه الله ورسوله صلى الله عليه وسلم الثاني تحصيل الاجر والثواب تحصيل الاجر والثواب لان من ترك المكروه امتثالا وعالما بحكمه",
+        "end_time": 7626.32,
+        "formatted_timestamp": "2:06:36",
+        "highlighted_content": null,
+        "id": 24722336,
+        "start_time": 7596.112,
+        "url": "https://faqieh.com/ar/media/834700?t=7596.112"
+      },
+      {
+        "content": "أثابه الله من ترك المكروه امتثالا عالما بحكمه أثابه الله",
+        "end_time": 7635.45,
+        "formatted_timestamp": "2:07:06",
+        "highlighted_content": null,
+        "id": 24722337,
+        "start_time": 7626.32,
+        "url": "https://faqieh.com/ar/media/834700?t=7626.32"
+      },
+      {
+        "content": "أيضا من فوائد معرفة المكروه الابتعاد عن أسباب الوقوع بالحرام الابتعاد عن أسباب الوقوع بالحرام لأن السلف الصالح كانوا يعتنون باجتناب المكروهات",
+        "end_time": 7656.058,
+        "formatted_timestamp": "2:07:16",
+        "highlighted_content": null,
+        "id": 24722338,
+        "start_time": 7636.07,
+        "url": "https://faqieh.com/ar/media/834700?t=7636.07"
+      },
+      {
+        "content": "طيب كيف نعرف المكروه أن هذا الفعل مكروه أو ليس بمكروه يعرف من خلال أمور أو من خلال صيغ الصيغة الأولى النهي",
+        "end_time": 7678.928,
+        "formatted_timestamp": "2:07:40",
+        "highlighted_content": null,
+        "id": 24722339,
+        "start_time": 7660.358,
+        "url": "https://faqieh.com/ar/media/834700?t=7660.358"
+      },
+      {
+        "content": "أن يرد الخطاب أو الدليل بصيغة النهي مع وجود قرينة تدل على عدم العقاب النهي مع قرينة تدل على عدم العقاب النهي",
+        "end_time": 7697.978,
+        "formatted_timestamp": "2:07:58",
+        "highlighted_content": null,
+        "id": 24722340,
+        "start_time": 7678.928,
+        "url": "https://faqieh.com/ar/media/834700?t=7678.928"
+      },
+      {
+        "content": "مع وجود قرينة تدل على عدم العقاب كقول الله سبحانه وتعالى: يا ايها الذين امنوا لا تسالوا عن اشياء ان تبدى لكم تسؤكم وان تسالوا عنها حين ينزل القران تبدى لكم عفى الله عنكم والله غفور حليم",
+        "end_time": 7724.506,
+        "formatted_timestamp": "2:08:18",
+        "highlighted_content": null,
+        "id": 24722341,
+        "start_time": 7698.342,
+        "url": "https://faqieh.com/ar/media/834700?t=7698.342"
+      },
+      {
+        "content": "الصيغه الثانيه صيغه الكراهه او التصريح بالكراهه فعن المغيره بن شعبه رضي الله عنه قال قال رسول الله صلى الله عليه وسلم ان الله كره لكم ثلاثا ان الله كره",
+        "end_time": 7745.52,
+        "formatted_timestamp": "2:08:45",
+        "highlighted_content": null,
+        "id": 24722342,
+        "start_time": 7725.766,
+        "url": "https://faqieh.com/ar/media/834700?t=7725.766"
+      },
+      {
+        "content": "لكم ثلاثا فإذا ورد المكروه بصيغة الكراهة فهو يدل على الكراهة كره لكم ثلاثا قيل وقال وإضاعة المال وكثرة السؤال رواه البخاري ومسلم ومن صيغ المكروه ومن صيغ",
+        "end_time": 7766.96,
+        "formatted_timestamp": "2:09:05",
+        "highlighted_content": null,
+        "id": 24722343,
+        "start_time": 7745.52,
+        "url": "https://faqieh.com/ar/media/834700?t=7745.52"
+      },
+      {
+        "content": "مكروه أن يرد الخطاب بصيغة أن يرد الخطاب بصيغة فيها ثواب الترك فيها ثواب الترك مع عدم وجود دليل على التحريم",
+        "end_time": 7784.858,
+        "formatted_timestamp": "2:09:26",
+        "highlighted_content": null,
+        "id": 24722344,
+        "start_time": 7766.96,
+        "url": "https://faqieh.com/ar/media/834700?t=7766.96"
+      },
+      {
+        "content": "فيها ثواب الترك مع عدم وجود دليل على التحريم ان يرد الخطاب بذكر ثواب الترك للفعل من يعطينا مثالا؟ قول النبي صلى الله عليه وسلم",
+        "end_time": 7805.37,
+        "formatted_timestamp": "2:09:45",
+        "highlighted_content": null,
+        "id": 24722345,
+        "start_time": 7785.702,
+        "url": "https://faqieh.com/ar/media/834700?t=7785.702"
+      },
+      {
+        "content": "أن يرد ثواب الترك أين ثواب الترك؟ يعني ترك الفعل ماذا؟ أحسنت أحسنت",
+        "end_time": 7826.33,
+        "formatted_timestamp": "2:10:06",
+        "highlighted_content": null,
+        "id": 24722346,
+        "start_time": 7806.374,
+        "url": "https://faqieh.com/ar/media/834700?t=7806.374"
+      },
+      {
+        "content": "حديث أبي أمامة رضي الله عنه قال قال صلى الله عليه وسلم أنا زعيم بيت في ربض الجنة لمن ترك المراء ولو كان محقا",
+        "end_time": 7843.258,
+        "formatted_timestamp": "2:10:26",
+        "highlighted_content": null,
+        "id": 24722347,
+        "start_time": 7826.822,
+        "url": "https://faqieh.com/ar/media/834700?t=7826.822"
+      },
+      {
+        "content": "المراء يعني الجدال ما معنى أنا زعيم بيت في ربض الجنة أنا زعيم يعني أنا ضامن",
+        "end_time": 7852.122,
+        "formatted_timestamp": "2:10:43",
+        "highlighted_content": null,
+        "id": 24722348,
+        "start_time": 7843.398,
+        "url": "https://faqieh.com/ar/media/834700?t=7843.398"
+      },
+      {
+        "content": "يعني يضمن النبي صلى الله عليه وسلم ببيت في ربض الجنه يعني في وسطها لمن ترك المراء وهو الجدال ولو كان محقا وان كان محقا رواه ابو داود باسناد حسن فدل هذا الحديث على",
+        "end_time": 7872.432,
+        "formatted_timestamp": "2:10:52",
+        "highlighted_content": null,
+        "id": 24722349,
+        "start_time": 7852.678,
+        "url": "https://faqieh.com/ar/media/834700?t=7852.678"
+      },
+      {
+        "content": "الا ان الجدال مكروه دل الحديث على دل الحديث علي ان الجدال مكروه",
+        "end_time": 7885.818,
+        "formatted_timestamp": "2:11:12",
+        "highlighted_content": null,
+        "id": 24722350,
+        "start_time": 7872.432,
+        "url": "https://faqieh.com/ar/media/834700?t=7872.432"
+      },
+      {
+        "content": "نعم ثم انتقل الشيخ رحمه الله إلى القسم الخامس من أو النوع الخامس من الأحكام التكليفية وهو المباح وهو المباح",
+        "end_time": 7923.802,
+        "formatted_timestamp": "2:11:41",
+        "highlighted_content": null,
+        "id": 24722351,
+        "start_time": 7901.094,
+        "url": "https://faqieh.com/ar/media/834700?t=7901.094"
+      },
+      {
+        "content": "نعم الله عليكم قال رحمه الله تعالى: والمباح لغة لغة المعلن والمأذون فيه واصطلاحا ما لا يتعلق به أمر ولا نهي لذاته كالأكل في رمضان ليلا",
+        "end_time": 7941.498,
+        "formatted_timestamp": "2:12:04",
+        "highlighted_content": null,
+        "id": 24722352,
+        "start_time": 7924.294,
+        "url": "https://faqieh.com/ar/media/834700?t=7924.294"
+      },
+      {
+        "content": "المباح لغة هو المعلن والمأذون فيه المعلن كقولهم يبيح بالسر يعني يعلنه",
+        "end_time": 7960.25,
+        "formatted_timestamp": "2:12:22",
+        "highlighted_content": null,
+        "id": 24722353,
+        "start_time": 7942.502,
+        "url": "https://faqieh.com/ar/media/834700?t=7942.502"
+      },
+      {
+        "content": "يبيح بالسر أي يعلنه قال والمأذون فيه يقال أبحتك الشيء أي أحللته لك قال واصطلاحا واصطلاحا",
+        "end_time": 7980.474,
+        "formatted_timestamp": "2:12:40",
+        "highlighted_content": null,
+        "id": 24722354,
+        "start_time": 7960.838,
+        "url": "https://faqieh.com/ar/media/834700?t=7960.838"
+      },
+      {
+        "content": "ما لا يتعلق به أمر ولا نهي لذاته ما لا يتعلق به أمر ولا نهي ما لا يتعلق به أمر ولا نهي لذاته",
+        "end_time": 7997.53,
+        "formatted_timestamp": "2:13:00",
+        "highlighted_content": null,
+        "id": 24722355,
+        "start_time": 7980.646,
+        "url": "https://faqieh.com/ar/media/834700?t=7980.646"
+      },
+      {
+        "content": "يعني ما لا يتعلق بها أمر هذا يخرج الواجب ويخرج المحرم",
+        "end_time": 8010.234,
+        "formatted_timestamp": "2:13:18",
+        "highlighted_content": null,
+        "id": 24722356,
+        "start_time": 7998.534,
+        "url": "https://faqieh.com/ar/media/834700?t=7998.534"
+      },
+      {
+        "content": "والمن يخرج الواجب والمندوب قال ولا نهي يعني هذا يحترز به عن المحرم والمكروه لذاته يعني لذات المباح",
+        "end_time": 8025.85,
+        "formatted_timestamp": "2:13:31",
+        "highlighted_content": null,
+        "id": 24722357,
+        "start_time": 8011.014,
+        "url": "https://faqieh.com/ar/media/834700?t=8011.014"
+      },
+      {
+        "content": "وقوله رحمه الله لذاته يعني لذات المباح يحترز به او يحترز به عن المباح الذي يتعلق به امر او نهي لا لذاته والى كل امر خارجي لكونه وسيله الى مامور او منهي عنه مثال ذلك الاكل",
+        "end_time": 8054.384,
+        "formatted_timestamp": "2:13:49",
+        "highlighted_content": null,
+        "id": 24722358,
+        "start_time": 8029.67,
+        "url": "https://faqieh.com/ar/media/834700?t=8029.67"
+      },
+      {
+        "content": "الأكل الأكل الأصل فيه أنه مباح لكنه قد يكون واجبا إذا كان سببا في حفظ الصحة من الهلاك والشراء قد يكون الشراء",
+        "end_time": 8073.968,
+        "formatted_timestamp": "2:14:14",
+        "highlighted_content": null,
+        "id": 24722359,
+        "start_time": 8054.384,
+        "url": "https://faqieh.com/ar/media/834700?t=8054.384"
+      },
+      {
+        "content": "الأصل فيها أنه مباح ولكنه قد يكون مندوبا إذا كان سببا في شراء الطيب ليوم الجمعة التطيب وكذلك الـ",
+        "end_time": 8090.256,
+        "formatted_timestamp": "2:14:33",
+        "highlighted_content": null,
+        "id": 24722360,
+        "start_time": 8073.968,
+        "url": "https://faqieh.com/ar/media/834700?t=8073.968"
+      },
+      {
+        "content": "الأكل من مال فلان الأصل فيه أنه مباح لكنه يكون مكروها إذا كان يغلب على كسبه أنه كسب محرم بين",
+        "end_time": 8109.936,
+        "formatted_timestamp": "2:14:50",
+        "highlighted_content": null,
+        "id": 24722361,
+        "start_time": 8090.256,
+        "url": "https://faqieh.com/ar/media/834700?t=8090.256"
+      },
+      {
+        "content": "بيع العنب أو بيع السلاح بيع العنب الأصل أنه... الأصل فيها أنه مباح لكن إذا كان وسيلة",
+        "end_time": 8123.13,
+        "formatted_timestamp": "2:15:09",
+        "highlighted_content": null,
+        "id": 24722362,
+        "start_time": 8109.936,
+        "url": "https://faqieh.com/ar/media/834700?t=8109.936"
+      },
+      {
+        "content": "لأن يصنع به الخمر فهو... فهو محرم لأجل ذلك قال الشيخ لذاته غير ذات المباح",
+        "end_time": 8136.826,
+        "formatted_timestamp": "2:15:23",
+        "highlighted_content": null,
+        "id": 24722363,
+        "start_time": 8123.462,
+        "url": "https://faqieh.com/ar/media/834700?t=8123.462"
+      },
+      {
+        "content": "اما امثله المباح فهي كثيره والمباح فائده اكثر الاحكام التكليفيه امثله هو المباح لان الاصل في الاشياء الاباحه هو الذي خلق لكم ما في الارض جميعا وهذا من رحمه الله سبحانه وتعالى",
+        "end_time": 8156.656,
+        "formatted_timestamp": "2:15:36",
+        "highlighted_content": null,
+        "id": 24722364,
+        "start_time": 8136.902,
+        "url": "https://faqieh.com/ar/media/834700?t=8136.902"
+      },
+      {
+        "content": "تعالى من رحمة الله بعباده طيب المسألة الأخيرة في حكم المباح يعرف المباح بعدة صيغ",
+        "end_time": 8175.472,
+        "formatted_timestamp": "2:15:56",
+        "highlighted_content": null,
+        "id": 24722365,
+        "start_time": 8156.656,
+        "url": "https://faqieh.com/ar/media/834700?t=8156.656"
+      },
+      {
+        "content": "او الصيغ التي يعرف منها المباح الصيغه الاولى النص على الحل الصيغه الاولى النص على الحل فاذا ورد نص فيه لفظ الحل فهو دليل على اباحه الشيء",
+        "end_time": 8195.152,
+        "formatted_timestamp": "2:16:15",
+        "highlighted_content": null,
+        "id": 24722366,
+        "start_time": 8175.472,
+        "url": "https://faqieh.com/ar/media/834700?t=8175.472"
+      },
+      {
+        "content": "قول الله تعالى: أحل لكم ليلة الصيام الرفث إلى نسائكم",
+        "end_time": 8204.378,
+        "formatted_timestamp": "2:16:35",
+        "highlighted_content": null,
+        "id": 24722367,
+        "start_time": 8195.152,
+        "url": "https://faqieh.com/ar/media/834700?t=8195.152"
+      },
+      {
+        "content": "ومن الأدلة الواردة أو الأدلة التي نصت على الحل قول النبي صلى الله عليه وسلم هو الطهور ماؤه الحل ميتته النص على الحل",
+        "end_time": 8225.37,
+        "formatted_timestamp": "2:16:45",
+        "highlighted_content": null,
+        "id": 24722368,
+        "start_time": 8205.382,
+        "url": "https://faqieh.com/ar/media/834700?t=8205.382"
+      },
+      {
+        "content": "أيضا يعرف المباح من الصيغ التي يعرف بها المباح التخيير بين الفعل والترك التخيير بين الفعل والترك قالوا يا رسول الله في الصحيحين قالوا يا رسول الله أنتوضأ من لحوم الغنم يعني هل نتوضأ من لحوم ال",
+        "end_time": 8254.064,
+        "formatted_timestamp": "2:17:06",
+        "highlighted_content": null,
+        "id": 24722369,
+        "start_time": 8226.79,
+        "url": "https://faqieh.com/ar/media/834700?t=8226.79"
+      },
+      {
+        "content": "الغنم فقال النبي صلى الله عليه وسلم ان شئت توضا وان شئت لا تتوضا رواه البخاري ومسلم اذا من الطرق التي يعرف بها المباح النص على التخيير بين الفعل والتأخر",
+        "end_time": 8273.584,
+        "formatted_timestamp": "2:17:34",
+        "highlighted_content": null,
+        "id": 24722370,
+        "start_time": 8254.064,
+        "url": "https://faqieh.com/ar/media/834700?t=8254.064"
+      },
+      {
+        "content": "ترك وهذا هو ختم الكلام على الأحكام التكليفية الخمسة والعاقل العاقل",
+        "end_time": 8292.25,
+        "formatted_timestamp": "2:17:53",
+        "highlighted_content": null,
+        "id": 24722371,
+        "start_time": 8273.584,
+        "url": "https://faqieh.com/ar/media/834700?t=8273.584"
+      },
+      {
+        "content": "من كان همه أداء الواجب والحذر من المحرمات واجتناب المكروهات العاقل هو من يعتدل في المباحات",
+        "end_time": 8311.482,
+        "formatted_timestamp": "2:18:12",
+        "highlighted_content": null,
+        "id": 24722372,
+        "start_time": 8292.358,
+        "url": "https://faqieh.com/ar/media/834700?t=8292.358"
+      },
+      {
+        "content": "يقول ابن رجب رحمه الله وما زالت التقوى بالمتقين حتى تركوا كثيرا من الحلال مخافه الوقوع بالحرام مخافه الوقوع بالحرام بمعنى ان السلف الصالح كانوا يعتدلون بالمباحات كان",
+        "end_time": 8334.16,
+        "formatted_timestamp": "2:18:32",
+        "highlighted_content": null,
+        "id": 24722373,
+        "start_time": 8312.358,
+        "url": "https://faqieh.com/ar/media/834700?t=8312.358"
+      },
+      {
+        "content": "كانوا يعتدلون بالمباحات ولا يسرفون بها ثم انتقل الشيخ الى الاحكام الوضعيه والاحكام الوضعيه الاحكام الوضعيه انتبه هنا تنبيه مهم ليس القصد انها من وضع البشر",
+        "end_time": 8353.84,
+        "formatted_timestamp": "2:18:54",
+        "highlighted_content": null,
+        "id": 24722374,
+        "start_time": 8334.16,
+        "url": "https://faqieh.com/ar/media/834700?t=8334.16"
+      },
+      {
+        "content": "ليس القصد بالأحكام الوضعية أنها من وضع البشر وإنما هي العلامات التي وضعها الشارع من أمارات لثبوت الحكم أو إلغائه أي",
+        "end_time": 8373.52,
+        "formatted_timestamp": "2:19:13",
+        "highlighted_content": null,
+        "id": 24722375,
+        "start_time": 8353.84,
+        "url": "https://faqieh.com/ar/media/834700?t=8353.84"
+      },
+      {
+        "content": "التي وضعها الشارع وهو القسم الثاني الحكم التكليفي هو القسم الثاني من الأحكام الشرعية",
+        "end_time": 8384.634,
+        "formatted_timestamp": "2:19:33",
+        "highlighted_content": null,
+        "id": 24722376,
+        "start_time": 8373.52,
+        "url": "https://faqieh.com/ar/media/834700?t=8373.52"
+      },
+      {
+        "content": "نعم، قال الأحكام الوضعية أحسن الله عليكم، قال رحمه الله تعالى: الأحكام الوضعية ما وضعه الشارع من أمارات لثبوت أو انتفاء أو نقود أو إلغاء ومنها الصحة والفساد فالصحيح أحسنت الأحكام الوضعية",
+        "end_time": 8404.058,
+        "formatted_timestamp": "2:19:44",
+        "highlighted_content": null,
+        "id": 24722377,
+        "start_time": 8384.806,
+        "url": "https://faqieh.com/ar/media/834700?t=8384.806"
+      },
+      {
+        "content": "ما وضعه الشارع من أمارات يعني من علامات الأمارات هي العلامات لثبوت يعني يكون الحكم معتدا به أو انتفاء",
+        "end_time": 8420.4,
+        "formatted_timestamp": "2:20:04",
+        "highlighted_content": null,
+        "id": 24722378,
+        "start_time": 8404.422,
+        "url": "https://faqieh.com/ar/media/834700?t=8404.422"
+      },
+      {
+        "content": "أي انتفاء العمل وهذا في العبادات أو نفوذ أو إلغاء هذا في المعاملات هذا في العقود هذه الأمارات ككون الشيء سببا لشيء آخر أو شرطا له أو مانعا منه",
+        "end_time": 8440.346,
+        "formatted_timestamp": "2:20:20",
+        "highlighted_content": null,
+        "id": 24722379,
+        "start_time": 8420.4,
+        "url": "https://faqieh.com/ar/media/834700?t=8420.4"
+      },
+      {
+        "content": "مما يترتب عليه نفوذ أو إلغاء الحكم الشرعي الحكم الوضعي مستقل عن الحكم التكليفي",
+        "end_time": 8459.994,
+        "formatted_timestamp": "2:20:42",
+        "highlighted_content": null,
+        "id": 24722380,
+        "start_time": 8442.534,
+        "url": "https://faqieh.com/ar/media/834700?t=8442.534"
+      },
+      {
+        "content": "يتفقان بأنهما من الأحكام الشرعية يتفقان بأنهما من الأحكام الشرعية ويختلفان ويختلفان أن الخطاب الوضعي",
+        "end_time": 8479.898,
+        "formatted_timestamp": "2:21:00",
+        "highlighted_content": null,
+        "id": 24722381,
+        "start_time": 8460.55,
+        "url": "https://faqieh.com/ar/media/834700?t=8460.55"
+      },
+      {
+        "content": "قد يكون في قدرة المكلف وقد يكون في غير قدرة المكلف قد يكون في قدرته وقد يكون في غير يعني خارجا عن قدرته اما الحكم التكليفي",
+        "end_time": 8500.4,
+        "formatted_timestamp": "2:21:20",
+        "highlighted_content": null,
+        "id": 24722382,
+        "start_time": 8480.422,
+        "url": "https://faqieh.com/ar/media/834700?t=8480.422"
+      },
+      {
+        "content": "فهو لا يكون إلا بقدرة المكلف... فهو لا يكون إلا بقدرة أو في قدرة المكلف",
+        "end_time": 8511.77,
+        "formatted_timestamp": "2:21:40",
+        "highlighted_content": null,
+        "id": 24722383,
+        "start_time": 8500.4,
+        "url": "https://faqieh.com/ar/media/834700?t=8500.4"
+      },
+      {
+        "content": "الحكم الوضعي قد يكون في قدرة المكلف وقد يكون في غير قدرة المكلف",
+        "end_time": 8521.12,
+        "formatted_timestamp": "2:21:53",
+        "highlighted_content": null,
+        "id": 24722384,
+        "start_time": 8513.318,
+        "url": "https://faqieh.com/ar/media/834700?t=8513.318"
+      },
+      {
+        "content": "مثل دخول الوقت زوال الشمس لوجوب صلاة الظهر هذا ليس في قدرة المكلف أو بلوغ المال لوجوب الزكاة",
+        "end_time": 8538.938,
+        "formatted_timestamp": "2:22:01",
+        "highlighted_content": null,
+        "id": 24722385,
+        "start_time": 8521.12,
+        "url": "https://faqieh.com/ar/media/834700?t=8521.12"
+      },
+      {
+        "content": "أما خطاب التكليف فلا يكون إلا في قدرة المكلف الفرق الثاني أن خطاب التكليف من شرطه العلم",
+        "end_time": 8556.794,
+        "formatted_timestamp": "2:22:18",
+        "highlighted_content": null,
+        "id": 24722386,
+        "start_time": 8538.982,
+        "url": "https://faqieh.com/ar/media/834700?t=8538.982"
+      },
+      {
+        "content": "أن خطاب التكليف من شرطه العلم بخلاف الحكم الوضعي فلا يشترط له العلم فلا يشترط له العلم",
+        "end_time": 8572.506,
+        "formatted_timestamp": "2:22:36",
+        "highlighted_content": null,
+        "id": 24722387,
+        "start_time": 8556.934,
+        "url": "https://faqieh.com/ar/media/834700?t=8556.934"
+      },
+      {
+        "content": "نعم، قال ومنها يعني ومن الأحكام الوضعية الصحة والفساد",
+        "end_time": 8587.088,
+        "formatted_timestamp": "2:22:57",
+        "highlighted_content": null,
+        "id": 24722388,
+        "start_time": 8577.19,
+        "url": "https://faqieh.com/ar/media/834700?t=8577.19"
+      },
+      {
+        "content": "الاحكام الوضعيه الصحه والفساد والشرط والسبب والمانع ولكن الشيخ رحمه الله اقتصر على الصحه والفساد لان قصده الاختصار لان قصده الاختصار قال فالصحيح نعم",
+        "end_time": 8606.864,
+        "formatted_timestamp": "2:23:07",
+        "highlighted_content": null,
+        "id": 24722389,
+        "start_time": 8587.088,
+        "url": "https://faqieh.com/ar/media/834700?t=8587.088"
+      },
+      {
+        "content": "أحسن الله إليكم قال رحمه الله تعالى: فالصحيح لغة السليم من المرض واصطلاح ما ترتبت آثار فعله عليه عبادة كان أم عقبا أحسنت الصحيح لغة السليم وفي الاصطلاح",
+        "end_time": 8625.626,
+        "formatted_timestamp": "2:23:26",
+        "highlighted_content": null,
+        "id": 24722390,
+        "start_time": 8606.864,
+        "url": "https://faqieh.com/ar/media/834700?t=8606.864"
+      },
+      {
+        "content": "قال ما ترتبت آثار فعله عليه ما ترتبت آثار فعله عليه عبادة كان أم عقدا فدل هذا على أن الصحيح على أن الصحيح",
+        "end_time": 8643.738,
+        "formatted_timestamp": "2:23:45",
+        "highlighted_content": null,
+        "id": 24722391,
+        "start_time": 8625.99,
+        "url": "https://faqieh.com/ar/media/834700?t=8625.99"
+      },
+      {
+        "content": "يتعلق بالعبادات ويتعلق بالمعاملات وهي أوسع من العقود أو أوسع من البيوع فكل قول أو فعل ترتبت آثاره الشرعية عليه فهو صحيح",
+        "end_time": 8666.778,
+        "formatted_timestamp": "2:24:04",
+        "highlighted_content": null,
+        "id": 24722392,
+        "start_time": 8644.838,
+        "url": "https://faqieh.com/ar/media/834700?t=8644.838"
+      },
+      {
+        "content": "عبادة كان أم عقدا أما الصحيح من العبادات فهو ما برأت به الذمه فهو ما برأت به الذمه كما ذكر الشيخ ما برأت به الذمه وسقط به الطلب وأما في المعاملات",
+        "end_time": 8701.754,
+        "formatted_timestamp": "2:24:30",
+        "highlighted_content": null,
+        "id": 24722393,
+        "start_time": 8670.79,
+        "url": "https://faqieh.com/ar/media/834700?t=8670.79"
+      },
+      {
+        "content": "الصحة في المعاملات ترتب آثارها المقصودة منها على وجودها فمثلا البيع الصحيح فلا يكون هذه قاعدة",
+        "end_time": 8719.408,
+        "formatted_timestamp": "2:25:02",
+        "highlighted_content": null,
+        "id": 24722394,
+        "start_time": 8702.406,
+        "url": "https://faqieh.com/ar/media/834700?t=8702.406"
+      },
+      {
+        "content": "لا يكون الشيء صحيحا الا بتمام شروطه وانتفاء موانعه الا بتمام شروطه وانتفاء موانعه فالصلاه الصحيحه هي التي وجدت شروطها وانتفت موانعها وكذلك الح",
+        "end_time": 8739.024,
+        "formatted_timestamp": "2:25:19",
+        "highlighted_content": null,
+        "id": 24722395,
+        "start_time": 8719.408,
+        "url": "https://faqieh.com/ar/media/834700?t=8719.408"
+      },
+      {
+        "content": "الحج الصحيح هو الذي وجدت شروطه كالإسلام والعقل ونحو ذلك وانتفت موانعها فالبيع الصحيح هو البيع الذي وجدت فيه الشروط كم",
+        "end_time": 8755.84,
+        "formatted_timestamp": "2:25:39",
+        "highlighted_content": null,
+        "id": 24722396,
+        "start_time": 8739.024,
+        "url": "https://faqieh.com/ar/media/834700?t=8739.024"
+      },
+      {
+        "content": "كم شروط البيع؟ ثلاثة ما هي ثلاثة؟ شروط البيع سبعة",
+        "end_time": 8765.434,
+        "formatted_timestamp": "2:25:55",
+        "highlighted_content": null,
+        "id": 24722397,
+        "start_time": 8755.84,
+        "url": "https://faqieh.com/ar/media/834700?t=8755.84"
+      },
+      {
+        "content": "يمكن مجموعه في ثلاثة اسطر لعلك تقصد انه مجموعه في ثلاثة اسطر شروط البيع سبعه شروط البيع سبعه مثل القدره على التسليم وإباح وإباحة النفع ونحو ذلك وكذلك النكاح",
+        "end_time": 8785.6,
+        "formatted_timestamp": "2:26:05",
+        "highlighted_content": null,
+        "id": 24722398,
+        "start_time": 8765.734,
+        "url": "https://faqieh.com/ar/media/834700?t=8765.734"
+      },
+      {
+        "content": "يكون صحيحا إذا وجدت شروطه وانتفت موانعه طيب ما هي شروط النكاح؟",
+        "end_time": 8804.89,
+        "formatted_timestamp": "2:26:25",
+        "highlighted_content": null,
+        "id": 24722399,
+        "start_time": 8785.6,
+        "url": "https://faqieh.com/ar/media/834700?t=8785.6"
+      },
+      {
+        "content": "سم... سم ما شاء الله حافظها شروط النكاح أربعة شروط النكاح أربعة أولهما تعيين الزوجين",
+        "end_time": 8821.082,
+        "formatted_timestamp": "2:26:46",
+        "highlighted_content": null,
+        "id": 24722400,
+        "start_time": 8806.854,
+        "url": "https://faqieh.com/ar/media/834700?t=8806.854"
+      },
+      {
+        "content": "تعيين الزوجين شروط النكاح تعيين الزوجين الثاني رضاهما رضا الزوجين",
+        "end_time": 8835.034,
+        "formatted_timestamp": "2:27:01",
+        "highlighted_content": null,
+        "id": 24722401,
+        "start_time": 8821.958,
+        "url": "https://faqieh.com/ar/media/834700?t=8821.958"
+      },
+      {
+        "content": "الثالث وجود الولي وجود الولي والرابع الإشهاد سم تسمية المعاملة تسمية داخلة في الرضا",
+        "end_time": 8853.882,
+        "formatted_timestamp": "2:27:15",
+        "highlighted_content": null,
+        "id": 24722402,
+        "start_time": 8835.814,
+        "url": "https://faqieh.com/ar/media/834700?t=8835.814"
+      },
+      {
+        "content": "لكن الأصل أنها أربعة وتسمية المهر الصداقة والولي والشهادة",
+        "end_time": 8872.602,
+        "formatted_timestamp": "2:27:35",
+        "highlighted_content": null,
+        "id": 24722403,
+        "start_time": 8855.43,
+        "url": "https://faqieh.com/ar/media/834700?t=8855.43"
+      },
+      {
+        "content": "إذن شروط النكاح إذا وجدت صح إذا وجدت صح النكاح فإذا فقد شرط منها لا يسمى النكاح صحيحا",
+        "end_time": 8891.226,
+        "formatted_timestamp": "2:27:53",
+        "highlighted_content": null,
+        "id": 24722404,
+        "start_time": 8873.478,
+        "url": "https://faqieh.com/ar/media/834700?t=8873.478"
+      },
+      {
+        "content": "وانتفاء الموانع بمعنى لا يوجد مانع بمعنى لا يوجد مانع وهذه قاعدة عظيمة فالفعل الصحيح هو ما وجدت",
+        "end_time": 8912.016,
+        "formatted_timestamp": "2:28:12",
+        "highlighted_content": null,
+        "id": 24722405,
+        "start_time": 8892.486,
+        "url": "https://faqieh.com/ar/media/834700?t=8892.486"
+      },
+      {
+        "content": "شروطه وانتفت ما تمت شروطه وانتفت موانعه فمتى يكون الشيء صحيحا اذا وجدت الشروط وانتفت الموانع قال القسم او النوع الثاني من النوع الثاني من انواع الاحكام من الاحكام الوضعيه الفا",
+        "end_time": 8931.632,
+        "formatted_timestamp": "2:28:32",
+        "highlighted_content": null,
+        "id": 24722406,
+        "start_time": 8912.016,
+        "url": "https://faqieh.com/ar/media/834700?t=8912.016"
+      },
+      {
+        "content": "فاسد أحسن الله اليكم قال رحمه الله تعالى: والفاسد لغة طبعا الشيخ رحمه الله هنا الشيخ إذا ذكر التعريف يقوم بشرحه الشيخ إذا ذكر التعريف يقوم بشرحه وذكر الأمثلة نحن نقتصر على المقصود نعم أحسن الله اليكم قال رحمه الله تعالى",
+        "end_time": 8955.568,
+        "formatted_timestamp": "2:28:51",
+        "highlighted_content": null,
+        "id": 24722407,
+        "start_time": 8931.632,
+        "url": "https://faqieh.com/ar/media/834700?t=8931.632"
+      },
+      {
+        "content": "الفاسد هو الذاهب يقول الشيخ هو الذاهب وفي الاصطلاح قال ما لا تترتب آثار فعله عليه",
+        "end_time": 8974.458,
+        "formatted_timestamp": "2:29:15",
+        "highlighted_content": null,
+        "id": 24722408,
+        "start_time": 8955.568,
+        "url": "https://faqieh.com/ar/media/834700?t=8955.568"
+      },
+      {
+        "content": "عبادة كان أو عقدا فالفاسد غير مؤثر شرعا وجوده كعدمه وجوده كعدمه الفاسد من المعاملات هو ما لا تترتب عليه اثاره اثار فعله اثاره المقصوده منه فلو قلت هذا بيع فاسد",
+        "end_time": 9004.208,
+        "formatted_timestamp": "2:29:35",
+        "highlighted_content": null,
+        "id": 24722409,
+        "start_time": 8975.174,
+        "url": "https://faqieh.com/ar/media/834700?t=8975.174"
+      },
+      {
+        "content": "فاسد لا تترتب الآثار ما هي الآثار في البيع انتقال الملك فلا ينتقل الملك من ملك البائع إلى ملك إلى ملك المشتري",
+        "end_time": 9017.914,
+        "formatted_timestamp": "2:30:04",
+        "highlighted_content": null,
+        "id": 24722410,
+        "start_time": 9004.208,
+        "url": "https://faqieh.com/ar/media/834700?t=9004.208"
+      },
+      {
+        "content": "قال والفاسد من العقود ما لا تترتب آثاره عليه كبيع المجهول كبيع المجهول نعم",
+        "end_time": 9044.25,
+        "formatted_timestamp": "2:30:26",
+        "highlighted_content": null,
+        "id": 24722411,
+        "start_time": 9026.374,
+        "url": "https://faqieh.com/ar/media/834700?t=9026.374"
+      },
+      {
+        "content": "الفاسد والباطل الفاسد والباطل من المسائل التي نبه عليها الشيخ أن الفاسد والباطل لفظان مترادفان",
+        "end_time": 9059.52,
+        "formatted_timestamp": "2:30:46",
+        "highlighted_content": null,
+        "id": 24722412,
+        "start_time": 9046.662,
+        "url": "https://faqieh.com/ar/media/834700?t=9046.662"
+      },
+      {
+        "content": "إلا في مسألتين في الحج وفي النكاح وفي عقد النكاح قال في الحج",
+        "end_time": 9070.016,
+        "formatted_timestamp": "2:30:59",
+        "highlighted_content": null,
+        "id": 24722413,
+        "start_time": 9059.52,
+        "url": "https://faqieh.com/ar/media/834700?t=9059.52"
+      },
+      {
+        "content": "في الاحرام فرقوا بينهما قال بان الفاسد ما وطئ ما وطئ فيه المحرم قبل التحلل الاول والباطل نسأل الله السلامه والعافيه ما ارتد فيه عن الاسلام بمعنى لو ارتد",
+        "end_time": 9089.68,
+        "formatted_timestamp": "2:31:10",
+        "highlighted_content": null,
+        "id": 24722414,
+        "start_time": 9070.016,
+        "url": "https://faqieh.com/ar/media/834700?t=9070.016"
+      },
+      {
+        "content": "الحج عن الإسلام فإن حجه يكون باطلا أما لو عقد النكاح في الحج فإن",
+        "end_time": 9101.85,
+        "formatted_timestamp": "2:31:29",
+        "highlighted_content": null,
+        "id": 24722415,
+        "start_time": 9089.68,
+        "url": "https://faqieh.com/ar/media/834700?t=9089.68"
+      },
+      {
+        "content": "قبل أن يتحلل التحلل الأول فإن عقده يكون فاسدا عفوا فرقوا بينهما بأن الفاسد ما وطئ فيه المحرم قبل التحلل الأول",
+        "end_time": 9121.594,
+        "formatted_timestamp": "2:31:41",
+        "highlighted_content": null,
+        "id": 24722416,
+        "start_time": 9101.958,
+        "url": "https://faqieh.com/ar/media/834700?t=9101.958"
+      },
+      {
+        "content": "وأما النكاح قالوا ما اختلف العلماء في فساده كالنكاح بلا ولي وأما الباطل فهو ما أجمعوا على على بطلانه كنكاح المعتدة يعني إذا كانت المرأة في حال العدة",
+        "end_time": 9150.042,
+        "formatted_timestamp": "2:32:03",
+        "highlighted_content": null,
+        "id": 24722417,
+        "start_time": 9123.334,
+        "url": "https://faqieh.com/ar/media/834700?t=9123.334"
+      },
+      {
+        "content": "نعم أحسن الله عليكم قال رحمه الله تعالى: الفاسد من العبادات ما لا تبرع به الذمة ولا يسقط به الطلب كالصلاة قبل وقتها، والفاسد من العقود ما لا تترتب آثاره عليه كبيع المجهول، وكل فاسد من العبادات والعقود والشروط فإنه محرم لأن ذلك من تعدي حدود الله واتخاذ",
+        "end_time": 9178.96,
+        "formatted_timestamp": "2:32:33",
+        "highlighted_content": null,
+        "id": 24722418,
+        "start_time": 9153.574,
+        "url": "https://faqieh.com/ar/media/834700?t=9153.574"
+      },
+      {
+        "content": "آياته ولأن النبي صلى الله عليه وسلم أنكر على من اشترطه شروطا ليست في كتاب الله والفاسد والباطل بمعنى واحد إلا في موضعين هذه ذكرناها ننتقل الآن إلى الباب الثالث",
+        "end_time": 9195.322,
+        "formatted_timestamp": "2:32:58",
+        "highlighted_content": null,
+        "id": 24722419,
+        "start_time": 9178.96,
+        "url": "https://faqieh.com/ar/media/834700?t=9178.96"
+      },
+      {
+        "content": "أحسن الله عليكم وقال رحمة الله تعالى لحظة لو سمحت الأحكام التكليفية الأحكام التكليفية يوضحها هذا المثال",
+        "end_time": 9209.658,
+        "formatted_timestamp": "2:33:15",
+        "highlighted_content": null,
+        "id": 24722420,
+        "start_time": 9195.59,
+        "url": "https://faqieh.com/ar/media/834700?t=9195.59"
+      },
+      {
+        "content": "أكل التفاحة أكل التفاحة أكل التفاحة في أصله مباح طيب وفي نهار رمضان محرم وإن كان أكلها يشغل عن الصلاة مكروه",
+        "end_time": 9230.01,
+        "formatted_timestamp": "2:33:30",
+        "highlighted_content": null,
+        "id": 24722421,
+        "start_time": 9210.022,
+        "url": "https://faqieh.com/ar/media/834700?t=9210.022"
+      },
+      {
+        "content": "وإن كانت تعين على طلب العلم مستحب طيب متى متى تكون واجبة إذا كانت تتوقف الحياة عليها إذا كانت تتوقف الحياة عليها هذا مثال للأحكام",
+        "end_time": 9253.402,
+        "formatted_timestamp": "2:33:50",
+        "highlighted_content": null,
+        "id": 24722422,
+        "start_time": 9230.342,
+        "url": "https://faqieh.com/ar/media/834700?t=9230.342"
+      },
+      {
+        "content": "التكليفية في أكل التفاحة طيب من يعطينا مثالا في الأحكام الوضعية لو كان إنسان معه تفاحة وقال أنا أريد أبيعها عليك",
+        "end_time": 9271.034,
+        "formatted_timestamp": "2:34:14",
+        "highlighted_content": null,
+        "id": 24722423,
+        "start_time": 9254.182,
+        "url": "https://faqieh.com/ar/media/834700?t=9254.182"
+      },
+      {
+        "content": "وقلت لك بعتك هذه التفاحة وقلت اشتريت واخذت الثمن البيع صحيح ولا فاسد صحيح طيب لو قلت لك ان التفاحة التي في شجرة فلان ابيعها عليك",
+        "end_time": 9291.354,
+        "formatted_timestamp": "2:34:31",
+        "highlighted_content": null,
+        "id": 24722424,
+        "start_time": 9271.366,
+        "url": "https://faqieh.com/ar/media/834700?t=9271.366"
+      },
+      {
+        "content": "وقلت لي اشتريت هل البيع صحيح ولا فاسد لماذا؟",
+        "end_time": 9301.114,
+        "formatted_timestamp": "2:34:52",
+        "highlighted_content": null,
+        "id": 24722425,
+        "start_time": 9292.582,
+        "url": "https://faqieh.com/ar/media/834700?t=9292.582"
+      },
+      {
+        "content": "لا يملك... لا... لا يملك طيب لو أن... لو وقف رجلان على طرف البحر وفيه سمكة",
+        "end_time": 9313.498,
+        "formatted_timestamp": "2:35:01",
+        "highlighted_content": null,
+        "id": 24722426,
+        "start_time": 9301.862,
+        "url": "https://faqieh.com/ar/media/834700?t=9301.862"
+      },
+      {
+        "content": "وقال الأول أنا أبيعك هذه السمكة وقال الآخر أنا اشتريت البيع صحيح ولا فاسد من يقول صحيح أنت قلت صحيح لماذا البيع صحيحا",
+        "end_time": 9332.25,
+        "formatted_timestamp": "2:35:14",
+        "highlighted_content": null,
+        "id": 24722427,
+        "start_time": 9314.086,
+        "url": "https://faqieh.com/ar/media/834700?t=9314.086"
+      },
+      {
+        "content": "سام ماذا؟ يقول انه لا يملك لحم لا هو لا يسأل عن حكم الأكل احنا نتكلم عن البيع هل البيع صحيح ولا فاسد طيب لو قال اشتريت كيف يسلمها اياه يقدر ما يقدر",
+        "end_time": 9354.714,
+        "formatted_timestamp": "2:35:32",
+        "highlighted_content": null,
+        "id": 24722428,
+        "start_time": 9332.358,
+        "url": "https://faqieh.com/ar/media/834700?t=9332.358"
+      },
+      {
+        "content": "اذا من من شرط البيع القدره على التسليم فلا يصح بيع السمك في الماء ولا الطائر في الهواء ولا يصح بيع كل ما لا يقدر المرء على تسليمه وانت اذا اخذت هذه الامثله وان كنت تراها",
+        "end_time": 9374.512,
+        "formatted_timestamp": "2:35:54",
+        "highlighted_content": null,
+        "id": 24722429,
+        "start_time": 9354.758,
+        "url": "https://faqieh.com/ar/media/834700?t=9354.758"
+      },
+      {
+        "content": "بسيطه في نظرك الا انها تفيدك في استنباط الاحكام الشرعيه من الادله هذه الامثله وان كانت يسيره الا انها تفيدك في الاستنباط نعم ثم انتقل الشيخ رحمه الله الى باب العلم ما هو العلم؟",
+        "end_time": 9394.032,
+        "formatted_timestamp": "2:36:14",
+        "highlighted_content": null,
+        "id": 24722430,
+        "start_time": 9374.512,
+        "url": "https://faqieh.com/ar/media/834700?t=9374.512"
+      },
+      {
+        "content": "العلم باختصار هذا الباب الثالث العلم هو الشيء المجزوم به",
+        "end_time": 9406.298,
+        "formatted_timestamp": "2:36:34",
+        "highlighted_content": null,
+        "id": 24722431,
+        "start_time": 9394.032,
+        "url": "https://faqieh.com/ar/media/834700?t=9394.032"
+      },
+      {
+        "content": "الشيء المجزوم به يقولون هذه مقدمة قبل أن ندرس باب العلم يقال فلان إذا اختصم اثنان مثلا",
+        "end_time": 9425.104,
+        "formatted_timestamp": "2:36:46",
+        "highlighted_content": null,
+        "id": 24722432,
+        "start_time": 9406.566,
+        "url": "https://faqieh.com/ar/media/834700?t=9406.566"
+      },
+      {
+        "content": "أنت يقول أنت تقولها عن علم أو عن ظن يقول لا عن علم يعني عن تأكد طيب ما هو العلم؟ أقرأ يا شيخ",
+        "end_time": 9439.162,
+        "formatted_timestamp": "2:37:05",
+        "highlighted_content": null,
+        "id": 24722433,
+        "start_time": 9425.104,
+        "url": "https://faqieh.com/ar/media/834700?t=9425.104"
+      },
+      {
+        "content": "أحسن الله إليكم قال رحمه الله تعالى: العلم تعريف العلم إدراك الشيء على ما هو عليه إدراكا جازما كإدراك أن الكل أكبر من الجزء وأن النية شر في العبادة فخرج بقولنا إدراك الشيء عدم أحسنت العلم",
+        "end_time": 9457.498,
+        "formatted_timestamp": "2:37:19",
+        "highlighted_content": null,
+        "id": 24722434,
+        "start_time": 9439.494,
+        "url": "https://faqieh.com/ar/media/834700?t=9439.494"
+      },
+      {
+        "content": "هو إدراك الشيء على ما هو عليه إدراكا جازما هذا هو العلم إدراك الشيء على ما هو عليه",
+        "end_time": 9474.426,
+        "formatted_timestamp": "2:37:37",
+        "highlighted_content": null,
+        "id": 24722435,
+        "start_time": 9457.638,
+        "url": "https://faqieh.com/ar/media/834700?t=9457.638"
+      },
+      {
+        "content": "إدراكا جازما إدراك الشيء على ما هو عليه إدراكا جاذبا قال كإدراك هذا الإدراك العقلي أن الكل أكبر من الجزء والإدراك الشرعي قال وأن النية شرط في العبادة انتبه",
+        "end_time": 9504.506,
+        "formatted_timestamp": "2:37:54",
+        "highlighted_content": null,
+        "id": 24722436,
+        "start_time": 9474.662,
+        "url": "https://faqieh.com/ar/media/834700?t=9474.662"
+      },
+      {
+        "content": "انتبه، يذكر الأصوليون باب العلم والظن، لماذا؟ يعني لماذا يذكر العلماء او علماء الاصول باب العلم الظن؟ شو السر؟ يذكر العلماء لان علم اصول الفقه هو استنباط الادله ولا يمكن",
+        "end_time": 9535.226,
+        "formatted_timestamp": "2:38:24",
+        "highlighted_content": null,
+        "id": 24722437,
+        "start_time": 9504.678,
+        "url": "https://faqieh.com/ar/media/834700?t=9504.678"
+      },
+      {
+        "content": "لأنه علم استنباط الأدلة ولا يمكن للمجتهد أن يستنبط حكما حتى يعرف إفادة الدليل هل هو يفيد العلم الذي هو اليقين ولا يفيد الظن طيب",
+        "end_time": 9554.682,
+        "formatted_timestamp": "2:38:55",
+        "highlighted_content": null,
+        "id": 24722438,
+        "start_time": 9535.558,
+        "url": "https://faqieh.com/ar/media/834700?t=9535.558"
+      },
+      {
+        "content": "ما فائدة هذا السبب يعني سبب وجود هذا الباب في علم أصول الفقه يعني يقول قائل وش علاقة العلم والظن في علم أصول الفقه",
+        "end_time": 9567.13,
+        "formatted_timestamp": "2:39:14",
+        "highlighted_content": null,
+        "id": 24722439,
+        "start_time": 9554.79,
+        "url": "https://faqieh.com/ar/media/834700?t=9554.79"
+      },
+      {
+        "content": "كما قلت لكم ان علم اصول الفقه هو استنباط الادله استنباط الاحكام من الادله ولا يمكن للمجتهد ان يستنبط الحكم من الادله حتى يعرف افاده الدليل هل الدليل هذا يفيد العلم الذي هو اليوم",
+        "end_time": 9587.664,
+        "formatted_timestamp": "2:39:27",
+        "highlighted_content": null,
+        "id": 24722440,
+        "start_time": 9567.91,
+        "url": "https://faqieh.com/ar/media/834700?t=9567.91"
+      },
+      {
+        "content": "يقين او الظن او نحو ذلك فائده دراسه باب العلم والظن تتلخص في امرين الامر الاول ندرس باب العلم والظن لتمييز لتمييز مرا",
+        "end_time": 9607.184,
+        "formatted_timestamp": "2:39:47",
+        "highlighted_content": null,
+        "id": 24722441,
+        "start_time": 9587.664,
+        "url": "https://faqieh.com/ar/media/834700?t=9587.664"
+      },
+      {
+        "content": "راتب الأدلة القطعية من الظنية لأن الأدلة ليست واحدة لأن الأدلة ليست واحدة الأدلة منها ما هو قطعي الدلالة ومنها ما هو ظني الدلالة",
+        "end_time": 9625.21,
+        "formatted_timestamp": "2:40:07",
+        "highlighted_content": null,
+        "id": 24722442,
+        "start_time": 9607.184,
+        "url": "https://faqieh.com/ar/media/834700?t=9607.184"
+      },
+      {
+        "content": "أيضا رقم اثنين ندرس باب العلم أو تفيدنا دراسة باب العلم عند الترجيح عند الترجيح في حال تعارض الأدلة عند الترجيح في حال تعارض",
+        "end_time": 9649.264,
+        "formatted_timestamp": "2:40:29",
+        "highlighted_content": null,
+        "id": 24722443,
+        "start_time": 9629.51,
+        "url": "https://faqieh.com/ar/media/834700?t=9629.51"
+      },
+      {
+        "content": "الأدلة فلا يستطيع المجتهد أن يرجح بين الأقوال إلا إذا عرف قوتها ودلالتها",
+        "end_time": 9663.098,
+        "formatted_timestamp": "2:40:49",
+        "highlighted_content": null,
+        "id": 24722444,
+        "start_time": 9649.264,
+        "url": "https://faqieh.com/ar/media/834700?t=9649.264"
+      },
+      {
+        "content": "ثم يقول الشيخ في آخر أو يقول الشيخ في هذا الباب قال وبهذا",
+        "end_time": 9673.082,
+        "formatted_timestamp": "2:41:03",
+        "highlighted_content": null,
+        "id": 24722445,
+        "start_time": 9663.206,
+        "url": "https://faqieh.com/ar/media/834700?t=9663.206"
+      },
+      {
+        "content": "تبين أن تعلق الإدراك يعني إدراك الأشياء إدراك الإنسان للأشياء إدراك الإنسان للأشياء قال",
+        "end_time": 9686.458,
+        "formatted_timestamp": "2:41:13",
+        "highlighted_content": null,
+        "id": 24722446,
+        "start_time": 9673.638,
+        "url": "https://faqieh.com/ar/media/834700?t=9673.638"
+      },
+      {
+        "content": "سته ما هي؟ ايه ادراك وتعلق تعلق الادراك بالاشياء سته. احسن الله اليكم قال رحمه الله تعالى وبهذا تبين ان تعلق الادراك بالاشياء كالاتي علم وهو ادراك الشيء على ما هو عليه ادراكا جازما احسنت علم وهو",
+        "end_time": 9706.544,
+        "formatted_timestamp": "2:41:26",
+        "highlighted_content": null,
+        "id": 24722447,
+        "start_time": 9686.79,
+        "url": "https://faqieh.com/ar/media/834700?t=9686.79"
+      },
+      {
+        "content": "إدراك الشيء على ما هو عليه إدراكا جازما من يعطينا مثال يعني شيء يدركه الناس إدراك جازم",
+        "end_time": 9717.754,
+        "formatted_timestamp": "2:41:46",
+        "highlighted_content": null,
+        "id": 24722448,
+        "start_time": 9706.544,
+        "url": "https://faqieh.com/ar/media/834700?t=9706.544"
+      },
+      {
+        "content": "مثل هذا إدراك عقلي مثل أن السماء فوقنا مثل العلم بفرضية الصلوات الخمس وأن الكعبة هي قبلة المسلمين",
+        "end_time": 9732.986,
+        "formatted_timestamp": "2:41:58",
+        "highlighted_content": null,
+        "id": 24722449,
+        "start_time": 9718.054,
+        "url": "https://faqieh.com/ar/media/834700?t=9718.054"
+      },
+      {
+        "content": "وكالعلم أيضا بأن الصدق واجب هذا المثال رقم ثلاثة المثال رقم أربعة العلم بأن النار محرقة هذا علم",
+        "end_time": 9748.41,
+        "formatted_timestamp": "2:42:13",
+        "highlighted_content": null,
+        "id": 24722450,
+        "start_time": 9733.03,
+        "url": "https://faqieh.com/ar/media/834700?t=9733.03"
+      },
+      {
+        "content": "ادراك الشيء على ما هو عليه ادراكا جازما فهذه احكام شرعيه معلومه من الدين بالضروره ومدركه ادراكا جازما لا يحتمل الشك في احد يشك ان النار غير محرقه",
+        "end_time": 9768.464,
+        "formatted_timestamp": "2:42:28",
+        "highlighted_content": null,
+        "id": 24722451,
+        "start_time": 9748.71,
+        "url": "https://faqieh.com/ar/media/834700?t=9748.71"
+      },
+      {
+        "content": "في احد يشك ان السماء ليست فوقنا اذا هذا هو العلم نعم الثاني احسن الله عليكم قال رحمهما الله تعالى الثاني جهل بسيط وهو عالم الجهل البسيط الجهل البسيط",
+        "end_time": 9786.394,
+        "formatted_timestamp": "2:42:48",
+        "highlighted_content": null,
+        "id": 24722452,
+        "start_time": 9768.464,
+        "url": "https://faqieh.com/ar/media/834700?t=9768.464"
+      },
+      {
+        "content": "الجهل البسيط الجهل البسيط البسيط هنا الجهل الميسور أو الجهل اليسير الجهل البسيط يعني الجهل اليسير تعرفون ما الفرق بين البسيط والمبسوط المبسوط من البسط",
+        "end_time": 9806.682,
+        "formatted_timestamp": "2:43:06",
+        "highlighted_content": null,
+        "id": 24722453,
+        "start_time": 9786.694,
+        "url": "https://faqieh.com/ar/media/834700?t=9786.694"
+      },
+      {
+        "content": "فالجهل البسيط قال هو عدم الإدراك بالكلية مثاله مثاله يسأل عن حكم المندوب",
+        "end_time": 9825.21,
+        "formatted_timestamp": "2:43:27",
+        "highlighted_content": null,
+        "id": 24722454,
+        "start_time": 9807.974,
+        "url": "https://faqieh.com/ar/media/834700?t=9807.974"
+      },
+      {
+        "content": "أو عن يقال له عرف لنا المندوب فيقول لا أدري عرف المندوب فيقول لا أدري أو يقال له مثلا عرف الإجارة فيقول لا أدري",
+        "end_time": 9842.17,
+        "formatted_timestamp": "2:43:46",
+        "highlighted_content": null,
+        "id": 24722455,
+        "start_time": 9826.534,
+        "url": "https://faqieh.com/ar/media/834700?t=9826.534"
+      },
+      {
+        "content": "فهذا جهل بسيط... فهذا جهل بسيط خلو الذهن هذا الشرح",
+        "end_time": 9853.104,
+        "formatted_timestamp": "2:44:05",
+        "highlighted_content": null,
+        "id": 24722456,
+        "start_time": 9845.606,
+        "url": "https://faqieh.com/ar/media/834700?t=9845.606"
+      },
+      {
+        "content": "الجهل البسيط خلو الذهن من معرفة الحكم مع الاعتراف بالجهل لأنه يقول لا أدري مع الاعتراف بالجهل فيعترف بأنه لا يعلم الحكم الشرعي",
+        "end_time": 9871.002,
+        "formatted_timestamp": "2:44:13",
+        "highlighted_content": null,
+        "id": 24722457,
+        "start_time": 9853.104,
+        "url": "https://faqieh.com/ar/media/834700?t=9853.104"
+      },
+      {
+        "content": "الثالث الجهل المركب، نعم. أحسن الله إليكم، قال رحمه الله تعالى: الثالث جهل مركب وهو إدراك الشيء على وجه يخالف ما هو عليه. أحسن. الجهل المركب هو إدراك الشيء على وجه يخالف ما هو عليه. لماذا سمي الجهل..",
+        "end_time": 9891.376,
+        "formatted_timestamp": "2:44:31",
+        "highlighted_content": null,
+        "id": 24722458,
+        "start_time": 9871.622,
+        "url": "https://faqieh.com/ar/media/834700?t=9871.622"
+      },
+      {
+        "content": "المركب بهذا الاسم لأنه مركب من أمرين الجهل هذا رقم واحد اثنين الجهل بحقيقة جهله يعني يجهل أنه جاهل",
+        "end_time": 9908.858,
+        "formatted_timestamp": "2:44:51",
+        "highlighted_content": null,
+        "id": 24722459,
+        "start_time": 9891.376,
+        "url": "https://faqieh.com/ar/media/834700?t=9891.376"
+      },
+      {
+        "content": "مثل من يقول: إن النار... إن النار غير محرقة أو من يقول: إن صلاة العيدين فرض مثل الصلوات الخمس",
+        "end_time": 9928.922,
+        "formatted_timestamp": "2:45:09",
+        "highlighted_content": null,
+        "id": 24722460,
+        "start_time": 9909.094,
+        "url": "https://faqieh.com/ar/media/834700?t=9909.094"
+      },
+      {
+        "content": "فهذا جاهل جهل مركب لأنه اعتقد حكما يخالف الشرع والواقع وجزم به فصار جهلا مركبا يعني جاهل ويجزم به يجزم بج",
+        "end_time": 9950.736,
+        "formatted_timestamp": "2:45:30",
+        "highlighted_content": null,
+        "id": 24722461,
+        "start_time": 9930.982,
+        "url": "https://faqieh.com/ar/media/834700?t=9930.982"
+      },
+      {
+        "content": "اهله نعم الثالث او الرابع احسن الله اليكم قال رحمه الله تعالى الرابع ظن وهو ادراك الشيء مع احتمال ضد مرجوح انتبه",
+        "end_time": 9963.13,
+        "formatted_timestamp": "2:45:50",
+        "highlighted_content": null,
+        "id": 24722462,
+        "start_time": 9950.736,
+        "url": "https://faqieh.com/ar/media/834700?t=9950.736"
+      },
+      {
+        "content": "الظن هو إدراك الشيء مع احتمال ضد مرجوح هذا يحتاج إلى شرح",
+        "end_time": 9972.858,
+        "formatted_timestamp": "2:46:03",
+        "highlighted_content": null,
+        "id": 24722463,
+        "start_time": 9963.238,
+        "url": "https://faqieh.com/ar/media/834700?t=9963.238"
+      },
+      {
+        "content": "الظن إدراك الشيء مع احتمال آخر مع احتمال آخر... مع احتمال آخر مرجوح سم",
+        "end_time": 9986.042,
+        "formatted_timestamp": "2:46:13",
+        "highlighted_content": null,
+        "id": 24722464,
+        "start_time": 9973.83,
+        "url": "https://faqieh.com/ar/media/834700?t=9973.83"
+      },
+      {
+        "content": "الجهل المركب أعيده طيب أعيد فيه ماذا هو إدراك الشيء على خلاف ما هو عليه كما ذكره الشيخ",
+        "end_time": 10003.354,
+        "formatted_timestamp": "2:46:28",
+        "highlighted_content": null,
+        "id": 24722465,
+        "start_time": 9988.87,
+        "url": "https://faqieh.com/ar/media/834700?t=9988.87"
+      },
+      {
+        "content": "وهو يجهل بحقيقة الشيء ويجزم بجهله بمعنى يجزم أن النار غير محرقة",
+        "end_time": 10012.986,
+        "formatted_timestamp": "2:46:45",
+        "highlighted_content": null,
+        "id": 24722466,
+        "start_time": 10005.446,
+        "url": "https://faqieh.com/ar/media/834700?t=10005.446"
+      },
+      {
+        "content": "أو يقول إن صلاة العيدين يجزم بهذا يجزم أن صلاة العيدين فرض مثل الصلوات الخمس فهذا جاهل جهل مركب نسأل الله العافية والسلامة",
+        "end_time": 10030.234,
+        "formatted_timestamp": "2:46:55",
+        "highlighted_content": null,
+        "id": 24722467,
+        "start_time": 10015.718,
+        "url": "https://faqieh.com/ar/media/834700?t=10015.718"
+      },
+      {
+        "content": "رابعا الظن قال إدراك الشيء مع احتمال مع احتمال آخر مرجوح مثاله مثال الظن كان يرى الإنسان مثلا السحاب فيقول",
+        "end_time": 10051.322,
+        "formatted_timestamp": "2:47:12",
+        "highlighted_content": null,
+        "id": 24722468,
+        "start_time": 10032.998,
+        "url": "https://faqieh.com/ar/media/834700?t=10032.998"
+      },
+      {
+        "content": "أظن أن الجو سيمطر اليوم لماذا؟ قال لوجود الغيب مع احتمال عدم هطوله مع احتمال عدم هطوله",
+        "end_time": 10068.41,
+        "formatted_timestamp": "2:47:31",
+        "highlighted_content": null,
+        "id": 24722469,
+        "start_time": 10051.462,
+        "url": "https://faqieh.com/ar/media/834700?t=10051.462"
+      },
+      {
+        "content": "حقيقة الظن انتبه حقيقة الظن تجويز أمرين يعني كلاهما جائز",
+        "end_time": 10082.298,
+        "formatted_timestamp": "2:47:48",
+        "highlighted_content": null,
+        "id": 24722470,
+        "start_time": 10068.742,
+        "url": "https://faqieh.com/ar/media/834700?t=10068.742"
+      },
+      {
+        "content": "تجويز امرين احدهما ارجح من الاخر عند المجتهد احدهما ارجح من الاخر عند المجتهد بمعنى ان الذهن متردد بين امرين مثل وقوع",
+        "end_time": 10104.4,
+        "formatted_timestamp": "2:48:04",
+        "highlighted_content": null,
+        "id": 24722471,
+        "start_time": 10084.646,
+        "url": "https://faqieh.com/ar/media/834700?t=10084.646"
+      },
+      {
+        "content": "شيء وعدم وقوعه إلا أن الآخر أرجح منه طيب يقول الناظم والظن تجويز امرئ أمرين",
+        "end_time": 10119.962,
+        "formatted_timestamp": "2:48:24",
+        "highlighted_content": null,
+        "id": 24722472,
+        "start_time": 10104.4,
+        "url": "https://faqieh.com/ar/media/834700?t=10104.4"
+      },
+      {
+        "content": "في نظم الورقات العمريطي الظن تجويز امرئ هل الظن يرد في العبادات كيف أو شك",
+        "end_time": 10138.106,
+        "formatted_timestamp": "2:48:40",
+        "highlighted_content": null,
+        "id": 24722473,
+        "start_time": 10120.326,
+        "url": "https://faqieh.com/ar/media/834700?t=10120.326"
+      },
+      {
+        "content": "طيب، هل الظن يرد في العبادات؟ كيف يرد؟ سم. أنا سأجيب عنك",
+        "end_time": 10158.81,
+        "formatted_timestamp": "2:48:58",
+        "highlighted_content": null,
+        "id": 24722474,
+        "start_time": 10138.822,
+        "url": "https://faqieh.com/ar/media/834700?t=10138.822"
+      },
+      {
+        "content": "مثاله مثلا وروده مث... ورود الظن في العبادات تحديد القبلة في الصحراء تحديد القبلة في الصحراء",
+        "end_time": 10172.506,
+        "formatted_timestamp": "2:49:19",
+        "highlighted_content": null,
+        "id": 24722475,
+        "start_time": 10159.11,
+        "url": "https://faqieh.com/ar/media/834700?t=10159.11"
+      },
+      {
+        "content": "هو لا يرى الكعبة هو لا يرى الكعبة ولكنه يجتهد بناء على الشمس أو النجوم أو البوصلة مثلا فيصلي للقبلة التي غلبت على ظنه أنها",
+        "end_time": 10194.08,
+        "formatted_timestamp": "2:49:34",
+        "highlighted_content": null,
+        "id": 24722476,
+        "start_time": 10174.118,
+        "url": "https://faqieh.com/ar/media/834700?t=10174.118"
+      },
+      {
+        "content": "القبلة التي تغلب على ظنه أنها القبلة وهذا الظن يسمى الراجح يسمى الظن الراجح",
+        "end_time": 10207.386,
+        "formatted_timestamp": "2:49:54",
+        "highlighted_content": null,
+        "id": 24722477,
+        "start_time": 10194.08,
+        "url": "https://faqieh.com/ar/media/834700?t=10194.08"
+      },
+      {
+        "content": "طيب هل يرد الظن في المعاملات؟ الجواب نعم كان يشتري انسان سلعة من آخر فيرى من تصرف البائع ما يغلب على ظنه أنه يملكها",
+        "end_time": 10226.56,
+        "formatted_timestamp": "2:50:08",
+        "highlighted_content": null,
+        "id": 24722478,
+        "start_time": 10208.774,
+        "url": "https://faqieh.com/ar/media/834700?t=10208.774"
+      },
+      {
+        "content": "أو أنها سليمة ولأن الوصول إلى اليقين القطعي في كل تصرف او في كل عباده فيه مشقه الوصول الى اليقين القطعي في كل في كل تصرف لربما فيه مشقه ولذلك اعتبرت الشريعه غلبه الظن اعتبرت الشريعه غلبه الظن",
+        "end_time": 10255.472,
+        "formatted_timestamp": "2:50:26",
+        "highlighted_content": null,
+        "id": 24722479,
+        "start_time": 10226.56,
+        "url": "https://faqieh.com/ar/media/834700?t=10226.56"
+      },
+      {
+        "content": "وإقامته مقام اليقين وإقامته مقام مقام اليقين وهناك قاعدة فقهية مفيدة في هذا الباب أعني باب الظن وهي",
+        "end_time": 10273.018,
+        "formatted_timestamp": "2:50:55",
+        "highlighted_content": null,
+        "id": 24722480,
+        "start_time": 10255.472,
+        "url": "https://faqieh.com/ar/media/834700?t=10255.472"
+      },
+      {
+        "content": "المظنة تنزل منزلة من يعرفها قاعدة أنا رأيتها مطبوعة في مجلدين أو في مجلد رسالة في الجامعة الإسلامية المظنة تنزل منزلة المئنة المظنة تنزل منزلة المئنة وأعطيكم فائدة",
+        "end_time": 10299.792,
+        "formatted_timestamp": "2:51:13",
+        "highlighted_content": null,
+        "id": 24722481,
+        "start_time": 10273.318,
+        "url": "https://faqieh.com/ar/media/834700?t=10273.318"
+      },
+      {
+        "content": "في خطاب الناس اليوم بالذات في وسائل التواصل يذكرون كلمه الاعتقاد ويقصدون به الظن كيف ذلك فيقول لك في المقابله مثلا اعتقد ان كذا وكذا وكذا",
+        "end_time": 10319.674,
+        "formatted_timestamp": "2:51:39",
+        "highlighted_content": null,
+        "id": 24722482,
+        "start_time": 10299.792,
+        "url": "https://faqieh.com/ar/media/834700?t=10299.792"
+      },
+      {
+        "content": "ويذكر المعلومة فإذا قلت له: تعتقد ذلك؟ يعني هل انت يعني جازم قال لا، اذا لا يصح انك تقول اعتقد لان العقيده او الاعتقاد هو الشيء الجازم المنعقد عليه القلب، ولكن الصواب ان يقول اظن.",
+        "end_time": 10342.362,
+        "formatted_timestamp": "2:52:00",
+        "highlighted_content": null,
+        "id": 24722483,
+        "start_time": 10320.39,
+        "url": "https://faqieh.com/ar/media/834700?t=10320.39"
+      },
+      {
+        "content": "الصواب أن يقول: أظن، نعم هذا الظن الخامس هو الوهم الخامس الوهم",
+        "end_time": 10355.002,
+        "formatted_timestamp": "2:52:23",
+        "highlighted_content": null,
+        "id": 24722484,
+        "start_time": 10343.078,
+        "url": "https://faqieh.com/ar/media/834700?t=10343.078"
+      },
+      {
+        "content": "نعم أحسن الله عليكم قال رحمه الله تعالى والخامس وهم وهو إدراك الشيء مع احتمال ضد راجح الظن احتمال ضد مرجوح أما الوهم يعني يخطئ يهم مع احتمال ضد راجح",
+        "end_time": 10375.002,
+        "formatted_timestamp": "2:52:35",
+        "highlighted_content": null,
+        "id": 24722485,
+        "start_time": 10355.91,
+        "url": "https://faqieh.com/ar/media/834700?t=10355.91"
+      },
+      {
+        "content": "مثاله إدراك الطرف المرجوح من بين احتمالين مع احتمال آخر أرجح منه عند أشرحها لكم عندما",
+        "end_time": 10400.474,
+        "formatted_timestamp": "2:53:01",
+        "highlighted_content": null,
+        "id": 24722486,
+        "start_time": 10381.766,
+        "url": "https://faqieh.com/ar/media/834700?t=10381.766"
+      },
+      {
+        "content": "يعرض على عقلك أمران عندما يعرض على عقلك أمران أحدهما أحد هذين الأمرين عليه دليل والآخر لا دليل عليه",
+        "end_time": 10419.002,
+        "formatted_timestamp": "2:53:20",
+        "highlighted_content": null,
+        "id": 24722487,
+        "start_time": 10400.774,
+        "url": "https://faqieh.com/ar/media/834700?t=10400.774"
+      },
+      {
+        "content": "إذا مال ذهنك إلى ما ليس عليه دليل فهذا يسمى وهم يسمى وهم وهل يرد الوهم في العبادات؟",
+        "end_time": 10440.762,
+        "formatted_timestamp": "2:53:42",
+        "highlighted_content": null,
+        "id": 24722488,
+        "start_time": 10422.438,
+        "url": "https://faqieh.com/ar/media/834700?t=10422.438"
+      },
+      {
+        "content": "الجواب نعم كيف ذلك الوسوسة في الطهارة نسأل الله السلامة والعافية يتوضأ وضوء كامل هذا فيه دليل على صحة وضوئه ثم يخطر بباله أن وضوءه قد انتقض فيميل إلى ما خطر بباله",
+        "end_time": 10468.698,
+        "formatted_timestamp": "2:54:03",
+        "highlighted_content": null,
+        "id": 24722489,
+        "start_time": 10443.302,
+        "url": "https://faqieh.com/ar/media/834700?t=10443.302"
+      },
+      {
+        "content": "وهذا هو هذا هو الوهم اذا اذا اتبع ما خطر في باله وقدمه على على المتيقن لديه هذا هذا وهم",
+        "end_time": 10488.378,
+        "formatted_timestamp": "2:54:29",
+        "highlighted_content": null,
+        "id": 24722490,
+        "start_time": 10469.03,
+        "url": "https://faqieh.com/ar/media/834700?t=10469.03"
+      },
+      {
+        "content": "مثل... ويرد الوهم أيضا حتى في المعاملات الوهم يرد حتى في المعاملات مثاله مثلا يعني ناخذها في الأحكام على الأشخاص",
+        "end_time": 10505.424,
+        "formatted_timestamp": "2:54:49",
+        "highlighted_content": null,
+        "id": 24722491,
+        "start_time": 10489.414,
+        "url": "https://faqieh.com/ar/media/834700?t=10489.414"
+      },
+      {
+        "content": "في الأحكام على الأشخاص يسمع الإنسان كلمة محتملة فإذا سمعها هي كلمة تحتمل كذا تحتمل معنى طيب وتحتمل معنى آخر فيقوم هذا الإنسان ويحملها على المعنى",
+        "end_time": 10525.242,
+        "formatted_timestamp": "2:55:05",
+        "highlighted_content": null,
+        "id": 24722492,
+        "start_time": 10505.424,
+        "url": "https://faqieh.com/ar/media/834700?t=10505.424"
+      },
+      {
+        "content": "السيء دون أي دليل وهذه كلها... كلها أوهام كلها أوهام وتمضي به الأيام وهو في هذه الأوهام فالوهم هو إدراك الشيء مع احتمال ضد راجح السادس الشك الشك",
+        "end_time": 10550.842,
+        "formatted_timestamp": "2:55:25",
+        "highlighted_content": null,
+        "id": 24722493,
+        "start_time": 10525.766,
+        "url": "https://faqieh.com/ar/media/834700?t=10525.766"
+      },
+      {
+        "content": "نعم. صلى الله عليكم قال رحمه الله تعالى: السادس شك وهو ادراك الشيء مع احتمال ضد مساوٍ الشك هو ادراك الشيء مع احتمال ضد مساوٍ له حقيقته",
+        "end_time": 10571.994,
+        "formatted_timestamp": "2:55:52",
+        "highlighted_content": null,
+        "id": 24722494,
+        "start_time": 10552.006,
+        "url": "https://faqieh.com/ar/media/834700?t=10552.006"
+      },
+      {
+        "content": "هو التردد بين أمرين دون أن يترجح أحدهما على الآخر دون أن يترجح أحدهما على الآخر فهذا هو الشك مثاله الشك في الحدث رجل متيقن أنه توضأ",
+        "end_time": 10592.336,
+        "formatted_timestamp": "2:56:12",
+        "highlighted_content": null,
+        "id": 24722495,
+        "start_time": 10572.422,
+        "url": "https://faqieh.com/ar/media/834700?t=10572.422"
+      },
+      {
+        "content": "للصلاة لصلاة المغرب ولما حضرت العشاء تردد وتساوى لديه الاحتمالان يعني خمسين في المئة خمسين في المئة فما الحكم عند وجود الشك؟",
+        "end_time": 10609.626,
+        "formatted_timestamp": "2:56:32",
+        "highlighted_content": null,
+        "id": 24722496,
+        "start_time": 10592.336,
+        "url": "https://faqieh.com/ar/media/834700?t=10592.336"
+      },
+      {
+        "content": "يبني على اليقين يبني على اليقين ومثله أيضا الشك في عدد الركعات وأعداد الطواف ونحو ذلك",
+        "end_time": 10627.162,
+        "formatted_timestamp": "2:56:50",
+        "highlighted_content": null,
+        "id": 24722497,
+        "start_time": 10610.662,
+        "url": "https://faqieh.com/ar/media/834700?t=10610.662"
+      },
+      {
+        "content": "نعم، ثم هذا العلم إدراكه أو طريق إدراك المعلوم... طريق إدراك المعلوم",
+        "end_time": 10641.082,
+        "formatted_timestamp": "2:57:07",
+        "highlighted_content": null,
+        "id": 24722498,
+        "start_time": 10627.206,
+        "url": "https://faqieh.com/ar/media/834700?t=10627.206"
+      },
+      {
+        "content": "ينقسم الى قسمين، ينقسم الى قسمين، نعم. احسن الله اليكم، قال رحمه الله تعالى: ينقسم العلم الى قسمين ضروري ونظري، فالضروري ما يكون ادراك المعلوم فيه ضروريا بحيث يضطر اليه من غير نظر ولا استبدال كالعلم بان الكل اكبر من الجزء وان النار حاره وان",
+        "end_time": 10660.88,
+        "formatted_timestamp": "2:57:21",
+        "highlighted_content": null,
+        "id": 24722499,
+        "start_time": 10641.126,
+        "url": "https://faqieh.com/ar/media/834700?t=10641.126"
+      },
+      {
+        "content": "أحسنت. النظري نعم ما يحتاجه. والنظري ما يحتاج إلى نظر واستدلال كالعلم بوجوب النية في الصلاة. أحسنت. العلم",
+        "end_time": 10679.418,
+        "formatted_timestamp": "2:57:40",
+        "highlighted_content": null,
+        "id": 24722500,
+        "start_time": 10660.88,
+        "url": "https://faqieh.com/ar/media/834700?t=10660.88"
+      },
+      {
+        "content": "ينقسم باعتبار طريق إدراك المعلوم إلى قسمين علم ضروري وعلم نظري",
+        "end_time": 10691.536,
+        "formatted_timestamp": "2:58:00",
+        "highlighted_content": null,
+        "id": 24722501,
+        "start_time": 10680.39,
+        "url": "https://faqieh.com/ar/media/834700?t=10680.39"
+      },
+      {
+        "content": "النظري هو كما قال الشيخ ما يحتاج إلى نظر واستدلال أما الضروري فهو لا يحتاج إلى نظر واستدلال الضروري",
+        "end_time": 10706.81,
+        "formatted_timestamp": "2:58:11",
+        "highlighted_content": null,
+        "id": 24722502,
+        "start_time": 10691.536,
+        "url": "https://faqieh.com/ar/media/834700?t=10691.536"
+      },
+      {
+        "content": "يرد في أمور الشريعة وهو ما يعبر عنه العلماء",
+        "end_time": 10715.034,
+        "formatted_timestamp": "2:58:27",
+        "highlighted_content": null,
+        "id": 24722503,
+        "start_time": 10707.43,
+        "url": "https://faqieh.com/ar/media/834700?t=10707.43"
+      },
+      {
+        "content": "المعلوم من الدين بالضرورة المعلوم من الدين بالضرورة ويرد أيضا في غير الشرع كالاعتقاد أن النار حارة مثلا أو محرقة",
+        "end_time": 10736.122,
+        "formatted_timestamp": "2:58:38",
+        "highlighted_content": null,
+        "id": 24722504,
+        "start_time": 10718.054,
+        "url": "https://faqieh.com/ar/media/834700?t=10718.054"
+      },
+      {
+        "content": "وأن البيت أكبر من الباب وأن الشمس فوقنا ونحو ذلك وأن الله سبحانه وتعالى ربنا وأن نبي وأن محمدا صلى الله عليه وسلم نبينا",
+        "end_time": 10753.082,
+        "formatted_timestamp": "2:58:56",
+        "highlighted_content": null,
+        "id": 24722505,
+        "start_time": 10736.358,
+        "url": "https://faqieh.com/ar/media/834700?t=10736.358"
+      },
+      {
+        "content": "والنظري هو ما يحتاج الى نظر واستدلال ما يحتاج الى نظر يعني ان العلم النظري هو ما يحتاج الى تامل ما يحتاج الى تامل ويطلب له الدليل الاستدلال",
+        "end_time": 10773.2,
+        "formatted_timestamp": "2:59:13",
+        "highlighted_content": null,
+        "id": 24722506,
+        "start_time": 10753.446,
+        "url": "https://faqieh.com/ar/media/834700?t=10753.446"
+      },
+      {
+        "content": "يعني طلب الدليل قال كالعلم بوجوب النية في الصلاة فهذه يطلب اذا طلب لها الدليل وعلم به فعلمه يكون هنا علما نظريا كما قلت لكم",
+        "end_time": 10792.72,
+        "formatted_timestamp": "2:59:33",
+        "highlighted_content": null,
+        "id": 24722507,
+        "start_time": 10773.2,
+        "url": "https://faqieh.com/ar/media/834700?t=10773.2"
+      },
+      {
+        "content": "هذا الباب باب العلم يذكره الاصوليون لان اصول الفقه هي استنباط الاحكام من الادله ولا يمكن للمجتهد ان يستنبط حكما حتى يعرف افاده الدليل هل هذا الدليل يفيد الظن او يفيد يفيد",
+        "end_time": 10812.24,
+        "formatted_timestamp": "2:59:52",
+        "highlighted_content": null,
+        "id": 24722508,
+        "start_time": 10792.72,
+        "url": "https://faqieh.com/ar/media/834700?t=10792.72"
+      },
+      {
+        "content": "القطع ويفيد يفيد العلم الذي هو القطع او يفيد او يفيد الظن ثم تكلم الشيخ عن مراتب الادراك وبين انها ست وهي العلم والظن والشك والوهم والجهل البسيط",
+        "end_time": 10831.76,
+        "formatted_timestamp": "3:00:12",
+        "highlighted_content": null,
+        "id": 24722509,
+        "start_time": 10812.24,
+        "url": "https://faqieh.com/ar/media/834700?t=10812.24"
+      },
+      {
+        "content": "والجهل المركب، نعم ثم انتقل الشيخ إلى باب الكلام وهو الباب الرابع من هذا الكتاب المبارك",
+        "end_time": 10856.72,
+        "formatted_timestamp": "3:00:31",
+        "highlighted_content": null,
+        "id": 24722510,
+        "start_time": 10831.76,
+        "url": "https://faqieh.com/ar/media/834700?t=10831.76"
+      },
+      {
+        "content": "ونقف عنده ونكمل ان شاء الله تعالى غدا نسال الله جل وعلا ان يفقهنا واياكم في دينه وان يعلمنا تاويل الكتاب والسنه وان يرزقنا الصدق والاخلاص في القول والعمل وان يجعل عملنا",
+        "end_time": 10876.4,
+        "formatted_timestamp": "3:00:56",
+        "highlighted_content": null,
+        "id": 24722511,
+        "start_time": 10856.72,
+        "url": "https://faqieh.com/ar/media/834700?t=10856.72"
+      },
+      {
+        "content": "خالصا لوجهه الكريم سبحانه وتعالى وان يغفر لنا زللنا وخطايانا وان يديم ستره علينا وان يفتح علينا جل وعلا فتوح العارفين اللهم انا نسالك علما نافعا ورزقا طيبا وعملا متقبلا هذا والله تعالى اعلم",
+        "end_time": 10895.92,
+        "formatted_timestamp": "3:01:16",
+        "highlighted_content": null,
+        "id": 24722512,
+        "start_time": 10876.4,
+        "url": "https://faqieh.com/ar/media/834700?t=10876.4"
+      },
+      {
+        "content": "وصلى الله وسلم على نبينا محمد وعلى آله وصحبه أجمعين",
+        "end_time": 10903.034,
+        "formatted_timestamp": "3:01:35",
+        "highlighted_content": null,
+        "id": 24722513,
+        "start_time": 10895.92,
+        "url": "https://faqieh.com/ar/media/834700?t=10895.92"
+      }
+    ],
+    "segments_count": 426,
+    "url": "https://faqieh.com/ar/media/834700"
+  }
+}

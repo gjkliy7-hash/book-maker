@@ -1,0 +1,1988 @@
+# الدروس العلمية لفضيلة الشيخ أ.د. عبدالرزاق بن عبدالمحسن البدر - كتاب التنبيهات السنية...
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/893909/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/893909/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/893909/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 893909,
+    "segments": [
+      {
+        "content": "الحمد لله رب العالمين والصلاة والسلام على المبعوث رحمة للعالمين",
+        "end_time": 26.976,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 23927179,
+        "start_time": 20.998,
+        "url": "https://faqieh.com/ar/media/893909?t=20.998"
+      },
+      {
+        "content": "نبينا محمد وعلى آله وصحبه أجمعين اللهم اغفر لنا ولشيخنا وللمسلمين والمسلمات أما بعد فيقول شيخ الإسلام ابن تيمية رحمه الله والإحسان إلى اليتامى والمساكين وابن السبيل والرفق بالمملوك",
+        "end_time": 46.736,
+        "formatted_timestamp": "0:26",
+        "highlighted_content": null,
+        "id": 23927180,
+        "start_time": 26.976,
+        "url": "https://faqieh.com/ar/media/893909?t=26.976"
+      },
+      {
+        "content": "قال الشارح رحمه الله قوله والإحسان إلى اليتامى اليتيم لغة المنفرد وشرعا من مات أبوه قبل بلوغه والإحسان إلى اليتامى رعاية أحوالهم والتلطف بهم وإكرامهم والشفقة عليهم وفيه فضل عظيم كما في",
+        "end_time": 68.016,
+        "formatted_timestamp": "0:46",
+        "highlighted_content": null,
+        "id": 23927181,
+        "start_time": 46.736,
+        "url": "https://faqieh.com/ar/media/893909?t=46.736"
+      },
+      {
+        "content": "صحيحين من حديث سهل بن سعد رضي الله عنه عن النبي صلى الله عليه وسلم قال: انا وكافل اليتيم في الجنه هكذا وقال باصبعيه السبابه والوسطى وفي حديث اخر من مسح على راس يتيم او يتيمه ولم",
+        "end_time": 87.536,
+        "formatted_timestamp": "1:08",
+        "highlighted_content": null,
+        "id": 23927182,
+        "start_time": 68.016,
+        "url": "https://faqieh.com/ar/media/893909?t=68.016"
+      },
+      {
+        "content": "يمسح إلا لله كان له بكل شعرة تمر عليها يده حسنات ومن أحسن إلى يتيمة أو يتيم عنده كان أحسن كان له",
+        "end_time": 103.546,
+        "formatted_timestamp": "1:27",
+        "highlighted_content": null,
+        "id": 23927183,
+        "start_time": 87.536,
+        "url": "https://faqieh.com/ar/media/893909?t=87.536"
+      },
+      {
+        "content": "أحسن الله إليكم. كان له بكل شعرة تمر عليها يده حسنات... حسنات كذا",
+        "end_time": 114.17,
+        "formatted_timestamp": "1:44",
+        "highlighted_content": null,
+        "id": 23927184,
+        "start_time": 104.07,
+        "url": "https://faqieh.com/ar/media/893909?t=104.07"
+      },
+      {
+        "content": "أحسن الله إليكم ومن أحسن إلى يتيمة أو يتيم عنده يراجع الله أكبر ها؟ الحق هو الذي أخذها العشر العشر",
+        "end_time": 136.346,
+        "formatted_timestamp": "1:57",
+        "highlighted_content": null,
+        "id": 23927185,
+        "start_time": 117.318,
+        "url": "https://faqieh.com/ar/media/893909?t=117.318"
+      },
+      {
+        "content": "لا رجع لفظه، نعم. ومن أحسن إلى يتيمة أو يتيم عنده",
+        "end_time": 145.808,
+        "formatted_timestamp": "2:16",
+        "highlighted_content": null,
+        "id": 23927186,
+        "start_time": 136.774,
+        "url": "https://faqieh.com/ar/media/893909?t=136.774"
+      },
+      {
+        "content": "كنت أنا وهو في الجنة كهاتين، وقرن بين إصبعيه، وروي أنه صلى الله عليه وسلم قال: «إذا أردت أن يلين قلبك فأطعم المسكين»،",
+        "end_time": 159.12,
+        "formatted_timestamp": "2:25",
+        "highlighted_content": null,
+        "id": 23927187,
+        "start_time": 145.808,
+        "url": "https://faqieh.com/ar/media/893909?t=145.808"
+      },
+      {
+        "content": "وامسح على راس اليتيم. بسم الله الرحمن الرحيم، الحمد لله رب العالمين. واشهد ان لا اله الا الله وحده لا شريك له. واشهد ان محمدا عبده ورسوله صلى الله وسلم عليه وعلى ال",
+        "end_time": 178.768,
+        "formatted_timestamp": "2:39",
+        "highlighted_content": null,
+        "id": 23927188,
+        "start_time": 159.12,
+        "url": "https://faqieh.com/ar/media/893909?t=159.12"
+      },
+      {
+        "content": "آله وصحبه أجمعين اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما",
+        "end_time": 187.61,
+        "formatted_timestamp": "2:58",
+        "highlighted_content": null,
+        "id": 23927189,
+        "start_time": 178.768,
+        "url": "https://faqieh.com/ar/media/893909?t=178.768"
+      },
+      {
+        "content": "وأصلح لنا إلهنا شأننا كله، ولا تكلنا إلى أنفسنا طرفة عين. أما بعد فهذه أو هذا من جملة الأمور.",
+        "end_time": 199.642,
+        "formatted_timestamp": "3:07",
+        "highlighted_content": null,
+        "id": 23927190,
+        "start_time": 187.91,
+        "url": "https://faqieh.com/ar/media/893909?t=187.91"
+      },
+      {
+        "content": "التي يأمر بها أهل السنة قال ابن تيمية رحمه الله ويأمرون ببر الوالدين وصلة الأرحام وحسن الجوار والإحسان إلى اليتيم والمساكين أو اليتامى والمساكين",
+        "end_time": 217.466,
+        "formatted_timestamp": "3:19",
+        "highlighted_content": null,
+        "id": 23927191,
+        "start_time": 199.814,
+        "url": "https://faqieh.com/ar/media/893909?t=199.814"
+      },
+      {
+        "content": "فهذا من جملة ما يأمر به أهل السنة الإحسان إلى اليتامى والإحسان إلى المساكين",
+        "end_time": 227.578,
+        "formatted_timestamp": "3:37",
+        "highlighted_content": null,
+        "id": 23927192,
+        "start_time": 217.574,
+        "url": "https://faqieh.com/ar/media/893909?t=217.574"
+      },
+      {
+        "content": "وفي الحديث عن نبينا عليه الصلاة والسلام أنه قال: إن الله كتب الإحسان على كل شيء",
+        "end_time": 239.226,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 23927193,
+        "start_time": 228.102,
+        "url": "https://faqieh.com/ar/media/893909?t=228.102"
+      },
+      {
+        "content": "إن الله كتب الإحسان على كل شيء. قيل في معنى على كل شيء أي في كل شيء. وهذا العموم في الحديث",
+        "end_time": 250.938,
+        "formatted_timestamp": "3:59",
+        "highlighted_content": null,
+        "id": 23927194,
+        "start_time": 239.462,
+        "url": "https://faqieh.com/ar/media/893909?t=239.462"
+      },
+      {
+        "content": "يدل على فضل الاسلام وعنايته العظيمه بالاحسان وان الله عز وجل يحب من عباده ذلك واحسنوا ان الله يحب المحسنين واذا كان الاحسان",
+        "end_time": 270.554,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 23927195,
+        "start_time": 251.302,
+        "url": "https://faqieh.com/ar/media/893909?t=251.302"
+      },
+      {
+        "content": "إلى من اشتدت حاجته إلى أن يحسن إليه مثل اليتيم ومثل المسكين كان الأجر أعظم والثواب أكثر لأن اليتيم وهو فاقد",
+        "end_time": 289.114,
+        "formatted_timestamp": "4:30",
+        "highlighted_content": null,
+        "id": 23927196,
+        "start_time": 270.886,
+        "url": "https://faqieh.com/ar/media/893909?t=270.886"
+      },
+      {
+        "content": "فاقد والده يعني من مات يتيما من من يعني نشأ يتيما مات والده فهذا يعني محتاج الى الاحسان اكثر من من له ابوان لان من له ابوان يجد من العطف ما يملا نفسه و",
+        "end_time": 313.882,
+        "formatted_timestamp": "4:49",
+        "highlighted_content": null,
+        "id": 23927197,
+        "start_time": 289.35,
+        "url": "https://faqieh.com/ar/media/893909?t=289.35"
+      },
+      {
+        "content": "يجد أيضا من النفقة والرعاية والاهتمام لكن الذي ينشأ يتيما يولد يتيما",
+        "end_time": 324.218,
+        "formatted_timestamp": "5:13",
+        "highlighted_content": null,
+        "id": 23927198,
+        "start_time": 313.894,
+        "url": "https://faqieh.com/ar/media/893909?t=313.894"
+      },
+      {
+        "content": "أو يموت والده وهو صغير قبل بلوغه فيحتاج من يرعاه من يكفله من يحسن إليه ولهذا الإحسان إلى اليتامى من مقامات الدين العظيمة الرفيعة",
+        "end_time": 341.562,
+        "formatted_timestamp": "5:24",
+        "highlighted_content": null,
+        "id": 23927199,
+        "start_time": 324.55,
+        "url": "https://faqieh.com/ar/media/893909?t=324.55"
+      },
+      {
+        "content": "قال اليتيم لغة المنفرد وشرعا من مات أبوه قبل بلوغه لأنه بإجماع أهل العلم لا يتم بعد البلوغ",
+        "end_time": 354.266,
+        "formatted_timestamp": "5:41",
+        "highlighted_content": null,
+        "id": 23927200,
+        "start_time": 341.862,
+        "url": "https://faqieh.com/ar/media/893909?t=341.862"
+      },
+      {
+        "content": "لا يتم بعد البلوغ فاليتيم من مات أبوه قبل بلوغه وقول الله تعالى وَابْتَلُوا الْيَتَامَىٰ",
+        "end_time": 365.882,
+        "formatted_timestamp": "5:54",
+        "highlighted_content": null,
+        "id": 23927201,
+        "start_time": 354.886,
+        "url": "https://faqieh.com/ar/media/893909?t=354.886"
+      },
+      {
+        "content": "حتى إذا بلغوا النكاح اليتامى حتى إذا بلغوا النكاح فإن آنستم منهم رشدا فادفعوا إليهم أموالهم أطلق عليهم يتامى باعتبار ماذا؟ ما كانوا عليه لأنه لا يتم بعد البلوغ لكن أطلق عليهم يتامى باعتبار ما كانوا عليه",
+        "end_time": 386.288,
+        "formatted_timestamp": "6:06",
+        "highlighted_content": null,
+        "id": 23927202,
+        "start_time": 366.534,
+        "url": "https://faqieh.com/ar/media/893909?t=366.534"
+      },
+      {
+        "content": "عليه في الاصل والا فانه لا يتمى بعد بلوغ لا يتمى بعد البلوغ قال والاحسان الى اليتامى قال اليتيم من مات ابوه قبل بلوغه واشد اليتم",
+        "end_time": 405.328,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 23927203,
+        "start_time": 386.288,
+        "url": "https://faqieh.com/ar/media/893909?t=386.288"
+      },
+      {
+        "content": "من مات ابوه وهو حمل في بطن امه هذا اشد اليتم من مات ابوه وحمل في بطن امه ونبينا عليه الصلاه والسلام كان كذلك فاشد اليتم من مات ابوه وحمل",
+        "end_time": 425.146,
+        "formatted_timestamp": "6:45",
+        "highlighted_content": null,
+        "id": 23927204,
+        "start_time": 405.328,
+        "url": "https://faqieh.com/ar/media/893909?t=405.328"
+      },
+      {
+        "content": "فمن كان كذلك يحتاج إلى الكفالة إلى الرعاية إلى الحنو والعطف",
+        "end_time": 435.002,
+        "formatted_timestamp": "7:06",
+        "highlighted_content": null,
+        "id": 23927205,
+        "start_time": 426.438,
+        "url": "https://faqieh.com/ar/media/893909?t=426.438"
+      },
+      {
+        "content": "ولهذا جاءت النصوص في الكتاب والسنه بالاحسان الى اليتامى والرعايه لهم قال واعبدوا الله ولا تشركوا به شيئا وبالوالدين احسانا وبذي القربى واليتامى والمساكين فحث الله سبحانه وتعالى على الاحسان الى اليتامى",
+        "end_time": 455.696,
+        "formatted_timestamp": "7:15",
+        "highlighted_content": null,
+        "id": 23927206,
+        "start_time": 435.942,
+        "url": "https://faqieh.com/ar/media/893909?t=435.942"
+      },
+      {
+        "content": "وجاء عن نبينا -عليه الصلاة والسلام- أحاديث كثيرة جدا في الإحسان إلى اليتيم وفضل ذلك - قال في الصحيحين",
+        "end_time": 469.274,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 23927207,
+        "start_time": 455.696,
+        "url": "https://faqieh.com/ar/media/893909?t=455.696"
+      },
+      {
+        "content": "عن النبي صلى الله عليه وسلم أنه قال: أنا وكاف اليتيم في الجنة هكذا، وقال بإصبعه السبابة والوسطى، يعني قارن بينهما أنا و",
+        "end_time": 485.968,
+        "formatted_timestamp": "7:49",
+        "highlighted_content": null,
+        "id": 23927208,
+        "start_time": 469.894,
+        "url": "https://faqieh.com/ar/media/893909?t=469.894"
+      },
+      {
+        "content": "وكاف اليتيم كهذا كهكذا في الجنه هذا من اعظم الحث يعني لو لم ياتي في فضل كفاله اليتيم ورعايته الا هذا الحديث لكفى به فضلا ودلاله على عظم هذه الخصله كيف وقد جاءت احاديث كثيره في",
+        "end_time": 505.648,
+        "formatted_timestamp": "8:05",
+        "highlighted_content": null,
+        "id": 23927209,
+        "start_time": 485.968,
+        "url": "https://faqieh.com/ar/media/893909?t=485.968"
+      },
+      {
+        "content": "الحث على ذلك والترغيب فيه قال والإحسان إلى اليتامى رعاية أحوالهم رعاية أحوالهم يدخل في هذا الرعاية لأموال اليتامى حفظا لها وحذرا من أكلها إن الذين يأكلون أموال اليتامى ظلما إنما يأكلون في بطونهم نارا وسيص",
+        "end_time": 529.84,
+        "formatted_timestamp": "8:25",
+        "highlighted_content": null,
+        "id": 23927210,
+        "start_time": 505.648,
+        "url": "https://faqieh.com/ar/media/893909?t=505.648"
+      },
+      {
+        "content": "يصلون سعيرا، فرعاية أحوالهم والتلطف بهم، المعاملة اللطيفة الرفيقة الحسنه بالشفقه والحنو والإحسان وإكرامهم والشفقه عليهم وفيه فضل عظيم من الأحاديث التي سار هذا الحديث من مسح على رأس يتيم",
+        "end_time": 558.704,
+        "formatted_timestamp": "8:49",
+        "highlighted_content": null,
+        "id": 23927211,
+        "start_time": 529.84,
+        "url": "https://faqieh.com/ar/media/893909?t=529.84"
+      },
+      {
+        "content": "لم يمسح إلا لله مسح على راس يتيم لم يمسح الا لله كان له بكل شعره تمر عليها يده عندي عشر حسنات ومن احسن ليتيم او يتيما كنت انا وهو في الجنه كهاتين عموما الحديث كما بين اهل العلم",
+        "end_time": 580.48,
+        "formatted_timestamp": "9:18",
+        "highlighted_content": null,
+        "id": 23927212,
+        "start_time": 558.704,
+        "url": "https://faqieh.com/ar/media/893909?t=558.704"
+      },
+      {
+        "content": "إسناده فيها في كلام يعني فهو غير ثابت في علي بن يزيد الهاني ضعيف فإسناد الحديث غير ثابت أما الجملة الأخيرة منه الجملة الأخيرة منه فيشهد لها ما تقدم ويدل عليها ما تقدم أنا",
+        "end_time": 600.112,
+        "formatted_timestamp": "9:40",
+        "highlighted_content": null,
+        "id": 23927213,
+        "start_time": 580.48,
+        "url": "https://faqieh.com/ar/media/893909?t=580.48"
+      },
+      {
+        "content": "وكاف اليتيم في الجنة هكذا والحديث في الصحيحين المتقدم حديث سهل ابن سعد ايضا المسح على رأس اليتيم جاءت في بعض الاحاديث يعني",
+        "end_time": 617.392,
+        "formatted_timestamp": "10:00",
+        "highlighted_content": null,
+        "id": 23927214,
+        "start_time": 600.112,
+        "url": "https://faqieh.com/ar/media/893909?t=600.112"
+      },
+      {
+        "content": "يحسنها يعني بعض اهل العلم منها الحديث الاتي هذا اذا اردت ان يلين قلبك فاطعم المسكين وامسح على راس اليتيم وامسح على راس اليتيم يلين قلبك",
+        "end_time": 636.666,
+        "formatted_timestamp": "10:17",
+        "highlighted_content": null,
+        "id": 23927215,
+        "start_time": 617.392,
+        "url": "https://faqieh.com/ar/media/893909?t=617.392"
+      },
+      {
+        "content": "لأن إطعام المسكين نوع من الرحمة، إطعام المسكين نوع من الرحمة، والرحمة يليم بها القلب",
+        "end_time": 647.258,
+        "formatted_timestamp": "10:36",
+        "highlighted_content": null,
+        "id": 23927216,
+        "start_time": 636.902,
+        "url": "https://faqieh.com/ar/media/893909?t=636.902"
+      },
+      {
+        "content": "كذلك المس على راس اليتيم لطفا به ومحبه واحسانا وتلطفا مما من الرحمه والرحمه يلين بها القلب الرحمه يلين بها القلب قال اذا اردت ان يلين قلبك فاطعم",
+        "end_time": 667.568,
+        "formatted_timestamp": "10:47",
+        "highlighted_content": null,
+        "id": 23927217,
+        "start_time": 647.814,
+        "url": "https://faqieh.com/ar/media/893909?t=647.814"
+      },
+      {
+        "content": "المسكين وامسح على رأس اليتيم أحسن الله إليكم قال رحمه الله قوله والمساكين جمع مسكين وهو الذي يركبه وهو الذي يركبه ذل الفاقة والفقر فتمسكن لذلك وإذا أطلق المسكين دخل فيه الفقير وبالعكس وإذا",
+        "end_time": 694.128,
+        "formatted_timestamp": "11:07",
+        "highlighted_content": null,
+        "id": 23927218,
+        "start_time": 667.568,
+        "url": "https://faqieh.com/ar/media/893909?t=667.568"
+      },
+      {
+        "content": "وإذا ذكرا معا فسر كل واحد منهما بتفسير كالإسلام والإيمان إذا اجتمعا افترقا وإذا افترق اجتمعا والفقير في الاصطلاح من وجد أقل من نصف كفايته أو لم يجد شيئا أصلا والمسكين من وجد نصف كفايته فأكثر.",
+        "end_time": 713.744,
+        "formatted_timestamp": "11:34",
+        "highlighted_content": null,
+        "id": 23927219,
+        "start_time": 694.128,
+        "url": "https://faqieh.com/ar/media/893909?t=694.128"
+      },
+      {
+        "content": "فالفقير أشد حاجة من المسكين عندنا، خلافا لأبي حنيفة ومالك، والمراد بالإحسان إلى المساكين رعاية أحوالهم وتقريبهم، والتلطف بهم وإكرامهم،",
+        "end_time": 728.128,
+        "formatted_timestamp": "11:53",
+        "highlighted_content": null,
+        "id": 23927220,
+        "start_time": 713.744,
+        "url": "https://faqieh.com/ar/media/893909?t=713.744"
+      },
+      {
+        "content": "قال تعالى وبالوالدين إحسانا وبذي القربى واليتامى والمساكين وروي عن ابي هريره رضي الله عنه قال قال رسول الله صلى الله عليه وسلم الساعي على الارمله والمسكين كالمجاهد في سبيل الله واحسبه قال يشك",
+        "end_time": 747.792,
+        "formatted_timestamp": "12:08",
+        "highlighted_content": null,
+        "id": 23927221,
+        "start_time": 728.128,
+        "url": "https://faqieh.com/ar/media/893909?t=728.128"
+      },
+      {
+        "content": "قع نبي كالقائم لا يفتر والصائم لا يفطر\" رواه البخاري ومسلم قال \"والمساكين\" يعني \"والإحسان إليهم\"",
+        "end_time": 759.162,
+        "formatted_timestamp": "12:27",
+        "highlighted_content": null,
+        "id": 23927222,
+        "start_time": 747.792,
+        "url": "https://faqieh.com/ar/media/893909?t=747.792"
+      },
+      {
+        "content": "والمساكين اي الاحسان اليهم وهذا مر معنا في الايه واعبدوا الله ولا تشركوا به شيئا وبالوالدين احسانا وبذي القربى واليتامى والمساكين واليتامى والمساكين فامر الله سبحانه وتعالى عباده وحثهم على",
+        "end_time": 779.088,
+        "formatted_timestamp": "12:39",
+        "highlighted_content": null,
+        "id": 23927223,
+        "start_time": 759.334,
+        "url": "https://faqieh.com/ar/media/893909?t=759.334"
+      },
+      {
+        "content": "الإحسان إلى المساكين، والمسكين من أسكنته الحاجة والفقر، من أسكنته الحاجة والفقر فتمسكن لذلك،",
+        "end_time": 795.226,
+        "formatted_timestamp": "12:59",
+        "highlighted_content": null,
+        "id": 23927224,
+        "start_time": 779.088,
+        "url": "https://faqieh.com/ar/media/893909?t=779.088"
+      },
+      {
+        "content": "ولفظ المسكين كذلك لفظ الفقير تارة يذكران في النصوص معا وتارة يذكر كل منهما منفرد عن الآخر ولهذا قال العلماء إن",
+        "end_time": 811.834,
+        "formatted_timestamp": "13:15",
+        "highlighted_content": null,
+        "id": 23927225,
+        "start_time": 795.398,
+        "url": "https://faqieh.com/ar/media/893909?t=795.398"
+      },
+      {
+        "content": "هذين اللفظين ينطبق عليهما القاعده المعروفه اذا اجتمع افترقا واذا افترق اجتمعا وهذا يدخل فيه الفاظ كثيره يعني شرعيه عند الاجتماع تفترق يعني في المعنى وعند الافتراق",
+        "end_time": 831.632,
+        "formatted_timestamp": "13:31",
+        "highlighted_content": null,
+        "id": 23927226,
+        "start_time": 811.878,
+        "url": "https://faqieh.com/ar/media/893909?t=811.878"
+      },
+      {
+        "content": "تجتمع في المعنى يعني يكون لكل منهما في دلالته عند افراده اكثر من معنى",
+        "end_time": 844.57,
+        "formatted_timestamp": "13:51",
+        "highlighted_content": null,
+        "id": 23927227,
+        "start_time": 831.632,
+        "url": "https://faqieh.com/ar/media/893909?t=831.632"
+      },
+      {
+        "content": "ثم إذا قرن به غيره صار له بعض ذلك المعنى، والاسم الذي قرن به له المعنى الآخر مثلا",
+        "end_time": 857.696,
+        "formatted_timestamp": "14:05",
+        "highlighted_content": null,
+        "id": 23927228,
+        "start_time": 845.99,
+        "url": "https://faqieh.com/ar/media/893909?t=845.99"
+      },
+      {
+        "content": "الاسلام ان الدين عند الله الاسلام هذا يشمل العقيده والعمل لكن عندما يقرن بينهما كما في حديث جبريل فسر الاسلام بالعمل والايمان بالعقيده فسر الاسلام بالعمل والايمان بالعقيده لكن اذا ذكر الاسلام وحده",
+        "end_time": 877.504,
+        "formatted_timestamp": "14:17",
+        "highlighted_content": null,
+        "id": 23927229,
+        "start_time": 857.696,
+        "url": "https://faqieh.com/ar/media/893909?t=857.696"
+      },
+      {
+        "content": "يتناول في إطلاقه العقيدة والعمل والإيمان إذا ذكر وحده يتناول في إطلاقه العقيدة والعمل وإذا قرن بينهما كان المراد بالإسلام العمل والإيمان العقيدة",
+        "end_time": 894.554,
+        "formatted_timestamp": "14:37",
+        "highlighted_content": null,
+        "id": 23927230,
+        "start_time": 877.504,
+        "url": "https://faqieh.com/ar/media/893909?t=877.504"
+      },
+      {
+        "content": "والإيمان العقيدة في الدعاء للميت: اللهم من أحييته منا فأحيه على الإسلام يعني العمل",
+        "end_time": 905.53,
+        "formatted_timestamp": "14:54",
+        "highlighted_content": null,
+        "id": 23927231,
+        "start_time": 894.822,
+        "url": "https://faqieh.com/ar/media/893909?t=894.822"
+      },
+      {
+        "content": "يصلي ويصوم ويتصدق إلى آخره لأن عنده حياه وقدره للعمل ومن توفيته من حضرته الوفاه هل عنده مجال يصلي ويركع ويسجد ويتصدق قد توفى على الإيمان يعني على عقيده صحيحه الإيمان يعني على العقيده على عقيده صحيحه",
+        "end_time": 925.568,
+        "formatted_timestamp": "15:05",
+        "highlighted_content": null,
+        "id": 23927232,
+        "start_time": 905.766,
+        "url": "https://faqieh.com/ar/media/893909?t=905.766"
+      },
+      {
+        "content": "قرن بينهما صار المراد بالإسلام العمل والمراد بالإيمان العقيدة إذا هناك ألفاظ هذه حالها إذا اجتمعت افترقت وإذا افترقت اجتمعت منها لفظ اليتيم والمسكين منها لفظ اليتيم والمسكين إذا اجتمع مثل قوله تعالى: إنما الصدقات للفقراء والمساكين للفقراء والمساكين",
+        "end_time": 954.618,
+        "formatted_timestamp": "15:25",
+        "highlighted_content": null,
+        "id": 23927233,
+        "start_time": 925.568,
+        "url": "https://faqieh.com/ar/media/893909?t=925.568"
+      },
+      {
+        "content": "صار الفقير له معنى يخصه والمسكين له معنى يخصه مثل ما أشار أن الفقير من وجد أقل من نصف كفاية أو لم يجد شيئا أصلا ما عنده شيء",
+        "end_time": 973.466,
+        "formatted_timestamp": "15:54",
+        "highlighted_content": null,
+        "id": 23927234,
+        "start_time": 954.662,
+        "url": "https://faqieh.com/ar/media/893909?t=954.662"
+      },
+      {
+        "content": "والمسكين من وجد يعني بعض الكفاية وجد بعض كفايته شيء من كفايته كالنصف نصف كفايته أو أكثر قد يقال للمسكين لكن الفقير ما عنده شيء أصلا أو عنده شيء لا يكفيه ولا ولا ولا يعني",
+        "end_time": 992.224,
+        "formatted_timestamp": "16:13",
+        "highlighted_content": null,
+        "id": 23927235,
+        "start_time": 973.51,
+        "url": "https://faqieh.com/ar/media/893909?t=973.51"
+      },
+      {
+        "content": "يسد حاجته قال والمراد بالإحسان إلى المساكين رعاية أحوالهم وتقريبهم والتلطف بهم وإكرامهم هذه كلها من صور الإحسان وإلا الإحسان المأمور به",
+        "end_time": 1011.322,
+        "formatted_timestamp": "16:32",
+        "highlighted_content": null,
+        "id": 23927236,
+        "start_time": 992.224,
+        "url": "https://faqieh.com/ar/media/893909?t=992.224"
+      },
+      {
+        "content": "يتناول كل إحسان قولي أو فعلي يمكن للعبد أن يفعله قال لا وبالوالدين إحسان",
+        "end_time": 1023.194,
+        "formatted_timestamp": "16:51",
+        "highlighted_content": null,
+        "id": 23927237,
+        "start_time": 1011.462,
+        "url": "https://faqieh.com/ar/media/893909?t=1011.462"
+      },
+      {
+        "content": "وبذي القربى واليتامى والمساكين. إحسانا بالمساكين ما نوعه أطلق فيشمل كل إحسان قولي أو فعلي يمكن للعبد أن",
+        "end_time": 1038.81,
+        "formatted_timestamp": "17:04",
+        "highlighted_content": null,
+        "id": 23927238,
+        "start_time": 1024.326,
+        "url": "https://faqieh.com/ar/media/893909?t=1024.326"
+      },
+      {
+        "content": "أن يفعله ويكون هذا ميدان تنافس في صور الإحسان الكثيرة",
+        "end_time": 1045.818,
+        "formatted_timestamp": "17:18",
+        "highlighted_content": null,
+        "id": 23927239,
+        "start_time": 1038.886,
+        "url": "https://faqieh.com/ar/media/893909?t=1038.886"
+      },
+      {
+        "content": "قال: والمراد بالإحسان إلى المساكين رعاية أحوالهم وتقريبهم والتلطف بهم وإكرامهم قال تعالى: وبالوالدين إحسانا وبذي القربى واليتامى والمساكين قال وروى",
+        "end_time": 1064.09,
+        "formatted_timestamp": "17:27",
+        "highlighted_content": null,
+        "id": 23927240,
+        "start_time": 1047.142,
+        "url": "https://faqieh.com/ar/media/893909?t=1047.142"
+      },
+      {
+        "content": "أو روي عن أبي هريرة رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم الساعي على الأرملة والمسكين",
+        "end_time": 1077.306,
+        "formatted_timestamp": "17:44",
+        "highlighted_content": null,
+        "id": 23927241,
+        "start_time": 1064.422,
+        "url": "https://faqieh.com/ar/media/893909?t=1064.422"
+      },
+      {
+        "content": "الأرملة المرأة التي مات عنها زوجها أو بقيت بلا زوج قال لها أرملة",
+        "end_time": 1086.522,
+        "formatted_timestamp": "17:58",
+        "highlighted_content": null,
+        "id": 23927242,
+        "start_time": 1078.214,
+        "url": "https://faqieh.com/ar/media/893909?t=1078.214"
+      },
+      {
+        "content": "وقد يكون لها اطفال وقد لا يكون لها اطفال، واذا كانت الامر الارمله التي مات عنها زوجها لها اطفال، ففي السعي في في شانها جمع بين خيرين وامرين عظيمين",
+        "end_time": 1106.842,
+        "formatted_timestamp": "18:06",
+        "highlighted_content": null,
+        "id": 23927243,
+        "start_time": 1086.95,
+        "url": "https://faqieh.com/ar/media/893909?t=1086.95"
+      },
+      {
+        "content": "رعاية السعي في رعاية الأرملة وكفالة اليتيم من تحتها من من ولد قال الساعي على الأرملة والمسكين",
+        "end_time": 1121.69,
+        "formatted_timestamp": "18:27",
+        "highlighted_content": null,
+        "id": 23927244,
+        "start_time": 1107.174,
+        "url": "https://faqieh.com/ar/media/893909?t=1107.174"
+      },
+      {
+        "content": "الساعي على الأرملة والمسكينة الساعي يعني يعمل ويسعى في إيصال ما يحتاجون إليه",
+        "end_time": 1130.394,
+        "formatted_timestamp": "18:42",
+        "highlighted_content": null,
+        "id": 23927245,
+        "start_time": 1122.918,
+        "url": "https://faqieh.com/ar/media/893909?t=1122.918"
+      },
+      {
+        "content": "فيصال ما يحتاجون إليه يسد حاجتهم يوفر لهم ما يحتاجون إليه من الطعام من المسكن الدواء اللباس إلى غير ذلك الساعي على الأرملة والمسكين كالمجاهد في سبيل الله",
+        "end_time": 1150.266,
+        "formatted_timestamp": "18:52",
+        "highlighted_content": null,
+        "id": 23927246,
+        "start_time": 1132.358,
+        "url": "https://faqieh.com/ar/media/893909?t=1132.358"
+      },
+      {
+        "content": "عد في الحديث هذا العمل من الجهاد عد ضرب من ضروب الجهاد في سبيل الله الساعي في الارمله هو المسكين قال واحسبه قال كالقائم لا يفتر يعني لا يمل",
+        "end_time": 1169.888,
+        "formatted_timestamp": "19:11",
+        "highlighted_content": null,
+        "id": 23927247,
+        "start_time": 1151.27,
+        "url": "https://faqieh.com/ar/media/893909?t=1151.27"
+      },
+      {
+        "content": "من... من طول القيام، والصائم لا يفطر، والصائم لا يفطر،",
+        "end_time": 1175.994,
+        "formatted_timestamp": "19:29",
+        "highlighted_content": null,
+        "id": 23927248,
+        "start_time": 1169.888,
+        "url": "https://faqieh.com/ar/media/893909?t=1169.888"
+      },
+      {
+        "content": "وهذا يدل والحديث في الصحيحين يدل على عظم ثواب هذا العمل على عظم ثواب هذا العمل السعي على الارامل والسعي على المساكين نعم احسن الله اليكم قال رحمه الله قوله",
+        "end_time": 1197.296,
+        "formatted_timestamp": "19:37",
+        "highlighted_content": null,
+        "id": 23927249,
+        "start_time": 1177.542,
+        "url": "https://faqieh.com/ar/media/893909?t=1177.542"
+      },
+      {
+        "content": "وابن السبيل وهو المسابق قوله وابني لأن المتن يأمرون به ويقولون به",
+        "end_time": 1210.234,
+        "formatted_timestamp": "19:57",
+        "highlighted_content": null,
+        "id": 23927250,
+        "start_time": 1197.296,
+        "url": "https://faqieh.com/ar/media/893909?t=1197.296"
+      },
+      {
+        "content": "هذه كلها معطوفات عليه نعم. أحسن الله إليكم قوله وابن السبيل وهو المسافر المنقطع به والسبيل الطريق وسمي بذلك لملازمته السفر كما يقال ابن الليل.",
+        "end_time": 1225.936,
+        "formatted_timestamp": "20:10",
+        "highlighted_content": null,
+        "id": 23927251,
+        "start_time": 1210.31,
+        "url": "https://faqieh.com/ar/media/893909?t=1210.31"
+      },
+      {
+        "content": "لمن يكثر الخروج في الليل وقال بعض العلماء المراد بابن السبيل الضيف يمر بك فتكرمه وتحسن ضيافته وفي الصحيحين عن ابي هريره رضي الله عنه قال قال رسول الله صلى الله عليه وسلم من كان يؤمن بالله واليوم الاخر فليقل",
+        "end_time": 1245.616,
+        "formatted_timestamp": "20:25",
+        "highlighted_content": null,
+        "id": 23927252,
+        "start_time": 1225.936,
+        "url": "https://faqieh.com/ar/media/893909?t=1225.936"
+      },
+      {
+        "content": "قل خيرا أو ليصمت ومن كان يؤمن بالله واليوم الآخر فليكرم جاره",
+        "end_time": 1251.488,
+        "formatted_timestamp": "20:45",
+        "highlighted_content": null,
+        "id": 23927253,
+        "start_time": 1245.616,
+        "url": "https://faqieh.com/ar/media/893909?t=1245.616"
+      },
+      {
+        "content": "ومن كان يؤمن بالله واليوم الاخر فليكرم ضيفه وفيهما عن ابي شريح العدوي قال سمعت رسول الله صل قال سمعت رسول الله صلى الله عليه وسلم اذناي وابصرت عيناي حين تكلم النبي صلى الله عليه وسلم فقال",
+        "end_time": 1271.354,
+        "formatted_timestamp": "20:51",
+        "highlighted_content": null,
+        "id": 23927254,
+        "start_time": 1251.488,
+        "url": "https://faqieh.com/ar/media/893909?t=1251.488"
+      },
+      {
+        "content": "\"من كان يؤمن بالله واليوم الآخر فليكرم جاره، ومن كان يؤمن بالله واليوم الآخر فليكرم ضيفه جائزته\" قالوا وما جائزته؟",
+        "end_time": 1283.216,
+        "formatted_timestamp": "21:11",
+        "highlighted_content": null,
+        "id": 23927255,
+        "start_time": 1271.782,
+        "url": "https://faqieh.com/ar/media/893909?t=1271.782"
+      },
+      {
+        "content": "قال: يوم وليلة، والضيافة ثلاثة أيام، وما كان وراء ذلك فهو صدقة عليه، ومن كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت. قال: وابن السبيل.",
+        "end_time": 1298.81,
+        "formatted_timestamp": "21:23",
+        "highlighted_content": null,
+        "id": 23927256,
+        "start_time": 1283.216,
+        "url": "https://faqieh.com/ar/media/893909?t=1283.216"
+      },
+      {
+        "content": "وابن السبيل يعني هذا معطوف على ما تقدم حسن الجوار والإحسان إلى اليتامى والمساكين وابن السبيل وابن السبيل هو المسافر الذي انقطع به حتى ربما قد يكون من الأغنياء في بلده",
+        "end_time": 1319.226,
+        "formatted_timestamp": "21:39",
+        "highlighted_content": null,
+        "id": 23927257,
+        "start_time": 1299.238,
+        "url": "https://faqieh.com/ar/media/893909?t=1299.238"
+      },
+      {
+        "content": "لكنه انقطع مثلا جاء الى بلد وسرق ماله او فقد ماله او ضاع منه ماله او تلف ماله او نحو ذلك او مثلا يعني مثل في هذا الزمان يعني السياره مثلا تعرضت لتلف او او",
+        "end_time": 1339.184,
+        "formatted_timestamp": "21:59",
+        "highlighted_content": null,
+        "id": 23927258,
+        "start_time": 1319.43,
+        "url": "https://faqieh.com/ar/media/893909?t=1319.43"
+      },
+      {
+        "content": "شيء من هذا القبيل هذا يقال له ابن السبيل المنقطع المنقطع المنقطع يعني انقطع في غير بلده في غير محله فيكون محتاجا وممن تحله الصدقه انما الصدقات للفقراء والم",
+        "end_time": 1358.704,
+        "formatted_timestamp": "22:19",
+        "highlighted_content": null,
+        "id": 23927259,
+        "start_time": 1339.184,
+        "url": "https://faqieh.com/ar/media/893909?t=1339.184"
+      },
+      {
+        "content": "المساكين والعاملين عليه والمؤلفه قلوبهم وفي الرقاب والغارمين وفي سبيل الله وابن السبيل قال وهو المسافر المنقطع به والسبيل الطريق السبيل الطريق يعني سافر وفي الطريق انقطع",
+        "end_time": 1378.336,
+        "formatted_timestamp": "22:38",
+        "highlighted_content": null,
+        "id": 23927260,
+        "start_time": 1358.704,
+        "url": "https://faqieh.com/ar/media/893909?t=1358.704"
+      },
+      {
+        "content": "انقطع يعني فقد ماله أو سرق منه ماله أو تلف ماله فصار محتاجا، فالإحسان إليه أيضا مما حث عليه الشرع ورغب فيه",
+        "end_time": 1396.57,
+        "formatted_timestamp": "22:58",
+        "highlighted_content": null,
+        "id": 23927261,
+        "start_time": 1378.336,
+        "url": "https://faqieh.com/ar/media/893909?t=1378.336"
+      },
+      {
+        "content": "قالوا: وسمي بذلك لملازمة السفر، لملازمة السفر كما يقال: ابن الليل لمن يكثر الخروج في الليل، يقال: ابن السبيل.",
+        "end_time": 1414.458,
+        "formatted_timestamp": "23:18",
+        "highlighted_content": null,
+        "id": 23927262,
+        "start_time": 1398.854,
+        "url": "https://faqieh.com/ar/media/893909?t=1398.854"
+      },
+      {
+        "content": "يعني هذا الوصف لملازمة السفر يعني لا يشترط ان يكون وصفا للمنقطع يعني قد يسافر الانسان لمره واحده فينقطع ولا يكون عنده اصلا ملازمه ويقال ابن سبيل يقال ابن سبيل ابن السبيل هو المسافر الذي انقطع في طريقه انقطع في في طريقه",
+        "end_time": 1440.88,
+        "formatted_timestamp": "23:34",
+        "highlighted_content": null,
+        "id": 23927263,
+        "start_time": 1414.598,
+        "url": "https://faqieh.com/ar/media/893909?t=1414.598"
+      },
+      {
+        "content": "في سبيل انقطع بفقد المال او سرقته او غير ذلك وقال بعض العلماء المراد بابن السبيل الضيف يمر بك فتكرمه وتحسن ضيافته الضيف هو من ابن السبيل",
+        "end_time": 1460.634,
+        "formatted_timestamp": "24:00",
+        "highlighted_content": null,
+        "id": 23927264,
+        "start_time": 1440.88,
+        "url": "https://faqieh.com/ar/media/893909?t=1440.88"
+      },
+      {
+        "content": "من من من ابن السبيل الضيف لكن المعنى في ابن السبيل اوسع اوسع من الضيف ياتيك فتكرمه الان يعني وانت في طريقك قد ترى ابن السبيل انقطع مثل تعطلت سيارته او او",
+        "end_time": 1481.328,
+        "formatted_timestamp": "24:21",
+        "highlighted_content": null,
+        "id": 23927265,
+        "start_time": 1461.574,
+        "url": "https://faqieh.com/ar/media/893909?t=1461.574"
+      },
+      {
+        "content": "ونحو ذلك فالإحسان إليه داخل في ما رغبت فيه النصوص من الإحسان لابن السبيل",
+        "end_time": 1490.586,
+        "formatted_timestamp": "24:41",
+        "highlighted_content": null,
+        "id": 23927266,
+        "start_time": 1481.328,
+        "url": "https://faqieh.com/ar/media/893909?t=1481.328"
+      },
+      {
+        "content": "وكذلك إكرام الضيف وهذا جاء في أحاديث جاء في أحاديث مثل حديث أبي هريرة في الصحيحين من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت",
+        "end_time": 1509.242,
+        "formatted_timestamp": "24:51",
+        "highlighted_content": null,
+        "id": 23927267,
+        "start_time": 1491.014,
+        "url": "https://faqieh.com/ar/media/893909?t=1491.014"
+      },
+      {
+        "content": "فليقل خيرا او ليصمت. هذا الحديث من اعظم الاحاديث وانفعها في ضبط اللسان. ومن يوفق للعمل بهذا الحديث يهدى لخير عظيم. حديث عظيم جدا في ضبط اللسان وضبط اللسان جزء من ضبط الخلق.",
+        "end_time": 1530.298,
+        "formatted_timestamp": "25:10",
+        "highlighted_content": null,
+        "id": 23927268,
+        "start_time": 1510.31,
+        "url": "https://faqieh.com/ar/media/893909?t=1510.31"
+      },
+      {
+        "content": "كثير من الآفات والمشاكل التي تحصل بين الناس سببها اللسان من خصومات ومن فرقة ومن قطيعة ومن... كثير منها من اللسان",
+        "end_time": 1544.314,
+        "formatted_timestamp": "25:30",
+        "highlighted_content": null,
+        "id": 23927269,
+        "start_time": 1530.406,
+        "url": "https://faqieh.com/ar/media/893909?t=1530.406"
+      },
+      {
+        "content": "ومن يوفق لضبط لسانه يهدى إلى خير عظيم ويسلم من شر كثير كيف يضبط لسانه يعمل بهذا الحديث من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت",
+        "end_time": 1561.082,
+        "formatted_timestamp": "25:44",
+        "highlighted_content": null,
+        "id": 23927270,
+        "start_time": 1544.582,
+        "url": "https://faqieh.com/ar/media/893909?t=1544.582"
+      },
+      {
+        "content": "ما الطريقة في كل مرة؟ تريد ان تتكلم انظر في الكلام الذي تريد ان تتكلم به اهو خير او سر قبل ان تتكلم قبل ان تخرج الكلمه من فمك انظر هل هي خير او سر فان كانت خير تكلم ولاحظ",
+        "end_time": 1585.344,
+        "formatted_timestamp": "26:01",
+        "highlighted_content": null,
+        "id": 23927271,
+        "start_time": 1561.862,
+        "url": "https://faqieh.com/ar/media/893909?t=1561.862"
+      },
+      {
+        "content": "وإن كانت شرا فاحبسها وامنعها حتى لا تتحمل تبعة هذه الكلمة وما يترتب عليها",
+        "end_time": 1596.698,
+        "formatted_timestamp": "26:25",
+        "highlighted_content": null,
+        "id": 23927272,
+        "start_time": 1585.344,
+        "url": "https://faqieh.com/ar/media/893909?t=1585.344"
+      },
+      {
+        "content": "قال فليقل خيرا او ليصمت ومن كان يؤمن بالله واليوم الاخر فليكرم جاره. وهذا مره معنا حسن الجوار. ومن كان يؤمن بالله واليوم الاخر فليكرم ضيفه هذا موضوع",
+        "end_time": 1617.456,
+        "formatted_timestamp": "26:37",
+        "highlighted_content": null,
+        "id": 23927273,
+        "start_time": 1597.702,
+        "url": "https://faqieh.com/ar/media/893909?t=1597.702"
+      },
+      {
+        "content": "وضع الشاهد فليكرم ضيفا في الخصال الثلاث كلها يقول من كان يؤمن بالله واليوم الاخر وكثيرا ما يجمع بين هذين الاصلين الايمان بالله والايمان باليوم الاخر لان الايمان بالله",
+        "end_time": 1637.024,
+        "formatted_timestamp": "26:57",
+        "highlighted_content": null,
+        "id": 23927274,
+        "start_time": 1617.456,
+        "url": "https://faqieh.com/ar/media/893909?t=1617.456"
+      },
+      {
+        "content": "هو لانه هو المعبود المقصود المتقرب اليه بالعمل والايمان باليوم الاخر لانه دار الجزاء على العمل الثواب على العمل فمن كان يؤمن بالله ربا معبودا لا معبود بحق سواه ويؤمن بالدار الاخره دار للجزاء والحساب",
+        "end_time": 1656.592,
+        "formatted_timestamp": "27:17",
+        "highlighted_content": null,
+        "id": 23927275,
+        "start_time": 1637.024,
+        "url": "https://faqieh.com/ar/media/893909?t=1637.024"
+      },
+      {
+        "content": "يلقى فيها العبد ربه يجازيه على عمله فليكرم ضيفه فليكرم ضيفه، فليكرم جاره، فليقل خيرا أو ليصمت، وحديث أبي شريح العدوي مثله يؤكده أبو شريح رضي الله عنه يقول سمعت أذني",
+        "end_time": 1681.754,
+        "formatted_timestamp": "27:36",
+        "highlighted_content": null,
+        "id": 23927276,
+        "start_time": 1656.592,
+        "url": "https://faqieh.com/ar/media/893909?t=1656.592"
+      },
+      {
+        "content": "وابصرت عيناي رسول الله صلى الله عليه وسلم حين تكلم فقال من كان يؤمن بالله واليوم الاخر فليكرم جاره ومن كان يؤمن بالله واليوم الاخر فليكرم ضيفه جائزته قالوا وما جائزتك",
+        "end_time": 1702.224,
+        "formatted_timestamp": "28:02",
+        "highlighted_content": null,
+        "id": 23927277,
+        "start_time": 1682.47,
+        "url": "https://faqieh.com/ar/media/893909?t=1682.47"
+      },
+      {
+        "content": "يوقع اليوم وليلة هذه يتأكد فيها أمر الضيافة ويعظم أمرهم وخاصة لما يأتي ضيف إلى قرية أو بلد ما فيه مثل الآن يعني ما أماكن لبيع الطعام",
+        "end_time": 1719.738,
+        "formatted_timestamp": "28:22",
+        "highlighted_content": null,
+        "id": 23927278,
+        "start_time": 1702.224,
+        "url": "https://faqieh.com/ar/media/893909?t=1702.224"
+      },
+      {
+        "content": "أو أماكن لكراء السكنى أو نحو ذلك، يأتي ما لو ما آواه أحد من أهل",
+        "end_time": 1728.352,
+        "formatted_timestamp": "28:40",
+        "highlighted_content": null,
+        "id": 23927279,
+        "start_time": 1720.262,
+        "url": "https://faqieh.com/ar/media/893909?t=1720.262"
+      },
+      {
+        "content": "القريه هلك هلك في يعني حر الشمس وشده الجوع والعطش فيتأكد في اليوم والليله الاولى تأكد الامر ويعظم قال والضيافه ثلاثه ايام",
+        "end_time": 1747.066,
+        "formatted_timestamp": "28:48",
+        "highlighted_content": null,
+        "id": 23927280,
+        "start_time": 1728.352,
+        "url": "https://faqieh.com/ar/media/893909?t=1728.352"
+      },
+      {
+        "content": "الضيافة ثلاثة أيام بما فيها ماذا؟ الليلة الأولى ليست زايدة عليها بما فيها الليلة الأولى الضيافة ثلاثة أيام الليلة الأولى هذه جائزة وأمرها عظيم شأنها متأكد",
+        "end_time": 1763.354,
+        "formatted_timestamp": "29:07",
+        "highlighted_content": null,
+        "id": 23927281,
+        "start_time": 1747.462,
+        "url": "https://faqieh.com/ar/media/893909?t=1747.462"
+      },
+      {
+        "content": "ثم ثلاثة أيام الضيافة وما كان وراء ذلك هو الصدقة عليه",
+        "end_time": 1771.866,
+        "formatted_timestamp": "29:23",
+        "highlighted_content": null,
+        "id": 23927282,
+        "start_time": 1763.814,
+        "url": "https://faqieh.com/ar/media/893909?t=1763.814"
+      },
+      {
+        "content": "ما كان وراء ذلك فهو صدقة عليه قال ومن كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت نعم",
+        "end_time": 1784.058,
+        "formatted_timestamp": "29:32",
+        "highlighted_content": null,
+        "id": 23927283,
+        "start_time": 1772.39,
+        "url": "https://faqieh.com/ar/media/893909?t=1772.39"
+      },
+      {
+        "content": "أحسن الله إليكم قال رحمه الله قوله والرفق بالمملوك الرفق بكسر الراء وسكون الفاء وهو لين الجانب بالقول والفعل والأخذ بالأسهل وهو ضد العنف وقد تكاثرت الأدلة في الحث على ذلك كما أوصى كما أوصى سبحانه",
+        "end_time": 1804.4,
+        "formatted_timestamp": "29:44",
+        "highlighted_content": null,
+        "id": 23927284,
+        "start_time": 1784.646,
+        "url": "https://faqieh.com/ar/media/893909?t=1784.646"
+      },
+      {
+        "content": "بذلك قال تعالى وما ملكت أيمانكم وكذلك أوصى النبي صلى الله عليه وسلم بهم كثيرا وأمر بالإحسان إليهم وروي أن آخر ما أوصى به عند موته الصلاة وما ملكت أيمانكم",
+        "end_time": 1822.65,
+        "formatted_timestamp": "30:04",
+        "highlighted_content": null,
+        "id": 23927285,
+        "start_time": 1804.4,
+        "url": "https://faqieh.com/ar/media/893909?t=1804.4"
+      },
+      {
+        "content": "فروى الإمام أحمد والنسائي وابن ماجه وابن حبان عن أنس ومالك وأحمد وابن ماجه عن أم سلمة زوج النبي صلى الله عليه وسلم والطبراني عن ابن عمر بأسانيد صحيحة مرفوعة أن النبي صلى الله عليه وسلم قال الصلاة",
+        "end_time": 1842.416,
+        "formatted_timestamp": "30:22",
+        "highlighted_content": null,
+        "id": 23927286,
+        "start_time": 1822.662,
+        "url": "https://faqieh.com/ar/media/893909?t=1822.662"
+      },
+      {
+        "content": "وَمَا مَلَكَتْ أَيْمَانُكُمْ فَجَعَلَ يُرَدِّدُهَا فِي مَرَضِ مَوْتِهِ حَتَّى مَا يَفِيضُ بِهَا لِسَانُهُ الأنبياء - الآية 52",
+        "end_time": 1849.488,
+        "formatted_timestamp": "30:42",
+        "highlighted_content": null,
+        "id": 23927287,
+        "start_time": 1842.416,
+        "url": "https://faqieh.com/ar/media/893909?t=1842.416"
+      },
+      {
+        "content": "وعن أبي بكر الصديق رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: \"لا يدخل الجنة سيء الملك سيء الملكة\" أخرجه الترمذي. ثم ذكر رحمه الله الرفق بالمملوك.",
+        "end_time": 1867.642,
+        "formatted_timestamp": "30:49",
+        "highlighted_content": null,
+        "id": 23927288,
+        "start_time": 1849.488,
+        "url": "https://faqieh.com/ar/media/893909?t=1849.488"
+      },
+      {
+        "content": "الرفق بالمملوك. المملوك هو من تحت يد العب من الرقيق. من تحت يده من الرقيق يقال له مملوك ويقال له رقيق. فجاءت ايضا الشريعه بالاحسان الى هؤلاء والرفق بهم.",
+        "end_time": 1887.29,
+        "formatted_timestamp": "31:07",
+        "highlighted_content": null,
+        "id": 23927289,
+        "start_time": 1867.75,
+        "url": "https://faqieh.com/ar/media/893909?t=1867.75"
+      },
+      {
+        "content": "والايه المتقدمه التي فيها ذكر الحقوق والوصايا قول الله تعالى: واعبدوا الله ولا تشركوا به شيئا وبالوالدين احسانا وبذي القربى واليتامى والمساكين والجار ذي القربى والجار الجنب والصاحب بالجنب وابن السب",
+        "end_time": 1907.76,
+        "formatted_timestamp": "31:28",
+        "highlighted_content": null,
+        "id": 23927290,
+        "start_time": 1888.006,
+        "url": "https://faqieh.com/ar/media/893909?t=1888.006"
+      },
+      {
+        "content": "وما ملكت أيمانكم ما ملكت أيمانكم فكان من جملة هذه الـ",
+        "end_time": 1916.224,
+        "formatted_timestamp": "31:47",
+        "highlighted_content": null,
+        "id": 23927291,
+        "start_time": 1907.76,
+        "url": "https://faqieh.com/ar/media/893909?t=1907.76"
+      },
+      {
+        "content": "الوصايا التي انتظمتها هذه الآية الوصية بملك اليمين إحسانا إليه وترفقا به ومعاملة له بالمعاملة الطيبة الحسنة وما ملكت أيمانه والرفق اللين",
+        "end_time": 1934.138,
+        "formatted_timestamp": "31:56",
+        "highlighted_content": null,
+        "id": 23927292,
+        "start_time": 1916.224,
+        "url": "https://faqieh.com/ar/media/893909?t=1916.224"
+      },
+      {
+        "content": "الرفق اللين قد قال عليه الصلاه والسلام ما دخل الرفق في شيء الا زانه وما نزع من شيء الا شانه وقال ان الله رفيق يحب الرفق الرفق بالمملوك",
+        "end_time": 1954.298,
+        "formatted_timestamp": "32:15",
+        "highlighted_content": null,
+        "id": 23927293,
+        "start_time": 1935.206,
+        "url": "https://faqieh.com/ar/media/893909?t=1935.206"
+      },
+      {
+        "content": "وما جانب من جوانب الإحسان إليه المأمور به في الآية.",
+        "end_time": 1960.224,
+        "formatted_timestamp": "32:34",
+        "highlighted_content": null,
+        "id": 23927294,
+        "start_time": 1954.438,
+        "url": "https://faqieh.com/ar/media/893909?t=1954.438"
+      },
+      {
+        "content": "قال ولينا وهو لين الجانب بالقول والفعل والأخذ بالأسهل الأسهل فيما يعامله به ويكلفه به يكون رفيقا به لا يكلفه بعمل لا يطيقه",
+        "end_time": 1977.05,
+        "formatted_timestamp": "32:40",
+        "highlighted_content": null,
+        "id": 23927295,
+        "start_time": 1960.224,
+        "url": "https://faqieh.com/ar/media/893909?t=1960.224"
+      },
+      {
+        "content": "ولا يدأبه في العمل بما يشق عليه، ولا يبخسه يعني حاجته من طعامه أو شرابه أو نحو ذلك، قال هو ضد العنف",
+        "end_time": 1993.146,
+        "formatted_timestamp": "32:58",
+        "highlighted_content": null,
+        "id": 23927296,
+        "start_time": 1978.15,
+        "url": "https://faqieh.com/ar/media/893909?t=1978.15"
+      },
+      {
+        "content": "وقد تكاثرت الادله في الحث على ذلك كما اوصى سبحانه بذلك قال تعالى وما ملكت ايمانكم وكذلك اوصى النبي صلى الله عليه وسلم بهم كثيرا وامر بالاحسان اليهم وروي ان اخر ما اوصى به عند موته اص",
+        "end_time": 2013.552,
+        "formatted_timestamp": "33:13",
+        "highlighted_content": null,
+        "id": 23927297,
+        "start_time": 1993.798,
+        "url": "https://faqieh.com/ar/media/893909?t=1993.798"
+      },
+      {
+        "content": "الصلاة وما ملكت أيمانه كانت من آخر وصايا الصلاة وما ملكت أيمانه وجاء في الحديث حديث أم سلمة",
+        "end_time": 2030.842,
+        "formatted_timestamp": "33:33",
+        "highlighted_content": null,
+        "id": 23927298,
+        "start_time": 2013.552,
+        "url": "https://faqieh.com/ar/media/893909?t=2013.552"
+      },
+      {
+        "content": "كذلك ابن عمر ذكروا ذلك انه في اخر وصاياه في مرض موته عليه الصلاه والسلام كان يقول الصلاه وما ملكت ايمانكم يرددها في مرض موته حتى ما يفيض بها لسانه يعني من شده المرض",
+        "end_time": 2050.874,
+        "formatted_timestamp": "33:51",
+        "highlighted_content": null,
+        "id": 23927299,
+        "start_time": 2031.75,
+        "url": "https://faqieh.com/ar/media/893909?t=2031.75"
+      },
+      {
+        "content": "ويرددها وهو في مرضه يردد الوصيه بالصلاه والوصيه بملك اليمين الوصيه بملك اليمين الصلاه وما ملكت ايمانكم قال وعن ابي بكر الصديق رضي الله",
+        "end_time": 2070.928,
+        "formatted_timestamp": "34:11",
+        "highlighted_content": null,
+        "id": 23927300,
+        "start_time": 2051.174,
+        "url": "https://faqieh.com/ar/media/893909?t=2051.174"
+      },
+      {
+        "content": "وعن أن رسول الله صلى الله عليه وسلم قال لا يدخل الجنة سيء الملكة سيء الملكة يعني سيء التعامل مع من يملك سيء التعامل",
+        "end_time": 2088.634,
+        "formatted_timestamp": "34:30",
+        "highlighted_content": null,
+        "id": 23927301,
+        "start_time": 2070.928,
+        "url": "https://faqieh.com/ar/media/893909?t=2070.928"
+      },
+      {
+        "content": "مع من يملك يسيء التعامل مع ملك اليمين والحديث فيه ذم هذا وعمومات الادله تدل على ذم من كان سيء الملك لكن هذا الحديث وعند الترمذي اسناده فيه رجل متكلم فيه من جهه حفظه وهو فرقد السبخي قال فرقد السبخي هذا",
+        "end_time": 2115.472,
+        "formatted_timestamp": "34:48",
+        "highlighted_content": null,
+        "id": 23927302,
+        "start_time": 2088.71,
+        "url": "https://faqieh.com/ar/media/893909?t=2088.71"
+      },
+      {
+        "content": "للمتكلف من جهه حفظي ف تكلم في الحديث لاجله. نعم. احسن الله اليكم. قال شيخ الاسلام ابن تيميه رحمه الله وينهون عن الفخر والخيلاء والبغي والاستطاله على الخلق بحق او",
+        "end_time": 2134.992,
+        "formatted_timestamp": "35:15",
+        "highlighted_content": null,
+        "id": 23927303,
+        "start_time": 2115.472,
+        "url": "https://faqieh.com/ar/media/893909?t=2115.472"
+      },
+      {
+        "content": "أو بغير حق، قال الشارح رحمه الله قوله: «وَيَنْهَوْنَ عَنِ الْفَخْرِ» أي المباهاة بالمكارم والمناقب من حسب ونسب وغير ذلك، سواء كان فيه أو في آبائه.",
+        "end_time": 2151.376,
+        "formatted_timestamp": "35:34",
+        "highlighted_content": null,
+        "id": 23927304,
+        "start_time": 2134.992,
+        "url": "https://faqieh.com/ar/media/893909?t=2134.992"
+      },
+      {
+        "content": "ذكره في المصباح قال تعالى: إن الله لا يحب كل مختال فخور. المختال هو المتكبر العظيم في نفسه الذي لا يقوم بحقوق الناس، والفخور هو الذي يفخر على الناس ويعدد مناقبه تكبرا وتطاولا على من دونه.",
+        "end_time": 2171.024,
+        "formatted_timestamp": "35:51",
+        "highlighted_content": null,
+        "id": 23927305,
+        "start_time": 2151.376,
+        "url": "https://faqieh.com/ar/media/893909?t=2151.376"
+      },
+      {
+        "content": "وينظر إلى غيره نظر ازدراء واحتقار؛ قال تعالى: {فَلَا تُزَكُّوا أَنفُسَكُمْ هُوَ أَعْلَمُ بِمَنِ اتَّقَى}",
+        "end_time": 2180.464,
+        "formatted_timestamp": "36:11",
+        "highlighted_content": null,
+        "id": 23927306,
+        "start_time": 2171.024,
+        "url": "https://faqieh.com/ar/media/893909?t=2171.024"
+      },
+      {
+        "content": "وروى مسلم في صحيحه من حديث عياض بن حمار رضي الله عنه ان رسول الله صلى الله عليه وسلم قال: ان الله اوحى الي ان تواضعوا حتى لا يبغي احد على احد ولا يفخر احد على احد. نعم يقول ابن تيميه ر-",
+        "end_time": 2200.208,
+        "formatted_timestamp": "36:20",
+        "highlighted_content": null,
+        "id": 23927307,
+        "start_time": 2180.464,
+        "url": "https://faqieh.com/ar/media/893909?t=2180.464"
+      },
+      {
+        "content": "رحمه الله وينهون أي أهل السنة عن الفخر والخيلاء والبغي والاستطالة على الخلق بحق أو بغير حق",
+        "end_time": 2212.858,
+        "formatted_timestamp": "36:40",
+        "highlighted_content": null,
+        "id": 23927308,
+        "start_time": 2200.208,
+        "url": "https://faqieh.com/ar/media/893909?t=2200.208"
+      },
+      {
+        "content": "هذا كله مما ينهى عن أهل السنة لأن هذه كلها من الأخلاق الذميمة والأوصاف السيئة التي يحذر منها وينهى عنها أهل السنة والجماعة",
+        "end_time": 2230.426,
+        "formatted_timestamp": "36:53",
+        "highlighted_content": null,
+        "id": 23927309,
+        "start_time": 2213.638,
+        "url": "https://faqieh.com/ar/media/893909?t=2213.638"
+      },
+      {
+        "content": "قال: الفخر المباهاة، فخر المباهاة، ابن تيمية يقول: ينهون عن الفخر والخُيلا، الفخر المباهاة،",
+        "end_time": 2247.898,
+        "formatted_timestamp": "37:11",
+        "highlighted_content": null,
+        "id": 23927310,
+        "start_time": 2231.942,
+        "url": "https://faqieh.com/ar/media/893909?t=2231.942"
+      },
+      {
+        "content": "الفخر يتعلق بالأقوال، والخُيلاء تتعلق بالأفعال. ينهون عن الفخر المباهاة.",
+        "end_time": 2262.586,
+        "formatted_timestamp": "37:28",
+        "highlighted_content": null,
+        "id": 23927311,
+        "start_time": 2248.326,
+        "url": "https://faqieh.com/ar/media/893909?t=2248.326"
+      },
+      {
+        "content": "المباهاة يعني يتحدث الإنسان عن نفسه يباهي بنفسه أنا كذا وأنا كذا ويعدد مكارم أو صفات أو مناقب أو أعمال له على وجه التفاخر بها والتعالي بها على",
+        "end_time": 2279.866,
+        "formatted_timestamp": "37:42",
+        "highlighted_content": null,
+        "id": 23927312,
+        "start_time": 2262.726,
+        "url": "https://faqieh.com/ar/media/893909?t=2262.726"
+      },
+      {
+        "content": "الناس اي المباهاه بالمكارم والمناقب من حسب ونسب وغير ذلك سواء كان فيه او في ابائه سواء كان فيه يتحدث عن نفسه انا الذي كذا وانا الذي كذا او عن ابائه يقول ابي كان كذا وجدي كان كذا",
+        "end_time": 2299.76,
+        "formatted_timestamp": "38:00",
+        "highlighted_content": null,
+        "id": 23927313,
+        "start_time": 2280.006,
+        "url": "https://faqieh.com/ar/media/893909?t=2280.006"
+      },
+      {
+        "content": "على وجه المفاخرة يفاخر بذلك هذا الفخر في الأقوال فيما يتكلم به الإنسان و",
+        "end_time": 2311.77,
+        "formatted_timestamp": "38:19",
+        "highlighted_content": null,
+        "id": 23927314,
+        "start_time": 2299.76,
+        "url": "https://faqieh.com/ar/media/893909?t=2299.76"
+      },
+      {
+        "content": "في القرآن يقول الله تعالى: ان الله لا يحب كل مختال فخور. المختال هو المتكبر العظيم في نفسه الذي لا يقوم بحقوق الناس. والفخور هو الذي يفخر على الناس ويعدد مناقبه تكبرا وتطاولا على دين",
+        "end_time": 2332.176,
+        "formatted_timestamp": "38:32",
+        "highlighted_content": null,
+        "id": 23927315,
+        "start_time": 2312.422,
+        "url": "https://faqieh.com/ar/media/893909?t=2312.422"
+      },
+      {
+        "content": "دونه على من دونه ومثل ما قدمت الفخر يعود للاقوال والخيل تعود ايش؟ للافعال قال وينظر الى غيره",
+        "end_time": 2351.674,
+        "formatted_timestamp": "38:52",
+        "highlighted_content": null,
+        "id": 23927316,
+        "start_time": 2332.176,
+        "url": "https://faqieh.com/ar/media/893909?t=2332.176"
+      },
+      {
+        "content": "نظر ازدراء واحتقار وهذا ثمرة ونتيجة الفخر لما يفخر في في نفسه ويتعالى ستعود نظرته لغيره بماذا؟ بنظرة ازدراء واحتقار نظرة ازدراء واحتقار بخلاف الذي يتواضع بخلاف الذي يتواضع",
+        "end_time": 2375.28,
+        "formatted_timestamp": "39:12",
+        "highlighted_content": null,
+        "id": 23927317,
+        "start_time": 2352.454,
+        "url": "https://faqieh.com/ar/media/893909?t=2352.454"
+      },
+      {
+        "content": "ويتطامن يسلم من ذلك لكن الذي يفخر ويتفاخر ينظر إلى من دونه نظرة ازدراء واحتقار",
+        "end_time": 2388.89,
+        "formatted_timestamp": "39:35",
+        "highlighted_content": null,
+        "id": 23927318,
+        "start_time": 2375.28,
+        "url": "https://faqieh.com/ar/media/893909?t=2375.28"
+      },
+      {
+        "content": "وما يدري هذا المتفاخر قد يكون هذا الذي يزدريه خير من ملء الأرض من مثل هذا المتكبر المتعة لكنه",
+        "end_time": 2403.738,
+        "formatted_timestamp": "39:49",
+        "highlighted_content": null,
+        "id": 23927319,
+        "start_time": 2389.766,
+        "url": "https://faqieh.com/ar/media/893909?t=2389.766"
+      },
+      {
+        "content": "فيه هذا المرض مرض الفخر والتعالي فيرى نفسه فيرى نفسه ويعجب بحاله ولا تمشي في الأرض مرحا",
+        "end_time": 2417.594,
+        "formatted_timestamp": "40:03",
+        "highlighted_content": null,
+        "id": 23927320,
+        "start_time": 2403.782,
+        "url": "https://faqieh.com/ar/media/893909?t=2403.782"
+      },
+      {
+        "content": "إنك لن تخرق الأرض ولن تبلغ الجبال طولا، قال الله تعالى: فلا تزكوا أنفسكم هو أعلم ممن اتقى، وأعلم ممن اتقى",
+        "end_time": 2433.338,
+        "formatted_timestamp": "40:18",
+        "highlighted_content": null,
+        "id": 23927321,
+        "start_time": 2418.118,
+        "url": "https://faqieh.com/ar/media/893909?t=2418.118"
+      },
+      {
+        "content": "قال جل وعلا إن أكرمكم عند الله أتقاكم ألا لا فضل يقول عليه الصلاة والسلام كلكم من آدم وكلكم من تراب ألا لا فضل لعربي على عجمي ولا لعجمي على عربي ولا لأسود على أحمر ولا لأحمر على أسود إلا بالتقوى",
+        "end_time": 2459.386,
+        "formatted_timestamp": "40:33",
+        "highlighted_content": null,
+        "id": 23927322,
+        "start_time": 2433.574,
+        "url": "https://faqieh.com/ar/media/893909?t=2433.574"
+      },
+      {
+        "content": "والله جل وعلا يقول ان اكرمكم عند الله اتقاكم فالاكرم الاتقى لله الاكرم عند الله الاتقى لله قال وروى مسلم في صحيحه من حديث عياض ابن حمار المجاشعي",
+        "end_time": 2479.226,
+        "formatted_timestamp": "40:59",
+        "highlighted_content": null,
+        "id": 23927323,
+        "start_time": 2459.622,
+        "url": "https://faqieh.com/ar/media/893909?t=2459.622"
+      },
+      {
+        "content": "رضي الله عنه أن رسول الله صلى الله عليه وسلم قال إن الله أوحى إلي أن تواضعوا",
+        "end_time": 2489.018,
+        "formatted_timestamp": "41:20",
+        "highlighted_content": null,
+        "id": 23927324,
+        "start_time": 2480.038,
+        "url": "https://faqieh.com/ar/media/893909?t=2480.038"
+      },
+      {
+        "content": "حتى لا يبغي احد على احد ولا يفخر احد على احد هذا عظيم هذا الحديث ونافع جدا في مداواه القلوب والسلامه من كثير من افاتها وامراضها وجدير بالمسلم ان يتامل هذا الحديث وان يعنى به وان يحرص على العمل",
+        "end_time": 2509.808,
+        "formatted_timestamp": "41:30",
+        "highlighted_content": null,
+        "id": 23927325,
+        "start_time": 2490.054,
+        "url": "https://faqieh.com/ar/media/893909?t=2490.054"
+      },
+      {
+        "content": "به، قال: إن الله أوحى إلي أن تواضعوا، تواضعوا يا عباد الله، تواضع التطامن",
+        "end_time": 2521.114,
+        "formatted_timestamp": "41:49",
+        "highlighted_content": null,
+        "id": 23927326,
+        "start_time": 2509.808,
+        "url": "https://faqieh.com/ar/media/893909?t=2509.808"
+      },
+      {
+        "content": "خفض الجناح اللين عدم رؤيه النفس عدم العجل يتواضع ان تواضعوا حتى لا يبغي احد على احد ولا يفخر احد على احد انظر كلام ابن تيميه",
+        "end_time": 2541.274,
+        "formatted_timestamp": "42:02",
+        "highlighted_content": null,
+        "id": 23927327,
+        "start_time": 2522.982,
+        "url": "https://faqieh.com/ar/media/893909?t=2522.982"
+      },
+      {
+        "content": "العظيم في معنى هذا الحديث في كتابه قضاء الصراط المستقيم قال نهى عن نوعي الاستطاله عندنا تواضع وضده ماذا الاستطاله",
+        "end_time": 2558.074,
+        "formatted_timestamp": "42:21",
+        "highlighted_content": null,
+        "id": 23927328,
+        "start_time": 2541.574,
+        "url": "https://faqieh.com/ar/media/893909?t=2541.574"
+      },
+      {
+        "content": "تواضع ضد التواضع الاستطاله. الاستطاله نوعان التي هي ضد التواضع بين في الحديث. انتبه الحديث يقول تواضعوا تواضع اي لا تستطيلوا على الناس لا تتعالوا على الناس تواضعوا.",
+        "end_time": 2578.586,
+        "formatted_timestamp": "42:38",
+        "highlighted_content": null,
+        "id": 23927329,
+        "start_time": 2558.598,
+        "url": "https://faqieh.com/ar/media/893909?t=2558.598"
+      },
+      {
+        "content": "والاستطالة نوعان الاستطالة على الناس نوعان قال لا يبغي أحد على أحد هذا نوع من الاستطالة ولا يفخر أحد على أحد هذا نوع آخر من الاستطالة يقول ابن تيمية رحمه الله فنهى سبحانه عن نوعي",
+        "end_time": 2602.832,
+        "formatted_timestamp": "42:59",
+        "highlighted_content": null,
+        "id": 23927330,
+        "start_time": 2579.622,
+        "url": "https://faqieh.com/ar/media/893909?t=2579.622"
+      },
+      {
+        "content": "الاستطالة على الخلق وهما الفخر والبغي الفخر والبغي كلاهما استطالة على الخلق الفخر والبغي",
+        "end_time": 2617.306,
+        "formatted_timestamp": "43:22",
+        "highlighted_content": null,
+        "id": 23927331,
+        "start_time": 2602.832,
+        "url": "https://faqieh.com/ar/media/893909?t=2602.832"
+      },
+      {
+        "content": "حتى لا يبغي احد على احد ولا يفخر احد على احد. تواضعوا اعتنوا بالتواضع عنايه دائمه مستمره الى ان تكونوا على هذا الوسط، لا يفخر احد على احد ولا يبغي احد على احد من قوه تواضعكم وحسن تواضعكم. قال لان",
+        "end_time": 2637.424,
+        "formatted_timestamp": "43:37",
+        "highlighted_content": null,
+        "id": 23927332,
+        "start_time": 2617.67,
+        "url": "https://faqieh.com/ar/media/893909?t=2617.67"
+      },
+      {
+        "content": "المستطيل إن استطال بحق فقد افتخر وإن كان بغير حق فقد بغى",
+        "end_time": 2651.002,
+        "formatted_timestamp": "43:57",
+        "highlighted_content": null,
+        "id": 23927333,
+        "start_time": 2637.424,
+        "url": "https://faqieh.com/ar/media/893909?t=2637.424"
+      },
+      {
+        "content": "ان استطال بحق فقد افتخر. وان استطال بغير حق فقد بغى. يعني مثلا الان لما ناتي بين طلاب العلم قد يدخل الفخر والبغي. قد يدخل الفخر والبغي. لما ياتي طالب على وجه المفاخره.",
+        "end_time": 2671.216,
+        "formatted_timestamp": "44:11",
+        "highlighted_content": null,
+        "id": 23927334,
+        "start_time": 2651.462,
+        "url": "https://faqieh.com/ar/media/893909?t=2651.462"
+      },
+      {
+        "content": "يقول لزميله: أنا أحفظ منك ويكون فعلا أحفظ منه، أنا أحفظ منك وأنا أعلم منك وأنا إلى آخره على وجه المفاخرة",
+        "end_time": 2683.706,
+        "formatted_timestamp": "44:31",
+        "highlighted_content": null,
+        "id": 23927335,
+        "start_time": 2671.216,
+        "url": "https://faqieh.com/ar/media/893909?t=2671.216"
+      },
+      {
+        "content": "هذا يسمى فخر، حتى لا يفخر أحد على أحد، حتى لا يفخر أحد على أحد، وإذا كان يقول له: أنا أعلم منك وأجهل منه، هذا بغي",
+        "end_time": 2700.474,
+        "formatted_timestamp": "44:44",
+        "highlighted_content": null,
+        "id": 23927336,
+        "start_time": 2684.39,
+        "url": "https://faqieh.com/ar/media/893909?t=2684.39"
+      },
+      {
+        "content": "الاستطالة أن تكون بحق وتكون بغير حق، إذا كانت بحق فهي فخر ومذموم ضد التواضع،",
+        "end_time": 2712.154,
+        "formatted_timestamp": "45:02",
+        "highlighted_content": null,
+        "id": 23927337,
+        "start_time": 2702.182,
+        "url": "https://faqieh.com/ar/media/893909?t=2702.182"
+      },
+      {
+        "content": "وإذا كان بغير حق فهو ماذا؟ بغي وهو مذموم ضد التواضع قال لأن المستطيل إن استطال بحق فقد افتخر وإن كان بغير حق فقد بغى نعم",
+        "end_time": 2730.17,
+        "formatted_timestamp": "45:12",
+        "highlighted_content": null,
+        "id": 23927338,
+        "start_time": 2712.326,
+        "url": "https://faqieh.com/ar/media/893909?t=2712.326"
+      },
+      {
+        "content": "أحسن الله إليكم، قال رحمه الله قال الشيخ تقي الدين في اقتضاء الصراط المستقيم على هذا الحديث فنهى سبحانه عن نوعي الاستطاله على الخلق وهو الفخر والبغي لان المستطيل ان استطال بحق فقد افتخر وان كان بغير حق فقد بغى. قال ابن القيم",
+        "end_time": 2753.008,
+        "formatted_timestamp": "45:30",
+        "highlighted_content": null,
+        "id": 23927339,
+        "start_time": 2730.342,
+        "url": "https://faqieh.com/ar/media/893909?t=2730.342"
+      },
+      {
+        "content": "رحمه الله في المدارج: والافتخار نوعان محمود ومذموم. فالمذموم إظهار مرتبته على أبناء جنسه ترفعا عليهم والمحمود إظهار الأحوال السنية والمقامات الرفيعة لا على وجه الفخر بل على وجه التعظيم للنعمة والفرح بها وذكرها والتحدث بها والترغيب فيها وذلك",
+        "end_time": 2778.448,
+        "formatted_timestamp": "45:53",
+        "highlighted_content": null,
+        "id": 23927340,
+        "start_time": 2753.008,
+        "url": "https://faqieh.com/ar/media/893909?t=2753.008"
+      },
+      {
+        "content": "ذلك من المقاصد في اظهارها كما قال صلى الله عليه وسلم: انا سيد ولد ادم ولا فخر، وانا اول من تنشق عنه الارض يوم القيامه ولا فخر. وانا اول شافع واول مشفع. مشفع. احسن الله.",
+        "end_time": 2797.968,
+        "formatted_timestamp": "46:18",
+        "highlighted_content": null,
+        "id": 23927341,
+        "start_time": 2778.448,
+        "url": "https://faqieh.com/ar/media/893909?t=2778.448"
+      },
+      {
+        "content": "الله أوريكم وأنا أول شافع وأول مشفع ولا فخر وقال سعد: أنا أول من رمى بسهم في سبيل الله انتهى قوله والخيلاء. نعم. قال قال ابن القيم رحمه الله في المدارج: الافتخار نوعان محمود ومذموم.",
+        "end_time": 2823.312,
+        "formatted_timestamp": "46:37",
+        "highlighted_content": null,
+        "id": 23927342,
+        "start_time": 2797.968,
+        "url": "https://faqieh.com/ar/media/893909?t=2797.968"
+      },
+      {
+        "content": "قال قال المذموم اظهار مرتبته على ابناء جنسه ترفعا عليهم يعني يقول انا كذا انا كذا انا كذا على وجه ماذا؟ الترفع والتعالي على ابناء جنسه هذا مذموم",
+        "end_time": 2843.056,
+        "formatted_timestamp": "47:03",
+        "highlighted_content": null,
+        "id": 23927343,
+        "start_time": 2823.312,
+        "url": "https://faqieh.com/ar/media/893909?t=2823.312"
+      },
+      {
+        "content": "والمحمود إظهار الأحوال السنية السنية يعني الرفيعة والمقامات الرفيعة لا على وجه الفخر لا على وجه الفخر",
+        "end_time": 2859.45,
+        "formatted_timestamp": "47:23",
+        "highlighted_content": null,
+        "id": 23927344,
+        "start_time": 2843.056,
+        "url": "https://faqieh.com/ar/media/893909?t=2843.056"
+      },
+      {
+        "content": "بل على وجه التعظيم للنعمة والفرح بها وذكرها والتحدث بها والترغيب فيها وغير ذلك من المقاصد في اظهارها يعني من المقاصد قال اجعلني على خزائن الارض اني حفيظ عليم يوسف عليه السلام ما قالها تفاخر",
+        "end_time": 2885.178,
+        "formatted_timestamp": "47:40",
+        "highlighted_content": null,
+        "id": 23927345,
+        "start_time": 2860.614,
+        "url": "https://faqieh.com/ar/media/893909?t=2860.614"
+      },
+      {
+        "content": "وإنما قالها لحاجة الناس إلى ما أكرمه الله به من حفظ وأمانة",
+        "end_time": 2892.698,
+        "formatted_timestamp": "48:05",
+        "highlighted_content": null,
+        "id": 23927346,
+        "start_time": 2885.83,
+        "url": "https://faqieh.com/ar/media/893909?t=2885.83"
+      },
+      {
+        "content": "ويريد ان ينصح للناس ويعمل فيما فيه مصلحتهم والخير لهم قال اني حفيظ عليم ما قالها فخرا كذلك قول النبي صلى الله عليه وسلم انا سيد ولد ادم كذلك سعد لما قال قال انا اول من رمى بسهم ما قالها تفاخر",
+        "end_time": 2913.744,
+        "formatted_timestamp": "48:13",
+        "highlighted_content": null,
+        "id": 23927347,
+        "start_time": 2893.862,
+        "url": "https://faqieh.com/ar/media/893909?t=2893.862"
+      },
+      {
+        "content": "وانما تحدث بنعمه الله واكرام ما اكرمه الله سبحانه وتعالى به. فهذه ما تدخل. ما تدخل في الفخر والتفاخر المذموم، نعم. احسن الله اليكم قال رحمه الله قوله والخيلاء قال",
+        "end_time": 2933.392,
+        "formatted_timestamp": "48:33",
+        "highlighted_content": null,
+        "id": 23927348,
+        "start_time": 2913.744,
+        "url": "https://faqieh.com/ar/media/893909?t=2913.744"
+      },
+      {
+        "content": "تعالى: ولا تصعر خدك للناس ولا تمش في الارض مرحا ان الله لا يحب كل مختال فخور. قوله: ولا تصعر خدك اي تميله وتعرض عن الناس تكبرا وقوله: مختال فخور اي ذي خيلاء.",
+        "end_time": 2952.912,
+        "formatted_timestamp": "48:53",
+        "highlighted_content": null,
+        "id": 23927349,
+        "start_time": 2933.392,
+        "url": "https://faqieh.com/ar/media/893909?t=2933.392"
+      },
+      {
+        "content": "يأخر على الناس ولا يتواضع لهم قال المنذري الخيلاء بضم الخاء المعجمه وكسرها الكبر والعجب والمخيلة بفتح الميم وكسر المعجمه من الاختيال وهو الكبر واستحقار الناس انتهى وعن ابن عمر رضي الله عنهما قال",
+        "end_time": 2972.432,
+        "formatted_timestamp": "49:12",
+        "highlighted_content": null,
+        "id": 23927350,
+        "start_time": 2952.912,
+        "url": "https://faqieh.com/ar/media/893909?t=2952.912"
+      },
+      {
+        "content": "قال رسول الله صلى الله عليه وسلم لا ينظر الله إلى من جر ثوبه خيلاء متفق عليه وفي البخاري معلق عن ابن عباس رضي الله عنهما كل ما شئت واشرب ما شئت ما أخطأ",
+        "end_time": 2990.202,
+        "formatted_timestamp": "49:32",
+        "highlighted_content": null,
+        "id": 23927351,
+        "start_time": 2972.432,
+        "url": "https://faqieh.com/ar/media/893909?t=2972.432"
+      },
+      {
+        "content": "مَا أَخْطَأَتْكَ اثْنَتَانِ سَرَفٌ وَمَخِيلَةٌ وعن ابي هريره رضي الله عنه ان رسول الله صلى الله عليه وسلم قال: لا ينظر الله الى من جر ازاره بطرا متفق عليه. وعنه ان رسول الله صلى الله عليه وسلم قال: بينما رجل يمشي في حله تعجبه نفسه مرجع",
+        "end_time": 3014.672,
+        "formatted_timestamp": "49:50",
+        "highlighted_content": null,
+        "id": 23927352,
+        "start_time": 2990.246,
+        "url": "https://faqieh.com/ar/media/893909?t=2990.246"
+      },
+      {
+        "content": "جل جمته يختال في مشيته إذ خسف الله به فهو يتجلجل إلى يوم القيامة قال قوله والخيل",
+        "end_time": 3027.834,
+        "formatted_timestamp": "50:14",
+        "highlighted_content": null,
+        "id": 23927353,
+        "start_time": 3014.672,
+        "url": "https://faqieh.com/ar/media/893909?t=3014.672"
+      },
+      {
+        "content": "عرفنا قريبا الفرق بين الفخر والخيلاء وان الفخر يتعلق بالاقوال والخيلاء بالافعال. خيلاء بالافعال قال ولا تصعر خدك للناس ولا تمشي",
+        "end_time": 3048.016,
+        "formatted_timestamp": "50:28",
+        "highlighted_content": null,
+        "id": 23927354,
+        "start_time": 3028.262,
+        "url": "https://faqieh.com/ar/media/893909?t=3028.262"
+      },
+      {
+        "content": "في الأرض مرحا، تصعير الخد والمشي مرحا، هذان ماذا؟ فعلان، هما من الخيل، هما من الخيل",
+        "end_time": 3058.682,
+        "formatted_timestamp": "50:48",
+        "highlighted_content": null,
+        "id": 23927355,
+        "start_time": 3048.016,
+        "url": "https://faqieh.com/ar/media/893909?t=3048.016"
+      },
+      {
+        "content": "ولهذا ختمت الآية قال إن الله لا يحب كل مختال إن الله لا يحب كل مختال فخور قوله ولا تصعر خدك أي تميله وتعرض عن الناس تكبرا",
+        "end_time": 3074.458,
+        "formatted_timestamp": "50:58",
+        "highlighted_content": null,
+        "id": 23927356,
+        "start_time": 3058.726,
+        "url": "https://faqieh.com/ar/media/893909?t=3058.726"
+      },
+      {
+        "content": "لا تصعر خدك أي تميله هذا يفعله المتكبر المختال إذا مر بمن يزدريه صعر خده يعني ما أماله",
+        "end_time": 3086.682,
+        "formatted_timestamp": "51:15",
+        "highlighted_content": null,
+        "id": 23927357,
+        "start_time": 3075.302,
+        "url": "https://faqieh.com/ar/media/893909?t=3075.302"
+      },
+      {
+        "content": "على وجه التكبر قوله مختال فخور اي ذي خيلاء يفخر على الناس ولا يتواضع لهم قال المنذري الخيلاء بضم الخاء المعجمه و وكسرها الكبر والعجب",
+        "end_time": 3106.704,
+        "formatted_timestamp": "51:26",
+        "highlighted_content": null,
+        "id": 23927358,
+        "start_time": 3086.95,
+        "url": "https://faqieh.com/ar/media/893909?t=3086.95"
+      },
+      {
+        "content": "والمخيلة بفتح الميم وكسر المعجمة من الاختيال وهو الكبر واستحبار الناس قال وعن ابن عمر رضي الله عنهما قال رسول الله صلى الله عليه وسلم لا ينظر الله",
+        "end_time": 3124.448,
+        "formatted_timestamp": "51:46",
+        "highlighted_content": null,
+        "id": 23927359,
+        "start_time": 3106.704,
+        "url": "https://faqieh.com/ar/media/893909?t=3106.704"
+      },
+      {
+        "content": "إلى من جر ثوبه خيلا... من جر ثوبه خيلا يعني أسبل إزاره... جر ثوبه أي أسبل إزاره",
+        "end_time": 3137.274,
+        "formatted_timestamp": "52:04",
+        "highlighted_content": null,
+        "id": 23927360,
+        "start_time": 3124.448,
+        "url": "https://faqieh.com/ar/media/893909?t=3124.448"
+      },
+      {
+        "content": "متفق عليه، قال وفي البخاري معلقا عن ابن عباس رضي الله عنهما قال: كل ما شئت واشرب ما شئت ما أخطأتك اثنتان سرف ومخيلة كل ما أردت",
+        "end_time": 3154.746,
+        "formatted_timestamp": "52:18",
+        "highlighted_content": null,
+        "id": 23927361,
+        "start_time": 3138.726,
+        "url": "https://faqieh.com/ar/media/893909?t=3138.726"
+      },
+      {
+        "content": "و... و... والبس أيضا ما شئت ما أخ... ما أخطأتك اثنتان يعني ما دمت قد سلمت من أمرين السرف والمخيلة قال وعن أبي هريرة رضي الله عنه",
+        "end_time": 3171.866,
+        "formatted_timestamp": "52:35",
+        "highlighted_content": null,
+        "id": 23927362,
+        "start_time": 3155.142,
+        "url": "https://faqieh.com/ar/media/893909?t=3155.142"
+      },
+      {
+        "content": "أن رسول الله صلى الله عليه وسلم لا ينظر الله إلى من جر إزاره بطرا... من جر إزاره بطرا متفق عليه",
+        "end_time": 3185.274,
+        "formatted_timestamp": "52:51",
+        "highlighted_content": null,
+        "id": 23927363,
+        "start_time": 3171.91,
+        "url": "https://faqieh.com/ar/media/893909?t=3171.91"
+      },
+      {
+        "content": "وأيضا ذكر هذا الحديث بينما رجل يمشي في حلته تعجبه نفسه مرجل جمته يختال في مشيته إذ خسف الله به فهو يتجلجل إلى يوم القيامة وهذا يعني",
+        "end_time": 3203.776,
+        "formatted_timestamp": "53:06",
+        "highlighted_content": null,
+        "id": 23927364,
+        "start_time": 3186.31,
+        "url": "https://faqieh.com/ar/media/893909?t=3186.31"
+      },
+      {
+        "content": "لعله رجل في الأمم التي كانت من قبلنا يذكر النبي صلوات الله وسلامه عليه خبره",
+        "end_time": 3216.73,
+        "formatted_timestamp": "53:23",
+        "highlighted_content": null,
+        "id": 23927365,
+        "start_time": 3203.776,
+        "url": "https://faqieh.com/ar/media/893909?t=3203.776"
+      },
+      {
+        "content": "هذه الأحاديث التي ذكر في إسبان الإزار كلها مقيدة بجره خيلا بجره خيلا لا ينظر الله إليه والوعيد الذي في ذلك",
+        "end_time": 3234.874,
+        "formatted_timestamp": "53:36",
+        "highlighted_content": null,
+        "id": 23927366,
+        "start_time": 3216.774,
+        "url": "https://faqieh.com/ar/media/893909?t=3216.774"
+      },
+      {
+        "content": "لكن أيضا ثبت عن نبينا صلى الله عليه وسلم أنه قال ما أسفل الكعبين من الإزار ففي النار ما أسفل الكعبين من الإزار ففي النار ولهذا عمر بن الخطاب رضي الله عنه لما طعن",
+        "end_time": 3254.746,
+        "formatted_timestamp": "53:55",
+        "highlighted_content": null,
+        "id": 23927367,
+        "start_time": 3235.206,
+        "url": "https://faqieh.com/ar/media/893909?t=3235.206"
+      },
+      {
+        "content": "وكانوا يسقونه الحليب فيخرج من بطنه أن طعن في بطنه طعنات فجاءه شاب غلام وسلم عليه",
+        "end_time": 3270.842,
+        "formatted_timestamp": "54:16",
+        "highlighted_content": null,
+        "id": 23927368,
+        "start_time": 3256.326,
+        "url": "https://faqieh.com/ar/media/893909?t=3256.326"
+      },
+      {
+        "content": "قال هنيئا لك يا يا امير المؤمنين صحبت رسول الله رسول الله صلى الله عليه وسلم واستشهدت في سبيل الله يعدد بعض الامور ثم مشى وله وهو في تلك الحال نظر اليه واذا ازاره مسلم نازل قال ادعوا لي",
+        "end_time": 3290.896,
+        "formatted_timestamp": "54:31",
+        "highlighted_content": null,
+        "id": 23927369,
+        "start_time": 3271.142,
+        "url": "https://faqieh.com/ar/media/893909?t=3271.142"
+      },
+      {
+        "content": "الغلام، ادعوا لي الغلام فدعوه، قال: ارفع ثوبك ارفع ثوبك فإنه أتقى لربك وأنقى لثوبك، أتقى لربك وأنقى لثوبك، نصحه وهو في تلك الحال رضي الله عنه نصحه وهو في تلك الحال",
+        "end_time": 3312.8,
+        "formatted_timestamp": "54:50",
+        "highlighted_content": null,
+        "id": 23927370,
+        "start_time": 3290.896,
+        "url": "https://faqieh.com/ar/media/893909?t=3290.896"
+      },
+      {
+        "content": "جر الإزار هي لا هذا فيه وعيد شديد ومما جاء في الوعيد ما في في صيام مسلم قال ثلاثة لا ينظر الله إليهم ولا يكلمهم ولا يزكيهم ولهم عذاب أليم وذكر منهم المسبل وذكر منهم المسبل نعم",
+        "end_time": 3334.01,
+        "formatted_timestamp": "55:12",
+        "highlighted_content": null,
+        "id": 23927371,
+        "start_time": 3312.8,
+        "url": "https://faqieh.com/ar/media/893909?t=3312.8"
+      },
+      {
+        "content": "أحسن الله إليكم قوله والبغي وهو العدوان على الناس قال العلقمي أصل البغي مجاوزة الحد قال الله تعالى إنما بغيكم على أنفسكم أي أن إثم البغي وعقوبة البغي على الباغي إما عاجلا وإما آجلا وفي هذه",
+        "end_time": 3354.512,
+        "formatted_timestamp": "55:34",
+        "highlighted_content": null,
+        "id": 23927372,
+        "start_time": 3334.758,
+        "url": "https://faqieh.com/ar/media/893909?t=3334.758"
+      },
+      {
+        "content": "هذه الايه شؤم البغي وسوء مصرع الباغي قال تعالى انما السبيل على الذين يظلمون الناس ويبغون في الارض بغير الحق والفخر والخيلاء كلها خصال مذمومه وردت الاحاديث بالنهي عنها والتحذير منها ووردت احاديث في سوره",
+        "end_time": 3374.032,
+        "formatted_timestamp": "55:54",
+        "highlighted_content": null,
+        "id": 23927373,
+        "start_time": 3354.512,
+        "url": "https://faqieh.com/ar/media/893909?t=3354.512"
+      },
+      {
+        "content": "وعة عقوبة الباغي فعن ابي بكر رضي الله عنه قال قال رسول الله صلى الله عليه وسلم ما من ذنب اجدر او احق من ان يعجل الله لصاحبه العقوبة في الدنيا مع ما يدخر الله له في الاخرة من البغي وقطيعة الرحم قالوا",
+        "end_time": 3393.552,
+        "formatted_timestamp": "56:14",
+        "highlighted_content": null,
+        "id": 23927374,
+        "start_time": 3374.032,
+        "url": "https://faqieh.com/ar/media/893909?t=3374.032"
+      },
+      {
+        "content": "والبغي يعني مما ينهون عنه البغي البغي العدوان على الناس العدوان الاعتداء على الناس سواء في أموالهم أو في أعراضهم أو أو دمائهم هذا بغي",
+        "end_time": 3411.354,
+        "formatted_timestamp": "56:33",
+        "highlighted_content": null,
+        "id": 23927375,
+        "start_time": 3393.552,
+        "url": "https://faqieh.com/ar/media/893909?t=3393.552"
+      },
+      {
+        "content": "والبغي أو الباقي مرد بغيه عليه وعقوبة الباقي وخيمة وله عقوبة معجلة غير العقوبة المؤجلة يوم القيامة",
+        "end_time": 3429.658,
+        "formatted_timestamp": "56:52",
+        "highlighted_content": null,
+        "id": 23927376,
+        "start_time": 3412.358,
+        "url": "https://faqieh.com/ar/media/893909?t=3412.358"
+      },
+      {
+        "content": "والله جل وعلا يقول إنما بغيكم على أنفسكم يعني يرد بغي الباغي على نفسه ويرجع عليه",
+        "end_time": 3442.784,
+        "formatted_timestamp": "57:11",
+        "highlighted_content": null,
+        "id": 23927377,
+        "start_time": 3431.078,
+        "url": "https://faqieh.com/ar/media/893909?t=3431.078"
+      },
+      {
+        "content": "يرجع عليه يعني سوء فعله ويعجل الله له بعقوبة على بغيه يعجل الله بعقوبة على بغيه قد يبغي على أحد يتسلط عليه فيسلط الله عليه ماذا؟ من هو أقوى منه",
+        "end_time": 3459.77,
+        "formatted_timestamp": "57:22",
+        "highlighted_content": null,
+        "id": 23927378,
+        "start_time": 3442.784,
+        "url": "https://faqieh.com/ar/media/893909?t=3442.784"
+      },
+      {
+        "content": "إنما بغيكم على أنفسكم أي إن إثم البغي وعقوبة الباغي على الباقي إما عاجلا أو آجلا وفي هذه الآية يعني قوله إنما بغيكم على أنفسكم شؤم البغي وسوء مصنع الباغي",
+        "end_time": 3481.248,
+        "formatted_timestamp": "57:42",
+        "highlighted_content": null,
+        "id": 23927379,
+        "start_time": 3462.95,
+        "url": "https://faqieh.com/ar/media/893909?t=3462.95"
+      },
+      {
+        "content": "وقال تعالى انما السبيل على الذين يظلمون الناس ويبغون في الارض بغير الحق. ويبغون في الارض بغير الحق ثم اورد حديث ابي بكر رضي الله عنه ان النبي صلى الله عليه وسلم قال ما من ذنب اجدر او احق من ان يعجل الله لصاحبه",
+        "end_time": 3500.816,
+        "formatted_timestamp": "58:01",
+        "highlighted_content": null,
+        "id": 23927380,
+        "start_time": 3481.248,
+        "url": "https://faqieh.com/ar/media/893909?t=3481.248"
+      },
+      {
+        "content": "عقوبة في الدنيا مع ما يدخر الله له في الآخرة من البغي وقطيعة الرحم نعم أحسن الله إليكم قال رحمه الله",
+        "end_time": 3514.81,
+        "formatted_timestamp": "58:20",
+        "highlighted_content": null,
+        "id": 23927381,
+        "start_time": 3500.816,
+        "url": "https://faqieh.com/ar/media/893909?t=3500.816"
+      },
+      {
+        "content": "قوله والاستطالة على الخلق بحق وبغير حق اي الترفع عليهم واحتقارهم والوقيعة فيهم قال العلقمي يقال طال عليه واستطال وتطاول اذا علاه وترفع عليه. نعم وهذا تقدم يعني تقدم ذكر",
+        "end_time": 3535.088,
+        "formatted_timestamp": "58:35",
+        "highlighted_content": null,
+        "id": 23927382,
+        "start_time": 3515.334,
+        "url": "https://faqieh.com/ar/media/893909?t=3515.334"
+      },
+      {
+        "content": "الشارح الحديث الذي في مسلم وكلام شيخ الاسلام ابن تيميه عليه وهذا محله يعني محل الحديث وتعليق ابن تيميه عليه هذا محله ثم قال ابن تيميه احسن الله اليكم قال شيخ",
+        "end_time": 3554.608,
+        "formatted_timestamp": "58:55",
+        "highlighted_content": null,
+        "id": 23927383,
+        "start_time": 3535.088,
+        "url": "https://faqieh.com/ar/media/893909?t=3535.088"
+      },
+      {
+        "content": "الاسلام رحمه الله ويأمرون بمعالي الاخلاق وينهون عن سفاسفها وكل ما سفاسفها او سفسافها سفسافها احسن الله اليكم وينهون عن سفسافها وكل ما يقولونه ويفعلونه من هذا وغيره",
+        "end_time": 3574.128,
+        "formatted_timestamp": "59:14",
+        "highlighted_content": null,
+        "id": 23927384,
+        "start_time": 3554.608,
+        "url": "https://faqieh.com/ar/media/893909?t=3554.608"
+      },
+      {
+        "content": "فَإِنَّمَا هُمْ فِيهِ مُتَّبِعُونَ لِلْكِتَابِ وَالسُّنَّةِ نعم. نفعنا الله اجمعين بما علمنا وزادنا علما وتوفيقا. واصلح لنا شاننا كله وهدانا اليه صراطا مستقيما. اللهم ات نفوسنا تقواها زكها انت خير من زكاها انت وليها.",
+        "end_time": 3598.32,
+        "formatted_timestamp": "59:34",
+        "highlighted_content": null,
+        "id": 23927385,
+        "start_time": 3574.128,
+        "url": "https://faqieh.com/ar/media/893909?t=3574.128"
+      },
+      {
+        "content": "أموالها اللهم انا نسألك الهدى والتقى والعفة والغنى. اللهم اصلح لنا ديننا الذي هو عصمة امرنا. واصلح لنا دنيانا التي فيها معاشنا. واصلح لنا اخرتنا التي فيها معادنا. واجعل الحياة زيادة لنا في كل",
+        "end_time": 3619.344,
+        "formatted_timestamp": "59:58",
+        "highlighted_content": null,
+        "id": 23927386,
+        "start_time": 3598.32,
+        "url": "https://faqieh.com/ar/media/893909?t=3598.32"
+      },
+      {
+        "content": "كل خير والموت راحة لنا من كل شر اللهم اغفر لنا ذنبنا كله دقه وجله أوله وآخره",
+        "end_time": 3628.922,
+        "formatted_timestamp": "1:00:19",
+        "highlighted_content": null,
+        "id": 23927387,
+        "start_time": 3619.344,
+        "url": "https://faqieh.com/ar/media/893909?t=3619.344"
+      },
+      {
+        "content": "علانيته والسب اللهم اغفر لنا ولوالدينا ووالديهم وذرياتهم ولمشايخنا ولولاة أمرنا وللمسلمين والمسلمات اللهم آمنا في أوطاننا أصلح أئمتنا وولاة أمورنا",
+        "end_time": 3645.85,
+        "formatted_timestamp": "1:00:29",
+        "highlighted_content": null,
+        "id": 23927388,
+        "start_time": 3629.126,
+        "url": "https://faqieh.com/ar/media/893909?t=3629.126"
+      },
+      {
+        "content": "واجعل ولايتنا فيمن خافك واتقاك واتبع رضاك يا رب العالمين. اللهم وفق ولي أمرنا لهداك واجعل عمله في رضاك وسدده في أقواله وأعماله. اللهم وفقه ولي عهده.",
+        "end_time": 3661.488,
+        "formatted_timestamp": "1:00:45",
+        "highlighted_content": null,
+        "id": 23927389,
+        "start_time": 3645.926,
+        "url": "https://faqieh.com/ar/media/893909?t=3645.926"
+      },
+      {
+        "content": "لما فيه صلاح البلاد والعباد ولما فيه عز الاسلام وصلاح المسلمين. اللهم وفق جميع ولاة امر المسلمين للعمل بكتابك وتحكيم شرعك واتباع سنه نبيك محمد صلى الله عليه وسلم واجعلهم رحمه",
+        "end_time": 3681.232,
+        "formatted_timestamp": "1:01:01",
+        "highlighted_content": null,
+        "id": 23927390,
+        "start_time": 3661.488,
+        "url": "https://faqieh.com/ar/media/893909?t=3661.488"
+      },
+      {
+        "content": "ورأفة على عبادك المؤمنين اللهم ولي على المسلمين اينما كانوا خيارهم واصرف عنهم شرارهم يا رب العالمين. اللهم فرج هم المهمومين من المسلمين ونفس كرب المكروبين واقض الدين عن المدينين واشف مرضانا ومرضى المسلمين وارحم موتانا وموتى المسلمين. اللهم",
+        "end_time": 3705.552,
+        "formatted_timestamp": "1:01:21",
+        "highlighted_content": null,
+        "id": 23927391,
+        "start_time": 3681.232,
+        "url": "https://faqieh.com/ar/media/893909?t=3681.232"
+      },
+      {
+        "content": "ما أصلح ذات بيننا وألف بين قلوبنا واهدنا سبل السلام وأخرجنا من الظلمات إلى النور وأعذنا والمسلمين من الفتن ما ظهر منها وما بطن اللهم أنج المستضعفين من المسلمين واحقن دماءهم يا رب العالمين",
+        "end_time": 3725.088,
+        "formatted_timestamp": "1:01:45",
+        "highlighted_content": null,
+        "id": 23927392,
+        "start_time": 3705.552,
+        "url": "https://faqieh.com/ar/media/893909?t=3705.552"
+      },
+      {
+        "content": "وَاحْفَظْهُم بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ اللَّهُمَّ وَعَلَيْكَ بِأَعْدَاءِ الدِّينِ فَإِنَّهُمْ لَا يُعْجِزُونَهُ",
+        "end_time": 3733.328,
+        "formatted_timestamp": "1:02:05",
+        "highlighted_content": null,
+        "id": 23927393,
+        "start_time": 3725.088,
+        "url": "https://faqieh.com/ar/media/893909?t=3725.088"
+      },
+      {
+        "content": "اللهم انا نجعلك في نحورهم ونعوذ بك اللهم من شرورهم. ربنا اتنا في الدنيا حسنه وفي الاخره حسنه وقنا عذاب النار. اللهم يا مقلب القلوب ثبت قلوبنا على دينك. اللهم يا مصرف القلوب صرف قلوبنا على طاعتك.",
+        "end_time": 3753.104,
+        "formatted_timestamp": "1:02:13",
+        "highlighted_content": null,
+        "id": 23927394,
+        "start_time": 3733.328,
+        "url": "https://faqieh.com/ar/media/893909?t=3733.328"
+      },
+      {
+        "content": "اللهم انا نسألك لذة النظر الى وجهك الشوق الى لقائك في غير ضراء مضرة ولا فتنة مضلة اللهم زينا بزينة الايمان واجعلنا هداة مهتدين. اللهم حبب الينا الايمان وزينه في قلوبنا وكره الينا",
+        "end_time": 3772.688,
+        "formatted_timestamp": "1:02:33",
+        "highlighted_content": null,
+        "id": 23927395,
+        "start_time": 3753.104,
+        "url": "https://faqieh.com/ar/media/893909?t=3753.104"
+      },
+      {
+        "content": "من الكفر والفسوق والعصيان وأجعلنا من الراشدين اللهم أصلح لنا أجمعين النية والذرية والعمل",
+        "end_time": 3784.154,
+        "formatted_timestamp": "1:02:52",
+        "highlighted_content": null,
+        "id": 23927396,
+        "start_time": 3772.688,
+        "url": "https://faqieh.com/ar/media/893909?t=3772.688"
+      },
+      {
+        "content": "أنبه أن غدا الجمعة بعد المغرب يوجد درس. سبحانك اللهم وبحمدك أشهد أن لا إله إلا أنت أستغفرك وأتوب إليك اللهم صل وسلم على عبدك ورسولك نبينا محمد وآله وصحبه أجمعين.",
+        "end_time": 3804.858,
+        "formatted_timestamp": "1:03:04",
+        "highlighted_content": null,
+        "id": 23927397,
+        "start_time": 3784.87,
+        "url": "https://faqieh.com/ar/media/893909?t=3784.87"
+      }
+    ],
+    "segments_count": 219,
+    "url": "https://faqieh.com/ar/media/893909"
+  }
+}

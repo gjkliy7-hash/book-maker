@@ -1,0 +1,107 @@
+# 8563 - حكم إمامة موظف في أصدقائه في العمل - نور على الدرب
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/454144/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/454144/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/454144/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 454144,
+    "segments": [
+      {
+        "content": "انا موظف في احدى الدوائر كنت اصلي اوقات الصلاة في مسجد يبعد عن العمل بحوالي ثلاثمئة متر من مدة طويلة وكنت اواجه صعوبات في عملي من بعض المسؤولين بعد مدة طلب مني احد الزملاء ان اصلي بهم في العمل. فصليت بهم فكان بعض الزملاء يريدون ان اصلي",
+        "end_time": 25.9,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 10253678,
+        "start_time": 0.2,
+        "url": "https://faqieh.com/ar/media/454144?t=0.2"
+      },
+      {
+        "content": "دائما معهم في العمل. وان احدثهم فقررت ان اعمل بعد كل صلاة العصر والمغرب محاضرة كل يوم. سؤالي يا فضيلة الشيخ انني اشرح لهم من كتاب رياض الصالحين للنووي هل ذلك الكتاب يكفي؟ ام اشرح لهم من بعض الكتب",
+        "end_time": 45.9,
+        "formatted_timestamp": "0:25",
+        "highlighted_content": null,
+        "id": 10253679,
+        "start_time": 25.9,
+        "url": "https://faqieh.com/ar/media/454144?t=25.9"
+      },
+      {
+        "content": "وانني اخاف من التقصير. او ان بعض الاحاديث تكون ضعيفة في مثل هذا الكتاب. وانا احدث بها ولا مثل حديث صلاة التسابيح. وكثير من الناس يريد توضيحا لهذا الحديث. هل هو ضعيف ام غير ذلك",
+        "end_time": 65.9,
+        "formatted_timestamp": "0:45",
+        "highlighted_content": null,
+        "id": 10253680,
+        "start_time": 45.9,
+        "url": "https://faqieh.com/ar/media/454144?t=45.9"
+      },
+      {
+        "content": "جزاكم الله عنا خير الجزاء الانسان ينصح لاخوانه على قدر معرفته واذا اشكل عليه امر سأل او رجع الى الكتب  التي الفت في شرح احاديث رسول الله صلى الله عليه وسلم وتوضيحها",
+        "end_time": 93.35,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 10253681,
+        "start_time": 65.9,
+        "url": "https://faqieh.com/ar/media/454144?t=65.9"
+      },
+      {
+        "content": "وان رياض الصالحين لمؤلفه زكريا النووي من افضل الكتب وانفعها  واعظمها قبولا واجمعها لما يحتاج اليه الواعظ والخطيب اذ انه صدر غالب الابواب في ايات من القرآن الكريم المعنى الذي",
+        "end_time": 122.05,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 10253682,
+        "start_time": 94.5,
+        "url": "https://faqieh.com/ar/media/454144?t=94.5"
+      },
+      {
+        "content": "يعقد له ترجمة الباب ما هو كتاب ثمين وغالب احاديثه هي اما في الصحيح او السنن الاربع وغالبها اما صحيح او حسن يندر ان يكون في كتاب رياض الصالحين حديث ضعيف",
+        "end_time": 148.55,
+        "formatted_timestamp": "2:02",
+        "highlighted_content": null,
+        "id": 10253683,
+        "start_time": 122.85,
+        "url": "https://faqieh.com/ar/media/454144?t=122.85"
+      },
+      {
+        "content": "ولكني انصح السائل ان يقتصر في شرحه على ما يفهمه العامة والمصلون في المسجد من الامور المجملة  للترغيب في العبادة والترهيب من الغيبة والنميمة والتثاقل عن اداء الصلوات او منع الزكاة وما الى ذلك",
+        "end_time": 181.8,
+        "formatted_timestamp": "2:31",
+        "highlighted_content": null,
+        "id": 10253684,
+        "start_time": 151.2,
+        "url": "https://faqieh.com/ar/media/454144?t=151.2"
+      },
+      {
+        "content": "وان يتأنى في ذلك ولا مانع اذا اشكل اليه حديث ان يرجع الى الشروح شرح البخاري شرح مسلم للنووي نفسه سنن ابي داود عون معبود او تحفة الاحوذ شرح الترمذي",
+        "end_time": 206.95,
+        "formatted_timestamp": "3:03",
+        "highlighted_content": null,
+        "id": 10253685,
+        "start_time": 183.05,
+        "url": "https://faqieh.com/ar/media/454144?t=183.05"
+      },
+      {
+        "content": "الى غير ذلك وقد لا يحتاج وهناك شرح وموجز على رياض الصالحين يسمى الدليل الصالحين الا انه لا يعتني بنقد الاسانيد وبيان صحة الحديث من عدمه لكن كما ذكرت عامة الابواب",
+        "end_time": 225.35,
+        "formatted_timestamp": "3:27",
+        "highlighted_content": null,
+        "id": 10253686,
+        "start_time": 207,
+        "url": "https://faqieh.com/ar/media/454144?t=207.0"
+      },
+      {
+        "content": "عقدت على احاديث صحيحة ومن يتق الله يجعل له مخرجا والله اعلم",
+        "end_time": 233.259,
+        "formatted_timestamp": "3:45",
+        "highlighted_content": null,
+        "id": 10253687,
+        "start_time": 225.55,
+        "url": "https://faqieh.com/ar/media/454144?t=225.55"
+      }
+    ],
+    "segments_count": 10,
+    "url": "https://faqieh.com/ar/media/454144"
+  }
+}

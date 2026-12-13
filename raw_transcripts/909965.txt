@@ -1,0 +1,818 @@
+# 03  الدرس الثالث من دروس وقفات مهمات مع أذكار الصلاة وأدعيتها
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/909965/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/909965/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/909965/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 909965,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين وأشهد أن لا إله إلا الله وحده لا شريك له",
+        "end_time": 9.936,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23305536,
+        "start_time": 0.07,
+        "url": "https://faqieh.com/ar/media/909965?t=0.07"
+      },
+      {
+        "content": "وأشهد أن محمدا عبده ورسوله صلى الله عليه وعلى آله وصحبه وسلم تسليما كثيرا أما بعد كنا أخذنا في الدرس الماضي",
+        "end_time": 23.664,
+        "formatted_timestamp": "0:09",
+        "highlighted_content": null,
+        "id": 23305537,
+        "start_time": 9.936,
+        "url": "https://faqieh.com/ar/media/909965?t=9.936"
+      },
+      {
+        "content": "أنواع الاستفتاحات التي كان النبي صلى الله عليه وسلم يستفتح بها في الصلاة. فالنوع الأول كما ينقى: اللهم اغسلني. نعم هذا أصح أدعية الاستفتاح.",
+        "end_time": 43.61,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 23305538,
+        "start_time": 23.664,
+        "url": "https://faqieh.com/ar/media/909965?t=23.664"
+      },
+      {
+        "content": "أيضا من الاستفتاحات: سبحانك اللهم وبحمدك وتبارك اسمك وتعالى جدك ولا إله غيرك. وهذا أعظمها من حيث المعنى. استفتاح ثالث: تقرأ أنت يا عماد. ها بارك",
+        "end_time": 63.376,
+        "formatted_timestamp": "0:43",
+        "highlighted_content": null,
+        "id": 23305539,
+        "start_time": 43.622,
+        "url": "https://faqieh.com/ar/media/909965?t=43.622"
+      },
+      {
+        "content": "بارك الله فيك، أحسنت الله وأكبر كبيرا، والحمد لله كثيرا، وسبحان الله بكرة وأصيلا، أيضا، ها، الحمد لله حمدا كثيرا طيبا مباركا فيه.",
+        "end_time": 78.144,
+        "formatted_timestamp": "1:03",
+        "highlighted_content": null,
+        "id": 23305540,
+        "start_time": 63.376,
+        "url": "https://faqieh.com/ar/media/909965?t=63.376"
+      },
+      {
+        "content": "ايضا ان صلاتي واهدني والشر ليس الي. هذه خمسه استفتاحات كان النبي صلى الله عليه وسلم يقولها في الفرض وانه في الهدى. وهناك استفتاحات خاصه ذكرناها كان يقولها في صلاه الليل، لكن اهم",
+        "end_time": 97.872,
+        "formatted_timestamp": "1:18",
+        "highlighted_content": null,
+        "id": 23305541,
+        "start_time": 78.144,
+        "url": "https://faqieh.com/ar/media/909965?t=78.144"
+      },
+      {
+        "content": "ما يهتم به الانسان هذه الاستفتاحات العامه، استفتاحة صلاة الليل ايضا اذا صلى الليل وايضا يجزئ في صلاة الليل يستفتح باحد هذه الاستفتاحات الخمسه. هذا الحديث حديث علي باب التنبيه بعض الناس يستعمله يستعمل جزءا منه.",
+        "end_time": 117.552,
+        "formatted_timestamp": "1:37",
+        "highlighted_content": null,
+        "id": 23305542,
+        "start_time": 97.872,
+        "url": "https://faqieh.com/ar/media/909965?t=97.872"
+      },
+      {
+        "content": "يستفتح الصلاة إلى قوله وأنا أول المسلمين وجهت وجهي الذي فطر السماوات والارض حنيفا وما انا من المشركين ان صلاتي ونسكي ومحياي ومماتي لله رب العالمين لا شريك له وبذلك امرت وانا اول المسلمين ويكتفي بهذا وهذا ليس بمشروع المشروع ان ياتي الانسان به",
+        "end_time": 143.984,
+        "formatted_timestamp": "1:57",
+        "highlighted_content": null,
+        "id": 23305543,
+        "start_time": 117.552,
+        "url": "https://faqieh.com/ar/media/909965?t=117.552"
+      },
+      {
+        "content": "كله كما اتى به النبي صلى الله عليه وسلم او يستفتح بغيره فان كان يجد مهله كما اذا صلى منفردا او اماما بجماعه يرضون باطالته فيستفتح به كله والا استفتح بغيره",
+        "end_time": 163.568,
+        "formatted_timestamp": "2:23",
+        "highlighted_content": null,
+        "id": 23305544,
+        "start_time": 143.984,
+        "url": "https://faqieh.com/ar/media/909965?t=143.984"
+      },
+      {
+        "content": "اما تجزيئه استفتاح ببعضه فهذا ليس من السنه ولم يعمل به النبي صلى الله عليه وسلم عن جاء في بعض احاديث في بعض طرقه في السنن الاقتصار على بعضه لكن ليس",
+        "end_time": 183.088,
+        "formatted_timestamp": "2:43",
+        "highlighted_content": null,
+        "id": 23305545,
+        "start_time": 163.568,
+        "url": "https://faqieh.com/ar/media/909965?t=163.568"
+      },
+      {
+        "content": "إلى هذا المقدار. وفي زيادات أخرى ذكر بعض طرقها العلامة الألباني في السلسلة الصحيحة أو في صفة الصلاة عرفنا في الدرس الماضي معنى الاستفتاح الأول اللهم باعد بيني وبين خطاياي إلى آخره قلنا الحديث تضمن ثلاث جمل",
+        "end_time": 206.08,
+        "formatted_timestamp": "3:03",
+        "highlighted_content": null,
+        "id": 23305546,
+        "start_time": 183.088,
+        "url": "https://faqieh.com/ar/media/909965?t=183.088"
+      },
+      {
+        "content": "اللهم باعد بيني وبين خطاياي كما باعدت بين المشرق والمغرب اللهم نقني من خطاياي كما ينقى الثوب الأبيض من الدنس اللهم اغسلني من خطاياي بالثلج والماء والبرك ما الفرق بين هذه الجمل الثلاث من حيث المعنى؟",
+        "end_time": 225.904,
+        "formatted_timestamp": "3:26",
+        "highlighted_content": null,
+        "id": 23305547,
+        "start_time": 206.08,
+        "url": "https://faqieh.com/ar/media/909965?t=206.08"
+      },
+      {
+        "content": "ها نعم الاولى دعاء بان يباعد عن الذنوب حتى لا يقع فيها من اول الامر يجنب الذنوب فلا يقع فيها والجمله الثانيه في ذنوب واقعه يطلب ازالتها ومحوها والثالثه ذنوب واقعه ولكن قلنا في زياده ماذا؟ ازاله",
+        "end_time": 247.12,
+        "formatted_timestamp": "3:45",
+        "highlighted_content": null,
+        "id": 23305548,
+        "start_time": 225.904,
+        "url": "https://faqieh.com/ar/media/909965?t=225.904"
+      },
+      {
+        "content": "االه اثرها المترتب عليها. فالجمله الثانيه فيه دعاء بازاله الذنب ومحوه والجمله الثالثه ايضا فيه ازاله اثره والوقايه من شره. ذكرنا ايضا فائده في ذكر الماء والثلج وال",
+        "end_time": 266.64,
+        "formatted_timestamp": "4:07",
+        "highlighted_content": null,
+        "id": 23305549,
+        "start_time": 247.12,
+        "url": "https://faqieh.com/ar/media/909965?t=247.12"
+      },
+      {
+        "content": "برج 3 ما الفائدة فيه عند غيرك؟ من يجيب مثل هذه الجهة؟ ها؟",
+        "end_time": 276.506,
+        "formatted_timestamp": "4:26",
+        "highlighted_content": null,
+        "id": 23305550,
+        "start_time": 266.64,
+        "url": "https://faqieh.com/ar/media/909965?t=266.64"
+      },
+      {
+        "content": "أن التطهير بالثلاثة يكون أشد تطهيرا وتنظيفا، هذا وجه، هناك وجه آخر أحسن منه، ها؟ أنت؟ نعم.",
+        "end_time": 290.384,
+        "formatted_timestamp": "4:37",
+        "highlighted_content": null,
+        "id": 23305551,
+        "start_time": 277.638,
+        "url": "https://faqieh.com/ar/media/909965?t=277.638"
+      },
+      {
+        "content": "نعم ان قال اهل العلم ذكر هذا ابن رجب في فتح الباري وغيره ان الذنب فيه حراره فذكر الثلج والبرد لاطفاء حراره الذنب فيكون هذا الدعاء متضمنا لازاله الذنب",
+        "end_time": 310.298,
+        "formatted_timestamp": "4:50",
+        "highlighted_content": null,
+        "id": 23305552,
+        "start_time": 290.384,
+        "url": "https://faqieh.com/ar/media/909965?t=290.384"
+      },
+      {
+        "content": "وإزالة آثاره كما تقدم آثار المترتبة عليه. طيب نقرأ الذي يليه نأخذ شيئا من معناه حديث علي رضي الله عنه وحديث علي هذا الطويل",
+        "end_time": 327.13,
+        "formatted_timestamp": "5:11",
+        "highlighted_content": null,
+        "id": 23305553,
+        "start_time": 311.078,
+        "url": "https://faqieh.com/ar/media/909965?t=311.078"
+      },
+      {
+        "content": "النووي رحمه الله حين فسره في كتابه شرح المهذب شرح المجموع",
+        "end_time": 336.314,
+        "formatted_timestamp": "5:28",
+        "highlighted_content": null,
+        "id": 23305554,
+        "start_time": 328.006,
+        "url": "https://faqieh.com/ar/media/909965?t=328.006"
+      },
+      {
+        "content": "قال إنه يستحق مؤلفا خاصا أو مجلدا في بيان معناه، فإنه تضمن معاني عظيمة",
+        "end_time": 349.466,
+        "formatted_timestamp": "5:37",
+        "highlighted_content": null,
+        "id": 23305555,
+        "start_time": 337.19,
+        "url": "https://faqieh.com/ar/media/909965?t=337.19"
+      },
+      {
+        "content": "لكن نأخذ معناه باختصار حتى يعرفه القارئ إذا استفتح به",
+        "end_time": 358.362,
+        "formatted_timestamp": "5:49",
+        "highlighted_content": null,
+        "id": 23305556,
+        "start_time": 349.702,
+        "url": "https://faqieh.com/ar/media/909965?t=349.702"
+      },
+      {
+        "content": "قوله: \"وجهت وجهي للذي فطر السماوات والأرض حنيفا وما أنا من المشركين\" المراد به الوجه أي أنه يستقبل القبلة بوجهه",
+        "end_time": 375.136,
+        "formatted_timestamp": "5:58",
+        "highlighted_content": null,
+        "id": 23305557,
+        "start_time": 358.95,
+        "url": "https://faqieh.com/ar/media/909965?t=358.95"
+      },
+      {
+        "content": "وأيضا المراد به معنى أعظم وهو القصد، النية بالقلب، \"فوجهت وجهي أي قصدت بعبادتي فاطر السماوات والأرض\"",
+        "end_time": 391.738,
+        "formatted_timestamp": "6:15",
+        "highlighted_content": null,
+        "id": 23305558,
+        "start_time": 375.136,
+        "url": "https://faqieh.com/ar/media/909965?t=375.136"
+      },
+      {
+        "content": "ففي معنى الإخلاص، وأن المسلم يقصد بعبادته وجه الله جل وعلا.",
+        "end_time": 401.136,
+        "formatted_timestamp": "6:32",
+        "highlighted_content": null,
+        "id": 23305559,
+        "start_time": 392.262,
+        "url": "https://faqieh.com/ar/media/909965?t=392.262"
+      },
+      {
+        "content": "فهو يستشعر الإخلاص من أول كلمة في الصلاة بعد التكبير: {لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضِ} [التكبير: {لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضِ}",
+        "end_time": 415.296,
+        "formatted_timestamp": "6:41",
+        "highlighted_content": null,
+        "id": 23305560,
+        "start_time": 401.136,
+        "url": "https://faqieh.com/ar/media/909965?t=401.136"
+      },
+      {
+        "content": "أوجدها على غير مثال سابق لأول مرة، فالفاطر هو الذي يوجد الشيء من العدم",
+        "end_time": 426.682,
+        "formatted_timestamp": "6:55",
+        "highlighted_content": null,
+        "id": 23305561,
+        "start_time": 415.296,
+        "url": "https://faqieh.com/ar/media/909965?t=415.296"
+      },
+      {
+        "content": "وصح عن ابن عباس رضي الله عنه انه قال: كنت لا ادري ما معنى فاطر السماوات والارض حتى اختصم عندي اعرابيان في بئر فقال احدهما انا فطرتها",
+        "end_time": 446.33,
+        "formatted_timestamp": "7:06",
+        "highlighted_content": null,
+        "id": 23305562,
+        "start_time": 426.95,
+        "url": "https://faqieh.com/ar/media/909965?t=426.95"
+      },
+      {
+        "content": "أي أنا ابتدأت إنشاءها وأوجدتها من العدم ولم تكن موجودة. فيقول: وجهت وجهي للذي فطر السماوات والأرض. أي أوجد السماوات والأرض من العدم. والسماوات جمع",
+        "end_time": 466.576,
+        "formatted_timestamp": "7:26",
+        "highlighted_content": null,
+        "id": 23305563,
+        "start_time": 446.63,
+        "url": "https://faqieh.com/ar/media/909965?t=446.63"
+      },
+      {
+        "content": "وهي سبع سماوات، والأرض إما أن يكون أراد به جنس الأرض فيشمل الأرضين السبع،",
+        "end_time": 476.314,
+        "formatted_timestamp": "7:46",
+        "highlighted_content": null,
+        "id": 23305564,
+        "start_time": 466.576,
+        "url": "https://faqieh.com/ar/media/909965?t=466.576"
+      },
+      {
+        "content": "او كما قال بعض العلماء انه افرد الارض بالذكر لشرف السماوات جمع السماوات لشرفها وافرد الارض او لان الناس انما ينتفعون من الارض بالارض الاولى",
+        "end_time": 496.464,
+        "formatted_timestamp": "7:56",
+        "highlighted_content": null,
+        "id": 23305565,
+        "start_time": 476.71,
+        "url": "https://faqieh.com/ar/media/909965?t=476.71"
+      },
+      {
+        "content": "لكن الظاهر ان الارض هنا جنس يشمل جميع الاراضين فطر السماوات والارض حنيفا وما انا من المشركين والحنيف مأخوذ من الحنف والحنف في اللغه معناه الميل",
+        "end_time": 516.218,
+        "formatted_timestamp": "8:16",
+        "highlighted_content": null,
+        "id": 23305566,
+        "start_time": 496.464,
+        "url": "https://faqieh.com/ar/media/909965?t=496.464"
+      },
+      {
+        "content": "فالحنيف هو المقبل على الله المعرض عما سواه أي مال عن كل ما سوى الله وأقبل على الله سبحانه",
+        "end_time": 528.954,
+        "formatted_timestamp": "8:36",
+        "highlighted_content": null,
+        "id": 23305567,
+        "start_time": 516.998,
+        "url": "https://faqieh.com/ar/media/909965?t=516.998"
+      },
+      {
+        "content": "وما انا من المشركين. وهذا كما قال اهل العلم بيان لمعنى الحنيف. اي انه ليس مشركا. والمشرك هو من يعبد غير الله باي نوع من انواع العباده. قال النووي رحمه الله في شرح الحديث واذا اطلق",
+        "end_time": 549.168,
+        "formatted_timestamp": "8:49",
+        "highlighted_content": null,
+        "id": 23305568,
+        "start_time": 529.414,
+        "url": "https://faqieh.com/ar/media/909965?t=529.414"
+      },
+      {
+        "content": "المشرك فانه يشمل كل كافر من عابد وثن وصنم ومن يهودي ونصراني ومجوسي ومرتد وزنديق وغيرهم اذا فهو يستفتح الصلاه بالتوحيد لله سبحانه",
+        "end_time": 568.688,
+        "formatted_timestamp": "9:09",
+        "highlighted_content": null,
+        "id": 23305569,
+        "start_time": 549.168,
+        "url": "https://faqieh.com/ar/media/909965?t=549.168"
+      },
+      {
+        "content": "سبحانه وتعالى وبالبراءة من الشرك، ثم قال: إن صلاتي ونسكي ومحياي ومماتي لله رب العالمين",
+        "end_time": 583.226,
+        "formatted_timestamp": "9:28",
+        "highlighted_content": null,
+        "id": 23305570,
+        "start_time": 568.688,
+        "url": "https://faqieh.com/ar/media/909965?t=568.688"
+      },
+      {
+        "content": "إن صلاتي، الصلاة معناها ظاهر العبادة المعروفة المفتتحة بالتكبير المختتمة بالتسليم ونسكي قيل في معنى النسك إنه الذبح فيكون خص هاتين العبادتين",
+        "end_time": 603.408,
+        "formatted_timestamp": "9:43",
+        "highlighted_content": null,
+        "id": 23305571,
+        "start_time": 583.654,
+        "url": "https://faqieh.com/ar/media/909965?t=583.654"
+      },
+      {
+        "content": "الصلاة والذبح لفضلهما وشرفهما كما في قوله فصل لربك وانحر، خصهما بالذكر، وقيل إن النسك المذكور في هذا الحديث هو العبادة عموما، والناسك هو العابد،",
+        "end_time": 624.826,
+        "formatted_timestamp": "10:03",
+        "highlighted_content": null,
+        "id": 23305572,
+        "start_time": 603.408,
+        "url": "https://faqieh.com/ar/media/909965?t=603.408"
+      },
+      {
+        "content": "فيكون هذا من عطف العام على الخاص. ذكر أولا الصلاة التي هي خاصة ثم ذكر العبادة عموما. إن صلاتي ونسكي ومحياي ومماتي",
+        "end_time": 640.282,
+        "formatted_timestamp": "10:24",
+        "highlighted_content": null,
+        "id": 23305573,
+        "start_time": 624.87,
+        "url": "https://faqieh.com/ar/media/909965?t=624.87"
+      },
+      {
+        "content": "محياي بالفتح ومماتي بسكون الياء كذا ضبطه اكثر اهل العلم ومعنى محياي ومماتي اي حياتي وموتي كل حياتي وما احيا فيه وما اموت عليه كله لله فما",
+        "end_time": 661.008,
+        "formatted_timestamp": "10:41",
+        "highlighted_content": null,
+        "id": 23305574,
+        "start_time": 641.254,
+        "url": "https://faqieh.com/ar/media/909965?t=641.254"
+      },
+      {
+        "content": "مَا آتِيهِ فِي حَيَاتِي مِنْ أَعْمَالٍ وما أموت عليه من الإيمان والعمل الصالح كله لله سبحانه وتعالى خالصا له دون من سواه لله رب العالمين الرب هو الخالق المالك المدبر",
+        "end_time": 684.026,
+        "formatted_timestamp": "11:01",
+        "highlighted_content": null,
+        "id": 23305575,
+        "start_time": 661.008,
+        "url": "https://faqieh.com/ar/media/909965?t=661.008"
+      },
+      {
+        "content": "والعالمين جمع عالم، والعالم هو كل ما سوى الله، فكل ما سوى الله هو من العالم،",
+        "end_time": 699.45,
+        "formatted_timestamp": "11:24",
+        "highlighted_content": null,
+        "id": 23305576,
+        "start_time": 684.806,
+        "url": "https://faqieh.com/ar/media/909965?t=684.806"
+      },
+      {
+        "content": "فالله رب العالمين اي خالق ومدبر ورازق كل شيء لا شريك له وبذلك امرت وانا اول المسلمين لا شريك له اي في كل من سبق صلاتي ونسكي ومحياي ومماتي لا اشرك",
+        "end_time": 719.408,
+        "formatted_timestamp": "11:39",
+        "highlighted_content": null,
+        "id": 23305577,
+        "start_time": 699.654,
+        "url": "https://faqieh.com/ar/media/909965?t=699.654"
+      },
+      {
+        "content": "أشرك بالله، والعجب ممن يقول هذا ثم يشرك بالله، كم من من يصلي من صوفية قبورية أو رافضة مشركة،",
+        "end_time": 737.53,
+        "formatted_timestamp": "11:59",
+        "highlighted_content": null,
+        "id": 23305578,
+        "start_time": 719.408,
+        "url": "https://faqieh.com/ar/media/909965?t=719.408"
+      },
+      {
+        "content": "يصلي وقد يقول في صلاه هذا الذكر محياي ومماتي لله رب العالمين لا شريك له ثم يعمر حياته بالشرك فهذا الدعاء فيه توحيد وان كل حياه المؤمن لله جل وعلا ليس فيها شريك غير الله سبحانه وتعالى قال وب",
+        "end_time": 757.552,
+        "formatted_timestamp": "12:17",
+        "highlighted_content": null,
+        "id": 23305579,
+        "start_time": 737.798,
+        "url": "https://faqieh.com/ar/media/909965?t=737.798"
+      },
+      {
+        "content": "بذلك امرت اي الله جل وعلا امر بذلك بتوحيده والبعد عن الاشراك به وانا اول المسلمين هكذا روايه مسلم وانا اول المسلمين في روايه",
+        "end_time": 777.072,
+        "formatted_timestamp": "12:37",
+        "highlighted_content": null,
+        "id": 23305580,
+        "start_time": 757.552,
+        "url": "https://faqieh.com/ar/media/909965?t=757.552"
+      },
+      {
+        "content": "كفرى لمسلم وانا من المسلمين. بعض العلماء يقول الروايتان وارده وانا اول المسلمين وانا من المسلمين. فاما روايه وانا اول المسلمين في حق النبي صلى الله عليه وسلم فظاهره انه اول المسلمين من هذه الامه.",
+        "end_time": 796.624,
+        "formatted_timestamp": "12:57",
+        "highlighted_content": null,
+        "id": 23305581,
+        "start_time": 777.072,
+        "url": "https://faqieh.com/ar/media/909965?t=777.072"
+      },
+      {
+        "content": "وأما رواية وأنا من المسلمين، قال بعض الشراح إن النبي صلى الله عليه وسلم كان يقوله أحيانا إرشادا لأمته لاقتدائهم به",
+        "end_time": 811.514,
+        "formatted_timestamp": "13:16",
+        "highlighted_content": null,
+        "id": 23305582,
+        "start_time": 796.624,
+        "url": "https://faqieh.com/ar/media/909965?t=796.624"
+      },
+      {
+        "content": "وإلا فاللائق به وأنا أول المسلمين، وبحث العلامة الألباني رحمه الله هذه الزيادة وأن المحفوظ في الحديث وأنا أول المسلمين",
+        "end_time": 827.418,
+        "formatted_timestamp": "13:32",
+        "highlighted_content": null,
+        "id": 23305583,
+        "start_time": 812.102,
+        "url": "https://faqieh.com/ar/media/909965?t=812.102"
+      },
+      {
+        "content": "واما روايته انا من المسلمين قال فهي من تصرف بعض الرواه وذكر بعض الشواهد لذلك قال كانه استشكل عليه كيف يكون الانسان الذي هو من افراد هذه الامه اول المسلمين قال فكان يغيرها وانا من المسلمين",
+        "end_time": 847.418,
+        "formatted_timestamp": "13:47",
+        "highlighted_content": null,
+        "id": 23305584,
+        "start_time": 827.43,
+        "url": "https://faqieh.com/ar/media/909965?t=827.43"
+      },
+      {
+        "content": "وذكر عن الشافعي انه كان يامر بذلك، قال اما الروايه ففيها وانا اول المسلمين ولكن ان قلت ذلك فقل وانا من المسلمين. من المسلمين ولكن الصحيح انه يقول المسلم كل مسلم يقول وانا اول المسلمين. وليس المراد به اوليه السبق الى الاسلام",
+        "end_time": 867.92,
+        "formatted_timestamp": "14:08",
+        "highlighted_content": null,
+        "id": 23305585,
+        "start_time": 848.166,
+        "url": "https://faqieh.com/ar/media/909965?t=848.166"
+      },
+      {
+        "content": "انما المراد به المبادره والمسارعه الى العباده نبه على هذا الشوكاني رحمه الله ايضا في نيل الاوثار قال فيكون معناه بيان المسارعه في الامتثال لما امر به فمعنى وانا اول المسلمين اي انا اول",
+        "end_time": 887.44,
+        "formatted_timestamp": "14:27",
+        "highlighted_content": null,
+        "id": 23305586,
+        "start_time": 867.92,
+        "url": "https://faqieh.com/ar/media/909965?t=867.92"
+      },
+      {
+        "content": "المستسلمين لأمر الله أنا أول المسارعين والممتثلين والمنقادين لأوامر الله",
+        "end_time": 897.184,
+        "formatted_timestamp": "14:47",
+        "highlighted_content": null,
+        "id": 23305587,
+        "start_time": 887.44,
+        "url": "https://faqieh.com/ar/media/909965?t=887.44"
+      },
+      {
+        "content": "فالمسلم إذا قال هذا الدعاء يقول بهذا اللفظ وأنا أول المسلمين ثم قال اللهم أنت الملك لا إله إلا أنت",
+        "end_time": 909.232,
+        "formatted_timestamp": "14:57",
+        "highlighted_content": null,
+        "id": 23305588,
+        "start_time": 897.184,
+        "url": "https://faqieh.com/ar/media/909965?t=897.184"
+      },
+      {
+        "content": "أنت ربي وأنا عبدك ظلمت نفسي واعترفت بذنبي فاغفر لي ذنوبي جميعا إنه لا يغفر الذنوب إلا أنت",
+        "end_time": 921.658,
+        "formatted_timestamp": "15:09",
+        "highlighted_content": null,
+        "id": 23305589,
+        "start_time": 909.232,
+        "url": "https://faqieh.com/ar/media/909965?t=909.232"
+      },
+      {
+        "content": "هذا معناه معنى عظيم يعظم الله تعالى ويوحده ثم يستغفر اللهم أنت الملك لا إله إلا أنت الملك هو سبحانه وهو المالك أنت ربي وأنا عبدك",
+        "end_time": 940.026,
+        "formatted_timestamp": "15:21",
+        "highlighted_content": null,
+        "id": 23305590,
+        "start_time": 921.766,
+        "url": "https://faqieh.com/ar/media/909965?t=921.766"
+      },
+      {
+        "content": "وهذا فيه اقرار بعبوديه العبد اي انا مقر بذلك ومعترف به فلا اعبد غيرك ولا اتقرب لسواك ظلمت نفسي واعترفت بذنبي وهذا هو هذا هو المنزله العظيمه للعبد",
+        "end_time": 960.122,
+        "formatted_timestamp": "15:40",
+        "highlighted_content": null,
+        "id": 23305591,
+        "start_time": 940.134,
+        "url": "https://faqieh.com/ar/media/909965?t=940.134"
+      },
+      {
+        "content": "أن يكون عارفا بظلم نفسه معترفا بذنوبه فإن من المصيبة على المسلم أن يرى أنه كامل وأنه ليس عليه ذنب هذا يحمله على الغرور يحمله على البعد",
+        "end_time": 980.496,
+        "formatted_timestamp": "16:00",
+        "highlighted_content": null,
+        "id": 23305592,
+        "start_time": 960.742,
+        "url": "https://faqieh.com/ar/media/909965?t=960.742"
+      },
+      {
+        "content": "عن الله يحمله على عدم طلب المغفرة والرحمة، لكن لو اعترف بذنبه",
+        "end_time": 991.93,
+        "formatted_timestamp": "16:20",
+        "highlighted_content": null,
+        "id": 23305593,
+        "start_time": 980.496,
+        "url": "https://faqieh.com/ar/media/909965?t=980.496"
+      },
+      {
+        "content": "وعرف ذلك وعرف ظلم نفسه يكثر رجوعه الى الله تعالى واستغفاره له ولذا النبي عليه الصلاه والسلام علم ابا بكر دعاء قريبا من هذا حين ساله دعاء يعلمه اياه يقول في صلاته قال قل اللهم اني ظلمت",
+        "end_time": 1012.112,
+        "formatted_timestamp": "16:32",
+        "highlighted_content": null,
+        "id": 23305594,
+        "start_time": 992.358,
+        "url": "https://faqieh.com/ar/media/909965?t=992.358"
+      },
+      {
+        "content": "ظلمت نفسي ظلما كثيرا ولا يغفر الذنوب الا انت فاغفر لي مغفره من عندك وارحمني انك انت الغفور الرحيم. فالعبد يعترف بذنبه حتى يطلب من الله تعالى مغفرته ثم قال بعد ان اعترف فاغفر لي ذنوبي جميعا انه لا يغفر الذنوب الا انت.",
+        "end_time": 1036.858,
+        "formatted_timestamp": "16:52",
+        "highlighted_content": null,
+        "id": 23305595,
+        "start_time": 1012.112,
+        "url": "https://faqieh.com/ar/media/909965?t=1012.112"
+      },
+      {
+        "content": "سأل الله تعالى المغفرة فاغفر لي ذنوبي جميعا إنه لا يغفر الذنوب إلا أنت والمغفرة تتضمن معاني من معاني المغفرة الستر ستر الذنوب",
+        "end_time": 1057.904,
+        "formatted_timestamp": "17:17",
+        "highlighted_content": null,
+        "id": 23305596,
+        "start_time": 1037.414,
+        "url": "https://faqieh.com/ar/media/909965?t=1037.414"
+      },
+      {
+        "content": "فإذا قال العبد اللهم اغفر لي أو قال أستغفر الله يسأل الله أن يستر ذنوبه عن الناس مأخوذ من المغفر والمغفر",
+        "end_time": 1069.744,
+        "formatted_timestamp": "17:37",
+        "highlighted_content": null,
+        "id": 23305597,
+        "start_time": 1057.904,
+        "url": "https://faqieh.com/ar/media/909965?t=1057.904"
+      },
+      {
+        "content": "هو ما يسمى بالخوذه او البيضه التي تلبس على الراس انها تستر راس المقاتل فهذا معنى المغفره ستر الذنوب ايضا من معنى المغفره",
+        "end_time": 1088.832,
+        "formatted_timestamp": "17:49",
+        "highlighted_content": null,
+        "id": 23305598,
+        "start_time": 1069.744,
+        "url": "https://faqieh.com/ar/media/909965?t=1069.744"
+      },
+      {
+        "content": "محو الذنوب وإزالة أثرها فيمحى ذنبه الذي عليه ويزال اثره واثاره المترتبه عليه ولذا قال فاغفر لي ذنوبي جميعا انه لا يغفر الذنوب الا انت فهو سؤال عظيم بعد ان وحد الله واثنى عليه ومجده ساله مغفره ذنوبه ثم",
+        "end_time": 1119.248,
+        "formatted_timestamp": "18:08",
+        "highlighted_content": null,
+        "id": 23305599,
+        "start_time": 1088.832,
+        "url": "https://faqieh.com/ar/media/909965?t=1088.832"
+      },
+      {
+        "content": "قال في الحديث: «وهدني لأحسن الأخلاق لا يهدي لأحسنها إلا أنت، واصرف عني سيئها لا يصرف عني سيئها إلا أنت».",
+        "end_time": 1133.306,
+        "formatted_timestamp": "18:39",
+        "highlighted_content": null,
+        "id": 23305600,
+        "start_time": 1119.248,
+        "url": "https://faqieh.com/ar/media/909965?t=1119.248"
+      },
+      {
+        "content": "أحسن الأخلاق هي أكملها وأفضلها، فمعنى اهدني أي أرشدني إليها ووفقني للعمل بها. أرشدني لأحسن الأخلاق ولصوابها وأكملها وأفضلها، ووفقني للتخلق بها، واصرف عني سيئها، سيئ الأخلاق أي قبيحها،",
+        "end_time": 1162.234,
+        "formatted_timestamp": "18:53",
+        "highlighted_content": null,
+        "id": 23305601,
+        "start_time": 1133.798,
+        "url": "https://faqieh.com/ar/media/909965?t=1133.798"
+      },
+      {
+        "content": "فيسأل الله تعالى أن يصرف عنه سيء الأخلاق وهذا فيه أن الهداية لحسن الخلق من الله جل وعلا فالهداية للخلق الحسن هو رزق من الله تعالى",
+        "end_time": 1182.298,
+        "formatted_timestamp": "19:22",
+        "highlighted_content": null,
+        "id": 23305602,
+        "start_time": 1162.31,
+        "url": "https://faqieh.com/ar/media/909965?t=1162.31"
+      },
+      {
+        "content": "قد لا يوفق الإنسان لذلك، فعليه أن يسأل الله تعالى أن يهديه للأخلاق الحسنة، فقد تجد أحياناً من يكون عنده علم",
+        "end_time": 1196.192,
+        "formatted_timestamp": "19:42",
+        "highlighted_content": null,
+        "id": 23305603,
+        "start_time": 1182.406,
+        "url": "https://faqieh.com/ar/media/909965?t=1182.406"
+      },
+      {
+        "content": "وتكون له منزله ولكن عنده قصور في جانب الخلق الحسن فيؤثر عليه سلبا تقصيره في الخلق الحسن يؤثر عليه ولذا كان النبي عليه الصلاه والسلام يدعو بهذا الدعاء اهدني لاحسن الاخلاق",
+        "end_time": 1215.92,
+        "formatted_timestamp": "19:56",
+        "highlighted_content": null,
+        "id": 23305604,
+        "start_time": 1196.192,
+        "url": "https://faqieh.com/ar/media/909965?t=1196.192"
+      },
+      {
+        "content": "إلا أنت. واصرف عني سيئها لا يصرف عني سيئها إلا أنت. ثم قال: لبيك وسعديه، أي يخاطب الله جل وعلا.",
+        "end_time": 1234.362,
+        "formatted_timestamp": "20:15",
+        "highlighted_content": null,
+        "id": 23305605,
+        "start_time": 1215.92,
+        "url": "https://faqieh.com/ar/media/909965?t=1215.92"
+      },
+      {
+        "content": "والخير كله في يديك والشر ليس إليك لبيك وسعديك هذه مثنى ولا تستعمل الا كذلك ولبيك مأخوذ من قولهم لبى بالمكان او الب به ولبى او الب بمعنى اقام بالمكان فمعنى لبيك اذا",
+        "end_time": 1262.832,
+        "formatted_timestamp": "20:34",
+        "highlighted_content": null,
+        "id": 23305606,
+        "start_time": 1234.918,
+        "url": "https://faqieh.com/ar/media/909965?t=1234.918"
+      },
+      {
+        "content": "اي انا مقيم على طاعتك مستمر على ذلك اقامه بعد اقامه لان هذه التثنيه معناها التكرار ليست تثنيه فقط اثنين بل تكرار كما في قول الله ثم ارجعي البصر كرتين اي كره بعد كره كرر النظر",
+        "end_time": 1282.65,
+        "formatted_timestamp": "21:02",
+        "highlighted_content": null,
+        "id": 23305607,
+        "start_time": 1262.832,
+        "url": "https://faqieh.com/ar/media/909965?t=1262.832"
+      },
+      {
+        "content": "فلبيك اي انا مقيم على عبادتك وطاعتك اقامه بعد اقامه وقد تاتي لبا ولبيك بمعنى الاجابه لبيك اي اجبت دعوتك واذا كان النبي صلى الله عليه وسلم اذا دعا بعض الصحابه كما دعا معاذا قال يا معاذ قال لبيك",
+        "end_time": 1302.672,
+        "formatted_timestamp": "21:22",
+        "highlighted_content": null,
+        "id": 23305608,
+        "start_time": 1282.918,
+        "url": "https://faqieh.com/ar/media/909965?t=1282.918"
+      },
+      {
+        "content": "يا رسول الله لبيك اي اجبتك وايضا هذا المعنى يصلح هنا فمعنى اجبت دعوتك يا الله وانا مقيم على طاعتك وعبادتك لا افارقها ثم قال وسعد",
+        "end_time": 1322.192,
+        "formatted_timestamp": "21:42",
+        "highlighted_content": null,
+        "id": 23305609,
+        "start_time": 1302.672,
+        "url": "https://faqieh.com/ar/media/909965?t=1302.672"
+      },
+      {
+        "content": "ومعنى وصعديك أي أسعد بإقامتي على طاعتك وعبادتك، أي هذه هي سعادة المؤمن",
+        "end_time": 1335.546,
+        "formatted_timestamp": "22:02",
+        "highlighted_content": null,
+        "id": 23305610,
+        "start_time": 1322.192,
+        "url": "https://faqieh.com/ar/media/909965?t=1322.192"
+      },
+      {
+        "content": "ان يقيم على طاعه الله سبحانه وتعالى ويستمر على ذلك من اهل العلم من فسر بالمسارعه والمسابقه قال سعديه اي مساعده في طاعتك بعد مساعده اي مداومه عليها واستمرار ومساعده",
+        "end_time": 1355.344,
+        "formatted_timestamp": "22:15",
+        "highlighted_content": null,
+        "id": 23305611,
+        "start_time": 1335.59,
+        "url": "https://faqieh.com/ar/media/909965?t=1335.59"
+      },
+      {
+        "content": "مسارعة فيها ومسابقة والخير كله في يديك. اي خير الدنيا والاخره الايمان من الخير العلم من الخير الارزاق الحلال من الخير الخلق الحسن من الخير الخير كله في يديك.",
+        "end_time": 1374.864,
+        "formatted_timestamp": "22:35",
+        "highlighted_content": null,
+        "id": 23305612,
+        "start_time": 1355.344,
+        "url": "https://faqieh.com/ar/media/909965?t=1355.344"
+      },
+      {
+        "content": "بمعنى خزائنه عندك وأنت المتصرف فيه، وأنت المانُّ به، وأنت المعطي من أعطيته، فالخير كله في يديك، والشر ليس إليك.",
+        "end_time": 1396.474,
+        "formatted_timestamp": "22:54",
+        "highlighted_content": null,
+        "id": 23305613,
+        "start_time": 1374.864,
+        "url": "https://faqieh.com/ar/media/909965?t=1374.864"
+      },
+      {
+        "content": "وقد تعددت عبارات أهل العلم في تفسير هذه الجملة ما معنى والشر ليس إليك؟ والمعنى أحسن ما قيل في معناه أن الشر لا يضاف إليك",
+        "end_time": 1410.842,
+        "formatted_timestamp": "23:16",
+        "highlighted_content": null,
+        "id": 23305614,
+        "start_time": 1396.902,
+        "url": "https://faqieh.com/ar/media/909965?t=1396.902"
+      },
+      {
+        "content": "لا في ذاتك ولا في أسمائك ولا في صفاتك ولا في أفعالك فكلها خير ليس في ذاته ولا في صفاته ولا في أفعاله ولا في أسمائه شر والشر ليس إليك فلا يضاف إليه",
+        "end_time": 1430.704,
+        "formatted_timestamp": "23:30",
+        "highlighted_content": null,
+        "id": 23305615,
+        "start_time": 1410.95,
+        "url": "https://faqieh.com/ar/media/909965?t=1410.95"
+      },
+      {
+        "content": "إليك الشر ولا ينسب إليك يا الله وانما يضاف اليك الخير ولذا قال في الجمله التي قبلها الخير كله في يديك طيب وجود بعض المخلوقات التي فيها شر هي بتقدير الله لا ينفي هذا لكن ليس هذا مضافا الى الله هذا في مخلوقاته ومفعولاته و",
+        "end_time": 1454.672,
+        "formatted_timestamp": "23:50",
+        "highlighted_content": null,
+        "id": 23305616,
+        "start_time": 1430.704,
+        "url": "https://faqieh.com/ar/media/909965?t=1430.704"
+      },
+      {
+        "content": "وأما فعله سبحانه فكله خير، فالشر لا يضاف إلى الله، ثم قال: أنا بك وإليك. أنا بك أي اعتصامي بك وقيامي بك.",
+        "end_time": 1474.106,
+        "formatted_timestamp": "24:14",
+        "highlighted_content": null,
+        "id": 23305617,
+        "start_time": 1454.672,
+        "url": "https://faqieh.com/ar/media/909965?t=1454.672"
+      },
+      {
+        "content": "فلا قيام لي بسواك والله جل وعلا هو القائم على كل نفس بما كسبت وإليك معنى وإليك أي إليك ألتجئ إليك أرجع",
+        "end_time": 1493.946,
+        "formatted_timestamp": "24:35",
+        "highlighted_content": null,
+        "id": 23305618,
+        "start_time": 1475.27,
+        "url": "https://faqieh.com/ar/media/909965?t=1475.27"
+      },
+      {
+        "content": "إليك أصير، فأنا بك وإليك، أنا مستعين بك، معتصم بك، قائم بك، وأنا إليك، مرجعي ومصيري إليك.",
+        "end_time": 1514.01,
+        "formatted_timestamp": "24:54",
+        "highlighted_content": null,
+        "id": 23305619,
+        "start_time": 1494.15,
+        "url": "https://faqieh.com/ar/media/909965?t=1494.15"
+      },
+      {
+        "content": "تباركت وتعاليت -أستغفرك وأتوب إليك- تباركت أي تعظمت، فتبارك بمعنى تعالى وتعاظم،",
+        "end_time": 1529.562,
+        "formatted_timestamp": "25:14",
+        "highlighted_content": null,
+        "id": 23305620,
+        "start_time": 1514.214,
+        "url": "https://faqieh.com/ar/media/909965?t=1514.214"
+      },
+      {
+        "content": "فتباركت تعظمت وتعاليت اي علت عظمتك وارتفعت حتى لا تساويها عظمه استغفرك واتوب اليك استغفرك اي اطلب منك المغفره واتوب اليك اي ارجع اليك فالتوبه هي الرجوع الى الله تعالى",
+        "end_time": 1549.562,
+        "formatted_timestamp": "25:29",
+        "highlighted_content": null,
+        "id": 23305621,
+        "start_time": 1529.574,
+        "url": "https://faqieh.com/ar/media/909965?t=1529.574"
+      },
+      {
+        "content": "والترك لما يسخطه ويغضبه. إذن هذا باختصار معنى هذا الحديث العظيم، معنى فقراته وألفاظه",
+        "end_time": 1564.832,
+        "formatted_timestamp": "25:50",
+        "highlighted_content": null,
+        "id": 23305622,
+        "start_time": 1550.598,
+        "url": "https://faqieh.com/ar/media/909965?t=1550.598"
+      },
+      {
+        "content": "كلها ثناء على الله جل وعلا، كلها توحيد، تعظيم لله سبحانه، وفيها دعاء",
+        "end_time": 1573.978,
+        "formatted_timestamp": "26:04",
+        "highlighted_content": null,
+        "id": 23305623,
+        "start_time": 1564.832,
+        "url": "https://faqieh.com/ar/media/909965?t=1564.832"
+      },
+      {
+        "content": "للمغفره ونحوه دعاء بحسن الخلق وهذا كما سبق يستفتح به الانسان كما استفتح به النبي صلى الله عليه وسلم تاما وبقيه الاستفتاحات تاتي ان شاء الله نكتفي بهذا سبحانك اللهم وبحمدك اشهد ان لا اله الا انت",
+        "end_time": 1593.028,
+        "formatted_timestamp": "26:14",
+        "highlighted_content": null,
+        "id": 23305624,
+        "start_time": 1574.438,
+        "url": "https://faqieh.com/ar/media/909965?t=1574.438"
+      }
+    ],
+    "segments_count": 89,
+    "url": "https://faqieh.com/ar/media/909965"
+  }
+}

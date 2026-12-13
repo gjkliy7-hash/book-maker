@@ -1,0 +1,80 @@
+# نبذة عن كتاب العقيدة الواسطية لابن تيمية | العلامة عبدالله الغنيمان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/300510/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/300510/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/300510/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 300510,
+    "segments": [
+      {
+        "content": "هذه العقيدة التي هي العقيدة الواسطية نسبة لرجل سأل عن هذه العقيدة من واسط فنسبت اليه العقيدة الواسطية شيخ الاسلام ابن تيمية رحمه الله المجاهد الذي جاهد في حياته كلها",
+        "end_time": 30.75,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 12830680,
+        "start_time": 3.5,
+        "url": "https://faqieh.com/ar/media/300510?t=3.5"
+      },
+      {
+        "content": "حتى مات مسجونا مضطهدا من قبل رؤساء الدنيا فرفعه الله جل وعلا بالعلم والعمل الذي عمل به فصارت كتبه تعلم في اقطار الارض وينتفع الناس بها فيكتب الله جل وعلا له",
+        "end_time": 66.15,
+        "formatted_timestamp": "0:31",
+        "highlighted_content": null,
+        "id": 12830681,
+        "start_time": 31.35,
+        "url": "https://faqieh.com/ar/media/300510?t=31.35"
+      },
+      {
+        "content": "اثار ذلك الى ما شاء الله جل وعلا الى ان يرث الله جل وعلا هذه الارض ومن عليها وهذه العقيدة كما قال رحمه الله في الدفاع عن الاعتراضات التي اعترض عليه فيها",
+        "end_time": 93.35,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 12830682,
+        "start_time": 69.3,
+        "url": "https://faqieh.com/ar/media/300510?t=69.3"
+      },
+      {
+        "content": "انه تحرى فيها ما جاء في كتاب الله وما في قال وما في احاديث رسوله صلى الله عليه وسلم حتى في الالفاظ اجتنب الالفاظ المشهورة التي يقال في العقائد وغيرها",
+        "end_time": 118.35,
+        "formatted_timestamp": "1:35",
+        "highlighted_content": null,
+        "id": 12830683,
+        "start_time": 95.1,
+        "url": "https://faqieh.com/ar/media/300510?t=95.1"
+      },
+      {
+        "content": "واختار الالفاظ التي في كتاب الله جل وعلا مثل لفظ التشبيه فانه اعرض عنه وجاء بالتمثيل لان التمثيل مذكور في كتاب الله بخلاف التشبيه لان كلمة التشبيه فيها اجمال قد يدخل فيها",
+        "end_time": 146.7,
+        "formatted_timestamp": "1:59",
+        "highlighted_content": null,
+        "id": 12830684,
+        "start_time": 119.3,
+        "url": "https://faqieh.com/ar/media/300510?t=119.3"
+      },
+      {
+        "content": "باطل كما يدخل فيها حق فاجتنبه وهكذا الفاظ كثيرة ستمر بنا ان شاء الله فهو تحرى فيها الصواب الحق وهي من اجمع العقائد فهي اجمع من الطحاوية وان كانت الفاظها اقل",
+        "end_time": 174.95,
+        "formatted_timestamp": "2:27",
+        "highlighted_content": null,
+        "id": 12830685,
+        "start_time": 147.05,
+        "url": "https://faqieh.com/ar/media/300510?t=147.05"
+      },
+      {
+        "content": "انه تحرى فيها الحق الذي حصر في كتاب الله وسنة رسوله صلى الله عليه وسلم بخلاف المصطلحات التي يصطلح عليها المتكلمون يذكرونها في عقائدهم في",
+        "end_time": 202.211,
+        "formatted_timestamp": "2:56",
+        "highlighted_content": null,
+        "id": 12830686,
+        "start_time": 176.55,
+        "url": "https://faqieh.com/ar/media/300510?t=176.55"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/300510"
+  }
+}

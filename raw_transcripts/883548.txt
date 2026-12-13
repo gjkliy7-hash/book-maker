@@ -1,0 +1,2141 @@
+# شرح كتاب العقيدة الواسطية (1) || الشيخ/ عبدالرحمن بن فهد الودعان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/883548/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/883548/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/883548/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 883548,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله صلى الله وسلم على رسول الله وعلى آله وأصحابه ومن اهتدي بهداه أما بعد",
+        "end_time": 23.194,
+        "formatted_timestamp": "0:09",
+        "highlighted_content": null,
+        "id": 24565269,
+        "start_time": 9.894,
+        "url": "https://faqieh.com/ar/media/883548?t=9.894"
+      },
+      {
+        "content": "حياكم الله والأحبة في هذا اللقاء الذي أسأل الله جل وعلا أن يجعله لقاء مباركا وفي هذا الدرس الجديد في هذا الكتاب المبارك في شرح كتاب العقيدة الواسقية لشيخ الإسلام أحمد",
+        "end_time": 43.642,
+        "formatted_timestamp": "0:24",
+        "highlighted_content": null,
+        "id": 24565270,
+        "start_time": 24.262,
+        "url": "https://faqieh.com/ar/media/883548?t=24.262"
+      },
+      {
+        "content": "بن عبد الحليم بن عبد السلام بن تيمية الحراني الدمشقي الإمام المعروف رحمه الله تعالى.",
+        "end_time": 54.522,
+        "formatted_timestamp": "0:44",
+        "highlighted_content": null,
+        "id": 24565271,
+        "start_time": 44.23,
+        "url": "https://faqieh.com/ar/media/883548?t=44.23"
+      },
+      {
+        "content": "نبدأ في هذا اليوم على بركة الله بهذا الكتاب وسيكون شرحنا متوسط ليس تعليقا مختصرا ولا مطولا إن شاء الله تعالى وسيكون الدرس بين",
+        "end_time": 76.336,
+        "formatted_timestamp": "0:58",
+        "highlighted_content": null,
+        "id": 24565272,
+        "start_time": 58.406,
+        "url": "https://faqieh.com/ar/media/883548?t=58.406"
+      },
+      {
+        "content": "بعد الصلاه والسنه الراتبه الى اذان العشاء ثم نقف لنستمع الى الاسئله اسئلتكم تكون بين الاذان والاقامه لصلاه العشاء ان شاء الله تعالى سناخذ كالمعتاد سؤال من الحضور وسؤال من",
+        "end_time": 95.952,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 24565273,
+        "start_time": 76.336,
+        "url": "https://faqieh.com/ar/media/883548?t=76.336"
+      },
+      {
+        "content": "بث إذا كان في أحد عنده السؤال في البث وإذا كان هناك أخوات حاضرات فيرسلن أسئلتهن على البث موجود عندنا مجموعة الدروس كل المجموعات شغالة يا محمد ها",
+        "end_time": 112.762,
+        "formatted_timestamp": "1:35",
+        "highlighted_content": null,
+        "id": 24565274,
+        "start_time": 95.952,
+        "url": "https://faqieh.com/ar/media/883548?t=95.952"
+      },
+      {
+        "content": "أمس أخذت الأسئلة من المجموعات كلها؟ خلاص الأخوات يرسلن الأسئلة على المجموعات الدروس.",
+        "end_time": 127.13,
+        "formatted_timestamp": "1:54",
+        "highlighted_content": null,
+        "id": 24565275,
+        "start_time": 114.534,
+        "url": "https://faqieh.com/ar/media/883548?t=114.534"
+      },
+      {
+        "content": "مجموعات الدروس عندنا 6 مجموعات هي يتلقى فيها الأسئلة واللي غير مسجل في المجموعة يسجل أفضل له لأنه مجموعات الدروس هذه الست يعلن فيها عن الدروس ابتداءً وانتهاءً وكل ما يتعلق بنا من نشاط علمي موجود في هذه المجموعات الست.",
+        "end_time": 154.458,
+        "formatted_timestamp": "2:07",
+        "highlighted_content": null,
+        "id": 24565276,
+        "start_time": 127.526,
+        "url": "https://faqieh.com/ar/media/883548?t=127.526"
+      },
+      {
+        "content": "قبل أن نشرع في القراءة كالمعتاد أهل العلم عادة يقدمون في شروح الكتب وفي شروح الفنون ما يسمى بمبادئ العلوم ومبادئ الفنون",
+        "end_time": 178.064,
+        "formatted_timestamp": "2:40",
+        "highlighted_content": null,
+        "id": 24565277,
+        "start_time": 160.23,
+        "url": "https://faqieh.com/ar/media/883548?t=160.23"
+      },
+      {
+        "content": "مبادئ الفنون عندنا اليوم ندرس فن العقيدة أو علم العقيدة والمبادئ هي عشرة مبادئ يذكرها أهل العلم وقد جمعها الأديب اللغوي",
+        "end_time": 194.256,
+        "formatted_timestamp": "2:58",
+        "highlighted_content": null,
+        "id": 24565278,
+        "start_time": 178.064,
+        "url": "https://faqieh.com/ar/media/883548?t=178.064"
+      },
+      {
+        "content": "محمد بن علي الصبان رحمه الله تعالى في ثلاثه ابيات ذكرتها لكم اللي يحضر الدروس الاخرى عاده نذكرها في مقدمات الدروس وجيد ان يحفظها طالب العلم يقول رحمنا الله واياه ان مبادئ كل فن عشره اللي مو",
+        "end_time": 213.84,
+        "formatted_timestamp": "3:14",
+        "highlighted_content": null,
+        "id": 24565279,
+        "start_time": 194.256,
+        "url": "https://faqieh.com/ar/media/883548?t=194.256"
+      },
+      {
+        "content": "حافظها يكتبها حتى يحفظها \"إن مبادئ كل فن عشرة الحد والموضوع ثم الثمرة \"",
+        "end_time": 228.538,
+        "formatted_timestamp": "3:33",
+        "highlighted_content": null,
+        "id": 24565280,
+        "start_time": 213.84,
+        "url": "https://faqieh.com/ar/media/883548?t=213.84"
+      },
+      {
+        "content": "ونسبة وفضله والواضع الاسم الاستمداد حكم الشارع مسائل والبعض بالبعض اكتفى ومن درى الجميع حاز الشرفا",
+        "end_time": 248.442,
+        "formatted_timestamp": "3:49",
+        "highlighted_content": null,
+        "id": 24565281,
+        "start_time": 229.414,
+        "url": "https://faqieh.com/ar/media/883548?t=229.414"
+      },
+      {
+        "content": "ممكن تنزل في المجموعات يا محمد إذا عندك نزلها في المجموعات اللي معاه يمديه يراجعها في المجموعة هذه المبادئ العشرة في جميع الفنون الشرعية وغير الشرعية",
+        "end_time": 269.264,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 24565282,
+        "start_time": 251.75,
+        "url": "https://faqieh.com/ar/media/883548?t=251.75"
+      },
+      {
+        "content": "ونأخذها باختصار الحد ما المراد بالحد التعريف يسمى الحد يسمى التعريف ويسمى الرسم وعلم العقيدة له تعريف لغوي وتعريف اصطلاحي",
+        "end_time": 286.362,
+        "formatted_timestamp": "4:29",
+        "highlighted_content": null,
+        "id": 24565283,
+        "start_time": 269.264,
+        "url": "https://faqieh.com/ar/media/883548?t=269.264"
+      },
+      {
+        "content": "أما التعريف اللغوي فالعقيدة مأخوذة من العقد والعقد مادة تدور حول الربط والتوثقة والعقد بين اثنين أو أكثر",
+        "end_time": 308.384,
+        "formatted_timestamp": "4:48",
+        "highlighted_content": null,
+        "id": 24565284,
+        "start_time": 288.646,
+        "url": "https://faqieh.com/ar/media/883548?t=288.646"
+      },
+      {
+        "content": "ومنه عقود النكاح وعقود البيع وعقد الذمه على شيء وما شابه ذلك وسميت العقيده عقيده لان المسلم او لان كل من اعتقد عقيده عقد عليها قلبه",
+        "end_time": 328.304,
+        "formatted_timestamp": "5:08",
+        "highlighted_content": null,
+        "id": 24565285,
+        "start_time": 308.384,
+        "url": "https://faqieh.com/ar/media/883548?t=308.384"
+      },
+      {
+        "content": "وربط قلبه بها لان اصل العقيده محلها القلب فانت تعتقدها بقلبك يعني كانك استوثقت او توثقت في بهذه العقيده مع قلبك ربطت بينها وبين القلب حتى صارت في القلب",
+        "end_time": 348.048,
+        "formatted_timestamp": "5:28",
+        "highlighted_content": null,
+        "id": 24565286,
+        "start_time": 328.304,
+        "url": "https://faqieh.com/ar/media/883548?t=328.304"
+      },
+      {
+        "content": "معتقدا لك لأن موضع العقائد هو القلوب كما سيأتي إن شاء الله الكلام على علم... موضوع علم العقيدة",
+        "end_time": 358.458,
+        "formatted_timestamp": "5:48",
+        "highlighted_content": null,
+        "id": 24565287,
+        "start_time": 348.048,
+        "url": "https://faqieh.com/ar/media/883548?t=348.048"
+      },
+      {
+        "content": "وأما العقيدة في الاصطلاح العام العقيدة على وجه العموم وما يدين به أي شخص من دين",
+        "end_time": 375.322,
+        "formatted_timestamp": "6:03",
+        "highlighted_content": null,
+        "id": 24565288,
+        "start_time": 363.686,
+        "url": "https://faqieh.com/ar/media/883548?t=363.686"
+      },
+      {
+        "content": "كان حقا أم كان باطلا هذه عقيدتك قد تكون العقيدة صحيحة وقد تكون باطلة",
+        "end_time": 384.506,
+        "formatted_timestamp": "6:15",
+        "highlighted_content": null,
+        "id": 24565289,
+        "start_time": 375.75,
+        "url": "https://faqieh.com/ar/media/883548?t=375.75"
+      },
+      {
+        "content": "لكن نقول هذه عقائد النصارى هذه عقائد اليهود هذه عقائد الملاحده هذه عقائد الوثنيين كل ما عقد الانسان قلبه ودان الله عز وجل به او دان به عموما لله ولغير الله تسمى عقيده ويسمى دين",
+        "end_time": 401.498,
+        "formatted_timestamp": "6:24",
+        "highlighted_content": null,
+        "id": 24565290,
+        "start_time": 384.774,
+        "url": "https://faqieh.com/ar/media/883548?t=384.774"
+      },
+      {
+        "content": "اما العقيده الاسلاميه فهي اخص فنقول هو ما دان به المرء المسلم ربه لله لربه جل وعلا من الاصول الثابته في الكتاب والسنه ومضى عليه السلف الصالح",
+        "end_time": 421.328,
+        "formatted_timestamp": "6:41",
+        "highlighted_content": null,
+        "id": 24565291,
+        "start_time": 401.574,
+        "url": "https://faqieh.com/ar/media/883548?t=401.574"
+      },
+      {
+        "content": "أو نقول العقيدة الإسلامية هي اعتقاد المؤمن كل ما يتعلق بأركان الإيمان الستة على وفق منهج أهل السنة والجماعة",
+        "end_time": 440.314,
+        "formatted_timestamp": "7:01",
+        "highlighted_content": null,
+        "id": 24565292,
+        "start_time": 421.328,
+        "url": "https://faqieh.com/ar/media/883548?t=421.328"
+      },
+      {
+        "content": "الأركان أيش؟ الستة وهي الإيمان بالله وملائكته وكتبه ورسله ويوم الآخر وبالقدر خيره وشره وهذا هو الموضوع الموضوع موضوع علم العقيدة الأركان الستة",
+        "end_time": 460.186,
+        "formatted_timestamp": "7:20",
+        "highlighted_content": null,
+        "id": 24565293,
+        "start_time": 440.55,
+        "url": "https://faqieh.com/ar/media/883548?t=440.55"
+      },
+      {
+        "content": "ولذلك قال جبريل للنبي صلى الله عليه وسلم ما الإيمان؟ قال أن تؤمن بالله وملائكته وكتبه ورسل اليوم الآخر وبالقدر خيره وشره",
+        "end_time": 480.154,
+        "formatted_timestamp": "7:46",
+        "highlighted_content": null,
+        "id": 24565294,
+        "start_time": 466.758,
+        "url": "https://faqieh.com/ar/media/883548?t=466.758"
+      },
+      {
+        "content": "فهذا موضوع علم العقيدة الأركان الستة ولذلك العلماء أحيانا لما يتكلمون في العقيدة تجدهم يوعبون الكلام على الأركان الستة",
+        "end_time": 499.642,
+        "formatted_timestamp": "8:00",
+        "highlighted_content": null,
+        "id": 24565295,
+        "start_time": 480.294,
+        "url": "https://faqieh.com/ar/media/883548?t=480.294"
+      },
+      {
+        "content": "كلها واحيانا لا يتكلمون عن شيء يرون انه مناسب لعصرهم لزمانهم لمكانهم ولذلك كثير من عقائد السلف تجدها تركز على موضوع الاسماء والصفات لكثره الاختلاف ايش الواقع فيه او تركز على الاسماء والصفات والقضاء والقدر",
+        "end_time": 521.968,
+        "formatted_timestamp": "8:19",
+        "highlighted_content": null,
+        "id": 24565296,
+        "start_time": 499.814,
+        "url": "https://faqieh.com/ar/media/883548?t=499.814"
+      },
+      {
+        "content": "كثرة الخلاف فيه وقل من كتب كتابا مستوعبا في العقيدة كلها كلها قليل اللي تجده يشمل كل أبواب العقيدة",
+        "end_time": 539.194,
+        "formatted_timestamp": "8:41",
+        "highlighted_content": null,
+        "id": 24565297,
+        "start_time": 521.968,
+        "url": "https://faqieh.com/ar/media/883548?t=521.968"
+      },
+      {
+        "content": "ومن أوسع من رأيته تكلم في أبواب العقيدة الشيخ حافظ الحكمي رحمه الله يمكن من نوادر كتب العقيدة التي استوعبت كل ما يتعلق بالأركان الستة",
+        "end_time": 556.858,
+        "formatted_timestamp": "8:59",
+        "highlighted_content": null,
+        "id": 24565298,
+        "start_time": 539.302,
+        "url": "https://faqieh.com/ar/media/883548?t=539.302"
+      },
+      {
+        "content": "وبخاصة توحيد الإلهية أو توحيد الألوهية نادر ما يتكلم فيه إلا أنه يأتي عرضا مثل شرح الطحاوية تلقاه يأتي عرضا مرور يمر عليه مرور الكرام",
+        "end_time": 573.466,
+        "formatted_timestamp": "9:16",
+        "highlighted_content": null,
+        "id": 24565299,
+        "start_time": 556.87,
+        "url": "https://faqieh.com/ar/media/883548?t=556.87"
+      },
+      {
+        "content": "مثل ابن منده في كتاب الايمان كذلك مر عليه مرور يعني خفيف وهكذا اكثر من تكلم في موضوع توحيد الالوهيه تكلم عليه بكلام مختصر والسبب والله اعلم احد امرين الامر الاول ان من تقدم ما كان عندهم اختلاف",
+        "end_time": 593.776,
+        "formatted_timestamp": "9:34",
+        "highlighted_content": null,
+        "id": 24565300,
+        "start_time": 574.022,
+        "url": "https://faqieh.com/ar/media/883548?t=574.022"
+      },
+      {
+        "content": "في توحيد أيش؟ الألوهية، الخلاف في توحيد الألوهية ما ورد على الأمة إلا بعد القرن الرابع الهجري تقريبا",
+        "end_time": 604.24,
+        "formatted_timestamp": "9:53",
+        "highlighted_content": null,
+        "id": 24565301,
+        "start_time": 593.776,
+        "url": "https://faqieh.com/ar/media/883548?t=593.776"
+      },
+      {
+        "content": "لما انتشرت عبادة القبور بسبب الدولة الفاطمية وبسبب الصوفية والقبورية ومن نحى نحوهم",
+        "end_time": 615.76,
+        "formatted_timestamp": "10:04",
+        "highlighted_content": null,
+        "id": 24565302,
+        "start_time": 604.24,
+        "url": "https://faqieh.com/ar/media/883548?t=604.24"
+      },
+      {
+        "content": "والسبب الثاني ان من جاء بعد ذلك اما ان يكون من اهل الكلام كثير ممن كتبوا في العقيده اهل كلام واهل الكلام اهتمامهم ضعيف اصلا بهذا الباب بل لا يكاد يعرفونه يهتمون بتوحيد الربوبيه اكثر من اهتمام توحيد الالوهيه",
+        "end_time": 635.504,
+        "formatted_timestamp": "10:15",
+        "highlighted_content": null,
+        "id": 24565303,
+        "start_time": 615.76,
+        "url": "https://faqieh.com/ar/media/883548?t=615.76"
+      },
+      {
+        "content": "طيب إن قلت طيب أهل السنة نقول كثير من أهل السنة تابعوا من تقدم فكتبوا كما كتب السلف وظنوا أن هذا كافي",
+        "end_time": 648.25,
+        "formatted_timestamp": "10:35",
+        "highlighted_content": null,
+        "id": 24565304,
+        "start_time": 635.504,
+        "url": "https://faqieh.com/ar/media/883548?t=635.504"
+      },
+      {
+        "content": "ولذلك لما جاء الشيخ محمد رحمه الله بن عبد الوهاب فراى هذه الكتب خاليه مما يتعلق بتوحيد الالوهيه كتب كتابه الفرد الذي يعتبر افضل كتاب على الاطلاق في توحيد العباده وهو كتاب التوحيد وبوبه 64 بابا كلها في تفاصيل",
+        "end_time": 668.688,
+        "formatted_timestamp": "10:48",
+        "highlighted_content": null,
+        "id": 24565305,
+        "start_time": 648.934,
+        "url": "https://faqieh.com/ar/media/883548?t=648.934"
+      },
+      {
+        "content": "ما يتعلق بتوحيد العباده الشيخ حافظ الحكمي رحمه الله في منظومته سلم الوصول وفي شرحها معارج القبول افاض في موضوع توحيد الالوهيه",
+        "end_time": 688.634,
+        "formatted_timestamp": "11:08",
+        "highlighted_content": null,
+        "id": 24565306,
+        "start_time": 668.688,
+        "url": "https://faqieh.com/ar/media/883548?t=668.688"
+      },
+      {
+        "content": "وقد أحسن في هذا وأجاد رحمه الله وايضا العبد الفقير له كتاب في العقيده مطبوع يعني ايضا تكلمت في هذا الباب في توحيد ال في توحيد الالوهيه فيما يتعلق بالايمان بالله جل وعلا والدكتور ايضا من المعاصرين ناصر",
+        "end_time": 714.96,
+        "formatted_timestamp": "11:29",
+        "highlighted_content": null,
+        "id": 24565307,
+        "start_time": 689.798,
+        "url": "https://faqieh.com/ar/media/883548?t=689.798"
+      },
+      {
+        "content": "القفاري له كتاب في العقيده مطبوع في اربعه اجزاء من افضل ما كتب في هذا الباب وقد افاض ايضا في توحيد الالوهيه وقد تكون هناك كتب اخرى تكلمت عن هذا مثل كتاب تسهيل العقيده للشيخ الدكتور عبد الله بن عبد",
+        "end_time": 734.48,
+        "formatted_timestamp": "11:54",
+        "highlighted_content": null,
+        "id": 24565308,
+        "start_time": 714.96,
+        "url": "https://faqieh.com/ar/media/883548?t=714.96"
+      },
+      {
+        "content": "عبد العزيز الجبريل لكن كتاب الشيخ الجبريل يعتبر يعني غير شامل لجميع ابواب العقيده لكنه افاض في توحيد الالوهيه وكلامه فيه كلام جيد ومختصر الكتاب في مختصر تسهيل العقيده",
+        "end_time": 754.234,
+        "formatted_timestamp": "12:14",
+        "highlighted_content": null,
+        "id": 24565309,
+        "start_time": 734.48,
+        "url": "https://faqieh.com/ar/media/883548?t=734.48"
+      },
+      {
+        "content": "واللي يعرف كتاب من الكتب قديما أو حديثا شمل جميع أبواب العقيدة الستة اللي هو الإيمان بالله وملائكته وكتب رسول اليوم الآخر إلى آخره وأفاض في مسائل الإيمان يفيدنا به نستفيد لأنهم لم نطلع على كل ما كتب",
+        "end_time": 781.882,
+        "formatted_timestamp": "12:38",
+        "highlighted_content": null,
+        "id": 24565310,
+        "start_time": 758.502,
+        "url": "https://faqieh.com/ar/media/883548?t=758.502"
+      },
+      {
+        "content": "وكتاب الشيخ حافظ الحكمي فيه قصور في جانب أشراط الساعة لم يتكلم عليه بكلام كافٍ وافٍ لكنه تكلم عليه بكلام مختصر رحمه الله",
+        "end_time": 804.474,
+        "formatted_timestamp": "13:09",
+        "highlighted_content": null,
+        "id": 24565311,
+        "start_time": 789.606,
+        "url": "https://faqieh.com/ar/media/883548?t=789.606"
+      },
+      {
+        "content": "هذا موضوع علم أيش؟ العقيدة الحد والموضوع ثم الثمره ما ثمره تعلم علم العقيده له ثمرتان في الجمله الثمره الاولى في الدنيا والثمره الثانيه في الاخرى اما الثمره في الدنيا فتتلخص في امرين الامر الاول ان يعرف المسلم",
+        "end_time": 831.408,
+        "formatted_timestamp": "13:25",
+        "highlighted_content": null,
+        "id": 24565312,
+        "start_time": 805.478,
+        "url": "https://faqieh.com/ar/media/883548?t=805.478"
+      },
+      {
+        "content": "عقيدته الصحيحه ويطمئن اليها ويعمل بما تضمنته من علم وعمل ومن ذلك ان يوحد الله جل وعلا في عبادته فان الله جل وعلا لا يقبل الشرك من احد",
+        "end_time": 851.162,
+        "formatted_timestamp": "13:51",
+        "highlighted_content": null,
+        "id": 24565313,
+        "start_time": 831.408,
+        "url": "https://faqieh.com/ar/media/883548?t=831.408"
+      },
+      {
+        "content": "الثمرة الأخرى الحذر من العقائد الباطلة بأنواعها فيحذر من كل عقيدة فاسدة وكل خرافة باطلة والحق يقال ان العقائد الفاسدة المنتشرة في المسلمين كثيرة جدا كثيرة جدا بسبب أهل البدع",
+        "end_time": 880.698,
+        "formatted_timestamp": "14:13",
+        "highlighted_content": null,
+        "id": 24565314,
+        "start_time": 853.414,
+        "url": "https://faqieh.com/ar/media/883548?t=853.414"
+      },
+      {
+        "content": "وبخاصة الروافض والصوفية هؤلاء أفسدوا في الأمة أيما إفساد وعلماء السوء كثر",
+        "end_time": 894.714,
+        "formatted_timestamp": "14:40",
+        "highlighted_content": null,
+        "id": 24565315,
+        "start_time": 880.902,
+        "url": "https://faqieh.com/ar/media/883548?t=880.902"
+      },
+      {
+        "content": "ولذلك علماء السوء دائما حرب على علماء الربانيين اي عالم رباني يجدونه في الساحه يسلون سيوفهم ويبدؤون بحربه بكل طريقه وبلا هوادة لذلك لا تبالون بهؤلاء ولا تهتمون بهم وانشروا الحق ولا تبالون",
+        "end_time": 922.138,
+        "formatted_timestamp": "14:55",
+        "highlighted_content": null,
+        "id": 24565316,
+        "start_time": 895.654,
+        "url": "https://faqieh.com/ar/media/883548?t=895.654"
+      },
+      {
+        "content": "ومن ذلك السلامة من الشرك بأنواعه والبدعة بأنواعها هذه ثمرة في الدنيا",
+        "end_time": 933.082,
+        "formatted_timestamp": "15:24",
+        "highlighted_content": null,
+        "id": 24565317,
+        "start_time": 924.006,
+        "url": "https://faqieh.com/ar/media/883548?t=924.006"
+      },
+      {
+        "content": "وهي مرتبطة بالآخرة ولذلك الثمرة في الآخرة هي النجاة من عذاب الله جل وعلا والفوز بسعادة الدار الآخرة فإذا ارتبط",
+        "end_time": 952.73,
+        "formatted_timestamp": "15:33",
+        "highlighted_content": null,
+        "id": 24565318,
+        "start_time": 933.798,
+        "url": "https://faqieh.com/ar/media/883548?t=933.798"
+      },
+      {
+        "content": "ارتبطت ثمره علم العقيده بالفوز في الدارين. الفوز في الدار الاخره الدنيا بالطمانينه والسعاده والنجاه من البدع والشرك والنجاه في الدار الاخره بالبعد عن جهنم والعياذ بالله والفوز بالجنه قال الله جل وعلا",
+        "end_time": 972.816,
+        "formatted_timestamp": "15:53",
+        "highlighted_content": null,
+        "id": 24565319,
+        "start_time": 953.062,
+        "url": "https://faqieh.com/ar/media/883548?t=953.062"
+      },
+      {
+        "content": "فمن زحزح عن النار وأدخل الجنة فقد فاز المبدأ الرابع من مبادئ علم العقيدة",
+        "end_time": 984.442,
+        "formatted_timestamp": "16:12",
+        "highlighted_content": null,
+        "id": 24565320,
+        "start_time": 972.816,
+        "url": "https://faqieh.com/ar/media/883548?t=972.816"
+      },
+      {
+        "content": "الحد والموضوع ثم الثمرة ونسبة النسبة المراد بها نسبة علم العقيدة إلى علوم الشريعة كم علوم الشريعة",
+        "end_time": 997.754,
+        "formatted_timestamp": "16:26",
+        "highlighted_content": null,
+        "id": 24565321,
+        "start_time": 986.118,
+        "url": "https://faqieh.com/ar/media/883548?t=986.118"
+      },
+      {
+        "content": "واحد ولا اثنين ولا ثلاثة ولا أربعة ولا خمسة ولا ستة اختر الإجابة الصحيحة",
+        "end_time": 1013.05,
+        "formatted_timestamp": "16:37",
+        "highlighted_content": null,
+        "id": 24565322,
+        "start_time": 997.798,
+        "url": "https://faqieh.com/ar/media/883548?t=997.798"
+      },
+      {
+        "content": "طبعا فيما يقول ثلاثة وفيما يقول أربعة وفيما يقول خمسة تسجدون هذا وهذا لكن الذي أميل إليه أنها خمسة خمسة أولها علم القرآن وما يتعلق به من علوم القرآن",
+        "end_time": 1034.042,
+        "formatted_timestamp": "16:54",
+        "highlighted_content": null,
+        "id": 24565323,
+        "start_time": 1014.086,
+        "url": "https://faqieh.com/ar/media/883548?t=1014.086"
+      },
+      {
+        "content": "والقراءات والقرآن هذا علم مستقل وهو أصل العلوم وعندي أن إفراده أولى من دمجه بالتفسير",
+        "end_time": 1044.666,
+        "formatted_timestamp": "17:14",
+        "highlighted_content": null,
+        "id": 24565324,
+        "start_time": 1034.278,
+        "url": "https://faqieh.com/ar/media/883548?t=1034.278"
+      },
+      {
+        "content": "بل يفرد علم القران اجل من ان يدمج مع غيره وهو الى يومنا يعتبر علم مستقل علماء القران الان علماء مستقلون تجدهم يعرفون ما يتعلق بالقران والقراءات قد لا تجد في العلوم الاخرى شيء هو علم مستقل له اهل",
+        "end_time": 1064.688,
+        "formatted_timestamp": "17:24",
+        "highlighted_content": null,
+        "id": 24565325,
+        "start_time": 1044.934,
+        "url": "https://faqieh.com/ar/media/883548?t=1044.934"
+      },
+      {
+        "content": "وله رجاله وله كتبه وله مدارسه وله معاهده فهو علم مستقل من قديم ولذلك تاتون تاتي الى مثلا ال ال علماء القراءات مثل حمزه ولا الكسائي ولا حفص ولا كذا هم ما عرفوا الا",
+        "end_time": 1084.208,
+        "formatted_timestamp": "17:44",
+        "highlighted_content": null,
+        "id": 24565326,
+        "start_time": 1064.688,
+        "url": "https://faqieh.com/ar/media/883548?t=1064.688"
+      },
+      {
+        "content": "ايش بهذا العلم تفردوا طبعا تجد في علماء جمعوا علوم اخرى لكن في كثر تجدهم لا يكاد يعرفون الا بهذا العلم فهو علم مستقل على الحقيقه والى يومنا هذا تجد علماء افنوا حياتهم منذ الصغر في علم القران يدروا",
+        "end_time": 1103.728,
+        "formatted_timestamp": "18:04",
+        "highlighted_content": null,
+        "id": 24565327,
+        "start_time": 1084.208,
+        "url": "https://faqieh.com/ar/media/883548?t=1084.208"
+      },
+      {
+        "content": "رسونه ويدرسونه ويكتبون فيه ويحفظونه ويحفظونه الي اخره فهو علم مستقل من قديم",
+        "end_time": 1112.986,
+        "formatted_timestamp": "18:23",
+        "highlighted_content": null,
+        "id": 24565328,
+        "start_time": 1103.728,
+        "url": "https://faqieh.com/ar/media/883548?t=1103.728"
+      },
+      {
+        "content": "العلم الثاني علمنا هذا او نقول نقدم عليه نقدم عليه نقول علم الحديث عشان القرآن والحديث ها نقول القرآن والحديث فعلم الحديث او علم السنه النبويه وهي قرينه كتاب الله جل وعلا",
+        "end_time": 1132.976,
+        "formatted_timestamp": "18:33",
+        "highlighted_content": null,
+        "id": 24565329,
+        "start_time": 1113.222,
+        "url": "https://faqieh.com/ar/media/883548?t=1113.222"
+      },
+      {
+        "content": "عندنا القرآن ثم الحديث ويتبع الحديث ما يسمى بعلم أصول الحديث أو علم أيش مصطلح الحديث فهو مقدمة لعلم الحديث وتابع لعلم الحديث العلم الثالث",
+        "end_time": 1149.786,
+        "formatted_timestamp": "18:52",
+        "highlighted_content": null,
+        "id": 24565330,
+        "start_time": 1132.976,
+        "url": "https://faqieh.com/ar/media/883548?t=1132.976"
+      },
+      {
+        "content": "الحقيقة الترتيب يبيله تأمل يعني أحياناً أنا أقدم شيء وأؤخر شيء وللتقديم أسباب وللتأخير أسباب.",
+        "end_time": 1163.866,
+        "formatted_timestamp": "19:13",
+        "highlighted_content": null,
+        "id": 24565331,
+        "start_time": 1153.03,
+        "url": "https://faqieh.com/ar/media/883548?t=1153.03"
+      },
+      {
+        "content": "فأنا احترت أقدم التفسير أو العقيدة وكلاهما له وجه تقديمه يعني أنتم إيش ترون؟ تفسير الثاني تفسير العقيدة من يؤيد تقديم علم العقيدة يرفع يدنا يشوف في الترتيب يعني هو دائما الترتيب يدل على نوع من الأهمية يعني",
+        "end_time": 1183.898,
+        "formatted_timestamp": "19:23",
+        "highlighted_content": null,
+        "id": 24565332,
+        "start_time": 1163.91,
+        "url": "https://faqieh.com/ar/media/883548?t=1163.91"
+      },
+      {
+        "content": "ماشي طيب نزوي حول 13 14 كذا طيب من يرى تقديم علم قلنا ايش اول تفسير من يقول لا نقدم علم العقيده في الترتيب فايضا نشوف ها",
+        "end_time": 1199.664,
+        "formatted_timestamp": "19:44",
+        "highlighted_content": null,
+        "id": 24565333,
+        "start_time": 1184.678,
+        "url": "https://faqieh.com/ar/media/883548?t=1184.678"
+      },
+      {
+        "content": "العقيدة هي اللي قبل شوي إذن التفسير من يرى تقديم علم التفسير",
+        "end_time": 1207.296,
+        "formatted_timestamp": "19:59",
+        "highlighted_content": null,
+        "id": 24565334,
+        "start_time": 1199.664,
+        "url": "https://faqieh.com/ar/media/883548?t=1199.664"
+      },
+      {
+        "content": "والله ها اكثر ولا اقل انتم الشرقيين او الشماليين كذا الشمال ها تؤيدون الاول وانتم الغرب الجنوبيين تؤيدون الثاني طبعا لو عندي وقت يعني مشكله وقت المغرب ضيق وانا ولا انا احب النقاش يعني انسان قلت لكم",
+        "end_time": 1226.864,
+        "formatted_timestamp": "20:07",
+        "highlighted_content": null,
+        "id": 24565335,
+        "start_time": 1207.296,
+        "url": "https://faqieh.com/ar/media/883548?t=1207.296"
+      },
+      {
+        "content": "مش الوجوه يمكن يفتح الله على واحد منكم يعطيني وجه يخليني خلاص امشي على درب لكن انا احيانا يعني اقدم العقيده عقب القران لكن القران لا ارضى بتقديم شيء على القران حقيقه يعني القران رقم واحد اليوم قدمت السنه العاده اقدم العقيده",
+        "end_time": 1246.384,
+        "formatted_timestamp": "20:26",
+        "highlighted_content": null,
+        "id": 24565336,
+        "start_time": 1226.864,
+        "url": "https://faqieh.com/ar/media/883548?t=1226.864"
+      },
+      {
+        "content": "على بس والله توجه لي اني اقدم السنه لانها قرينه كتاب الله جل وعلا كتاب الله ها؟ كتاب الله وسنتي كتاب الله وسنتي نعم احسنت ايش عندك؟ ايوه",
+        "end_time": 1265.978,
+        "formatted_timestamp": "20:46",
+        "highlighted_content": null,
+        "id": 24565337,
+        "start_time": 1246.384,
+        "url": "https://faqieh.com/ar/media/883548?t=1246.384"
+      },
+      {
+        "content": "تفسير القسم بالقراءات وما يتعلق به ما لها علاقه انت تغرد خارج السرب يعني ايش علاقتها؟ منقسم لا لا لا لا لا لا ما ما لنا علاقه في الموضوع يا زياد. ما نبي ما نبي التفاصيل اللي ما لنا حاجه فيها. المقصود نقول نقدم علم العقيده، علم العقيده.",
+        "end_time": 1291.024,
+        "formatted_timestamp": "21:08",
+        "highlighted_content": null,
+        "id": 24565338,
+        "start_time": 1268.262,
+        "url": "https://faqieh.com/ar/media/883548?t=1268.262"
+      },
+      {
+        "content": "قل الثالث علم العقيده وله اسماء سياتي ذكرها بعد قليل، الرابع علم التفسير ترى دائما اخر الفقه مع انه اكثر اشتغلنا بالفقه لكن حقيقه هو مؤخر مو لانه يعني بس لا شك ان ما تقدم هو اقوى منه في المكانه وعلم الفقه يعتبر فرع",
+        "end_time": 1310.544,
+        "formatted_timestamp": "21:31",
+        "highlighted_content": null,
+        "id": 24565339,
+        "start_time": 1291.024,
+        "url": "https://faqieh.com/ar/media/883548?t=1291.024"
+      },
+      {
+        "content": "عما تقدمه اذا العلوم الشرعيه خمسه فنسبه علم العقيده الى علوم الشريعه انه احد علوم الشريعه الاساسيه الخمسه وضح لكم الان ان نسبته الى العلوم هو",
+        "end_time": 1330.064,
+        "formatted_timestamp": "21:50",
+        "highlighted_content": null,
+        "id": 24565340,
+        "start_time": 1310.544,
+        "url": "https://faqieh.com/ar/media/883548?t=1310.544"
+      },
+      {
+        "content": "أحد علوم الشريعة الأساسية الخمسة، من يعيد للعلوم الخمسة الأساسية؟ تفضل يا أنت غيث نعم يا غيث أحسنت",
+        "end_time": 1347.994,
+        "formatted_timestamp": "22:10",
+        "highlighted_content": null,
+        "id": 24565341,
+        "start_time": 1330.064,
+        "url": "https://faqieh.com/ar/media/883548?t=1330.064"
+      },
+      {
+        "content": "والفقه أيضا يتعلق به أصول الفقه يتعلق به علم أصول الفقه",
+        "end_time": 1356.346,
+        "formatted_timestamp": "22:28",
+        "highlighted_content": null,
+        "id": 24565342,
+        "start_time": 1348.486,
+        "url": "https://faqieh.com/ar/media/883548?t=1348.486"
+      },
+      {
+        "content": "ونسبة وفضله لا نطيل في فضله فضل علم العقيده مثل فضل علوم الشريعه الاخرى كل الادله الداله على علوم الشريعه يدخل فيها علم العقيده ويزيد علم العقيده انه اصل العلم فمن فت",
+        "end_time": 1376.688,
+        "formatted_timestamp": "22:36",
+        "highlighted_content": null,
+        "id": 24565343,
+        "start_time": 1356.934,
+        "url": "https://faqieh.com/ar/media/883548?t=1356.934"
+      },
+      {
+        "content": "فسدت عقيدته لا قيمة لعلمه ولذلك قال تعالى يرفع الله الذين امنوا منكم والذين اوتوا العلم يدخل في علماء وعلم العقيده وقوله صلى الله والنصوص الاخرى مثل قل رب زدني علما وما شابه ذلك كلها يعني وكذلك الاحاديث كقوله صلى الله عليه وسلم",
+        "end_time": 1400.208,
+        "formatted_timestamp": "22:56",
+        "highlighted_content": null,
+        "id": 24565344,
+        "start_time": 1376.688,
+        "url": "https://faqieh.com/ar/media/883548?t=1376.688"
+      },
+      {
+        "content": "من يرد الله به علما يفقهه في الدين يفقهه الفقه هنا المراد به ايش كل علوم الشريعه ليس العلم اللي هو علم الفروع الفقه له خمس اطلاقات ذكرتها في مقدمات الفقه في بعض الدروس وبعض اللقاءات",
+        "end_time": 1419.728,
+        "formatted_timestamp": "23:20",
+        "highlighted_content": null,
+        "id": 24565345,
+        "start_time": 1400.208,
+        "url": "https://faqieh.com/ar/media/883548?t=1400.208"
+      },
+      {
+        "content": "العلميه من اهمها ان الفقه يطلق على علوم الشريعه كلها فيدخل فيها علم العقيده بلا ريب فهو من الفقه في الدين",
+        "end_time": 1433.914,
+        "formatted_timestamp": "23:39",
+        "highlighted_content": null,
+        "id": 24565346,
+        "start_time": 1419.728,
+        "url": "https://faqieh.com/ar/media/883548?t=1419.728"
+      },
+      {
+        "content": "طيب ونسبة وفضله والواضع من الذي وضع علم العقيدة؟ مم؟ الله جل وعلا الشارع الشارع",
+        "end_time": 1461.082,
+        "formatted_timestamp": "24:02",
+        "highlighted_content": null,
+        "id": 24565347,
+        "start_time": 1442.118,
+        "url": "https://faqieh.com/ar/media/883548?t=1442.118"
+      },
+      {
+        "content": "جل في علاه أو الشارع صلى الله عليه وسلم هو العقيدة التي وضعها رب العالمين هي أصل الدين والأنبياء أتوا يبلغونها للناس",
+        "end_time": 1480.672,
+        "formatted_timestamp": "24:21",
+        "highlighted_content": null,
+        "id": 24565348,
+        "start_time": 1461.286,
+        "url": "https://faqieh.com/ar/media/883548?t=1461.286"
+      },
+      {
+        "content": "قال الله جل وعلا ولقد بعثنا في كل امه رسولا ان اعبدوا الله واجتنبوا الطاغوت هذا اصل الدين اصل الاخير لكن العلم كعلم وتفاصيله وعلومه واقسامه انما وضعها علماء ايش اهل السنه",
+        "end_time": 1498.784,
+        "formatted_timestamp": "24:40",
+        "highlighted_content": null,
+        "id": 24565349,
+        "start_time": 1480.672,
+        "url": "https://faqieh.com/ar/media/883548?t=1480.672"
+      },
+      {
+        "content": "وضعها علماء أهل السنة إذن نقول العقيدة التي وضعها هو الله جل وعلا",
+        "end_time": 1506.752,
+        "formatted_timestamp": "24:58",
+        "highlighted_content": null,
+        "id": 24565350,
+        "start_time": 1498.784,
+        "url": "https://faqieh.com/ar/media/883548?t=1498.784"
+      },
+      {
+        "content": "بما اوحى الى رسوله صلى الله عليه وسلم لان العقيده ليست قضيه اجتهاديه ولذلك اهل السنه لا يختلفون فيها في اصولها انما العقيده",
+        "end_time": 1521.952,
+        "formatted_timestamp": "25:06",
+        "highlighted_content": null,
+        "id": 24565351,
+        "start_time": 1506.752,
+        "url": "https://faqieh.com/ar/media/883548?t=1506.752"
+      },
+      {
+        "content": "مبني على التوقيف الكتاب والسنه واجماع السلف رضي الله عنا وعنهم اجمعين لكن كعلم كعلم له تفاصيله له تعريفاته له هذا وضعه علماء اهل السنه علماء اهل السنه رحمه الله عليهم وغيرهم",
+        "end_time": 1541.552,
+        "formatted_timestamp": "25:21",
+        "highlighted_content": null,
+        "id": 24565352,
+        "start_time": 1521.952,
+        "url": "https://faqieh.com/ar/media/883548?t=1521.952"
+      },
+      {
+        "content": "أما قول الأشاعرة أو كثير منهم قالوا واضع علم العقيدة أبو الحسن الأشعري هذا كلام غير صحيح غير صحيح وهكذا قول الماتوريدية أو كثير منهم إن واضع علم",
+        "end_time": 1561.37,
+        "formatted_timestamp": "25:41",
+        "highlighted_content": null,
+        "id": 24565353,
+        "start_time": 1541.552,
+        "url": "https://faqieh.com/ar/media/883548?t=1541.552"
+      },
+      {
+        "content": "العقيدة هو ابو منصور الماتريدي السمرقندي رحمه الله فهذا ايضا غير صحيح والصواب ما تقدم من ان علم العقيده الذي وضعه علماء اهل السنه من غير ان يكون هناك عالم محدد من اصحاب النبي صلى الله عليه وسلم",
+        "end_time": 1584.368,
+        "formatted_timestamp": "26:02",
+        "highlighted_content": null,
+        "id": 24565354,
+        "start_time": 1562.182,
+        "url": "https://faqieh.com/ar/media/883548?t=1562.182"
+      },
+      {
+        "content": "والتابعين ومن بعدهم لكن من هو أول من ألف في علم العقيدة",
+        "end_time": 1592.442,
+        "formatted_timestamp": "26:24",
+        "highlighted_content": null,
+        "id": 24565355,
+        "start_time": 1584.368,
+        "url": "https://faqieh.com/ar/media/883548?t=1584.368"
+      },
+      {
+        "content": "أشهر ما قيل في هذا أنه الإمام أبو حنيفة النعمان بن ثابت بن زوطي الكوفي رحمه الله تعالى الفقيه المعروف هذا أشهر ما قيل",
+        "end_time": 1606.96,
+        "formatted_timestamp": "26:34",
+        "highlighted_content": null,
+        "id": 24565356,
+        "start_time": 1594.246,
+        "url": "https://faqieh.com/ar/media/883548?t=1594.246"
+      },
+      {
+        "content": "أن أول كتاب أو على الأقل أشهر كتاب معروف إلى اليوم ومطبوع إلى اليوم موجود ومتداول في العقيدة هو أبو حنيفة رحمه الله وكتابه يسمى الفقه الأكبر الفقه الأكبر",
+        "end_time": 1626.672,
+        "formatted_timestamp": "26:46",
+        "highlighted_content": null,
+        "id": 24565357,
+        "start_time": 1606.96,
+        "url": "https://faqieh.com/ar/media/883548?t=1606.96"
+      },
+      {
+        "content": "والفقه الأكبر أحد أسماء العقيدة وكتابه موجود ومتداول وقد رواه عنه غير واحد ممن رواه عنه ولده حماد بن أبي حنيفة ورواه عنه أيضا أبو مطيع البلخي من الحنفية",
+        "end_time": 1647.738,
+        "formatted_timestamp": "27:06",
+        "highlighted_content": null,
+        "id": 24565358,
+        "start_time": 1626.672,
+        "url": "https://faqieh.com/ar/media/883548?t=1626.672"
+      },
+      {
+        "content": "والناس يختلفون في دقه نسبته لابي حنيفه لكن الكتاب لابي حنيفه عند اكثر العلماء لكن هل كتبه او املاه او لخصه تلاميذه احتمالات والاظهر انه ما كتبه كتابه الغالب انه امن",
+        "end_time": 1668.688,
+        "formatted_timestamp": "27:28",
+        "highlighted_content": null,
+        "id": 24565359,
+        "start_time": 1648.934,
+        "url": "https://faqieh.com/ar/media/883548?t=1648.934"
+      },
+      {
+        "content": "وربما سماه لهم وكتبوه ونشروه وانتشر ويحتمل ايضا ان يكون كتبه للحاجه الى ذلك والله اعلم على كل حال ناس تقول كذا وناس تقول كذا والله اعلم بالصواب",
+        "end_time": 1688.442,
+        "formatted_timestamp": "27:48",
+        "highlighted_content": null,
+        "id": 24565360,
+        "start_time": 1668.688,
+        "url": "https://faqieh.com/ar/media/883548?t=1668.688"
+      },
+      {
+        "content": "أسماؤه ونسبة وفضله والواضع الاسم علم العقيدة له أسماء وللسلف فيه تسميات أشهرها السنة السنة",
+        "end_time": 1713.146,
+        "formatted_timestamp": "28:13",
+        "highlighted_content": null,
+        "id": 24565361,
+        "start_time": 1693.862,
+        "url": "https://faqieh.com/ar/media/883548?t=1693.862"
+      },
+      {
+        "content": "يسمون علم العقيدة علم السنة وكتبوا فيه كتب بهذا الاسم من أشهرها كتاب السنة للإمام أحمد هذا في العقيدة",
+        "end_time": 1730.842,
+        "formatted_timestamp": "28:33",
+        "highlighted_content": null,
+        "id": 24565362,
+        "start_time": 1713.254,
+        "url": "https://faqieh.com/ar/media/883548?t=1713.254"
+      },
+      {
+        "content": "وكتاب السنه لعبد الله بن احمد وكتاب السنه للامام احمد كتاب مختصر اما كتاب السنه لابنه عبد الله فهو كتاب فيه طول مطبوع في مجلدين قال اول من",
+        "end_time": 1751.792,
+        "formatted_timestamp": "28:52",
+        "highlighted_content": null,
+        "id": 24565363,
+        "start_time": 1732.038,
+        "url": "https://faqieh.com/ar/media/883548?t=1732.038"
+      },
+      {
+        "content": "من سمى علم التوحيد علم الكلام علم التوحيد هو الماتوريدي وهذه التسمية غلط ولا يجوز تسمية علم التوحيد بعلم الكلام",
+        "end_time": 1768.026,
+        "formatted_timestamp": "29:11",
+        "highlighted_content": null,
+        "id": 24565364,
+        "start_time": 1751.792,
+        "url": "https://faqieh.com/ar/media/883548?t=1751.792"
+      },
+      {
+        "content": "وإنما يسميه علم الكلام أهل البدع من الأشاعرة والماتريدية والمعتزلة وغيرهم من أهل الكلام أما علماء أهل السنة فلا يسمونه علم الكلام",
+        "end_time": 1783.258,
+        "formatted_timestamp": "29:28",
+        "highlighted_content": null,
+        "id": 24565365,
+        "start_time": 1768.646,
+        "url": "https://faqieh.com/ar/media/883548?t=1768.646"
+      },
+      {
+        "content": "طيب تقول السلف سموه علم الكلام نعم السلف سموا علم الكلام لكن ما سموا التوحيد علم الكلام انما سموا العلم المبتدع الذي ظن اهل البدع انه هو التوحيد سموه علم الكلام وذموه فتسميه السلف له بعلم الكلام علم تسميه ذم",
+        "end_time": 1803.536,
+        "formatted_timestamp": "29:43",
+        "highlighted_content": null,
+        "id": 24565366,
+        "start_time": 1783.782,
+        "url": "https://faqieh.com/ar/media/883548?t=1783.782"
+      },
+      {
+        "content": "تسميه مدح وإقرار ذنب والحقيقه أيضا إذا أردت الدقه لم يسموا علم الكلام أبدا السلف لأنهم لا يعتبرونه ايش علما إنما سموا أهله أهل الكلام فلما شاع الكلام",
+        "end_time": 1823.29,
+        "formatted_timestamp": "30:03",
+        "highlighted_content": null,
+        "id": 24565367,
+        "start_time": 1803.536,
+        "url": "https://faqieh.com/ar/media/883548?t=1803.536"
+      },
+      {
+        "content": "أرادوا أهل الكلام أن يخلطوا بين علمهم الفاسد وعلمنا السليم الصالح فسموا علم... علم كلامهم سموه علم التوحيد",
+        "end_time": 1837.658,
+        "formatted_timestamp": "30:23",
+        "highlighted_content": null,
+        "id": 24565368,
+        "start_time": 1823.526,
+        "url": "https://faqieh.com/ar/media/883548?t=1823.526"
+      },
+      {
+        "content": "وسيأتينا لماذا سمي علم الكلام بهذا الإسم بعد قليل إن شاء الله سأذكره لك",
+        "end_time": 1846.976,
+        "formatted_timestamp": "30:39",
+        "highlighted_content": null,
+        "id": 24565369,
+        "start_time": 1839.814,
+        "url": "https://faqieh.com/ar/media/883548?t=1839.814"
+      },
+      {
+        "content": "فلذلك اياك ان تخلط فالسلف يقولون كما يقول الشافعي رحمه الله حكمي في اهل الكلام ان يضربوا بالجريد والنعال وان يطاف بهم في القبائل والعشائر ويقال هذا جزاء من اعرض عن الكتاب والسنه واشتغل بعلم الكلام هذا كلام من؟",
+        "end_time": 1866.874,
+        "formatted_timestamp": "30:46",
+        "highlighted_content": null,
+        "id": 24565370,
+        "start_time": 1846.976,
+        "url": "https://faqieh.com/ar/media/883548?t=1846.976"
+      },
+      {
+        "content": "الشافعي فمعناه أنه يذمهم وقد نقل جماعة منهم بن عبد البر رحمه الله ومنهم",
+        "end_time": 1875.706,
+        "formatted_timestamp": "31:07",
+        "highlighted_content": null,
+        "id": 24565371,
+        "start_time": 1867.11,
+        "url": "https://faqieh.com/ar/media/883548?t=1867.11"
+      },
+      {
+        "content": "البغوي وجماعة اتفاق السلف على ذم الكلام وأهل الكلام وعلم الكلام وكتبوا في هذا عدة كتب متخصصة في ذم الكلام وأهله",
+        "end_time": 1895.674,
+        "formatted_timestamp": "31:22",
+        "highlighted_content": null,
+        "id": 24565372,
+        "start_time": 1882.086,
+        "url": "https://faqieh.com/ar/media/883548?t=1882.086"
+      },
+      {
+        "content": "لكن علماء الكلام أرادوا إيهام الناس أن علمهم هو علم العقيدة ولذلك للأسف حتى كثير ممن ينقل تعريف علم الكلام يعرفه بتعريفات فاسدة",
+        "end_time": 1916.16,
+        "formatted_timestamp": "31:38",
+        "highlighted_content": null,
+        "id": 24565373,
+        "start_time": 1898.406,
+        "url": "https://faqieh.com/ar/media/883548?t=1898.406"
+      },
+      {
+        "content": "وهذه معلومة يمكن قل أن تسمعوها ولعل بعضكم لم يسمعها من قبل",
+        "end_time": 1922.938,
+        "formatted_timestamp": "31:56",
+        "highlighted_content": null,
+        "id": 24565374,
+        "start_time": 1916.16,
+        "url": "https://faqieh.com/ar/media/883548?t=1916.16"
+      },
+      {
+        "content": "كثير يجي يعرف علم الكلام شيقول يعرفه بتعريف أهل البدع يقول علم الكلام هو العلم الذي تثبت به حجج العقيدة بالحجج والبراهين العقلية",
+        "end_time": 1941.722,
+        "formatted_timestamp": "32:03",
+        "highlighted_content": null,
+        "id": 24565375,
+        "start_time": 1923.654,
+        "url": "https://faqieh.com/ar/media/883548?t=1923.654"
+      },
+      {
+        "content": "وهو علم التوحيد وهذا كلام فاسد وتعريف باطل إنما هذا على اعتقاد أيش؟ أهل الكلام",
+        "end_time": 1954.202,
+        "formatted_timestamp": "32:23",
+        "highlighted_content": null,
+        "id": 24565376,
+        "start_time": 1943.046,
+        "url": "https://faqieh.com/ar/media/883548?t=1943.046"
+      },
+      {
+        "content": "مو على اعتقاد اهل السنه انما علم الكلام في حقيقته عند السلف هو العلم الذي ادخله اهل الكلام على العقيده وارادوا ان يستدلوا فيه بالادله الباطله فتركوا",
+        "end_time": 1974.032,
+        "formatted_timestamp": "32:34",
+        "highlighted_content": null,
+        "id": 24565377,
+        "start_time": 1954.278,
+        "url": "https://faqieh.com/ar/media/883548?t=1954.278"
+      },
+      {
+        "content": "وادله الكتاب والسنه واعتمدوا على الادله العقليه النظريه جنبوا الكتاب والسنه ولك جوهره التوحيد اشهر متن في علم الكلام علم الاشعريه ما فيه ولا ايه ولا حديث قارن بين جوهره التوحيد والواسطيه",
+        "end_time": 1993.786,
+        "formatted_timestamp": "32:54",
+        "highlighted_content": null,
+        "id": 24565378,
+        "start_time": 1974.032,
+        "url": "https://faqieh.com/ar/media/883548?t=1974.032"
+      },
+      {
+        "content": "الواسطية فيها أكثر من مائة آية وقرابة أربعين حديث عن النبي صلى الله عليه وسلم وليس فيها حرف خلاف الكتاب والسنة",
+        "end_time": 2011.472,
+        "formatted_timestamp": "33:15",
+        "highlighted_content": null,
+        "id": 24565379,
+        "start_time": 1995.558,
+        "url": "https://faqieh.com/ar/media/883548?t=1995.558"
+      },
+      {
+        "content": "وشيخ الاسلام كما ساذكره لكم يقول اتحداكم تحدى علماء مو بزلان تحدى علماء اهل الكلام قال امهلكم واتحداكم ثلاث سنوات لتستخرجوا في كتابي هذا العقيده الوسط حرف واحد يخالف الكتاب والسنه",
+        "end_time": 2031.056,
+        "formatted_timestamp": "33:31",
+        "highlighted_content": null,
+        "id": 24565380,
+        "start_time": 2011.472,
+        "url": "https://faqieh.com/ar/media/883548?t=2011.472"
+      },
+      {
+        "content": "وكلام السلف طبعا قعدوا مو بثلاث سنوات ثلاثه 300 سنه ويمكن يقعدون ان شاء الله 3000 سنه ما يستطيعون ان هذول جهابذه علماء القرن الثامن الهجري عجزوا عن ابن تيميه ولذلك قالوا كما قال",
+        "end_time": 2050.576,
+        "formatted_timestamp": "33:51",
+        "highlighted_content": null,
+        "id": 24565381,
+        "start_time": 2031.056,
+        "url": "https://faqieh.com/ar/media/883548?t=2031.056"
+      },
+      {
+        "content": "قال ابن ابي دؤاد الامام احمد لما قال للمعتصم اقتله ودمه في رقبتي هذا اذبحه بس ولا اسجنه ولذلك سجن ابن تيميه في هذه المساله وفي غيرها ثمان مرات مو مره ولا مرتين ومات وين؟ في السجن في السجن رحمه الله مات في السجن",
+        "end_time": 2070.096,
+        "formatted_timestamp": "34:10",
+        "highlighted_content": null,
+        "id": 24565382,
+        "start_time": 2050.576,
+        "url": "https://faqieh.com/ar/media/883548?t=2050.576"
+      },
+      {
+        "content": "بسبب العقيدة وبسبب مسائل يعني له فيها اختيارات مثل شد الرحل ويتابع العقيدة ومسائل الطلاق وغيرها طلاق الثلاث",
+        "end_time": 2083.29,
+        "formatted_timestamp": "34:30",
+        "highlighted_content": null,
+        "id": 24565383,
+        "start_time": 2070.096,
+        "url": "https://faqieh.com/ar/media/883548?t=2070.096"
+      },
+      {
+        "content": "إذن، لماذا سمي علم الكلام؟ علم الكلام لما تجي له كتب للاسف حتى بعض طلبه العلم مو كلهم بعض حتى بعض المؤلفين من اهل السنه يجي يقول لك سمي علم الكلام لان اكبر مساله فيه هي مساله الكلام في هل الكلام الله مخلوق ولا غير مخلوق؟ كلام",
+        "end_time": 2110.672,
+        "formatted_timestamp": "34:47",
+        "highlighted_content": null,
+        "id": 24565384,
+        "start_time": 2087.686,
+        "url": "https://faqieh.com/ar/media/883548?t=2087.686"
+      },
+      {
+        "content": "فاسد هذا هذا كلام اهل الكلام حتى يضخمون ايش؟ انفسهم ولا يقول لان اثبات الحجج بالكلام كله كلام فاسد انما سمي علم الكلام كلام لانه كله خرابيط وكلام فاضي وتر",
+        "end_time": 2130.192,
+        "formatted_timestamp": "35:10",
+        "highlighted_content": null,
+        "id": 24565385,
+        "start_time": 2110.672,
+        "url": "https://faqieh.com/ar/media/883548?t=2110.672"
+      },
+      {
+        "content": "تركوا الكتاب والسنه واشتغلوا بالكلام الباطل اللي ما له اصل هذا سبب تسميه علم الكلام تسميه السلف له كلاما ولم يسموا حتى علم يعني حتى لما تسمعوني اقول علم الكلام هذا تجوز وسبق لسان السلف ما يسمونه علم",
+        "end_time": 2149.712,
+        "formatted_timestamp": "35:30",
+        "highlighted_content": null,
+        "id": 24565386,
+        "start_time": 2130.192,
+        "url": "https://faqieh.com/ar/media/883548?t=2130.192"
+      },
+      {
+        "content": "يسمونهم اهل كلام وليسوا اهل علم انما علم الكلام هذا تسميه المبتدعه لعلمهم انه علم الكلام ولكن للاسف طغت هذه التسميه عند اكثر المتاخرين حتى نسوا علم العقيده وعلم التوحيد وعلم الشريعه والسنه وصار العلم كله علم",
+        "end_time": 2169.232,
+        "formatted_timestamp": "35:49",
+        "highlighted_content": null,
+        "id": 24565387,
+        "start_time": 2149.712,
+        "url": "https://faqieh.com/ar/media/883548?t=2149.712"
+      },
+      {
+        "content": "ايش؟ الكلام فاحذروا من هذه التسميه التي لا خير فيها واتفق السلف على ذمها كما نقله ابن عبد البر في كتاب جامع بيان العلم وفضله ونقله ايضا البغوي ونقله غيره من اهل العلم.",
+        "end_time": 2187.034,
+        "formatted_timestamp": "36:09",
+        "highlighted_content": null,
+        "id": 24565388,
+        "start_time": 2169.232,
+        "url": "https://faqieh.com/ar/media/883548?t=2169.232"
+      },
+      {
+        "content": "فهمتم؟ من اللي ما فهم؟ طيب ماشي من اللي فهم؟ ارفع أيدينا شوف والله كويس ماشي",
+        "end_time": 2203.482,
+        "formatted_timestamp": "36:30",
+        "highlighted_content": null,
+        "id": 24565389,
+        "start_time": 2190.246,
+        "url": "https://faqieh.com/ar/media/883548?t=2190.246"
+      },
+      {
+        "content": "استمداد علم العقيدة أيضا استمداد علم العقيدة عندنا معشر أهل السنة من ثلاث الكتاب والسنة وإجماع أيش؟ السلف الكتاب والسنة وإجماع السلف",
+        "end_time": 2219.354,
+        "formatted_timestamp": "36:44",
+        "highlighted_content": null,
+        "id": 24565390,
+        "start_time": 2204.518,
+        "url": "https://faqieh.com/ar/media/883548?t=2204.518"
+      },
+      {
+        "content": "وتؤخذ تفاصيل علم العقيدة من كلام السلف رضي الله عنا وعنهم أجمعين حكم تعلم العقيدة",
+        "end_time": 2240.762,
+        "formatted_timestamp": "37:03",
+        "highlighted_content": null,
+        "id": 24565391,
+        "start_time": 2223.27,
+        "url": "https://faqieh.com/ar/media/883548?t=2223.27"
+      },
+      {
+        "content": "حكم تعلم تعلم العقيدة على ثلاثة أحوال على ثلاثة أحوال الحال الأول أن يكون فرض عين أن يكون فرض أن يكون فرض عين وهو أن يتعلم كل مسلم ما تصح به عقيدته ويصح به",
+        "end_time": 2265.648,
+        "formatted_timestamp": "37:24",
+        "highlighted_content": null,
+        "id": 24565392,
+        "start_time": 2244.134,
+        "url": "https://faqieh.com/ar/media/883548?t=2244.134"
+      },
+      {
+        "content": "في توحيده ويسلم من الشرك ومن البدع فهذا واجب فرض عين على جميع المسلمين ويجب على أهل الإسلام أن يتعلموا العقيدة بهذا القدر",
+        "end_time": 2281.984,
+        "formatted_timestamp": "37:45",
+        "highlighted_content": null,
+        "id": 24565393,
+        "start_time": 2265.648,
+        "url": "https://faqieh.com/ar/media/883548?t=2265.648"
+      },
+      {
+        "content": "حتى يتجنبوا الخرافات والبدع والشركيات وتسلم عقائدهم ويوحدون الله جل وعلا التوحيد الصحيح",
+        "end_time": 2292.384,
+        "formatted_timestamp": "38:01",
+        "highlighted_content": null,
+        "id": 24565394,
+        "start_time": 2281.984,
+        "url": "https://faqieh.com/ar/media/883548?t=2281.984"
+      },
+      {
+        "content": "ويا للاسف كثير من المسلمين اليوم لا يهتمون بهذا العلم وعندهم من البدع والشركيات ما لا يحصى كثره واني والله لاعجب من اهتمام كثير من المسلمين بالدنيا اهتمام",
+        "end_time": 2311.984,
+        "formatted_timestamp": "38:12",
+        "highlighted_content": null,
+        "id": 24565395,
+        "start_time": 2292.384,
+        "url": "https://faqieh.com/ar/media/883548?t=2292.384"
+      },
+      {
+        "content": "عام غريب وعجيب جدا حتى إن بعضهم يشقى سبعة أيام في الأسبوع وكل يوم اثني عشر إلى أربعة عشر ساعة يلهث وراء الدنيا ولو تسأل عن توحيد الألوهية ما يعرفه",
+        "end_time": 2329.344,
+        "formatted_timestamp": "38:31",
+        "highlighted_content": null,
+        "id": 24565396,
+        "start_time": 2311.984,
+        "url": "https://faqieh.com/ar/media/883548?t=2311.984"
+      },
+      {
+        "content": "ولو تسأل عن أصول الشريعة ما يعرفها، لو تسأل عن أركان الإيمان يمكن ما يعرف يعدها لك",
+        "end_time": 2336.832,
+        "formatted_timestamp": "38:49",
+        "highlighted_content": null,
+        "id": 24565397,
+        "start_time": 2329.344,
+        "url": "https://faqieh.com/ar/media/883548?t=2329.344"
+      },
+      {
+        "content": "وتجده ما شاء الله قد يكون بروفيسور في علم من العلوم والاستشاري في علم من العلوم وكل يوم يعمل ويلهث ويركض وأصل شريعته وأصل دينه ما يعرف عنه شيء",
+        "end_time": 2352.986,
+        "formatted_timestamp": "38:56",
+        "highlighted_content": null,
+        "id": 24565398,
+        "start_time": 2336.832,
+        "url": "https://faqieh.com/ar/media/883548?t=2336.832"
+      },
+      {
+        "content": "بل قد يكون واقع في البدعة و واقع في الشرك وهو لا يبالي ولا يهتم أما الصلاة وأما الزكاة وأما الحج والصيام فعنده فيها الموبقات",
+        "end_time": 2369.754,
+        "formatted_timestamp": "39:13",
+        "highlighted_content": null,
+        "id": 24565399,
+        "start_time": 2353.126,
+        "url": "https://faqieh.com/ar/media/883548?t=2353.126"
+      },
+      {
+        "content": "هذه والله من اعظم المصائب وكأنهم خلقوا للدنيا وكأنهم لم يسمعوا ولم يقرأوا ابدا قول الله جل وعلا وللآخرة خير لك من الأولى وابتغ فيما آتاك الله الدار الآخرة ولا تنس نصيبك من الدنيا",
+        "end_time": 2390.72,
+        "formatted_timestamp": "39:30",
+        "highlighted_content": null,
+        "id": 24565400,
+        "start_time": 2370.95,
+        "url": "https://faqieh.com/ar/media/883548?t=2370.95"
+      },
+      {
+        "content": "وإن الدار الآخرة لهي الحيوان لو كانوا يعلمون ما دروا عن هذه الآية وليس معنوها والله أني أعجب أحيانا لما أمر على موضع مريت أمس يعني البارحة على محل كان مغطى لمدة يمكن سنة",
+        "end_time": 2410.256,
+        "formatted_timestamp": "39:50",
+        "highlighted_content": null,
+        "id": 24565401,
+        "start_time": 2390.72,
+        "url": "https://faqieh.com/ar/media/883548?t=2390.72"
+      },
+      {
+        "content": "عندنا هنا يمكن لو تمرون تشوفونه امس فتح شيء انوار ويلق يلق يلق يعني زينه وبهرج عجيب جدا فقلت سبحان الله العظيم شوف اهتمام الناس بامر الدنيا",
+        "end_time": 2430.01,
+        "formatted_timestamp": "40:10",
+        "highlighted_content": null,
+        "id": 24565402,
+        "start_time": 2410.256,
+        "url": "https://faqieh.com/ar/media/883548?t=2410.256"
+      },
+      {
+        "content": "قد يكون الرجل مهتم بأمر الآخرة الحمد لله كويس المصيبة لا إن كان أن في أمر الآخرة صفر تلقاه له شهرين ما صلى صلاة الفجر وله ثلاث سنوات ما زكى وله خمس سنوات ما وصل رحمه",
+        "end_time": 2449.2,
+        "formatted_timestamp": "40:30",
+        "highlighted_content": null,
+        "id": 24565403,
+        "start_time": 2430.374,
+        "url": "https://faqieh.com/ar/media/883548?t=2430.374"
+      },
+      {
+        "content": "وله وله وله إلى آخره وله عشر سنوات ما قرأ كتابا في الشريعه ولا حضر درسا ولربما ما حضر خطبه جمعه إلا أن يأتيها دبارا رأيتم الفرق بين أهل الدنيا وأهل الآخره انتبهوا والكلام لكل المسلمين",
+        "end_time": 2468.848,
+        "formatted_timestamp": "40:49",
+        "highlighted_content": null,
+        "id": 24565404,
+        "start_time": 2449.2,
+        "url": "https://faqieh.com/ar/media/883548?t=2449.2"
+      },
+      {
+        "content": "أنا لا أخاطب طلاب العلم لا بد أن تكون الآخرة رقم واحد في حياتك الدين رقم واحد في حياتك هذه مصيبة من أعظم المصائب",
+        "end_time": 2481.52,
+        "formatted_timestamp": "41:08",
+        "highlighted_content": null,
+        "id": 24565405,
+        "start_time": 2468.848,
+        "url": "https://faqieh.com/ar/media/883548?t=2468.848"
+      },
+      {
+        "content": "جرنا لهذا الكلام كثره وجود البدع ووجود الشركيات في المسلمين كثره عجيبه فاحشه هذه القبور والاضرحه تملا تملا الارض في كثير من بقاع المسلمين ولكن المصيبه علماء السوء وعلماء",
+        "end_time": 2501.104,
+        "formatted_timestamp": "41:21",
+        "highlighted_content": null,
+        "id": 24565406,
+        "start_time": 2481.52,
+        "url": "https://faqieh.com/ar/media/883548?t=2481.52"
+      },
+      {
+        "content": "الضلالة الذين يدعون إلى الكفر ويدعون إلى الشرك ويحاربون على التوحيد",
+        "end_time": 2507.488,
+        "formatted_timestamp": "41:41",
+        "highlighted_content": null,
+        "id": 24565407,
+        "start_time": 2501.104,
+        "url": "https://faqieh.com/ar/media/883548?t=2501.104"
+      },
+      {
+        "content": "وهذه من بدائل العقول تعرف يا ابني ادعى رسول الله ادعى النبي صلى الله عليه وسلم الى بناء الاضرحه على القبور او دعا الى هدمها هذا من الامور البديهيات اكان النبي صلى الله عليه وسلم يذهب عند القبور ويدعوها ويستغيث",
+        "end_time": 2527.12,
+        "formatted_timestamp": "41:47",
+        "highlighted_content": null,
+        "id": 24565408,
+        "start_time": 2507.488,
+        "url": "https://faqieh.com/ar/media/883548?t=2507.488"
+      },
+      {
+        "content": "بها من دون الله أكان أبو بكر يفعل هذا عمر عثمان علي واحد من الصحابة",
+        "end_time": 2533.946,
+        "formatted_timestamp": "42:07",
+        "highlighted_content": null,
+        "id": 24565409,
+        "start_time": 2527.12,
+        "url": "https://faqieh.com/ar/media/883548?t=2527.12"
+      },
+      {
+        "content": "ومع ذلك الان يقع كثير من المشركين بل ان بعضهم يعتكف عند القبر ثلاثه ايام ينتظر الفيوضات وهذا كفر بالله العظيم وشرك اكبر يخرج عن مله الاسلام ولك يجب عليكم معشر طلاب العلم ان تكثروا من الدعوه الى التوحيد",
+        "end_time": 2553.84,
+        "formatted_timestamp": "42:14",
+        "highlighted_content": null,
+        "id": 24565410,
+        "start_time": 2534.086,
+        "url": "https://faqieh.com/ar/media/883548?t=2534.086"
+      },
+      {
+        "content": "ولا تبالون بهؤلاء الذين لا خير فيهم ما عندهم إلا الطعن في طلبة العلم والطعن في الدعاة والطعن في المشايخ ادعوا للتوحيد اتركوا الخرابيط عنكم",
+        "end_time": 2568.24,
+        "formatted_timestamp": "42:33",
+        "highlighted_content": null,
+        "id": 24565411,
+        "start_time": 2553.84,
+        "url": "https://faqieh.com/ar/media/883548?t=2553.84"
+      },
+      {
+        "content": "ولذلك أدعوكم كل واحد يا جماعة يحط له قناة في كل مكان",
+        "end_time": 2574.33,
+        "formatted_timestamp": "42:48",
+        "highlighted_content": null,
+        "id": 24565412,
+        "start_time": 2568.24,
+        "url": "https://faqieh.com/ar/media/883548?t=2568.24"
+      },
+      {
+        "content": "وحط مقاطع التوحيد مقاطع العباده احنا ما نقتصر على شيء دون شيء لا فوالله لان يهدي الله بك رجل واحد خير لك من حمر النار واحد يمكن يسمع من قناتك ولا من فيسبوكك ولا من تيك توكك ولا من مدري ايش ويطلع موح",
+        "end_time": 2594.608,
+        "formatted_timestamp": "42:54",
+        "highlighted_content": null,
+        "id": 24565413,
+        "start_time": 2574.854,
+        "url": "https://faqieh.com/ar/media/883548?t=2574.854"
+      },
+      {
+        "content": "حد ولا عابد لله ولك ثوابه وثواب من تبعه الى يوم القيامه مثله الثاني فرض كفايه فرض كفايه الحكم الحال الثاني يكون تعلم العقيده فرض كفايه وهذا",
+        "end_time": 2613.21,
+        "formatted_timestamp": "43:14",
+        "highlighted_content": null,
+        "id": 24565414,
+        "start_time": 2594.608,
+        "url": "https://faqieh.com/ar/media/883548?t=2594.608"
+      },
+      {
+        "content": "على فئة من المسلمين يجب أن يتعلموا تفاصيل علم العقيدة ليعلموا الناس ويعلموا أهل الإسلام",
+        "end_time": 2622.714,
+        "formatted_timestamp": "43:34",
+        "highlighted_content": null,
+        "id": 24565415,
+        "start_time": 2614.278,
+        "url": "https://faqieh.com/ar/media/883548?t=2614.278"
+      },
+      {
+        "content": "بشرط ان تقوم بهم الكفايه تعلما وتعليما لا تعلما فقط فللاسف كثير ممن تعلموا علم التوحيد والعقيده اغلقوا عليه الباب واوكوه باحسن واعظم واكبر وكاء فلا يتكلمون لا في العقيده ولا",
+        "end_time": 2642.96,
+        "formatted_timestamp": "43:43",
+        "highlighted_content": null,
+        "id": 24565416,
+        "start_time": 2623.206,
+        "url": "https://faqieh.com/ar/media/883548?t=2623.206"
+      },
+      {
+        "content": "في غير العقيدة ساكتون خرص وكأنهم لم يتعلموا شيئا وين الدعوة إلى الله وين تعليم الجاهلين يا أخي لا تجلس في مجلس إلا ويكون لك فيه دور",
+        "end_time": 2658.298,
+        "formatted_timestamp": "44:02",
+        "highlighted_content": null,
+        "id": 24565417,
+        "start_time": 2642.96,
+        "url": "https://faqieh.com/ar/media/883548?t=2642.96"
+      },
+      {
+        "content": "تترك أهل الباطل يعلمون الناس باطلهم وأنت ساكت قاتل الله هؤلاء",
+        "end_time": 2666.394,
+        "formatted_timestamp": "44:18",
+        "highlighted_content": null,
+        "id": 24565418,
+        "start_time": 2658.342,
+        "url": "https://faqieh.com/ar/media/883548?t=2658.342"
+      },
+      {
+        "content": "بل اقول هداهم الله احسن من ذلك استغفر الله واتوب اليه بل قاتل الله الظلم والبغي وقاتل الله العدوان وقاتل الله الصد عن سبيل الله وقاتل الله قطاع الطرق الذين يقطعون السبيل على اهل الشريعه وادعو",
+        "end_time": 2686.608,
+        "formatted_timestamp": "44:26",
+        "highlighted_content": null,
+        "id": 24565419,
+        "start_time": 2666.854,
+        "url": "https://faqieh.com/ar/media/883548?t=2666.854"
+      },
+      {
+        "content": "جميع اخواني من طلبه العلم وفقني الله واياهم لما في رضا ان يجتهدوا في الدعوه بكل ما يستطيعون في كل مكان وفي كل مجلس وفي كل حال بالطرق الممكنه شرعا وما اكثرها اليوم. الان الان يا اخوان مثلا يعني من طرق الدعوه",
+        "end_time": 2706.128,
+        "formatted_timestamp": "44:46",
+        "highlighted_content": null,
+        "id": 24565420,
+        "start_time": 2686.608,
+        "url": "https://faqieh.com/ar/media/883548?t=2686.608"
+      },
+      {
+        "content": "دعوه الى الله الحاله الان حاله الواتساب هذه انا استغرب من بعض طلبه العلم والدعاه اللي عمرهم ما حطوا حاله واتساب مع انها سهله جدا سهله جدا حط كل يوم يومين كل ثلاثه على الاقل كل اسبوع مقطع والله كثير نضع مقاطع و",
+        "end_time": 2725.648,
+        "formatted_timestamp": "45:06",
+        "highlighted_content": null,
+        "id": 24565421,
+        "start_time": 2706.128,
+        "url": "https://faqieh.com/ar/media/883548?t=2706.128"
+      },
+      {
+        "content": "ناس يقولون اول مره نسمع هالمعلومه اول مره نستفيد هذه الفائده والله كنت غافل عنها انت ما تغصب الناس يسمعون هذا فائده الحاله الحاله هذه فائدتها انك ما تغصب احد اللي يشتهي يسمع يسمع واللي ما يشتهي ما",
+        "end_time": 2745.168,
+        "formatted_timestamp": "45:25",
+        "highlighted_content": null,
+        "id": 24565422,
+        "start_time": 2725.648,
+        "url": "https://faqieh.com/ar/media/883548?t=2725.648"
+      },
+      {
+        "content": "خلّى في حاله لكن ستجد أعجبني أحد الطلاب في دورة الصفيان وكنت قلت هذا الكلام فأرسلني في الدرس مباشرة في الدرس",
+        "end_time": 2758.128,
+        "formatted_timestamp": "45:45",
+        "highlighted_content": null,
+        "id": 24565423,
+        "start_time": 2745.168,
+        "url": "https://faqieh.com/ar/media/883548?t=2745.168"
+      },
+      {
+        "content": "قال: جزاك الله خير استمعت الى كلامك وفتحت قناه الان على الواتساب وسافتح يعني الظاهر قال قنوات اخرى وهذه قناتي هذه على الواتساب اعطاني رابطها قال ابشرك الان دخل فيها ثلاث وخمسين شخص ثلاث وخمسين نعمه",
+        "end_time": 2777.936,
+        "formatted_timestamp": "45:58",
+        "highlighted_content": null,
+        "id": 24565424,
+        "start_time": 2758.128,
+        "url": "https://faqieh.com/ar/media/883548?t=2758.128"
+      },
+      {
+        "content": "واحد معك نعمة، يتعلم منك واحد، الله نعمة، فكيف إذا",
+        "end_time": 2783.824,
+        "formatted_timestamp": "46:17",
+        "highlighted_content": null,
+        "id": 24565425,
+        "start_time": 2777.936,
+        "url": "https://faqieh.com/ar/media/883548?t=2777.936"
+      },
+      {
+        "content": "في بعض الطلبه بداوا ما عندهم الا واحد اثنين الان ما شاء الله معه 20 الف 50 الف 100 الف بعضهم لربما وصلوا الى ملايين انظر كم يستفيد منك ومع ذلك ليس بالضروره ان تنظر الى العدد انظر الى ما تقدمه للناس اذا",
+        "end_time": 2803.472,
+        "formatted_timestamp": "46:23",
+        "highlighted_content": null,
+        "id": 24565426,
+        "start_time": 2783.824,
+        "url": "https://faqieh.com/ar/media/883548?t=2783.824"
+      },
+      {
+        "content": "هذا فرض الكفاية الثالث من يعرف الثالث من يستطيع ذكرت لكم يمكن في مقدمات الفقه أو في دروس أخرى",
+        "end_time": 2819.872,
+        "formatted_timestamp": "46:43",
+        "highlighted_content": null,
+        "id": 24565427,
+        "start_time": 2803.472,
+        "url": "https://faqieh.com/ar/media/883548?t=2803.472"
+      },
+      {
+        "content": "الحال الثالث يا فرض عين يا فرض كفاية، أيش الثالث؟ مستحب، والله جيد المستحب هذا ما ذكرته أنا",
+        "end_time": 2832.25,
+        "formatted_timestamp": "46:59",
+        "highlighted_content": null,
+        "id": 24565428,
+        "start_time": 2819.872,
+        "url": "https://faqieh.com/ar/media/883548?t=2819.872"
+      },
+      {
+        "content": "والله ذكرني حسن أضيف المستحب لأن كل اللي ذكرته فروض سبحان الله ما انتبهت لقضية وطبعا في حال بيكون حرام وحال ها بس الحين تكلم على الفروض ها",
+        "end_time": 2850.042,
+        "formatted_timestamp": "47:13",
+        "highlighted_content": null,
+        "id": 24565429,
+        "start_time": 2833.478,
+        "url": "https://faqieh.com/ar/media/883548?t=2833.478"
+      },
+      {
+        "content": "جميل، هذا أحسنت سجل لي يا حسن هذه جميلة، قد تكون فرض عين نقول في أحوال الحال الأول",
+        "end_time": 2866.362,
+        "formatted_timestamp": "47:37",
+        "highlighted_content": null,
+        "id": 24565430,
+        "start_time": 2857.574,
+        "url": "https://faqieh.com/ar/media/883548?t=2857.574"
+      },
+      {
+        "content": "لا نقول فرض عين على بعض الناس دون بعض هذا هذا الحال الثاني فرض عين على بعض الناس دون بعض وهذا في أحوال وهذا في أحوال الحال الأول وهي الأساس أن يكون عنده أهلية",
+        "end_time": 2887.77,
+        "formatted_timestamp": "47:50",
+        "highlighted_content": null,
+        "id": 24565431,
+        "start_time": 2870.182,
+        "url": "https://faqieh.com/ar/media/883548?t=2870.182"
+      },
+      {
+        "content": "لتعلم علم العقيدة مؤهل وهذه الأهلية لها طرق طبعا ما هو موضوع نتكلم عنها ولا يوجد من يقوم بهذا الفرض غيره أو لا يقوم به على وجه الكمال إلا به",
+        "end_time": 2910.224,
+        "formatted_timestamp": "48:08",
+        "highlighted_content": null,
+        "id": 24565432,
+        "start_time": 2888.87,
+        "url": "https://faqieh.com/ar/media/883548?t=2888.87"
+      },
+      {
+        "content": "يعني في واحد لكن ما يكفي فيجب عليه هو أيضا أن يتعلم يكونون اثنين حتى يقوم بفرض الكفاية فيكون على هذين الاثنين فرض كفاية وهو من جمع بين الأهلية والحاجة إليه الحاجة إليه",
+        "end_time": 2927.616,
+        "formatted_timestamp": "48:30",
+        "highlighted_content": null,
+        "id": 24565433,
+        "start_time": 2910.224,
+        "url": "https://faqieh.com/ar/media/883548?t=2910.224"
+      },
+      {
+        "content": "لعدم وجود غيره او لعدم وجود من يكفي الا به وكذلك من كان عنده شبهه فانه يتعين عليه ان يزيل هذه الشبهه",
+        "end_time": 2941.85,
+        "formatted_timestamp": "48:47",
+        "highlighted_content": null,
+        "id": 24565434,
+        "start_time": 2927.616,
+        "url": "https://faqieh.com/ar/media/883548?t=2927.616"
+      },
+      {
+        "content": "وهذه الإشكالات في علم العقيدة من وقع في بعض القضايا التي قد تودي به إلى الإلحاد فإنه يجب عليه أن يتعلم ما يزيل عنه به هذه الشبهة والله أعلم",
+        "end_time": 2956.506,
+        "formatted_timestamp": "49:02",
+        "highlighted_content": null,
+        "id": 24565435,
+        "start_time": 2942.246,
+        "url": "https://faqieh.com/ar/media/883548?t=2942.246"
+      },
+      {
+        "content": "اخر مبدا اللي هو المسائل، مسائل العقيده تتلخص في ثلاث مسائل في الجمله، الاول مسائل المسائل المتعلقه باركان الايمان السته على تفاصيلها وهي كثيره، الثاني المسائل المتعلقه ب بالايمان",
+        "end_time": 2976.4,
+        "formatted_timestamp": "49:16",
+        "highlighted_content": null,
+        "id": 24565436,
+        "start_time": 2956.646,
+        "url": "https://faqieh.com/ar/media/883548?t=2956.646"
+      },
+      {
+        "content": "نفسه وما يتعلق به والخلاف فيه وتفاصيله الثالث المسائل المتعلقه بكل ما الحقه علماء العقيده بمسائل العقيده مثل قضايا الامامه الكبري وما شابهها",
+        "end_time": 2995.92,
+        "formatted_timestamp": "49:36",
+        "highlighted_content": null,
+        "id": 24565437,
+        "start_time": 2976.4,
+        "url": "https://faqieh.com/ar/media/883548?t=2976.4"
+      },
+      {
+        "content": "ادخلوه لاسباب دعت الى ادخاله واهم ذلك خلاف اهل البدع في بعض المسائل والقضايا فادخلوا لذلك عده مسائل في ابواب العقيده ممكن ان نضيف ايضا معنى رابع من المسائل وهي",
+        "end_time": 3015.552,
+        "formatted_timestamp": "49:55",
+        "highlighted_content": null,
+        "id": 24565438,
+        "start_time": 2995.92,
+        "url": "https://faqieh.com/ar/media/883548?t=2995.92"
+      },
+      {
+        "content": "ااا ما يتعلق بإزالة الشبه والإشكالات والردود على أهل البدع وهذا إنما يتعلق به من تخصص في هذا الباب هذه مبادئ علم العقيدة",
+        "end_time": 3031.802,
+        "formatted_timestamp": "50:15",
+        "highlighted_content": null,
+        "id": 24565439,
+        "start_time": 3015.552,
+        "url": "https://faqieh.com/ar/media/883548?t=3015.552"
+      },
+      {
+        "content": "يعني نعم الآن ما عاد عندنا حقيقة وقت نكمل وإلا فيه مقدمات ضرورية لكن نؤجلها إن شاء الله للدرس القادم إن كان ما عندكم أسئلة فجيد",
+        "end_time": 3054.618,
+        "formatted_timestamp": "50:35",
+        "highlighted_content": null,
+        "id": 24565440,
+        "start_time": 3035.942,
+        "url": "https://faqieh.com/ar/media/883548?t=3035.942"
+      },
+      {
+        "content": "بس احنا على وعدنا انه نبدا الان بالاسئله ساعتي دقت فافتح مجال للاسئله ان كان في اسئله ولا كملت ما يتعلق عندي فقرتين قبل ان نبدا في قراءه المتن الفقره الاولى بل فقره",
+        "end_time": 3074.576,
+        "formatted_timestamp": "50:54",
+        "highlighted_content": null,
+        "id": 24565441,
+        "start_time": 3054.822,
+        "url": "https://faqieh.com/ar/media/883548?t=3054.822"
+      },
+      {
+        "content": "واحد الحقيقة نعم اللي هي معلومات يسير عن الواسطية ثم نبدا بقراءة الواسطية معلومات خفيفة عندكم أسئلة ولا ما عندكم تفضل يا عبدالله عدة كتب",
+        "end_time": 3092.378,
+        "formatted_timestamp": "51:14",
+        "highlighted_content": null,
+        "id": 24565442,
+        "start_time": 3074.576,
+        "url": "https://faqieh.com/ar/media/883548?t=3074.576"
+      },
+      {
+        "content": "سيبدا فيه الواقع ويبدا فيه الخطوات لا الكتب ما الكتب اللي يبدا فيها طالب العلم في العقيده ما ذكرت شيء منها انا انما ذكرت اكثر ما ذكرت كتب السلف اما العقيده ما الكتب التي يبدا فيها عندنا في بلادنا عاده علمائنا يبداون بالاصول الثلاثه والقواعد الاربعه",
+        "end_time": 3117.808,
+        "formatted_timestamp": "51:34",
+        "highlighted_content": null,
+        "id": 24565443,
+        "start_time": 3094.054,
+        "url": "https://faqieh.com/ar/media/883548?t=3094.054"
+      },
+      {
+        "content": "وأحيانا يذكر يبدون بأيضا بعد ذلك بكتاب فضل الإسلام كتاب كشف الشبهات كتاب نواقض الإسلام وأيضا يبدون بعد ذلك بكتاب التوحيد للشيخ محمد رحمه الله ثم العقيده الواسطيه هذه",
+        "end_time": 3137.328,
+        "formatted_timestamp": "51:57",
+        "highlighted_content": null,
+        "id": 24565444,
+        "start_time": 3117.808,
+        "url": "https://faqieh.com/ar/media/883548?t=3117.808"
+      },
+      {
+        "content": "الكتب التي يبدا بها طالب العلم والله اعلم في احد عنده سؤال من هنا نبدا من هنا من هنا تفضل ارفع صوتك قم واقف تقدر ارفع صوتك",
+        "end_time": 3152.602,
+        "formatted_timestamp": "52:17",
+        "highlighted_content": null,
+        "id": 24565445,
+        "start_time": 3137.328,
+        "url": "https://faqieh.com/ar/media/883548?t=3137.328"
+      },
+      {
+        "content": "الإيمان اللي هو اصل الايمان لا شك يقدم على كل شيء ولا ما في قران بلا ايمان فيؤمن الانسان ثم يبدا بالقران وغيره نعم في شيء في شيء جيد ما شاء الله عندك شيء كم سؤال واجد يلا عطنا واحد واحد بسرعه",
+        "end_time": 3185.21,
+        "formatted_timestamp": "52:38",
+        "highlighted_content": null,
+        "id": 24565446,
+        "start_time": 3158.406,
+        "url": "https://faqieh.com/ar/media/883548?t=3158.406"
+      },
+      {
+        "content": "احسن الله عليكم يقول اذا كبر الامام ولم يقرا الفاتحه وما شاء الله كبر الامام لا تقرا دروس فقه الان ابشر خلها بعدين الفقه يا اخوان اليوم درس عقيده مو درس فقه ف الاسئله تكون في العقيده في الشرح اذا فاض الوقت اعطنا اسئله",
+        "end_time": 3205.712,
+        "formatted_timestamp": "53:05",
+        "highlighted_content": null,
+        "id": 24565447,
+        "start_time": 3185.958,
+        "url": "https://faqieh.com/ar/media/883548?t=3185.958"
+      },
+      {
+        "content": "الفقه لا اعطنا الاسم ما فيه كلها في الفقه طيب اذا اذا خلوني اقول لكم المقدمه هذه وبعدين نرجع للاسئله هذه زين حضر حضر الاسئله ورتبها لو تجمعها كلها في مكان واحد عشان تسردها سرد يكون جيد طيب بس معلومات خفيفه عن كتاب الواسطيه اولا لماذا سمي الواسطيه بالواسطيه؟",
+        "end_time": 3231.472,
+        "formatted_timestamp": "53:25",
+        "highlighted_content": null,
+        "id": 24565448,
+        "start_time": 3205.712,
+        "url": "https://faqieh.com/ar/media/883548?t=3205.712"
+      },
+      {
+        "content": "الواسطية نسبة إلى بلدة اسمها واسط وهذه البلدة موجودة في العراق وموجودة إلى اليوم وهذه البلدة بناها الحجاج",
+        "end_time": 3244.56,
+        "formatted_timestamp": "53:51",
+        "highlighted_content": null,
+        "id": 24565449,
+        "start_time": 3231.472,
+        "url": "https://faqieh.com/ar/media/883548?t=3231.472"
+      },
+      {
+        "content": "وسميت واسط لأنها بين الكوفة والبصرة متوسطة بين الكوفة والبصر والبصرة وهي اليوم موجودة في محافظة عراقية في وسط العراق عاصمتها مدينة الكوت",
+        "end_time": 3262.778,
+        "formatted_timestamp": "54:04",
+        "highlighted_content": null,
+        "id": 24565450,
+        "start_time": 3244.56,
+        "url": "https://faqieh.com/ar/media/883548?t=3244.56"
+      },
+      {
+        "content": "وسبب تسمية العقيدة الواسطية لأن شيخ الإسلام رحمه الله كتبها في الأصل لقاضي واسط رضي الدين الواسطي الشافعي من علماء الشافعي من أصحاب الشافعي",
+        "end_time": 3283.482,
+        "formatted_timestamp": "54:25",
+        "highlighted_content": null,
+        "id": 24565451,
+        "start_time": 3265.094,
+        "url": "https://faqieh.com/ar/media/883548?t=3265.094"
+      },
+      {
+        "content": "وكان يريد الذهاب الى الحج فمر بشيخ الاسلام بن تيميه واجتمع به فطلب منه ان يكتب له عقيده لكي يدرسها ويدرسونها عندهم في بلادهم قال فان البلد يعني غلبت عليها العقائد الفاسده فقال الشيخ صلى الله عليه وسلم قد كتب الناس في الع",
+        "end_time": 3303.44,
+        "formatted_timestamp": "54:43",
+        "highlighted_content": null,
+        "id": 24565452,
+        "start_time": 3283.686,
+        "url": "https://faqieh.com/ar/media/883548?t=3283.686"
+      },
+      {
+        "content": "عقائد قال لا اريد الا ان تكتب لي انت فجلس شيخ الاسلام جلسه واحده بعد العصر الى المغرب فكتب هذه الرساله من من ذهنه من حفظه رحمه الله تعالى وهذا يدلك على سعه علمه ودقته رحمه الله فسميت الواسطيه و",
+        "end_time": 3322.96,
+        "formatted_timestamp": "55:03",
+        "highlighted_content": null,
+        "id": 24565453,
+        "start_time": 3303.44,
+        "url": "https://faqieh.com/ar/media/883548?t=3303.44"
+      },
+      {
+        "content": "شيخ الاسلام نفسه يسميها الواسطيه وهذه العقيده الواسطيه الحقيقه لها مزايا كثيره شيخ الاسلام له كتب كثيره في العقيده منها التدمريه ومنها الحمويه الكبرى والحمويه",
+        "end_time": 3342.48,
+        "formatted_timestamp": "55:22",
+        "highlighted_content": null,
+        "id": 24565454,
+        "start_time": 3322.96,
+        "url": "https://faqieh.com/ar/media/883548?t=3322.96"
+      },
+      {
+        "content": "الصغرى ومنها كتاب الايمان الكبير وكتاب الايمان الاوسط والصفديه والقصيده اللاميه والرساله الاكمليه فيما يجب لله من صفات الكمال والاصفهانيه وله غير هذا لكن الواسطيه لها مزايا ساذكرها باختصار",
+        "end_time": 3362.234,
+        "formatted_timestamp": "55:42",
+        "highlighted_content": null,
+        "id": 24565455,
+        "start_time": 3342.48,
+        "url": "https://faqieh.com/ar/media/883548?t=3342.48"
+      },
+      {
+        "content": "اولها انها عقيده مختصره وبالتالي يسهل حفظها وتسهل دراستها وقراءتها على المشايخ والعلماء. الثاني انها عقيده شامله في عامه مسائل العقيده باختصار فهي شامله نعم ما هي شامله لكل العقيده لكنها شامله",
+        "end_time": 3382.864,
+        "formatted_timestamp": "56:03",
+        "highlighted_content": null,
+        "id": 24565456,
+        "start_time": 3363.11,
+        "url": "https://faqieh.com/ar/media/883548?t=3363.11"
+      },
+      {
+        "content": "كثير من مسائل العقيده وان كانت مركزه في اكثر مسائلها على عقيده الاسماء والصفات لكثره الخلاف فيها في زمن شيخ الاسلام بن تيميه رحمه الله. الثالث انها خاليه من المناقشات مع اهل البدع وخاليه من ذكر اقوال",
+        "end_time": 3402.384,
+        "formatted_timestamp": "56:22",
+        "highlighted_content": null,
+        "id": 24565457,
+        "start_time": 3382.864,
+        "url": "https://faqieh.com/ar/media/883548?t=3382.864"
+      },
+      {
+        "content": "طوائف المخالفه او الرد عليها الرابع يعني هذه اسهل لذلك يسهل حفظها على المبتدئين ودراستها الرابع انها تتضمن في كل مساله من مسائلها تنبيها على مساله خالف فيها اهل البدع المساله المزيه الخامسه ان كل ما فيها من",
+        "end_time": 3424.88,
+        "formatted_timestamp": "56:42",
+        "highlighted_content": null,
+        "id": 24565458,
+        "start_time": 3402.384,
+        "url": "https://faqieh.com/ar/media/883548?t=3402.384"
+      },
+      {
+        "content": "الالفاظ كما ذكر شيخ الاسلام موافق للكتاب والسنه وكلام السلف لم ياتي به الشيخ من بالفاظ من عنده ابتداء الخاصيه السادسه انها الرساله التي وقعت عليه مناظره من بين كتب شيخ الاسلام ابن تيميه رحمه الله مما يدل على اهميتها",
+        "end_time": 3444.4,
+        "formatted_timestamp": "57:04",
+        "highlighted_content": null,
+        "id": 24565459,
+        "start_time": 3424.88,
+        "url": "https://faqieh.com/ar/media/883548?t=3424.88"
+      },
+      {
+        "content": "ومكانتها عنده واهميتها على وجه العموم المزيه السابعه انها الرساله التي وقع وقع عليها التحدي حيث قال شيخ الاسلام ابن تيميه رحمه الله تعالى في المناظره قد امهلت من خالفني في شيء منها ثلاث سنين فان جاء بحرف واحد عن القرون ال",
+        "end_time": 3463.92,
+        "formatted_timestamp": "57:24",
+        "highlighted_content": null,
+        "id": 24565460,
+        "start_time": 3444.4,
+        "url": "https://faqieh.com/ar/media/883548?t=3444.4"
+      },
+      {
+        "content": "ثلاثة التي اثنى عليها النبي صلى الله عليه وسلم يخالف ما ذكرت فانا ارجع عن ذلك طبعا ما جابوا شيء يخالف هذا. المزيه الثامنه ان الشيخ رحمه الله تعالى كان يقول على ما فيها عند المناظره ما ملخصه هذه ليست عقيدتي وحدي اسمعوا لهالكلام",
+        "end_time": 3483.44,
+        "formatted_timestamp": "57:43",
+        "highlighted_content": null,
+        "id": 24565461,
+        "start_time": 3463.92,
+        "url": "https://faqieh.com/ar/media/883548?t=3463.92"
+      },
+      {
+        "content": "الكبير شيخ اسامه ايش يقول في المناظره على العقيده الواسطه؟ قال هذا ليس كلامي لما كانوا يقولوا هذا كلامك هذا كلام الحنابله هذا كلام احمد قال لا هذا ليس هذه ليست عقيدتي وحدي ولا عقيده احمد بل هذه عقيده محمد صلى الله عليه وسلم",
+        "end_time": 3502.96,
+        "formatted_timestamp": "58:03",
+        "highlighted_content": null,
+        "id": 24565462,
+        "start_time": 3483.44,
+        "url": "https://faqieh.com/ar/media/883548?t=3483.44"
+      },
+      {
+        "content": "ايوه وسلم وهذا كلام كبير جدا اخر مزيه كتبتها وقد يكون في غيرها انها على اختصارها شوف كتاب صغير جدا ترى الكتاب اللي بين يديكم مطول لانه وضع له الحواشي للكتابه",
+        "end_time": 3522.48,
+        "formatted_timestamp": "58:22",
+        "highlighted_content": null,
+        "id": 24565463,
+        "start_time": 3502.96,
+        "url": "https://faqieh.com/ar/media/883548?t=3502.96"
+      },
+      {
+        "content": "وإلا هي مختصرة جدا أنها على اختصارها مشحونة بأدلة الكتاب والسنة بل أكثر ما فيها من العقائد هي نصوص من الكتاب أو نصوص من السنة",
+        "end_time": 3537.562,
+        "formatted_timestamp": "58:42",
+        "highlighted_content": null,
+        "id": 24565464,
+        "start_time": 3522.48,
+        "url": "https://faqieh.com/ar/media/883548?t=3522.48"
+      },
+      {
+        "content": "بخلاف كثير من كتب العقائد على طولها تلقى ما فيها لا ادله لا كتاب ولا سنه كتب العقائد اللي هي عقائد اهل الكلام. وذكرتكم قبل قليل ان فيها اكثر من 100 ايه. وفيها اكثر من 37 حديث.",
+        "end_time": 3557.904,
+        "formatted_timestamp": "58:58",
+        "highlighted_content": null,
+        "id": 24565465,
+        "start_time": 3538.15,
+        "url": "https://faqieh.com/ar/media/883548?t=3538.15"
+      },
+      {
+        "content": "عن النبي صلى الله عليه وسلم على صغرها وقله الفاظها الا انها مشحونه بادله الكتاب والسنه اكتفي بهذا القدر من المقدمات وارجع الى الاسئله وان شاء الله الاسبوع القادم نبدا بقراءه المتن ان شاء الله تعالى",
+        "end_time": 3577.52,
+        "formatted_timestamp": "59:17",
+        "highlighted_content": null,
+        "id": 24565466,
+        "start_time": 3557.904,
+        "url": "https://faqieh.com/ar/media/883548?t=3557.904"
+      },
+      {
+        "content": "عندك اعطنا الاسئله اللي عندك مذهب الماتريديه ايش؟ ايش فيه؟ مذهب الماتريديه هو في حقيقته مذهب يشبه مذهب الكلابيه ومذهب الاشاعره وهو منسوب الى ابي منصور",
+        "end_time": 3597.136,
+        "formatted_timestamp": "59:37",
+        "highlighted_content": null,
+        "id": 24565467,
+        "start_time": 3577.52,
+        "url": "https://faqieh.com/ar/media/883548?t=3577.52"
+      },
+      {
+        "content": "صور الماتوريدي واكثر اهل المشرق من العجم بالذات يتبعون ابو ابا منصور يتبعون ابا منصور ما توريدي واكثر العجم يتبعون حتى بعض المشارقه من الاتراك وغيرها عامتهم ما توريديه واكثر العرب من",
+        "end_time": 3616.656,
+        "formatted_timestamp": "59:57",
+        "highlighted_content": null,
+        "id": 24565468,
+        "start_time": 3597.136,
+        "url": "https://faqieh.com/ar/media/883548?t=3597.136"
+      },
+      {
+        "content": "مخالفين للسنة أشاعرة - الله أعلم، نعم بس اعطنا الفقهيات في عن الدعوه يا شيخ اعطنا خلاص اعطنا يا اخوي الله يسلمك كيف نجيب كيف نجيب من يصد اخوانه عن اقامه المجالس والدورات عبر الوسائل الالكترونيه بحجه ان هذا كم كم كيف نجيب على من يصد اخوانه اخوانه على ان اقامه المجالس والدورات عبر هذه الوسائل بحجه ان هذا",
+        "end_time": 3641.84,
+        "formatted_timestamp": "1:00:16",
+        "highlighted_content": null,
+        "id": 24565469,
+        "start_time": 3616.656,
+        "url": "https://faqieh.com/ar/media/883548?t=3616.656"
+      },
+      {
+        "content": "تصدر والعلماء متوافرون ان كان عندك اهليه فلا تلتفت الى المخذلين ما له داعي ترد عليهم بس شرط ان يكون عندك اهليه عندك اهليه للجلوس وانا ذكرت هذا تفصيلا في شرحي الاخير",
+        "end_time": 3661.36,
+        "formatted_timestamp": "1:00:41",
+        "highlighted_content": null,
+        "id": 24565470,
+        "start_time": 3641.84,
+        "url": "https://faqieh.com/ar/media/883548?t=3641.84"
+      },
+      {
+        "content": "على حلية طالب العلم وقد نزلوه الاخوان وموجود في المجموعات العلميه في كم مجلس؟ ثلاثه او سته سته مجالس سته مجالس وهو دوره علميه شرحنا فيها حلية طالب العلم في خميس امش",
+        "end_time": 3680.88,
+        "formatted_timestamp": "1:01:01",
+        "highlighted_content": null,
+        "id": 24565471,
+        "start_time": 3661.36,
+        "url": "https://faqieh.com/ar/media/883548?t=3661.36"
+      },
+      {
+        "content": "وذكرته ايضا بشيء من التفصيل في محاضرات تجربتي في طلب العلم والله اعلم، نعم. واحسن الله اليكم اذا انتهى الماموم من قراءه دعاء الاستفتاح ولم يشرع الامام في قراءه الفاتحه. تقرا دعاء الصلاه تقرا الفاتحه.",
+        "end_time": 3700.4,
+        "formatted_timestamp": "1:01:20",
+        "highlighted_content": null,
+        "id": 24565472,
+        "start_time": 3680.88,
+        "url": "https://faqieh.com/ar/media/883548?t=3680.88"
+      },
+      {
+        "content": "تقرا اذا الامام طول اقرا الفاتحه نعم نقول ما حكم الصلاه خلف من يقول ان حكم الصلاه خلف من يقول التكبيرات الانتقاليه في غير محلها او خلف من يقوم بالتكبيرات لا تجوز الصلاه خلف",
+        "end_time": 3719.92,
+        "formatted_timestamp": "1:01:40",
+        "highlighted_content": null,
+        "id": 24565473,
+        "start_time": 3700.4,
+        "url": "https://faqieh.com/ar/media/883548?t=3700.4"
+      },
+      {
+        "content": "شخص لا يكبر تكبيرات الانتقال في موضعها الشرعي يجب مناصحته مره ومرتين وثلاث فان ابى فلا تصلي معه الله اعلم نعم اذا سجد الامام احسن الله عليكم قبل موضع السجده ما الحكم اذا اذا سجد قبل موضع السجده عالما",
+        "end_time": 3739.44,
+        "formatted_timestamp": "1:01:59",
+        "highlighted_content": null,
+        "id": 24565474,
+        "start_time": 3719.92,
+        "url": "https://faqieh.com/ar/media/883548?t=3719.92"
+      },
+      {
+        "content": "بطلت صلاته عند اهل العلم اما اذا كان جاهلا او غافلا او يظن هذا موضعها فلا حرج عليه الا ان يكون فيها خلاف مثل ايه فصلت ايه فصلت فيها قولان حتى عند الحنابله فاذا سجد في الموضع الاول او الثاني اللي هو موجود في المصحف فلا",
+        "end_time": 3758.96,
+        "formatted_timestamp": "1:02:19",
+        "highlighted_content": null,
+        "id": 24565475,
+        "start_time": 3739.44,
+        "url": "https://faqieh.com/ar/media/883548?t=3739.44"
+      },
+      {
+        "content": "حرج عليه ان شاء الله نعم وقص الشارب النازل على الشفه العليا واجب مستحب قص الشارب سنه مؤكده فان نزل الى الفم فهذا واجب والله اعلم نعم من توضا ولبس الشراب ثم بعد مده نزعه ووافقنا على وضوعه فلينتقض الوضوء بنزع الشراب",
+        "end_time": 3778.544,
+        "formatted_timestamp": "1:02:38",
+        "highlighted_content": null,
+        "id": 24565476,
+        "start_time": 3758.96,
+        "url": "https://faqieh.com/ar/media/883548?t=3758.96"
+      },
+      {
+        "content": "لا ينتقض الوضوء بنزع الجورب ولكن لا يجوز أن تلبسه بعد ذلك، خلاص إذا أردت أن تلبسه تتوضأ وتلبسه، نعم",
+        "end_time": 3788.928,
+        "formatted_timestamp": "1:02:58",
+        "highlighted_content": null,
+        "id": 24565477,
+        "start_time": 3778.544,
+        "url": "https://faqieh.com/ar/media/883548?t=3778.544"
+      },
+      {
+        "content": "خلاص؟ قريب ان شاء الله. طيب حد عنده سؤال من الحضور؟ نعم. ائمه السنه كالبخاري ومسلم اوردوا كتاب الايمان وكتاب التوحيد في في كتبهم ودائما يقدمون كتاب الايمان على كتاب التوحيد هل نعم الايمان اذا اطلق اذا",
+        "end_time": 3808.496,
+        "formatted_timestamp": "1:03:08",
+        "highlighted_content": null,
+        "id": 24565478,
+        "start_time": 3788.928,
+        "url": "https://faqieh.com/ar/media/883548?t=3788.928"
+      },
+      {
+        "content": "عفوا الإيمان والتوحيد إذا اجتمعا افترقا وإذا افترقا اجتمعا فيكون معنى الإيمان مجمل ما يتعلق بالأركان الستة",
+        "end_time": 3821.018,
+        "formatted_timestamp": "1:03:28",
+        "highlighted_content": null,
+        "id": 24565479,
+        "start_time": 3808.496,
+        "url": "https://faqieh.com/ar/media/883548?t=3808.496"
+      },
+      {
+        "content": "وكثير من السلف ايضا يتعل ياتي بمساله الايمان ويقصد بها ما خالف فيها اهل البدع من المرجعه بالخصوص. فهل الايمان يزيد وينقص او لا يزيد وينقص؟ هل تدخل الاعمال في الايمان او لا تدخل في فيطلقونه كثيرا على هذه المسائل ومن كتاب الذي ذكرناه قبل قليل بل كثير من كتب",
+        "end_time": 3841.104,
+        "formatted_timestamp": "1:03:41",
+        "highlighted_content": null,
+        "id": 24565480,
+        "start_time": 3821.35,
+        "url": "https://faqieh.com/ar/media/883548?t=3821.35"
+      },
+      {
+        "content": "كتب السلف تطلق الايمان وتقصد بهذه القضايا لا تقصد القضايا ايش الست والتوحيد غالبا اذا اطلق فانما يراد به ما يتعلق بتوحيد العباده والله اعلم نعم",
+        "end_time": 3855.418,
+        "formatted_timestamp": "1:04:01",
+        "highlighted_content": null,
+        "id": 24565481,
+        "start_time": 3841.104,
+        "url": "https://faqieh.com/ar/media/883548?t=3841.104"
+      },
+      {
+        "content": "تفضل. أحسن الله اليك شيخ. هل الشماغ مخيط؟ نعم مخيط. الشماغ مخيط، هذه فيه خيوط. بس ليش تسأل؟ ليش تسأل السؤال هذا؟ شيخ اليوم حفظنا درس هو الشيخ هذا اللي يحفظ درس قلب لا يدري. في أي مسألة؟",
+        "end_time": 3877.37,
+        "formatted_timestamp": "1:04:17",
+        "highlighted_content": null,
+        "id": 24565482,
+        "start_time": 3857.67,
+        "url": "https://faqieh.com/ar/media/883548?t=3857.67"
+      },
+      {
+        "content": "غلط سؤالك غلط سؤالك وان كنت انا عارف مرادك بس ولازم تعبر تعبير صحيح يعني هل الشماغ هذا",
+        "end_time": 3893.274,
+        "formatted_timestamp": "1:04:37",
+        "highlighted_content": null,
+        "id": 24565483,
+        "start_time": 3877.542,
+        "url": "https://faqieh.com/ar/media/883548?t=3877.542"
+      },
+      {
+        "content": "مخيط في باب الإحرام أو لا نقول لا... لا المخيط في باب الإحرام هو ما جمع فيه... ما اجتمع فيه أيش أمران معا",
+        "end_time": 3905.21,
+        "formatted_timestamp": "1:04:53",
+        "highlighted_content": null,
+        "id": 24565484,
+        "start_time": 3893.606,
+        "url": "https://faqieh.com/ar/media/883548?t=3893.606"
+      },
+      {
+        "content": "أن يكون مفصلا مخيطا على قدر او نقول ثلاث بعد مفصلا ومخيطا على قدر أعضاء البدن ولبس على هيئته مفصل ومخيوط وملبوس على هيئته طيب هذا المخيط هذا الشماغ لغه المخيط",
+        "end_time": 3925.744,
+        "formatted_timestamp": "1:05:05",
+        "highlighted_content": null,
+        "id": 24565485,
+        "start_time": 3905.99,
+        "url": "https://faqieh.com/ar/media/883548?t=3905.99"
+      },
+      {
+        "content": "لكن في باب الحج لا يسمى ايش؟ مخيط، فلو ان عبد الرحمن الان ابن فهد الودعان اشترى ثوب شماغين ثقيلين مو ثم شماغ خفيف لان شماغ خفيف قد تبدو من العوره طبعا ما ادعو الى هذا",
+        "end_time": 3945.264,
+        "formatted_timestamp": "1:05:25",
+        "highlighted_content": null,
+        "id": 24565486,
+        "start_time": 3925.744,
+        "url": "https://faqieh.com/ar/media/883548?t=3925.744"
+      },
+      {
+        "content": "لانه بيكون شهره يسبب لك مشاكل وهو شهره والشهره لا تجوز لكن فرضنا يعني يمكن لو جاء ابيض شماغ ابيض ما يصير شهره ولا يصير شهره حتى الابيض شهره ممكن يعني احتمال لان يشبه الاحرام لو جبت شماغ",
+        "end_time": 3964.784,
+        "formatted_timestamp": "1:05:45",
+        "highlighted_content": null,
+        "id": 24565487,
+        "start_time": 3945.264,
+        "url": "https://faqieh.com/ar/media/883548?t=3945.264"
+      },
+      {
+        "content": "أبيض كلها خيوط فيه عشرة آلاف خيط ولبسته إزارا وجبت آخر ولبسته رداء يجوز ولا ما يجوز في الإحرام يجوز",
+        "end_time": 3979.856,
+        "formatted_timestamp": "1:06:04",
+        "highlighted_content": null,
+        "id": 24565488,
+        "start_time": 3964.784,
+        "url": "https://faqieh.com/ar/media/883548?t=3964.784"
+      },
+      {
+        "content": "إنما المخيط هو السراويل والفنيلة والقميص هذا المخيط واضح ولذلك لابد أن نفقه المسائل هذه درسكم فقه ولا أيش؟ فقه غريب الفقيه لازم يعرف هذا",
+        "end_time": 3999.68,
+        "formatted_timestamp": "1:06:19",
+        "highlighted_content": null,
+        "id": 24565489,
+        "start_time": 3979.856,
+        "url": "https://faqieh.com/ar/media/883548?t=3979.856"
+      },
+      {
+        "content": "نعم، ماشي تفضل لا لا ما يحتاج اللي اللي يعتقد بما في الواسطيه وبما في كتاب التوحيد الشيخ محمد فهو من الناجين من فقه الناجين اهم شيء لا يخالف شيء بما فيهما نعم",
+        "end_time": 4036.25,
+        "formatted_timestamp": "1:06:39",
+        "highlighted_content": null,
+        "id": 24565490,
+        "start_time": 3999.68,
+        "url": "https://faqieh.com/ar/media/883548?t=3999.68"
+      },
+      {
+        "content": "طيب جزاكم الله خير باقي شيء؟ اخر سؤال اخر سؤال؟ يلا يلا احنا باقي معنا معكم ما شاء الله والله اني كنت اقول لعيسى قبل كنت اخشى ان ناخذ منك ترى وقت بعد العشاء يعني ونيت بيكون فيه يعني",
+        "end_time": 4056.08,
+        "formatted_timestamp": "1:07:16",
+        "highlighted_content": null,
+        "id": 24565491,
+        "start_time": 4036.326,
+        "url": "https://faqieh.com/ar/media/883548?t=4036.326"
+      },
+      {
+        "content": "ما عندكم اسئله هو طبعا كثير من الاخوان اكثر الاسئله في الفقه لان احكام تدور دائما عند الناس ولذلك انا هذا يريحني كثيرا معناه بنخلص في زمن ان شاء الله قصير نسبيا ها احسن لكم يقول ما حكم القوارئ قامك",
+        "end_time": 4075.6,
+        "formatted_timestamp": "1:07:36",
+        "highlighted_content": null,
+        "id": 24565492,
+        "start_time": 4056.08,
+        "url": "https://faqieh.com/ar/media/883548?t=4056.08"
+      },
+      {
+        "content": "تفيها ايش ما حكم القاء ورقه مكتوب فيها عن زمزم انه طعام طعم وشفاء سقم احد سالني عنه قبل امس ما ادري منه على كل حال لا ينبغي يكره هذا اي اي اي اي",
+        "end_time": 4093.04,
+        "formatted_timestamp": "1:07:55",
+        "highlighted_content": null,
+        "id": 24565493,
+        "start_time": 4075.6,
+        "url": "https://faqieh.com/ar/media/883548?t=4075.6"
+      },
+      {
+        "content": "ورقه يكتب فيها شيء من العلم الشرعي او حديث فلا ينبغي اما الايات فهو حرام اما حديث او كلام من اهل العلم اقل ما يقال انه مكروه وان كان قصد الاساءه والاحترام فهو حرام الله اعلم نعم",
+        "end_time": 4112.944,
+        "formatted_timestamp": "1:08:13",
+        "highlighted_content": null,
+        "id": 24565494,
+        "start_time": 4093.04,
+        "url": "https://faqieh.com/ar/media/883548?t=4093.04"
+      },
+      {
+        "content": "يقول لك ما حكم قول صدفة رأيت فلانا ما حكم قول القائل رأيت فلان صدفة لا بأس به جائز ما في شيء والذي منعوه بعض أهل العلم منعوه هذا غير قوي يعني هذا القول غير قوي",
+        "end_time": 4129.818,
+        "formatted_timestamp": "1:08:32",
+        "highlighted_content": null,
+        "id": 24565495,
+        "start_time": 4112.944,
+        "url": "https://faqieh.com/ar/media/883548?t=4112.944"
+      },
+      {
+        "content": "لماذا بعضهم يمنع قال ما في شيء صدفه لان كل شيء بقضاء وقدر نقول هو صدفه بالنسبه لي انا لا اعرف القضاء والقدر انا صادفته يعني وافقته وذاك بعض شيوخنا وطلاب العلم ممن سمعنا منهم قديما كانوا يحبون ان يقال وافقت",
+        "end_time": 4149.584,
+        "formatted_timestamp": "1:08:49",
+        "highlighted_content": null,
+        "id": 24565496,
+        "start_time": 4129.83,
+        "url": "https://faqieh.com/ar/media/883548?t=4129.83"
+      },
+      {
+        "content": "مرت فلان أو رأيته موافقة والامر واسع فيجوز ان تقول وافقته او وافقني او صادفته او صادفني لا لا كل هذا جائز ليس فيه بأس ان شاء الله تعالى نعم ما حكم غيبة الفساق؟ شوف ما شاء الله زادت الاسئله ما حكم ايش؟ غيبة الفساق ايش؟ الفساق",
+        "end_time": 4170.576,
+        "formatted_timestamp": "1:09:09",
+        "highlighted_content": null,
+        "id": 24565497,
+        "start_time": 4149.584,
+        "url": "https://faqieh.com/ar/media/883548?t=4149.584"
+      },
+      {
+        "content": "غيبة الفاسق لا تجوز إلا إذا كان القصد النصيحة أو كان مجاهرا بفسقه ولم تقصد التشفي منه انما اظهار فساد عمله اما ما بقي ذلك فهو مسلم له احكام اهل الاسلام ويدخل في عموم قول النبي قول الله جل وعلا ولا يغتب بعضكم بعضا",
+        "end_time": 4196.4,
+        "formatted_timestamp": "1:09:30",
+        "highlighted_content": null,
+        "id": 24565498,
+        "start_time": 4170.576,
+        "url": "https://faqieh.com/ar/media/883548?t=4170.576"
+      },
+      {
+        "content": "نعم ايحب احد لحم ايحب احدكم ان ياكل لحم اخيه فيدخل في بعضكم ويدخل في اخره نعم احسن الله اليكم يقول ما احسن شروح الواسطيه التي تنصحون بها",
+        "end_time": 4211.29,
+        "formatted_timestamp": "1:09:56",
+        "highlighted_content": null,
+        "id": 24565499,
+        "start_time": 4196.4,
+        "url": "https://faqieh.com/ar/media/883548?t=4196.4"
+      },
+      {
+        "content": "الحقيقه شروح الواسطيه كثيره ما اقدر اني اقول افضلها كنت قديما اقول التنبيهات السنيه لكن انا خرجت شروح كثيره لكن من الطف الشروح التي انا انصح بها المبتدئ شرح الشيخ صالح الفوزان شرح لطيف ولذلك انا كتبته في في",
+        "end_time": 4233.952,
+        "formatted_timestamp": "1:10:14",
+        "highlighted_content": null,
+        "id": 24565500,
+        "start_time": 4214.15,
+        "url": "https://faqieh.com/ar/media/883548?t=4214.15"
+      },
+      {
+        "content": "في المنهج الذي يعني كتبته للمبتدئين في طلب شرح الشيخ صالح فوزان شرح جميل وواضح وسهل وفي كتاب اخر جميل جدا للشيخ عبد العزيز سلمان وهو الاجوبه والاسئله الاصوليه على العقيده الواسطي",
+        "end_time": 4253.52,
+        "formatted_timestamp": "1:10:33",
+        "highlighted_content": null,
+        "id": 24565501,
+        "start_time": 4233.952,
+        "url": "https://faqieh.com/ar/media/883548?t=4233.952"
+      },
+      {
+        "content": "هذا ايضا جميل جدا الحقيقه وفيه فوائد ولطائف قد لا توجد في غير فيه ترتيب وتقسيم",
+        "end_time": 4262.458,
+        "formatted_timestamp": "1:10:53",
+        "highlighted_content": null,
+        "id": 24565502,
+        "start_time": 4253.52,
+        "url": "https://faqieh.com/ar/media/883548?t=4253.52"
+      },
+      {
+        "content": "وهو أولى من كتابه الكواشف الجلية هذا الكواشف ضخم جدا لا يناسب يعني الا يعني من تقدم لكثرة النقول فيه لكن الأسئلة والأجوبة الأصولية هما كتابان الأصل والمختصر الأصل والمختصر وكلها مطبوعة من قديم يعني",
+        "end_time": 4282.874,
+        "formatted_timestamp": "1:11:02",
+        "highlighted_content": null,
+        "id": 24565503,
+        "start_time": 4262.886,
+        "url": "https://faqieh.com/ar/media/883548?t=4262.886"
+      },
+      {
+        "content": "طيب نكتفي بهذا القدر جزاكم الله خير والله أعلم وصلى الله وسلم على نبينا محمد وعلى آله وصحبه أجمعين",
+        "end_time": 4294.714,
+        "formatted_timestamp": "1:11:23",
+        "highlighted_content": null,
+        "id": 24565504,
+        "start_time": 4283.366,
+        "url": "https://faqieh.com/ar/media/883548?t=4283.366"
+      }
+    ],
+    "segments_count": 236,
+    "url": "https://faqieh.com/ar/media/883548"
+  }
+}

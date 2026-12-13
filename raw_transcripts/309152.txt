@@ -1,0 +1,89 @@
+# 42- شرح سنن ابن ماجه
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/309152/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/309152/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/309152/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 309152,
+    "segments": [
+      {
+        "content": "قال نأتي الى بن ماجة محمد بن يزيد بن ماجة نعم محمد بن يزيد بن ماجة الربعي القزويني ابو عبد الله ولد عام تسعة ومئتين توفي عام ثلاثة وسبعين ومئتين. قال في كتابه السنن فضل ابن عباس رضي الله تعالى عنهما",
+        "end_time": 21.9,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 8701149,
+        "start_time": 0.1,
+        "url": "https://faqieh.com/ar/media/309152?t=0.1"
+      },
+      {
+        "content": "قال حدثنا محمد بن المثنى وهو العنزي البصري ثقة حافظ توفي عام اثنين وخمسين ومئتين. قال وابو بكر بن خلاد الباهل البصوي وهو محمد بن خلاد تقدم انه ثقة قال حدثنا عبد الوهاب هو ابن عبد المجيد الثقفي البصري وهو ثقة توفي عمره اربعة وتسعين ومئة",
+        "end_time": 46.35,
+        "formatted_timestamp": "0:22",
+        "highlighted_content": null,
+        "id": 8701150,
+        "start_time": 22.55,
+        "url": "https://faqieh.com/ar/media/309152?t=22.55"
+      },
+      {
+        "content": "قال حدثنا خالد الحذاء خالد بن مهروان ابو المنازل الحداء البصري وتوفي عام واحد واربعين او اثنين واربعين ومئة وهو ثقة ثقة سبت وحديثه القديم لعل لابن فيصل ينتبه حديث القديم اصح",
+        "end_time": 67.1,
+        "formatted_timestamp": "0:46",
+        "highlighted_content": null,
+        "id": 8701151,
+        "start_time": 46.45,
+        "url": "https://faqieh.com/ar/media/309152?t=46.45"
+      },
+      {
+        "content": "قال عن عكرمة مولى بن عباس البربوي توفي عام اربع ومئة. قال عن ابن عباس رضي الله تعالى عنهما. قال ضمن رسول الله صلى الله عليه وسلم اليه. وقال اللهم علمه الحكمة وتأويل الكتاب",
+        "end_time": 91.25,
+        "formatted_timestamp": "1:07",
+        "highlighted_content": null,
+        "id": 8701152,
+        "start_time": 67.3,
+        "url": "https://faqieh.com/ar/media/309152?t=67.3"
+      },
+      {
+        "content": "اللهم علمه الحكمة وممن يؤتى الحكمة فقد اوتي خيرا كثيرا نعم. وقد اعطى الله عز وجل لقمان الحكمة. نعم. فنسأل الله عز وجل ان يرزقنا واياكم الحكمة وتأويل الكتاب والمقصود بالتأويل اي العلم بالتفسير وما يؤول اليه الكتاب ما تؤول اليه معاني",
+        "end_time": 120.05,
+        "formatted_timestamp": "1:31",
+        "highlighted_content": null,
+        "id": 8701153,
+        "start_time": 91.55,
+        "url": "https://faqieh.com/ar/media/309152?t=91.55"
+      },
+      {
+        "content": "الايات وتفسير هذه الايات والسور نعم وهذا اسناد صحيح وقد اخرجه البخاري في كتابه الصحيح. وفي رواية رواية عبيد الله بن ابي يزيد عن ابن عباس قال اللهم فقه وفي الدين",
+        "end_time": 144.75,
+        "formatted_timestamp": "2:00",
+        "highlighted_content": null,
+        "id": 8701154,
+        "start_time": 120.05,
+        "url": "https://faqieh.com/ar/media/309152?t=120.05"
+      },
+      {
+        "content": "نعم واه من الحكمة الفقه في ماذا فالدين من الحكمة الفقه في الدين. ومن العلم بالتأويل الفقه بماذا الفقه في الدين من العلم بالتأويل الفقه في الدين بل الفقه في الدين يشمل العلم بالتأويل بتفسير القرآن وتفسير السنة النبوية",
+        "end_time": 167.85,
+        "formatted_timestamp": "2:25",
+        "highlighted_content": null,
+        "id": 8701155,
+        "start_time": 145.3,
+        "url": "https://faqieh.com/ar/media/309152?t=145.3"
+      },
+      {
+        "content": "قوية فالفقه في الدين اشمل ولعل نقف عند هنا هذا وبالله تعالى التوفيق",
+        "end_time": 176.89,
+        "formatted_timestamp": "2:47",
+        "highlighted_content": null,
+        "id": 8701156,
+        "start_time": 167.85,
+        "url": "https://faqieh.com/ar/media/309152?t=167.85"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/309152"
+  }
+}

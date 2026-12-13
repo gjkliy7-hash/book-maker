@@ -1,0 +1,2060 @@
+# شرح تصريف العزي الدرس 27 - أ.د. حسن أحمد العثمان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/240695/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/240695/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/240695/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 240695,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله ثم الحمد لله احمد الله سبحانه وتعالى وأصلي وأسلم على نبينا محمد وعلى آله وأصحابه أجمعين أما بعد فقد وصلت إلى شرح بناء الأبواب الأربعة من مزيد الثلاثي الأجوف",
+        "end_time": 20.4,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25225515,
+        "start_time": 0.646,
+        "url": "https://faqieh.com/ar/media/240695?t=0.646"
+      },
+      {
+        "content": "التي تعتل عيناتها إذا بنيتها للمفعول وأقصد بالأبواب الأربعة هي باب أفعل، باب إنفعل، باب افتعل، باب استفعل.",
+        "end_time": 38.586,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 25225516,
+        "start_time": 20.4,
+        "url": "https://faqieh.com/ar/media/240695?t=20.4"
+      },
+      {
+        "content": "ومازال الكلام متصلا بشرح أحوال المعتل الأجوف من مزيد الثلاثي.",
+        "end_time": 51.93,
+        "formatted_timestamp": "0:38",
+        "highlighted_content": null,
+        "id": 25225517,
+        "start_time": 38.598,
+        "url": "https://faqieh.com/ar/media/240695?t=38.598"
+      },
+      {
+        "content": "قال رحمه الله تعالى وأحسن إليه وإذا بنيتها أي بنيت الأبواب الأربعة وإذا بنيتها للمفعول قلت أُجيب يجاب وأُستقيم",
+        "end_time": 70.074,
+        "formatted_timestamp": "0:52",
+        "highlighted_content": null,
+        "id": 25225518,
+        "start_time": 52.422,
+        "url": "https://faqieh.com/ar/media/240695?t=52.422"
+      },
+      {
+        "content": "يُسْتَقَامُ وَأُنْقِيدَ يُنقَادُ وَأُخْتِيرَ يُخْتَارُ أي إذا بنيت الأبواب الأربعة من مزيد الثلاثي الأجوف التي تعتل عيناتها وهي باب أفعلا من الواوي واليائي أقام وأبان وباب فعلا من الواوي واليائي.",
+        "end_time": 100.634,
+        "formatted_timestamp": "1:10",
+        "highlighted_content": null,
+        "id": 25225519,
+        "start_time": 70.982,
+        "url": "https://faqieh.com/ar/media/240695?t=70.982"
+      },
+      {
+        "content": "إنقاد وانباع وباب افتعل من الواوي واليائي اعتاد وبتاع أقصد بقولي انقاد انباع اعتاد ابتاع إلى آخره",
+        "end_time": 114.512,
+        "formatted_timestamp": "1:40",
+        "highlighted_content": null,
+        "id": 25225520,
+        "start_time": 100.646,
+        "url": "https://faqieh.com/ar/media/240695?t=100.646"
+      },
+      {
+        "content": "أقصد النحو إنقاد وانباع ونحو اقتاد وابتاع ونحو أقام وأبان إلى آخره والباب الرابع باب استفعل نحو استقام واستخار.",
+        "end_time": 131.578,
+        "formatted_timestamp": "1:54",
+        "highlighted_content": null,
+        "id": 25225521,
+        "start_time": 114.512,
+        "url": "https://faqieh.com/ar/media/240695?t=114.512"
+      },
+      {
+        "content": "إذا بنيت هذه الأربعة للمفعول أبدلت \"واو\" الأجوف \"الواوي\" ياء في الماضي.",
+        "end_time": 144.698,
+        "formatted_timestamp": "2:11",
+        "highlighted_content": null,
+        "id": 25225522,
+        "start_time": 131.718,
+        "url": "https://faqieh.com/ar/media/240695?t=131.718"
+      },
+      {
+        "content": "وواو وياء الأجوة في الواوي والياء آلفا في المضارع. اذا ستبدل واو الواوي ياءا. واو نحوي أقام وانقاد وقتاد.",
+        "end_time": 162.832,
+        "formatted_timestamp": "2:24",
+        "highlighted_content": null,
+        "id": 25225523,
+        "start_time": 144.838,
+        "url": "https://faqieh.com/ar/media/240695?t=144.838"
+      },
+      {
+        "content": "واستقام ستبدل ياء في الماضي ثم تبدل كل من واو وياء الأجوف ألفا في المضارع هذا إذا بنينا هذه الأبواب الأربعة للمفعول",
+        "end_time": 180.442,
+        "formatted_timestamp": "2:42",
+        "highlighted_content": null,
+        "id": 25225524,
+        "start_time": 162.832,
+        "url": "https://faqieh.com/ar/media/240695?t=162.832"
+      },
+      {
+        "content": "سأبدأ الآن بتحليل الإعلال في باب أفعال إذا بنيته للمفعول. تقول مثلاً أجاب يجيب. هذا في",
+        "end_time": 203.84,
+        "formatted_timestamp": "3:04",
+        "highlighted_content": null,
+        "id": 25225525,
+        "start_time": 184.134,
+        "url": "https://faqieh.com/ar/media/240695?t=184.134"
+      },
+      {
+        "content": "المبني للفاعل تقول في \"أجاب يجيب\" إذا بنيته للمفعول أُجيب يجاب أصل \"أجيب\" هو \"أُجْوِبَ\"",
+        "end_time": 220.704,
+        "formatted_timestamp": "3:23",
+        "highlighted_content": null,
+        "id": 25225526,
+        "start_time": 203.84,
+        "url": "https://faqieh.com/ar/media/240695?t=203.84"
+      },
+      {
+        "content": "لماذا أجوب لأننا نقيسه على الصحيح السالم إذا بنينا نحو أكراما وأخراجا وأعلم للمفعول فسوف نضم الأول ونكسر ما قبل الآخر.",
+        "end_time": 239.872,
+        "formatted_timestamp": "3:40",
+        "highlighted_content": null,
+        "id": 25225527,
+        "start_time": 220.704,
+        "url": "https://faqieh.com/ar/media/240695?t=220.704"
+      },
+      {
+        "content": "فنقول في \"أجاب\" وأصله \"أجواب\" كما تقدم بيانه إذا بنيناه للمفعول نقول \"أجوب\"",
+        "end_time": 252.25,
+        "formatted_timestamp": "3:59",
+        "highlighted_content": null,
+        "id": 25225528,
+        "start_time": 239.872,
+        "url": "https://faqieh.com/ar/media/240695?t=239.872"
+      },
+      {
+        "content": "في \"أقامَ\" أقوِّمَ، في \"أعادَ\" أعوِّدَ. أنا أتكلَّمُ أُمثِّلُ للأجوفِ الواويِ.",
+        "end_time": 266.064,
+        "formatted_timestamp": "4:13",
+        "highlighted_content": null,
+        "id": 25225529,
+        "start_time": 253.734,
+        "url": "https://faqieh.com/ar/media/240695?t=253.734"
+      },
+      {
+        "content": "إذن في نحو \"أجاب\" إذا بنيناه للمفعول سنقول \"أُجيب\" أصله \"وج\" و \"وج\".",
+        "end_time": 275.098,
+        "formatted_timestamp": "4:26",
+        "highlighted_content": null,
+        "id": 25225530,
+        "start_time": 266.064,
+        "url": "https://faqieh.com/ar/media/240695?t=266.064"
+      },
+      {
+        "content": "فاستثقلت الكسرة على الواو ووجدوا أن المحل الذي قبلها ساكن صحيح يعني يحتمل أن تنقل الكسرة إليه فنقلت كسرة نحو \"وجوب\" \"أعويدا\" \"أقويم\"",
+        "end_time": 296,
+        "formatted_timestamp": "4:36",
+        "highlighted_content": null,
+        "id": 25225531,
+        "start_time": 276.582,
+        "url": "https://faqieh.com/ar/media/240695?t=276.582"
+      },
+      {
+        "content": "إلى أخره! نقلت الكسرة إلى الساكن الصحيح قبلها فصار \"أُجِو، بَ، أُعِو، دَ، أُقِو، دَ\" إلى أخره فيقال: سكنت الواو.",
+        "end_time": 311.712,
+        "formatted_timestamp": "4:56",
+        "highlighted_content": null,
+        "id": 25225532,
+        "start_time": 296,
+        "url": "https://faqieh.com/ar/media/240695?t=296.0"
+      },
+      {
+        "content": "وانكسر ما قبلها فأبدلت الواو ياءً، لأن القاعدة الصرفية الإعلانية تقول: إذا سكنت الواو وانكسر ما قبلها أبدلت ياءً.",
+        "end_time": 325.946,
+        "formatted_timestamp": "5:11",
+        "highlighted_content": null,
+        "id": 25225533,
+        "start_time": 311.712,
+        "url": "https://faqieh.com/ar/media/240695?t=311.712"
+      },
+      {
+        "content": "ففي نحو \"أجيب\" المبني للمفعول من أجاب وفي نحو \"أعيد\" المبني للمفعول من أعاد ونحو \"أقيم\" المبني للمفعول من أقام إلى آخره هنا إعلال بالنقل",
+        "end_time": 343.824,
+        "formatted_timestamp": "5:26",
+        "highlighted_content": null,
+        "id": 25225534,
+        "start_time": 326.054,
+        "url": "https://faqieh.com/ar/media/240695?t=326.054"
+      },
+      {
+        "content": "وَالْقَلْبِ بِالنَّقْلِ بِنَقْلِ كَسْرَةِ الْوَاوِ إِلَى السَّاكِنِ الصَّحِيحِ قَبْلَهَا بِالْقَلْبِ بِقَلْبِ الْوَاوِ (ياء).",
+        "end_time": 353.53,
+        "formatted_timestamp": "5:43",
+        "highlighted_content": null,
+        "id": 25225535,
+        "start_time": 343.824,
+        "url": "https://faqieh.com/ar/media/240695?t=343.824"
+      },
+      {
+        "content": "هذا أصل نحوي أُجيب وأُقيم وأُعيد ماضي أفعل الواوي المبني للمفعول، وأما مضارعه:",
+        "end_time": 367.738,
+        "formatted_timestamp": "5:53",
+        "highlighted_content": null,
+        "id": 25225536,
+        "start_time": 353.542,
+        "url": "https://faqieh.com/ar/media/240695?t=353.542"
+      },
+      {
+        "content": "فنقول في مضارع أجاب إذا بنيناه للمفعول يُجابُ والأصل يجوابُ",
+        "end_time": 381.632,
+        "formatted_timestamp": "6:08",
+        "highlighted_content": null,
+        "id": 25225537,
+        "start_time": 368.582,
+        "url": "https://faqieh.com/ar/media/240695?t=368.582"
+      },
+      {
+        "content": "ثمَّ يقال فيه في تحليل إعلاله صرفيًّا يقال فيه أبدلت الواو أليفًا",
+        "end_time": 389.978,
+        "formatted_timestamp": "6:21",
+        "highlighted_content": null,
+        "id": 25225538,
+        "start_time": 381.632,
+        "url": "https://faqieh.com/ar/media/240695?t=381.632"
+      },
+      {
+        "content": "لما أبدلت الواو ألفاً قد تقدم بيان وتحليل إبدال الواو والياء ألفاً في نحو أقام وأبان وهنا الكلام نفسه أو الطرق نفسها تقال يعني الأصل يدعو ب.",
+        "end_time": 408.762,
+        "formatted_timestamp": "6:30",
+        "highlighted_content": null,
+        "id": 25225539,
+        "start_time": 390.054,
+        "url": "https://faqieh.com/ar/media/240695?t=390.054"
+      },
+      {
+        "content": "فيقال: أبدلت الواو ألفا اكتفاء بجزء العلة. وهو مجرد تحرك الواو او يقال مذهب اخر نقيلت فتحه الواو الى الساكن الذي قبلها فصار يجاوب ثم ابدلت الواو الفا ايضا اكتفاء بجزء العلة وهو انفتاح ما قبلها بعد نقل الفتحه اليه او",
+        "end_time": 432.784,
+        "formatted_timestamp": "6:48",
+        "highlighted_content": null,
+        "id": 25225540,
+        "start_time": 408.774,
+        "url": "https://faqieh.com/ar/media/240695?t=408.774"
+      },
+      {
+        "content": "أو يقال أو يقال أو يقال أو يقال كما مضى تفصيله في لقاء ماض إذن طريق إعلال نحوي يجاب.",
+        "end_time": 449.946,
+        "formatted_timestamp": "7:12",
+        "highlighted_content": null,
+        "id": 25225541,
+        "start_time": 432.784,
+        "url": "https://faqieh.com/ar/media/240695?t=432.784"
+      },
+      {
+        "content": "كطريق إعلال نحو أقام وأبان فليُرجع إليه. وأما في أفعل، أما في أفعل من الأجوف اليائي إذا بنيته للمفعول،",
+        "end_time": 468.218,
+        "formatted_timestamp": "7:30",
+        "highlighted_content": null,
+        "id": 25225542,
+        "start_time": 450.15,
+        "url": "https://faqieh.com/ar/media/240695?t=450.15"
+      },
+      {
+        "content": "كما تبني أبان يبين للمفعول فتقول أُبين يبان وأصل أُبين هو أُبْيِنَ",
+        "end_time": 481.562,
+        "formatted_timestamp": "7:48",
+        "highlighted_content": null,
+        "id": 25225543,
+        "start_time": 468.358,
+        "url": "https://faqieh.com/ar/media/240695?t=468.358"
+      },
+      {
+        "content": "استثقلت الكسرة على الياء فنقلت إلى الساكن الصحيح الذي قبلها فصار أُبين. ففي نحو أُبين، أُميل، أُعيد، أُميل، أُطيب،",
+        "end_time": 498.138,
+        "formatted_timestamp": "8:01",
+        "highlighted_content": null,
+        "id": 25225544,
+        "start_time": 481.606,
+        "url": "https://faqieh.com/ar/media/240695?t=481.606"
+      },
+      {
+        "content": "إلى آخره من الأجوف اليائي: هنا إعلال بالنقل فقط. فأصل أُبين هو أُبين. لماذا قلنا أُبين؟ لأنه يقاس على أُكريم. يضم أوله ويكسر ما قبل آخره.",
+        "end_time": 517.882,
+        "formatted_timestamp": "8:19",
+        "highlighted_content": null,
+        "id": 25225545,
+        "start_time": 499.238,
+        "url": "https://faqieh.com/ar/media/240695?t=499.238"
+      },
+      {
+        "content": "وأما مضارعه يبان فأصله يب-يأن فأُعلت الياء بإبدالها ألفا وطريق إعلال يبان كطريق إعلال أبان.",
+        "end_time": 533.882,
+        "formatted_timestamp": "8:38",
+        "highlighted_content": null,
+        "id": 25225546,
+        "start_time": 518.726,
+        "url": "https://faqieh.com/ar/media/240695?t=518.726"
+      },
+      {
+        "content": "وقد تقدم شرح المذاهب في إعلال أبان وأقام من الأجوف الواو والياء، وأما نحو استقام يستقيم،",
+        "end_time": 549.786,
+        "formatted_timestamp": "8:54",
+        "highlighted_content": null,
+        "id": 25225547,
+        "start_time": 534.534,
+        "url": "https://faqieh.com/ar/media/240695?t=534.534"
+      },
+      {
+        "content": "استفعل من الأجوف الواوي لو بنيته للمفعول فسوف تقول فيه \"استقيم، يستقام\".",
+        "end_time": 568.09,
+        "formatted_timestamp": "9:09",
+        "highlighted_content": null,
+        "id": 25225548,
+        "start_time": 549.83,
+        "url": "https://faqieh.com/ar/media/240695?t=549.83"
+      },
+      {
+        "content": "أصلُ استُقيمَ هوُ استُقْوِيمَ مثلُ استُخْرِجَا، استُعْلِيمَا، استُقْرِيئَا إذن أصلُ استُقيمَ هوُ استُقْوِيمَا.",
+        "end_time": 586.17,
+        "formatted_timestamp": "9:28",
+        "highlighted_content": null,
+        "id": 25225549,
+        "start_time": 568.262,
+        "url": "https://faqieh.com/ar/media/240695?t=568.262"
+      },
+      {
+        "content": "فاستثقلوا الكسرة على الواو فنقلت إلى الساكن الصحيح الذي قبلها فصار \"أُستُ قِوما\"",
+        "end_time": 600.378,
+        "formatted_timestamp": "9:46",
+        "highlighted_content": null,
+        "id": 25225550,
+        "start_time": 586.918,
+        "url": "https://faqieh.com/ar/media/240695?t=586.918"
+      },
+      {
+        "content": "فيقال فيه: سكنت الواو وانكسر ما قبلها فأبدلت الواو ياءً رعايةً للمقتضية للقاعدة المقتضية ذلك. ومثل: استقام من الأجوف الواوي استعاد.",
+        "end_time": 616.09,
+        "formatted_timestamp": "10:00",
+        "highlighted_content": null,
+        "id": 25225551,
+        "start_time": 600.742,
+        "url": "https://faqieh.com/ar/media/240695?t=600.742"
+      },
+      {
+        "content": "نقول في بنائه للمفعول \"اُستُعِيدَ\" والأصل \"اُستُعْوِيدَ\" ثم تنقل كسرة الواو استثقالًا لها إلى الساكن الصحيح الذي قبلها فيقال \"اُستُعِودا\".",
+        "end_time": 632.72,
+        "formatted_timestamp": "10:16",
+        "highlighted_content": null,
+        "id": 25225552,
+        "start_time": 616.134,
+        "url": "https://faqieh.com/ar/media/240695?t=616.134"
+      },
+      {
+        "content": "ثم يقال: سكنت الواو وانكسر ما قبلها فأبدلت الواو ياء",
+        "end_time": 638.618,
+        "formatted_timestamp": "10:32",
+        "highlighted_content": null,
+        "id": 25225553,
+        "start_time": 632.72,
+        "url": "https://faqieh.com/ar/media/240695?t=632.72"
+      },
+      {
+        "content": "إذن الإعلال الذي في نحو استقيم واستعيد من الأجوف الواوي الذي على زينة أفعل على زينة السفعل مبنية للمفعول هو ذات الإعلال الحاصل في نحو أجيب وأقيم وأعيد.",
+        "end_time": 656.122,
+        "formatted_timestamp": "10:38",
+        "highlighted_content": null,
+        "id": 25225554,
+        "start_time": 638.63,
+        "url": "https://faqieh.com/ar/media/240695?t=638.63"
+      },
+      {
+        "content": "من أفعل الواو إذا بنيته للمفعول \"وأما المضارع يستقيم إذا بنيته للمفعول تقول يستقام\". والأصل يستقوام مثل يستخراج يستعلم يستفهام يستقراء إذا يستق...",
+        "end_time": 681.312,
+        "formatted_timestamp": "10:56",
+        "highlighted_content": null,
+        "id": 25225555,
+        "start_time": 656.582,
+        "url": "https://faqieh.com/ar/media/240695?t=656.582"
+      },
+      {
+        "content": "وَمُو فحصل فيه إعلال بإبدال واو هي ألف وتحليل هذا الإعلال كتحليل إعلان نحوي يجاب ويعاد ويقام من مضارع أفعل الواو إذا بنيته.",
+        "end_time": 701.594,
+        "formatted_timestamp": "11:21",
+        "highlighted_content": null,
+        "id": 25225556,
+        "start_time": 681.312,
+        "url": "https://faqieh.com/ar/media/240695?t=681.312"
+      },
+      {
+        "content": "للمفعول. وأما استفعل ، من الأجوف اليائي. إذا بنيته للمفعول، يعني نحو استبان يستبين، استمال يستميل، استطاب يستطيب. إذا بنيته للمفعول تقول: استبين.",
+        "end_time": 733.264,
+        "formatted_timestamp": "11:41",
+        "highlighted_content": null,
+        "id": 25225557,
+        "start_time": 701.606,
+        "url": "https://faqieh.com/ar/media/240695?t=701.606"
+      },
+      {
+        "content": "يستبانُ. أُستُ طيبَ. يُستَطابُ. أُستُ مِيلَ. يُستَمَالُ. أصل \"ustubina\" هو \"ustubjina\" مثل \"ustuخريدا\" استفهما في \"ustubjina\" استثقلت الكسرة على الياء.",
+        "end_time": 762.842,
+        "formatted_timestamp": "12:13",
+        "highlighted_content": null,
+        "id": 25225558,
+        "start_time": 733.264,
+        "url": "https://faqieh.com/ar/media/240695?t=733.264"
+      },
+      {
+        "content": "ووجدوا أن الذي قبلها صحيح ساكن شاغر من الحركة فنقلت كسرة الياء إليه فصار أُستُبِي",
+        "end_time": 776.41,
+        "formatted_timestamp": "12:42",
+        "highlighted_content": null,
+        "id": 25225559,
+        "start_time": 762.982,
+        "url": "https://faqieh.com/ar/media/240695?t=762.982"
+      },
+      {
+        "content": "استُبينَ ففي نحو استُبينَ إعلال بالنقل فقط، وأما مضارعُ استبانَ يستبينُ، يستبينُ الأجوفُ اليائيُ، يستميلُ، يستطيبُ.",
+        "end_time": 794.394,
+        "formatted_timestamp": "12:57",
+        "highlighted_content": null,
+        "id": 25225560,
+        "start_time": 777.894,
+        "url": "https://faqieh.com/ar/media/240695?t=777.894"
+      },
+      {
+        "content": "إذا بنيته للمفعول ستقول \"يُستبانُ\" وأصله \"يُستبْيَانُ\" مثله \"يُستخرجُ\" مزيد الثلاثي.",
+        "end_time": 809.872,
+        "formatted_timestamp": "13:15",
+        "highlighted_content": null,
+        "id": 25225561,
+        "start_time": 795.11,
+        "url": "https://faqieh.com/ar/media/240695?t=795.11"
+      },
+      {
+        "content": "إذا بنيته للمفعول يضم أول المضارع طبعا ويفتح ما قبل آخره لذلك نقول الأصل يستب يان ثم أعلت الياء بإبدالها ألفا وطريق إعلالها كطريق إعلال أبان.",
+        "end_time": 829.85,
+        "formatted_timestamp": "13:29",
+        "highlighted_content": null,
+        "id": 25225562,
+        "start_time": 809.872,
+        "url": "https://faqieh.com/ar/media/240695?t=809.872"
+      },
+      {
+        "content": "من الأجوف اليائي. إذا إلى الآن شرحت كيف نبني أفعل واستفعل واويا ويائيا ماضيا ومضارعا للمفعول. الآن.",
+        "end_time": 850.586,
+        "formatted_timestamp": "13:50",
+        "highlighted_content": null,
+        "id": 25225563,
+        "start_time": 830.822,
+        "url": "https://faqieh.com/ar/media/240695?t=830.822"
+      },
+      {
+        "content": "سأشرح كيف نبني إن فعل واويًا ويائيًا ماضيًا ومضارعًا للمفعول. الواوي إن قاد ينقاد، إن عاد ينعاد.",
+        "end_time": 869.082,
+        "formatted_timestamp": "14:10",
+        "highlighted_content": null,
+        "id": 25225564,
+        "start_time": 850.694,
+        "url": "https://faqieh.com/ar/media/240695?t=850.694"
+      },
+      {
+        "content": "\"إن قام ينقامُ\" أصل نحو \"إن قاد\" هو \"أنقو\" و \"دا\"",
+        "end_time": 882.202,
+        "formatted_timestamp": "14:29",
+        "highlighted_content": null,
+        "id": 25225565,
+        "start_time": 869.638,
+        "url": "https://faqieh.com/ar/media/240695?t=869.638"
+      },
+      {
+        "content": "وينقاد أصله ينقاواد يعني في إنقاد ينقاد نقول إذا بنيناه للمفعول أُنقيد هذه لغة من لغات ثلاث ينقاد إذا سنقول أُنقيد",
+        "end_time": 900.794,
+        "formatted_timestamp": "14:42",
+        "highlighted_content": null,
+        "id": 25225566,
+        "start_time": 882.438,
+        "url": "https://faqieh.com/ar/media/240695?t=882.438"
+      },
+      {
+        "content": "ينقادُ وفي الأجوف اليائي من نحو إنباع ينباع سنقول أُنبيع ينباعُ أصل أُنقيد هو أُنقوي",
+        "end_time": 920.538,
+        "formatted_timestamp": "15:00",
+        "highlighted_content": null,
+        "id": 25225567,
+        "start_time": 900.902,
+        "url": "https://faqieh.com/ar/media/240695?t=900.902"
+      },
+      {
+        "content": "(أن قوّد) استثقلت الكسرة على الواو والضمة التي قبلها وما بين الضمة والواو عدم تناسب وما بين الضمة والكسرة عدم تناسب. يعني تنافر ويحصل عنه الاستثقال. إذن الأصل \"انقويد\".",
+        "end_time": 945.466,
+        "formatted_timestamp": "15:21",
+        "highlighted_content": null,
+        "id": 25225568,
+        "start_time": 921.67,
+        "url": "https://faqieh.com/ar/media/240695?t=921.67"
+      },
+      {
+        "content": "فاستثقلت الصورة هذه \"واو\" وعليها كسرة والكسرة ضد الواو ليست من جنسها ثم قبل الكسرة ضمة أيضا إذن استثقلت صورة \"أنقوي\" ده فأرادوا تخفيفها",
+        "end_time": 963.994,
+        "formatted_timestamp": "15:45",
+        "highlighted_content": null,
+        "id": 25225569,
+        "start_time": 945.478,
+        "url": "https://faqieh.com/ar/media/240695?t=945.478"
+      },
+      {
+        "content": "فطرحوا ضمة القاف ضمة ما قبل الواو لكي تنقل إليها كسرة الواو. لماذا أقول طرحوا ضمة الواو؟ لأنه لا يمكن التمس التخفيف بـ",
+        "end_time": 981.146,
+        "formatted_timestamp": "16:04",
+        "highlighted_content": null,
+        "id": 25225570,
+        "start_time": 964.422,
+        "url": "https://faqieh.com/ar/media/240695?t=964.422"
+      },
+      {
+        "content": "التخلص من كسرة الواو فأرادوا نقلها إلى ما قبلها. ما قبلها متحرك مملوء بالحركة ليس شاغرا ليس ساكنا فلذلك طرحوا ضمة الواو",
+        "end_time": 995.328,
+        "formatted_timestamp": "16:21",
+        "highlighted_content": null,
+        "id": 25225571,
+        "start_time": 981.926,
+        "url": "https://faqieh.com/ar/media/240695?t=981.926"
+      },
+      {
+        "content": "وضمَّت ما قبل الواو ونقلوا كسرة الواو إليها فصار أُنقِودا إذن الأصل أُنقُودا",
+        "end_time": 1007.066,
+        "formatted_timestamp": "16:35",
+        "highlighted_content": null,
+        "id": 25225572,
+        "start_time": 995.328,
+        "url": "https://faqieh.com/ar/media/240695?t=995.328"
+      },
+      {
+        "content": "فرموا ضمة ما قبل الواو ونقلوا كسرة الواو إلى ما قبلها فصار \"ن\" قو \"د\"",
+        "end_time": 1019.952,
+        "formatted_timestamp": "16:47",
+        "highlighted_content": null,
+        "id": 25225573,
+        "start_time": 1007.238,
+        "url": "https://faqieh.com/ar/media/240695?t=1007.238"
+      },
+      {
+        "content": "يقال سكنت الواو وانكسر ما قبلها فأبدلت ياء للقاعدة الصرفية التي تقول إذا سكنت الواو وانكسر ما قبلها أبدلت الواو ياء ففي نحو \"ؤن قيد\" ومن إن عاد \"ؤن عيد\"",
+        "end_time": 1039.168,
+        "formatted_timestamp": "16:59",
+        "highlighted_content": null,
+        "id": 25225574,
+        "start_time": 1019.952,
+        "url": "https://faqieh.com/ar/media/240695?t=1019.952"
+      },
+      {
+        "content": "\"من إن قام أنقيم إلى آخره\" هنا إعلال بالنقل (بنقل الكسرة إلى ما قبلها) وبالقلب (بقلب الواوية).",
+        "end_time": 1053.21,
+        "formatted_timestamp": "17:19",
+        "highlighted_content": null,
+        "id": 25225575,
+        "start_time": 1039.168,
+        "url": "https://faqieh.com/ar/media/240695?t=1039.168"
+      },
+      {
+        "content": "وإن شئت قلت: إعلان بالتسكين والنقل والقلب. أما النقل والقلب فقد اتضح أمرهما، وأما التسكين فأقصد به رمي ضمة ما قبل الواو.",
+        "end_time": 1070.138,
+        "formatted_timestamp": "17:33",
+        "highlighted_content": null,
+        "id": 25225576,
+        "start_time": 1053.318,
+        "url": "https://faqieh.com/ar/media/240695?t=1053.318"
+      },
+      {
+        "content": "وتقول في الأجوف اليائي من نحو إن باع ينباع إن مال ينمال إن سار ينسى إن سار نعم إن باع ينباع إن سار ينسار",
+        "end_time": 1088.698,
+        "formatted_timestamp": "17:50",
+        "highlighted_content": null,
+        "id": 25225577,
+        "start_time": 1070.982,
+        "url": "https://faqieh.com/ar/media/240695?t=1070.982"
+      },
+      {
+        "content": "إن مال ين مال إلى آخره. نقول فيه: إذا بنيناه للمجهول للمفعول، نقول: \"أُن بيع، يٌباع\".",
+        "end_time": 1107.802,
+        "formatted_timestamp": "18:08",
+        "highlighted_content": null,
+        "id": 25225578,
+        "start_time": 1088.806,
+        "url": "https://faqieh.com/ar/media/240695?t=1088.806"
+      },
+      {
+        "content": "أصل \"unbi\" هو \"unbu\"i\"i\"i\"ع فحصل في \"unbu\"i\"ع ما حصل في الصورة الأولى لإنقاد \"un\"",
+        "end_time": 1123.264,
+        "formatted_timestamp": "18:27",
+        "highlighted_content": null,
+        "id": 25225579,
+        "start_time": 1107.974,
+        "url": "https://faqieh.com/ar/media/240695?t=1107.974"
+      },
+      {
+        "content": "\"قو وذا\" في انبوييعة استثقلوا كسرة الياء فأرادوا نقلها إلى ما قبلها وما قبلها مشغول بالحركة فطرحوا بالضمة انبوييعة",
+        "end_time": 1139.898,
+        "formatted_timestamp": "18:43",
+        "highlighted_content": null,
+        "id": 25225580,
+        "start_time": 1123.264,
+        "url": "https://faqieh.com/ar/media/240695?t=1123.264"
+      },
+      {
+        "content": "\"unmuyee la untuyee ba\" رموا ضمة ما قبل الياء المكسورة ليتمكنوا من نقل كسرة الياء إليها.",
+        "end_time": 1152.058,
+        "formatted_timestamp": "19:00",
+        "highlighted_content": null,
+        "id": 25225581,
+        "start_time": 1140.582,
+        "url": "https://faqieh.com/ar/media/240695?t=1140.582"
+      },
+      {
+        "content": "فسكن ما قبلها فنقلت الكسرة فقيل: أُن بيع. ومن إن طاب أُن طيب. إن مال أُن ميلا. ففي نحو أُن بيع.",
+        "end_time": 1168.8,
+        "formatted_timestamp": "19:13",
+        "highlighted_content": null,
+        "id": 25225582,
+        "start_time": 1153.062,
+        "url": "https://faqieh.com/ar/media/240695?t=1153.062"
+      },
+      {
+        "content": "إن طيب أو ميل إلى آخره إعلان بالنقل فقط، بنقل كسرة الياء إلى الذي قبلها. وإن شئنا قلنا: إعلان بالإسكان والنقل. أو يقال بالحذف والنقل. بالحذف بحذف ضمة ما قبل الياء.",
+        "end_time": 1191.104,
+        "formatted_timestamp": "19:28",
+        "highlighted_content": null,
+        "id": 25225583,
+        "start_time": 1168.8,
+        "url": "https://faqieh.com/ar/media/240695?t=1168.8"
+      },
+      {
+        "content": "والنقل نقل كسرة الياء إلى ما صار ساكنا أما في المضارع يٌباعُ الأصل يٌبايعُ مثل يٌطالَقُ يٌفَاتَحُ في يٌبايعُ يقال تحركت الياء هنا يٌبايعُ",
+        "end_time": 1217.114,
+        "formatted_timestamp": "19:51",
+        "highlighted_content": null,
+        "id": 25225584,
+        "start_time": 1191.104,
+        "url": "https://faqieh.com/ar/media/240695?t=1191.104"
+      },
+      {
+        "content": "ين بيع وانفتح ما قبلها فأبدلت الياء ألفا رعاية للقاعدة التي تقول إذا تحركت الياء وانفتح ما قبلها أبدلت ألفا إذا ين بي",
+        "end_time": 1236.474,
+        "formatted_timestamp": "20:18",
+        "highlighted_content": null,
+        "id": 25225585,
+        "start_time": 1218.79,
+        "url": "https://faqieh.com/ar/media/240695?t=1218.79"
+      },
+      {
+        "content": "ع. ومثل ينقاد ينقا واد. تحركت الواو وانفتح ما قبلها فأبدلت الواو ألفا. هنا تنبيه يجوز في نحو انقاد وابتاع.",
+        "end_time": 1255.002,
+        "formatted_timestamp": "20:36",
+        "highlighted_content": null,
+        "id": 25225586,
+        "start_time": 1236.518,
+        "url": "https://faqieh.com/ar/media/240695?t=1236.518"
+      },
+      {
+        "content": "إن قاد وانباع وقتاد وابتاع من انفعل وافتعل الأجوى في الواوي واليائي يجوز لغة ثانية يعني قولي انقيد انبيع",
+        "end_time": 1275.738,
+        "formatted_timestamp": "20:55",
+        "highlighted_content": null,
+        "id": 25225587,
+        "start_time": 1255.878,
+        "url": "https://faqieh.com/ar/media/240695?t=1255.878"
+      },
+      {
+        "content": "ينقاد ينباع في الماضي أنقيد أنبيع هذه هي اللغة الأولى تجوز لغة ثانية في إنقاد وانباع وهي",
+        "end_time": 1293.69,
+        "formatted_timestamp": "21:15",
+        "highlighted_content": null,
+        "id": 25225588,
+        "start_time": 1275.75,
+        "url": "https://faqieh.com/ar/media/240695?t=1275.75"
+      },
+      {
+        "content": "أن تسكَّنَ واو إنقادَ عند بنائه للمجهول. الأصل \"ونقوِّيدَ\"، اللُّغة الثانية إسكان الواو فقط.",
+        "end_time": 1310.65,
+        "formatted_timestamp": "21:33",
+        "highlighted_content": null,
+        "id": 25225589,
+        "start_time": 1293.894,
+        "url": "https://faqieh.com/ar/media/240695?t=1293.894"
+      },
+      {
+        "content": "فيقال: أنقود بواو خالصة صحيحة صريحة قبلها ضمة صحيحة خالصة. هذا بالنسبة لإنقاد من الأجوف الواوي.",
+        "end_time": 1326.042,
+        "formatted_timestamp": "21:50",
+        "highlighted_content": null,
+        "id": 25225590,
+        "start_time": 1310.726,
+        "url": "https://faqieh.com/ar/media/240695?t=1310.726"
+      },
+      {
+        "content": "وأما بالنسبة لإنباع من الأجوف اليائي فتجوز فيه كذلك لغة ثانية وهي أن نقول إن أصل إنباع إذا أردنا بناءه للمجهول الأصل أن نقول \"ونبو يي\".",
+        "end_time": 1344.954,
+        "formatted_timestamp": "22:06",
+        "highlighted_content": null,
+        "id": 25225591,
+        "start_time": 1326.182,
+        "url": "https://faqieh.com/ar/media/240695?t=1326.182"
+      },
+      {
+        "content": "فاللغة الثانية أن تسكّن الياء كما سكّنت ياء انقوّيدا فصار كما سكّنت واو انقوّيدا فصار انقودا إذن في انبوييعا ستسكّن الياء.",
+        "end_time": 1364.384,
+        "formatted_timestamp": "22:27",
+        "highlighted_content": null,
+        "id": 25225592,
+        "start_time": 1347.654,
+        "url": "https://faqieh.com/ar/media/240695?t=1347.654"
+      },
+      {
+        "content": "فإذا أسكينا الياء صار \"unbuy\" ع فإذا صار \"unbuy\" ع يقال سكنت الياء وانضم ما قبلها",
+        "end_time": 1376.512,
+        "formatted_timestamp": "22:44",
+        "highlighted_content": null,
+        "id": 25225593,
+        "start_time": 1364.384,
+        "url": "https://faqieh.com/ar/media/240695?t=1364.384"
+      },
+      {
+        "content": "ولدينا قاعدة تقول إذا سكنت الياء إذا في \"ونبويع\" سنسكن الياء فيصبح \"ونبويع\" فيقال سكنت الياء وانضم ما قبلها",
+        "end_time": 1389.472,
+        "formatted_timestamp": "22:56",
+        "highlighted_content": null,
+        "id": 25225594,
+        "start_time": 1376.512,
+        "url": "https://faqieh.com/ar/media/240695?t=1376.512"
+      },
+      {
+        "content": "والقاعدة الصرفية تقول: إذا سكنت الياء وانضم ما قبلها يجب أن تبدل الياء \"واوا\" فأبدلت الياء \"واوا\" فصار \"أنبوعا\".",
+        "end_time": 1400.64,
+        "formatted_timestamp": "23:09",
+        "highlighted_content": null,
+        "id": 25225595,
+        "start_time": 1389.472,
+        "url": "https://faqieh.com/ar/media/240695?t=1389.472"
+      },
+      {
+        "content": "إذن اللغة الثانية في بناء نحو قاد وانباع للمفعول هو أن نأتي به بواو خالصة قبلها ضمة خالصة فنقول أنقود.",
+        "end_time": 1414.816,
+        "formatted_timestamp": "23:20",
+        "highlighted_content": null,
+        "id": 25225596,
+        "start_time": 1400.64,
+        "url": "https://faqieh.com/ar/media/240695?t=1400.64"
+      },
+      {
+        "content": "ولا فرق هنا بين الاجوف الواوي والاجوف اليائي كما كان في اللغه الاولى نقول انقيد انبيع بياء خالصه قبلها كسره خالصه ولا فرق ايضا في اللغه الاولى بين الاجوف الواوي",
+        "end_time": 1434.48,
+        "formatted_timestamp": "23:34",
+        "highlighted_content": null,
+        "id": 25225597,
+        "start_time": 1414.816,
+        "url": "https://faqieh.com/ar/media/240695?t=1414.816"
+      },
+      {
+        "content": "والأجوف اليائي. هنا تنبيه ثانٍ أيضاً وهو أن نحو إنقاد وانباع من الواوي واليائي مما هو ال على زينة إن فعل من الأجوف.",
+        "end_time": 1452.602,
+        "formatted_timestamp": "23:54",
+        "highlighted_content": null,
+        "id": 25225598,
+        "start_time": 1434.48,
+        "url": "https://faqieh.com/ar/media/240695?t=1434.48"
+      },
+      {
+        "content": "تجوز فيهما لغة ثالثة وهي الاشمام في الواو والياء معا وهي الاشمام وسورة الاثمام وسورة الاثمام هنا كسورتها في نحو",
+        "end_time": 1472.282,
+        "formatted_timestamp": "24:12",
+        "highlighted_content": null,
+        "id": 25225599,
+        "start_time": 1452.646,
+        "url": "https://faqieh.com/ar/media/240695?t=1452.646"
+      },
+      {
+        "content": "باع وقال إذا بني للمفعول وفي نحو مد إذا بني للمفعول كذلك وقد تقدم شرح هذه الصورة فيما مضى من الدروس تنبيه ثالث",
+        "end_time": 1493.306,
+        "formatted_timestamp": "24:33",
+        "highlighted_content": null,
+        "id": 25225600,
+        "start_time": 1473.638,
+        "url": "https://faqieh.com/ar/media/240695?t=1473.638"
+      },
+      {
+        "content": "في نحو «إنقاد وانباع» من «إن فعل الواوي واليائي» «هذه اللغات الثلاثة التي تجوز في «إن فعل الأجوة في الواوي والياء» نفسها تجوز في «إفتعال» من الواوي واليائي.",
+        "end_time": 1512.912,
+        "formatted_timestamp": "24:54",
+        "highlighted_content": null,
+        "id": 25225601,
+        "start_time": 1494.758,
+        "url": "https://faqieh.com/ar/media/240695?t=1494.758"
+      },
+      {
+        "content": "يعني اقتاد إبتاع تقول فيه أُقتيد أُب تيعة بياء خالصة قبلها كسرة خالصة. هذه اللغة الأولى. اللغة الثانية أُقتُودة أُبْتُوعة بواو خالصة قبلها ضمة خالصة. اللغة الثالثة الإشمام.",
+        "end_time": 1538.01,
+        "formatted_timestamp": "25:12",
+        "highlighted_content": null,
+        "id": 25225602,
+        "start_time": 1512.912,
+        "url": "https://faqieh.com/ar/media/240695?t=1512.912"
+      },
+      {
+        "content": "أما المضارع، انتهيت من الكلام في ماضي انفعل وافتعل إذا بنيته للمفعول.",
+        "end_time": 1553.722,
+        "formatted_timestamp": "25:43",
+        "highlighted_content": null,
+        "id": 25225603,
+        "start_time": 1543.078,
+        "url": "https://faqieh.com/ar/media/240695?t=1543.078"
+      },
+      {
+        "content": "الآن سأتكلم في ماضي إن فعل وافتعل-عفوا في مضارع. سأتكلم الآن في مضارع إن فعل وافتعل الواو والياء إذا بنيته للمفعول.",
+        "end_time": 1573.626,
+        "formatted_timestamp": "25:54",
+        "highlighted_content": null,
+        "id": 25225604,
+        "start_time": 1554.63,
+        "url": "https://faqieh.com/ar/media/240695?t=1554.63"
+      },
+      {
+        "content": "تقول إن قاد ينقاد فتبنيه للمفعول فتقول في المضارع ينقاد إن باع ينباع تقول في المضارع ينباع أصل ينقاد هو ينقاوادو",
+        "end_time": 1591.312,
+        "formatted_timestamp": "26:14",
+        "highlighted_content": null,
+        "id": 25225605,
+        "start_time": 1574.598,
+        "url": "https://faqieh.com/ar/media/240695?t=1574.598"
+      },
+      {
+        "content": "وأصل ينباع ينبايع. كيف عرفنا أن أصله ينقود؟ نقيسه على الصحيح السالم من نحو ينطلق ينفتح ينطبق ينغلق.",
+        "end_time": 1605.178,
+        "formatted_timestamp": "26:31",
+        "highlighted_content": null,
+        "id": 25225606,
+        "start_time": 1591.312,
+        "url": "https://faqieh.com/ar/media/240695?t=1591.312"
+      },
+      {
+        "content": "وينبع ونقيسه أيضا على الصحيح السالم ينطلق ينفتح إلى آخره. فأودلت الواو والياء في ينقاد وينباع آلفا لتحركها وانفتاح ما قبلها.",
+        "end_time": 1625.114,
+        "formatted_timestamp": "26:45",
+        "highlighted_content": null,
+        "id": 25225607,
+        "start_time": 1605.414,
+        "url": "https://faqieh.com/ar/media/240695?t=1605.414"
+      },
+      {
+        "content": "لما ذكرت ها هنا تنبيه: لما ذكرت أن نحو (انقاد وانباع وابتاع واقتاد) يعني (انفعل وافتعل) من الواوي واليائي تجوز فيه الأوجه الثلاثة",
+        "end_time": 1646.448,
+        "formatted_timestamp": "27:09",
+        "highlighted_content": null,
+        "id": 25225608,
+        "start_time": 1629.766,
+        "url": "https://faqieh.com/ar/media/240695?t=1629.766"
+      },
+      {
+        "content": "الماضية الذكر عند بنائه للمفعول، أنبه هنا إلى أن هذه الأوجه الثلاثة لا ترد في",
+        "end_time": 1659.04,
+        "formatted_timestamp": "27:26",
+        "highlighted_content": null,
+        "id": 25225609,
+        "start_time": 1646.448,
+        "url": "https://faqieh.com/ar/media/240695?t=1646.448"
+      },
+      {
+        "content": "أقام واستقام. يعني في نحو أفعل واستفعل من الأجوف إذا بنيناه للمفعول. وذاك لسكون ما قبل حرف العلة في الأصل. فلا وجه للواو. فلا وجه هنا.",
+        "end_time": 1678.33,
+        "formatted_timestamp": "27:39",
+        "highlighted_content": null,
+        "id": 25225610,
+        "start_time": 1659.04,
+        "url": "https://faqieh.com/ar/media/240695?t=1659.04"
+      },
+      {
+        "content": "للواو يعني الوجه الثاني ولا وجه للإجمام الذي هو الوجه الثالث بل يقال أجيب واستجيب بياء خالصة قبلها كسرة خالصة عند بناء أفعال واستفعل الأجوف للمفعول.",
+        "end_time": 1700.506,
+        "formatted_timestamp": "27:59",
+        "highlighted_content": null,
+        "id": 25225611,
+        "start_time": 1679.366,
+        "url": "https://faqieh.com/ar/media/240695?t=1679.366"
+      },
+      {
+        "content": "بيّنت نحو إنقاد ينقاد من الأجوف الواوي الآن سأبين نحو إعتاد يعني في إنفعل الواوي واليائي الآن سأبين إفتعل.",
+        "end_time": 1721.69,
+        "formatted_timestamp": "28:24",
+        "highlighted_content": null,
+        "id": 25225612,
+        "start_time": 1704.198,
+        "url": "https://faqieh.com/ar/media/240695?t=1704.198"
+      },
+      {
+        "content": "من الواو والياء نقول في نحو اعتاد يعتاد وهو من الأجوف الواوي ونحو اختار يختار من الأجوف اليائي إذا بنيناه للمفعول نقول اعتد يعتاد.",
+        "end_time": 1740.544,
+        "formatted_timestamp": "28:41",
+        "highlighted_content": null,
+        "id": 25225613,
+        "start_time": 1721.702,
+        "url": "https://faqieh.com/ar/media/240695?t=1721.702"
+      },
+      {
+        "content": "اختيرا يختار هذه هي اللغة الأولى والأصل \"وعت\" و \"د\" يُعتَـ",
+        "end_time": 1758.682,
+        "formatted_timestamp": "29:00",
+        "highlighted_content": null,
+        "id": 25225614,
+        "start_time": 1740.544,
+        "url": "https://faqieh.com/ar/media/240695?t=1740.544"
+      },
+      {
+        "content": "\"أُعْتِيدَ\" هذه اللغة الأولى الأصل \"أُعْتُوِيدَ\" فاستثقلت كسرة الواو فرميت الضمة قبلها قبل الواو ونقلت كسرة الواو إلى ما قبلها فصار أعتودا فسكنت الواو وانكسر ما قبلها فأبدلتها أن فصار أعتيدا.",
+        "end_time": 1783.514,
+        "formatted_timestamp": "29:18",
+        "highlighted_content": null,
+        "id": 25225615,
+        "start_time": 1758.854,
+        "url": "https://faqieh.com/ar/media/240695?t=1758.854"
+      },
+      {
+        "content": "ففيه إعلان بالنقل والقلب، أو يقال إعلان بالحذف والنقل والقلب. بالإسكان يعني...",
+        "end_time": 1800.064,
+        "formatted_timestamp": "29:44",
+        "highlighted_content": null,
+        "id": 25225616,
+        "start_time": 1784.998,
+        "url": "https://faqieh.com/ar/media/240695?t=1784.998"
+      },
+      {
+        "content": "رمي حركة ما قبل الواو ونقل حركة الواو إليها أو بالحذف يعني بحذف الحركة نعم وفي ابتُي ع",
+        "end_time": 1810.08,
+        "formatted_timestamp": "30:00",
+        "highlighted_content": null,
+        "id": 25225617,
+        "start_time": 1800.064,
+        "url": "https://faqieh.com/ar/media/240695?t=1800.064"
+      },
+      {
+        "content": "أُبْتِيْعَ أصله أُبْتُ يِيْعَ فنقلت كسرة الياء إلى ما قبلها بعد رمي حركة ما قبلها فصار أُبْتِيْعَ.",
+        "end_time": 1823.386,
+        "formatted_timestamp": "30:10",
+        "highlighted_content": null,
+        "id": 25225618,
+        "start_time": 1810.08,
+        "url": "https://faqieh.com/ar/media/240695?t=1810.08"
+      },
+      {
+        "content": "وفيه إعلان بالنقل فقط أو يقال بالنقل والحذف أو يقال بالنقل والإسكان يعني فُعل فيه أُعتيد أُبتيع.",
+        "end_time": 1834.49,
+        "formatted_timestamp": "30:23",
+        "highlighted_content": null,
+        "id": 25225619,
+        "start_time": 1823.43,
+        "url": "https://faqieh.com/ar/media/240695?t=1823.43"
+      },
+      {
+        "content": "على اللغة الأولى بياء خالصة قبلها كسرة خالصة ففعل فيهما ما فعل في أنقيدة أنبيعة على اللغة الأولى في المبني للمفعول من إنفعل الواوي.",
+        "end_time": 1850.65,
+        "formatted_timestamp": "30:34",
+        "highlighted_content": null,
+        "id": 25225620,
+        "start_time": 1834.79,
+        "url": "https://faqieh.com/ar/media/240695?t=1834.79"
+      },
+      {
+        "content": "وأما يعتاد ويختار فالأصل فيهما يعتاوىد يختايارو مثل يفتاتاحو يقتاحامو يعتصامو تحركت الواو والياء فيهما فأبدلتا ألفا",
+        "end_time": 1868.41,
+        "formatted_timestamp": "30:50",
+        "highlighted_content": null,
+        "id": 25225621,
+        "start_time": 1850.662,
+        "url": "https://faqieh.com/ar/media/240695?t=1850.662"
+      },
+      {
+        "content": "وصلت الآن إلى الكلام في أمر الأبواب الأربعة أمري باب أفعالا من الأجوف الواوي واليائي، وأمري باب إنفعالا من الأجوف الواوي واليائي، وأمري باب افتعالا من الأجوف الواوي واليائي، وأمري باب استفعالا من الأجوف الواوي واليائي.",
+        "end_time": 1895.898,
+        "formatted_timestamp": "31:09",
+        "highlighted_content": null,
+        "id": 25225622,
+        "start_time": 1869.862,
+        "url": "https://faqieh.com/ar/media/240695?t=1869.862"
+      },
+      {
+        "content": "قال رحمه الله تعالى والأمر منها منها أي من الأبواب الأربعة السابقة الذكر أجب أجيبا أجيب طبعا إلى آخره أجب أجيبي",
+        "end_time": 1912.8,
+        "formatted_timestamp": "31:36",
+        "highlighted_content": null,
+        "id": 25225623,
+        "start_time": 1896.198,
+        "url": "https://faqieh.com/ar/media/240695?t=1896.198"
+      },
+      {
+        "content": "أجيبا أجيبا أجيبو أجبنا واستقم استقيما استقيموا لماذا ذكر أجب أجيبا أجيبوا وسكت عن الباقي يعني كأنه قال إلى آخره لماذا ذكر هذه الثلاثة لأنه عادته أن يبدأ بالمذكر واحدا ومثنى ومجموعا",
+        "end_time": 1937.04,
+        "formatted_timestamp": "31:52",
+        "highlighted_content": null,
+        "id": 25225624,
+        "start_time": 1912.8,
+        "url": "https://faqieh.com/ar/media/240695?t=1912.8"
+      },
+      {
+        "content": "ثم ينتقل إلى المؤنث واحدة ومثناة ومجموعة. إذا أجد الواحد المذكر تقول أجب الواحدة تقول أجيبي للاثنين أجيبا للاثنتين أجيبا لجماعة الذكور أجيبو لجماعة الإناث أجبنا استقم استقيمي استقيما استقيما استقيموا استقمنا",
+        "end_time": 1962.976,
+        "formatted_timestamp": "32:17",
+        "highlighted_content": null,
+        "id": 25225625,
+        "start_time": 1937.04,
+        "url": "https://faqieh.com/ar/media/240695?t=1937.04"
+      },
+      {
+        "content": "إنقاد. إنقاد. إنقاد. إنقاد. إنقاد. إنقاد. إنقاد. إختار. إختار. إختار. إختار. إختار. إختار.",
+        "end_time": 1982.394,
+        "formatted_timestamp": "32:42",
+        "highlighted_content": null,
+        "id": 25225626,
+        "start_time": 1962.976,
+        "url": "https://faqieh.com/ar/media/240695?t=1962.976"
+      },
+      {
+        "content": "قوله \"الأمر منها أجب أجيب أجيب\" قد تقدم أننا لكي نأتي بالأمر من نحو أفعال الواوِي،",
+        "end_time": 1998.586,
+        "formatted_timestamp": "33:03",
+        "highlighted_content": null,
+        "id": 25225627,
+        "start_time": 1983.91,
+        "url": "https://faqieh.com/ar/media/240695?t=1983.91"
+      },
+      {
+        "content": "على فرض أن الأمر مأخوذ من المضارع المخاطب المجزوم، إذن نحكي صورة المضارع المخاطب المجزوم. أنت يا فلان، مثل أكرم، أنت تكرم والأصل تُؤَكْرِمُ.",
+        "end_time": 2015.642,
+        "formatted_timestamp": "33:18",
+        "highlighted_content": null,
+        "id": 25225628,
+        "start_time": 1998.726,
+        "url": "https://faqieh.com/ar/media/240695?t=1998.726"
+      },
+      {
+        "content": "إذن سوف نأتي بالأصل الذي فيه الهمزة هذه إذن أجاب أصله أجواب مثل أكرم يجيب أصله مثل يكرم أصله أنت تؤجب.",
+        "end_time": 2033.754,
+        "formatted_timestamp": "33:36",
+        "highlighted_content": null,
+        "id": 25225629,
+        "start_time": 2016.39,
+        "url": "https://faqieh.com/ar/media/240695?t=2016.39"
+      },
+      {
+        "content": "وأنت تؤوّبين، وأنتما تؤوّبان، وأنتم تؤوّبون، وأنتن... تُؤَجُوبن. هذه الصورة اللفظية الأولى، طبعاً لم يُنطق بهذه الصورة، لكن نحن نحكي كيف كان. نحو يجيبُ تجيبُ يجيبان يجيبون يُجِبن. إذاً أنت تؤجبُ، أنتِ تؤجوبين.",
+        "end_time": 2064.826,
+        "formatted_timestamp": "33:53",
+        "highlighted_content": null,
+        "id": 25225630,
+        "start_time": 2033.798,
+        "url": "https://faqieh.com/ar/media/240695?t=2033.798"
+      },
+      {
+        "content": "ثم تحذف الهمزة تكرمين إلى آخره أنتما تؤجبان، أنتما البنتان تؤجبان، أنتم تؤجبون، أنتن تؤجبن. ثم يقال بعد ذلك:",
+        "end_time": 2083.13,
+        "formatted_timestamp": "34:24",
+        "highlighted_content": null,
+        "id": 25225631,
+        "start_time": 2064.934,
+        "url": "https://faqieh.com/ar/media/240695?t=2064.934"
+      },
+      {
+        "content": "استثقلوا كسرة الواوي في تؤجوي بو تؤجوي بين تؤجوي باني تؤجوي بونا تؤجوي بنا استثقلوا كسرة الواوي",
+        "end_time": 2100.954,
+        "formatted_timestamp": "34:46",
+        "highlighted_content": null,
+        "id": 25225632,
+        "start_time": 2086.342,
+        "url": "https://faqieh.com/ar/media/240695?t=2086.342"
+      },
+      {
+        "content": "فنقلوا الكسرة إلى الصحيح الساكن قبلها فصار: يا أنت يا فلان تؤدب وأنت..",
+        "end_time": 2113.184,
+        "formatted_timestamp": "35:01",
+        "highlighted_content": null,
+        "id": 25225633,
+        "start_time": 2101.158,
+        "url": "https://faqieh.com/ar/media/240695?t=2101.158"
+      },
+      {
+        "content": "تؤا جيو بينا. وأنتما تؤجبان، وأنتم تؤا جيو بونا، وأنتن تؤا جيو تؤجبنا. طبعا في الصورة الأخيرة.",
+        "end_time": 2133.05,
+        "formatted_timestamp": "35:13",
+        "highlighted_content": null,
+        "id": 25225634,
+        "start_time": 2113.184,
+        "url": "https://faqieh.com/ar/media/240695?t=2113.184"
+      },
+      {
+        "content": "التقى ساكنان الباء بسبب التقائها بنون النسوة والواو بعد نقل حركتها.",
+        "end_time": 2144.794,
+        "formatted_timestamp": "35:33",
+        "highlighted_content": null,
+        "id": 25225635,
+        "start_time": 2133.51,
+        "url": "https://faqieh.com/ar/media/240695?t=2133.51"
+      },
+      {
+        "content": "فيقال في هذه الصور كلها التي هي بعد نقل كسرة الواو إلى ما قبلها صار أنت تؤجب... أنت تؤجبين... أنتما تؤجبان... أنتم تؤجبون... وأنتن تؤجبنا.",
+        "end_time": 2163.418,
+        "formatted_timestamp": "35:45",
+        "highlighted_content": null,
+        "id": 25225636,
+        "start_time": 2145.094,
+        "url": "https://faqieh.com/ar/media/240695?t=2145.094"
+      },
+      {
+        "content": "بواو ساكنة وباء ساكنة، يقال فيها: سكنت الواو في هذه الصور كلها وانكسر ما قبلها.",
+        "end_time": 2174.528,
+        "formatted_timestamp": "36:03",
+        "highlighted_content": null,
+        "id": 25225637,
+        "start_time": 2163.462,
+        "url": "https://faqieh.com/ar/media/240695?t=2163.462"
+      },
+      {
+        "content": "فيجب أن تبدل الواو ياءً رعاية للقاعدة التي تقول: إذا سكنت الواو وانكسر ما قبلها، أبدلت الواو ياءً فصار أنت تؤجيب.",
+        "end_time": 2188.506,
+        "formatted_timestamp": "36:14",
+        "highlighted_content": null,
+        "id": 25225638,
+        "start_time": 2174.528,
+        "url": "https://faqieh.com/ar/media/240695?t=2174.528"
+      },
+      {
+        "content": "وأنت تؤديبين، وأنتما تؤديبان، وأنتم تؤديبون، وأنتن تؤديبن. الآن لا نريد صورة المخاطب المضارع المجزوم.",
+        "end_time": 2208.208,
+        "formatted_timestamp": "36:28",
+        "highlighted_content": null,
+        "id": 25225639,
+        "start_time": 2188.87,
+        "url": "https://faqieh.com/ar/media/240695?t=2188.87"
+      },
+      {
+        "content": "نريد الأمر فعلينا أن نحذف علامة الإعراب علامة الرفع وحرف المضارعة من هذه الصور كلها يعني أنت تؤديب سنحذف التاء والضم أنت تؤديبين",
+        "end_time": 2224.304,
+        "formatted_timestamp": "36:48",
+        "highlighted_content": null,
+        "id": 25225640,
+        "start_time": 2208.208,
+        "url": "https://faqieh.com/ar/media/240695?t=2208.208"
+      },
+      {
+        "content": "سنحذف التاء والنون لأن النون هي علامة الرفع لأنه من الأمثلة الخمسة أنتما تؤجيبان نحذف التاء والنون أنتم تؤجيبون نحذف التاء والنون أنتن تؤجيبن نحذف التاء",
+        "end_time": 2241.104,
+        "formatted_timestamp": "37:04",
+        "highlighted_content": null,
+        "id": 25225641,
+        "start_time": 2224.304,
+        "url": "https://faqieh.com/ar/media/240695?t=2224.304"
+      },
+      {
+        "content": "فبعد حذف حرف المضارعة وعلامة الإعراب يبقى أديب، أديبي، أديبا، أديبو، أديبنا.",
+        "end_time": 2255.514,
+        "formatted_timestamp": "37:21",
+        "highlighted_content": null,
+        "id": 25225642,
+        "start_time": 2241.104,
+        "url": "https://faqieh.com/ar/media/240695?t=2241.104"
+      },
+      {
+        "content": "فنحذف الياء من \"أجيب\" و \"أجيب\" نعم لالتقاء الساكنين التقى ساكنان في أجيب الياء الساكنة المبدلة من الواو والباء بسبب بناء الأمر على السكون والساكنان في أجيبنا الياء المبدلة من الواو والباء",
+        "end_time": 2281.946,
+        "formatted_timestamp": "37:37",
+        "highlighted_content": null,
+        "id": 25225643,
+        "start_time": 2257.126,
+        "url": "https://faqieh.com/ar/media/240695?t=2257.126"
+      },
+      {
+        "content": "لإلتقائها بنون النسوة فنحذف الياء من أجيب وأجيبنا فيبقى عفوا نحذف الياء نعم فيبقى أجب وأجبنا",
+        "end_time": 2298.906,
+        "formatted_timestamp": "38:02",
+        "highlighted_content": null,
+        "id": 25225644,
+        "start_time": 2282.054,
+        "url": "https://faqieh.com/ar/media/240695?t=2282.054"
+      },
+      {
+        "content": "وأما الياء في أديب أديبا أديب تسلم الياء في أديب أديبا أديب لعدم التقاء ساكنين",
+        "end_time": 2312.026,
+        "formatted_timestamp": "38:19",
+        "highlighted_content": null,
+        "id": 25225645,
+        "start_time": 2299.302,
+        "url": "https://faqieh.com/ar/media/240695?t=2299.302"
+      },
+      {
+        "content": "وبالتالي صارت سورة الأمر من أجاب الأفعل الواوي هو أجب أجيبي أجيبا أجيبا أجيبوا أجبنا من أقام أقم",
+        "end_time": 2331.248,
+        "formatted_timestamp": "38:34",
+        "highlighted_content": null,
+        "id": 25225646,
+        "start_time": 2314.022,
+        "url": "https://faqieh.com/ar/media/240695?t=2314.022"
+      },
+      {
+        "content": "أقيمي أقيما أقيما أقيموا أقمنا من أعاد أعد أعيدي أعيدا أعيدا أعيدوا أعدنا",
+        "end_time": 2346.042,
+        "formatted_timestamp": "38:51",
+        "highlighted_content": null,
+        "id": 25225647,
+        "start_time": 2331.248,
+        "url": "https://faqieh.com/ar/media/240695?t=2331.248"
+      },
+      {
+        "content": "في نحو أجب: وأجبنا إعلال بالنقل والقلب والحث. في نحو أجيب: أجيب: أجيب إعلال بالنقل والقلب فقط ولا وجود لحث.",
+        "end_time": 2362.298,
+        "formatted_timestamp": "39:07",
+        "highlighted_content": null,
+        "id": 25225648,
+        "start_time": 2347.462,
+        "url": "https://faqieh.com/ar/media/240695?t=2347.462"
+      },
+      {
+        "content": "انتهيت من شرح أمر أفعل الواوي الآن سأتكلم في شرح أمر أفعل اليائي من أباع",
+        "end_time": 2379.866,
+        "formatted_timestamp": "39:24",
+        "highlighted_content": null,
+        "id": 25225649,
+        "start_time": 2364.038,
+        "url": "https://faqieh.com/ar/media/240695?t=2364.038"
+      },
+      {
+        "content": "\"أمال، أطاب، أسار، أتار\". نقول مثلا من أباع، أنت. سنأتي أولا بصورة المضارع المخاطب المجزوم.",
+        "end_time": 2392.272,
+        "formatted_timestamp": "39:40",
+        "highlighted_content": null,
+        "id": 25225650,
+        "start_time": 2380.294,
+        "url": "https://faqieh.com/ar/media/240695?t=2380.294"
+      },
+      {
+        "content": "ثم نحلله بذات الطريقة التي ذكرتها في تحليل أجب أجيبي إلى آخره. نقول أنت تؤبيع، وأنت تؤبيعين، مثل أنت تؤكرم.",
+        "end_time": 2406.97,
+        "formatted_timestamp": "39:52",
+        "highlighted_content": null,
+        "id": 25225651,
+        "start_time": 2392.272,
+        "url": "https://faqieh.com/ar/media/240695?t=2392.272"
+      },
+      {
+        "content": "لأن أكرم أصله تؤكرم، أنت تؤكرمين، أنتما تؤكرمان، سنأتي بذات الصورة اللفظية، إذن الأصل أنت تؤبيع، أنت تؤبيعين، أنتما تؤبيعان.",
+        "end_time": 2424.25,
+        "formatted_timestamp": "40:07",
+        "highlighted_content": null,
+        "id": 25225652,
+        "start_time": 2407.334,
+        "url": "https://faqieh.com/ar/media/240695?t=2407.334"
+      },
+      {
+        "content": "أنتما تؤبيعان. أنتم تؤبيعون. أنتن تؤبيع. ثم نحذف حرف المضارعة وعلامة الإعراب علامة الرفع من الجميع فيبقى \"أنت أبيع\"، أنت أبيعي، أنتما أبيعا، أنتما أبيعا.",
+        "end_time": 2454.224,
+        "formatted_timestamp": "40:24",
+        "highlighted_content": null,
+        "id": 25225653,
+        "start_time": 2424.294,
+        "url": "https://faqieh.com/ar/media/240695?t=2424.294"
+      },
+      {
+        "content": "3- أنتم أبيعوا. ثم نحذف الياء من أبيع، وأبيعن. طبعاً في أبيع،",
+        "end_time": 2467.034,
+        "formatted_timestamp": "40:54",
+        "highlighted_content": null,
+        "id": 25225654,
+        "start_time": 2454.224,
+        "url": "https://faqieh.com/ar/media/240695?t=2454.224"
+      },
+      {
+        "content": "التقى ساكنان العين سكنت بسبب بنائه بكون لكونه أمرًا صحيح الآخر مبنيًا على السكون في أبيعنا سكنت العين هنا التي هي لام الكلمة لاتصالها بنون النسوة إذًا سنحذف الياء من أبيع وأبيعنا",
+        "end_time": 2488.528,
+        "formatted_timestamp": "41:09",
+        "highlighted_content": null,
+        "id": 25225655,
+        "start_time": 2469.414,
+        "url": "https://faqieh.com/ar/media/240695?t=2469.414"
+      },
+      {
+        "content": "لالتقاء الساكنين فيبقى \"أَبِع\" أَبِعْنَا وتسلم الياء في الباقي لتحرك ما بعد الياء يعني لعدم التقاء الساكنين فصورة الأمر من \"أَبَاعَ\" هي \"أَبِعْنَا\"",
+        "end_time": 2506.458,
+        "formatted_timestamp": "41:28",
+        "highlighted_content": null,
+        "id": 25225656,
+        "start_time": 2488.528,
+        "url": "https://faqieh.com/ar/media/240695?t=2488.528"
+      },
+      {
+        "content": "أبيعي أبيعى أبيعى أبيعوا أبعنا طبعا ومثل أباعى أبان أمال أطاب إلى آخره يعني لو شرحنا أبان مثلا نقول في أبان أنت",
+        "end_time": 2523.52,
+        "formatted_timestamp": "41:46",
+        "highlighted_content": null,
+        "id": 25225657,
+        "start_time": 2506.534,
+        "url": "https://faqieh.com/ar/media/240695?t=2506.534"
+      },
+      {
+        "content": "تؤابين وأنت تؤابينين وأنتما تؤابينان وأنتم تؤابينون وأنتن تؤابين. ثم نحذف حرف المضارعة وعلامة الرفع فيبقى أنت أبين، وأنت أبيني، وأنتما أبينا، وأنتم أبين، وأنتن أبين. أبين.",
+        "end_time": 2558.864,
+        "formatted_timestamp": "42:03",
+        "highlighted_content": null,
+        "id": 25225658,
+        "start_time": 2523.52,
+        "url": "https://faqieh.com/ar/media/240695?t=2523.52"
+      },
+      {
+        "content": "الياء هي عين الكلمة النون الاولى لام الكلمة النون الثانية نون النسوة فليست أبين نون توكيد هنا ثم نحذف الياء من أبين وأبين لالتقاء الساكنين فيبقى أبين أبين",
+        "end_time": 2578.554,
+        "formatted_timestamp": "42:38",
+        "highlighted_content": null,
+        "id": 25225659,
+        "start_time": 2558.864,
+        "url": "https://faqieh.com/ar/media/240695?t=2558.864"
+      },
+      {
+        "content": "وتسلم الياء في أبيني أبينا أبينو لتحرك ما بعدها إذا صورة أمري أبانا هو أنت أب أنت أبيني أنتما أبينا أنتما أبينا أنتم أبينو أنتن",
+        "end_time": 2598.682,
+        "formatted_timestamp": "42:59",
+        "highlighted_content": null,
+        "id": 25225660,
+        "start_time": 2579.206,
+        "url": "https://faqieh.com/ar/media/240695?t=2579.206"
+      },
+      {
+        "content": "أبنا. هنا تنبيه لطيف. يعني في أمر أجاب، قلنا أجب. أجيبي، أجيبا، أجيبا، أجيبوا، أجبنا.",
+        "end_time": 2617.274,
+        "formatted_timestamp": "43:18",
+        "highlighted_content": null,
+        "id": 25225661,
+        "start_time": 2598.758,
+        "url": "https://faqieh.com/ar/media/240695?t=2598.758"
+      },
+      {
+        "content": "الهمزة هنا همزة أفعل ولم تحذف من الأمر حذفت من المضارع المضارع أنت تؤجيب هكذا الأصل مثل أنت تؤكرم",
+        "end_time": 2633.274,
+        "formatted_timestamp": "43:38",
+        "highlighted_content": null,
+        "id": 25225662,
+        "start_time": 2618.854,
+        "url": "https://faqieh.com/ar/media/240695?t=2618.854"
+      },
+      {
+        "content": "عفوا أنت تؤكريمو أنت تؤجيبو إذا حذفت الهمزة من المضارع ولم تحذف من الأمري بمعنى إذا قلتا هنا لملم تحذف الهمزة من أمري أجاب أبان أجيبي أبيني كما حذفت الهمزة من يكرمو نكرمو تكرمو يكرماني يكرمونا يكرمنا لملم",
+        "end_time": 2663.056,
+        "formatted_timestamp": "43:55",
+        "highlighted_content": null,
+        "id": 25225663,
+        "start_time": 2635.622,
+        "url": "https://faqieh.com/ar/media/240695?t=2635.622"
+      },
+      {
+        "content": "\"تُحذف الهمزة من الأمر كما حذفت من مضارعه\" فالجواب: إنما حذفت الهمزة من المضارع استثقالاً لصورة اجتماعها مع همزة المتكلم.",
+        "end_time": 2677.562,
+        "formatted_timestamp": "44:23",
+        "highlighted_content": null,
+        "id": 25225664,
+        "start_time": 2663.056,
+        "url": "https://faqieh.com/ar/media/240695?t=2663.056"
+      },
+      {
+        "content": "فأصل أكرم إذا أتيت بالمضارع أكرم الأصل أُؤَكْرِمُ أدْخَلَ أُؤَدْخِلُ أَعْلَمَ أُؤَعْلِمُ فكرهوا صورة اجتماع همزتين فحذفوا الثانية منهما على مذهب هو الأشهر وبقوا",
+        "end_time": 2698,
+        "formatted_timestamp": "44:38",
+        "highlighted_content": null,
+        "id": 25225665,
+        "start_time": 2678.246,
+        "url": "https://faqieh.com/ar/media/240695?t=2678.246"
+      },
+      {
+        "content": "الاولى التي هي حرف المضارعه وقيل العكس حذف حرف المضارعه وبقيت همزه افعل وقد تقدم شرح هذا المثال اذا لم تحذف الهمزه من اجب اجيبي اب ابيني الى اخره في الامر كما حذفت من المضارع",
+        "end_time": 2715.45,
+        "formatted_timestamp": "44:58",
+        "highlighted_content": null,
+        "id": 25225666,
+        "start_time": 2698,
+        "url": "https://faqieh.com/ar/media/240695?t=2698.0"
+      },
+      {
+        "content": "لعدم استثقالها في الأمر، لعدم التقاء همزتين في الأمر. فمع الواحد نقول أجب، ولا وجود لهمزتين. أجيبي، أجيبا، أجيبو، أجبنا. أبن، أبيني، أبين، أبينو، أبين.",
+        "end_time": 2732.314,
+        "formatted_timestamp": "45:15",
+        "highlighted_content": null,
+        "id": 25225667,
+        "start_time": 2715.878,
+        "url": "https://faqieh.com/ar/media/240695?t=2715.878"
+      },
+      {
+        "content": "وصلت إلى شرح أمر \"استفعل\" قال \"واستقم استقيم استقيموا\" يعني تقول في أمر \"استفعل\" من الأجوف استقم استقيم استقيموا",
+        "end_time": 2752.89,
+        "formatted_timestamp": "45:34",
+        "highlighted_content": null,
+        "id": 25225668,
+        "start_time": 2734.726,
+        "url": "https://faqieh.com/ar/media/240695?t=2734.726"
+      },
+      {
+        "content": "مرة ثانية أقول: لنأتي بالأمر من نحو استقامة من الأجوف الواوي على فرض أن الأمر مأخوذ من المضارع المخاطب المجزوم نقول \"أنت يا فلان تستقوِم\" لأنه واوي و \"أنت تستقوِمين\".",
+        "end_time": 2771.728,
+        "formatted_timestamp": "45:53",
+        "highlighted_content": null,
+        "id": 25225669,
+        "start_time": 2753.606,
+        "url": "https://faqieh.com/ar/media/240695?t=2753.606"
+      },
+      {
+        "content": "\"وأنتما تستقويمان، وأنتم تستقويمون، وأنتن تستقوِمنا\". كيف عرفنا أن الأصل \"تستقوِم\"؟ لأننا نقيسه على \"تستخرج\".",
+        "end_time": 2785.712,
+        "formatted_timestamp": "46:11",
+        "highlighted_content": null,
+        "id": 25225670,
+        "start_time": 2771.728,
+        "url": "https://faqieh.com/ar/media/240695?t=2771.728"
+      },
+      {
+        "content": "تستقويمين تستخرجين تستقويمان تستخرجان إلى آخره ففي نحو تستقويم تستقويمين إلى آخره استثقلوا الكسرة على الواو ووجدوا أن المحل الذي قبلها أن الحرف الذي قبلها ساكن صحيح فنقلوا",
+        "end_time": 2805.296,
+        "formatted_timestamp": "46:25",
+        "highlighted_content": null,
+        "id": 25225671,
+        "start_time": 2785.712,
+        "url": "https://faqieh.com/ar/media/240695?t=2785.712"
+      },
+      {
+        "content": "الكسرة إلى ما قبلها فصار أنت تستقوم، أنت تستقومين، أنتما تستقومين.",
+        "end_time": 2818.304,
+        "formatted_timestamp": "46:45",
+        "highlighted_content": null,
+        "id": 25225672,
+        "start_time": 2805.296,
+        "url": "https://faqieh.com/ar/media/240695?t=2805.296"
+      },
+      {
+        "content": "قومان أنتما تستقيمان أنتم تستقيمون أنتن تستقيمنا. في تستقيمنا إلتقى ساكنان.",
+        "end_time": 2835.008,
+        "formatted_timestamp": "46:58",
+        "highlighted_content": null,
+        "id": 25225673,
+        "start_time": 2818.304,
+        "url": "https://faqieh.com/ar/media/240695?t=2818.304"
+      },
+      {
+        "content": "الواو بعد نقل حركتها فصارت ساكنة والميم بسبب نون النسوة فيقال فيها كلها سكنت الواو بعد نقل الكسرة إلى ما قبلها وانكسر ما قبلها",
+        "end_time": 2849.818,
+        "formatted_timestamp": "47:15",
+        "highlighted_content": null,
+        "id": 25225674,
+        "start_time": 2835.008,
+        "url": "https://faqieh.com/ar/media/240695?t=2835.008"
+      },
+      {
+        "content": "فيجب أن تبدل الواو ياءً رعاية للقاعدة التي تقول إذا سكنت الواو وانكسر ما قبلها أبدلت الواو ياء فصار أنت تستقيم أنت تستقيمين.",
+        "end_time": 2865.344,
+        "formatted_timestamp": "47:31",
+        "highlighted_content": null,
+        "id": 25225675,
+        "start_time": 2851.142,
+        "url": "https://faqieh.com/ar/media/240695?t=2851.142"
+      },
+      {
+        "content": "أنتما تستقيمان أنتم تستقيمون أنتن تستقيم. ثم سنحذف حرف المضارعة وعلامة الرفع من تستقيم تستقيمين إلى آخره فإذا حذفنا حرف المضارعة وهو التاء في تستقيم تستقيمين تستقيمان تستقيمون تستقيييييييييييييييييييييييييييييييييييييييييييييمن سيبقى الأول ساكنا",
+        "end_time": 2892.928,
+        "formatted_timestamp": "47:45",
+        "highlighted_content": null,
+        "id": 25225676,
+        "start_time": 2865.344,
+        "url": "https://faqieh.com/ar/media/240695?t=2865.344"
+      },
+      {
+        "content": "ويتعذر أو يستثقل الابتداء على المذهبين سـ سنزيد همزة وصل وهمزة الوصل هنا في انفعل افتعل استفعل في كل ما هو مبدوء بهمزة وصل زائدة من الخماسي والسداسي",
+        "end_time": 2927.162,
+        "formatted_timestamp": "48:12",
+        "highlighted_content": null,
+        "id": 25225677,
+        "start_time": 2892.928,
+        "url": "https://faqieh.com/ar/media/240695?t=2892.928"
+      },
+      {
+        "content": "تكون مكسورة فصار أنت استقيم أنت استقيمي أنتما استقيما أنتما استقيما أنتم استقيموا أنتن استقيمنا ثم نحذف الياء من استقيم",
+        "end_time": 2947.738,
+        "formatted_timestamp": "48:47",
+        "highlighted_content": null,
+        "id": 25225678,
+        "start_time": 2927.942,
+        "url": "https://faqieh.com/ar/media/240695?t=2927.942"
+      },
+      {
+        "content": "لبنائه على السكون واستقيمنا. نحذف الياء في استقيم واستقيمنا لالتقاء ساكنين. فبقي أن تستقم وأن تنستقمنا. ثم تسلم الياء في بقية الصور لعدم التقاء ساكنين.",
+        "end_time": 2968.048,
+        "formatted_timestamp": "49:08",
+        "highlighted_content": null,
+        "id": 25225679,
+        "start_time": 2948.294,
+        "url": "https://faqieh.com/ar/media/240695?t=2948.294"
+      },
+      {
+        "content": "أو بعبارة أخرى لتحرك ما بعد الياء فتكون صورة الأمر من استقام هي: استقم، استقيمي، استقيما، استقيموا، استقمنا.",
+        "end_time": 2983.386,
+        "formatted_timestamp": "49:28",
+        "highlighted_content": null,
+        "id": 25225680,
+        "start_time": 2968.048,
+        "url": "https://faqieh.com/ar/media/240695?t=2968.048"
+      },
+      {
+        "content": "وفي استقم - استقمنا - إعلان بالنقل والقلب والحذف. وفي استقيم - استقيمنا - استقيموا - إعلان بالنقل والقلب. وأما استخار استفعل من الأجوف النهائي.",
+        "end_time": 3000.57,
+        "formatted_timestamp": "49:43",
+        "highlighted_content": null,
+        "id": 25225681,
+        "start_time": 2983.494,
+        "url": "https://faqieh.com/ar/media/240695?t=2983.494"
+      },
+      {
+        "content": "إذن سأشرح الآن كيف نأتي بأمر \"استفعل\" من الأجوف اليائي من نحو \"استخار\"، \"استطاب\"، \"استعاب\"، \"استمال\" إلخ. نقول:",
+        "end_time": 3017.6,
+        "formatted_timestamp": "50:01",
+        "highlighted_content": null,
+        "id": 25225682,
+        "start_time": 3001.67,
+        "url": "https://faqieh.com/ar/media/240695?t=3001.67"
+      },
+      {
+        "content": "سنأتي بحسب الطريقة السابقة: نأتي بالمضارع المخاطب المجزوم، ثم نحذف حرف المضارعة وعلامة الرفع، فتكون الصورة الباقية هي الأمر. نقول: أنت تستخير، أنت تستخيرين، أنتما تستخيران.",
+        "end_time": 3037.53,
+        "formatted_timestamp": "50:17",
+        "highlighted_content": null,
+        "id": 25225683,
+        "start_time": 3017.6,
+        "url": "https://faqieh.com/ar/media/240695?t=3017.6"
+      },
+      {
+        "content": "أنتما تستخيران، أنتم تستخيرون، أنتن تستخيرن. طبعاً الأصل عفواً، أنتن تستخيرن، مثل تستعلمن. إذن أنتن تستخيرن. هذه الصورة الأولى.",
+        "end_time": 3055.162,
+        "formatted_timestamp": "50:37",
+        "highlighted_content": null,
+        "id": 25225684,
+        "start_time": 3037.542,
+        "url": "https://faqieh.com/ar/media/240695?t=3037.542"
+      },
+      {
+        "content": "فنقلت كسرة الياء في تستخير أخشى أن أكون قد نطقت بها خطأ، أعيد الكلام،",
+        "end_time": 3067.098,
+        "formatted_timestamp": "50:55",
+        "highlighted_content": null,
+        "id": 25225685,
+        "start_time": 3055.558,
+        "url": "https://faqieh.com/ar/media/240695?t=3055.558"
+      },
+      {
+        "content": "الآن سأشرح كيف نأتي بالأمر من استفعل من الأجوف اليائي مثال استفعل من الأجوف اليائي: استخار استطاب استمال استغاب استعاب.",
+        "end_time": 3084.25,
+        "formatted_timestamp": "51:07",
+        "highlighted_content": null,
+        "id": 25225686,
+        "start_time": 3067.814,
+        "url": "https://faqieh.com/ar/media/240695?t=3067.814"
+      },
+      {
+        "content": "نقول من استخارة مثلاً: الأصل أنت تستخير، تستخير مثل تستعلم، أنت تستخيرين، أنتما تستخيران، أنتم تستخيرون، أنتن تستخيرن.",
+        "end_time": 3106.08,
+        "formatted_timestamp": "51:26",
+        "highlighted_content": null,
+        "id": 25225687,
+        "start_time": 3086.598,
+        "url": "https://faqieh.com/ar/media/240695?t=3086.598"
+      },
+      {
+        "content": "نقيسه تماما على أنت تستعلم إذن أنت تستخير أنت تستخيرين مثل أنت تستعلمين إلى آخره.",
+        "end_time": 3116.848,
+        "formatted_timestamp": "51:46",
+        "highlighted_content": null,
+        "id": 25225688,
+        "start_time": 3106.08,
+        "url": "https://faqieh.com/ar/media/240695?t=3106.08"
+      },
+      {
+        "content": "فاستثقلوا الكسرة على الياء فنقلت الكسرة إلى الساكن الصحيح قبلها فصار أنت تستخير أنت تستخيرين أنتما تستخيراني أنتم تستخيرون أنتن تستخيرن",
+        "end_time": 3136.794,
+        "formatted_timestamp": "51:56",
+        "highlighted_content": null,
+        "id": 25225689,
+        "start_time": 3116.848,
+        "url": "https://faqieh.com/ar/media/240695?t=3116.848"
+      },
+      {
+        "content": "ثم نحذف حرف المضارعة وعلامة الإعراب. علامة الرفع. بعد حذف... إذاً ثم نحذف حرف المضارعة وعلامة الإعراب.",
+        "end_time": 3151.296,
+        "formatted_timestamp": "52:16",
+        "highlighted_content": null,
+        "id": 25225690,
+        "start_time": 3136.998,
+        "url": "https://faqieh.com/ar/media/240695?t=3136.998"
+      },
+      {
+        "content": "بعد حذف حرف المضارعة سيبقى الأول ساكنًا، فنزيد همزة وصل مكسورة، لأن همزة الوصل في استفعل إن لم يكن مبنيًا للمفعول، يعني إن كان مبنيًا للفاعل مكسورة، فيصبح أنت استخير، أنتِ.",
+        "end_time": 3170.96,
+        "formatted_timestamp": "52:31",
+        "highlighted_content": null,
+        "id": 25225691,
+        "start_time": 3151.296,
+        "url": "https://faqieh.com/ar/media/240695?t=3151.296"
+      },
+      {
+        "content": "استخيري انتما استخيرا انتما استخيرا انتم استخيرو انتن استخيرنا ثم نحذف الياء من استخير استخيرنا لالتقاء الساكنين",
+        "end_time": 3186.512,
+        "formatted_timestamp": "52:50",
+        "highlighted_content": null,
+        "id": 25225692,
+        "start_time": 3170.96,
+        "url": "https://faqieh.com/ar/media/240695?t=3170.96"
+      },
+      {
+        "content": "وتسلم الياء في بقية الصور لعدم التقاء ساكنين، يعني بعبارة أخرى لتحرك ما بعد الياء. فتكون صورة الأمر من استخارة هي أن تستخر. أنت استخيري، أنتما استخيرا، أنتما استخيرا، أنتم استخيروا، أنتن.",
+        "end_time": 3206.176,
+        "formatted_timestamp": "53:06",
+        "highlighted_content": null,
+        "id": 25225693,
+        "start_time": 3186.512,
+        "url": "https://faqieh.com/ar/media/240695?t=3186.512"
+      },
+      {
+        "content": "Istakhirna. Wafi istakhir. Wastakhirna. Illalum bin nakhli walhadfi. Binakhli kasra teliaeh الى maqablaha. Thumma bhadfi iliaeh. Fawzn istakhir.",
+        "end_time": 3223.706,
+        "formatted_timestamp": "53:26",
+        "highlighted_content": null,
+        "id": 25225694,
+        "start_time": 3206.176,
+        "url": "https://faqieh.com/ar/media/240695?t=3206.176"
+      },
+      {
+        "content": "استَفِلْ استَخِرْنَ استَهْفِلْنَ وفي استخيري استخيرة استخيروا إعلال بالنقل فقط بنقل كسرة الياء إلى ما قبلها.",
+        "end_time": 3237.242,
+        "formatted_timestamp": "53:44",
+        "highlighted_content": null,
+        "id": 25225695,
+        "start_time": 3224.07,
+        "url": "https://faqieh.com/ar/media/240695?t=3224.07"
+      },
+      {
+        "content": "وصلت إلى قوله رحمه الله تعالى: وانقَد إنقاد إنقادوا أي تقول في أمر إن فعل من الأجوف الواوي إن قد إنقاد إنقادوا.",
+        "end_time": 3255.04,
+        "formatted_timestamp": "53:58",
+        "highlighted_content": null,
+        "id": 25225696,
+        "start_time": 3238.918,
+        "url": "https://faqieh.com/ar/media/240695?t=3238.918"
+      },
+      {
+        "content": "إنقاد إنقادا إنقدنا. طبعا هو ذكر الثلاثة الأول وسكت عن الباقي بمعنى إلى آخر الصور. ذكر المذكرة الواحدة والاثنين والجمع كعادته يبدأ",
+        "end_time": 3272.672,
+        "formatted_timestamp": "54:15",
+        "highlighted_content": null,
+        "id": 25225697,
+        "start_time": 3255.04,
+        "url": "https://faqieh.com/ar/media/240695?t=3255.04"
+      },
+      {
+        "content": "بالواحد المذكر والاثنين المذكرين ثم بجماعه المذكرين ثم ينتقل الى المؤنث ثم نقول كما تقدم شرحه لكي نأتي بالامر من انقاد لكي نصل الى صوره الامر من انقاد ان فعل من الاجوف اللواوي على",
+        "end_time": 3292.304,
+        "formatted_timestamp": "54:32",
+        "highlighted_content": null,
+        "id": 25225698,
+        "start_time": 3272.672,
+        "url": "https://faqieh.com/ar/media/240695?t=3272.672"
+      },
+      {
+        "content": "لا فرض ان الامر ماخوذ من المضارع المخاطب المجزوم نأتي بمضارعه",
+        "end_time": 3298.65,
+        "formatted_timestamp": "54:52",
+        "highlighted_content": null,
+        "id": 25225699,
+        "start_time": 3292.304,
+        "url": "https://faqieh.com/ar/media/240695?t=3292.304"
+      },
+      {
+        "content": "نقول أنت تنقاويد. أنت تنقويدين. أنتما تنقويدان. أنتم تنقويدون. أنتن تنقويدن.",
+        "end_time": 3315.994,
+        "formatted_timestamp": "54:59",
+        "highlighted_content": null,
+        "id": 25225700,
+        "start_time": 3299.814,
+        "url": "https://faqieh.com/ar/media/240695?t=3299.814"
+      },
+      {
+        "content": "ستقول كيف عرفت أن الأصل أنت تنقاودُ نقول قياساً على الصحيح السالم: أنت تنطلق أنت تنقويدين، أنت تنطلقين، أنتما تنقويدان، أنتما تنطلقان، أنتما تنقويدان، أنتما تنطلقان، أنتم تنقويدون، أنتم تنطلقون.",
+        "end_time": 3339.344,
+        "formatted_timestamp": "55:16",
+        "highlighted_content": null,
+        "id": 25225701,
+        "start_time": 3316.166,
+        "url": "https://faqieh.com/ar/media/240695?t=3316.166"
+      },
+      {
+        "content": "أنتن تنقويدنا. أنتن تنطلقنا. فيقال فيها كلها. تحركت الواو في تنقويد تنقوي دينا تنقويدان تنقوي دون تنقويدنا.",
+        "end_time": 3357.114,
+        "formatted_timestamp": "55:39",
+        "highlighted_content": null,
+        "id": 25225702,
+        "start_time": 3339.344,
+        "url": "https://faqieh.com/ar/media/240695?t=3339.344"
+      },
+      {
+        "content": "يقال فيها كلها تحركت الواو وانفتح ما قبلها فأبدلت الواو ألفا فصار أنت تنقاد أنت تنقادين أنتما تنقادان أنتم تنقادون أنتن تنقادن",
+        "end_time": 3375.866,
+        "formatted_timestamp": "55:57",
+        "highlighted_content": null,
+        "id": 25225703,
+        "start_time": 3357.734,
+        "url": "https://faqieh.com/ar/media/240695?t=3357.734"
+      },
+      {
+        "content": "ثم نحذف حرف المضارعة وعلامة الرفع والإعراب فإذا حرفنا حرف المضارعة وهو التاء هنا سيبقى الأول ساكنا فنحتاج إلى زيادة همزة وصل مكسورة فيصبح أنت إن ق",
+        "end_time": 3396.624,
+        "formatted_timestamp": "56:16",
+        "highlighted_content": null,
+        "id": 25225704,
+        "start_time": 3376.87,
+        "url": "https://faqieh.com/ar/media/240695?t=3376.87"
+      },
+      {
+        "content": "\"قاد أنت إنقادي أنتما إنقادا أنتما إنقادا أنتم إنقادو أنتن إنقادن\" ثم نحذف الألف من \"إنقاد\" أنت إنقاد.",
+        "end_time": 3416.496,
+        "formatted_timestamp": "56:36",
+        "highlighted_content": null,
+        "id": 25225705,
+        "start_time": 3396.624,
+        "url": "https://faqieh.com/ar/media/240695?t=3396.624"
+      },
+      {
+        "content": "والألف من أنتن إنقادن لالتقاء الساكنين. فبقي أنت إنقد وأنتن إنقدن. وتسلم الألف في بقية الصور.",
+        "end_time": 3432.89,
+        "formatted_timestamp": "56:56",
+        "highlighted_content": null,
+        "id": 25225706,
+        "start_time": 3416.496,
+        "url": "https://faqieh.com/ar/media/240695?t=3416.496"
+      },
+      {
+        "content": "يعني تسلموا في أنتِ إنقادي لعدم التقاء ساكنين. وأنتما إنقادا وأنتم إنقاد.",
+        "end_time": 3444.288,
+        "formatted_timestamp": "57:12",
+        "highlighted_content": null,
+        "id": 25225707,
+        "start_time": 3432.902,
+        "url": "https://faqieh.com/ar/media/240695?t=3432.902"
+      },
+      {
+        "content": "إذا تصير سورة الأمر من إنقاد إن فعل الأجوى في الواوي هي أنت إنقاد أنت إنقادي أنتما إنقاد أنتم إنقادوا أنتن إنقادنا ومثله مثلا من",
+        "end_time": 3463.258,
+        "formatted_timestamp": "57:24",
+        "highlighted_content": null,
+        "id": 25225708,
+        "start_time": 3444.288,
+        "url": "https://faqieh.com/ar/media/240695?t=3444.288"
+      },
+      {
+        "content": "إن عاد من عاد يعود أنت إن عد أنت إن عادي أنتما إن عادا أنتما إن عادا أنتم إن عادوا أنتن إن عدنا.",
+        "end_time": 3479.706,
+        "formatted_timestamp": "57:45",
+        "highlighted_content": null,
+        "id": 25225709,
+        "start_time": 3465.638,
+        "url": "https://faqieh.com/ar/media/240695?t=3465.638"
+      },
+      {
+        "content": "من فاز يفوز أنت إن فاز أنت إن فازي أنتما إن فازا أنتما إن فازا أنتم إن فازوا أنتن إن فازنا",
+        "end_time": 3494.97,
+        "formatted_timestamp": "58:01",
+        "highlighted_content": null,
+        "id": 25225710,
+        "start_time": 3481.99,
+        "url": "https://faqieh.com/ar/media/240695?t=3481.99"
+      },
+      {
+        "content": "ففي نحو «انقاد» و«انقاد» (انقادنا) إعلان بالقلب والحذف بقلب الواو ألفاً ثم بحذف الألف لالتقاء الساكنين وفي نحو «انقاد» «انقاد» إعلان بالقلب فقط",
+        "end_time": 3513.082,
+        "formatted_timestamp": "58:15",
+        "highlighted_content": null,
+        "id": 25225711,
+        "start_time": 3495.142,
+        "url": "https://faqieh.com/ar/media/240695?t=3495.142"
+      },
+      {
+        "content": "الآن سأشرح صورة الأمر من انفعل الأجوف اليائي من نحو إن باع إن مال إن طاب إن سار إلخ.",
+        "end_time": 3528.698,
+        "formatted_timestamp": "58:35",
+        "highlighted_content": null,
+        "id": 25225712,
+        "start_time": 3515.43,
+        "url": "https://faqieh.com/ar/media/240695?t=3515.43"
+      },
+      {
+        "content": "سنأتي بالمضارع المخاطب المجزوم من نحو إن باع أنت تنبَيِعُ مثل أنت تنطلقُ أنت تنبَيِعين مثل أنت تنطلقين أنتما تنبَيِعان.",
+        "end_time": 3547.056,
+        "formatted_timestamp": "58:49",
+        "highlighted_content": null,
+        "id": 25225713,
+        "start_time": 3529.958,
+        "url": "https://faqieh.com/ar/media/240695?t=3529.958"
+      },
+      {
+        "content": "أنتم تنبَيِّعون. أنتن تنبَيِّعن. فيقال فيها كلها: تحركت الياء. وانفتح ما قبلها فأبدلت الياء ألفا فصار أنت تنباع أنت تنباعين أنتما تنباعان أنتم تنباعون أنتن تنباعنا",
+        "end_time": 3580.57,
+        "formatted_timestamp": "59:07",
+        "highlighted_content": null,
+        "id": 25225714,
+        "start_time": 3547.056,
+        "url": "https://faqieh.com/ar/media/240695?t=3547.056"
+      },
+      {
+        "content": "ثم نحذف حرف المضارعة وعلامة الرفع والإعراب ونزيد همزة الوصل المكسورة في الأول لسكون الأول",
+        "end_time": 3592.666,
+        "formatted_timestamp": "59:41",
+        "highlighted_content": null,
+        "id": 25225715,
+        "start_time": 3581.35,
+        "url": "https://faqieh.com/ar/media/240695?t=3581.35"
+      },
+      {
+        "content": "فيصير: أنت إنباع. أنت إنباعي. أنتما إنباعا. أنتم إنباعوا. أنتن إنباعنا.",
+        "end_time": 3606.49,
+        "formatted_timestamp": "59:52",
+        "highlighted_content": null,
+        "id": 25225716,
+        "start_time": 3592.678,
+        "url": "https://faqieh.com/ar/media/240695?t=3592.678"
+      },
+      {
+        "content": "ثم نحذف الألف من \"إنباع\" إنباعن لالتقاء الساكنين فيبقى \"أنت إنبع\" أنتن إنبعن وتسلم الألف في بقية صور الأمر لتحرك ما بعدها.",
+        "end_time": 3622.682,
+        "formatted_timestamp": "1:00:06",
+        "highlighted_content": null,
+        "id": 25225717,
+        "start_time": 3606.982,
+        "url": "https://faqieh.com/ar/media/240695?t=3606.982"
+      },
+      {
+        "content": "فتصير صورة الأمر من إنباع هي أنت إنباع أنت إنباع أنتما إنباعا وأنتن إنبعنا وصلت إلى شرح",
+        "end_time": 3642.362,
+        "formatted_timestamp": "1:00:22",
+        "highlighted_content": null,
+        "id": 25225718,
+        "start_time": 3622.918,
+        "url": "https://faqieh.com/ar/media/240695?t=3622.918"
+      },
+      {
+        "content": "كيف نأتي بالأمر من افتعل الواوي واليائي؟ قال رحمه الله تعالى: واختر، اختارا، اختاروا. أي تقول في أمر افتعل من الأجوف، اختر، اختارا، اختاروا.",
+        "end_time": 3665.082,
+        "formatted_timestamp": "1:00:42",
+        "highlighted_content": null,
+        "id": 25225719,
+        "start_time": 3642.854,
+        "url": "https://faqieh.com/ar/media/240695?t=3642.854"
+      },
+      {
+        "content": "مرة ثانية سنأتي بالمضارع المخاطب المجزوم لنحو \"اختار\" طبعاً \"اختار\" أجوف يائي",
+        "end_time": 3675.418,
+        "formatted_timestamp": "1:01:05",
+        "highlighted_content": null,
+        "id": 25225720,
+        "start_time": 3665.51,
+        "url": "https://faqieh.com/ar/media/240695?t=3665.51"
+      },
+      {
+        "content": "سأُمثل للأجوف اليائي ثم أُمثل للأجوف الواوي. بدأت بالأجوف اليائي لأن المصنف هو ذكر الأجوف اليائية فقط للتمثيل. إذن نقول آآآ نأتي بمضارع اختار المخاطب المجزوم،",
+        "end_time": 3694.234,
+        "formatted_timestamp": "1:01:15",
+        "highlighted_content": null,
+        "id": 25225721,
+        "start_time": 3675.494,
+        "url": "https://faqieh.com/ar/media/240695?t=3675.494"
+      },
+      {
+        "content": "نأتي بالمضارع المخاطب ثم نجزم نحذف علامة الرفع وحرف المضارعة نقول أنت تختير مثل أنت تعتمد أنت تختيرين مثل أنت تعتمدين أنتما تختيران مثل أنتما تعتمدان",
+        "end_time": 3713.424,
+        "formatted_timestamp": "1:01:34",
+        "highlighted_content": null,
+        "id": 25225722,
+        "start_time": 3694.95,
+        "url": "https://faqieh.com/ar/media/240695?t=3694.95"
+      },
+      {
+        "content": "أنتم تختيرون مثل أنتم تعتمدون. أنتن تختيرن مثل أنتن تعتمدن.",
+        "end_time": 3723.258,
+        "formatted_timestamp": "1:01:53",
+        "highlighted_content": null,
+        "id": 25225723,
+        "start_time": 3713.424,
+        "url": "https://faqieh.com/ar/media/240695?t=3713.424"
+      },
+      {
+        "content": "فيقال فيها كلها تحركت الياء وانفتح ما قبلها فأبدلت ألف فصار أنت تختار أنت تختارين أنتما تختاراني أنتم تختارون أنتن تختارن ثم نحذف حرف المضارعة وهو التاء وعلامة الرفع والإعراب وهي الضمة في",
+        "end_time": 3743.952,
+        "formatted_timestamp": "1:02:04",
+        "highlighted_content": null,
+        "id": 25225724,
+        "start_time": 3724.198,
+        "url": "https://faqieh.com/ar/media/240695?t=3724.198"
+      },
+      {
+        "content": "تختيروا والنون في تختار تختارين تختاران تختارون وأما في تختارنا أو تختارنا مع النون النسوة فهنا بناء على السكون ولا رفعا إذا",
+        "end_time": 3760.122,
+        "formatted_timestamp": "1:02:23",
+        "highlighted_content": null,
+        "id": 25225725,
+        "start_time": 3743.952,
+        "url": "https://faqieh.com/ar/media/240695?t=3743.952"
+      },
+      {
+        "content": "فنحذف حرف المضارعة فإذا حذفنا حرف المضارعة بقي الأول ساكنا سنزيد همزة وصل مكسورة فيبقى أنت اختار أنت اختاري أنتما اختارا أنتما اختارا.",
+        "end_time": 3778.16,
+        "formatted_timestamp": "1:02:41",
+        "highlighted_content": null,
+        "id": 25225726,
+        "start_time": 3761.382,
+        "url": "https://faqieh.com/ar/media/240695?t=3761.382"
+      },
+      {
+        "content": "\"أنتم اختاروا... أنتن اختارنا\". ثم نحذف الألف من \"أنت اختار\" \"وأنتن اختارنا\" لالتقاء الساكنين فيبقى \"أنت اختر\" و \"أنتن اخترنا\" أنت اختر على زينة افتل.",
+        "end_time": 3796.784,
+        "formatted_timestamp": "1:02:58",
+        "highlighted_content": null,
+        "id": 25225727,
+        "start_time": 3778.16,
+        "url": "https://faqieh.com/ar/media/240695?t=3778.16"
+      },
+      {
+        "content": "اخترنا على زنة افتلنا وتسلم الألف في بقية صور أمر اختار لتحرك ما بعدها.",
+        "end_time": 3807.824,
+        "formatted_timestamp": "1:03:16",
+        "highlighted_content": null,
+        "id": 25225728,
+        "start_time": 3796.784,
+        "url": "https://faqieh.com/ar/media/240695?t=3796.784"
+      },
+      {
+        "content": "فنقول في أمر اختار أنت اختر أنت اختاري أنتما اختارا أنتما اختارا أنتم اختاروا أنتن اخترنا بعد أن شرحت",
+        "end_time": 3824.762,
+        "formatted_timestamp": "1:03:27",
+        "highlighted_content": null,
+        "id": 25225729,
+        "start_time": 3807.824,
+        "url": "https://faqieh.com/ar/media/240695?t=3807.824"
+      },
+      {
+        "content": "كيف نأتي بأمر افتعل الأجوف اليائي؟ سأشرح الآن كيف نأتي بأمر افتعل من الأجوف الواوي من نحو اعتاد من حاز يحوز احتاز.",
+        "end_time": 3842.746,
+        "formatted_timestamp": "1:03:44",
+        "highlighted_content": null,
+        "id": 25225730,
+        "start_time": 3824.998,
+        "url": "https://faqieh.com/ar/media/240695?t=3824.998"
+      },
+      {
+        "content": "قام يقوم اقتام إذا النحو اعتاد، نأتي بالمضارع المخاطب، فنقول أنت تعتَوِدُ، أنتِ تعتَوِدين، أنتما تعتَوِدان، أنتم تعتَوِدون، أنتنَّ تعتَوِدن.",
+        "end_time": 3864.4,
+        "formatted_timestamp": "1:04:03",
+        "highlighted_content": null,
+        "id": 25225731,
+        "start_time": 3843.238,
+        "url": "https://faqieh.com/ar/media/240695?t=3843.238"
+      },
+      {
+        "content": "مثل أنت أنت تعتود أنت تقتحم أنت تعتودين أنت تقتحمين أنتما تعتوداني أنتما تقتحماني أنتم تعتودون أنتم تقتحمون أنتن تعتودنا",
+        "end_time": 3881.92,
+        "formatted_timestamp": "1:04:24",
+        "highlighted_content": null,
+        "id": 25225732,
+        "start_time": 3864.4,
+        "url": "https://faqieh.com/ar/media/240695?t=3864.4"
+      },
+      {
+        "content": "أنتن تقتحمن. يقال فيها كلها تحركت الواو وانفتح ما قبلها فأبدلت الواو ألفا، فصار أنت تعتاد، أنت تعتادين، أنتما تعتادان، أنتم تعتادون، أنتن تعتادنا.",
+        "end_time": 3901.274,
+        "formatted_timestamp": "1:04:41",
+        "highlighted_content": null,
+        "id": 25225733,
+        "start_time": 3881.92,
+        "url": "https://faqieh.com/ar/media/240695?t=3881.92"
+      },
+      {
+        "content": "ثم نحذف التاء حرف المضارعة فيبقى الأول ساكنًا فنزيد همزة وصل مكسورة. ثم نحذف علامة الرفع فيبقى \"أنت اعتاد\"",
+        "end_time": 3915.13,
+        "formatted_timestamp": "1:05:01",
+        "highlighted_content": null,
+        "id": 25225734,
+        "start_time": 3901.318,
+        "url": "https://faqieh.com/ar/media/240695?t=3901.318"
+      },
+      {
+        "content": "أنتِ اعتادي، أنتما اعتادا، أنتم اعتادوا، أنتن اعتادنا. فنحذف الألف من أنت اعتاد، وأنتن اعتادنا لالتقاء الساكنين، فيبقى أنت اعتد على زينة افتل.",
+        "end_time": 3934.656,
+        "formatted_timestamp": "1:05:15",
+        "highlighted_content": null,
+        "id": 25225735,
+        "start_time": 3915.27,
+        "url": "https://faqieh.com/ar/media/240695?t=3915.27"
+      },
+      {
+        "content": "\"وأنتن اعتدن\" على زينة افتلن. ثم تسلم الألف في بقية صور أمره لعدم التقاء ساكنين. ففي الأمر من اعتاد نقول أن تعتد، أنت اعتدي.",
+        "end_time": 3950.01,
+        "formatted_timestamp": "1:05:34",
+        "highlighted_content": null,
+        "id": 25225736,
+        "start_time": 3934.656,
+        "url": "https://faqieh.com/ar/media/240695?t=3934.656"
+      },
+      {
+        "content": "عفواً، أنت اعتد، أنت اعتادي، وليس اعتدي، من الاعتداء، فهذا ناقص. أنت اعتد، أنت اعتادي، أنتما اعتادا، أنتما اعتادا، أنتم اعتادوا.",
+        "end_time": 3972.41,
+        "formatted_timestamp": "1:05:53",
+        "highlighted_content": null,
+        "id": 25225737,
+        "start_time": 3953.158,
+        "url": "https://faqieh.com/ar/media/240695?t=3953.158"
+      },
+      {
+        "content": "أنتنَّ اعتدنا... بهذا أكون قد شرحت كيف نأتي بأمر، إفتعل من الأجوف الواوي أمر إفتعل من الأجوف الواوي وبهذا أكون أيضا قد شرحت",
+        "end_time": 4007.034,
+        "formatted_timestamp": "1:06:12",
+        "highlighted_content": null,
+        "id": 25225738,
+        "start_time": 3972.55,
+        "url": "https://faqieh.com/ar/media/240695?t=3972.55"
+      },
+      {
+        "content": "الأمر من نحو أجد وأبن الواوي واليائي يعني من أفعل الواوي واليائي والأمر من استفعل نحو استقم استبن استفعل من الواوي واليائي والأمر من",
+        "end_time": 4030.042,
+        "formatted_timestamp": "1:06:48",
+        "highlighted_content": null,
+        "id": 25225739,
+        "start_time": 4008.966,
+        "url": "https://faqieh.com/ar/media/240695?t=4008.966"
+      },
+      {
+        "content": "اختر واعتد افتعل الواوي والياء وكذا الأمر من انقض وانبع من انفعل",
+        "end_time": 4048.032,
+        "formatted_timestamp": "1:07:10",
+        "highlighted_content": null,
+        "id": 25225740,
+        "start_time": 4030.214,
+        "url": "https://faqieh.com/ar/media/240695?t=4030.214"
+      },
+      {
+        "content": "الواو والياء وبهذا المقدار أكتفي في هذا اللقاء والحمد لله رب العالمين أولا وآخرا والسلام عليكم ورحمة الله تعالى وبركاته",
+        "end_time": 4060.378,
+        "formatted_timestamp": "1:07:28",
+        "highlighted_content": null,
+        "id": 25225741,
+        "start_time": 4048.032,
+        "url": "https://faqieh.com/ar/media/240695?t=4048.032"
+      }
+    ],
+    "segments_count": 227,
+    "url": "https://faqieh.com/ar/media/240695"
+  }
+}

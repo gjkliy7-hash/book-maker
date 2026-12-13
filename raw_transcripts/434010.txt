@@ -1,0 +1,80 @@
+# ما هي أفضل طريقة لقراءة كتب التفسير  ؟     |  للشيخ أ.د يوسف الشبل
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/434010/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/434010/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/434010/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 434010,
+    "segments": [
+      {
+        "content": "يقول اه افضل طريقة لقراءة كتب التفسير وقراءة تفسير ابن كثير. هذا جوابنا عليه ولا لا ندرسنا كله عن افضل طريقة لقراءة اه كتب التفسير وخاصة تفسير ابن كثير عموما يعني حتى لا نعلق على هذا هذا السؤال طالب العلم مثل ما ذكرنا ينبغي ان عندما",
+        "end_time": 22.35,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 14563624,
+        "start_time": 0.2,
+        "url": "https://faqieh.com/ar/media/434010?t=0.2"
+      },
+      {
+        "content": "اختار الكتاب لابد ان يعرف من من هو مؤلف هذا الكتاب لما يأتي الا تفسيره جري من هو تفسير جرير اذا عرف من هو بجرير اقرأ في كتابه. اذا عرفت من هو الزمخشري اقرأ في كتابه. اذا عرفت من هو الرازي اقرأ في كتابه. اما ان تأخذ كتاب وتأخذ",
+        "end_time": 37.9,
+        "formatted_timestamp": "0:22",
+        "highlighted_content": null,
+        "id": 14563625,
+        "start_time": 22.35,
+        "url": "https://faqieh.com/ar/media/434010?t=22.35"
+      },
+      {
+        "content": "تقرأ لا لذلك لا لابد من الحذر. ولذلك نحن لم نتعارض ايها الاخوة لم نتعرض كثير عندنا تفسير فتح القضيب للشوكاني لم يتعرض له. تفسير الجلالين لم يتعرض له. تفسير ابن",
+        "end_time": 49.6,
+        "formatted_timestamp": "0:37",
+        "highlighted_content": null,
+        "id": 14563626,
+        "start_time": 37.9,
+        "url": "https://faqieh.com/ar/media/434010?t=37.9"
+      },
+      {
+        "content": "تحرير التنوير ولم يتعرض تفاسير كثيرة لان الوقت ضيق والتفاسير يعني كثيرة جدا اه على كل ينبغي للانسان ان يعرف من هو صاحب التفسير ثم اذا عرف ينبغي له ان يسأل عن هذا التفسير اهل الاختصاص واهل العلم",
+        "end_time": 66.4,
+        "formatted_timestamp": "0:49",
+        "highlighted_content": null,
+        "id": 14563627,
+        "start_time": 49.6,
+        "url": "https://faqieh.com/ar/media/434010?t=49.6"
+      },
+      {
+        "content": "وبعد ذلك يقرأ في هذا التفسير. وافضل قراءة انك تأخذ التفسير سواء تفسير من كثير الماء الذي مثل التفسير الكثير عرفت عقيدته وعرفت الرجل سعة علمه تستطيع ان تقرأ في تفسيره",
+        "end_time": 80.2,
+        "formatted_timestamp": "1:06",
+        "highlighted_content": null,
+        "id": 14563628,
+        "start_time": 66.4,
+        "url": "https://faqieh.com/ar/media/434010?t=66.4"
+      },
+      {
+        "content": "اذا اخذت اه اية من الايات القرآن او مقطع من مقطع القرآن الكريم تقرأه اه بهدوء وتحاول ان ان تتعرف على طريقة المؤلف وخاصة تقرأ في مقدمة التفسير حتى تعرف طريقة المؤلف لان مقدم التفسير مفتاح للتفسير",
+        "end_time": 97.45,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 14563629,
+        "start_time": 81.25,
+        "url": "https://faqieh.com/ar/media/434010?t=81.25"
+      },
+      {
+        "content": "اما تدخل على سورة الفاتحة مباشرة او سورة البقرة وانت ما تعرف ما الذي ينهجه وما الذي وما طريقة المؤلف فيه؟ هذا قد يعني يضيع عليك الوقت بلا فائدة فلابد ان تعرف المقدمة تعرف الرجل من هو تعرف تقرأ في مقدمته. ثم تقرأها بتأمل ومعرفة",
+        "end_time": 116.5,
+        "formatted_timestamp": "1:37",
+        "highlighted_content": null,
+        "id": 14563630,
+        "start_time": 97.85,
+        "url": "https://faqieh.com/ar/media/434010?t=97.85"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/434010"
+  }
+}

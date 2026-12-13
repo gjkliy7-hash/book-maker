@@ -1,0 +1,2006 @@
+# الدورة العلمية لفضيلة الشيخ أ.د. سعد بن تركي الخثلان - كتاب فروع الفقه
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/817352/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/817352/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/817352/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 817352,
+    "segments": [
+      {
+        "content": "رب العالمين وصلى الله وسلم وبارك على عبده ورسوله نبينا محمد وعلى آله وصحبه ومن اهتدي بهديه واتبع سنته إلى يوم الدين",
+        "end_time": 76.73,
+        "formatted_timestamp": "1:04",
+        "highlighted_content": null,
+        "id": 25132573,
+        "start_time": 64.326,
+        "url": "https://faqieh.com/ar/media/817352?t=64.326"
+      },
+      {
+        "content": "اما بعد فنفتتح على بركه الله تعالى هذه السلسله من الدروس العلميه في هذا المكان المبارك وستكون دروس هذه الدوره في هذا المكان وفي هذا الزمان كل يوم ان شاء الله الى نهايه",
+        "end_time": 96.752,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 25132574,
+        "start_time": 76.998,
+        "url": "https://faqieh.com/ar/media/817352?t=76.998"
+      },
+      {
+        "content": "مغرب يوم الخميس باذن الله عز وجل وقبل ان ابدا في الدرس اشكر الاخوه في الرئاسه",
+        "end_time": 111.066,
+        "formatted_timestamp": "1:36",
+        "highlighted_content": null,
+        "id": 25132575,
+        "start_time": 96.752,
+        "url": "https://faqieh.com/ar/media/817352?t=96.752"
+      },
+      {
+        "content": "رئاسه الشؤون الدينيه بالمسجد الحرام والمسجد النبوي على ترتيب هذه الدوره وعلى المناشط الاخرى من الدروس والمحاضرات وغيرها في الحرمين الشريفين واسال الله تعالى ان يجزيهم خير الجزاء",
+        "end_time": 130.938,
+        "formatted_timestamp": "1:51",
+        "highlighted_content": null,
+        "id": 25132576,
+        "start_time": 111.622,
+        "url": "https://faqieh.com/ar/media/817352?t=111.622"
+      },
+      {
+        "content": "وأخص بالشكر معالي رئيس الشؤون الدينية ومن معه من الإخوة الأفاضل فأسأل الله تعالى أن يجزيهم خير الجزاء وأن يبارك في جهودهم أيها الإخوة",
+        "end_time": 149.498,
+        "formatted_timestamp": "2:11",
+        "highlighted_content": null,
+        "id": 25132577,
+        "start_time": 131.11,
+        "url": "https://faqieh.com/ar/media/817352?t=131.11"
+      },
+      {
+        "content": "أذكر بفضل التفقه في الدين جاء في الصحيحين عن معاوية رضي الله عنه أن النبي صلى الله عليه وسلم قال من يرد الله به خيرا يفقهه في الدين",
+        "end_time": 169.312,
+        "formatted_timestamp": "2:29",
+        "highlighted_content": null,
+        "id": 25132578,
+        "start_time": 149.99,
+        "url": "https://faqieh.com/ar/media/817352?t=149.99"
+      },
+      {
+        "content": "قال شيخنا عبد العزيز بن باز رحمه الله لو لم يرد في فضل التفقه في الدين الا هذا الحديث لكفى من علامه اراده الله عز وجل بالانسان الخير ان يوفقه للفقه في الدين اذا رايت من نفسك اقبالا على التفقه",
+        "end_time": 189.12,
+        "formatted_timestamp": "2:49",
+        "highlighted_content": null,
+        "id": 25132579,
+        "start_time": 169.312,
+        "url": "https://faqieh.com/ar/media/817352?t=169.312"
+      },
+      {
+        "content": "وعلى حضور حلق العلم والتفقه في دين الله عز وجل هذه اماره ان شاء الله على انه اريد بك الخير اما من كان معرضا عن التفقه معرضا عن العلم فان مفهوم الحديث ان هذا قد يكون اماره على انه لم",
+        "end_time": 208.72,
+        "formatted_timestamp": "3:09",
+        "highlighted_content": null,
+        "id": 25132580,
+        "start_time": 189.12,
+        "url": "https://faqieh.com/ar/media/817352?t=189.12"
+      },
+      {
+        "content": "بهذا الانسان الخير والانسان مهما كان عليه من القوه في العباده لا يمكن ان يعبد الله عز وجل الا عن طريق العلم ولهذا كان فضل العلماء على العباد كبيرا",
+        "end_time": 228.304,
+        "formatted_timestamp": "3:28",
+        "highlighted_content": null,
+        "id": 25132581,
+        "start_time": 208.72,
+        "url": "https://faqieh.com/ar/media/817352?t=208.72"
+      },
+      {
+        "content": "ولا يستطيع الانسان ان يعرف محال محب الله ومرضاته فيسلكها ومحال سخط الله تعالى وغضبه فيجتنبها الا عن طريق العلم فالعلم سبب لكل خير ورفعه في الدنيا والاخره",
+        "end_time": 248.122,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 25132582,
+        "start_time": 228.304,
+        "url": "https://faqieh.com/ar/media/817352?t=228.304"
+      },
+      {
+        "content": "وقد جاء في الصحيحين من حديث ابي هريره رضي الله عنه ان النبي صلى الله عليه وسلم قال ان لله ملائكه سياره يلتمسون مجالس الذكر فاذا وجدوا مجلس ذكر قالوا هلموا الى حاجتكم",
+        "end_time": 269.562,
+        "formatted_timestamp": "4:09",
+        "highlighted_content": null,
+        "id": 25132583,
+        "start_time": 249.574,
+        "url": "https://faqieh.com/ar/media/817352?t=249.574"
+      },
+      {
+        "content": "وفي اخر الحديث ان الله عز وجل يقول اشهدكم اني قد غفرت لهم فتقول الملائكه يا ربي ان فيهم فلانا ليس منهم وانما اتى لحاجه وجلس فيقول الله هم القوم لا يشقى",
+        "end_time": 290.832,
+        "formatted_timestamp": "4:31",
+        "highlighted_content": null,
+        "id": 25132584,
+        "start_time": 271.078,
+        "url": "https://faqieh.com/ar/media/817352?t=271.078"
+      },
+      {
+        "content": "بهم جليس ومجالس العلم ومجالس حلقات العلم تدخل في مجالس الذكر بدليل قول الله عز وجل يا ايها الذين امنوا اذا نودي للصلاه من يوم الجمعه اسعوا الى ذكر الله سمى الله الخطبه ذكر الله عز وجل الخطبه والصلاه فالخطبه",
+        "end_time": 318.48,
+        "formatted_timestamp": "4:50",
+        "highlighted_content": null,
+        "id": 25132585,
+        "start_time": 290.832,
+        "url": "https://faqieh.com/ar/media/817352?t=290.832"
+      },
+      {
+        "content": "اذا هي جزء من ذكر الله سبحانه فدروس العلم وحلق العلم هي مجالس ذكر تحفها الملائكه ويتعرض من يحضرها لمغفره الله عز وجل فينبغي ان يحرص المسلم عليها",
+        "end_time": 338.192,
+        "formatted_timestamp": "5:18",
+        "highlighted_content": null,
+        "id": 25132586,
+        "start_time": 318.48,
+        "url": "https://faqieh.com/ar/media/817352?t=318.48"
+      },
+      {
+        "content": "وقد كان السلف الصالح ومن اتى بعدهم من ائمه الهدى يرحلون من اجل طلب العلم ومعظم من ترجم لهم من الائمه والاعلام تجد في تراجمهم انه رحل الى بلد كذا والى بلد كذا والى بلد",
+        "end_time": 357.904,
+        "formatted_timestamp": "5:38",
+        "highlighted_content": null,
+        "id": 25132587,
+        "start_time": 338.192,
+        "url": "https://faqieh.com/ar/media/817352?t=338.192"
+      },
+      {
+        "content": "كذا، وقد ذكر البخاري في صحيحه معلقا بصيغة الجزم عن جابر بن عبد الله الأنصاري رضي الله عنه",
+        "end_time": 368.954,
+        "formatted_timestamp": "5:57",
+        "highlighted_content": null,
+        "id": 25132588,
+        "start_time": 357.904,
+        "url": "https://faqieh.com/ar/media/817352?t=357.904"
+      },
+      {
+        "content": "أنه رحل من المدينة إلى الشام من أجل سماع حديث واحد فقط ومكث في هذه الرحلة شهرين شهرا في الذهاب وشهرا في الإياب كل ذلك لأجل سماع حديث واحد فقط",
+        "end_time": 387.578,
+        "formatted_timestamp": "6:09",
+        "highlighted_content": null,
+        "id": 25132589,
+        "start_time": 369.286,
+        "url": "https://faqieh.com/ar/media/817352?t=369.286"
+      },
+      {
+        "content": "فينبغي أن يحرص المسلم على طلب العلم وعلى التفقه في دين الله عز وجل، والعلم أيها الإخوة",
+        "end_time": 399.77,
+        "formatted_timestamp": "6:28",
+        "highlighted_content": null,
+        "id": 25132590,
+        "start_time": 388.358,
+        "url": "https://faqieh.com/ar/media/817352?t=388.358"
+      },
+      {
+        "content": "يحتاج الى صبر وكما قال يحيى بن ابي كثير لا يستطاع العلم براحه الجسد هذا الاثر اورده الامام مسلم في صحيحه في باب مواقيت الصلاه كان الامام مسلم تعب في جمع طوقها ثم اورد هذا الاثر",
+        "end_time": 419.92,
+        "formatted_timestamp": "6:40",
+        "highlighted_content": null,
+        "id": 25132591,
+        "start_time": 400.166,
+        "url": "https://faqieh.com/ar/media/817352?t=400.166"
+      },
+      {
+        "content": "عن يحيى بن أبي كثير لا يستطاع العلم براحة الجسد فلا بد من الصبر والعلم لا يأتي دفعة",
+        "end_time": 429.472,
+        "formatted_timestamp": "6:59",
+        "highlighted_content": null,
+        "id": 25132592,
+        "start_time": 419.92,
+        "url": "https://faqieh.com/ar/media/817352?t=419.92"
+      },
+      {
+        "content": "وانما ياتي شيئا فشيئا فيحتاج من طالب العلم الصبر وكذلك ايضا الانتظام وعدم الانقطاع لان بعض الناس يتحمس ويجتهد في طلب العلم ثم ينقطع وهذا",
+        "end_time": 448.698,
+        "formatted_timestamp": "7:09",
+        "highlighted_content": null,
+        "id": 25132593,
+        "start_time": 429.472,
+        "url": "https://faqieh.com/ar/media/817352?t=429.472"
+      },
+      {
+        "content": "يؤثر على تحصينه تأثيرا كبيرا فالمهم ايها الاخوه هو الصبر والاستمرار وينبغي ان يصحب العلم الخشيه لله عز وجل والتقوى لله سبحانه",
+        "end_time": 467.738,
+        "formatted_timestamp": "7:28",
+        "highlighted_content": null,
+        "id": 25132594,
+        "start_time": 448.838,
+        "url": "https://faqieh.com/ar/media/817352?t=448.838"
+      },
+      {
+        "content": "والعمل بما يعلم المسلم والا علم بلا عمل وبلا خشيه لا قيمه له بل يكون حجه على الانسان يوم القيامه واشد من تسعر بهم النار يوم القيامه ثلاثه وذكر منهم رجل تعلم العلم وعلمه وقرا القران فيؤتى به",
+        "end_time": 487.696,
+        "formatted_timestamp": "7:47",
+        "highlighted_content": null,
+        "id": 25132595,
+        "start_time": 467.942,
+        "url": "https://faqieh.com/ar/media/817352?t=467.942"
+      },
+      {
+        "content": "فيعرف نعمه فيعرفها فيقول ما عملت فيها فيقول يا ربي تعلمت فيك العلم وعلمته الناس وقرات فيك القران فيقال كذبت ولكنك تعلمت ليقال هو عالم وقرات القران ليقال هو قارئ فقد قيل ويؤمر ب",
+        "end_time": 507.216,
+        "formatted_timestamp": "8:07",
+        "highlighted_content": null,
+        "id": 25132596,
+        "start_time": 487.696,
+        "url": "https://faqieh.com/ar/media/817352?t=487.696"
+      },
+      {
+        "content": "ان يسحب على وجهه فيلقى في النار نسال الله العافيه هذا الانسان علمه اصبح وبالا عليه لانه لم يخلص لله عز وجل فيه ولم يعمل بعلمه فاصبح وبالا عليه فينبغي ان يحرص المسلم على الاخلاص لله عز وجل وعلى",
+        "end_time": 526.736,
+        "formatted_timestamp": "8:27",
+        "highlighted_content": null,
+        "id": 25132597,
+        "start_time": 507.216,
+        "url": "https://faqieh.com/ar/media/817352?t=507.216"
+      },
+      {
+        "content": "العمل بما يعلم وان يصحب ذلك التخلق باخلاق العلم بان تظهر عليه الخشيه وحسن التعامل مع الاخرين والا فان طالب العلم",
+        "end_time": 545.744,
+        "formatted_timestamp": "8:46",
+        "highlighted_content": null,
+        "id": 25132598,
+        "start_time": 526.736,
+        "url": "https://faqieh.com/ar/media/817352?t=526.736"
+      },
+      {
+        "content": "الذي لا يتخلق باخلاق طالب باخلاق والا فان طالب العلم الذي لا يتخلق بالاخلاق الكريمه لا يكون لعلمه بركه والله تعالى جبل النفوس على النفور ممن عنده غلظه ولو كنت فظا غليظ القلب",
+        "end_time": 565.488,
+        "formatted_timestamp": "9:05",
+        "highlighted_content": null,
+        "id": 25132599,
+        "start_time": 545.744,
+        "url": "https://faqieh.com/ar/media/817352?t=545.744"
+      },
+      {
+        "content": "قل لانفضوا من حولك فلا بد من التخلق بالأخلاق الكريمة وأن يصحب هذا العلم خشية وتقوى وتخلق بمكارم الأخلاق",
+        "end_time": 581.914,
+        "formatted_timestamp": "9:25",
+        "highlighted_content": null,
+        "id": 25132600,
+        "start_time": 565.488,
+        "url": "https://faqieh.com/ar/media/817352?t=565.488"
+      },
+      {
+        "content": "المتن الذي سنشرحه إن شاء الله تعالى في هذه السلسلة من الدروس هو فروع الفقه وقد اخترنا هذا المتن لأجل أن نكمله إن شاء الله وهو أخصر متن",
+        "end_time": 600.928,
+        "formatted_timestamp": "9:44",
+        "highlighted_content": null,
+        "id": 25132601,
+        "start_time": 584.006,
+        "url": "https://faqieh.com/ar/media/817352?t=584.006"
+      },
+      {
+        "content": "في المذهب الحنبلي ويحصل من يحضر هذه الدروس الحد الأدنى في عامة أبواب الفقه",
+        "end_time": 617.562,
+        "formatted_timestamp": "10:00",
+        "highlighted_content": null,
+        "id": 25132602,
+        "start_time": 600.928,
+        "url": "https://faqieh.com/ar/media/817352?t=600.928"
+      },
+      {
+        "content": "وهذا المتن فروع الفقه لابن عبد الهادي وابن عبد الهادي إذا ذكر اثنان ابن عبد الهادي الذي هو",
+        "end_time": 635.866,
+        "formatted_timestamp": "10:20",
+        "highlighted_content": null,
+        "id": 25132603,
+        "start_time": 620.454,
+        "url": "https://faqieh.com/ar/media/817352?t=620.454"
+      },
+      {
+        "content": "شمس الدين عبد الله بن محمد بن عبد الهادي من تلاميذ ابن تيميه المتوفى سنه 744 للهجره ولد وعمره ولد سنه 704 وتوفي سنه 744",
+        "end_time": 656.928,
+        "formatted_timestamp": "10:37",
+        "highlighted_content": null,
+        "id": 25132604,
+        "start_time": 637.094,
+        "url": "https://faqieh.com/ar/media/817352?t=637.094"
+      },
+      {
+        "content": "يعني عمره كم سنه؟ 40 سنه فقط ومع ذلك كان اماما وعلما وخلف كتبا متينه وله كتاب الصارم المنكي في الرد على ابن السبكي وغيره من الكتب ليس هو المقصود ليس هو مؤلف هذا المتن",
+        "end_time": 676.528,
+        "formatted_timestamp": "10:56",
+        "highlighted_content": null,
+        "id": 25132605,
+        "start_time": 656.928,
+        "url": "https://faqieh.com/ar/media/817352?t=656.928"
+      },
+      {
+        "content": "وإنما مؤلف هذا المتن أتى بعده هو أبو المحاسن جمال الدين يوسف بن الحسن بن عبد الهادي المتوفى سنة",
+        "end_time": 694.042,
+        "formatted_timestamp": "11:16",
+        "highlighted_content": null,
+        "id": 25132606,
+        "start_time": 676.528,
+        "url": "https://faqieh.com/ar/media/817352?t=676.528"
+      },
+      {
+        "content": "المولود سنة ثمانمائة وأربعين للهجرة والمتوفى سنة تسعمائة وتسعة للهجرة",
+        "end_time": 703.77,
+        "formatted_timestamp": "11:34",
+        "highlighted_content": null,
+        "id": 25132607,
+        "start_time": 694.054,
+        "url": "https://faqieh.com/ar/media/817352?t=694.054"
+      },
+      {
+        "content": "ويقال له ابن المبرد وهل هو بكسر الميم ام بفتحها قولان ولكن اكثر من ترجم له ضبطها ضبط الميم بالكسر المبرد وتلميذه ابن طولون قال بفتح الميم المبرد",
+        "end_time": 724.88,
+        "formatted_timestamp": "11:44",
+        "highlighted_content": null,
+        "id": 25132608,
+        "start_time": 704.966,
+        "url": "https://faqieh.com/ar/media/817352?t=704.966"
+      },
+      {
+        "content": "ولكن الأكثر على كسر الميم فهو إذا يوسف بن عبد الهادي بن المبرد ولد ثمانمائة وأربعين توفي سنة تسعمائة وتسعة للهجرة",
+        "end_time": 741.178,
+        "formatted_timestamp": "12:04",
+        "highlighted_content": null,
+        "id": 25132609,
+        "start_time": 724.88,
+        "url": "https://faqieh.com/ar/media/817352?t=724.88"
+      },
+      {
+        "content": "ومن أبرز شيوخه تقي الدين بن قندس كذلك تقي الدين الجراعي وصاحب الإنصاف علاء الدين المرداوي وبرهان الدين بن مفلح وغيرهم وعرف",
+        "end_time": 761.264,
+        "formatted_timestamp": "12:22",
+        "highlighted_content": null,
+        "id": 25132610,
+        "start_time": 742.534,
+        "url": "https://faqieh.com/ar/media/817352?t=742.534"
+      },
+      {
+        "content": "ابن عبد الهادي بكثره التصنيف حتى يقال ان مصنفاته بلغت اكثر من 400 مصنف ولكن المقصود بهذه المصنفات على طريقه اهل التصنيف في زمنه كثير منها رسائل صغيره وايضا",
+        "end_time": 780.944,
+        "formatted_timestamp": "12:41",
+        "highlighted_content": null,
+        "id": 25132611,
+        "start_time": 761.264,
+        "url": "https://faqieh.com/ar/media/817352?t=761.264"
+      },
+      {
+        "content": "أجزاء حديثية ويقال أنه كان سريع الكتابة سريع القلم كثير الكتابة",
+        "end_time": 794.592,
+        "formatted_timestamp": "13:00",
+        "highlighted_content": null,
+        "id": 25132612,
+        "start_time": 780.944,
+        "url": "https://faqieh.com/ar/media/817352?t=780.944"
+      },
+      {
+        "content": "ولكن خطه قراءة خطه فيها صعوبة شديدة وربما يكون هذا هو السر في بقاء كثير من كتبه لم تحقق ولم تطبع",
+        "end_time": 811.194,
+        "formatted_timestamp": "13:14",
+        "highlighted_content": null,
+        "id": 25132613,
+        "start_time": 794.592,
+        "url": "https://faqieh.com/ar/media/817352?t=794.592"
+      },
+      {
+        "content": "وتوفي سنة 990 للهجره من مصنفاته كتاب مشهور مغني ذوي الافهام عن الكتب الكثيره في الاحكام وكذلك ايضا له كتاب في لغه الفقه الدر النقي في شرح الفاظ الخرقي وكلاهما مطبوع",
+        "end_time": 834.784,
+        "formatted_timestamp": "13:32",
+        "highlighted_content": null,
+        "id": 25132614,
+        "start_time": 812.774,
+        "url": "https://faqieh.com/ar/media/817352?t=812.774"
+      },
+      {
+        "content": "وأما هذا المتن فهو فروع الفقه وأصله أن ابن عبد الهادي صنف مجموعا كبيرا اسمه جامع العلوم جمع فيه علوما شتى شرعية ولغوية وغيرها ثم انه اختصر هذا المجموع الضخم في كتاب أيضا كبير",
+        "end_time": 859.312,
+        "formatted_timestamp": "13:54",
+        "highlighted_content": null,
+        "id": 25132615,
+        "start_time": 834.784,
+        "url": "https://faqieh.com/ar/media/817352?t=834.784"
+      },
+      {
+        "content": "اسمه زبد العلوم حوى نحو ثلاثين فنا شرعيا ولغويا فكان قد بدأ ب",
+        "end_time": 870.874,
+        "formatted_timestamp": "14:19",
+        "highlighted_content": null,
+        "id": 25132616,
+        "start_time": 859.312,
+        "url": "https://faqieh.com/ar/media/817352?t=859.312"
+      },
+      {
+        "content": "الاعتقاد بدأ بعلم الاعتقاد جعله الاول ثم الثاني فروع الفقه وهو هذا الكتاب الذي بين ايدينا اذا زبد العلوم انتظم ما يقارب 30 فنا بدأها بالاعتقاد الاول الثاني",
+        "end_time": 890.704,
+        "formatted_timestamp": "14:30",
+        "highlighted_content": null,
+        "id": 25132617,
+        "start_time": 870.95,
+        "url": "https://faqieh.com/ar/media/817352?t=870.95"
+      },
+      {
+        "content": "فروع الفقه فاستله فروع الفقه في هذا المختصر الذي بين ايديكم الان ولذلك لا تجد له مقدمه من المصنف لانه مستل من زبد العلوم فهذا هو اصل هذا الكتاب",
+        "end_time": 909.594,
+        "formatted_timestamp": "14:50",
+        "highlighted_content": null,
+        "id": 25132618,
+        "start_time": 890.704,
+        "url": "https://faqieh.com/ar/media/817352?t=890.704"
+      },
+      {
+        "content": "وكما ذكرنا إن هذا الكتاب يعني مختصر وهو أخصر كتاب في... في... في الفقه الحنبلي و...",
+        "end_time": 923.898,
+        "formatted_timestamp": "15:10",
+        "highlighted_content": null,
+        "id": 25132619,
+        "start_time": 910.214,
+        "url": "https://faqieh.com/ar/media/817352?t=910.214"
+      },
+      {
+        "content": "أشار المصنف في مقدمة كتابه الموسوعي طبعا احنا قلنا انه لم يضع مقدمة لهذا الكتاب لهذا المختصر لأنه أخذ من كتابه زبد العلوم لكن أشار في مقدمة كتابه الكبير أنه أراد وضع مختصر لطيف يستمده من محفوظات",
+        "end_time": 943.696,
+        "formatted_timestamp": "15:23",
+        "highlighted_content": null,
+        "id": 25132620,
+        "start_time": 923.942,
+        "url": "https://faqieh.com/ar/media/817352?t=923.942"
+      },
+      {
+        "content": "وفكره من غير أن يراجع أثناء التأليف كتابا معينا و",
+        "end_time": 954.08,
+        "formatted_timestamp": "15:43",
+        "highlighted_content": null,
+        "id": 25132621,
+        "start_time": 943.696,
+        "url": "https://faqieh.com/ar/media/817352?t=943.696"
+      },
+      {
+        "content": "هذا قد اثر على الكتاب بان لم تذكر فيه بعض الابواب مثل مثلا باب الحيض لم يذكر باب الحيض فا وهذا بسبب وكذلك باب الاذان ايضا لم يذكر وانواع من الشرك",
+        "end_time": 973.744,
+        "formatted_timestamp": "15:54",
+        "highlighted_content": null,
+        "id": 25132622,
+        "start_time": 954.08,
+        "url": "https://faqieh.com/ar/media/817352?t=954.08"
+      },
+      {
+        "content": "الكات والشفعة والسبب انه كتبه من ذاكرته ومن يكتب من الذاكره تفوته بعض الامور لان الكتابه اضبط الانسان بشر قد يذهل وقد ينسى فمن يكتب من الذاكره ربما تفوت عليه",
+        "end_time": 993.264,
+        "formatted_timestamp": "16:13",
+        "highlighted_content": null,
+        "id": 25132623,
+        "start_time": 973.744,
+        "url": "https://faqieh.com/ar/media/817352?t=973.744"
+      },
+      {
+        "content": "اليه بعض الامور بحكم بشريته ولذلك ينبغي الحرص على الكتابه وعلى الضبط ضبط العلم بالكتابه",
+        "end_time": 1005.082,
+        "formatted_timestamp": "16:33",
+        "highlighted_content": null,
+        "id": 25132624,
+        "start_time": 993.264,
+        "url": "https://faqieh.com/ar/media/817352?t=993.264"
+      },
+      {
+        "content": "وهذا الكتاب سلك فيه مؤلفه مسلكا جديدا في ترتيب الكتب الفقهية والمسائل داخل الباب الواحد وعني بالتقسيم والتنويع فيشبه أن يكون خريطة عامة في الفقه الحنبلي",
+        "end_time": 1026.426,
+        "formatted_timestamp": "16:48",
+        "highlighted_content": null,
+        "id": 25132625,
+        "start_time": 1008.326,
+        "url": "https://faqieh.com/ar/media/817352?t=1008.326"
+      },
+      {
+        "content": "ومعظم المسائل التي ذكرها المصنف موافقة للمشهور من مذهب الحنابلة وخالف في بعض المسائل المشهورة من المذهب كما سيأتي",
+        "end_time": 1040.09,
+        "formatted_timestamp": "17:06",
+        "highlighted_content": null,
+        "id": 25132626,
+        "start_time": 1026.662,
+        "url": "https://faqieh.com/ar/media/817352?t=1026.662"
+      },
+      {
+        "content": "وطريقتنا في الشرح اننا نشرح عباره المصنف ونذكر مذهب الحنابله ثم نذكر الاراء الفقهيه الاخرى والادله ونبين القول الراجح بالدليل وهذه افضل طريقه لطالب العلم لان هذه الكتب والمصنفات وسيله",
+        "end_time": 1061.584,
+        "formatted_timestamp": "17:21",
+        "highlighted_content": null,
+        "id": 25132627,
+        "start_time": 1041.798,
+        "url": "https://faqieh.com/ar/media/817352?t=1041.798"
+      },
+      {
+        "content": "لمعرفه حكم الله ورسوله الاقتصار على كتاب مذهبي من غير معرفه لاراء العلماء الاخرين وتكوين قول الراجح لطالب العلم هذا يفوت على طالب العلم شيئا كثيرا بل بل انه",
+        "end_time": 1081.136,
+        "formatted_timestamp": "17:41",
+        "highlighted_content": null,
+        "id": 25132628,
+        "start_time": 1061.584,
+        "url": "https://faqieh.com/ar/media/817352?t=1061.584"
+      },
+      {
+        "content": "لا يستفيد الفائدة الكبيرة لأنه لا يستطيع أن يعمل بعلمه ولا أن يفتي به لأنه مقلد",
+        "end_time": 1091.264,
+        "formatted_timestamp": "18:01",
+        "highlighted_content": null,
+        "id": 25132629,
+        "start_time": 1081.136,
+        "url": "https://faqieh.com/ar/media/817352?t=1081.136"
+      },
+      {
+        "content": "والتقليد ليس علما ولذلك الطريقه الاحسن طريقه مشايخنا وهي ان تضبط المذهب وتنطلق بمدرسه فقهيه حتى تكون مؤصلا لكن لابد ان تعرف اراء المذاهب الاخرى وتعرف الاد",
+        "end_time": 1110.832,
+        "formatted_timestamp": "18:11",
+        "highlighted_content": null,
+        "id": 25132630,
+        "start_time": 1091.264,
+        "url": "https://faqieh.com/ar/media/817352?t=1091.264"
+      },
+      {
+        "content": "وتكون لك قولا راجحا في كل مساله هذه افضل طرق التفقه اما الذي يقول ساقتصر على المذهب فهذا لا يستطيع حتى حتى هو نفسه ان يعمل بعلمه لن تاتي مسائل فيها اشكالات",
+        "end_time": 1130.586,
+        "formatted_timestamp": "18:30",
+        "highlighted_content": null,
+        "id": 25132631,
+        "start_time": 1110.832,
+        "url": "https://faqieh.com/ar/media/817352?t=1110.832"
+      },
+      {
+        "content": "وكذلك ايضا من ينطلق من غير ان يعني من غير ان ان ان ان تكون انطلاقته من اصول مدرسه فقهيه يكون غير مؤصل ايضا كمن مثلا يتفقه من شروح الاحاديث ويهمل كتب الفقه هذا فيه قصور شروح",
+        "end_time": 1150.704,
+        "formatted_timestamp": "18:50",
+        "highlighted_content": null,
+        "id": 25132632,
+        "start_time": 1130.95,
+        "url": "https://faqieh.com/ar/media/817352?t=1130.95"
+      },
+      {
+        "content": "الاحاديث فيها علم عظيم لكن ينبغي ايضا تربطها بكتب الفقه بل ان الطريقه المثلى ان تنطلق من كتب الفقه وتربطها بكتب الحديث لماذا؟ لان كتب الفقه اوسع من كتب الحديث فكتب الفقه تذكر فيها مسائل",
+        "end_time": 1170.224,
+        "formatted_timestamp": "19:10",
+        "highlighted_content": null,
+        "id": 25132633,
+        "start_time": 1150.704,
+        "url": "https://faqieh.com/ar/media/817352?t=1150.704"
+      },
+      {
+        "content": "مبنيه على المنصوص والماثور ومسائل مبناها على التعليل والنظر فقط فالذي سيقتصر على كتب الحديث ستفوته المسائل المبناها التي مبناها على التعليل والنظر وابواب المعاملات اكثرها مبناها على النظر والتعليل",
+        "end_time": 1189.744,
+        "formatted_timestamp": "19:30",
+        "highlighted_content": null,
+        "id": 25132634,
+        "start_time": 1170.224,
+        "url": "https://faqieh.com/ar/media/817352?t=1170.224"
+      },
+      {
+        "content": "التقيل والتقعيد النصوص فيها قليله فلذلك افضل طرق افضل طريقه للتفقه ان تنطلق من كتب الفقه وتربطها بكتب الحديث وايضا تربطها باصول الفقه فان اصول الفقه يربط لك ايضا الفقه فتكون هذه العلوم",
+        "end_time": 1209.264,
+        "formatted_timestamp": "19:49",
+        "highlighted_content": null,
+        "id": 25132635,
+        "start_time": 1189.744,
+        "url": "https://faqieh.com/ar/media/817352?t=1189.744"
+      },
+      {
+        "content": "الثلاثة متوازية الفقه وأصول الفقه والحديث والإخلال بواحد منها يكون في يعني يؤدي إلى القصور في الطلب فأمثل وأفضل طريقة للتفقه أن تجمع بين هذه العلوم الثلاثة الفقه وأصول الفقه والحديث",
+        "end_time": 1232.826,
+        "formatted_timestamp": "20:09",
+        "highlighted_content": null,
+        "id": 25132636,
+        "start_time": 1209.264,
+        "url": "https://faqieh.com/ar/media/817352?t=1209.264"
+      },
+      {
+        "content": "نبدو على بركه الله تعالى المصنف رحمه الله ذكر في المقدمه ان مدار الفقه على عشره اشياء لكنه اثناء الشرح جعلها سبعه فدمج بعضها في بعض فتكون هذه السبعه",
+        "end_time": 1257.776,
+        "formatted_timestamp": "20:38",
+        "highlighted_content": null,
+        "id": 25132637,
+        "start_time": 1238.022,
+        "url": "https://faqieh.com/ar/media/817352?t=1238.022"
+      },
+      {
+        "content": "الاقسام التي ذكرها المصنف اولا العبادات ثانيا المعاملات ثالثا الاجتماع والافتراق ومقصود المصنف بالاجتماع يعني النكاح والافتراق يعني فرق النكاح بالطلاق والخلع وغيرها",
+        "end_time": 1277.53,
+        "formatted_timestamp": "20:57",
+        "highlighted_content": null,
+        "id": 25132638,
+        "start_time": 1257.776,
+        "url": "https://faqieh.com/ar/media/817352?t=1257.776"
+      },
+      {
+        "content": "ورابعا الجنايات والمعاصي مقصوده يعني كتاب الجنايات وكتاب الحدود خامسا استخراج الحقوق وإثباتها مقصوده القضاء وسادسا المأكل والمشرب مقصوده الأطعمه والأشربه سابعا المواريث فقسم",
+        "end_time": 1300.432,
+        "formatted_timestamp": "21:18",
+        "highlighted_content": null,
+        "id": 25132639,
+        "start_time": 1278.15,
+        "url": "https://faqieh.com/ar/media/817352?t=1278.15"
+      },
+      {
+        "content": "الى هذه الاقسام السبعه نبدا بالقسم الاول على بركه الله العبادات قال الاول في العبادات وهي خمسه الصلاه والزكاه والصوم والحج والجهاد",
+        "end_time": 1320.186,
+        "formatted_timestamp": "21:40",
+        "highlighted_content": null,
+        "id": 25132640,
+        "start_time": 1300.432,
+        "url": "https://faqieh.com/ar/media/817352?t=1300.432"
+      },
+      {
+        "content": "اما الصلاه والزكاه والصوم والحج فهذه معلومه من الدين بالضروره انها من اركان الاسلام ويدل ذلك قول النبي عليه الصلاه والسلام بني الاسلام على خمس وذكر هذه الامور واما الجهاد فاورده المصنف هنا",
+        "end_time": 1342.576,
+        "formatted_timestamp": "22:02",
+        "highlighted_content": null,
+        "id": 25132641,
+        "start_time": 1322.822,
+        "url": "https://faqieh.com/ar/media/817352?t=1322.822"
+      },
+      {
+        "content": "في العبادات ولفقهاء الحنابله مسلكان في الترتيب ولا مشاحه في الاصطلاح فمنهم من يورد الجهاد في العبادات لما فيه من التوقيف فإن أحكام الجهاد في الأصل توقيفية وما أطلق فيه للاجتهاد",
+        "end_time": 1366.992,
+        "formatted_timestamp": "22:22",
+        "highlighted_content": null,
+        "id": 25132642,
+        "start_time": 1342.576,
+        "url": "https://faqieh.com/ar/media/817352?t=1342.576"
+      },
+      {
+        "content": "فمرده إلى الإمام مرده الى الامام لا الى احاد الناس فلذلك يوردون الجهاد في العبادات وهناك من الفقهاء من يورد الجهاد بعد القضاء بعد باب القضاء كالخرقي صاحب المختصر الذي",
+        "end_time": 1390.16,
+        "formatted_timestamp": "22:46",
+        "highlighted_content": null,
+        "id": 25132643,
+        "start_time": 1366.992,
+        "url": "https://faqieh.com/ar/media/817352?t=1366.992"
+      },
+      {
+        "content": "الذي شرحه الموفق في المغني فانه اورده بعد القضاء لانهم يرون انه من التصرفات الولائيه كالقضاء فان من شرطه ان يكون تحت رايه وامام المسلمين واذنه لكن الاك",
+        "end_time": 1409.68,
+        "formatted_timestamp": "23:10",
+        "highlighted_content": null,
+        "id": 25132644,
+        "start_time": 1390.16,
+        "url": "https://faqieh.com/ar/media/817352?t=1390.16"
+      },
+      {
+        "content": "أكثر على إيراده في العبادات ولا مشاحة في الاصطلاح قال: الأول منها الصلاة وتشتمل أمورها يعني أمور الصلاة على سبعة أشياء شرط وركن و واجب وسنة ومباح ومكروه ومحرم ثم تكلم عن كل واحدة من هذه",
+        "end_time": 1440.688,
+        "formatted_timestamp": "23:29",
+        "highlighted_content": null,
+        "id": 25132645,
+        "start_time": 1409.68,
+        "url": "https://faqieh.com/ar/media/817352?t=1409.68"
+      },
+      {
+        "content": "بدأ بالشرط الشرط اولا هنا قال شرط وركن ما الفرق بين الشرط والركن الشرط ما يلزم من عدمه العدم ولا يلزم من وجوده وجود ولا عدم لذاته هذا هو تعريف الشرط",
+        "end_time": 1460.464,
+        "formatted_timestamp": "24:00",
+        "highlighted_content": null,
+        "id": 25132646,
+        "start_time": 1440.688,
+        "url": "https://faqieh.com/ar/media/817352?t=1440.688"
+      },
+      {
+        "content": "ما يلزم من عدمه العدم كالطهاره شرط للصلاه يلزم من عدم الطهاره عدم صحه الصلاه ولا يلزم من وجوده وجوده ولا عدم لا يلزم من وجود الطهاره وجود الصلاه قد يتطهر الانسان ولا يصلي اذا هذا هو تعريف الشرط",
+        "end_time": 1480.304,
+        "formatted_timestamp": "24:20",
+        "highlighted_content": null,
+        "id": 25132647,
+        "start_time": 1460.464,
+        "url": "https://faqieh.com/ar/media/817352?t=1460.464"
+      },
+      {
+        "content": "ما يلزم من عدمه العدم ولا يلزم من وجوده وجوده ولا عدم لذاته أما الركن فهو جانب الشيء الأقوى وأركان الشيء ماهيته التي لا توجد إلا بوجوده",
+        "end_time": 1496.058,
+        "formatted_timestamp": "24:40",
+        "highlighted_content": null,
+        "id": 25132648,
+        "start_time": 1480.304,
+        "url": "https://faqieh.com/ar/media/817352?t=1480.304"
+      },
+      {
+        "content": "وكلاهما الشرط والركن لا تصح العبادة إلا بها لكن ما الفرق بينهما الفرق بين الشرط والركن أولا الركن جزء من ماهية العبادة بينما الشرط خارج عنها",
+        "end_time": 1515.482,
+        "formatted_timestamp": "24:58",
+        "highlighted_content": null,
+        "id": 25132649,
+        "start_time": 1498.438,
+        "url": "https://faqieh.com/ar/media/817352?t=1498.438"
+      },
+      {
+        "content": "الفرق الثاني أن الشروط تكون قبل العبادات وتستمر إلى الفراغ منها بينما الأركان تكون في أثناء العبادة وقد ينتقل الإنسان فيما بينها",
+        "end_time": 1539.802,
+        "formatted_timestamp": "25:18",
+        "highlighted_content": null,
+        "id": 25132650,
+        "start_time": 1518.086,
+        "url": "https://faqieh.com/ar/media/817352?t=1518.086"
+      },
+      {
+        "content": "قال وواجب الواجب ما يثاب على فعله ويعاقب على تركه وسنه السنه ما يثاب على فعلها ولا يعاقب على تركها ومباح ما لا يثاب على فعله ولا يعاقب على تركه ومكروه ما يثاب على تركه ولا يعاقب على فعله",
+        "end_time": 1562.864,
+        "formatted_timestamp": "25:43",
+        "highlighted_content": null,
+        "id": 25132651,
+        "start_time": 1543.11,
+        "url": "https://faqieh.com/ar/media/817352?t=1543.11"
+      },
+      {
+        "content": "عكس الواجب ومحرم ما يثاب على تركه ويعاقب على فعله نبدا اولا بالشروط قال الاول الشروط وهي سته الاول منها الطهاره من الحدث",
+        "end_time": 1581.306,
+        "formatted_timestamp": "26:02",
+        "highlighted_content": null,
+        "id": 25132652,
+        "start_time": 1562.864,
+        "url": "https://faqieh.com/ar/media/817352?t=1562.864"
+      },
+      {
+        "content": "الطهاره معناها لغه النظافه والنزاهه عن الاقذار وثيابك فطهر ومعناها اصطلاحا احسن ما قيل في تعريفها ارتفاع الحدث وما في معناه وزوال الخبث",
+        "end_time": 1602.192,
+        "formatted_timestamp": "26:22",
+        "highlighted_content": null,
+        "id": 25132653,
+        "start_time": 1582.438,
+        "url": "https://faqieh.com/ar/media/817352?t=1582.438"
+      },
+      {
+        "content": "حرف صاحب الزاد ارتفاع الحدث وما في معناه وزوال الخبث فقولنا ارتفاع الحدث ارتفاع أحسن من رفع لأن ارتفاع",
+        "end_time": 1618.176,
+        "formatted_timestamp": "26:42",
+        "highlighted_content": null,
+        "id": 25132654,
+        "start_time": 1602.192,
+        "url": "https://faqieh.com/ar/media/817352?t=1602.192"
+      },
+      {
+        "content": "إذا قلنا ارتفاع ينسب للحدث أما إذا قلنا رفع فينسب لمن يرفعه ارتفاع الحدث الحدث وصف معنوي يقوم بالإنسان يمنعه من الصلاة ونحوها مما يشترط له الطهارة الحدث",
+        "end_time": 1637.808,
+        "formatted_timestamp": "26:58",
+        "highlighted_content": null,
+        "id": 25132655,
+        "start_time": 1618.176,
+        "url": "https://faqieh.com/ar/media/817352?t=1618.176"
+      },
+      {
+        "content": "معنوي ليس حسيا يمنع الانسان من الصلاه وغيرها مما يشترط له الطهاره وما في معناه وذلك لادخال الطهاره المستحبه فان الطهاره المستحبه ليس فيها رفع للحدث",
+        "end_time": 1657.562,
+        "formatted_timestamp": "27:17",
+        "highlighted_content": null,
+        "id": 25132656,
+        "start_time": 1637.808,
+        "url": "https://faqieh.com/ar/media/817352?t=1637.808"
+      },
+      {
+        "content": "وهي طهاره مثل الطهاره مثلا لاجل مس المصحف الطها الطهاره لاجل الذكر والا الطهاره لاجل مس المصحف واجبه لكن الطهاره المستحبه الطهاره لاجل تجديد الوضوء مثلا",
+        "end_time": 1677.626,
+        "formatted_timestamp": "27:37",
+        "highlighted_content": null,
+        "id": 25132657,
+        "start_time": 1657.638,
+        "url": "https://faqieh.com/ar/media/817352?t=1657.638"
+      },
+      {
+        "content": "الطهاره لاجل تجديد الوضوء فاذا الطهاره المستحبه داخله في مسمى الطهاره وتدخل في قولنا في التعريف وما في معناه وزوال الخبث الخبث هو النجاسه يعني زوال النجاسه فبهذا يدخلوا في",
+        "end_time": 1697.584,
+        "formatted_timestamp": "27:57",
+        "highlighted_content": null,
+        "id": 25132658,
+        "start_time": 1677.83,
+        "url": "https://faqieh.com/ar/media/817352?t=1677.83"
+      },
+      {
+        "content": "سمى الطهارة ارتفاع الحدث وزوال النجاسة كلاهما داخل في مسمى الطهارة",
+        "end_time": 1705.306,
+        "formatted_timestamp": "28:17",
+        "highlighted_content": null,
+        "id": 25132659,
+        "start_time": 1697.584,
+        "url": "https://faqieh.com/ar/media/817352?t=1697.584"
+      },
+      {
+        "content": "قال ولا بد فيه من ثلاثه امور متطهر ومتطهر به وطهاره وناقض اما المتطهر وضح المقصود بهذه المصطلحات بدا بالمتطهر قال اما المت",
+        "end_time": 1726.48,
+        "formatted_timestamp": "28:26",
+        "highlighted_content": null,
+        "id": 25132660,
+        "start_time": 1706.726,
+        "url": "https://faqieh.com/ar/media/817352?t=1706.726"
+      },
+      {
+        "content": "تطهر فهو المكلف الخالي عن مانع حسي أو شرعي يعني الإنسان المسلم الخالي عن مانع حسي",
+        "end_time": 1740.282,
+        "formatted_timestamp": "28:46",
+        "highlighted_content": null,
+        "id": 25132661,
+        "start_time": 1726.48,
+        "url": "https://faqieh.com/ar/media/817352?t=1726.48"
+      },
+      {
+        "content": "كالعجز عن الوضوء أو مثلا يوجد به حائل عن وصول الماء هذا مانع حسي أو مانع شرعي كالحيض والنفاس",
+        "end_time": 1756.986,
+        "formatted_timestamp": "29:02",
+        "highlighted_content": null,
+        "id": 25132662,
+        "start_time": 1742.022,
+        "url": "https://faqieh.com/ar/media/817352?t=1742.022"
+      },
+      {
+        "content": "وأما المتطهر به يعني ما الذي يتطهر به قال: فالماء الطهور... الماء الطهور... والماء",
+        "end_time": 1770.298,
+        "formatted_timestamp": "29:18",
+        "highlighted_content": null,
+        "id": 25132663,
+        "start_time": 1758.47,
+        "url": "https://faqieh.com/ar/media/817352?t=1758.47"
+      },
+      {
+        "content": "ينقسم عند الجمهور إلى ثلاثة أقسام طهور وطاهر ونجس أما",
+        "end_time": 1781.178,
+        "formatted_timestamp": "29:30",
+        "highlighted_content": null,
+        "id": 25132664,
+        "start_time": 1770.982,
+        "url": "https://faqieh.com/ar/media/817352?t=1770.982"
+      },
+      {
+        "content": "الطهور فهو الطاهر في نفسه المطهر لغيره والطاهر هو الطاهر في نفسه غير المطهر لغيره والنجس ما تغير لونه أو طعمه أو ريحه بنجاسة",
+        "end_time": 1800.512,
+        "formatted_timestamp": "29:41",
+        "highlighted_content": null,
+        "id": 25132665,
+        "start_time": 1781.958,
+        "url": "https://faqieh.com/ar/media/817352?t=1781.958"
+      },
+      {
+        "content": "وقال بعض الفقهاء أن الماء ينقسم إلى قسمين طهور ونجس فقط وليس هناك قسم ثالث طاهر غير مطهر",
+        "end_time": 1814.426,
+        "formatted_timestamp": "30:00",
+        "highlighted_content": null,
+        "id": 25132666,
+        "start_time": 1800.512,
+        "url": "https://faqieh.com/ar/media/817352?t=1800.512"
+      },
+      {
+        "content": "فالطهور هو الطاهر في نفسه المطهر لغيره والنجس ما تغير أحد أوصافه الثلاثة بنجاسة وأما الطاهر فيقول أصحاب هذا القول إن غلب",
+        "end_time": 1830.362,
+        "formatted_timestamp": "30:15",
+        "highlighted_content": null,
+        "id": 25132667,
+        "start_time": 1815.974,
+        "url": "https://faqieh.com/ar/media/817352?t=1815.974"
+      },
+      {
+        "content": "عليه اسم آخر غير الماء فليس ماء أصلا لا يتطهر به غلب عليه مثلا اللبن أصبح يسمى لبنا أو غلب عليه المرق أصبح يسمى مرقا",
+        "end_time": 1848.752,
+        "formatted_timestamp": "30:30",
+        "highlighted_content": null,
+        "id": 25132668,
+        "start_time": 1830.694,
+        "url": "https://faqieh.com/ar/media/817352?t=1830.694"
+      },
+      {
+        "content": "أو مثلا قهوة أو شاي أو غير ذلك فهذا لا يسمى ماء أصلا أما إذا لم يغلب عليه اسم آخر وكان لا يزال يسمى ماء فهو طهور",
+        "end_time": 1864.442,
+        "formatted_timestamp": "30:48",
+        "highlighted_content": null,
+        "id": 25132669,
+        "start_time": 1848.752,
+        "url": "https://faqieh.com/ar/media/817352?t=1848.752"
+      },
+      {
+        "content": "كماء مثلا سقط فيه شيء طهور كوب ماء سقط فيه مثلا قطره شاي او قطره قهوه او زعفران ولا زال يسمى ماء لم يتغير وصفه لا زال يسمى",
+        "end_time": 1884.816,
+        "formatted_timestamp": "31:05",
+        "highlighted_content": null,
+        "id": 25132670,
+        "start_time": 1865.062,
+        "url": "https://faqieh.com/ar/media/817352?t=1865.062"
+      },
+      {
+        "content": "فيقول اصحاب هذا القول هو ماء طهور ويجوز ان يتطهر به وهذا القول الثاني هو القول الراجح ان الماء ينقسم قسمين طهور ونجس وانه لا وجود لقسم طاهر غير مطهر فالماء اما انه نجس تغير احد اوصافه",
+        "end_time": 1904.336,
+        "formatted_timestamp": "31:24",
+        "highlighted_content": null,
+        "id": 25132671,
+        "start_time": 1884.816,
+        "url": "https://faqieh.com/ar/media/817352?t=1884.816"
+      },
+      {
+        "content": "ثلاثة بنجاسة أو أنه طهور هذا هو الأظهر والله أعلم في هذه المسألة قال أو التراب عند عدمه",
+        "end_time": 1923.61,
+        "formatted_timestamp": "31:44",
+        "highlighted_content": null,
+        "id": 25132672,
+        "start_time": 1904.336,
+        "url": "https://faqieh.com/ar/media/817352?t=1904.336"
+      },
+      {
+        "content": "وهو ما يسمى بالتيمم قول الله عز وجل وان كنتم مرضى او على سفر او جاء احد منكم من الغالط او لامستم النساء فتيمموا صعيدا طيبا عند عدمه او ضرر في استعماله يعني التيمم يصار اليه",
+        "end_time": 1943.472,
+        "formatted_timestamp": "32:03",
+        "highlighted_content": null,
+        "id": 25132673,
+        "start_time": 1923.718,
+        "url": "https://faqieh.com/ar/media/817352?t=1923.718"
+      },
+      {
+        "content": "أما عند عدم الماء أو عند الضرر باستعمال الماء كما في حال المريض وقد بدأ الله عز وجل بالمرض قبل عدم الماء وإن كنتم مرضى أو على سفر أو جاء أحد ومنكم الغائط أو لمستم النساء فلم تجدوا ماء فذكر الله تعالى حالتين الحالة الأولى المرض يعني",
+        "end_time": 1964.912,
+        "formatted_timestamp": "32:23",
+        "highlighted_content": null,
+        "id": 25132674,
+        "start_time": 1943.472,
+        "url": "https://faqieh.com/ar/media/817352?t=1943.472"
+      },
+      {
+        "content": "عن استعمال الماء والحالة الثانية عدم الماء فإذا التيمم يصار إليه عند العجز عن استعمال الماء أو عند عدم الماء",
+        "end_time": 1979.098,
+        "formatted_timestamp": "32:44",
+        "highlighted_content": null,
+        "id": 25132675,
+        "start_time": 1964.912,
+        "url": "https://faqieh.com/ar/media/817352?t=1964.912"
+      },
+      {
+        "content": "قال: وأما الطهارة فهي صغرى يعني وكبرى فهي صغرى وهي الوضوء الطهارة الصغرى هي الوضوء وهل الوضوء من خصائص هذه الأمة؟ من يجيب عن هذا السؤال؟ الوضوء هل كان المعروف لدى الأمم السابقة؟ نعم من خصائص الأمة طيب نعم",
+        "end_time": 2014.736,
+        "formatted_timestamp": "33:05",
+        "highlighted_content": null,
+        "id": 25132676,
+        "start_time": 1985.99,
+        "url": "https://faqieh.com/ar/media/817352?t=1985.99"
+      },
+      {
+        "content": "ليس من خصائص الامه، مثلا عندنا قولان احسنت الوضوء ليس من خصائص هذه الامه، كان معروفا لدى الامم السابقه وفي قصه ساره زوج ابراهيم عليه السلام قامت وتوضا صلت ركعتين وفي قصه جريج قام وتوضا وصلى",
+        "end_time": 2034.352,
+        "formatted_timestamp": "33:34",
+        "highlighted_content": null,
+        "id": 25132677,
+        "start_time": 2014.736,
+        "url": "https://faqieh.com/ar/media/817352?t=2014.736"
+      },
+      {
+        "content": "ركعتين وهذا يدل على ان الوضوء كان معروفا لدى الامم السابقه وانما الذي هو من خصائص هذه الامه الغره والتحجيل الغره يعني بياض في في في الوجه والتحجيل بياض في اطراف اليدين والقدمين هذه من خصائص",
+        "end_time": 2053.872,
+        "formatted_timestamp": "33:54",
+        "highlighted_content": null,
+        "id": 25132678,
+        "start_time": 2034.352,
+        "url": "https://faqieh.com/ar/media/817352?t=2034.352"
+      },
+      {
+        "content": "هذه الأمة وهي العلامة التي يعرف بها النبي صلى الله عليه وسلم أمته",
+        "end_time": 2061.722,
+        "formatted_timestamp": "34:13",
+        "highlighted_content": null,
+        "id": 25132679,
+        "start_time": 2053.872,
+        "url": "https://faqieh.com/ar/media/817352?t=2053.872"
+      },
+      {
+        "content": "قال وهو الوضوء فهي... نعم يحتوي على... ذكر سنن الوضوء ثم ذكر واجبات الوضوء بدأ بالسنن قال وهو التسمية يعني التسمية عند الوضوء سنة",
+        "end_time": 2078.618,
+        "formatted_timestamp": "34:22",
+        "highlighted_content": null,
+        "id": 25132680,
+        "start_time": 2062.118,
+        "url": "https://faqieh.com/ar/media/817352?t=2062.118"
+      },
+      {
+        "content": "وهذا قول الجمهور ولكن المشهور عند من مذهب الحنابله ان التسميه عند الوضوء واجبه مع الذكر وهذا من المفردات فيكون المصنف قد خالف المشهور الروايه المشهوره من المذهب والقول الراجح",
+        "end_time": 2100.144,
+        "formatted_timestamp": "34:40",
+        "highlighted_content": null,
+        "id": 25132681,
+        "start_time": 2080.39,
+        "url": "https://faqieh.com/ar/media/817352?t=2080.39"
+      },
+      {
+        "content": "وما عليه جماهير الفقهاء من ان التسميه سنه وليست واجبه وذلك لان الواصفين لوضوء النبي صلى الله عليه وسلم لم يذكروا انه كان يسمي ولو في روايه ضعيفه لم يرد ولو كان عليه الصلاه والسلام يسمي لنقل",
+        "end_time": 2119.664,
+        "formatted_timestamp": "35:00",
+        "highlighted_content": null,
+        "id": 25132682,
+        "start_time": 2100.144,
+        "url": "https://faqieh.com/ar/media/817352?t=2100.144"
+      },
+      {
+        "content": "وذلك الصحابه فان الصحابه نقلوا كل شيء حتى اضطراب لحيته في الصلاه واما حديث لا وضوء لمن لم يذكر اسم الله عليه حديث اخرجه احمد في مسنده لكن الامام احمد نفسه ضعفه وقال لا يثبت في هذا الباب شيء",
+        "end_time": 2139.296,
+        "formatted_timestamp": "35:19",
+        "highlighted_content": null,
+        "id": 25132683,
+        "start_time": 2119.664,
+        "url": "https://faqieh.com/ar/media/817352?t=2119.664"
+      },
+      {
+        "content": "وعلى تقدير ثبوته لان بعض المعاصرين جمع له طرقا وشواهد وقال انه يثبت بمجموعها فعلى تقدير ثبوته يكون معناه لا وضوء كامل لمن لم يذكر اسم الله عليه جمعا بينه وبين الاحاديث التي فيها صفه وضوء النبي",
+        "end_time": 2158.928,
+        "formatted_timestamp": "35:39",
+        "highlighted_content": null,
+        "id": 25132684,
+        "start_time": 2139.296,
+        "url": "https://faqieh.com/ar/media/817352?t=2139.296"
+      },
+      {
+        "content": "النبي صلى الله عليه وسلم فعلى ذلك تكون التسميه عند الوضوء مستحبه وليست واجبه قال وغسل اليدين قبله ثلاثا يعني غسل اليدين المقصود الكفين في اول الوضوء غسل كفين في اول الوضوء",
+        "end_time": 2178.448,
+        "formatted_timestamp": "35:58",
+        "highlighted_content": null,
+        "id": 25132685,
+        "start_time": 2158.928,
+        "url": "https://faqieh.com/ar/media/817352?t=2158.928"
+      },
+      {
+        "content": "قبل الوضوء يعني او نقول في اول الوضوء تجوزا فان المتوضئ يقول بسم الله ثم يغسل كفيه غسل كفين هنا مستحب وليس واجبا فلو انه بدا بالمضمضه والاستنشاق وغسل وجه صح وضوء",
+        "end_time": 2198.202,
+        "formatted_timestamp": "36:18",
+        "highlighted_content": null,
+        "id": 25132686,
+        "start_time": 2178.448,
+        "url": "https://faqieh.com/ar/media/817352?t=2178.448"
+      },
+      {
+        "content": "قال: والغسلة الثانية والثالثة لأن الواجب غسلة واحدة أما الغسلة الثانية والثالثة فهو مستحبة",
+        "end_time": 2209.946,
+        "formatted_timestamp": "36:38",
+        "highlighted_content": null,
+        "id": 25132687,
+        "start_time": 2198.982,
+        "url": "https://faqieh.com/ar/media/817352?t=2198.982"
+      },
+      {
+        "content": "وتخليل الأصابع خاصة أصابع الرجلين وقد ورد في تخليل الأصابع أحاديث لا تخلو أسانيدها مما قال لكن تخليل أصابع الرجلين له معنى وهو أن",
+        "end_time": 2228.896,
+        "formatted_timestamp": "36:50",
+        "highlighted_content": null,
+        "id": 25132688,
+        "start_time": 2210.758,
+        "url": "https://faqieh.com/ar/media/817352?t=2210.758"
+      },
+      {
+        "content": "ما بين اصابع الرجلين مع عدم التخليل قد لا يصله الماء خاصه عند بعض الناس تكون اصابع قدميه متلاصقه فلو انه وضع رجله تحت صنبور الماء ربما اذا لم يخلل ما بين اصابعه لا يصل ما بين اصابعه",
+        "end_time": 2248.528,
+        "formatted_timestamp": "37:08",
+        "highlighted_content": null,
+        "id": 25132689,
+        "start_time": 2228.896,
+        "url": "https://faqieh.com/ar/media/817352?t=2228.896"
+      },
+      {
+        "content": "في الماء فحتى يتأكد من وصول ما بين أصابع الماء السنة أن يخلل ما بين أصابع وأن يكون التخليل لما بين أصابع اليدين والرجلين جميعا قال واللحية",
+        "end_time": 2266.81,
+        "formatted_timestamp": "37:28",
+        "highlighted_content": null,
+        "id": 25132690,
+        "start_time": 2248.528,
+        "url": "https://faqieh.com/ar/media/817352?t=2248.528"
+      },
+      {
+        "content": "يعني تخليل اللحية مستحب لكن تخليل اللحية مستحب إذا كانت اللحية كثيفة أما إذا كانت اللحية خفيفة يرى من ورائها لون البشرة فيجب غسلها",
+        "end_time": 2287.44,
+        "formatted_timestamp": "37:47",
+        "highlighted_content": null,
+        "id": 25132691,
+        "start_time": 2267.686,
+        "url": "https://faqieh.com/ar/media/817352?t=2267.686"
+      },
+      {
+        "content": "إنما مراد الفقهاء بتخليل اللحية المستحب إذا كانت اللحية كثيفة فالواجب هو غسل ظاهرها ويستحب أن يخلل باطنها بأصابعه",
+        "end_time": 2302.746,
+        "formatted_timestamp": "38:07",
+        "highlighted_content": null,
+        "id": 25132692,
+        "start_time": 2287.44,
+        "url": "https://faqieh.com/ar/media/817352?t=2287.44"
+      },
+      {
+        "content": "والمبالغة في المضمضة والاستنشاق فيسن المبالغة في المضمضة والمبالغة كذلك في الاستنشاق إلا للصائم",
+        "end_time": 2318.618,
+        "formatted_timestamp": "38:25",
+        "highlighted_content": null,
+        "id": 25132693,
+        "start_time": 2305.19,
+        "url": "https://faqieh.com/ar/media/817352?t=2305.19"
+      },
+      {
+        "content": "ويدل لذلك حديث لقيط بن صبره رضي الله عنه قال: أتيت النبي صلى الله عليه وسلم",
+        "end_time": 2332.73,
+        "formatted_timestamp": "38:39",
+        "highlighted_content": null,
+        "id": 25132694,
+        "start_time": 2319.494,
+        "url": "https://faqieh.com/ar/media/817352?t=2319.494"
+      },
+      {
+        "content": "فقال يعني أعطاه النبي عليه الصلاة والسلام عدة نصائح ومن ومنها وخلل ومنها وبالغ في الاستنشاق إلا أن تكون صائما وبالغ في الاستنشاق إلا أن تكون صائما",
+        "end_time": 2352.442,
+        "formatted_timestamp": "38:53",
+        "highlighted_content": null,
+        "id": 25132695,
+        "start_time": 2333.734,
+        "url": "https://faqieh.com/ar/media/817352?t=2333.734"
+      },
+      {
+        "content": "والسواك يعني السواك يستحب عند الوضوء ويقول الفقهاء ان محله عند المضمضه واكدوا منه السواك عند الصلاه لقول النبي صلى الله عليه وسلم لولا ان اشق على امتي لامرتهم بالسواك عند كل صلاه ولكن السواك لا",
+        "end_time": 2376.368,
+        "formatted_timestamp": "39:12",
+        "highlighted_content": null,
+        "id": 25132696,
+        "start_time": 2352.838,
+        "url": "https://faqieh.com/ar/media/817352?t=2352.838"
+      },
+      {
+        "content": "ينحصر في عود الأراك بل يشمل كل ما يشتاك به وعلى ذلك فإن",
+        "end_time": 2384.282,
+        "formatted_timestamp": "39:36",
+        "highlighted_content": null,
+        "id": 25132697,
+        "start_time": 2376.368,
+        "url": "https://faqieh.com/ar/media/817352?t=2376.368"
+      },
+      {
+        "content": "فرشية الأسنان مع المعجون تدخل في مسمى السواك بل إن تنظيفها للأسنان قد يكون أبلغ من التنظيف بعود الأراك",
+        "end_time": 2398.176,
+        "formatted_timestamp": "39:44",
+        "highlighted_content": null,
+        "id": 25132698,
+        "start_time": 2384.646,
+        "url": "https://faqieh.com/ar/media/817352?t=2384.646"
+      },
+      {
+        "content": "ولذلك ينبغي عندما تستخدم فرشاة الأسنان أن تنوي بذلك إصابة السنة حتى تؤجر على هذا قال: والتيامن",
+        "end_time": 2411.866,
+        "formatted_timestamp": "39:58",
+        "highlighted_content": null,
+        "id": 25132699,
+        "start_time": 2398.176,
+        "url": "https://faqieh.com/ar/media/817352?t=2398.176"
+      },
+      {
+        "content": "يعني تقديم اليد اليمنى على اليد اليسرى والرجل اليمنى على الرجل اليسرى هذا مستحب وليس واجبا قال واما الواجب انتقلا للواجب ويعبر بعض الفقهاء عن ذلك بفروض الوضوء وفروض الوضوء سته",
+        "end_time": 2432.09,
+        "formatted_timestamp": "40:12",
+        "highlighted_content": null,
+        "id": 25132700,
+        "start_time": 2412.102,
+        "url": "https://faqieh.com/ar/media/817352?t=2412.102"
+      },
+      {
+        "content": "وأضاف المصنف لها النية والنية هي واجبه في جميع العبادات لكن لا مشاحة في الاصطلاح فيقول هي ستة او سبعة قال فغسل الأعضاء الثلاثة يريد بذلك الوجه واليدين والرجلين ومسح الرأس مع الأذنين",
+        "end_time": 2452.218,
+        "formatted_timestamp": "40:32",
+        "highlighted_content": null,
+        "id": 25132701,
+        "start_time": 2432.23,
+        "url": "https://faqieh.com/ar/media/817352?t=2432.23"
+      },
+      {
+        "content": "مسح الراس كذلك وهذه كلها منصوص عليها في آية الوضوء يا أيها الذين آمنوا إذا قمتم إلى الصلاة فاغسلوا وجوهكم وأيديكم إلى المرافق وامسحوا برؤوسكم وأرجلكم إلى الكعبين وقوله مع الأذنين هل مسح الأذنين يدخل في فروض الوضوء أم لا؟",
+        "end_time": 2472.464,
+        "formatted_timestamp": "40:52",
+        "highlighted_content": null,
+        "id": 25132702,
+        "start_time": 2452.71,
+        "url": "https://faqieh.com/ar/media/817352?t=2452.71"
+      },
+      {
+        "content": "قولان للفقهاء القول الاول يجب مسح الاذنين مع مسح الراس هذا هو المشهور من مذهب الحنابله وهو من المفردات والقول الثاني ان مسح الاذنين مستحب وليس واجبا وهذا هو قول جماهير الفقهاء",
+        "end_time": 2491.984,
+        "formatted_timestamp": "41:12",
+        "highlighted_content": null,
+        "id": 25132703,
+        "start_time": 2472.464,
+        "url": "https://faqieh.com/ar/media/817352?t=2472.464"
+      },
+      {
+        "content": "القائلون بان مسح الاذنين واجب قالوا لان استدلوا بقول النبي صلى الله عليه استدلوا بما روي عن النبي صلى الله عليه وسلم انه قال الاذنان من الراس وهذا الحديث رجع",
+        "end_time": 2513.84,
+        "formatted_timestamp": "41:31",
+        "highlighted_content": null,
+        "id": 25132704,
+        "start_time": 2491.984,
+        "url": "https://faqieh.com/ar/media/817352?t=2491.984"
+      },
+      {
+        "content": "داوود والترمذي والنسائي وابن ماجه واحمد ولكنه حديث ضعيف لا يصح عن النبي صلى الله عليه وسلم واما الجمهور القائلون بان مسح الاذنين مستحب فقالوا ان انه لا يفهم",
+        "end_time": 2533.36,
+        "formatted_timestamp": "41:53",
+        "highlighted_content": null,
+        "id": 25132705,
+        "start_time": 2513.84,
+        "url": "https://faqieh.com/ar/media/817352?t=2513.84"
+      },
+      {
+        "content": "من اطلاق اسم الراس دخول الاذنين فيه وحديث الاذنان من الراس حديث ضعيف لكن يمسحهما تبعا للراس وقد اختار الموفق بن قدامه هذا القول",
+        "end_time": 2551.456,
+        "formatted_timestamp": "42:13",
+        "highlighted_content": null,
+        "id": 25132706,
+        "start_time": 2533.36,
+        "url": "https://faqieh.com/ar/media/817352?t=2533.36"
+      },
+      {
+        "content": "وهو أيضا رواية عن الإمام أحمد وهو الأقرب الله أعلم أن مسح الأذنين مستحب وليس واجبا لأن القول بالوجوب يحتاج إلى دليل والحديث المروي في ذاك ما ذكر حديث ضعيف",
+        "end_time": 2567.13,
+        "formatted_timestamp": "42:31",
+        "highlighted_content": null,
+        "id": 25132707,
+        "start_time": 2551.456,
+        "url": "https://faqieh.com/ar/media/817352?t=2551.456"
+      },
+      {
+        "content": "وعند الجميع يعني سواء من قال بوجوب مسح الاذنين او باستحبابه يقولون يمسح باطن الاذنين بالسبابتين وظاهر الاذنين بالابهامين هكذا باطن الاذنين بالسبابتين وظاهر الاذنين بالابهامين هكذا يكون مسح الاذنين",
+        "end_time": 2592.218,
+        "formatted_timestamp": "42:50",
+        "highlighted_content": null,
+        "id": 25132708,
+        "start_time": 2570.598,
+        "url": "https://faqieh.com/ar/media/817352?t=2570.598"
+      },
+      {
+        "content": "وتستخدم السبابتين لمسح الباطن أذنين والإبهامين لمسح ظاهر الأذنين - قال والترتيب",
+        "end_time": 2605.69,
+        "formatted_timestamp": "43:12",
+        "highlighted_content": null,
+        "id": 25132709,
+        "start_time": 2592.454,
+        "url": "https://faqieh.com/ar/media/817352?t=2592.454"
+      },
+      {
+        "content": "ويدل لذلك ان الله ادخل ممسوحا بين مغسولين في آية الوضوء قال فاغسلوا وجوهكم وايديكم الى المرافق وامسحوا برؤوسكم وارجلكم الى الكعبين فادخل الله مسح الراس بين غسل اليدين وغسل الرجلين يقولون العرب لا تفعلوا",
+        "end_time": 2626.16,
+        "formatted_timestamp": "43:26",
+        "highlighted_content": null,
+        "id": 25132710,
+        "start_time": 2606.406,
+        "url": "https://faqieh.com/ar/media/817352?t=2606.406"
+      },
+      {
+        "content": "ذلك في لغاتها إلا لفائدة والفائدة هنا وجوب الترتيب والموالاة والموالاة معناها الموالاة معناها",
+        "end_time": 2642.49,
+        "formatted_timestamp": "43:46",
+        "highlighted_content": null,
+        "id": 25132711,
+        "start_time": 2626.16,
+        "url": "https://faqieh.com/ar/media/817352?t=2626.16"
+      },
+      {
+        "content": "ألا يؤخر غسل عضو حتى ينشف العضو الذي قبله في الزمن المعتدل فإذا أخر غسل العضو حتى ينشف العضو الذي قبله لابد أن يستأنف الوضوء من جديد مثال ذلك لو أن رجلا يتوضأ وبعد",
+        "end_time": 2662.32,
+        "formatted_timestamp": "44:02",
+        "highlighted_content": null,
+        "id": 25132712,
+        "start_time": 2642.566,
+        "url": "https://faqieh.com/ar/media/817352?t=2642.566"
+      },
+      {
+        "content": "غسل يديه أتاه اتصال هاتفي فرد على المكالمة وأطال يعني بقي في المكالمة 20 دقيقة هل له أن يكمل الوضوء؟ لا لفوات الموالاة لأن",
+        "end_time": 2680.474,
+        "formatted_timestamp": "44:22",
+        "highlighted_content": null,
+        "id": 25132713,
+        "start_time": 2662.32,
+        "url": "https://faqieh.com/ar/media/817352?t=2662.32"
+      },
+      {
+        "content": "ما يعني العضو الذي قد غسل قد نشف غسل الوجه وغسل يديه قد نشف فلا بد ان يعيد الوضوء من جديد لكن لو لو كان الفاصل يسيرا لا يضر يعني مثلا اتاه اتصال نصف دقيقه هنا لا يضر",
+        "end_time": 2700.474,
+        "formatted_timestamp": "44:40",
+        "highlighted_content": null,
+        "id": 25132714,
+        "start_time": 2680.486,
+        "url": "https://faqieh.com/ar/media/817352?t=2680.486"
+      },
+      {
+        "content": "والدليل... لوجوب الموالاة ان النبي صلى الله عليه وسلم راى رجلا في قدمه قدر الظفر لم يصبه الماء فامره ان يعيد الوضوء والصلاه. لو كانت الموالاه غير واجبه ما امره ان يعيد الوضوء وانما قال اغسل هذا الشيء الذي لم يصبه الماء وما بعده",
+        "end_time": 2723.674,
+        "formatted_timestamp": "45:01",
+        "highlighted_content": null,
+        "id": 25132715,
+        "start_time": 2701.926,
+        "url": "https://faqieh.com/ar/media/817352?t=2701.926"
+      },
+      {
+        "content": "والنية، يقولون إنها شرط لجميع العبادات قال: ويمسح على الخفين في الطهارة الصغرى",
+        "end_time": 2736.282,
+        "formatted_timestamp": "45:24",
+        "highlighted_content": null,
+        "id": 25132716,
+        "start_time": 2724.742,
+        "url": "https://faqieh.com/ar/media/817352?t=2724.742"
+      },
+      {
+        "content": "يمسح على خفين، الخفان ما يلبسان على الرجلين من الجلد وأما ما يلبس على الرجلين من غير الجلد وما يسميه الناس اليوم ب الجوارب ويسميه بعضهم بالشراب",
+        "end_time": 2758.298,
+        "formatted_timestamp": "45:38",
+        "highlighted_content": null,
+        "id": 25132717,
+        "start_time": 2738.31,
+        "url": "https://faqieh.com/ar/media/817352?t=2738.31"
+      },
+      {
+        "content": "فهذا ليس خفا ليس خفا وانما يعتبر جورب فما يلبسه اكثر الناس اليوم مما يسمى بالجوارب او الشراب هذه ليست خفاف اما المس على الخفين فقد جاءت به السنه المتواتره عن النبي صلى الله عليه وسلم",
+        "end_time": 2779.248,
+        "formatted_timestamp": "45:59",
+        "highlighted_content": null,
+        "id": 25132718,
+        "start_time": 2759.494,
+        "url": "https://faqieh.com/ar/media/817352?t=2759.494"
+      },
+      {
+        "content": "اتفق عليه الفقهاء اما المس على الجوارب فمحل خلاف الجمهور من الحنفيه والمالكيه والشافعيه يرون انه لا يمسى على الجوارب وانما يمسى على الخفاف فقط وذهب الحنابله الى انه",
+        "end_time": 2798.768,
+        "formatted_timestamp": "46:19",
+        "highlighted_content": null,
+        "id": 25132719,
+        "start_time": 2779.248,
+        "url": "https://faqieh.com/ar/media/817352?t=2779.248"
+      },
+      {
+        "content": "يشرع المس على الجوارب كالخفاف وهو القول الراجح وهو الماثور عن الصحابه بل نقل اجماع الصحابه عليه وانما اوردت هذا الخلاف لابين اننا عندما نرجح هذا القول وهو مشروعيه المس على الجوارب",
+        "end_time": 2818.522,
+        "formatted_timestamp": "46:38",
+        "highlighted_content": null,
+        "id": 25132720,
+        "start_time": 2798.768,
+        "url": "https://faqieh.com/ar/media/817352?t=2798.768"
+      },
+      {
+        "content": "الذي قال به من من المذاهب الاربعه الحنابله اننا ينبغي ان ننضبط بضوابطهم نحن رجحنا هذا القول طيب ننضبط بضوابط من قال به ومن ذلك ان تكون الجوارب صفيقه ولا تكون شفافه والا يكون فيها خروق كبيره",
+        "end_time": 2838.81,
+        "formatted_timestamp": "46:58",
+        "highlighted_content": null,
+        "id": 25132721,
+        "start_time": 2818.822,
+        "url": "https://faqieh.com/ar/media/817352?t=2818.822"
+      },
+      {
+        "content": "لاننا انما اخذنا بقول الحنابله فلا بد ان ننضبط بضوابطهم في هذا فيلاحظ تساهل بعض الناس في هذه المساله تجد انه يمسح على الجوانب وهي خفيفه يرى من ورائها لون البشره فهذا لا تصح طهارته عند المذاهب الاربعه كلها",
+        "end_time": 2860.058,
+        "formatted_timestamp": "47:20",
+        "highlighted_content": null,
+        "id": 25132722,
+        "start_time": 2840.07,
+        "url": "https://faqieh.com/ar/media/817352?t=2840.07"
+      },
+      {
+        "content": "أما الجمهور فأصلا لا يرون المس على الجوارب، وأما الحنابلة فيشترطون أن تكون الجوارب صفيقة، وهكذا لو كان الخرق كبيرا أيضا",
+        "end_time": 2873.05,
+        "formatted_timestamp": "47:40",
+        "highlighted_content": null,
+        "id": 25132723,
+        "start_time": 2860.774,
+        "url": "https://faqieh.com/ar/media/817352?t=2860.774"
+      },
+      {
+        "content": "ويمسح على الخفين وعلى الجوانب على قول الراجح في الطهاره الصغرى لحديث صفوان بن عسار رضي الله عنه قال كان رسول الله صلى الله كان رسول الله صلى الله عليه وسلم اذا كنا سفرا يامرنا الا ننزع خفافنا ثلاثه ايام ولكن من",
+        "end_time": 2896.432,
+        "formatted_timestamp": "47:56",
+        "highlighted_content": null,
+        "id": 25132724,
+        "start_time": 2876.678,
+        "url": "https://faqieh.com/ar/media/817352?t=2876.678"
+      },
+      {
+        "content": "جنابة وغائط وبول ونوم ولكن من جنابة وغائط وبول ونوم فإذا عند الطهارة الكبرى لا بد من نزع",
+        "end_time": 2915.93,
+        "formatted_timestamp": "48:16",
+        "highlighted_content": null,
+        "id": 25132725,
+        "start_time": 2896.432,
+        "url": "https://faqieh.com/ar/media/817352?t=2896.432"
+      },
+      {
+        "content": "لا بد من نزع الخفين - قال وعلى الجبيره منهما يعني من الحدثين الاصغر والاكبر اي انه يمسح على الجبيره والجبيره هي ما يوضع على الجرح والكسر من اعواد وجبس ولصقات ونحوها لاجل التئام الجرح وجبر الكسر",
+        "end_time": 2943.44,
+        "formatted_timestamp": "48:37",
+        "highlighted_content": null,
+        "id": 25132726,
+        "start_time": 2917.126,
+        "url": "https://faqieh.com/ar/media/817352?t=2917.126"
+      },
+      {
+        "content": "سميت جبيره تفاؤلا بجبر المكسور مثل الذيغ يقال له سليم والجبيره جميع الاحاديث المرويه فيها ضعيفه لا يثبت فيها شيء مرفوع الى النبي صلى الله عليه وسلم لكن وردت فيها اثار عن بعض",
+        "end_time": 2962.96,
+        "formatted_timestamp": "49:03",
+        "highlighted_content": null,
+        "id": 25132727,
+        "start_time": 2943.44,
+        "url": "https://faqieh.com/ar/media/817352?t=2943.44"
+      },
+      {
+        "content": "الصحابة عن ابن عباس وابن عمر وبعض التابعين والمذاهب الأربعة ذهبت إلى مشروعية المسعى على الجبيرة وهو الأقرب",
+        "end_time": 2981.808,
+        "formatted_timestamp": "49:22",
+        "highlighted_content": null,
+        "id": 25132728,
+        "start_time": 2962.96,
+        "url": "https://faqieh.com/ar/media/817352?t=2962.96"
+      },
+      {
+        "content": "والذي يفتي به عامه مشايخنا المسعى على الجبيره بل عامه الفقهاء وهذا يدل ايها الاخوه على ان بعض المسائل قد لا يثبت فيها شيء مرفوع ولكن يكون عليه عمل الامه مثل هذه المساله ومثل مساله",
+        "end_time": 3001.424,
+        "formatted_timestamp": "49:41",
+        "highlighted_content": null,
+        "id": 25132729,
+        "start_time": 2981.808,
+        "url": "https://faqieh.com/ar/media/817352?t=2981.808"
+      },
+      {
+        "content": "مثلا التكبير المطلق والمقيد ما يثبت فيها شيء مرفوع لكن عليها عمل الامه فبعض المسائل يكون عليها العمل وان كان ليس فيها شيء مرفوع هذه مسائل ينبغي ان يتفطن لها طالب العلم",
+        "end_time": 3017.978,
+        "formatted_timestamp": "50:01",
+        "highlighted_content": null,
+        "id": 25132730,
+        "start_time": 3001.424,
+        "url": "https://faqieh.com/ar/media/817352?t=3001.424"
+      },
+      {
+        "content": "المسح على الجبيرة يكون على جميع الجبيرة وليس على ظاهرها كالخفين والجوربين وإنما على جميع الجوانب قال",
+        "end_time": 3034.842,
+        "formatted_timestamp": "50:19",
+        "highlighted_content": null,
+        "id": 25132731,
+        "start_time": 3019.59,
+        "url": "https://faqieh.com/ar/media/817352?t=3019.59"
+      },
+      {
+        "content": "ويمسح على الخف المقيم يوما وليله والمسافر ثلاثه ايام ولياليه وهذا قد روت به السنه عن النبي صلى الله عليه وسلم من الحدث الى مثله هذا هو المذهب ان ابتداء مده المسح من الحدث من الحدث والقول الثاني",
+        "end_time": 3054.768,
+        "formatted_timestamp": "50:35",
+        "highlighted_content": null,
+        "id": 25132732,
+        "start_time": 3035.014,
+        "url": "https://faqieh.com/ar/media/817352?t=3035.014"
+      },
+      {
+        "content": "ثاني ان ابتداء مده المسح من اول مسح بعد الحدث وهذا هو القول الراجح اختاره جمع المحققين من اهل العلم لان النصوص انما وردت بلفظ المسح يمسح المقيم يمسح المسافر فاذا القول الراجح ان المده تبدا من اول مسح بعد الحدث",
+        "end_time": 3074.522,
+        "formatted_timestamp": "50:54",
+        "highlighted_content": null,
+        "id": 25132733,
+        "start_time": 3054.768,
+        "url": "https://faqieh.com/ar/media/817352?t=3054.768"
+      },
+      {
+        "content": "قال: على ساتر وذكرنا يعني ان هذا يشترطونه ان يكون الخف ساترا صفيقا ثابت بنفسه يعني لو كان واسعا لا يثبت بنفسه ولكن ربطه بحيث لا يسقط عن المشي فلا يصح المس عليه عندهم والقول الثاني انه يصح",
+        "end_time": 3097.472,
+        "formatted_timestamp": "51:15",
+        "highlighted_content": null,
+        "id": 25132734,
+        "start_time": 3075.558,
+        "url": "https://faqieh.com/ar/media/817352?t=3075.558"
+      },
+      {
+        "content": "وهو القول الراجح لانه لا دليل على اشتراط هذا الشرط اختار هذا القول جمع من المحققين من اهل العلم قال واما الطهاره الكبرى فتحتوي على سنه وواجب الواجب النيه وتعميم سائر الجسد الواجب في الغسل الوا",
+        "end_time": 3117.072,
+        "formatted_timestamp": "51:37",
+        "highlighted_content": null,
+        "id": 25132735,
+        "start_time": 3097.472,
+        "url": "https://faqieh.com/ar/media/817352?t=3097.472"
+      },
+      {
+        "content": "تعميم جميع البدن بالماء فلو ان من عليه جنابه فتح صنبور الماء وعمم جميع البدن او انغمس في بركه او مسبح اجزاء وهل المضمضه والاست",
+        "end_time": 3136.592,
+        "formatted_timestamp": "51:57",
+        "highlighted_content": null,
+        "id": 25132736,
+        "start_time": 3117.072,
+        "url": "https://faqieh.com/ar/media/817352?t=3117.072"
+      },
+      {
+        "content": "استنشاق واجبان في الغسل هذا محل خلاف والقول الراجح انهما ليسا واجبين لانه لم يرد دليل يدل على وجوب المضمضه والاستنشاق في الغسل وانما ورد ذلك في الوضوء خاصه ولهذا قال عليه الصلاه والسلام للرجل الذي اصابته جنابه خذ هذا فافرغه على نفسك ولم يقل",
+        "end_time": 3156.112,
+        "formatted_timestamp": "52:16",
+        "highlighted_content": null,
+        "id": 25132737,
+        "start_time": 3136.592,
+        "url": "https://faqieh.com/ar/media/817352?t=3136.592"
+      },
+      {
+        "content": "تمضمض واستنشق اذا الواجب هو تعميم جميع البدن بالماء من عمم جميع بدنه بالماء ارتفع عنه الحدث الاكبر سواء كان جنابه او غسلا من حيث او نفاس او غير ذلك هذا هو القدر الواجب قال والمستحب يعني صفات",
+        "end_time": 3175.648,
+        "formatted_timestamp": "52:36",
+        "highlighted_content": null,
+        "id": 25132738,
+        "start_time": 3156.112,
+        "url": "https://faqieh.com/ar/media/817352?t=3156.112"
+      },
+      {
+        "content": "الغسل المستحبه غسل ما به من اذى اولا يبدا ويقول بسم الله ويغسل فرجه وما اصابه والوضوء ثم بعد ذلك يتوضا وضوءه للصلاه والغسل ثلاثا يغسل راسه ثلاثا ثم شقه الايمن ثلاثا ثم شقه",
+        "end_time": 3195.184,
+        "formatted_timestamp": "52:55",
+        "highlighted_content": null,
+        "id": 25132739,
+        "start_time": 3175.648,
+        "url": "https://faqieh.com/ar/media/817352?t=3175.648"
+      },
+      {
+        "content": "قول ايس ثلاثا ثم يعم الماء سائر بدنه هذه الصفه الكامله للغسل والدلك الدلك مستحب سواء في الغسل او في الوضوء وليس واجبا لو انه فتح صنبور الماء من غير ان يدلك صح وضوءه وصح غسله",
+        "end_time": 3214.704,
+        "formatted_timestamp": "53:15",
+        "highlighted_content": null,
+        "id": 25132740,
+        "start_time": 3195.184,
+        "url": "https://faqieh.com/ar/media/817352?t=3195.184"
+      },
+      {
+        "content": "والتيامن التيامن كما قلنا في الوضن مستحب وهو ايضا في الغسل مستحب يعني يبدا بشقه الايمن قبل شقه الايسر والتسميه كذلك مستحبه وتخليل الشعر لان النبي عليه الصلاه والسلام كان كان يحثو على راسه ثلاثا",
+        "end_time": 3234.224,
+        "formatted_timestamp": "53:34",
+        "highlighted_content": null,
+        "id": 25132741,
+        "start_time": 3214.704,
+        "url": "https://faqieh.com/ar/media/817352?t=3214.704"
+      },
+      {
+        "content": "يروي بها اصول الشعر كان الناس قديما العرب كان الرجال شعورهم طويله فيحتاج الرجل الى ان يخلل شعر راسه باصابعه كذلك ايضا نقول للاخوات النساء عند الغسل الواجب يستحب تخليل",
+        "end_time": 3253.744,
+        "formatted_timestamp": "53:54",
+        "highlighted_content": null,
+        "id": 25132742,
+        "start_time": 3234.224,
+        "url": "https://faqieh.com/ar/media/817352?t=3234.224"
+      },
+      {
+        "content": "الشعر بالاصابع وغسل قدميه في غير موضعه اذا لم يكن مبلطا اولا ما معنى مبلطا؟ هل مقصود به البلاط المعروف في الوقت الحاضر؟ الجواب لا المبلط عند الفقهاء يعني ليس",
+        "end_time": 3273.264,
+        "formatted_timestamp": "54:13",
+        "highlighted_content": null,
+        "id": 25132743,
+        "start_time": 3253.744,
+        "url": "https://faqieh.com/ar/media/817352?t=3253.744"
+      },
+      {
+        "content": "ارضا ترابيه باختصار المبلط يعني ليس ارضا ترابيه يدخل فيه الان مبلط في وقتنا الحاضر لكنه لا ينحصر فيه وانما يشمل اي ارض صلبه كان تكون مفروشه بالحجاره او بالاسمنت او بما نسميه اليوم البلاط او بغير ذلك فيقول",
+        "end_time": 3292.784,
+        "formatted_timestamp": "54:33",
+        "highlighted_content": null,
+        "id": 25132744,
+        "start_time": 3273.264,
+        "url": "https://faqieh.com/ar/media/817352?t=3273.264"
+      },
+      {
+        "content": "غسل قدميه يعني يؤخر غسل قدميه إذا لم يكن مبلطا إذا كانت الأرض ترابية هذا قد جاء في صفة غسل النبي عليه الصلاة والسلام في حديث ميمونة والقول الثاني",
+        "end_time": 3309.168,
+        "formatted_timestamp": "54:52",
+        "highlighted_content": null,
+        "id": 25132745,
+        "start_time": 3292.784,
+        "url": "https://faqieh.com/ar/media/817352?t=3292.784"
+      },
+      {
+        "content": "أنه لا يستحب ولكن القول الذي مشى عليه المصنف قول جيد لو كان الانسان يغتسل في أرض ترابية فإنه لو توضأ وغسل رجليه لربما بعد الفراغ من الغسل احتاج أن يغسل رجليه لأنها تلوثت بالتراب",
+        "end_time": 3328.912,
+        "formatted_timestamp": "55:09",
+        "highlighted_content": null,
+        "id": 25132746,
+        "start_time": 3309.168,
+        "url": "https://faqieh.com/ar/media/817352?t=3309.168"
+      },
+      {
+        "content": "فالاحسن ان يؤخر غسل رجليه الى اخر الغسل اما يعني ما عليه الناس اليوم في الوقت الحاضر ان الارض ليست ترابيه فيستحب الوضوء كاملا لا يحتاج الى تاخير غسل الرجلين الى اخر الغسل قال والنواقض في الطهاره ثمانيه يعني نواقض",
+        "end_time": 3348.432,
+        "formatted_timestamp": "55:28",
+        "highlighted_content": null,
+        "id": 25132747,
+        "start_time": 3328.912,
+        "url": "https://faqieh.com/ar/media/817352?t=3328.912"
+      },
+      {
+        "content": "الوضوء الاول الخارج من السبيلين يعني من البول والغائط وكل ما خرج من السبيلين حتى الدم كل ما خرج من السبيلين ناقض للوضوء وهذا باتفاق العلماء الثاني والخارج النجس الفاحش من غيرهما يعني",
+        "end_time": 3368.186,
+        "formatted_timestamp": "55:48",
+        "highlighted_content": null,
+        "id": 25132748,
+        "start_time": 3348.432,
+        "url": "https://faqieh.com/ar/media/817352?t=3348.432"
+      },
+      {
+        "content": "كذلك ما خرج من غير السبيلين من غير البول والغائط",
+        "end_time": 3378.522,
+        "formatted_timestamp": "56:09",
+        "highlighted_content": null,
+        "id": 25132749,
+        "start_time": 3369.094,
+        "url": "https://faqieh.com/ar/media/817352?t=3369.094"
+      },
+      {
+        "content": "اما اذا كان بونا او غائطا نقض مطلقا نقض الوضوء مطلقا لكن اذا خرج من غير البو والغائط من غير السبيلين كالدم فالدم على راي المصنف انه ناقض للوضوء اذا كان فاحشا وقال بعض اهل العلم ان خروج",
+        "end_time": 3398.864,
+        "formatted_timestamp": "56:19",
+        "highlighted_content": null,
+        "id": 25132750,
+        "start_time": 3379.11,
+        "url": "https://faqieh.com/ar/media/817352?t=3379.11"
+      },
+      {
+        "content": "الدم من غير السبيلين لا ينقض الوضوء لان الاصل عدم النقض ولم يرد دليل يدل على ان خروج الدم من غير السبيلين ينقض الوضوء اختار هذا القول بعباس بن تيميه وجمع المحققين من اهل العلم وهو القول الراجح لكن ينبغي ان نفرق بين هذه المساله ومساله نجاسه الدم",
+        "end_time": 3418.384,
+        "formatted_timestamp": "56:38",
+        "highlighted_content": null,
+        "id": 25132751,
+        "start_time": 3398.864,
+        "url": "https://faqieh.com/ar/media/817352?t=3398.864"
+      },
+      {
+        "content": "دم فالدم نجس لكنه يعفى عن يسيره اما خروج الدم ناقض للوضوء اذا كان من غير السبيلين لابد ان نفرق بين المسالتين لان بعض الناس يخلط بينهما اما القي فاذا كان",
+        "end_time": 3438.138,
+        "formatted_timestamp": "56:58",
+        "highlighted_content": null,
+        "id": 25132752,
+        "start_time": 3418.384,
+        "url": "https://faqieh.com/ar/media/817352?t=3418.384"
+      },
+      {
+        "content": "لا زال الطعام لم يختلط بغيره فالمذهب انه ناقض الوضوء مطلقا لكن ذهب بعض العلماء الى التفصيل فقال ان خرج القي على شكل طعام ولم يستح تحيله المعده بعد فليس بناقض",
+        "end_time": 3462.8,
+        "formatted_timestamp": "57:20",
+        "highlighted_content": null,
+        "id": 25132753,
+        "start_time": 3440.422,
+        "url": "https://faqieh.com/ar/media/817352?t=3440.422"
+      },
+      {
+        "content": "أما إذا حالته المعدة وأصبح من جنس البراز فإنه ناقض هذا هو القول الراجح في المسألة والغالب على يعني القي أن يكون من النوع الأول أن يكون من جنس الطعام",
+        "end_time": 3478.458,
+        "formatted_timestamp": "57:42",
+        "highlighted_content": null,
+        "id": 25132754,
+        "start_time": 3462.8,
+        "url": "https://faqieh.com/ar/media/817352?t=3462.8"
+      },
+      {
+        "content": "فيكون غير ناقض لأن الأصل عدم النقض والأصل الطهارة ولم يرد دليل يدل على النقض لكن لو استحال في المعدة فيكون ناقضا باعتبار أنه يعني كالغائط",
+        "end_time": 3495.418,
+        "formatted_timestamp": "57:58",
+        "highlighted_content": null,
+        "id": 25132755,
+        "start_time": 3478.982,
+        "url": "https://faqieh.com/ar/media/817352?t=3478.982"
+      },
+      {
+        "content": "قال: وزوال العقل بغير نوم يسير جالس وقائما. زوال العقل بالإغماء وبالجنون ينقض الوضوء، وأما زوال العقل بالنوم فالمصنف قال:",
+        "end_time": 3513.594,
+        "formatted_timestamp": "58:19",
+        "highlighted_content": null,
+        "id": 25132756,
+        "start_time": 3499.014,
+        "url": "https://faqieh.com/ar/media/817352?t=3499.014"
+      },
+      {
+        "content": "نوما يسيرا جالسا او قائما لم ينقض وما عدا ذلك ينقض والقول الثاني في المساله هو التفريق بين النوم المستغرق والنعاس فالنوم المستغرق ينقض الوضوء الذي يزول معه الشعور النوم المستغرق الذي يزول معه الشعور",
+        "end_time": 3533.36,
+        "formatted_timestamp": "58:33",
+        "highlighted_content": null,
+        "id": 25132757,
+        "start_time": 3513.606,
+        "url": "https://faqieh.com/ar/media/817352?t=3513.606"
+      },
+      {
+        "content": "بحيث لو خرج من الانسان شيء لم يحس به فينتقض وضوءه اما النوم الخفيف النعاس بحيث لو خرج من الانسان شيء لما احس بحيث لو خرج من الانسان شيء احس به فلا ينقض الوضوء هذا هو القول الذي تجتمع به الادله",
+        "end_time": 3552.88,
+        "formatted_timestamp": "58:53",
+        "highlighted_content": null,
+        "id": 25132758,
+        "start_time": 3533.36,
+        "url": "https://faqieh.com/ar/media/817352?t=3533.36"
+      },
+      {
+        "content": "إن حديث صفوان بن عسال السابق ذكر النوم قال ونوم ولكن من من غائط وبول ونوم والنعاس لا ينقض الوضوء لان اصحاب النبي عليه الصلاه والسلام كانوا ينتظرون صلاه العشاء وتخفيق رؤوسهم ويصلون ولا يتوضؤون فالقول الراجح اذا في النوم انه ان كان",
+        "end_time": 3578.416,
+        "formatted_timestamp": "59:12",
+        "highlighted_content": null,
+        "id": 25132759,
+        "start_time": 3552.88,
+        "url": "https://faqieh.com/ar/media/817352?t=3552.88"
+      },
+      {
+        "content": "نوما مستغرقا يزول معه الشعور نقض الوضوء اما ان كان نوما خفيفا ونعاسا فلا ينقض الوضوء قال ومس الفرج يعني مطلقا والقول الثاني ان مس الفرج الناقد الوضوء اذا كان بشهوه اما اذا كان بغير شهوه ف",
+        "end_time": 3597.936,
+        "formatted_timestamp": "59:38",
+        "highlighted_content": null,
+        "id": 25132760,
+        "start_time": 3578.416,
+        "url": "https://faqieh.com/ar/media/817352?t=3578.416"
+      },
+      {
+        "content": "لا ينقض الوضوء جمعا بين ما ورد وقد ورد في ذلك حديث بسرى من مس ذكره فليتوضا بسرى حديث بسرى بنت صفوان من مس ذكره فليتوضا وورد حديث طلق بن علي ان النبي صلى الله عليه وسلم سئل عن الرجل يمس ذكره في الصلاه قال وهل",
+        "end_time": 3617.456,
+        "formatted_timestamp": "59:57",
+        "highlighted_content": null,
+        "id": 25132761,
+        "start_time": 3597.936,
+        "url": "https://faqieh.com/ar/media/817352?t=3597.936"
+      },
+      {
+        "content": "هل هو إلا بضعة منك والحديثان ثابتان ويجمع بينهما أن حديث من مس ذكره فليتوضأ يحمل على من مسه لشهوة وأحاديث وهل هو إلا بضعة منك على المس لغير شهوة لأنه سئل عن الرجل يمس ذكره وهو في الصلاة لأنه كانوا قديما يأتزرون",
+        "end_time": 3637.088,
+        "formatted_timestamp": "1:00:17",
+        "highlighted_content": null,
+        "id": 25132762,
+        "start_time": 3617.456,
+        "url": "https://faqieh.com/ar/media/817352?t=3617.456"
+      },
+      {
+        "content": "ربما احيانا عندما يريد ان يشد ازاره تقع يده على فرجه فسئل النبي عليه الصلاه والسلام عن ذلك قال وهل هو الا بضعه منك يعني لا غير ناقض الوضوء والمراه تولي شهوه هذا هو المذهب ان مس المراه لشهوه ينقض الوضوء",
+        "end_time": 3656.736,
+        "formatted_timestamp": "1:00:37",
+        "highlighted_content": null,
+        "id": 25132763,
+        "start_time": 3637.088,
+        "url": "https://faqieh.com/ar/media/817352?t=3637.088"
+      },
+      {
+        "content": "لانه للايه الكريمه او لامستم النساء وهناك قول اخر بان مس المراه لشهوه لغير شهوه ينقض الوضوء وهو قول ضعيف واضعاف الاقوال والقول الثالث ان مس المراه لا ينقض الوضوء سواء كان لشهوه او لغير شهوه هو القول الراجح",
+        "end_time": 3675.578,
+        "formatted_timestamp": "1:00:56",
+        "highlighted_content": null,
+        "id": 25132764,
+        "start_time": 3656.736,
+        "url": "https://faqieh.com/ar/media/817352?t=3656.736"
+      },
+      {
+        "content": "وذلك لأن الأصل عدم النقض ولم يرد دليل يدل على أن مس المرأة ينقض الوضوء أما الآية الكريمة فالمراد بها الجماع كما قال ابن عباس",
+        "end_time": 3688.384,
+        "formatted_timestamp": "1:01:15",
+        "highlighted_content": null,
+        "id": 25132765,
+        "start_time": 3675.846,
+        "url": "https://faqieh.com/ar/media/817352?t=3675.846"
+      },
+      {
+        "content": "إن ربكم حيي كريم يكني ويؤيد ذلك أنه جاء في قراءة سبعية أو لمستم النساء أو لامستم النساء أو لمستم النساء يعني مقصود بذلك الجماع والسادس أكل لحم الإبل وهو من المفردات",
+        "end_time": 3708.288,
+        "formatted_timestamp": "1:01:28",
+        "highlighted_content": null,
+        "id": 25132766,
+        "start_time": 3688.384,
+        "url": "https://faqieh.com/ar/media/817352?t=3688.384"
+      },
+      {
+        "content": "لحديث جابر بن سمره ان رجلا سال النبي صلى الله عليه وسلم الا توضا من لحوم الغنم قال ان شئت قال اتوضا من لحوم الابل قال نعم ولحديث جابر بن سمره رضي الله عنه حديث جابر بن سمره رضي الله عنه",
+        "end_time": 3727.984,
+        "formatted_timestamp": "1:01:48",
+        "highlighted_content": null,
+        "id": 25132767,
+        "start_time": 3708.288,
+        "url": "https://faqieh.com/ar/media/817352?t=3708.288"
+      },
+      {
+        "content": "ايضا الحديث الاخر ان النبي صلى الله عليه وسلم سئل عن الوضوء من لحم الابل قال توضاوا من لحوم الابل قال الامام احمد فيه حديثان صحيحان عن النبي صلى الله عليه وسلم والعجيب انه مع يعني كون حديثين صحيحان",
+        "end_time": 3747.504,
+        "formatted_timestamp": "1:02:07",
+        "highlighted_content": null,
+        "id": 25132768,
+        "start_time": 3727.984,
+        "url": "https://faqieh.com/ar/media/817352?t=3727.984"
+      },
+      {
+        "content": "صحيح مسلم الا ان الجمهور خالفوا فقالوا ان اكل لحم الابل لا ينقض الوضوء هذا مذهب الحنفيه والمالكيه والشافعيه استدلالا بحديث جابر كان اخر الامرين ترك الوضوء مما مسه النار قالوا فهو ناسخ ولكن هذا محل نظر",
+        "end_time": 3767.258,
+        "formatted_timestamp": "1:02:27",
+        "highlighted_content": null,
+        "id": 25132769,
+        "start_time": 3747.504,
+        "url": "https://faqieh.com/ar/media/817352?t=3747.504"
+      },
+      {
+        "content": "وحديث جابر لا يعار حديث ان ان حديث جابر بن سمره في ان اكل لحم اللب ينقض الوضوء اذ ان هذا عام مخصوص فحديث كان اخر امرين ترك الوضوء بممسحه النار اولا قيل انه حديث ضعيف ثاني على تقدير ثبوته فهو",
+        "end_time": 3787.536,
+        "formatted_timestamp": "1:02:47",
+        "highlighted_content": null,
+        "id": 25132770,
+        "start_time": 3767.782,
+        "url": "https://faqieh.com/ar/media/817352?t=3767.782"
+      },
+      {
+        "content": "عام مخصوص عام مخصوص منه حديث توضؤوا من لحوم الابل وما جاء في معنى فالقول الراجح ان اكل لحم الابل انه ينقض الوضوء قال والرده لقول الله عز وجل لئن اشركت لاحبطن عملك والقول الثاني ان الرده لا تنقض الوضوء ومذهب الحنفيه والشافعيه لان الله شرط",
+        "end_time": 3813.84,
+        "formatted_timestamp": "1:03:07",
+        "highlighted_content": null,
+        "id": 25132771,
+        "start_time": 3787.536,
+        "url": "https://faqieh.com/ar/media/817352?t=3787.536"
+      },
+      {
+        "content": "حبوط العمل ان يموت على الرده لقول الله عز وجل ومن يرتدد منكم عن دينه فيمت وهو كافر فاولئك حبطت اعمالهم في الدنيا والاخره وهذا هو القول الراجح",
+        "end_time": 3828.656,
+        "formatted_timestamp": "1:03:33",
+        "highlighted_content": null,
+        "id": 25132772,
+        "start_time": 3813.84,
+        "url": "https://faqieh.com/ar/media/817352?t=3813.84"
+      },
+      {
+        "content": "الثامن اضافه المحقق قال وغسل غسل الميت وكان ينبغي للمحقق وفقه الله ان يذكر ذلك في الحاشيه ولا يجعله في متن الكتاب لان المؤلف صنف كتابه هكذا فينبغي ان يخرج بالصوره التي صنفها بالصوره التي ارادها",
+        "end_time": 3848.24,
+        "formatted_timestamp": "1:03:48",
+        "highlighted_content": null,
+        "id": 25132773,
+        "start_time": 3828.656,
+        "url": "https://faqieh.com/ar/media/817352?t=3828.656"
+      },
+      {
+        "content": "المصنف، وأما المحقق فيشير لهذا في الحاشية، فوضعه في الصلب يعني غير غير موفق، يعني هذا العمل يعني عمل أرى أنه غير موفق",
+        "end_time": 3864.218,
+        "formatted_timestamp": "1:04:08",
+        "highlighted_content": null,
+        "id": 25132774,
+        "start_time": 3848.24,
+        "url": "https://faqieh.com/ar/media/817352?t=3848.24"
+      },
+      {
+        "content": "فغسل الميت يذكرونه من نواقض الوضوء الحديث من غسل ميتا فليغتسله ومن حمله فليتوضا رواه احمد وابو داود والترمذي لكنه حديث ضعيف والقول الثاني ان تغسيل الميت لا ينقض الوضوء وهو القول الراجح قال الامام احمد لا يثبت فيه",
+        "end_time": 3885.392,
+        "formatted_timestamp": "1:04:25",
+        "highlighted_content": null,
+        "id": 25132775,
+        "start_time": 3865.638,
+        "url": "https://faqieh.com/ar/media/817352?t=3865.638"
+      },
+      {
+        "content": "حديث فالقول الراجح ان تغسيل الميت لا ينقض الوضوء قال وفي الطهاره الكبرى سته يعني موجب الحدث الاكبر المني الدافق بلذه خروج المني دفقا بلذه فهذا",
+        "end_time": 3905.104,
+        "formatted_timestamp": "1:04:45",
+        "highlighted_content": null,
+        "id": 25132776,
+        "start_time": 3885.392,
+        "url": "https://faqieh.com/ar/media/817352?t=3885.392"
+      },
+      {
+        "content": "يوجب الحدث الاكبر والتقاء الختانين يعني ختان الرجل وختان المراه لقول عليه الصلاه والسلام اذا التقى الختانان ثم جاهدا فقد وجب الغسل وان لم ينزل يعني مجرد الجماع ولو من غير انزال موجب للغسل والثالث اسلام الكافر",
+        "end_time": 3926.746,
+        "formatted_timestamp": "1:05:05",
+        "highlighted_content": null,
+        "id": 25132777,
+        "start_time": 3905.104,
+        "url": "https://faqieh.com/ar/media/817352?t=3905.104"
+      },
+      {
+        "content": "والقول الثاني ان اسلام الكافر يستحب معه الغسل ولا يجب وهو قول جمهور وهو القول الراجح لان لان لانه اسلم في عهد النبي صلى الله عليه وسلم اناس كثير ولم يقل ان النبي صلى الله عليه وسلم امر كل من اسلم بالاغتسال والرابع الحيض والخامس النفاث",
+        "end_time": 3946.64,
+        "formatted_timestamp": "1:05:26",
+        "highlighted_content": null,
+        "id": 25132778,
+        "start_time": 3926.886,
+        "url": "https://faqieh.com/ar/media/817352?t=3926.886"
+      },
+      {
+        "content": "وهذا بالاجماع انه يستحب للمراه بعد الفراغ من الحيض والنفاس ان تغتسل والسادس الموت يعني يجب تغسيل الميت",
+        "end_time": 3957.786,
+        "formatted_timestamp": "1:05:46",
+        "highlighted_content": null,
+        "id": 25132779,
+        "start_time": 3946.64,
+        "url": "https://faqieh.com/ar/media/817352?t=3946.64"
+      },
+      {
+        "content": "نتوقف عند هذا القدر ونجيب عما تيسر من اسئله وقبل ذلك يعني فقط نعدل على خطه الدرس بل نضيف درسا يوم الاربعاء بعد صلاه العشاء ان شاء الله حتى نضمن شرح المتن كاملا لان كما ترون ما بين اذان والاقامه بالمغرب الوقت",
+        "end_time": 4222.896,
+        "formatted_timestamp": "1:10:03",
+        "highlighted_content": null,
+        "id": 25132780,
+        "start_time": 4203.142,
+        "url": "https://faqieh.com/ar/media/817352?t=4203.142"
+      },
+      {
+        "content": "قد لا يتسع لشرح المتن كاملا فنضيف درسا اضافيا يوم الاربعاء بعد العشاء يعني الاربعاء سيكون بعد المغرب وبعد العشاء ان شاء الله ويكون بين الاداء والاقامه الاجابه عما تيسر من الاسئله ما افضل عمل ينشغل به الزائر المسجد النبوي افضل عمل ينشغل به الزائر",
+        "end_time": 4242.416,
+        "formatted_timestamp": "1:10:22",
+        "highlighted_content": null,
+        "id": 25132781,
+        "start_time": 4222.896,
+        "url": "https://faqieh.com/ar/media/817352?t=4222.896"
+      },
+      {
+        "content": "المسجد النبوي الصلاة لأن الصلاة مضاعفة في هذا المكان يقول عليه الصلاه والسلام صلاتي في مسجدي هذا تعدل الف صلاه فيما سواه الا المسجد الحرام رواه مسلم حديث صحيح رواه مسلم وهذا يشمل صلاه الفرض والنفل افضل ما يشتغل به من ياتي في المسجد النبوي الصلاه يصلي مثنى مثنى الا في اوقات النهي",
+        "end_time": 4267.386,
+        "formatted_timestamp": "1:10:42",
+        "highlighted_content": null,
+        "id": 25132782,
+        "start_time": 4242.416,
+        "url": "https://faqieh.com/ar/media/817352?t=4242.416"
+      },
+      {
+        "content": "حكم المرور بين يدي المصلي في المسجد النبوي. المسجد النبوي كغيره فلا يجوز المرور بين يدي المصلي. النبي عليه الصلاه والسلام لما نهى عن المرور بين يدي المصلي كان في مسجده هنا المسجد النبوي. انما الذي استثناه جمهور",
+        "end_time": 4294.896,
+        "formatted_timestamp": "1:11:15",
+        "highlighted_content": null,
+        "id": 25132783,
+        "start_time": 4275.142,
+        "url": "https://faqieh.com/ar/media/817352?t=4275.142"
+      },
+      {
+        "content": "الفقهاء المسجد الحرام بسبب شدة الزحام فاستثنوا المسجد الحرام أما المسجد النبوي فهو كغيره في هذا الحكم وأنه لا يجوز لا يجوز فيه المرور بين يدي المصلي",
+        "end_time": 4310.618,
+        "formatted_timestamp": "1:11:34",
+        "highlighted_content": null,
+        "id": 25132784,
+        "start_time": 4294.896,
+        "url": "https://faqieh.com/ar/media/817352?t=4294.896"
+      },
+      {
+        "content": "كيف يتعامل طالب العلم إذا أحد من الفقهاء عارض نصا بحجة الاجتهاد؟ يعذر هذا العالم أو الفقيه لأنه لم يتعمد المخالفة وربما يكون الصواب معه ربما أنه وقف على دليل آخر أصح أو أرجح",
+        "end_time": 4337.402,
+        "formatted_timestamp": "1:11:57",
+        "highlighted_content": null,
+        "id": 25132785,
+        "start_time": 4317.414,
+        "url": "https://faqieh.com/ar/media/817352?t=4317.414"
+      },
+      {
+        "content": "في يعتذر عن من خالف ومساله الترجيح من المسائل النسبيه قد ارجح انا قولا قد ترجح انت قولا غيرك يرجح قولا اخر فهي من المسائل النسبيه والصحابه قد اختلفوا والنبي عليه الصلاه والسلام لما قال لا يصلين احد منكم العصر الا في بني قريظه",
+        "end_time": 4359.2,
+        "formatted_timestamp": "1:12:18",
+        "highlighted_content": null,
+        "id": 25132786,
+        "start_time": 4338.342,
+        "url": "https://faqieh.com/ar/media/817352?t=4338.342"
+      },
+      {
+        "content": "انقسم الصحابه قسمين قسم وقفوا وصلوا العصر في الطريق وقسم قال لا نصلي العصر الا في بني قريظه ولو خرج الوقت قال ابن عمر ولم يعنف النبي صلى الله عليه وسلم ايا من الطائفتين لان كلا من",
+        "end_time": 4378.864,
+        "formatted_timestamp": "1:12:39",
+        "highlighted_content": null,
+        "id": 25132787,
+        "start_time": 4359.2,
+        "url": "https://faqieh.com/ar/media/817352?t=4359.2"
+      },
+      {
+        "content": "طائفتين مجتهد فينبغي أن يتعامل مع هذه المسائل بـ سعة الصدر وإعذار المخالف هذا الفقيه الذي قد خالف لم يتعمد مخالفة النص وإنما هذا هو الذي أداه إليه فهمه واجتهاده وربما يكون الصواب معه",
+        "end_time": 4403.482,
+        "formatted_timestamp": "1:12:58",
+        "highlighted_content": null,
+        "id": 25132788,
+        "start_time": 4378.864,
+        "url": "https://faqieh.com/ar/media/817352?t=4378.864"
+      },
+      {
+        "content": "ما حكم التعصب المذهبي اذا عارض الادله ارجو توجيه طلاب العلم لذلك التعصب المذهبي معناه ان الانسان يتعصب لقول عالم او لمذهب من المذاهب ولو خالف قول ذلك العالم",
+        "end_time": 4424,
+        "formatted_timestamp": "1:13:25",
+        "highlighted_content": null,
+        "id": 25132789,
+        "start_time": 4405.446,
+        "url": "https://faqieh.com/ar/media/817352?t=4405.446"
+      },
+      {
+        "content": "أو المذهب الدليل من الكتاب والسنة، وهذا خطأ فان الله عز وجل يقول ويوم يناديهم فيقولوا ماذا اجبتم المرسلين؟ ولا يقول ماذا اجبت فلانا انما ماذا اجبتم المرسلين؟ فالذي ينبغي لطالب العلم ان يتعصب للدليل من الكتاب والسنه. نعم في التفقه ينطلق من مدرسه فقهيه حتى يكون مؤصلا",
+        "end_time": 4450.384,
+        "formatted_timestamp": "1:13:44",
+        "highlighted_content": null,
+        "id": 25132790,
+        "start_time": 4424,
+        "url": "https://faqieh.com/ar/media/817352?t=4424.0"
+      },
+      {
+        "content": "لكنه لا يتعصب لها، وإنما يتعصب للدليل من الكتاب والسنة.",
+        "end_time": 4456.634,
+        "formatted_timestamp": "1:14:10",
+        "highlighted_content": null,
+        "id": 25132791,
+        "start_time": 4450.384,
+        "url": "https://faqieh.com/ar/media/817352?t=4450.384"
+      },
+      {
+        "content": "ما وصيتكم لطلاب العلم الذين يجدون كسلا عن طلب العلم قد اصاب كثيرا من الطلاب النبي صلى الله عليه وسلم كان يتعوذ بالله من الكسل يقول اللهم اني اعوذك من الهم والحزن ومن العجز والكسل ومن الجبن والبخل ومن غلبه الدين وقهر الرجال",
+        "end_time": 4482.768,
+        "formatted_timestamp": "1:14:23",
+        "highlighted_content": null,
+        "id": 25132792,
+        "start_time": 4463.014,
+        "url": "https://faqieh.com/ar/media/817352?t=4463.014"
+      },
+      {
+        "content": "قال أنس: إن هذا مما يكثر النبي صلى الله عليه وسلم منه فالكسل يصد الإنسان عن خيرات كثيرة",
+        "end_time": 4495.002,
+        "formatted_timestamp": "1:14:42",
+        "highlighted_content": null,
+        "id": 25132793,
+        "start_time": 4482.768,
+        "url": "https://faqieh.com/ar/media/817352?t=4482.768"
+      }
+    ],
+    "segments_count": 221,
+    "url": "https://faqieh.com/ar/media/817352"
+  }
+}

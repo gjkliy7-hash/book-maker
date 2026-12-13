@@ -1,0 +1,431 @@
+# (1) المقدمة - الأصول من علم الأصول لابن عثيمين- الشيخ عبدالرحمن البراك
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/902921/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/902921/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/902921/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 902921,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين وصلى الله وسلم وبارك على نبينا محمد وعلى اله وصحبه اجمعين. قال الشيخ محمد بن عثيمين رحمه الله تعالى في رسالته الاصول من علم الاصول بسم الله الرحمن الرحيم. الحمد لله نحمده ونستعينه ونستغفره ونتوب اليه.",
+        "end_time": 19.824,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23366618,
+        "start_time": 0.07,
+        "url": "https://faqieh.com/ar/media/902921?t=0.07"
+      },
+      {
+        "content": "ونعوذ بالله من شرور انفسنا ومن سيئات اعمالنا من يهده الله فلا مضل له ومن يضلل فلا هادي له واشهد ان لا اله الا الله وحده لا شريك له واشهد ان محمدا عبده ورسوله. غير نغمه جوالك. صلى الله عليه وسلم. غيرها غيرها يا اخي. هذه موسيقى.",
+        "end_time": 39.408,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 23366619,
+        "start_time": 19.824,
+        "url": "https://faqieh.com/ar/media/902921?t=19.824"
+      },
+      {
+        "content": "تحصل لك في الصلاه تحصل لك غير بنغمه هادئه بعيده عن الطرف نام الطنين جرس مكروه فكيف نعم واشهد ان محمدا عبده ورسوله صلى الله عليه وعلى",
+        "end_time": 58.992,
+        "formatted_timestamp": "0:39",
+        "highlighted_content": null,
+        "id": 23366620,
+        "start_time": 39.408,
+        "url": "https://faqieh.com/ar/media/902921?t=39.408"
+      },
+      {
+        "content": "وعلى اله واصحابه ومن تبعهم باحسان الى يوم الدين وسلم تسليما. اللهم صل وسلم أما بعد فهذه رساله مختصره في اصول الفقه كتبناها على وفق المنهج المقرر للسنه الثالثه الثانويه في المعاهد العلميه وسميناها الاصول من علم الاصول. اسال الله ان يجعل عملنا خالصا",
+        "end_time": 78.512,
+        "formatted_timestamp": "0:58",
+        "highlighted_content": null,
+        "id": 23366621,
+        "start_time": 58.992,
+        "url": "https://faqieh.com/ar/media/902921?t=58.992"
+      },
+      {
+        "content": "لله نافعا لعباد الله انه قريب مجيب المؤلف اصول الفقه تعريفه اصول الفقه يعرف باعتبارين الاول باعتبار مفرديه اي باعتبار كلمه اصول وكلمه فقه فالاصول جمع اصل وهو ما يبنى عليه غيره",
+        "end_time": 98.032,
+        "formatted_timestamp": "1:18",
+        "highlighted_content": null,
+        "id": 23366622,
+        "start_time": 78.512,
+        "url": "https://faqieh.com/ar/media/902921?t=78.512"
+      },
+      {
+        "content": "ومن ذلك اصل الجدار وهو اساسه واصل الشجره الذي يتفرع منه اغصانها قال الله تعالى لم تر كيف ضرب الله مثلا كلمه طيبه كشجره طيبه اصلها ثابت وفرعها في السماء والفقه لغه الفهم ومنه قوله",
+        "end_time": 117.552,
+        "formatted_timestamp": "1:38",
+        "highlighted_content": null,
+        "id": 23366623,
+        "start_time": 98.032,
+        "url": "https://faqieh.com/ar/media/902921?t=98.032"
+      },
+      {
+        "content": "وأحلل عقدة من لساني يفقه قولي، واصطلاحا معرفة الأحكام الشرعية العملية بأدلتها التفصيلية.",
+        "end_time": 127.162,
+        "formatted_timestamp": "1:57",
+        "highlighted_content": null,
+        "id": 23366624,
+        "start_time": 117.552,
+        "url": "https://faqieh.com/ar/media/902921?t=117.552"
+      },
+      {
+        "content": "فالمراد بقولنا معرفه العلم والظن لان ادراك الاحكام الفقهيه قد يكون يقينيا وقد يكون ظنيا كما في كثير من مسائل الفقه والمراد بقولنا الاحكام الشرعيه الاحكام المتلقاه من الشرع كالوجوب والتحريم فخرج به",
+        "end_time": 147.152,
+        "formatted_timestamp": "2:07",
+        "highlighted_content": null,
+        "id": 23366625,
+        "start_time": 127.398,
+        "url": "https://faqieh.com/ar/media/902921?t=127.398"
+      },
+      {
+        "content": "الاحكام العقليه كمعرفه ان الكل اكبر من الجزء والاحكام العاديه كمعرفه نزول الطل في الليله الشاتيه اذا كان الجو صحوا والمراد بقولنا العمليه ما لا يتعلق بالاعتبار العمليه العمليه",
+        "end_time": 165.146,
+        "formatted_timestamp": "2:27",
+        "highlighted_content": null,
+        "id": 23366626,
+        "start_time": 147.152,
+        "url": "https://faqieh.com/ar/media/902921?t=147.152"
+      },
+      {
+        "content": "والعادية مثل والمراد بقولنا العملية ما لا يتعلق يا اخي اقول لك الاحكام العادية اللي تقدم اي",
+        "end_time": 179.866,
+        "formatted_timestamp": "2:45",
+        "highlighted_content": null,
+        "id": 23366627,
+        "start_time": 165.67,
+        "url": "https://faqieh.com/ar/media/902921?t=165.67"
+      },
+      {
+        "content": "بعد العقلية الكل اكبر من الجزء بعدها العادية والاحكام العادية كمعرفة نزول الطل في الليلة الشاتية شو يقول الطل كمعرفة نزول الطل في الليلة الشاتية",
+        "end_time": 197.018,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 23366628,
+        "start_time": 180.134,
+        "url": "https://faqieh.com/ar/media/902921?t=180.134"
+      },
+      {
+        "content": "إذا كان الجو صحوا. من الادوية الان هذا ينفع لكذا وهذا ينفع لكذا هذه احكام عادية يشبهون يعني يمثلون للاحكام العادية بالاشياء التجريبية والطبية يعني ان هذا يعني فيتامين سين وفيتامين باء كما",
+        "end_time": 216.944,
+        "formatted_timestamp": "3:17",
+        "highlighted_content": null,
+        "id": 23366629,
+        "start_time": 197.19,
+        "url": "https://faqieh.com/ar/media/902921?t=197.19"
+      },
+      {
+        "content": "يقولون وهذا لكذا وهذا يزيد في كذا هذه أحكام طبية كل الأحكام العادية بل كل الأحكام التجريبية هي داخلة في الأحكام العادية",
+        "end_time": 231.226,
+        "formatted_timestamp": "3:36",
+        "highlighted_content": null,
+        "id": 23366630,
+        "start_time": 216.944,
+        "url": "https://faqieh.com/ar/media/902921?t=216.944"
+      },
+      {
+        "content": "والطعام الفلاني ينفع في كذا والطعام الفلاني ينفع في كذا والادويه نعم والمراد بقولنا العمليه ما لا يتعلق بالاعتقاد كالصلاه والزكاه فخرج به ما يتعلق بالاعتقاد كتوحيد كتوحيد والمراد بالعمليه",
+        "end_time": 251.76,
+        "formatted_timestamp": "3:52",
+        "highlighted_content": null,
+        "id": 23366631,
+        "start_time": 232.006,
+        "url": "https://faqieh.com/ar/media/902921?t=232.006"
+      },
+      {
+        "content": "ما لا يتعلق بالاعتقاد نعم كالصلاه والزكاه فخرج به ما يتعلق بالاعتقاد كتوحيد الله ومعرفه اسمائه وصفاته فلا يسمى ذلك فقها في الاصطلاح والمراد بقولنا بادلتها التفصيليه ادله الفقه المقرونه بمسائل الفقه التفصيليه فخرج",
+        "end_time": 271.28,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 23366632,
+        "start_time": 251.76,
+        "url": "https://faqieh.com/ar/media/902921?t=251.76"
+      },
+      {
+        "content": "به أصول الفقه لأن البحث فيه إنما يكون في أدلة الفقه الإجمالية الثاني باعتبار كونه لقبا لهذا الفن المعين",
+        "end_time": 282.49,
+        "formatted_timestamp": "4:31",
+        "highlighted_content": null,
+        "id": 23366633,
+        "start_time": 271.28,
+        "url": "https://faqieh.com/ar/media/902921?t=271.28"
+      },
+      {
+        "content": "فيعرف بأنه علم يبحث عن أدلة الفقه الإجمالية وكيفية الاستفادة منها وحال المستفيد فالمراد بقولنا الإجمالية القواعد العامة مثل قولهم الأمر الوجوب والنهي للتحريم والصحة تقتضي النفوذ فخرج به الأدلة التفصيلية",
+        "end_time": 302.544,
+        "formatted_timestamp": "4:42",
+        "highlighted_content": null,
+        "id": 23366634,
+        "start_time": 282.79,
+        "url": "https://faqieh.com/ar/media/902921?t=282.79"
+      },
+      {
+        "content": "فلا تذكر في أصول الفقه إلا على سبيل التمثيل للقاعدة",
+        "end_time": 307.642,
+        "formatted_timestamp": "5:02",
+        "highlighted_content": null,
+        "id": 23366635,
+        "start_time": 302.544,
+        "url": "https://faqieh.com/ar/media/902921?t=302.544"
+      },
+      {
+        "content": "والمراد بقولنا وكيفيه الاستفاده منها معرفه كيف يستفاد الاحكام من ادلتها بدراسه احكام الالفاظ ودلالاتها من عموم وخصوص واطلاق وتقييد وناسخ ومنسوخ وغير ذلك فانه بادراكه يستفيد",
+        "end_time": 327.792,
+        "formatted_timestamp": "5:08",
+        "highlighted_content": null,
+        "id": 23366636,
+        "start_time": 308.038,
+        "url": "https://faqieh.com/ar/media/902921?t=308.038"
+      },
+      {
+        "content": "فانه بادراكه يستفيد من ادله الفقه احكامها والمراد بقولنا وحال المستفيد معرفه حال المستفيد وهو المجتهد سمي مستفيدا لانه يستفيد بنفسه",
+        "end_time": 347.312,
+        "formatted_timestamp": "5:27",
+        "highlighted_content": null,
+        "id": 23366637,
+        "start_time": 327.792,
+        "url": "https://faqieh.com/ar/media/902921?t=327.792"
+      },
+      {
+        "content": "الاحكام من ادلتها لبلوغه مرتبه الاجتهاد فمعرفه المجتهد وشروط الاجتهاد وحكمه ونحو ذلك يبحث في اصول الفقه فائده اصول الفقه ان اصول الفقه علم جليل القدر بالغ الاهميه غزير الفائده فائدته",
+        "end_time": 366.832,
+        "formatted_timestamp": "5:47",
+        "highlighted_content": null,
+        "id": 23366638,
+        "start_time": 347.312,
+        "url": "https://faqieh.com/ar/media/902921?t=347.312"
+      },
+      {
+        "content": "التمكن من حصول قدرة اه الفائده فائده اصول الفقه ان اصول الفقه علم جليل القدر بالغ الاهميه غزير الفائده فائدته التمكن من حصول قدره يستطيع بها استخراج الاحكام الشرعيه من ادلتها على",
+        "end_time": 386.352,
+        "formatted_timestamp": "6:06",
+        "highlighted_content": null,
+        "id": 23366639,
+        "start_time": 366.832,
+        "url": "https://faqieh.com/ar/media/902921?t=366.832"
+      },
+      {
+        "content": "على اساس على اسس سليمه واول من جمعه كفن مستقل الامام الشافعي محمد بن ادريس رحمه الله ثم تابعه العلماء في ذلك فالفوا فيه التاليف المتنوعه ما بين منثور ومنظوم ومختصر ومبسوط حتى صار",
+        "end_time": 405.872,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 23366640,
+        "start_time": 386.352,
+        "url": "https://faqieh.com/ar/media/902921?t=386.352"
+      },
+      {
+        "content": "مستقلا مستقلا له كيانه ومميزاته الاحكام لا اله الا الله",
+        "end_time": 418.464,
+        "formatted_timestamp": "6:45",
+        "highlighted_content": null,
+        "id": 23366641,
+        "start_time": 405.872,
+        "url": "https://faqieh.com/ar/media/902921?t=405.872"
+      },
+      {
+        "content": "علم أصول الفقه علم من العلوم الشرعية التي تولدت بعد العهود الأولى بعد عهد الصحابة والتابعين لكن يعني",
+        "end_time": 434.682,
+        "formatted_timestamp": "6:58",
+        "highlighted_content": null,
+        "id": 23366642,
+        "start_time": 418.464,
+        "url": "https://faqieh.com/ar/media/902921?t=418.464"
+      },
+      {
+        "content": "الصحيح منه والفيد منه، لأن كل علم، كل علم له أصول وقضايا ومهمات،",
+        "end_time": 448.346,
+        "formatted_timestamp": "7:15",
+        "highlighted_content": null,
+        "id": 23366643,
+        "start_time": 435.11,
+        "url": "https://faqieh.com/ar/media/902921?t=435.11"
+      },
+      {
+        "content": "وفيه يعني جوانب فيها يعني توسع وفي تفصيله وفي تقعيده كالعلم فيه هذا وهذا",
+        "end_time": 463.674,
+        "formatted_timestamp": "7:28",
+        "highlighted_content": null,
+        "id": 23366644,
+        "start_time": 448.838,
+        "url": "https://faqieh.com/ar/media/902921?t=448.838"
+      },
+      {
+        "content": "فالصحابة رضوان الله عليهم يعرفون ما يعني بما فطرهم الله عليه يعرفون يعني مسائل أصول الفقه وإن لم يتكلموا بتلك المصطلحات",
+        "end_time": 480.8,
+        "formatted_timestamp": "7:45",
+        "highlighted_content": null,
+        "id": 23366645,
+        "start_time": 465.094,
+        "url": "https://faqieh.com/ar/media/902921?t=465.094"
+      },
+      {
+        "content": "مثل ما نقول يعني الصلاة أعمالها وأقوالها أركان وواجبات وسنن هذه أهل العلم كرروها لأن الناس يعني قد قصر تفهمهم",
+        "end_time": 498.688,
+        "formatted_timestamp": "8:00",
+        "highlighted_content": null,
+        "id": 23366646,
+        "start_time": 480.8,
+        "url": "https://faqieh.com/ar/media/902921?t=480.8"
+      },
+      {
+        "content": "أو عامة الناس ما يدركون الفرق بين حكم الركوع حكم رفع اليدين في الصلاة وهكذا فاحتاج العلماء إلى أن ينبهوا إلى الفرق بين هذه الأفعال في الصلاة وفي الحج وفي غيره وفي غيره وتولدت العلوم",
+        "end_time": 518.49,
+        "formatted_timestamp": "8:18",
+        "highlighted_content": null,
+        "id": 23366647,
+        "start_time": 498.688,
+        "url": "https://faqieh.com/ar/media/902921?t=498.688"
+      },
+      {
+        "content": "الصحابه ما كانت عندهم علوم بتلك المصطلحات لكنها موجوده في عقولهم وفي مذاكراتهم موجوده يردون النصوص بعضها الى بعض المطلق الى المقيد و",
+        "end_time": 538.32,
+        "formatted_timestamp": "8:38",
+        "highlighted_content": null,
+        "id": 23366648,
+        "start_time": 518.566,
+        "url": "https://faqieh.com/ar/media/902921?t=518.566"
+      },
+      {
+        "content": "المقيد ويخصصون العام بالدليل الخاص لانهم يدركون الفروق بين الادله فا",
+        "end_time": 556.506,
+        "formatted_timestamp": "8:58",
+        "highlighted_content": null,
+        "id": 23366649,
+        "start_time": 538.32,
+        "url": "https://faqieh.com/ar/media/902921?t=538.32"
+      },
+      {
+        "content": "أول من صنف الشافعي في كتابه الرسالة المشهور هذا هو أقدم ما ذكره من التصنيف في أصول الفقه",
+        "end_time": 573.178,
+        "formatted_timestamp": "9:16",
+        "highlighted_content": null,
+        "id": 23366650,
+        "start_time": 556.582,
+        "url": "https://faqieh.com/ar/media/902921?t=556.582"
+      },
+      {
+        "content": "ثم بعد ذلك أكثر من صنف في أصول الفقه يعني المتكلمون الذين ذا وأدخلوا فيه المنطق وأدخلوا فيه يعني الجدل وأدخلوا فيه",
+        "end_time": 596.218,
+        "formatted_timestamp": "9:36",
+        "highlighted_content": null,
+        "id": 23366651,
+        "start_time": 576.294,
+        "url": "https://faqieh.com/ar/media/902921?t=576.294"
+      },
+      {
+        "content": "ولهذا مثل هذه الرسالة المختصرة للشيخ يعني تفيد طالب العلم فائدة كبيرة من غير أن يدخل في",
+        "end_time": 611.808,
+        "formatted_timestamp": "9:56",
+        "highlighted_content": null,
+        "id": 23366652,
+        "start_time": 596.294,
+        "url": "https://faqieh.com/ar/media/902921?t=596.294"
+      },
+      {
+        "content": "التعقيد الذي تشتمل عليه كتب الأصول أصول الفقه والقاعدة المتبعة في بدايات العلوم أن تذكر مثلا تعريف العلم وفائدة العلم واستمداد العلم",
+        "end_time": 633.92,
+        "formatted_timestamp": "10:11",
+        "highlighted_content": null,
+        "id": 23366653,
+        "start_time": 611.808,
+        "url": "https://faqieh.com/ar/media/902921?t=611.808"
+      },
+      {
+        "content": "والواضع واضع العلم وما اشبه ذلك والشيخ اشار الى شيء من هذا فذكر لك التعريف ثم لما كان اسم اصول علم اصول الفقه مركب من كلمتين صاروا يفسرونه باعتبار الجزئيه جزء",
+        "end_time": 653.552,
+        "formatted_timestamp": "10:33",
+        "highlighted_content": null,
+        "id": 23366654,
+        "start_time": 633.92,
+        "url": "https://faqieh.com/ar/media/902921?t=633.92"
+      },
+      {
+        "content": "جزء الإسم أصول فقه كما فعل الشيعة ويعرفونه باعتبار أنه علم على علم من العلوم إذا",
+        "end_time": 669.178,
+        "formatted_timestamp": "10:53",
+        "highlighted_content": null,
+        "id": 23366655,
+        "start_time": 653.552,
+        "url": "https://faqieh.com/ar/media/902921?t=653.552"
+      },
+      {
+        "content": "في تفسير لهذا التركيب لهذا التركيب تعريف الجزئين وتعريف الجمله والشيخ فعل هذا فعرف لك فسر الاصل وفسر الفقه ثم ذكر تعريف علم",
+        "end_time": 689.008,
+        "formatted_timestamp": "11:09",
+        "highlighted_content": null,
+        "id": 23366656,
+        "start_time": 669.254,
+        "url": "https://faqieh.com/ar/media/902921?t=669.254"
+      },
+      {
+        "content": "أصول الفقه أنه علم يبحث في أدلة الأحكام الشرعية الإجمالية الأدلة الإجمالية للمسائل الأحكام الفقهية",
+        "end_time": 705.146,
+        "formatted_timestamp": "11:29",
+        "highlighted_content": null,
+        "id": 23366657,
+        "start_time": 689.008,
+        "url": "https://faqieh.com/ar/media/902921?t=689.008"
+      },
+      {
+        "content": "يقابل أصول الفقه الفقه، فالفقه مصطلح يخص يعني البحث في الأحكام التفصيلية أحكام أفعال المكلفين تفصيلا وأدلتها التي استنبطت منها",
+        "end_time": 731.994,
+        "formatted_timestamp": "11:45",
+        "highlighted_content": null,
+        "id": 23366658,
+        "start_time": 705.574,
+        "url": "https://faqieh.com/ar/media/902921?t=705.574"
+      },
+      {
+        "content": "بينما الفقه في الشرع أوسع من ذلك، الفقه في الشرع هو فهم الدين، فهم الدين",
+        "end_time": 744.176,
+        "formatted_timestamp": "12:13",
+        "highlighted_content": null,
+        "id": 23366659,
+        "start_time": 733.062,
+        "url": "https://faqieh.com/ar/media/902921?t=733.062"
+      },
+      {
+        "content": "أصوله وفروعه، في العقائد وفي الأعمال وفي الأقوال وفي الأخلاق، من يريد الله به خيرا يفقهه في الدين، يعني",
+        "end_time": 758.352,
+        "formatted_timestamp": "12:24",
+        "highlighted_content": null,
+        "id": 23366660,
+        "start_time": 744.176,
+        "url": "https://faqieh.com/ar/media/902921?t=744.176"
+      },
+      {
+        "content": "قد يفهم بعض الناس ان المراد ماده الفقه ودرس الفقه وعلم الفقه الاصطلاعي الى لا الفقه الدين يعم كل مسائل الدين العلميه الاعتقاديه والعمليه الظاهره واعمال القلوب",
+        "end_time": 778.234,
+        "formatted_timestamp": "12:38",
+        "highlighted_content": null,
+        "id": 23366661,
+        "start_time": 758.352,
+        "url": "https://faqieh.com/ar/media/902921?t=758.352"
+      },
+      {
+        "content": "لكن صار الناس أنواع منهم من يعنى بــ... تخصصات وكل ما تقدم الزمن تفرعت العلوم وتفرعت التخصصات صار الناس مصنفوا في اهل الحديث علماء حديث وفقهاء وعندك ارباب السلوك",
+        "end_time": 804.41,
+        "formatted_timestamp": "12:58",
+        "highlighted_content": null,
+        "id": 23366662,
+        "start_time": 778.47,
+        "url": "https://faqieh.com/ar/media/902921?t=778.47"
+      },
+      {
+        "content": "والفقه في الدين يشمل الفقه في أدلته والفقه في مسائله والله أعلم.",
+        "end_time": 818.01,
+        "formatted_timestamp": "13:26",
+        "highlighted_content": null,
+        "id": 23366663,
+        "start_time": 806.726,
+        "url": "https://faqieh.com/ar/media/902921?t=806.726"
+      }
+    ],
+    "segments_count": 46,
+    "url": "https://faqieh.com/ar/media/902921"
+  }
+}

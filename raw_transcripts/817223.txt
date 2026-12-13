@@ -1,0 +1,2168 @@
+# الدورة العلمية لفضيلة الشيخ أ.د. سليمان بن صالح الغصن - رسالة مقدمة أبي زيد القيرواني
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/817223/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/817223/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/817223/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 817223,
+    "segments": [
+      {
+        "content": "نحمده ونستعين ونستغفره ونعوذ بالله من شرور انفسنا ومن سيئات اعمالنا من يهده الله فلا مضل له ومن يضلل فلا هادي له واشهد ان لا اله الا الله وحده لا شريك له واشهد ان محمدا عبده ورسوله اما بعد فان خير الحديث كتاب الله وخير الهدي هدي",
+        "end_time": 73.584,
+        "formatted_timestamp": "0:51",
+        "highlighted_content": null,
+        "id": 25185846,
+        "start_time": 51.462,
+        "url": "https://faqieh.com/ar/media/817223?t=51.462"
+      },
+      {
+        "content": "محمد صلى الله عليه وسلم وشر الامور محدثاتها وكل محدثه بدعه وكل بدعه ضلاله وكل ضلاله في النار في هذا اليوم الاول من شهر صفر",
+        "end_time": 91.616,
+        "formatted_timestamp": "1:13",
+        "highlighted_content": null,
+        "id": 25185847,
+        "start_time": 73.584,
+        "url": "https://faqieh.com/ar/media/817223?t=73.584"
+      },
+      {
+        "content": "من عام 48 و 400 ألف من نجدة المصطفى صلى الله عليه وسلم نلتقي في مسجد رسول الله صلى الله عليه وسلم لنتدارس العلم ونتفقه في الدين وبداية نشكر الله سبحانه وتعالى",
+        "end_time": 111.344,
+        "formatted_timestamp": "1:31",
+        "highlighted_content": null,
+        "id": 25185848,
+        "start_time": 91.616,
+        "url": "https://faqieh.com/ar/media/817223?t=91.616"
+      },
+      {
+        "content": "على ما من ويسر وأكرم وأنعم فله الفضل سبحانه وتعالى ونعمه",
+        "end_time": 121.114,
+        "formatted_timestamp": "1:51",
+        "highlighted_content": null,
+        "id": 25185849,
+        "start_time": 111.344,
+        "url": "https://faqieh.com/ar/media/817223?t=111.344"
+      },
+      {
+        "content": "علينا لا تعد وإن تعدوا نعمة الله لا تحصوها فنسأل الله عز وجل أن يجعلنا من الشاكرين ونسأله سبحانه وتعالى أن يديم علينا نعمه وأن يوعزنا شكرها ثم إنا نشكر",
+        "end_time": 140.474,
+        "formatted_timestamp": "2:01",
+        "highlighted_content": null,
+        "id": 25185850,
+        "start_time": 121.35,
+        "url": "https://faqieh.com/ar/media/817223?t=121.35"
+      },
+      {
+        "content": "الرئاسة العامة للشؤون الدينية في المسجد الحرام والمسجد النبوي على ما توليه من اهتمام في نشر العلم الشرعي وتهيئة هذه الدروس العلمية",
+        "end_time": 158.778,
+        "formatted_timestamp": "2:20",
+        "highlighted_content": null,
+        "id": 25185851,
+        "start_time": 140.806,
+        "url": "https://faqieh.com/ar/media/817223?t=140.806"
+      },
+      {
+        "content": "لتفقه الناس بدينهم، وإتاحة مثل هذه المجالس التي يكون فيها ترسيخ للعلم، وزيادة الإيمان.",
+        "end_time": 172.538,
+        "formatted_timestamp": "2:38",
+        "highlighted_content": null,
+        "id": 25185852,
+        "start_time": 158.886,
+        "url": "https://faqieh.com/ar/media/817223?t=158.886"
+      },
+      {
+        "content": "ولا سيما هذه الدروس المتعلقة بأمور الاعتقاد، لأن العقيدة والتوحيد والإيمان هو الأصل وهو الفقه الأكبر،",
+        "end_time": 187.802,
+        "formatted_timestamp": "2:52",
+        "highlighted_content": null,
+        "id": 25185853,
+        "start_time": 172.87,
+        "url": "https://faqieh.com/ar/media/817223?t=172.87"
+      },
+      {
+        "content": "وعليه مدار القبول، قبول الأعمال فإن الأعمال لا تُقبل إلا من الموحدين.",
+        "end_time": 195.93,
+        "formatted_timestamp": "3:08",
+        "highlighted_content": null,
+        "id": 25185854,
+        "start_time": 188.198,
+        "url": "https://faqieh.com/ar/media/817223?t=188.198"
+      },
+      {
+        "content": "الاهتمام بهذا الأصل من أهم الأمور ويأتي هذا الدرس في هذا السياق هذا الدرس وما يتلوه إن شاء الله من دروس فهو",
+        "end_time": 211.962,
+        "formatted_timestamp": "3:16",
+        "highlighted_content": null,
+        "id": 25185855,
+        "start_time": 196.39,
+        "url": "https://faqieh.com/ar/media/817223?t=196.39"
+      },
+      {
+        "content": "باكورة الدروس لما وصف ب باكورة السعد وهي الرسالة التي ألفها الإمام الموصوف بمالك الصغير",
+        "end_time": 230.938,
+        "formatted_timestamp": "3:32",
+        "highlighted_content": null,
+        "id": 25185856,
+        "start_time": 212.23,
+        "url": "https://faqieh.com/ar/media/817223?t=212.23"
+      },
+      {
+        "content": "وبخليفة الإمام مالك وبقطب المذهب الإمام أبي عبد أبي محمد عبد الله بن أبي زيد القيرواني المالكي. وبداية نحتاج إلى وقفة",
+        "end_time": 250.682,
+        "formatted_timestamp": "3:51",
+        "highlighted_content": null,
+        "id": 25185857,
+        "start_time": 231.142,
+        "url": "https://faqieh.com/ar/media/817223?t=231.142"
+      },
+      {
+        "content": "للتعريف بهذا الإمام، والتعريف بهذه الرسالة، فالإمام أبو محمد عبد الله بن أبي زيد عبد الرحمن القيرواني",
+        "end_time": 267.418,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 25185858,
+        "start_time": 251.398,
+        "url": "https://faqieh.com/ar/media/817223?t=251.398"
+      },
+      {
+        "content": "القيرواني نسبة إلى قيروان وهي موطنه وهو النفزي النفزي نسبة إلى نفزة ونفزة",
+        "end_time": 285.434,
+        "formatted_timestamp": "4:28",
+        "highlighted_content": null,
+        "id": 25185859,
+        "start_time": 268.806,
+        "url": "https://faqieh.com/ar/media/817223?t=268.806"
+      },
+      {
+        "content": "قبيلة بربرية أو قرية في الشمال الإفريقي شمال تونس وقيل إنه ينسب إلى نفزاوة ونفزاوة هي قرية أيضا في جنوب تونس",
+        "end_time": 304.314,
+        "formatted_timestamp": "4:46",
+        "highlighted_content": null,
+        "id": 25185860,
+        "start_time": 286.054,
+        "url": "https://faqieh.com/ar/media/817223?t=286.054"
+      },
+      {
+        "content": "تونس في بلاد الجليل والمقصود ان هذا الامام المالكي امام كبير وهو من الحفاظ الفقهاء الزهاد",
+        "end_time": 323.194,
+        "formatted_timestamp": "5:04",
+        "highlighted_content": null,
+        "id": 25185861,
+        "start_time": 304.902,
+        "url": "https://faqieh.com/ar/media/817223?t=304.902"
+      },
+      {
+        "content": "الأدباء الذين حازوا مكانة في المذهب في المذهب المالكي وهذا الإمام",
+        "end_time": 338.458,
+        "formatted_timestamp": "5:23",
+        "highlighted_content": null,
+        "id": 25185862,
+        "start_time": 323.75,
+        "url": "https://faqieh.com/ar/media/817223?t=323.75"
+      },
+      {
+        "content": "لنعلم قبل أن نذكر مكانته وسيرته أنه عاش في وقت في وقت استولى فيه",
+        "end_time": 353.53,
+        "formatted_timestamp": "5:41",
+        "highlighted_content": null,
+        "id": 25185863,
+        "start_time": 341.35,
+        "url": "https://faqieh.com/ar/media/817223?t=341.35"
+      },
+      {
+        "content": "أتى العبيديون الباطنيون على الشمال الأفريقي في ذاك الوقت. والعبيديون هم باطنية باطنية ما معنى باطنية؟ يعني يرون أن للدين ظاهر وباطن.",
+        "end_time": 370.938,
+        "formatted_timestamp": "5:53",
+        "highlighted_content": null,
+        "id": 25185864,
+        "start_time": 353.798,
+        "url": "https://faqieh.com/ar/media/817223?t=353.798"
+      },
+      {
+        "content": "فعندهم ان الدين له ظاهر يفهمه كل الناس وله باطن لا يفهمه الا امامه هؤلاء الباطنيه الذين",
+        "end_time": 384.986,
+        "formatted_timestamp": "6:11",
+        "highlighted_content": null,
+        "id": 25185865,
+        "start_time": 371.686,
+        "url": "https://faqieh.com/ar/media/817223?t=371.686"
+      },
+      {
+        "content": "ينتسبون للدين وهم في الحقيقه يشوهون الاسلام وفي ذاك الوقت وحينما استولي هؤلاء الباطنيون",
+        "end_time": 397.344,
+        "formatted_timestamp": "6:25",
+        "highlighted_content": null,
+        "id": 25185866,
+        "start_time": 385.19,
+        "url": "https://faqieh.com/ar/media/817223?t=385.19"
+      },
+      {
+        "content": "العبيديون على الشمال الافريقي وغيره اعلنوا فيما اعلنوا سب الصحابه رضي الله عنهم فسبوهم في الخطب",
+        "end_time": 413.786,
+        "formatted_timestamp": "6:37",
+        "highlighted_content": null,
+        "id": 25185867,
+        "start_time": 397.344,
+        "url": "https://faqieh.com/ar/media/817223?t=397.344"
+      },
+      {
+        "content": "حتى إنهم فيما ذكر المؤرخون علقوا رؤوس الأكباش والدواب على الحوانيت",
+        "end_time": 424.314,
+        "formatted_timestamp": "6:53",
+        "highlighted_content": null,
+        "id": 25185868,
+        "start_time": 413.83,
+        "url": "https://faqieh.com/ar/media/817223?t=413.83"
+      },
+      {
+        "content": "وعلقوا عليها أوراق وكتبوا عليها أسماء الصحابة رضي الله عنهم كل ذلك لإغاظة أهل السنة و",
+        "end_time": 434.906,
+        "formatted_timestamp": "7:04",
+        "highlighted_content": null,
+        "id": 25185869,
+        "start_time": 424.614,
+        "url": "https://faqieh.com/ar/media/817223?t=424.614"
+      },
+      {
+        "content": "استحلوا المحارم فاستحلوا اكل الخنزير وشرب الخمر حتى في نهار رمضان ومنعوا الناس من صلاه التراويح ومن نافله الضحى بل انهم كانوا يعاقبون",
+        "end_time": 455.418,
+        "formatted_timestamp": "7:15",
+        "highlighted_content": null,
+        "id": 25185870,
+        "start_time": 435.814,
+        "url": "https://faqieh.com/ar/media/817223?t=435.814"
+      },
+      {
+        "content": "المؤذنين الذين لا يزيدون في الاذان عباره حي علي خير العمل ويعاقبونه باشد العقوبات هؤلاء الباطنيه",
+        "end_time": 469.722,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 25185871,
+        "start_time": 455.75,
+        "url": "https://faqieh.com/ar/media/817223?t=455.75"
+      },
+      {
+        "content": "في ذاك الوقت الذين حاصروا وضايقوا ولاحقوا اهل السنه وعلماء الاسلام لا سيما فقهاء المالكيه لان المذهب المالكي كان منتشرا في بلاد الاندلس وبلاد الغرب الاسلامي عموما",
+        "end_time": 489.85,
+        "formatted_timestamp": "7:49",
+        "highlighted_content": null,
+        "id": 25185872,
+        "start_time": 469.862,
+        "url": "https://faqieh.com/ar/media/817223?t=469.862"
+      },
+      {
+        "content": "فلاحقوهم وضايقوهم ومنعوهم من التدريس ومن نشر العلم حتى ان العلماء في ذاك الوقت كانوا لا يستطيعون ان يعلموا الناس وان يدرسوا الا في حوانيتهم وفي بيوتهم بل وفي المقابر يلتقي بهم طلاب فيعلمونهم الدين فمنعوا تعليم",
+        "end_time": 516.922,
+        "formatted_timestamp": "8:09",
+        "highlighted_content": null,
+        "id": 25185873,
+        "start_time": 489.926,
+        "url": "https://faqieh.com/ar/media/817223?t=489.926"
+      },
+      {
+        "content": "الدين عموما ولا سيما الفقه فقه المالك وكل فقه يرتبط بكتاب الله وسنه رسوله صلى الله عليه وسلم. ففي ذاك الوقت وفي هذه الظروف نشا وعاش الامام",
+        "end_time": 536.154,
+        "formatted_timestamp": "8:36",
+        "highlighted_content": null,
+        "id": 25185874,
+        "start_time": 516.966,
+        "url": "https://faqieh.com/ar/media/817223?t=516.966"
+      },
+      {
+        "content": "أبو محمد عبد الله بن أبي زيد القيرواني المالكي. فعاش في هذه الفترة التي فيها في الحقيقة مضايقة للسنة ولشعائر",
+        "end_time": 555.962,
+        "formatted_timestamp": "8:56",
+        "highlighted_content": null,
+        "id": 25185875,
+        "start_time": 536.518,
+        "url": "https://faqieh.com/ar/media/817223?t=536.518"
+      },
+      {
+        "content": "الإسلام وسعى العلماء في ذاك الوقت وعموم الناس لي التخلص من هؤلاء الذين حاربوا الناس في دينهم و",
+        "end_time": 571.376,
+        "formatted_timestamp": "9:16",
+        "highlighted_content": null,
+        "id": 25185876,
+        "start_time": 556.102,
+        "url": "https://faqieh.com/ar/media/817223?t=556.102"
+      },
+      {
+        "content": "اعلنوا ب وجاهروا بفرض المحرمات ومحاربه الواجبات وشعائر الدين في وقائع كثيره يجدها من ارادها في كتب التاريخ",
+        "end_time": 586.074,
+        "formatted_timestamp": "9:31",
+        "highlighted_content": null,
+        "id": 25185877,
+        "start_time": 571.376,
+        "url": "https://faqieh.com/ar/media/817223?t=571.376"
+      },
+      {
+        "content": "الإمام أبو محمد عبد الله بن أبي زيد القيرواني ولد عام عشر",
+        "end_time": 594.352,
+        "formatted_timestamp": "9:46",
+        "highlighted_content": null,
+        "id": 25185878,
+        "start_time": 586.374,
+        "url": "https://faqieh.com/ar/media/817223?t=586.374"
+      },
+      {
+        "content": "و300 على الصحيح عام عشر في العاشر في السنه العاشره بعد ال300 من هجره المصطفى صلى الله عليه وسلم وقيل في السادسه عشر بعد ال300 والصحيح هو انه ولد في العام العاشر بعد ال300 و",
+        "end_time": 613.53,
+        "formatted_timestamp": "9:54",
+        "highlighted_content": null,
+        "id": 25185879,
+        "start_time": 594.352,
+        "url": "https://faqieh.com/ar/media/817223?t=594.352"
+      },
+      {
+        "content": "برز هذا الإمام في العلوم وفي الفقه وفي الزهد وفي الأصول",
+        "end_time": 626.042,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 25185880,
+        "start_time": 614.566,
+        "url": "https://faqieh.com/ar/media/817223?t=614.566"
+      },
+      {
+        "content": "وامور الاعتقاد والرد على المخالفين من الفرق لانه عاش في في وقت انتشرت ايضا فيه كثير من فرق الضلاله في ذاك الوقت وذاك المكان وكان معاصرا لفرق الخوارج والمعتزله",
+        "end_time": 646.49,
+        "formatted_timestamp": "10:26",
+        "highlighted_content": null,
+        "id": 25185881,
+        "start_time": 626.502,
+        "url": "https://faqieh.com/ar/media/817223?t=626.502"
+      },
+      {
+        "content": "والرافضة والصوفية والباطنية ورد عليهم في كتبه رد عليهم في كتبه الكثيرة وبين ضلالهم وفساد وفساد مذهبهم وهذا الامام",
+        "end_time": 668.474,
+        "formatted_timestamp": "10:46",
+        "highlighted_content": null,
+        "id": 25185882,
+        "start_time": 646.694,
+        "url": "https://faqieh.com/ar/media/817223?t=646.694"
+      },
+      {
+        "content": "الذي عرف برسوخه في العلم وجودة عبارته ورقي أسلوبه صار يسمى مالك الصغير",
+        "end_time": 683.802,
+        "formatted_timestamp": "11:09",
+        "highlighted_content": null,
+        "id": 25185883,
+        "start_time": 669.094,
+        "url": "https://faqieh.com/ar/media/817223?t=669.094"
+      },
+      {
+        "content": "لأنه مالكي فهو خليفه الإمام مالك ويسمى خليفة الإمام مالك يسمى خليفة الإمام مالك ويسمى قطب المذهب لأنه صار من أبرز الأئمه والعلماء في ذاك الوقت",
+        "end_time": 703.706,
+        "formatted_timestamp": "11:24",
+        "highlighted_content": null,
+        "id": 25185884,
+        "start_time": 684.518,
+        "url": "https://faqieh.com/ar/media/817223?t=684.518"
+      },
+      {
+        "content": "ولهذا قيل لولا الشيخان والمحمداني والقاضيان لذهب المذهب يعني مذهب المالك قالوا لولا الشيخان يقصدون بالشيخين ابو محمد بن ابي زيد وابو بكر الابهري",
+        "end_time": 726.8,
+        "formatted_timestamp": "11:44",
+        "highlighted_content": null,
+        "id": 25185885,
+        "start_time": 704.454,
+        "url": "https://faqieh.com/ar/media/817223?t=704.454"
+      },
+      {
+        "content": "والمحمدان يقصدون بهما محمد بن سحنون ومحمد بن ممواس والقاضيان يقصد بهما أبو محمد قاضي عبد الوهاب",
+        "end_time": 738.33,
+        "formatted_timestamp": "12:06",
+        "highlighted_content": null,
+        "id": 25185886,
+        "start_time": 726.8,
+        "url": "https://faqieh.com/ar/media/817223?t=726.8"
+      },
+      {
+        "content": "وابو الحسن بن القصار هؤلاء من ائمه المذهب الشاهد ان ابا محمد بن ابي زيد كان من ابرز علماء المالكيه الذين كان لهم دور و",
+        "end_time": 756.282,
+        "formatted_timestamp": "12:18",
+        "highlighted_content": null,
+        "id": 25185887,
+        "start_time": 738.502,
+        "url": "https://faqieh.com/ar/media/817223?t=738.502"
+      },
+      {
+        "content": "لهم جهود كبيره في تقرير المذهب والكتابه فيه وفي نشره حتى صارت كتب هذا الامام مرجعا لاهل المذهب ولا زالت وكان رحمه الله على",
+        "end_time": 776.538,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 25185888,
+        "start_time": 756.742,
+        "url": "https://faqieh.com/ar/media/817223?t=756.742"
+      },
+      {
+        "content": "منهج السلف الصالح في الاصول الفقه الاكبر في العقيده وفي الايمان كما شهد له بذلك الائمه انه كان على منهج السلف ولا يدري الكلام ولا يتاول وهذا ما قرره في كتبه ولا سيما في كتاب في مقدمه كتاب الرساله كما",
+        "end_time": 798.592,
+        "formatted_timestamp": "12:56",
+        "highlighted_content": null,
+        "id": 25185889,
+        "start_time": 776.71,
+        "url": "https://faqieh.com/ar/media/817223?t=776.71"
+      },
+      {
+        "content": "سيأتي الحديث عنه إن شاء الله، إذن هذا الإمام رحمه الله كان من أبرز وأشهر أئمة المالكية في وقته حتى يعني رحل إليه",
+        "end_time": 816.336,
+        "formatted_timestamp": "13:18",
+        "highlighted_content": null,
+        "id": 25185890,
+        "start_time": 798.592,
+        "url": "https://faqieh.com/ar/media/817223?t=798.592"
+      },
+      {
+        "content": "الطلاب لينهلوا من علمه وقد اخذ رحمه الله العلم عن شيوخ كثر",
+        "end_time": 827.578,
+        "formatted_timestamp": "13:36",
+        "highlighted_content": null,
+        "id": 25185891,
+        "start_time": 816.336,
+        "url": "https://faqieh.com/ar/media/817223?t=816.336"
+      },
+      {
+        "content": "داخل بلده وخارج بلده هو عاش في القيروان اخذ العلم عن شيوخه وايضا كانت له بعض الرحلات التي اخذ فيها العلم عن شيوخ خارج بلده مع هذه الظروف ايضا قلنا ان العبيديين كانوا كانوا يضايقون العلماء و",
+        "end_time": 848.656,
+        "formatted_timestamp": "13:48",
+        "highlighted_content": null,
+        "id": 25185892,
+        "start_time": 828.902,
+        "url": "https://faqieh.com/ar/media/817223?t=828.902"
+      },
+      {
+        "content": "يضايقون أهل السنة ولا يريدون أن ينتشر مذهب السنة بل يمنعون من الإفتاء بغير مذهبهم هم باطنية باطنية يمنعون أن يفتي أحدا بغير مذهبهم",
+        "end_time": 866.01,
+        "formatted_timestamp": "14:08",
+        "highlighted_content": null,
+        "id": 25185893,
+        "start_time": 848.656,
+        "url": "https://faqieh.com/ar/media/817223?t=848.656"
+      },
+      {
+        "content": "حتى صار حمل كتاب الموطا للامام مالك صار جريمه تصل عقوبته الى القتل فكان طلاب العلم والعلماء يخفون كتبهم من هؤلاء الاعداء الاسلام و",
+        "end_time": 885.946,
+        "formatted_timestamp": "14:26",
+        "highlighted_content": null,
+        "id": 25185894,
+        "start_time": 866.982,
+        "url": "https://faqieh.com/ar/media/817223?t=866.982"
+      },
+      {
+        "content": "الإمام أبو محمد بن أبي زيد في هذه الفترة اجتهد في طلب العلم وفي لقيا الشيوخ مع هذه المضايقات وجزاك الله خير يعني ذكر بعض",
+        "end_time": 905.754,
+        "formatted_timestamp": "14:45",
+        "highlighted_content": null,
+        "id": 25185895,
+        "start_time": 885.99,
+        "url": "https://faqieh.com/ar/media/817223?t=885.99"
+      },
+      {
+        "content": "المؤرخين من جهود هذا الإمام أنهم لما منعوا شيخه ابن اللباد هذا من شيوخه منع من الفتوى ومنع من ان يجتمع به الناس هو عالم والناس محتاجين الى العلم كان ابن ابي زيد يختلف اليه سرا ويذهب الى بيته ويذهب ويخفي الكتب",
+        "end_time": 933.392,
+        "formatted_timestamp": "15:05",
+        "highlighted_content": null,
+        "id": 25185896,
+        "start_time": 905.894,
+        "url": "https://faqieh.com/ar/media/817223?t=905.894"
+      },
+      {
+        "content": "يخفي الكتب حتى لا ترى يجعلها في وسطه تحت ردائه حتى ربما افتلت الكتب بالعرق ويطرون ويقرؤون على الشيخ ويطلبون العلم قلنا ان اهل السنه حرصوا على ان يتعلموا دينهم طلاب العلم حرصوا فيذهبون في هذه الظروف التي التي",
+        "end_time": 959.664,
+        "formatted_timestamp": "15:33",
+        "highlighted_content": null,
+        "id": 25185897,
+        "start_time": 933.392,
+        "url": "https://faqieh.com/ar/media/817223?t=933.392"
+      },
+      {
+        "content": "التي تحارب فيها السنه يذهبون الى علمائهم في بيوتهم وفي حوانيتهم بل انهم في بعض الظروف كانوا لا يستطيعون ان يجتمعوا بهم الا في المقابر ويقرؤون ويطلبون العلم فالامام ابن ابي زيد عاش في هذه الظروف و",
+        "end_time": 979.184,
+        "formatted_timestamp": "15:59",
+        "highlighted_content": null,
+        "id": 25185898,
+        "start_time": 959.664,
+        "url": "https://faqieh.com/ar/media/817223?t=959.664"
+      },
+      {
+        "content": "تحمل وطلب العلم وقرا على الشيوخ في القيروان وخارج القيروان ومن اشهر شيوخ ابن اللباد كما سبق وابو العرب بن ابن تميم وابو الفضل الممسي والقطان و",
+        "end_time": 997.21,
+        "formatted_timestamp": "16:19",
+        "highlighted_content": null,
+        "id": 25185899,
+        "start_time": 979.184,
+        "url": "https://faqieh.com/ar/media/817223?t=979.184"
+      },
+      {
+        "content": "السباعي وغير هؤلاء من العلماء المشاهير الذين ذكرهم المؤلفون من ضمن من ضمن شيوخ ابن ابي زيد رحمه الله",
+        "end_time": 1008.666,
+        "formatted_timestamp": "16:37",
+        "highlighted_content": null,
+        "id": 25185900,
+        "start_time": 997.446,
+        "url": "https://faqieh.com/ar/media/817223?t=997.446"
+      },
+      {
+        "content": "ونشر علمه وأخذ العلم عنه أيضا تلاميذ كثيرون وسمع منه خلق كثير من القرويين",
+        "end_time": 1021.168,
+        "formatted_timestamp": "16:49",
+        "highlighted_content": null,
+        "id": 25185901,
+        "start_time": 1009.062,
+        "url": "https://faqieh.com/ar/media/817223?t=1009.062"
+      },
+      {
+        "content": "من أهل بلده كأبي بكر بن عبد الرحمن والبرادعي واللبيدي والخواص وغيرهم وكذلك من أهل الأندلس بو محمد بن موهب مقبري والقنازعي وغير هؤلاء",
+        "end_time": 1038.112,
+        "formatted_timestamp": "17:01",
+        "highlighted_content": null,
+        "id": 25185902,
+        "start_time": 1021.168,
+        "url": "https://faqieh.com/ar/media/817223?t=1021.168"
+      },
+      {
+        "content": "من تلاميذه رحمه الله هذا الإمام مع اشتغاله بالتدريس ونشر العلم فإنه قد ألف مؤلفات كثيرة وبعضها مؤلفات كبيرة",
+        "end_time": 1054.522,
+        "formatted_timestamp": "17:18",
+        "highlighted_content": null,
+        "id": 25185903,
+        "start_time": 1038.112,
+        "url": "https://faqieh.com/ar/media/817223?t=1038.112"
+      },
+      {
+        "content": "وصلت مؤلفاته إلى قرابة خمسين كتابا ورسالة ومن أشهرها وأكبرها كتاب النوادر والزيادات",
+        "end_time": 1067.184,
+        "formatted_timestamp": "17:35",
+        "highlighted_content": null,
+        "id": 25185904,
+        "start_time": 1055.782,
+        "url": "https://faqieh.com/ar/media/817223?t=1055.782"
+      },
+      {
+        "content": "النوادر والزيادات على المدونه كان يوصف بانه اكثر من مائه جزء وقد طبع اخيرا وهو محقق ومطبوع النوادر والزيادات وكتاب مختصر المدونه وهذان الكتابان من اشهر كتبه حتى ان هذين",
+        "end_time": 1086.864,
+        "formatted_timestamp": "17:47",
+        "highlighted_content": null,
+        "id": 25185905,
+        "start_time": 1067.184,
+        "url": "https://faqieh.com/ar/media/817223?t=1067.184"
+      },
+      {
+        "content": "الكتابين عليهما اعتماد المالكية اعتماد المالكيه في المغرب في التفقه. وله كتب غير هؤلاء كتب كثيره في الفقه وفي الاصول وفي الاداب وغيرها ومن كتبه",
+        "end_time": 1112.32,
+        "formatted_timestamp": "18:06",
+        "highlighted_content": null,
+        "id": 25185906,
+        "start_time": 1086.864,
+        "url": "https://faqieh.com/ar/media/817223?t=1086.864"
+      },
+      {
+        "content": "التي يعني حصل حول يعني كلام كتاب الاستظهار في الرد على البكرية هذا الكتاب الفه في الرد على البكرية في مسأله كان",
+        "end_time": 1130.426,
+        "formatted_timestamp": "18:32",
+        "highlighted_content": null,
+        "id": 25185907,
+        "start_time": 1112.32,
+        "url": "https://faqieh.com/ar/media/817223?t=1112.32"
+      },
+      {
+        "content": "الإمام بن أبي زيد من ضمن ما كان يرد على الطوائف والبدع",
+        "end_time": 1137.392,
+        "formatted_timestamp": "18:50",
+        "highlighted_content": null,
+        "id": 25185908,
+        "start_time": 1130.95,
+        "url": "https://faqieh.com/ar/media/817223?t=1130.95"
+      },
+      {
+        "content": "رد عليهم في مسألة الكرامات، كرامات الاولياء فكان بعض الصوفية يبالغ في ذكر الكرامات بل يذكر خرافات ويجعلها كرامات ويذكرون بعض الامور المرجوحة والاشياء التي لا دليل عليها كالقول بحياة الخضر وانه",
+        "end_time": 1157.184,
+        "formatted_timestamp": "18:57",
+        "highlighted_content": null,
+        "id": 25185909,
+        "start_time": 1137.392,
+        "url": "https://faqieh.com/ar/media/817223?t=1137.392"
+      },
+      {
+        "content": "لم يمت ونحو ذلك والمبالغه في الكرامات فكان يرد عليهم حتى ان بعض الناس فهم من ذلك ان ابا زيد ينكر الكرامات قالوا انه ينكر كرامات الاولياء وهذا غير صحيح قد بين العلماء انه لا ينكر كرامات الاولياء بينها رحمه الله لكنه ينكر المبالغه والخرافه",
+        "end_time": 1176.784,
+        "formatted_timestamp": "19:17",
+        "highlighted_content": null,
+        "id": 25185910,
+        "start_time": 1157.184,
+        "url": "https://faqieh.com/ar/media/817223?t=1157.184"
+      },
+      {
+        "content": "والكذب وما يخالف الكتاب والسنه فالكرامه تثبت اهل السنه يثبتون الكرامه لكنهم يثبتون لا يثبتون لا يثبتون لا يجعلون من الكرامات الخرافات وخوارق السحره والكذابين والدجالين هذه ليست كرامات فكان رحمه الله",
+        "end_time": 1196.304,
+        "formatted_timestamp": "19:36",
+        "highlighted_content": null,
+        "id": 25185911,
+        "start_time": 1176.784,
+        "url": "https://faqieh.com/ar/media/817223?t=1176.784"
+      },
+      {
+        "content": "الله يبين ذلك وكتب في ذلك يعني بعض ما ما كتب توفي رحمه الله عام سته وثمانين وثلاثمائه",
+        "end_time": 1216.058,
+        "formatted_timestamp": "19:56",
+        "highlighted_content": null,
+        "id": 25185912,
+        "start_time": 1196.304,
+        "url": "https://faqieh.com/ar/media/817223?t=1196.304"
+      },
+      {
+        "content": "كانت وفاته عام 86 و300 ورثاه العلماء والأدباء بقصائد وأبيات كثيرة ما منشورة هذه لمحة موجزة عن",
+        "end_time": 1232.826,
+        "formatted_timestamp": "20:16",
+        "highlighted_content": null,
+        "id": 25185913,
+        "start_time": 1216.326,
+        "url": "https://faqieh.com/ar/media/817223?t=1216.326"
+      },
+      {
+        "content": "الإمام الذي ألف كتبا كثيرة ومنها كتاب الرسالة كتاب الرسالة وهذا الكتاب ألفه",
+        "end_time": 1249.306,
+        "formatted_timestamp": "20:33",
+        "highlighted_content": null,
+        "id": 25185914,
+        "start_time": 1233.254,
+        "url": "https://faqieh.com/ar/media/817223?t=1233.254"
+      },
+      {
+        "content": "استجابة لطلب طلب منه. كتاب الرسالة ألفه ابن أبي زيد استجابة لطلب طلب طلب منه بأن يؤلف كتابا وسنذكر قصص هذا الكتاب أو هذا السؤال",
+        "end_time": 1270.32,
+        "formatted_timestamp": "20:50",
+        "highlighted_content": null,
+        "id": 25185915,
+        "start_time": 1250.374,
+        "url": "https://faqieh.com/ar/media/817223?t=1250.374"
+      },
+      {
+        "content": "ومتى حصل هذا السؤال؟ ومتى حصلت كتابة هذا الكتاب؟ هذا الكتاب من أشهر كتب ابن أبي زيد كتاب الرسالة ويسمى باكورة السعد",
+        "end_time": 1287.322,
+        "formatted_timestamp": "21:10",
+        "highlighted_content": null,
+        "id": 25185916,
+        "start_time": 1270.32,
+        "url": "https://faqieh.com/ar/media/817223?t=1270.32"
+      },
+      {
+        "content": "وسمى ايضا زبده المذهب يسمى باكوره السعد وزبده المذهب لانه انتشر ولانه يعني هو اول مختصر ظهر في فقه الامام",
+        "end_time": 1307.6,
+        "formatted_timestamp": "21:28",
+        "highlighted_content": null,
+        "id": 25185917,
+        "start_time": 1288.326,
+        "url": "https://faqieh.com/ar/media/817223?t=1288.326"
+      },
+      {
+        "content": "مالك في فقه المذهب فهو أول مختصر بعد تفريع ابن الجلاب كما ذكر ذلك بعض الشراح فاشتهرت هذه الرسالة وانتشرت في الآفاق في الشام",
+        "end_time": 1326.874,
+        "formatted_timestamp": "21:47",
+        "highlighted_content": null,
+        "id": 25185918,
+        "start_time": 1307.6,
+        "url": "https://faqieh.com/ar/media/817223?t=1307.6"
+      },
+      {
+        "content": "والعراق والحجاز واليمن وبلاد الشمال الافريقي والاندلس وانتشرت وكثرت شروحها حتى انه قيل انه بعد تاليف هذا الكتاب كل سنه يظهر شرح او بيان لهذا الكتاب. كل سنه يظهر شرح او بيان لكتاب الرساله وهذا يدل على",
+        "end_time": 1350.81,
+        "formatted_timestamp": "22:07",
+        "highlighted_content": null,
+        "id": 25185919,
+        "start_time": 1327.014,
+        "url": "https://faqieh.com/ar/media/817223?t=1327.014"
+      },
+      {
+        "content": "أهمية هذا الكتاب وتلقيه بالقبول من قبل أهل المذهب في يعني بلاد كثيرة",
+        "end_time": 1364.89,
+        "formatted_timestamp": "22:30",
+        "highlighted_content": null,
+        "id": 25185920,
+        "start_time": 1350.886,
+        "url": "https://faqieh.com/ar/media/817223?t=1350.886"
+      },
+      {
+        "content": "جمع ابن أبي زيد رحمه الله في هذا الكتاب فيما قيل أربعة آلاف مسألة",
+        "end_time": 1372.218,
+        "formatted_timestamp": "22:45",
+        "highlighted_content": null,
+        "id": 25185921,
+        "start_time": 1365.51,
+        "url": "https://faqieh.com/ar/media/817223?t=1365.51"
+      },
+      {
+        "content": "رسالة اشتملت على 4000 مسألة كلها قول مالك بها الحكم عليها العمل كما يقول الرجراجي في شرحه لهذا الكتاب",
+        "end_time": 1388.058,
+        "formatted_timestamp": "22:52",
+        "highlighted_content": null,
+        "id": 25185922,
+        "start_time": 1372.998,
+        "url": "https://faqieh.com/ar/media/817223?t=1372.998"
+      },
+      {
+        "content": "وقد أثني عليها العلماء بأنها يعني شهيرة المناقب والفضائل وأنها",
+        "end_time": 1399.536,
+        "formatted_timestamp": "23:09",
+        "highlighted_content": null,
+        "id": 25185923,
+        "start_time": 1389.734,
+        "url": "https://faqieh.com/ar/media/817223?t=1389.734"
+      },
+      {
+        "content": "غزيرة النفع في الفقه والمسائل، وغير ذلك مما ذكر في أهميتها وشهرتها وتلقي الناس لها بالقبول.",
+        "end_time": 1413.978,
+        "formatted_timestamp": "23:19",
+        "highlighted_content": null,
+        "id": 25185924,
+        "start_time": 1399.536,
+        "url": "https://faqieh.com/ar/media/817223?t=1399.536"
+      },
+      {
+        "content": "بالقراءة والشرح والتعليق وغير ذلك ما سبب تأليف كتاب الرسالة",
+        "end_time": 1433.664,
+        "formatted_timestamp": "23:35",
+        "highlighted_content": null,
+        "id": 25185925,
+        "start_time": 1415.046,
+        "url": "https://faqieh.com/ar/media/817223?t=1415.046"
+      },
+      {
+        "content": "ابن أبي زيد القيرواني ذكر المصنف رحمه الله سبب تأليفه لهذا الكتاب في مقدمة كتاب الرسالة فذكر أن أنه ألفها استجابة لطلب شخص طلب منه كتابة جملة مختصرة طلب منه كتابة",
+        "end_time": 1456.88,
+        "formatted_timestamp": "23:53",
+        "highlighted_content": null,
+        "id": 25185926,
+        "start_time": 1433.664,
+        "url": "https://faqieh.com/ar/media/817223?t=1433.664"
+      },
+      {
+        "content": "جملة مختصرة من واجبات الديانة في العقيدة والفقه والآداب. لماذا؟ طلب منه ذلك ليتعلمه الولدان الصغار اراد منه ان يكتب كتابه موجزه لتكون وسهله وجامعه لهذه الامور لتكون بين يدي الولدان الصغار يتعلمونها منذ صغرهم وينشاون",
+        "end_time": 1485.584,
+        "formatted_timestamp": "24:16",
+        "highlighted_content": null,
+        "id": 25185927,
+        "start_time": 1456.88,
+        "url": "https://faqieh.com/ar/media/817223?t=1456.88"
+      },
+      {
+        "content": "كما سيرد معنا ان شاء الله في قراءه المقدمه وهذه هذا الكتاب قيل ان ابن ابي زيد الفه",
+        "end_time": 1503.482,
+        "formatted_timestamp": "24:45",
+        "highlighted_content": null,
+        "id": 25185928,
+        "start_time": 1485.584,
+        "url": "https://faqieh.com/ar/media/817223?t=1485.584"
+      },
+      {
+        "content": "وعمره سبعة عشر عاما قيل إنه ألفه وقد بلغ من العمر 17 عاما يعني في عام 327 قلنا ان الامام بن ابي زيد ولد في العاشر في العام العاشر بعد 300 وألف الرساله في 27 بعد 300",
+        "end_time": 1531.408,
+        "formatted_timestamp": "25:04",
+        "highlighted_content": null,
+        "id": 25185929,
+        "start_time": 1504.646,
+        "url": "https://faqieh.com/ar/media/817223?t=1504.646"
+      },
+      {
+        "content": "فيكون قد ألفها وعمره سبعة عشر عاما كما ذكر ذلك الدباغ في معالم الإيمان",
+        "end_time": 1541.114,
+        "formatted_timestamp": "25:31",
+        "highlighted_content": null,
+        "id": 25185930,
+        "start_time": 1531.408,
+        "url": "https://faqieh.com/ar/media/817223?t=1531.408"
+      },
+      {
+        "content": "واختلف في السائل الطالب الذي طلب الذي طلب من ابن زيد كتابة هذه الرسالة على قولين مشهورين في من تناولا هذا الموضوع فقيل إن الذي",
+        "end_time": 1559.36,
+        "formatted_timestamp": "25:43",
+        "highlighted_content": null,
+        "id": 25185931,
+        "start_time": 1543.11,
+        "url": "https://faqieh.com/ar/media/817223?t=1543.11"
+      },
+      {
+        "content": "طلب من ابن من ابن ابي زيد طلب من ابي محمد بن ابي زيد القيرواني كتابه هذه الرساله طلبها شيخه قيل ان الطالب هو شيخ ابو اسحاق ابراهيم بن احمد السبائي انه هو الذي طلب من تلميذه ان يكتب",
+        "end_time": 1578.928,
+        "formatted_timestamp": "25:59",
+        "highlighted_content": null,
+        "id": 25185932,
+        "start_time": 1559.36,
+        "url": "https://faqieh.com/ar/media/817223?t=1559.36"
+      },
+      {
+        "content": "هذه الرساله والسباعي ولد عام سبعين ومائتين وتوفي عام ست وخمسين وثلاثمائه",
+        "end_time": 1590.042,
+        "formatted_timestamp": "26:18",
+        "highlighted_content": null,
+        "id": 25185933,
+        "start_time": 1578.928,
+        "url": "https://faqieh.com/ar/media/817223?t=1578.928"
+      },
+      {
+        "content": "والقول الثاني أن الذي طلب من ابن ابن أبي زيد كتابة هذه الرسالة صديقه وتلميذه محرز محرز آآ ابن خلف",
+        "end_time": 1609.818,
+        "formatted_timestamp": "26:31",
+        "highlighted_content": null,
+        "id": 25185934,
+        "start_time": 1591.174,
+        "url": "https://faqieh.com/ar/media/817223?t=1591.174"
+      },
+      {
+        "content": "المؤدب، المؤدب، مؤدب هذا لقب يطلق على من يعلم الصغار يسمونه مؤدب",
+        "end_time": 1623.424,
+        "formatted_timestamp": "26:51",
+        "highlighted_content": null,
+        "id": 25185935,
+        "start_time": 1611.654,
+        "url": "https://faqieh.com/ar/media/817223?t=1611.654"
+      },
+      {
+        "content": "علمهم القران ويعلمهم بعض احكام الاسلام فيقال ان الذي طلب من ابن من ابن ابي زيد كتابه هذه الرساله تلميذه وصديقه محرز بن خلف وهذا هو الاشهر",
+        "end_time": 1642.138,
+        "formatted_timestamp": "27:03",
+        "highlighted_content": null,
+        "id": 25185936,
+        "start_time": 1623.424,
+        "url": "https://faqieh.com/ar/media/817223?t=1623.424"
+      },
+      {
+        "content": "هو الأشهر، فأكثر العلماء الذين كتبوا في ذلك قالوا إنه إن هذا هو الطالب السائل الذي سأل وطلب كتابة هذه الرسالة.",
+        "end_time": 1658.554,
+        "formatted_timestamp": "27:22",
+        "highlighted_content": null,
+        "id": 25185937,
+        "start_time": 1642.854,
+        "url": "https://faqieh.com/ar/media/817223?t=1642.854"
+      },
+      {
+        "content": "محرز بن خلف ولد عام 40 بعد الثلاثمئة ولد عام 340 وتوفي عام 13 و400",
+        "end_time": 1679.322,
+        "formatted_timestamp": "27:40",
+        "highlighted_content": null,
+        "id": 25185938,
+        "start_time": 1660.838,
+        "url": "https://faqieh.com/ar/media/817223?t=1660.838"
+      },
+      {
+        "content": "هنا يبرز إشكال. عندنا إشكال أو عندنا إشكالان. سواء قيل إن الذي طلب هو أبو إسحاق السباعي أو إن الذي طلب هو محرز محرز الذي ولد عام 340 على القول بأن",
+        "end_time": 1709.818,
+        "formatted_timestamp": "28:01",
+        "highlighted_content": null,
+        "id": 25185939,
+        "start_time": 1681.734,
+        "url": "https://faqieh.com/ar/media/817223?t=1681.734"
+      },
+      {
+        "content": "أبا محمد بن أبي زيد ألفها في السابع عشر من عمره هنا مشكلة لماذا؟ ما وجه الإشكال التاريخ",
+        "end_time": 1726.842,
+        "formatted_timestamp": "28:30",
+        "highlighted_content": null,
+        "id": 25185940,
+        "start_time": 1710.918,
+        "url": "https://faqieh.com/ar/media/817223?t=1710.918"
+      },
+      {
+        "content": "يعني إذا قلنا إن محرز هو الذي طلب من شيخه وصديقه، وقلنا إن ابن أبي زيد ألفها",
+        "end_time": 1740.32,
+        "formatted_timestamp": "28:46",
+        "highlighted_content": null,
+        "id": 25185941,
+        "start_time": 1726.854,
+        "url": "https://faqieh.com/ar/media/817223?t=1726.854"
+      },
+      {
+        "content": "السابع عشر من عمره ومحرز ولد عام 340 فتكون يكون تاليف الرساله عام 327 فيكون قد الفها قبل قبل ولاده محرز يكون قد الفها قبل ولاده محرز",
+        "end_time": 1759.936,
+        "formatted_timestamp": "29:00",
+        "highlighted_content": null,
+        "id": 25185942,
+        "start_time": 1740.32,
+        "url": "https://faqieh.com/ar/media/817223?t=1740.32"
+      },
+      {
+        "content": "فكيف يقال إن محرز بن خلف هو الذي طلب من شيخه وصديقه أن يؤلف له هذه الرسالة وقد ألفها قبل أن يولد؟ هذه إشكالية",
+        "end_time": 1776.634,
+        "formatted_timestamp": "29:19",
+        "highlighted_content": null,
+        "id": 25185943,
+        "start_time": 1759.936,
+        "url": "https://faqieh.com/ar/media/817223?t=1759.936"
+      },
+      {
+        "content": "إذن ما الراجح؟ إذا قلنا إن شيخه أبا إسحاق السباعي هو الذي طلب",
+        "end_time": 1789.754,
+        "formatted_timestamp": "29:40",
+        "highlighted_content": null,
+        "id": 25185944,
+        "start_time": 1780.038,
+        "url": "https://faqieh.com/ar/media/817223?t=1780.038"
+      },
+      {
+        "content": "كتابة هذه الرسالة هناك مشكلة أيضا أو إشكال وهو أن أبا إسحاق السباعي لم يكن معروفا بأنه كان مؤدبا لم يكن معلما للصغار كل من كتب عن أبي إسحاق السباعي",
+        "end_time": 1808.432,
+        "formatted_timestamp": "29:50",
+        "highlighted_content": null,
+        "id": 25185945,
+        "start_time": 1790.214,
+        "url": "https://faqieh.com/ar/media/817223?t=1790.214"
+      },
+      {
+        "content": "في ترجمته وحياته لم يذكر أنه كان مؤدبا أو معلما للصغار فكيف يقال إنه هو الذي طلب؟ ومقدمة الرسالة فيها أن",
+        "end_time": 1824.57,
+        "formatted_timestamp": "30:08",
+        "highlighted_content": null,
+        "id": 25185946,
+        "start_time": 1808.432,
+        "url": "https://faqieh.com/ar/media/817223?t=1808.432"
+      },
+      {
+        "content": "هذا السائل طلب من الشيخ أبي محمد بن أبي زيد أن يكتب له كتابا مختصرا ليكون ليكون مناسبا لهؤلاء الولدان الصغار",
+        "end_time": 1841.722,
+        "formatted_timestamp": "30:25",
+        "highlighted_content": null,
+        "id": 25185947,
+        "start_time": 1825.094,
+        "url": "https://faqieh.com/ar/media/817223?t=1825.094"
+      },
+      {
+        "content": "اذا القول بان ابا اسحاق هو الذي طلب لا يتناسب مع هذه المقدمه التي يفهم من ظاهرها ان",
+        "end_time": 1853.648,
+        "formatted_timestamp": "30:41",
+        "highlighted_content": null,
+        "id": 25185948,
+        "start_time": 1841.894,
+        "url": "https://faqieh.com/ar/media/817223?t=1841.894"
+      },
+      {
+        "content": "الذي طلب كان معلما ومؤدبا للصغار ويريدها ان تكون لتلاميذه الصغار يتعلمون العلم والدين وما يحتاجون من اصول الديانه والفقه والادب ونحو ذلك. فهذان يعني اشكالان يردا",
+        "end_time": 1873.232,
+        "formatted_timestamp": "30:53",
+        "highlighted_content": null,
+        "id": 25185949,
+        "start_time": 1853.648,
+        "url": "https://faqieh.com/ar/media/817223?t=1853.648"
+      },
+      {
+        "content": "يعني علي القول بان ابن ابي زيد الفها في السابع عشر من عمره فيرد هذان الاشكالان",
+        "end_time": 1884.944,
+        "formatted_timestamp": "31:13",
+        "highlighted_content": null,
+        "id": 25185950,
+        "start_time": 1873.232,
+        "url": "https://faqieh.com/ar/media/817223?t=1873.232"
+      },
+      {
+        "content": "بعضهم جمع وقال يمكن ان يكون كلاهما قد طلب ذلك لكن ايضا هذا فيه اشكال اشكال اول من محرز انه لا يناسب ان يكون هو الطالب في عام 327 والسباي كذلك والاثنان لا يمكن ان يكون قد",
+        "end_time": 1904.624,
+        "formatted_timestamp": "31:24",
+        "highlighted_content": null,
+        "id": 25185951,
+        "start_time": 1884.944,
+        "url": "https://faqieh.com/ar/media/817223?t=1884.944"
+      },
+      {
+        "content": "طلب في وقت واحد ولان الخطاب في مقدمه الرساله جاء في بلفظ المفرد بلفظ المفرد قالوا واياك كان ابن ابي زيد يخاطب شخصا واحدا طلب منه طلب منه كتابه الرساله وليس وليس المخاطب ااا",
+        "end_time": 1924.304,
+        "formatted_timestamp": "31:44",
+        "highlighted_content": null,
+        "id": 25185952,
+        "start_time": 1904.624,
+        "url": "https://faqieh.com/ar/media/817223?t=1904.624"
+      },
+      {
+        "content": "شخصان فليس المخاطب شخصين كما هو ظاهر مقدمه الرساله عندنا ايضا",
+        "end_time": 1943.194,
+        "formatted_timestamp": "32:04",
+        "highlighted_content": null,
+        "id": 25185953,
+        "start_time": 1924.304,
+        "url": "https://faqieh.com/ar/media/817223?t=1924.304"
+      },
+      {
+        "content": "هنا ملحظ مهم يعني يضعف القول بأن ابن أبي زيد ألفها وهو في السابع عشر من عمره",
+        "end_time": 1959.066,
+        "formatted_timestamp": "32:26",
+        "highlighted_content": null,
+        "id": 25185954,
+        "start_time": 1946.214,
+        "url": "https://faqieh.com/ar/media/817223?t=1946.214"
+      },
+      {
+        "content": "أن بعض المؤرخين خاصة عبد الرحمن الدباغ في معالم الإيمان ذكر أن ابن أبي زيد لما ألف هذه الرسالة",
+        "end_time": 1975.866,
+        "formatted_timestamp": "32:40",
+        "highlighted_content": null,
+        "id": 25185955,
+        "start_time": 1960.902,
+        "url": "https://faqieh.com/ar/media/817223?t=1960.902"
+      },
+      {
+        "content": "لما ألف هذه الرسالة بعث بنسختين من هذه الرسالة بعث بنسختين بعث بواحدة إلى أبي بكر الأبهري القاضي",
+        "end_time": 1992.922,
+        "formatted_timestamp": "32:57",
+        "highlighted_content": null,
+        "id": 25185956,
+        "start_time": 1977.126,
+        "url": "https://faqieh.com/ar/media/817223?t=1977.126"
+      },
+      {
+        "content": "ببغداد لما وصلت إليه فرح بها وأظهرها وأشاد بها وبمؤلفها حتى إنه أمر ببيعها",
+        "end_time": 2004.058,
+        "formatted_timestamp": "33:13",
+        "highlighted_content": null,
+        "id": 25185957,
+        "start_time": 1993.542,
+        "url": "https://faqieh.com/ar/media/817223?t=1993.542"
+      },
+      {
+        "content": "ليحسن بثمنها لمن اوصلها اليه فقيل انها بيعت ب 300 دينار ونيف وهذا مبلغ كبير في ذاك الوقت وبعث بالنسخه الاخرى وهذا هو المهم الى ابي بكر بن زرب بقرطبه قاضي قرطبه",
+        "end_time": 2024.544,
+        "formatted_timestamp": "33:24",
+        "highlighted_content": null,
+        "id": 25185958,
+        "start_time": 2004.582,
+        "url": "https://faqieh.com/ar/media/817223?t=2004.582"
+      },
+      {
+        "content": "انتبهوا وبعث بنسخه بعد ان الفها الى القاضي ابي بكر بن زرب القاضي ابو بكر القاضي ابو بكر بن زرب ولد عام في العام السابع عشر بعد ال 300",
+        "end_time": 2043.898,
+        "formatted_timestamp": "33:44",
+        "highlighted_content": null,
+        "id": 25185959,
+        "start_time": 2024.544,
+        "url": "https://faqieh.com/ar/media/817223?t=2024.544"
+      },
+      {
+        "content": "وتولى القضاء وتولى القضاء عام سبعة وستين وثلاثمائة وتوفي عام واحد وثمانين وثلاثمائة",
+        "end_time": 2060.442,
+        "formatted_timestamp": "34:06",
+        "highlighted_content": null,
+        "id": 25185960,
+        "start_time": 2046.79,
+        "url": "https://faqieh.com/ar/media/817223?t=2046.79"
+      },
+      {
+        "content": "وابن أبي زيد بعث بهذه الرسالة إلى القاضي بن زرب بعد أن ألفها",
+        "end_time": 2074.522,
+        "formatted_timestamp": "34:20",
+        "highlighted_content": null,
+        "id": 25185961,
+        "start_time": 2060.966,
+        "url": "https://faqieh.com/ar/media/817223?t=2060.966"
+      },
+      {
+        "content": "وعلي القول بانه الفه عام سبعه وعشرين وثلاثمائه ها يكون",
+        "end_time": 2084.512,
+        "formatted_timestamp": "34:37",
+        "highlighted_content": null,
+        "id": 25185962,
+        "start_time": 2077.382,
+        "url": "https://faqieh.com/ar/media/817223?t=2077.382"
+      },
+      {
+        "content": "قد بعثها إلى القاضي أبي بكر بن أبي زرب وعمره عمر القاضي أبي بكر بن أبي زرب كم؟ 10 سنين لأن قلنا أنه ولد عام 17 و300 فهل يعقل أن ابن أبي زيد",
+        "end_time": 2104.288,
+        "formatted_timestamp": "34:44",
+        "highlighted_content": null,
+        "id": 25185963,
+        "start_time": 2084.512,
+        "url": "https://faqieh.com/ar/media/817223?t=2084.512"
+      },
+      {
+        "content": "القيرواني يبعث بنسخه من الرساله لشخص عمره عشر سنوات ويقال انه قاضي فضل ان يكون قاضيا في ذاك الوقت فهذا اشكال يرد على القول بان ابن ابي زيد الف الرساله وعمره 17",
+        "end_time": 2126.096,
+        "formatted_timestamp": "35:04",
+        "highlighted_content": null,
+        "id": 25185964,
+        "start_time": 2104.288,
+        "url": "https://faqieh.com/ar/media/817223?t=2104.288"
+      },
+      {
+        "content": "سنه و و و وذلك في عام سبعه وعشرين وثلاثمائه اضف الي ذلك ان ان الرساله كتاب الرساله كتاب حوي اربعه الاف مساله وصيغ بلغه فقهيه",
+        "end_time": 2142.042,
+        "formatted_timestamp": "35:26",
+        "highlighted_content": null,
+        "id": 25185965,
+        "start_time": 2126.096,
+        "url": "https://faqieh.com/ar/media/817223?t=2126.096"
+      },
+      {
+        "content": "عالية وبأسلوب أدبي رفيع. فلهذا ولهذه الحيثيات والنظر في هذه التواريخ",
+        "end_time": 2155.514,
+        "formatted_timestamp": "35:42",
+        "highlighted_content": null,
+        "id": 25185966,
+        "start_time": 2142.214,
+        "url": "https://faqieh.com/ar/media/817223?t=2142.214"
+      },
+      {
+        "content": "وما قيل انه انه بعث بنسخه الى القاضي ابي بكر بن ابي زرد فان هذا كله يضعف القول بان ابن ابي زيد الفه وعمره 17 عاما فهذا القول والذي يظهر ويظهر والله اعلم انه قول ضعيف",
+        "end_time": 2175.472,
+        "formatted_timestamp": "35:55",
+        "highlighted_content": null,
+        "id": 25185967,
+        "start_time": 2155.526,
+        "url": "https://faqieh.com/ar/media/817223?t=2155.526"
+      },
+      {
+        "content": "والاقرب والله اعلم ان ابا محمد بن ابي زيد القيرواني الف كتاب الرساله بعدما رسخ في العلم والفقه بعدما رسخ في العلم والفقه يعني في حدود عام السبعين بعد الث",
+        "end_time": 2195.184,
+        "formatted_timestamp": "36:15",
+        "highlighted_content": null,
+        "id": 25185968,
+        "start_time": 2175.472,
+        "url": "https://faqieh.com/ar/media/817223?t=2175.472"
+      },
+      {
+        "content": "300 وأن الذي سأله تلميذه محرز بن خلف لكنه سأله في ذاك العمر قلنا إن تلميذه",
+        "end_time": 2214.074,
+        "formatted_timestamp": "36:35",
+        "highlighted_content": null,
+        "id": 25185969,
+        "start_time": 2195.184,
+        "url": "https://faqieh.com/ar/media/817223?t=2195.184"
+      },
+      {
+        "content": "إن تلميذه محرز وليد عام كم؟ عام ثلاثمائة وأربعين سأل شيخه بعد ذلك بعد أن كان مؤدبا يعني بعد أن كان عمر محرز تقريبا ثلاثين سنة أو في هذا الحدود يكون قد ألف ألف ابن أبي زيد هذه الرسالة وهذا",
+        "end_time": 2240.176,
+        "formatted_timestamp": "36:54",
+        "highlighted_content": null,
+        "id": 25185970,
+        "start_time": 2214.182,
+        "url": "https://faqieh.com/ar/media/817223?t=2214.182"
+      },
+      {
+        "content": "وبعث بها الى القاضي ابي بكر بن زرب في ذاك التاريخ فهذا هو المناسب والله اعلم كتاب الرساله",
+        "end_time": 2258.746,
+        "formatted_timestamp": "37:20",
+        "highlighted_content": null,
+        "id": 25185971,
+        "start_time": 2240.176,
+        "url": "https://faqieh.com/ar/media/817223?t=2240.176"
+      },
+      {
+        "content": "لأبي محمد عبد الله بن أبي زيد القيرواني قلنا أنه من أهم الكتب في المذهب المالكي وقد شرح بشروحات كثيرة",
+        "end_time": 2278.394,
+        "formatted_timestamp": "37:40",
+        "highlighted_content": null,
+        "id": 25185972,
+        "start_time": 2260.39,
+        "url": "https://faqieh.com/ar/media/817223?t=2260.39"
+      },
+      {
+        "content": "وقد قيل كما قاله زروق شارح وهو احد شراح الرساله انه في كل عام منذ ألف هذا الكتاب وهذه الرساله يخرج شرح فعلى قوله ان هناك مئات الشروح للرساله",
+        "end_time": 2298.01,
+        "formatted_timestamp": "37:58",
+        "highlighted_content": null,
+        "id": 25185973,
+        "start_time": 2278.726,
+        "url": "https://faqieh.com/ar/media/817223?t=2278.726"
+      },
+      {
+        "content": "مئات الشروح وقد كتب في هذه الشروح وحاول يعني عدد من الباحثين ان يجمع هذه الشروح واكثر من من وصل في جمعه في هذه الشروح وصل الى 200 شرح 200 شرح في القديم والحديث بعضها موجود",
+        "end_time": 2322.682,
+        "formatted_timestamp": "38:18",
+        "highlighted_content": null,
+        "id": 25185974,
+        "start_time": 2298.214,
+        "url": "https://faqieh.com/ar/media/817223?t=2298.214"
+      },
+      {
+        "content": "مطبوع وبعضها مخطوط وبعضها مفقود وبعضها مفقود ومن أقدم الشروح لهذه الرسالة شرح تلميذه شرح تلميذه",
+        "end_time": 2339.61,
+        "formatted_timestamp": "38:42",
+        "highlighted_content": null,
+        "id": 25185975,
+        "start_time": 2322.982,
+        "url": "https://faqieh.com/ar/media/817223?t=2322.982"
+      },
+      {
+        "content": "فقد شرحها تلميذ ابن أبي زيد وهو الإمام محمد بن موهب قبري المتوفى عام 406",
+        "end_time": 2353.85,
+        "formatted_timestamp": "39:00",
+        "highlighted_content": null,
+        "id": 25185976,
+        "start_time": 2340.198,
+        "url": "https://faqieh.com/ar/media/817223?t=2340.198"
+      },
+      {
+        "content": "ولكن هذا الشرح لم يصل الينا. ومن اشهر واقدم الشروح التي وصلت الينا شرح القاضي عبد الوهاب. شرح القاضي عبد الوهاب هو موجود ومحقق ومطبوع. وهناك غيره من الشروح.",
+        "end_time": 2374.202,
+        "formatted_timestamp": "39:14",
+        "highlighted_content": null,
+        "id": 25185977,
+        "start_time": 2354.214,
+        "url": "https://faqieh.com/ar/media/817223?t=2354.214"
+      },
+      {
+        "content": "كشرح آآآ زروق، وشرح التتاني آآآ تنوير المقالة، وشرح آآآ الموسوم بالفواكه الدواني للنفراوي.",
+        "end_time": 2389.018,
+        "formatted_timestamp": "39:34",
+        "highlighted_content": null,
+        "id": 25185978,
+        "start_time": 2374.534,
+        "url": "https://faqieh.com/ar/media/817223?t=2374.534"
+      },
+      {
+        "content": "وشرح بن ناجي والمفيد على الرسالة للرجراجي والتحرير والتحبير للفاكهاني ومن الشروح المتأخرة -ال- وهي من أفضل شروح قطف الجنا الداني",
+        "end_time": 2406.832,
+        "formatted_timestamp": "39:49",
+        "highlighted_content": null,
+        "id": 25185979,
+        "start_time": 2389.19,
+        "url": "https://faqieh.com/ar/media/817223?t=2389.19"
+      },
+      {
+        "content": "للشيخ العباد حفظه الله وكتاب العجاله وغير ذلك من الكتب التي شرحت الرساله بعضها شرح الرساله كامله وبعضها اقتصر على شرح المقدمه بعضها اقتصر على",
+        "end_time": 2426.576,
+        "formatted_timestamp": "40:06",
+        "highlighted_content": null,
+        "id": 25185980,
+        "start_time": 2406.832,
+        "url": "https://faqieh.com/ar/media/817223?t=2406.832"
+      },
+      {
+        "content": "على شرح المقدمة والمقدمة هي المختصه والمقتصره على المسائل العقديه. ابن ابي زيد القيرواني رحمه الله لما الف كتاب الرساله جعل مقدمتها في اصول الدين في مسائل الاعتقاد. وبعض الشراح اقتصر في شرحه على",
+        "end_time": 2451.952,
+        "formatted_timestamp": "40:26",
+        "highlighted_content": null,
+        "id": 25185981,
+        "start_time": 2426.576,
+        "url": "https://faqieh.com/ar/media/817223?t=2426.576"
+      },
+      {
+        "content": "المقدمه لانه اراد ان يشرح ما يتعلق بالعقيده وبعضهم شرح كل الرساله وكل ابواب ومسائل الرساله بما يشمل من ذلك الامور الفقهيه قلنا",
+        "end_time": 2471.52,
+        "formatted_timestamp": "40:51",
+        "highlighted_content": null,
+        "id": 25185982,
+        "start_time": 2451.952,
+        "url": "https://faqieh.com/ar/media/817223?t=2451.952"
+      },
+      {
+        "content": "إن الرسالة اشتملت على أمور فقهية وآداب ومقدمة عقدية وشرحت بشروحات كثيرة. وهذه الشروحات أيضا متفاوتة في منهجها. وكثير ممن تناول مقدمة الرسالة بالشرح،",
+        "end_time": 2499.514,
+        "formatted_timestamp": "41:11",
+        "highlighted_content": null,
+        "id": 25185983,
+        "start_time": 2471.52,
+        "url": "https://faqieh.com/ar/media/817223?t=2471.52"
+      },
+      {
+        "content": "تناولها على غير منهج مصنفها. فابن أبي زيد رحمه الله عالم سلفي أثري بعيد عن الكلام ومنهج أهل الكلام والبدع.",
+        "end_time": 2519.002,
+        "formatted_timestamp": "41:40",
+        "highlighted_content": null,
+        "id": 25185984,
+        "start_time": 2500.262,
+        "url": "https://faqieh.com/ar/media/817223?t=2500.262"
+      },
+      {
+        "content": "وبعض من شرحها شرحها على وفق منهج المتكلمين بعض من شرحها وكثير من شرحها شرح المقدمة على غير ما أراد المصنف فتناول المقدمة بتأويلات وتحريفات تخرج",
+        "end_time": 2547.514,
+        "formatted_timestamp": "42:00",
+        "highlighted_content": null,
+        "id": 25185985,
+        "start_time": 2520.806,
+        "url": "https://faqieh.com/ar/media/817223?t=2520.806"
+      },
+      {
+        "content": "معانيها عما قصدها أو عما قصده مؤلفها رحمه الله ولا سيما في باب الأسماء والصفات وباب الإيمان",
+        "end_time": 2565.466,
+        "formatted_timestamp": "42:28",
+        "highlighted_content": null,
+        "id": 25185986,
+        "start_time": 2548.87,
+        "url": "https://faqieh.com/ar/media/817223?t=2548.87"
+      },
+      {
+        "content": "لا سيما في باب الأسماء والصفات وباب الإيمان فالمؤلف رحمه الله",
+        "end_time": 2575.834,
+        "formatted_timestamp": "42:46",
+        "highlighted_content": null,
+        "id": 25185987,
+        "start_time": 2566.598,
+        "url": "https://faqieh.com/ar/media/817223?t=2566.598"
+      },
+      {
+        "content": "كتب هذه الرساله على وفق ما جاء في كتاب الله وسنه رسوله صلى الله عليه وسلم وعلى منهج الامام مالك امام دار الهجره وتلاميذه من اتباع الاثر والبعد عن",
+        "end_time": 2598.048,
+        "formatted_timestamp": "42:58",
+        "highlighted_content": null,
+        "id": 25185988,
+        "start_time": 2578.822,
+        "url": "https://faqieh.com/ar/media/817223?t=2578.822"
+      },
+      {
+        "content": "مناهج أهل الكلام من التأويل والتجهيل وغير ذلك وكان المصنف رحمه الله خبيرا بمذاهب أهل الكلام البدع",
+        "end_time": 2617.946,
+        "formatted_timestamp": "43:18",
+        "highlighted_content": null,
+        "id": 25185989,
+        "start_time": 2598.048,
+        "url": "https://faqieh.com/ar/media/817223?t=2598.048"
+      },
+      {
+        "content": "والفرق كان خبيرا بها، ولا سيما الخوارج والمعتزلة والرافضة والباطنية والصوفية وغير هؤلاء.",
+        "end_time": 2632.57,
+        "formatted_timestamp": "43:38",
+        "highlighted_content": null,
+        "id": 25185990,
+        "start_time": 2618.374,
+        "url": "https://faqieh.com/ar/media/817223?t=2618.374"
+      },
+      {
+        "content": "وكتب في ذلك في التحذير من مناهج هؤلاء جميعا وحذر منهم وصرح ب الرد عليهم كما سيرد معنا ان شاء الله في اثناء شرح كلامه",
+        "end_time": 2652.954,
+        "formatted_timestamp": "43:54",
+        "highlighted_content": null,
+        "id": 25185991,
+        "start_time": 2634.214,
+        "url": "https://faqieh.com/ar/media/817223?t=2634.214"
+      },
+      {
+        "content": "ومما قاله في ذلك قال ابن أبو قال ابن أبي زيد رحمه الله وحذر عليه الصلاة والسلام من الفتن والأهواء والبدع ومن زلة العالم وقال عليه الصلاة والسلام لتركبن سنن من كان قبلكم ووصف عليه السلام الخوارج فجعلهم ببدعتهم مارقين من الدين",
+        "end_time": 2676.336,
+        "formatted_timestamp": "44:13",
+        "highlighted_content": null,
+        "id": 25185992,
+        "start_time": 2653.158,
+        "url": "https://faqieh.com/ar/media/817223?t=2653.158"
+      },
+      {
+        "content": "وتتابعت الاثار في الخوارج وفي القدريه والمرجئه والرافضه فعن هؤلاء تفرقت الاصناف الاثنان والسبعون فرقه التي حذر الرسول صلى الله عليه وسلم منها. صلى الله عليه وسلم هذا قاله في كتابه الجامع.",
+        "end_time": 2695.856,
+        "formatted_timestamp": "44:36",
+        "highlighted_content": null,
+        "id": 25185993,
+        "start_time": 2676.336,
+        "url": "https://faqieh.com/ar/media/817223?t=2676.336"
+      },
+      {
+        "content": "وقرر رحمه الله مذهب السلف الاعتماد على الكتاب والسنة والبعد عن التأويل والتعطيل ووجوب",
+        "end_time": 2709.792,
+        "formatted_timestamp": "44:55",
+        "highlighted_content": null,
+        "id": 25185994,
+        "start_time": 2695.856,
+        "url": "https://faqieh.com/ar/media/817223?t=2695.856"
+      },
+      {
+        "content": "التسليم وعدم المعارضة للنصوص وقال والتسليم للسنن لا تعارض برأي لا تعارض",
+        "end_time": 2720,
+        "formatted_timestamp": "45:09",
+        "highlighted_content": null,
+        "id": 25185995,
+        "start_time": 2709.792,
+        "url": "https://faqieh.com/ar/media/817223?t=2709.792"
+      },
+      {
+        "content": "برأي ولا تدافع بقياس، وما تأوله منها السلف الصالح تأولناه، وما عملوا به عملناه، وما تركوه تركناه،",
+        "end_time": 2732.506,
+        "formatted_timestamp": "45:20",
+        "highlighted_content": null,
+        "id": 25185996,
+        "start_time": 2720,
+        "url": "https://faqieh.com/ar/media/817223?t=2720.0"
+      },
+      {
+        "content": "ويسعنا أن نمسك عما أمسكوا، ونتبعهم فيما بينوا، ونقتدي بهم فيما استنبطوه ورأوه في الحوادث، ولا نخرج عن جماعتهم فيما اختلفوا فيه، أو في تأويله، وكل ما قدمنا ذكره،",
+        "end_time": 2752.864,
+        "formatted_timestamp": "45:33",
+        "highlighted_content": null,
+        "id": 25185997,
+        "start_time": 2733.318,
+        "url": "https://faqieh.com/ar/media/817223?t=2733.318"
+      },
+      {
+        "content": "فهو قول أهل السنة وأئمة الناس في الفقه والحديث على ما بيناه وكله قول مالك فمنه منصوص من قوله ومنه معلوم من مذهبه.",
+        "end_time": 2768.794,
+        "formatted_timestamp": "45:52",
+        "highlighted_content": null,
+        "id": 25185998,
+        "start_time": 2752.864,
+        "url": "https://faqieh.com/ar/media/817223?t=2752.864"
+      },
+      {
+        "content": "هذا كلام ابن أبي زيد في كتابه الجامع وهو دليل واضح ونص ظاهر في أنه رحمه الله كان على منهج السلف وكان بعيدا عن مناهج أهل التأويل والتعطيل من أهل الكلام",
+        "end_time": 2788.186,
+        "formatted_timestamp": "46:10",
+        "highlighted_content": null,
+        "id": 25185999,
+        "start_time": 2770.63,
+        "url": "https://faqieh.com/ar/media/817223?t=2770.63"
+      },
+      {
+        "content": "وقال رحمه الله: ليس لأحد أن يحدث قولا أو تأويلا لم يسبقه به سلف يعني لا يجوز أن تأتي بتأويلات لم",
+        "end_time": 2804.25,
+        "formatted_timestamp": "46:28",
+        "highlighted_content": null,
+        "id": 25186000,
+        "start_time": 2788.23,
+        "url": "https://faqieh.com/ar/media/817223?t=2788.23"
+      },
+      {
+        "content": "تؤثر عن السلف الصالح من الصحابة والتابعين فلا يجوز أن",
+        "end_time": 2810.56,
+        "formatted_timestamp": "46:45",
+        "highlighted_content": null,
+        "id": 25186001,
+        "start_time": 2805.158,
+        "url": "https://faqieh.com/ar/media/817223?t=2805.158"
+      },
+      {
+        "content": "فسر كلام الله ولا سنة رسوله صلى الله عليه وسلم بتأويلات محدثة بتأويلات محدثة تحريفات خلفية تخرج النص عن ظاهره وتصرف الكلام عن سياقه",
+        "end_time": 2830.522,
+        "formatted_timestamp": "46:50",
+        "highlighted_content": null,
+        "id": 25186002,
+        "start_time": 2810.56,
+        "url": "https://faqieh.com/ar/media/817223?t=2810.56"
+      },
+      {
+        "content": "يقول رحمه الله: واجمعت اجمعت عليه الامه من امور الديانه ومن السنن التي خلافها بدعه وضلاله ان الله تبارك اسمه له الاسماء الحسنى والصفات العلى لم يزل بجميع صفاته واسمائه له الاسماء الحسنى والصفات العلى.",
+        "end_time": 2850.81,
+        "formatted_timestamp": "47:10",
+        "highlighted_content": null,
+        "id": 25186003,
+        "start_time": 2830.822,
+        "url": "https://faqieh.com/ar/media/817223?t=2830.822"
+      },
+      {
+        "content": "هذا كلامه في الجامع وهو واضح في انه رحمه الله يثبت لله عز وجل ما اثبته لنفسه من الاسماء الحسنى والصفات العلا والمصنف رحمه الله",
+        "end_time": 2870.938,
+        "formatted_timestamp": "47:32",
+        "highlighted_content": null,
+        "id": 25186004,
+        "start_time": 2852.134,
+        "url": "https://faqieh.com/ar/media/817223?t=2852.134"
+      },
+      {
+        "content": "بن أبي زيد ذكر في كتابه الرسالة والجامع، ذكر كلمات ومحترزات محترزات يحترز بها عن أن يفهم كلامه على غير معناه.",
+        "end_time": 2891.28,
+        "formatted_timestamp": "47:51",
+        "highlighted_content": null,
+        "id": 25186005,
+        "start_time": 2871.334,
+        "url": "https://faqieh.com/ar/media/817223?t=2871.334"
+      },
+      {
+        "content": "أو أن يصرف عن ظاهره فذكر رحمه الله ألفاظا لتأكيد مقصوده بأنه أراد المعنى الصحيح وأنه لا يجوز أن يصرف كلامه عن ظاهره،",
+        "end_time": 2911.994,
+        "formatted_timestamp": "48:11",
+        "highlighted_content": null,
+        "id": 25186006,
+        "start_time": 2891.28,
+        "url": "https://faqieh.com/ar/media/817223?t=2891.28"
+      },
+      {
+        "content": "ولا ان يحرف السياق عن ما يقتضيه مفهومه في تقرير عقيده السلف قال ذلك لقطع الطريق على المتأوله والمحرفه الذين يريدون ان",
+        "end_time": 2931.322,
+        "formatted_timestamp": "48:32",
+        "highlighted_content": null,
+        "id": 25186007,
+        "start_time": 2912.102,
+        "url": "https://faqieh.com/ar/media/817223?t=2912.102"
+      },
+      {
+        "content": "يصرف كلام ابن أبي زيد عن ظاهره بل إن بعض المؤلفين حاول جاهدا أن يجعل ابن أبي زيد في عداد أهل الكلام من الأشاعرة وغيرهم",
+        "end_time": 2951.472,
+        "formatted_timestamp": "48:52",
+        "highlighted_content": null,
+        "id": 25186008,
+        "start_time": 2932.678,
+        "url": "https://faqieh.com/ar/media/817223?t=2932.678"
+      },
+      {
+        "content": "وجهد كثير من المصنفين من المتقدمين والمتأخرين أن يترك ظاهر كلامه فيؤوله ويحرفه وأن يتمسك بألفاظ محتملة",
+        "end_time": 2969.37,
+        "formatted_timestamp": "49:11",
+        "highlighted_content": null,
+        "id": 25186009,
+        "start_time": 2951.472,
+        "url": "https://faqieh.com/ar/media/817223?t=2951.472"
+      },
+      {
+        "content": "محتملة فيحمل عليها فيحمل عليها الظاهر الواضح البيت وهذا هو منهج أهل أهل الأهواء في جميع النصوص",
+        "end_time": 2985.818,
+        "formatted_timestamp": "49:31",
+        "highlighted_content": null,
+        "id": 25186010,
+        "start_time": 2971.686,
+        "url": "https://faqieh.com/ar/media/817223?t=2971.686"
+      },
+      {
+        "content": "وقد قال الله سبحانه وتعالى في كتابه: «وَالَّذِي أَنْزَلْ عَلَيْكَ الْكِتَابَ مِنْهُ آيَاتٌ مُحْكَمَاتٌ هُنَّ أُمُّ الْكِتَابِ»",
+        "end_time": 3001.818,
+        "formatted_timestamp": "49:50",
+        "highlighted_content": null,
+        "id": 25186011,
+        "start_time": 2990.918,
+        "url": "https://faqieh.com/ar/media/817223?t=2990.918"
+      },
+      {
+        "content": "واخر متشابهات فاما الذين في قلوبهم زيغ فيتبعون ما تشابه منه ابتغاء الفتنه وابتغاء تاويله اخبر الله عز وجل ان الذين في قلوبهم زيغ يتبعون ما تشابه منه ابتغاء الفتنه",
+        "end_time": 3021.904,
+        "formatted_timestamp": "50:02",
+        "highlighted_content": null,
+        "id": 25186012,
+        "start_time": 3002.15,
+        "url": "https://faqieh.com/ar/media/817223?t=3002.15"
+      },
+      {
+        "content": "إلغاء تأويله فيتركون المحكم ويذهبون الى المتشابه فيحملون المحكم على المتشابه اما الراسخون في العلم فانهم يؤمنون بالمحكم المتشابه ويحملون المتشابه على المحكم البين الواضح فالمحكم",
+        "end_time": 3048.944,
+        "formatted_timestamp": "50:21",
+        "highlighted_content": null,
+        "id": 25186013,
+        "start_time": 3021.904,
+        "url": "https://faqieh.com/ar/media/817223?t=3021.904"
+      },
+      {
+        "content": "كم يفسر المتشابه؟ ولهذا قال النبي صلى الله عليه وسلم لعائشه رضي الله عنها ذا رأيت الذين يتبعون ما تشابه منه فأولئك الذين سمى الله فاحذروهم الذين يتتبعون المتشابه ويتركون المحكمات فاولئك الذين في قلوبهم مرض في قلوبهم زيغ والعياذ بالله",
+        "end_time": 3072.672,
+        "formatted_timestamp": "50:48",
+        "highlighted_content": null,
+        "id": 25186014,
+        "start_time": 3048.944,
+        "url": "https://faqieh.com/ar/media/817223?t=3048.944"
+      },
+      {
+        "content": "مسلم طالب الحق هو الذي يتبع المحكم الواضح البين وإذا أتاه متشابه من كلام الله أو من سنة رسوله صلى الله عليه وسلم صلى الله عليه وسلم أو من كلام أهل العلم فإنهم يحملوه على الواضح البين",
+        "end_time": 3089.92,
+        "formatted_timestamp": "51:12",
+        "highlighted_content": null,
+        "id": 25186015,
+        "start_time": 3072.672,
+        "url": "https://faqieh.com/ar/media/817223?t=3072.672"
+      },
+      {
+        "content": "الذي لا اشتباه فيه فيتضح المتشابه إذا رد المتشابه إلى المحكم تبين معنى المتشابه فـ",
+        "end_time": 3103.45,
+        "formatted_timestamp": "51:29",
+        "highlighted_content": null,
+        "id": 25186016,
+        "start_time": 3089.92,
+        "url": "https://faqieh.com/ar/media/817223?t=3089.92"
+      },
+      {
+        "content": "الإمام ابن أبي زيد رحمه الله كان خبيرا بمذاهب أهل البدع والأهواء والكلام، ولهذا أتى بألفاظ وعبارات",
+        "end_time": 3114.714,
+        "formatted_timestamp": "51:43",
+        "highlighted_content": null,
+        "id": 25186017,
+        "start_time": 3103.75,
+        "url": "https://faqieh.com/ar/media/817223?t=3103.75"
+      },
+      {
+        "content": "تبين مقصوده وتوضحه وتقطع الطريق عمن يؤول كلامه ويريد تحريفه.",
+        "end_time": 3125.594,
+        "formatted_timestamp": "51:55",
+        "highlighted_content": null,
+        "id": 25186018,
+        "start_time": 3115.27,
+        "url": "https://faqieh.com/ar/media/817223?t=3115.27"
+      },
+      {
+        "content": "ومن ذلك أنه قال في كتابه الرسالة في مقدمة الرسالة مما قال انظر إلى هذه العبارة كيف أراد ابن أبي زيد قال في الله عز وجل مستو على العرش المجيد بذاته",
+        "end_time": 3143.034,
+        "formatted_timestamp": "52:06",
+        "highlighted_content": null,
+        "id": 25186019,
+        "start_time": 3126.374,
+        "url": "https://faqieh.com/ar/media/817223?t=3126.374"
+      },
+      {
+        "content": "وإن الله عز وجل مستوٍ على العرش المجيد بذاته قال بذاته لماذا قال بذاته لما لماذا أتى بهذه العبارة وكان يمكن أن",
+        "end_time": 3158.394,
+        "formatted_timestamp": "52:23",
+        "highlighted_content": null,
+        "id": 25186020,
+        "start_time": 3143.75,
+        "url": "https://faqieh.com/ar/media/817223?t=3143.75"
+      },
+      {
+        "content": "يكتفى بأنه استمع العرش الرحمن على العرش استوى يكون واضح معنى الاستواء",
+        "end_time": 3168.762,
+        "formatted_timestamp": "52:39",
+        "highlighted_content": null,
+        "id": 25186021,
+        "start_time": 3159.654,
+        "url": "https://faqieh.com/ar/media/817223?t=3159.654"
+      },
+      {
+        "content": "لكنه رحمه الله أتى بهذه العبارة قال بذاته ليقطع الطريق عن عن من يريد أن يؤول كلامه من أهل الكلام وأهل التعطيل الذين أولوا الاستواء بالاستيلاء",
+        "end_time": 3187.642,
+        "formatted_timestamp": "52:50",
+        "highlighted_content": null,
+        "id": 25186022,
+        "start_time": 3170.118,
+        "url": "https://faqieh.com/ar/media/817223?t=3170.118"
+      },
+      {
+        "content": "أول الاستواء بالاستيلاء أو الملك أو الغلبة أو غير ذلك من التأويلات التي تصرف العبارة وتحرف الكلام استواء هو العلو والارتفاع",
+        "end_time": 3206.842,
+        "formatted_timestamp": "53:08",
+        "highlighted_content": null,
+        "id": 25186023,
+        "start_time": 3188.87,
+        "url": "https://faqieh.com/ar/media/817223?t=3188.87"
+      },
+      {
+        "content": "فأهل التعطيل قالوا أن الاستواء بمعنى استولى... استولى أو فسروا بالملك أو بالغلبة أو نحو ذلك فقال ابن أبي زيد رحمه الله بذاته بذاته يعني استواء الله عز وجل على العرش بذاته هذا يقطع ويلغي",
+        "end_time": 3233.21,
+        "formatted_timestamp": "53:29",
+        "highlighted_content": null,
+        "id": 25186024,
+        "start_time": 3209.19,
+        "url": "https://faqieh.com/ar/media/817223?t=3209.19"
+      },
+      {
+        "content": "هذا التأويل تأويل الكلام وقال في كتاب الجامع وأنه فوق سماواته على عرشه دون أرضه قال على عرشه دون أرضه وأنه",
+        "end_time": 3252.304,
+        "formatted_timestamp": "53:54",
+        "highlighted_content": null,
+        "id": 25186025,
+        "start_time": 3234.598,
+        "url": "https://faqieh.com/ar/media/817223?t=3234.598"
+      },
+      {
+        "content": "في كل مكان بعلمه عبارات واضحه بانه اراد اثبات الفوقيه لله عز وجل واثبات الاستواء اثبات العلو اثبات علو الله عز وجل فوق سماواته ليقطع",
+        "end_time": 3270.938,
+        "formatted_timestamp": "54:12",
+        "highlighted_content": null,
+        "id": 25186026,
+        "start_time": 3252.304,
+        "url": "https://faqieh.com/ar/media/817223?t=3252.304"
+      },
+      {
+        "content": "تأويل المؤولة الذين أولوا العلو أولوا علو الرب عز وجل وفوقيته بفوقية الأفضلية و",
+        "end_time": 3284.666,
+        "formatted_timestamp": "54:30",
+        "highlighted_content": null,
+        "id": 25186027,
+        "start_time": 3270.95,
+        "url": "https://faqieh.com/ar/media/817223?t=3270.95"
+      },
+      {
+        "content": "القدر والقهر ونحو ذلك من التأويلات التي هي تحريف للفظ عن ظاهره وتتضمن نفي علو الذات،",
+        "end_time": 3298.426,
+        "formatted_timestamp": "54:44",
+        "highlighted_content": null,
+        "id": 25186028,
+        "start_time": 3284.934,
+        "url": "https://faqieh.com/ar/media/817223?t=3284.934"
+      },
+      {
+        "content": "أهل التعطيل يقولون... يثبتون العلو ها؟ لكنه يجعلون علو القدر علو القدر أو القهر",
+        "end_time": 3310.554,
+        "formatted_timestamp": "54:59",
+        "highlighted_content": null,
+        "id": 25186029,
+        "start_time": 3299.558,
+        "url": "https://faqieh.com/ar/media/817223?t=3299.558"
+      },
+      {
+        "content": "وينكرون علو الذات ينكرون علو الذات ينكرون ان الله عز وجل عالي على عرشه مستوي على عرشه فوق سماواته ينكرون علو الله عز وجل بذاته وينكرون استواء الله بذاته على عرشه ولهذا جاء ابن ابي زيد و",
+        "end_time": 3331.056,
+        "formatted_timestamp": "55:11",
+        "highlighted_content": null,
+        "id": 25186030,
+        "start_time": 3311.302,
+        "url": "https://faqieh.com/ar/media/817223?t=3311.302"
+      },
+      {
+        "content": "صرح بأن استواءه بذاته صرح بأن الاستواء هو استواء بذاته ومع ذلك مع هذا التصريح",
+        "end_time": 3348.634,
+        "formatted_timestamp": "55:31",
+        "highlighted_content": null,
+        "id": 25186031,
+        "start_time": 3331.056,
+        "url": "https://faqieh.com/ar/media/817223?t=3331.056"
+      },
+      {
+        "content": "إلا أنه لم يسلم من التحريف من تحريف المحرفة المحرفة المعطلة",
+        "end_time": 3360.666,
+        "formatted_timestamp": "55:49",
+        "highlighted_content": null,
+        "id": 25186032,
+        "start_time": 3349.702,
+        "url": "https://faqieh.com/ar/media/817223?t=3349.702"
+      },
+      {
+        "content": "حرفوا كلام ابن أبي زيد رحمه الله مع حرصه على بيان مراده بهذه العبارات الاحترازية",
+        "end_time": 3373.786,
+        "formatted_timestamp": "56:02",
+        "highlighted_content": null,
+        "id": 25186033,
+        "start_time": 3362.15,
+        "url": "https://faqieh.com/ar/media/817223?t=3362.15"
+      },
+      {
+        "content": "لكنهم حرفوا بأنواع التحريفات منهم من زعم أن بذاته مدسوسة انظر قالوا: مدسوسة عليه سبحان الله",
+        "end_time": 3386.49,
+        "formatted_timestamp": "56:14",
+        "highlighted_content": null,
+        "id": 25186034,
+        "start_time": 3374.438,
+        "url": "https://faqieh.com/ar/media/817223?t=3374.438"
+      },
+      {
+        "content": "وهي موجودة في الكتب المخطوطة بل إن بعض الباحثين أحصى مائة نسخة لكتاب الرسالة وأكثر ووجد",
+        "end_time": 3402.128,
+        "formatted_timestamp": "56:26",
+        "highlighted_content": null,
+        "id": 25186035,
+        "start_time": 3386.982,
+        "url": "https://faqieh.com/ar/media/817223?t=3386.982"
+      },
+      {
+        "content": "أن لفظة بذاته موجودة بل موجودة في كل الشروحات التي شرحت كلام ابن ابي زيد من المتقدمين ولم يقل احد منهم انها مدسوسة عليه فكيف يقال المدسوس عليه لاجل ان ان تخرج ابن ابي زيد رحمه الله من منهج",
+        "end_time": 3421.776,
+        "formatted_timestamp": "56:42",
+        "highlighted_content": null,
+        "id": 25186036,
+        "start_time": 3402.128,
+        "url": "https://faqieh.com/ar/media/817223?t=3402.128"
+      },
+      {
+        "content": "سلف الي منهج الكلام وقد حذر من ذلك وقد احترز من ذلك وقد اعلن بعقيدته الصحيحه الصافيه البعيده عن منهج اهل الكلام فنجد هؤلاء يزعمون يزعم من يزعم منهم انها",
+        "end_time": 3441.296,
+        "formatted_timestamp": "57:01",
+        "highlighted_content": null,
+        "id": 25186037,
+        "start_time": 3421.776,
+        "url": "https://faqieh.com/ar/media/817223?t=3421.776"
+      },
+      {
+        "content": "وبعضهم أولها بما يخرجها عن مراد المصنف رحمه الله",
+        "end_time": 3455.13,
+        "formatted_timestamp": "57:21",
+        "highlighted_content": null,
+        "id": 25186038,
+        "start_time": 3441.296,
+        "url": "https://faqieh.com/ar/media/817223?t=3441.296"
+      },
+      {
+        "content": "فأولوها بتأويلات تخرجها عن مراده كانوا قالوا ان الله وهو مجيد بذاته وليس فوق العرش بذاته قال هذه يعني متعلق بانه مجيد بذاته وغير ذلك من التاويلات التي سنقف عندها ان شاء الله عندما ناتي لشرح عبارته في مقدمه الرساله وانما المقصود هنا بيان ان بعض",
+        "end_time": 3482,
+        "formatted_timestamp": "57:36",
+        "highlighted_content": null,
+        "id": 25186039,
+        "start_time": 3456.39,
+        "url": "https://faqieh.com/ar/media/817223?t=3456.39"
+      },
+      {
+        "content": "من تناول مقدمه الرساله بالشرح تناولها على منهج اهل الكلام المخالف لمنهج ابن ابي زيد رحمه الله، وهذا خلاف الامانه. الواجب ان تشرح كلام المصنف على وفق مراده، وبعد ذلك تذكر انك لا انك تخالفه لك ان تخالف",
+        "end_time": 3501.52,
+        "formatted_timestamp": "58:02",
+        "highlighted_content": null,
+        "id": 25186040,
+        "start_time": 3482,
+        "url": "https://faqieh.com/ar/media/817223?t=3482.0"
+      },
+      {
+        "content": "ان تخالف المصنف لكن لا يجوز ان ان تحرف كلامه الى ما تريد انت وتجعل ان وتجعل وتصنف المصنف المؤلف تصنفه في عداد اهل الكلام وهو يحاربهم وهو قد رد عليهم وحذر من منهجهم وبين انه ليس منهم بهذه العبارات",
+        "end_time": 3521.04,
+        "formatted_timestamp": "58:21",
+        "highlighted_content": null,
+        "id": 25186041,
+        "start_time": 3501.52,
+        "url": "https://faqieh.com/ar/media/817223?t=3501.52"
+      },
+      {
+        "content": "ات والمحترزات وكذلك في حينما تكلم رحمه الله في في",
+        "end_time": 3534.528,
+        "formatted_timestamp": "58:41",
+        "highlighted_content": null,
+        "id": 25186042,
+        "start_time": 3521.04,
+        "url": "https://faqieh.com/ar/media/817223?t=3521.04"
+      },
+      {
+        "content": "مساله الايمان ومساله الكلام بين ذلك يعني في مساله الكلام كلام الله عز وجل قال ابن ابي زيد وان الله عز وجل كلم موسى بذاته واسمعه كلامه",
+        "end_time": 3552.922,
+        "formatted_timestamp": "58:54",
+        "highlighted_content": null,
+        "id": 25186043,
+        "start_time": 3534.528,
+        "url": "https://faqieh.com/ar/media/817223?t=3534.528"
+      },
+      {
+        "content": "لا كلام غيره قالوا في كتاب الجامع وقال والله يكلم العباد يوم القيامه ليس بينهم وبينه ترجمان طيب ما ما معنى هذا الكلام؟ هذا الكلام الصريح في ان الله عز وجل يتكلم بكلام يسمع والكلام الذي يسمع هو كلام",
+        "end_time": 3580.4,
+        "formatted_timestamp": "59:13",
+        "highlighted_content": null,
+        "id": 25186044,
+        "start_time": 3553.222,
+        "url": "https://faqieh.com/ar/media/817223?t=3553.222"
+      },
+      {
+        "content": "تام بصوت حرف وفي هذا رد على من يقول ان كلام الله هو المعني النفسي",
+        "end_time": 3589.946,
+        "formatted_timestamp": "59:40",
+        "highlighted_content": null,
+        "id": 25186045,
+        "start_time": 3580.4,
+        "url": "https://faqieh.com/ar/media/817223?t=3580.4"
+      },
+      {
+        "content": "إن كلام الله بلا حرف ولا صوت. صرح بن أبي زيد رحمه الله أن كلام الله عز وجل كلام مسموع قال وأسمعه كلامه وأن الله هو الذي تكلم بذاته وهذا في رد على من",
+        "end_time": 3610.448,
+        "formatted_timestamp": "59:50",
+        "highlighted_content": null,
+        "id": 25186046,
+        "start_time": 3590.694,
+        "url": "https://faqieh.com/ar/media/817223?t=3590.694"
+      },
+      {
+        "content": "يقول إن الله خلق كلاما في غيره فسمعه موسى كما يقول المعتزله وغيره يقولون إن إن موسى سمع كلاما من الشجره إن الله خلق كلام خلق كلاما في الشجره وسمع موسى كلاما خلقه الله ولهذا رد ابن ابن ابي زيد",
+        "end_time": 3631.44,
+        "formatted_timestamp": "1:00:10",
+        "highlighted_content": null,
+        "id": 25186047,
+        "start_time": 3610.448,
+        "url": "https://faqieh.com/ar/media/817223?t=3610.448"
+      },
+      {
+        "content": "عليهم بقوله ان الله تكلم بذاته هذا كلام الله الله هو الذي تكلم وموسى سمع كلام الله حقيقه فهذا فيه رد على اولئك الذين ينكرون كلام الله",
+        "end_time": 3648.09,
+        "formatted_timestamp": "1:00:31",
+        "highlighted_content": null,
+        "id": 25186048,
+        "start_time": 3631.44,
+        "url": "https://faqieh.com/ar/media/817223?t=3631.44"
+      },
+      {
+        "content": "رد عليهم ابن ابي زيد رحمه الله وان لم يصرح بالفرق التي رد عليها هنا وكذلك قال رحمه الله في رده على المعطله الذين ينكرون الصفات او ينكرون الصفات الفعليه ينكرون صفات الله الفعليه المتعلقه بمشيئته",
+        "end_time": 3669.84,
+        "formatted_timestamp": "1:00:50",
+        "highlighted_content": null,
+        "id": 25186049,
+        "start_time": 3650.086,
+        "url": "https://faqieh.com/ar/media/817223?t=3650.086"
+      },
+      {
+        "content": "قال رحمه الله وأنه يجيء إن الله عز وجل قال وأنه يجيء يوم القيامة بعد أن لم يكن جائيا يعني يجيء يوم القيامة في ذاك الوقت",
+        "end_time": 3688.794,
+        "formatted_timestamp": "1:01:09",
+        "highlighted_content": null,
+        "id": 25186050,
+        "start_time": 3669.84,
+        "url": "https://faqieh.com/ar/media/817223?t=3669.84"
+      },
+      {
+        "content": "فمجيئه متعلق بمشيئته سبحانه وتعالى وهذه صفه فعل الله يجيء متى شاء سبحانه وتعالى كيف شاء وقال في صفه الرضا والمحبه والسخط والغضب وانه يرضى الله عز وجل وانه يرضى عن الطائعين",
+        "end_time": 3709.376,
+        "formatted_timestamp": "1:01:29",
+        "highlighted_content": null,
+        "id": 25186051,
+        "start_time": 3689.606,
+        "url": "https://faqieh.com/ar/media/817223?t=3689.606"
+      },
+      {
+        "content": "يرضى عن الطائعين ويحب التوابين ويسخط على من يكفر به ويغضب فلا يقوم شيء لغضبه فاثبت الرضا والغضب واثبت المحبه والسخط فهذا كله فيه اثبات لصفات الله الفعليه وفي رد على اهل الكلام الذي",
+        "end_time": 3734.832,
+        "formatted_timestamp": "1:01:49",
+        "highlighted_content": null,
+        "id": 25186052,
+        "start_time": 3709.376,
+        "url": "https://faqieh.com/ar/media/817223?t=3709.376"
+      },
+      {
+        "content": "ينكرون صفات الله الفعليه ويقولون ان ان الله عز وجل عند صفات الله قديمه وليس هناك شيء يتعلق بمشيئته ويسا وهذه مساله يسمونها مساله حلول الحوادث فرد عليهم لابي زيد رحمه الله وبين انه",
+        "end_time": 3754.352,
+        "formatted_timestamp": "1:02:14",
+        "highlighted_content": null,
+        "id": 25186053,
+        "start_time": 3734.832,
+        "url": "https://faqieh.com/ar/media/817223?t=3734.832"
+      },
+      {
+        "content": "تثبيت الصفات الفعلية لله عز وجل فكيف يقال إن ابن أبي زيد على منهج أهل الكلام وهو يرد عليهم",
+        "end_time": 3765.658,
+        "formatted_timestamp": "1:02:34",
+        "highlighted_content": null,
+        "id": 25186054,
+        "start_time": 3754.352,
+        "url": "https://faqieh.com/ar/media/817223?t=3754.352"
+      },
+      {
+        "content": "في هذه في هذه الردود الصريحه قال بعد ان لم يكن جائيا صريح في انه يثبت هذه الصفات الفعليه فكيف يزعم بانه على منهج على منهج اهل الكلام وفي مساله الايمان مساله ايضا قرر فيها السلف",
+        "end_time": 3785.936,
+        "formatted_timestamp": "1:02:46",
+        "highlighted_content": null,
+        "id": 25186055,
+        "start_time": 3766.182,
+        "url": "https://faqieh.com/ar/media/817223?t=3766.182"
+      },
+      {
+        "content": "الصالح أن الإيمان قول وعمل قول القلب واللسان وعمل القلب واللسان والجوارح وأن الإيمان اعتقاد بالقلب وقول باللسان وعمل بالجوارح والأركان",
+        "end_time": 3804.378,
+        "formatted_timestamp": "1:03:05",
+        "highlighted_content": null,
+        "id": 25186056,
+        "start_time": 3785.936,
+        "url": "https://faqieh.com/ar/media/817223?t=3785.936"
+      },
+      {
+        "content": "يزيد بالطاعه وينقص بالعصيان هكذا قرر السلف الصالح اجمع السلف الصالح على ذلك وحكى الاجماع العلماء كالشافعي وغيره على ان الايمان يتضمن هذه هذه الثلاثه الاركان",
+        "end_time": 3823.04,
+        "formatted_timestamp": "1:03:24",
+        "highlighted_content": null,
+        "id": 25186057,
+        "start_time": 3804.678,
+        "url": "https://faqieh.com/ar/media/817223?t=3804.678"
+      },
+      {
+        "content": "القلب واللسان والجوارح كلها أجزاء بمفهوم الإيمان لابد ان يكون بالقلب واللسان والجوارح وصرح ابن ابي زيد بذلك قال ابن ابي زيد في مقدمه الرساله وان الايمان قول باللسان واخلاص بالقلب وعمل",
+        "end_time": 3845.6,
+        "formatted_timestamp": "1:03:43",
+        "highlighted_content": null,
+        "id": 25186058,
+        "start_time": 3823.04,
+        "url": "https://faqieh.com/ar/media/817223?t=3823.04"
+      },
+      {
+        "content": "بالجوارح يزيد بزيادة الأعمال وينقص بنقصها صريح فإن الإيمان يزيد وينقص وأنه قول وعمل",
+        "end_time": 3856.89,
+        "formatted_timestamp": "1:04:05",
+        "highlighted_content": null,
+        "id": 25186059,
+        "start_time": 3845.6,
+        "url": "https://faqieh.com/ar/media/817223?t=3845.6"
+      },
+      {
+        "content": "وقال في كتاب الجامع وأن الإيمان قول باللسان وإخلاص بالقلب وعمل بالجوارح يزيد بالطاعة وينقص بالمعصية ومع هذه التصريحات والتأكيدات بهذه العبارات",
+        "end_time": 3876.144,
+        "formatted_timestamp": "1:04:17",
+        "highlighted_content": null,
+        "id": 25186060,
+        "start_time": 3857.318,
+        "url": "https://faqieh.com/ar/media/817223?t=3857.318"
+      },
+      {
+        "content": "إلا أن نجد بعض من شرح كلامه حمله على غير مراده على غير مراده وجعل الأعمال شرط كمال أو الأعمال يعني",
+        "end_time": 3896.064,
+        "formatted_timestamp": "1:04:36",
+        "highlighted_content": null,
+        "id": 25186061,
+        "start_time": 3876.144,
+        "url": "https://faqieh.com/ar/media/817223?t=3876.144"
+      },
+      {
+        "content": "ليست داخله في مفهوم الايمان، وان الايمان هو التصديق. ولكن الاعمال يعني مكملات للايمان. او في لكمال الايمان وليست من اصل الايمان. كيف يقال ذلك وابن ابي زيد رحمه الله يصرح بان هذا من من الايمان ذاكره في سياق الايمان وياتون الى كلمات",
+        "end_time": 3915.664,
+        "formatted_timestamp": "1:04:56",
+        "highlighted_content": null,
+        "id": 25186062,
+        "start_time": 3896.064,
+        "url": "https://faqieh.com/ar/media/817223?t=3896.064"
+      },
+      {
+        "content": "قال ابن ابي زيد في انه يريد ان يتكلم عن الايمان الذي في القلب او عن الايمان الذي يقال ويقولون انه يقول ان الايمان في القلب او او في القلب واللسان ولا يجعل الاعمال من داخله في مسمي الايمان",
+        "end_time": 3934.048,
+        "formatted_timestamp": "1:05:15",
+        "highlighted_content": null,
+        "id": 25186063,
+        "start_time": 3915.664,
+        "url": "https://faqieh.com/ar/media/817223?t=3915.664"
+      },
+      {
+        "content": "كل هذا من تحريف من تحريف كلام ابن أبي زيد رحمه الله وحمله على على غير ما أراده على غير ما أراده",
+        "end_time": 3948.314,
+        "formatted_timestamp": "1:05:34",
+        "highlighted_content": null,
+        "id": 25186064,
+        "start_time": 3934.048,
+        "url": "https://faqieh.com/ar/media/817223?t=3934.048"
+      },
+      {
+        "content": "على أننا نقول أن هناك من من شرح كلام ابن أبي زيد و...",
+        "end_time": 3961.498,
+        "formatted_timestamp": "1:05:55",
+        "highlighted_content": null,
+        "id": 25186065,
+        "start_time": 3955.686,
+        "url": "https://faqieh.com/ar/media/817223?t=3955.686"
+      },
+      {
+        "content": "في الرساله من شرحه على منهج ابن ابي زيد رحمه الله على منهج السلف على منهج الامام مالك رحمه الله واصحابه المتقدمين الذين ساروا على منهجه والمتاخرين الذين ساروا على منهجه من الاثبات واتباع الاثر",
+        "end_time": 3978.778,
+        "formatted_timestamp": "1:06:01",
+        "highlighted_content": null,
+        "id": 25186066,
+        "start_time": 3961.542,
+        "url": "https://faqieh.com/ar/media/817223?t=3961.542"
+      },
+      {
+        "content": "والبعد عن التحريف والتعطيل والتجهيل والتفويض ونحو ذلك علي حد قول الامام مالك رحمه الله لما سئ عن الاستواء قال الاستواء معلوم معلوم",
+        "end_time": 3994.362,
+        "formatted_timestamp": "1:06:18",
+        "highlighted_content": null,
+        "id": 25186067,
+        "start_time": 3978.854,
+        "url": "https://faqieh.com/ar/media/817223?t=3978.854"
+      },
+      {
+        "content": "والكيف مجهول ما قال الاستواء مجهول لا نعرف معناه ولا قال الاستواء هو الاستيلاء او القهر",
+        "end_time": 4004.752,
+        "formatted_timestamp": "1:06:35",
+        "highlighted_content": null,
+        "id": 25186068,
+        "start_time": 3995.398,
+        "url": "https://faqieh.com/ar/media/817223?t=3995.398"
+      },
+      {
+        "content": "والغلبه ونحو ذلك او الملك وانما قال الاستواء معلوم معلوم في اللغه والعلو والارتفاع والكيف مجهول الكيف مجهول وليس وليس الاستواء مجهول كما يقول اهل التفويض اهل التجهيل قال الاستواء معلوم والكيف مجهول والايمان به واجب",
+        "end_time": 4024.666,
+        "formatted_timestamp": "1:06:44",
+        "highlighted_content": null,
+        "id": 25186069,
+        "start_time": 4004.752,
+        "url": "https://faqieh.com/ar/media/817223?t=4004.752"
+      },
+      {
+        "content": "السؤال عن الكيفية بدعة وفي بعض عبارات الإمام مالك قال الاستواء غير مجهول والكيف غير معقول استواء غير مجهول أما الكيفية فهذه هذه لا تعقل لا تعلم",
+        "end_time": 4041.37,
+        "formatted_timestamp": "1:07:04",
+        "highlighted_content": null,
+        "id": 25186070,
+        "start_time": 4024.678,
+        "url": "https://faqieh.com/ar/media/817223?t=4024.678"
+      },
+      {
+        "content": "كيفيه الاستواء لا احد لا احد يعلمها الا الله سبحانه وتعالى كيف هو المجهول فهناك من شرح هذه الرساله على منهج المصنف رحمه الله بس هي بالمقدمه نحن نتكلم عن مقدمه الرساله التي فيها الجانب العقدي",
+        "end_time": 4061.136,
+        "formatted_timestamp": "1:07:21",
+        "highlighted_content": null,
+        "id": 25186071,
+        "start_time": 4041.382,
+        "url": "https://faqieh.com/ar/media/817223?t=4041.382"
+      },
+      {
+        "content": "اصول الدين قد ذكر الرجراجي او احد من شرح اا",
+        "end_time": 4072,
+        "formatted_timestamp": "1:07:41",
+        "highlighted_content": null,
+        "id": 25186072,
+        "start_time": 4061.136,
+        "url": "https://faqieh.com/ar/media/817223?t=4061.136"
+      },
+      {
+        "content": "كتاب الرسالة ذكر أن شيوخ المالكية افترقوا في قراءة مقدمة الرسالة على أربع فرق",
+        "end_time": 4084.666,
+        "formatted_timestamp": "1:07:52",
+        "highlighted_content": null,
+        "id": 25186073,
+        "start_time": 4072,
+        "url": "https://faqieh.com/ar/media/817223?t=4072.0"
+      },
+      {
+        "content": "شيوخ المالكية افترقوا في قراءة مقدمة الرسالة على اربع فرق وذكرها يعني منهم من ياخذها ظاهر وباطن إلى آخره، المهم انه ذكر الفرقة الثالثة من شيوخ المالكية قال في الفرقة الثالثة قال لا تقرأه إلا",
+        "end_time": 4105.114,
+        "formatted_timestamp": "1:08:05",
+        "highlighted_content": null,
+        "id": 25186074,
+        "start_time": 4085.126,
+        "url": "https://faqieh.com/ar/media/817223?t=4085.126"
+      },
+      {
+        "content": "خفية لا تقرؤه إلا خفية مع الآحاد دون الاجتماع يقرؤون هذه المقدمه خفيه، لانه يريد ان يقرروا كلام الامام مالك على كلام ابن ابي زيد على ما اراده. وفيما يظهر من كلامه انه ان ان الجهر ب ب في ذاك الوقت او عند هؤلاء الطائفه عند انهم ما يستطيعون يجهروا ب",
+        "end_time": 4132.41,
+        "formatted_timestamp": "1:08:25",
+        "highlighted_content": null,
+        "id": 25186075,
+        "start_time": 4105.67,
+        "url": "https://faqieh.com/ar/media/817223?t=4105.67"
+      },
+      {
+        "content": "بمراد المصنف في الاثبات والبعد عن التاويل فلا يستطيع ان يقراه الا خفيه وهذا فيه يعني",
+        "end_time": 4141.52,
+        "formatted_timestamp": "1:08:52",
+        "highlighted_content": null,
+        "id": 25186076,
+        "start_time": 4132.422,
+        "url": "https://faqieh.com/ar/media/817223?t=4132.422"
+      },
+      {
+        "content": "إشعار بتسلط أهل البدع وأهل الكلام كانوا يعني متسلطين وعندهم سطوة ومضايقة لمن يشرح كلام",
+        "end_time": 4152.986,
+        "formatted_timestamp": "1:09:01",
+        "highlighted_content": null,
+        "id": 25186077,
+        "start_time": 4141.52,
+        "url": "https://faqieh.com/ar/media/817223?t=4141.52"
+      },
+      {
+        "content": "الائمه الذين هم على منهج السلف يشرحوا على وفق مرادهم ولا يريدون ان ان ان يشرح كلامهم على وفق مرادهم وانما يريدون ان يشرح على وفق ما اراده اهل الكلام واهل التعطيل الذين يحرفون الكلمه عن مواضع فذكر ان ان هناك من",
+        "end_time": 4172.88,
+        "formatted_timestamp": "1:09:13",
+        "highlighted_content": null,
+        "id": 25186078,
+        "start_time": 4153.126,
+        "url": "https://faqieh.com/ar/media/817223?t=4153.126"
+      },
+      {
+        "content": "شيوخ المذهب من لا يقرأ مقدمه الرساله الا خفيه الا خفيه دون اجتماع مع الناس او بقيه الرساله يقرؤونها امام الملاء بقيه الرساله المتعلق في الفقه بالطهاره وفي البيوع وغيره يقرؤونها امام الناس ما عندهم مشكله لكن مقدمه الرساله لا يستطيعون ان يقرؤوا الا خفيه لان فيها التصريح في في الاثبات",
+        "end_time": 4197.264,
+        "formatted_timestamp": "1:09:32",
+        "highlighted_content": null,
+        "id": 25186079,
+        "start_time": 4172.88,
+        "url": "https://faqieh.com/ar/media/817223?t=4172.88"
+      },
+      {
+        "content": "اثبات الصفات وفي مفهوم الايمان وغير ذلك. هذا ما يتعلق بمقدمه الرساله وما ذكر من شروحها وسنتناولها باذن الله بالشرح والبيان اا على وفق ما",
+        "end_time": 4217.088,
+        "formatted_timestamp": "1:09:57",
+        "highlighted_content": null,
+        "id": 25186080,
+        "start_time": 4197.264,
+        "url": "https://faqieh.com/ar/media/817223?t=4197.264"
+      },
+      {
+        "content": "هو ظاهر من كلام المصنف رحمه الله ولاستبدال ذلك بما تيسر من كتاب الله وسنه رسوله صلى الله عليه وسلم والماثور عن السلف الصالح وما اثر ايضا عن ائمه المالكيه الذين يوافقون",
+        "end_time": 4236.816,
+        "formatted_timestamp": "1:10:17",
+        "highlighted_content": null,
+        "id": 25186081,
+        "start_time": 4217.088,
+        "url": "https://faqieh.com/ar/media/817223?t=4217.088"
+      },
+      {
+        "content": "ويتفقون مع اا ابن ابي زيد رحمه الله في ما اراده من كتابه ومن كلامه ونسال الله سبحانه وتعالي العونا والسداد والتوفيق والرشاد",
+        "end_time": 4254.208,
+        "formatted_timestamp": "1:10:36",
+        "highlighted_content": null,
+        "id": 25186082,
+        "start_time": 4236.816,
+        "url": "https://faqieh.com/ar/media/817223?t=4236.816"
+      },
+      {
+        "content": "وهو حسبنا ونعم الوكيل ولعلنا يعني نكتفي بهذه المقدمه ل التعريب بالتعريب بالمصنف وبالرساله وفي الدرس القادم باذن الله نبدا بقراءه كلام المصنف وشرحه والى هنا",
+        "end_time": 4273.808,
+        "formatted_timestamp": "1:10:54",
+        "highlighted_content": null,
+        "id": 25186083,
+        "start_time": 4254.208,
+        "url": "https://faqieh.com/ar/media/817223?t=4254.208"
+      },
+      {
+        "content": "نكتفي بهذا القدر ونسال الله سبحانه وتعالى التوفيق والتسديد وصلى الله وسلم وبارك علي نبينا محمد وعلى اله وصحبه جزاكم الله خيرا",
+        "end_time": 4288.058,
+        "formatted_timestamp": "1:11:13",
+        "highlighted_content": null,
+        "id": 25186084,
+        "start_time": 4273.808,
+        "url": "https://faqieh.com/ar/media/817223?t=4273.808"
+      }
+    ],
+    "segments_count": 239,
+    "url": "https://faqieh.com/ar/media/817223"
+  }
+}

@@ -1,0 +1,161 @@
+# بث المحاضرات والفتاوى
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/903124/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/903124/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/903124/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 903124,
+    "segments": [
+      {
+        "content": "وعلى آله وأصحابه أجمعين أيها الإخوة سورة الفاتحة سورة عظيمة هي أم الكتاب وهي فاتحته وهي السبع المثاني",
+        "end_time": 15.6,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23389238,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/903124?t=0.0"
+      },
+      {
+        "content": "وهي أم الكتاب لأنها أصله وأفضل صوره باتفاق العلماء. وهذه السورة جعل الله عز وجل قراءتها فرضا في الصلاة.",
+        "end_time": 34.906,
+        "formatted_timestamp": "0:15",
+        "highlighted_content": null,
+        "id": 23389239,
+        "start_time": 15.6,
+        "url": "https://faqieh.com/ar/media/903124?t=15.6"
+      },
+      {
+        "content": "لا صلاة لمن لم يقرأ بفاتحة الكتاب. هذه الأهميات المتتابعة المتكررة للفاتحة لم؟ تأملوها في آياتها تجدونها دالة على توحيد الله الذي لأجله خلقنا والذي لأجله تعبدنا والذي",
+        "end_time": 55.504,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 23389240,
+        "start_time": 35.75,
+        "url": "https://faqieh.com/ar/media/903124?t=35.75"
+      },
+      {
+        "content": "الذي لأجله بعث الله رسله وأنبياءه عليهم الصلاة والسلام والذي لأجله خلق الله الدنيا والآخرة ولأجله خلق الله الجنة والنار",
+        "end_time": 70.128,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 23389241,
+        "start_time": 55.504,
+        "url": "https://faqieh.com/ar/media/903124?t=55.504"
+      },
+      {
+        "content": "هذه السوره سماها ربي جل وعلا بالصلاه، قسمت الصلاه بيني وبين عبدي نصفين. فاذا قال العبد الحمد لله رب العالمين، قال الله في علاه حمدني عبدي. واذا قال الرحمن الرحيم، قال الله جل وعلا اثنى علي عبدي.",
+        "end_time": 89.978,
+        "formatted_timestamp": "1:10",
+        "highlighted_content": null,
+        "id": 23389242,
+        "start_time": 70.128,
+        "url": "https://faqieh.com/ar/media/903124?t=70.128"
+      },
+      {
+        "content": "تستشعر هذا ايها المصلي وايها المؤمن اذا قلت الحمد لله رب العالمين ان الله عز وجل يجيبك وهو في علوه فوق عرشه انه يقول حمدني عبدي فاذا قلت الرحمن الرحمن الحمد لله رب العالمين الرحمن الرحيم قال الله اثنى علي",
+        "end_time": 111.024,
+        "formatted_timestamp": "1:31",
+        "highlighted_content": null,
+        "id": 23389243,
+        "start_time": 91.27,
+        "url": "https://faqieh.com/ar/media/903124?t=91.27"
+      },
+      {
+        "content": "يا عبدي أثنيت على الله بأسمائه الحسنى التي سمى بها نفسه باسمي الرحمن والرحيم فإذا قلت مالك يوم الدين قال الله عز وجل مجدني عبدي",
+        "end_time": 126.864,
+        "formatted_timestamp": "1:51",
+        "highlighted_content": null,
+        "id": 23389244,
+        "start_time": 111.024,
+        "url": "https://faqieh.com/ar/media/903124?t=111.024"
+      },
+      {
+        "content": "بربوبيه الله بملكه يوم الدين يوم الحساب اليوم الاخر اليوم الابد السرمدي فاذا قال اياك نعبد واياك نستعين وهي توحيد العباده قال الله جل وعلا هذا بيني وبين عبدي نصفين ولعبدي ما سال من اهل",
+        "end_time": 146.48,
+        "formatted_timestamp": "2:06",
+        "highlighted_content": null,
+        "id": 23389245,
+        "start_time": 126.864,
+        "url": "https://faqieh.com/ar/media/903124?t=126.864"
+      },
+      {
+        "content": "أهميتها سماها الله الصلاة قسمت الصلاة بيني وبين عبدي نصفين والعقيدة أيها المسلمون ليست مجرد معلومات خالية من التهذيب للنفوس وتطويعها وتذليلها",
+        "end_time": 165.04,
+        "formatted_timestamp": "2:26",
+        "highlighted_content": null,
+        "id": 23389246,
+        "start_time": 146.48,
+        "url": "https://faqieh.com/ar/media/903124?t=146.48"
+      },
+      {
+        "content": "لعلام الغيوب جل وعلا ليست العقيده محض ردود على المنحرفين والمخالفين هذا في بابه نعم من الجهاد باللسان والجهاد بالبيان لكن العقيده والتوحيد هو اصل العقيده",
+        "end_time": 184.72,
+        "formatted_timestamp": "2:45",
+        "highlighted_content": null,
+        "id": 23389247,
+        "start_time": 165.04,
+        "url": "https://faqieh.com/ar/media/903124?t=165.04"
+      },
+      {
+        "content": "والإيمان بالله هو مدارها هو تطويع لقلبك بتعظيم ربك وخشيته وربك",
+        "end_time": 194.01,
+        "formatted_timestamp": "3:04",
+        "highlighted_content": null,
+        "id": 23389248,
+        "start_time": 184.72,
+        "url": "https://faqieh.com/ar/media/903124?t=184.72"
+      },
+      {
+        "content": "رجائه وحبه بالتذلل والبروز على الناس او الرد على المخالف بمحض الرد وانما يكون همك رفع الجهل عن نفسك اولا وعن غيرك ثانيا وان تطوع قلبك وجوارحك واقوالك وافعالك لله تعظيما له",
+        "end_time": 227.088,
+        "formatted_timestamp": "3:24",
+        "highlighted_content": null,
+        "id": 23389249,
+        "start_time": 204.838,
+        "url": "https://faqieh.com/ar/media/903124?t=204.838"
+      },
+      {
+        "content": "وتذللا وعبودية وانكسارا بين يديه، هذا المعنى به أفلح المرسلون عليهم الصلاة والسلام، وأفلح الصديقون، وأفلح الصالحون، ومضى على",
+        "end_time": 241.2,
+        "formatted_timestamp": "3:47",
+        "highlighted_content": null,
+        "id": 23389250,
+        "start_time": 227.088,
+        "url": "https://faqieh.com/ar/media/903124?t=227.088"
+      },
+      {
+        "content": "من مضى من المؤمنين فليكن هذا هو شانك. الله يجعلنا واياكم من اهل التوحيد واهل الايمان ومن عباد الله واوليائه المخلصين ولا يجعلنا من المخالفين ولا المنحرفين ولا من المنافقين فان المنافقين تعلموا التوحيد.",
+        "end_time": 260.912,
+        "formatted_timestamp": "4:01",
+        "highlighted_content": null,
+        "id": 23389251,
+        "start_time": 241.2,
+        "url": "https://faqieh.com/ar/media/903124?t=241.2"
+      },
+      {
+        "content": "ولم يعملوا به عرفوا الحق ولم ينقادوا له همهم ارضاء الخلق وارضاء الناس واتقاء مذمتهم وطلب المعذره منهم اما الموحد فهمه ارضاء ربه والبعد عن اسباب غضبه",
+        "end_time": 280.666,
+        "formatted_timestamp": "4:20",
+        "highlighted_content": null,
+        "id": 23389252,
+        "start_time": 260.912,
+        "url": "https://faqieh.com/ar/media/903124?t=260.912"
+      },
+      {
+        "content": "وفق الله الجميع للعلم النافع والعمل الصالح وصلى الله وسلم على نبينا محمد وعلى آله وأصحابه أجمعين السلام عليكم ورحمة الله وبركاته",
+        "end_time": 290.778,
+        "formatted_timestamp": "4:40",
+        "highlighted_content": null,
+        "id": 23389253,
+        "start_time": 280.678,
+        "url": "https://faqieh.com/ar/media/903124?t=280.678"
+      }
+    ],
+    "segments_count": 16,
+    "url": "https://faqieh.com/ar/media/903124"
+  }
+}

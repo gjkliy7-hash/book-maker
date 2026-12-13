@@ -1,0 +1,98 @@
+# هل كلمة "الفقه" تُعبِّر عن فهم أعمق وأدق للشيء مقارنة بكلمة "الفهم"؟
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/504310/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/504310/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/504310/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 504310,
+    "segments": [
+      {
+        "content": "السؤال الثالث  الكلمة الفقه تعبر عن فهم اعمق وادق للشيء مقارنة بكلمة الفهم فقولهم فقه الشيء ابلغ من قولهم فهم شيء هذه تنتني هذي في الحقيقة يعني ربما يعتنى بها في تدبر وتدبر والتأمل مثلا في الكلمات",
+        "end_time": 23.15,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 14086599,
+        "start_time": 0.1,
+        "url": "https://faqieh.com/ar/media/504310?t=0.1"
+      },
+      {
+        "content": "يعني في كتاب الله سبحانه فهمناها سليمان ذلك ذكر الفقه لكن الظاهر كلام بعض العربية انهم يفسرون الفقه بالفهم الفقه بالفهم والذي يظهر والله اعلم ان الفقه فهم خاص لامر خفي",
+        "end_time": 42,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 14086600,
+        "start_time": 23.2,
+        "url": "https://faqieh.com/ar/media/504310?t=23.2"
+      },
+      {
+        "content": "والفهم لا يشترط معرفة شيء يكون للمعرفة يلمع مجرد المعرفة فيكون قد يكون خفيا وقد يكون غير خفي لكن الفقه لا يكون الا للشيء الذي فيه خفاء فيه خفاء اما الفهم",
+        "end_time": 60.25,
+        "formatted_timestamp": "0:42",
+        "highlighted_content": null,
+        "id": 14086601,
+        "start_time": 42.65,
+        "url": "https://faqieh.com/ar/media/504310?t=42.65"
+      },
+      {
+        "content": "ما هو العلم والمعرفة؟ يقال مثلا فهمت المسألة اي عرفتها. لكن اذا قلت فهمت المسألة فالفقه شيء وراء الفهم ولهذا من معاني الفقه معنى يدخل فيه الفهم ومن معاني الفقه",
+        "end_time": 83.9,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 14086602,
+        "start_time": 60.5,
+        "url": "https://faqieh.com/ar/media/504310?t=60.5"
+      },
+      {
+        "content": "معنى هو ارفع من يقال فقه وفقه وفقه بالظم صار الفقه له سجية هذا يدل على انه صار فقيه. ولهذا كانت حركة حركة عين الكلمة وهي القاف كانت بالظم تملأ الفم",
+        "end_time": 109.65,
+        "formatted_timestamp": "1:23",
+        "highlighted_content": null,
+        "id": 14086603,
+        "start_time": 83.95,
+        "url": "https://faqieh.com/ar/media/504310?t=83.95"
+      },
+      {
+        "content": "واذا كانت بالظم اذا ملأت الفم من جهة اللفظ فهي تملأ ايضا اللفظ معنى يكون المعنى اوسع فقه الرجل او فوفقها صار فقيها صار فقيها. او صار الفقه له سجية",
+        "end_time": 130.8,
+        "formatted_timestamp": "1:49",
+        "highlighted_content": null,
+        "id": 14086604,
+        "start_time": 109.75,
+        "url": "https://faqieh.com/ar/media/504310?t=109.75"
+      },
+      {
+        "content": "قال قال فقيه البدن لان الفقه هو سجير. ويقال  هذا فقه خاص بمعنى فهم والفقه هنا ليس الفتنة سجيلة. فقه المسألة فقه المسألة بعينها اي فهمها ولا يدل على انه يفقه غيرها",
+        "end_time": 154,
+        "formatted_timestamp": "2:11",
+        "highlighted_content": null,
+        "id": 14086605,
+        "start_time": 131.2,
+        "url": "https://faqieh.com/ar/media/504310?t=131.2"
+      },
+      {
+        "content": "وفاقها بالفتح  سبق غيره الى الفقه او الفهم سبق ان يقال فقه المسألة اي سبق غيره فالحركة لما اختلفت اختلف المعنى وهذا من اسرار اللغة ولهذا ينفع في باب التدبر والتأمل مثلا عز يعز عز يعز",
+        "end_time": 185.4,
+        "formatted_timestamp": "2:34",
+        "highlighted_content": null,
+        "id": 14086606,
+        "start_time": 154.4,
+        "url": "https://faqieh.com/ar/media/504310?t=154.4"
+      },
+      {
+        "content": "عزة يعج هذه المعاني وربما تأتي معاني كثيرة من هذا عند النظر وتجدها ايضا هذا في بعض الكلمات حينما ترجع اليها في القاموس نعم يعني ربما يشار الى مثل هذه المعاني",
+        "end_time": 202.211,
+        "formatted_timestamp": "3:05",
+        "highlighted_content": null,
+        "id": 14086607,
+        "start_time": 185.45,
+        "url": "https://faqieh.com/ar/media/504310?t=185.45"
+      }
+    ],
+    "segments_count": 9,
+    "url": "https://faqieh.com/ar/media/504310"
+  }
+}

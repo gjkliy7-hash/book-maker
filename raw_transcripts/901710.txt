@@ -1,0 +1,1880 @@
+# شرح منظومة أصول الفقه وقواعده للعلامة ابن عثيمين (4) لفضيلة الشيخ سعد بن شايم الحضيري
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/901710/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/901710/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/901710/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 901710,
+    "segments": [
+      {
+        "content": "وعليكم السلام ورحمة الله وبركاته وعلى آله وصحبه ومن ولاه اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما يا كريم ربنا لا تزغ قلوبنا بعد ان هديتنا واهب لنا من لدنك رحمة انك انت الوهاب",
+        "end_time": 35.904,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23447612,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/901710?t=0.0"
+      },
+      {
+        "content": "اللهم لا حول لنا ولا قوة إلا بك أعنا وسددنا وألهمنا رشدنا وتول أمرنا واغفر لنا ذنوبنا وتوفنا مسلمين",
+        "end_time": 47.226,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 23447613,
+        "start_time": 35.904,
+        "url": "https://faqieh.com/ar/media/901710?t=35.904"
+      },
+      {
+        "content": "بعدها أيها الإخوة، نحن وصلنا في المنظومة - منظومة الشيخ ابن عثيمين في الأصول والقضايا - إلى البيت التاسع والعشرين، وهو فيما يتعلق في تزاحم المصالح والمفاسد",
+        "end_time": 66.17,
+        "formatted_timestamp": "0:48",
+        "highlighted_content": null,
+        "id": 23447614,
+        "start_time": 48.102,
+        "url": "https://faqieh.com/ar/media/901710?t=48.102"
+      },
+      {
+        "content": "نعم. بسم الله الرحمن الرحيم، الحمد لله رب العالمين، والصلاة والسلام على أشرف الأنبياء والمرسلين وعلى آله وصحبه أجمعين. اللهم اغفر لنا ولشيخنا ولوالدينا ولجميع المسلمين. آمين يارب. قال الناظم رحمه الله وقد",
+        "end_time": 85.936,
+        "formatted_timestamp": "1:06",
+        "highlighted_content": null,
+        "id": 23447615,
+        "start_time": 66.182,
+        "url": "https://faqieh.com/ar/media/901710?t=66.182"
+      },
+      {
+        "content": "{ إلى أعلى لدى التزاحم في صالح والعكس في المظالم}",
+        "end_time": 92.56,
+        "formatted_timestamp": "1:25",
+        "highlighted_content": null,
+        "id": 23447616,
+        "start_time": 85.936,
+        "url": "https://faqieh.com/ar/media/901710?t=85.936"
+      },
+      {
+        "content": "وادفع خفيف الضرين بالأخف وخذ بعالي الفاضلين لا تخف\". يقول الشيخ في هذه القاعدة، هذه عند تزاحم مصلحتين أو تزاحم مفسدتين.",
+        "end_time": 110.49,
+        "formatted_timestamp": "1:32",
+        "highlighted_content": null,
+        "id": 23447617,
+        "start_time": 92.56,
+        "url": "https://faqieh.com/ar/media/901710?t=92.56"
+      },
+      {
+        "content": "المقصود بالتزاحم هو أن يزدحما في وقت أو مكان أو في حال لا يمكن أن يتخلص منهما جميعا من جهة المفاسد.",
+        "end_time": 125.786,
+        "formatted_timestamp": "1:51",
+        "highlighted_content": null,
+        "id": 23447618,
+        "start_time": 111.302,
+        "url": "https://faqieh.com/ar/media/901710?t=111.302"
+      },
+      {
+        "content": "من جهة المصالح يزدحمان بحيث لا يمكن أن يفعلهما جميعا لابد أن يقدم إحداهما فماذا تصنع؟ وهذه هي ما يعبر عنها بـ تعارض مصلحتين أو تزاحم مصلحتين أو مفسدتين.",
+        "end_time": 152.032,
+        "formatted_timestamp": "2:07",
+        "highlighted_content": null,
+        "id": 23447619,
+        "start_time": 127.11,
+        "url": "https://faqieh.com/ar/media/901710?t=127.11"
+      },
+      {
+        "content": "يقول الشيخ: \"وقدم الأعلى لتتزاحم في صالحهم\" أي في المصالح. \"صالح يعني في المصالح أو في الحسنات\".",
+        "end_time": 162.906,
+        "formatted_timestamp": "2:32",
+        "highlighted_content": null,
+        "id": 23447620,
+        "start_time": 152.032,
+        "url": "https://faqieh.com/ar/media/901710?t=152.032"
+      },
+      {
+        "content": "إذا تزاحمت قدم الأعلى، قدم الأعلى الأعلى فضلا وأجرا أو حكما، فقد تتزاحم مصلحة فعل الفرض أو فعل النفل،",
+        "end_time": 182.288,
+        "formatted_timestamp": "2:44",
+        "highlighted_content": null,
+        "id": 23447621,
+        "start_time": 164.486,
+        "url": "https://faqieh.com/ar/media/901710?t=164.486"
+      },
+      {
+        "content": "مثل الذي يستيقظ مع قبل طلوع الشمس فإذا تشاغل بفعل سنة الفجر",
+        "end_time": 196.122,
+        "formatted_timestamp": "3:02",
+        "highlighted_content": null,
+        "id": 23447622,
+        "start_time": 182.288,
+        "url": "https://faqieh.com/ar/media/901710?t=182.288"
+      },
+      {
+        "content": "قبلها يخرج الوقت تطلع الشمس فهنا تزاحمت مصلحتان مصلحة فعل السنه قبلها ومصلحه فعل الفريضه في وقتها فيقدم الاعلى وهو ايش؟ الفرق لانها اعلى حكما واعلى فضيله كذلك لو فضائل فضائل",
+        "end_time": 224.176,
+        "formatted_timestamp": "3:16",
+        "highlighted_content": null,
+        "id": 23447623,
+        "start_time": 196.454,
+        "url": "https://faqieh.com/ar/media/901710?t=196.454"
+      },
+      {
+        "content": "نفل ونفل، نفل ونفل، أيهما أعلى؟ ومن هنا بحث العلماء مسائل أيهما أفضل من الأعمال النوافل من أدى الفرائض وأراد أن يشتغل بالنوافل فأيهما أفضل؟",
+        "end_time": 247.994,
+        "formatted_timestamp": "3:44",
+        "highlighted_content": null,
+        "id": 23447624,
+        "start_time": 224.176,
+        "url": "https://faqieh.com/ar/media/901710?t=224.176"
+      },
+      {
+        "content": "ذات النافله لذات الفراعنه السنه لا للاحوال لان الاحوال قد قد تكون بعض الاحوال موجبه او مفضله",
+        "end_time": 262.074,
+        "formatted_timestamp": "4:08",
+        "highlighted_content": null,
+        "id": 23447625,
+        "start_time": 248.518,
+        "url": "https://faqieh.com/ar/media/901710?t=248.518"
+      },
+      {
+        "content": "كلام على ذات الأمر هل الأفضل طلب العلم أو صلاة النفل؟ كل هذا في النفل هل الأفضل الجهاد النفل أم صلاة النفل؟",
+        "end_time": 275.994,
+        "formatted_timestamp": "4:22",
+        "highlighted_content": null,
+        "id": 23447626,
+        "start_time": 262.694,
+        "url": "https://faqieh.com/ar/media/901710?t=262.694"
+      },
+      {
+        "content": "عن طلب العلم فتجدهم يبحثون هذه المسألة لأنها قد تتزاحم فيقدم الأعلى فضلا لكن قد يكون المفضول في بعض الأحيان أفضل",
+        "end_time": 291.29,
+        "formatted_timestamp": "4:36",
+        "highlighted_content": null,
+        "id": 23447627,
+        "start_time": 276.102,
+        "url": "https://faqieh.com/ar/media/901710?t=276.102"
+      },
+      {
+        "content": "قد يكون أفضل للحال للظرف الذي هو فيه جاء في فضل الحج أنه الحج المبرور ليس له جزاء إلا الجنة",
+        "end_time": 309.85,
+        "formatted_timestamp": "4:51",
+        "highlighted_content": null,
+        "id": 23447628,
+        "start_time": 291.59,
+        "url": "https://faqieh.com/ar/media/901710?t=291.59"
+      },
+      {
+        "content": "ها، لكن أراد أن يحج نفلا مغرورا، فوجد قريبا فقيرا محتاجا، أيهما أفضل؟",
+        "end_time": 323.834,
+        "formatted_timestamp": "5:10",
+        "highlighted_content": null,
+        "id": 23447629,
+        "start_time": 310.118,
+        "url": "https://faqieh.com/ar/media/901710?t=310.118"
+      },
+      {
+        "content": "يطعمه أم يحج؟ الظرف يجعل الإطعام أفضل، مثلاً. وهكذا احيانا تكون هناك احوال او ازمنه تجعل الفاضل المفضول افضل لكن الكلام هنا الذي قلنا لكم في تفاضل الاشياء لذوات",
+        "end_time": 356.848,
+        "formatted_timestamp": "5:24",
+        "highlighted_content": null,
+        "id": 23447630,
+        "start_time": 324.614,
+        "url": "https://faqieh.com/ar/media/901710?t=324.614"
+      },
+      {
+        "content": "هذا راجع الي ترتيبها في الشرح هنا قدم الاعلى لدي التزاحميين",
+        "end_time": 364.282,
+        "formatted_timestamp": "5:56",
+        "highlighted_content": null,
+        "id": 23447631,
+        "start_time": 356.848,
+        "url": "https://faqieh.com/ar/media/901710?t=356.848"
+      },
+      {
+        "content": "اذا تزاحمت عنده صدقه هناك فريق فقير قريب وفقير ليس بقريب من المسلمين ايهما الاولى القريب",
+        "end_time": 379.034,
+        "formatted_timestamp": "6:05",
+        "highlighted_content": null,
+        "id": 23447632,
+        "start_time": 365.222,
+        "url": "https://faqieh.com/ar/media/901710?t=365.222"
+      },
+      {
+        "content": "ومن هنا يبحث الفقهاء مسألة من عليه صدقة الفطر وليس عنده ما يكفي جميع من يمون عنده صاع واحد او عنده صاعان",
+        "end_time": 394.97,
+        "formatted_timestamp": "6:19",
+        "highlighted_content": null,
+        "id": 23447633,
+        "start_time": 379.974,
+        "url": "https://faqieh.com/ar/media/901710?t=379.974"
+      },
+      {
+        "content": "وعنده صدق عن نفسه وصدق عن زوجته وصدق عن أبيه وصدقة فطر عن أمه صدقة الذين يمونهم ينفق عليهم الذين يجب عليه نفقتهم قالوا يبدأ بنفسه",
+        "end_time": 409.754,
+        "formatted_timestamp": "6:35",
+        "highlighted_content": null,
+        "id": 23447634,
+        "start_time": 395.398,
+        "url": "https://faqieh.com/ar/media/901710?t=395.398"
+      },
+      {
+        "content": "لأنها أول ما يخاطب بالواجب هو شرعا تزاحم عند تزاحم الأعلى في المصالح قد يبدأ بنفسه فإن فضل شيء هل هو للأب أو للأم أو للزوجة أو للأولاد؟",
+        "end_time": 429.466,
+        "formatted_timestamp": "6:50",
+        "highlighted_content": null,
+        "id": 23447635,
+        "start_time": 410.79,
+        "url": "https://faqieh.com/ar/media/901710?t=410.79"
+      },
+      {
+        "content": "ها الزوجة هذا فقها وأنتم ايش تقولون ستكون للأب ذوقا ها",
+        "end_time": 440.794,
+        "formatted_timestamp": "7:10",
+        "highlighted_content": null,
+        "id": 23447636,
+        "start_time": 430.15,
+        "url": "https://faqieh.com/ar/media/901710?t=430.15"
+      },
+      {
+        "content": "ونظرت الأب أعظم في البر لكن يقولون الزوجة حقها وجب بالمعاوضة لأنها ملكته نفسها وحقها وجب مو من البر",
+        "end_time": 459.706,
+        "formatted_timestamp": "7:21",
+        "highlighted_content": null,
+        "id": 23447637,
+        "start_time": 441.638,
+        "url": "https://faqieh.com/ar/media/901710?t=441.638"
+      },
+      {
+        "content": "أولى بالبر من أبيه وأمه لا إنما من جهة أنه حقها في النفقة من جهة أنها حبست نفسها له فيجب عليه نفقتها ويتبعها نفقة صدقة الفطر",
+        "end_time": 475.706,
+        "formatted_timestamp": "7:39",
+        "highlighted_content": null,
+        "id": 23447638,
+        "start_time": 459.718,
+        "url": "https://faqieh.com/ar/media/901710?t=459.718"
+      },
+      {
+        "content": "على كل هي مسألة صدقة الفطر عن الزوجة اصلا محل خلاف لكن الكلام على من يقرر هذا",
+        "end_time": 486.298,
+        "formatted_timestamp": "7:57",
+        "highlighted_content": null,
+        "id": 23447639,
+        "start_time": 477.414,
+        "url": "https://faqieh.com/ar/media/901710?t=477.414"
+      },
+      {
+        "content": "ثم بقي شيء للأولاد أم للوالد يبدأ بأولاده بقي عنده صاع آخر يبدأ بأولاده أو بولده أو بأبيه قالوا بولده لأنه من جهة النفقة",
+        "end_time": 505.616,
+        "formatted_timestamp": "8:06",
+        "highlighted_content": null,
+        "id": 23447640,
+        "start_time": 486.63,
+        "url": "https://faqieh.com/ar/media/901710?t=486.63"
+      },
+      {
+        "content": "يجب عليه بالاصاله وهكذا بقي لامه وابيه من احق بالبر الام ام الاب الام يبدا بالاب عفوا يبدا بالام هذا اذا تزاحمت شفت كيف يقول",
+        "end_time": 522.522,
+        "formatted_timestamp": "8:25",
+        "highlighted_content": null,
+        "id": 23447641,
+        "start_time": 505.616,
+        "url": "https://faqieh.com/ar/media/901710?t=505.616"
+      },
+      {
+        "content": "عند التزاحم عند التزاحم في صالح في المصالح والعكس في المظالم المظالم يعني المفاسد المظالم يعني المفاسد",
+        "end_time": 533.274,
+        "formatted_timestamp": "8:42",
+        "highlighted_content": null,
+        "id": 23447642,
+        "start_time": 522.566,
+        "url": "https://faqieh.com/ar/media/901710?t=522.566"
+      },
+      {
+        "content": "ويعني يقدم ايش العكس يرتكب الادنى يرتكب الادنى دون الاعلى لان الاعلى اعظم اثما اعظم ضررا",
+        "end_time": 552.57,
+        "formatted_timestamp": "8:54",
+        "highlighted_content": null,
+        "id": 23447643,
+        "start_time": 534.022,
+        "url": "https://faqieh.com/ar/media/901710?t=534.022"
+      },
+      {
+        "content": "فلذلك يرتكب الادنى وذكر شيخ الاسلام ابن تيميه انه اذا لا يمكن اذا لم يمكنه دفع الاعلى الا بارتكاب الادنى جاز ارتكاب الادنى بل وجب امامه",
+        "end_time": 570.842,
+        "formatted_timestamp": "9:13",
+        "highlighted_content": null,
+        "id": 23447644,
+        "start_time": 553.606,
+        "url": "https://faqieh.com/ar/media/901710?t=553.606"
+      },
+      {
+        "content": "أمران أحدهما محرم صغيرة والثاني محرم كبيرة ها أيهما يرتكب لابد من أحد لا يمكن التخلص منه يرتكب الصغير",
+        "end_time": 588.794,
+        "formatted_timestamp": "9:30",
+        "highlighted_content": null,
+        "id": 23447645,
+        "start_time": 570.918,
+        "url": "https://faqieh.com/ar/media/901710?t=570.918"
+      },
+      {
+        "content": "يرتكب الصخير قال له السلطان الظالم اما ان تقتل هذا الرجل واما ان تاخذ امواله فقال حرام ما يجوز",
+        "end_time": 602.17,
+        "formatted_timestamp": "9:48",
+        "highlighted_content": null,
+        "id": 23447646,
+        "start_time": 588.902,
+        "url": "https://faqieh.com/ar/media/901710?t=588.902"
+      },
+      {
+        "content": "قال: أنا أقتلك أنت إذا ما امتثلت له. تأخذ أمواله كلها، تصادرها ها؟ وإما أن تقتله، فهنا ماذا يصنع؟ يأخذ الأموال،",
+        "end_time": 617.85,
+        "formatted_timestamp": "10:02",
+        "highlighted_content": null,
+        "id": 23447647,
+        "start_time": 602.342,
+        "url": "https://faqieh.com/ar/media/901710?t=602.342"
+      },
+      {
+        "content": "فصار لو قال لن آخذ شيئا ها سنقتله فصار ابقاء حياه ذلك الشخص باخذ امواله وجب ان ناخذ ماله من باب انقاذ الهلكه بحيث اننا لو خيرناه اصلا سيقول لا خذوا الاموال واتركوها وهذه القاعده كان ضربنا لكم مثال بهذا مثال اي",
+        "end_time": 644.368,
+        "formatted_timestamp": "10:18",
+        "highlighted_content": null,
+        "id": 23447648,
+        "start_time": 618.63,
+        "url": "https://faqieh.com/ar/media/901710?t=618.63"
+      },
+      {
+        "content": "القصة التي ذكرها الله عن الخضر وموسى قال أما السفينة فكانت لمساكين يعملون في البحر وكان وراءهم ملك يأخذ كل سفينة غصبا",
+        "end_time": 659.802,
+        "formatted_timestamp": "10:44",
+        "highlighted_content": null,
+        "id": 23447649,
+        "start_time": 644.368,
+        "url": "https://faqieh.com/ar/media/901710?t=644.368"
+      },
+      {
+        "content": "فاردت ان اعيبه وكان وراءهم ملك يأخذ كل سفينه غصبا",
+        "end_time": 667.344,
+        "formatted_timestamp": "11:01",
+        "highlighted_content": null,
+        "id": 23447650,
+        "start_time": 661.606,
+        "url": "https://faqieh.com/ar/media/901710?t=661.606"
+      },
+      {
+        "content": "لان هذا الملك الظالم ينظر اذا مرت عليه السفن ينظر في السفينه الصالحه فياخذها غصبا فهذا اعاب عابها لاجل لا تصادر كلها يصلحون العيب اقتلع منها خشبه فيصلحون اذا جازوا من عند ذلك الظالم",
+        "end_time": 687.056,
+        "formatted_timestamp": "11:07",
+        "highlighted_content": null,
+        "id": 23447651,
+        "start_time": 667.344,
+        "url": "https://faqieh.com/ar/media/901710?t=667.344"
+      },
+      {
+        "content": "فبقيت لهم السكينه هذا من باب ارتكاب ادني الضررين لدفع اعلاهما وهذا هو الفقه",
+        "end_time": 696.73,
+        "formatted_timestamp": "11:27",
+        "highlighted_content": null,
+        "id": 23447652,
+        "start_time": 687.056,
+        "url": "https://faqieh.com/ar/media/901710?t=687.056"
+      },
+      {
+        "content": "هذا هو الفقه منبه عليه شيخ الإسلام في مسألة أن المظالم رسالة اسمها المظالم المشتركة ذكر نبه عليه والرسالة التي ذكرناها لكم هذه أيضا ذكرها في هذه المسألة",
+        "end_time": 711.424,
+        "formatted_timestamp": "11:37",
+        "highlighted_content": null,
+        "id": 23447653,
+        "start_time": 697.126,
+        "url": "https://faqieh.com/ar/media/901710?t=697.126"
+      },
+      {
+        "content": "ولذلك مما ذكر ابن القيم عن شيخ الاسلام في اعلام الموقعين انه مر هو وبعض تلاميذه على التتار وهم سكارى فانكر عليهم هذا الطالب لانهم سكارى",
+        "end_time": 730.778,
+        "formatted_timestamp": "11:51",
+        "highlighted_content": null,
+        "id": 23447654,
+        "start_time": 711.424,
+        "url": "https://faqieh.com/ar/media/901710?t=711.424"
+      },
+      {
+        "content": "فقال دعه هؤلاء إذا سكروا لهوا عن المسلمين وإذا صحوا ذهبوا يفسدون في المسلمين فهنا تتركهم على هذا المنكر الذي هو أخف بالنسبة إلى إفسادهم في الأرض وذكر ابن القيم مثالا قال برجل كان يشتغل بكتب السحر",
+        "end_time": 752.992,
+        "formatted_timestamp": "12:11",
+        "highlighted_content": null,
+        "id": 23447655,
+        "start_time": 731.046,
+        "url": "https://faqieh.com/ar/media/901710?t=731.046"
+      },
+      {
+        "content": "والشعوذة والشرك والبدعة، فإذا نهي عنها انتقل إلى كتب الفسوق والفجور",
+        "end_time": 766.874,
+        "formatted_timestamp": "12:32",
+        "highlighted_content": null,
+        "id": 23447656,
+        "start_time": 752.992,
+        "url": "https://faqieh.com/ar/media/901710?t=752.992"
+      },
+      {
+        "content": "أو قال إنه يشتغل بها فإذا نهي عنها انتقل إلى كتب الشعوذة قال دعه وما كان عليه يشتغل بكتب المجون والغناء وفإذا نهيناه عنها وقلنا حرام عليك سينتقل إلى كتب الشعوذة والسحر والشرك يقول دعه مع الأول وهذا هو مثلا",
+        "end_time": 787.034,
+        "formatted_timestamp": "12:47",
+        "highlighted_content": null,
+        "id": 23447657,
+        "start_time": 767.11,
+        "url": "https://faqieh.com/ar/media/901710?t=767.11"
+      },
+      {
+        "content": "علي كل هذه القاعده مفيده جدا سواء في تزاحم المصالح",
+        "end_time": 794.656,
+        "formatted_timestamp": "13:07",
+        "highlighted_content": null,
+        "id": 23447658,
+        "start_time": 787.078,
+        "url": "https://faqieh.com/ar/media/901710?t=787.078"
+      },
+      {
+        "content": "بعضها مع بعض فتقدم الاعلى تقدم او تزاحم المفاسد بعضها مع بعض فترتكب الادنى كله اذا ازدحمت وليس لك عنها مندوحه وخير وهكذا",
+        "end_time": 811.386,
+        "formatted_timestamp": "13:14",
+        "highlighted_content": null,
+        "id": 23447659,
+        "start_time": 794.656,
+        "url": "https://faqieh.com/ar/media/901710?t=794.656"
+      },
+      {
+        "content": "نعم الرجل الذي بال في المسجد اي نعم النبي قال لا تزرموه لئلا كثير الامثله على هذا كثير ليست فقط هذا والرجل الذي قال اعطني يا محمد من مال الله الذي عندك ليس من مالك",
+        "end_time": 831.216,
+        "formatted_timestamp": "13:31",
+        "highlighted_content": null,
+        "id": 23447660,
+        "start_time": 811.462,
+        "url": "https://faqieh.com/ar/media/901710?t=811.462"
+      },
+      {
+        "content": "مال أبيك فاذا اراد الناس ازج ازجروه وقال ان اصحابي قد وجدوا على انفسهم واعطاها النبي صلى الله عليه وسلم واعطاه ثانيه واعطاه ثالثه فقال هل رضيت قال لا ثم اخذها بعد الثالثه وقال ما مثلي ومثلكم وهذا الا كرجل له ابل ندت شردت فتبعها الناس",
+        "end_time": 852.752,
+        "formatted_timestamp": "13:51",
+        "highlighted_content": null,
+        "id": 23447661,
+        "start_time": 831.216,
+        "url": "https://faqieh.com/ar/media/901710?t=831.216"
+      },
+      {
+        "content": "فما زادوها إلا شرودا فقال يا أيها الناس دعوني وإبلي فأخذ من خشاش الأرض ثم أمسكها يقول لو تركتكم وهذا الرجل لكفر فتحمله صلى الله عليه وسلم",
+        "end_time": 869.232,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 23447662,
+        "start_time": 852.752,
+        "url": "https://faqieh.com/ar/media/901710?t=852.752"
+      },
+      {
+        "content": "مع إساءته وجفائه لأجل ألا يكفر وذكرنا لكم لئلا يتحدث الناس ان محمدا يقتل اصحابه. وهذا قد يكون من باب تعارض المصلحه والمفسده لكن من كلام تعارض المفسدتين بارتكاب ادناهما تعارض المصلحتين بارتكاب بارتكاب اعلاهما والى اخره. وهذا الناس يفعلونه في حياتهم لو",
+        "end_time": 893.552,
+        "formatted_timestamp": "14:29",
+        "highlighted_content": null,
+        "id": 23447663,
+        "start_time": 869.232,
+        "url": "https://faqieh.com/ar/media/901710?t=869.232"
+      },
+      {
+        "content": "لشخص فيه اكلة والغرغرينه هذه وقيل له اما ان اقطعها من يدك او رجلك واما ان تقضي على بدنك كله على بدني كله تموت ماذا يقول؟ اقطعوها لاجل انها ينجو فيفتدي ببعض ماله",
+        "end_time": 913.072,
+        "formatted_timestamp": "14:53",
+        "highlighted_content": null,
+        "id": 23447664,
+        "start_time": 893.552,
+        "url": "https://faqieh.com/ar/media/901710?t=893.552"
+      },
+      {
+        "content": "وهكذا نعم لا مثل ايش لا تسبوا الذين يدعون من دون الله فيسب الله عدوا بغير علم هذا من باب تعارض ايضا المصالح او ارتكاب ادنى المفسدتين لدرء اعلاهما لان ادنى المفسدتين السكوت عن الاصنام كذا",
+        "end_time": 936.128,
+        "formatted_timestamp": "15:13",
+        "highlighted_content": null,
+        "id": 23447665,
+        "start_time": 913.072,
+        "url": "https://faqieh.com/ar/media/901710?t=913.072"
+      },
+      {
+        "content": "بعده ونعم وادفع خفيف الضررين بالاخف وخذ بعاني الفاضلين لا تخف وادفع خفيف الضررين بالاخف هناك ضرران احدهما",
+        "end_time": 952.186,
+        "formatted_timestamp": "15:36",
+        "highlighted_content": null,
+        "id": 23447666,
+        "start_time": 936.128,
+        "url": "https://faqieh.com/ar/media/901710?t=936.128"
+      },
+      {
+        "content": "خفيف ضررين والثانية أخف يعني العبارة هذه خفيف نوقش فيها الشيخ وأجاب يعني لماذا ما قال وادفع ثقيل الضررين بالأخف",
+        "end_time": 971.642,
+        "formatted_timestamp": "15:52",
+        "highlighted_content": null,
+        "id": 23447667,
+        "start_time": 952.71,
+        "url": "https://faqieh.com/ar/media/901710?t=952.71"
+      },
+      {
+        "content": "لانه اعلى المفاسد وادناهما هذه العباره لو قلنا ادفع ثقيل الضررين بالاخف رجعنا الى المساله التي مضت ما الذي مضي",
+        "end_time": 986.586,
+        "formatted_timestamp": "16:11",
+        "highlighted_content": null,
+        "id": 23447668,
+        "start_time": 971.878,
+        "url": "https://faqieh.com/ar/media/901710?t=971.878"
+      },
+      {
+        "content": "ها ماذا قال في الماضيه؟ اعيد العباره وقدم الاعلى لدى التزاحم ايوه في صالح والعكس في المظالم والعكس في المظالم العكس في المظالم المفاسد الضرر اللي فيها ضرر الاعلى لو قلنا العكس في المظالم لقلنا",
+        "end_time": 1006.992,
+        "formatted_timestamp": "16:27",
+        "highlighted_content": null,
+        "id": 23447669,
+        "start_time": 987.238,
+        "url": "https://faqieh.com/ar/media/901710?t=987.238"
+      },
+      {
+        "content": "قدم الأدنى في المظالم ها لدى التزاحم قدم الأدنى لدفع الأعلى الذي هو الأثقل",
+        "end_time": 1020.112,
+        "formatted_timestamp": "16:46",
+        "highlighted_content": null,
+        "id": 23447670,
+        "start_time": 1006.992,
+        "url": "https://faqieh.com/ar/media/901710?t=1006.992"
+      },
+      {
+        "content": "واضح لذلك لو قلنا هنا ودفع خفي ثقيل الضررين لرجعنا الى الاولي ويشبه العكس في المظالم ها اي على كل",
+        "end_time": 1033.306,
+        "formatted_timestamp": "17:00",
+        "highlighted_content": null,
+        "id": 23447671,
+        "start_time": 1020.112,
+        "url": "https://faqieh.com/ar/media/901710?t=1020.112"
+      },
+      {
+        "content": "الجواب من هذا القبيل لأن الشيء الثاني قد تكون هذه القاعدة في ما هو ضرر والأولى في المصافي المفاسد في المظالم والمفاسد وهذه تكون في الضرر",
+        "end_time": 1049.978,
+        "formatted_timestamp": "17:13",
+        "highlighted_content": null,
+        "id": 23447672,
+        "start_time": 1033.382,
+        "url": "https://faqieh.com/ar/media/901710?t=1033.382"
+      },
+      {
+        "content": "ولذلك قال: وخذ بعالي الفاضلين لا تخف، على كل، هذه القاعدة هي",
+        "end_time": 1061.562,
+        "formatted_timestamp": "17:30",
+        "highlighted_content": null,
+        "id": 23447673,
+        "start_time": 1050.534,
+        "url": "https://faqieh.com/ar/media/901710?t=1050.534"
+      },
+      {
+        "content": "يعني كالمتممة للتي قبلها أو كالشارحة إلا أن يقال أن الفرق أن الأولى في المصالح والمفاسد",
+        "end_time": 1073.024,
+        "formatted_timestamp": "17:41",
+        "highlighted_content": null,
+        "id": 23447674,
+        "start_time": 1061.702,
+        "url": "https://faqieh.com/ar/media/901710?t=1061.702"
+      },
+      {
+        "content": "والثانية في الضرر الأضر والأشد أو في الأخف نعم في الأخف",
+        "end_time": 1082.448,
+        "formatted_timestamp": "17:53",
+        "highlighted_content": null,
+        "id": 23447675,
+        "start_time": 1073.024,
+        "url": "https://faqieh.com/ar/media/901710?t=1073.024"
+      },
+      {
+        "content": "فهي كالتي قبلها. يعني شرحها كشرح التي قبلها، إذا تعارض ضرران أحدهما أخف نرتكب الأخف.",
+        "end_time": 1095.104,
+        "formatted_timestamp": "18:02",
+        "highlighted_content": null,
+        "id": 23447676,
+        "start_time": 1082.448,
+        "url": "https://faqieh.com/ar/media/901710?t=1082.448"
+      },
+      {
+        "content": "وكذلك اذا كان هناك شيئان فاضلان وتعارضا فنعمل بالافضل بالاكمل وخذ بعالي الفاضلين لا تخف لا تخف اي لا تظن انه يلحقك فيه شيء لا تقول انت",
+        "end_time": 1114.8,
+        "formatted_timestamp": "18:15",
+        "highlighted_content": null,
+        "id": 23447677,
+        "start_time": 1095.104,
+        "url": "https://faqieh.com/ar/media/901710?t=1095.104"
+      },
+      {
+        "content": "تركت هذا نقول نعم انت اخذت بالافضل ولم يفتك المفضول لان في عزمك وهمتك انك تفعل هذا وهذا لكن ما تمكنت ضاق عليك الوقت او الزمان ها فاخذت بالافضل فصار همتك ونيتك على الثاني فتنال اجره ايضا تنال اجره",
+        "end_time": 1141.136,
+        "formatted_timestamp": "18:34",
+        "highlighted_content": null,
+        "id": 23447678,
+        "start_time": 1114.8,
+        "url": "https://faqieh.com/ar/media/901710?t=1114.8"
+      },
+      {
+        "content": "انك تريد ان تفعله لكن ازدحم المكان او الزمان او الحال وهكذا نعم",
+        "end_time": 1151.482,
+        "formatted_timestamp": "19:01",
+        "highlighted_content": null,
+        "id": 23447679,
+        "start_time": 1141.136,
+        "url": "https://faqieh.com/ar/media/901710?t=1141.136"
+      },
+      {
+        "content": "«إن يجتمع مع مبيح ما منع فقدما تغليبا للذي منع». يقول «إن يجتمع مع مبيح ما منع».",
+        "end_time": 1164.602,
+        "formatted_timestamp": "19:12",
+        "highlighted_content": null,
+        "id": 23447680,
+        "start_time": 1152.806,
+        "url": "https://faqieh.com/ar/media/901710?t=1152.806"
+      },
+      {
+        "content": "المصطلحات المانعة في الشيء مانع ومبيح فكيف نصنع؟ قدم تغليبا الذي منع السبب المانع.",
+        "end_time": 1183.984,
+        "formatted_timestamp": "19:25",
+        "highlighted_content": null,
+        "id": 23447681,
+        "start_time": 1165.478,
+        "url": "https://faqieh.com/ar/media/901710?t=1165.478"
+      },
+      {
+        "content": "بالمثال يا قضي، لأن هذا البيت حقيقة يمكن أن يُقرأ إن يجتمع مع مبيح ما منع.",
+        "end_time": 1195.29,
+        "formatted_timestamp": "19:43",
+        "highlighted_content": null,
+        "id": 23447682,
+        "start_time": 1183.984,
+        "url": "https://faqieh.com/ar/media/901710?t=1183.984"
+      },
+      {
+        "content": "أو نقول مع مباح ما منع لكن الشيخ ضبطه هكذا وشرحه هكذا مع مبيح ما منع حتى تكون قاعدة فقهية لأنه بهذا الضبط",
+        "end_time": 1216.538,
+        "formatted_timestamp": "19:56",
+        "highlighted_content": null,
+        "id": 23447683,
+        "start_time": 1196.966,
+        "url": "https://faqieh.com/ar/media/901710?t=1196.966"
+      },
+      {
+        "content": "تكون قاعده اصوليه من وجه وقاعده فقهيه من وجه لان القاعده الاصوليه تنزل علي الادله المبيح هو اما السبب واما الدليل",
+        "end_time": 1230.266,
+        "formatted_timestamp": "20:16",
+        "highlighted_content": null,
+        "id": 23447684,
+        "start_time": 1216.742,
+        "url": "https://faqieh.com/ar/media/901710?t=1216.742"
+      },
+      {
+        "content": "إما السبب وإما الدليل مثلا مثلا الذي أباح لنا أكل بهيمة الأنعام ها الدليل فكلوا مما ذكر اسم الله اسم الله عليه ها",
+        "end_time": 1246.88,
+        "formatted_timestamp": "20:31",
+        "highlighted_content": null,
+        "id": 23447685,
+        "start_time": 1231.398,
+        "url": "https://faqieh.com/ar/media/901710?t=1231.398"
+      },
+      {
+        "content": "وأحلت لكم بهيمة الأنعام إلا ما هي عليكم من الميتة إلى آخره ها الدليل طيب",
+        "end_time": 1256.442,
+        "formatted_timestamp": "20:46",
+        "highlighted_content": null,
+        "id": 23447686,
+        "start_time": 1246.88,
+        "url": "https://faqieh.com/ar/media/901710?t=1246.88"
+      },
+      {
+        "content": "أحيانا هذا الذي هو مباح يكون السبب محرما وهو ايش؟ إلا ما يتلى عليكم ايش؟ حرمت عليكم الميتة من بين متر أنها حرمت عليكم الميتة ما السبب الموت الذي حرمها",
+        "end_time": 1275.36,
+        "formatted_timestamp": "20:58",
+        "highlighted_content": null,
+        "id": 23447687,
+        "start_time": 1258.118,
+        "url": "https://faqieh.com/ar/media/901710?t=1258.118"
+      },
+      {
+        "content": "الذي حرمها ايه الموت او انه لم يذكر اسم الله عليه ولا تاكلوا من ماء لم يذكر اسم الله عليه فلهذا لما قال عدي بن حاتم يا رسول الله اني ارسل كلبي",
+        "end_time": 1289.53,
+        "formatted_timestamp": "21:15",
+        "highlighted_content": null,
+        "id": 23447688,
+        "start_time": 1275.36,
+        "url": "https://faqieh.com/ar/media/901710?t=1275.36"
+      },
+      {
+        "content": "فأجده قد أمسك قال صلى الله عليه وسلم إذا أرسلت كلبك المعلم فقتل فكل وإذا أكل فلا تأكل فإنما أمسكه على نفسه",
+        "end_time": 1306.266,
+        "formatted_timestamp": "21:29",
+        "highlighted_content": null,
+        "id": 23447689,
+        "start_time": 1289.798,
+        "url": "https://faqieh.com/ar/media/901710?t=1289.798"
+      },
+      {
+        "content": "هو كلب واحد أرسله سمى عليه فأمسك الصيد فوجده قد أكل منها إذن هو لم يصدها لصاحبه بل صادها لنفسه فصار فيه محرم",
+        "end_time": 1325.466,
+        "formatted_timestamp": "21:46",
+        "highlighted_content": null,
+        "id": 23447690,
+        "start_time": 1306.982,
+        "url": "https://faqieh.com/ar/media/901710?t=1306.982"
+      },
+      {
+        "content": "صار فيه التحريم فقال فلا تأكل فإن قتل أي ولم يأكل فكل أمسكها لك",
+        "end_time": 1334.33,
+        "formatted_timestamp": "22:06",
+        "highlighted_content": null,
+        "id": 23447691,
+        "start_time": 1326.15,
+        "url": "https://faqieh.com/ar/media/901710?t=1326.15"
+      },
+      {
+        "content": "قال: يا رسول الله، أرسل كلبي فأجد معه كلبا آخر، قال: لا تأكل أو فلا تأكل.",
+        "end_time": 1346.97,
+        "formatted_timestamp": "22:15",
+        "highlighted_content": null,
+        "id": 23447692,
+        "start_time": 1335.654,
+        "url": "https://faqieh.com/ar/media/901710?t=1335.654"
+      },
+      {
+        "content": "فإنما سميت على كلبك ولم تسمي على كلب آخر. ما يدري من الذي صاده هو كلبه أو الآخر. تأملت هذا الشيء؟ هو لما أرسل كلبه سمى عليه.",
+        "end_time": 1361.402,
+        "formatted_timestamp": "22:27",
+        "highlighted_content": null,
+        "id": 23447693,
+        "start_time": 1347.174,
+        "url": "https://faqieh.com/ar/media/901710?t=1347.174"
+      },
+      {
+        "content": "واضح لكن الذي امسكها هو قتلها بمعنى انها موجوده مقتوله قتلها الكلب اما اذا امسكها وفيها حياه فيجب قتلها ذبحها كما في الحديث الاخر",
+        "end_time": 1377.658,
+        "formatted_timestamp": "22:42",
+        "highlighted_content": null,
+        "id": 23447694,
+        "start_time": 1362.47,
+        "url": "https://faqieh.com/ar/media/901710?t=1362.47"
+      },
+      {
+        "content": "فهنا اجتمع فيه مسبب سببان سبب مبيح وهو امساك الكلب وتسميته عليه وسبب محرم وهو امساك الكلب الاخر وجده معه ولا يدري ايهما امسك فماذا فعل ماذا امر النبي صلى الله عليه وسلم لا تاكل انظر ماذا",
+        "end_time": 1398.256,
+        "formatted_timestamp": "22:58",
+        "highlighted_content": null,
+        "id": 23447695,
+        "start_time": 1378.502,
+        "url": "https://faqieh.com/ar/media/901710?t=1378.502"
+      },
+      {
+        "content": "وإن يجتمع مع مبيح ما منع فقدما تغليبا للذي منع",
+        "end_time": 1407.322,
+        "formatted_timestamp": "23:18",
+        "highlighted_content": null,
+        "id": 23447696,
+        "start_time": 1398.256,
+        "url": "https://faqieh.com/ar/media/901710?t=1398.256"
+      },
+      {
+        "content": "منع هذا يعني السبب الذي منع السبب الذي منع معنا في هذه الصوره هو ايش وجود الكلب او ان الكلب اكل لما امسك",
+        "end_time": 1420.186,
+        "formatted_timestamp": "23:27",
+        "highlighted_content": null,
+        "id": 23447697,
+        "start_time": 1407.43,
+        "url": "https://faqieh.com/ar/media/901710?t=1407.43"
+      },
+      {
+        "content": "ونقدمه ونقول غلب الحكم المحرم غلب على المبيح من باب تعارض المبيح والمحرم او تعارض الحاضر والمبيح هذه القاعده المعروفه صوريا لكن",
+        "end_time": 1440.218,
+        "formatted_timestamp": "23:40",
+        "highlighted_content": null,
+        "id": 23447698,
+        "start_time": 1420.23,
+        "url": "https://faqieh.com/ar/media/901710?t=1420.23"
+      },
+      {
+        "content": "لو قرأنا البيت وإن يجتمع مع مبيح ما منع فقدم تغليبا الذي او عفوا قراناه على لا نعم ما ان يجتمع ان يجتمع مع مبيح ما منع وان ذهبنا الى الادله ما هو الى الاسباب الاسباب تصير فقهيه لكن اذا الدليل المانع والدليل المبيح",
+        "end_time": 1470.106,
+        "formatted_timestamp": "24:00",
+        "highlighted_content": null,
+        "id": 23447699,
+        "start_time": 1440.262,
+        "url": "https://faqieh.com/ar/media/901710?t=1440.262"
+      },
+      {
+        "content": "مثل قول الله عز وجل وان تجمعوا بين الاختين الا ما قد سلف هذا محرم حرمت عليكم امهاتكم ها وبناتكم الى اخره قال وان تجمعوا بين الاختين الا ما قد سلف يعني ما قد سلف في امر الجاهليه",
+        "end_time": 1489.584,
+        "formatted_timestamp": "24:30",
+        "highlighted_content": null,
+        "id": 23447700,
+        "start_time": 1470.726,
+        "url": "https://faqieh.com/ar/media/901710?t=1470.726"
+      },
+      {
+        "content": "لانه كان قبل التحريم الكلام على الحال لا يجوز الجمع بين الاختين حتى يطلق احدهما وتخرج من العده فيكون تزوج الثانيه بغير جمع يجمع بينهما هذا دليل ايش",
+        "end_time": 1507.584,
+        "formatted_timestamp": "24:49",
+        "highlighted_content": null,
+        "id": 23447701,
+        "start_time": 1489.584,
+        "url": "https://faqieh.com/ar/media/901710?t=1489.584"
+      },
+      {
+        "content": "محرر ان تجمع بين الاختين طيب قوله عز وجل او ما ملكت ايمانكم",
+        "end_time": 1516.346,
+        "formatted_timestamp": "25:07",
+        "highlighted_content": null,
+        "id": 23447702,
+        "start_time": 1507.584,
+        "url": "https://faqieh.com/ar/media/901710?t=1507.584"
+      },
+      {
+        "content": "مبيح لوط الجارية بملك اليمين فهل يجوز له أن يجمع بين جاريتين موطوءتين له في زمن واحد بظاهر الآية تأملت هذا الشيء الآية مبيحة",
+        "end_time": 1538.272,
+        "formatted_timestamp": "25:18",
+        "highlighted_content": null,
+        "id": 23447703,
+        "start_time": 1518.406,
+        "url": "https://faqieh.com/ar/media/901710?t=1518.406"
+      },
+      {
+        "content": "الآية مبيحة أن تطع والذين هم لفروجهم حافظون الا على ازواجهم او ما ملكت ايمانهم فانهم غير ملومين. ما ملكت ايمانهم ضفدع عام فيملك اختين يطعهما ولذلك سئل عنه عثمان فقال حرمتهما آيه واباحتهما آيه.",
+        "end_time": 1563.098,
+        "formatted_timestamp": "25:38",
+        "highlighted_content": null,
+        "id": 23447704,
+        "start_time": 1538.272,
+        "url": "https://faqieh.com/ar/media/901710?t=1538.272"
+      },
+      {
+        "content": "ظاهر الآية وأن تجمعوا بين الأختين جمع بالوطأ لأن رفضت ولا تنكحوا ما نكح آبائكم هذا عام حرمت عليكم أمهاتكم بعدها ها بعدها عنف النكاح",
+        "end_time": 1583.066,
+        "formatted_timestamp": "26:03",
+        "highlighted_content": null,
+        "id": 23447705,
+        "start_time": 1563.142,
+        "url": "https://faqieh.com/ar/media/901710?t=1563.142"
+      },
+      {
+        "content": "والنكاح يطلق على الوطأ كما يطلق على العقد يطلق على الوطأ فهنا يقال نكح الأمة ليس بمعنى تزوج عليها انما بمعنى أمته المملوكه وطئها",
+        "end_time": 1603.13,
+        "formatted_timestamp": "26:23",
+        "highlighted_content": null,
+        "id": 23447706,
+        "start_time": 1583.206,
+        "url": "https://faqieh.com/ar/media/901710?t=1583.206"
+      },
+      {
+        "content": "فهل يحل له؟ قال: حرمتهما آية وأباحتهما آيه فماذا نصنع؟ جمهور العلماء على انه يقدم الحاضر على المبيح الحاضر وهو وان تجمع بين الاختين فلا تحل له الثانيه حتى تحرم عليه تلك كيف",
+        "end_time": 1627.824,
+        "formatted_timestamp": "26:43",
+        "highlighted_content": null,
+        "id": 23447707,
+        "start_time": 1603.366,
+        "url": "https://faqieh.com/ar/media/901710?t=1603.366"
+      },
+      {
+        "content": "يحرم عليه قالوا يبيعها... حتى يبيعها يعني تخرج من ملكه وكذلك لو كان له اما مشتركه مع شخص يملكها هو واخر اشتروها بالثمن ليست له خالصه فهل يطأها بحب ملك اليمين او تحرم عليه",
+        "end_time": 1651.792,
+        "formatted_timestamp": "27:07",
+        "highlighted_content": null,
+        "id": 23447708,
+        "start_time": 1627.824,
+        "url": "https://faqieh.com/ar/media/901710?t=1627.824"
+      },
+      {
+        "content": "بانها ملك لغيره اجتمع فيها مبيح وحاضر ها هذا من جهه السبب فلذلك هذه المساله قضيه يبحثها الاصوليون في باب التعارض والترجيح",
+        "end_time": 1667.29,
+        "formatted_timestamp": "27:31",
+        "highlighted_content": null,
+        "id": 23447709,
+        "start_time": 1651.792,
+        "url": "https://faqieh.com/ar/media/901710?t=1651.792"
+      },
+      {
+        "content": "وإذا لم يوجد أي وجه من وجوه الجمع والإمكان لجؤوا إلى تعارض الإيش تقديم العا الحاضر على المبيح طبعا ليس محل خلاف فيها ليس محل إجماع فيها خلاف منهم من قال الأصل إيش الإباحة",
+        "end_time": 1687.482,
+        "formatted_timestamp": "27:47",
+        "highlighted_content": null,
+        "id": 23447710,
+        "start_time": 1667.494,
+        "url": "https://faqieh.com/ar/media/901710?t=1667.494"
+      },
+      {
+        "content": "ومنه والصواب أن الأصل الإباحة في غير المشروط لأن من هناك أمور ما أبيحت إلا بشرط",
+        "end_time": 1698.49,
+        "formatted_timestamp": "28:08",
+        "highlighted_content": null,
+        "id": 23447711,
+        "start_time": 1688.998,
+        "url": "https://faqieh.com/ar/media/901710?t=1688.998"
+      },
+      {
+        "content": "في النكاح ما أبيح إلا بشرط الحل والعقد فإذا شك في ذلك الذبيحة لا تحل إلا بشرط الذكاء شك فيها هل هي مزكاة أم غير مزكاة",
+        "end_time": 1715.034,
+        "formatted_timestamp": "28:18",
+        "highlighted_content": null,
+        "id": 23447712,
+        "start_time": 1698.886,
+        "url": "https://faqieh.com/ar/media/901710?t=1698.886"
+      },
+      {
+        "content": "تاملت هذا هو الشرط غير موجود ما هو بنقول الاصل ان انها مباحه نعم الاصل ان الشياه مباحه الاصل ان ما خلق الله بشيء خارج عن الشروط التي مذكوره مباح لكن الان الشرط الذي علق فيه الاباحه شككنا فيه هل هي مذكاه",
+        "end_time": 1734.96,
+        "formatted_timestamp": "28:35",
+        "highlighted_content": null,
+        "id": 23447713,
+        "start_time": 1715.206,
+        "url": "https://faqieh.com/ar/media/901710?t=1715.206"
+      },
+      {
+        "content": "أم غير مذكّر يعني مثلا شاة ماتت بلا تذكية وشاة ماتت بتذكية واضح ثم وجدنا القصاب قطّعهم",
+        "end_time": 1751.994,
+        "formatted_timestamp": "28:54",
+        "highlighted_content": null,
+        "id": 23447714,
+        "start_time": 1734.96,
+        "url": "https://faqieh.com/ar/media/901710?t=1734.96"
+      },
+      {
+        "content": "وحطينه بكيس وين الميتة وين المذكاة؟ قال ما أدري صار اللحم اشتبه فيه فماذا نصنع؟ نقدم الحاضر",
+        "end_time": 1768.24,
+        "formatted_timestamp": "29:12",
+        "highlighted_content": null,
+        "id": 23447715,
+        "start_time": 1752.038,
+        "url": "https://faqieh.com/ar/media/901710?t=1752.038"
+      },
+      {
+        "content": "هذه الصوره وذكروا قالوا لو كان له اخت من الرضاعه في مكان محصور ويريد ان يتزوج من هذه المكان المعدود واحده من عشر بنات قالوا حرم عليه العشره",
+        "end_time": 1786.458,
+        "formatted_timestamp": "29:28",
+        "highlighted_content": null,
+        "id": 23447716,
+        "start_time": 1768.24,
+        "url": "https://faqieh.com/ar/media/901710?t=1768.24"
+      },
+      {
+        "content": "تاملت هذا الشيء على كل هذه يقول ان يجتمع مع مبيح ما منع فقدم تغليبا الذي منع تغليبا من باب انه تغلبه قالوا مثل ايش المتولد ما بين",
+        "end_time": 1804.954,
+        "formatted_timestamp": "29:46",
+        "highlighted_content": null,
+        "id": 23447717,
+        "start_time": 1786.726,
+        "url": "https://faqieh.com/ar/media/901710?t=1786.726"
+      },
+      {
+        "content": "المتولد ما بين حلال وحرام ما بين خيل وحمير يخرج البغل الخيل حلال الأكل والحمار حرام الأكل",
+        "end_time": 1821.786,
+        "formatted_timestamp": "30:05",
+        "highlighted_content": null,
+        "id": 23447718,
+        "start_time": 1805.062,
+        "url": "https://faqieh.com/ar/media/901710?t=1805.062"
+      },
+      {
+        "content": "البغل يغلب يلحق بإيش؟ بالحظر يغلب في هذا الجانب قالوا ما بين ذئب وضبع الضبع حلى بقول الجمهور ها؟ وهو صيد كما في حديث جابر",
+        "end_time": 1839.162,
+        "formatted_timestamp": "30:21",
+        "highlighted_content": null,
+        "id": 23447719,
+        "start_time": 1821.798,
+        "url": "https://faqieh.com/ar/media/901710?t=1821.798"
+      },
+      {
+        "content": "وإذا الذئب نزع على الضبع أو العكس و ولد منهم السمع السمع هذا يلحق ايش بالمحرم بالسباح",
+        "end_time": 1856.346,
+        "formatted_timestamp": "30:39",
+        "highlighted_content": null,
+        "id": 23447720,
+        "start_time": 1839.686,
+        "url": "https://faqieh.com/ar/media/901710?t=1839.686"
+      },
+      {
+        "content": "واضح وهكذا نعم وكل حكم فلعلة تبع تبع تبع ولا تبع تبع ها؟ تبع ماشي",
+        "end_time": 1870.266,
+        "formatted_timestamp": "30:56",
+        "highlighted_content": null,
+        "id": 23447721,
+        "start_time": 1856.742,
+        "url": "https://faqieh.com/ar/media/901710?t=1856.742"
+      },
+      {
+        "content": "وكل حكم فلعلة تبع ان وجدت يوجد والا يمتنع هذه مسأله ان الحكم يدور مع التي وجودا وعدما",
+        "end_time": 1884.57,
+        "formatted_timestamp": "31:10",
+        "highlighted_content": null,
+        "id": 23447722,
+        "start_time": 1870.47,
+        "url": "https://faqieh.com/ar/media/901710?t=1870.47"
+      },
+      {
+        "content": "وجودا وعدما كل حكم معلل وتبع العله فانه يوجد مع وجودها ويرتفع مع ارتفاعها يوجد مع وجودها ويرتفع مع ارتفاعها",
+        "end_time": 1904.48,
+        "formatted_timestamp": "31:24",
+        "highlighted_content": null,
+        "id": 23447723,
+        "start_time": 1884.582,
+        "url": "https://faqieh.com/ar/media/901710?t=1884.582"
+      },
+      {
+        "content": "الأحكام في الحقيقة الأحكام الشرعية معللة معللة لها علل ذكرها الله عز وجل تناط بها الأحكام وكلها تشرعت لحكمة",
+        "end_time": 1920.602,
+        "formatted_timestamp": "31:44",
+        "highlighted_content": null,
+        "id": 23447724,
+        "start_time": 1904.48,
+        "url": "https://faqieh.com/ar/media/901710?t=1904.48"
+      },
+      {
+        "content": "لحكمة اقتضاها علم الله عز وجل علم ما فيها لذلك ما كل ما نهى عنه فهو فساد وكل ما شرعه فهو خير وكل ما امر به فهو صلاح قال عز وجل الذين يتبعون الرسول النبي الامي الذي يجدونه مكتوبا عندهم في التوراه والانجيل يامرهم بالمعروف وينهاهم عن",
+        "end_time": 1944.464,
+        "formatted_timestamp": "32:00",
+        "highlighted_content": null,
+        "id": 23447725,
+        "start_time": 1920.71,
+        "url": "https://faqieh.com/ar/media/901710?t=1920.71"
+      },
+      {
+        "content": "المنكر ويحل لهم الطيبات ويحرم عليهم الخبائث ما يأمر إلا بمعروف هذه الشريعة ولا تنهى عن منكر ولا تحل إلا الطيب ولا تحرم إلا الخبيث فهي عرفنا أنه كل ما أبيح فهو أبيح لطيبه",
+        "end_time": 1966.586,
+        "formatted_timestamp": "32:24",
+        "highlighted_content": null,
+        "id": 23447726,
+        "start_time": 1944.464,
+        "url": "https://faqieh.com/ar/media/901710?t=1944.464"
+      },
+      {
+        "content": "وكل ما حرم فهو حرم لخبثه وهكذا هذه قاعدة لكن أحيانا تكون العلة ظاهرة",
+        "end_time": 1981.498,
+        "formatted_timestamp": "32:47",
+        "highlighted_content": null,
+        "id": 23447727,
+        "start_time": 1967.11,
+        "url": "https://faqieh.com/ar/media/901710?t=1967.11"
+      },
+      {
+        "content": "والحكمة أحيانا تكون ظاهرة وأحيانا تكون خفية ما يطلع عليها كل أحد ما يطلع عليها كل أحد يستنبطها العلماء تسمى العلة المستنبطة حتى الحكمة أحيانا تستنبط",
+        "end_time": 1996.016,
+        "formatted_timestamp": "33:02",
+        "highlighted_content": null,
+        "id": 23447728,
+        "start_time": 1982.022,
+        "url": "https://faqieh.com/ar/media/901710?t=1982.022"
+      },
+      {
+        "content": "وأحيانا يذكرها الله عز وجل ها قال عز وجل وإن كنتم مرضى أو على سفر أو جاء أحد منكم من الغائط أو لامستم النساء فلم تجدوا ماء فتيمموا صعيدا طيبا فامسحوا بوجوهكم وأيديكم منه ما يريد الله ليجعل عليكم من حرج",
+        "end_time": 2015.76,
+        "formatted_timestamp": "33:16",
+        "highlighted_content": null,
+        "id": 23447729,
+        "start_time": 1996.016,
+        "url": "https://faqieh.com/ar/media/901710?t=1996.016"
+      },
+      {
+        "content": "وَلَٰكِنْ يُرِيدُ لِيُطَهِّرَكُمْ تَأَمَّلْ كَيْفَ لَعَلَّكُمْ تَشْكُرُونَ كَمْ عِلَّة ذَكَرَ",
+        "end_time": 2023.034,
+        "formatted_timestamp": "33:35",
+        "highlighted_content": null,
+        "id": 23447730,
+        "start_time": 2015.76,
+        "url": "https://faqieh.com/ar/media/901710?t=2015.76"
+      },
+      {
+        "content": "الأولى التخفيف لرفع الحرج الثانية الأمر بالتطهير ولو بهذا التراب للتطهير ليطهركم لأنه لما قال",
+        "end_time": 2036.848,
+        "formatted_timestamp": "33:43",
+        "highlighted_content": null,
+        "id": 23447731,
+        "start_time": 2023.11,
+        "url": "https://faqieh.com/ar/media/901710?t=2023.11"
+      },
+      {
+        "content": "\"... هو الذي أنزل عليكم من السماء ماء ليطهركم به... ليطهركم به... ذكره في الماء\"",
+        "end_time": 2049.968,
+        "formatted_timestamp": "33:56",
+        "highlighted_content": null,
+        "id": 23447732,
+        "start_time": 2036.848,
+        "url": "https://faqieh.com/ar/media/901710?t=2036.848"
+      },
+      {
+        "content": "وفي آية التيمم ذكر الماء والتراب قال ليطهركم فإذا العله موجوده في إباحة وتشريع هذا الفعل تطهير وهنا قال وليربط على قلوبكم ويثبت به الأقدام قال وليذب عنكم رجز الشيطان أيضا فبين هذا",
+        "end_time": 2069.882,
+        "formatted_timestamp": "34:09",
+        "highlighted_content": null,
+        "id": 23447733,
+        "start_time": 2049.968,
+        "url": "https://faqieh.com/ar/media/901710?t=2049.968"
+      },
+      {
+        "content": "فإذا معلله في السفر أو في الفطر خالف من كان مريضا أو على سفر عدة من أيام أخر ماذا قال بعدها يريد الله بكم اليسر ولا يريد بكم العسر إشاره إلى الحكمه بل نص على الحكمه",
+        "end_time": 2089.082,
+        "formatted_timestamp": "34:31",
+        "highlighted_content": null,
+        "id": 23447734,
+        "start_time": 2071.334,
+        "url": "https://faqieh.com/ar/media/901710?t=2071.334"
+      },
+      {
+        "content": "نص على الحكمه فاذا هي لها حكم قال عز وجل فلما قضى منها زيد وطرا زوجناك ماذا قال بعدها لكي لا يكون على المؤمنين حرج لازواج ادعياهم اذا قضوا منهن وطرا",
+        "end_time": 2106.304,
+        "formatted_timestamp": "34:49",
+        "highlighted_content": null,
+        "id": 23447735,
+        "start_time": 2089.574,
+        "url": "https://faqieh.com/ar/media/901710?t=2089.574"
+      },
+      {
+        "content": "لكي تبين يعني شرعنا لك ذلك وأمرناك أنت بتزوجها لرفع الحرج من على المؤمنين بحيث لا يبقى في انفسهم حرج اذا تزوجوا من زوجه دعيه يعني ابنه الذي ادعاه اذا طلقه لاجل انقطع كل اثار التبني حتى في الشيء الذي كانوا يستفحشونه",
+        "end_time": 2131.248,
+        "formatted_timestamp": "35:06",
+        "highlighted_content": null,
+        "id": 23447736,
+        "start_time": 2106.304,
+        "url": "https://faqieh.com/ar/media/901710?t=2106.304"
+      },
+      {
+        "content": "رفعه وهكذا وهكذا فاذا بينت العيال ماذا قال انما جعل الاستئذان من اجل النظر لما امر امر لا تدخلوا بيوتا حتى تستانسوا وتسلموا على تستانس",
+        "end_time": 2152.4,
+        "formatted_timestamp": "35:31",
+        "highlighted_content": null,
+        "id": 23447737,
+        "start_time": 2131.248,
+        "url": "https://faqieh.com/ar/media/901710?t=2131.248"
+      },
+      {
+        "content": "تستأذنوا ليستأذنكم الذين ملكت ايمانكم والذين لم يبلغوا الحلم منكم ثلاث مرات ليستأذن امر هذا لماذا بينها النبي صلى الله عليه وسلم قال انما جوع الاستئذان من اجل النظر",
+        "end_time": 2168.058,
+        "formatted_timestamp": "35:52",
+        "highlighted_content": null,
+        "id": 23447738,
+        "start_time": 2152.4,
+        "url": "https://faqieh.com/ar/media/901710?t=2152.4"
+      },
+      {
+        "content": "من اجل النظر بين علة تشريعه من اجل النظر ان لا يقع النظر على العورات وهكذا قال انها ليست بنجس انها من الطوافين عليكم والطوافات اشار الى العله اذا الاحكام معلله الاحكام معلله",
+        "end_time": 2187.552,
+        "formatted_timestamp": "36:08",
+        "highlighted_content": null,
+        "id": 23447739,
+        "start_time": 2168.454,
+        "url": "https://faqieh.com/ar/media/901710?t=2168.454"
+      },
+      {
+        "content": "لكن منها ما هي عله منصوصه كنت نهيتكم عن زياره القبور فزورها فانها تذكركم الاخره كان هناك مصلحه بعد هذا يعود الى مساله تعارض مصلحه ومفسده",
+        "end_time": 2202.682,
+        "formatted_timestamp": "36:27",
+        "highlighted_content": null,
+        "id": 23447740,
+        "start_time": 2187.552,
+        "url": "https://faqieh.com/ar/media/901710?t=2187.552"
+      },
+      {
+        "content": "نفس اذا نهى عن زيارة القبور لان الناس متعلقه باصحاب القبور ويتعلقون بهم وهذا هو الموجود الحاصل لكن",
+        "end_time": 2217.466,
+        "formatted_timestamp": "36:43",
+        "highlighted_content": null,
+        "id": 23447741,
+        "start_time": 2203.462,
+        "url": "https://faqieh.com/ar/media/901710?t=2203.462"
+      },
+      {
+        "content": "لما جاءت الشريعة وبيّنت ذلك وقررت التوحيد بقي المؤمن عارف للتوحيد بقيت المفسدة المفسدة قلّت",
+        "end_time": 2230.074,
+        "formatted_timestamp": "36:57",
+        "highlighted_content": null,
+        "id": 23447742,
+        "start_time": 2217.862,
+        "url": "https://faqieh.com/ar/media/901710?t=2217.862"
+      },
+      {
+        "content": "بمقابل المصلحة التي فيها الاتعاظ تذكركم الاخرة فغلب جانب ايش المصلحة هنا لان تلك المفسده هناك ما يدرؤها من النصوص",
+        "end_time": 2245.562,
+        "formatted_timestamp": "37:10",
+        "highlighted_content": null,
+        "id": 23447743,
+        "start_time": 2230.63,
+        "url": "https://faqieh.com/ar/media/901710?t=2230.63"
+      },
+      {
+        "content": "التي منع منعت من الغلو من المقبورين وكذا وبناء المساجد غير معروفه لدنا",
+        "end_time": 2252.336,
+        "formatted_timestamp": "37:25",
+        "highlighted_content": null,
+        "id": 23447744,
+        "start_time": 2245.83,
+        "url": "https://faqieh.com/ar/media/901710?t=2245.83"
+      },
+      {
+        "content": "فصار ما يمنع هذا مطلقا ولذلك احيانا تعرف فاذا وجدت العله وجد السبب واذا ارتفعت العله ارتفع السبب ارتفع الحكم المنوط بها ارتفع الحكم المنوط بها مثل ايش لما قال النبي صلى الله عليه وسلم",
+        "end_time": 2271.952,
+        "formatted_timestamp": "37:32",
+        "highlighted_content": null,
+        "id": 23447745,
+        "start_time": 2252.336,
+        "url": "https://faqieh.com/ar/media/901710?t=2252.336"
+      },
+      {
+        "content": "لما قال كلوا ولا تدخروا بعد ثلاثه ايام الضحايا امرهم ان ياكلوا ثلاثه ايام ولا يدخروا ما زاد عن ثلاثه ايام يتصدقون به",
+        "end_time": 2283.264,
+        "formatted_timestamp": "37:51",
+        "highlighted_content": null,
+        "id": 23447746,
+        "start_time": 2271.952,
+        "url": "https://faqieh.com/ar/media/901710?t=2271.952"
+      },
+      {
+        "content": "لماذا؟ لذلك اخذ بعض الفقهاء بانه لا يجوز للانسان ان يدخر اكثر من طعام ثلاثه ايام ما زاد يتصدق به اخذا من الحديث هذا لكن الحديث هذا نسخ",
+        "end_time": 2298.906,
+        "formatted_timestamp": "38:03",
+        "highlighted_content": null,
+        "id": 23447747,
+        "start_time": 2283.264,
+        "url": "https://faqieh.com/ar/media/901710?t=2283.264"
+      },
+      {
+        "content": "نسخ وهنا ينبغي الانتباه الي النسخ لان النسخ نوعان نسخ مؤقت ونسخ رفع هنا هذا النسخ نسخ مؤقت",
+        "end_time": 2313.696,
+        "formatted_timestamp": "38:19",
+        "highlighted_content": null,
+        "id": 23447748,
+        "start_time": 2299.878,
+        "url": "https://faqieh.com/ar/media/901710?t=2299.878"
+      },
+      {
+        "content": "كيف؟ لان النبي صلى الله عليه وسلم علل العله قال انا كلوا وادخروا وتزودوا لما كان يوم في حجه الوداع الضحايا قال كلوا وادخروا وتزودوا فانما منعتكم من اجل الدار",
+        "end_time": 2333.264,
+        "formatted_timestamp": "38:33",
+        "highlighted_content": null,
+        "id": 23447749,
+        "start_time": 2313.696,
+        "url": "https://faqieh.com/ar/media/901710?t=2313.696"
+      },
+      {
+        "content": "كان في المدينه كانت مجاعه فدفت العرب وقت الضحايا عند المدينه لماذا ليأكلوا من ضحاياها فصار الانسان لو ادخر ما تصدق",
+        "end_time": 2347.802,
+        "formatted_timestamp": "38:53",
+        "highlighted_content": null,
+        "id": 23447750,
+        "start_time": 2333.264,
+        "url": "https://faqieh.com/ar/media/901710?t=2333.264"
+      },
+      {
+        "content": "فقال منعتك من اجل الدفه دفت قول فقال خذ ثلاث ما يكفيك ثلاث ايام وتصدق بالباقي اذا لما ارتفعت العله وهي ايش وجود الحاجه",
+        "end_time": 2364.666,
+        "formatted_timestamp": "39:08",
+        "highlighted_content": null,
+        "id": 23447751,
+        "start_time": 2348.198,
+        "url": "https://faqieh.com/ar/media/901710?t=2348.198"
+      },
+      {
+        "content": "ها.. أذن لهم بالادخار فإذا هذا وكل حكم وكل حكم فلعلة تبع إن وجدت يوجد وإلا يمتنع إن وجدت العلة وجد الحكم وإلا يمتنع وجود الحكم لا تقول هذا أمر مطلق لا نقول لا في علة ذكرها",
+        "end_time": 2388.704,
+        "formatted_timestamp": "39:24",
+        "highlighted_content": null,
+        "id": 23447752,
+        "start_time": 2364.678,
+        "url": "https://faqieh.com/ar/media/901710?t=2364.678"
+      },
+      {
+        "content": "هذا المنع لاجل تلك العله فان وجدت العله حرم حرمه وهكذا وهكذا والعله نوعان من منصوصه نص عليها النبي صلى الله عليه وسلم انما جعل الاستئذان من اجل النظر هذا منصوص",
+        "end_time": 2406.618,
+        "formatted_timestamp": "39:48",
+        "highlighted_content": null,
+        "id": 23447753,
+        "start_time": 2388.704,
+        "url": "https://faqieh.com/ar/media/901710?t=2388.704"
+      },
+      {
+        "content": "أو مستنبطة مثل لما قال النبي صلى الله عليه وسلم كل مسكر خمر وكل خمر حرام أشار إلى إلى إيش؟ خمر والخمر مخامر العقل وخالطه",
+        "end_time": 2422.266,
+        "formatted_timestamp": "40:06",
+        "highlighted_content": null,
+        "id": 23447754,
+        "start_time": 2406.662,
+        "url": "https://faqieh.com/ar/media/901710?t=2406.662"
+      },
+      {
+        "content": "فاخذ العلماء منه العله هي ايش؟ الاسكار لانه يخالط العقل وكل خمر حرام فالحقوا به الحشيشه والحقوا به المخدرات مع انها ليست مصنوعه مما يصنع منه الخمر من الزبيب او العنب او التمر او الشعير",
+        "end_time": 2442.032,
+        "formatted_timestamp": "40:22",
+        "highlighted_content": null,
+        "id": 23447755,
+        "start_time": 2422.278,
+        "url": "https://faqieh.com/ar/media/901710?t=2422.278"
+      },
+      {
+        "content": "او الذره او نحوها او العسل هذه كانوا يصنعوا منها الخمر حتى يتخمر ويشتد ويقذف الزبد فيتحول الى مسكر وعلى هذا اجمعوا على ان الخمر اذا تخلل بنفسه",
+        "end_time": 2461.434,
+        "formatted_timestamp": "40:42",
+        "highlighted_content": null,
+        "id": 23447756,
+        "start_time": 2442.032,
+        "url": "https://faqieh.com/ar/media/901710?t=2442.032"
+      },
+      {
+        "content": "كان خمرا فثم تخلل بنفسه رجع الى خل صار خلا غير مسكر ها حلال طاهر وقبل ان يتخلل فهو نجس مسكر محرم",
+        "end_time": 2481.242,
+        "formatted_timestamp": "41:01",
+        "highlighted_content": null,
+        "id": 23447757,
+        "start_time": 2461.798,
+        "url": "https://faqieh.com/ar/media/901710?t=2461.798"
+      },
+      {
+        "content": "ولذلك قالوا يجب اراقه كل خمر الا خمره الخلاج مو لان الخلال يصنع الخمر لا لان صانع الخل احيانا بعض الاشياء التي يخللها لاجل ان يدخل فيها الحموضه ها يحتاج الى ان يضيف اليها اشياء",
+        "end_time": 2504.048,
+        "formatted_timestamp": "41:22",
+        "highlighted_content": null,
+        "id": 23447758,
+        "start_time": 2482.406,
+        "url": "https://faqieh.com/ar/media/901710?t=2482.406"
+      },
+      {
+        "content": "فأحيانا يسكر فيقولون هذا مرحلة من مراحل الخلق فلا فلا تفسد دعوه فانه سيؤول الى خلف هكذا لما وجدت العله وهي الاسكار صار محرما تناوله فاذا زالت العله",
+        "end_time": 2533.872,
+        "formatted_timestamp": "41:44",
+        "highlighted_content": null,
+        "id": 23447759,
+        "start_time": 2504.048,
+        "url": "https://faqieh.com/ar/media/901710?t=2504.048"
+      },
+      {
+        "content": "بنفسها وهي الاسكار عاد خم عاد خلا هذا واضح ها قاعده ماذا تقول الحكم يدور مع التي وجودا وعدما",
+        "end_time": 2548.634,
+        "formatted_timestamp": "42:13",
+        "highlighted_content": null,
+        "id": 23447760,
+        "start_time": 2533.872,
+        "url": "https://faqieh.com/ar/media/901710?t=2533.872"
+      },
+      {
+        "content": "وجودا وعد من هذه القاعده وهذه ال يعني من جهه قاعده اصوليه ايضا ومن جهه قاعده فقهيه تقال لك ما حكم الخل هذا الذي تحول خمر",
+        "end_time": 2562.464,
+        "formatted_timestamp": "42:29",
+        "highlighted_content": null,
+        "id": 23447761,
+        "start_time": 2549.478,
+        "url": "https://faqieh.com/ar/media/901710?t=2549.478"
+      },
+      {
+        "content": "تحول ما حكمه تقول حلال العله الاذكار زالت خلاص وتبقي قضيه تخليل الخمر بفعل",
+        "end_time": 2572.09,
+        "formatted_timestamp": "42:42",
+        "highlighted_content": null,
+        "id": 23447762,
+        "start_time": 2562.464,
+        "url": "https://faqieh.com/ar/media/901710?t=2562.464"
+      },
+      {
+        "content": "يعني ان يفعل به عمدا ها قالوا هذه محل خلاف هذه محل وهناك من العلل المستنبطه الاستنبطه التي الشريعه دلت اشارت اليها استنبطها العلماء",
+        "end_time": 2586.816,
+        "formatted_timestamp": "42:52",
+        "highlighted_content": null,
+        "id": 23447763,
+        "start_time": 2572.198,
+        "url": "https://faqieh.com/ar/media/901710?t=2572.198"
+      },
+      {
+        "content": "منها ما هو مستنبط متفق عليه اتفقوا على ان العله مثل الخمط والعله الاسكار خلاص مع انها مستنبطه ومنها ما اختلفوا فيه عله الربا في الاصناف السته",
+        "end_time": 2599.962,
+        "formatted_timestamp": "43:06",
+        "highlighted_content": null,
+        "id": 23447764,
+        "start_time": 2586.816,
+        "url": "https://faqieh.com/ar/media/901710?t=2586.816"
+      },
+      {
+        "content": "الذهب بالذهب مثلا بمثل ها او ها يدا بيد الفضه بالفضه مثلا بمثل ها او ها يدا بيد التمر بالتمر الشعير الى اخر الحديث عد السته ها هذه السته لما اشار اليها النبي صلى الله عليه وسلم ما العله فيها؟",
+        "end_time": 2618.65,
+        "formatted_timestamp": "43:20",
+        "highlighted_content": null,
+        "id": 23447765,
+        "start_time": 2600.006,
+        "url": "https://faqieh.com/ar/media/901710?t=2600.006"
+      },
+      {
+        "content": "منها ما علته قالوا الوزن كالذهب والفضة وكله موزون حديد وكذا بحديد اذا كان العلة واحدة والجنس واحد ايضا استنبطوا انه قال العلة الذهب بالذهب الجنس واحد",
+        "end_time": 2636.698,
+        "formatted_timestamp": "43:38",
+        "highlighted_content": null,
+        "id": 23447766,
+        "start_time": 2618.886,
+        "url": "https://faqieh.com/ar/media/901710?t=2618.886"
+      },
+      {
+        "content": "العله الوزن مثلا او العله الثمانيه لانها اثمان للاشياء الجنس واحد والثمانيه فتنتقل العله الى ايش كل ما هو اثمان للاشياء كالريالات الآن والدولارات وما شابه",
+        "end_time": 2655.642,
+        "formatted_timestamp": "43:57",
+        "highlighted_content": null,
+        "id": 23447767,
+        "start_time": 2637.798,
+        "url": "https://faqieh.com/ar/media/901710?t=2637.798"
+      },
+      {
+        "content": "الذهب والفضة هل هو عفوا التمر والشعير والملح والقمح هل العلة فيها الطعم أنها أطعمة أو العلة فيها أنها مكيلة مدخرة؟",
+        "end_time": 2672.832,
+        "formatted_timestamp": "44:16",
+        "highlighted_content": null,
+        "id": 23447768,
+        "start_time": 2656.262,
+        "url": "https://faqieh.com/ar/media/901710?t=2656.262"
+      },
+      {
+        "content": "من خلال الا الطعم صار كل مطعوم يدخل ايش؟ الربا ها فصار محل الخلاف محل الخلاف وهذا حمل ابواب البيوع من يعني كتب الفقهاء",
+        "end_time": 2691.312,
+        "formatted_timestamp": "44:32",
+        "highlighted_content": null,
+        "id": 23447769,
+        "start_time": 2672.832,
+        "url": "https://faqieh.com/ar/media/901710?t=2672.832"
+      },
+      {
+        "content": "اي نعم والا يمتنع اي والا اذا لم توجد العله ها فيمتنع الالحاق ويمتنع الحكم مثل ما ذكرنا لكم في ايش مثل قوله وان تجمعوا بين الاختين الا ما قد سالفوا",
+        "end_time": 2707.472,
+        "formatted_timestamp": "44:51",
+        "highlighted_content": null,
+        "id": 23447770,
+        "start_time": 2691.312,
+        "url": "https://faqieh.com/ar/media/901710?t=2691.312"
+      },
+      {
+        "content": "إذا وجدت العله وهي الجمع وجد الحكم وهو التحريم والمنع وإذا انتفت العله وهو الجمع جاز أن يتزوج هذه الأخت ثم يطلقها ويزوج هذه الأخت ثم يطلقها لأنه الجمع العله الجمع",
+        "end_time": 2727.386,
+        "formatted_timestamp": "45:07",
+        "highlighted_content": null,
+        "id": 23447771,
+        "start_time": 2707.472,
+        "url": "https://faqieh.com/ar/media/901710?t=2707.472"
+      },
+      {
+        "content": "وهكذا العلة والحكمة أحيانا يجتمعان وأحيانا يفترقان لكن الفرق ما الفرق بين الحكمه والعله الحكمه تسمى عله والعله تسمى حكمه من جهه التسميه تقول مثلا ما العله في تحريم الخمر نقول انه مسكر مثله مثل ايش الحكمه",
+        "end_time": 2752.368,
+        "formatted_timestamp": "45:27",
+        "highlighted_content": null,
+        "id": 23447772,
+        "start_time": 2727.782,
+        "url": "https://faqieh.com/ar/media/901710?t=2727.782"
+      },
+      {
+        "content": "إن الله أشار إلى هذا قال إنما الخمر والميسر والأنصاب والأزلام رجس من عمل الشيطان أشار إلى العله رجس من عمل الشيطان ومع ذلك قال فاجتنبوه إنما يريد الشيطان أن يوقع بينكم العداوة والبغضاء في الخمر والميسر ويصدكم",
+        "end_time": 2772.128,
+        "formatted_timestamp": "45:52",
+        "highlighted_content": null,
+        "id": 23447773,
+        "start_time": 2752.368,
+        "url": "https://faqieh.com/ar/media/901710?t=2752.368"
+      },
+      {
+        "content": "عن الصلاة وعن ذكر الله فهل أنتم منتهون ذكر الحكم التي هي أنيط الحكم بها لكن أحيانا يكون الحكم إناقته بالحكمة",
+        "end_time": 2788.288,
+        "formatted_timestamp": "46:12",
+        "highlighted_content": null,
+        "id": 23447774,
+        "start_time": 2772.128,
+        "url": "https://faqieh.com/ar/media/901710?t=2772.128"
+      },
+      {
+        "content": "صعب او صعب بالنسبه للناس والاستنباط مثل الس السفر عفوا الترخيص في السفر قال الله يريد والله بكم اليسر",
+        "end_time": 2800.442,
+        "formatted_timestamp": "46:28",
+        "highlighted_content": null,
+        "id": 23447775,
+        "start_time": 2788.288,
+        "url": "https://faqieh.com/ar/media/901710?t=2788.288"
+      },
+      {
+        "content": "يعني رفع ايش الحرج والمشقة طيب والصبر يختلف منه ما هو شاق ومنه ما هو سهل يسير",
+        "end_time": 2810.714,
+        "formatted_timestamp": "46:40",
+        "highlighted_content": null,
+        "id": 23447776,
+        "start_time": 2800.646,
+        "url": "https://faqieh.com/ar/media/901710?t=2800.646"
+      },
+      {
+        "content": "فالان الذي يركب الطياره مع طلوع الفجر ثم يصل الى البلد الثاني بعد ساعه ووصل الى بيته الاخر او عنده عليه مشقه مثل يركب السياره ولا يذهب على بعيره او على رجليه ما في مشقه نقول ما يفطر وهو قاطع مسافه الف كيلو",
+        "end_time": 2830.928,
+        "formatted_timestamp": "46:51",
+        "highlighted_content": null,
+        "id": 23447777,
+        "start_time": 2811.174,
+        "url": "https://faqieh.com/ar/media/901710?t=2811.174"
+      },
+      {
+        "content": "كيلو مثل الذي يسافر مئه كيلو على بعير هذا يفطر ها وهذا ما يفطر الف ومئه ها لما كانت المشقه",
+        "end_time": 2845.84,
+        "formatted_timestamp": "47:10",
+        "highlighted_content": null,
+        "id": 23447778,
+        "start_time": 2830.928,
+        "url": "https://faqieh.com/ar/media/901710?t=2830.928"
+      },
+      {
+        "content": "غير منضبطه علق الحكم بالسفر ما علق الحكم بالمشقه فقال وان كنتم مرضى او على سفر على سفر ما قالوا انشق عليكم فلذلك صار الحكم يبحث هل هذا سفر او غير وليس بسفر",
+        "end_time": 2865.658,
+        "formatted_timestamp": "47:25",
+        "highlighted_content": null,
+        "id": 23447779,
+        "start_time": 2845.84,
+        "url": "https://faqieh.com/ar/media/901710?t=2845.84"
+      },
+      {
+        "content": "فإذا كان سفرا فهو مبيح شاق أو غير شاق شاق او غير شاق لانه في ذلك طيب ما الفرق بينهما ايضا من جهه نقول الحكمه عله عله التشريع او عله غايه التشريع مثل ما قال عز وجل وما خلقت الجن والانس الا ليعبدون حكمه الخلق",
+        "end_time": 2892.816,
+        "formatted_timestamp": "47:46",
+        "highlighted_content": null,
+        "id": 23447780,
+        "start_time": 2866.15,
+        "url": "https://faqieh.com/ar/media/901710?t=2866.15"
+      },
+      {
+        "content": "لأن الحكمة قد تكون للخلق لحكمة الخلق خلق الخلق ليعبدوه وقد تكون حكمة للتشريع ها فمثل تشريع كذا لكذا",
+        "end_time": 2910.49,
+        "formatted_timestamp": "48:12",
+        "highlighted_content": null,
+        "id": 23447781,
+        "start_time": 2892.816,
+        "url": "https://faqieh.com/ar/media/901710?t=2892.816"
+      },
+      {
+        "content": "ما جعل عليكم في الدين من حرج لئلا لكي لا يكون على المؤمنين حرج في ازواج ادعيائهم بين العلم حكمه الحكمه طيب وقد يكون ايضا في الجزاء في الجزاء من يبين الحكمه",
+        "end_time": 2928.09,
+        "formatted_timestamp": "48:31",
+        "highlighted_content": null,
+        "id": 23447782,
+        "start_time": 2911.014,
+        "url": "https://faqieh.com/ar/media/901710?t=2911.014"
+      },
+      {
+        "content": "لأنهم فاسقون، لذلك الله عز وجل يذكر ذلك يذكر أنهم لأنهم فسقوا لأنهم ظلموا لأنهم بين الحكمة الجزاء المترتب عليه",
+        "end_time": 2937.84,
+        "formatted_timestamp": "48:48",
+        "highlighted_content": null,
+        "id": 23447783,
+        "start_time": 2928.454,
+        "url": "https://faqieh.com/ar/media/901710?t=2928.454"
+      },
+      {
+        "content": "إلى آخره لكن هذه الحكمة العلة هي السبب المنوط به الحكم الذي علق الحكم به علق الحكم به أقم الصلاة لدلوك الشمس",
+        "end_time": 2953.722,
+        "formatted_timestamp": "48:57",
+        "highlighted_content": null,
+        "id": 23447784,
+        "start_time": 2937.84,
+        "url": "https://faqieh.com/ar/media/901710?t=2937.84"
+      },
+      {
+        "content": "لماذا الله شرع الصلاة؟ لأجل دلوك الشمس شرع الصلاة ما أقول أوجب صلاة الظهر أقول شرع الصلاة",
+        "end_time": 2962.304,
+        "formatted_timestamp": "49:14",
+        "highlighted_content": null,
+        "id": 23447785,
+        "start_time": 2954.502,
+        "url": "https://faqieh.com/ar/media/901710?t=2954.502"
+      },
+      {
+        "content": "لأجل دلوك الشمس ولا لذكره ما قال أقم الصلاة لذكري لذكره قال إن الصلاة تنهى عن الفحشاء والمنكر ها ولذكر الله أكبر إلى آخره",
+        "end_time": 2976.544,
+        "formatted_timestamp": "49:22",
+        "highlighted_content": null,
+        "id": 23447786,
+        "start_time": 2962.304,
+        "url": "https://faqieh.com/ar/media/901710?t=2962.304"
+      },
+      {
+        "content": "إذن شرعت الصلاة للعبودية الحكمة طيب توقيت صلاة الظهر لدلوك الشمس العلة لدلوك الشمس",
+        "end_time": 2989.466,
+        "formatted_timestamp": "49:36",
+        "highlighted_content": null,
+        "id": 23447787,
+        "start_time": 2976.544,
+        "url": "https://faqieh.com/ar/media/901710?t=2976.544"
+      },
+      {
+        "content": "إلى غسق الليل، وهكذا، فإذن قد يكون العلة غير الحكمة",
+        "end_time": 2998.656,
+        "formatted_timestamp": "49:50",
+        "highlighted_content": null,
+        "id": 23447788,
+        "start_time": 2990.822,
+        "url": "https://faqieh.com/ar/media/901710?t=2990.822"
+      },
+      {
+        "content": "العلة ما يناط به الحكم يعلق به والحكمة ما يكون سببا لتشريع الحكم سببا لتشريع الحكم وهكذا",
+        "end_time": 3012.73,
+        "formatted_timestamp": "49:58",
+        "highlighted_content": null,
+        "id": 23447789,
+        "start_time": 2998.656,
+        "url": "https://faqieh.com/ar/media/901710?t=2998.656"
+      },
+      {
+        "content": "اذا لما بعث الرسل منذرين قال لئلا يكون للناس على الله حجه بعد الرسل هذه الحكمه الحكمه من بعث الرسل وهكذا للبيان نعم والا يمتنع والغي نعم",
+        "end_time": 3033.466,
+        "formatted_timestamp": "50:14",
+        "highlighted_content": null,
+        "id": 23447790,
+        "start_time": 3014.79,
+        "url": "https://faqieh.com/ar/media/901710?t=3014.79"
+      },
+      {
+        "content": "وألغي كل سابق لسببه لا شرطه فادري الفروق وانتبه هذه مسألة مهمة جدا ما وهي البتري بعد ماذا يقول اكملهم",
+        "end_time": 3053.36,
+        "formatted_timestamp": "50:33",
+        "highlighted_content": null,
+        "id": 23447791,
+        "start_time": 3033.51,
+        "url": "https://faqieh.com/ar/media/901710?t=3033.51"
+      },
+      {
+        "content": "والشيء لا يتم الا ان تتم شروطه ومانع منه عدم نعم البيت الثاني ان ان الاشياء المعلقه بشروط",
+        "end_time": 3065.968,
+        "formatted_timestamp": "50:53",
+        "highlighted_content": null,
+        "id": 23447792,
+        "start_time": 3053.36,
+        "url": "https://faqieh.com/ar/media/901710?t=3053.36"
+      },
+      {
+        "content": "لا تتم الا بشروطها لكن البيت الذي معنا هذا يقول والغي كل سابق لسببه لسببه لا شرطه فادري الفروق وانتبه اعرف الفرق بين الاسباب والشروط سبق السبب وسبق الشرط",
+        "end_time": 3085.76,
+        "formatted_timestamp": "51:05",
+        "highlighted_content": null,
+        "id": 23447793,
+        "start_time": 3065.968,
+        "url": "https://faqieh.com/ar/media/901710?t=3065.968"
+      },
+      {
+        "content": "سبق السبب وسبق الشرط وهذا ما علق على شرط مثلا كفارة اليمين أو وجوب الزكاة ما السبب الموجب للزكاة",
+        "end_time": 3101.984,
+        "formatted_timestamp": "51:25",
+        "highlighted_content": null,
+        "id": 23447794,
+        "start_time": 3085.76,
+        "url": "https://faqieh.com/ar/media/901710?t=3085.76"
+      },
+      {
+        "content": "السبب الموجب بلوغ النصاب إذا ملك نصابا من المال وجبت عليه الزكاة تعلق وجوب الزكاة في ذمته متى يجب أن يخرج الزكاة",
+        "end_time": 3117.722,
+        "formatted_timestamp": "51:41",
+        "highlighted_content": null,
+        "id": 23447795,
+        "start_time": 3101.984,
+        "url": "https://faqieh.com/ar/media/901710?t=3101.984"
+      },
+      {
+        "content": "اذا حال عليه الحول. اذا وجوب الزكاه متعلق من جهه السبب بملك النصاب وشرط الاخراج شرط وجوب الاخراج الزكاه اذا حال الحول بعد ملك النصاب.",
+        "end_time": 3137.658,
+        "formatted_timestamp": "51:57",
+        "highlighted_content": null,
+        "id": 23447796,
+        "start_time": 3117.734,
+        "url": "https://faqieh.com/ar/media/901710?t=3117.734"
+      },
+      {
+        "content": "مجرد ما يملك النصاب نقول يجب عليك ان تخرج يقول ما مضى عليها الحول واضح هذا؟ طيب مثلا في الزرع قال واتوا حقه يوم حصاده يوم الحصاد ليس على الحول",
+        "end_time": 3156.058,
+        "formatted_timestamp": "52:17",
+        "highlighted_content": null,
+        "id": 23447797,
+        "start_time": 3137.734,
+        "url": "https://faqieh.com/ar/media/901710?t=3137.734"
+      },
+      {
+        "content": "يوم الحصاد طيب في الركاز الخمس إذا أخرجه فبعض الاموال مرتبط بالحصاد الوجوب وجوب الاخراج اما تعلقه في الذمه بوجود السبب وهو وجود النصاب طيب رجل عليه زكاه وعفوا عليه الزكاه يملك اربع",
+        "end_time": 3183.184,
+        "formatted_timestamp": "52:36",
+        "highlighted_content": null,
+        "id": 23447798,
+        "start_time": 3156.134,
+        "url": "https://faqieh.com/ar/media/901710?t=3156.134"
+      },
+      {
+        "content": "40 شهرة نقول السبب موجود لكن في نصف السنة أراد أن يعجل الزكاة أراد أن يعجل الزكاة",
+        "end_time": 3200.122,
+        "formatted_timestamp": "53:03",
+        "highlighted_content": null,
+        "id": 23447799,
+        "start_time": 3183.184,
+        "url": "https://faqieh.com/ar/media/901710?t=3183.184"
+      },
+      {
+        "content": "يجوز أم لا؟ إن وجد السبب لا حرج عفوا إن وجد الداعي إلى ذلك لا حرج وجد الداعي له ما هو مثلا وجود فقير مضطر فأراد أن يعجل الزكاة له",
+        "end_time": 3217.274,
+        "formatted_timestamp": "53:20",
+        "highlighted_content": null,
+        "id": 23447800,
+        "start_time": 3200.326,
+        "url": "https://faqieh.com/ar/media/901710?t=3200.326"
+      },
+      {
+        "content": "فنقول ما دام أن السبب موجود وهو ملك النصاب جاز أن تعجل الزكاة للداعي لذلك ولو لم يتحقق شرط الوجوب وجوب الإخراج",
+        "end_time": 3232.816,
+        "formatted_timestamp": "53:37",
+        "highlighted_content": null,
+        "id": 23447801,
+        "start_time": 3217.286,
+        "url": "https://faqieh.com/ar/media/901710?t=3217.286"
+      },
+      {
+        "content": "وهو حولان الحول لأن النبي صلى الله عليه وسلم استسلف من عمه العباس صدقة سنتين من زكاته",
+        "end_time": 3247.13,
+        "formatted_timestamp": "53:52",
+        "highlighted_content": null,
+        "id": 23447802,
+        "start_time": 3232.816,
+        "url": "https://faqieh.com/ar/media/901710?t=3232.816"
+      },
+      {
+        "content": "كما في صحيح مسلم قال فإنها علي ومثلها أما العباس فإنها علي ومثلها أخذها مقدمة لتجهيز الجيش",
+        "end_time": 3257.69,
+        "formatted_timestamp": "54:07",
+        "highlighted_content": null,
+        "id": 23447803,
+        "start_time": 3247.878,
+        "url": "https://faqieh.com/ar/media/901710?t=3247.878"
+      },
+      {
+        "content": "فلذلك جاز طيب لان النصام موجود مثل ايضا كفاره اليمين من وجبت عليه كفاره يمين عفوا من من لزمته لزمته يمين لزمته يمين",
+        "end_time": 3278.234,
+        "formatted_timestamp": "54:18",
+        "highlighted_content": null,
+        "id": 23447804,
+        "start_time": 3258.438,
+        "url": "https://faqieh.com/ar/media/901710?t=3258.438"
+      },
+      {
+        "content": "ما هو كفارة يمين لزمته يمين متى إذا حلف قال والله كذا وكذا والله لا أكلم فلانا الآن اليمين موجودة فلو كلمه ها",
+        "end_time": 3294.672,
+        "formatted_timestamp": "54:38",
+        "highlighted_content": null,
+        "id": 23447805,
+        "start_time": 3278.278,
+        "url": "https://faqieh.com/ar/media/901710?t=3278.278"
+      },
+      {
+        "content": "وجبت عليه الكفارة لأنه حنف لكن هو يريد أن يكلمه قال يا جماعة أنا ما حلفت هذه اليمين في حالة غضب ماذا أصنع؟",
+        "end_time": 3306.416,
+        "formatted_timestamp": "54:54",
+        "highlighted_content": null,
+        "id": 23447806,
+        "start_time": 3294.672,
+        "url": "https://faqieh.com/ar/media/901710?t=3294.672"
+      },
+      {
+        "content": "نقول له يجوز ان تقدم الكفاره قبل شرط الوجوب ما هو شرط الوجوب متى يجب عليه اداء الكفاره اذا حلف عفوا اذا تكلم السبب موجود وهو اليمين ولذلك النبي صلى الله عليه وسلم قال من حلف على يمين",
+        "end_time": 3326.128,
+        "formatted_timestamp": "55:06",
+        "highlighted_content": null,
+        "id": 23447807,
+        "start_time": 3306.416,
+        "url": "https://faqieh.com/ar/media/901710?t=3306.416"
+      },
+      {
+        "content": "فرأى غيرها خيرا منها فليكفر وليأتي الذي هو خير وفي الروايه الاخرى فليأتي الذي هو خير وليكفر فليكفر وليأتي الذي هو خير",
+        "end_time": 3344.224,
+        "formatted_timestamp": "55:26",
+        "highlighted_content": null,
+        "id": 23447808,
+        "start_time": 3326.128,
+        "url": "https://faqieh.com/ar/media/901710?t=3326.128"
+      },
+      {
+        "content": "يعني يبدا بالتكفير بهذه النية ولا حرج وهذا حل لليمين اذا اذا اذا كفر اولا انحلت اليمين كفارة",
+        "end_time": 3363.888,
+        "formatted_timestamp": "55:44",
+        "highlighted_content": null,
+        "id": 23447809,
+        "start_time": 3344.224,
+        "url": "https://faqieh.com/ar/media/901710?t=3344.224"
+      },
+      {
+        "content": "اليمين واما اذا وقع ثانيا دون وقع فيه دون نيه الحل فهنا نقول يمينك لا زال باقيه وكفر عنها كفر عن الذي وقع الا اذا كان عازما على حل اليمين وبدا فيكون قد عزم وبقي",
+        "end_time": 3383.408,
+        "formatted_timestamp": "56:03",
+        "highlighted_content": null,
+        "id": 23447810,
+        "start_time": 3363.888,
+        "url": "https://faqieh.com/ar/media/901710?t=3363.888"
+      },
+      {
+        "content": "في ذمته كفاره العزم علي حل اليمين علي كل هذا هو يقول والغي كل سابق لسببه طيب رجل قال انه حال سيحلف ها",
+        "end_time": 3396.272,
+        "formatted_timestamp": "56:23",
+        "highlighted_content": null,
+        "id": 23447811,
+        "start_time": 3383.408,
+        "url": "https://faqieh.com/ar/media/901710?t=3383.408"
+      },
+      {
+        "content": "سيحلف او انه سيزكي عفوا نضرب مثال شبه واقعي رجل عنده 30 راس من الغنم وقال ان هذه حامل هذه الحوامل ها بعد شهرين س",
+        "end_time": 3415.152,
+        "formatted_timestamp": "56:36",
+        "highlighted_content": null,
+        "id": 23447812,
+        "start_time": 3396.272,
+        "url": "https://faqieh.com/ar/media/901710?t=3396.272"
+      },
+      {
+        "content": "ستضع يصير العدد 40 في زياده بعد شهرين الى الان ما تم النصاب فقال انا اريد اخرج زكاه في 30 يريد يخرج الزكاه عنهن ها مقدما هل السبب وجد وجد",
+        "end_time": 3434.832,
+        "formatted_timestamp": "56:55",
+        "highlighted_content": null,
+        "id": 23447813,
+        "start_time": 3415.152,
+        "url": "https://faqieh.com/ar/media/901710?t=3415.152"
+      },
+      {
+        "content": "كمال النصاب ما وجد يقول والغي كل سابق لسبب اي سابق للسبب الغي لا تعتبره لان الزكاير الان ما تعلقت في ذمته",
+        "end_time": 3448.122,
+        "formatted_timestamp": "57:14",
+        "highlighted_content": null,
+        "id": 23447814,
+        "start_time": 3434.832,
+        "url": "https://faqieh.com/ar/media/901710?t=3434.832"
+      },
+      {
+        "content": "واضح لكن الشرط بعدما كملت الاربعين كملت الاربعين السبب وجد وهي ايش ملك النصاب يجوز ان نخرج قبل الحول نقول يجوز ان تخرج قبل الحول ومثل الكفار",
+        "end_time": 3466.832,
+        "formatted_timestamp": "57:29",
+        "highlighted_content": null,
+        "id": 23447815,
+        "start_time": 3449.03,
+        "url": "https://faqieh.com/ar/media/901710?t=3449.03"
+      },
+      {
+        "content": "مثل الكفاره وهكذا لها امثله لها امثله كثيره يقول فدر الفرقه يعني اعرف الفروق او فدر الفروق يعني اعرف الفروق التي هي تميز بين هذه الامور حتى تعرف الاحكام ومع",
+        "end_time": 3486.544,
+        "formatted_timestamp": "57:46",
+        "highlighted_content": null,
+        "id": 23447816,
+        "start_time": 3466.832,
+        "url": "https://faqieh.com/ar/media/901710?t=3466.832"
+      },
+      {
+        "content": "معرفة حقيقة الفقه هو الفقه الدقيق هو معرفة الجمع والفرق",
+        "end_time": 3492.72,
+        "formatted_timestamp": "58:06",
+        "highlighted_content": null,
+        "id": 23447817,
+        "start_time": 3486.544,
+        "url": "https://faqieh.com/ar/media/901710?t=3486.544"
+      },
+      {
+        "content": "امه الاشباه والنظائر كما مر فيما مضي وبالله التوفيق والله اعلم وصلى الله وسلم وبارك علي نبينا محمد واله وصحبه اجمعين والسلام عليكم ورحمه الله وبركاته",
+        "end_time": 3509.803,
+        "formatted_timestamp": "58:12",
+        "highlighted_content": null,
+        "id": 23447818,
+        "start_time": 3492.72,
+        "url": "https://faqieh.com/ar/media/901710?t=3492.72"
+      }
+    ],
+    "segments_count": 207,
+    "url": "https://faqieh.com/ar/media/901710"
+  }
+}

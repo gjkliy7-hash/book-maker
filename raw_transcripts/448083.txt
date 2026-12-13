@@ -1,0 +1,80 @@
+# التفسير المحمود والمذموم للقرآن الكريم!
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/448083/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/448083/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/448083/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 448083,
+    "segments": [
+      {
+        "content": "نسمع الان في كثير من اهل العلم وغيرهم يتكلمون في القرآن والخطباء ويفسرون. فكيف يفسرون بارائهم؟ نقول تفسير بالرأي نوعان نوع محرم ونوع جائز يسميه اهل العلم التفسير بالرأي الممدوح المحمود التفسير بالرأي المذموم",
+        "end_time": 23.75,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 14689205,
+        "start_time": 0.1,
+        "url": "https://faqieh.com/ar/media/448083?t=0.1"
+      },
+      {
+        "content": "كيف نفرق بينهما؟ نقول التفسير بالرأي الممدوح او المحمود هو من عنده القدرة والاهلية وعنده ادوات التفسير الان لو نذهب الى التفسير الميسر او تفسير الشيخ السعدي او بعض المفسرين",
+        "end_time": 40.9,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 14689206,
+        "start_time": 23.9,
+        "url": "https://faqieh.com/ar/media/448083?t=23.9"
+      },
+      {
+        "content": "يتكلم في القرآن وما عنده الدين مثلا ما يأتي مثلا بتفسير القرآن بالقرآن او بالسنة او باقوال الصحابة وانما يفسر هو يجتهد يجتهد في معاني الايات. فهذا الذي يجتهد في معاني الايات هذا",
+        "end_time": 56.35,
+        "formatted_timestamp": "0:41",
+        "highlighted_content": null,
+        "id": 14689207,
+        "start_time": 41,
+        "url": "https://faqieh.com/ar/media/448083?t=41.0"
+      },
+      {
+        "content": "نسميه تفسير بالرأي لكن التفسير بالرأي المحمود المقبول الممدوح لان عنده ادوات عنده القدرة عنده الالية قد قد يعني عنده اجتهاد يستطيع ان يفسر ويستنبط ويستخرج والله امره الله امره قال الله سبحانه وتعالى في محمد",
+        "end_time": 76.6,
+        "formatted_timestamp": "0:56",
+        "highlighted_content": null,
+        "id": 14689208,
+        "start_time": 56.6,
+        "url": "https://faqieh.com/ar/media/448083?t=56.6"
+      },
+      {
+        "content": "وسلم قال ونزلنا اليك الذكر لتبين للناس ما نزل اليهم ثم قال بعدها ولعلهم يتفكرون. وقال ايضا في موضوع اخر كتاب انزلناه اليك مبارك ليتدبروا اياته وليتذكر اولو الالباب. اذا المجال مفتوح للتدبر والتفكر لكن لا بد ان",
+        "end_time": 96.6,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 14689209,
+        "start_time": 76.6,
+        "url": "https://faqieh.com/ar/media/448083?t=76.6"
+      },
+      {
+        "content": "يكون هذا الشخص عنده الاهلية وعنده القدرة وعنده الة الاجتهاد حتى يفهم. اذا التفسير بالرأي اذا سئلت عنه نقول تفسير ممدوح مقبول لمن عنده قدرة. تفسير غير ممدوح غير مقبول لمن ليس عنده",
+        "end_time": 116.6,
+        "formatted_timestamp": "1:36",
+        "highlighted_content": null,
+        "id": 14689210,
+        "start_time": 96.6,
+        "url": "https://faqieh.com/ar/media/448083?t=96.6"
+      },
+      {
+        "content": "الالية ولا القدرة. ويتكلم في القرآن برأيه هذا لا يجوز",
+        "end_time": 122.276,
+        "formatted_timestamp": "1:56",
+        "highlighted_content": null,
+        "id": 14689211,
+        "start_time": 116.6,
+        "url": "https://faqieh.com/ar/media/448083?t=116.6"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/448083"
+  }
+}

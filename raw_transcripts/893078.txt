@@ -1,0 +1,566 @@
+# فتاوى نور على الدرب {{301}} فضيلة الشيخ الدكتور سامي بن محمد الصقير
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/893078/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/893078/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/893078/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 893078,
+    "segments": [
+      {
+        "content": "حياكم الله شيخنا ومرحبا بكم. نبدا هذه الحلقه بهذا السؤال الذي يقول باعثه هل يجوز ان ابدل ذهبا قديما بذهب جديد مع دفع الفرق بينهما؟ بسم الله الرحمن الرحيم الحمد لله رب العالمين واصلي واسلم على نبينا",
+        "end_time": 19.536,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23994930,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/893078?t=0.0"
+      },
+      {
+        "content": "محمد وعلى آله وأصحابه وأتباعه بإحسان إلى يوم الدين أما بعد فإبدال الذهب بالذهب لابد فيه من التساوي بالمعيار الشرعي ولا يجوز",
+        "end_time": 38.458,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 23994931,
+        "start_time": 19.536,
+        "url": "https://faqieh.com/ar/media/893078?t=19.536"
+      },
+      {
+        "content": "إضافة أجرة الصناعة أو الفرق بين القيمتين نقدا، لأن هذا ربا.",
+        "end_time": 49.818,
+        "formatted_timestamp": "0:38",
+        "highlighted_content": null,
+        "id": 23994932,
+        "start_time": 38.566,
+        "url": "https://faqieh.com/ar/media/893078?t=38.566"
+      },
+      {
+        "content": "وقد نهى النبي صلى الله عليه وسلم عنه فقال صلى الله عليه وسلم: الذهب بالذهب، والفضة بالفضة، والبر بالبر، والتمر بالتمر، والشعير بالشعير، والملح بالملح.",
+        "end_time": 67.962,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 23994933,
+        "start_time": 50.278,
+        "url": "https://faqieh.com/ar/media/893078?t=50.278"
+      },
+      {
+        "content": "مثلا بمثل يدا بيد سواء بسواء فمن زاد أو استزاد فقد أربى والطريق الشرعي في مثل هذه السورة أن يباع الذهب القديم",
+        "end_time": 86.618,
+        "formatted_timestamp": "1:08",
+        "highlighted_content": null,
+        "id": 23994934,
+        "start_time": 68.198,
+        "url": "https://faqieh.com/ar/media/893078?t=68.198"
+      },
+      {
+        "content": "ويشترى بثمنه ذهبا جديدا، إما بالثمن نفسه أو أن يزيد عليه ما يكون قيمة للذهب الجديد، نعم.",
+        "end_time": 99.962,
+        "formatted_timestamp": "1:26",
+        "highlighted_content": null,
+        "id": 23994935,
+        "start_time": 86.758,
+        "url": "https://faqieh.com/ar/media/893078?t=86.758"
+      },
+      {
+        "content": "جزاكم الله خير شيخ سامي بارك الله فيكم يقول السائل ما هو الضابط في التشبه بالكفار ضابط التشبه بالكفار ان يفعل المسلم ما هو من خصائصهم",
+        "end_time": 119.514,
+        "formatted_timestamp": "1:40",
+        "highlighted_content": null,
+        "id": 23994936,
+        "start_time": 100.422,
+        "url": "https://faqieh.com/ar/media/893078?t=100.422"
+      },
+      {
+        "content": "مما لا يشاركهم فيه المسلمون وأما ما شاع وانتشر بين المسلمين وصار لا يتميز به الكفار فإنه لا يكون تشبها",
+        "end_time": 135.962,
+        "formatted_timestamp": "1:59",
+        "highlighted_content": null,
+        "id": 23994937,
+        "start_time": 119.718,
+        "url": "https://faqieh.com/ar/media/893078?t=119.718"
+      },
+      {
+        "content": "لأن الفعل المشترك بينهم وبين المسلمين لا يصح أن يقال إن فعله يعد من التشبه الممنوع لأن الفعل ليس خاصا بهم",
+        "end_time": 152.57,
+        "formatted_timestamp": "2:16",
+        "highlighted_content": null,
+        "id": 23994938,
+        "start_time": 136.262,
+        "url": "https://faqieh.com/ar/media/893078?t=136.262"
+      },
+      {
+        "content": "حتى ولو كان أصله مأخوذا من الكفار لأنه إذا شاع وانتشر بين المسلمين لم يكن من خصائصهم ما لم يكن محرما لعينه",
+        "end_time": 171.808,
+        "formatted_timestamp": "2:32",
+        "highlighted_content": null,
+        "id": 23994939,
+        "start_time": 152.966,
+        "url": "https://faqieh.com/ar/media/893078?t=152.966"
+      },
+      {
+        "content": "كَلِبَاسِ الْحَرِيرِ فَإِنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنْ لُبْسِهِ لِلذَّكَرِ نعم",
+        "end_time": 181.018,
+        "formatted_timestamp": "2:51",
+        "highlighted_content": null,
+        "id": 23994940,
+        "start_time": 171.808,
+        "url": "https://faqieh.com/ar/media/893078?t=171.808"
+      },
+      {
+        "content": "جزاكم الله خير شيخ سامي بارك الله فيكم ايضا اطرح عليكم هذا السؤال يقول صاحب السؤال في حديث النبي صلى الله عليه وسلم من راح في الساعه الاولى فكانما قرب بدنه الحديث كيف يمكن معرفه هذه الساعات شيخنا حفظكم الله قد ثبت في الصحيحين من حديث ابي",
+        "end_time": 201.392,
+        "formatted_timestamp": "3:01",
+        "highlighted_content": null,
+        "id": 23994941,
+        "start_time": 181.638,
+        "url": "https://faqieh.com/ar/media/893078?t=181.638"
+      },
+      {
+        "content": "أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال: من اغتسل يوم الجمعة ثم راح في الساعة الأولى فكأنما قرب بدنه",
+        "end_time": 215.706,
+        "formatted_timestamp": "3:21",
+        "highlighted_content": null,
+        "id": 23994942,
+        "start_time": 201.392,
+        "url": "https://faqieh.com/ar/media/893078?t=201.392"
+      },
+      {
+        "content": "ومن راح في الساعة الثانية فكأنما قرب بقرة. ومن راح في الساعة الثالثة فكأنما قرب كبشا أقرا. ومن راح في الساعة الرابعة فكأنما قرب دجاجة. ومن راح في الساعة الخامسة",
+        "end_time": 235.76,
+        "formatted_timestamp": "3:36",
+        "highlighted_content": null,
+        "id": 23994943,
+        "start_time": 216.006,
+        "url": "https://faqieh.com/ar/media/893078?t=216.006"
+      },
+      {
+        "content": "فكأنما قرب بيضة، فإذا خرج الإمام حضرت الملائكة يستمعون الذكر، والمراد بالرواح",
+        "end_time": 248.858,
+        "formatted_timestamp": "3:55",
+        "highlighted_content": null,
+        "id": 23994944,
+        "start_time": 235.76,
+        "url": "https://faqieh.com/ar/media/893078?t=235.76"
+      },
+      {
+        "content": "في قوله من اغتسل ثم راح المراد به مطلق الذهاب ويدل لذلك نص الحديث نفسه لفظا ومعنى",
+        "end_time": 263.578,
+        "formatted_timestamp": "4:08",
+        "highlighted_content": null,
+        "id": 23994945,
+        "start_time": 248.934,
+        "url": "https://faqieh.com/ar/media/893078?t=248.934"
+      },
+      {
+        "content": "وإن كان المعروف لغة أن الرواح هو الذهاب بعد الزوال والغدو ما قبل الزوال لكن سياق الحديث ومعناه هنا يعين أن المراد به",
+        "end_time": 283.61,
+        "formatted_timestamp": "4:24",
+        "highlighted_content": null,
+        "id": 23994946,
+        "start_time": 264.038,
+        "url": "https://faqieh.com/ar/media/893078?t=264.038"
+      },
+      {
+        "content": "مطلق الذهاب، والمراد بالساعة في الحديث في قوله: في الساعة الأولى، في الساعة الثانية،",
+        "end_time": 296.186,
+        "formatted_timestamp": "4:43",
+        "highlighted_content": null,
+        "id": 23994947,
+        "start_time": 283.942,
+        "url": "https://faqieh.com/ar/media/893078?t=283.942"
+      },
+      {
+        "content": "المراد بالساعة القطعة من الزمن لا الساعة الاصطلاحية التي هي ستون دقيقة بل المراد بها خمس ما بين طلوع الشمس",
+        "end_time": 313.562,
+        "formatted_timestamp": "4:56",
+        "highlighted_content": null,
+        "id": 23994948,
+        "start_time": 296.294,
+        "url": "https://faqieh.com/ar/media/893078?t=296.294"
+      },
+      {
+        "content": "وخروج الإمام يوم الجمعة فإذا أردت أن تعرف قدر كل ساعة فاقسم ما بين طلوع الشمس إلى مجيء الإمام خمسة أقسام فيكون كل قسم",
+        "end_time": 333.328,
+        "formatted_timestamp": "5:13",
+        "highlighted_content": null,
+        "id": 23994949,
+        "start_time": 313.83,
+        "url": "https://faqieh.com/ar/media/893078?t=313.83"
+      },
+      {
+        "content": "ساعة، وقد تكون هذه الساعة أقل أو أكثر من الساعة الاصطلاحية، وهي ستون دقيقة؛ لأن الوقت",
+        "end_time": 347.578,
+        "formatted_timestamp": "5:33",
+        "highlighted_content": null,
+        "id": 23994950,
+        "start_time": 333.328,
+        "url": "https://faqieh.com/ar/media/893078?t=333.328"
+      },
+      {
+        "content": "يتغير ويختلف صيفا وشتاء وابتداء الساعات في يوم الجمعة يكون من طلوع الشمس لا من طلوع الفجر لأن ما قبل طلوع الشمس وقت",
+        "end_time": 367.578,
+        "formatted_timestamp": "5:47",
+        "highlighted_content": null,
+        "id": 23994951,
+        "start_time": 347.686,
+        "url": "https://faqieh.com/ar/media/893078?t=347.686"
+      },
+      {
+        "content": "لصلاة الفجر فهذا الحديث بين فيه الرسول صلى الله عليه وسلم ثواب الذاهبين الى صلاة الجمعة الاول فالاول حسب مراتبهم فمن اغتسل وذهب في الساعة",
+        "end_time": 387.344,
+        "formatted_timestamp": "6:07",
+        "highlighted_content": null,
+        "id": 23994952,
+        "start_time": 367.59,
+        "url": "https://faqieh.com/ar/media/893078?t=367.59"
+      },
+      {
+        "content": "الأولى كان له كأجر من أهدى بعيرا ذبحه وتصدق به تقربا الى الله تعالى ويتفاوت عظم الاجر فيها بحسب التقدم في تلك الساعه ومن اغتسل وذهب في الساعه الثانيه كان له",
+        "end_time": 414.48,
+        "formatted_timestamp": "6:27",
+        "highlighted_content": null,
+        "id": 23994953,
+        "start_time": 387.344,
+        "url": "https://faqieh.com/ar/media/893078?t=387.344"
+      },
+      {
+        "content": "أجر من أهدى بقرة ذبحها وتصدق بها تقربا الى الله تعالى ومن اغتسل وذهب في الساعه الثالثه كان له كأجر من اهدى كبشا اقرا ذبحه وتصدق به تقربا الى الله",
+        "end_time": 437.52,
+        "formatted_timestamp": "6:54",
+        "highlighted_content": null,
+        "id": 23994954,
+        "start_time": 414.48,
+        "url": "https://faqieh.com/ar/media/893078?t=414.48"
+      },
+      {
+        "content": "ومن اغتسل وذهب في الساعة الرابعة كان له كأجر من أهدى دجاجة ذبحها وتصدق بها تقربا إلى الله تعالى",
+        "end_time": 454.65,
+        "formatted_timestamp": "7:17",
+        "highlighted_content": null,
+        "id": 23994955,
+        "start_time": 437.52,
+        "url": "https://faqieh.com/ar/media/893078?t=437.52"
+      },
+      {
+        "content": "ومن ذهب في الساعة الخامسة كان له كأجر من أهدى بيضة تقربا إلى الله تعالى ومن جاء بعد خروج الإمام لم يكتب له شيء من أجل التقدم لأن الصحف التي بأيدي الملائكة قد طويت",
+        "end_time": 479.482,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 23994956,
+        "start_time": 455.206,
+        "url": "https://faqieh.com/ar/media/893078?t=455.206"
+      },
+      {
+        "content": "وحضرت الملائكة الذين على الأبواب لاستماع خطبة، وهذا الثواب المذكور في الحديث مرتب على أمرين، الأمر الأول",
+        "end_time": 495.578,
+        "formatted_timestamp": "7:59",
+        "highlighted_content": null,
+        "id": 23994957,
+        "start_time": 479.686,
+        "url": "https://faqieh.com/ar/media/893078?t=479.686"
+      },
+      {
+        "content": "الاغتسال والأمر الثاني الحضور في تلك الساعات وقد ثبت في صحيح البخاري من حديث سلمان الفارسي رضي الله عنه أن النبي صلى الله عليه وسلم قال: لا يغتسل رجل يوم الجمعه ويتطهر بما استطاع من طهر",
+        "end_time": 522.906,
+        "formatted_timestamp": "8:15",
+        "highlighted_content": null,
+        "id": 23994958,
+        "start_time": 495.75,
+        "url": "https://faqieh.com/ar/media/893078?t=495.75"
+      },
+      {
+        "content": "ويدهن من دهنه أو يمس من طيب بيته ثم يروح إلى المسجد ولا يفرق بين اثنين ثم يصلي ما كتب الله له ثم ينصت للإمام إذا تكلم إلا غفر الله له",
+        "end_time": 545.018,
+        "formatted_timestamp": "8:43",
+        "highlighted_content": null,
+        "id": 23994959,
+        "start_time": 523.238,
+        "url": "https://faqieh.com/ar/media/893078?t=523.238"
+      },
+      {
+        "content": "ما بين الجمعة إلى الجمعة الأخرى. فعلى المؤمن أن يحرص على التبكير لصلاة الجمعة لينال هذا الأجر العظيم والثواب الجزيل. نعم.",
+        "end_time": 562.138,
+        "formatted_timestamp": "9:05",
+        "highlighted_content": null,
+        "id": 23994960,
+        "start_time": 545.286,
+        "url": "https://faqieh.com/ar/media/893078?t=545.286"
+      },
+      {
+        "content": "جزاكم الله خير شيخنا وبارك الله فيكم نختم بهذا السؤال شيخنا حفظكم الله هل تعلم تفسير القرآن الكريم واجب؟ قد انزل الله تعالى كتابه العظيم للتدبر والتفكر والاتعاظ والعمل قال الله تعالى كتاب",
+        "end_time": 582.512,
+        "formatted_timestamp": "9:22",
+        "highlighted_content": null,
+        "id": 23994961,
+        "start_time": 562.694,
+        "url": "https://faqieh.com/ar/media/893078?t=562.694"
+      },
+      {
+        "content": "أنزلناه إليك مبارك ليدبروا آياته وليتذكر أولو الألباب، والتدبر هو التأمل في الألفاظ للوصول إلى معانيها، والأمة",
+        "end_time": 601.146,
+        "formatted_timestamp": "9:42",
+        "highlighted_content": null,
+        "id": 23994962,
+        "start_time": 582.512,
+        "url": "https://faqieh.com/ar/media/893078?t=582.512"
+      },
+      {
+        "content": "في حاجة بل في ضرورة إلى فهم كتاب الله عز وجل لأنه الكتاب الذي أمروا باتباعه ولأن هذا القرآن به عصمتهم",
+        "end_time": 618.81,
+        "formatted_timestamp": "10:01",
+        "highlighted_content": null,
+        "id": 23994963,
+        "start_time": 601.286,
+        "url": "https://faqieh.com/ar/media/893078?t=601.286"
+      },
+      {
+        "content": "ونجاتهم وسعادتهم وقيام دينهم ودنياهم وتعلم علم التفسير أمر واجب لقوله عز وجل كتاب",
+        "end_time": 634.938,
+        "formatted_timestamp": "10:18",
+        "highlighted_content": null,
+        "id": 23994964,
+        "start_time": 618.886,
+        "url": "https://faqieh.com/ar/media/893078?t=618.886"
+      },
+      {
+        "content": "أنزلناه إليك مبارك ليدبروا آياته وليتذكر أولو الألباب فبين سبحانه وتعالى أن الحكمة",
+        "end_time": 648.922,
+        "formatted_timestamp": "10:35",
+        "highlighted_content": null,
+        "id": 23994965,
+        "start_time": 635.11,
+        "url": "https://faqieh.com/ar/media/893078?t=635.11"
+      },
+      {
+        "content": "من انزال هذا القران هو التدبر والاتعاظ واذا لم يكن ذلك اعني التدبر والاتعاظ فاتت الحكمه من انزال القران وصار مجرد",
+        "end_time": 668.752,
+        "formatted_timestamp": "10:48",
+        "highlighted_content": null,
+        "id": 23994966,
+        "start_time": 648.998,
+        "url": "https://faqieh.com/ar/media/893078?t=648.998"
+      },
+      {
+        "content": "ألفاظ لا تأثير لها، ولأنه لا يمكن الاتعاظ بما في القرآن العظيم بدون فهم معانيه،",
+        "end_time": 681.498,
+        "formatted_timestamp": "11:08",
+        "highlighted_content": null,
+        "id": 23994967,
+        "start_time": 668.752,
+        "url": "https://faqieh.com/ar/media/893078?t=668.752"
+      },
+      {
+        "content": "وقال عز وجل: أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا؟",
+        "end_time": 690.49,
+        "formatted_timestamp": "11:22",
+        "highlighted_content": null,
+        "id": 23994968,
+        "start_time": 682.022,
+        "url": "https://faqieh.com/ar/media/893078?t=682.022"
+      },
+      {
+        "content": "فوبخ الله تعالى أولئك الذين لا يتدبرون القرآن، وبين أن ذلك من الأقفال على قلوبهم، وعدم وصول الخير إليها.",
+        "end_time": 706.394,
+        "formatted_timestamp": "11:30",
+        "highlighted_content": null,
+        "id": 23994969,
+        "start_time": 690.95,
+        "url": "https://faqieh.com/ar/media/893078?t=690.95"
+      },
+      {
+        "content": "فتعلم التفسير امر واجب على الامه من حيث العموم فلا يجوز ان تخلو الامه من عالم في التفسير يعلم الامه معاني كلام الله عز وجل",
+        "end_time": 727.13,
+        "formatted_timestamp": "11:47",
+        "highlighted_content": null,
+        "id": 23994970,
+        "start_time": 707.174,
+        "url": "https://faqieh.com/ar/media/893078?t=707.174"
+      },
+      {
+        "content": "وأما بالنسبة لأفراد الناس، فيجب على كل واحد منهم أن يتعلم من التفسير ما يعرف به ربه عز وجل",
+        "end_time": 742.586,
+        "formatted_timestamp": "12:08",
+        "highlighted_content": null,
+        "id": 23994971,
+        "start_time": 728.518,
+        "url": "https://faqieh.com/ar/media/893078?t=728.518"
+      },
+      {
+        "content": "ويقيم به فرائضه، وهذا العلم أعني علم التفسير من أجل العلوم الشرعية قدرا، ومن أشرفها موضوعا وغرضا؛ لأنه يتعلق بكلام الله؛ فموضوع التفسير هو القرآن،",
+        "end_time": 765.946,
+        "formatted_timestamp": "12:22",
+        "highlighted_content": null,
+        "id": 23994972,
+        "start_time": 742.918,
+        "url": "https://faqieh.com/ar/media/893078?t=742.918"
+      },
+      {
+        "content": "الذي هو أفضل الكلام وأشرفه ولأن الغرض منه الوصول إلى الغايات الحميدة والثمرات الجليلة وهي التصديق بأخباره والانتفاع بها وتطبيق أحكامه على الوجه الذي أراده الله تعالى ليعبد الله",
+        "end_time": 790.736,
+        "formatted_timestamp": "12:46",
+        "highlighted_content": null,
+        "id": 23994973,
+        "start_time": 766.15,
+        "url": "https://faqieh.com/ar/media/893078?t=766.15"
+      },
+      {
+        "content": "بها على بصيرة وعلم، ولكن لا بد في من يفسر كلام الله عز وجل لا بد فيه من شروط. الشرط الأول العلم بالشريعة عمومًا، والشرط الثاني العلم باللغة العربية،",
+        "end_time": 815.546,
+        "formatted_timestamp": "13:10",
+        "highlighted_content": null,
+        "id": 23994974,
+        "start_time": 790.736,
+        "url": "https://faqieh.com/ar/media/893078?t=790.736"
+      },
+      {
+        "content": "لأن القرآن العظيم نزل بلسان عربي كما قال الله تعالى وإنه لتنزيل رب العالمين نزل به الروح الأمين على قلبك",
+        "end_time": 831.824,
+        "formatted_timestamp": "13:35",
+        "highlighted_content": null,
+        "id": 23994975,
+        "start_time": 815.814,
+        "url": "https://faqieh.com/ar/media/893078?t=815.814"
+      },
+      {
+        "content": "لتكون من المنذرين بلسان عربي مبين، والشرط الثالث العلم بأصول العلوم المتصلة بالقرآن من علم",
+        "end_time": 847.482,
+        "formatted_timestamp": "13:51",
+        "highlighted_content": null,
+        "id": 23994976,
+        "start_time": 831.824,
+        "url": "https://faqieh.com/ar/media/893078?t=831.824"
+      },
+      {
+        "content": "أصول التفسير والناسخ والمنسوخ وأسباب النزول ونحو ذلك مما يتوقف فهم كتاب الله عز وجل على العلم به والشرط الرابع دقة الفهم",
+        "end_time": 865.85,
+        "formatted_timestamp": "14:07",
+        "highlighted_content": null,
+        "id": 23994977,
+        "start_time": 847.526,
+        "url": "https://faqieh.com/ar/media/893078?t=847.526"
+      },
+      {
+        "content": "التي تمكِّن المفسر من أن يرجِّح معنى على معنى آخر أو أن يستنبط حكما ونحو ذلك والشرط الخامس صحة الاعتقاد",
+        "end_time": 883.802,
+        "formatted_timestamp": "14:25",
+        "highlighted_content": null,
+        "id": 23994978,
+        "start_time": 865.926,
+        "url": "https://faqieh.com/ar/media/893078?t=865.926"
+      },
+      {
+        "content": "لأجل ألا يحرف الآيات القرآنية ومعانيها إلى ما يوافق مذهبه واعتقاده",
+        "end_time": 895.962,
+        "formatted_timestamp": "14:44",
+        "highlighted_content": null,
+        "id": 23994979,
+        "start_time": 884.262,
+        "url": "https://faqieh.com/ar/media/893078?t=884.262"
+      },
+      {
+        "content": "والشرط السادس أن يبدأ أولا بتفسير القرآن بالقرآن فإن لم يجد فمن السنة",
+        "end_time": 908.442,
+        "formatted_timestamp": "14:56",
+        "highlighted_content": null,
+        "id": 23994980,
+        "start_time": 896.422,
+        "url": "https://faqieh.com/ar/media/893078?t=896.422"
+      },
+      {
+        "content": "لأنها مبنية على القرآن فإن لم يجد رجع إلى أقوال الصحابة رضي الله عنهم لأنهم شاهدوا التنزيل ولما لهم من الفهم التام والعلم الصحيح",
+        "end_time": 927.194,
+        "formatted_timestamp": "15:08",
+        "highlighted_content": null,
+        "id": 23994981,
+        "start_time": 908.742,
+        "url": "https://faqieh.com/ar/media/893078?t=908.742"
+      },
+      {
+        "content": "والعمل الصالح ثم إن التفسير نوعان النوع الأول تفسير بالمأثور وهو أن يفسر القرآن بالقرآن ثم بالصحيح المنقول من السنة",
+        "end_time": 946.202,
+        "formatted_timestamp": "15:27",
+        "highlighted_content": null,
+        "id": 23994982,
+        "start_time": 927.366,
+        "url": "https://faqieh.com/ar/media/893078?t=927.366"
+      },
+      {
+        "content": "وأقوال الصحابة وكبار التابعين الذين تلقوا عن الصحابة، والنوع الثاني من التفسير، التفسير بالرأي والاجتهاد",
+        "end_time": 961.434,
+        "formatted_timestamp": "15:46",
+        "highlighted_content": null,
+        "id": 23994983,
+        "start_time": 946.47,
+        "url": "https://faqieh.com/ar/media/893078?t=946.47"
+      },
+      {
+        "content": "وهذا على قسمين: القسم الأول أن يكون التفسير بالرأي والاجتهاد مبنيًا على الجهل والهوى، وهو أن يعتمد المفسر",
+        "end_time": 979.45,
+        "formatted_timestamp": "16:01",
+        "highlighted_content": null,
+        "id": 23994984,
+        "start_time": 961.926,
+        "url": "https://faqieh.com/ar/media/893078?t=961.926"
+      },
+      {
+        "content": "على فهمه الخاص ويستنبط بالرأي المجرد من غير ان يعتمد على نص او لغه فهذا محرم وهو الذي ورد عن السلف رحمهم الله انهم ذموه",
+        "end_time": 999.642,
+        "formatted_timestamp": "16:19",
+        "highlighted_content": null,
+        "id": 23994985,
+        "start_time": 979.718,
+        "url": "https://faqieh.com/ar/media/893078?t=979.718"
+      },
+      {
+        "content": "ونهوا عنه قال الله تعالى: وَأَنْ تَقُولُوا عَلَى اللَّهِ مَا لَا تَعْلَمُونَ",
+        "end_time": 1007.45,
+        "formatted_timestamp": "16:39",
+        "highlighted_content": null,
+        "id": 23994986,
+        "start_time": 999.75,
+        "url": "https://faqieh.com/ar/media/893078?t=999.75"
+      },
+      {
+        "content": "وقال عز وجل: ولا تقف ما ليس لك به علم، وقال النبي صلى الله عليه وسلم: من قال في القرآن برأيه أو بما لا يعلم فليتبوأ مقعده من النار",
+        "end_time": 1025.722,
+        "formatted_timestamp": "16:47",
+        "highlighted_content": null,
+        "id": 23994987,
+        "start_time": 1007.686,
+        "url": "https://faqieh.com/ar/media/893078?t=1007.686"
+      },
+      {
+        "content": "والقسم الثاني من التفسير للرأي والاجتهاد أن يكون مستندا على مقتضى اللغة العربية وما تقتضيه الكلمات من المعاني الشرعية أو اللغوية",
+        "end_time": 1046.266,
+        "formatted_timestamp": "17:06",
+        "highlighted_content": null,
+        "id": 23994988,
+        "start_time": 1026.47,
+        "url": "https://faqieh.com/ar/media/893078?t=1026.47"
+      },
+      {
+        "content": "بحسب السياق فهذا جائز وقد حصل ذلك من السلف الصالح رحمهم الله من الصحابة رضي الله عنهم ومن بعدهم من التابعين لهم بإحسان",
+        "end_time": 1064.89,
+        "formatted_timestamp": "17:26",
+        "highlighted_content": null,
+        "id": 23994989,
+        "start_time": 1046.406,
+        "url": "https://faqieh.com/ar/media/893078?t=1046.406"
+      },
+      {
+        "content": "خزائن الرحمن تأخذ بيدك إلى الجنة.",
+        "end_time": 1070.714,
+        "formatted_timestamp": "17:44",
+        "highlighted_content": null,
+        "id": 23994990,
+        "start_time": 1064.902,
+        "url": "https://faqieh.com/ar/media/893078?t=1064.902"
+      }
+    ],
+    "segments_count": 61,
+    "url": "https://faqieh.com/ar/media/893078"
+  }
+}

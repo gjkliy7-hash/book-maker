@@ -1,0 +1,1754 @@
+# الدروس العلمية لفضيلة الشيخ أ.د. سليمان بن سليم الله الرحيلي - كتاب دليل الطالب لنيل المطالب
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/903334/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/903334/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/903334/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 903334,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته الحمد لله رب العالمين والصلاه والسلام الاتمان الاكملان على المبعوث رحمه للعالمين وعلى اله وصحبه اجمعين اللهم صل على محمد وعلى ال محمد كما صليت على ابراهيم",
+        "end_time": 48.112,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 23354727,
+        "start_time": 23.238,
+        "url": "https://faqieh.com/ar/media/903334?t=23.238"
+      },
+      {
+        "content": "ابراهيم وعلى ال ابراهيم انك حميد مجيد اللهم صل على محمد وعلى ال محمد كما صليت على ابراهيم وعلى ال ابراهيم انك حميد مجيد اللهم صل وبارك وانعم وسلم على سيد",
+        "end_time": 67.632,
+        "formatted_timestamp": "0:48",
+        "highlighted_content": null,
+        "id": 23354728,
+        "start_time": 48.112,
+        "url": "https://faqieh.com/ar/media/903334?t=48.112"
+      },
+      {
+        "content": "سيدنا محمد وعلى آله وصحبه أجمعين اللهم يا ربنا",
+        "end_time": 75.226,
+        "formatted_timestamp": "1:07",
+        "highlighted_content": null,
+        "id": 23354729,
+        "start_time": 67.632,
+        "url": "https://faqieh.com/ar/media/903334?t=67.632"
+      },
+      {
+        "content": "يا حي يا قيوم نسألك بأسمائك الحسنى وصفاتك العلى أن تهدينا الصراط المستقيم وأن ترزقنا الثبات عليه",
+        "end_time": 92.826,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 23354730,
+        "start_time": 76.23,
+        "url": "https://faqieh.com/ar/media/903334?t=76.23"
+      },
+      {
+        "content": "اللهم آتِ نفوسنا تقواها وزكها أنت خير من زكاها اللهم يا ربنا",
+        "end_time": 102.874,
+        "formatted_timestamp": "1:32",
+        "highlighted_content": null,
+        "id": 23354731,
+        "start_time": 92.998,
+        "url": "https://faqieh.com/ar/media/903334?t=92.998"
+      },
+      {
+        "content": "إن لكل واحد منا فيك رجاء اللهم فأعطه رجاءه وزده من فضلك يا رب العالمين",
+        "end_time": 113.658,
+        "formatted_timestamp": "1:43",
+        "highlighted_content": null,
+        "id": 23354732,
+        "start_time": 103.11,
+        "url": "https://faqieh.com/ar/media/903334?t=103.11"
+      },
+      {
+        "content": "اللهم أرنا ما نحب في علمائنا و ولاة أمرنا وبلداننا والمسلمين والمسلمات يا رب العالمين",
+        "end_time": 127.802,
+        "formatted_timestamp": "1:53",
+        "highlighted_content": null,
+        "id": 23354733,
+        "start_time": 113.734,
+        "url": "https://faqieh.com/ar/media/903334?t=113.734"
+      },
+      {
+        "content": "معاشر الفضلاء، نواصل شرحنا لكتاب دليل الطالب لنيل المطالب للشيخ مرعي بن يوسف الكرمي رحمه الله عز وجل وسائر علماء المسلمين فيتفضل الابن فايز وفقه الله والسامعين يقرا لنا من حيث وقفنا",
+        "end_time": 156.016,
+        "formatted_timestamp": "2:08",
+        "highlighted_content": null,
+        "id": 23354734,
+        "start_time": 128.006,
+        "url": "https://faqieh.com/ar/media/903334?t=128.006"
+      },
+      {
+        "content": "أ الحمد لله رب العالمين والصلاه والسلام على المبعوث رحمه للعالمين نبينا محمد وعلى اله وصحبه اجمعين اللهم اغفر لنا ولشيخنا وللمسلمين والمسلمات امين اما بعد فيقول المصنف رحمه الله فصل نعم هذا الفصل",
+        "end_time": 176.336,
+        "formatted_timestamp": "2:36",
+        "highlighted_content": null,
+        "id": 23354735,
+        "start_time": 156.016,
+        "url": "https://faqieh.com/ar/media/903334?t=156.016"
+      },
+      {
+        "content": "عقده المصنف رحمه الله عز وجل لمساله ذات اهميه كبرى وهي هل يرفع حكم القاضي الخلاف ظاهرا وباطنا ام انه يرفعه",
+        "end_time": 196.09,
+        "formatted_timestamp": "2:56",
+        "highlighted_content": null,
+        "id": 23354736,
+        "start_time": 176.336,
+        "url": "https://faqieh.com/ar/media/903334?t=176.336"
+      },
+      {
+        "content": "ظاهرا فقط ولا يرفعه باطنا نعم احسن الله اليكم قال رحمه الله وحكم الحاكم يرفع الخلاف تقدم معنا عند كلامنا عن المحكمين ان حكم عن المحكم او عن المحكم للمحكمين ان حكم المحكم",
+        "end_time": 222.352,
+        "formatted_timestamp": "3:16",
+        "highlighted_content": null,
+        "id": 23354737,
+        "start_time": 196.358,
+        "url": "https://faqieh.com/ar/media/903334?t=196.358"
+      },
+      {
+        "content": "ارفع الخلاف وتقدم معنا ان التحكيم يجري في كل ما يجري فيه القضاء وأظن أني نسيت أن أذكر هناك أنه يستثني من ذلك مسائل الدماء والقصاص",
+        "end_time": 243.578,
+        "formatted_timestamp": "3:42",
+        "highlighted_content": null,
+        "id": 23354738,
+        "start_time": 222.352,
+        "url": "https://faqieh.com/ar/media/903334?t=222.352"
+      },
+      {
+        "content": "فإنه لا نظر فيها إلا للحاكم الأعظم ومن ينيبه الحاكم الأعظم وهو القاضي وأيضا يستثنى من ذلك ااا",
+        "end_time": 260.826,
+        "formatted_timestamp": "4:04",
+        "highlighted_content": null,
+        "id": 23354739,
+        "start_time": 244.198,
+        "url": "https://faqieh.com/ar/media/903334?t=244.198"
+      },
+      {
+        "content": "الولاية على المرأة في النكاح والتطليق على الزوج بدون ان يطلق الزوج فان هذا لا يملكه المحكم ويستثني من هذا الاخير اذا لم يوجد قاض شرعي في البلد كما يحدث عند المسلمين عند الاقليات",
+        "end_time": 287.664,
+        "formatted_timestamp": "4:21",
+        "highlighted_content": null,
+        "id": 23354740,
+        "start_time": 261.222,
+        "url": "https://faqieh.com/ar/media/903334?t=261.222"
+      },
+      {
+        "content": "يات المسلمة في بلدان الكفر فإنه ضرورة يجوز أن ينصب طالب علم",
+        "end_time": 298.24,
+        "formatted_timestamp": "4:47",
+        "highlighted_content": null,
+        "id": 23354741,
+        "start_time": 287.664,
+        "url": "https://faqieh.com/ar/media/903334?t=287.664"
+      },
+      {
+        "content": "منصب القاضي ويوكل اليه ما يوكل الى القاضي في مثل هذه المسائل يعني مثلا قد يتعسف زوج على امرأته ويعلقها ولا يعطي لها",
+        "end_time": 317.872,
+        "formatted_timestamp": "4:58",
+        "highlighted_content": null,
+        "id": 23354742,
+        "start_time": 298.24,
+        "url": "https://faqieh.com/ar/media/903334?t=298.24"
+      },
+      {
+        "content": "حقا ولكنه يابي ان يطلقها يقول ساعذبك لا تاخذين مني حقا ولا تملكين مني عتقا فتتضرر المراه ضررا عظيما وقد تخاف على نفسها من الزنا والعياذ بالله ولا يوجد قاض شرعي فهنا يجوز ان ينصر",
+        "end_time": 344.304,
+        "formatted_timestamp": "5:17",
+        "highlighted_content": null,
+        "id": 23354743,
+        "start_time": 317.872,
+        "url": "https://faqieh.com/ar/media/903334?t=317.872"
+      },
+      {
+        "content": "طالب علم منصب القاضي وينظر في المسألة نظر القاضي لكن في مثل هذه المسائل يجب على من يحكم أن يتقي الله",
+        "end_time": 359.45,
+        "formatted_timestamp": "5:44",
+        "highlighted_content": null,
+        "id": 23354744,
+        "start_time": 344.304,
+        "url": "https://faqieh.com/ar/media/903334?t=344.304"
+      },
+      {
+        "content": "وأن يبتعد عن الشبهات فإنه يبلغنا أن بعضهم يطلق المرأة ثم يتزوجها وهذه شبهه وتهمه وفي كثير من المسائل التي عرضت علي كان في نظره تقصير من اجل ان يصل الى المرأه فالواجب تقوى الله",
+        "end_time": 384.512,
+        "formatted_timestamp": "5:59",
+        "highlighted_content": null,
+        "id": 23354745,
+        "start_time": 359.814,
+        "url": "https://faqieh.com/ar/media/903334?t=359.814"
+      },
+      {
+        "content": "والعلم أن الله مطلع على ما في القلوب لا يخفى عليه شيء سبحانه وتعالى المقصود أنه تقدم معنا",
+        "end_time": 397.664,
+        "formatted_timestamp": "6:24",
+        "highlighted_content": null,
+        "id": 23354746,
+        "start_time": 384.512,
+        "url": "https://faqieh.com/ar/media/903334?t=384.512"
+      },
+      {
+        "content": "مساله رفع حكم الحاكم الخلاف وقلنا ان حكم القاضي يرفع الخلاف من جهتين الجهه الاولى الخلاف بين الخصمين فان حكم القاضي يقطع النزاع بين",
+        "end_time": 417.328,
+        "formatted_timestamp": "6:37",
+        "highlighted_content": null,
+        "id": 23354747,
+        "start_time": 397.664,
+        "url": "https://faqieh.com/ar/media/903334?t=397.664"
+      },
+      {
+        "content": "الخصمين والجهة الثانية الخلاف الفقهي في المسألة التي حكم بها فإذا حكم القاضي بأحد الأقوال الفقهية",
+        "end_time": 430.938,
+        "formatted_timestamp": "6:57",
+        "highlighted_content": null,
+        "id": 23354748,
+        "start_time": 417.328,
+        "url": "https://faqieh.com/ar/media/903334?t=417.328"
+      },
+      {
+        "content": "وهو يراه راجحا فإنه لا يعترض عليه بقول فقيه آخر أو بقول مذهب آخر لأن حكم القاضي يرفع",
+        "end_time": 444.72,
+        "formatted_timestamp": "7:11",
+        "highlighted_content": null,
+        "id": 23354749,
+        "start_time": 431.206,
+        "url": "https://faqieh.com/ar/media/903334?t=431.206"
+      },
+      {
+        "content": "الخلاف وإذا كان حكم القاضي يرفع الخلاف فإن الأصل أن حكم القاضي لا ينقض",
+        "end_time": 454.586,
+        "formatted_timestamp": "7:24",
+        "highlighted_content": null,
+        "id": 23354750,
+        "start_time": 444.72,
+        "url": "https://faqieh.com/ar/media/903334?t=444.72"
+      },
+      {
+        "content": "أن حكم القاضي لا ينقض فالاجتهاد لا ينقض بالاجتهاد سواء من قبل القاضي نفسه أو من قبل قاض آخر إلا",
+        "end_time": 472.122,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 23354751,
+        "start_time": 455.014,
+        "url": "https://faqieh.com/ar/media/903334?t=455.014"
+      },
+      {
+        "content": "إذا كان النظام يرتب القضاء على مراتب فلا يكتفى بنظر القاضي الابتدائي فلمن فوقه ان ينقض حكمه مسببا ذلك النقض وكذلك اذا تبين بطلان حكم القاضي",
+        "end_time": 498.768,
+        "formatted_timestamp": "7:52",
+        "highlighted_content": null,
+        "id": 23354752,
+        "start_time": 472.966,
+        "url": "https://faqieh.com/ar/media/903334?t=472.966"
+      },
+      {
+        "content": "بأن خالف دليلا معتبرا أو نصا نظاميا لا يخالف الشرع متى يكون حكم القاضي باطلا اذا خالف دليلا شرعيا معتبرا او خالف نصا نظاميا لا يخالف الشرع فان النص النظامي",
+        "end_time": 524.448,
+        "formatted_timestamp": "8:18",
+        "highlighted_content": null,
+        "id": 23354753,
+        "start_time": 498.768,
+        "url": "https://faqieh.com/ar/media/903334?t=498.768"
+      },
+      {
+        "content": "الذي لا يخالف الشرع له قوته وله اعتباره الشرعي وكذلك ينقض حكمه اذا تبين بطلان سببه اذا تبين بطلان سببه كان قضى بشهاده شاهدين",
+        "end_time": 544.224,
+        "formatted_timestamp": "8:44",
+        "highlighted_content": null,
+        "id": 23354754,
+        "start_time": 524.448,
+        "url": "https://faqieh.com/ar/media/903334?t=524.448"
+      },
+      {
+        "content": "ثُمَّ تَبَيَّنَ بَعْدُ أَنَّهُمَا قَدْ شَهِدَا زُورًا - الآية 63",
+        "end_time": 549.754,
+        "formatted_timestamp": "9:04",
+        "highlighted_content": null,
+        "id": 23354755,
+        "start_time": 544.224,
+        "url": "https://faqieh.com/ar/media/903334?t=544.224"
+      },
+      {
+        "content": "انهما قد شهدا زورا يعني شهد شاهدان وحكم القاضي بناء على ذلك ثم مثلا بعد مده كما يقال استيقظ ضمير احدهما او ضمير الاثنين وقالوا نحن شهدنا زورا في هذه القضيه",
+        "end_time": 569.84,
+        "formatted_timestamp": "9:10",
+        "highlighted_content": null,
+        "id": 23354756,
+        "start_time": 550.086,
+        "url": "https://faqieh.com/ar/media/903334?t=550.086"
+      },
+      {
+        "content": "فإن للقاضي نفسه أن ينقض الحكم بل يجب عليه أن ينقض الحكم أو قاض غيره إذا رفع الأمر إليه",
+        "end_time": 586.464,
+        "formatted_timestamp": "9:29",
+        "highlighted_content": null,
+        "id": 23354757,
+        "start_time": 569.84,
+        "url": "https://faqieh.com/ar/media/903334?t=569.84"
+      },
+      {
+        "content": "إذا رفع الأمر إليه وهذه مسائل يعني مهمة طيب",
+        "end_time": 598.074,
+        "formatted_timestamp": "9:46",
+        "highlighted_content": null,
+        "id": 23354758,
+        "start_time": 586.464,
+        "url": "https://faqieh.com/ar/media/903334?t=586.464"
+      },
+      {
+        "content": "قلنا إن حكم الحاكم حكم القاضي يرفع الخلاف هذا في الظاهر في الظاهر يعني وفي أحكام الدنيا عند الناس أما في الباطن بين العبد وربه",
+        "end_time": 619.514,
+        "formatted_timestamp": "10:02",
+        "highlighted_content": null,
+        "id": 23354759,
+        "start_time": 602.118,
+        "url": "https://faqieh.com/ar/media/903334?t=602.118"
+      },
+      {
+        "content": "فهل يرفع حكم القاضي الخلاف بمعنى آخر هل من حكم له القاضي بشيء يحل له هذا الشيء ظاهرا وباطنا نقول إن كان المدعي يعلم أن الحق له أو يغلب على ظنه ذلك",
+        "end_time": 647.77,
+        "formatted_timestamp": "10:20",
+        "highlighted_content": null,
+        "id": 23354760,
+        "start_time": 620.07,
+        "url": "https://faqieh.com/ar/media/903334?t=620.07"
+      },
+      {
+        "content": "فإن حكم القاضي يحله له بلا خلاف يحله له بلا خلاف يعني يرفع الحكم ظاهرا يرفع الخلاف ظاهرا وباطنا أما إن كان المدعي يعلم أن الحق ليس له",
+        "end_time": 667.706,
+        "formatted_timestamp": "10:48",
+        "highlighted_content": null,
+        "id": 23354761,
+        "start_time": 648.39,
+        "url": "https://faqieh.com/ar/media/903334?t=648.39"
+      },
+      {
+        "content": "يعلم أن البيت ليس له فادعاه فحكم القاضي له به فهل يحل له عند الجمهور الحنابلة والمالكية والشافعية لا يحل له باطنا لا يحل له باطنا بل هو",
+        "end_time": 692.378,
+        "formatted_timestamp": "11:08",
+        "highlighted_content": null,
+        "id": 23354762,
+        "start_time": 668.71,
+        "url": "https://faqieh.com/ar/media/903334?t=668.71"
+      },
+      {
+        "content": "غاصب وتصرفاته تصرفات الغاصب لقول النبي صلى الله عليه وسلم فانما اقضي بنحو ما اسمع فمن قضيت له بشيء من احد من حق اخيه فلا ياخذ منه شيئا",
+        "end_time": 712.24,
+        "formatted_timestamp": "11:32",
+        "highlighted_content": null,
+        "id": 23354763,
+        "start_time": 692.486,
+        "url": "https://faqieh.com/ar/media/903334?t=692.486"
+      },
+      {
+        "content": "فَإِنَّمَا أَقْتَطِعُ لَهُ قِطْعَةً مِنَ النَّارِ متفق عليه فهنا تلحظون يا اخوه ان النبي صلى الله عليه وسلم قد يحكم لاحد بحكم لكنه يعلم انه ليس له قال النبي صلى الله عليه وسلم ما قال فلا ياخذه قال فلا ياخذ",
+        "end_time": 737.424,
+        "formatted_timestamp": "11:52",
+        "highlighted_content": null,
+        "id": 23354764,
+        "start_time": 712.24,
+        "url": "https://faqieh.com/ar/media/903334?t=712.24"
+      },
+      {
+        "content": "منه شيئا ولو قليلا فإنما أقتطع له قطعة من النار",
+        "end_time": 745.242,
+        "formatted_timestamp": "12:17",
+        "highlighted_content": null,
+        "id": 23354765,
+        "start_time": 737.424,
+        "url": "https://faqieh.com/ar/media/903334?t=737.424"
+      },
+      {
+        "content": "فمثلا لو ادعت المرأة أن زوجها طلقها وأنكر الزوج وهو يعلم أنه طلقها ولم يراجعها فحكم القاضي بعدم الطلاق",
+        "end_time": 764.57,
+        "formatted_timestamp": "12:25",
+        "highlighted_content": null,
+        "id": 23354766,
+        "start_time": 745.958,
+        "url": "https://faqieh.com/ar/media/903334?t=745.958"
+      },
+      {
+        "content": "حكم القاضي بعدم الطلاق فإن الزوجة تحرم عليه على هذا الرجل ولا تحل له ويكون وطئه لها حراما عند الله",
+        "end_time": 781.69,
+        "formatted_timestamp": "12:46",
+        "highlighted_content": null,
+        "id": 23354767,
+        "start_time": 766.022,
+        "url": "https://faqieh.com/ar/media/903334?t=766.022"
+      },
+      {
+        "content": "وزنا عند الله سبحانه وتعالى أما في أحكام الظاهر",
+        "end_time": 789.786,
+        "formatted_timestamp": "13:02",
+        "highlighted_content": null,
+        "id": 23354768,
+        "start_time": 782.758,
+        "url": "https://faqieh.com/ar/media/903334?t=782.758"
+      },
+      {
+        "content": "وفي أحكام الدنيا فإنا نعمل بأنها زوجته ما نتعرض له بناء على حكم القاضي وكذلك مثلا لا يحد لكونه وطئ",
+        "end_time": 806.042,
+        "formatted_timestamp": "13:10",
+        "highlighted_content": null,
+        "id": 23354769,
+        "start_time": 790.022,
+        "url": "https://faqieh.com/ar/media/903334?t=790.022"
+      },
+      {
+        "content": "امرأتا طيب وماذا يلزم المرأة؟ الان القاضي حكم بانها زوجه للرجل وهي تعلم انها ليست زوجه للرجل قال العلماء يجب عليها ان تسعى للتخلص منه ولو",
+        "end_time": 836.112,
+        "formatted_timestamp": "13:27",
+        "highlighted_content": null,
+        "id": 23354770,
+        "start_time": 807.014,
+        "url": "https://faqieh.com/ar/media/903334?t=807.014"
+      },
+      {
+        "content": "بالخلع ولو بان تبذل مالا يجب عليها لانها تعلم ان وطئه لها حرام فيجب عليها ان تتخلص من هذا ولو بالخلع فان لم تتمكن من التخلص واجبرت بحكم",
+        "end_time": 855.632,
+        "formatted_timestamp": "13:56",
+        "highlighted_content": null,
+        "id": 23354771,
+        "start_time": 836.112,
+        "url": "https://faqieh.com/ar/media/903334?t=836.112"
+      },
+      {
+        "content": "القاضي فانه لا شيء عليها وانما يبوء بالاثم الرجل اذا اجبرت بحكم القاضي و و اخذت الى بيت الزوجيه فانه لا اثم عليها",
+        "end_time": 872.186,
+        "formatted_timestamp": "14:15",
+        "highlighted_content": null,
+        "id": 23354772,
+        "start_time": 855.632,
+        "url": "https://faqieh.com/ar/media/903334?t=855.632"
+      },
+      {
+        "content": "وإنما يبوء بالإثم كله الرجل ولو ان المراه تعلم انه لم يطلقها فادعت انه طلقها وحكم القاضي بالطلاق فانها في الباطن بينها وبين الله سبحانه وتعالى يحرم عليها ان",
+        "end_time": 897.648,
+        "formatted_timestamp": "14:32",
+        "highlighted_content": null,
+        "id": 23354773,
+        "start_time": 872.806,
+        "url": "https://faqieh.com/ar/media/903334?t=872.806"
+      },
+      {
+        "content": "تتزوج غيره ولو معها صك طلاق ما دام أنها ادعت كذبا وهي تعلم أنه لم يطلقها",
+        "end_time": 909.658,
+        "formatted_timestamp": "14:57",
+        "highlighted_content": null,
+        "id": 23354774,
+        "start_time": 897.648,
+        "url": "https://faqieh.com/ar/media/903334?t=897.648"
+      },
+      {
+        "content": "فَإِنْ فَعَلَتْ كَانَ وَطْءُ الزَّوْجِ الثَّانِي لَهَا حَرَامًا وَزِنًا وأما في الظاهر في أحكام الدنيا فيعمل بحكم القاضي فيعمل بحكم القاضي هذا المقصود بالمسألة هذا المقصود بالمسألة نعم",
+        "end_time": 935.77,
+        "formatted_timestamp": "15:11",
+        "highlighted_content": null,
+        "id": 23354775,
+        "start_time": 911.334,
+        "url": "https://faqieh.com/ar/media/903334?t=911.334"
+      },
+      {
+        "content": "أحسن الله إليكم، قال رحمه الله لكن لا يزيل الشيء عن صفته باطنا. نعم هذا الذي قلناه، نعم. فمتى حكم له ببينة زور بزوجية امرأة ووطئ مع العلم فكالزنا. نعم، متى ما ادعى أنه تزوج امرأة أو أنه لم يطلقها وجاء بشهود.",
+        "end_time": 959.056,
+        "formatted_timestamp": "15:36",
+        "highlighted_content": null,
+        "id": 23354776,
+        "start_time": 936.486,
+        "url": "https://faqieh.com/ar/media/903334?t=936.486"
+      },
+      {
+        "content": "ود زور يعلم ان هذا زور كذب وجاء بشهود زور فحكم القاضي بناء على البينه بان هذه المراه زوجه له فانه يحرم عليه ان يطأ هذه المراه",
+        "end_time": 978.576,
+        "formatted_timestamp": "15:59",
+        "highlighted_content": null,
+        "id": 23354777,
+        "start_time": 959.056,
+        "url": "https://faqieh.com/ar/media/903334?t=959.056"
+      },
+      {
+        "content": "أه وحكم القاضي لا يحل له فرجها وإذا وطئها كان كالزنا بل هو زنا أما في الظاهر",
+        "end_time": 994.714,
+        "formatted_timestamp": "16:18",
+        "highlighted_content": null,
+        "id": 23354778,
+        "start_time": 978.576,
+        "url": "https://faqieh.com/ar/media/903334?t=978.576"
+      },
+      {
+        "content": "فيعمل بحكم القاضي يعني ما نقيم عليه الحد هذا إذا لم يثـ إذا لم يثبت أن الشهود شهدوا زورا أما",
+        "end_time": 1009.402,
+        "formatted_timestamp": "16:34",
+        "highlighted_content": null,
+        "id": 23354779,
+        "start_time": 994.982,
+        "url": "https://faqieh.com/ar/media/903334?t=994.982"
+      },
+      {
+        "content": "إذا ثبت أن الشهود شهدوا زورا فإنه يقام عليه الحد يقام عليه الحد لأنه تبين لنا بطلان حكم القاضي في الظاهر",
+        "end_time": 1031.802,
+        "formatted_timestamp": "16:49",
+        "highlighted_content": null,
+        "id": 23354780,
+        "start_time": 1009.766,
+        "url": "https://faqieh.com/ar/media/903334?t=1009.766"
+      },
+      {
+        "content": "فنقيم عليه الحد - والعياذ بالله - نعم أحسن الله إليكم قال رحمه الله",
+        "end_time": 1041.024,
+        "formatted_timestamp": "17:11",
+        "highlighted_content": null,
+        "id": 23354781,
+        "start_time": 1031.814,
+        "url": "https://faqieh.com/ar/media/903334?t=1031.814"
+      },
+      {
+        "content": "وإن باع حنبلي متروك التسمية فحكم بصحته شافعي نفذ تقدم معنا أن التسمية على المذبوح عند الحنابلة شرط لحل المذكى فإذا",
+        "end_time": 1060.826,
+        "formatted_timestamp": "17:21",
+        "highlighted_content": null,
+        "id": 23354782,
+        "start_time": 1041.024,
+        "url": "https://faqieh.com/ar/media/903334?t=1041.024"
+      },
+      {
+        "content": "ذك بهيمة وترك التسمية عليها عمدا أو غير عمد فإنها عند الحنابلة ميتة فإنها عند الحنابلة ميتة وتقدم",
+        "end_time": 1075.52,
+        "formatted_timestamp": "17:41",
+        "highlighted_content": null,
+        "id": 23354783,
+        "start_time": 1061.574,
+        "url": "https://faqieh.com/ar/media/903334?t=1061.574"
+      },
+      {
+        "content": "أن التسمية عند الشافعية سنة مستحبة فإذا ذك بهيمة وترك التسمية عمدا أو نسيانا أو جهلا فالذبيحة حلال عند الشافعية طيب يترتب على ذلك",
+        "end_time": 1095.232,
+        "formatted_timestamp": "17:55",
+        "highlighted_content": null,
+        "id": 23354784,
+        "start_time": 1075.52,
+        "url": "https://faqieh.com/ar/media/903334?t=1075.52"
+      },
+      {
+        "content": "أنه عند الحنبلي يحرم أن يبيع هذا المذبوح لأنه ميت ويحرم أن يشتريه وعند الشافعي يحل شراء هذا المذبوح ويحل بيعه",
+        "end_time": 1119.578,
+        "formatted_timestamp": "18:15",
+        "highlighted_content": null,
+        "id": 23354785,
+        "start_time": 1095.232,
+        "url": "https://faqieh.com/ar/media/903334?t=1095.232"
+      },
+      {
+        "content": "يعني عند الحنابله يحرم بيعه يحرم شراءه تحرم المطالبه به يحرم ثمنه وعند الشافعيه لا فلو رفع الحنبلي دعوه عند قاض شافعي وطالب بثمنه",
+        "end_time": 1141.754,
+        "formatted_timestamp": "18:42",
+        "highlighted_content": null,
+        "id": 23354786,
+        "start_time": 1122.118,
+        "url": "https://faqieh.com/ar/media/903334?t=1122.118"
+      },
+      {
+        "content": "فحكم له القاضي به فإنه لا يحل له باطنا بينه وبين الله لأنه فعل حراما عندما طالب بثمن هذا فعل حراما في اعتقاده وهو الراجح فلا يحل له",
+        "end_time": 1166.49,
+        "formatted_timestamp": "19:02",
+        "highlighted_content": null,
+        "id": 23354787,
+        "start_time": 1142.214,
+        "url": "https://faqieh.com/ar/media/903334?t=1142.214"
+      },
+      {
+        "content": "وإن حكم به القاضي لشافعي حلّ له لأن الشافعي يعتقد انه حلال فإذا حكم به لشافعي حل هذا إذا طالب به الحنبلي ففعل حراما أما إذا لم يطالب به الحنبلي وإنما طالب",
+        "end_time": 1194.384,
+        "formatted_timestamp": "19:28",
+        "highlighted_content": null,
+        "id": 23354788,
+        "start_time": 1168.038,
+        "url": "https://faqieh.com/ar/media/903334?t=1168.038"
+      },
+      {
+        "content": "فبه غيره أو حكم به القاضي ابتداء فحكم بصحة البيع يعني المشتري شافعي",
+        "end_time": 1211.93,
+        "formatted_timestamp": "19:54",
+        "highlighted_content": null,
+        "id": 23354789,
+        "start_time": 1194.384,
+        "url": "https://faqieh.com/ar/media/903334?t=1194.384"
+      },
+      {
+        "content": "والبائع حنبلي الشافعي هو الذي طالب المشتري الذي هو شافعي هو الذي طالب وليس الحنبلي ما رفع دعوى الحنبلي او حكم القاضي ابتداء بدون طلب بصحه البيع فهل يحل",
+        "end_time": 1232.208,
+        "formatted_timestamp": "20:12",
+        "highlighted_content": null,
+        "id": 23354790,
+        "start_time": 1212.454,
+        "url": "https://faqieh.com/ar/media/903334?t=1212.454"
+      },
+      {
+        "content": "ذلك للحنبلي هذا محل خلاف ونظر قيل إنه يحل له لأنه ما فعل حراما ما طالب و و",
+        "end_time": 1247.226,
+        "formatted_timestamp": "20:32",
+        "highlighted_content": null,
+        "id": 23354791,
+        "start_time": 1232.208,
+        "url": "https://faqieh.com/ar/media/903334?t=1232.208"
+      },
+      {
+        "content": "اختار هذا شيخ الاسلام ابن تيميه رحمه الله عز وجل وقيل يحرم عليه لم لان اصل البيع حرام عليه قبل المطالبه اصلا اصل البيع حرام عليه",
+        "end_time": 1265.85,
+        "formatted_timestamp": "20:47",
+        "highlighted_content": null,
+        "id": 23354792,
+        "start_time": 1247.462,
+        "url": "https://faqieh.com/ar/media/903334?t=1247.462"
+      },
+      {
+        "content": "وإن كان لم يفعل حراما بالنسبة للقضاء لكن أصل البيع كان حراما عليه ولا شك أن أقل ما يقال في ذلك إن الورع أن يتركه",
+        "end_time": 1283.258,
+        "formatted_timestamp": "21:06",
+        "highlighted_content": null,
+        "id": 23354793,
+        "start_time": 1266.822,
+        "url": "https://faqieh.com/ar/media/903334?t=1266.822"
+      },
+      {
+        "content": "هذا أقل ما يقال في ذلك إن الورع أن يتركه ولا يأخذ شيئا بناء على حكم القاضي الشافعي وإلا فنفسي تميل إلى القول بالحرمة إلى القول بالحرمة لكن أقل ما يمكن أن يقال إن الورع أن يترك ذلك نعم",
+        "end_time": 1307.61,
+        "formatted_timestamp": "21:24",
+        "highlighted_content": null,
+        "id": 23354794,
+        "start_time": 1284.038,
+        "url": "https://faqieh.com/ar/media/903334?t=1284.038"
+      },
+      {
+        "content": "أحسن الله إليكم قال رحمه الله ومن قلد في صحة نكاح صحى ولم يفارق بتغير اجتهاده كالحكم بذلك. أي نعم هذه مسألة مهمة جدا جدا وتقع بين الناس.",
+        "end_time": 1325.082,
+        "formatted_timestamp": "21:47",
+        "highlighted_content": null,
+        "id": 23354795,
+        "start_time": 1307.718,
+        "url": "https://faqieh.com/ar/media/903334?t=1307.718"
+      },
+      {
+        "content": "من قلّد مجتهدا في حكم وهو لا يعلم خلافه",
+        "end_time": 1333.242,
+        "formatted_timestamp": "22:05",
+        "highlighted_content": null,
+        "id": 23354796,
+        "start_time": 1325.606,
+        "url": "https://faqieh.com/ar/media/903334?t=1325.606"
+      },
+      {
+        "content": "سواء في البيوع المختلف فيها أو النكاح ونضرب مثالا بالنكاح قلد الحنفية في الزواج بلا ولي",
+        "end_time": 1349.69,
+        "formatted_timestamp": "22:14",
+        "highlighted_content": null,
+        "id": 23354797,
+        "start_time": 1334.63,
+        "url": "https://faqieh.com/ar/media/903334?t=1334.63"
+      },
+      {
+        "content": "فتزوج بلا ولي معتقدا صحة هذا القول لا شهوة لأنه إذا كان يعلم",
+        "end_time": 1362.906,
+        "formatted_timestamp": "22:30",
+        "highlighted_content": null,
+        "id": 23354798,
+        "start_time": 1350.758,
+        "url": "https://faqieh.com/ar/media/903334?t=1350.758"
+      },
+      {
+        "content": "القول بان هذا باطل وهو المعروف عندهم فان هذا يكون اخذ بقول الحنفيه شهوه يريد ان يتزوج المراه بلا ولي لكن تزوجها تقليدا يعتقد صحه هذا القول واماره ذاك",
+        "end_time": 1383.216,
+        "formatted_timestamp": "22:43",
+        "highlighted_content": null,
+        "id": 23354799,
+        "start_time": 1363.462,
+        "url": "https://faqieh.com/ar/media/903334?t=1363.462"
+      },
+      {
+        "content": "ذلك انه لا يعرف القول المخالف او لا يعرف ان القول المخالف هو الذي دلت عليه الادله صراحه هنا بلا شك ان زواجه صحيح",
+        "end_time": 1399.514,
+        "formatted_timestamp": "23:03",
+        "highlighted_content": null,
+        "id": 23354800,
+        "start_time": 1383.216,
+        "url": "https://faqieh.com/ar/media/903334?t=1383.216"
+      },
+      {
+        "content": "أن زواجه صحيح طيب إذا قلنا إن زواجه صحيح في هذه الحال ثم والمرأة معه تغير اجتهاد",
+        "end_time": 1418.704,
+        "formatted_timestamp": "23:20",
+        "highlighted_content": null,
+        "id": 23354801,
+        "start_time": 1400.134,
+        "url": "https://faqieh.com/ar/media/903334?t=1400.134"
+      },
+      {
+        "content": "المجتهد الذي يقلده الشيخ الذي سأله في البلد عندما تزوج وقال له يجوز ويصح الزواج بلا ولي تغير اجتهاده فصار شيخه يقول ان النكاح بلا ولي لا يصح",
+        "end_time": 1438.65,
+        "formatted_timestamp": "23:38",
+        "highlighted_content": null,
+        "id": 23354802,
+        "start_time": 1418.704,
+        "url": "https://faqieh.com/ar/media/903334?t=1418.704"
+      },
+      {
+        "content": "والمرأة معه بلا ولي أو تغير نظره هو كان يقول ان النكاح بلا ولي صحيح لان هذا الذي يعرفه جاء الى المدينه حضر دروس سمع درسا مثل درسي في قضيه النكاح وعرف ان النكاح بلا ولي لا يجوز ولا يصح فصار يعتقد",
+        "end_time": 1465.616,
+        "formatted_timestamp": "23:59",
+        "highlighted_content": null,
+        "id": 23354803,
+        "start_time": 1439.046,
+        "url": "https://faqieh.com/ar/media/903334?t=1439.046"
+      },
+      {
+        "content": "أن النكاح بلا ولي لا يجوز ولا يصح فما حكم زواجه الذي انعقد سابقا؟",
+        "end_time": 1476.602,
+        "formatted_timestamp": "24:25",
+        "highlighted_content": null,
+        "id": 23354804,
+        "start_time": 1465.616,
+        "url": "https://faqieh.com/ar/media/903334?t=1465.616"
+      },
+      {
+        "content": "المسألة خلافية بين العلماء على ثلاثة أقوال: القول الأول أن نكاحه ينفسخ بتغير الاجتهاد",
+        "end_time": 1494.938,
+        "formatted_timestamp": "24:40",
+        "highlighted_content": null,
+        "id": 23354805,
+        "start_time": 1480.07,
+        "url": "https://faqieh.com/ar/media/903334?t=1480.07"
+      },
+      {
+        "content": "أن نكاحه ينفسخ بتغير الاجتهاد. إذا ماذا يلزمه؟ يلزمه أن يجدد العقد بطريقة صحيحة بطريقة صحيحة مع ولي شاهدين عقد جديد بطريقة صحيحة",
+        "end_time": 1515.6,
+        "formatted_timestamp": "24:55",
+        "highlighted_content": null,
+        "id": 23354806,
+        "start_time": 1495.846,
+        "url": "https://faqieh.com/ar/media/903334?t=1495.846"
+      },
+      {
+        "content": "القول الثاني: إنه إذا كان قد حكم بصحة النكاح قاضٍ، فإن نكاحه لا ينفسخ",
+        "end_time": 1527.418,
+        "formatted_timestamp": "25:15",
+        "highlighted_content": null,
+        "id": 23354807,
+        "start_time": 1515.6,
+        "url": "https://faqieh.com/ar/media/903334?t=1515.6"
+      },
+      {
+        "content": "لأن حكم الحاكم يرفع الخلاف حكم القاضي يرفع الخلاف أما إذا لم يتأيد نكاحه الأول بحكم قاض فإن نكاحه ينفسخ",
+        "end_time": 1542.298,
+        "formatted_timestamp": "25:27",
+        "highlighted_content": null,
+        "id": 23354808,
+        "start_time": 1527.686,
+        "url": "https://faqieh.com/ar/media/903334?t=1527.686"
+      },
+      {
+        "content": "ويلزمه أن يجدد العقد بصورة صحيحة طبعا يا أخوة ما قبل ذلك كل ما يترتب عليه مترتب على نكاح صحيح الأولاد أولاد ولكن عند التغير هذه هي القضية والقول الثالث إن",
+        "end_time": 1570.906,
+        "formatted_timestamp": "25:43",
+        "highlighted_content": null,
+        "id": 23354809,
+        "start_time": 1543.046,
+        "url": "https://faqieh.com/ar/media/903334?t=1543.046"
+      },
+      {
+        "content": "نكاحه لا ينفسخ مطلقا يعني سواء تأيد بحكم قاضي او لم يتأيد لان الاجتهاد لا ينقض بمثله وما انعقد بسبب شرعي صحيح لا يبطل الا بدليل شرعي",
+        "end_time": 1591.408,
+        "formatted_timestamp": "26:11",
+        "highlighted_content": null,
+        "id": 23354810,
+        "start_time": 1571.654,
+        "url": "https://faqieh.com/ar/media/903334?t=1571.654"
+      },
+      {
+        "content": "صحيح من عقد بسبب شرعي صحيح لا يبطل الا بدليل صحيح يقولون هذا العقد عند عقده كان بسبب شرعي صحيح بحسب العلم فلا يبطل الا بدليل صحيح يدل على",
+        "end_time": 1612.656,
+        "formatted_timestamp": "26:31",
+        "highlighted_content": null,
+        "id": 23354811,
+        "start_time": 1591.408,
+        "url": "https://faqieh.com/ar/media/903334?t=1591.408"
+      },
+      {
+        "content": "بطلانه يدل على بطلانه والراجح والله أعلم أنه إن تأيد بحكم القاضي فلا يفسخ إلا بحكم القاضي",
+        "end_time": 1630.106,
+        "formatted_timestamp": "26:52",
+        "highlighted_content": null,
+        "id": 23354812,
+        "start_time": 1612.656,
+        "url": "https://faqieh.com/ar/media/903334?t=1612.656"
+      },
+      {
+        "content": "يعني أنه يستمر في نكاحه لكن يوجه استحبابا الى تجديد العقد يقال له ابتعد عن الشبهات وحتى لا يختلف العلماء في زواجك والمساله سهله تجدد العقد مع الولي والشاهدين وينتهي الموضوع يعني",
+        "end_time": 1659.44,
+        "formatted_timestamp": "27:11",
+        "highlighted_content": null,
+        "id": 23354813,
+        "start_time": 1631.878,
+        "url": "https://faqieh.com/ar/media/903334?t=1631.878"
+      },
+      {
+        "content": "يرشد إرشادا لا إيجابا أما إذا لم يتأيد بحكم القاضي فإنه يجب عليه أن يجدد العقد",
+        "end_time": 1673.562,
+        "formatted_timestamp": "27:39",
+        "highlighted_content": null,
+        "id": 23354814,
+        "start_time": 1659.44,
+        "url": "https://faqieh.com/ar/media/903334?t=1659.44"
+      },
+      {
+        "content": "إذ كيف يستحل ما يعتقد حرمته على غيره؟ يعني يا أخي ولو جاءه شخص وقال له أنا أريد أن أتزوج بلا ولي، أريد أن أتزوج المرأة تزوجني المرأة نفسها، ماذا يقول له؟ يقول اتق الله حرام عليك ما يجوز أي",
+        "end_time": 1694.064,
+        "formatted_timestamp": "27:54",
+        "highlighted_content": null,
+        "id": 23354815,
+        "start_time": 1674.31,
+        "url": "https://faqieh.com/ar/media/903334?t=1674.31"
+      },
+      {
+        "content": "امرأة نكحت نفسها بغير اذن وليها فنكاحها باطل باطل طيب ما هي عندك عندك امراه انت زوجتها بلا ولي كيف يستحل ما يعتقد كيف يستحل استمرار ما يعتقد حرمته",
+        "end_time": 1713.584,
+        "formatted_timestamp": "28:14",
+        "highlighted_content": null,
+        "id": 23354816,
+        "start_time": 1694.064,
+        "url": "https://faqieh.com/ar/media/903334?t=1694.064"
+      },
+      {
+        "content": "على غيره على غيره فيجب أن يجدد العقد طيب لو جاءنا وسألنا",
+        "end_time": 1726.33,
+        "formatted_timestamp": "28:33",
+        "highlighted_content": null,
+        "id": 23354817,
+        "start_time": 1713.584,
+        "url": "https://faqieh.com/ar/media/903334?t=1713.584"
+      },
+      {
+        "content": "وقال أنا تزوجت امرأة بلا ولي فما حكم العقد نسأل سؤالا هل كنت تعلم",
+        "end_time": 1738.746,
+        "formatted_timestamp": "28:46",
+        "highlighted_content": null,
+        "id": 23354818,
+        "start_time": 1726.726,
+        "url": "https://faqieh.com/ar/media/903334?t=1726.726"
+      },
+      {
+        "content": "أن نكاح المرأة بلا ولي باطل أو لا تعلم فإن قال كنت أعلم قلنا",
+        "end_time": 1747.706,
+        "formatted_timestamp": "28:59",
+        "highlighted_content": null,
+        "id": 23354819,
+        "start_time": 1739.078,
+        "url": "https://faqieh.com/ar/media/903334?t=1739.078"
+      },
+      {
+        "content": "نكاحك باطل بلا شك لانك تعمدت مخالفه الشرع وان قال ابدا انا كنت اعرف وهذا المعمول به في بلدنا ان المراه لها ان تزوج نفسها حتى انهم في العقود ينصون نصا",
+        "end_time": 1767.6,
+        "formatted_timestamp": "29:07",
+        "highlighted_content": null,
+        "id": 23354820,
+        "start_time": 1747.846,
+        "url": "https://faqieh.com/ar/media/903334?t=1747.846"
+      },
+      {
+        "content": "على مذهب أبي حنيفة النعمان، نقول له: نكاحك صحيح من جهتك، ونقول له",
+        "end_time": 1783.066,
+        "formatted_timestamp": "29:27",
+        "highlighted_content": null,
+        "id": 23354821,
+        "start_time": 1767.6,
+        "url": "https://faqieh.com/ar/media/903334?t=1767.6"
+      },
+      {
+        "content": "ولا نملك فسخه المفتي ما يملك فسخا وإنما نقول له جدد العقد",
+        "end_time": 1793.594,
+        "formatted_timestamp": "29:44",
+        "highlighted_content": null,
+        "id": 23354822,
+        "start_time": 1784.262,
+        "url": "https://faqieh.com/ar/media/903334?t=1784.262"
+      },
+      {
+        "content": "على سبيل الإرشاد جدد العقد حتى تسلم ويكون زواجك صحيحا بالاتفاق",
+        "end_time": 1805.946,
+        "formatted_timestamp": "29:54",
+        "highlighted_content": null,
+        "id": 23354823,
+        "start_time": 1794.15,
+        "url": "https://faqieh.com/ar/media/903334?t=1794.15"
+      },
+      {
+        "content": "نرشده ولا نستطيع أن نلزمه لا نستطيع أن نلزمه طيب إذا قال أنا أريد فراق المرأة ما أريدها أنا ما أسألكم لتبقى معي",
+        "end_time": 1824.634,
+        "formatted_timestamp": "30:08",
+        "highlighted_content": null,
+        "id": 23354824,
+        "start_time": 1808.102,
+        "url": "https://faqieh.com/ar/media/903334?t=1808.102"
+      },
+      {
+        "content": "أنا أريد أن أفارقها نقول لا بد من طلاق لا بد من طلاق ما تفسخ النكاح تمشي تريد أن تفارقها",
+        "end_time": 1842.49,
+        "formatted_timestamp": "30:24",
+        "highlighted_content": null,
+        "id": 23354825,
+        "start_time": 1824.934,
+        "url": "https://faqieh.com/ar/media/903334?t=1824.934"
+      },
+      {
+        "content": "طلقها لأنه زواج انعقد بسبب صحيح فلا بد من حله بطريق صحيح أو ارفع الأمر إلى القاضي فتصبح مسألة قضائية قد يحكم القاضي بالفسخ",
+        "end_time": 1862.448,
+        "formatted_timestamp": "30:42",
+        "highlighted_content": null,
+        "id": 23354826,
+        "start_time": 1842.694,
+        "url": "https://faqieh.com/ar/media/903334?t=1842.694"
+      },
+      {
+        "content": "وقد يامرك القاضي ب التطليق فهذه مساله مهمه وهذا مثال يا اخوه لكل المسائل الخلافيه في العقود لكل المسائل الخلافيه في العقود نعم احسن الله",
+        "end_time": 1881.968,
+        "formatted_timestamp": "31:02",
+        "highlighted_content": null,
+        "id": 23354827,
+        "start_time": 1862.448,
+        "url": "https://faqieh.com/ar/media/903334?t=1862.448"
+      },
+      {
+        "content": "الله أوريكم قال رحمه الله فصل هذا الفصل في الدعاوى على الميت",
+        "end_time": 1888.698,
+        "formatted_timestamp": "31:21",
+        "highlighted_content": null,
+        "id": 23354828,
+        "start_time": 1881.968,
+        "url": "https://faqieh.com/ar/media/903334?t=1881.968"
+      },
+      {
+        "content": "وغير المكلف والغائب ويجمع هؤلاء الثلاثه انهم لا يستطيعون الدفع عن انفسهم الميت ميت وغير المكلف ضعيف الحجه ما يستطيع ان يدفع عن نفسه والغائب",
+        "end_time": 1908.88,
+        "formatted_timestamp": "31:29",
+        "highlighted_content": null,
+        "id": 23354829,
+        "start_time": 1889.126,
+        "url": "https://faqieh.com/ar/media/903334?t=1889.126"
+      },
+      {
+        "content": "غير موجود فكيف يدفع عن نفسه اذا هذا الفصل في الدعاوى على من لا يستطيع ان يعبر عن نفسه من لا يستطيع ان يدفع عن نفسه نعم احسن الله اليكم قال رحمه الله",
+        "end_time": 1928.058,
+        "formatted_timestamp": "31:48",
+        "highlighted_content": null,
+        "id": 23354830,
+        "start_time": 1908.88,
+        "url": "https://faqieh.com/ar/media/903334?t=1908.88"
+      },
+      {
+        "content": "وتصح الدعوى بحقوق الآدميين على الميت وعلى غير المكلف. نعم، تصح الدعوى بحقوق الآدميين كالأموال والحقوق المالية على الميت.",
+        "end_time": 1945.722,
+        "formatted_timestamp": "32:08",
+        "highlighted_content": null,
+        "id": 23354831,
+        "start_time": 1928.198,
+        "url": "https://faqieh.com/ar/media/903334?t=1928.198"
+      },
+      {
+        "content": "وعلى الصبي وعلى المجنون ويحكم فيها إذا كان للمدعي بينة شخص قال هذا الميت",
+        "end_time": 1964.058,
+        "formatted_timestamp": "32:26",
+        "highlighted_content": null,
+        "id": 23354832,
+        "start_time": 1946.502,
+        "url": "https://faqieh.com/ar/media/903334?t=1946.502"
+      },
+      {
+        "content": "اقترض مني مائة ألف ريال اقترض مني مائة ألف ريال تصح الدعوة وينظر فيها القاضي فإذا كان للمدعي بينة",
+        "end_time": 1980.378,
+        "formatted_timestamp": "32:44",
+        "highlighted_content": null,
+        "id": 23354833,
+        "start_time": 1964.742,
+        "url": "https://faqieh.com/ar/media/903334?t=1964.742"
+      },
+      {
+        "content": "حكم القاضي بالبينة لأن المدعى عليه غير موجود فيحكم القاضي بالبينة لم لأن الواجب الحكم بالحق",
+        "end_time": 1995.322,
+        "formatted_timestamp": "33:01",
+        "highlighted_content": null,
+        "id": 23354834,
+        "start_time": 1981.638,
+        "url": "https://faqieh.com/ar/media/903334?t=1981.638"
+      },
+      {
+        "content": "وليس من الحق أن تهمل الدعوة التي قامت عليها بينة وحتى لا تضيع الحقوق بين الناس أما حقوق الله من عقوبات وغيرها",
+        "end_time": 2015.066,
+        "formatted_timestamp": "33:15",
+        "highlighted_content": null,
+        "id": 23354835,
+        "start_time": 1995.846,
+        "url": "https://faqieh.com/ar/media/903334?t=1995.846"
+      },
+      {
+        "content": "فإنه لا تصح بها الدعوى على الميت لم؟ لأنها تسقط بالموت فليست قائمة حتى يدعى بها",
+        "end_time": 2027.226,
+        "formatted_timestamp": "33:37",
+        "highlighted_content": null,
+        "id": 23354836,
+        "start_time": 2017.318,
+        "url": "https://faqieh.com/ar/media/903334?t=2017.318"
+      },
+      {
+        "content": "ولا ولا على غير المكلف لأن غير المكلف لا يلزمه شيء من حقوق الله لا يلزمه شيء من حقوق الله لرفع القلم عنه نعم",
+        "end_time": 2045.37,
+        "formatted_timestamp": "33:47",
+        "highlighted_content": null,
+        "id": 23354837,
+        "start_time": 2027.59,
+        "url": "https://faqieh.com/ar/media/903334?t=2027.59"
+      },
+      {
+        "content": "أحسن الله إليكم قال رحمه الله وعلى الغائب مسافة قصر أي تصح الدعاوى في حقوق الآدميين على الغائب مسافة قصر فأكثر عند جمهور الفقهاء",
+        "end_time": 2063.546,
+        "formatted_timestamp": "34:05",
+        "highlighted_content": null,
+        "id": 23354838,
+        "start_time": 2045.51,
+        "url": "https://faqieh.com/ar/media/903334?t=2045.51"
+      },
+      {
+        "content": "خلافا للحنفية وأحمد في رواية الحنفية وأحمد في رواية يقولون ما يقضى على الغائب أما الجمهور الحنابلة والمالكية والشافعية",
+        "end_time": 2079.968,
+        "formatted_timestamp": "34:23",
+        "highlighted_content": null,
+        "id": 23354839,
+        "start_time": 2063.718,
+        "url": "https://faqieh.com/ar/media/903334?t=2063.718"
+      },
+      {
+        "content": "فيقولون يقضى على الغائب مسافة قصر فأكثر إذا كان للمدعي بينة لم تقدم",
+        "end_time": 2095.002,
+        "formatted_timestamp": "34:39",
+        "highlighted_content": null,
+        "id": 23354840,
+        "start_time": 2079.968,
+        "url": "https://faqieh.com/ar/media/903334?t=2079.968"
+      },
+      {
+        "content": "أما حقوق الله كالأمور الجزائية ونحو ذلك فلا يحكم فيها على غائب بل لا بد من أن يكون حاضرا ليدفع عن نفسه",
+        "end_time": 2110.426,
+        "formatted_timestamp": "34:55",
+        "highlighted_content": null,
+        "id": 23354841,
+        "start_time": 2095.238,
+        "url": "https://faqieh.com/ar/media/903334?t=2095.238"
+      },
+      {
+        "content": "ولعله أن يبدي ما يسقطها عنه حقوق الله تسقط بالشبهات ونحو ذلك فلعله إذا حضر يدفع ذلك عن نفسه أصلا أو يذكر ويبدي ما يجعلها تسقط عنه",
+        "end_time": 2132.794,
+        "formatted_timestamp": "35:11",
+        "highlighted_content": null,
+        "id": 23354842,
+        "start_time": 2111.11,
+        "url": "https://faqieh.com/ar/media/903334?t=2111.11"
+      },
+      {
+        "content": "طيب، تقولون لماذا حدّ الجمهور الغيبه بمسافه قصر فما فوق نقول لان مسافه القصر فيها مشقه فلو كلفنا المدعي ان يذهب ويبحث عن خصمه في مسافه القصر لالزمناه بمشقه والشرع اص",
+        "end_time": 2164.848,
+        "formatted_timestamp": "35:35",
+        "highlighted_content": null,
+        "id": 23354843,
+        "start_time": 2135.238,
+        "url": "https://faqieh.com/ar/media/903334?t=2135.238"
+      },
+      {
+        "content": "اسقطها ورعاها كما في قصر الصلاه فلا نكلفه اما اذا كان دون مسافه قصر فليس فيها مشقه قال خصمي في في ابيار الماشي",
+        "end_time": 2179.322,
+        "formatted_timestamp": "36:04",
+        "highlighted_content": null,
+        "id": 23354844,
+        "start_time": 2164.848,
+        "url": "https://faqieh.com/ar/media/903334?t=2164.848"
+      },
+      {
+        "content": "على بعد عشرين كيلو من المدينه نقول اذهب واحضره اذهب واحضر ما في مشقه في ان يذهب اليه نعم احسن الله وليكم قال رحمه الله",
+        "end_time": 2192.848,
+        "formatted_timestamp": "36:19",
+        "highlighted_content": null,
+        "id": 23354845,
+        "start_time": 2179.782,
+        "url": "https://faqieh.com/ar/media/903334?t=2179.782"
+      },
+      {
+        "content": "وكذا دونها إذا كان مستترا نعم وكذا يحكم على الغائب عن مجلس القضاء",
+        "end_time": 2203.546,
+        "formatted_timestamp": "36:32",
+        "highlighted_content": null,
+        "id": 23354846,
+        "start_time": 2192.848,
+        "url": "https://faqieh.com/ar/media/903334?t=2192.848"
+      },
+      {
+        "content": "إذا كان مستترا يعني إذا كان متخفيا ممتنعا عن الحضور",
+        "end_time": 2213.146,
+        "formatted_timestamp": "36:44",
+        "highlighted_content": null,
+        "id": 23354847,
+        "start_time": 2204.166,
+        "url": "https://faqieh.com/ar/media/903334?t=2204.166"
+      },
+      {
+        "content": "لاحظوا ما قلنا هنا الغائب عن البلد قلنا الغائب عن مجلس القضاء يعني ولو كان في البلد",
+        "end_time": 2224.186,
+        "formatted_timestamp": "36:54",
+        "highlighted_content": null,
+        "id": 23354848,
+        "start_time": 2214.374,
+        "url": "https://faqieh.com/ar/media/903334?t=2214.374"
+      },
+      {
+        "content": "ولو كان يسكن قريبا من المحكمة لكنه متخفي ومتهرب أو كان غائبا عن البلد دون مسافة قصر",
+        "end_time": 2239.642,
+        "formatted_timestamp": "37:04",
+        "highlighted_content": null,
+        "id": 23354849,
+        "start_time": 2224.262,
+        "url": "https://faqieh.com/ar/media/903334?t=2224.262"
+      },
+      {
+        "content": "وكان مستترا متخفيا متهربا فانه يحكم عليه حتى لا تضيع الحقوق حتى لا تضيع الحقوق نعرف في بعض البلدان لان القانون يعني يحكم يحكم بانه ما يحكم على الغائب اي",
+        "end_time": 2259.44,
+        "formatted_timestamp": "37:19",
+        "highlighted_content": null,
+        "id": 23354850,
+        "start_time": 2239.686,
+        "url": "https://faqieh.com/ar/media/903334?t=2239.686"
+      },
+      {
+        "content": "تهرب الخصوم لسنوات بل عندما ياتي المحضر ويبلغه بالدعوه يعطيه مبلغا ويقول قل انك ما وجدتني قل انك ما وجدتني فا او يغير سكنه",
+        "end_time": 2280.416,
+        "formatted_timestamp": "37:39",
+        "highlighted_content": null,
+        "id": 23354851,
+        "start_time": 2259.44,
+        "url": "https://faqieh.com/ar/media/903334?t=2259.44"
+      },
+      {
+        "content": "من منطقة إلى منطقة فهذا يضيء حقوق الناس ويضر بهم كثيرا فمن أجل هذا يعني كان هذا الحكم هو الصواب نعم",
+        "end_time": 2297.722,
+        "formatted_timestamp": "38:00",
+        "highlighted_content": null,
+        "id": 23354852,
+        "start_time": 2280.416,
+        "url": "https://faqieh.com/ar/media/903334?t=2280.416"
+      },
+      {
+        "content": "أحسن الله اليكم قال رحمه الله بشرط البينة في الكل شرط صحة الدعوة على الميت وغير المكلف والغائب في حقوق الآدميين وجود بينة للمدعي معتبرة",
+        "end_time": 2317.018,
+        "formatted_timestamp": "38:17",
+        "highlighted_content": null,
+        "id": 23354853,
+        "start_time": 2297.894,
+        "url": "https://faqieh.com/ar/media/903334?t=2297.894"
+      },
+      {
+        "content": "وجود بينه للمدعي معتبره فيحكم بناء عليها والا ترد الدعوى والا ترد الدعوى نعم احسن الله اليكم قال رحمه الله",
+        "end_time": 2331.28,
+        "formatted_timestamp": "38:37",
+        "highlighted_content": null,
+        "id": 23354854,
+        "start_time": 2317.606,
+        "url": "https://faqieh.com/ar/media/903334?t=2317.606"
+      },
+      {
+        "content": "ويصح أن يكتب القاضي الذي ثبت عنده الحق إلى قاض آخر معين",
+        "end_time": 2338.138,
+        "formatted_timestamp": "38:51",
+        "highlighted_content": null,
+        "id": 23354855,
+        "start_time": 2331.28,
+        "url": "https://faqieh.com/ar/media/903334?t=2331.28"
+      },
+      {
+        "content": "غير معين بصوره الدعوه الواقعه على الغائب بشرط ان يقرا ذلك على عدلين ثم يدفعه لهما ويقول نعم نعم يصح اذا حكم القاضي على الغائب اذا حكم القاضي على الغائب",
+        "end_time": 2357.722,
+        "formatted_timestamp": "38:58",
+        "highlighted_content": null,
+        "id": 23354856,
+        "start_time": 2338.278,
+        "url": "https://faqieh.com/ar/media/903334?t=2338.278"
+      },
+      {
+        "content": "أن يكتب إلى قاض آخر معين إذا كان مكان الغائب معلوما فيكتب إلى قاضي الجهة من فلان بن فلان قاضي محكمة المدينة إلى فلان بن فلان قاضي محكمة جدة",
+        "end_time": 2382.874,
+        "formatted_timestamp": "39:17",
+        "highlighted_content": null,
+        "id": 23354857,
+        "start_time": 2357.766,
+        "url": "https://faqieh.com/ar/media/903334?t=2357.766"
+      },
+      {
+        "content": "إلى قضاة البلد إذا كان في البلد قضاة متعددون فيقول من فلان إلى ابن فلان قاضي المحكمة كذا في المدينة إلى من يراه من قضاة مدينة جدة أو جدة",
+        "end_time": 2406.938,
+        "formatted_timestamp": "39:46",
+        "highlighted_content": null,
+        "id": 23354858,
+        "start_time": 2386.662,
+        "url": "https://faqieh.com/ar/media/903334?t=2386.662"
+      },
+      {
+        "content": "أو غير معين غير معين يعني الى من يراه من المسلم من قضاه المسلمين لانه ما يدرى اين هو المحكوم عليه الغائب ما يدرى في اي بلد فيكتب القاضي من غير تعيين من القاضي فلان بن فلان قاضي كذا في",
+        "end_time": 2434.704,
+        "formatted_timestamp": "40:09",
+        "highlighted_content": null,
+        "id": 23354859,
+        "start_time": 2409.766,
+        "url": "https://faqieh.com/ar/media/903334?t=2409.766"
+      },
+      {
+        "content": "المدينة إلى من يراه من قضاة المسلمين أو من يبلغه من قضاة المسلمين ويذكر سورة الدعوى",
+        "end_time": 2446.336,
+        "formatted_timestamp": "40:34",
+        "highlighted_content": null,
+        "id": 23354860,
+        "start_time": 2434.704,
+        "url": "https://faqieh.com/ar/media/903334?t=2434.704"
+      },
+      {
+        "content": "قد ادعى عندي فلان بن فلان على فلان بن فلان الغائب عن مجلس القضاء بكذا وكذا وكذا وقد ثبت عندي بالبينة صحة دعوى المدعي",
+        "end_time": 2466.298,
+        "formatted_timestamp": "40:46",
+        "highlighted_content": null,
+        "id": 23354861,
+        "start_time": 2446.336,
+        "url": "https://faqieh.com/ar/media/903334?t=2446.336"
+      },
+      {
+        "content": "صحة دعوى المدعي ويذكر فيه ما يريد من القاضي وهذا ياتي بعد قليل لكن قال المصنف بشرط يعني يعتبر كتاب القاضي إلى القاضي بشرط أن يقرأه على عدلين",
+        "end_time": 2488.154,
+        "formatted_timestamp": "41:06",
+        "highlighted_content": null,
+        "id": 23354862,
+        "start_time": 2466.342,
+        "url": "https://faqieh.com/ar/media/903334?t=2466.342"
+      },
+      {
+        "content": "وأن يضبطا بما فيه وأن يضبطا ما فيه يعني يقرأ المكتوب ما يعطيهم صكا مغلفا يقرأ عليهم الصك حرفا حرفا وأن يضبطا ما فيه",
+        "end_time": 2508.602,
+        "formatted_timestamp": "41:30",
+        "highlighted_content": null,
+        "id": 23354863,
+        "start_time": 2490.086,
+        "url": "https://faqieh.com/ar/media/903334?t=2490.086"
+      },
+      {
+        "content": "حتى قال الفقهاء ويجب عليهما أن يستفسرا إذا أبهم عليهما شيء فإذا ضبطا أشهدهما ودفعه إليهما",
+        "end_time": 2527.13,
+        "formatted_timestamp": "41:48",
+        "highlighted_content": null,
+        "id": 23354864,
+        "start_time": 2508.71,
+        "url": "https://faqieh.com/ar/media/903334?t=2508.71"
+      },
+      {
+        "content": "وهذا مذهب الجمهوري والقول الآخر إنه يعتبر كتاب القاضي إذا ثبت ولو بغير الشهادة كما لو عرف خطه وخاتمه",
+        "end_time": 2553.754,
+        "formatted_timestamp": "42:08",
+        "highlighted_content": null,
+        "id": 23354865,
+        "start_time": 2528.774,
+        "url": "https://faqieh.com/ar/media/903334?t=2528.774"
+      },
+      {
+        "content": "أيضا من الأشياء المهمة هنا طريقة القاضي فإن طريقة القاضي قد تثبت وقد تنفي وقد حصل في بلادنا قبل فترة",
+        "end_time": 2575.802,
+        "formatted_timestamp": "42:34",
+        "highlighted_content": null,
+        "id": 23354866,
+        "start_time": 2554.022,
+        "url": "https://faqieh.com/ar/media/903334?t=2554.022"
+      },
+      {
+        "content": "أن أحد المدعين جاء بصك طبعا قديما ما كانت ما كان التوثيق مثل اليوم وحاسب آلي وكذا دفاتر وأحيانا حتى الدفاتر تضيع فجاء بصك",
+        "end_time": 2593.946,
+        "formatted_timestamp": "42:56",
+        "highlighted_content": null,
+        "id": 23354867,
+        "start_time": 2576.134,
+        "url": "https://faqieh.com/ar/media/903334?t=2576.134"
+      },
+      {
+        "content": "مختوم من قاض معلوم معروف فيه حكم معين فعرض على عدد من القضاه كلهم قالوا خلاص يعملوا به الا واحدا قال لا يمكن ان يكون هذا القاضي ان يكون هذا الصك صادرا من فلان فان فلانا لا يقول هذه الكلمه كلمه في الصك",
+        "end_time": 2624.048,
+        "formatted_timestamp": "43:14",
+        "highlighted_content": null,
+        "id": 23354868,
+        "start_time": 2594.982,
+        "url": "https://faqieh.com/ar/media/903334?t=2594.982"
+      },
+      {
+        "content": "هذا كان من الملازمين له في القضاء وكان يعرفه جيدا قال ها هذا القاضي هذه الكلمه لا تصدر منه ابدا فلما بحث وجد الصك مزورا",
+        "end_time": 2643.184,
+        "formatted_timestamp": "43:44",
+        "highlighted_content": null,
+        "id": 23354869,
+        "start_time": 2624.048,
+        "url": "https://faqieh.com/ar/media/903334?t=2624.048"
+      },
+      {
+        "content": "فطريقة القاضي من المثبتات وهذا هو الراجح أن المقصود أن يثبت",
+        "end_time": 2656.09,
+        "formatted_timestamp": "44:03",
+        "highlighted_content": null,
+        "id": 23354870,
+        "start_time": 2643.184,
+        "url": "https://faqieh.com/ar/media/903334?t=2643.184"
+      },
+      {
+        "content": "أن أن يثبت الكتاب من القاضي ولا يشترط ما ذكره المصنف ثم إن هذا كان قديما أما اليوم فلا حاجه لهذا مع الحاسب الآلي والتوثيق",
+        "end_time": 2674.842,
+        "formatted_timestamp": "44:17",
+        "highlighted_content": null,
+        "id": 23354871,
+        "start_time": 2657.094,
+        "url": "https://faqieh.com/ar/media/903334?t=2657.094"
+      },
+      {
+        "content": "الكتروني ما فيه داعي لهذا خلاص القا القاضي إذا كتب شيئا يعلم يعلم فما يحتاج إلى هذا نعم أحسن الله إليكم قال رحمه الله ويقول فيه وإن ذلك قد ثبت عندي",
+        "end_time": 2697.104,
+        "formatted_timestamp": "44:35",
+        "highlighted_content": null,
+        "id": 23354872,
+        "start_time": 2675.878,
+        "url": "https://faqieh.com/ar/media/903334?t=2675.878"
+      },
+      {
+        "content": "وانك تاخذ الحق للمستحق نعم اي انه بعد ان يذكر صورة المدعي صورة الدعوة من المدعي ويذكر ما جرى في مجلس حكمه يقول وان الحق",
+        "end_time": 2713.552,
+        "formatted_timestamp": "44:57",
+        "highlighted_content": null,
+        "id": 23354873,
+        "start_time": 2697.104,
+        "url": "https://faqieh.com/ar/media/903334?t=2697.104"
+      },
+      {
+        "content": "قد ثبت عندي بالبينة الشرعية لفلان بن فلان على فلان بن فلان وأن وأنه يطلب منك إنفاذ الحكم",
+        "end_time": 2732.922,
+        "formatted_timestamp": "45:13",
+        "highlighted_content": null,
+        "id": 23354874,
+        "start_time": 2713.552,
+        "url": "https://faqieh.com/ar/media/903334?t=2713.552"
+      },
+      {
+        "content": "باعطاء المستحق حقه فلا يطلب منه النظر في الدعوى وانما ينظر يطلب منه انفاذ الحكم الذي حكم به نعم",
+        "end_time": 2754.042,
+        "formatted_timestamp": "45:34",
+        "highlighted_content": null,
+        "id": 23354875,
+        "start_time": 2734.406,
+        "url": "https://faqieh.com/ar/media/903334?t=2734.406"
+      },
+      {
+        "content": "أحسن الله إليكم قال رحمه الله فيلزم القاضي الواصل إليه ذلك العمل به أي يلزم من وصل إليه الكتاب بعينه إن كان معينا",
+        "end_time": 2768.89,
+        "formatted_timestamp": "45:54",
+        "highlighted_content": null,
+        "id": 23354876,
+        "start_time": 2754.054,
+        "url": "https://faqieh.com/ar/media/903334?t=2754.054"
+      },
+      {
+        "content": "أو أي قاض من قضاة البلدان إذا كان غير معين يلزمه العمل بما في الكتاب",
+        "end_time": 2785.658,
+        "formatted_timestamp": "46:09",
+        "highlighted_content": null,
+        "id": 23354877,
+        "start_time": 2769.222,
+        "url": "https://faqieh.com/ar/media/903334?t=2769.222"
+      },
+      {
+        "content": "وإعطاء الحق لمستحقه. يعني أن قضاءه هنا قضاء تنفيذ لا قضاء نظر. قضاء تنفيذ لا قضاء نظر.",
+        "end_time": 2804.122,
+        "formatted_timestamp": "46:25",
+        "highlighted_content": null,
+        "id": 23354878,
+        "start_time": 2785.766,
+        "url": "https://faqieh.com/ar/media/903334?t=2785.766"
+      },
+      {
+        "content": "لكن لو أحضر القاضي المكتوب إليه المدعى عليه وقرأ عليه الصك لينفذ الحكم فادعى المدعى عليه جرح البينة جرح الشهود لو كان حاضرا",
+        "end_time": 2834.65,
+        "formatted_timestamp": "46:45",
+        "highlighted_content": null,
+        "id": 23354879,
+        "start_time": 2805.478,
+        "url": "https://faqieh.com/ar/media/903334?t=2805.478"
+      },
+      {
+        "content": "ما الذي تقدم معنا؟ تقدم أنه يطالب بالبينة على جرح الشهود طيب هنا ماذا نفعل؟ نقول إن كان جرحه للبينة بعد الحكم",
+        "end_time": 2853.968,
+        "formatted_timestamp": "47:16",
+        "highlighted_content": null,
+        "id": 23354880,
+        "start_time": 2836.198,
+        "url": "https://faqieh.com/ar/media/903334?t=2836.198"
+      },
+      {
+        "content": "فهو كالعدم ولا يلتفت إليه الحكم مؤرخ بسنة ألف وأربعمائة وعشرين والجرح يعني الجارح",
+        "end_time": 2869.818,
+        "formatted_timestamp": "47:33",
+        "highlighted_content": null,
+        "id": 23354881,
+        "start_time": 2853.968,
+        "url": "https://faqieh.com/ar/media/903334?t=2853.968"
+      },
+      {
+        "content": "انه مثلا زنى في سنه 1422 الشاهد هذا كالعدم لان المقصود العداله عند الحكم لا استمرار العداله بعد الحكم اما ان كان الجرح قبل الحكم",
+        "end_time": 2890.682,
+        "formatted_timestamp": "47:50",
+        "highlighted_content": null,
+        "id": 23354882,
+        "start_time": 2870.694,
+        "url": "https://faqieh.com/ar/media/903334?t=2870.694"
+      },
+      {
+        "content": "فيعامله القاضي المكتوب إليه معاملة المدعى عليه الحاضر فإن ثبت الجرح عنده أبطل الحكم وإن لم ينفث يثبت الجرح أمضى الحكم أمضى الحكوم",
+        "end_time": 2915.066,
+        "formatted_timestamp": "48:12",
+        "highlighted_content": null,
+        "id": 23354883,
+        "start_time": 2892.326,
+        "url": "https://faqieh.com/ar/media/903334?t=2892.326"
+      },
+      {
+        "content": "ويعلم من هذا التقرير أن كتاب القاضي إلى القاضي لا يقبل إلا في حقوق الآدميين",
+        "end_time": 2931.226,
+        "formatted_timestamp": "48:38",
+        "highlighted_content": null,
+        "id": 23354884,
+        "start_time": 2918.502,
+        "url": "https://faqieh.com/ar/media/903334?t=2918.502"
+      },
+      {
+        "content": "أما في حقوق الله كالحدود فلا يقبل فيها وهذا الذي عليه الجمهور",
+        "end_time": 2942.8,
+        "formatted_timestamp": "48:51",
+        "highlighted_content": null,
+        "id": 23354885,
+        "start_time": 2931.75,
+        "url": "https://faqieh.com/ar/media/903334?t=2931.75"
+      },
+      {
+        "content": "أن كتاب القاضي إلى القاضي إنما يقبل بشروطه في حقوق الآدميين أما في حقوق الله فلا وعند المالكية",
+        "end_time": 2955.418,
+        "formatted_timestamp": "49:02",
+        "highlighted_content": null,
+        "id": 23354886,
+        "start_time": 2942.8,
+        "url": "https://faqieh.com/ar/media/903334?t=2942.8"
+      },
+      {
+        "content": "أنه يصح بأن يكتب القاضي إلى القاضي بإنفاذ حقوق الله أو الحكم في الدعوى",
+        "end_time": 2969.178,
+        "formatted_timestamp": "49:16",
+        "highlighted_content": null,
+        "id": 23354887,
+        "start_time": 2956.902,
+        "url": "https://faqieh.com/ar/media/903334?t=2956.902"
+      },
+      {
+        "content": "يعني يكتب له من القاضي فلان ابن فلان في كذا يذكر ما يميزه إلى القاضي فلان",
+        "end_time": 2985.978,
+        "formatted_timestamp": "49:36",
+        "highlighted_content": null,
+        "id": 23354888,
+        "start_time": 2976.006,
+        "url": "https://faqieh.com/ar/media/903334?t=2976.006"
+      },
+      {
+        "content": "الى من يراه من قضاه المسلمين انه قد ادعت المراه الفلانيه بنت فلان ان فلان بن فلان قد زنى بها وهو بكر وقد اقامت شهودا اربعه على ذلك",
+        "end_time": 3008.08,
+        "formatted_timestamp": "49:48",
+        "highlighted_content": null,
+        "id": 23354889,
+        "start_time": 2988.326,
+        "url": "https://faqieh.com/ar/media/903334?t=2988.326"
+      },
+      {
+        "content": "وثبت ذلك عندي... فأقم الحد على فلان بن فلان يعني جلده",
+        "end_time": 3023.674,
+        "formatted_timestamp": "50:08",
+        "highlighted_content": null,
+        "id": 23354890,
+        "start_time": 3008.08,
+        "url": "https://faqieh.com/ar/media/903334?t=3008.08"
+      },
+      {
+        "content": "عند الجمهور يقولون ما يصح عند المالكية يقولون يصح أو يقول له",
+        "end_time": 3035.072,
+        "formatted_timestamp": "50:25",
+        "highlighted_content": null,
+        "id": 23354891,
+        "start_time": 3025.35,
+        "url": "https://faqieh.com/ar/media/903334?t=3025.35"
+      },
+      {
+        "content": "قد تقدمت المرأة الفلانية يذكر اسمها تدعي أن فلان بن فلان قد زنا بها وأحضرت شهودا أربعة وقد شهدوا عندي",
+        "end_time": 3051.194,
+        "formatted_timestamp": "50:35",
+        "highlighted_content": null,
+        "id": 23354892,
+        "start_time": 3035.072,
+        "url": "https://faqieh.com/ar/media/903334?t=3035.072"
+      },
+      {
+        "content": "وثبتت شهادتهم وأرفعوا الكتاب إليك لتسمع من المدعى عليه وتنظر",
+        "end_time": 3066.394,
+        "formatted_timestamp": "50:51",
+        "highlighted_content": null,
+        "id": 23354893,
+        "start_time": 3051.686,
+        "url": "https://faqieh.com/ar/media/903334?t=3051.686"
+      },
+      {
+        "content": "النفي والإثبات والشبهة ونحو ذلك فيطلب منها النظر لان الغائب قد يكون عنده شبهه قد يكون تزوجها بنكاح شبهه او وطئها وطئ شبهه او نحو ذلك فيطلب من القاضي ان ينظر",
+        "end_time": 3091.898,
+        "formatted_timestamp": "51:06",
+        "highlighted_content": null,
+        "id": 23354894,
+        "start_time": 3066.886,
+        "url": "https://faqieh.com/ar/media/903334?t=3066.886"
+      },
+      {
+        "content": "فيذكر له ما ثبت عنده ويطلب منه أن يكمل الباقي وهذا الراجح وهذا الراجح",
+        "end_time": 3104.538,
+        "formatted_timestamp": "51:32",
+        "highlighted_content": null,
+        "id": 23354895,
+        "start_time": 3092.774,
+        "url": "https://faqieh.com/ar/media/903334?t=3092.774"
+      },
+      {
+        "content": "أنه يصح أن يكتب القاضي إلى القاضي في حقوق الآدميين وفي حقوق الله سبحانه وتعالى ناخذ القسمة ها",
+        "end_time": 3123.802,
+        "formatted_timestamp": "51:44",
+        "highlighted_content": null,
+        "id": 23354896,
+        "start_time": 3104.902,
+        "url": "https://faqieh.com/ar/media/903334?t=3104.902"
+      },
+      {
+        "content": "ولا نتركها إلى غد ما رايكم ها قسمه يتصل بعضها ببعض",
+        "end_time": 3142.106,
+        "formatted_timestamp": "52:05",
+        "highlighted_content": null,
+        "id": 23354897,
+        "start_time": 3125.094,
+        "url": "https://faqieh.com/ar/media/903334?t=3125.094"
+      },
+      {
+        "content": "خلاص ناخر القسمه الى الغد حتى لا تنفصل الاذهان عن المسائل وناخذ القسمه حتى ننهيها كامله ان شاء الله غدا بعد العصر غدا ان شاء الله كما تعلمون عندنا درس بعد الفجر على كرسي الشيخ العباد حفظه الله عز وجل",
+        "end_time": 3166.544,
+        "formatted_timestamp": "52:26",
+        "highlighted_content": null,
+        "id": 23354898,
+        "start_time": 3146.758,
+        "url": "https://faqieh.com/ar/media/903334?t=3146.758"
+      },
+      {
+        "content": "في شرح كتاب التوحيد، وهذا الشرح - شرح كتاب التوحيد - حرصت فيه على ذكر جميع الفوائد المذكورة",
+        "end_time": 3181.242,
+        "formatted_timestamp": "52:46",
+        "highlighted_content": null,
+        "id": 23354899,
+        "start_time": 3166.544,
+        "url": "https://faqieh.com/ar/media/903334?t=3166.544"
+      },
+      {
+        "content": "في شروح كتاب التوحيد بحسب اطلاعي حتى ما في شرح",
+        "end_time": 3189.562,
+        "formatted_timestamp": "53:01",
+        "highlighted_content": null,
+        "id": 23354900,
+        "start_time": 3181.51,
+        "url": "https://faqieh.com/ar/media/903334?t=3181.51"
+      },
+      {
+        "content": "سماحة الشيخ محمد بن ابراهيم رحمه الله وهو من انفس الشروح التي تقرا في هذا الباب هذا الشرح اجتهدت فيه ان اجمع جميع الفوائد",
+        "end_time": 3205.242,
+        "formatted_timestamp": "53:10",
+        "highlighted_content": null,
+        "id": 23354901,
+        "start_time": 3190.054,
+        "url": "https://faqieh.com/ar/media/903334?t=3190.054"
+      },
+      {
+        "content": "المذكورة في شروح كتاب التوحيد بحسب اطلاعي وأن أسبكها بأسلوبي كما أني أجتهد فيه في تنقيح شرحي السابق",
+        "end_time": 3222.33,
+        "formatted_timestamp": "53:25",
+        "highlighted_content": null,
+        "id": 23354902,
+        "start_time": 3205.83,
+        "url": "https://faqieh.com/ar/media/903334?t=3205.83"
+      },
+      {
+        "content": "ثم أذكر زيادات على ما تقدم وأني أسأل الله عز وجل أن يجعله جامعا واعيا نافعا",
+        "end_time": 3234.714,
+        "formatted_timestamp": "53:42",
+        "highlighted_content": null,
+        "id": 23354903,
+        "start_time": 3222.534,
+        "url": "https://faqieh.com/ar/media/903334?t=3222.534"
+      },
+      {
+        "content": "بإذن الله عز وجل وعندنا درس بعد العصر هنا في إكمال",
+        "end_time": 3244.282,
+        "formatted_timestamp": "53:55",
+        "highlighted_content": null,
+        "id": 23354904,
+        "start_time": 3235.11,
+        "url": "https://faqieh.com/ar/media/903334?t=3235.11"
+      },
+      {
+        "content": "شرح كتاب دليل الطالب في اسئله شيخ اعطنا سؤالنا او سؤالين احسن الله وريكم يقول هل يصح دفع زكاه المال لقضاء دين رجل ميت؟ نعم اذا ثبت عليه الدين",
+        "end_time": 3264.314,
+        "formatted_timestamp": "54:04",
+        "highlighted_content": null,
+        "id": 23354905,
+        "start_time": 3244.326,
+        "url": "https://faqieh.com/ar/media/903334?t=3244.326"
+      },
+      {
+        "content": "وكان ولم يكن في ماله وفاء له لم يكن في ماله وفاء له بشرطين ان يثبت عليه الدين والا يكون في ماله وفاء له يعني في ماله الذي ترك وفاء له فانه يجوز ان ان تدفع الزكاه",
+        "end_time": 3289.552,
+        "formatted_timestamp": "54:27",
+        "highlighted_content": null,
+        "id": 23354906,
+        "start_time": 3267.398,
+        "url": "https://faqieh.com/ar/media/903334?t=3267.398"
+      },
+      {
+        "content": "في هذا، نعم. احسن الله اليكم يقول امراه نفساء تسكن المدينه احرمت بعمره في الاسبوع الثاني من نفاسها واشترطت بقول فان حبسني حابس فمحلي حيث حبسني ماذا تفعل في العمره اذا لم تطهر هل تتحلل او يلزمها ان ترجع لمكه لاداء العمره العلماء مخ",
+        "end_time": 3310.896,
+        "formatted_timestamp": "54:49",
+        "highlighted_content": null,
+        "id": 23354907,
+        "start_time": 3289.552,
+        "url": "https://faqieh.com/ar/media/903334?t=3289.552"
+      },
+      {
+        "content": "يختلفون في الحابس العارض الذي يمكن زواله هل يدخل في الاشتراط او لا يدخل في الاشتراط فمن اهل العلم من يقول للانسان ما اشترط",
+        "end_time": 3330.416,
+        "formatted_timestamp": "55:10",
+        "highlighted_content": null,
+        "id": 23354908,
+        "start_time": 3310.896,
+        "url": "https://faqieh.com/ar/media/903334?t=3310.896"
+      },
+      {
+        "content": "على ربه سواء كان الحابس عائقا أو كان الحابس عارضا",
+        "end_time": 3338.618,
+        "formatted_timestamp": "55:30",
+        "highlighted_content": null,
+        "id": 23354909,
+        "start_time": 3330.416,
+        "url": "https://faqieh.com/ar/media/903334?t=3330.416"
+      },
+      {
+        "content": "ومن العلماء من يقول: إنه لا ينفع الاشتراط إلا في حابس يعوق وليس عارضا والنفاس والحيض من الحوابس العارضة",
+        "end_time": 3357.658,
+        "formatted_timestamp": "55:40",
+        "highlighted_content": null,
+        "id": 23354910,
+        "start_time": 3340.326,
+        "url": "https://faqieh.com/ar/media/903334?t=3340.326"
+      },
+      {
+        "content": "ولا شك عندي أنه إذا كانت المرأة لا تستطيع أن تبقى في مكة ولا تستطيع أن ترجع إليها قريبا أن شرطها ينفعها",
+        "end_time": 3378.106,
+        "formatted_timestamp": "56:00",
+        "highlighted_content": null,
+        "id": 23354911,
+        "start_time": 3360.07,
+        "url": "https://faqieh.com/ar/media/903334?t=3360.07"
+      },
+      {
+        "content": "امرأة خافت الحيض وهي قادمة من بلاد بعيدة فاشترطت",
+        "end_time": 3392.058,
+        "formatted_timestamp": "56:20",
+        "highlighted_content": null,
+        "id": 23354912,
+        "start_time": 3380.07,
+        "url": "https://faqieh.com/ar/media/903334?t=3380.07"
+      },
+      {
+        "content": "فلما وصلت مكه حاضت وتحل رحله العوده قبل ان تطهر ولا تستطيع ان تبقى واذا ذهبت يصعب عليها ان تعود الى مكه الا بعد مده فيها مشقه",
+        "end_time": 3412.442,
+        "formatted_timestamp": "56:32",
+        "highlighted_content": null,
+        "id": 23354913,
+        "start_time": 3392.87,
+        "url": "https://faqieh.com/ar/media/903334?t=3392.87"
+      },
+      {
+        "content": "فهذه تتحلل بشرطها أول ما تصل إلى مكة وتعرف الحيض ويغلب على ظنها انها لن تستطيع اداء العمره تتحلل اما ان كانت لا تستطيع البقاء لكنها تستطيع العوده سريعا بلا مشقه",
+        "end_time": 3440.346,
+        "formatted_timestamp": "56:52",
+        "highlighted_content": null,
+        "id": 23354914,
+        "start_time": 3412.454,
+        "url": "https://faqieh.com/ar/media/903334?t=3412.454"
+      },
+      {
+        "content": "كما لو كانت في المدينة والمدينة قريبة من مكة ولا سيما اليوم مع هذه النعمة العظيمة نعمة القطار الرابط بين مكة والمدينة",
+        "end_time": 3456.634,
+        "formatted_timestamp": "57:20",
+        "highlighted_content": null,
+        "id": 23354915,
+        "start_time": 3440.806,
+        "url": "https://faqieh.com/ar/media/903334?t=3440.806"
+      },
+      {
+        "content": "فإن الإنسان يستطيع في ساعات قليلة أن يذهب إلى مكة ويؤدي العمرة ويرجع فإني أرى الأحوط لها ألا تتحلل بشرطها بل تبقى محرمة حتى ترجع لأداء عمرتها وأقول الـ",
+        "end_time": 3476.464,
+        "formatted_timestamp": "57:36",
+        "highlighted_content": null,
+        "id": 23354916,
+        "start_time": 3456.71,
+        "url": "https://faqieh.com/ar/media/903334?t=3456.71"
+      },
+      {
+        "content": "احوط لاني لا اجزم ان اشتراطها لا ينفعها لكن عملها بالاحوط والابر لذمتها خير لها باقي شيء ولا انتهينا شيخ اسال الله ان يفقهنا في دينه",
+        "end_time": 3492.474,
+        "formatted_timestamp": "57:56",
+        "highlighted_content": null,
+        "id": 23354917,
+        "start_time": 3476.464,
+        "url": "https://faqieh.com/ar/media/903334?t=3476.464"
+      },
+      {
+        "content": "وأن يستعملنا في طاعته وأن يجعل ما بقي من أعمارنا لنا لا علينا وأن يرزقنا توبة صادقة مما مضى من ذنوبنا وأن يتقبل منا ويرضى عنا",
+        "end_time": 3510.97,
+        "formatted_timestamp": "58:13",
+        "highlighted_content": null,
+        "id": 23354918,
+        "start_time": 3493.03,
+        "url": "https://faqieh.com/ar/media/903334?t=3493.03"
+      },
+      {
+        "content": "ويثبتنا ويستعملنا في طاعته وخدمة المسلمين حتى نموت ونحن على ذلك والله تعالى أعلى وأعلم وصلى الله على نبينا وسلم",
+        "end_time": 3525.178,
+        "formatted_timestamp": "58:31",
+        "highlighted_content": null,
+        "id": 23354919,
+        "start_time": 3511.27,
+        "url": "https://faqieh.com/ar/media/903334?t=3511.27"
+      }
+    ],
+    "segments_count": 193,
+    "url": "https://faqieh.com/ar/media/903334"
+  }
+}

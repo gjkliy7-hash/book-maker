@@ -1,0 +1,2213 @@
+# الدروس العلمية لفضيلة الشيخ أ.د. سليمان بن سليم الله الرحيلي - كتاب التوحيد
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/897134/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/897134/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/897134/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 897134,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته الحمد لله رب العالمين والصلاة والسلام الأتمان الأكملان على المبعوث رحمة للعالمين وعلى آله وصحبه أجمعين أما بعد",
+        "end_time": 27.034,
+        "formatted_timestamp": "0:07",
+        "highlighted_content": null,
+        "id": 23675411,
+        "start_time": 7.046,
+        "url": "https://faqieh.com/ar/media/897134?t=7.046"
+      },
+      {
+        "content": "فيا معاشر الفضلاء، نجتمع في مسجد رسولنا صلى الله عليه وسلم بعد فجر يوم السبت على علم",
+        "end_time": 47.962,
+        "formatted_timestamp": "0:28",
+        "highlighted_content": null,
+        "id": 23675412,
+        "start_time": 28.902,
+        "url": "https://faqieh.com/ar/media/897134?t=28.902"
+      },
+      {
+        "content": "نافع وأمر عظيم يعظمه كل مؤمن عرف الله وعرف حق الله سبحانه وتعالى",
+        "end_time": 64.666,
+        "formatted_timestamp": "0:48",
+        "highlighted_content": null,
+        "id": 23675413,
+        "start_time": 48.614,
+        "url": "https://faqieh.com/ar/media/897134?t=48.614"
+      },
+      {
+        "content": "حيث نشرح كتاب التوحيد لشيخ الإسلام محمد بن عبد الوهاب رحمه الله عز وجل، وهذا الشرح قد سكبنا فيه جميع الفوائد",
+        "end_time": 84.122,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 23675414,
+        "start_time": 65.574,
+        "url": "https://faqieh.com/ar/media/897134?t=65.574"
+      },
+      {
+        "content": "في شروح كتاب التوحيد المعتمدة حتى شرح سماحة الشيخ محمد بن إبراهيم رحمه الله، وهو شرح نفيس جدا",
+        "end_time": 100.954,
+        "formatted_timestamp": "1:25",
+        "highlighted_content": null,
+        "id": 23675415,
+        "start_time": 85.702,
+        "url": "https://faqieh.com/ar/media/897134?t=85.702"
+      },
+      {
+        "content": "قد سكبنا فوائده في هذا الشرح ومن البشائر أن فضيلة الشيخ العالم عبد الرزاق البدر حفظه الله سيبدأ في قراءة",
+        "end_time": 118.618,
+        "formatted_timestamp": "1:41",
+        "highlighted_content": null,
+        "id": 23675416,
+        "start_time": 101.51,
+        "url": "https://faqieh.com/ar/media/897134?t=101.51"
+      },
+      {
+        "content": "شرح سماحة الشيخ محمد بن ابراهيم رحمه الله لكتاب التوحيد وهذه غنيمة عظيمة ونحن بحمد الله الفوائد التي في هذا الشرح مع غيره من الشروح سكبناها في هذا الشرح",
+        "end_time": 139.258,
+        "formatted_timestamp": "1:59",
+        "highlighted_content": null,
+        "id": 23675417,
+        "start_time": 119.27,
+        "url": "https://faqieh.com/ar/media/897134?t=119.27"
+      },
+      {
+        "content": "إضافة إلى فوائد من كتب التفسير وفوائد من كتب شروح الحديث مع العناية بالأحاديث والآثار من جهة التخريج ومن جهة الحكم عليها ومناقشة ذلك",
+        "end_time": 163.744,
+        "formatted_timestamp": "2:19",
+        "highlighted_content": null,
+        "id": 23675418,
+        "start_time": 139.654,
+        "url": "https://faqieh.com/ar/media/897134?t=139.654"
+      },
+      {
+        "content": "إن احتاج إلى مناقشة ولا زلنا مع هذه الافتتاحية النافعة لهذا الكتاب حيث بيّن",
+        "end_time": 180.09,
+        "formatted_timestamp": "2:43",
+        "highlighted_content": null,
+        "id": 23675419,
+        "start_time": 163.744,
+        "url": "https://faqieh.com/ar/media/897134?t=163.744"
+      },
+      {
+        "content": "لنا شيخ الإسلام رحمه الله عز وجل في هذه الافتتاحية بالنصوص ما هو التوحيد الذي خلقنا من أجله",
+        "end_time": 197.626,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 23675420,
+        "start_time": 180.646,
+        "url": "https://faqieh.com/ar/media/897134?t=180.646"
+      },
+      {
+        "content": "وبعثت به الرسل وسمي الكفار كفارا لمخالفته وهو أن يفرد الله عز وجل بكل العبادة أن يفرد الله عز وجل بكل العبادة اعتقادا وقولا وعملا بيقين",
+        "end_time": 229.082,
+        "formatted_timestamp": "3:18",
+        "highlighted_content": null,
+        "id": 23675421,
+        "start_time": 198.726,
+        "url": "https://faqieh.com/ar/media/897134?t=198.726"
+      },
+      {
+        "content": "أن يفرد الله عز وجل بكل العبادة اعتقادا وقولا وعملا بيقين وأن يكفر بالطاغوت وهذا هو توحيد الألوهية",
+        "end_time": 247.13,
+        "formatted_timestamp": "3:49",
+        "highlighted_content": null,
+        "id": 23675422,
+        "start_time": 229.478,
+        "url": "https://faqieh.com/ar/media/897134?t=229.478"
+      },
+      {
+        "content": "وبين لنا الشيخ أن توحيد الربوبية يقتضي هذا التوحيد فمن وحد الله في ربوبيته",
+        "end_time": 263.386,
+        "formatted_timestamp": "4:09",
+        "highlighted_content": null,
+        "id": 23675423,
+        "start_time": 249.574,
+        "url": "https://faqieh.com/ar/media/897134?t=249.574"
+      },
+      {
+        "content": "فإن هذا يقتضي منه أن يوحد الله في ألوهيته لكن هذا ليس بمتلازم فقد يقر الإنسان بربوبية الله ويعبد غير الله وهذا من ظلمه هذا من ظلمه",
+        "end_time": 281.312,
+        "formatted_timestamp": "4:23",
+        "highlighted_content": null,
+        "id": 23675424,
+        "start_time": 263.942,
+        "url": "https://faqieh.com/ar/media/897134?t=263.942"
+      },
+      {
+        "content": "يقر بربوبية الله ويعبد غير الله وبين الشيخ أن توحيد الأسماء والصفات يعرف به الإله سبحانه وتعالى",
+        "end_time": 297.37,
+        "formatted_timestamp": "4:41",
+        "highlighted_content": null,
+        "id": 23675425,
+        "start_time": 281.312,
+        "url": "https://faqieh.com/ar/media/897134?t=281.312"
+      },
+      {
+        "content": "وأن الإقرار بتوحيد الربوبية لا يلزم منه توحيد الألوهية كما يقول المنحرفون وهذا سنناقشه إن شاء الله في الشبهات في الدرس القادم",
+        "end_time": 314.65,
+        "formatted_timestamp": "4:58",
+        "highlighted_content": null,
+        "id": 23675426,
+        "start_time": 298.054,
+        "url": "https://faqieh.com/ar/media/897134?t=298.054"
+      },
+      {
+        "content": "المنحرفون يقولون من أقر لله بالربوبية فهو موحد في الالوهيه مهما فعل مهما فعل ولو دعا غير الله ولو استغاث بغير الله ولو سجد لغير الله ولو طاف حول القبور يقولون ما دام انه مقر بربوبيه الله",
+        "end_time": 342.928,
+        "formatted_timestamp": "5:16",
+        "highlighted_content": null,
+        "id": 23675427,
+        "start_time": 316.806,
+        "url": "https://faqieh.com/ar/media/897134?t=316.806"
+      },
+      {
+        "content": "فلازم ذلك الذي لا بد منه انه موحد توحيد الالوهيه مهما فعل وسنناقش هذه النقطه ان شاء الله في الشبهات وتبين من خلال العرض",
+        "end_time": 362.266,
+        "formatted_timestamp": "5:42",
+        "highlighted_content": null,
+        "id": 23675428,
+        "start_time": 342.928,
+        "url": "https://faqieh.com/ar/media/897134?t=342.928"
+      },
+      {
+        "content": "أن اقرار الانسان بربوبية الله وباسماء الله عز وجل لا يخرجه من الشرك الاكبر ولا من الكفر ولا من محادة رسول الله صلى الله عليه وسلم اذا لم يق",
+        "end_time": 382.736,
+        "formatted_timestamp": "6:02",
+        "highlighted_content": null,
+        "id": 23675429,
+        "start_time": 362.982,
+        "url": "https://faqieh.com/ar/media/897134?t=362.982"
+      },
+      {
+        "content": "يقر لله بالالوهية ما يخرج باقراره بالربوبيه وباقراره بالاسماء والصفات ثم بين الشيخ في هذه الافتتاحيه البديعه من بالنصوص اهميه التوحيد اهميه هذا التوحيد توحيد الالوهيه وقلت لكم من فقه الشيخ ان",
+        "end_time": 405.808,
+        "formatted_timestamp": "6:22",
+        "highlighted_content": null,
+        "id": 23675430,
+        "start_time": 382.736,
+        "url": "https://faqieh.com/ar/media/897134?t=382.736"
+      },
+      {
+        "content": "أن كل نص ذكره في هذه الافتتاحية فيه بيان معنى التوحيد ففيه جواب لهذا السؤال العظيم ما هو التوحيد الذي هو حق الله على العبيد بالنص",
+        "end_time": 422.682,
+        "formatted_timestamp": "6:45",
+        "highlighted_content": null,
+        "id": 23675431,
+        "start_time": 405.808,
+        "url": "https://faqieh.com/ar/media/897134?t=405.808"
+      },
+      {
+        "content": "وفيه بيان الأهمية الكبرى لهذا التوحيد لتوحيد الألوهية بين الشيخ من خلال النصوص هذه الأهمية بأمور الأمر الأول أنه من أجل التوحيد خلق الجن والإنس",
+        "end_time": 446.842,
+        "formatted_timestamp": "7:03",
+        "highlighted_content": null,
+        "id": 23675432,
+        "start_time": 423.974,
+        "url": "https://faqieh.com/ar/media/897134?t=423.974"
+      },
+      {
+        "content": "فما خلق الجن والإنس إلا للتوحيد ما خلقوا إلا لتوحيد الالوهية بل المخلوقات كلها خلقت لتوحيد لتوحيد الله عز وجل",
+        "end_time": 466.426,
+        "formatted_timestamp": "7:27",
+        "highlighted_content": null,
+        "id": 23675433,
+        "start_time": 447.238,
+        "url": "https://faqieh.com/ar/media/897134?t=447.238"
+      },
+      {
+        "content": "الأمر الثاني أنه من أجل تحقيق التوحيد بعثت الرسل فالذي بعث به الرسل جميعا هو الأمر بالتوحيد والنهي عن الشرك فدين الأنبياء",
+        "end_time": 487.2,
+        "formatted_timestamp": "7:47",
+        "highlighted_content": null,
+        "id": 23675434,
+        "start_time": 467.014,
+        "url": "https://faqieh.com/ar/media/897134?t=467.014"
+      },
+      {
+        "content": "الذي اتفقت عليه الرسل جميعا هو توحيد الله في عبادته والبراءة من الشرك",
+        "end_time": 498.65,
+        "formatted_timestamp": "8:07",
+        "highlighted_content": null,
+        "id": 23675435,
+        "start_time": 487.2,
+        "url": "https://faqieh.com/ar/media/897134?t=487.2"
+      },
+      {
+        "content": "ثم جعل الله عز وجل لكل رسول شرعة ومنهاجا. الأمر الثالث أن التوحيد أعظم الفرائض وأوجب الواجبات ومفتاحها",
+        "end_time": 518.17,
+        "formatted_timestamp": "8:19",
+        "highlighted_content": null,
+        "id": 23675436,
+        "start_time": 499.206,
+        "url": "https://faqieh.com/ar/media/897134?t=499.206"
+      },
+      {
+        "content": "فلا يلج فلا يلج عبد للواجبات على مراد الله إلا بالتوحيد إلا بالتوحيد فأعظم فرض فُرض وعُرف على وجه الأرض",
+        "end_time": 538.426,
+        "formatted_timestamp": "8:38",
+        "highlighted_content": null,
+        "id": 23675437,
+        "start_time": 518.502,
+        "url": "https://faqieh.com/ar/media/897134?t=518.502"
+      },
+      {
+        "content": "منذ أن أنزل آدم عليه السلام إلى أن يرث الله الأرض ومن عليها هو التوحيد",
+        "end_time": 546.778,
+        "formatted_timestamp": "8:59",
+        "highlighted_content": null,
+        "id": 23675438,
+        "start_time": 539.334,
+        "url": "https://faqieh.com/ar/media/897134?t=539.334"
+      },
+      {
+        "content": "الأمر الرابع أن التوحيد بأن يعبد الله وحده ويكفر بالطاغوت هو هو حق الله عز وجل الذي هو ربنا",
+        "end_time": 569.594,
+        "formatted_timestamp": "9:11",
+        "highlighted_content": null,
+        "id": 23675439,
+        "start_time": 551.014,
+        "url": "https://faqieh.com/ar/media/897134?t=551.014"
+      },
+      {
+        "content": "خلقنا وربانا بالنعم ويدبر أمورنا فحقه علينا أن نعبده وألا نشرك به شيئا ولا يعبد... ولا يقبل الله من عبد قربه إلا إذا وحده",
+        "end_time": 592.858,
+        "formatted_timestamp": "9:30",
+        "highlighted_content": null,
+        "id": 23675440,
+        "start_time": 570.406,
+        "url": "https://faqieh.com/ar/media/897134?t=570.406"
+      },
+      {
+        "content": "لا يقبل الله من عبد قربه إلا إذا وحده والله لو ملأ الأرض خيرا وطيبا لكنه ما وحد الله ما قبل الله منه ذرة",
+        "end_time": 605.85,
+        "formatted_timestamp": "9:53",
+        "highlighted_content": null,
+        "id": 23675441,
+        "start_time": 593.286,
+        "url": "https://faqieh.com/ar/media/897134?t=593.286"
+      },
+      {
+        "content": "ما قبل الله منه ذرة وهو سبحانه يميتنا ثم يحيينا ثم يوم القيامة يبعثنا ويجازينا",
+        "end_time": 622.842,
+        "formatted_timestamp": "10:06",
+        "highlighted_content": null,
+        "id": 23675442,
+        "start_time": 606.662,
+        "url": "https://faqieh.com/ar/media/897134?t=606.662"
+      },
+      {
+        "content": "سبحانه وتعالى وسيسألنا عن حقه سبحانه وتعالى فأعلى حق وأشرف حق ومفتاح الحقوق",
+        "end_time": 639.93,
+        "formatted_timestamp": "10:24",
+        "highlighted_content": null,
+        "id": 23675443,
+        "start_time": 624.422,
+        "url": "https://faqieh.com/ar/media/897134?t=624.422"
+      },
+      {
+        "content": "هو حق الله عز وجل وهو توحيد الله في ألوهيته بين هذا الشيخ رحمه الله عز وجل فالمسلم",
+        "end_time": 660.282,
+        "formatted_timestamp": "10:41",
+        "highlighted_content": null,
+        "id": 23675444,
+        "start_time": 641.478,
+        "url": "https://faqieh.com/ar/media/897134?t=641.478"
+      },
+      {
+        "content": "يجب عليه ان يحب هذا التوحيد الذي هذا شانه وان ينشرح صدره به وان يقبل على تعلم تعلمه والا يمل من تعلمه",
+        "end_time": 683.418,
+        "formatted_timestamp": "11:03",
+        "highlighted_content": null,
+        "id": 23675445,
+        "start_time": 663.43,
+        "url": "https://faqieh.com/ar/media/897134?t=663.43"
+      },
+      {
+        "content": "وأن يحققه وأن يحذر مما ينقصه ينقضه أو ينقصه",
+        "end_time": 693.082,
+        "formatted_timestamp": "11:24",
+        "highlighted_content": null,
+        "id": 23675446,
+        "start_time": 684.198,
+        "url": "https://faqieh.com/ar/media/897134?t=684.198"
+      },
+      {
+        "content": "وأن يدعو إلى ذلك بحسب قدرته وأن يصبر على ما يلقى في سبيل ذلك",
+        "end_time": 706.042,
+        "formatted_timestamp": "11:34",
+        "highlighted_content": null,
+        "id": 23675447,
+        "start_time": 694.726,
+        "url": "https://faqieh.com/ar/media/897134?t=694.726"
+      },
+      {
+        "content": "وثمرة ذلك أن يعلق قلبه بالله وحده لا يعلق قلبه بمخلوق مهما علا فضله يعلق قلبه بالله سبحانه وتعالى الذي ما فضل فاضل الا بعبادته سبحانه وتعالى والله ما فضل فاضل الا",
+        "end_time": 736.208,
+        "formatted_timestamp": "11:48",
+        "highlighted_content": null,
+        "id": 23675448,
+        "start_time": 708.102,
+        "url": "https://faqieh.com/ar/media/897134?t=708.102"
+      },
+      {
+        "content": "بتوحيده لربه سبحانه وتعالى بأنه لم يعبد إلا الله سبحانه وتعالى",
+        "end_time": 747.034,
+        "formatted_timestamp": "12:16",
+        "highlighted_content": null,
+        "id": 23675449,
+        "start_time": 736.208,
+        "url": "https://faqieh.com/ar/media/897134?t=736.208"
+      },
+      {
+        "content": "بخلاف أهل الإشراك فإنهم إذا ذكر التوحيد ضاقت صدورهم إذا ذكر التوحيد ضاقت صدورهم وإذا أعطي بعض مخلوقات الله",
+        "end_time": 765.178,
+        "formatted_timestamp": "12:27",
+        "highlighted_content": null,
+        "id": 23675450,
+        "start_time": 747.462,
+        "url": "https://faqieh.com/ar/media/897134?t=747.462"
+      },
+      {
+        "content": "شيئا من حق الله انشرحت صدورهم وتهللت أساريرهم وفرحوا بما يسمعون وتجد ثمرة ذلك أن قلوبهم معلقة بغير الله",
+        "end_time": 783.322,
+        "formatted_timestamp": "12:45",
+        "highlighted_content": null,
+        "id": 23675451,
+        "start_time": 765.35,
+        "url": "https://faqieh.com/ar/media/897134?t=765.35"
+      },
+      {
+        "content": "إذا نزلت بهم النوازل فأول ما تنصرف قلوبهم إلى غير الله سبحانه وتعالى إلى أهل القبور",
+        "end_time": 798.81,
+        "formatted_timestamp": "13:07",
+        "highlighted_content": null,
+        "id": 23675452,
+        "start_time": 787.142,
+        "url": "https://faqieh.com/ar/media/897134?t=787.142"
+      },
+      {
+        "content": "إلى من يعبدونهم لا تتعلق قلوبهم بالله سبحانه وتعالى قال تعالى",
+        "end_time": 812.666,
+        "formatted_timestamp": "13:19",
+        "highlighted_content": null,
+        "id": 23675453,
+        "start_time": 799.558,
+        "url": "https://faqieh.com/ar/media/897134?t=799.558"
+      },
+      {
+        "content": "وإذا ذكر الله وحده اشمئزت قلوب الذين لا يؤمنون بالاخرة وإذا ذكر الذين من دونه إذا هم يستبشرون الآن يا اخوان انظروا الذين يقعون في شيء من الشركيات إذا ذكر الله وحده",
+        "end_time": 833.264,
+        "formatted_timestamp": "13:33",
+        "highlighted_content": null,
+        "id": 23675454,
+        "start_time": 813.414,
+        "url": "https://faqieh.com/ar/media/897134?t=813.414"
+      },
+      {
+        "content": "وذكر التوحيد تضيق صدورهم ويشمئزون ويضيقون بما يسمعه واذا ذكر غير الله وأعطي شيئا من حق الله فرحوا واستبشروا فالحال هي الحال الحال هي الحال والعياذ بالله من سوء",
+        "end_time": 857.658,
+        "formatted_timestamp": "13:53",
+        "highlighted_content": null,
+        "id": 23675455,
+        "start_time": 833.264,
+        "url": "https://faqieh.com/ar/media/897134?t=833.264"
+      },
+      {
+        "content": "الحال المؤمن إذا عرف ما قرره الشيخ في هذه الافتتاحية بالنصوص يتعلق قلبه بالتوحيد",
+        "end_time": 870.778,
+        "formatted_timestamp": "14:17",
+        "highlighted_content": null,
+        "id": 23675456,
+        "start_time": 857.862,
+        "url": "https://faqieh.com/ar/media/897134?t=857.862"
+      },
+      {
+        "content": "فيحب التوحيد ويحب أهل التوحيد وإن نأت بهم الديار الموحد في المدينة يحب أهل التوحيد في صنعاء يحب أهل التوحيد في القاهرة يحب أهل التوحيد في دكار يحب أهل التوحيد في ليغوس",
+        "end_time": 899.866,
+        "formatted_timestamp": "14:31",
+        "highlighted_content": null,
+        "id": 23675457,
+        "start_time": 871.494,
+        "url": "https://faqieh.com/ar/media/897134?t=871.494"
+      },
+      {
+        "content": "يحب أهل التوحيد في جاكرتا يحب أهل التوحيد في كتلو يحب أهل التوحيد في المغرب يحب أهل التوحيد في كل مكان",
+        "end_time": 916.57,
+        "formatted_timestamp": "14:59",
+        "highlighted_content": null,
+        "id": 23675458,
+        "start_time": 899.91,
+        "url": "https://faqieh.com/ar/media/897134?t=899.91"
+      },
+      {
+        "content": "إذا عرف هذا التوحيد وعرف هذه الأهمية التي بينها الشيخ بالنصوص لا بد أن يكون كذلك والله القلب السليم هو الذي يحب التوحيد الميزان الصحيح لتعرف",
+        "end_time": 940.122,
+        "formatted_timestamp": "15:17",
+        "highlighted_content": null,
+        "id": 23675459,
+        "start_time": 917.478,
+        "url": "https://faqieh.com/ar/media/897134?t=917.478"
+      },
+      {
+        "content": "قلبك هل هو سليم أو غير سليم انظر إلى حبه للتوحيد",
+        "end_time": 948.512,
+        "formatted_timestamp": "15:40",
+        "highlighted_content": null,
+        "id": 23675460,
+        "start_time": 940.678,
+        "url": "https://faqieh.com/ar/media/897134?t=940.678"
+      },
+      {
+        "content": "كما جاء به الرسول صلى الله عليه وسلم لحبه لتوحيد الألوهية القلب السليم يحب هذا التوحيد وينشرح إذا سمع الكلام عنه",
+        "end_time": 964.698,
+        "formatted_timestamp": "15:48",
+        "highlighted_content": null,
+        "id": 23675461,
+        "start_time": 948.512,
+        "url": "https://faqieh.com/ar/media/897134?t=948.512"
+      },
+      {
+        "content": "بخلاف غيره والتوحيد أساس كل خير ولذلك شياطين الإنس والجن يحرصون على أن يبعدوا الناس عن توحيد الألوهية",
+        "end_time": 980.954,
+        "formatted_timestamp": "16:04",
+        "highlighted_content": null,
+        "id": 23675462,
+        "start_time": 964.934,
+        "url": "https://faqieh.com/ar/media/897134?t=964.934"
+      },
+      {
+        "content": "وعلى ان يشوشوا عليهم في باب توحيد الالوهيه يحاولون ان يصرفوا الناس عن توحيد الالوهيه الان يقولون الامه عندها قضايا كبرى وهؤلاء ما عندهم الا التوحيد التوحيد",
+        "end_time": 1002.17,
+        "formatted_timestamp": "16:22",
+        "highlighted_content": null,
+        "id": 23675463,
+        "start_time": 982.182,
+        "url": "https://faqieh.com/ar/media/897134?t=982.182"
+      },
+      {
+        "content": "والله لولا التوحيد ما كانت الأمة إذا لم يوجد التوحيد في في في في الأمة أين الأمة؟ الأمة هي الموحدة التي تعرف حق الله",
+        "end_time": 1022.266,
+        "formatted_timestamp": "16:44",
+        "highlighted_content": null,
+        "id": 23675464,
+        "start_time": 1004.486,
+        "url": "https://faqieh.com/ar/media/897134?t=1004.486"
+      },
+      {
+        "content": "يأتي بعض الناس الآن يقولون أنتم جالسون في المساجد توحيد توحيد والناس وصلوا إلى القمر",
+        "end_time": 1031.706,
+        "formatted_timestamp": "17:02",
+        "highlighted_content": null,
+        "id": 23675465,
+        "start_time": 1022.406,
+        "url": "https://faqieh.com/ar/media/897134?t=1022.406"
+      },
+      {
+        "content": "سبحان الله! والله لو وصل الناس إلى جميع الكواكب وحصلوا من الدنيا كل شيء بلا توحيد لما كانوا شيئا",
+        "end_time": 1047.258,
+        "formatted_timestamp": "17:13",
+        "highlighted_content": null,
+        "id": 23675466,
+        "start_time": 1033.03,
+        "url": "https://faqieh.com/ar/media/897134?t=1033.03"
+      },
+      {
+        "content": "ثم إن العجب أن هؤلاء الذين ينكرون على اهل العلم انهم يدرسون التوحيد والناس فعلوا فعلوا انهم لا فعلوا مثل الناس ولا درسوا التوحيد لا هم الذين وصلوا الى القمر ولا هم الذين عرفوا حق من خلق القمر",
+        "end_time": 1078.362,
+        "formatted_timestamp": "17:34",
+        "highlighted_content": null,
+        "id": 23675467,
+        "start_time": 1054.182,
+        "url": "https://faqieh.com/ar/media/897134?t=1054.182"
+      },
+      {
+        "content": "سبحانه وتعالى لكنها شبهات شيطانية الهدف منها صرف الناس عن التوحيد والله يا أحبة إن قوة الأمة",
+        "end_time": 1097.274,
+        "formatted_timestamp": "17:58",
+        "highlighted_content": null,
+        "id": 23675468,
+        "start_time": 1078.374,
+        "url": "https://faqieh.com/ar/media/897134?t=1078.374"
+      },
+      {
+        "content": "وهيبة الأمة وعزة الأمة والرعب الذي يلقى في صدور الكفار من هذه الأمة انما هو بالتوحيد والله",
+        "end_time": 1116.922,
+        "formatted_timestamp": "18:17",
+        "highlighted_content": null,
+        "id": 23675469,
+        "start_time": 1097.798,
+        "url": "https://faqieh.com/ar/media/897134?t=1097.798"
+      },
+      {
+        "content": "لو حققت الأمة التوحيد مهما كانت أسلحتها لا بد من الأسلحة المادية لكن مهما كانت فإن أعدائها سيهابونها",
+        "end_time": 1131.93,
+        "formatted_timestamp": "18:39",
+        "highlighted_content": null,
+        "id": 23675470,
+        "start_time": 1119.302,
+        "url": "https://faqieh.com/ar/media/897134?t=1119.302"
+      },
+      {
+        "content": "وسيلقى الرعب في قلوبهم الاعداء يدركون ان هذه الامه لو توحدت على التوحيد لما وقف في وجهها احد ولذلك",
+        "end_time": 1153.562,
+        "formatted_timestamp": "18:54",
+        "highlighted_content": null,
+        "id": 23675471,
+        "start_time": 1134.182,
+        "url": "https://faqieh.com/ar/media/897134?t=1134.182"
+      },
+      {
+        "content": "نجد ان اعداء المسلمين يكرهون اهل التوحيد ويدعمون من يخالفون هذا التوحيد ويهونون من شأن هذا التوحيد ويعقدون لهم المؤتمرات في بلدانهم لأن هذا الأمر يدركه أعداء الإسلام",
+        "end_time": 1185.626,
+        "formatted_timestamp": "19:13",
+        "highlighted_content": null,
+        "id": 23675472,
+        "start_time": 1153.83,
+        "url": "https://faqieh.com/ar/media/897134?t=1153.83"
+      },
+      {
+        "content": "الشيخ رحمه الله في هذه الافتتاحية البديعة العجيبة أراد أن يحرك القلوب",
+        "end_time": 1202.522,
+        "formatted_timestamp": "19:47",
+        "highlighted_content": null,
+        "id": 23675473,
+        "start_time": 1187.142,
+        "url": "https://faqieh.com/ar/media/897134?t=1187.142"
+      },
+      {
+        "content": "لقراءة ما في هذا الكتاب يقول: اسمعوا الذي في هذا الكتاب هو هذا الذي هذا شأنه فالقلب المتجرد",
+        "end_time": 1221.37,
+        "formatted_timestamp": "20:05",
+        "highlighted_content": null,
+        "id": 23675474,
+        "start_time": 1205.19,
+        "url": "https://faqieh.com/ar/media/897134?t=1205.19"
+      },
+      {
+        "content": "يتشوق لأن يقرأ ما في هذا الكتاب فهذه افتتاحية عظيمة بديعة",
+        "end_time": 1234.842,
+        "formatted_timestamp": "20:22",
+        "highlighted_content": null,
+        "id": 23675475,
+        "start_time": 1222.726,
+        "url": "https://faqieh.com/ar/media/897134?t=1222.726"
+      },
+      {
+        "content": "ثم ان الشيخ رحمه الله ختم هذه الافتتاحيه كسائر الابواب التاليه بالمسائل وتلحظون ان اكثر شراح التوحيد ان اكثر شراح كتاب التوحيد لا يشرحون المسائل",
+        "end_time": 1254.832,
+        "formatted_timestamp": "20:35",
+        "highlighted_content": null,
+        "id": 23675476,
+        "start_time": 1235.078,
+        "url": "https://faqieh.com/ar/media/897134?t=1235.078"
+      },
+      {
+        "content": "لا يشرحون المسائل وهذا راجع لأحد أمرين الأمر الأول أنهم يرونها واضحة",
+        "end_time": 1265.786,
+        "formatted_timestamp": "20:54",
+        "highlighted_content": null,
+        "id": 23675477,
+        "start_time": 1254.832,
+        "url": "https://faqieh.com/ar/media/897134?t=1254.832"
+      },
+      {
+        "content": "لا تحتاجوا إلى شرح والأمر الثاني وهو الأغلب أنهم يذكرون المسائل في أثناء الشرح",
+        "end_time": 1278.976,
+        "formatted_timestamp": "21:06",
+        "highlighted_content": null,
+        "id": 23675478,
+        "start_time": 1266.502,
+        "url": "https://faqieh.com/ar/media/897134?t=1266.502"
+      },
+      {
+        "content": "ففي أثناء شرح النصوص يذكرون المسائل المتعلقة بها فهذا الغالب لم يعتن بشرح المسائل إلا قليل من شراح كتاب التوحيد",
+        "end_time": 1295.888,
+        "formatted_timestamp": "21:18",
+        "highlighted_content": null,
+        "id": 23675479,
+        "start_time": 1278.976,
+        "url": "https://faqieh.com/ar/media/897134?t=1278.976"
+      },
+      {
+        "content": "ونحن نشرحها لعظيم ما فيها من الفوائد والتكرار في مثل هذا يحلو وينفع",
+        "end_time": 1314.202,
+        "formatted_timestamp": "21:35",
+        "highlighted_content": null,
+        "id": 23675480,
+        "start_time": 1295.888,
+        "url": "https://faqieh.com/ar/media/897134?t=1295.888"
+      },
+      {
+        "content": "ويفيد وما أحوجنا في باب التوحيد إلى التكرار والتوكيد وإلى تنوع الفوائد والأساليب فإن هذا مما يفيد جدا في بيان التوحيد والذب عنه وإيصاله إلى",
+        "end_time": 1340.826,
+        "formatted_timestamp": "21:55",
+        "highlighted_content": null,
+        "id": 23675481,
+        "start_time": 1315.11,
+        "url": "https://faqieh.com/ar/media/897134?t=1315.11"
+      },
+      {
+        "content": "الناس نقرا ما ذكره المصنف رحمه الله في هذه المسائل فيتفضل الابن فايز وفقه الله والسامعين يقرا لنا. الحمد لله رب العالمين والصلاه والسلام على المبعوث رحمه للعالمين نبينا محمد وعلي",
+        "end_time": 1360.976,
+        "formatted_timestamp": "22:21",
+        "highlighted_content": null,
+        "id": 23675482,
+        "start_time": 1341.222,
+        "url": "https://faqieh.com/ar/media/897134?t=1341.222"
+      },
+      {
+        "content": "وعلى آله وصحبه أجمعين اللهم اغفر لنا ولشيخنا وللمسلمين والمسلمات آمين",
+        "end_time": 1368.656,
+        "formatted_timestamp": "22:40",
+        "highlighted_content": null,
+        "id": 23675483,
+        "start_time": 1360.976,
+        "url": "https://faqieh.com/ar/media/897134?t=1360.976"
+      },
+      {
+        "content": "أما بعد فيقول المصنف رحمه الله فيه مسائل أي في هذه الافتتاحية وما ذكر فيها من النصوص فوائد",
+        "end_time": 1382.298,
+        "formatted_timestamp": "22:48",
+        "highlighted_content": null,
+        "id": 23675484,
+        "start_time": 1368.656,
+        "url": "https://faqieh.com/ar/media/897134?t=1368.656"
+      },
+      {
+        "content": "تتعلق بالتوحيد نعم أحسن الله إليكم قال رحمه الله الأولى الحكمة في خلق الجن والإنس نعم الحكمة من خلق الجن والإنس",
+        "end_time": 1400.698,
+        "formatted_timestamp": "23:04",
+        "highlighted_content": null,
+        "id": 23675485,
+        "start_time": 1384.806,
+        "url": "https://faqieh.com/ar/media/897134?t=1384.806"
+      },
+      {
+        "content": "أن يعبدوه وحده ولا يشركوا به شيئا كما تقدم في آية الذاريات فالله إنما خلقنا من أجل التوحيد",
+        "end_time": 1418.298,
+        "formatted_timestamp": "23:20",
+        "highlighted_content": null,
+        "id": 23675486,
+        "start_time": 1400.838,
+        "url": "https://faqieh.com/ar/media/897134?t=1400.838"
+      },
+      {
+        "content": "ثم تتبعه الخيرات والمصالح، خلقنا من أجل التوحيد ثم بعد ذلك تتبعه الخيرات والمصالح",
+        "end_time": 1434.106,
+        "formatted_timestamp": "23:38",
+        "highlighted_content": null,
+        "id": 23675487,
+        "start_time": 1418.662,
+        "url": "https://faqieh.com/ar/media/897134?t=1418.662"
+      },
+      {
+        "content": "حتى المصالح في الدنيا انما هي تابعه للتوحيد اذا لم نحقق التوحيد اذا لم نعمل بالتوحيد فلا فائده في هذه المصالح التي توجد في الدنيا نعم",
+        "end_time": 1453.648,
+        "formatted_timestamp": "23:54",
+        "highlighted_content": null,
+        "id": 23675488,
+        "start_time": 1434.438,
+        "url": "https://faqieh.com/ar/media/897134?t=1434.438"
+      },
+      {
+        "content": "أحسن الله إليكم قال رحمه الله الثانية أن العبادة هي التوحيد لأن الخصومة فيه نعم أن العبادة هي التوحيد فلا بد من إخلاص العبادة كلها لله",
+        "end_time": 1471.514,
+        "formatted_timestamp": "24:13",
+        "highlighted_content": null,
+        "id": 23675489,
+        "start_time": 1453.648,
+        "url": "https://faqieh.com/ar/media/897134?t=1453.648"
+      },
+      {
+        "content": "لا يصرف منها شيء ولو دقّ لغير الله سبحانه وتعالى فمن عبد الله وحده في عبادات كثيرة",
+        "end_time": 1488.25,
+        "formatted_timestamp": "24:32",
+        "highlighted_content": null,
+        "id": 23675490,
+        "start_time": 1472.454,
+        "url": "https://faqieh.com/ar/media/897134?t=1472.454"
+      },
+      {
+        "content": "لكنه في عبادة عبد غير الله أو عبد أحدا مع الله فإنه ما عبد الله أصلا",
+        "end_time": 1500.538,
+        "formatted_timestamp": "24:48",
+        "highlighted_content": null,
+        "id": 23675491,
+        "start_time": 1488.806,
+        "url": "https://faqieh.com/ar/media/897134?t=1488.806"
+      },
+      {
+        "content": "فإنه ما عبد الله أصلا وسيأتي توضيح هذا زيادة فيما ياتي من المسائل إن شاء الله قال الشيخ لأن الخصومة فيه الخصومة بين جميع الأنبياء عليهم السلام وأممهم",
+        "end_time": 1519.866,
+        "formatted_timestamp": "25:02",
+        "highlighted_content": null,
+        "id": 23675492,
+        "start_time": 1502.246,
+        "url": "https://faqieh.com/ar/media/897134?t=1502.246"
+      },
+      {
+        "content": "في جعل الإله المعبود واحدا كما قال الأنبياء عليهم السلام لأقوامهم اعبدوا الله ما لكم من إله غيره",
+        "end_time": 1536.218,
+        "formatted_timestamp": "25:19",
+        "highlighted_content": null,
+        "id": 23675493,
+        "start_time": 1519.942,
+        "url": "https://faqieh.com/ar/media/897134?t=1519.942"
+      },
+      {
+        "content": "سبحانه وتعالى وقال الله لنبينا صلى الله عليه وسلم قل أي شيء أكبر شهادة قل الله شهيد بيني وبينكم",
+        "end_time": 1552.538,
+        "formatted_timestamp": "25:36",
+        "highlighted_content": null,
+        "id": 23675494,
+        "start_time": 1536.614,
+        "url": "https://faqieh.com/ar/media/897134?t=1536.614"
+      },
+      {
+        "content": "وَأُوحِيَ إِلَيَّ هَذَا الْقُرْآَنُ لِأُنذِرَكُمْ بِهِ وَمَن بَلَغَ أَئِنَّكُمْ لَتَشْهَدُونَ أَنَّ مَعَ اللَّهِ آلِهَةً أُخْرَى قُلْ لَا أَشْهَدُ الأنبياء - الآية 53",
+        "end_time": 1565.402,
+        "formatted_timestamp": "25:52",
+        "highlighted_content": null,
+        "id": 23675495,
+        "start_time": 1552.582,
+        "url": "https://faqieh.com/ar/media/897134?t=1552.582"
+      },
+      {
+        "content": "أئنكم لتشهدون بعملكم واعتقادكم وأقوالكم أن مع الله آلهة أخرى قل لا أشهد قل إنما هو إله واحد وإنني بريء مما تشركون",
+        "end_time": 1585.786,
+        "formatted_timestamp": "26:06",
+        "highlighted_content": null,
+        "id": 23675496,
+        "start_time": 1566.726,
+        "url": "https://faqieh.com/ar/media/897134?t=1566.726"
+      },
+      {
+        "content": "هذه الخصومة التي كانت بين نبينا صلى الله عليه وسلم وقومه أنهم يشهدون أن مع الله آلهة أخرى",
+        "end_time": 1598.48,
+        "formatted_timestamp": "26:25",
+        "highlighted_content": null,
+        "id": 23675497,
+        "start_time": 1585.83,
+        "url": "https://faqieh.com/ar/media/897134?t=1585.83"
+      },
+      {
+        "content": "يشهدون مع ان مع الله هم يشهدون يقرون بالله ويقرون بان الله اله لكن يشهدون ان مع الله الهه اخرى خصومه النبي صلى الله عليه وسلم معهم كانت في هذا",
+        "end_time": 1617.754,
+        "formatted_timestamp": "26:38",
+        "highlighted_content": null,
+        "id": 23675498,
+        "start_time": 1598.48,
+        "url": "https://faqieh.com/ar/media/897134?t=1598.48"
+      },
+      {
+        "content": "وأن النبي صلى الله عليه وسلم إنما يشهد أن الإله هو الله سبحانه وتعالى وحده وأنه بريء مما يشركون",
+        "end_time": 1632.25,
+        "formatted_timestamp": "26:57",
+        "highlighted_content": null,
+        "id": 23675499,
+        "start_time": 1617.83,
+        "url": "https://faqieh.com/ar/media/897134?t=1617.83"
+      },
+      {
+        "content": "إذن الخصومة بين الأنبياء عليهم السلام وأممهم لم تكن في توحيد الربوبية ولم تكن في توحيد الأسماء والصفات ولم تكن في الإقرار بالله ولم تكن في الإقرار بأن الله إله",
+        "end_time": 1661.466,
+        "formatted_timestamp": "27:18",
+        "highlighted_content": null,
+        "id": 23675500,
+        "start_time": 1638.054,
+        "url": "https://faqieh.com/ar/media/897134?t=1638.054"
+      },
+      {
+        "content": "وإنما الخصومة في أنهم يجعلون مع الله آلهة أخرى خاصمهم أنبياؤهم",
+        "end_time": 1672.218,
+        "formatted_timestamp": "27:42",
+        "highlighted_content": null,
+        "id": 23675501,
+        "start_time": 1662.182,
+        "url": "https://faqieh.com/ar/media/897134?t=1662.182"
+      },
+      {
+        "content": "وتوعدوهم بالخلود في النار ان هم ماتوا على ذلك ونبينا صلى الله عليه وسلم تبرأ منهم وقاتلهم صلى الله عليه وسلم نعم احسن الله اليكم قال رحمه الله الثالثه",
+        "end_time": 1692.112,
+        "formatted_timestamp": "27:52",
+        "highlighted_content": null,
+        "id": 23675502,
+        "start_time": 1672.55,
+        "url": "https://faqieh.com/ar/media/897134?t=1672.55"
+      },
+      {
+        "content": "أن من لم يأت به لم يعبد الله ففيه معني ولا أنتم عابدون ما أعبد الله أكبر",
+        "end_time": 1699.93,
+        "formatted_timestamp": "28:12",
+        "highlighted_content": null,
+        "id": 23675503,
+        "start_time": 1692.112,
+        "url": "https://faqieh.com/ar/media/897134?t=1692.112"
+      },
+      {
+        "content": "المسألة الثالثة أن أن من لم يأت بتوحيد الألوهية بأن كان يعبد غير الله أو كان يعبد الله ويعبد معه",
+        "end_time": 1714.938,
+        "formatted_timestamp": "28:20",
+        "highlighted_content": null,
+        "id": 23675504,
+        "start_time": 1700.23,
+        "url": "https://faqieh.com/ar/media/897134?t=1700.23"
+      },
+      {
+        "content": "غيره فلو... ولو في عبادة واحدة لم يعبد الله أصلا لم؟",
+        "end_time": 1726.01,
+        "formatted_timestamp": "28:35",
+        "highlighted_content": null,
+        "id": 23675505,
+        "start_time": 1715.558,
+        "url": "https://faqieh.com/ar/media/897134?t=1715.558"
+      },
+      {
+        "content": "لأن الله قال في سورة الإخلاص الكبرى: قل يا أيها الكافرون خاطبهم بأنهم كافرون لم؟ هل هم جاحدون لله أصلا؟",
+        "end_time": 1746.33,
+        "formatted_timestamp": "28:46",
+        "highlighted_content": null,
+        "id": 23675506,
+        "start_time": 1726.438,
+        "url": "https://faqieh.com/ar/media/897134?t=1726.438"
+      },
+      {
+        "content": "الجواب لا هل هم جاحدون لربوبية الله؟ الجواب لا هل هم جاحدون لألوهية الله؟ الجواب لا ما الذي جحدوه؟ أن الله إله وحده",
+        "end_time": 1765.402,
+        "formatted_timestamp": "29:06",
+        "highlighted_content": null,
+        "id": 23675507,
+        "start_time": 1746.918,
+        "url": "https://faqieh.com/ar/media/897134?t=1746.918"
+      },
+      {
+        "content": "ما الدليل؟ الدليل ما في السوره قل يا ايها الكافرون ماذا جاء بعدها؟ كل عن العباده لا اعبد ما تعبدون لانهم لا يعبدون الا مع الشرك",
+        "end_time": 1785.914,
+        "formatted_timestamp": "29:26",
+        "highlighted_content": null,
+        "id": 23675508,
+        "start_time": 1766.79,
+        "url": "https://faqieh.com/ar/media/897134?t=1766.79"
+      },
+      {
+        "content": "حتى لو عبدوا الله لا يعبدون الله إلا وهم مشركون",
+        "end_time": 1794.304,
+        "formatted_timestamp": "29:46",
+        "highlighted_content": null,
+        "id": 23675509,
+        "start_time": 1786.95,
+        "url": "https://faqieh.com/ar/media/897134?t=1786.95"
+      },
+      {
+        "content": "طيب ولا أنتم عابدون ما أعبد الحظوا ولا أنتم عابدون ما أعبد يعني ولا أنتم عابدون الله سبحانه وتعالى طيب هم كانوا",
+        "end_time": 1811.706,
+        "formatted_timestamp": "29:54",
+        "highlighted_content": null,
+        "id": 23675510,
+        "start_time": 1794.304,
+        "url": "https://faqieh.com/ar/media/897134?t=1794.304"
+      },
+      {
+        "content": "يعبدون الله ويعبدون معه غيره بل كانوا احيانا يعبدون الله وحده كما في الشدائد اذا نزلت بهم اذا نزلت بهم الشدائد عبدوا الله وحده",
+        "end_time": 1830.106,
+        "formatted_timestamp": "30:11",
+        "highlighted_content": null,
+        "id": 23675511,
+        "start_time": 1811.718,
+        "url": "https://faqieh.com/ar/media/897134?t=1811.718"
+      },
+      {
+        "content": "إذن هم في الرخاء يشركون مع الله غيره وفي الشدائد يوحدون الله",
+        "end_time": 1843.546,
+        "formatted_timestamp": "30:33",
+        "highlighted_content": null,
+        "id": 23675512,
+        "start_time": 1833.478,
+        "url": "https://faqieh.com/ar/media/897134?t=1833.478"
+      },
+      {
+        "content": "ومع ذلك يقول لهم النبي صلى الله عليه وسلم: ولا أنتم عابدون ما أعبد نفى عنهم العبادة مطلقا ما قال إلا في الشدائد",
+        "end_time": 1859.136,
+        "formatted_timestamp": "30:44",
+        "highlighted_content": null,
+        "id": 23675513,
+        "start_time": 1844.486,
+        "url": "https://faqieh.com/ar/media/897134?t=1844.486"
+      },
+      {
+        "content": "لانهم ما دام انهم لم يعبدوا الله في كل الاحوال فانهم لم يعبدوا الله على حال ما دام انهم لم يعبدوا الله على كل الاحوال او في كل الاحوال فانهم لم يعبدوا الله في حال",
+        "end_time": 1877.018,
+        "formatted_timestamp": "30:59",
+        "highlighted_content": null,
+        "id": 23675514,
+        "start_time": 1859.136,
+        "url": "https://faqieh.com/ar/media/897134?t=1859.136"
+      },
+      {
+        "content": "هذا نص في القرآن فمن لم يفرد الله في عبادته كلها",
+        "end_time": 1894.074,
+        "formatted_timestamp": "31:17",
+        "highlighted_content": null,
+        "id": 23675515,
+        "start_time": 1877.798,
+        "url": "https://faqieh.com/ar/media/897134?t=1877.798"
+      },
+      {
+        "content": "لم يعبد الله انتبهوا يا اخوه بعض الناس الان مثلا يصلون لله يصلون لله ويصومون لله ويزكون لله ويحسنون للضعفاء لله",
+        "end_time": 1911.194,
+        "formatted_timestamp": "31:34",
+        "highlighted_content": null,
+        "id": 23675516,
+        "start_time": 1894.182,
+        "url": "https://faqieh.com/ar/media/897134?t=1894.182"
+      },
+      {
+        "content": "لكنهم في الدعاء يدعون غير الله يدعون غير الله وياتي بعضهم الان يقول كيف يقال ان هؤلاء مشركين وهؤلاء يصلون لله",
+        "end_time": 1927.514,
+        "formatted_timestamp": "31:53",
+        "highlighted_content": null,
+        "id": 23675517,
+        "start_time": 1913.03,
+        "url": "https://faqieh.com/ar/media/897134?t=1913.03"
+      },
+      {
+        "content": "هؤلاء يصومون لله هؤلاء كذا وكذا نقول ما دام أنهم لم يوحدوا الله في كل الأحوال فإنهم ما عبدوا الله على حال",
+        "end_time": 1945.018,
+        "formatted_timestamp": "32:08",
+        "highlighted_content": null,
+        "id": 23675518,
+        "start_time": 1928.55,
+        "url": "https://faqieh.com/ar/media/897134?t=1928.55"
+      },
+      {
+        "content": "هكذا دلت النصوص وهكذا دلت هذه السورة العظمى سورة الإخلاص فهذه قضية مهمة",
+        "end_time": 1964.698,
+        "formatted_timestamp": "32:26",
+        "highlighted_content": null,
+        "id": 23675519,
+        "start_time": 1946.438,
+        "url": "https://faqieh.com/ar/media/897134?t=1946.438"
+      },
+      {
+        "content": "جدا كما قلنا المشركون في زمن النبي صلى الله عليه وسلم كانوا يقرون بالربوبيه واذا سئلوا عن ربوبيه الله قالوا الله وكانوا يعبدون الله",
+        "end_time": 1985.658,
+        "formatted_timestamp": "32:46",
+        "highlighted_content": null,
+        "id": 23675520,
+        "start_time": 1966.342,
+        "url": "https://faqieh.com/ar/media/897134?t=1966.342"
+      },
+      {
+        "content": "لكن في الرخاء يعبدون معه غيره وفي الشدائد يعبدونه وحده ومع ذلك سماهم الله مشركين وسماهم النبي صلى الله عليه وسلم مشركين وقاتلهم صلى الله عليه وسلم",
+        "end_time": 2005.552,
+        "formatted_timestamp": "33:05",
+        "highlighted_content": null,
+        "id": 23675521,
+        "start_time": 1985.798,
+        "url": "https://faqieh.com/ar/media/897134?t=1985.798"
+      },
+      {
+        "content": "على ذلك واليوم نجد ان من المشركين الذين ينسبون انفسهم الى الاسلام",
+        "end_time": 2024.25,
+        "formatted_timestamp": "33:25",
+        "highlighted_content": null,
+        "id": 23675522,
+        "start_time": 2005.552,
+        "url": "https://faqieh.com/ar/media/897134?t=2005.552"
+      },
+      {
+        "content": "من يشرك في الربوبية حتى التدبير جعلوه للأولياء يقولون لا يتحرك متحرك في الكون ولا يسكن",
+        "end_time": 2044.122,
+        "formatted_timestamp": "33:45",
+        "highlighted_content": null,
+        "id": 23675523,
+        "start_time": 2025.958,
+        "url": "https://faqieh.com/ar/media/897134?t=2025.958"
+      },
+      {
+        "content": "إلا بتدبير الأقطاب يجتمعون كل ليلة ويدبرون الأمر الكون الربوبية ما جاؤوا بها",
+        "end_time": 2064.186,
+        "formatted_timestamp": "34:05",
+        "highlighted_content": null,
+        "id": 23675524,
+        "start_time": 2045.126,
+        "url": "https://faqieh.com/ar/media/897134?t=2045.126"
+      },
+      {
+        "content": "وحتى الجنة منهم من يجعل دخولها ليس بفضل الله وإنما بفضل من يقولون",
+        "end_time": 2084.378,
+        "formatted_timestamp": "34:28",
+        "highlighted_content": null,
+        "id": 23675525,
+        "start_time": 2068.518,
+        "url": "https://faqieh.com/ar/media/897134?t=2068.518"
+      },
+      {
+        "content": "من الأولياء والأقطاب وأنه ما يدخل الجنة إلا من أذن له الأولياء",
+        "end_time": 2095.738,
+        "formatted_timestamp": "34:45",
+        "highlighted_content": null,
+        "id": 23675526,
+        "start_time": 2085.67,
+        "url": "https://faqieh.com/ar/media/897134?t=2085.67"
+      },
+      {
+        "content": "ليس هذا مسطورا في الكتب فقط يا اخوة بعض الاحياء الان يقولون هذا رؤساء طرق وكبار طرق",
+        "end_time": 2107.866,
+        "formatted_timestamp": "34:56",
+        "highlighted_content": null,
+        "id": 23675527,
+        "start_time": 2096.774,
+        "url": "https://faqieh.com/ar/media/897134?t=2096.774"
+      },
+      {
+        "content": "يقولون لن تدخلوا الجنة إلا بأمرنا وإذا لم تؤمنوا بي وبكراماتي فلا جنة",
+        "end_time": 2120.762,
+        "formatted_timestamp": "35:09",
+        "highlighted_content": null,
+        "id": 23675528,
+        "start_time": 2109.894,
+        "url": "https://faqieh.com/ar/media/897134?t=2109.894"
+      },
+      {
+        "content": "وأكثرهم لا يثبتون صفات الله عز وجل أو أكثر صفات الله ويشركون في الألوهية ثم يقولون كيف أنتم تجعلوننا مثل المشركين",
+        "end_time": 2148.186,
+        "formatted_timestamp": "35:31",
+        "highlighted_content": null,
+        "id": 23675529,
+        "start_time": 2131.174,
+        "url": "https://faqieh.com/ar/media/897134?t=2131.174"
+      },
+      {
+        "content": "لا لا انتم ما انتم مثلهم انتم اشد منهم انتم اشركتم فيما وحدوا فيه اذا لم تنتبهوا لانفسكم",
+        "end_time": 2164.634,
+        "formatted_timestamp": "35:48",
+        "highlighted_content": null,
+        "id": 23675530,
+        "start_time": 2148.518,
+        "url": "https://faqieh.com/ar/media/897134?t=2148.518"
+      },
+      {
+        "content": "وتفيقوا من غفلتكم وتتركوا طاعة شياطينكم من الإنس والجن فإنكم في شأن أقبح",
+        "end_time": 2177.53,
+        "formatted_timestamp": "36:04",
+        "highlighted_content": null,
+        "id": 23675531,
+        "start_time": 2164.742,
+        "url": "https://faqieh.com/ar/media/897134?t=2164.742"
+      },
+      {
+        "content": "من شأن المشركين في زمن النبي صلى الله عليه وسلم لا تنفع الاسماء ولا ينفع الانتساب وانما تنفع الحقيقه من لم يوحد الله في الربوبيه",
+        "end_time": 2198.522,
+        "formatted_timestamp": "36:18",
+        "highlighted_content": null,
+        "id": 23675532,
+        "start_time": 2178.534,
+        "url": "https://faqieh.com/ar/media/897134?t=2178.534"
+      },
+      {
+        "content": "ويوحد الله في الألوهية فليس بمسلم بل كما قلنا هو في الشأن أقبح",
+        "end_time": 2213.21,
+        "formatted_timestamp": "36:40",
+        "highlighted_content": null,
+        "id": 23675533,
+        "start_time": 2200.198,
+        "url": "https://faqieh.com/ar/media/897134?t=2200.198"
+      },
+      {
+        "content": "من شأن المشركين الأوائل وهذا معلوم ظاهر نعم أحسن الله إليكم قال رحمه الله الرابعة",
+        "end_time": 2225.498,
+        "formatted_timestamp": "36:53",
+        "highlighted_content": null,
+        "id": 23675534,
+        "start_time": 2213.926,
+        "url": "https://faqieh.com/ar/media/897134?t=2213.926"
+      },
+      {
+        "content": "الحكمه في ارسال الرسل عليهم الصلاه والسلام نعم الحكمه في ارسال الرسل يعني الحكمه الاصليه في ارسال الرسل عليهم السلام هي دعوتهم الى التوحيد والبراءه من الشرك هي دعوتهم الى التوحيد والبراءه من الشرك",
+        "end_time": 2245.264,
+        "formatted_timestamp": "37:05",
+        "highlighted_content": null,
+        "id": 23675535,
+        "start_time": 2225.51,
+        "url": "https://faqieh.com/ar/media/897134?t=2225.51"
+      },
+      {
+        "content": "هذه الحكمة الأصلية ثم تتبعها الخيرات ثم تتبعها الخيرات إذا",
+        "end_time": 2255.706,
+        "formatted_timestamp": "37:25",
+        "highlighted_content": null,
+        "id": 23675536,
+        "start_time": 2245.264,
+        "url": "https://faqieh.com/ar/media/897134?t=2245.264"
+      },
+      {
+        "content": "في هذه المسائل التي تقدمت خلق الله الجن والانس لاجل التوحيد وبعث الرسل بالتوحيد وانزل الكتب وفيها التوحيد كل اصول الخير",
+        "end_time": 2274.938,
+        "formatted_timestamp": "37:35",
+        "highlighted_content": null,
+        "id": 23675537,
+        "start_time": 2255.782,
+        "url": "https://faqieh.com/ar/media/897134?t=2255.782"
+      },
+      {
+        "content": "خلق الجن والإنس لأجل التوحيد بعث الرسل بالتوحيد أنزل الكتب وفيها التوحيد وكل هذا فيه أمر أكيد بالتوحيد فيه أمر أكيد",
+        "end_time": 2293.68,
+        "formatted_timestamp": "37:55",
+        "highlighted_content": null,
+        "id": 23675538,
+        "start_time": 2275.622,
+        "url": "https://faqieh.com/ar/media/897134?t=2275.622"
+      },
+      {
+        "content": "بالتوحيد نعم أحسن الله إليكم قال رحمه الله الخامسة أن الرسالة عمت كل أمة يعني أن كل أمة قد جاءها رسول وكل رسول قد أمر بالتوحيد والكفر بالطاغوت أن كل أمة جاءها رسول وأن كل رسول",
+        "end_time": 2318.138,
+        "formatted_timestamp": "38:13",
+        "highlighted_content": null,
+        "id": 23675539,
+        "start_time": 2293.68,
+        "url": "https://faqieh.com/ar/media/897134?t=2293.68"
+      },
+      {
+        "content": "قد أمر بالتوحيد والكفر بالطاغوت والحكمة في ذلك إقامة الحجة وإزالة العلة",
+        "end_time": 2330.618,
+        "formatted_timestamp": "38:39",
+        "highlighted_content": null,
+        "id": 23675540,
+        "start_time": 2319.43,
+        "url": "https://faqieh.com/ar/media/897134?t=2319.43"
+      },
+      {
+        "content": "وقطع وقطع العذر إقامة الحجة وإزالة العلة وقطع العذر قال الله عز وجل ولقد بعثنا في كل أمة رسولا أن اعبدوا الله",
+        "end_time": 2349.786,
+        "formatted_timestamp": "38:51",
+        "highlighted_content": null,
+        "id": 23675541,
+        "start_time": 2331.526,
+        "url": "https://faqieh.com/ar/media/897134?t=2331.526"
+      },
+      {
+        "content": "ولقد بعثنا في كل وكل من اقوى الفاظ العموم سبكي له رساله اسمها كل وما عليه تدل كل وما عليه تدل اقرر فيها ان كل",
+        "end_time": 2371.034,
+        "formatted_timestamp": "39:11",
+        "highlighted_content": null,
+        "id": 23675542,
+        "start_time": 2351.142,
+        "url": "https://faqieh.com/ar/media/897134?t=2351.142"
+      },
+      {
+        "content": "من أقوى ألفاظ العموم ثم إنها أضيفت إلى نكرة وهذا قوة للعموم تأكيد",
+        "end_time": 2386.586,
+        "formatted_timestamp": "39:31",
+        "highlighted_content": null,
+        "id": 23675543,
+        "start_time": 2371.078,
+        "url": "https://faqieh.com/ar/media/897134?t=2371.078"
+      },
+      {
+        "content": "لعمومها إذا الرسالة عمت كل أمة وقال تعالى وإن من أمة إلا خلا فيها نذير وإن يعني ما من",
+        "end_time": 2403.866,
+        "formatted_timestamp": "39:46",
+        "highlighted_content": null,
+        "id": 23675544,
+        "start_time": 2386.886,
+        "url": "https://faqieh.com/ar/media/897134?t=2386.886"
+      },
+      {
+        "content": "امه نكره سبقتها من وهذا ابلغ ما يكون في العموم",
+        "end_time": 2409.786,
+        "formatted_timestamp": "40:03",
+        "highlighted_content": null,
+        "id": 23675545,
+        "start_time": 2403.878,
+        "url": "https://faqieh.com/ar/media/897134?t=2403.878"
+      },
+      {
+        "content": "يقول العلماء هذه الصيغة ما يلحقها استثناء هذه الصيغة لا يلحقها استثناء نكرة في سياق النفي وقبلها من",
+        "end_time": 2423.962,
+        "formatted_timestamp": "40:11",
+        "highlighted_content": null,
+        "id": 23675546,
+        "start_time": 2411.174,
+        "url": "https://faqieh.com/ar/media/897134?t=2411.174"
+      },
+      {
+        "content": "هذه ما يلحقها استثناء وإن من أمة إلا خلا فيها نذير طيب يقول قائل وزمن الفترة",
+        "end_time": 2437.914,
+        "formatted_timestamp": "40:24",
+        "highlighted_content": null,
+        "id": 23675547,
+        "start_time": 2424.294,
+        "url": "https://faqieh.com/ar/media/897134?t=2424.294"
+      },
+      {
+        "content": "زمن الفترة والفترة الانقطاع يعني انقطاع الرسل أقول بعض أهل العلم قال لا يوجد زمن فترة فكل أمة كان فيها نذير",
+        "end_time": 2454.074,
+        "formatted_timestamp": "40:38",
+        "highlighted_content": null,
+        "id": 23675548,
+        "start_time": 2438.118,
+        "url": "https://faqieh.com/ar/media/897134?t=2438.118"
+      },
+      {
+        "content": "لكن الصحيح أن هناك زمن فترة كان بين نبينا صلى الله عليه وسلم وعيسى عليه السلام",
+        "end_time": 2469.37,
+        "formatted_timestamp": "40:56",
+        "highlighted_content": null,
+        "id": 23675549,
+        "start_time": 2456.198,
+        "url": "https://faqieh.com/ar/media/897134?t=2456.198"
+      },
+      {
+        "content": "آخر الأنبياء بعثا قبل نبينا صلى الله عليه وسلم هو عيسى عليه السلام آخر من بعث من الأنبياء قبل نبينا صلى الله عليه وسلم هو عيسى عليه السلام ثم صار هناك انقطاع",
+        "end_time": 2488.474,
+        "formatted_timestamp": "41:09",
+        "highlighted_content": null,
+        "id": 23675550,
+        "start_time": 2469.542,
+        "url": "https://faqieh.com/ar/media/897134?t=2469.542"
+      },
+      {
+        "content": "إلى أن بعث صلى الله عليه وسلم قال الله عز وجل يا اهل الكتاب قد جاءكم رسولنا يبين لكم على فتره من الرسل على فتره يعني على انقطاع من الرسل فهذه الفتره كانت قبل نبينا صلى الله عليه وسلم",
+        "end_time": 2511.728,
+        "formatted_timestamp": "41:29",
+        "highlighted_content": null,
+        "id": 23675551,
+        "start_time": 2489.606,
+        "url": "https://faqieh.com/ar/media/897134?t=2489.606"
+      },
+      {
+        "content": "قبل نبينا صلى الله عليه وسلم واما قبل عيسى عليه السلام فما من امه الا وفيها نذير وصح عن النبي صلى الله عليه وسلم كما في الصحيحين ان النبي صلى الله عليه وسلم قال ليس بيني وبين عيسى",
+        "end_time": 2531.248,
+        "formatted_timestamp": "41:51",
+        "highlighted_content": null,
+        "id": 23675552,
+        "start_time": 2511.728,
+        "url": "https://faqieh.com/ar/media/897134?t=2511.728"
+      },
+      {
+        "content": "أنابي ليس بيني وبين عيسى نبي هذا الذي جعلنا نقول يعني اخر نبي بعث على الانبياء جميعا السلام اخر نبي بعث قبل نبينا صلى الله عليه وسلم هو عيسى عليه السلام ثم صارت فتره",
+        "end_time": 2553.242,
+        "formatted_timestamp": "42:11",
+        "highlighted_content": null,
+        "id": 23675553,
+        "start_time": 2531.248,
+        "url": "https://faqieh.com/ar/media/897134?t=2531.248"
+      },
+      {
+        "content": "انقطاع اذا نقول ما كان قبل عيسى عليه السلام لم يكن فيه زمن فتره بل كل امه فيها نذير من زمن عيسى عليه السلام الى بعثه نبينا صلى الله عليه وسلم هذه فتره انقطع في",
+        "end_time": 2576.624,
+        "formatted_timestamp": "42:33",
+        "highlighted_content": null,
+        "id": 23675554,
+        "start_time": 2553.894,
+        "url": "https://faqieh.com/ar/media/897134?t=2553.894"
+      },
+      {
+        "content": "أيها الأنبياء وبقيت بقايا من الرسالات السابقة يسمع بها الناس إذن الرسالة عمت كل",
+        "end_time": 2595.386,
+        "formatted_timestamp": "42:56",
+        "highlighted_content": null,
+        "id": 23675555,
+        "start_time": 2576.624,
+        "url": "https://faqieh.com/ar/media/897134?t=2576.624"
+      },
+      {
+        "content": "أمة وإنما حصل... حصلت فترة لحكمة يعلمها الله عز وجل بين عيسى عليه السلام ونبينا صلى الله عليه وسلم وقد اختلف العلماء في مده هذه الفتره فمنهم ما من قال انها ستمائه سنه",
+        "end_time": 2619.504,
+        "formatted_timestamp": "43:16",
+        "highlighted_content": null,
+        "id": 23675556,
+        "start_time": 2596.038,
+        "url": "https://faqieh.com/ar/media/897134?t=2596.038"
+      },
+      {
+        "content": "ستمائة سنة ومنهم من قال انها اقل ومنهم من قال انها اكثر المهم ان نعلم يقينا انه حصلت فتره",
+        "end_time": 2631.418,
+        "formatted_timestamp": "43:39",
+        "highlighted_content": null,
+        "id": 23675557,
+        "start_time": 2619.504,
+        "url": "https://faqieh.com/ar/media/897134?t=2619.504"
+      },
+      {
+        "content": "للرسل ما بين عيسى عليه السلام ونبينا صلى الله عليه وسلم لحكمة فالله عز وجل لا يفعل إلا لحكمة نعم أحسن الله وإليكم قال رحمه الله السادسة",
+        "end_time": 2648.64,
+        "formatted_timestamp": "43:51",
+        "highlighted_content": null,
+        "id": 23675558,
+        "start_time": 2631.686,
+        "url": "https://faqieh.com/ar/media/897134?t=2631.686"
+      },
+      {
+        "content": "أن دين الأنبياء واحد أن دين الأنبياء واحد والواجب على المؤمن أن يؤمن بجميع الأنبياء وأن يدين الله بهذا الدين الواحد",
+        "end_time": 2666.65,
+        "formatted_timestamp": "44:08",
+        "highlighted_content": null,
+        "id": 23675559,
+        "start_time": 2648.64,
+        "url": "https://faqieh.com/ar/media/897134?t=2648.64"
+      },
+      {
+        "content": "ألا وهو عبادة الله وحده والبراءة من الشرك قال الله عز وجل ولقد بعثنا في كل أمة رسولا أن اعبدوا الله واجتنبوا الطاغوت",
+        "end_time": 2683.45,
+        "formatted_timestamp": "44:28",
+        "highlighted_content": null,
+        "id": 23675560,
+        "start_time": 2668.038,
+        "url": "https://faqieh.com/ar/media/897134?t=2668.038"
+      },
+      {
+        "content": "هذا دين الانبياء عليهم السلام جميعا وقال سبحانه وما ارسلنا من قبلك من رسول الا نوحي اليه انه لا اله الا انا فاعبدون لا اله الا الله كل رسول",
+        "end_time": 2703.066,
+        "formatted_timestamp": "44:44",
+        "highlighted_content": null,
+        "id": 23675561,
+        "start_time": 2684.966,
+        "url": "https://faqieh.com/ar/media/897134?t=2684.966"
+      },
+      {
+        "content": "أرسله الله أوحى إليه أنه لا إله إلا أنا فلا يستحق العباد إلا الله فاعبدون يعني فوحدون لا تعبدوا غير الله",
+        "end_time": 2723.898,
+        "formatted_timestamp": "45:05",
+        "highlighted_content": null,
+        "id": 23675562,
+        "start_time": 2705.382,
+        "url": "https://faqieh.com/ar/media/897134?t=2705.382"
+      },
+      {
+        "content": "ولا مع الله أحدا وقد تقدم معنا ان النبي صلى الله عليه وسلم قال عن الانبياء ان دينهم واحد كما في الصحيحين ان دينهم واحد كما في الصحيحين نعم احسن الله اليكم قال رحمه الله",
+        "end_time": 2751.28,
+        "formatted_timestamp": "45:24",
+        "highlighted_content": null,
+        "id": 23675563,
+        "start_time": 2724.486,
+        "url": "https://faqieh.com/ar/media/897134?t=2724.486"
+      },
+      {
+        "content": "السابعه المساله الكبيره ان عباده الله لا تحصل الا بالكفر بالطاغوت ففيه معنى قوله فمن يكفر بالطاغوت ويؤمن بالله فقد استمسك بالعروه الوثقى. نعم والله انها مساله كبيره.",
+        "end_time": 2770.394,
+        "formatted_timestamp": "45:51",
+        "highlighted_content": null,
+        "id": 23675564,
+        "start_time": 2751.28,
+        "url": "https://faqieh.com/ar/media/897134?t=2751.28"
+      },
+      {
+        "content": "التوحيد لا يكون توحيدا إلا بنفي وإثبات اعتقادا وقولا وعملا بيقين",
+        "end_time": 2783.898,
+        "formatted_timestamp": "46:11",
+        "highlighted_content": null,
+        "id": 23675565,
+        "start_time": 2771.046,
+        "url": "https://faqieh.com/ar/media/897134?t=2771.046"
+      },
+      {
+        "content": "أن تعتقد النفي والإثبات، أن تعتقد أن الله مستحق للعبادة وحده وأنه لا يستحق العبادة أحد غير الله",
+        "end_time": 2803.706,
+        "formatted_timestamp": "46:26",
+        "highlighted_content": null,
+        "id": 23675566,
+        "start_time": 2786.886,
+        "url": "https://faqieh.com/ar/media/897134?t=2786.886"
+      },
+      {
+        "content": "انتبه يا عبد الله لو أن شخصا اعتقد في قلبه أن هناك من يستحق شيئا من العبادة غير الله",
+        "end_time": 2819.546,
+        "formatted_timestamp": "46:44",
+        "highlighted_content": null,
+        "id": 23675567,
+        "start_time": 2804.774,
+        "url": "https://faqieh.com/ar/media/897134?t=2804.774"
+      },
+      {
+        "content": "اعتقد اعتقادا وما عبد غير الله ابدا فانه مشرك لابد اولا من وجود النفي والاثبات في القلب اعتقادا",
+        "end_time": 2839.258,
+        "formatted_timestamp": "47:00",
+        "highlighted_content": null,
+        "id": 23675568,
+        "start_time": 2820.038,
+        "url": "https://faqieh.com/ar/media/897134?t=2820.038"
+      },
+      {
+        "content": "الإثبات إثبات الألوهية لله والنفي نفي الألوهية عن غير الله",
+        "end_time": 2850.746,
+        "formatted_timestamp": "47:19",
+        "highlighted_content": null,
+        "id": 23675569,
+        "start_time": 2839.622,
+        "url": "https://faqieh.com/ar/media/897134?t=2839.622"
+      },
+      {
+        "content": "ولا بد من قول هذا لو أن شخصا قال أشهد أن الله إله وأن محمدا رسول الله نقول ما أسلمت ما أسلمت",
+        "end_time": 2868.442,
+        "formatted_timestamp": "47:30",
+        "highlighted_content": null,
+        "id": 23675570,
+        "start_time": 2850.95,
+        "url": "https://faqieh.com/ar/media/897134?t=2850.95"
+      },
+      {
+        "content": "لا بد أن تقول أشهد أن لا إله إلا الله فتأتي بالإثبات والنفي وكذلك في العمل بعض الناس",
+        "end_time": 2885.018,
+        "formatted_timestamp": "47:48",
+        "highlighted_content": null,
+        "id": 23675571,
+        "start_time": 2868.806,
+        "url": "https://faqieh.com/ar/media/897134?t=2868.806"
+      },
+      {
+        "content": "يقول لا إله إلا الله ويزعم أنه يعتقد أنه لا إله إلا الله لكنه في العمل يعبد غير الله",
+        "end_time": 2900.506,
+        "formatted_timestamp": "48:06",
+        "highlighted_content": null,
+        "id": 23675572,
+        "start_time": 2886.214,
+        "url": "https://faqieh.com/ar/media/897134?t=2886.214"
+      },
+      {
+        "content": "أنا رأيت شخصا على قبر يقول لا اله الا الله وحده لا شريك له له الملك وله الحمد وهو على كل شيء قدير مائة مره ثم جثا على القبر وقال يا سيدي اغثنا يا سيدي المدد نقضت ما تقول",
+        "end_time": 2925.882,
+        "formatted_timestamp": "48:20",
+        "highlighted_content": null,
+        "id": 23675573,
+        "start_time": 2900.998,
+        "url": "https://faqieh.com/ar/media/897134?t=2900.998"
+      },
+      {
+        "content": "فلا بد من وجود العمل بأن تعبد الله وحده وتبرأ من الشرك كله وتكفر بالطاغوت وأن يكون ذلك بيقين",
+        "end_time": 2947.642,
+        "formatted_timestamp": "48:51",
+        "highlighted_content": null,
+        "id": 23675574,
+        "start_time": 2931.494,
+        "url": "https://faqieh.com/ar/media/897134?t=2931.494"
+      },
+      {
+        "content": "بعض الناس ليس عنده إشكال في أن تتكلم عن التوحيد لكن النفرة عنده أن تتكلم عن الكفر بالطاغوت",
+        "end_time": 2966.234,
+        "formatted_timestamp": "49:10",
+        "highlighted_content": null,
+        "id": 23675575,
+        "start_time": 2950.758,
+        "url": "https://faqieh.com/ar/media/897134?t=2950.758"
+      },
+      {
+        "content": "بعض الناس إذا تكلمت عن التوحيد ربما قبل لكن إذا جئت تتكلم عن الكفر بالطاغوت و وأنه لا يعبد أحد إلا الله وفصلت هذا ينفر منك ويخالفك",
+        "end_time": 2988.634,
+        "formatted_timestamp": "49:30",
+        "highlighted_content": null,
+        "id": 23675576,
+        "start_time": 2970.406,
+        "url": "https://faqieh.com/ar/media/897134?t=2970.406"
+      },
+      {
+        "content": "ولن يستمسك بالعروة الوثقى التي لا انفصام لها إلا من جمع بين الأمرين",
+        "end_time": 3002.458,
+        "formatted_timestamp": "49:53",
+        "highlighted_content": null,
+        "id": 23675577,
+        "start_time": 2993.35,
+        "url": "https://faqieh.com/ar/media/897134?t=2993.35"
+      },
+      {
+        "content": "كفر بالطاغوت ووحد الله سبحانه وتعالى، نعم أحسن الله إليكم قال رحمه الله الثامنة",
+        "end_time": 3014.88,
+        "formatted_timestamp": "50:02",
+        "highlighted_content": null,
+        "id": 23675578,
+        "start_time": 3002.982,
+        "url": "https://faqieh.com/ar/media/897134?t=3002.982"
+      },
+      {
+        "content": "أن الطاغوت عام في كل ما عبد من دون الله نعم الطاغوت الذي أمرنا بالكفر به كل ما عبد من دون الله",
+        "end_time": 3027.162,
+        "formatted_timestamp": "50:14",
+        "highlighted_content": null,
+        "id": 23675579,
+        "start_time": 3014.88,
+        "url": "https://faqieh.com/ar/media/897134?t=3014.88"
+      },
+      {
+        "content": "كل ما عبد من دون الله يجب أن نعتقد اعتقادا جازما أنه لا يستحق أن يعبد",
+        "end_time": 3037.21,
+        "formatted_timestamp": "50:27",
+        "highlighted_content": null,
+        "id": 23675580,
+        "start_time": 3027.782,
+        "url": "https://faqieh.com/ar/media/897134?t=3027.782"
+      },
+      {
+        "content": "هذا معنى الكفر بالطاغوت أن نس.. أن نعتقد اعتقادا جازما أنه لا يستحق أن يعبد ومن عبده فقد اتخذه طاغوتا",
+        "end_time": 3053.434,
+        "formatted_timestamp": "50:38",
+        "highlighted_content": null,
+        "id": 23675581,
+        "start_time": 3038.566,
+        "url": "https://faqieh.com/ar/media/897134?t=3038.566"
+      },
+      {
+        "content": "أما هو المعبود فقد يكون طاغوتا وقد لا يكون كما تقدم بيانه إذا يا أخوة انتبهوا عندنا عموم في الطاغوت من جهتين الجهة الأولى من جهة",
+        "end_time": 3072.89,
+        "formatted_timestamp": "50:54",
+        "highlighted_content": null,
+        "id": 23675582,
+        "start_time": 3054.47,
+        "url": "https://faqieh.com/ar/media/897134?t=3054.47"
+      },
+      {
+        "content": "الكفر بأنه يستحق العبادة الاعتقاد أنه لا يستحق العبادة هذا عام في كل المخلوقات",
+        "end_time": 3085.178,
+        "formatted_timestamp": "51:14",
+        "highlighted_content": null,
+        "id": 23675583,
+        "start_time": 3074.278,
+        "url": "https://faqieh.com/ar/media/897134?t=3074.278"
+      },
+      {
+        "content": "كل المعبودات التي يعبدها الناس يجب علينا جميعا أن نعتقد اعتقادا جازما أنهم لا يستحقون ذرة من العبادة",
+        "end_time": 3099.482,
+        "formatted_timestamp": "51:27",
+        "highlighted_content": null,
+        "id": 23675584,
+        "start_time": 3087.014,
+        "url": "https://faqieh.com/ar/media/897134?t=3087.014"
+      },
+      {
+        "content": "الأمر الثاني أن كل من عبد مخلوقا فقد اتخذه طاغوتا فقد اتخذه طاغوتا هذا العموم من جهة المتخذ أما المتخذ",
+        "end_time": 3116.57,
+        "formatted_timestamp": "51:40",
+        "highlighted_content": null,
+        "id": 23675585,
+        "start_time": 3100.646,
+        "url": "https://faqieh.com/ar/media/897134?t=3100.646"
+      },
+      {
+        "content": "فقد فصلنا فيه فيما مضى لا شك أن من كان من عباد الله الموحدين ليس طاغوتا في ذاته بل",
+        "end_time": 3133.754,
+        "formatted_timestamp": "51:58",
+        "highlighted_content": null,
+        "id": 23675586,
+        "start_time": 3118.15,
+        "url": "https://faqieh.com/ar/media/897134?t=3118.15"
+      },
+      {
+        "content": "الذين يعبدون من دون الله منهم من هم فضلاء المخلوقين",
+        "end_time": 3144.698,
+        "formatted_timestamp": "52:13",
+        "highlighted_content": null,
+        "id": 23675587,
+        "start_time": 3133.798,
+        "url": "https://faqieh.com/ar/media/897134?t=3133.798"
+      },
+      {
+        "content": "كنبينا صلى الله عليه وسلم والأنبياء عليهم السلام كعيسى عليه السلام",
+        "end_time": 3154.074,
+        "formatted_timestamp": "52:25",
+        "highlighted_content": null,
+        "id": 23675588,
+        "start_time": 3145.83,
+        "url": "https://faqieh.com/ar/media/897134?t=3145.83"
+      },
+      {
+        "content": "لكن الذين عبدوهم اتخذوهم طواغيت فظلموا من جهتين ظلمهم مركب الجهة الأولى أنهم عبدوا غير الله",
+        "end_time": 3173.082,
+        "formatted_timestamp": "52:36",
+        "highlighted_content": null,
+        "id": 23675589,
+        "start_time": 3156.422,
+        "url": "https://faqieh.com/ar/media/897134?t=3156.422"
+      },
+      {
+        "content": "وهذا أقبح الظلم إن الشرك لظلم عظيم الأمر الثاني أنهم عبدوا من لا يرضى بذلك",
+        "end_time": 3188.25,
+        "formatted_timestamp": "52:53",
+        "highlighted_content": null,
+        "id": 23675590,
+        "start_time": 3173.798,
+        "url": "https://faqieh.com/ar/media/897134?t=3173.798"
+      },
+      {
+        "content": "عبدوا من لا يرضى بذلك اذن عبدوا عيسى عليه السلام والذين الان يعبدون نبينا صلى الله عليه وسلم بأن يجعلوا الدعاء له ويدعونه",
+        "end_time": 3205.696,
+        "formatted_timestamp": "53:10",
+        "highlighted_content": null,
+        "id": 23675591,
+        "start_time": 3190.086,
+        "url": "https://faqieh.com/ar/media/897134?t=3190.086"
+      },
+      {
+        "content": "هؤلاء ظلموا مرتين ظلموا بعبادة غير الله وظلموا بعبادة الرسول عليه السلام وهو الذي كان ينهى عن ذلك",
+        "end_time": 3222.874,
+        "formatted_timestamp": "53:25",
+        "highlighted_content": null,
+        "id": 23675592,
+        "start_time": 3205.696,
+        "url": "https://faqieh.com/ar/media/897134?t=3205.696"
+      },
+      {
+        "content": "وهو الذي كان ينهى عن ذلك إذن انتبهوا لهذه القضية طيب في بعض كتب الشيخ شيخ الإسلام محمد عبد الوهاب رحمه الله قيد ذلك بقوله إن رضي بذلك",
+        "end_time": 3242.618,
+        "formatted_timestamp": "53:43",
+        "highlighted_content": null,
+        "id": 23675593,
+        "start_time": 3223.814,
+        "url": "https://faqieh.com/ar/media/897134?t=3223.814"
+      },
+      {
+        "content": "هنا مقصوده إن رضي بذلك أي من جهة ذاته... من جهة ذاته إذا عندنا جهة",
+        "end_time": 3258.266,
+        "formatted_timestamp": "54:05",
+        "highlighted_content": null,
+        "id": 23675594,
+        "start_time": 3245.446,
+        "url": "https://faqieh.com/ar/media/897134?t=3245.446"
+      },
+      {
+        "content": "اعتقاد أنه لا يستحق أن يعبد من دون الله وهذا عام ما يخرج عنه أحد جهة الاتخاذ نفسه",
+        "end_time": 3270.906,
+        "formatted_timestamp": "54:18",
+        "highlighted_content": null,
+        "id": 23675595,
+        "start_time": 3258.982,
+        "url": "https://faqieh.com/ar/media/897134?t=3258.982"
+      },
+      {
+        "content": "وهذا أيضا عام لا يخرج عنه معبود كل من عبد مخلوقا فقد اتخذه طاغوتا جهة المعبود ذاته هذا الرضي بذلك",
+        "end_time": 3287.93,
+        "formatted_timestamp": "54:30",
+        "highlighted_content": null,
+        "id": 23675596,
+        "start_time": 3270.918,
+        "url": "https://faqieh.com/ar/media/897134?t=3270.918"
+      },
+      {
+        "content": "فهو من رؤوس الطواغيت... من رؤوس الطواغيت وإن لم يكره ذلك فهو طاغوت",
+        "end_time": 3298.266,
+        "formatted_timestamp": "54:47",
+        "highlighted_content": null,
+        "id": 23675597,
+        "start_time": 3287.942,
+        "url": "https://faqieh.com/ar/media/897134?t=3287.942"
+      },
+      {
+        "content": "وان لم يرضى بذلك وكان يكرهه فليس من الطواغيت مثال الاول هؤلاء الناس الذين يدعون الناس لعبادتهم يدعون الناس لعبادتهم وتجد ان الواحد",
+        "end_time": 3321.04,
+        "formatted_timestamp": "55:01",
+        "highlighted_content": null,
+        "id": 23675598,
+        "start_time": 3301.286,
+        "url": "https://faqieh.com/ar/media/897134?t=3301.286"
+      },
+      {
+        "content": "واحد منهم الان الان يعيشون تجد ان الواحد منهم يتمدد على الكرسي ويمد رجله ويتبركون باصبعه الكبير يسجدون عليه ويعطونه ويعطي اتباعه هذا طاغوت",
+        "end_time": 3340.57,
+        "formatted_timestamp": "55:21",
+        "highlighted_content": null,
+        "id": 23675599,
+        "start_time": 3321.04,
+        "url": "https://faqieh.com/ar/media/897134?t=3321.04"
+      },
+      {
+        "content": "من رؤوس الطواغيت والمثال الثاني الذي ما كره مثل الشمس والقمر وكذا هي طواغيت بالنسبة لكونها معبودات",
+        "end_time": 3358.458,
+        "formatted_timestamp": "55:40",
+        "highlighted_content": null,
+        "id": 23675600,
+        "start_time": 3340.742,
+        "url": "https://faqieh.com/ar/media/897134?t=3340.742"
+      },
+      {
+        "content": "من دون الله عز وجل و و وقلنا ان الطاغوت الذي يرضى سيكون في جهنم مع اتباعه يتلاومون يسبون بعضهم ويتلا ويتلاومون",
+        "end_time": 3378.01,
+        "formatted_timestamp": "55:58",
+        "highlighted_content": null,
+        "id": 23675601,
+        "start_time": 3358.726,
+        "url": "https://faqieh.com/ar/media/897134?t=3358.726"
+      },
+      {
+        "content": "يعذب ويعذبون ومن عذابهم أنه يعذب بهم ويعذبون به",
+        "end_time": 3389.178,
+        "formatted_timestamp": "56:18",
+        "highlighted_content": null,
+        "id": 23675602,
+        "start_time": 3378.886,
+        "url": "https://faqieh.com/ar/media/897134?t=3378.886"
+      },
+      {
+        "content": "ومن عبد وهو غير كاره مثل الشمس والقمر فإنه مع عباده في جهنم لكنه لا يعذب وإنما يعذب به عباده",
+        "end_time": 3406.49,
+        "formatted_timestamp": "56:29",
+        "highlighted_content": null,
+        "id": 23675603,
+        "start_time": 3389.734,
+        "url": "https://faqieh.com/ar/media/897134?t=3389.734"
+      },
+      {
+        "content": "أما من لم يرضى وكان يكره فهو من عباد الله الصالحين من عباد الله الصالحين، نعم أحسن الله إليكم، قال رحمه الله",
+        "end_time": 3424.224,
+        "formatted_timestamp": "56:50",
+        "highlighted_content": null,
+        "id": 23675604,
+        "start_time": 3410.086,
+        "url": "https://faqieh.com/ar/media/897134?t=3410.086"
+      },
+      {
+        "content": "9. عظم شأن ثلاث الآيات المحكمات في سورة الأنعام عند السلف وفيها عشر مسائل أولها النهي عن الشرك. نعم هذه الآيات العظيمة فيها معالي الأمور",
+        "end_time": 3440.378,
+        "formatted_timestamp": "57:04",
+        "highlighted_content": null,
+        "id": 23675605,
+        "start_time": 3424.224,
+        "url": "https://faqieh.com/ar/media/897134?t=3424.224"
+      },
+      {
+        "content": "وقد كان السلف يعظمونها كما قلنا إن ابن إن ابن عباس رضي الله عنهما يراها الآيات المحكمة",
+        "end_time": 3450.426,
+        "formatted_timestamp": "57:21",
+        "highlighted_content": null,
+        "id": 23675606,
+        "start_time": 3441.382,
+        "url": "https://faqieh.com/ar/media/897134?t=3441.382"
+      },
+      {
+        "content": "وكان السلف يتواصون بها ويتذاكرونها فيها عشر مسائل المسألة الأولى النهي عن الشرك والنهي عن الشرك يستدعي الأمر بالتوحيد",
+        "end_time": 3469.21,
+        "formatted_timestamp": "57:31",
+        "highlighted_content": null,
+        "id": 23675607,
+        "start_time": 3451.334,
+        "url": "https://faqieh.com/ar/media/897134?t=3451.334"
+      },
+      {
+        "content": "إذا أمر بالتوحيد فهذا يستدعي النهي عن الشرك وإذا نهي عن الشرك فهذا يستدعي الأمر بالتوحيد وهذا أصل الأصول",
+        "end_time": 3487.258,
+        "formatted_timestamp": "57:49",
+        "highlighted_content": null,
+        "id": 23675608,
+        "start_time": 3469.35,
+        "url": "https://faqieh.com/ar/media/897134?t=3469.35"
+      },
+      {
+        "content": "ورأس الكليات ومفتاح الخيرات المسألة الثانية الوصية بالوالدين المسألة الثالثة النهي عن قتل الأولاد والمسألة الرابعة النهي عن قربان الفواحش",
+        "end_time": 3506.266,
+        "formatted_timestamp": "58:07",
+        "highlighted_content": null,
+        "id": 23675609,
+        "start_time": 3487.942,
+        "url": "https://faqieh.com/ar/media/897134?t=3487.942"
+      },
+      {
+        "content": "والمساله الخامسه النهي عن قتل النفس المعصومه الا بالحق. والمساله السادسه النهي عن قربان مال اليتيم الا بالتي هي احسن. والمساله السابعه الامر بالوفاء بالكيل والميزان. والمساله",
+        "end_time": 3526.416,
+        "formatted_timestamp": "58:26",
+        "highlighted_content": null,
+        "id": 23675610,
+        "start_time": 3506.662,
+        "url": "https://faqieh.com/ar/media/897134?t=3506.662"
+      },
+      {
+        "content": "الثامنه الامر بالعدل. والمساله التاسعه الامر بالوفاء بالعهد. والمساله العاشره الامر باتباع صراط الله المستقيم واجتناب السبل المفرقه ثم",
+        "end_time": 3546.202,
+        "formatted_timestamp": "58:46",
+        "highlighted_content": null,
+        "id": 23675611,
+        "start_time": 3526.416,
+        "url": "https://faqieh.com/ar/media/897134?t=3526.416"
+      },
+      {
+        "content": "هذه الأمور العشرة وصية الله وصية الله وبالتالي هي وصية رسول الله صلى الله عليه وسلم هذه الوصية العظيمة الجامعة النافعة من تدبرها فهم",
+        "end_time": 3576.442,
+        "formatted_timestamp": "59:06",
+        "highlighted_content": null,
+        "id": 23675612,
+        "start_time": 3546.566,
+        "url": "https://faqieh.com/ar/media/897134?t=3546.566"
+      },
+      {
+        "content": "ومن فهم تذكر واتعظ ومن تذكر واتعظ اتقى الفهم طريق الاتعاظ والاتعاظ طريق التقوى ولذلك يا أخوة",
+        "end_time": 3597.082,
+        "formatted_timestamp": "59:37",
+        "highlighted_content": null,
+        "id": 23675613,
+        "start_time": 3577.094,
+        "url": "https://faqieh.com/ar/media/897134?t=3577.094"
+      },
+      {
+        "content": "كثير من الناس يقول: لماذا نسمع الآيات وما نخشع؟ نسمع الآيات وما نخشع",
+        "end_time": 3610.938,
+        "formatted_timestamp": "1:00:00",
+        "highlighted_content": null,
+        "id": 23675614,
+        "start_time": 3600.07,
+        "url": "https://faqieh.com/ar/media/897134?t=3600.07"
+      },
+      {
+        "content": "السبب أن لا نفهم الآيات ولا نتدبر الآيات وبالتالي لا نتعظ بها",
+        "end_time": 3624.346,
+        "formatted_timestamp": "1:00:13",
+        "highlighted_content": null,
+        "id": 23675615,
+        "start_time": 3613.478,
+        "url": "https://faqieh.com/ar/media/897134?t=3613.478"
+      },
+      {
+        "content": "فلا يحصل تحصل لنا التقوى على حقيقتها والخشوع ما يكون الا عن تقوى اكثر الناس يا اخوها اليوم يعجبهم صوت الامام لا ما يقراه الامام",
+        "end_time": 3643.578,
+        "formatted_timestamp": "1:00:25",
+        "highlighted_content": null,
+        "id": 23675616,
+        "start_time": 3625.67,
+        "url": "https://faqieh.com/ar/media/897134?t=3625.67"
+      },
+      {
+        "content": "حتى أن بعض الناس يتابع الإمام في المقام الذي يقرأ به وانظر كيف خرج من الجواب إلى القرار",
+        "end_time": 3659.706,
+        "formatted_timestamp": "1:00:44",
+        "highlighted_content": null,
+        "id": 23675617,
+        "start_time": 3644.742,
+        "url": "https://faqieh.com/ar/media/897134?t=3644.742"
+      },
+      {
+        "content": "وكيف هنا اختل عندها المقام وبعض الناس يأتي إلى التلاوة بالمقامات ويقول تلاوة خاشعة",
+        "end_time": 3671.258,
+        "formatted_timestamp": "1:01:01",
+        "highlighted_content": null,
+        "id": 23675618,
+        "start_time": 3661.83,
+        "url": "https://faqieh.com/ar/media/897134?t=3661.83"
+      },
+      {
+        "content": "الخشوع ما هو في التلاوة الخشوع في المقام هذا المقام حزين أصلا أصلا مثل الصبا هذا حزين أصلا المقام الخشوع يكون في القلب",
+        "end_time": 3689.114,
+        "formatted_timestamp": "1:01:11",
+        "highlighted_content": null,
+        "id": 23675619,
+        "start_time": 3671.718,
+        "url": "https://faqieh.com/ar/media/897134?t=3671.718"
+      },
+      {
+        "content": "وتزيين القرآن بالصوت أن تقرأ بحيث أن من سمعك يحسبك تخشى الله ليس أن تأتي بالمقامات",
+        "end_time": 3706.97,
+        "formatted_timestamp": "1:01:29",
+        "highlighted_content": null,
+        "id": 23675620,
+        "start_time": 3689.734,
+        "url": "https://faqieh.com/ar/media/897134?t=3689.734"
+      },
+      {
+        "content": "هذه المقامات الموسيقية محدثة ثم ركب عليها تلاوة القرآن وأحد القراء الكبار في مصر",
+        "end_time": 3720.154,
+        "formatted_timestamp": "1:01:47",
+        "highlighted_content": null,
+        "id": 23675621,
+        "start_time": 3707.014,
+        "url": "https://faqieh.com/ar/media/897134?t=3707.014"
+      },
+      {
+        "content": "لما اراد ان يتقدم ليكون من القراء في الاذاعه والتلفزيون واختبروه كان صوته جميلا لكن قالوا له تعلم المقامات قال والله ما كنت لاقرا القران بمقامات المطربي فابى",
+        "end_time": 3739.76,
+        "formatted_timestamp": "1:02:00",
+        "highlighted_content": null,
+        "id": 23675622,
+        "start_time": 3720.454,
+        "url": "https://faqieh.com/ar/media/897134?t=3720.454"
+      },
+      {
+        "content": "فمكّن الله له فصار شيخ القراء المشكلة يا إخوة أن الناس اليوم لا يتدبرون الآيات",
+        "end_time": 3754.266,
+        "formatted_timestamp": "1:02:19",
+        "highlighted_content": null,
+        "id": 23675623,
+        "start_time": 3739.76,
+        "url": "https://faqieh.com/ar/media/897134?t=3739.76"
+      },
+      {
+        "content": "ولا يستمعون الآيات يستمعون صوت الإمام ورنة الإمام هذا أبعدنا عن الخشوع إذا أردت أن تخشع فاستمع للآيات",
+        "end_time": 3772.442,
+        "formatted_timestamp": "1:02:35",
+        "highlighted_content": null,
+        "id": 23675624,
+        "start_time": 3755.654,
+        "url": "https://faqieh.com/ar/media/897134?t=3755.654"
+      },
+      {
+        "content": "وافهمها فإنك إذا فهمتها اتعظت بها وإذا اتعظت لان قلبك ولا بد فهذا طريق إحياء القلوب",
+        "end_time": 3790.97,
+        "formatted_timestamp": "1:02:54",
+        "highlighted_content": null,
+        "id": 23675625,
+        "start_time": 3774.662,
+        "url": "https://faqieh.com/ar/media/897134?t=3774.662"
+      },
+      {
+        "content": "حتى نخشى في صلاتنا لنستمع ما يقرأ الإمام بعض الناس يخرج من الصلاة وهو لا يعرف من مما حصل في الصلاة إلا المقام الذي قرأ به الشيخ ما هي الآيات ما يدري",
+        "end_time": 3810.266,
+        "formatted_timestamp": "1:03:12",
+        "highlighted_content": null,
+        "id": 23675626,
+        "start_time": 3792.23,
+        "url": "https://faqieh.com/ar/media/897134?t=3792.23"
+      },
+      {
+        "content": "لكن ما شاء الله اليوم قرأ لنا بالكرد اليوم قرأ لنا بالصبا اليوم كذا أعوذ بالله ما شرع لنا هذا ما شرع لنا هذا",
+        "end_time": 3826.842,
+        "formatted_timestamp": "1:03:31",
+        "highlighted_content": null,
+        "id": 23675627,
+        "start_time": 3811.014,
+        "url": "https://faqieh.com/ar/media/897134?t=3811.014"
+      },
+      {
+        "content": "نحضر قلوبنا عند الصلاة نستمع الآيات نفهمها نتعظ بها تخشع قلوبنا نتلذذ بصلاتنا",
+        "end_time": 3843.13,
+        "formatted_timestamp": "1:03:47",
+        "highlighted_content": null,
+        "id": 23675628,
+        "start_time": 3827.302,
+        "url": "https://faqieh.com/ar/media/897134?t=3827.302"
+      },
+      {
+        "content": "لو وصلنا إلى هذا والله لو أطال الإمام ما أطال ما نمل هذه فائدة جاءت في... في الطريق، نعم",
+        "end_time": 3861.434,
+        "formatted_timestamp": "1:04:03",
+        "highlighted_content": null,
+        "id": 23675629,
+        "start_time": 3843.43,
+        "url": "https://faqieh.com/ar/media/897134?t=3843.43"
+      },
+      {
+        "content": "أحسن الله إليكم، قال رحمه الله العاشرة الايات المحكمات في سوره الاسراء وفيها ثماني عشره مساله بداها الله بقوله: لا تجعل مع الله الها اخر فتقعد مذموما مخذولا وختمها بقوله ولا تجعل مع الله الها اخر فتلقى في جهنم",
+        "end_time": 3885.264,
+        "formatted_timestamp": "1:04:21",
+        "highlighted_content": null,
+        "id": 23675630,
+        "start_time": 3861.766,
+        "url": "https://faqieh.com/ar/media/897134?t=3861.766"
+      },
+      {
+        "content": "إنما ملوما مدحورا ونبهنا الله سبحانه على عظم شأن هذه المسائل بقوله ذلك مما اوحى اليك ربك من الحكمه. نعم هذه الفائده في اكثر النسخ",
+        "end_time": 3905.21,
+        "formatted_timestamp": "1:04:45",
+        "highlighted_content": null,
+        "id": 23675631,
+        "start_time": 3885.264,
+        "url": "https://faqieh.com/ar/media/897134?t=3885.264"
+      },
+      {
+        "content": "وفيها ثمانية عشر وبعض النسخ منها نسخة سماحة الشيخ محمد بن إبراهيم رحمه الله ثمانية عشر على الصواب على الصواب",
+        "end_time": 3922.138,
+        "formatted_timestamp": "1:05:06",
+        "highlighted_content": null,
+        "id": 23675632,
+        "start_time": 3906.31,
+        "url": "https://faqieh.com/ar/media/897134?t=3906.31"
+      },
+      {
+        "content": "هذه الثماني عشر مسألة أكثرها مشترك مع المسائل في الآيات السابقة لكن هنا فائدة عظيمة وهي أن الله عز وجل بدأ هذه المسائل بالنهي عن الشرك",
+        "end_time": 3940.506,
+        "formatted_timestamp": "1:05:22",
+        "highlighted_content": null,
+        "id": 23675633,
+        "start_time": 3922.662,
+        "url": "https://faqieh.com/ar/media/897134?t=3922.662"
+      },
+      {
+        "content": "وهذا يستدعي الأمر بالتوحيد فقال سبحانه لا تجعل مع الله إلها آخر فتقعد مذموما مخذولا يعني أيها المكلف",
+        "end_time": 3958.714,
+        "formatted_timestamp": "1:05:40",
+        "highlighted_content": null,
+        "id": 23675634,
+        "start_time": 3940.838,
+        "url": "https://faqieh.com/ar/media/897134?t=3940.838"
+      },
+      {
+        "content": "لا تجعل مع الله إلها آخر نكرة في سياق النفي وتعم كل المخلوقات فتقعد أي في دنياك",
+        "end_time": 3974.01,
+        "formatted_timestamp": "1:05:59",
+        "highlighted_content": null,
+        "id": 23675635,
+        "start_time": 3959.174,
+        "url": "https://faqieh.com/ar/media/897134?t=3959.174"
+      },
+      {
+        "content": "مذموما غاية الذنب وأعظم الذنب لأن ذم الله للمشركين وذم رسول الله صلى الله عليه وسلم للمشركين ينصب عليك مخذولا",
+        "end_time": 3992.538,
+        "formatted_timestamp": "1:06:14",
+        "highlighted_content": null,
+        "id": 23675636,
+        "start_time": 3974.278,
+        "url": "https://faqieh.com/ar/media/897134?t=3974.278"
+      },
+      {
+        "content": "لا يعينك الله ولا ينصرك الله ولا يسددك الله إذا الشرك بالله سبب للذم في الدنيا والخذلان",
+        "end_time": 4009.498,
+        "formatted_timestamp": "1:06:32",
+        "highlighted_content": null,
+        "id": 23675637,
+        "start_time": 3992.582,
+        "url": "https://faqieh.com/ar/media/897134?t=3992.582"
+      },
+      {
+        "content": "وختمها سبحانه وتعالى بالنهي عن الشرك فقال ولا تجعل مع الله إلها آخر فتلقى في جهنم ملوما مدحورا",
+        "end_time": 4028.058,
+        "formatted_timestamp": "1:06:52",
+        "highlighted_content": null,
+        "id": 23675638,
+        "start_time": 4012.294,
+        "url": "https://faqieh.com/ar/media/897134?t=4012.294"
+      },
+      {
+        "content": "ولا تجعل أيها المكلف مع الله إلها آخر ثم انظر النتيجة هنا فتلقى في جهنم يعني هذا يوم القيامة خالدا مخلدا فيها",
+        "end_time": 4044.09,
+        "formatted_timestamp": "1:07:09",
+        "highlighted_content": null,
+        "id": 23675639,
+        "start_time": 4029.478,
+        "url": "https://faqieh.com/ar/media/897134?t=4029.478"
+      },
+      {
+        "content": "و... ويلحقك اللوم من الله ومن الملائكة ومن خزنة النار ومن نفسك",
+        "end_time": 4059.834,
+        "formatted_timestamp": "1:07:26",
+        "highlighted_content": null,
+        "id": 23675640,
+        "start_time": 4046.854,
+        "url": "https://faqieh.com/ar/media/897134?t=4046.854"
+      },
+      {
+        "content": "وتكون في النار ذليلا مبعدا عن كل راحة انظروا يا إخوة الآية الأولى النتيجة فيها في الدنيا تكون في الدنيا مذموما مخذولا",
+        "end_time": 4077.658,
+        "formatted_timestamp": "1:07:40",
+        "highlighted_content": null,
+        "id": 23675641,
+        "start_time": 4060.582,
+        "url": "https://faqieh.com/ar/media/897134?t=4060.582"
+      },
+      {
+        "content": "الايه الاخيره النتيجه فيها في الاخره تلقى في جهنم خالدا مخلدا فيها ملوما من الله والملائكه وخزنه النار من الملائكه ايضا ومنه",
+        "end_time": 4097.616,
+        "formatted_timestamp": "1:07:57",
+        "highlighted_content": null,
+        "id": 23675642,
+        "start_time": 4077.862,
+        "url": "https://faqieh.com/ar/media/897134?t=4077.862"
+      },
+      {
+        "content": "نفسك وتكون مهانا مبعدا عن كل راحه فلا راحه لك ابدا ابد الاباد هذا اولا ملحوظه ان",
+        "end_time": 4116.634,
+        "formatted_timestamp": "1:08:17",
+        "highlighted_content": null,
+        "id": 23675643,
+        "start_time": 4097.616,
+        "url": "https://faqieh.com/ar/media/897134?t=4097.616"
+      },
+      {
+        "content": "الله عز وجل في أول الآيات نهى عن الشرك وبين العاقبة في الدنيا وفي آخر الآيات نهى عن الشرك وبين العاقبة في الآخرة ثم انظر كيف كان التوحيد",
+        "end_time": 4132.282,
+        "formatted_timestamp": "1:08:36",
+        "highlighted_content": null,
+        "id": 23675644,
+        "start_time": 4116.71,
+        "url": "https://faqieh.com/ar/media/897134?t=4116.71"
+      },
+      {
+        "content": "والبراءة من الشرك سورا لهذه الحقوق نهينا عن الشرك في أولها ثم ذكرت هذه المسائل ثم نهينا عن الشرك في آخرها فدل هذا على أن هذه المسائل لا تنفع إلا بالتوحيد",
+        "end_time": 4154.874,
+        "formatted_timestamp": "1:08:52",
+        "highlighted_content": null,
+        "id": 23675645,
+        "start_time": 4132.326,
+        "url": "https://faqieh.com/ar/media/897134?t=4132.326"
+      },
+      {
+        "content": "لا تنفع ولا تكون خيرا ولا تكون عملا صالحا إلا بالتوحيد لأن الله سوّرها بالتوحيد إذا دلّت",
+        "end_time": 4174.554,
+        "formatted_timestamp": "1:09:15",
+        "highlighted_content": null,
+        "id": 23675646,
+        "start_time": 4155.974,
+        "url": "https://faqieh.com/ar/media/897134?t=4155.974"
+      },
+      {
+        "content": "هذه الآيات على أن عاقبة الشرك أسوأ عاقبة في الدنيا والآخرة",
+        "end_time": 4188.89,
+        "formatted_timestamp": "1:09:35",
+        "highlighted_content": null,
+        "id": 23675647,
+        "start_time": 4175.814,
+        "url": "https://faqieh.com/ar/media/897134?t=4175.814"
+      },
+      {
+        "content": "وعلى أن كل خير لا يكون خيرا إلا بالتوحيد فإذا دنسه الشرك انطفأ خيره انطفأ خيره لعلنا نقف عند هذه النقطة",
+        "end_time": 4208.762,
+        "formatted_timestamp": "1:09:50",
+        "highlighted_content": null,
+        "id": 23675648,
+        "start_time": 4190.758,
+        "url": "https://faqieh.com/ar/media/897134?t=4190.758"
+      },
+      {
+        "content": "لا تملوا يا أخوة هذه فوائد عظيمة جدا تقوي عندنا اليقين وتعيننا",
+        "end_time": 4225.498,
+        "formatted_timestamp": "1:10:09",
+        "highlighted_content": null,
+        "id": 23675649,
+        "start_time": 4209.766,
+        "url": "https://faqieh.com/ar/media/897134?t=4209.766"
+      },
+      {
+        "content": "بعد عون ربنا سبحانه على ان نبين للناس وندعوهم اعظم دعوه الى التوحيد والبراءه من الشرك اسال الله عز وجل ان يفقهنا في دينه وان يستعملنا في طاعته اللهم اجعل ايامنا خيرا لنا اللهم",
+        "end_time": 4245.328,
+        "formatted_timestamp": "1:10:25",
+        "highlighted_content": null,
+        "id": 23675650,
+        "start_time": 4225.574,
+        "url": "https://faqieh.com/ar/media/897134?t=4225.574"
+      },
+      {
+        "content": "اجعل ايامنا خيرا لنا اللهم اجعل ايامنا خيرا لنا اللهم اغفر لنا ما مضى واعنا على ما ياتي واجعلنا على استقامه على دينك واكرمنا بالدعوه الى التوحيد واعذنا يا ربنا من شرور انفسنا والشياطين",
+        "end_time": 4264.848,
+        "formatted_timestamp": "1:10:45",
+        "highlighted_content": null,
+        "id": 23675651,
+        "start_time": 4245.328,
+        "url": "https://faqieh.com/ar/media/897134?t=4245.328"
+      },
+      {
+        "content": "إلى اللقاء القادم ، كما اخبرتكم بالامس لن يكون عندنا اليوم درس في العصر وهذا استثناء وليس تغييرا للجدول هذا استثناء فقط وما اخفيكم لطلب بعض الطلاب لطلب بعض الطلاب وانا هين لين مع الطلاب لكن",
+        "end_time": 4285.184,
+        "formatted_timestamp": "1:11:04",
+        "highlighted_content": null,
+        "id": 23675652,
+        "start_time": 4264.848,
+        "url": "https://faqieh.com/ar/media/897134?t=4264.848"
+      },
+      {
+        "content": "بحيث ما يصل الى درجه يعني التفريط فلطلب بعض الطلاب لن يكون عندنا درس العصر اليوم ولكن ان شاء الله في في الاسابيع القادمه سيعود درس العصر بارك الله في الجميع وتقبل الله من الجميع والله تعالى",
+        "end_time": 4304.816,
+        "formatted_timestamp": "1:11:25",
+        "highlighted_content": null,
+        "id": 23675653,
+        "start_time": 4285.184,
+        "url": "https://faqieh.com/ar/media/897134?t=4285.184"
+      },
+      {
+        "content": "أعلى وأعلى من صف-",
+        "end_time": 4307.034,
+        "formatted_timestamp": "1:11:44",
+        "highlighted_content": null,
+        "id": 23675654,
+        "start_time": 4304.816,
+        "url": "https://faqieh.com/ar/media/897134?t=4304.816"
+      }
+    ],
+    "segments_count": 244,
+    "url": "https://faqieh.com/ar/media/897134"
+  }
+}

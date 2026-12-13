@@ -1,0 +1,107 @@
+# طلب بإكمال كتاب شرح ابن رجب على صحيح البخاري بنفس طريقة المؤلف
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/531611/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/531611/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/531611/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 531611,
+    "segments": [
+      {
+        "content": "بارك الله فيكم ونفعني بكم وجزاكم الله خيرًا جزاءً آمنًا وإياكم",
+        "end_time": 5.05,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24945613,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/531611?t=0.0"
+      },
+      {
+        "content": "هذا جزاه الله خير يعني أحسن الظن كثيرا يعني قال نطلب تكملوا شرح ابن رجب على صحيح البخاري بنفس طريقته ذكر كلاما يعني المقصود أن نحبكم أحبك الله جزاك الله خير على حسن ظنك يعني مثل هذا هذه هذا الكتاب شرح ابن رجب شرح عظيم",
+        "end_time": 25.168,
+        "formatted_timestamp": "0:05",
+        "highlighted_content": null,
+        "id": 24945614,
+        "start_time": 5.414,
+        "url": "https://faqieh.com/ar/media/531611?t=5.414"
+      },
+      {
+        "content": "وإن كان لم يكمل، ولا يمكن يعني أن يسلك الطريق أو نفس الطريق إلا من آتاه الله سبحانه وتعالى من الفهم والحفظ والفقه والنفس الطويل",
+        "end_time": 41.594,
+        "formatted_timestamp": "0:25",
+        "highlighted_content": null,
+        "id": 24945615,
+        "start_time": 25.168,
+        "url": "https://faqieh.com/ar/media/531611?t=25.168"
+      },
+      {
+        "content": "وخصائص أخرى كانت ظاهره في الامام رجب رحمه الله هذا فيفوق شرحه يعني حد علمي ان شرحه يفوق جميع الشروح المطبوعه يعني من حيث الجمله يعني لا يكاد يصل شرح من الشروح الى شرح ابن رجب رحمه الله تشرح الحافظ بن حجر وغيره وكثير",
+        "end_time": 64.944,
+        "formatted_timestamp": "0:42",
+        "highlighted_content": null,
+        "id": 24945616,
+        "start_time": 42.054,
+        "url": "https://faqieh.com/ar/media/531611?t=42.054"
+      },
+      {
+        "content": "من الشروح هي عيال على شرح الحافظ بن حجر رحمه الله، هناك شروح قبله لكن شرح ابن رجب شرح عظيم، وفيه سقط فيه يعني خرم كثير وهو كتاب الجنائز في حد علمي هذا الموجود منه",
+        "end_time": 82.944,
+        "formatted_timestamp": "1:04",
+        "highlighted_content": null,
+        "id": 24945617,
+        "start_time": 64.944,
+        "url": "https://faqieh.com/ar/media/531611?t=64.944"
+      },
+      {
+        "content": "لكن لا شك ان بعض الشروح مثل حاضر حجر تتميز بتميز يتعلق بالتراجم والرجال ابن رجب رحمه الله لا عنايته بنفس شرح الترجمه وبيان الترجمه وبمراد البخاري كثيرا من كلامه حينما يتكلم في بعض المسائل",
+        "end_time": 102.688,
+        "formatted_timestamp": "1:22",
+        "highlighted_content": null,
+        "id": 24945618,
+        "start_time": 82.944,
+        "url": "https://faqieh.com/ar/media/531611?t=82.944"
+      },
+      {
+        "content": "تكون مصنفا مستقلا على طريقه علماء زمانه والذين قبله من شيوخه يعني الذين ادركهم او ادرك مثل الامام ابن القيم رحمه الله ولم يدرك شيخ الاسلام رحمه الله لكن ابن القيم رحمه الله هو يعني",
+        "end_time": 122.352,
+        "formatted_timestamp": "1:42",
+        "highlighted_content": null,
+        "id": 24945619,
+        "start_time": 102.688,
+        "url": "https://faqieh.com/ar/media/531611?t=102.688"
+      },
+      {
+        "content": "درس عنه نحو من سنه نحو من سنه لانه ولد ولد سنه 736 رحمه الله قبل وفاه بلقي بنحو 15 عاما وذكر كلام عنه قرأ عليه النونيه المقصود ان هذا الشرح شرح عظيم",
+        "end_time": 141.872,
+        "formatted_timestamp": "2:02",
+        "highlighted_content": null,
+        "id": 24945620,
+        "start_time": 122.352,
+        "url": "https://faqieh.com/ar/media/531611?t=122.352"
+      },
+      {
+        "content": "فـ نسأل الله سبحانه وتعالى ييسر من يسلك هذا المسلك شك وله اختيارات وله استنباطات عجيبة في هذا الشرح كما هي طريقته رحمه الله في شروحه",
+        "end_time": 162.33,
+        "formatted_timestamp": "2:21",
+        "highlighted_content": null,
+        "id": 24945621,
+        "start_time": 141.872,
+        "url": "https://faqieh.com/ar/media/531611?t=141.872"
+      },
+      {
+        "content": "وهو إمام في العلل، إمام عظيم، إذا تكلم في الحديث كأن كلامه كلام المتقدمين الكبار، حفاظ المتقدمين",
+        "end_time": 174.976,
+        "formatted_timestamp": "2:44",
+        "highlighted_content": null,
+        "id": 24945622,
+        "start_time": 164.262,
+        "url": "https://faqieh.com/ar/media/531611?t=164.262"
+      }
+    ],
+    "segments_count": 10,
+    "url": "https://faqieh.com/ar/media/531611"
+  }
+}

@@ -1,0 +1,620 @@
+# أهمية العقيدة.
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/361385/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/361385/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/361385/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 361385,
+    "segments": [
+      {
+        "content": "فقد روى الإمام مسلم عن يحيى بن يعمر وهو تابعي من أهل البصرة قال كان أول من قال بالقدر في البصرة معبد الجهني",
+        "end_time": 19.898,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25163418,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/361385?t=0.0"
+      },
+      {
+        "content": "يعني ظهرت في البصرة بدعة عقدية قبيحة ظهر انحراف في باب العقيدة على يد رجل يسمى معبد الجهني",
+        "end_time": 39.802,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 25163419,
+        "start_time": 19.91,
+        "url": "https://faqieh.com/ar/media/361385?t=19.91"
+      },
+      {
+        "content": "هذا معبد أنكر القدر وزعم ان افعال العباد وان الاشياء تجري دون تقدير من الله تعالى يقول يحيى كان اول من قال بالقدر في البصره معبد الجهني فانطلقت",
+        "end_time": 63.84,
+        "formatted_timestamp": "0:39",
+        "highlighted_content": null,
+        "id": 25163420,
+        "start_time": 39.814,
+        "url": "https://faqieh.com/ar/media/361385?t=39.814"
+      },
+      {
+        "content": "أنا وحميد بن عبد الرحمن صاحب له تابعي آخر فانطلقت أنا وحميد بن عبد الرحمن حاجين أو معتمرين فقلنا لو لقينا أحدا من أصحاب",
+        "end_time": 83.504,
+        "formatted_timestamp": "1:03",
+        "highlighted_content": null,
+        "id": 25163421,
+        "start_time": 63.84,
+        "url": "https://faqieh.com/ar/media/361385?t=63.84"
+      },
+      {
+        "content": "لرسول الله صلى الله عليه وسلم فسألناه عما يقول هؤلاء في القدر",
+        "end_time": 92.368,
+        "formatted_timestamp": "1:23",
+        "highlighted_content": null,
+        "id": 25163422,
+        "start_time": 83.504,
+        "url": "https://faqieh.com/ar/media/361385?t=83.504"
+      },
+      {
+        "content": "فوفق لنا عبد الله بن عمر داخلا المسجد فاكتنفته أنا وصاحبي أحدنا عن يمينه والآخر عن شماره",
+        "end_time": 106.096,
+        "formatted_timestamp": "1:32",
+        "highlighted_content": null,
+        "id": 25163423,
+        "start_time": 92.368,
+        "url": "https://faqieh.com/ar/media/361385?t=92.368"
+      },
+      {
+        "content": "وقلت له: يا أبا عبد الرحمن، إن قبلنا قوما يقرؤون القرآن ويتقصرون العلم، يعني قوم عندهم علم، عندهم قراءة قرآن، لكن",
+        "end_time": 123.44,
+        "formatted_timestamp": "1:46",
+        "highlighted_content": null,
+        "id": 25163424,
+        "start_time": 106.096,
+        "url": "https://faqieh.com/ar/media/361385?t=106.096"
+      },
+      {
+        "content": "قال غير انهم يزعمون ان الامر انف وان لا قدر يعني لا يوجد قدر والعباد يجرون في الامور بغير تقدير الله تعالى انظر عبد الله بن عمر الرقيق",
+        "end_time": 141.594,
+        "formatted_timestamp": "2:03",
+        "highlighted_content": null,
+        "id": 25163425,
+        "start_time": 123.44,
+        "url": "https://faqieh.com/ar/media/361385?t=123.44"
+      },
+      {
+        "content": "الذي يبتعد عن الفتن يبتعد عما نسميه مشاكل ماذا كان موقفه من هذا الانحراف العقدي",
+        "end_time": 151.744,
+        "formatted_timestamp": "2:21",
+        "highlighted_content": null,
+        "id": 25163426,
+        "start_time": 141.638,
+        "url": "https://faqieh.com/ar/media/361385?t=141.638"
+      },
+      {
+        "content": "قال عبد الله لما سمع هذا الكلام ضاربا بعبادة هؤلاء، وبتقهرهم العلم، وبدعواهم قراءة القرآن عرض الحائط،",
+        "end_time": 164.912,
+        "formatted_timestamp": "2:31",
+        "highlighted_content": null,
+        "id": 25163427,
+        "start_time": 151.744,
+        "url": "https://faqieh.com/ar/media/361385?t=151.744"
+      },
+      {
+        "content": "قَالَ إِذَا لَقِيتَ أُولَٰئِكَ فَأَخْبِرْهُمْ أَنِّي بَرِيءٌ مِّنْهُمْ وانهم برءاء مني والذي يحلف به عبد الله بن عمر لو ان لاحدهم مثل احد ذهبا فانفقه ما قبل منه حتى يؤمن بالقدر ثم قال حدثني",
+        "end_time": 192.688,
+        "formatted_timestamp": "2:44",
+        "highlighted_content": null,
+        "id": 25163428,
+        "start_time": 164.912,
+        "url": "https://faqieh.com/ar/media/361385?t=164.912"
+      },
+      {
+        "content": "أبي يعني أمير المؤمنين عمر بن الخطاب وسرد حديث جبريل المشهور الذي تعرفونه حديثنا اليوم يا إخوان عن أمر هو أهم أمور الدين على الإطلاق",
+        "end_time": 210.32,
+        "formatted_timestamp": "3:12",
+        "highlighted_content": null,
+        "id": 25163429,
+        "start_time": 192.688,
+        "url": "https://faqieh.com/ar/media/361385?t=192.688"
+      },
+      {
+        "content": "هو أعظم ما جاء به الرسل قاطبة من أولهم إلى آخرهم حديثنا عن العقيدة",
+        "end_time": 221.088,
+        "formatted_timestamp": "3:30",
+        "highlighted_content": null,
+        "id": 25163430,
+        "start_time": 210.32,
+        "url": "https://faqieh.com/ar/media/361385?t=210.32"
+      },
+      {
+        "content": "العقيدة التي ينبغي أن يستمسك بها المسلمون، العقيدة التي سميت عقيدة لأنها ينبغي أن تستقر في القلب وتنعقد عليه كما تنعقد عقدة الخير،",
+        "end_time": 239.104,
+        "formatted_timestamp": "3:41",
+        "highlighted_content": null,
+        "id": 25163431,
+        "start_time": 221.088,
+        "url": "https://faqieh.com/ar/media/361385?t=221.088"
+      },
+      {
+        "content": "العقيده التي هي التوحيد توحيد الله وترك الشرك والولاء والبراء والايمان بالملائكه واليوم الاخر والرسل والكتب والاقدار على الوجه الشرعي العقيده التي هي اساس كل خير",
+        "end_time": 258.704,
+        "formatted_timestamp": "3:59",
+        "highlighted_content": null,
+        "id": 25163432,
+        "start_time": 239.104,
+        "url": "https://faqieh.com/ar/media/361385?t=239.104"
+      },
+      {
+        "content": "التي هي مصحح الايمان، التي هي محرك القلب الى الله. هذه العقيده يا اخوان حتى تعرف اهميتها وتعرف خطر فسادها، اريد ان اجري لك مقارنتين، مقارنه",
+        "end_time": 278.682,
+        "formatted_timestamp": "4:18",
+        "highlighted_content": null,
+        "id": 25163433,
+        "start_time": 258.704,
+        "url": "https://faqieh.com/ar/media/361385?t=258.704"
+      },
+      {
+        "content": "من عهد النبوة ومقارنة من زمن إمام أهل السنة أحمد بن حنبل",
+        "end_time": 289.146,
+        "formatted_timestamp": "4:38",
+        "highlighted_content": null,
+        "id": 25163434,
+        "start_time": 278.854,
+        "url": "https://faqieh.com/ar/media/361385?t=278.854"
+      },
+      {
+        "content": "أما المقارنة التي في زمن النبوة، كان رجل كما في الصحيح اسمه عبد الله يلقب حمار،",
+        "end_time": 300.528,
+        "formatted_timestamp": "4:49",
+        "highlighted_content": null,
+        "id": 25163435,
+        "start_time": 289.254,
+        "url": "https://faqieh.com/ar/media/361385?t=289.254"
+      },
+      {
+        "content": "وكان يأتي إلى النبي عليه الصلاة والسلام ويضحكه ويسر منه النبي عليه الصلاة والسلام غير أن عبد الله هذا كان يشرب الخمر",
+        "end_time": 313.952,
+        "formatted_timestamp": "5:00",
+        "highlighted_content": null,
+        "id": 25163436,
+        "start_time": 300.528,
+        "url": "https://faqieh.com/ar/media/361385?t=300.528"
+      },
+      {
+        "content": "فكان اذا شرب الخمر اتي به الى النبي صلى الله عليه وسلم انظر الشريعه ليس فيها مجامله، ليس فيها مداهنه، ليس فيها ابعاد لاحكام الله فكان النبي عليه الصلاه والسلام يحده ويجلده فمرة جيء به",
+        "end_time": 333.68,
+        "formatted_timestamp": "5:13",
+        "highlighted_content": null,
+        "id": 25163437,
+        "start_time": 313.952,
+        "url": "https://faqieh.com/ar/media/361385?t=313.952"
+      },
+      {
+        "content": "فقال أحد الصحابة: لعنه الله، ما أكثر ما يؤتى به، فماذا قال النبي عليه الصلاة والسلام؟",
+        "end_time": 350.042,
+        "formatted_timestamp": "5:33",
+        "highlighted_content": null,
+        "id": 25163438,
+        "start_time": 333.68,
+        "url": "https://faqieh.com/ar/media/361385?t=333.68"
+      },
+      {
+        "content": "رغم انه شارب خمر، رغم انه مقترف لكبيره، رغم انه يعاقر ام الخبائث، قال النبي عليه الصلاه والسلام: لا تلعن لا تلعن فانه يحب الله ورسوله.",
+        "end_time": 369.008,
+        "formatted_timestamp": "5:50",
+        "highlighted_content": null,
+        "id": 25163439,
+        "start_time": 350.086,
+        "url": "https://faqieh.com/ar/media/361385?t=350.086"
+      },
+      {
+        "content": "النبي عليه الصلاه والسلام تاتي اليه زاميه يقيم عليها الحد يرجمها لكنه يقول لمن سبها لا تسبها فلقد تابت توبه لو تابها صاحب مكس لغفر له قال لقد تابت توبه",
+        "end_time": 388.624,
+        "formatted_timestamp": "6:09",
+        "highlighted_content": null,
+        "id": 25163440,
+        "start_time": 369.008,
+        "url": "https://faqieh.com/ar/media/361385?t=369.008"
+      },
+      {
+        "content": "لو وزعت على 70 من اهل المدينه لوسعتهم انظروا يا اخوان كيف يتعامل النبي عليه الصلاه والسلام مع المعاصي الشهوانيه يقيم الحدود يكون حازما غير انه يلين يلين الجانب",
+        "end_time": 408.378,
+        "formatted_timestamp": "6:28",
+        "highlighted_content": null,
+        "id": 25163441,
+        "start_time": 388.624,
+        "url": "https://faqieh.com/ar/media/361385?t=388.624"
+      },
+      {
+        "content": "أما تعالوا لننظر كيف يتعامل مع الانحرافات العقدية، انظر يأتيه رجل يأتيه رجل يقول له كلمة يسيرة يقول له ما شاء الله وشئت",
+        "end_time": 427.098,
+        "formatted_timestamp": "6:48",
+        "highlighted_content": null,
+        "id": 25163442,
+        "start_time": 408.934,
+        "url": "https://faqieh.com/ar/media/361385?t=408.934"
+      },
+      {
+        "content": "فيقول: أجعلتني لله مدا قل ما شاء الله وحده ، لما ذكر الخوارج",
+        "end_time": 435.376,
+        "formatted_timestamp": "7:07",
+        "highlighted_content": null,
+        "id": 25163443,
+        "start_time": 427.206,
+        "url": "https://faqieh.com/ar/media/361385?t=427.206"
+      },
+      {
+        "content": "ماذا قال عنهم؟ وانحراف الخوارج في العقائد انحراف الخوارج في مسائل العقيده قال عنهم شر الخلق والخليقه لئن حضرتهم لاقتلنهم قتل عاد قال اينما وجدتموهم فاقتلوهم ان في قتلهم اجرا",
+        "end_time": 454.992,
+        "formatted_timestamp": "7:15",
+        "highlighted_content": null,
+        "id": 25163444,
+        "start_time": 435.376,
+        "url": "https://faqieh.com/ar/media/361385?t=435.376"
+      },
+      {
+        "content": "مَن قتلَهُمْ قال فيهم: شَرُّ قَتِيلٍ تَحْتَ أَدِيمِ السَّمَاءِ قَتِيلُهُمْ",
+        "end_time": 462.816,
+        "formatted_timestamp": "7:34",
+        "highlighted_content": null,
+        "id": 25163445,
+        "start_time": 454.992,
+        "url": "https://faqieh.com/ar/media/361385?t=454.992"
+      },
+      {
+        "content": "انظر كيف يتعامل النبي عليه الصلاه والسلام مع المعاصي الشهوانيه علي خطرها وشرها وكيف يتعامل مع الانحرافات العقديه",
+        "end_time": 475.648,
+        "formatted_timestamp": "7:42",
+        "highlighted_content": null,
+        "id": 25163446,
+        "start_time": 462.816,
+        "url": "https://faqieh.com/ar/media/361385?t=462.816"
+      },
+      {
+        "content": "مقارنة أخرى يا أخوان، مقارنة بين لص وبين علماء أجلة، هذه المقارنة",
+        "end_time": 487.546,
+        "formatted_timestamp": "7:55",
+        "highlighted_content": null,
+        "id": 25163447,
+        "start_time": 475.648,
+        "url": "https://faqieh.com/ar/media/361385?t=475.648"
+      },
+      {
+        "content": "في زمن الإمام أحمد، جانب من يرجح يا إخوان تظنون: جانب اللص أم جانب العالم؟ اسمعوا. الإمام أحمد لما كان في سجنه كان يقول: والله ما أخاف السجن",
+        "end_time": 505.498,
+        "formatted_timestamp": "8:07",
+        "highlighted_content": null,
+        "id": 25163448,
+        "start_time": 487.814,
+        "url": "https://faqieh.com/ar/media/361385?t=487.814"
+      },
+      {
+        "content": "فإنما هو وبيتي سواء يعني أنا ما لي آكل هم السجن",
+        "end_time": 512.144,
+        "formatted_timestamp": "8:25",
+        "highlighted_content": null,
+        "id": 25163449,
+        "start_time": 505.67,
+        "url": "https://faqieh.com/ar/media/361385?t=505.67"
+      },
+      {
+        "content": "أنا بيتي مثل السجن قال ووالله ما أخاف القتل فإنما هي شهادة ولكني أخشى الجلد يعني الإمام أحمد كان يخاف أن يجلد فلا يصبر على الجلد فقام لص",
+        "end_time": 531.84,
+        "formatted_timestamp": "8:32",
+        "highlighted_content": null,
+        "id": 25163450,
+        "start_time": 512.144,
+        "url": "https://faqieh.com/ar/media/361385?t=512.144"
+      },
+      {
+        "content": "فجذب ثوب احمد وقال له يا ابا عبد الله اتعرفني انا ابو الهيثم العيار اللص الطرار مكتوب في ديوان امير المؤمنين اني جلدت ثمانيه عشر الف جلد",
+        "end_time": 551.376,
+        "formatted_timestamp": "8:51",
+        "highlighted_content": null,
+        "id": 25163451,
+        "start_time": 531.84,
+        "url": "https://faqieh.com/ar/media/361385?t=531.84"
+      },
+      {
+        "content": "فصبرت على ذلك في طاعة الشيطان لأجل الدنيا فاصبر فإنك في طاعة الرحمن لأجل الدين فكان الإمام أحمد طول حياته",
+        "end_time": 567.76,
+        "formatted_timestamp": "9:11",
+        "highlighted_content": null,
+        "id": 25163452,
+        "start_time": 551.376,
+        "url": "https://faqieh.com/ar/media/361385?t=551.376"
+      },
+      {
+        "content": "يقول رحم الله ابا الهيثم غفر الله لابي الهيثم في المقابل يا اخوان الامام احمد كان من اشد الناس صداقه له واخوه معه ومحبه له امام عظيم من ائمه الاسلام اسمه يحيى بن معين",
+        "end_time": 587.408,
+        "formatted_timestamp": "9:27",
+        "highlighted_content": null,
+        "id": 25163453,
+        "start_time": 567.76,
+        "url": "https://faqieh.com/ar/media/361385?t=567.76"
+      },
+      {
+        "content": "يحيى بن معين دعاه السلطان وأكرهه سلّ عليه السيف حتى يخالف عقيدة أهل السنة عقيدة أهل السنة أن القرآن كلام الله غير مخلوق",
+        "end_time": 603.536,
+        "formatted_timestamp": "9:47",
+        "highlighted_content": null,
+        "id": 25163454,
+        "start_time": 587.408,
+        "url": "https://faqieh.com/ar/media/361385?t=587.408"
+      },
+      {
+        "content": "ويحيى بن معين يعتقد هذا يحيى بن معين من كبار أئمة أهل السنة لكن السلطان جاء به وجرد عليه السيف",
+        "end_time": 615.12,
+        "formatted_timestamp": "10:03",
+        "highlighted_content": null,
+        "id": 25163455,
+        "start_time": 603.536,
+        "url": "https://faqieh.com/ar/media/361385?t=603.536"
+      },
+      {
+        "content": "فلأجل أن ينجو بنفسه طاوع السلطان تحت الإكراه وقال: القرآن مخلوق",
+        "end_time": 624.314,
+        "formatted_timestamp": "10:15",
+        "highlighted_content": null,
+        "id": 25163456,
+        "start_time": 615.12,
+        "url": "https://faqieh.com/ar/media/361385?t=615.12"
+      },
+      {
+        "content": "فقط لانه طاوع السلطان تحت الاكراه اقسم الامام احمد الا يكلمه والا يكلم عالما قال بخلق القران الى ان يموت وكان يقول هؤلاء رؤوس الناس لما راهم المامون",
+        "end_time": 645.488,
+        "formatted_timestamp": "10:25",
+        "highlighted_content": null,
+        "id": 25163457,
+        "start_time": 625.734,
+        "url": "https://faqieh.com/ar/media/361385?t=625.734"
+      },
+      {
+        "content": "قد خضعوا اجترا علي سواهم ولو انهم صبروا لما اجترا وكان يحيى بن معين ياتي الي احمد فيكلمه فلا يرد عليه وما كلم احدا من هؤلاء العلماء الي ان مات لماذا يا اخوان",
+        "end_time": 661.178,
+        "formatted_timestamp": "10:45",
+        "highlighted_content": null,
+        "id": 25163458,
+        "start_time": 645.488,
+        "url": "https://faqieh.com/ar/media/361385?t=645.488"
+      },
+      {
+        "content": "لأن شأن العقيدة عظيم جليل فتشوا كتاب الله أعظم وأهم وأكبر وأكثر موضوع طرق في القرآن هو موضوع العقائد ما هي أعظم آية في كتاب الله",
+        "end_time": 679.226,
+        "formatted_timestamp": "11:01",
+        "highlighted_content": null,
+        "id": 25163459,
+        "start_time": 661.606,
+        "url": "https://faqieh.com/ar/media/361385?t=661.606"
+      },
+      {
+        "content": "ما اعظم ايه في كتاب الله؟ ايه الكرسي ايه الكرسي من اولها الى اخرها عقيده حديث عن الله وعن توحيده وعن صفاته وعما يستحق اعظم سوره في كتاب الله سوره الفاتحه",
+        "end_time": 699.632,
+        "formatted_timestamp": "11:19",
+        "highlighted_content": null,
+        "id": 25163460,
+        "start_time": 679.878,
+        "url": "https://faqieh.com/ar/media/361385?t=679.878"
+      },
+      {
+        "content": "كلها حديث عن التوحيد والعقيده وصفات الله واليوم الاخر يوم الدين وصفات الصالحين المؤمنين اهل الحق الذين انعم الله عليهم وطريق اليهود والنصارى المنحرفين",
+        "end_time": 719.152,
+        "formatted_timestamp": "11:39",
+        "highlighted_content": null,
+        "id": 25163461,
+        "start_time": 699.632,
+        "url": "https://faqieh.com/ar/media/361385?t=699.632"
+      },
+      {
+        "content": "العقائد المغضوب عليهم والضالين السورة التي تعدل ثلث القرآن سورة الإخلاص",
+        "end_time": 729.776,
+        "formatted_timestamp": "11:59",
+        "highlighted_content": null,
+        "id": 25163462,
+        "start_time": 719.152,
+        "url": "https://faqieh.com/ar/media/361385?t=719.152"
+      },
+      {
+        "content": "كلها كلام عن العقيده، عن توحيد الله، بل هي كما قال الرجل الصحابي الذي كان يقرا بها في كل ركعه، قال انها صفه الرحمن وانا احب ان اقراها، اهم موضوع يا اخوان بلا منازع",
+        "end_time": 749.536,
+        "formatted_timestamp": "12:09",
+        "highlighted_content": null,
+        "id": 25163463,
+        "start_time": 729.776,
+        "url": "https://faqieh.com/ar/media/361385?t=729.776"
+      },
+      {
+        "content": "هو موضوع العقيدة وللأسف تجد من يحثك على الالتزام بالنوافل",
+        "end_time": 758.432,
+        "formatted_timestamp": "12:29",
+        "highlighted_content": null,
+        "id": 25163464,
+        "start_time": 749.536,
+        "url": "https://faqieh.com/ar/media/361385?t=749.536"
+      },
+      {
+        "content": "بقراءه القران بالصلاه هذا كله خير عظيم هذا كله واجب لكن قل من يحثك علي الاستمساك بالعقيده ويا اخوان اعلموا ان كل شر وفساد وانحراف طرا في هذه الامه",
+        "end_time": 777.04,
+        "formatted_timestamp": "12:38",
+        "highlighted_content": null,
+        "id": 25163465,
+        "start_time": 758.432,
+        "url": "https://faqieh.com/ar/media/361385?t=758.432"
+      },
+      {
+        "content": "فأصله وأساسه وبابه هو الانحراف في العقائد الذي فرق المسلمين هم اهل الضلال الذين انحرفوا في العقيده، الذين ابتدعوا في دين الله، الذين ادخلوا على دين الله ما لم ينزل الله به سلطانا، الذين فرقوا جماعه المسلمين.",
+        "end_time": 804.944,
+        "formatted_timestamp": "12:57",
+        "highlighted_content": null,
+        "id": 25163466,
+        "start_time": 777.04,
+        "url": "https://faqieh.com/ar/media/361385?t=777.04"
+      },
+      {
+        "content": "وشقوا العصا وسفكوا الدماء هم منحرفون في العقيدة هم الخوارج الذي سهل المعاصي للمسلمين",
+        "end_time": 816.218,
+        "formatted_timestamp": "13:24",
+        "highlighted_content": null,
+        "id": 25163467,
+        "start_time": 804.944,
+        "url": "https://faqieh.com/ar/media/361385?t=804.944"
+      },
+      {
+        "content": "قوم يقال لهم المرجئة هؤلاء جاؤوا فزعموا أن العمل ليس من الإيمان",
+        "end_time": 826.72,
+        "formatted_timestamp": "13:36",
+        "highlighted_content": null,
+        "id": 25163468,
+        "start_time": 816.582,
+        "url": "https://faqieh.com/ar/media/361385?t=816.582"
+      },
+      {
+        "content": "وان الانسان مهما ارتكب من المعاصي فان ذلك لا يؤثر على ايمانه فتهاون الناس بالمعاصي والكبائر وجرى ذلك في اهل الاسلام بل يا اخوان بليتنا في سوريا بليتنا في سوريا",
+        "end_time": 846.416,
+        "formatted_timestamp": "13:46",
+        "highlighted_content": null,
+        "id": 25163469,
+        "start_time": 826.72,
+        "url": "https://faqieh.com/ar/media/361385?t=826.72"
+      },
+      {
+        "content": "تسلط هؤلاء ستين سنة علينا جاءنا بعد أن هدم الولاء والبراء",
+        "end_time": 855.418,
+        "formatted_timestamp": "14:06",
+        "highlighted_content": null,
+        "id": 25163470,
+        "start_time": 846.416,
+        "url": "https://faqieh.com/ar/media/361385?t=846.416"
+      },
+      {
+        "content": "بعد ان استؤصلت الغيره على الدين بعد ان سوى مشايخ السوء بين اهل الحق واهل الباطل فعندهم اهل السنه وكل هذه الفرق الباطنيه سواء",
+        "end_time": 872.416,
+        "formatted_timestamp": "14:15",
+        "highlighted_content": null,
+        "id": 25163471,
+        "start_time": 855.43,
+        "url": "https://faqieh.com/ar/media/361385?t=855.43"
+      },
+      {
+        "content": "حتى جاء حافظ ومن بعده بشار وحتى خضع الناس لحزب البعث الاشتراكي ولا تزال اثار الانحراف العقدي في المجتمع السوري نعيشها الي الان لذلك يا اخوان اولي ما ينبغي ان يهتم به وما",
+        "end_time": 892.016,
+        "formatted_timestamp": "14:32",
+        "highlighted_content": null,
+        "id": 25163472,
+        "start_time": 872.416,
+        "url": "https://faqieh.com/ar/media/361385?t=872.416"
+      },
+      {
+        "content": "ينبغي ان يعتني بتعلمه وتعليمه ونشره في الناس هو عقيده اهل السنه والجماعه اقول قولي هذا واستغفر الله",
+        "end_time": 903.194,
+        "formatted_timestamp": "14:52",
+        "highlighted_content": null,
+        "id": 25163473,
+        "start_time": 892.016,
+        "url": "https://faqieh.com/ar/media/361385?t=892.016"
+      },
+      {
+        "content": "الحمد لله الغني الحميد المبدئ المعيد ذي العفو الواسع والعقاب الشديد",
+        "end_time": 939.168,
+        "formatted_timestamp": "15:31",
+        "highlighted_content": null,
+        "id": 25163474,
+        "start_time": 931.878,
+        "url": "https://faqieh.com/ar/media/361385?t=931.878"
+      },
+      {
+        "content": "من هداه فهو السعيد السديد ومن اضله فهو الطريد البعيد واشهد ان لا اله الا الله تاكيدا بعد تاكيد لبيان مقام التوحيد واشهد ان محمدا عبده ورسوله البشير النذير اشرف من اظلت السماء",
+        "end_time": 958.832,
+        "formatted_timestamp": "15:39",
+        "highlighted_content": null,
+        "id": 25163475,
+        "start_time": 939.168,
+        "url": "https://faqieh.com/ar/media/361385?t=939.168"
+      },
+      {
+        "content": "واقل تلبيد اللهم صل وسلم علي عبدك ورسولك محمد وعلي اله وصحبه اولي العون علي الطاعه والتاييد اما بعد",
+        "end_time": 970.202,
+        "formatted_timestamp": "15:58",
+        "highlighted_content": null,
+        "id": 25163476,
+        "start_time": 958.832,
+        "url": "https://faqieh.com/ar/media/361385?t=958.832"
+      },
+      {
+        "content": "فاني انبه الى امرين فاما الامر الاول فقد جاءني بعض الاخوه بعد الخطبه الماضيه وذكروا لي ان بعض الموجودين استاء من الحديث عن التدخين والله يا اخوان هذا امر عجيب هذا",
+        "end_time": 990.608,
+        "formatted_timestamp": "16:10",
+        "highlighted_content": null,
+        "id": 25163477,
+        "start_time": 970.854,
+        "url": "https://faqieh.com/ar/media/361385?t=970.854"
+      },
+      {
+        "content": "المنبر أمانة أليس كذلك تريدون من طلبة العلم أن يصبحوا غشاشة إذا تكلمت مثلا عن الدخان فانزعج المدخنون وإذا تكلمت عن النظر الحرام فانزعج من ينظر النظر الحرام",
+        "end_time": 1009.36,
+        "formatted_timestamp": "16:30",
+        "highlighted_content": null,
+        "id": 25163478,
+        "start_time": 990.608,
+        "url": "https://faqieh.com/ar/media/361385?t=990.608"
+      },
+      {
+        "content": "واذا تكلمت عن التقصير في الصلاه فانزعج من يقصر في الصلاه، على ماذا نتكلم؟ اتي فاضحك على الناس؟ اتي فاغشهم؟ هل نريد ان يتحول طلبه العلم الى علماء سلاطين او الى غششه كذابين؟",
+        "end_time": 1029.072,
+        "formatted_timestamp": "16:49",
+        "highlighted_content": null,
+        "id": 25163479,
+        "start_time": 1009.36,
+        "url": "https://faqieh.com/ar/media/361385?t=1009.36"
+      },
+      {
+        "content": "المنافقين يعبدون الجمهور ويتبعون اراءه ويتكلمون بما يشتهي الناس هل بهذا ننهض بالامه ان نخذلها ونكسرها ونجتر التجارب البئيسه السابقه لذلك يا اخوان طلبه العلم ينبغي ان يعانوا",
+        "end_time": 1048.688,
+        "formatted_timestamp": "17:09",
+        "highlighted_content": null,
+        "id": 25163480,
+        "start_time": 1029.072,
+        "url": "https://faqieh.com/ar/media/361385?t=1029.072"
+      },
+      {
+        "content": "ان يعانوا على الكلام بالحق على اصلاح المجتمع على النصيحه ثم اخوك من نصحك من صدقك لا من غشك وصدقك واما الامر الثاني ان قال قائل كيف اتعلم العقيده كيف اتعلم العقيده يا",
+        "end_time": 1068.304,
+        "formatted_timestamp": "17:28",
+        "highlighted_content": null,
+        "id": 25163481,
+        "start_time": 1048.688,
+        "url": "https://faqieh.com/ar/media/361385?t=1048.688"
+      },
+      {
+        "content": "الاخوان عقيده المسلمين سهله واضحه لا تعقيد فيها اعظم كتاب قررها القران اقرا القران بفهم ما جاء في القران سلم له انقد له دون مناهج كلاميه دون فلسفه دون اعتراضات على الله تبارك وتعالى",
+        "end_time": 1087.824,
+        "formatted_timestamp": "17:48",
+        "highlighted_content": null,
+        "id": 25163482,
+        "start_time": 1068.304,
+        "url": "https://faqieh.com/ar/media/361385?t=1068.304"
+      },
+      {
+        "content": "تعالى اقرأ كتبا مختصره يوجد كتيب من 40 50 صفحه صغير جدا يلخص لك العقيده اسمه مختصر العقيده الاسلاميه لشيخ حلبي اسمه محمد جميل الزينو رحمه الله استمع الى دروس",
+        "end_time": 1107.344,
+        "formatted_timestamp": "18:07",
+        "highlighted_content": null,
+        "id": 25163483,
+        "start_time": 1087.824,
+        "url": "https://faqieh.com/ar/media/361385?t=1087.824"
+      },
+      {
+        "content": "اهل العلم الثقات علي المنتشره المبثوثه علي يوتيوب وغيرها بدل ان تقضي الاوقات في امور لا تنفع بل ربما تضر الله",
+        "end_time": 1120.549,
+        "formatted_timestamp": "18:27",
+        "highlighted_content": null,
+        "id": 25163484,
+        "start_time": 1107.344,
+        "url": "https://faqieh.com/ar/media/361385?t=1107.344"
+      }
+    ],
+    "segments_count": 67,
+    "url": "https://faqieh.com/ar/media/361385"
+  }
+}

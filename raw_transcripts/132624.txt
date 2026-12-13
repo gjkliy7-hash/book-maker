@@ -1,0 +1,3581 @@
+# قواعد ومقدمات في عقيدة أهل السنة والجماعة (١) | أ.د. صالح سندي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/132624/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/132624/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/132624/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 132624,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته. الحمد لله نحمده ونستعينه ونستغفره.",
+        "end_time": 19.962,
+        "formatted_timestamp": "0:08",
+        "highlighted_content": null,
+        "id": 24857705,
+        "start_time": 8.294,
+        "url": "https://faqieh.com/ar/media/132624?t=8.294"
+      },
+      {
+        "content": "ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا من يهده الله فلا مضل له ومن يضلل فلا هادي له وأشهد أن لا إله إلا الله وحده لا شريك له وأشهد أن نبينا محمدا عبده ورسوله صلى الله عليه وعلى آله وأصحابه",
+        "end_time": 40.346,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 24857706,
+        "start_time": 20.358,
+        "url": "https://faqieh.com/ar/media/132624?t=20.358"
+      },
+      {
+        "content": "وسلم تسليما كثيرا أما بعد فليس يخفى أن العالم اليوم يعج بأديان وملل كثيرة تتضمن",
+        "end_time": 58.928,
+        "formatted_timestamp": "0:40",
+        "highlighted_content": null,
+        "id": 24857707,
+        "start_time": 40.486,
+        "url": "https://faqieh.com/ar/media/132624?t=40.486"
+      },
+      {
+        "content": "مذاهب وفرق وفرقا شتى واصبح الامر كما لا يخفى ان الزبد طاغم والظلام كثيف لكن من بين ذلك",
+        "end_time": 78.522,
+        "formatted_timestamp": "0:58",
+        "highlighted_content": null,
+        "id": 24857708,
+        "start_time": 58.928,
+        "url": "https://faqieh.com/ar/media/132624?t=58.928"
+      },
+      {
+        "content": "يشع نور صافٍ يهدي الأبصار إلى الطريق الحق ذلكم هو عقيدة أهل السنة والجماعة عقيدة واحدة لا غير من بين كل تلك العقائد والملل ناصعة متلألئة سنية نقية",
+        "end_time": 111.13,
+        "formatted_timestamp": "1:19",
+        "highlighted_content": null,
+        "id": 24857709,
+        "start_time": 79.142,
+        "url": "https://faqieh.com/ar/media/132624?t=79.142"
+      },
+      {
+        "content": "إنها عقيدة السلف الصالح إنها عقيدة الإسلام الخالص فليست هناك عقيدة مؤيَّدة مؤيدة بالبراهين غيرها وليس هناك عقيدة",
+        "end_time": 132.986,
+        "formatted_timestamp": "1:52",
+        "highlighted_content": null,
+        "id": 24857710,
+        "start_time": 112.102,
+        "url": "https://faqieh.com/ar/media/132624?t=112.102"
+      },
+      {
+        "content": "تسعد معتنقها حالا ومآلا سواها وليس هناك عقيدة مقنعة سواها",
+        "end_time": 145.498,
+        "formatted_timestamp": "2:13",
+        "highlighted_content": null,
+        "id": 24857711,
+        "start_time": 133.478,
+        "url": "https://faqieh.com/ar/media/132624?t=133.478"
+      },
+      {
+        "content": "عقيده اهل السنه والجماعه غناء القلوب وشفاء النفوس انها الغذاء والدواء والشفاء عقيده اهل السنه مفتاح باب النجاح في العاجل والنجاه في الاجل",
+        "end_time": 166.256,
+        "formatted_timestamp": "2:26",
+        "highlighted_content": null,
+        "id": 24857712,
+        "start_time": 146.502,
+        "url": "https://faqieh.com/ar/media/132624?t=146.502"
+      },
+      {
+        "content": "وأهلها هم أهل الرفعة السؤدد والظهور في صحيح مسلم قال صلى الله عليه وسلم لا تزال طائفة من أمتي ظاهرين على الحق لا يضرهم من خذلهم حتى يأتي أمر الله وهم كذلك",
+        "end_time": 189.328,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 24857713,
+        "start_time": 166.256,
+        "url": "https://faqieh.com/ar/media/132624?t=166.256"
+      },
+      {
+        "content": "لزوم هذه العقيدة أهم المهمات وأوجب الواجبات وأول الأوليات هذه العقيدة",
+        "end_time": 202,
+        "formatted_timestamp": "3:09",
+        "highlighted_content": null,
+        "id": 24857714,
+        "start_time": 189.328,
+        "url": "https://faqieh.com/ar/media/132624?t=189.328"
+      },
+      {
+        "content": "اساس سلامه القلوب وصلاح الافئده ولا ينجو عند الله الا من كان كذلك قال سبحانه يوم لا ينفع مال ولا بنون الا من اتى الله بماذا؟ بقلب سليم قلب السليم",
+        "end_time": 221.616,
+        "formatted_timestamp": "3:22",
+        "highlighted_content": null,
+        "id": 24857715,
+        "start_time": 202,
+        "url": "https://faqieh.com/ar/media/132624?t=202.0"
+      },
+      {
+        "content": "هو الذي عمره الله سبحانه وتعالى بهذا الاعتقاد الصحيح عقيده اهل السنه والجماعه بها يصح العمل ويثبت الاجر ويتضاعف الثواب وكل دليل دل",
+        "end_time": 241.136,
+        "formatted_timestamp": "3:41",
+        "highlighted_content": null,
+        "id": 24857716,
+        "start_time": 221.616,
+        "url": "https://faqieh.com/ar/media/132624?t=221.616"
+      },
+      {
+        "content": "على فضل الايمان فانه يتناول اول ما يتناول هذه العقيده عقيده اهل السنه هي صمام الامان والحسن الحصين بتوفيق الله عز وجل من السقوط في حفره الضلال",
+        "end_time": 260.89,
+        "formatted_timestamp": "4:01",
+        "highlighted_content": null,
+        "id": 24857717,
+        "start_time": 241.136,
+        "url": "https://faqieh.com/ar/media/132624?t=241.136"
+      },
+      {
+        "content": "كفرا كان ام بدعه غلوا كان ام انحلالا عقيده اهل السنه فيها الاقناع بالحق وفيها الاجابه الشافيه عن الشبهات وفيها السهوله والوضوح وفيها التوسط",
+        "end_time": 280.976,
+        "formatted_timestamp": "4:21",
+        "highlighted_content": null,
+        "id": 24857718,
+        "start_time": 261.222,
+        "url": "https://faqieh.com/ar/media/132624?t=261.222"
+      },
+      {
+        "content": "بين الافراط والتفريط وفيها الاعتصام بحبل الله وفيها الدخول في الاسلام او الدخول في السلم كافه وفيها الاخذ بجميع الادله اذا من رسخ في هذه العقيده",
+        "end_time": 300.528,
+        "formatted_timestamp": "4:40",
+        "highlighted_content": null,
+        "id": 24857719,
+        "start_time": 280.976,
+        "url": "https://faqieh.com/ar/media/132624?t=280.976"
+      },
+      {
+        "content": "فقد اخذ بسبب وثيق للنجاه عند الله سبحانه وتعالى والواجب علينا يا اخوتاه تجاه هذه العقيده ان نعي ونحذر ونربي ونلجا اربع",
+        "end_time": 320.08,
+        "formatted_timestamp": "5:00",
+        "highlighted_content": null,
+        "id": 24857720,
+        "start_time": 300.528,
+        "url": "https://faqieh.com/ar/media/132624?t=300.528"
+      },
+      {
+        "content": "ملونات أولا أن نعي أن نعي فضل هذه العقيدة وثمارها اليانعة التي تعود على معتنقها في العازل والآجل وأن نعي أيضا الواقع الذي نعيش فيه فإنا",
+        "end_time": 341.776,
+        "formatted_timestamp": "5:20",
+        "highlighted_content": null,
+        "id": 24857721,
+        "start_time": 320.08,
+        "url": "https://faqieh.com/ar/media/132624?t=320.08"
+      },
+      {
+        "content": "سيلا جارفا من التيارات التي تطعن في هذه العقيده تشكك فيها وتسعى السعي الحثيث في اخراج اهلها منها هذه غزتنا في عقر دارنا وتسللت",
+        "end_time": 361.296,
+        "formatted_timestamp": "5:41",
+        "highlighted_content": null,
+        "id": 24857722,
+        "start_time": 341.776,
+        "url": "https://faqieh.com/ar/media/132624?t=341.776"
+      },
+      {
+        "content": "الى داخل بيوتنا لابد ان نعي ان مكر اعداء هذه العقيده مكر كبار اذا هذا من المواطن التي لابد ان نعيها وعلينا ايضا ان نحذر",
+        "end_time": 380.186,
+        "formatted_timestamp": "6:01",
+        "highlighted_content": null,
+        "id": 24857723,
+        "start_time": 361.296,
+        "url": "https://faqieh.com/ar/media/132624?t=361.296"
+      },
+      {
+        "content": "أن نحذر من كل ما يكدر صفاء هذا الاعتقاد الصافي وما اكثر ذلك في هذا الزمان وعلينا ثالثا أن نربي أن نربي أنفسنا وأهلينا وذرياتنا على هذا الاعتقاد",
+        "end_time": 399.984,
+        "formatted_timestamp": "6:20",
+        "highlighted_content": null,
+        "id": 24857724,
+        "start_time": 380.23,
+        "url": "https://faqieh.com/ar/media/132624?t=380.23"
+      },
+      {
+        "content": "أن نحببهم إليه وأن نأخذ أنفسنا به وأن نتعلمه وأن نسعى إلى أن نكون راسخين فيه وعلينا أخيرا أن نلجأ أن نلجأ إلى الله سبحانه وتعالى أن نلجأ إلى الله عز وجل أن يثبتنا",
+        "end_time": 421.754,
+        "formatted_timestamp": "6:39",
+        "highlighted_content": null,
+        "id": 24857725,
+        "start_time": 399.984,
+        "url": "https://faqieh.com/ar/media/132624?t=399.984"
+      },
+      {
+        "content": "على هذا الاعتقاد وأن يقبضنا غير مغيرين ولا مبدلين العبرة العبرة بالخاتمة العبرة",
+        "end_time": 438.81,
+        "formatted_timestamp": "7:02",
+        "highlighted_content": null,
+        "id": 24857726,
+        "start_time": 422.63,
+        "url": "https://faqieh.com/ar/media/132624?t=422.63"
+      },
+      {
+        "content": "بما تلقى الله سبحانه وتعالى عليه فالجئ... فالجأ وألح وانطرح بين يدي ربك الكريم",
+        "end_time": 455.578,
+        "formatted_timestamp": "7:20",
+        "highlighted_content": null,
+        "id": 24857727,
+        "start_time": 440.23,
+        "url": "https://faqieh.com/ar/media/132624?t=440.23"
+      },
+      {
+        "content": "الوهاب سبحانه وتعالى أن يثبتك وأن يعينك على الثبات امام هذه الامواج المتلاطمه من امواج الضلال سل ربك بصدق وايقن ان ربك كريم سبحانه وتعالى لا يرد من طلبه بصدق لا يرد من اناب اليه",
+        "end_time": 483.28,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 24857728,
+        "start_time": 455.622,
+        "url": "https://faqieh.com/ar/media/132624?t=455.622"
+      },
+      {
+        "content": "قل إن الله يضل من يشاء ويهدي إليه من أناب ثم أقول بعد هذا يا أخوتاه إن",
+        "end_time": 496.602,
+        "formatted_timestamp": "8:03",
+        "highlighted_content": null,
+        "id": 24857729,
+        "start_time": 483.28,
+        "url": "https://faqieh.com/ar/media/132624?t=483.28"
+      },
+      {
+        "content": "عقيدة أهل السنة والجماعة قد قامت على قواعد رصينة وأسس متينة وضوابط ثمينة تدل المنصف",
+        "end_time": 512.698,
+        "formatted_timestamp": "8:16",
+        "highlighted_content": null,
+        "id": 24857730,
+        "start_time": 496.614,
+        "url": "https://faqieh.com/ar/media/132624?t=496.614"
+      },
+      {
+        "content": "على أنها هي العقيدة الحقة التي برأها الله عز وجل من فرث الأهواء ودم البدع ومحور",
+        "end_time": 528.24,
+        "formatted_timestamp": "8:32",
+        "highlighted_content": null,
+        "id": 24857731,
+        "start_time": 512.934,
+        "url": "https://faqieh.com/ar/media/132624?t=512.934"
+      },
+      {
+        "content": "حديثنا بعون الله سبحانه وتعالى عن هذه القواعد والأصول والأسس",
+        "end_time": 539.392,
+        "formatted_timestamp": "8:48",
+        "highlighted_content": null,
+        "id": 24857732,
+        "start_time": 528.24,
+        "url": "https://faqieh.com/ar/media/132624?t=528.24"
+      },
+      {
+        "content": "معنا بعون الله عشر قواعد انتخبتها من أهم قواعد أهل السنة والجماعة في تقرير معتقدهم و",
+        "end_time": 555.248,
+        "formatted_timestamp": "8:59",
+        "highlighted_content": null,
+        "id": 24857733,
+        "start_time": 539.392,
+        "url": "https://faqieh.com/ar/media/132624?t=539.392"
+      },
+      {
+        "content": "أعلق عليها بعون الله عز وجل بحسب الوقت المتاح وهي فيما بين أيدينا عشر قواعد وأتبعها إن يسر الله",
+        "end_time": 573.402,
+        "formatted_timestamp": "9:15",
+        "highlighted_content": null,
+        "id": 24857734,
+        "start_time": 555.248,
+        "url": "https://faqieh.com/ar/media/132624?t=555.248"
+      },
+      {
+        "content": "بقواعد في تناول مسائل الاعتقاد عند أهل السنة والجماعة كيف يتناولونها وكيف يعرضونها وبين أيدينا نحو من عشرين قاعدة أو ضابطة",
+        "end_time": 594.49,
+        "formatted_timestamp": "9:34",
+        "highlighted_content": null,
+        "id": 24857735,
+        "start_time": 574.118,
+        "url": "https://faqieh.com/ar/media/132624?t=574.118"
+      },
+      {
+        "content": "وأمهد لهذا كله بمقدمات تتعلق بتعريف العقيده وأهل السنه السلف الصالح وكذلك بإطلاله يسيره في خصائص اهل السنه والجماعه ومن الله",
+        "end_time": 615.44,
+        "formatted_timestamp": "9:55",
+        "highlighted_content": null,
+        "id": 24857736,
+        "start_time": 595.686,
+        "url": "https://faqieh.com/ar/media/132624?t=595.686"
+      },
+      {
+        "content": "الله جل وعلا أستميدوا أستمدوا العون والتوفيق العقيدة والاعتقاد وما يعقد",
+        "end_time": 628.512,
+        "formatted_timestamp": "10:15",
+        "highlighted_content": null,
+        "id": 24857737,
+        "start_time": 615.44,
+        "url": "https://faqieh.com/ar/media/132624?t=615.44"
+      },
+      {
+        "content": "هو ما يعقد عليه القلب اي الذي يصدق به تصديقا جازما ونحن حينما نقول العقيده او الاعتقاد الها هنا للعهد الذهني لان العقائد كثيره ونحن انما نريد",
+        "end_time": 648.112,
+        "formatted_timestamp": "10:28",
+        "highlighted_content": null,
+        "id": 24857738,
+        "start_time": 628.512,
+        "url": "https://faqieh.com/ar/media/132624?t=628.512"
+      },
+      {
+        "content": "يريد عقيده معينه هي عقيده اهل السنه والجماعه وهي ما تضمنه كتاب الله وسنه رسوله صلى الله عليه وسلم فليس شيء البته في هذه العقيده الا وهو راجع الى ادله الكتاب",
+        "end_time": 667.632,
+        "formatted_timestamp": "10:48",
+        "highlighted_content": null,
+        "id": 24857739,
+        "start_time": 648.112,
+        "url": "https://faqieh.com/ar/media/132624?t=648.112"
+      },
+      {
+        "content": "اهل السنه والجماعه باختصار هو الايمان بالله سبحانه وما يجب له من التوحيد والايمان بملائكته وكتبه ورسله واليوم الاخر والقدر",
+        "end_time": 687.152,
+        "formatted_timestamp": "11:07",
+        "highlighted_content": null,
+        "id": 24857740,
+        "start_time": 667.632,
+        "url": "https://faqieh.com/ar/media/132624?t=667.632"
+      },
+      {
+        "content": "هذه الاصول السته التي جاءت في حديث جبريل المشهور هي التي تدور عليها مسائل الاعتقاد عند اهل السنه والجماعه كل مسائل الاعتقاد عند اهل السنه والجماعه راجعه الى هذه الاصول السته",
+        "end_time": 706.752,
+        "formatted_timestamp": "11:27",
+        "highlighted_content": null,
+        "id": 24857741,
+        "start_time": 687.152,
+        "url": "https://faqieh.com/ar/media/132624?t=687.152"
+      },
+      {
+        "content": "وهي منها واليها اما بدلاله المطابقه او بدلاله التضمن او بدلاله الالتزام فلا تخرج مساله من مسائل الاعتقاد عن عند اهل السنه عن هذه الاصول السته وعلم",
+        "end_time": 726.352,
+        "formatted_timestamp": "11:46",
+        "highlighted_content": null,
+        "id": 24857742,
+        "start_time": 706.752,
+        "url": "https://faqieh.com/ar/media/132624?t=706.752"
+      },
+      {
+        "content": "العقيده العلم الذي تدرس فيه هذه العقيده له اسماء يسمى ايضا بعلم التوحيد وعلم اصول الدين يسمى ايضا بالسنه كما صنف جماعه من اهل العلم كتبا اطلقوا عليها السنه",
+        "end_time": 745.872,
+        "formatted_timestamp": "12:06",
+        "highlighted_content": null,
+        "id": 24857743,
+        "start_time": 726.352,
+        "url": "https://faqieh.com/ar/media/132624?t=726.352"
+      },
+      {
+        "content": "والمراد الاعتقاد كالسنه للخلال ولابن ابي عاصم وشرح السنه للبربهاري شرح اصول اعتقاد اهل واصول السنه للحميدي وغير هؤلاء من اهل العلم كانوا يصنفون",
+        "end_time": 765.392,
+        "formatted_timestamp": "12:25",
+        "highlighted_content": null,
+        "id": 24857744,
+        "start_time": 745.872,
+        "url": "https://faqieh.com/ar/media/132624?t=745.872"
+      },
+      {
+        "content": "نفونا على هذا على هذه التسمية السنة المراد بها ها هنا الاعتقاد",
+        "end_time": 773.754,
+        "formatted_timestamp": "12:45",
+        "highlighted_content": null,
+        "id": 24857745,
+        "start_time": 765.392,
+        "url": "https://faqieh.com/ar/media/132624?t=765.392"
+      },
+      {
+        "content": "اما اهل السنه والجماعه فهم المتمسكون بالاسلام المحض الخالص عن الشوق الذين تمسكوا بالدين الحق دون ان يخالط ذلك شيء من البدع والاهواء تمسكوا",
+        "end_time": 793.904,
+        "formatted_timestamp": "12:54",
+        "highlighted_content": null,
+        "id": 24857746,
+        "start_time": 774.15,
+        "url": "https://faqieh.com/ar/media/132624?t=774.15"
+      },
+      {
+        "content": "بكتاب الله سنه رسوله صلى الله عليه وسلم ولذلك سموا بأهل السنه لانهم اعتصموا بها رحمك الله واعتمدوا عليها وقدموها على الاهواء والاراء وسموا",
+        "end_time": 813.552,
+        "formatted_timestamp": "13:13",
+        "highlighted_content": null,
+        "id": 24857747,
+        "start_time": 793.904,
+        "url": "https://faqieh.com/ar/media/132624?t=793.904"
+      },
+      {
+        "content": "بأهل السنه والجماعه وقد يقال لهم اهل الجماعه وقد يقال لهم الجماعه هكذا سموا بذلك لانهم اجتمعوا على الاخذ بالكتاب والسنه ولم يتفرقوا فصاروا مؤتلفين لا متفرقين",
+        "end_time": 833.264,
+        "formatted_timestamp": "13:33",
+        "highlighted_content": null,
+        "id": 24857748,
+        "start_time": 813.552,
+        "url": "https://faqieh.com/ar/media/132624?t=813.552"
+      },
+      {
+        "content": "ويطلق على اهل السنه والجماعه ايضا مصطلح اصحاب الحديث واهل الحديث ويطلق عليهم ايضا اصحاب الاثر واهل الاثر الى غير ذلك وها هنا مصطلح وهو مصطلح السلف الصالح",
+        "end_time": 852.848,
+        "formatted_timestamp": "13:53",
+        "highlighted_content": null,
+        "id": 24857749,
+        "start_time": 833.264,
+        "url": "https://faqieh.com/ar/media/132624?t=833.264"
+      },
+      {
+        "content": "السلف الصالح مصطلح يطلق على طبقه معينه وهم اصحاب القرون الثلاثه المفضله الذين جاء ذكرهم في الحديث المتفق عليه وهو قوله صلى الله عليه وسلم خير امتي او خير",
+        "end_time": 872.368,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 24857750,
+        "start_time": 852.848,
+        "url": "https://faqieh.com/ar/media/132624?t=852.848"
+      },
+      {
+        "content": "الناس قرني ثم الذين يلونهم ثم الذين يلونهم ونقيد ب السلف الصالح الاصل في السلف هو من تقدمك زمنا فاهل هذه الطبقه المتقدمه هم السلف الصالح اقول قيدنا",
+        "end_time": 891.888,
+        "formatted_timestamp": "14:32",
+        "highlighted_content": null,
+        "id": 24857751,
+        "start_time": 872.368,
+        "url": "https://faqieh.com/ar/media/132624?t=872.368"
+      },
+      {
+        "content": "ذلك بالصالح لانه قد وجد في اثناء تلك القرون من هم سلف طالح ليسوا سلفا صالحا نقتدي بهم فمثل هؤلاء احترزنا عن دخولهم معنا لاجل انهم ليسوا",
+        "end_time": 911.408,
+        "formatted_timestamp": "14:51",
+        "highlighted_content": null,
+        "id": 24857752,
+        "start_time": 891.888,
+        "url": "https://faqieh.com/ar/media/132624?t=891.888"
+      },
+      {
+        "content": "اهلا للاقتداء بل هم من اهل الضلال كمعبد الجهني توفى في حدود 80 للهجره الجعد سنه 18 18 ومائه جهم فيما ذكر انه في 28 ومائه",
+        "end_time": 931.152,
+        "formatted_timestamp": "15:11",
+        "highlighted_content": null,
+        "id": 24857753,
+        "start_time": 911.408,
+        "url": "https://faqieh.com/ar/media/132624?t=911.408"
+      },
+      {
+        "content": "واصل بن عطاء إمام المعتزلة في سنة أربعين وثلاثين ومائة إذا هؤلاء كانوا في أثناء تلك القرون فنحترز عن دخولهم فيما نحن فيه بقولنا السلف الصالح هؤلاء ليسوا سلفا صالحا وبناء عليه نقول ما العلاقة بين",
+        "end_time": 950.896,
+        "formatted_timestamp": "15:31",
+        "highlighted_content": null,
+        "id": 24857754,
+        "start_time": 931.152,
+        "url": "https://faqieh.com/ar/media/132624?t=931.152"
+      },
+      {
+        "content": "مصطلح أهل السنة والجماعة ومصطلح السلف الصالح ما رأيكم؟ لا حينما اقول العلاقه لابد ان نجيب بمصطلح علمي نقول العلاقه بينهما العموم والخصوص المطلق العموم والخصوص المطلق فكل السلف الصالح من اهل السنه والجماعه وليس كل وليس",
+        "end_time": 980.496,
+        "formatted_timestamp": "15:50",
+        "highlighted_content": null,
+        "id": 24857755,
+        "start_time": 950.896,
+        "url": "https://faqieh.com/ar/media/132624?t=950.896"
+      },
+      {
+        "content": "كل اهل السنه والجماعه ها من السلف الصالح لان السلف الصالح اهل طبقه معينه من بعدها ليسوا من السلف الصالح ولكنهم اتباعهم الذين من بعدهم اتباعهم او السلفيون",
+        "end_time": 1000.096,
+        "formatted_timestamp": "16:20",
+        "highlighted_content": null,
+        "id": 24857756,
+        "start_time": 980.496,
+        "url": "https://faqieh.com/ar/media/132624?t=980.496"
+      },
+      {
+        "content": "اذا نستطيع ان نقول مصطلح اهل السنه والجماعه يساوي السلف الصالح والسلفيين السلف الصالح و واتباعهم ايضا هؤلاء مجموعهم هم اهل السنه والجماعه",
+        "end_time": 1019.696,
+        "formatted_timestamp": "16:40",
+        "highlighted_content": null,
+        "id": 24857757,
+        "start_time": 1000.096,
+        "url": "https://faqieh.com/ar/media/132624?t=1000.096"
+      },
+      {
+        "content": "وهنا سؤال يطرح وهو لماذا هذه التسميه؟ ما حاجتنا الى ان نقول اهل السنه والجماعه اليس التسميه بالاسلام كافيه؟ الجواب",
+        "end_time": 1039.45,
+        "formatted_timestamp": "16:59",
+        "highlighted_content": null,
+        "id": 24857758,
+        "start_time": 1019.696,
+        "url": "https://faqieh.com/ar/media/132624?t=1019.696"
+      },
+      {
+        "content": "لو أن أهل الإسلام ثبتوا على هذا الدين الذي أنزل على محمد صلى الله عليه وسلم صافيا ما كان بنا حاجة إلى مثل هذه الألقاب لكن لما دخلت الأهواء والبدع وتفرقت هذه الأمة",
+        "end_time": 1060.09,
+        "formatted_timestamp": "17:20",
+        "highlighted_content": null,
+        "id": 24857759,
+        "start_time": 1040.102,
+        "url": "https://faqieh.com/ar/media/132624?t=1040.102"
+      },
+      {
+        "content": "الى ثلاث وسبعين فرقه حتى انها زادت على تفرق اليهود والنصارى اليس كذلك ما كان باهل الحق الا ان يسعوا الى ان يتميزوا ان يتميزوا بحقهم عن غيرهم",
+        "end_time": 1080.272,
+        "formatted_timestamp": "17:40",
+        "highlighted_content": null,
+        "id": 24857760,
+        "start_time": 1060.518,
+        "url": "https://faqieh.com/ar/media/132624?t=1060.518"
+      },
+      {
+        "content": "لان من سواهم من هذه الفرق منضوون في داخل الدائره الاسلاميه يطلق عليهم انهم مسلمون اذا لو لم يتميز اهل الحق لاختلط الامر ولم يت",
+        "end_time": 1099.792,
+        "formatted_timestamp": "18:00",
+        "highlighted_content": null,
+        "id": 24857761,
+        "start_time": 1080.272,
+        "url": "https://faqieh.com/ar/media/132624?t=1080.272"
+      },
+      {
+        "content": "ميز اهل الحق والتبس الحق بالباطل فلازاله هذا اللبس وليتميز اهل الحق المحض كان هذا اللقب لاجل ان من اراد الحق فانه يستطيع الوصول اليه هؤلاء اهل الحق",
+        "end_time": 1119.312,
+        "formatted_timestamp": "18:19",
+        "highlighted_content": null,
+        "id": 24857762,
+        "start_time": 1099.792,
+        "url": "https://faqieh.com/ar/media/132624?t=1099.792"
+      },
+      {
+        "content": "تمسكوا بالسنة وكانوا ظاهرين بلقبهم بمؤلفاتهم ومصنفاتهم ودعوتهم فالحاجة إلى",
+        "end_time": 1132.384,
+        "formatted_timestamp": "18:39",
+        "highlighted_content": null,
+        "id": 24857763,
+        "start_time": 1119.312,
+        "url": "https://faqieh.com/ar/media/132624?t=1119.312"
+      },
+      {
+        "content": "تميز أهل الحق عن غيرهم والذي دعا إلى أن يتسمى أهل السنة والجماعة بهذا اللقب أو ما قاربه وهذه التسمية لم تزل سائرة",
+        "end_time": 1151.984,
+        "formatted_timestamp": "18:52",
+        "highlighted_content": null,
+        "id": 24857764,
+        "start_time": 1132.384,
+        "url": "https://faqieh.com/ar/media/132624?t=1132.384"
+      },
+      {
+        "content": "في المسلمين منذ عهد التابعين ولأجل هذا كانت التسمية تسمية حقة",
+        "end_time": 1167.488,
+        "formatted_timestamp": "19:11",
+        "highlighted_content": null,
+        "id": 24857765,
+        "start_time": 1151.984,
+        "url": "https://faqieh.com/ar/media/132624?t=1151.984"
+      },
+      {
+        "content": "توارد عليها اهل الحق واجمعوا عليها لا سيما والانتساب فيها انتساب الى ما هو خير الى سنه رسول الله صلى الله عليه وسلم والى الجماعه التي حث عليها الاسلام الى الاثر الى الحديث",
+        "end_time": 1187.056,
+        "formatted_timestamp": "19:27",
+        "highlighted_content": null,
+        "id": 24857766,
+        "start_time": 1167.488,
+        "url": "https://faqieh.com/ar/media/132624?t=1167.488"
+      },
+      {
+        "content": "فهو انتساب إلى أمر حسن ولألقاب حسنة وبعد هذا اختم هذه المقدمه بذكر خصائص اهل السنه والجماعه ما الذي تميز به اهل السنه عن غيرهم من المنتسبين الى الاسلام اولا انهم لاعتمادهم على نصوص الوحي ولانهم سلموا لها",
+        "end_time": 1219.29,
+        "formatted_timestamp": "19:47",
+        "highlighted_content": null,
+        "id": 24857767,
+        "start_time": 1187.056,
+        "url": "https://faqieh.com/ar/media/132624?t=1187.056"
+      },
+      {
+        "content": "ولأنهم ابتعدوا عن الجدل والخصومات كانت عقيدتهم التي يدعون اليها سهله واضحه ليس فيها اشكال ولا تعقيد وثانيا انهم كانوا",
+        "end_time": 1239.152,
+        "formatted_timestamp": "20:19",
+        "highlighted_content": null,
+        "id": 24857768,
+        "start_time": 1219.398,
+        "url": "https://faqieh.com/ar/media/132624?t=1219.398"
+      },
+      {
+        "content": "أهل اتفاق اختلاف اجتماع اهل السنه على الاخذ بالكتاب والسنه ادى بهم الى ان يجتمعوا على هذا الاعتقاد وان ياتلفوا عليه ولذلك انظر الى الصحابه رضي الله عنهم هم الصفوه من هذه الامه وخير قرونها",
+        "end_time": 1262.224,
+        "formatted_timestamp": "20:39",
+        "highlighted_content": null,
+        "id": 24857769,
+        "start_time": 1239.152,
+        "url": "https://faqieh.com/ar/media/132624?t=1239.152"
+      },
+      {
+        "content": "وكم اختلفوا في المسائل الفقهيه اختلفوا كثيرا اليس كذلك لكنهم ما اختلفوا في كلمه واحده في مباحث الاعتقاد كلهم كانوا فيها على وتيره واحده ونهج واحد وهكذا من بعدهم تجد انك",
+        "end_time": 1282.08,
+        "formatted_timestamp": "21:02",
+        "highlighted_content": null,
+        "id": 24857770,
+        "start_time": 1262.224,
+        "url": "https://faqieh.com/ar/media/132624?t=1262.224"
+      },
+      {
+        "content": "ان دققت النظر في مؤلفاتهم مع تباعد بلدانهم وتفاوت ازمنتهم وجدتهم جميعا على عقيده واحده كان المؤلف واحد اللهم الا اختلاف في البسط",
+        "end_time": 1301.856,
+        "formatted_timestamp": "21:22",
+        "highlighted_content": null,
+        "id": 24857771,
+        "start_time": 1282.08,
+        "url": "https://faqieh.com/ar/media/132624?t=1282.08"
+      },
+      {
+        "content": "أو الاختصار أو الأسلوب لكن المضمون ماذا؟ شيء واحد ولذلك خذ عقيدة السلف للصابوني المتوفى 449 وخذ عقيدة أهل السنة والجماعة لابن عثيمين المتوفى قريبا",
+        "end_time": 1321.456,
+        "formatted_timestamp": "21:41",
+        "highlighted_content": null,
+        "id": 24857772,
+        "start_time": 1301.856,
+        "url": "https://faqieh.com/ar/media/132624?t=1301.856"
+      },
+      {
+        "content": "وقارن بينهم ان شئت ان تقرا من هنا وتكمل من هنا او تعكس المقام يستقيم صح ولا لا؟ اذا هذا يدلك على ان اهل السنه والجماعه كانوا اهل اتفاق في الاعتقاد اما المذاهب الاخرى فحينما نقول المذهب",
+        "end_time": 1340.976,
+        "formatted_timestamp": "22:01",
+        "highlighted_content": null,
+        "id": 24857773,
+        "start_time": 1321.456,
+        "url": "https://faqieh.com/ar/media/132624?t=1321.456"
+      },
+      {
+        "content": "الفلاني فها هنا تجوز لان الحق انها المذاهب الفلانيه فبينها من الاختلاف شيء عظيم جدا في داخل المذهب الواحد مذاهب متفاوته بل ومتباينه",
+        "end_time": 1360.56,
+        "formatted_timestamp": "22:20",
+        "highlighted_content": null,
+        "id": 24857774,
+        "start_time": 1340.976,
+        "url": "https://faqieh.com/ar/media/132624?t=1340.976"
+      },
+      {
+        "content": "بل ويطعن بعضهم في بعض بل ويكفر بعضهم بعضا اين هذا؟ مما عليه اهل السنه والجماعه قد حماهم الله سبحانه وتعالى عن ذلك لانهم اجتمعوا على الاخذ بالكتاب والسنه",
+        "end_time": 1380.378,
+        "formatted_timestamp": "22:40",
+        "highlighted_content": null,
+        "id": 24857775,
+        "start_time": 1360.56,
+        "url": "https://faqieh.com/ar/media/132624?t=1360.56"
+      },
+      {
+        "content": "الميزه او الخاصيه الثالثه هي التوسط بين الافراط والتفريط اذا تاملت اهل السنه والجماعه في منهجهم في الاعتقاد وجدتهم دائما اهل توسط التوسط الحق بين طرفي الضلال",
+        "end_time": 1401.264,
+        "formatted_timestamp": "23:01",
+        "highlighted_content": null,
+        "id": 24857776,
+        "start_time": 1381.51,
+        "url": "https://faqieh.com/ar/media/132624?t=1381.51"
+      },
+      {
+        "content": "تجدهم دائما وسطا بين اهل غلو واهل جفاء اهل افراط واهل تفريط تجدهم في باب الاسماء والصفات وسطا بين المشبهه والمعطله تجدهم في باب القدر وسطا بين الجبريه و",
+        "end_time": 1420.784,
+        "formatted_timestamp": "23:21",
+        "highlighted_content": null,
+        "id": 24857777,
+        "start_time": 1401.264,
+        "url": "https://faqieh.com/ar/media/132624?t=1401.264"
+      },
+      {
+        "content": "القدريه تجدهم في باب الايمان وسطا بين الوعيديه والمرجئه وهلم جرا هذا التوسط السبب فيه انه ان اهل السنه والجماعه كانوا اهل اتباع لكتاب الله وسنه رسوله صلى الله عليه وسلم",
+        "end_time": 1440.304,
+        "formatted_timestamp": "23:40",
+        "highlighted_content": null,
+        "id": 24857778,
+        "start_time": 1420.784,
+        "url": "https://faqieh.com/ar/media/132624?t=1420.784"
+      },
+      {
+        "content": "واخذا للادله جميعا وتاليفا لاطرافها ولذلك فازوا بهذا التوسط وكانوا خيارا عدولا الميزه الرابعه الثبات على منهجهم والطمأنينه به",
+        "end_time": 1459.824,
+        "formatted_timestamp": "24:00",
+        "highlighted_content": null,
+        "id": 24857779,
+        "start_time": 1440.304,
+        "url": "https://faqieh.com/ar/media/132624?t=1440.304"
+      },
+      {
+        "content": "وتيقنهم من صحته. معتقد أهل السنه مستمد من الكتاب والسنه كل كلمه فيه دليلها آيه او حديث هذا اورث اصحاب هذا الاعتقاد",
+        "end_time": 1479.376,
+        "formatted_timestamp": "24:19",
+        "highlighted_content": null,
+        "id": 24857780,
+        "start_time": 1459.824,
+        "url": "https://faqieh.com/ar/media/132624?t=1459.824"
+      },
+      {
+        "content": "الطمأنينه والثقه بانهم على الحق المبين ولذلك من كان راسخا في هذا الاعتقاد فانه بتوفيق الله عز وجل تجده ثابتا لا يتزعزع ولا يهتز مهما هبت عواصف",
+        "end_time": 1498.928,
+        "formatted_timestamp": "24:39",
+        "highlighted_content": null,
+        "id": 24857781,
+        "start_time": 1479.376,
+        "url": "https://faqieh.com/ar/media/132624?t=1479.376"
+      },
+      {
+        "content": "الاهواء بخلاف غير اهل السنه والجماعه فتجدهم متنقلين تجدهم اليوم على راي وغدا على راي اخر اهل السنه والجماعه ليسوا كذلك وفي هذا يقول الامام الشافعي رحمه الله",
+        "end_time": 1518.448,
+        "formatted_timestamp": "24:58",
+        "highlighted_content": null,
+        "id": 24857782,
+        "start_time": 1498.928,
+        "url": "https://faqieh.com/ar/media/132624?t=1498.928"
+      },
+      {
+        "content": "كان مالك اذا جاءه احد من اهل الاهواء يريد ان يناظره يقول انني على يقين من ديني اما انت فشاك فاذهب الى شاك مثلك وكان عمر بن عبد العزيز رحمه الله يقول من جعل دينه",
+        "end_time": 1537.984,
+        "formatted_timestamp": "25:18",
+        "highlighted_content": null,
+        "id": 24857783,
+        "start_time": 1518.448,
+        "url": "https://faqieh.com/ar/media/132624?t=1518.448"
+      },
+      {
+        "content": "عرضه للخصومات اكثر التنقل قارن الان بين امامين من ائمه اهل السنه والجماعه لهما القبول والشهره عند اصحاب المذهب",
+        "end_time": 1557.52,
+        "formatted_timestamp": "25:37",
+        "highlighted_content": null,
+        "id": 24857784,
+        "start_time": 1537.984,
+        "url": "https://faqieh.com/ar/media/132624?t=1537.984"
+      },
+      {
+        "content": "هبين انظر الى ابن تيميه عند اهل السنه وانظر الى الرازي عند الاشاعره مثلا كيف تجد ان شيخ الاسلام ابن ابن تيميه رحمه الله يقرر الاصل من اصول اهل السنه والجماعه يقرر المساله في عد",
+        "end_time": 1577.04,
+        "formatted_timestamp": "25:57",
+        "highlighted_content": null,
+        "id": 24857785,
+        "start_time": 1557.52,
+        "url": "https://faqieh.com/ar/media/132624?t=1557.52"
+      },
+      {
+        "content": "من كتبه تقريرا واحدا قد يبسط هنا ويختصر هناك لكن الحقيقه واحده اما الرازي فانك في كثير من المسائل تتعب حينما تريد تحقيق قوله لانه يقرر",
+        "end_time": 1596.56,
+        "formatted_timestamp": "26:17",
+        "highlighted_content": null,
+        "id": 24857786,
+        "start_time": 1577.04,
+        "url": "https://faqieh.com/ar/media/132624?t=1577.04"
+      },
+      {
+        "content": "في كتاب قولا ويقرر في كتاب نقيضه وفي كتاب ثالث يتوقف بل ربما كما يقول شيخ الاسلام وجدته في الكتاب الواحد يتناقض يقرر في اول الكتاب ما ينقضه في اخر الكتاب",
+        "end_time": 1616.314,
+        "formatted_timestamp": "26:36",
+        "highlighted_content": null,
+        "id": 24857787,
+        "start_time": 1596.56,
+        "url": "https://faqieh.com/ar/media/132624?t=1596.56"
+      },
+      {
+        "content": "هذا لا تجده عند علماء اهل السنه والجماعه اهل السنه والجماعه اهل ثبات مطمئنون على ما هم عليه من الحق ما عندهم هذه التنقلات والتراجعات انى يكون ذلك وهم يستمدون من كتاب الله وسنه رسوله صلى الله عليه وسلم",
+        "end_time": 1636.848,
+        "formatted_timestamp": "26:57",
+        "highlighted_content": null,
+        "id": 24857788,
+        "start_time": 1617.094,
+        "url": "https://faqieh.com/ar/media/132624?t=1617.094"
+      },
+      {
+        "content": "صلى الله عليه وسلم ميزة خامسة وأخيرة أهل السنة يحبون السنة ويهتمون بها ويوالون أهلها وما أحسن",
+        "end_time": 1654.448,
+        "formatted_timestamp": "27:16",
+        "highlighted_content": null,
+        "id": 24857789,
+        "start_time": 1636.848,
+        "url": "https://faqieh.com/ar/media/132624?t=1636.848"
+      },
+      {
+        "content": "ما قال أبو عثمان الصابوني رحمه الله في عقيدة السلف وأصحاب الحديث وإحدى علامات أهل السنة حبهم لأهل السنة وعلمائها وأنصارها وأوليائها وبغضهم لأهل البدع الذين يدعون إلى النار ويدلون أصحابهم إلى دار البوار",
+        "end_time": 1674.192,
+        "formatted_timestamp": "27:34",
+        "highlighted_content": null,
+        "id": 24857790,
+        "start_time": 1654.448,
+        "url": "https://faqieh.com/ar/media/132624?t=1654.448"
+      },
+      {
+        "content": "وقد زين الله سبحانه قلوب اهل السنه ونورها بحب علماء اهل السنه فضلا منه جل جلاله انتهى كلامه رحمه الله. انتقل بعد هذا الى",
+        "end_time": 1693.306,
+        "formatted_timestamp": "27:54",
+        "highlighted_content": null,
+        "id": 24857791,
+        "start_time": 1674.192,
+        "url": "https://faqieh.com/ar/media/132624?t=1674.192"
+      },
+      {
+        "content": "قواعد أهل السنة والجماعة في تقرير المعتقد؟ ما هي الأسس والأصول التي اعتمد عليها أهل السنة والجماعة في تقرير المعتقد؟ تنبه يا رعاك الله إلى هذا الموضوع وخذه بما يستحق من اهتمام",
+        "end_time": 1717.562,
+        "formatted_timestamp": "28:13",
+        "highlighted_content": null,
+        "id": 24857792,
+        "start_time": 1693.382,
+        "url": "https://faqieh.com/ar/media/132624?t=1693.382"
+      },
+      {
+        "content": "الكلام بل وتكرار الكلام في هذا الموضوع ليس من باب الترف العلمي إنما الحاجة في هذا الزمان يا إخوتاه ملحة فإن جهود أعداء السنة",
+        "end_time": 1735.952,
+        "formatted_timestamp": "28:37",
+        "highlighted_content": null,
+        "id": 24857793,
+        "start_time": 1717.67,
+        "url": "https://faqieh.com/ar/media/132624?t=1717.67"
+      },
+      {
+        "content": "قد تواردت وتقاطعت عند هذه النقطه يريدون هز هذه الاصول وتشكيك الناس في هذه الثوابت ويريدون ما يريدون من شبهات تطعن او تضعف الثقه بهذه القواعد والاصول",
+        "end_time": 1755.776,
+        "formatted_timestamp": "28:55",
+        "highlighted_content": null,
+        "id": 24857794,
+        "start_time": 1735.952,
+        "url": "https://faqieh.com/ar/media/132624?t=1735.952"
+      },
+      {
+        "content": "ومتى ما اهتزت اهتز من بنى عليها هذا الموضوع خذه باهتمام واعتني به انك لربما رايت بعض طلاب العلم الذين ما رسخوا في هذه الاصول وما اعتنوا ب",
+        "end_time": 1775.488,
+        "formatted_timestamp": "29:15",
+        "highlighted_content": null,
+        "id": 24857795,
+        "start_time": 1755.776,
+        "url": "https://faqieh.com/ar/media/132624?t=1755.776"
+      },
+      {
+        "content": "فهمها ودراستها لربما وجدت انهم يتشككون وهذا الشك يورث قلوبهم شيئا من الريب في العقيده الحقه عقيده السلف الصالح فاعتني بهذا الموضوع يا رعاك الله",
+        "end_time": 1795.136,
+        "formatted_timestamp": "29:35",
+        "highlighted_content": null,
+        "id": 24857796,
+        "start_time": 1775.488,
+        "url": "https://faqieh.com/ar/media/132624?t=1775.488"
+      },
+      {
+        "content": "واطرح وكرر ذكره ان هذا نافع باذن الله سبحانه وتعالى من عرف الواقع ادرك صحه ما اقول القاعده الاولى مصدر التلقي الكتاب والسنه",
+        "end_time": 1814.672,
+        "formatted_timestamp": "29:55",
+        "highlighted_content": null,
+        "id": 24857797,
+        "start_time": 1795.136,
+        "url": "https://faqieh.com/ar/media/132624?t=1795.136"
+      },
+      {
+        "content": "هذه أم القواعد وأهمها وأصل الأصول وكل القواعد الأخرى راجعة إليها المسلك الرشيد الذي سلكه أهل السنة والجماعة وارتضوه وحاموا حوله",
+        "end_time": 1836.544,
+        "formatted_timestamp": "30:14",
+        "highlighted_content": null,
+        "id": 24857798,
+        "start_time": 1814.672,
+        "url": "https://faqieh.com/ar/media/132624?t=1814.672"
+      },
+      {
+        "content": "هو الاخذ بكتاب الله وسنه رسوله صلى الله عليه وسلم لا يحيدون عن هذا ولا يتزحزحون اهل السنه الكتاب حجتهم السنه عه والسنه عدتهم رسول الله",
+        "end_time": 1856.176,
+        "formatted_timestamp": "30:36",
+        "highlighted_content": null,
+        "id": 24857799,
+        "start_time": 1836.544,
+        "url": "https://faqieh.com/ar/media/132624?t=1836.544"
+      },
+      {
+        "content": "صلى الله عليه وسلم فئتهم فاليه نسبتهم فهم اليه ينتسبون والى علمه يستندون وبكلامه يستدلون والى سنته يفزعون لم يؤصل اهل السنه والجماعه اصلا قط",
+        "end_time": 1875.546,
+        "formatted_timestamp": "30:56",
+        "highlighted_content": null,
+        "id": 24857800,
+        "start_time": 1856.176,
+        "url": "https://faqieh.com/ar/media/132624?t=1856.176"
+      },
+      {
+        "content": "إلا وهو مستمد من آية أو حديث فلا شاردة ولا واردة في هذا الاعتقاد إلا ومرجعها نص من الوحي السبب الذي جعلهم",
+        "end_time": 1892.954,
+        "formatted_timestamp": "31:16",
+        "highlighted_content": null,
+        "id": 24857801,
+        "start_time": 1876.134,
+        "url": "https://faqieh.com/ar/media/132624?t=1876.134"
+      },
+      {
+        "content": "يهتمون هذا الاهتمام بهذه القضيه هو اعتقادهم ان النجاه معلقه باتباع الكتاب والسنه النجاه في الدنيا من الضلال وفي الاخره من عذاب الله سببها التمسك بكتاب الله وسنه رسوله صلى الله عليه وسلم",
+        "end_time": 1912.944,
+        "formatted_timestamp": "31:33",
+        "highlighted_content": null,
+        "id": 24857802,
+        "start_time": 1893.19,
+        "url": "https://faqieh.com/ar/media/132624?t=1893.19"
+      },
+      {
+        "content": "عليه وسلم والذين يمسكون بالكتاب واقاموا الصلاه انا لا نضيع اجر المصلحين يمسكون بالكتاب اي يتمسكون به هذه حال اهل السنه والجماعه حقا والادله على وجوب التزام الكتاب والسنه",
+        "end_time": 1932.464,
+        "formatted_timestamp": "31:52",
+        "highlighted_content": null,
+        "id": 24857803,
+        "start_time": 1912.944,
+        "url": "https://faqieh.com/ar/media/132624?t=1912.944"
+      },
+      {
+        "content": "كثيرا يقول الله سبحانه وتعالى يا ايها الذين امنوا اطيعوا الله واطيعوا الرسول واولي الامر منكم فان تنازعتم في شيء فردوه الى الله والرسول ان كنتم تؤمنون بالله واليوم الاخر لاحظ القضيه قضيه ايمانيه قبل ان تكون",
+        "end_time": 1951.984,
+        "formatted_timestamp": "32:12",
+        "highlighted_content": null,
+        "id": 24857804,
+        "start_time": 1932.464,
+        "url": "https://faqieh.com/ar/media/132624?t=1932.464"
+      },
+      {
+        "content": "اي شيء اخر ان كنتم تؤمنون بالله واليوم الاخر ذلك خير واحسن تاويلا وقد اجمع العلماء على ان الرد الى الله والى رسوله صلى الله عليه وسلم والرد الى كتابه والى سنه رسوله صلى الله عليه و",
+        "end_time": 1971.504,
+        "formatted_timestamp": "32:31",
+        "highlighted_content": null,
+        "id": 24857805,
+        "start_time": 1951.984,
+        "url": "https://faqieh.com/ar/media/132624?t=1951.984"
+      },
+      {
+        "content": "وسلم يقول جل وعلا: فلا وربك لا يؤمنون حتى يحكموك فيما شجر بينهم ثم لا يجدوا في انفسهم حرجا مما قضيت ويسلموا تسليما. ربنا جل وعلا يقسم باعظم",
+        "end_time": 1991.088,
+        "formatted_timestamp": "32:51",
+        "highlighted_content": null,
+        "id": 24857806,
+        "start_time": 1971.504,
+        "url": "https://faqieh.com/ar/media/132624?t=1971.504"
+      },
+      {
+        "content": "من يقسم به وهو ذاته العليه انه لا ايمان لمن لم يكن محكما للكتاب والسنه يقول سبحانه فان امنوا بمثل ما امنتم به فقد اهتدوا وان تولوا فانما هم في شقاق",
+        "end_time": 2010.906,
+        "formatted_timestamp": "33:11",
+        "highlighted_content": null,
+        "id": 24857807,
+        "start_time": 1991.088,
+        "url": "https://faqieh.com/ar/media/132624?t=1991.088"
+      },
+      {
+        "content": "إن آمنوا بمثل ما آمنتم به إن آمن الكفار وعلى رأسهم أهل الكتاب بمثل ما آمنتم به يا معشر أهل الإيمان ورأسهم الصحابة هنا حصلت الهداية فقد اهتدوا",
+        "end_time": 2032.89,
+        "formatted_timestamp": "33:32",
+        "highlighted_content": null,
+        "id": 24857808,
+        "start_time": 2012.902,
+        "url": "https://faqieh.com/ar/media/132624?t=2012.902"
+      },
+      {
+        "content": "ومفهوم المخالفه انهم ان لم يؤمنوا بما آمن به اصحاب النبي صلى الله عليه وسلم واتباعهم تكون ماذا؟ الضلاله والصحابه واتباعهم باي شيء اخذوا باي شيء آمنوا الجواب",
+        "end_time": 2052.88,
+        "formatted_timestamp": "33:53",
+        "highlighted_content": null,
+        "id": 24857809,
+        "start_time": 2033.126,
+        "url": "https://faqieh.com/ar/media/132624?t=2033.126"
+      },
+      {
+        "content": "بالكتاب والسنة ومن تلك الادله ايضا قوله تعالى فان لم يستجيبوا لك فاعلم انما يتبعون اهواءهم ومن اضل ممن اتبع هواه بغير هدى من الله هذه الايات تدلنا على انه ليس هناك الا طريقان",
+        "end_time": 2077.85,
+        "formatted_timestamp": "34:12",
+        "highlighted_content": null,
+        "id": 24857810,
+        "start_time": 2052.88,
+        "url": "https://faqieh.com/ar/media/132624?t=2052.88"
+      },
+      {
+        "content": "اما الاستجابه للنبي صلى الله عليه وسلم واما اتباع الهوى وليس هناك خيار ثالث من لم يكن متبعا النبي صلى الله عليه وسلم كان متبعا هواه ولا بد اتباع الهوى اعظم ضلال ومن اضل",
+        "end_time": 2098.064,
+        "formatted_timestamp": "34:38",
+        "highlighted_content": null,
+        "id": 24857811,
+        "start_time": 2078.214,
+        "url": "https://faqieh.com/ar/media/132624?t=2078.214"
+      },
+      {
+        "content": "ممن اتبع هواه بغيره هدى من الله قد اخرج الحاكم بسند حسن ان النبي صلى الله عليه وسلم قال تركت فيكم امرين لن تضلوا ما تمسكتم بهما كتاب الله وسنتي هذا كلام الصادق المصدوق الذي لا يضل عن الهوى",
+        "end_time": 2123.376,
+        "formatted_timestamp": "34:58",
+        "highlighted_content": null,
+        "id": 24857812,
+        "start_time": 2098.064,
+        "url": "https://faqieh.com/ar/media/132624?t=2098.064"
+      },
+      {
+        "content": "الذي لا ينطق عن الهوى صلى الله عليه وسلم إذا تنبه يا رعاك الله",
+        "end_time": 2132.698,
+        "formatted_timestamp": "35:23",
+        "highlighted_content": null,
+        "id": 24857813,
+        "start_time": 2123.376,
+        "url": "https://faqieh.com/ar/media/132624?t=2123.376"
+      },
+      {
+        "content": "الأخذ بصحيح الوحي ثمرة الإيمان بألوهية ربنا سبحانه ونبوة نبيه صلى الله عليه وسلم انتبه لهذا فانه مهم الاخذ بصحيح الوحي ثمره الايمان بالوهيه ربنا سبحانه ونبوه نبيه صلى الله عليه وسلم اذا المقام مقام",
+        "end_time": 2167.184,
+        "formatted_timestamp": "35:34",
+        "highlighted_content": null,
+        "id": 24857814,
+        "start_time": 2134.214,
+        "url": "https://faqieh.com/ar/media/132624?t=2134.214"
+      },
+      {
+        "content": "عظيم. اما التزام الكتاب والسنه واعتقاد حاكميتهما والا فلا ايمان مطلقا. البحث في الاخذ بادله الكتاب والسنه ينبغي ان ينظر اليه على هذا الاساس.",
+        "end_time": 2186.896,
+        "formatted_timestamp": "36:07",
+        "highlighted_content": null,
+        "id": 24857815,
+        "start_time": 2167.184,
+        "url": "https://faqieh.com/ar/media/132624?t=2167.184"
+      },
+      {
+        "content": "اما ايمان مع التزام الوحي واما فانه لا ايمان فلا وربك لا يؤمنون حتى يحكموك فيما شجر بينهم ثم لا يجدوا في انفسهم حرجا مما قضيت ويسلموا تسليما",
+        "end_time": 2206.704,
+        "formatted_timestamp": "36:26",
+        "highlighted_content": null,
+        "id": 24857816,
+        "start_time": 2186.896,
+        "url": "https://faqieh.com/ar/media/132624?t=2186.896"
+      },
+      {
+        "content": "وتفريعا على هذا أقول كيف تعامل أهل السنة والجماعة مع أدلة الكتاب والسنة كيف كانوا آخذين لها الكلام في هذا يطول وقد لخصت لك معاقد",
+        "end_time": 2225.53,
+        "formatted_timestamp": "36:46",
+        "highlighted_content": null,
+        "id": 24857817,
+        "start_time": 2206.704,
+        "url": "https://faqieh.com/ar/media/132624?t=2206.704"
+      },
+      {
+        "content": "من القول في هذا المقام، فبلغ ذلك نحو من عشرة معالم، أولا",
+        "end_time": 2241.05,
+        "formatted_timestamp": "37:05",
+        "highlighted_content": null,
+        "id": 24857818,
+        "start_time": 2225.99,
+        "url": "https://faqieh.com/ar/media/132624?t=2225.99"
+      },
+      {
+        "content": "أخذها يعني أدلة الكتاب والسنة بمحبة وتصديق وإيقان والنظر إليها بإجلال وتوقير واحترام هذا القدر فرض لا مسامحة فيه وبناء عليه",
+        "end_time": 2261.776,
+        "formatted_timestamp": "37:21",
+        "highlighted_content": null,
+        "id": 24857819,
+        "start_time": 2241.894,
+        "url": "https://faqieh.com/ar/media/132624?t=2241.894"
+      },
+      {
+        "content": "من ازدرى هذه الادله او استخف بها بقوله او فعله فانه قد اوقع نفسه في حفره من حفر الهلال من حفر الهلاك الا ان يتداركه الله عز وجل بتوبه نصوح هذا مقام",
+        "end_time": 2281.424,
+        "formatted_timestamp": "37:41",
+        "highlighted_content": null,
+        "id": 24857820,
+        "start_time": 2261.776,
+        "url": "https://faqieh.com/ar/media/132624?t=2261.776"
+      },
+      {
+        "content": "عظيم يا اخوتاه ادله الكتاب والسنه ينبغي ان تنظر الينا اليها الى على اعتبار انها شيء ثمين وغالي وعظيم ومكرم هكذا ينبغي ان ينظر اليها لا كحال الذين تخطفتهم الاهواء",
+        "end_time": 2301.136,
+        "formatted_timestamp": "38:01",
+        "highlighted_content": null,
+        "id": 24857821,
+        "start_time": 2281.424,
+        "url": "https://faqieh.com/ar/media/132624?t=2281.424"
+      },
+      {
+        "content": "تخاطبه بالايه تحاججه بالحديث وكان الامر لا يعنيه كانه ما سمع شيئا الامر عنده هين لماذا الهوى الذي في نفسه اوصله الى مدى بعيد من الشقاء والضلال وماذا يعني يعني",
+        "end_time": 2320.848,
+        "formatted_timestamp": "38:21",
+        "highlighted_content": null,
+        "id": 24857822,
+        "start_time": 2301.136,
+        "url": "https://faqieh.com/ar/media/132624?t=2301.136"
+      },
+      {
+        "content": "آية يعني دلالتها دلالة ظنية أما الحديث فالغالب أن يكون آحادا أحاديث آحاد هكذا ربما أشار بيده أحاديث آحاد كأنها لا تعني شيئا ربما وقع في نفسه شيء كثير",
+        "end_time": 2340.48,
+        "formatted_timestamp": "38:40",
+        "highlighted_content": null,
+        "id": 24857823,
+        "start_time": 2320.848,
+        "url": "https://faqieh.com/ar/media/132624?t=2320.848"
+      },
+      {
+        "content": "من عدم الارتياح لما يروى حتى إن منهم من كان... من كان يتمنى أن يحك من كتاب الله بعض الآيات حتى إن منهم من كان يتغيظ إذا",
+        "end_time": 2361.2,
+        "formatted_timestamp": "39:00",
+        "highlighted_content": null,
+        "id": 24857824,
+        "start_time": 2340.48,
+        "url": "https://faqieh.com/ar/media/132624?t=2340.48"
+      },
+      {
+        "content": "ذكرت له بعض الادله يقول عثمان بن سعيد الدارمي رحمه الله في النقض على بشر يقول عن حديث النزول المشهور يقول هذا اغيض حديث عند الجهميه واشده عليهم ما يتمنى ان تتلو هذا الحديث عليه",
+        "end_time": 2381.05,
+        "formatted_timestamp": "39:21",
+        "highlighted_content": null,
+        "id": 24857825,
+        "start_time": 2361.2,
+        "url": "https://faqieh.com/ar/media/132624?t=2361.2"
+      },
+      {
+        "content": "يتغيظ إذا سمعه - نعوذ بالله - وذكر ابن القيم رحمه الله في الصواعق",
+        "end_time": 2389.776,
+        "formatted_timestamp": "39:41",
+        "highlighted_content": null,
+        "id": 24857826,
+        "start_time": 2381.094,
+        "url": "https://faqieh.com/ar/media/132624?t=2381.094"
+      },
+      {
+        "content": "قصة حصلت معه وهي وهي ان احد المعطله ناظره في كلام الله جل وعلا فقال اين الدليل على ان الله عز وجل يتكلم فما كان يقول الا من احد اصحابنا انباء",
+        "end_time": 2409.456,
+        "formatted_timestamp": "39:49",
+        "highlighted_content": null,
+        "id": 24857827,
+        "start_time": 2389.776,
+        "url": "https://faqieh.com/ar/media/132624?t=2389.776"
+      },
+      {
+        "content": "قدره فتلى عليه قول الله جل وعلا ولما جاء موسى لميقاتنا وكلمه ربه يقول فما كان من ذاك المعطل الا ان عبس وبسر واشمئز كانه شم رائحه كريهه",
+        "end_time": 2428.976,
+        "formatted_timestamp": "40:09",
+        "highlighted_content": null,
+        "id": 24857828,
+        "start_time": 2409.456,
+        "url": "https://faqieh.com/ar/media/132624?t=2409.456"
+      },
+      {
+        "content": "او راى منظرا كريها. نعوذ بالله يا اخوتاه من هذه الحال وذكر في كتاب الصواعق ايضا ان بعض الناس كانوا من ممن قد تخطفتهم هذه الاهواء جزاك الله خيرا.",
+        "end_time": 2448.73,
+        "formatted_timestamp": "40:28",
+        "highlighted_content": null,
+        "id": 24857829,
+        "start_time": 2428.976,
+        "url": "https://faqieh.com/ar/media/132624?t=2428.976"
+      },
+      {
+        "content": "كان يحضر مجلس السماع، سماع صحيح البخاري. يسمعه من اوله الى اخره الى ما قبل اخره، اذا جاء كتاب التوحيد يقول قاموا. ما يطيقون لماذا؟ لان كتاب التوحيد الذي عقده في اخر الصحيح كتاب مليء",
+        "end_time": 2468.912,
+        "formatted_timestamp": "40:49",
+        "highlighted_content": null,
+        "id": 24857830,
+        "start_time": 2449.158,
+        "url": "https://faqieh.com/ar/media/132624?t=2449.158"
+      },
+      {
+        "content": "بأحاديث الصفات التي لا يثبتونها لله تبارك وتعالى يقول يقومون حتى قال بعضهم هكذا يقول لقد شان محمد محمد بن اسماعيل كتابه بكتاب التوحيد يا عبد الله وماذا في كتاب التوحيد من صحيح البخاري اليس كلام رسول الله صلى الله عليه وسلم باصح اسناد",
+        "end_time": 2495.536,
+        "formatted_timestamp": "41:08",
+        "highlighted_content": null,
+        "id": 24857831,
+        "start_time": 2468.912,
+        "url": "https://faqieh.com/ar/media/132624?t=2468.912"
+      },
+      {
+        "content": "أجيبوا يا جماعة وهذا يقول لقد شان كتابه بكتاب التوحيد احمد ربك يا ايها السني وافرح بفضل الله عليك ان صدرك ينشرح اذا سمعت حديث رسول الله صلى الله عليه وسلم",
+        "end_time": 2515.056,
+        "formatted_timestamp": "41:35",
+        "highlighted_content": null,
+        "id": 24857832,
+        "start_time": 2495.536,
+        "url": "https://faqieh.com/ar/media/132624?t=2495.536"
+      },
+      {
+        "content": "عليه وسلم. ثانيا، اعتقاد انها حق محض، وانها منزهه عن كل نقص وتناقض، وانها السبب الوحيد للهدايه التامه.",
+        "end_time": 2534.81,
+        "formatted_timestamp": "41:55",
+        "highlighted_content": null,
+        "id": 24857833,
+        "start_time": 2515.056,
+        "url": "https://faqieh.com/ar/media/132624?t=2515.056"
+      },
+      {
+        "content": "قال سبحانه ذلك الكتاب ماذا؟ لا ريب فيه قال سبحانه قل ان ضللت فانما اضل على نفسي وان اهتديت ها ما السبب؟ فبما يوحي الي ربي نصوص الكتاب",
+        "end_time": 2554.928,
+        "formatted_timestamp": "42:15",
+        "highlighted_content": null,
+        "id": 24857834,
+        "start_time": 2535.174,
+        "url": "https://faqieh.com/ar/media/132624?t=2535.174"
+      },
+      {
+        "content": "كتاب والسنه جمعت الخير في الدنيا والاخره من اطرافه في المعاش والمعاد جميعا فلا خير الا دلت عليه ولا شر الا حذرت منه في صحيح مسلم قال صلى الله عليه وسلم انه",
+        "end_time": 2574.448,
+        "formatted_timestamp": "42:34",
+        "highlighted_content": null,
+        "id": 24857835,
+        "start_time": 2554.928,
+        "url": "https://faqieh.com/ar/media/132624?t=2554.928"
+      },
+      {
+        "content": "لم يكن نبي الا كان حقا عليه ان يدل امته على خير ما يعلمه لهم وان ينذرهم شر ما يعلمه لهم اذا يا اخوتاه نحن جهال الا ان يعلمنا الله سبحانه",
+        "end_time": 2594.202,
+        "formatted_timestamp": "42:54",
+        "highlighted_content": null,
+        "id": 24857836,
+        "start_time": 2574.448,
+        "url": "https://faqieh.com/ar/media/132624?t=2574.448"
+      },
+      {
+        "content": "بما أوحى في كتابه أو إلى نبيه صلى الله عليه وسلم نحن ضالون إلا إن اتبعنا هذا الوحي",
+        "end_time": 2608.602,
+        "formatted_timestamp": "43:14",
+        "highlighted_content": null,
+        "id": 24857837,
+        "start_time": 2594.598,
+        "url": "https://faqieh.com/ar/media/132624?t=2594.598"
+      },
+      {
+        "content": "جاء رجل إلى ابن عمر هذا الأثر عند أحمد بإسناد صحيح فقال إنا نجد في كتاب الله صلاة الخوف صلاة الحضر ولا نجد صلاة السفر فقال ابن عمر رضي الله عنهما إن الله تعالى بعث محمداً",
+        "end_time": 2628.624,
+        "formatted_timestamp": "43:28",
+        "highlighted_content": null,
+        "id": 24857838,
+        "start_time": 2608.87,
+        "url": "https://faqieh.com/ar/media/132624?t=2608.87"
+      },
+      {
+        "content": "صلى الله عليه وسلم ولا نعلم شيئا فانما نفعل كما كان يفعل هذه القضيه باختصار نحن وظيفتنا ماذا؟ ان نكون تابعا لرسول الله صلى الله عليه وسلم نفعل كما كان يفعل هذا هو",
+        "end_time": 2648.144,
+        "formatted_timestamp": "43:48",
+        "highlighted_content": null,
+        "id": 24857839,
+        "start_time": 2628.624,
+        "url": "https://faqieh.com/ar/media/132624?t=2628.624"
+      },
+      {
+        "content": "هو محض الإيمان الأمر الثالث التزامها وما معنى الالتزام؟ الالتزام هو اعتقاد الوجوب يجب ان يجب ان نعتقد اننا مخاطبين بها واننا ملزمون بها وانه لا يسع احدا",
+        "end_time": 2672.816,
+        "formatted_timestamp": "44:08",
+        "highlighted_content": null,
+        "id": 24857840,
+        "start_time": 2648.144,
+        "url": "https://faqieh.com/ar/media/132624?t=2648.144"
+      },
+      {
+        "content": "ان يتحلل من ربقه الامر بها ومن اعتقد ان احدا يسعه الخروج عن سنه رسول الله صلى الله عليه وسلم فقد كفر بالاجماع اذا هذا امر جد ليس",
+        "end_time": 2692.912,
+        "formatted_timestamp": "44:32",
+        "highlighted_content": null,
+        "id": 24857841,
+        "start_time": 2672.816,
+        "url": "https://faqieh.com/ar/media/132624?t=2672.816"
+      },
+      {
+        "content": "ليس بالهزل وما كان لمؤمن ولا مؤمنه اذا قضى الله ورسوله امرا ان يكون لهم الخيره من امرهم لما طلب النبي صلى الله عليه وسلم والحديث في صحيح مسلم طلب من عثمان بن طلحه مفتاح الكعبه اراد ان يدخلها فذهب الى",
+        "end_time": 2712.432,
+        "formatted_timestamp": "44:52",
+        "highlighted_content": null,
+        "id": 24857842,
+        "start_time": 2692.912,
+        "url": "https://faqieh.com/ar/media/132624?t=2692.912"
+      },
+      {
+        "content": "امه فقال اعطني المفتاح رسول الله صلى الله عليه وسلم يريد الدخول الى الكعبه فامتنعت ما ما قبلت فما كان منه رضي الله عنه الا ان قال والله لتعطينه او لاخرجنه",
+        "end_time": 2731.952,
+        "formatted_timestamp": "45:12",
+        "highlighted_content": null,
+        "id": 24857843,
+        "start_time": 2712.432,
+        "url": "https://faqieh.com/ar/media/132624?t=2712.432"
+      },
+      {
+        "content": "هذا السيف من صلب هذا امر رسول الله صلى الله عليه وسلم. والله لتعطينه او لاخرجن هذا السيف السيف من صلبي. هكذا ينبغي ان يكون النظر الى امر رسول الله صلى الله عليه وسلم.",
+        "end_time": 2755.6,
+        "formatted_timestamp": "45:31",
+        "highlighted_content": null,
+        "id": 24857844,
+        "start_time": 2731.952,
+        "url": "https://faqieh.com/ar/media/132624?t=2731.952"
+      },
+      {
+        "content": "صلى الله عليه وسلم الأمر الرابع اعتقاد حاكمية الأدلة أدلة الكتاب والسنة هي الحاكمة على كل شيء هي المهيمنة على كل شيء هي المقدمة وكل رأي أو مذهب أو قانون",
+        "end_time": 2778.928,
+        "formatted_timestamp": "45:55",
+        "highlighted_content": null,
+        "id": 24857845,
+        "start_time": 2755.6,
+        "url": "https://faqieh.com/ar/media/132624?t=2755.6"
+      },
+      {
+        "content": "فإنه مؤخر إنما كان قول المؤمنين إذا دعوا إلى الله ورسوله ليحكم بينهم أن يقولوا سمعنا وأطعنا",
+        "end_time": 2795.184,
+        "formatted_timestamp": "46:18",
+        "highlighted_content": null,
+        "id": 24857846,
+        "start_time": 2778.928,
+        "url": "https://faqieh.com/ar/media/132624?t=2778.928"
+      },
+      {
+        "content": "يا ايها الذين امنوا لا تقدموا بين يدي الله ورسوله واتقوا الله ان الله سميع عليم فلا وربك لا يؤمنون حتى يحكموك فيما شجر بينهم وهذا قدر والله لا يكفي ثم لا يجدوا في انفسهم حرجا مما قضيت",
+        "end_time": 2815.024,
+        "formatted_timestamp": "46:35",
+        "highlighted_content": null,
+        "id": 24857847,
+        "start_time": 2795.184,
+        "url": "https://faqieh.com/ar/media/132624?t=2795.184"
+      },
+      {
+        "content": "ويسلموا تسليما كل راي كل اجتهاد لم تطلع عليه شمس النبوه فما هو والله الا ظلمات موحشه لا تروي غليلا ولا تشفي عليلا وما احسن ما",
+        "end_time": 2834.768,
+        "formatted_timestamp": "46:55",
+        "highlighted_content": null,
+        "id": 24857848,
+        "start_time": 2815.024,
+        "url": "https://faqieh.com/ar/media/132624?t=2815.024"
+      },
+      {
+        "content": "وقال رافع بن خديج رضي الله عنه في نهيه عليه الصلاه والسلام عن المحاقله وهو ان يباع مثلا القمح في سنبله بقمح صافي قال رضي الله عنه و",
+        "end_time": 2854.522,
+        "formatted_timestamp": "47:14",
+        "highlighted_content": null,
+        "id": 24857849,
+        "start_time": 2834.768,
+        "url": "https://faqieh.com/ar/media/132624?t=2834.768"
+      },
+      {
+        "content": "حديث في صحيح مسلم قال: نهانا رسول الله صلى الله عليه وسلم عن امر كان نافعا لنا وطواعيه الله ورسوله صلى الله عليه وسلم انفع لنا. وفي روايه النسائي في هذا",
+        "end_time": 2874.288,
+        "formatted_timestamp": "47:34",
+        "highlighted_content": null,
+        "id": 24857850,
+        "start_time": 2854.534,
+        "url": "https://faqieh.com/ar/media/132624?t=2854.534"
+      },
+      {
+        "content": "الحديث قال وطاعة وامر رسول الله صلى الله عليه وسلم على الراس والعين وامر رسول الله صلى الله عليه وسلم على الراس والعين وسئل ابن عمر رضي الله عنهما وكان",
+        "end_time": 2893.808,
+        "formatted_timestamp": "47:54",
+        "highlighted_content": null,
+        "id": 24857851,
+        "start_time": 2874.288,
+        "url": "https://faqieh.com/ar/media/132624?t=2874.288"
+      },
+      {
+        "content": "يامر بالمتعه خلافا لقول ابيه متعه الحج فاكثروا عليه انك تخالف اباك فقال رضي الله عنه افكتاب الله احق ان يتبع ام عمر وهو ابوه وانظر الى ابن",
+        "end_time": 2913.328,
+        "formatted_timestamp": "48:13",
+        "highlighted_content": null,
+        "id": 24857852,
+        "start_time": 2893.808,
+        "url": "https://faqieh.com/ar/media/132624?t=2893.808"
+      },
+      {
+        "content": "عبد الله وهو سالم خالف اباه وجده في مساله من مسائل الحج فكانوا يقولون له خالفت اباك وجدك خالفت اباك وجدك فقال رضي الله عنه ورحمه سنه رسول الله صلى الله عليه وسلم",
+        "end_time": 2932.848,
+        "formatted_timestamp": "48:33",
+        "highlighted_content": null,
+        "id": 24857853,
+        "start_time": 2913.328,
+        "url": "https://faqieh.com/ar/media/132624?t=2913.328"
+      },
+      {
+        "content": "وسلم أحق أن تتبع سبحان الله أسرة اتباع عمر وابنه وابنه رضي الله عنهم أجمعين",
+        "end_time": 2945.84,
+        "formatted_timestamp": "48:52",
+        "highlighted_content": null,
+        "id": 24857854,
+        "start_time": 2932.848,
+        "url": "https://faqieh.com/ar/media/132624?t=2932.848"
+      },
+      {
+        "content": "وما احسن ما قال ابن القيم رحمه الله في نونيته قد اقسم الله العظيم بنفسه قسما يبين حقيقه الايمان ان ليس يؤمن من يكون محكما غير الرسول الواضح البرهان صلى الله عليه وسلم بل ليس يؤمن من يكون",
+        "end_time": 2965.456,
+        "formatted_timestamp": "49:05",
+        "highlighted_content": null,
+        "id": 24857855,
+        "start_time": 2945.84,
+        "url": "https://faqieh.com/ar/media/132624?t=2945.84"
+      },
+      {
+        "content": "بل ليس يؤمن غير من قد حكم الوحيين حسب فذاك ذو إيمان لاحظ أن موقف هؤلاء السلف كان",
+        "end_time": 2981.018,
+        "formatted_timestamp": "49:25",
+        "highlighted_content": null,
+        "id": 24857856,
+        "start_time": 2965.456,
+        "url": "https://faqieh.com/ar/media/132624?t=2965.456"
+      },
+      {
+        "content": "موقفا من آراء واجتهادات لأئمة في الدين بل ولصحابة أجلاء",
+        "end_time": 2989.52,
+        "formatted_timestamp": "49:41",
+        "highlighted_content": null,
+        "id": 24857857,
+        "start_time": 2981.286,
+        "url": "https://faqieh.com/ar/media/132624?t=2981.286"
+      },
+      {
+        "content": "مع ذلك كان لهم هذا الموقف الحازم قول يخالف الكتاب والسنه يجب ان يطرح فكيف لو ادركوا ما نعيشه في هذا الزمان حينما تعارض ادله الكتاب والسنه باراء ساقطه",
+        "end_time": 3009.498,
+        "formatted_timestamp": "49:49",
+        "highlighted_content": null,
+        "id": 24857858,
+        "start_time": 2989.52,
+        "url": "https://faqieh.com/ar/media/132624?t=2989.52"
+      },
+      {
+        "content": "بل بزبالات الاذهان وتجد القواعد والنظريات التي تطعن في القران والسنه او تشكك في حاكميه الكتاب والسنه او تزاحمها باراء وهذيانات العقول",
+        "end_time": 3029.456,
+        "formatted_timestamp": "50:09",
+        "highlighted_content": null,
+        "id": 24857859,
+        "start_time": 3009.702,
+        "url": "https://faqieh.com/ar/media/132624?t=3009.702"
+      },
+      {
+        "content": "من مثل تقديم العقل على النقل او محاكمه النصوص الى العقل او دعوه تاريخيه النص دعوه منتشره في هذه الايام التاريخيه نعم",
+        "end_time": 3049.136,
+        "formatted_timestamp": "50:29",
+        "highlighted_content": null,
+        "id": 24857860,
+        "start_time": 3029.456,
+        "url": "https://faqieh.com/ar/media/132624?t=3029.456"
+      },
+      {
+        "content": "ما جاء عن رسول الله صلى الله عليه وسلم حق ولكنه كان يعالج مشاكل في وقته وانتهت الحاكمية ها هناك",
+        "end_time": 3060.592,
+        "formatted_timestamp": "50:49",
+        "highlighted_content": null,
+        "id": 24857861,
+        "start_time": 3049.136,
+        "url": "https://faqieh.com/ar/media/132624?t=3049.136"
+      },
+      {
+        "content": "كانت أدلة السنة حاكمة واجبة الاتباع متى في عهده كان رسول الله صلى الله عليه وسلم حاكم من الحكام تنتهي ولايته بموته",
+        "end_time": 3080.288,
+        "formatted_timestamp": "51:00",
+        "highlighted_content": null,
+        "id": 24857862,
+        "start_time": 3060.592,
+        "url": "https://faqieh.com/ar/media/132624?t=3060.592"
+      },
+      {
+        "content": "أو تجد عندهم نظرية موت المؤلف يطبقونها على الكتاب والسنة يعني لك أن تفهم ما جاء في الكتاب بفهمك أنت لا بما أراد المؤلف",
+        "end_time": 3098.138,
+        "formatted_timestamp": "51:20",
+        "highlighted_content": null,
+        "id": 24857863,
+        "start_time": 3080.288,
+        "url": "https://faqieh.com/ar/media/132624?t=3080.288"
+      },
+      {
+        "content": "افهم الكتاب والسنه كما تشاء حتى نص بعض بعض الزنادقه الذين مع الاسف بعض ناشئه المسلمين اليوم الذين يبحثون عن الثقافه والتنوير يتخطفون كتب اولئك يقول ان ادله الكتاب",
+        "end_time": 3118.128,
+        "formatted_timestamp": "51:38",
+        "highlighted_content": null,
+        "id": 24857864,
+        "start_time": 3098.374,
+        "url": "https://faqieh.com/ar/media/132624?t=3098.374"
+      },
+      {
+        "content": "والسنة لها فهم بحسب عدد قرائها يعني لك أن تفهم أي آية أو أي حديث على أي فهم يحلو لك",
+        "end_time": 3131.066,
+        "formatted_timestamp": "51:58",
+        "highlighted_content": null,
+        "id": 24857865,
+        "start_time": 3118.128,
+        "url": "https://faqieh.com/ar/media/132624?t=3118.128"
+      },
+      {
+        "content": "او نظريه النص السيال الذي يحتمل اي معنى واي احتمال ليس هناك ثبات لمعنى، ليس هناك تاصيل، ليس هناك اصول، ليس هناك اشياء ليس هناك اشياء ثابته في هذا الدين النص السيال",
+        "end_time": 3151.632,
+        "formatted_timestamp": "52:11",
+        "highlighted_content": null,
+        "id": 24857866,
+        "start_time": 3131.878,
+        "url": "https://faqieh.com/ar/media/132624?t=3131.878"
+      },
+      {
+        "content": "ولذلك يمكن ان يكون هذا النص اليوم مفهوما بفهم وغدا يمكن ان يفهم بفهم اخر ولو تغير العرف بعد ذلك يمكن ان نفهم نص الكتاب والسنه بفهم اخر او تجد انهم",
+        "end_time": 3171.386,
+        "formatted_timestamp": "52:31",
+        "highlighted_content": null,
+        "id": 24857867,
+        "start_time": 3151.632,
+        "url": "https://faqieh.com/ar/media/132624?t=3151.632"
+      },
+      {
+        "content": "يدعون الاستغناء بالقران عن السنه. كما سياتي الحديث عن ذلك لاحقا ان شاء الله. او تجد القدح في مصادر السنه. او تجد تاويل ادله الكتاب والسنه. او تجد تقديم المصلحه او القواعد",
+        "end_time": 3191.184,
+        "formatted_timestamp": "52:51",
+        "highlighted_content": null,
+        "id": 24857868,
+        "start_time": 3171.43,
+        "url": "https://faqieh.com/ar/media/132624?t=3171.43"
+      },
+      {
+        "content": "أو العرف عليها إلى غير ذلك من هذه الدعوات من هذه الدعوات التي روائح النفاق غالبة عليها وصدق الله وإذا قيل لهم تعالوا إلى ما أنزل الله وإلى الرسول رأيت المنافقين",
+        "end_time": 3210.938,
+        "formatted_timestamp": "53:11",
+        "highlighted_content": null,
+        "id": 24857869,
+        "start_time": 3191.184,
+        "url": "https://faqieh.com/ar/media/132624?t=3191.184"
+      },
+      {
+        "content": "يصدون عنك صدودا - نعوذ بالله من هذه الحال- الأمر الخامس الرغبة في تعلمها والإنصات عند تلاوتها السني يا إخوتاه",
+        "end_time": 3228.602,
+        "formatted_timestamp": "53:31",
+        "highlighted_content": null,
+        "id": 24857870,
+        "start_time": 3211.046,
+        "url": "https://faqieh.com/ar/media/132624?t=3211.046"
+      },
+      {
+        "content": "هو الذي يحرص على تعلم ادله الكتاب والسنه ويفرح بمدارستها واذا سمع ما جهل منها غمرته السعاده دأبه البحث عنها وطلبها وتتبعها",
+        "end_time": 3248.72,
+        "formatted_timestamp": "53:48",
+        "highlighted_content": null,
+        "id": 24857871,
+        "start_time": 3228.966,
+        "url": "https://faqieh.com/ar/media/132624?t=3228.966"
+      },
+      {
+        "content": "ولا يستكثر في هذا جهدا جابر رضي الله عنه رحل من المدينه الى الشام ليسمع حديثا واحدا من عبد الله بن انيس رضي الله عنه وابو هريره رضي الله عنه يرحل من المدينه الى مصر",
+        "end_time": 3268.4,
+        "formatted_timestamp": "54:08",
+        "highlighted_content": null,
+        "id": 24857872,
+        "start_time": 3248.72,
+        "url": "https://faqieh.com/ar/media/132624?t=3248.72"
+      },
+      {
+        "content": "يسمع حديثا واحدا من عقبه بن عامر رضي الله عنه سفر طويل مشقه عظيمه لسماع حديث واحد السني اذا سمع الدليل من الوحي اقبل بكليته عليه",
+        "end_time": 3288.096,
+        "formatted_timestamp": "54:28",
+        "highlighted_content": null,
+        "id": 24857873,
+        "start_time": 3268.4,
+        "url": "https://faqieh.com/ar/media/132624?t=3268.4"
+      },
+      {
+        "content": "وانصت واهتم واذا قرئ القران فاستمعوا له وانصتوا وسنه رسول الله صلى الله عليه وسلم ينبغي العنايه بها ايضا وفي هذا يقول حماد بن زيد رحمه الله لما تلق",
+        "end_time": 3307.632,
+        "formatted_timestamp": "54:48",
+        "highlighted_content": null,
+        "id": 24857874,
+        "start_time": 3288.096,
+        "url": "https://faqieh.com/ar/media/132624?t=3288.096"
+      },
+      {
+        "content": "قول الله جل وعلا: لا ترفعوا اصواتكم فوق صوت النبي. قال رحمه الله: ارى رفع الصوت عليه بعد موته كرفع الصوت عليه في حياته. اذا قرئ حديث رسول الله صلى الله عليه وسلم وجب عليك ان تنصت كما تنصت",
+        "end_time": 3327.152,
+        "formatted_timestamp": "55:07",
+        "highlighted_content": null,
+        "id": 24857875,
+        "start_time": 3307.632,
+        "url": "https://faqieh.com/ar/media/132624?t=3307.632"
+      },
+      {
+        "content": "للقران والسني ايضا اذا سمع حديث رسول الله صلى الله عليه وسلم وتيقن من صحته بادر الى نشره لانه يحب ان تفشو السنه وان يشتهر هذا الخير في الناس كما يحبه لنفسه",
+        "end_time": 3346.906,
+        "formatted_timestamp": "55:27",
+        "highlighted_content": null,
+        "id": 24857876,
+        "start_time": 3327.152,
+        "url": "https://faqieh.com/ar/media/132624?t=3327.152"
+      },
+      {
+        "content": "يحبه لاخوانه صدق صلى الله عليه وسلم اذ قال نظر الله امرا سمع مقالتي فوعاها ثم اداها الى لم الى من لم يسمعها الامر السادس المسارعه الى العمل بها دون تردد",
+        "end_time": 3366.704,
+        "formatted_timestamp": "55:46",
+        "highlighted_content": null,
+        "id": 24857877,
+        "start_time": 3346.95,
+        "url": "https://faqieh.com/ar/media/132624?t=3346.95"
+      },
+      {
+        "content": "السني إذا بلغه الدليل شمر شمر عن ساعد الجد في العمل به دون تلكؤ يا أيها الذين آمنوا استجيبوا لله وللرسول إذا دعاكم لما يحييكم",
+        "end_time": 3386.458,
+        "formatted_timestamp": "56:06",
+        "highlighted_content": null,
+        "id": 24857878,
+        "start_time": 3366.704,
+        "url": "https://faqieh.com/ar/media/132624?t=3366.704"
+      },
+      {
+        "content": "عند البخاري ان النبي صلى الله عليه وسلم نادى ابا سعيد بن المعلى رضي الله عنه وكان في صلاه فلم يجبه حتى انتهى من صلاته ثم لما انتهى اقبل الى النبي صلى الله عليه وسلم",
+        "end_time": 3407.312,
+        "formatted_timestamp": "56:27",
+        "highlighted_content": null,
+        "id": 24857879,
+        "start_time": 3387.558,
+        "url": "https://faqieh.com/ar/media/132624?t=3387.558"
+      },
+      {
+        "content": "وسلم فقال له النبي عليه الصلاه والسلام ما منعك ان تجيبني اذ دعوتك؟ قال كنت اصلي يا رسول الله قال الم تسمع قوله تعالى يا ايها الذين امنوا استجيبوا لله وللرسول اذا دعاكم لما يحب",
+        "end_time": 3426.832,
+        "formatted_timestamp": "56:47",
+        "highlighted_content": null,
+        "id": 24857880,
+        "start_time": 3407.312,
+        "url": "https://faqieh.com/ar/media/132624?t=3407.312"
+      },
+      {
+        "content": "أجيكم عجيب هذا الحديث ما رضي النبي صلى الله عليه وسلم منه هذا التأخير حتى وهو في الصلاة عجيب والله إذا كيف",
+        "end_time": 3443.45,
+        "formatted_timestamp": "57:06",
+        "highlighted_content": null,
+        "id": 24857881,
+        "start_time": 3426.832,
+        "url": "https://faqieh.com/ar/media/132624?t=3426.832"
+      },
+      {
+        "content": "بمن تشاغل عن امر رسول الله صلى الله عليه وسلم بغير ذلك يا اخوتاه والله جل وعلا يقول وسارعوا الى مغفره من ربكم فوالله ان اتباع السنه هو السبيل الى مغفره ربنا سبحانه",
+        "end_time": 3463.248,
+        "formatted_timestamp": "57:23",
+        "highlighted_content": null,
+        "id": 24857882,
+        "start_time": 3443.494,
+        "url": "https://faqieh.com/ar/media/132624?t=3443.494"
+      },
+      {
+        "content": "انهم كانوا يسارعون في الخيرات كان السلف رحمهم الله وراسهم في ذلك الصحابه مسارعين الى الاستجابه لامر رسول الله صلى الله عليه وسلم دون اي تقاعس ولذلك لما بلغ الصحابه خبر",
+        "end_time": 3482.768,
+        "formatted_timestamp": "57:43",
+        "highlighted_content": null,
+        "id": 24857883,
+        "start_time": 3463.248,
+        "url": "https://faqieh.com/ar/media/132624?t=3463.248"
+      },
+      {
+        "content": "تحويل القبله تحولوا مباشره في اللحظه نفسها وهم في الصلاه يطرق اسماعهم نهي النبي صلى الله عليه وسلم عن الخمر في نفس اللحظه تراق هذا",
+        "end_time": 3502.288,
+        "formatted_timestamp": "58:02",
+        "highlighted_content": null,
+        "id": 24857884,
+        "start_time": 3482.768,
+        "url": "https://faqieh.com/ar/media/132624?t=3482.768"
+      },
+      {
+        "content": "هذه الاشربه والاصل عندهم انها اموال محترمه لكن جاء امر رسول الله صلى الله عليه وسلم وبلغه وبلغهم نهيه اريقت في نفس اللحظه وكسرت الانيه هكذا حال الصحابه رضي الله عنهم لما",
+        "end_time": 3521.808,
+        "formatted_timestamp": "58:22",
+        "highlighted_content": null,
+        "id": 24857885,
+        "start_time": 3502.288,
+        "url": "https://faqieh.com/ar/media/132624?t=3502.288"
+      },
+      {
+        "content": "قال النبي صلى الله عليه وسلم ما حق امرئ مسلم له شيء يوصي به يبيت ثلاث ليال الا ووصيته عند راسه يقول ابن عمر رضي الله عنه ما مرت علي ليله منذ سمعت رسول الله صلى الله عليه وسلم قال",
+        "end_time": 3541.328,
+        "formatted_timestamp": "58:41",
+        "highlighted_content": null,
+        "id": 24857886,
+        "start_time": 3521.808,
+        "url": "https://faqieh.com/ar/media/132624?t=3521.808"
+      },
+      {
+        "content": "ذاك الا وعندي وصيتي ابو اسيد الانصاري رضي الله عنه يحدث فيقول ان رسول الله صلى الله عليه وسلم لما خرج من المسجد راى اختلاط الرجال والنساء فقال للنساء استاخرن",
+        "end_time": 3560.848,
+        "formatted_timestamp": "59:01",
+        "highlighted_content": null,
+        "id": 24857887,
+        "start_time": 3541.328,
+        "url": "https://faqieh.com/ar/media/132624?t=3541.328"
+      },
+      {
+        "content": "فانه ليس لكن ان تحققن الطريق عليكن بحافات الطريق الشاهد ان ان ابا اسيد رضي الله عنه قال فكانت المراه تلصق فكانت المراه تلتصق بالجدار حتى ان ثوبها ليتعلق بالج",
+        "end_time": 3580.368,
+        "formatted_timestamp": "59:20",
+        "highlighted_content": null,
+        "id": 24857888,
+        "start_time": 3560.848,
+        "url": "https://faqieh.com/ar/media/132624?t=3560.848"
+      },
+      {
+        "content": "من لصوقها به هكذا كان حال الصحابة رضي الله عنهم",
+        "end_time": 3588.016,
+        "formatted_timestamp": "59:40",
+        "highlighted_content": null,
+        "id": 24857889,
+        "start_time": 3580.368,
+        "url": "https://faqieh.com/ar/media/132624?t=3580.368"
+      },
+      {
+        "content": "في المسارعة الى الاستجابه لرسول الله صلى الله عليه وسلم لا فرق بين حال يسر وعسر او حزن او سرور. سابعا عدم التوقف في الاخذ بها على فهم العله",
+        "end_time": 3607.712,
+        "formatted_timestamp": "59:48",
+        "highlighted_content": null,
+        "id": 24857890,
+        "start_time": 3588.016,
+        "url": "https://faqieh.com/ar/media/132624?t=3588.016"
+      },
+      {
+        "content": "أو معرفة الحكمة كما هو الحال عند كثير من الناس اليوم إن العلة المعتبرة في كل نص علما وعملا عقيدة أو عبادة كونه ثابتا في كتاب الله",
+        "end_time": 3627.344,
+        "formatted_timestamp": "1:00:07",
+        "highlighted_content": null,
+        "id": 24857891,
+        "start_time": 3607.712,
+        "url": "https://faqieh.com/ar/media/132624?t=3607.712"
+      },
+      {
+        "content": "وسنه رسوله صلى الله عليه وسلم. هذه العله المعتبره التي لا ينبغي ان تغيب عن ذهن مسلم. لما قبل عمل عمر لما استلم عمر رضي الله عنه الحجر وقبله قال والله اني لاعلم انك حجر لا تضر ولا تنفع ولا",
+        "end_time": 3646.864,
+        "formatted_timestamp": "1:00:27",
+        "highlighted_content": null,
+        "id": 24857892,
+        "start_time": 3627.344,
+        "url": "https://faqieh.com/ar/media/132624?t=3627.344"
+      },
+      {
+        "content": "لولا اني رايت رسول الله صلى الله عليه وسلم يقبلك ما قبلتك وسال رجل ابن عمر رضي الله عنهما عن الصلاه بمنى يعني لماذا كانت ركعتين فقال رضي الله عنه",
+        "end_time": 3666.618,
+        "formatted_timestamp": "1:00:46",
+        "highlighted_content": null,
+        "id": 24857893,
+        "start_time": 3646.864,
+        "url": "https://faqieh.com/ar/media/132624?t=3646.864"
+      },
+      {
+        "content": "هل سمعت بمحمد صلى الله عليه وسلم؟ مسلم يسال عن مساله يعيده الى الاصل هل سمعت بمحمد صلى الله عليه وسلم؟ قال نعم وامنت به قال فانه كان يصلي بمنى ركعتين يعني انتهت",
+        "end_time": 3686.48,
+        "formatted_timestamp": "1:01:06",
+        "highlighted_content": null,
+        "id": 24857894,
+        "start_time": 3666.726,
+        "url": "https://faqieh.com/ar/media/132624?t=3666.726"
+      },
+      {
+        "content": "قضية خلاص انتهى الامر بما ان رسول الله صلى الله عليه وسلم صلى ركعتين اذا ما الذي يجب علينا؟ ان نصلي ركعتين وانتهى الامر الامر الثامن عدم تمحل الاعذار",
+        "end_time": 3706.048,
+        "formatted_timestamp": "1:01:26",
+        "highlighted_content": null,
+        "id": 24857895,
+        "start_time": 3686.48,
+        "url": "https://faqieh.com/ar/media/132624?t=3686.48"
+      },
+      {
+        "content": "لتركها واجتناب الاعتراض عليها وهذا يا اخوتاه من من العلامات المميزه لمن هم للدليل معظمين وللوحي مسلمين ثم لا يجدوا في انفسهم حرجا مما قضيت ويسلموا تسليما شتان",
+        "end_time": 3725.616,
+        "formatted_timestamp": "1:01:46",
+        "highlighted_content": null,
+        "id": 24857896,
+        "start_time": 3706.048,
+        "url": "https://faqieh.com/ar/media/132624?t=3706.048"
+      },
+      {
+        "content": "بين المعظم والمعترض حدث ابن عمر رضي الله عنهما يوما ان النبي صلى الله عليه وسلم استلم الحجر الاسود قال رايت رسول الله صلى الله عليه وسلم",
+        "end_time": 3743.258,
+        "formatted_timestamp": "1:02:05",
+        "highlighted_content": null,
+        "id": 24857897,
+        "start_time": 3725.616,
+        "url": "https://faqieh.com/ar/media/132624?t=3725.616"
+      },
+      {
+        "content": "يستلمه ويقبله فقال له رجل أرأيت إن زُحمت فقال رضي الله عنه اجعل أرأيت في اليمن اجعل أرأيت في اليمن رايت رسول الله صلى الله عليه وسلم يستلمه ويقبله",
+        "end_time": 3763.392,
+        "formatted_timestamp": "1:02:23",
+        "highlighted_content": null,
+        "id": 24857898,
+        "start_time": 3743.526,
+        "url": "https://faqieh.com/ar/media/132624?t=3743.526"
+      },
+      {
+        "content": "وحدث يوما حديثا بحديث النهي عن ادخال الرجل يده في الاناء حتى يغسلها ثلاثه فقال له رجل ارايت ان كان حوضا فما كان الا ان حصبه ابن عمر رضي الله عنهما وقال اخبرك عن رسول الله صلى الله عليه وسلم وتقول",
+        "end_time": 3783.024,
+        "formatted_timestamp": "1:02:43",
+        "highlighted_content": null,
+        "id": 24857899,
+        "start_time": 3763.392,
+        "url": "https://faqieh.com/ar/media/132624?t=3763.392"
+      },
+      {
+        "content": "قولوا أرايت إن كان حوضا الأمر التاسع أن يعظم في القلب تعدّي حدودها وذلك أنها إذا حلّت في القلب المكان العلي وتمكن تعظيمها في النفس فإنه يكبر على المس..",
+        "end_time": 3802.544,
+        "formatted_timestamp": "1:03:03",
+        "highlighted_content": null,
+        "id": 24857900,
+        "start_time": 3783.024,
+        "url": "https://faqieh.com/ar/media/132624?t=3783.024"
+      },
+      {
+        "content": "أدنى هتك لحرمتها أو تعد على جنابها أو اعتراض عليها إن من حقوق العبودية على المسلم أن يغضب العبد لغضب ربه وأن يرضى لرضاه دون أن يتجاوز أحكام الشرع",
+        "end_time": 3822.298,
+        "formatted_timestamp": "1:03:22",
+        "highlighted_content": null,
+        "id": 24857901,
+        "start_time": 3802.544,
+        "url": "https://faqieh.com/ar/media/132624?t=3802.544"
+      },
+      {
+        "content": "في صحيح مسلم ان عمران بن حصين رضي الله عنه اخبر عن رسول الله صلى الله عليه وسلم قوله الحياء خير كله فقال رجل انا لنجد في بعض الكتب او بعض الحكمه ان منه سكينه ووقارا لله",
+        "end_time": 3842.608,
+        "formatted_timestamp": "1:03:42",
+        "highlighted_content": null,
+        "id": 24857902,
+        "start_time": 3822.854,
+        "url": "https://faqieh.com/ar/media/132624?t=3822.854"
+      },
+      {
+        "content": "ومنه ضعف النبي صلى الله عليه وسلم قال ايش؟ كله وهذا يقول منه ومنه فغضب عمران هذا هو الشاهد غضب عمران رضي الله عنه حتى احمرت عيناه وقال لا ارى احدثك عن رسول الله صلى الله عليه وسلم وتعارض فيه",
+        "end_time": 3862.128,
+        "formatted_timestamp": "1:04:02",
+        "highlighted_content": null,
+        "id": 24857903,
+        "start_time": 3842.608,
+        "url": "https://faqieh.com/ar/media/132624?t=3842.608"
+      },
+      {
+        "content": "وفي مسلم ايضا ان ابن عمر رضي الله عنهما قال سمعت رسول الله صلى الله عليه وسلم يقول لا تمنعوا نساءكم المساجد اذا استاذنكم فقال بلال بن عبد الله ابنه",
+        "end_time": 3881.024,
+        "formatted_timestamp": "1:04:22",
+        "highlighted_content": null,
+        "id": 24857904,
+        "start_time": 3862.128,
+        "url": "https://faqieh.com/ar/media/132624?t=3862.128"
+      },
+      {
+        "content": "والله لنمنعهن، فقال الراوي فأقبل عليه عبد الله فسبه شيئا ما سمعته سبه مثله قط وقال أخبرك عن رسول الله صلى الله عليه وسلم وتقول: والله لنمنعهن، وفي الصحيحين",
+        "end_time": 3900.89,
+        "formatted_timestamp": "1:04:41",
+        "highlighted_content": null,
+        "id": 24857905,
+        "start_time": 3881.024,
+        "url": "https://faqieh.com/ar/media/132624?t=3881.024"
+      },
+      {
+        "content": "أن عبد الله بن المغفل رضي الله عنه رأى رجلا يخذف",
+        "end_time": 3906.17,
+        "formatted_timestamp": "1:05:00",
+        "highlighted_content": null,
+        "id": 24857906,
+        "start_time": 3900.934,
+        "url": "https://faqieh.com/ar/media/132624?t=3900.934"
+      },
+      {
+        "content": "فقال لا تخذف فان رسول الله صلى الله عليه وسلم كان يكره او قال ينهى عن الخذف ثم رآه بعد ذلك يقذف فقال له اخبرك عن رسول الله صلى الله عليه وسلم انه كان يكره او ينهى عن الخذف ثم اراك",
+        "end_time": 3927.312,
+        "formatted_timestamp": "1:05:07",
+        "highlighted_content": null,
+        "id": 24857907,
+        "start_time": 3907.558,
+        "url": "https://faqieh.com/ar/media/132624?t=3907.558"
+      },
+      {
+        "content": "اخذف والله لا اكلمك كذا وكذا في روايه لا اكلمك ابدا هكذا كانت تعظم عليهم مخالفه حديث رسول الله صلى الله عليه وسلم القلوب كانت حيه يا اخوتاه والمشتكى الى الله",
+        "end_time": 3947.066,
+        "formatted_timestamp": "1:05:27",
+        "highlighted_content": null,
+        "id": 24857908,
+        "start_time": 3927.312,
+        "url": "https://faqieh.com/ar/media/132624?t=3927.312"
+      },
+      {
+        "content": "الامر العاشر الاكتفاء بها وعدم الزياده عليها وهذا يشمل كل احداث في دين الله عز وجل إن خير الحديث كتاب الله وخير الهدي هدي محمد صلى الله عليه وسلم وشر الأمور محدثاتها",
+        "end_time": 3967.664,
+        "formatted_timestamp": "1:05:47",
+        "highlighted_content": null,
+        "id": 24857909,
+        "start_time": 3947.782,
+        "url": "https://faqieh.com/ar/media/132624?t=3947.782"
+      },
+      {
+        "content": "اتبعوا ما أنزل إليكم من ربكم ولا تتبعوا من دونه أولياء قليلا ما تذكرون المحدث في دين الله لسان حاله أدلة الشرع غير كافية فأنا أزيد عليها وما هكذا حال السني",
+        "end_time": 3987.392,
+        "formatted_timestamp": "1:06:07",
+        "highlighted_content": null,
+        "id": 24857910,
+        "start_time": 3967.664,
+        "url": "https://faqieh.com/ar/media/132624?t=3967.664"
+      },
+      {
+        "content": "وسياتي قريبا ان شاء الله كلام عن موضوع البدع الامر الحادي عشر والاخير اعتقاد ان القران والسنه شقيقان واصلان متلازمان فمن جحد واحدا منهما فقد",
+        "end_time": 4006.992,
+        "formatted_timestamp": "1:06:27",
+        "highlighted_content": null,
+        "id": 24857911,
+        "start_time": 3987.392,
+        "url": "https://faqieh.com/ar/media/132624?t=3987.392"
+      },
+      {
+        "content": "جحد الاخر وذاك كفر وضلال وخروج عن دائره الاسلام باجماع المسلمين قال ابن حزم رحمه الله في كتابه الاحكام لو ان امرا قال لا ناخذ الا ما وجدنا في القران",
+        "end_time": 4026.624,
+        "formatted_timestamp": "1:06:46",
+        "highlighted_content": null,
+        "id": 24857912,
+        "start_time": 4006.992,
+        "url": "https://faqieh.com/ar/media/132624?t=4006.992"
+      },
+      {
+        "content": "لكان كافرا بإجماع الأمة هذه يا أخوتاه مسألة في غاية الأهمية فإن من الفتن الواقعة بل والمنتشرة في هذا الزمان ولها رواج",
+        "end_time": 4043.216,
+        "formatted_timestamp": "1:07:06",
+        "highlighted_content": null,
+        "id": 24857913,
+        "start_time": 4026.624,
+        "url": "https://faqieh.com/ar/media/132624?t=4026.624"
+      },
+      {
+        "content": "لوسائل التواصل والفضائيات دعوى الاستغناء بالسنه الاستغناء بالقران عن السنه او ما يسمى بمذهب القرانيين والحق انهم النكرانيون وهذه في الحقيقه لا تعدو الا ان تكون",
+        "end_time": 4062.864,
+        "formatted_timestamp": "1:07:23",
+        "highlighted_content": null,
+        "id": 24857914,
+        "start_time": 4043.216,
+        "url": "https://faqieh.com/ar/media/132624?t=4043.216"
+      },
+      {
+        "content": "دعوى للاستغناء عن الاسلام برمته فانه لا اسلام الا بسنه هذه حقيقه قطعيه مسلمه لا اسلام الا بسنه وهذه يا رعاك الله",
+        "end_time": 4082.384,
+        "formatted_timestamp": "1:07:42",
+        "highlighted_content": null,
+        "id": 24857915,
+        "start_time": 4062.864,
+        "url": "https://faqieh.com/ar/media/132624?t=4062.864"
+      },
+      {
+        "content": "عشر اصول وهذه رعاك الله عشره اصول جامعه في هذا الموضوع اعني في حجيه السنه وعلاقتها بالقران فارعيها سمعك الاصل الاول السنه شقيقه القران",
+        "end_time": 4101.904,
+        "formatted_timestamp": "1:08:02",
+        "highlighted_content": null,
+        "id": 24857916,
+        "start_time": 4082.384,
+        "url": "https://faqieh.com/ar/media/132624?t=4082.384"
+      },
+      {
+        "content": "ولا غنى لواحد منهما عن الآخر ولا ينفع الإيمان بأحدهما دون الآخر ثانيا",
+        "end_time": 4114.288,
+        "formatted_timestamp": "1:08:21",
+        "highlighted_content": null,
+        "id": 24857917,
+        "start_time": 4101.904,
+        "url": "https://faqieh.com/ar/media/132624?t=4101.904"
+      },
+      {
+        "content": "لا تعارض بين السنة والقرآن بل هما متفقان معترفان وكل دعوى بخلاف ذلك فسببها الجهل أو سوء القصد الأصل الثالث لا يمكن الاستغناء",
+        "end_time": 4134.138,
+        "formatted_timestamp": "1:08:34",
+        "highlighted_content": null,
+        "id": 24857918,
+        "start_time": 4114.288,
+        "url": "https://faqieh.com/ar/media/132624?t=4114.288"
+      },
+      {
+        "content": "بالسنه عن القران وحقيقه هذه الدعوه الاستغناء عن الاسلام والسعي في تقويضه اذ لا ثبوت لاسلام بلا سنه ولا يفهم اسلام بلا سنه ولا",
+        "end_time": 4153.904,
+        "formatted_timestamp": "1:08:54",
+        "highlighted_content": null,
+        "id": 24857919,
+        "start_time": 4134.15,
+        "url": "https://faqieh.com/ar/media/132624?t=4134.15"
+      },
+      {
+        "content": "يقبل اسلام بلا سنه الاصل الرابع من يطع الرسول فقد اطاع الله ومن اخذ بالسنه فقد اخذ بالقران ومن اعرض عن السنه فقد اعرض عن القران",
+        "end_time": 4173.424,
+        "formatted_timestamp": "1:09:13",
+        "highlighted_content": null,
+        "id": 24857920,
+        "start_time": 4153.904,
+        "url": "https://faqieh.com/ar/media/132624?t=4153.904"
+      },
+      {
+        "content": "الأصل الخامس يستحيل أعيد: يستحيل فهم القرآن والعمل به بمعزل عن السنة فإنها بيانه وتفسيره الأصل السادس السنة حجة مستقلة في التشريع",
+        "end_time": 4198.64,
+        "formatted_timestamp": "1:09:33",
+        "highlighted_content": null,
+        "id": 24857921,
+        "start_time": 4173.424,
+        "url": "https://faqieh.com/ar/media/132624?t=4173.424"
+      },
+      {
+        "content": "فجاء... فما جاء منها مطابقا للقرآن حجة وما جاء منها زائدا على القرآن حجة",
+        "end_time": 4209.754,
+        "formatted_timestamp": "1:09:58",
+        "highlighted_content": null,
+        "id": 24857922,
+        "start_time": 4198.64,
+        "url": "https://faqieh.com/ar/media/132624?t=4198.64"
+      },
+      {
+        "content": "الأصل السابع: السنة كلها وحي وجميعها حجة قولية أو فعلية أو تقريرية. لا فرق في هذا بين ما يتعلق منها بالعبادات أو المعاملات أم العقائد أم الأخلاق.",
+        "end_time": 4234.682,
+        "formatted_timestamp": "1:10:10",
+        "highlighted_content": null,
+        "id": 24857923,
+        "start_time": 4210.15,
+        "url": "https://faqieh.com/ar/media/132624?t=4210.15"
+      },
+      {
+        "content": "ثامنا: السنة حجة دائمة لا مؤقتة كانت كذلك، ولا تزال، ولن تزال. تاسعا، ثبوت حجية السنة، واستقلالها بالتشريع، ضرورة دينية إجماعية",
+        "end_time": 4263.04,
+        "formatted_timestamp": "1:10:35",
+        "highlighted_content": null,
+        "id": 24857924,
+        "start_time": 4235.302,
+        "url": "https://faqieh.com/ar/media/132624?t=4235.302"
+      },
+      {
+        "content": "قطعية ولا يخالف في هذا إلا من لا حظ له في الإسلام عاشرا عداء منكري السنة",
+        "end_time": 4276.826,
+        "formatted_timestamp": "1:11:03",
+        "highlighted_content": null,
+        "id": 24857925,
+        "start_time": 4263.04,
+        "url": "https://faqieh.com/ar/media/132624?t=4263.04"
+      },
+      {
+        "content": "عداء مع الإسلام نفسه وما إنكار السنة إلا ستار هذه أصول جامعة يا رعاك الله وتحت كل واحد منها كلام كثير ولعل",
+        "end_time": 4295.61,
+        "formatted_timestamp": "1:11:16",
+        "highlighted_content": null,
+        "id": 24857926,
+        "start_time": 4276.998,
+        "url": "https://faqieh.com/ar/media/132624?t=4276.998"
+      },
+      {
+        "content": "في الإشارة ما يغني عن كثير من الكلام هذا كله يا إخوتاه كان في القاعدة رقم واحد والآن ننتقل إلى القاعدة الثانية بعون الله",
+        "end_time": 4314.65,
+        "formatted_timestamp": "1:11:36",
+        "highlighted_content": null,
+        "id": 24857927,
+        "start_time": 4296.294,
+        "url": "https://faqieh.com/ar/media/132624?t=4296.294"
+      },
+      {
+        "content": "القاعدة الثانية: التسليم للنصوص، وعدم الاعتراض عليها، وعدم الخوض في الغيبيات بالعقل.",
+        "end_time": 4332.752,
+        "formatted_timestamp": "1:11:58",
+        "highlighted_content": null,
+        "id": 24857928,
+        "start_time": 4318.118,
+        "url": "https://faqieh.com/ar/media/132624?t=4318.118"
+      },
+      {
+        "content": "وهذه سلمكم الله قاعدة متفرعة عن القاعدة الأولى وذلك أن من اقتنع",
+        "end_time": 4346.368,
+        "formatted_timestamp": "1:12:12",
+        "highlighted_content": null,
+        "id": 24857929,
+        "start_time": 4332.752,
+        "url": "https://faqieh.com/ar/media/132624?t=4332.752"
+      },
+      {
+        "content": "واعتقد ان مصدر التلقي هو كتاب الله وسنه رسوله صلى الله عليه وسلم فحسب فانه يلزمه ان يكون مذعما ان يكون مذعنا مسلما للنصوص وان لا يخوض بعقله في الغيبيات",
+        "end_time": 4365.936,
+        "formatted_timestamp": "1:12:26",
+        "highlighted_content": null,
+        "id": 24857930,
+        "start_time": 4346.368,
+        "url": "https://faqieh.com/ar/media/132624?t=4346.368"
+      },
+      {
+        "content": "أَلُسٌ اهل السنه اهل استسلام واذعان واهل استسلام وتسليم وهذه حقيقه الايمان الواجب قال سبحانه يا ايها الذين امنوا لا تقدموا بين يدي الله ورسوله واتقوا الله ان الله سميع",
+        "end_time": 4387.568,
+        "formatted_timestamp": "1:12:45",
+        "highlighted_content": null,
+        "id": 24857931,
+        "start_time": 4365.936,
+        "url": "https://faqieh.com/ar/media/132624?t=4365.936"
+      },
+      {
+        "content": "عليم. هذه الايه صريحه في ان كل مؤمن واجب عليه ان لا يتكلم في دين الله عز وجل الا تبعا لما جاء في كتاب الله وسنه رسوله صلى الله عليه وسلم فلا يتقدم",
+        "end_time": 4407.088,
+        "formatted_timestamp": "1:13:07",
+        "highlighted_content": null,
+        "id": 24857932,
+        "start_time": 4387.568,
+        "url": "https://faqieh.com/ar/media/132624?t=4387.568"
+      },
+      {
+        "content": "بين يدي ذلك بل يكون كلامه تبعا لما جاء في الكتاب والسنه وهكذا مضى اهل السنه وراسه في ذلك اصحاب النبي صلى الله عليه وسلم ما كان احد يعارض الكتاب والسنه بمعقول",
+        "end_time": 4426.608,
+        "formatted_timestamp": "1:13:27",
+        "highlighted_content": null,
+        "id": 24857933,
+        "start_time": 4407.088,
+        "url": "https://faqieh.com/ar/media/132624?t=4407.088"
+      },
+      {
+        "content": "أو يقدم رأيه على دليل أو يؤسس خلاف ما جاء في كتاب الله وسنة رسوله صلى الله عليه وسلم أهل السنة من رسول الله صلى الله عليه وسلم يتعلمون وبكلامه يتكلمون وفيه",
+        "end_time": 4446.288,
+        "formatted_timestamp": "1:13:46",
+        "highlighted_content": null,
+        "id": 24857934,
+        "start_time": 4426.608,
+        "url": "https://faqieh.com/ar/media/132624?t=4426.608"
+      },
+      {
+        "content": "ينظرون ويتفكرون وبه يستدلون ويحتجون اذا من حقيقه الايمان الواجب التسليم للنصوص والاذعان لما دلت عليه هذه حقيقه الايمان وهذا صميم الاسلام",
+        "end_time": 4465.968,
+        "formatted_timestamp": "1:14:06",
+        "highlighted_content": null,
+        "id": 24857935,
+        "start_time": 4446.288,
+        "url": "https://faqieh.com/ar/media/132624?t=4446.288"
+      },
+      {
+        "content": "فلا يقابل وحي الله الا بالتسليم والاذعان والقبول دون ان يكون في النفس ادنى رد او جحد او عدم قبول ان اخبرنا النبي صلى الله عليه وسلم ان",
+        "end_time": 4485.488,
+        "formatted_timestamp": "1:14:25",
+        "highlighted_content": null,
+        "id": 24857936,
+        "start_time": 4465.968,
+        "url": "https://faqieh.com/ar/media/132624?t=4465.968"
+      },
+      {
+        "content": "ربنا تعالى ينزل او ان له قدما او انه يجيء قلنا سمعا وطاعه واذا اخبر نبينا صلى الله عليه وسلم انه لا يملك لنا ضرا ولا رشدا قلنا سمعا وطاعه",
+        "end_time": 4505.008,
+        "formatted_timestamp": "1:14:45",
+        "highlighted_content": null,
+        "id": 24857937,
+        "start_time": 4485.488,
+        "url": "https://faqieh.com/ar/media/132624?t=4485.488"
+      },
+      {
+        "content": "طاعه وإذا قال اعملوا فكل ميسر لما كتب له قلنا سمعا وطاعه وإذا قال تلزم جماعة المسلمين وإمامهم قلنا سمعا وطاعه كل شيء يأتي عن رسول الله",
+        "end_time": 4524.528,
+        "formatted_timestamp": "1:15:05",
+        "highlighted_content": null,
+        "id": 24857938,
+        "start_time": 4505.008,
+        "url": "https://faqieh.com/ar/media/132624?t=4505.008"
+      },
+      {
+        "content": "صلى الله عليه وسلم مما تكلم به او تلاه من كلام الله فواجب علينا ان نقابل ذلك بالاسلام ان نقابل ذلك بالاستسلام والاذعان اما اهل البدع فشانهم شان اخر",
+        "end_time": 4544.282,
+        "formatted_timestamp": "1:15:24",
+        "highlighted_content": null,
+        "id": 24857939,
+        "start_time": 4524.528,
+        "url": "https://faqieh.com/ar/media/132624?t=4524.528"
+      },
+      {
+        "content": "فانهم لا يجعلون اعتمادهم في باطن الامر على ما تلقوه عن رسول الله صلى الله عليه وسلم بل على ما راوه وحسن في اذهانهم وعقولهم ومن بعد ان وجدوا سنه رسول الله صلى الله عليه",
+        "end_time": 4564.528,
+        "formatted_timestamp": "1:15:44",
+        "highlighted_content": null,
+        "id": 24857940,
+        "start_time": 4544.774,
+        "url": "https://faqieh.com/ar/media/132624?t=4544.774"
+      },
+      {
+        "content": "وما جاء في الوحي موافقا لما قرروا فبها والا فانهم يتمحلون الاعذار لاجل ان يردوا ما جاء في سنه رسول الله صلى الله عليه وسلم ولو بمواربه وهذا فرقان عظيم",
+        "end_time": 4584.048,
+        "formatted_timestamp": "1:16:04",
+        "highlighted_content": null,
+        "id": 24857941,
+        "start_time": 4564.528,
+        "url": "https://faqieh.com/ar/media/132624?t=4564.528"
+      },
+      {
+        "content": "بين أهل السنة والاتباع وأهل البدعة والضلال، ولذلك من السمات الواضحة",
+        "end_time": 4595.578,
+        "formatted_timestamp": "1:16:24",
+        "highlighted_content": null,
+        "id": 24857942,
+        "start_time": 4584.048,
+        "url": "https://faqieh.com/ar/media/132624?t=4584.048"
+      },
+      {
+        "content": "عند أهل الضلال ثلاثة أمور. أولاً معارضة أدلة الوحي بالأهواء والعقول. وثانياً القدح في حجية الأدلة وحاكميتها. وثالثاً",
+        "end_time": 4615.738,
+        "formatted_timestamp": "1:16:35",
+        "highlighted_content": null,
+        "id": 24857943,
+        "start_time": 4595.75,
+        "url": "https://faqieh.com/ar/media/132624?t=4595.75"
+      },
+      {
+        "content": "الخوض في الغيبيات بالعقل وتحكيمه فيها هذه الأمور إن تأملتها وجدت أن أهل البدع واقعون فيها فمق فمقل ومكثر",
+        "end_time": 4634.394,
+        "formatted_timestamp": "1:16:55",
+        "highlighted_content": null,
+        "id": 24857944,
+        "start_time": 4615.814,
+        "url": "https://faqieh.com/ar/media/132624?t=4615.814"
+      },
+      {
+        "content": "اما ان تجد معارضه النصوص بالاهواء والعقول اذا جاء الدليل من الوحي فانهم قالوا يقولون لحظه اولا هذا الدليل احاد اذا ما كان في ابواب القطع كالاعتقاد غير مقبول لانها",
+        "end_time": 4654.64,
+        "formatted_timestamp": "1:17:14",
+        "highlighted_content": null,
+        "id": 24857945,
+        "start_time": 4634.886,
+        "url": "https://faqieh.com/ar/media/132624?t=4634.886"
+      },
+      {
+        "content": "ظنيه فهي مقترحه وان تفضلوا علينا تاولوها اما ان كان الدليل متواترا قالوا هذا ثبوته قطعي اذا ماذا نصنع نطعن في الدلاله فنقول دلاله الادله النقليه ظنيه لماذا لانها يعتبر",
+        "end_time": 4674.16,
+        "formatted_timestamp": "1:17:34",
+        "highlighted_content": null,
+        "id": 24857946,
+        "start_time": 4654.64,
+        "url": "https://faqieh.com/ar/media/132624?t=4654.64"
+      },
+      {
+        "content": "يعتبرها نحو من عشرة أمور تقطع في أن يكون الدليل ولو من كتاب الله قاطعا في الدلالة مهما كان",
+        "end_time": 4683.706,
+        "formatted_timestamp": "1:17:54",
+        "highlighted_content": null,
+        "id": 24857947,
+        "start_time": 4674.16,
+        "url": "https://faqieh.com/ar/media/132624?t=4674.16"
+      },
+      {
+        "content": "فإذا وجدنا هذا الدليل وهذه حاله معارضا لدليل العقل ويا لله العجب ما حال دليل العقل قالوا دليل العقل هو الدليل القاطع قالوا اذا لا يمكن ان نقدم ظنا على قطع بل لابد ان نقدم القطع على الظن",
+        "end_time": 4705.104,
+        "formatted_timestamp": "1:18:05",
+        "highlighted_content": null,
+        "id": 24857948,
+        "start_time": 4685.35,
+        "url": "https://faqieh.com/ar/media/132624?t=4685.35"
+      },
+      {
+        "content": "وماذا نصنع بهذا الدليل الذي بين ايدينا؟ قالوا الامر سهل نؤول او نفوض والحمد لله رب العالمين ليس هناك مشكله هذا هو القانون الكلي الذي مضوا عليه او تجد انهم",
+        "end_time": 4724.858,
+        "formatted_timestamp": "1:18:25",
+        "highlighted_content": null,
+        "id": 24857949,
+        "start_time": 4705.104,
+        "url": "https://faqieh.com/ar/media/132624?t=4705.104"
+      },
+      {
+        "content": "يعني تذكرت شيئا ارجع الى في اوائل تفسير الرازي عند تفسير قول الله عز وجل في سوره البقره حينما قال الله عز وجل عن القران هدى للمتقين ها",
+        "end_time": 4744.122,
+        "formatted_timestamp": "1:18:46",
+        "highlighted_content": null,
+        "id": 24857950,
+        "start_time": 4726.79,
+        "url": "https://faqieh.com/ar/media/132624?t=4726.79"
+      },
+      {
+        "content": "سبحان الله انظر كيف أن البدع تبدأ بصغير إلى كبير إلى ما هو أعظم قرر في هذا الموضع أن القرآن ليس هدى في أصول الدين",
+        "end_time": 4765.018,
+        "formatted_timestamp": "1:19:06",
+        "highlighted_content": null,
+        "id": 24857951,
+        "start_time": 4746.374,
+        "url": "https://faqieh.com/ar/media/132624?t=4746.374"
+      },
+      {
+        "content": "لأن أصول الدين يهتدي فيها بالعقل والقرآن ليس هدى في أصول الدين هو هدى في الفروع",
+        "end_time": 4776.794,
+        "formatted_timestamp": "1:19:26",
+        "highlighted_content": null,
+        "id": 24857952,
+        "start_time": 4766.662,
+        "url": "https://faqieh.com/ar/media/132624?t=4766.662"
+      },
+      {
+        "content": "قال وهذا دليل على ان المطلق لا يعم لانه قال هدى اي ضلال اعظم من ان يعتقد ان القران ليس هدى في اصول الدين والله يقول وان اهتديت فبما يوحي الي ربي",
+        "end_time": 4797.082,
+        "formatted_timestamp": "1:19:37",
+        "highlighted_content": null,
+        "id": 24857953,
+        "start_time": 4777.094,
+        "url": "https://faqieh.com/ar/media/132624?t=4777.094"
+      },
+      {
+        "content": "رأيت كيف أن الهوى يأخذ صاحبه إلى مواضع بعيدة من الطلال - نعوذ بالله - يا إخوتاه.",
+        "end_time": 4807.866,
+        "formatted_timestamp": "1:19:57",
+        "highlighted_content": null,
+        "id": 24857954,
+        "start_time": 4797.382,
+        "url": "https://faqieh.com/ar/media/132624?t=4797.382"
+      },
+      {
+        "content": "فإذا كان القرآن لا يهدي لأصول الإيمان وأصول التوحيد وإنما تتلقى تلك الأمور العظام من غير القرآن إذن والله هذا قدح عظيم في هداية القرآن",
+        "end_time": 4827.312,
+        "formatted_timestamp": "1:20:08",
+        "highlighted_content": null,
+        "id": 24857955,
+        "start_time": 4808.934,
+        "url": "https://faqieh.com/ar/media/132624?t=4808.934"
+      },
+      {
+        "content": "والقرآن من أوله إلى آخره يدل على أنه هداية في كل شيء في الصغير وفي الكبير في أصول الدين وفي فروعه بل هذا الذي لا يشك مسلم بأنه كذلك لكن",
+        "end_time": 4849.024,
+        "formatted_timestamp": "1:20:27",
+        "highlighted_content": null,
+        "id": 24857956,
+        "start_time": 4827.312,
+        "url": "https://faqieh.com/ar/media/132624?t=4827.312"
+      },
+      {
+        "content": "هكذا تفعل الأهواء والبدع في النفوس - نعوذ بالله- ولذلك قلنا انهم يقدحون في حاكميه النصوص لذلك لا تكون النصوص حاكمه عندهم على اصول الدين ان اخذ بها فعلى سبيل التبع تقوي دليل العقل",
+        "end_time": 4875.056,
+        "formatted_timestamp": "1:20:49",
+        "highlighted_content": null,
+        "id": 24857957,
+        "start_time": 4849.024,
+        "url": "https://faqieh.com/ar/media/132624?t=4849.024"
+      },
+      {
+        "content": "لكن دليل العقل هو الشيء الأول ولهم في تقرير هذا هذيانات لا قيمة والله لها إذا عرضت على ميزان الوحي",
+        "end_time": 4890.08,
+        "formatted_timestamp": "1:21:15",
+        "highlighted_content": null,
+        "id": 24857958,
+        "start_time": 4875.056,
+        "url": "https://faqieh.com/ar/media/132624?t=4875.056"
+      },
+      {
+        "content": "اذا يا اخوتاه هذه المساله وبالذات الاخيره الخوض في الغيبيات بالعقل العقل لا يمكنه ان يدرك شيئا غاب عنه وبناء عليه من اراد ان يصل الى علم غيب بغير دليل الوحي فانه سيضل ولا بد",
+        "end_time": 4909.882,
+        "formatted_timestamp": "1:21:30",
+        "highlighted_content": null,
+        "id": 24857959,
+        "start_time": 4890.08,
+        "url": "https://faqieh.com/ar/media/132624?t=4890.08"
+      },
+      {
+        "content": "وسبب أن العقل لا يمكن أن يقول ان يكون حاكما على كل شيء انه مخلوق ضعيف خلقه الله عز وجل ضعيفا وخلق الانسان ضعيفا امكانيات العقل العقل من اعظم نعم الله عز وجل على ابن ادم هذه الغريزه التي",
+        "end_time": 4944.336,
+        "formatted_timestamp": "1:21:50",
+        "highlighted_content": null,
+        "id": 24857960,
+        "start_time": 4910.534,
+        "url": "https://faqieh.com/ar/media/132624?t=4910.534"
+      },
+      {
+        "content": "يفرقوا فيها بين العاقل والمجنون هذه من اعظم نعم الله عز وجل على ابن ادم ولكن مع ذلك العقل محدود الله خلقه محدودا ثم هو مكبل بالمحسوسات لا يمكن للعقل ان يدرك شيئا خارجا عن",
+        "end_time": 4963.856,
+        "formatted_timestamp": "1:22:24",
+        "highlighted_content": null,
+        "id": 24857961,
+        "start_time": 4944.336,
+        "url": "https://faqieh.com/ar/media/132624?t=4944.336"
+      },
+      {
+        "content": "حدود الحواس الخمس لا يمكن مستحيل فكر واطلق العنان لذهنك ان يخترع شيئا خارجا عن حدود الحواس الخمس والله لا يستطيع هو",
+        "end_time": 4983.376,
+        "formatted_timestamp": "1:22:43",
+        "highlighted_content": null,
+        "id": 24857962,
+        "start_time": 4963.856,
+        "url": "https://faqieh.com/ar/media/132624?t=4963.856"
+      },
+      {
+        "content": "كبل مقيد بالمحسوسات والغيب غاب عن العقل الغيب ما غاب عنك",
+        "end_time": 4992.314,
+        "formatted_timestamp": "1:23:03",
+        "highlighted_content": null,
+        "id": 24857963,
+        "start_time": 4983.376,
+        "url": "https://faqieh.com/ar/media/132624?t=4983.376"
+      },
+      {
+        "content": "اذا لا يمكن للعقل ان يدرك به لا يمكن للعقل ان يدركه انما حسبه اذا بلغه الدليل به ان يسلم وان يحكم بانه لا امتناع له هذا هو قدر العقل في هذه المساله",
+        "end_time": 5012.16,
+        "formatted_timestamp": "1:23:12",
+        "highlighted_content": null,
+        "id": 24857964,
+        "start_time": 4992.39,
+        "url": "https://faqieh.com/ar/media/132624?t=4992.39"
+      },
+      {
+        "content": "هذه المسألة سيأتي لها بإذن الله عز وجل كلام عن قريب وهو المقارنة بين ما جاء في النقل وما جاء في العقل",
+        "end_time": 5031.322,
+        "formatted_timestamp": "1:23:32",
+        "highlighted_content": null,
+        "id": 24857965,
+        "start_time": 5012.16,
+        "url": "https://faqieh.com/ar/media/132624?t=5012.16"
+      },
+      {
+        "content": "المقصود يا اخوة ان اهل السنة والجماعة اهل تسليم ودقة في التطبيق مسارعة ودقة في تطبيق امر الله وامر رسوله صلى الله عليه وسلم ويحضرني ها هنا مثالان",
+        "end_time": 5050.608,
+        "formatted_timestamp": "1:23:51",
+        "highlighted_content": null,
+        "id": 24857966,
+        "start_time": 5031.494,
+        "url": "https://faqieh.com/ar/media/132624?t=5031.494"
+      },
+      {
+        "content": "الأول ما أخرج مسلم في الصحيح الحديث في اصله في الصحيحين ولكن هذه روايه عند مسلم من حديث ابي هريره رضي الله عنه ان النبي صلى الله عليه وسلم اعطى الرايه يوم خيبر عليا رضي الله عنه وقال له امضي ولا تلتفت حتى يفتح الله عليك",
+        "end_time": 5076.762,
+        "formatted_timestamp": "1:24:10",
+        "highlighted_content": null,
+        "id": 24857967,
+        "start_time": 5050.608,
+        "url": "https://faqieh.com/ar/media/132624?t=5050.608"
+      },
+      {
+        "content": "ماذا قال؟ امضي ولا تلتفت يقول ابو هريره رضي الله عنه فسار علي شيئا ثم وقف اراد ان يسال النبي صلى الله عليه وسلم الان النبي صلى الله عليه وسلم اين؟ خلفه وماشي اراد ان يسال النبي صلى الله عليه وسلم لكن النبي صلى الله عليه وسلم قال له",
+        "end_time": 5102.448,
+        "formatted_timestamp": "1:24:37",
+        "highlighted_content": null,
+        "id": 24857968,
+        "start_time": 5077.862,
+        "url": "https://faqieh.com/ar/media/132624?t=5077.862"
+      },
+      {
+        "content": "لا تلتفت يقول فوقف وصرخ ولم يلتفت يا رسول الله على ماذا اقاتلهم؟ قال قاتلهم على ان يشهدوا ان لا اله الا الله واني رسول الله الى اخر الحديث الشاهد انه حتى لما اراد ان يسال النبي صلى الله عليه وسلم",
+        "end_time": 5121.968,
+        "formatted_timestamp": "1:25:02",
+        "highlighted_content": null,
+        "id": 24857969,
+        "start_time": 5102.448,
+        "url": "https://faqieh.com/ar/media/132624?t=5102.448"
+      },
+      {
+        "content": "استحضر انه قال لا تلتفت والله لن يلتفت مهما كان الامر حتى وصل الى خيبر انني على يقين انه والله ما التفت اخذا بامر رسول الله صلى الله عليه وسلم",
+        "end_time": 5141.722,
+        "formatted_timestamp": "1:25:21",
+        "highlighted_content": null,
+        "id": 24857970,
+        "start_time": 5121.968,
+        "url": "https://faqieh.com/ar/media/132624?t=5121.968"
+      },
+      {
+        "content": "المثال الثاني وهو ما أخرج البيهقي بإسناد صحيح أن عبد الله بن رواحه رضي الله عنه كان خارج المسجد كان مقبلا على المسجد فسمع وهو خارج المسجد رسول الله صلى الله عليه وسلم يقول للصحابه الذين في المسجد اجلسوا سمع هذه الكلمه اين خارج المسجد",
+        "end_time": 5171.216,
+        "formatted_timestamp": "1:25:42",
+        "highlighted_content": null,
+        "id": 24857971,
+        "start_time": 5142.886,
+        "url": "https://faqieh.com/ar/media/132624?t=5142.886"
+      },
+      {
+        "content": "فما كان منه الا ان جلس مكانه لانه سمعه يجلسه لربما لو كان واحد منا لقال اراد ماذا اهل المسجد فيدخل الى المسجد ثم يجلس لكن الميزان الذي يزن",
+        "end_time": 5190.736,
+        "formatted_timestamp": "1:26:11",
+        "highlighted_content": null,
+        "id": 24857972,
+        "start_time": 5171.216,
+        "url": "https://faqieh.com/ar/media/132624?t=5171.216"
+      },
+      {
+        "content": "به الصحابه اوامر رسول الله صلى الله عليه وسلم مختلف ولذلك جلس مباشره فلما راه النبي صلى الله عليه وسلم قال تقدم يا عبد الله زادك الله طواعيه لله وطواعيه لرسوله صلى الله عليه وسلم",
+        "end_time": 5210.256,
+        "formatted_timestamp": "1:26:30",
+        "highlighted_content": null,
+        "id": 24857973,
+        "start_time": 5190.736,
+        "url": "https://faqieh.com/ar/media/132624?t=5190.736"
+      },
+      {
+        "content": "ننتقل بعد هذا إلى القاعدة الثالثة وهي المتعلقة بمسألة العقل والنقل كما قدمت",
+        "end_time": 5223.866,
+        "formatted_timestamp": "1:26:50",
+        "highlighted_content": null,
+        "id": 24857974,
+        "start_time": 5210.256,
+        "url": "https://faqieh.com/ar/media/132624?t=5210.256"
+      },
+      {
+        "content": "القاعدة الثالثة: درء التعارض بين العقل والنقل، وعند توهم التعارض",
+        "end_time": 5234.554,
+        "formatted_timestamp": "1:27:04",
+        "highlighted_content": null,
+        "id": 24857975,
+        "start_time": 5224.806,
+        "url": "https://faqieh.com/ar/media/132624?t=5224.806"
+      },
+      {
+        "content": "يقدم النقل ويتهم العقل ويطرح هذه ايضا يا اخوتاه قاعده عظيمه من قواعد اهل السنه والجماعه قدمت لك ان العقل من اعظم نعم الله عز وجل على ابن ادم",
+        "end_time": 5254.416,
+        "formatted_timestamp": "1:27:14",
+        "highlighted_content": null,
+        "id": 24857976,
+        "start_time": 5234.598,
+        "url": "https://faqieh.com/ar/media/132624?t=5234.598"
+      },
+      {
+        "content": "وقدمت لك أيضا أن حدوده ضيقة ومجالاته محدودة والنقص لاحق به ولهذا فهو أضعف من أن يحكم على شيء خارج عن محل",
+        "end_time": 5274.208,
+        "formatted_timestamp": "1:27:34",
+        "highlighted_content": null,
+        "id": 24857977,
+        "start_time": 5254.416,
+        "url": "https://faqieh.com/ar/media/132624?t=5254.416"
+      },
+      {
+        "content": "ولايته أو أن يستقل عن الشرع استقلالا تاما وهذا من آثار كمال الخالق ونقص المخلوق وضعفه وخلق الإنسان ضعيفا إذا لا بد أن نتنبه إلى قاعدة",
+        "end_time": 5293.936,
+        "formatted_timestamp": "1:27:54",
+        "highlighted_content": null,
+        "id": 24857978,
+        "start_time": 5274.208,
+        "url": "https://faqieh.com/ar/media/132624?t=5274.208"
+      },
+      {
+        "content": "وهي للعقل سلطان لكنه محدود لا مطلق للعقل سلطان العقل له سلطه نعم ولكنها سلطه محدوده لا مطلقه وعليه فانه اولا لا دخل له في",
+        "end_time": 5313.456,
+        "formatted_timestamp": "1:28:13",
+        "highlighted_content": null,
+        "id": 24857979,
+        "start_time": 5293.936,
+        "url": "https://faqieh.com/ar/media/132624?t=5293.936"
+      },
+      {
+        "content": "الغيبيات حسبه الاقرار والتسليم بها والحكم بعدم امتناعها كذلك امر ثاني انه لا يستدل انه لا يستقل بالهدايه وبناء عليه من رام الهدايه بعقله ضل",
+        "end_time": 5333.21,
+        "formatted_timestamp": "1:28:33",
+        "highlighted_content": null,
+        "id": 24857980,
+        "start_time": 5313.456,
+        "url": "https://faqieh.com/ar/media/132624?t=5313.456"
+      },
+      {
+        "content": "وأمر ثالث، نعم، لماذا لا يستقل بالهداية؟ العقل مثل العين، والعين لا تبصر،",
+        "end_time": 5348.314,
+        "formatted_timestamp": "1:28:53",
+        "highlighted_content": null,
+        "id": 24857981,
+        "start_time": 5333.318,
+        "url": "https://faqieh.com/ar/media/132624?t=5333.318"
+      },
+      {
+        "content": "ما لم يتصل بها نور صح ولا لا؟ لابد من نور حتى تبصر الاشياء نور الشمس نور المسباح اما في الظلام الدامس العين تكون معطله اليس كذلك؟ لا تعمل كذلك الامر بالنسبه للعقل ما لم يمده",
+        "end_time": 5368.336,
+        "formatted_timestamp": "1:29:08",
+        "highlighted_content": null,
+        "id": 24857982,
+        "start_time": 5348.582,
+        "url": "https://faqieh.com/ar/media/132624?t=5348.582"
+      },
+      {
+        "content": "الله عز وجل بنور الوحي فانه لا يمكن ان يبصر الهدايه لا يمكن ان يصل اليها وان اهتديت فبما يوحي الي ربي امر ثاني انه",
+        "end_time": 5387.514,
+        "formatted_timestamp": "1:29:28",
+        "highlighted_content": null,
+        "id": 24857983,
+        "start_time": 5368.336,
+        "url": "https://faqieh.com/ar/media/132624?t=5368.336"
+      },
+      {
+        "content": "امر ثالث عفوا انه لا يستقل بالفصل بين الناس اذا تنازع الناس لا يمكن ان يكون العقل هو الفصل بينهم وذلك ان كلا له عقل و",
+        "end_time": 5407.376,
+        "formatted_timestamp": "1:29:47",
+        "highlighted_content": null,
+        "id": 24857984,
+        "start_time": 5387.622,
+        "url": "https://faqieh.com/ar/media/132624?t=5387.622"
+      },
+      {
+        "content": "ان كلا له راي ويحكم بعقله ورايه لذلك سيبقى الناس في تنازع انما الذي يستقل بالفصل بين الناس فيما تنازعوا فيه الوحي المنزل اذا",
+        "end_time": 5426.01,
+        "formatted_timestamp": "1:30:07",
+        "highlighted_content": null,
+        "id": 24857985,
+        "start_time": 5407.376,
+        "url": "https://faqieh.com/ar/media/132624?t=5407.376"
+      },
+      {
+        "content": "أ اعود فاكرر العقل اضعف من ان يستقل عن الشرع لان الله عز وجل خلقه كذلك ولانه مكبل بالمحسوسات لذلك معيار حكمنا بعقولنا هو مبني على",
+        "end_time": 5447.632,
+        "formatted_timestamp": "1:30:26",
+        "highlighted_content": null,
+        "id": 24857986,
+        "start_time": 5426.758,
+        "url": "https://faqieh.com/ar/media/132624?t=5426.758"
+      },
+      {
+        "content": "المخزون المعرفي الذي موجود يعني الذي هو موجود في الذهن صح ولا لا؟ اسالكم قبل مائتي سنه لو قيل لاي انسان انه يمكن ان تنطلق",
+        "end_time": 5465.498,
+        "formatted_timestamp": "1:30:47",
+        "highlighted_content": null,
+        "id": 24857987,
+        "start_time": 5447.632,
+        "url": "https://faqieh.com/ar/media/132624?t=5447.632"
+      },
+      {
+        "content": "في الهواء في غرفة مكيفة فتصل من ابها الى الرياض في ظرف دقائق يعني ساعه او ساعه وشيء ماذا سيقال؟ مستحيل عقلا كيف؟",
+        "end_time": 5485.594,
+        "formatted_timestamp": "1:31:06",
+        "highlighted_content": null,
+        "id": 24857988,
+        "start_time": 5466.278,
+        "url": "https://faqieh.com/ar/media/132624?t=5466.278"
+      },
+      {
+        "content": "انت مخبول كيف انسان في الهواء في غرفه مكيفه يمكن ان يعني هذه المسافه التي كانت تقطع في الايام والليالي تقطع في ظرف دقائق انت مجنون اليوم الذي يقدح في ذلك هو هو المجنون صح",
+        "end_time": 5505.52,
+        "formatted_timestamp": "1:31:25",
+        "highlighted_content": null,
+        "id": 24857989,
+        "start_time": 5485.766,
+        "url": "https://faqieh.com/ar/media/132624?t=5485.766"
+      },
+      {
+        "content": "ولا لا حكمنا سابقا بناء على المخزون العلمي المعرفي الذي في اذهاننا وهذا شيء خارج عن ذلك ولذلك حكمنا انه مستحيل لكن اليوم لا يمكن للانسان ان يقدح في ذلك اذا",
+        "end_time": 5526.778,
+        "formatted_timestamp": "1:31:45",
+        "highlighted_content": null,
+        "id": 24857990,
+        "start_time": 5505.52,
+        "url": "https://faqieh.com/ar/media/132624?t=5505.52"
+      },
+      {
+        "content": "العقل محدود وحينما نقول ان العقل محدود يا اخوتاه نحن لا نقدح في العقل بل والله هذا هو اكرامه ليس من اكرام العقل كما يدعي العقلانيون انهم يريدون اكرام العقل",
+        "end_time": 5546.138,
+        "formatted_timestamp": "1:32:07",
+        "highlighted_content": null,
+        "id": 24857991,
+        "start_time": 5527.814,
+        "url": "https://faqieh.com/ar/media/132624?t=5527.814"
+      },
+      {
+        "content": "الذي كرم به ابن ادم اقول ليس من اكرامه ان تحمله ما لا طاقه له به هذا ليس اكراما ليس من اكرام الشخص القوي ان تامره بان يحمل بيتا صح ولا لا؟ ليس من اكرام قوي البصر ان تكلفه",
+        "end_time": 5566.128,
+        "formatted_timestamp": "1:32:26",
+        "highlighted_content": null,
+        "id": 24857992,
+        "start_time": 5546.374,
+        "url": "https://faqieh.com/ar/media/132624?t=5546.374"
+      },
+      {
+        "content": "بأن يمعن النظر في الشمس صح ولا لا؟ هذا ليس من الإكرام في شيء كذلك ليس من إكرام العقل أن يطالب بالحكم على شيء خارج عن",
+        "end_time": 5581.434,
+        "formatted_timestamp": "1:32:46",
+        "highlighted_content": null,
+        "id": 24857993,
+        "start_time": 5566.128,
+        "url": "https://faqieh.com/ar/media/132624?t=5566.128"
+      },
+      {
+        "content": "سلطته وما يحكم فيه وهو المحسوس، وإذا كان العقل عاجزا عن إدراك شيء يراه",
+        "end_time": 5593.242,
+        "formatted_timestamp": "1:33:01",
+        "highlighted_content": null,
+        "id": 24857994,
+        "start_time": 5581.51,
+        "url": "https://faqieh.com/ar/media/132624?t=5581.51"
+      },
+      {
+        "content": "كعدد حبات الرمل او عدد نجوم السماء او عدد اوراق الشجر فكيف يطلب منه ان يكون حاكما على شيء وراء ذلك من امور الغيب العقل يا اخوتاه كالوادي والوادي له",
+        "end_time": 5614.064,
+        "formatted_timestamp": "1:33:14",
+        "highlighted_content": null,
+        "id": 24857995,
+        "start_time": 5594.31,
+        "url": "https://faqieh.com/ar/media/132624?t=5594.31"
+      },
+      {
+        "content": "حد معين لا يستطيع ان يحتمل ما فوقه اليس كذلك؟ ولذلك لو صببنا بحرا في واد فانه سيكون ثمه فساد عظيم صح ولا لا؟ لماذا؟ لاننا وضعنا شيئا فوق طاقه هذا الوحي كذلك",
+        "end_time": 5633.584,
+        "formatted_timestamp": "1:33:34",
+        "highlighted_content": null,
+        "id": 24857996,
+        "start_time": 5614.064,
+        "url": "https://faqieh.com/ar/media/132624?t=5614.064"
+      },
+      {
+        "content": "سيفسد العقل ان كلف بالخوض في شيء وراء ما يستطيع اذا العقل له سلطه في حدود مملكته خارج حدود المملكه هو كالحاكم الذي خارج حدود بلده ما يستطيع ان",
+        "end_time": 5653.104,
+        "formatted_timestamp": "1:33:53",
+        "highlighted_content": null,
+        "id": 24857997,
+        "start_time": 5633.584,
+        "url": "https://faqieh.com/ar/media/132624?t=5633.584"
+      },
+      {
+        "content": "يحكم ومملكه العقل لا تتجاوز بحال ما يمكن ادراكه ما يمكن ادراكه بالحس وبناء على ما سبق ندرك يا ايها الكرام ان الغلو في العقل",
+        "end_time": 5672.858,
+        "formatted_timestamp": "1:34:13",
+        "highlighted_content": null,
+        "id": 24857998,
+        "start_time": 5653.104,
+        "url": "https://faqieh.com/ar/media/132624?t=5653.104"
+      },
+      {
+        "content": "أعظم أسس الضلال التي انحرف من انحرف بسببها من فرق هذه الامه. هذه الفرق المتطرفه التي تجعل العقل هو المعيار الوحيد للحكم على الاشياء والمفسر لكل موجود",
+        "end_time": 5696.89,
+        "formatted_timestamp": "1:34:33",
+        "highlighted_content": null,
+        "id": 24857999,
+        "start_time": 5673.094,
+        "url": "https://faqieh.com/ar/media/132624?t=5673.094"
+      },
+      {
+        "content": "والذي تختبر به او يختبر به صدق القضايا وكذبها لا شك ان هذا ضلال مبين لا سيما وان في طيات هذه الدعوه الاستغناء عن الوحي ودعوه",
+        "end_time": 5717.168,
+        "formatted_timestamp": "1:34:57",
+        "highlighted_content": null,
+        "id": 24858000,
+        "start_time": 5697.414,
+        "url": "https://faqieh.com/ar/media/132624?t=5697.414"
+      },
+      {
+        "content": "وان الكفايه حاصله بالعقل بعد كل ما سبق سيتبين لنا بجلاء انه لا يمكن ان يكون ثمه تعارض بين عقل صريح ونقل صحيح النقل يعني ما جاء في كتاب الله وسنه",
+        "end_time": 5736.688,
+        "formatted_timestamp": "1:35:17",
+        "highlighted_content": null,
+        "id": 24858001,
+        "start_time": 5717.168,
+        "url": "https://faqieh.com/ar/media/132624?t=5717.168"
+      },
+      {
+        "content": "رسوله صلى الله عليه وسلم الصحيحه كل ما جاء في النقل الصحيح فانه موافق للعقل الصريح ولا بد هذه قضيه قطعيه استقرائيه لا اشتباه فيها بوجه من الوجوه",
+        "end_time": 5756.432,
+        "formatted_timestamp": "1:35:36",
+        "highlighted_content": null,
+        "id": 24858002,
+        "start_time": 5736.688,
+        "url": "https://faqieh.com/ar/media/132624?t=5736.688"
+      },
+      {
+        "content": "اهل السنه والجماعه يعتقدون اعتقادا جازما انه يستحيل ان يتعارض هذان نقل صريح نقل صحيح وعقل صريح ومع ذلك هم يعتقدون ان العقل",
+        "end_time": 5776.176,
+        "formatted_timestamp": "1:35:56",
+        "highlighted_content": null,
+        "id": 24858003,
+        "start_time": 5756.432,
+        "url": "https://faqieh.com/ar/media/132624?t=5756.432"
+      },
+      {
+        "content": "خادم للنقل، ليس معارضاً بل ولا منافساً. العقل مقود لا قائد. العقل مأموم لا إمام.",
+        "end_time": 5790.874,
+        "formatted_timestamp": "1:36:16",
+        "highlighted_content": null,
+        "id": 24858004,
+        "start_time": 5776.176,
+        "url": "https://faqieh.com/ar/media/132624?t=5776.176"
+      },
+      {
+        "content": "وفي ضوء هذا ستفهم العلاقة بين العقل والنقل. علاقة تعاضد لا علاقة تناقض. احفظ هذا يا رعاك الله. لا معاندة بين شرع منقول وحق معقول.",
+        "end_time": 5811.322,
+        "formatted_timestamp": "1:36:31",
+        "highlighted_content": null,
+        "id": 24858005,
+        "start_time": 5791.334,
+        "url": "https://faqieh.com/ar/media/132624?t=5791.334"
+      },
+      {
+        "content": "هذا أصل أصيل عندنا يا أيها الإخوة، والسبب في هذا أننا نعتقد أن الله عز وجل هو الذي أوحى بالنقل، وأن الله عز وجل هو الذي خلق العقل،",
+        "end_time": 5829.818,
+        "formatted_timestamp": "1:36:51",
+        "highlighted_content": null,
+        "id": 24858006,
+        "start_time": 5811.91,
+        "url": "https://faqieh.com/ar/media/132624?t=5811.91"
+      },
+      {
+        "content": "إذا المصدر واحد فأنى يكون التناقض؟ إنما يحصل التناقض في عقول عاجزة أو فاسدة، التناقض تتوهمه العقول إذا كانت عاجزة أو",
+        "end_time": 5849.616,
+        "formatted_timestamp": "1:37:09",
+        "highlighted_content": null,
+        "id": 24858007,
+        "start_time": 5829.862,
+        "url": "https://faqieh.com/ar/media/132624?t=5829.862"
+      },
+      {
+        "content": "وإذا كانت فاسدة عاجزة ليس عندها قدرة على فهم الصواب أو أن تكون عقولا فاسدة أن تكون عقولا مستكبرة على ربها سبحانه وهذه لا غرابة حينئذ",
+        "end_time": 5869.136,
+        "formatted_timestamp": "1:37:29",
+        "highlighted_content": null,
+        "id": 24858008,
+        "start_time": 5849.616,
+        "url": "https://faqieh.com/ar/media/132624?t=5849.616"
+      },
+      {
+        "content": "أن تدعي التناقض. إذن، بناء على كل ما سبق، كل ما يُظن من تعارض أو تناقض بين العقل",
+        "end_time": 5882.96,
+        "formatted_timestamp": "1:37:49",
+        "highlighted_content": null,
+        "id": 24858009,
+        "start_time": 5869.136,
+        "url": "https://faqieh.com/ar/media/132624?t=5869.136"
+      },
+      {
+        "content": "والنقل فنحن نقطع ان ذلك راجع الى غير ادله الشرع الصحيحه انما الى امور اخرى فاولا ان ذلك اعني توهم التعارض راجع الى",
+        "end_time": 5902.704,
+        "formatted_timestamp": "1:38:02",
+        "highlighted_content": null,
+        "id": 24858010,
+        "start_time": 5882.96,
+        "url": "https://faqieh.com/ar/media/132624?t=5882.96"
+      },
+      {
+        "content": "أن يكون النقل غير صحيح ينظر الإنسان في دليل ويراه مخالفا للعقل فيحكم بالتعارض لكنه إن دقق سيجد الدليل ماذا؟ ضعيف يجده غير صحيح والسؤال",
+        "end_time": 5922.32,
+        "formatted_timestamp": "1:38:22",
+        "highlighted_content": null,
+        "id": 24858011,
+        "start_time": 5902.704,
+        "url": "https://faqieh.com/ar/media/132624?t=5902.704"
+      },
+      {
+        "content": "هل ثمة تعارض الآن بين النقل والعقل؟ أجيب يا جماعة لماذا؟ لأن التعارض لا يكون إلا بين ثابتين",
+        "end_time": 5933.882,
+        "formatted_timestamp": "1:38:42",
+        "highlighted_content": null,
+        "id": 24858012,
+        "start_time": 5922.32,
+        "url": "https://faqieh.com/ar/media/132624?t=5922.32"
+      },
+      {
+        "content": "بين شيئين ثابتين وها هنا هذا الدليل غير ثابت إذا لا تعارض ثانيا عدم فهم النقل فهما صحيحا",
+        "end_time": 5951.802,
+        "formatted_timestamp": "1:38:53",
+        "highlighted_content": null,
+        "id": 24858013,
+        "start_time": 5933.958,
+        "url": "https://faqieh.com/ar/media/132624?t=5933.958"
+      },
+      {
+        "content": "هناك قصور في الفهم ادى الى تولد هذا التوهم يتوهم الانسان والله هذا الدليل يخالف العقل كيف؟ يقول انت يا رعاك الله اوتيت من كونك ما فهمت الايه او الحديث على الوجه الصحيح فوقع في نفسك ما وقع من هذا التعارض",
+        "end_time": 5974.48,
+        "formatted_timestamp": "1:39:12",
+        "highlighted_content": null,
+        "id": 24858014,
+        "start_time": 5952.134,
+        "url": "https://faqieh.com/ar/media/132624?t=5952.134"
+      },
+      {
+        "content": "خذ مثلا النبي صلى الله عليه وسلم أخبر عن ربه جل وعلا في الحديث القدسي والحديث عند مسلم أن الله جل وعلا قال عبدي مرضت فلم تعدني",
+        "end_time": 5991.706,
+        "formatted_timestamp": "1:39:34",
+        "highlighted_content": null,
+        "id": 24858015,
+        "start_time": 5974.48,
+        "url": "https://faqieh.com/ar/media/132624?t=5974.48"
+      },
+      {
+        "content": "بعض الناس ها هنا يدعي ان هذا الحديث مخالف لحكم العقل القاطع فان في العقل يستحيل ان يكون الله عز وجل ماذا؟ مريضا فنقول انت يا هذا حينما حكمت بحصول التعارض بين",
+        "end_time": 6012.784,
+        "formatted_timestamp": "1:39:53",
+        "highlighted_content": null,
+        "id": 24858016,
+        "start_time": 5993.03,
+        "url": "https://faqieh.com/ar/media/132624?t=5993.03"
+      },
+      {
+        "content": "من النقل والعقل أوتيت من سوء فهم النقل لأن هذا الحديث مفسر فسره من تكلم به صح ولا لا؟ لأن الله سبحانه وتعالى لأن النبي صلى الله عليه وسلم قال",
+        "end_time": 6032.512,
+        "formatted_timestamp": "1:40:12",
+        "highlighted_content": null,
+        "id": 24858017,
+        "start_time": 6012.784,
+        "url": "https://faqieh.com/ar/media/132624?t=6012.784"
+      },
+      {
+        "content": "أن العبد قال: وكيف أعودك وأنت رب العالمين؟ قال: أما علمت أن عبدي فلانا مرض فلم تَعُدْه، أما لو عُدْته لوجدتني عنده، وجدتني عنده هذه مفسرة برواية البخاري في الأدب المفرد",
+        "end_time": 6052.24,
+        "formatted_timestamp": "1:40:32",
+        "highlighted_content": null,
+        "id": 24858018,
+        "start_time": 6032.512,
+        "url": "https://faqieh.com/ar/media/132624?t=6032.512"
+      },
+      {
+        "content": "لوجدت ذلك عندي يعني ثواب ذلك تجده عندي اذا الحديث الان يا جماعه ماذا؟ مفسر ومن الذي فسره؟ نحن تاولنا الدليل من عندنا اجيبوا يا جماعه او ان من تكلم",
+        "end_time": 6071.76,
+        "formatted_timestamp": "1:40:52",
+        "highlighted_content": null,
+        "id": 24858019,
+        "start_time": 6052.24,
+        "url": "https://faqieh.com/ar/media/132624?t=6052.24"
+      },
+      {
+        "content": "به هو الذي فسره وواجب علينا ان نقول سمعا وطاعه وان نقول الكلام المفسر والمفسر كلاهما يجب قبوله اذا اذا تبين لنا تفسير هذا الحديث ممن تكلم به هل ثمه تعارض؟",
+        "end_time": 6091.514,
+        "formatted_timestamp": "1:41:11",
+        "highlighted_content": null,
+        "id": 24858020,
+        "start_time": 6071.76,
+        "url": "https://faqieh.com/ar/media/132624?t=6071.76"
+      },
+      {
+        "content": "أجيب يا جماعة والله ما ثم ما ثم تعارض طيب الأمر الثالث عدم صحة ما يدعى من العقل ما تدعيه",
+        "end_time": 6110.778,
+        "formatted_timestamp": "1:41:31",
+        "highlighted_content": null,
+        "id": 24858021,
+        "start_time": 6091.654,
+        "url": "https://faqieh.com/ar/media/132624?t=6091.654"
+      },
+      {
+        "content": "من أنه حكم عقلي، هذا ليس بحكم عقلي في الحقيقة. هذا ظن فاسد، هذا وهم وقعت فيه. المعطلة يزعمون",
+        "end_time": 6129.904,
+        "formatted_timestamp": "1:41:51",
+        "highlighted_content": null,
+        "id": 24858022,
+        "start_time": 6111.814,
+        "url": "https://faqieh.com/ar/media/132624?t=6111.814"
+      },
+      {
+        "content": "أن ثبوت الصفات لله جل وعلا ممتنع أهل التعطيل الكلي يعتقدون أن ثبوت الصفات لله تبارك وتعالى ممتنع عقلا لأن ثبوت الصفات يقتضي التجسيم والتجسيم يقتضي الحدوث",
+        "end_time": 6149.68,
+        "formatted_timestamp": "1:42:09",
+        "highlighted_content": null,
+        "id": 24858023,
+        "start_time": 6129.904,
+        "url": "https://faqieh.com/ar/media/132624?t=6129.904"
+      },
+      {
+        "content": "والله منزه عقلا عن الحدوث نقول هذا الذي ادعيته هذا الذي ادعيته من الحكم العقلي قضيه فاسده غير صحيحه لان الذي يثبت لله سبحانه وتعالى من الصفات هو ما يليق به تبارك وتعالى",
+        "end_time": 6169.264,
+        "formatted_timestamp": "1:42:29",
+        "highlighted_content": null,
+        "id": 24858024,
+        "start_time": 6149.68,
+        "url": "https://faqieh.com/ar/media/132624?t=6149.68"
+      },
+      {
+        "content": "تعالى صفات كل موصوف تناسب ذاته وتلائم حقيقته. اذا الحكم العقلي في الحقيقه هو حكم عقلي او توهم فاسد. اذا ما هنا حكم عقلي. واضيف امرا رابعا يا اخوتاه.",
+        "end_time": 6189.018,
+        "formatted_timestamp": "1:42:49",
+        "highlighted_content": null,
+        "id": 24858025,
+        "start_time": 6169.264,
+        "url": "https://faqieh.com/ar/media/132624?t=6169.264"
+      },
+      {
+        "content": "وجود هوى في النفوس فلما زاغوا أزاغ الله قلوبهم هناك هوى في النفس يجد الإنسان نصا من الوحي يخالفه هنا يتوهم وجود",
+        "end_time": 6209.456,
+        "formatted_timestamp": "1:43:09",
+        "highlighted_content": null,
+        "id": 24858026,
+        "start_time": 6189.702,
+        "url": "https://faqieh.com/ar/media/132624?t=6189.702"
+      },
+      {
+        "content": "وجود تعارض بين ما يتوهم أنه عقل وهذا النقل والواقع انه منساق خلف هواه عنده مرض علاجه ان يعالج مرض قلبه ان يصحح مسار قلبه في الطريق الصحيح ان يمشي في طريق التسليم والاتباع هنا لن يجد اي",
+        "end_time": 6235.408,
+        "formatted_timestamp": "1:43:29",
+        "highlighted_content": null,
+        "id": 24858027,
+        "start_time": 6209.456,
+        "url": "https://faqieh.com/ar/media/132624?t=6209.456"
+      },
+      {
+        "content": "اي تعارض بحمد الله ولذلك اهل العقول السليمه والقلوب الصحيحه اصحاب رسول الله صلى الله عليه وسلم الذين ما كان بعد الانبياء ولا يكون مثلهم ما احد منهم قط قال ان هذا يخ",
+        "end_time": 6254.928,
+        "formatted_timestamp": "1:43:55",
+        "highlighted_content": null,
+        "id": 24858028,
+        "start_time": 6235.408,
+        "url": "https://faqieh.com/ar/media/132624?t=6235.408"
+      },
+      {
+        "content": "يخالف العقل صح؟ قرأوا القرآن من أوله إلى آخره قبل أن نقرأه نحن صح ولا لا؟ استمعوا حديث رسول الله صلى الله عليه وسلم قبل أن نستمع إليه ومع ذلك والله وبالله وتالله ما قال واحد منهم قط إن هذه الآية",
+        "end_time": 6274.448,
+        "formatted_timestamp": "1:44:14",
+        "highlighted_content": null,
+        "id": 24858029,
+        "start_time": 6254.928,
+        "url": "https://faqieh.com/ar/media/132624?t=6254.928"
+      },
+      {
+        "content": "أو ذاك الحديث يخالف العقل قد يتوهمون اشياء عفوا قد يستشكل استغفر الله قد يستشكلون اشياء لكنهم لا يمكن ان يحكموا بالامتناع مستحيل والله لو فتشت من الان الى 50 سنه لن تجد واحدا من السلف",
+        "end_time": 6299.184,
+        "formatted_timestamp": "1:44:34",
+        "highlighted_content": null,
+        "id": 24858030,
+        "start_time": 6274.448,
+        "url": "https://faqieh.com/ar/media/132624?t=6274.448"
+      },
+      {
+        "content": "يعتقد ان هذا نقل عن رسول الله صلى الله عليه وسلم ثم يقول هذا النقل يخالف العقل لا يمكن قد تجد انه لا يعتقد ثبوت النقل فيستشكله يستشكل هذا الكلام او انه يقع في نفسه",
+        "end_time": 6318.736,
+        "formatted_timestamp": "1:44:59",
+        "highlighted_content": null,
+        "id": 24858031,
+        "start_time": 6299.184,
+        "url": "https://faqieh.com/ar/media/132624?t=6299.184"
+      },
+      {
+        "content": "عجزٌ عن فهم الدليل فيسأل سؤال مسترشد لا سؤال معترض في البخاري من حديث انس رضي الله عنه ان رجلا سأل النبي صلى الله عليه وسلم كيف يحشر الكافر على وجهه؟ قرأ هذا قرأ هذا",
+        "end_time": 6338.288,
+        "formatted_timestamp": "1:45:18",
+        "highlighted_content": null,
+        "id": 24858032,
+        "start_time": 6318.736,
+        "url": "https://faqieh.com/ar/media/132624?t=6318.736"
+      },
+      {
+        "content": "صحابي هذه الايه ونحشرهم يوم القيامه على وجوههم عميا وبكما وصما لكنه استشهد استشكل يعني هو يتصور ان انسانا يمشي على قدميه لكن انسان يمشي على وجهه هذا الامر السؤال هنا هل سمعتم في اي روايه",
+        "end_time": 6357.808,
+        "formatted_timestamp": "1:45:38",
+        "highlighted_content": null,
+        "id": 24858033,
+        "start_time": 6338.288,
+        "url": "https://faqieh.com/ar/media/132624?t=6338.288"
+      },
+      {
+        "content": "انه قال هذا يخالف العقل قبل ان ياتي الى رسول الله صلى الله عليه وسلم لا والله انما هو معترف بعجزه فجاء يستشكل يريد ان يرفع عنه هذا الاستشكال قال يا رسول الله كيف وضح لي فقال رب فقال صلى الله عليه وسلم",
+        "end_time": 6377.328,
+        "formatted_timestamp": "1:45:57",
+        "highlighted_content": null,
+        "id": 24858034,
+        "start_time": 6357.808,
+        "url": "https://faqieh.com/ar/media/132624?t=6357.808"
+      },
+      {
+        "content": "أليس الذي أمشاه على الرجلين في الدنيا قادرا على أن يمشيه على وجهه في الآخرة؟ ما الجواب؟ بلى والله، ولذلك هذا يا أخوتاه مهم جدا في هذه المضائق، احفظ هذا الدليل الذي هو دليل القدرة يزيل",
+        "end_time": 6396.848,
+        "formatted_timestamp": "1:46:17",
+        "highlighted_content": null,
+        "id": 24858035,
+        "start_time": 6377.328,
+        "url": "https://faqieh.com/ar/media/132624?t=6377.328"
+      },
+      {
+        "content": "عنك اشكالات كثيره ما هو هذا الدليل؟ اليس الذي امشاه على الرجلين في الدنيا قادرا على ان يمشيه على وجهه في الاخره؟ احفظ هذا اجعله عندك ركيزه فانه ستنحل كثير من الاشكالات التي تمر بك دليل ايش؟",
+        "end_time": 6416.602,
+        "formatted_timestamp": "1:46:36",
+        "highlighted_content": null,
+        "id": 24858036,
+        "start_time": 6396.848,
+        "url": "https://faqieh.com/ar/media/132624?t=6396.848"
+      },
+      {
+        "content": "القدرة الله على كل شيء قدير سبحانه وتعالى والسؤال هنا هب انه وقع في نفسي شيء من الاشكال ان هناك معارضة بين نقل وعقل",
+        "end_time": 6435.632,
+        "formatted_timestamp": "1:46:56",
+        "highlighted_content": null,
+        "id": 24858037,
+        "start_time": 6416.934,
+        "url": "https://faqieh.com/ar/media/132624?t=6416.934"
+      },
+      {
+        "content": "ما المطلوب؟ ما الواجب عليه؟ اقول المنهج الصحيح المتبع عند توهم التعارض بين العقل والنقل يرجع الى اربعه امور. اولا وقبل كل شيء ان يستيقن المسلم",
+        "end_time": 6455.328,
+        "formatted_timestamp": "1:47:15",
+        "highlighted_content": null,
+        "id": 24858038,
+        "start_time": 6435.632,
+        "url": "https://faqieh.com/ar/media/132624?t=6435.632"
+      },
+      {
+        "content": "باستحالة التعارض بين النقل والعقل. هذه مسألة إيمانية، لابد أن تكون مستيقنة عندك يا رعاك الله فهمت الموضوع أو ما فهمته ينبغي ألا يتزحزح يقينك بهذا الأصل ثانيا",
+        "end_time": 6477.68,
+        "formatted_timestamp": "1:47:35",
+        "highlighted_content": null,
+        "id": 24858039,
+        "start_time": 6455.328,
+        "url": "https://faqieh.com/ar/media/132624?t=6455.328"
+      },
+      {
+        "content": "أن يقصد المسلم الوصول إلى الحق. هذا قدر يطالب به كل مسلم. اطلب الحق وجرد النية وجرد النية في طلبه وما أحراك حينئذ أن",
+        "end_time": 6497.392,
+        "formatted_timestamp": "1:47:57",
+        "highlighted_content": null,
+        "id": 24858040,
+        "start_time": 6477.68,
+        "url": "https://faqieh.com/ar/media/132624?t=6477.68"
+      },
+      {
+        "content": "تصل إلى بر الأمان أن يفتح الله عز وجل عليك القاعدة آمن تهتد آمن تهتد إن الذين لا يؤمنون بآيات الله ماذا",
+        "end_time": 6515.418,
+        "formatted_timestamp": "1:48:17",
+        "highlighted_content": null,
+        "id": 24858041,
+        "start_time": 6497.392,
+        "url": "https://faqieh.com/ar/media/132624?t=6497.392"
+      },
+      {
+        "content": "لا يهديهم الله، طيب مفهوم المخالفة الذين يؤمنون بآيات الله يهديهم الله اذا حقق الايمان بالله واطلب معرفه ما انزل الله واقصد الوصول الى الحق وما احراك ان تهتدي بتوفيق الله",
+        "end_time": 6541.248,
+        "formatted_timestamp": "1:48:36",
+        "highlighted_content": null,
+        "id": 24858042,
+        "start_time": 6516.038,
+        "url": "https://faqieh.com/ar/media/132624?t=6516.038"
+      },
+      {
+        "content": "الامر الثالث ان يطلب هذا المستشكل العلم من جهه موثوقه ان يسال عالما عن ما استشكله وشفاء العي السؤال ومر بنا ان هذا هو منهج السلف",
+        "end_time": 6560.784,
+        "formatted_timestamp": "1:49:01",
+        "highlighted_content": null,
+        "id": 24858043,
+        "start_time": 6541.248,
+        "url": "https://faqieh.com/ar/media/132624?t=6541.248"
+      },
+      {
+        "content": "أصحابي لما استشكل تلك الآية ماذا فعل؟ سأل رسول الله صلى الله عليه وسلم الأمر الرابع والأخير أن يوطن المسلم نفسه دائما على تقديم الوحي على العقل بل بل وعلى كل شيء",
+        "end_time": 6580.448,
+        "formatted_timestamp": "1:49:20",
+        "highlighted_content": null,
+        "id": 24858044,
+        "start_time": 6560.784,
+        "url": "https://faqieh.com/ar/media/132624?t=6560.784"
+      },
+      {
+        "content": "ذلك هو صريح الإيمان، لتكن قاعدة الحياة: اتبعوا ما أنزل إليكم من ربكم ولا تتبعوا من دونه أولياء، و",
+        "end_time": 6595.184,
+        "formatted_timestamp": "1:49:40",
+        "highlighted_content": null,
+        "id": 24858045,
+        "start_time": 6580.448,
+        "url": "https://faqieh.com/ar/media/132624?t=6580.448"
+      },
+      {
+        "content": "اختم هذه القاعده بالتنبيه على الدرس المستفاد منها الدرس المستفاد منها هو ان نسلم لرب العالمين وان نسلم لوحيه الله جل وعلا خالق العقل فحكم العقل",
+        "end_time": 6614.784,
+        "formatted_timestamp": "1:49:55",
+        "highlighted_content": null,
+        "id": 24858046,
+        "start_time": 6595.184,
+        "url": "https://faqieh.com/ar/media/132624?t=6595.184"
+      },
+      {
+        "content": "منوط بخالقه الله سبحانه وتعالى خلق العقل ليكون موصلا اليه لا ليكون قاطعا عنه الله عز وجل خلق العقل ليكون دالا على",
+        "end_time": 6634.32,
+        "formatted_timestamp": "1:50:14",
+        "highlighted_content": null,
+        "id": 24858047,
+        "start_time": 6614.784,
+        "url": "https://faqieh.com/ar/media/132624?t=6614.784"
+      },
+      {
+        "content": "قدرته لا قادحا في حكمته قاعدتنا معشر المسلمين هي انه لا تثبت قدم الاسلام الا على ظهر التسليم والاستسلام وما احسن ما قال الزهري رحمه",
+        "end_time": 6653.84,
+        "formatted_timestamp": "1:50:34",
+        "highlighted_content": null,
+        "id": 24858048,
+        "start_time": 6634.32,
+        "url": "https://faqieh.com/ar/media/132624?t=6634.32"
+      },
+      {
+        "content": "رحمه الله من الله الرساله ومن الرسول صلى الله عليه وسلم البلاغ وعلينا التسليم انتقل بعد هذا الى القاعده الرابعه تعبتم؟ نوقف شويه ولا نكمل؟",
+        "end_time": 6673.36,
+        "formatted_timestamp": "1:50:53",
+        "highlighted_content": null,
+        "id": 24858049,
+        "start_time": 6653.84,
+        "url": "https://faqieh.com/ar/media/132624?t=6653.84"
+      },
+      {
+        "content": "الشيخ يقول: استمر بس شوية ها خلاص أبشر شوية بس القاعدة الرابعة",
+        "end_time": 6685.776,
+        "formatted_timestamp": "1:51:13",
+        "highlighted_content": null,
+        "id": 24858050,
+        "start_time": 6673.36,
+        "url": "https://faqieh.com/ar/media/132624?t=6673.36"
+      },
+      {
+        "content": "الأخذ بجميع النصوص ودرء التعارض بينها. الأخذ بجميع النصوص ودرء التعارض بينها. هذه أيضا قاعدة مهمة اعتمدها أهل السنة والجماعة في تقرير معتقدهم.",
+        "end_time": 6705.52,
+        "formatted_timestamp": "1:51:25",
+        "highlighted_content": null,
+        "id": 24858051,
+        "start_time": 6685.776,
+        "url": "https://faqieh.com/ar/media/132624?t=6685.776"
+      },
+      {
+        "content": "خلاصتها أن أهل السنة يقطعون أنه لا تعارض البتة بين أدلة الشرع لا بين آية وآية",
+        "end_time": 6719.098,
+        "formatted_timestamp": "1:51:45",
+        "highlighted_content": null,
+        "id": 24858052,
+        "start_time": 6705.52,
+        "url": "https://faqieh.com/ar/media/132624?t=6705.52"
+      },
+      {
+        "content": "ولا حديث وحديث ولا بين آية وحديث وبهذا يكونون آخذين بها جميعا لا يأخذون طرفا ويدعون آخر بل هم",
+        "end_time": 6736.378,
+        "formatted_timestamp": "1:51:59",
+        "highlighted_content": null,
+        "id": 24858053,
+        "start_time": 6719.398,
+        "url": "https://faqieh.com/ar/media/132624?t=6719.398"
+      },
+      {
+        "content": "يدخلون في السلم كافه ويؤمنون بالكتاب كله والله عز وجل قد بين انه لا تعارض ولا تناقض بين ادله الوحي بل هي مؤتر",
+        "end_time": 6756.4,
+        "formatted_timestamp": "1:52:16",
+        "highlighted_content": null,
+        "id": 24858054,
+        "start_time": 6736.646,
+        "url": "https://faqieh.com/ar/media/132624?t=6736.646"
+      },
+      {
+        "content": "(متفقة) قال سبحانه لو كان من عند غير الله لوجدوا فيه اختلافا كثيرا وما احسن ما قال ابن خزيمه رحمه الله له كلمه حسنه تدلك على ثقه اهل السنه والجماعه بما هم عليه في هذه القاعده وغيرها هذه كلمه نقلها",
+        "end_time": 6778.672,
+        "formatted_timestamp": "1:52:36",
+        "highlighted_content": null,
+        "id": 24858055,
+        "start_time": 6756.4,
+        "url": "https://faqieh.com/ar/media/132624?t=6756.4"
+      },
+      {
+        "content": "عنه الخطيب البغدادي في كتابه الكفايه يقول رحمه الله لا اعرف انه روي عن رسول لا اعرف انه روي عن النبي صلى الله عليه وسلم حديثان باسنادين صحيحين متضادين فمن كان عنده",
+        "end_time": 6798.192,
+        "formatted_timestamp": "1:52:58",
+        "highlighted_content": null,
+        "id": 24858056,
+        "start_time": 6778.672,
+        "url": "https://faqieh.com/ar/media/132624?t=6778.672"
+      },
+      {
+        "content": "فليأتني به لأؤلف بينهما، اذهب واسال عالما متضلعا ستجد شفاعيك بتوفيق الله وما احسن ما قال ابن القيم رحمه الله في النونيه ونصوصه ليست تعارض بعضها بعضا فسل عنها عليم زمان واذا ظننت تعارضا فيها فذا من اهل",
+        "end_time": 6824.496,
+        "formatted_timestamp": "1:53:18",
+        "highlighted_content": null,
+        "id": 24858057,
+        "start_time": 6798.192,
+        "url": "https://faqieh.com/ar/media/132624?t=6798.192"
+      },
+      {
+        "content": "افة الافهام والاذهان او ان يكون البعض ليس بثابت ما قاله المبعوث بالقران صلى الله عليه وسلم. اهل السنه الادله كلها عندهم بمثابه الدليل الواحد يعني يضمون هذا الى هذا الى ذا",
+        "end_time": 6844.016,
+        "formatted_timestamp": "1:53:44",
+        "highlighted_content": null,
+        "id": 24858058,
+        "start_time": 6824.496,
+        "url": "https://faqieh.com/ar/media/132624?t=6824.496"
+      },
+      {
+        "content": "وينظرون الي الجميع علي انه ماذا كدليل واحد وبناء علي ذلك",
+        "end_time": 6853.626,
+        "formatted_timestamp": "1:54:04",
+        "highlighted_content": null,
+        "id": 24858059,
+        "start_time": 6844.016,
+        "url": "https://faqieh.com/ar/media/132624?t=6844.016"
+      },
+      {
+        "content": "لا يقع شيء من التعارض عندهم بين الادله ومن استشكل شيئا من ذلك اتهم عقله وفهمه بعد ان يقطع بان هذين الدليلين ثابتين بعد ان يقنع بعد ان يقطع",
+        "end_time": 6873.616,
+        "formatted_timestamp": "1:54:13",
+        "highlighted_content": null,
+        "id": 24858060,
+        "start_time": 6853.83,
+        "url": "https://faqieh.com/ar/media/132624?t=6853.83"
+      },
+      {
+        "content": "بأن هذين الدليلين ثابتان، ومن اتقى الله وعظم الادله وطلب الهدايه من بابها فليبشر بوصوله اليها ان الذين لا يؤمنون بايات الله لا يهديهم الله واؤكد واكرر",
+        "end_time": 6899.632,
+        "formatted_timestamp": "1:54:33",
+        "highlighted_content": null,
+        "id": 24858061,
+        "start_time": 6873.616,
+        "url": "https://faqieh.com/ar/media/132624?t=6873.616"
+      },
+      {
+        "content": "آمِن تهتدي بعض الناس مثلا يقول قد جاء في سنه رسول الله صلى الله عليه وسلم احاديث كثيره فيها اننا سنرى سنرى الله جل وعلا في الاخره صح ولا لا؟ انكم سترون ربكم كما ترون القمر",
+        "end_time": 6923.568,
+        "formatted_timestamp": "1:54:59",
+        "highlighted_content": null,
+        "id": 24858062,
+        "start_time": 6899.632,
+        "url": "https://faqieh.com/ar/media/132624?t=6899.632"
+      },
+      {
+        "content": "نرى ليلة البدر لكننا وجدنا في كتاب الله أنه سبحانه وتعالى يقول ايش لا تدركه الأبصار إذا ثمة ها",
+        "end_time": 6941.968,
+        "formatted_timestamp": "1:55:23",
+        "highlighted_content": null,
+        "id": 24858063,
+        "start_time": 6923.568,
+        "url": "https://faqieh.com/ar/media/132624?t=6923.568"
+      },
+      {
+        "content": "تعارض بين الاحاديث والايه وهذا ما يزعم طوائف من اهل البدع انهم يعتمدون عليه ان عندنا في رد تلك الاحاديث المثبته للرؤيه عندنا ايه تعارض ذلك",
+        "end_time": 6961.616,
+        "formatted_timestamp": "1:55:41",
+        "highlighted_content": null,
+        "id": 24858064,
+        "start_time": 6941.968,
+        "url": "https://faqieh.com/ar/media/132624?t=6941.968"
+      },
+      {
+        "content": "لا تدركه الأبصار، وأنتم تقولون في الأحاديث: إن إننا سنرى الله عيانا كما في البخاري إنكم سترون ربكم عيانا يعني بأعينكم هاتين كما قال مالك رحمه الله وأن نأخذ بما جاء في القرآن أولى من أن نأخذ بما جاء في السنة هكذا يزعمون",
+        "end_time": 6988.602,
+        "formatted_timestamp": "1:56:01",
+        "highlighted_content": null,
+        "id": 24858065,
+        "start_time": 6961.616,
+        "url": "https://faqieh.com/ar/media/132624?t=6961.616"
+      },
+      {
+        "content": "ما رأيكم؟ هل ثمة تعارض في الحقيقة؟ أو هذا توهم في نفوس أو عقول عاجزة أو فاسدة صح ولا لا؟",
+        "end_time": 7006.618,
+        "formatted_timestamp": "1:56:29",
+        "highlighted_content": null,
+        "id": 24858066,
+        "start_time": 6989.414,
+        "url": "https://faqieh.com/ar/media/132624?t=6989.414"
+      },
+      {
+        "content": "هذا هو الحق يا اخوان انه لا تعارض واين هذا التعارض والله جل وعلا نفى الادراك فقال لا تدركه الابصار ما قال انا لا ارى انما قال ايش",
+        "end_time": 7026.266,
+        "formatted_timestamp": "1:56:47",
+        "highlighted_content": null,
+        "id": 24858067,
+        "start_time": 7007.462,
+        "url": "https://faqieh.com/ar/media/132624?t=7007.462"
+      },
+      {
+        "content": "لا تدركه والإدراك هو الإحاطة فهو إذا قدر زائد على الرؤية وبذلك الأمر في غاية السهولة والوضوح الله يُرى بلا إحاطة",
+        "end_time": 7043.162,
+        "formatted_timestamp": "1:57:06",
+        "highlighted_content": null,
+        "id": 24858068,
+        "start_time": 7026.502,
+        "url": "https://faqieh.com/ar/media/132624?t=7026.502"
+      },
+      {
+        "content": "الله عز وجل هو العظيم هو الكبير هو الواسع الله اكبر من كل شيء اذا كنت ترى البحر ولا تحيط به رؤيه صح ولا لا؟ انت تقف امام البحر تنكر انك تراه؟ اجيب يا جماعه لكن هل تحيط به رؤيه؟ يعني كما تحيط",
+        "end_time": 7063.184,
+        "formatted_timestamp": "1:57:23",
+        "highlighted_content": null,
+        "id": 24858069,
+        "start_time": 7043.43,
+        "url": "https://faqieh.com/ar/media/132624?t=7043.43"
+      },
+      {
+        "content": "بهذا الكأس الآن مثلا لا والله لأنه كبير وأبصارنا أضعف من أن تحيط به صح ولا لا؟ الله أكبر إذا الله جل وعلا يُرى ها بلا إحاطه وانتهت القضية لا",
+        "end_time": 7082.704,
+        "formatted_timestamp": "1:57:43",
+        "highlighted_content": null,
+        "id": 24858070,
+        "start_time": 7063.184,
+        "url": "https://faqieh.com/ar/media/132624?t=7063.184"
+      },
+      {
+        "content": "لكن أنى يكون هذا التسليم والإذعان من نفوس فيها ما فيها من الأهواء أو آخر يقول مثلا",
+        "end_time": 7098.944,
+        "formatted_timestamp": "1:58:02",
+        "highlighted_content": null,
+        "id": 24858071,
+        "start_time": 7082.704,
+        "url": "https://faqieh.com/ar/media/132624?t=7082.704"
+      },
+      {
+        "content": "ثبت بالأدلة الكثيرة أن العصاة من أهل الجنة قطعا إما ابتداء وإما مآلا صح ولا لا؟ الأدلة متواترة على أن عصاة الموحدين من أهل الجنة قطعا",
+        "end_time": 7118.746,
+        "formatted_timestamp": "1:58:18",
+        "highlighted_content": null,
+        "id": 24858072,
+        "start_time": 7098.944,
+        "url": "https://faqieh.com/ar/media/132624?t=7098.944"
+      },
+      {
+        "content": "صح ولا لا؟ إما ابتداء وإما مآلا لكن نجد في بعض الاحاديث خلاف ذلك في الصحيحين يقول النبي صلى الله عليه وسلم لا يدخل الجنه قتات نمام طيب كيف هذه معصيه ولا كفر النمام عاصم ام كافر عاصم",
+        "end_time": 7146.874,
+        "formatted_timestamp": "1:58:39",
+        "highlighted_content": null,
+        "id": 24858073,
+        "start_time": 7119.014,
+        "url": "https://faqieh.com/ar/media/132624?t=7119.014"
+      },
+      {
+        "content": "والنبي صلى الله عليه وسلم يقول لا يدخل الجنه وادله كثيره تدل على انه يدخل التعارض حاصل ولا لا؟ يقول لك حاصل ونقول ليس بحاصل لماذا؟ لان النفي",
+        "end_time": 7166.96,
+        "formatted_timestamp": "1:59:07",
+        "highlighted_content": null,
+        "id": 24858074,
+        "start_time": 7147.142,
+        "url": "https://faqieh.com/ar/media/132624?t=7147.142"
+      },
+      {
+        "content": "والإثبات لم يتواردا على محل واحد التعارض في مثل هذا المقام لابد حتى يكون تعارضا ان يتوارد النفي والاثبات على محل واحد اما ان كان الاثبات لشيء والنفي لشيء اخر تعارضا هنا ما تعارضا صح ولا لا؟ وبهذا نقول ان",
+        "end_time": 7192.16,
+        "formatted_timestamp": "1:59:26",
+        "highlighted_content": null,
+        "id": 24858075,
+        "start_time": 7166.96,
+        "url": "https://faqieh.com/ar/media/132624?t=7166.96"
+      },
+      {
+        "content": "النفي لدخول الجنه هو النفي للدخول المطلق لا لمطلق الدخول انتبه النفي لماذا؟ النفي للدخول المطلق لا لمطلق الدخول وهذه قاعده مهمه",
+        "end_time": 7211.76,
+        "formatted_timestamp": "1:59:52",
+        "highlighted_content": null,
+        "id": 24858076,
+        "start_time": 7192.16,
+        "url": "https://faqieh.com/ar/media/132624?t=7192.16"
+      },
+      {
+        "content": "ما ينتبه لها وتحتاجها في أدلة كثيرة ولا سيما في أدلة الوعيد فالنفي تعلق",
+        "end_time": 7221.984,
+        "formatted_timestamp": "2:00:11",
+        "highlighted_content": null,
+        "id": 24858077,
+        "start_time": 7211.76,
+        "url": "https://faqieh.com/ar/media/132624?t=7211.76"
+      },
+      {
+        "content": "بالدخول المطلق وهو الدخول الكامل الشيء المطلق الكامل مطلق الشيء اصله او اي شيء منه فالنفي ها هنا هو للدخول المطلق للدخول الكامل يعني الدخول مع اول الداخلين وليس",
+        "end_time": 7241.616,
+        "formatted_timestamp": "2:00:21",
+        "highlighted_content": null,
+        "id": 24858078,
+        "start_time": 7221.984,
+        "url": "https://faqieh.com/ar/media/132624?t=7221.984"
+      },
+      {
+        "content": "سلي اصل الدخول لمطلق الدخول وهذا من سنن العرب في كلامها انهم ينفون الشيء لا لانتفاء اصله ولكن لانتفاء شيء مهم فيه حتى لربما قالوا",
+        "end_time": 7261.136,
+        "formatted_timestamp": "2:00:41",
+        "highlighted_content": null,
+        "id": 24858079,
+        "start_time": 7241.616,
+        "url": "https://faqieh.com/ar/media/132624?t=7241.616"
+      },
+      {
+        "content": "لشخص ظالم ليس بانسان يعني هو انقلب حيوان زرافه اصبح مثلا لا هو انسان ولكن فقد شيئا مهما وهو الرحمه صح ولا لا الرحمه جزء مهم في الانسانيه اليس كذلك يقال",
+        "end_time": 7280.656,
+        "formatted_timestamp": "2:01:01",
+        "highlighted_content": null,
+        "id": 24858080,
+        "start_time": 7261.136,
+        "url": "https://faqieh.com/ar/media/132624?t=7261.136"
+      },
+      {
+        "content": "ليس بإنسان أو يقال لشخص عاق لوالده هذا ليس بابن لأنه فقد شيئا مهما في وصف البنوة وهو البر لأبيه إذا",
+        "end_time": 7296.016,
+        "formatted_timestamp": "2:01:20",
+        "highlighted_content": null,
+        "id": 24858081,
+        "start_time": 7280.656,
+        "url": "https://faqieh.com/ar/media/132624?t=7280.656"
+      },
+      {
+        "content": "النفي ماذا؟ للدخول المطلق ها لا لمطلق الدخول هذا شيء ولا بد ان تعضده بشيء اخر وهو ان قاعدتنا اهل اهل السنه والجماعه هي ان كل ادله",
+        "end_time": 7315.664,
+        "formatted_timestamp": "2:01:36",
+        "highlighted_content": null,
+        "id": 24858082,
+        "start_time": 7296.016,
+        "url": "https://faqieh.com/ar/media/132624?t=7296.016"
+      },
+      {
+        "content": "وعيد العصاة مطلقه مقيدة بقوله تعالى مقيدة بقوله تعالى ويغفر ما دون ذلك لمن يشاء ما فهمنا هذه اعيدها طيب",
+        "end_time": 7334.394,
+        "formatted_timestamp": "2:01:55",
+        "highlighted_content": null,
+        "id": 24858083,
+        "start_time": 7315.664,
+        "url": "https://faqieh.com/ar/media/132624?t=7315.664"
+      },
+      {
+        "content": "انتبه علينا في نصوص الوعيد اولا ان نفهمها على وجهها كما فهمنا ما معنى هذا الحديث يعني لو انفذ الله وعيده في هذا الشخص المعين النمام فما معنى لا يدخل الجنه مع اول الداخلين ان",
+        "end_time": 7356.592,
+        "formatted_timestamp": "2:02:14",
+        "highlighted_content": null,
+        "id": 24858084,
+        "start_time": 7334.598,
+        "url": "https://faqieh.com/ar/media/132624?t=7334.598"
+      },
+      {
+        "content": "نفي للدخول المطلق لا لمطلق الدخول هذا واضح اليس كذلك؟ ثم هناك مرحله ثانيه لا بد ان تضمها الى الاولى وهي كل ادله وعيد العصاة معتبره عند اهل",
+        "end_time": 7376.112,
+        "formatted_timestamp": "2:02:36",
+        "highlighted_content": null,
+        "id": 24858085,
+        "start_time": 7356.592,
+        "url": "https://faqieh.com/ar/media/132624?t=7356.592"
+      },
+      {
+        "content": "سنه انها ادله مطلقه ولها قيد وهو ويغفر ما دون ذلك لمن يشاء يعني يمكن عند كل دليل من ادله الوعيد للعصاه ان تضع ان تضع بجواره ها الا ان يشاء الله",
+        "end_time": 7394.042,
+        "formatted_timestamp": "2:02:56",
+        "highlighted_content": null,
+        "id": 24858086,
+        "start_time": 7376.112,
+        "url": "https://faqieh.com/ar/media/132624?t=7376.112"
+      },
+      {
+        "content": "واضح يا جماعة ولذلك يمكن يعني يمكن أن نقول إن من النمامين من ها يدخل",
+        "end_time": 7407.76,
+        "formatted_timestamp": "2:03:15",
+        "highlighted_content": null,
+        "id": 24858087,
+        "start_time": 7395.014,
+        "url": "https://faqieh.com/ar/media/132624?t=7395.014"
+      },
+      {
+        "content": "مع اول الداخلين، لماذا؟ لان الله عز وجل قال ويغفر ما دون ذلك لمن يشاء فان انفذ وعيده سبحانه في هذا المعين نقول ها لا يدخل مع اول الداخلين بل هذا يدل على ان",
+        "end_time": 7427.376,
+        "formatted_timestamp": "2:03:27",
+        "highlighted_content": null,
+        "id": 24858088,
+        "start_time": 7407.76,
+        "url": "https://faqieh.com/ar/media/132624?t=7407.76"
+      },
+      {
+        "content": "سيعذب في النار عذابا مؤقتا لا عذابا مؤبدا طيب اذا هذا مثال يا اخوتاه لما قد يتوهم",
+        "end_time": 7443.344,
+        "formatted_timestamp": "2:03:47",
+        "highlighted_content": null,
+        "id": 24858089,
+        "start_time": 7427.376,
+        "url": "https://faqieh.com/ar/media/132624?t=7427.376"
+      },
+      {
+        "content": "من حصول التعارض بين الادله وها هنا سؤال لماذا تتوهم بعض النفوس حصول التعارض؟ الجواب ان هذا راجع لسببين وقد يجتمعان وقد ينفرد احدهما الاول هو",
+        "end_time": 7462.992,
+        "formatted_timestamp": "2:04:03",
+        "highlighted_content": null,
+        "id": 24858090,
+        "start_time": 7443.344,
+        "url": "https://faqieh.com/ar/media/132624?t=7443.344"
+      },
+      {
+        "content": "في النفس وثانيا جهل فيها إما هوى وإما ايش وإما جهل هوى",
+        "end_time": 7472.922,
+        "formatted_timestamp": "2:04:22",
+        "highlighted_content": null,
+        "id": 24858091,
+        "start_time": 7462.992,
+        "url": "https://faqieh.com/ar/media/132624?t=7462.992"
+      },
+      {
+        "content": "هو كما ذكرت لكم سابقا هناك شيء استولى على قلبه فهو يحبه ولا يريد التخلي عنه ولذلك يشق عليه كثيرا او يشق عليه كثيرا ان ان يجد ما يعارضه ولذلك يدعي التعارض",
+        "end_time": 7493.232,
+        "formatted_timestamp": "2:04:33",
+        "highlighted_content": null,
+        "id": 24858092,
+        "start_time": 7473.478,
+        "url": "https://faqieh.com/ar/media/132624?t=7473.478"
+      },
+      {
+        "content": "تعارض فالبلاء من فساد في القلب هذا علاجه الإيمان الصحيح يراجع إيمانه يجدد إيمانه وسيزول عنه هذا الإشكال بتوفيق الله",
+        "end_time": 7507.696,
+        "formatted_timestamp": "2:04:53",
+        "highlighted_content": null,
+        "id": 24858093,
+        "start_time": 7493.232,
+        "url": "https://faqieh.com/ar/media/132624?t=7493.232"
+      },
+      {
+        "content": "الامر الثاني ان يكون عنده ماذا؟ جهل وهذا الجهل له اوجه متعدده اما ان يكون جاهلا بحديث رسول الله صلى الله عليه وسلم لا يميز بين الثابت وغير الثابت ربما يكون هذا اللفظ فيه",
+        "end_time": 7527.44,
+        "formatted_timestamp": "2:05:07",
+        "highlighted_content": null,
+        "id": 24858094,
+        "start_time": 7507.696,
+        "url": "https://faqieh.com/ar/media/132624?t=7507.696"
+      },
+      {
+        "content": "في عله وهذه الروايه فيها عله وهو اجهل من ان يعلم هذا القادح في هذا الدليل او يكون او يكون عنده جهل في اصول الفقه مثلا لا يحسن طريقه اهل العلم",
+        "end_time": 7546.96,
+        "formatted_timestamp": "2:05:27",
+        "highlighted_content": null,
+        "id": 24858095,
+        "start_time": 7527.44,
+        "url": "https://faqieh.com/ar/media/132624?t=7527.44"
+      },
+      {
+        "content": "في الجمع والترجيح او حول حمل المطلق على المقيد او العام على الخاص الى اخره ما هنالك او يكون او يكون عنده جهل بلغه العرب يجهل اساليب العرب في كلامها والجهل بلغه العرب",
+        "end_time": 7566.48,
+        "formatted_timestamp": "2:05:46",
+        "highlighted_content": null,
+        "id": 24858096,
+        "start_time": 7546.96,
+        "url": "https://faqieh.com/ar/media/132624?t=7546.96"
+      },
+      {
+        "content": "كما قال الشافعي رحمه الله ونقل عنه هذا السيوطي انه من اسباب الابتداع الجهل بلغه العرب من اسباب الابتداع وكم هي المسائل التي ضل بها اهل البدع والسبب انهم ما عرفوا طريق",
+        "end_time": 7586,
+        "formatted_timestamp": "2:06:06",
+        "highlighted_content": null,
+        "id": 24858097,
+        "start_time": 7566.48,
+        "url": "https://faqieh.com/ar/media/132624?t=7566.48"
+      },
+      {
+        "content": "حقيقه اهل اللسان في كلامهم ولا اساليبهم في ما يقررون او يكون عنده جهل مثلا بالناسخ والمنسوخ الى اخر ما هنالك المقصود ان الجهل بالنصوص او بكيفيه التعامل معها او بكيفيه",
+        "end_time": 7605.52,
+        "formatted_timestamp": "2:06:26",
+        "highlighted_content": null,
+        "id": 24858098,
+        "start_time": 7586,
+        "url": "https://faqieh.com/ar/media/132624?t=7586.0"
+      },
+      {
+        "content": "فهمها قد تورث في نفس الجاهل ظن التعارض ظن التعارض بين الادله وهذا في الحقيقه ظن في النفس لا في الواقع والحقيقه والله عز وجل اعلم وصلى الله على نبينا محمد وعلى اله وصحبه وسلم",
+        "end_time": 7625.04,
+        "formatted_timestamp": "2:06:45",
+        "highlighted_content": null,
+        "id": 24858099,
+        "start_time": 7605.52,
+        "url": "https://faqieh.com/ar/media/132624?t=7605.52"
+      },
+      {
+        "content": "وَصَحْبِي أَجْمَعِينَ",
+        "end_time": 7628.09,
+        "formatted_timestamp": "2:07:05",
+        "highlighted_content": null,
+        "id": 24858100,
+        "start_time": 7625.04,
+        "url": "https://faqieh.com/ar/media/132624?t=7625.04"
+      }
+    ],
+    "segments_count": 396,
+    "url": "https://faqieh.com/ar/media/132624"
+  }
+}

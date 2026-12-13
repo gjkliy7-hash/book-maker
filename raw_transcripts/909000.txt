@@ -1,0 +1,2906 @@
+# متن(الأربعون في الأحكام للمنذري 5- مقدمة التفسير للشيخ عبدالرحمن بن قاسم 1)-الشيخ.عبدالرحمن الودعان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/909000/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/909000/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/909000/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 909000,
+    "segments": [
+      {
+        "content": "الصلاة والسلام على أشرف الأنبياء والمرسلين اللهم اغفر لنا ولشيخنا وللحاضرين وللمسلمين",
+        "end_time": 9.53,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 22898707,
+        "start_time": 1.03,
+        "url": "https://faqieh.com/ar/media/909000?t=1.03"
+      },
+      {
+        "content": "قال الامام المنذري رحمه الله الحديث الخامس عن شريح بن هانئ رضي الله عنه انه قال اتيت عائشه رضي الله عنها اسالها عن المسعر الخفين فقالت عليك بابن ابي طالب فسله فانه كان يسافر مع رسول الله صلى الله عليه وسلم",
+        "end_time": 29.68,
+        "formatted_timestamp": "0:09",
+        "highlighted_content": null,
+        "id": 22898708,
+        "start_time": 9.926,
+        "url": "https://faqieh.com/ar/media/909000?t=9.926"
+      },
+      {
+        "content": "صلى الله عليه وسلم فسالناه فقال قد جعل رسول الله صلى الله عليه وسلم ثلاثة ايام ولياليهن للمسافر ويوما وليلة للمقيم اخرجه مسلم. ما شرحنا هذا ها؟",
+        "end_time": 48.986,
+        "formatted_timestamp": "0:29",
+        "highlighted_content": null,
+        "id": 22898709,
+        "start_time": 29.68,
+        "url": "https://faqieh.com/ar/media/909000?t=29.68"
+      },
+      {
+        "content": "صلى الله عليكم الحديث السادس عن ابي هريره رضي الله عنه ان النبي صلى الله عليه وسلم قال: اذا جلس بين شعابها الاربع ثم جهدها فقد وجب عليه الغسل اخرجه البخاري ومسلم. بسم الله الرحمن الرحيم، الحمد لله صلى الله عليه وسلم.",
+        "end_time": 70.896,
+        "formatted_timestamp": "0:51",
+        "highlighted_content": null,
+        "id": 22898710,
+        "start_time": 51.142,
+        "url": "https://faqieh.com/ar/media/909000?t=51.142"
+      },
+      {
+        "content": "رسول الله وعلى اله وأصحابه ومن اهتدى به هداهم ما بعد هذا الحديث والحديث اللي بعده وكذلك الذي يليه كلها في ما يتعلق بباب الاغتسال",
+        "end_time": 90.64,
+        "formatted_timestamp": "1:10",
+        "highlighted_content": null,
+        "id": 22898711,
+        "start_time": 70.896,
+        "url": "https://faqieh.com/ar/media/909000?t=70.896"
+      },
+      {
+        "content": "فهذا الباب يتعلق بأحكام الغسل والغسل مشروع باتفاق المسلمين ومشروعيته من محاسن هذه الشريعة ومن كمالاتها",
+        "end_time": 110.17,
+        "formatted_timestamp": "1:30",
+        "highlighted_content": null,
+        "id": 22898712,
+        "start_time": 90.64,
+        "url": "https://faqieh.com/ar/media/909000?t=90.64"
+      },
+      {
+        "content": "ولا يكاد يوجد الغسل المأمور به بعد الجنابة إلا في دين الأنبياء عليهم السلام",
+        "end_time": 120.122,
+        "formatted_timestamp": "1:51",
+        "highlighted_content": null,
+        "id": 22898713,
+        "start_time": 111.654,
+        "url": "https://faqieh.com/ar/media/909000?t=111.654"
+      },
+      {
+        "content": "ولهذا كان بعض الجاهلية يغتسلون من الجنابة من وهذا من بقايا دين ابراهيم عليه السلام وقد نبه على هذا صاحب السيرة ابن اسحاق وغيره وكذلك شراح السيرة النبوية",
+        "end_time": 140.762,
+        "formatted_timestamp": "2:00",
+        "highlighted_content": null,
+        "id": 22898714,
+        "start_time": 120.774,
+        "url": "https://faqieh.com/ar/media/909000?t=120.774"
+      },
+      {
+        "content": "ومنه أن أبا سفيان رضي الله عنه أقسم في الجاهلية أنه لا يغتسل من الجنابة حتى يقضي ثأره من المسلمين",
+        "end_time": 153.594,
+        "formatted_timestamp": "2:22",
+        "highlighted_content": null,
+        "id": 22898715,
+        "start_time": 142.406,
+        "url": "https://faqieh.com/ar/media/909000?t=142.406"
+      },
+      {
+        "content": "لما انتصروا عليهم في بدر فهذا مما بقي عليه عندهم من دين ابراهيم عليه السلام والغسل في اصله مأخوذ من الغسل",
+        "end_time": 173.626,
+        "formatted_timestamp": "2:34",
+        "highlighted_content": null,
+        "id": 22898716,
+        "start_time": 154.374,
+        "url": "https://faqieh.com/ar/media/909000?t=154.374"
+      },
+      {
+        "content": "وحقيقة الغسل هي إشالة الماء على العضو والمراد بالغسل ويسمى الاغتسال هو إسالة الماء على جميع البدن أو تعميم البدن بالماء هذا هو الغسل",
+        "end_time": 201.616,
+        "formatted_timestamp": "2:54",
+        "highlighted_content": null,
+        "id": 22898717,
+        "start_time": 174.79,
+        "url": "https://faqieh.com/ar/media/909000?t=174.79"
+      },
+      {
+        "content": "وينبغي بل يجب على طالب العلم ان يعرف حقيقه الغسل فالغسل هو ان تغسل جميع البدن بأي طريقه كانت فمن غسل بدنه بأي طريقه كانت بدأ من الاعلى بدأ من الاسفل بدأ",
+        "end_time": 221.36,
+        "formatted_timestamp": "3:21",
+        "highlighted_content": null,
+        "id": 22898718,
+        "start_time": 201.616,
+        "url": "https://faqieh.com/ar/media/909000?t=201.616"
+      },
+      {
+        "content": "من الوسط بدا من اليمين بدا من اليسار بدا بيديه بدا بقدميه ثم غسل جميع البدن فرق ذلك يعني على الاعضاء او جمعه بترتيب معين ما دام انه قد عمم جميع البدن",
+        "end_time": 240.88,
+        "formatted_timestamp": "3:41",
+        "highlighted_content": null,
+        "id": 22898719,
+        "start_time": 221.36,
+        "url": "https://faqieh.com/ar/media/909000?t=221.36"
+      },
+      {
+        "content": "في الغسل فقد أدى ما وجب عليه في الغسل الواجب",
+        "end_time": 247.552,
+        "formatted_timestamp": "4:00",
+        "highlighted_content": null,
+        "id": 22898720,
+        "start_time": 240.88,
+        "url": "https://faqieh.com/ar/media/909000?t=240.88"
+      },
+      {
+        "content": "ولهذا تجد كثير من الناس يسالون وادناه بالامس سالني شخص قال انا افعل كذا هل يجزي هذا الغسل يقولون لازم تتوضا قبله ولازم تبدا باليمين ولازم نقول هذا الغسل الكامل اذا عندنا نوعان",
+        "end_time": 267.184,
+        "formatted_timestamp": "4:07",
+        "highlighted_content": null,
+        "id": 22898721,
+        "start_time": 247.552,
+        "url": "https://faqieh.com/ar/media/909000?t=247.552"
+      },
+      {
+        "content": "يعاني من الغش لا بد أن ننتبه لهما النوع الأول هذا من حيث الحكم من حيث أيش؟ الحكم",
+        "end_time": 278.49,
+        "formatted_timestamp": "4:27",
+        "highlighted_content": null,
+        "id": 22898722,
+        "start_time": 267.184,
+        "url": "https://faqieh.com/ar/media/909000?t=267.184"
+      },
+      {
+        "content": "المتعلق بالصفة من حيث الحكم المتعلق ايش؟ بالصفة ليس من حيث الحكم العام سيأتينا تقسيم آخر له من حيث الحكم العام نوعان النوع الأول الغسل المجزئ الغسل المجزئ",
+        "end_time": 301.722,
+        "formatted_timestamp": "4:41",
+        "highlighted_content": null,
+        "id": 22898723,
+        "start_time": 281.734,
+        "url": "https://faqieh.com/ar/media/909000?t=281.734"
+      },
+      {
+        "content": "والغسل المجزئ هو الذي يعمم فيه غسل جميع البدن واختلفوا في المضمضه والاستنشاق هل يجب ان يتمضمض ويستنشق او لا قولان للعلماء فذهب المالكي فذهب الحنفيه والحنابله الى وجوب المضمضه والاستنشاق",
+        "end_time": 330.992,
+        "formatted_timestamp": "5:01",
+        "highlighted_content": null,
+        "id": 22898724,
+        "start_time": 301.99,
+        "url": "https://faqieh.com/ar/media/909000?t=301.99"
+      },
+      {
+        "content": "إنشاق في الغسل وذهب المالكية والشافعية رضي الله عنا وعنهم أجمعين إلى أنه لا يجب أو لا تجب المضمضة والاستنشاق في الغسل وهذا الذي نميل إلى ترجيحه",
+        "end_time": 350.746,
+        "formatted_timestamp": "5:30",
+        "highlighted_content": null,
+        "id": 22898725,
+        "start_time": 330.992,
+        "url": "https://faqieh.com/ar/media/909000?t=330.992"
+      },
+      {
+        "content": "النوع الثاني من الغسل الغسل الكامل الغسل الكامل وهو أن تغتسل",
+        "end_time": 367.834,
+        "formatted_timestamp": "5:54",
+        "highlighted_content": null,
+        "id": 22898726,
+        "start_time": 354.854,
+        "url": "https://faqieh.com/ar/media/909000?t=354.854"
+      },
+      {
+        "content": "بالوصف الذي اغتسل به رسول الله صلى الله عليه وسلم ما صفة هذا سوف يأتينا إن شاء الله تعالى في الحديث الثاني حديث ابن عباس عن ميمونة رضي الله عنها إن شاء الله تعالى بعد قليل",
+        "end_time": 385.882,
+        "formatted_timestamp": "6:07",
+        "highlighted_content": null,
+        "id": 22898727,
+        "start_time": 367.878,
+        "url": "https://faqieh.com/ar/media/909000?t=367.878"
+      },
+      {
+        "content": "المسألة الثانية المتعلقة بالغسل أنواع الغسل من حيث الحكم ينقسم الغسل من حيث الحكم إلى ثلاثة أقسام أو ثلاثة أنواع، النوع الأول الغسل الواجب،",
+        "end_time": 417.05,
+        "formatted_timestamp": "6:29",
+        "highlighted_content": null,
+        "id": 22898728,
+        "start_time": 389.51,
+        "url": "https://faqieh.com/ar/media/909000?t=389.51"
+      },
+      {
+        "content": "وهو الغسل بسبب أحد الموجبات التي توجب الغسل وهي أولا نذكرها باختصار الموجب الأول خروج المني الدافق... خروج المني الدافق",
+        "end_time": 441.242,
+        "formatted_timestamp": "6:58",
+        "highlighted_content": null,
+        "id": 22898729,
+        "start_time": 418.79,
+        "url": "https://faqieh.com/ar/media/909000?t=418.79"
+      },
+      {
+        "content": "فإذا خرج المني الدافق وجب الاغتسال - روى الإمام أحمد وأبو داود",
+        "end_time": 456.794,
+        "formatted_timestamp": "7:24",
+        "highlighted_content": null,
+        "id": 22898730,
+        "start_time": 444.934,
+        "url": "https://faqieh.com/ar/media/909000?t=444.934"
+      },
+      {
+        "content": "أن عليا رضي الله تعالى عنه سأل النبي صلى الله عليه وسلم عن الغسل من المذي من المذي فقال إذا فضخت الماء فاغتسل قال إبراهيم الحربي وغيره فضخه خروجه بالشدة والقوة والغلبة",
+        "end_time": 476.608,
+        "formatted_timestamp": "7:37",
+        "highlighted_content": null,
+        "id": 22898731,
+        "start_time": 457.062,
+        "url": "https://faqieh.com/ar/media/909000?t=457.062"
+      },
+      {
+        "content": "وهو المني الدافق أما إذا خرج المني بسبب مرض أو خرج المني الباقي بعد الاغتسال لو فرضنا أنه اغتسل من المني الدافق ثم خرج مني باق في الفرج",
+        "end_time": 499.77,
+        "formatted_timestamp": "7:56",
+        "highlighted_content": null,
+        "id": 22898732,
+        "start_time": 476.608,
+        "url": "https://faqieh.com/ar/media/909000?t=476.608"
+      },
+      {
+        "content": "في ذكر الرجل او في قبل المراه فهذا الخروج الثاني لا يوجب الاغتسال ولكنه يوجب الوضوء يوجب الوضوء بالنسبه للرجل اما بالنسبه للمراه ففيه احتمالان الاقرب عند",
+        "end_time": 520.272,
+        "formatted_timestamp": "8:20",
+        "highlighted_content": null,
+        "id": 22898733,
+        "start_time": 500.518,
+        "url": "https://faqieh.com/ar/media/909000?t=500.518"
+      },
+      {
+        "content": "أنه لا يوجب الوضوء، لا يوجب الوضوء الموجب الثاني خروج المني حال النوم",
+        "end_time": 538.394,
+        "formatted_timestamp": "8:40",
+        "highlighted_content": null,
+        "id": 22898734,
+        "start_time": 520.272,
+        "url": "https://faqieh.com/ar/media/909000?t=520.272"
+      },
+      {
+        "content": "إذا رآه في اليقظة فإذا احتلم بمعنى أنه رأى أنه يجامع أو أنه يمني في منامه",
+        "end_time": 556.474,
+        "formatted_timestamp": "9:00",
+        "highlighted_content": null,
+        "id": 22898735,
+        "start_time": 540.358,
+        "url": "https://faqieh.com/ar/media/909000?t=540.358"
+      },
+      {
+        "content": "فإذا استيقظ فله حالان الحال الأولى أن يرى المني على ملابسه أو يراه على ذكره أو تراه على فرجها أو يراه على سراويله أو يراه على فخذيه أو تراه على فخذيها ففي هذه الحالة يجب الاغتسال",
+        "end_time": 581.978,
+        "formatted_timestamp": "9:16",
+        "highlighted_content": null,
+        "id": 22898736,
+        "start_time": 556.902,
+        "url": "https://faqieh.com/ar/media/909000?t=556.902"
+      },
+      {
+        "content": "لقوله صلى الله عليه وسلم إنما الماء من الماء ولقوله صلى الله عليه وسلم نعم إذا هي رأت الماء الحال الثاني أن لا يرى منيا ولا يرى له أثرا",
+        "end_time": 602.298,
+        "formatted_timestamp": "9:43",
+        "highlighted_content": null,
+        "id": 22898737,
+        "start_time": 583.75,
+        "url": "https://faqieh.com/ar/media/909000?t=583.75"
+      },
+      {
+        "content": "فهنا لا يجب الاغتسال لأن العبرة بخروج المني وبرؤيته فمن احتلم ولم ير منيّا لم يغتسل",
+        "end_time": 618.128,
+        "formatted_timestamp": "10:04",
+        "highlighted_content": null,
+        "id": 22898738,
+        "start_time": 604.23,
+        "url": "https://faqieh.com/ar/media/909000?t=604.23"
+      },
+      {
+        "content": "طيب فإن رأى منيا ولم ير احتلاما هل يغتسل او لا يغتسل؟ نقول ان تحقق انه مني اغتسل وان ظن انه وسخ او مذي او شيء آخر",
+        "end_time": 637.978,
+        "formatted_timestamp": "10:18",
+        "highlighted_content": null,
+        "id": 22898739,
+        "start_time": 618.128,
+        "url": "https://faqieh.com/ar/media/909000?t=618.128"
+      },
+      {
+        "content": "فإنه لا يجب عليه اغتسال لكن يغتسل إذا علم أنه أيش؟ مني الموجب الثالث وهو ما دل عليه هذا الحديث",
+        "end_time": 655.866,
+        "formatted_timestamp": "10:38",
+        "highlighted_content": null,
+        "id": 22898740,
+        "start_time": 638.054,
+        "url": "https://faqieh.com/ar/media/909000?t=638.054"
+      },
+      {
+        "content": "وهو الذي يسميه بعض الفقهاء التقاء الختانين أو يسمونه الإيلاج أو يقولون غياب الحشفة الأصلية في الفرج الأصلي أو غيرها من العبارات",
+        "end_time": 675.546,
+        "formatted_timestamp": "10:57",
+        "highlighted_content": null,
+        "id": 22898741,
+        "start_time": 657.446,
+        "url": "https://faqieh.com/ar/media/909000?t=657.446"
+      },
+      {
+        "content": "وهذا الحديث الذي معنا يدل عليه قال عليه الصلاه والسلام اذا جلس يعني الرجل بين شعبها يعني المراه ولم يذكر الرجل ولم تذكر المراه لماذا؟ لل",
+        "end_time": 699.504,
+        "formatted_timestamp": "11:19",
+        "highlighted_content": null,
+        "id": 22898742,
+        "start_time": 679.75,
+        "url": "https://faqieh.com/ar/media/909000?t=679.75"
+      },
+      {
+        "content": "العلم بذلك من سياق الكلام كما في قوله تعالى: انا انزلناه في ليله القدر انزلنا ماذا؟ القران اين القران؟ لا يذكر هنا لماذا؟ للعلم به وهذا من من اختصار العرب ومن اختصار الكتاب والسنه وهذا جار على طبيعه العرب في الاختصار",
+        "end_time": 724.378,
+        "formatted_timestamp": "11:39",
+        "highlighted_content": null,
+        "id": 22898743,
+        "start_time": 699.504,
+        "url": "https://faqieh.com/ar/media/909000?t=699.504"
+      },
+      {
+        "content": "فإن كان المومى والمضمر عنه معلوما من السياق أو مسؤولا عنه أو مذكورا في موضع آخر اكتفي بالإشارة إليه من غير ذكر اختصارا",
+        "end_time": 740.73,
+        "formatted_timestamp": "12:04",
+        "highlighted_content": null,
+        "id": 22898744,
+        "start_time": 724.71,
+        "url": "https://faqieh.com/ar/media/909000?t=724.71"
+      },
+      {
+        "content": "قال عليه الصلاة والسلام: إذا جلس بين شعبها الأربع ثم جهدها فقد وجب الغسل",
+        "end_time": 755.834,
+        "formatted_timestamp": "12:25",
+        "highlighted_content": null,
+        "id": 22898745,
+        "start_time": 745.382,
+        "url": "https://faqieh.com/ar/media/909000?t=745.382"
+      },
+      {
+        "content": "وفي لفظ في صحيح مسلم وإن لم ينزل وفي لفظ وجاوز الختان الختان هذا عند الترمذي وفي لفظ ومس الختان الختان وهذا عند أبي داود وغيره وأظن أيضا في رواية لمسلم",
+        "end_time": 773.92,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 22898746,
+        "start_time": 756.358,
+        "url": "https://faqieh.com/ar/media/909000?t=756.358"
+      },
+      {
+        "content": "وجاء في روايه خارج باسناد فيه ضعف قال وغابت الحشفه وغابت الحشفه ومعناه صحيح لانه هو مقتضى قول النبي صلى الله عليه وسلم مس الختان الختان ولا يمكن ان يمس الختان الختان",
+        "end_time": 793.52,
+        "formatted_timestamp": "12:53",
+        "highlighted_content": null,
+        "id": 22898747,
+        "start_time": 773.92,
+        "url": "https://faqieh.com/ar/media/909000?t=773.92"
+      },
+      {
+        "content": "إلا إذا غابت الحشفة والحشفة هي رأس الذكر الذي يسمى باللغة الدارجة وله أصل في الفصيح يسمى الفصعة عندنا في لهجتنا الدارجة لا أدري عند غيرنا ماذا يسمى",
+        "end_time": 811.706,
+        "formatted_timestamp": "13:13",
+        "highlighted_content": null,
+        "id": 22898748,
+        "start_time": 793.52,
+        "url": "https://faqieh.com/ar/media/909000?t=793.52"
+      },
+      {
+        "content": "وكون الختان يمس الختان هذا كثير من الناس ما يعرف معناه ويظن انه الالصاق لا مو بالالصاق انما المراد به الى اجل الذكر في الفرج وختان الرجل يكون",
+        "end_time": 832.848,
+        "formatted_timestamp": "13:33",
+        "highlighted_content": null,
+        "id": 22898749,
+        "start_time": 813.094,
+        "url": "https://faqieh.com/ar/media/909000?t=813.094"
+      },
+      {
+        "content": "يكونوا تحت الحشفة هذا ختان الرجل وهو أثر لقطع الجلدة",
+        "end_time": 842.554,
+        "formatted_timestamp": "13:52",
+        "highlighted_content": null,
+        "id": 22898750,
+        "start_time": 832.848,
+        "url": "https://faqieh.com/ar/media/909000?t=832.848"
+      },
+      {
+        "content": "لان الذكر عندما يولد يغطي راسه راس ذكره جلده فهذه تقص فيكون لها اثر مثل اثر الفاصل بين البراجم هذا بين عظام الاصابع فيه اثر لجلد",
+        "end_time": 862.48,
+        "formatted_timestamp": "14:02",
+        "highlighted_content": null,
+        "id": 22898751,
+        "start_time": 842.726,
+        "url": "https://faqieh.com/ar/media/909000?t=842.726"
+      },
+      {
+        "content": "التحم هذا الجلد هو الختان لان جلده مقطوعه مقطوعه ثم ملتحمه فهذا لا يمكن ان يمس ختان المراه الا اذا ولج وختان المراه يكون في فرجها",
+        "end_time": 881.914,
+        "formatted_timestamp": "14:22",
+        "highlighted_content": null,
+        "id": 22898752,
+        "start_time": 862.48,
+        "url": "https://faqieh.com/ar/media/909000?t=862.48"
+      },
+      {
+        "content": "في الجلدة التي تكون في فرج المرأة مثل عرف الديك وهذه في الأصل تقص قصر رفيقا وهذا هو الختان",
+        "end_time": 898.458,
+        "formatted_timestamp": "14:42",
+        "highlighted_content": null,
+        "id": 22898753,
+        "start_time": 882.086,
+        "url": "https://faqieh.com/ar/media/909000?t=882.086"
+      },
+      {
+        "content": "وجاء في الحديث قال إذا خفضتي يعني ختنتي ويسمى هذا الخفاض بالنسبة للنساء وهو الختان بالنسبة للرجل فلا تشمي ولا تنهكي يعني توسطي في الختان",
+        "end_time": 916.634,
+        "formatted_timestamp": "14:59",
+        "highlighted_content": null,
+        "id": 22898754,
+        "start_time": 899.974,
+        "url": "https://faqieh.com/ar/media/909000?t=899.974"
+      },
+      {
+        "content": "والآن فيه من يختن النساء وأظنه قليل اليوم في المجتمعات الإسلامية وفيه من لا يختن لأن كثيرا من أهل العلم لا يرى وجوب الختان بالنسبة للنساء ويرى وجوبه بالنسبة للرجال فكيف يلتقي الختانان؟",
+        "end_time": 937.792,
+        "formatted_timestamp": "15:17",
+        "highlighted_content": null,
+        "id": 22898755,
+        "start_time": 917.894,
+        "url": "https://faqieh.com/ar/media/909000?t=917.894"
+      },
+      {
+        "content": "التقاء الختانين بالايلاج هذا فرج المراه وهذا ذكر الرجل يكون هكذا اذا ولج الذكر هنا يكون التقى الختانان فانتبه وانما نمثل حتى يفهم طالب العلم حتى يستطيع الافتاء بعض الناس يقول لك طيب التقاء الختانين",
+        "end_time": 957.456,
+        "formatted_timestamp": "15:37",
+        "highlighted_content": null,
+        "id": 22898756,
+        "start_time": 937.792,
+        "url": "https://faqieh.com/ar/media/909000?t=937.792"
+      },
+      {
+        "content": "التصاق الذكر بالفرج هل هذا صحيح؟ هذا خطا باجماع العلماء لا يراد هذا لا يراد باتفاق العلماء فمجرد ان يضع الرجل ذكره على فرج زوجته هذا لا يوجب الاغتسال واختلفوا هل يوجب الوضوء",
+        "end_time": 976.976,
+        "formatted_timestamp": "15:57",
+        "highlighted_content": null,
+        "id": 22898757,
+        "start_time": 957.456,
+        "url": "https://faqieh.com/ar/media/909000?t=957.456"
+      },
+      {
+        "content": "ضوء أو لا يوجب الوضوء وتكلمنا عن موجبات الوضوء فيما مضى فهذا الالتصاق الذي معناه الالتقاء المجرد من دون إيلاج هذا لا يوجب الاغتسال",
+        "end_time": 992.762,
+        "formatted_timestamp": "16:16",
+        "highlighted_content": null,
+        "id": 22898758,
+        "start_time": 976.976,
+        "url": "https://faqieh.com/ar/media/909000?t=976.976"
+      },
+      {
+        "content": "انما يوجبه الايلاج حتى يغيب راس الذكر في فرج المراه وهنا ايضا مساله مهمه ينبغي بل يجب التنبه لها والتنبيه كثير من العوام لا يرون او لا يظنون وجوب الاغتسال من الايلاج",
+        "end_time": 1013.904,
+        "formatted_timestamp": "16:34",
+        "highlighted_content": null,
+        "id": 22898759,
+        "start_time": 994.15,
+        "url": "https://faqieh.com/ar/media/909000?t=994.15"
+      },
+      {
+        "content": "ويظنون أن الاغتسال إنما يجب بالإنزال وهذا كلام باطل خلاف الاجماع نعم كان في المساله خلاف لبعض السلف من الصحابه والتابعين لكن اطبق العلماء بعد ذلك على ان التقاء الختانين يوجب الاغتسال فلذلك يجب على طلاب العلم ان ينبهوا الناس",
+        "end_time": 1039.888,
+        "formatted_timestamp": "16:53",
+        "highlighted_content": null,
+        "id": 22898760,
+        "start_time": 1013.904,
+        "url": "https://faqieh.com/ar/media/909000?t=1013.904"
+      },
+      {
+        "content": "الناس على هذه المسألة فالجهل بها كثير الجهل بها كثير وهذه اللي يسميها العلماء مسألة الإكسال مسألة ايش؟ الإكسال وقد سئل النبي صلى الله عليه وسلم عن الرجل يجامع امرأته ثم يكسل ومعنى الإكسال أنه يبدأ بالجماع",
+        "end_time": 1059.408,
+        "formatted_timestamp": "17:19",
+        "highlighted_content": null,
+        "id": 22898761,
+        "start_time": 1039.888,
+        "url": "https://faqieh.com/ar/media/909000?t=1039.888"
+      },
+      {
+        "content": "ثم لا يكمله بالإنزال هذه تسمى مسألة الإكسال ولها أسماء أخرى أيضا في اللغة وعند أهل العلم لكن من أشهر أسمائها الإكسال وتسمى الإقحاط ولها أيضا أسماء أخرى",
+        "end_time": 1077.786,
+        "formatted_timestamp": "17:39",
+        "highlighted_content": null,
+        "id": 22898762,
+        "start_time": 1059.408,
+        "url": "https://faqieh.com/ar/media/909000?t=1059.408"
+      },
+      {
+        "content": "ومعنى قول النبي صلى الله عليه وسلم إذا جلس بين شعبها الأربع الشعب الأربع يداها ورجلاها هذا معنى",
+        "end_time": 1094.874,
+        "formatted_timestamp": "18:01",
+        "highlighted_content": null,
+        "id": 22898763,
+        "start_time": 1081.414,
+        "url": "https://faqieh.com/ar/media/909000?t=1081.414"
+      },
+      {
+        "content": "إذا جلس بين شعب امرأته او زوجته الاربع يعني اذا جلس في موضع الجماع اذا جلس في موضع ايش؟ الجماع قال ثم جاهدها يعني اولج في فرجها جهدها يعني كنايه عن الجماع والسنه تأتي",
+        "end_time": 1114.64,
+        "formatted_timestamp": "18:14",
+        "highlighted_content": null,
+        "id": 22898764,
+        "start_time": 1094.886,
+        "url": "https://faqieh.com/ar/media/909000?t=1094.886"
+      },
+      {
+        "content": "بالالفاظ اللطيفه التي يفهم منها المراد بدون ان يكون هناك في اسفاف او جرح او ما شابه ذلك الموجب الرابع",
+        "end_time": 1131.962,
+        "formatted_timestamp": "18:34",
+        "highlighted_content": null,
+        "id": 22898765,
+        "start_time": 1114.64,
+        "url": "https://faqieh.com/ar/media/909000?t=1114.64"
+      },
+      {
+        "content": "الحيض، والخامس النفاس، والسادس الموت. واختلفوا في امور اخرى مثل الاسلام الكافر والراجح انه لا يجب لكن استحب واختلفوا في مسائل اخرى هذا ما يتعلق بموجبات الغسل وهذا هو الغسل الواجب وهو النوع او القسم الاول الذي ذكرناه",
+        "end_time": 1161.69,
+        "formatted_timestamp": "18:54",
+        "highlighted_content": null,
+        "id": 22898766,
+        "start_time": 1134.694,
+        "url": "https://faqieh.com/ar/media/909000?t=1134.694"
+      },
+      {
+        "content": "القسم الثاني الغسل المسنون أو المستحب وهو الغسل الذي أمر به الشارع أمرا غير جازم وله أمثلة",
+        "end_time": 1181.21,
+        "formatted_timestamp": "19:22",
+        "highlighted_content": null,
+        "id": 22898767,
+        "start_time": 1162.278,
+        "url": "https://faqieh.com/ar/media/909000?t=1162.278"
+      },
+      {
+        "content": "منها الغسل ليوم الجمعة لصلاة الجمعة والجمهور على أنه سنة مؤكدة وهو الراجح",
+        "end_time": 1196.602,
+        "formatted_timestamp": "19:41",
+        "highlighted_content": null,
+        "id": 22898768,
+        "start_time": 1181.862,
+        "url": "https://faqieh.com/ar/media/909000?t=1181.862"
+      },
+      {
+        "content": "ومنها الغسل للإحرام قبل الإحرام وهو سنة أيضا مؤكدة، ومنها الغسل لدخول مكة إذا كان بينه وبين الغسل الأول فاصل طويل عرفا",
+        "end_time": 1212.154,
+        "formatted_timestamp": "19:57",
+        "highlighted_content": null,
+        "id": 22898769,
+        "start_time": 1197.03,
+        "url": "https://faqieh.com/ar/media/909000?t=1197.03"
+      },
+      {
+        "content": "ومنه الغسل للعيدين عيد الفطر وعيد الأضحى ومنه الغسل بسبب الإغماء",
+        "end_time": 1228.378,
+        "formatted_timestamp": "20:13",
+        "highlighted_content": null,
+        "id": 22898770,
+        "start_time": 1213.03,
+        "url": "https://faqieh.com/ar/media/909000?t=1213.03"
+      },
+      {
+        "content": "أو ما شابهه مما يزيل العقل هذا ما يتعلق بالغسل المسنون وقد ذكر الفقهاء صور بعضهم اوصلها الى 18 18 صوره وجزء كبير منها ليس عليه دليل النوع الثالث الغسل المباح الغسل ايش؟ المباح",
+        "end_time": 1255.92,
+        "formatted_timestamp": "20:29",
+        "highlighted_content": null,
+        "id": 22898771,
+        "start_time": 1229.926,
+        "url": "https://faqieh.com/ar/media/909000?t=1229.926"
+      },
+      {
+        "content": "الغسل مما ليس بواجب ولا مسنون مثل غسل للنظافة والغسل للتبرد والغسل في المسابح للتلهي وما شابه ذلك",
+        "end_time": 1273.946,
+        "formatted_timestamp": "20:55",
+        "highlighted_content": null,
+        "id": 22898772,
+        "start_time": 1255.92,
+        "url": "https://faqieh.com/ar/media/909000?t=1255.92"
+      },
+      {
+        "content": "هذه أنواع الغسل من حيث الحكم الشرعي أحد عند السؤال فيما يتعلق بهذا الحديث أو ما ذكرناه من الأحكام",
+        "end_time": 1293.434,
+        "formatted_timestamp": "21:14",
+        "highlighted_content": null,
+        "id": 22898773,
+        "start_time": 1274.598,
+        "url": "https://faqieh.com/ar/media/909000?t=1274.598"
+      },
+      {
+        "content": "وسيأتي باقي الكلام على الصفة بعد قليل إن شاء الله. ناخذ إذا عندكم هنا أسئلة، والأسئلة المكتوبة مفضلة كما عندنا",
+        "end_time": 1309.6,
+        "formatted_timestamp": "21:34",
+        "highlighted_content": null,
+        "id": 22898774,
+        "start_time": 1294.342,
+        "url": "https://faqieh.com/ar/media/909000?t=1294.342"
+      },
+      {
+        "content": "كما هو المعتاد دائما إذا في أسئلة مكتوبة نجتهد أن نقدمها يعني نأخذ اثنين هنا بس تفضل واحد ثلاثة بركات",
+        "end_time": 1320.442,
+        "formatted_timestamp": "21:49",
+        "highlighted_content": null,
+        "id": 22898775,
+        "start_time": 1309.6,
+        "url": "https://faqieh.com/ar/media/909000?t=1309.6"
+      },
+      {
+        "content": "السكران إذا صحى لا يجب عليه الاغتسال لكن يستحب له أن يغتسل. تفضل.",
+        "end_time": 1329.946,
+        "formatted_timestamp": "22:01",
+        "highlighted_content": null,
+        "id": 22898776,
+        "start_time": 1321.254,
+        "url": "https://faqieh.com/ar/media/909000?t=1321.254"
+      },
+      {
+        "content": "هذه يعني قاعدة ذاك مو قاعدة ضابط يسمونها ضابط قال بعض العلماء الفرق بين الغسل الواجب والمسنون أن ما كان قبل السبب قبل فهو واجب وما كان بعد فهو مسنون وهذا ضابط في الجملة الصحيحة",
+        "end_time": 1356.912,
+        "formatted_timestamp": "22:17",
+        "highlighted_content": null,
+        "id": 22898777,
+        "start_time": 1337.094,
+        "url": "https://faqieh.com/ar/media/909000?t=1337.094"
+      },
+      {
+        "content": "الله أعلم، طيب، تفضل أبو محمد. غسل الكافر اذا اسلم الراجح عندنا انه سنه سنه لا يجب لكن لو كان جنبا فيغتسل لاجل الجنابه يغتسل لاجل الجنابه كما لو كانت امراه حائض فتغتسل لاجل الحيض نعم احد عنده سؤال",
+        "end_time": 1385.728,
+        "formatted_timestamp": "22:36",
+        "highlighted_content": null,
+        "id": 22898778,
+        "start_time": 1356.912,
+        "url": "https://faqieh.com/ar/media/909000?t=1356.912"
+      },
+      {
+        "content": "طيب اقرأ تفضل إذا اغتسلت في المطر صحيح أهم شيء تكون في موضع بحيث لا يراك أحد تفسخ ملابسك وتغتسل أما دون الملابس أو على الملابس فيحتاج أنك تكثر الماء حتى يدخل داخل باقي أحد",
+        "end_time": 1410.106,
+        "formatted_timestamp": "23:05",
+        "highlighted_content": null,
+        "id": 22898779,
+        "start_time": 1385.728,
+        "url": "https://faqieh.com/ar/media/909000?t=1385.728"
+      },
+      {
+        "content": "تفضل الغسل ما يحتاج إطالة بعض الناس يقعد ساعتين يغتسل بعضهم عنده وسوسة كل شوي يعيد الغسل يعني عشر دقائق سبع دقائق اثنا عشر دقيقة اللي مرة مرة بيدعك جلده ولا ياخذ ربع ساعة يمكن عنده وسخ زائد.",
+        "end_time": 1432.848,
+        "formatted_timestamp": "23:30",
+        "highlighted_content": null,
+        "id": 22898780,
+        "start_time": 1410.566,
+        "url": "https://faqieh.com/ar/media/909000?t=1410.566"
+      },
+      {
+        "content": "أو شيء العكس ما داعي إطالة ويأتينا الكلام على الاقتصاد في الاغتسال في الحديث الثالث في باب في هذا الباب نعم ها ايش فيه",
+        "end_time": 1448.314,
+        "formatted_timestamp": "23:52",
+        "highlighted_content": null,
+        "id": 22898781,
+        "start_time": 1432.848,
+        "url": "https://faqieh.com/ar/media/909000?t=1432.848"
+      },
+      {
+        "content": "ما وقت غسل الجمعة يبدأ من بعد الفجر إلى أن تذهب إلى صلاة الجمعة ولكن من فاته تأخر أو نسي فليغتسل ولو بعد الجمعة إلى غروب الشمس هذا أولى من تركه",
+        "end_time": 1467.866,
+        "formatted_timestamp": "24:10",
+        "highlighted_content": null,
+        "id": 22898782,
+        "start_time": 1450.63,
+        "url": "https://faqieh.com/ar/media/909000?t=1450.63"
+      },
+      {
+        "content": "نعم ينبغي عند الحاجه اغتسال استعمال المنظفات الحديثه كانوا قديما يستعملون الاشنان مثلا يستخدمون السدر الان تستخدم الصابون تستخدم الشامبو هذا طيب وهو اقرب.",
+        "end_time": 1490.48,
+        "formatted_timestamp": "24:30",
+        "highlighted_content": null,
+        "id": 22898783,
+        "start_time": 1470.726,
+        "url": "https://faqieh.com/ar/media/909000?t=1470.726"
+      },
+      {
+        "content": "قريب يعني من السنه لانهم كانوا يستخدمون هذا وقد امر النبي صلى الله عليه وسلم قال اغتسل قال قال فامره ان يغتسل بماء وستر فامره ان يغتسل بماء وستر وقال في الذي مات اغسلوه بماء",
+        "end_time": 1510,
+        "formatted_timestamp": "24:50",
+        "highlighted_content": null,
+        "id": 22898784,
+        "start_time": 1490.48,
+        "url": "https://faqieh.com/ar/media/909000?t=1490.48"
+      },
+      {
+        "content": "إن وسدر، نعم، طيب اقرأ الحديث اللي بعده، تفضل، سيأتي بعد قليل في شرح الحديث هذا إن شاء الله، تفضل.",
+        "end_time": 1527.632,
+        "formatted_timestamp": "25:10",
+        "highlighted_content": null,
+        "id": 22898785,
+        "start_time": 1510,
+        "url": "https://faqieh.com/ar/media/909000?t=1510.0"
+      },
+      {
+        "content": "صلى الله عليكم قال رحمه الله الحديث السابع عن ميمونه زوج النبي صلى الله عليه وسلم ورضي الله عنها انها قالت: اوتيت غسل النبي صلى الله عليه وسلم من الجنابه فغسل كفيه مرتين او ثلاثه ثم ادخل",
+        "end_time": 1547.376,
+        "formatted_timestamp": "25:27",
+        "highlighted_content": null,
+        "id": 22898786,
+        "start_time": 1527.632,
+        "url": "https://faqieh.com/ar/media/909000?t=1527.632"
+      },
+      {
+        "content": "يده في الاناء ثم افرغ به على فرجه وغسله بشماله ثم ضرب بشمال الارض فدلك دلكا شديدا ثم توضا وضوءه للصلاه ثم افرغ على راسه ثلاث حفيات ثلاث حفنات كل كل حفنه ملء كف",
+        "end_time": 1566.896,
+        "formatted_timestamp": "25:47",
+        "highlighted_content": null,
+        "id": 22898787,
+        "start_time": 1547.376,
+        "url": "https://faqieh.com/ar/media/909000?t=1547.376"
+      },
+      {
+        "content": "فغسل رجليه ثم أتيته بالمنديل فرده أخرجه البخاري ومسلم هذا الحديث فيه بيان صفة الغسل الكامل التي أشرنا إليها قبل قليل",
+        "end_time": 1588.378,
+        "formatted_timestamp": "26:06",
+        "highlighted_content": null,
+        "id": 22898788,
+        "start_time": 1566.896,
+        "url": "https://faqieh.com/ar/media/909000?t=1566.896"
+      },
+      {
+        "content": "والغسل كامل ورد فيه حديثان صحيحان كلاهما متفق عليه الحديث الاول حديث ميمونه بنت الحارث زوج النبي صلى الله عليه وسلم ام المؤمنين وهو اوفى واشمل من حديث عائشه رضي الله عنها",
+        "end_time": 1608.464,
+        "formatted_timestamp": "26:28",
+        "highlighted_content": null,
+        "id": 22898789,
+        "start_time": 1588.71,
+        "url": "https://faqieh.com/ar/media/909000?t=1588.71"
+      },
+      {
+        "content": "والحديث الثاني حديث عائشة رضي الله عنها ومجمل ما في الحديثين بالروايات",
+        "end_time": 1616.602,
+        "formatted_timestamp": "26:48",
+        "highlighted_content": null,
+        "id": 22898790,
+        "start_time": 1608.464,
+        "url": "https://faqieh.com/ar/media/909000?t=1608.464"
+      },
+      {
+        "content": "سأذكره لكم على التفصيل مع أصول هذا الباب تقريبا في عشر نقاط النقطة الأولى استحضار النية",
+        "end_time": 1629.178,
+        "formatted_timestamp": "26:58",
+        "highlighted_content": null,
+        "id": 22898791,
+        "start_time": 1618.214,
+        "url": "https://faqieh.com/ar/media/909000?t=1618.214"
+      },
+      {
+        "content": "يعني أن يكون الإنسان ناويا الغسل عن جنابه ولا ليوم الجمعة أو عن الحيض أو ما شابه. الثانية",
+        "end_time": 1645.146,
+        "formatted_timestamp": "27:09",
+        "highlighted_content": null,
+        "id": 22898792,
+        "start_time": 1629.894,
+        "url": "https://faqieh.com/ar/media/909000?t=1629.894"
+      },
+      {
+        "content": "أن يقول بسم الله أن يقول ايش؟ بسم الله فالبسمله مستحبه في الغسل ومستحبه في الوضوء الثالثه أن يغسل كفيه ثلاث مرات والكف من أطراف الأصابع إلى المفصل هذا إلى الكوع أو إلى الرسخ",
+        "end_time": 1665.21,
+        "formatted_timestamp": "27:25",
+        "highlighted_content": null,
+        "id": 22898793,
+        "start_time": 1645.222,
+        "url": "https://faqieh.com/ar/media/909000?t=1645.222"
+      },
+      {
+        "content": "أو إلى الكرسوع هذا يغسل كفيه ثلاث مرات المرحلة الرابعة أو العمل الرابع أن يغسل فرجه",
+        "end_time": 1683.29,
+        "formatted_timestamp": "27:45",
+        "highlighted_content": null,
+        "id": 22898794,
+        "start_time": 1665.958,
+        "url": "https://faqieh.com/ar/media/909000?t=1665.958"
+      },
+      {
+        "content": "وما حوله مما قد يكون من اثار الجنابه او يكون بالنسبه للمراه من اثار الحيض ويكون ذلك باليد اليسرى لا يستخدم اليد اليمنى هذا كم رقمه الحين؟ اربعه",
+        "end_time": 1703.802,
+        "formatted_timestamp": "28:04",
+        "highlighted_content": null,
+        "id": 22898795,
+        "start_time": 1684.454,
+        "url": "https://faqieh.com/ar/media/909000?t=1684.454"
+      },
+      {
+        "content": "الخامس أن يغسل يده اليسرى ويدلكها دلكا جيدا مرتين أو ثلاث مرات",
+        "end_time": 1718.33,
+        "formatted_timestamp": "28:25",
+        "highlighted_content": null,
+        "id": 22898796,
+        "start_time": 1705.478,
+        "url": "https://faqieh.com/ar/media/909000?t=1705.478"
+      },
+      {
+        "content": "لكي ينظفها مما قد يكون علق بها من آثار التي على الفرج.",
+        "end_time": 1728.416,
+        "formatted_timestamp": "28:38",
+        "highlighted_content": null,
+        "id": 22898797,
+        "start_time": 1718.502,
+        "url": "https://faqieh.com/ar/media/909000?t=1718.502"
+      },
+      {
+        "content": "ولم يرد في الأحاديث فيما أعلم غسل الدبر غسل الدبر إنما كلها تذكر غسل القبل لكن نقول ينبغي أن يغسل دبره مع غسل قبله",
+        "end_time": 1745.114,
+        "formatted_timestamp": "28:48",
+        "highlighted_content": null,
+        "id": 22898798,
+        "start_time": 1728.416,
+        "url": "https://faqieh.com/ar/media/909000?t=1728.416"
+      },
+      {
+        "content": "حتى لا يحتاج إلى غسله مرة أخرى وحتى لو كان عليه أثر من قدر أو غيره يزول أيضا السادس أن يتوضأ وضوءه للصلاة",
+        "end_time": 1763.61,
+        "formatted_timestamp": "29:06",
+        "highlighted_content": null,
+        "id": 22898799,
+        "start_time": 1746.406,
+        "url": "https://faqieh.com/ar/media/909000?t=1746.406"
+      },
+      {
+        "content": "وهنا نقول يكمل الوضوء أحيانا بغسل القدمين ولا يكمله أحيانا فيترك غسل القدمين ويؤخر غسلهما إلى آخر الغسل.",
+        "end_time": 1784.09,
+        "formatted_timestamp": "29:25",
+        "highlighted_content": null,
+        "id": 22898800,
+        "start_time": 1765.382,
+        "url": "https://faqieh.com/ar/media/909000?t=1765.382"
+      },
+      {
+        "content": "إذا غسل القدمين مع الوضوء في هذا الموضع يفعله أحيانا ويتركه أحيانا لأنه ثبت عن النبي صلى الله عليه وسلم أنه فعله أحيانا وتركه أحيانا أخرى السابع",
+        "end_time": 1804.634,
+        "formatted_timestamp": "29:44",
+        "highlighted_content": null,
+        "id": 22898801,
+        "start_time": 1784.806,
+        "url": "https://faqieh.com/ar/media/909000?t=1784.806"
+      },
+      {
+        "content": "يصب الماء على رأسه أو يدخل رأسه على الدش حتى يبلغ الماء إلى أصول أيش؟",
+        "end_time": 1821.818,
+        "formatted_timestamp": "30:09",
+        "highlighted_content": null,
+        "id": 22898802,
+        "start_time": 1809.126,
+        "url": "https://faqieh.com/ar/media/909000?t=1809.126"
+      },
+      {
+        "content": "الشعر وبخاصة الذي شعره ايش كثير وبخاصة المرأة تخلل الأصل حتى يصل الماء الى الفروة فروة ايش الرأس واضح كم يفعل هذا",
+        "end_time": 1840.762,
+        "formatted_timestamp": "30:22",
+        "highlighted_content": null,
+        "id": 22898803,
+        "start_time": 1822.246,
+        "url": "https://faqieh.com/ar/media/909000?t=1822.246"
+      },
+      {
+        "content": "مرة واحدة، مرة أيش؟ واحدة انتبهوا، هذا كلام دقيق، ما هو بثلاث مرات مرة واحدة",
+        "end_time": 1853.05,
+        "formatted_timestamp": "30:41",
+        "highlighted_content": null,
+        "id": 22898804,
+        "start_time": 1841.126,
+        "url": "https://faqieh.com/ar/media/909000?t=1841.126"
+      },
+      {
+        "content": "إذن يغسل حتى يبلغ أصول الشهر المرحلة الثامنة يغسل رأسه ثلاث مرات بعد هذه المرحلة",
+        "end_time": 1868.282,
+        "formatted_timestamp": "30:53",
+        "highlighted_content": null,
+        "id": 22898805,
+        "start_time": 1853.894,
+        "url": "https://faqieh.com/ar/media/909000?t=1853.894"
+      },
+      {
+        "content": "وهذه تختلف وهذه اكثر الناس ما يعرفها يغسل راسه ثلاث مرات على طول لا الثابت في السنه الصحيحه هو ما ذكرته لكم وقد نبه اليه قله من اهل العلم وهو مقتضى الاحاديث الصحيحه اذا غسل الراس ثلاث مرات يكون بعد",
+        "end_time": 1888.496,
+        "formatted_timestamp": "31:08",
+        "highlighted_content": null,
+        "id": 22898806,
+        "start_time": 1868.742,
+        "url": "https://faqieh.com/ar/media/909000?t=1868.742"
+      },
+      {
+        "content": "ايش؟ تبليغ اصل الشعر وفروه الشعر فتكون جميع الغسلات يغسل بها الراس ويصل به الى اصل الشعر لانه اذا خلله خلاص صار الطريق ايش؟ سالكا فيصير غسلاته الثلاث كلها ل",
+        "end_time": 1908.016,
+        "formatted_timestamp": "31:28",
+        "highlighted_content": null,
+        "id": 22898807,
+        "start_time": 1888.496,
+        "url": "https://faqieh.com/ar/media/909000?t=1888.496"
+      },
+      {
+        "content": "قصده ظاهره وباطنه المرحله التاسعه انه يغسل بقيه البدن يغسل بقيه البدن مبتدئا بالجهه اليمنى",
+        "end_time": 1927.706,
+        "formatted_timestamp": "31:48",
+        "highlighted_content": null,
+        "id": 22898808,
+        "start_time": 1908.016,
+        "url": "https://faqieh.com/ar/media/909000?t=1908.016"
+      },
+      {
+        "content": "يغسل شقه اليمنى من اعلاه من المنكب الى اسفله القدم اليمنى ثم يغسل اليسرى من المنكب الى اسفل القدم الى اخره الى اسفله وهو قدم اليسرى والتيامن هنا",
+        "end_time": 1948.912,
+        "formatted_timestamp": "32:08",
+        "highlighted_content": null,
+        "id": 22898809,
+        "start_time": 1928.934,
+        "url": "https://faqieh.com/ar/media/909000?t=1928.934"
+      },
+      {
+        "content": "متفق عليه بين العلماء ما أعرف فيه خلاف وقد نقل أظن النووي الإجماع عليه وقد نص عليه فقهاء المذاهب الأربعة بل الخمسة حتى الظاهرية وخالف في بعض العلماء الكبار من المعاصرين وهو محجوج باتفاق من قبله من أهل العلم رحمة الله على الجميع",
+        "end_time": 1975.674,
+        "formatted_timestamp": "32:28",
+        "highlighted_content": null,
+        "id": 22898810,
+        "start_time": 1948.912,
+        "url": "https://faqieh.com/ar/media/909000?t=1948.912"
+      },
+      {
+        "content": "وله دليلان صحيحان أما الدليل الأول فحديث عائشة المتفق عليه أن النبي صلى الله عليه وسلم كان يعجبه التيمّن في تنعّله وترجّله وإيش؟ وطهوره الطهور يدخل فيه الإغتساء ولا لا؟ يدخل فيه والحديث الثاني",
+        "end_time": 1999.162,
+        "formatted_timestamp": "32:59",
+        "highlighted_content": null,
+        "id": 22898811,
+        "start_time": 1979.174,
+        "url": "https://faqieh.com/ar/media/909000?t=1979.174"
+      },
+      {
+        "content": "حديث أم عطية أن النبي صلى الله عليه وسلم قال: لما غسلنا ابنته زينب ابدأنا بميامنها ومواضع الوضوء منها، فدل على أنه يتيامن بغسل بدنها",
+        "end_time": 2014.042,
+        "formatted_timestamp": "33:19",
+        "highlighted_content": null,
+        "id": 22898812,
+        "start_time": 1999.526,
+        "url": "https://faqieh.com/ar/media/909000?t=1999.526"
+      },
+      {
+        "content": "لعموم بميامنها وغسل الميت الحي في الجملة كغسل الميت في الجملة المرحلة الأخيرة أو النقطة الأخيرة",
+        "end_time": 2032.922,
+        "formatted_timestamp": "33:34",
+        "highlighted_content": null,
+        "id": 22898813,
+        "start_time": 2014.662,
+        "url": "https://faqieh.com/ar/media/909000?t=2014.662"
+      },
+      {
+        "content": "أن يغسل قدميه، وهذا دائما يغسل قدميه سواء كان غسلهما قبل أو لم يغسلهما قبل",
+        "end_time": 2046.714,
+        "formatted_timestamp": "33:55",
+        "highlighted_content": null,
+        "id": 22898814,
+        "start_time": 2035.27,
+        "url": "https://faqieh.com/ar/media/909000?t=2035.27"
+      },
+      {
+        "content": "سواء يعني في الحالتين دائما يغسل قدميه والافضل في غسل القدمين ان يتنحى عن موضعه الذي اغتسل فيه يعني يتقدم او يتأخر غير المكان لفعله صلى الله عليه وسلم",
+        "end_time": 2066.65,
+        "formatted_timestamp": "34:07",
+        "highlighted_content": null,
+        "id": 22898815,
+        "start_time": 2047.046,
+        "url": "https://faqieh.com/ar/media/909000?t=2047.046"
+      },
+      {
+        "content": "واضح هذه تسمى صفة الغسل أيش؟ الكامل فمن أراد الاتباع فعل هذا رجلا كان أو امرأة",
+        "end_time": 2081.402,
+        "formatted_timestamp": "34:29",
+        "highlighted_content": null,
+        "id": 22898816,
+        "start_time": 2069.126,
+        "url": "https://faqieh.com/ar/media/909000?t=2069.126"
+      },
+      {
+        "content": "والمرأة هل يجب عليها نقض شعرها إن كان مثلا معمولا",
+        "end_time": 2091.578,
+        "formatted_timestamp": "34:44",
+        "highlighted_content": null,
+        "id": 22898817,
+        "start_time": 2084.166,
+        "url": "https://faqieh.com/ar/media/909000?t=2084.166"
+      },
+      {
+        "content": "او مجدلا لا يجب عليها ان تنقض شعر راسها مطلقا لا في غسل الحيض ولا في غسل الجنابه ولكن يسن لها في غسل الحيض ان تنقضه ولا يسن هذا في غسل الجنابه لكن يباح هذا ان كان لها شعر كثيف معمول",
+        "end_time": 2111.568,
+        "formatted_timestamp": "34:51",
+        "highlighted_content": null,
+        "id": 22898818,
+        "start_time": 2091.814,
+        "url": "https://faqieh.com/ar/media/909000?t=2091.814"
+      },
+      {
+        "content": "كل او مجدل او مربوط او مجموع ولكن على جميع كلا الحالين نقضته او لم تنقضه يجب ان يصل الماء الى ايش؟ الى اصوله والى داخله هذا لا بد منه",
+        "end_time": 2131.2,
+        "formatted_timestamp": "35:11",
+        "highlighted_content": null,
+        "id": 22898819,
+        "start_time": 2111.568,
+        "url": "https://faqieh.com/ar/media/909000?t=2111.568"
+      },
+      {
+        "content": "واليوم النساء يعني تسعة وتسعين في المية ينقضنه لأنهن ما عاد يحتاجن، عندهن ما شاء الله",
+        "end_time": 2138.554,
+        "formatted_timestamp": "35:31",
+        "highlighted_content": null,
+        "id": 22898820,
+        "start_time": 2131.2,
+        "url": "https://faqieh.com/ar/media/909000?t=2131.2"
+      },
+      {
+        "content": "هل اللي يسمونها الاستشوارات وغيرها تنشف الشعر في دقيقتين. لكن الاولين يتعبون ما عندهم فلذلك رخص للمراه الا تنقض شعرها الا في غسل الحيض ايضا على سبيل السنيه والاستحباب. طيب انتهينا",
+        "end_time": 2158.608,
+        "formatted_timestamp": "35:38",
+        "highlighted_content": null,
+        "id": 22898821,
+        "start_time": 2138.854,
+        "url": "https://faqieh.com/ar/media/909000?t=2138.854"
+      },
+      {
+        "content": "تقريبا من شرح هذا الحديث اذا عندكم اسئله تفضلوا في الحديث فيه قوله فاتيت قوله رضي الله عنه فاتيته بخرقه فلم يردها يعني المنشفه هذه والنبي صلى الله عليه وسلم يعني لم يحفظ عنه انه كانت عنده منشفه",
+        "end_time": 2178.336,
+        "formatted_timestamp": "35:58",
+        "highlighted_content": null,
+        "id": 22898822,
+        "start_time": 2158.608,
+        "url": "https://faqieh.com/ar/media/909000?t=2158.608"
+      },
+      {
+        "content": "ولم يحفظ عنه في غير هذا الحديث انه كان لا ينشف فاختلف العلماء في هذه المساله والاقرب ان نقول الاقرب الى السنه ترك التنشيف اذا كان ما في مضره على الانسان وفائده ترك التنشيف والله اعلم حتى يتساقط الماء اكثر فيكون",
+        "end_time": 2198.064,
+        "formatted_timestamp": "36:18",
+        "highlighted_content": null,
+        "id": 22898823,
+        "start_time": 2178.336,
+        "url": "https://faqieh.com/ar/media/909000?t=2178.336"
+      },
+      {
+        "content": "وأكثر في إزالة أيش؟ آثار الذنوب كما نبه على هذا بعض السلف رضي الله عنهم لكن هل يكره التنشيف؟ لا، لا يكره التنشيف وإذا خشي الإنسان على نفسه من البرد فإنه ينشف",
+        "end_time": 2218.234,
+        "formatted_timestamp": "36:38",
+        "highlighted_content": null,
+        "id": 22898824,
+        "start_time": 2198.064,
+        "url": "https://faqieh.com/ar/media/909000?t=2198.064"
+      },
+      {
+        "content": "طيب أحد عندكم أحد... أحد عند السؤال هنا؟ تفضل لا يسن الوضوء بعد الاغتسال",
+        "end_time": 2235.44,
+        "formatted_timestamp": "36:58",
+        "highlighted_content": null,
+        "id": 22898825,
+        "start_time": 2218.63,
+        "url": "https://faqieh.com/ar/media/909000?t=2218.63"
+      },
+      {
+        "content": "لكن يسن قبله، فإن لم يتوضأ قبله فإنه يتوضأ بعده، لكن الأفضل تتوضأ قبل،",
+        "end_time": 2245.498,
+        "formatted_timestamp": "37:15",
+        "highlighted_content": null,
+        "id": 22898826,
+        "start_time": 2235.44,
+        "url": "https://faqieh.com/ar/media/909000?t=2235.44"
+      },
+      {
+        "content": "كل انواع الغسل هذا الغسل يشمل غسل الجنابه وغسل الحيض وغسل النفاس وجميع انواع الغسل والغسل المسنون والغسل حتى المباح دائما الافضل ان تمشي بهذه الطريقه لكنه لا يجب كما تقدم هذا الافضل والاكمل تفضل",
+        "end_time": 2265.754,
+        "formatted_timestamp": "37:25",
+        "highlighted_content": null,
+        "id": 22898827,
+        "start_time": 2245.766,
+        "url": "https://faqieh.com/ar/media/909000?t=2245.766"
+      },
+      {
+        "content": "أنت أنت التكرار لا يلزم فيه أن تبتعد وأن تعود",
+        "end_time": 2280.25,
+        "formatted_timestamp": "37:46",
+        "highlighted_content": null,
+        "id": 22898828,
+        "start_time": 2266.214,
+        "url": "https://faqieh.com/ar/media/909000?t=2266.214"
+      },
+      {
+        "content": "مجرد تحريك رأسك على الدش هذه واحدة ثنتين ثلاث أو تحريك يدك هذه واحدة ثنتين ثلاث والله أعلم حكمها واحد حكمها واحد التنشيف الغسل والوضوء واحد نعم",
+        "end_time": 2297.498,
+        "formatted_timestamp": "38:00",
+        "highlighted_content": null,
+        "id": 22898829,
+        "start_time": 2280.774,
+        "url": "https://faqieh.com/ar/media/909000?t=2280.774"
+      },
+      {
+        "content": "مرحاض يعني ما في فرق ان تغتسل في حمام فيه مرحاض او في حمام ليس فيه مرحاض نعم انما تسمي وتذكر الله جل وعلا بينك وبين نفسك بلسانك وشفتيك من غير صوت وليس بالقلب المجرد هذا ما هو ذكر كونك تمره على",
+        "end_time": 2328.208,
+        "formatted_timestamp": "38:26",
+        "highlighted_content": null,
+        "id": 22898830,
+        "start_time": 2306.374,
+        "url": "https://faqieh.com/ar/media/909000?t=2306.374"
+      },
+      {
+        "content": "قلبك هذا وان هو كان روائي عن احمد اختاره بعض اهل العلم لكنه ضعيف هذا هذا ذكر قلبي والذكر القلبي هنا غير مشروع المشروع الذكر اللساني طيب تفضل يا زياد",
+        "end_time": 2345.114,
+        "formatted_timestamp": "38:48",
+        "highlighted_content": null,
+        "id": 22898831,
+        "start_time": 2328.208,
+        "url": "https://faqieh.com/ar/media/909000?t=2328.208"
+      },
+      {
+        "content": "ما حكم مس الذكر اثناء غسل الجنه بعد ان تتوضا الاولى والسنه الا تمسه ولذلك السنه ان تمسه قبل لكن من مسه اثناء الغسل بعد الوضوء هل ينتقض وضوءه قولان للعلماء الراجح لا ينتقض ولكن نقول الافضل",
+        "end_time": 2365.616,
+        "formatted_timestamp": "39:05",
+        "highlighted_content": null,
+        "id": 22898832,
+        "start_time": 2345.862,
+        "url": "https://faqieh.com/ar/media/909000?t=2345.862"
+      },
+      {
+        "content": "أفضل أن يتوضأ بعد ذلك، السنة أن يتوضأ، تفضل، ليس صفة الوضوء، صفة الاغتسال، نعم",
+        "end_time": 2384.506,
+        "formatted_timestamp": "39:25",
+        "highlighted_content": null,
+        "id": 22898833,
+        "start_time": 2365.616,
+        "url": "https://faqieh.com/ar/media/909000?t=2365.616"
+      },
+      {
+        "content": "نعم، هذه غير، هذه غير، نقص من أجره بقدر ما نقص من سنته، نعم",
+        "end_time": 2405.114,
+        "formatted_timestamp": "39:52",
+        "highlighted_content": null,
+        "id": 22898834,
+        "start_time": 2392.454,
+        "url": "https://faqieh.com/ar/media/909000?t=2392.454"
+      },
+      {
+        "content": "لو كنت قد فقهت ما ذكرته قبل لذكرت أن الاغتسال صحيح، قلنا الاغتسال صحيح بكل الطرق أي طريقة، فلماذا تسأل هذا السؤال؟ لكنه ليس فيه تطبيق كامل للسنة",
+        "end_time": 2425.722,
+        "formatted_timestamp": "40:07",
+        "highlighted_content": null,
+        "id": 22898835,
+        "start_time": 2407.782,
+        "url": "https://faqieh.com/ar/media/909000?t=2407.782"
+      },
+      {
+        "content": "تفضل اللي في الخلف - نهى النبي صلى الله عليه وسلم عن البول في مستحمه",
+        "end_time": 2440.378,
+        "formatted_timestamp": "40:25",
+        "highlighted_content": null,
+        "id": 22898836,
+        "start_time": 2425.894,
+        "url": "https://faqieh.com/ar/media/909000?t=2425.894"
+      },
+      {
+        "content": "وقال: فإن عامة الوسواس منه قال الفقهاء والشراح: هذا إذا كان المستحم ليس فيه مجرى للماء فإن كان فيه مجرى يذهب معه الماء فلا يكره الله أعلم",
+        "end_time": 2457.594,
+        "formatted_timestamp": "40:41",
+        "highlighted_content": null,
+        "id": 22898837,
+        "start_time": 2441.19,
+        "url": "https://faqieh.com/ar/media/909000?t=2441.19"
+      },
+      {
+        "content": "ذكر الله أيش؟ يكره ذكر الله في دورة المياه إلا فيما أنت محتاج إليه مثل أن تقول بسم الله أو تتأخر وتقول دعاء بعد الوضوء، نعم، تفضل",
+        "end_time": 2480.09,
+        "formatted_timestamp": "41:04",
+        "highlighted_content": null,
+        "id": 22898838,
+        "start_time": 2464.934,
+        "url": "https://faqieh.com/ar/media/909000?t=2464.934"
+      },
+      {
+        "content": "متى يغسل الرأس والوجه في هذا الحديث؟ الحقيقة أنا تتبعت كثير من ألفاظ الخبر ورواياته لم أقف في شيء منها على التنصيص على غسل الوجه والرأس",
+        "end_time": 2506.682,
+        "formatted_timestamp": "41:27",
+        "highlighted_content": null,
+        "id": 22898839,
+        "start_time": 2487.59,
+        "url": "https://faqieh.com/ar/media/909000?t=2487.59"
+      },
+      {
+        "content": "فكأنه اكتفى النبي صلى الله عليه وسلم بغسل وجهه في الوضوء وغسل رأسه في مقدمة ايش؟ الغسل اللي هو غسله مره حتى يبلل اصول الشعر ثم غسله ثلاث مرات ف",
+        "end_time": 2528.56,
+        "formatted_timestamp": "41:48",
+        "highlighted_content": null,
+        "id": 22898840,
+        "start_time": 2508.806,
+        "url": "https://faqieh.com/ar/media/909000?t=2508.806"
+      },
+      {
+        "content": "من اكتفى بهذا فهو ظاهر السنة... هذا ظاهر السنة أي يعني يبدأ الغسل من الجانب الأيمن ولا يدخل فيه غسل يغسل رقبته ومنكبه وما دون ذلك هذا اللي يظهر من السنة والله أعلم طيب تفضل",
+        "end_time": 2553.786,
+        "formatted_timestamp": "42:08",
+        "highlighted_content": null,
+        "id": 22898841,
+        "start_time": 2528.56,
+        "url": "https://faqieh.com/ar/media/909000?t=2528.56"
+      },
+      {
+        "content": "أيش؟ الدلك أثناء الاغتسال أوجبه المالكية ولم يوجبه عامة الفقهاء وهو الصواب فالدلك لمزيد النظافة لكنه لا يجب، نعم",
+        "end_time": 2571.866,
+        "formatted_timestamp": "42:36",
+        "highlighted_content": null,
+        "id": 22898842,
+        "start_time": 2556.07,
+        "url": "https://faqieh.com/ar/media/909000?t=2556.07"
+      },
+      {
+        "content": "ما الدليل على البسملة في الغسل؟ القياس على الوضوء ولأنه يتضمن الوضوء كما تقدم، نعم، أيش؟ أيش علاقته بالغسل هذا؟",
+        "end_time": 2591.29,
+        "formatted_timestamp": "42:55",
+        "highlighted_content": null,
+        "id": 22898843,
+        "start_time": 2575.366,
+        "url": "https://faqieh.com/ar/media/909000?t=2575.366"
+      },
+      {
+        "content": "هل يردد مع المؤذن وهو في دورة المياه؟ نقول إن كان على الحاجة فلا. أما إن كان قد انتهى من قضاء حاجته فيردد معه بدون صوت. بس بتحريك اللسان والشفتين. ويتوضا لا بأس.",
+        "end_time": 2611.376,
+        "formatted_timestamp": "43:11",
+        "highlighted_content": null,
+        "id": 22898844,
+        "start_time": 2591.622,
+        "url": "https://faqieh.com/ar/media/909000?t=2591.622"
+      },
+      {
+        "content": "يردد معه أثناء الوضوء، ما أجد أحد؟ طيب اقرأ الحديث الثالث",
+        "end_time": 2619.866,
+        "formatted_timestamp": "43:31",
+        "highlighted_content": null,
+        "id": 22898845,
+        "start_time": 2611.376,
+        "url": "https://faqieh.com/ar/media/909000?t=2611.376"
+      },
+      {
+        "content": "صلى الله عليكم قال رحمنا الله واياه الحديث الثامن عن انس بن مالك رضي الله عنه انه قال كان رسول الله صلى الله عليه وسلم يتوضا بالمد ويغتسل بالصاع الى خمسه امداد اخرجه البخاري ومسلم",
+        "end_time": 2640.634,
+        "formatted_timestamp": "43:40",
+        "highlighted_content": null,
+        "id": 22898846,
+        "start_time": 2620.646,
+        "url": "https://faqieh.com/ar/media/909000?t=2620.646"
+      },
+      {
+        "content": "هذا الحديث في الاقتصاد في الوضوء والغسل، قد أجمع العلماء على مشروعية الاقتصاد في ماء الغسل وفي ماء الوضوء.",
+        "end_time": 2657.562,
+        "formatted_timestamp": "44:02",
+        "highlighted_content": null,
+        "id": 22898847,
+        "start_time": 2642.31,
+        "url": "https://faqieh.com/ar/media/909000?t=2642.31"
+      },
+      {
+        "content": "وهذا داخل في قول الله جل وعلا وكلوا واشربوا ولا تسرفوا ثم قال انه لا يحب المسرفين وهذا عام في كل شيء ولذلك الاسراف في استعمال الماء في الغسل وفي الوضوء يصل الى التحريم واقل ما يمكن يصل",
+        "end_time": 2679.696,
+        "formatted_timestamp": "44:19",
+        "highlighted_content": null,
+        "id": 22898848,
+        "start_time": 2659.942,
+        "url": "https://faqieh.com/ar/media/909000?t=2659.942"
+      },
+      {
+        "content": "تصل إلى الكراهية فان كان الاسراف كثيرا فهو حرام وان كان يسيرا فهو مكروه ولا ينبغي للمسلم ان يسرف وقدوته النبي صلى الله عليه وسلم فقد كان يغتسل بالصاع الى خمسه امداد ويتوضا",
+        "end_time": 2701.2,
+        "formatted_timestamp": "44:39",
+        "highlighted_content": null,
+        "id": 22898849,
+        "start_time": 2679.696,
+        "url": "https://faqieh.com/ar/media/909000?t=2679.696"
+      },
+      {
+        "content": "بالمُدّ ولربما توضأ بثلثي المُدّ ما هو المُدّ وما هو الصاع؟ المُدّ هو ملء الكفين المعتدلتين،",
+        "end_time": 2717.306,
+        "formatted_timestamp": "45:01",
+        "highlighted_content": null,
+        "id": 22898850,
+        "start_time": 2701.2,
+        "url": "https://faqieh.com/ar/media/909000?t=2701.2"
+      },
+      {
+        "content": "هكذا المد هكذا هذا اسمه ايش؟ المد وقدره بعضهم وهو ربع الصاع اختلفوا في تقديره بحسب الاختلاف في تقدير",
+        "end_time": 2739.642,
+        "formatted_timestamp": "45:19",
+        "highlighted_content": null,
+        "id": 22898851,
+        "start_time": 2719.91,
+        "url": "https://faqieh.com/ar/media/909000?t=2719.91"
+      },
+      {
+        "content": "الصاع أيضا، وعلى التقدير المشهور وهو تقدير الشيخ ابن عثيمين أن ربع الصاع وهو المد",
+        "end_time": 2749.626,
+        "formatted_timestamp": "45:39",
+        "highlighted_content": null,
+        "id": 22898852,
+        "start_time": 2739.942,
+        "url": "https://faqieh.com/ar/media/909000?t=2739.942"
+      },
+      {
+        "content": "510 إجرام فيكون المد بالنسبة للماء 510 إيش؟ إجرام وهو أيضا 510 ملي لتر وليس لتر 510 إيش؟ ملي لتر يعني قارورة",
+        "end_time": 2769.722,
+        "formatted_timestamp": "45:49",
+        "highlighted_content": null,
+        "id": 22898853,
+        "start_time": 2749.734,
+        "url": "https://faqieh.com/ar/media/909000?t=2749.734"
+      },
+      {
+        "content": "ونصف تقريبا من ابو ريال هذه ما هي ببليار ابو ريال ثلاثه ثلاثه ثلاثه ولا ذي بنص هذه بنص ام ريال كم هي اجل 600 ها",
+        "end_time": 2786.65,
+        "formatted_timestamp": "46:09",
+        "highlighted_content": null,
+        "id": 22898854,
+        "start_time": 2769.862,
+        "url": "https://faqieh.com/ar/media/909000?t=2769.862"
+      },
+      {
+        "content": "إذن إذن نقول واحدة ونصف من أبو نصف ريال تقريبا أو واحدة وثلثين يعني هذا الوضوء الناهي ويمكن أن ينزل ثلثي مد ثلثي مد كم يصير؟",
+        "end_time": 2802.138,
+        "formatted_timestamp": "46:26",
+        "highlighted_content": null,
+        "id": 22898855,
+        "start_time": 2786.854,
+        "url": "https://faqieh.com/ar/media/909000?t=2786.854"
+      },
+      {
+        "content": "ثلاثميه وعشرين أو ثلاث.. يعني القارورة هذه الصغيرة هم نص ريال، هذه بربع ذي ولا بنص؟",
+        "end_time": 2810.81,
+        "formatted_timestamp": "46:42",
+        "highlighted_content": null,
+        "id": 22898856,
+        "start_time": 2802.278,
+        "url": "https://faqieh.com/ar/media/909000?t=2802.278"
+      },
+      {
+        "content": "فينتبه المسلم أنه ينبغي له الاقتصاد وأما الاغتسال فهو صاع إلى خمسة أمداد",
+        "end_time": 2823.184,
+        "formatted_timestamp": "46:50",
+        "highlighted_content": null,
+        "id": 22898857,
+        "start_time": 2810.854,
+        "url": "https://faqieh.com/ar/media/909000?t=2810.854"
+      },
+      {
+        "content": "وكان رأسه صلى الله عليه وسلم شعره صلى الله عليه وسلم كثيفا كما قال جابر كان يكفي من هو اوفى شعرا منك لما اعترضه معترض وقال انه قليل ف الصاع يساوي على التقدير",
+        "end_time": 2842.832,
+        "formatted_timestamp": "47:03",
+        "highlighted_content": null,
+        "id": 22898858,
+        "start_time": 2823.184,
+        "url": "https://faqieh.com/ar/media/909000?t=2823.184"
+      },
+      {
+        "content": "سابق كيلوين وأربعين جرام يعني اثنين لتر وأربعين ملي لتر لا أربعين أربعين مو بأربعين أربعين",
+        "end_time": 2858.554,
+        "formatted_timestamp": "47:22",
+        "highlighted_content": null,
+        "id": 22898859,
+        "start_time": 2842.832,
+        "url": "https://faqieh.com/ar/media/909000?t=2842.832"
+      },
+      {
+        "content": "اربعين... ارب... وش اربع مئة؟ اربعين! لانه بالالف! منين جبته انت؟ اربعين اربعين... اربعين وش اربع مئة؟ اربعين مليلتر!",
+        "end_time": 2873.68,
+        "formatted_timestamp": "47:38",
+        "highlighted_content": null,
+        "id": 22898860,
+        "start_time": 2858.95,
+        "url": "https://faqieh.com/ar/media/909000?t=2858.95"
+      },
+      {
+        "content": "مش اربعمية لا لا اربعمية قريب من النص لا هذا اقل من الربع اقل من من من من خمسين في الالف اربعين في الالف",
+        "end_time": 2888.858,
+        "formatted_timestamp": "47:53",
+        "highlighted_content": null,
+        "id": 22898861,
+        "start_time": 2873.68,
+        "url": "https://faqieh.com/ar/media/909000?t=2873.68"
+      },
+      {
+        "content": "فهو كيلوين و40 جرام او لترين و40 ملي لتر يعني شوي يعتبر يعني كم قاروره من ابو ابو نصف يمكن اقل من اربع هذا اغتسال و",
+        "end_time": 2908.752,
+        "formatted_timestamp": "48:08",
+        "highlighted_content": null,
+        "id": 22898862,
+        "start_time": 2888.998,
+        "url": "https://faqieh.com/ar/media/909000?t=2888.998"
+      },
+      {
+        "content": "إذا وفّى النبي صلى الله عليه وسلم خمسة أمداد خمسة ايش؟ أمداد بل كان أحيانا ربما اغتسل مع عائشة في قريب من الصاع يعني هو وزوجته فهذا معناه فالذي اليوم يفتح الدش من يدخل الحمام حتى يخرج هذا حرام هذا آثم هذا مسلم",
+        "end_time": 2933.072,
+        "formatted_timestamp": "48:28",
+        "highlighted_content": null,
+        "id": 22898863,
+        "start_time": 2908.752,
+        "url": "https://faqieh.com/ar/media/909000?t=2908.752"
+      },
+      {
+        "content": "أحيانا لو خلى البانيوم مسكر يمتلئ البانيوم، البانيوم ياخذ كم؟ يمكن 30 20 سطل، السطل الواحد أكثر من ثلاثة كيلو، كم يعني يعني أين هذا من فعل النبي صلى الله عليه وسلم؟",
+        "end_time": 2952.826,
+        "formatted_timestamp": "48:53",
+        "highlighted_content": null,
+        "id": 22898864,
+        "start_time": 2933.072,
+        "url": "https://faqieh.com/ar/media/909000?t=2933.072"
+      },
+      {
+        "content": "واولى الناس بهذا وان كان هو مشروع والذي ينبغي جميع اهل الاسلام لكن اولى الناس بهذا انتم معشر الدعاة ومعشر طلبة العلم ومعشر الفقهاء ومعشر العلماء وعلموا انفسكم على انه الواحد يجتهد يقلل ماء الوضوء وماء الغسل",
+        "end_time": 2972.752,
+        "formatted_timestamp": "49:12",
+        "highlighted_content": null,
+        "id": 22898865,
+        "start_time": 2952.998,
+        "url": "https://faqieh.com/ar/media/909000?t=2952.998"
+      },
+      {
+        "content": "وانا عندي مقطع فيه تربيه لتقليل ماء الوضوء شوفوه موجود اسمه صفه الوضوء او صفه وضوء النبي صلى الله عليه وسلم عبد الرحمن الودعان موجود يعني يساعدك على التقليل من من صفه ذلك في الحنفيه في البسبوس واما الاغتسال فعاد",
+        "end_time": 2992.272,
+        "formatted_timestamp": "49:32",
+        "highlighted_content": null,
+        "id": 22898866,
+        "start_time": 2972.752,
+        "url": "https://faqieh.com/ar/media/909000?t=2972.752"
+      },
+      {
+        "content": "كل واحد يرتب نفسه يعني يقلل يقلل واذا كنت بتنش بتصوبن الطريقه المناسبه انك تدخل تحت الدش نص دقيقه تخليه يصب عليك ثم ايش؟ تغلق الحنفيه تغلق الدش ثم تبدا تصوبن بعض الناس يبعد",
+        "end_time": 3011.792,
+        "formatted_timestamp": "49:52",
+        "highlighted_content": null,
+        "id": 22898867,
+        "start_time": 2992.272,
+        "url": "https://faqieh.com/ar/media/909000?t=2992.272"
+      },
+      {
+        "content": "يقعد يصوب ودش شغال هذا انا اجزم انه حرام واجزم ان هذا الرجل اثم الا لو كان شيء يسير فنقول مكروه يسير يعني ثانيتين بس يسوي كذا يدلك نص دلكه ثم يرجع ما ما عنده نيه يكمل اما اللي يقعد يدلك له عشر دقائق",
+        "end_time": 3031.312,
+        "formatted_timestamp": "50:11",
+        "highlighted_content": null,
+        "id": 22898868,
+        "start_time": 3011.792,
+        "url": "https://faqieh.com/ar/media/909000?t=3011.792"
+      },
+      {
+        "content": "وووالحنفيه شغاله هذا لا اشك طرفه عين انه اثم وانه فاعل للحرام",
+        "end_time": 3040.378,
+        "formatted_timestamp": "50:31",
+        "highlighted_content": null,
+        "id": 22898869,
+        "start_time": 3031.312,
+        "url": "https://faqieh.com/ar/media/909000?t=3031.312"
+      },
+      {
+        "content": "ولو كنا نعرف قيمه الماء ما فعلنا هذا لكن للاسف ما ندري كيف يجي ذا الماء ولا كيف ولا حتى الفاتوره تلقاك ما تدفعها يدفعها ابوك ولا امك ولا وانت ما تدري لا عن فاتوره ولا عن ف الواجب انك تهتم سواء في بيتك انتبه",
+        "end_time": 3060.624,
+        "formatted_timestamp": "50:40",
+        "highlighted_content": null,
+        "id": 22898870,
+        "start_time": 3040.87,
+        "url": "https://faqieh.com/ar/media/909000?t=3040.87"
+      },
+      {
+        "content": "او في الفندق او في شقه مفروشه او في المسجد او في اي مكان تطبق الاقتصاد في الوضوء وفي الاغتسال او في الدوام او في الشركه او في المؤسسه الحكوميه او في الوزاره دائما طبق هذه السنن",
+        "end_time": 3080.144,
+        "formatted_timestamp": "51:00",
+        "highlighted_content": null,
+        "id": 22898871,
+        "start_time": 3060.624,
+        "url": "https://faqieh.com/ar/media/909000?t=3060.624"
+      },
+      {
+        "content": "وهذه القضايا المشروعه في اي مكان الاسلام يطبق في كل مكان حتى لو كان البيت بيت قوم كفار مستاجر في اوروبا ولا مستاجر في امريكا مفروشه ولا تحاسب عن الماء هم يحاسبون من جمله ما تدفع ايضا يجب",
+        "end_time": 3099.664,
+        "formatted_timestamp": "51:20",
+        "highlighted_content": null,
+        "id": 22898872,
+        "start_time": 3080.144,
+        "url": "https://faqieh.com/ar/media/909000?t=3080.144"
+      },
+      {
+        "content": "عليك الاقتصاد وعدم الاسراف والله المستعان طيب نكتفي اليوم بهذه الاحاديث ونفتح المجال لبعض الاسئله في هذا الباب اللي عند السؤال تفضل يا ابني واليك",
+        "end_time": 3116.218,
+        "formatted_timestamp": "51:39",
+        "highlighted_content": null,
+        "id": 22898873,
+        "start_time": 3099.664,
+        "url": "https://faqieh.com/ar/media/909000?t=3099.664"
+      },
+      {
+        "content": "هل يجزئ الاغتسال عن الوضوء أو لا يجزئ؟ وهل يشترط فيه إذا قلنا يجزئ المضمضة والاستنشاق أو لا؟",
+        "end_time": 3137.53,
+        "formatted_timestamp": "52:05",
+        "highlighted_content": null,
+        "id": 22898874,
+        "start_time": 3125.254,
+        "url": "https://faqieh.com/ar/media/909000?t=3125.254"
+      },
+      {
+        "content": "فيه خلاف هذه مسأله مما اختلف فيه العلماء والذي يظهر للعبد الفقير الى هذه اللحظه انه اذا كان الغسل رفعا لحدث وهو غسل الجنابه بانواعه الثلاثه التي ذكرناها",
+        "end_time": 3157.888,
+        "formatted_timestamp": "52:17",
+        "highlighted_content": null,
+        "id": 22898875,
+        "start_time": 3137.926,
+        "url": "https://faqieh.com/ar/media/909000?t=3137.926"
+      },
+      {
+        "content": "وغسل الحيض والنفاس... والنفاس هذه كم؟ خمسة أنواع من الغسل هذه تجزئ عن الوضوء",
+        "end_time": 3167.194,
+        "formatted_timestamp": "52:37",
+        "highlighted_content": null,
+        "id": 22898876,
+        "start_time": 3157.888,
+        "url": "https://faqieh.com/ar/media/909000?t=3157.888"
+      },
+      {
+        "content": "تجزئ يعني لوجود الحدث الاكبر وإذا وجد الحدث الاكبر ذهب معه الحدث الاصغر اما اذا كان غسلا مسنونا او غسل تبرد فالاقرب انه لا يجزئ والغسل المسنون فيه خلاف والقول بانه مجزئ",
+        "end_time": 3187.216,
+        "formatted_timestamp": "52:47",
+        "highlighted_content": null,
+        "id": 22898877,
+        "start_time": 3167.462,
+        "url": "https://faqieh.com/ar/media/909000?t=3167.462"
+      },
+      {
+        "content": "له وجاهة وله قوة لكني ما رجحته إلى هذه اللحظة",
+        "end_time": 3194.234,
+        "formatted_timestamp": "53:07",
+        "highlighted_content": null,
+        "id": 22898878,
+        "start_time": 3187.216,
+        "url": "https://faqieh.com/ar/media/909000?t=3187.216"
+      },
+      {
+        "content": "ولكن من استعمله أو على الأقل صلى به فلا آمره أن يعيد الصلاة أو صلى به الجمعة فلا آمره أن يعيدها ظهرا لقوة هذا القول ووجاهته وهو مذهب جماعة من أهل العلم رضي الله عنا وعنهم أجمعين",
+        "end_time": 3213.146,
+        "formatted_timestamp": "53:14",
+        "highlighted_content": null,
+        "id": 22898879,
+        "start_time": 3194.694,
+        "url": "https://faqieh.com/ar/media/909000?t=3194.694"
+      },
+      {
+        "content": "والله أعلم... تفضل ما ذكرت حاليا، أنا ذكرت مسألة عارضة، وهي: لو خرج منها",
+        "end_time": 3240.848,
+        "formatted_timestamp": "53:33",
+        "highlighted_content": null,
+        "id": 22898880,
+        "start_time": 3213.542,
+        "url": "https://faqieh.com/ar/media/909000?t=3213.542"
+      },
+      {
+        "content": "مني زوجها ليس منيها اذا خرج منها مني زوجها الذي جاء معها فهل يجب عليها الوضوء بعد ان تغتسل الراجح عندي انما يجب عليها هذا الذي ذكرته وهذا مبني على ترجيح لنا في هذه المساله في الخارج من فرج المراه والخارج من فرج الرجل",
+        "end_time": 3260.56,
+        "formatted_timestamp": "54:00",
+        "highlighted_content": null,
+        "id": 22898881,
+        "start_time": 3240.848,
+        "url": "https://faqieh.com/ar/media/909000?t=3240.848"
+      },
+      {
+        "content": "رجحنا مذهب المالكية وهو أن غير المعتاد لا ينقض الوضوء وهذا غير معتاد بالنسبة للمرأة من يري الرجل شيء عارض ما هو معتاد تفضل نعم أنت عليك",
+        "end_time": 3278.906,
+        "formatted_timestamp": "54:20",
+        "highlighted_content": null,
+        "id": 22898882,
+        "start_time": 3260.56,
+        "url": "https://faqieh.com/ar/media/909000?t=3260.56"
+      },
+      {
+        "content": "الأفضل أن تتوضأ قبيل الاغتسال مثل ما فعل النبي صلى الله عليه وسلم في دورة المياه، نعم. نعم، تفضل. إذا كان الإنسان في بركة",
+        "end_time": 3305.082,
+        "formatted_timestamp": "54:45",
+        "highlighted_content": null,
+        "id": 22898883,
+        "start_time": 3285.926,
+        "url": "https://faqieh.com/ar/media/909000?t=3285.926"
+      },
+      {
+        "content": "ويغتسل من الماء وهو يسقط أو وهو داخلها هل فيه إسراف ما في إسراف حقيقي لأنه ما نثر هذا الماء",
+        "end_time": 3318.618,
+        "formatted_timestamp": "55:06",
+        "highlighted_content": null,
+        "id": 22898884,
+        "start_time": 3306.822,
+        "url": "https://faqieh.com/ar/media/909000?t=3306.822"
+      },
+      {
+        "content": "ما نثرها ولا سكبه ولا افسده لكن كونه يتخفف اولى من باب تربيه ايش؟ النفس وتعويد النفس واما حديث لا تسرف ولو كنت على نهر جار فهو لا يصح تفضل",
+        "end_time": 3338.17,
+        "formatted_timestamp": "55:18",
+        "highlighted_content": null,
+        "id": 22898885,
+        "start_time": 3318.918,
+        "url": "https://faqieh.com/ar/media/909000?t=3318.918"
+      },
+      {
+        "content": "قبله قبله أثناء بس قبل رتبناها قبل شوي غسل الغسل الوضوء رقمه رقم خمسة ولا ستة قلنا ها رقم ستة الوضوء رقم ستة السؤال الثاني",
+        "end_time": 3364.41,
+        "formatted_timestamp": "55:46",
+        "highlighted_content": null,
+        "id": 22898886,
+        "start_time": 3346.79,
+        "url": "https://faqieh.com/ar/media/909000?t=3346.79"
+      },
+      {
+        "content": "انت وينك فيه؟ انت كنت حاضر قبل شوي شرحته بالتفصيل الشق الايمن هذا رقم تسعة حاطينه هنا ذكرناه رقم تسعة",
+        "end_time": 3382.192,
+        "formatted_timestamp": "56:08",
+        "highlighted_content": null,
+        "id": 22898887,
+        "start_time": 3368.198,
+        "url": "https://faqieh.com/ar/media/909000?t=3368.198"
+      },
+      {
+        "content": "سأرسل انتم انتم عندكم مجموعه وين حق في مجموعه للدرس صح ولا لا؟ خلاص انا سأرسلها للشيخ علي ابو عبد الملك ينزلها لكم صفه الغسل سأرسلها الان ان شاء الله ارجو ان واللي عندك هي يا محمد انت",
+        "end_time": 3401.776,
+        "formatted_timestamp": "56:22",
+        "highlighted_content": null,
+        "id": 22898888,
+        "start_time": 3382.192,
+        "url": "https://faqieh.com/ar/media/909000?t=3382.192"
+      },
+      {
+        "content": "أرسلها بي دي اف كانت الشق الأيمن ثم الشق الأيسر نعم تفضل أحد عنده سؤال ها تفضل وارفع صوتك",
+        "end_time": 3417.754,
+        "formatted_timestamp": "56:41",
+        "highlighted_content": null,
+        "id": 22898889,
+        "start_time": 3401.776,
+        "url": "https://faqieh.com/ar/media/909000?t=3401.776"
+      },
+      {
+        "content": "نعم يجب عليه الغسل العوازل المعاصرة كلها توجب الغسل ما دام يحس باللذة فيجب عليه الغسل والآن الفقهاء يتكلمون عن عوازل ما لها وجود",
+        "end_time": 3437.338,
+        "formatted_timestamp": "57:03",
+        "highlighted_content": null,
+        "id": 22898890,
+        "start_time": 3423.686,
+        "url": "https://faqieh.com/ar/media/909000?t=3423.686"
+      },
+      {
+        "content": "وهي التي لا يوجد معها لذه هذا ما حد يجامع بها واضح فالعوازل اللي يسمونها الكبوت الان الموجود في الصيدليات هذا اذا جامع انزل او لم ينزل ما دام ادخل فرجه يجب عليه الاغتسال والله اعلم",
+        "end_time": 3457.594,
+        "formatted_timestamp": "57:17",
+        "highlighted_content": null,
+        "id": 22898891,
+        "start_time": 3437.606,
+        "url": "https://faqieh.com/ar/media/909000?t=3437.606"
+      },
+      {
+        "content": "عاد عندك سؤال تفضل وارفع صوتك نعم واليك ايش اي",
+        "end_time": 3477.242,
+        "formatted_timestamp": "57:38",
+        "highlighted_content": null,
+        "id": 22898892,
+        "start_time": 3458.63,
+        "url": "https://faqieh.com/ar/media/909000?t=3458.63"
+      },
+      {
+        "content": "إذا كان فقيها يعرف الترتيب وخرج مرتبا فلا بأس، قد توضأ. نعم. في أحد عنده سؤال؟ تفضل ارفع صوتك.",
+        "end_time": 3495.962,
+        "formatted_timestamp": "58:02",
+        "highlighted_content": null,
+        "id": 22898893,
+        "start_time": 3482.15,
+        "url": "https://faqieh.com/ar/media/909000?t=3482.15"
+      },
+      {
+        "content": "والله الأفضل الاغتسال نحن في درس نحن في درس كلمني بعد الساعة ١١ الأفضل",
+        "end_time": 3513.818,
+        "formatted_timestamp": "58:18",
+        "highlighted_content": null,
+        "id": 22898894,
+        "start_time": 3498.822,
+        "url": "https://faqieh.com/ar/media/909000?t=3498.822"
+      },
+      {
+        "content": "الاغتسال في خير الدش لأنه أوفر أوفر للماء، الدش يعني يصعب فيه توفير الماء والله أعلم. نعم، عاد عنده سؤال؟ تفضل ارفع صوتك.",
+        "end_time": 3528.826,
+        "formatted_timestamp": "58:34",
+        "highlighted_content": null,
+        "id": 22898895,
+        "start_time": 3514.662,
+        "url": "https://faqieh.com/ar/media/909000?t=3514.662"
+      },
+      {
+        "content": "تتوضأ تغتسل بسبب ماذا؟ تروش ماذا؟ ايش فيه؟ لازم تتوضأ عشان تصلي لازم تتوضأ",
+        "end_time": 3550.56,
+        "formatted_timestamp": "58:53",
+        "highlighted_content": null,
+        "id": 22898896,
+        "start_time": 3533.734,
+        "url": "https://faqieh.com/ar/media/909000?t=3533.734"
+      },
+      {
+        "content": "إلا إذا كان يا أخوان تسألون أسئلة أنا أشبعتها كلاما أشبعتها وذكرت أمثلة صورها فلا أدري أين يذهب الذاهب منكم يذهب إلى البقيع ثم يعود نعم",
+        "end_time": 3566.33,
+        "formatted_timestamp": "59:10",
+        "highlighted_content": null,
+        "id": 22898897,
+        "start_time": 3550.56,
+        "url": "https://faqieh.com/ar/media/909000?t=3550.56"
+      },
+      {
+        "content": "لا ما عليها غسل حقن البويضة التي من زوجها ليس فيه اغتسال طيب تفضل يا زياد",
+        "end_time": 3589.274,
+        "formatted_timestamp": "59:37",
+        "highlighted_content": null,
+        "id": 22898898,
+        "start_time": 3577.062,
+        "url": "https://faqieh.com/ar/media/909000?t=3577.062"
+      },
+      {
+        "content": "نعم يقولون إن سبق نومه تفكير أو ملاعبة فهذا مذي غالبا وإن لم يسبقه فالغالب أنه مني",
+        "end_time": 3622.234,
+        "formatted_timestamp": "1:00:04",
+        "highlighted_content": null,
+        "id": 22898899,
+        "start_time": 3604.87,
+        "url": "https://faqieh.com/ar/media/909000?t=3604.87"
+      },
+      {
+        "content": "لكن إذا شك ولم يكن هناك أي قرائن فنغلب الأصل هنا ما هو الأصل؟ الطهارة وعدم وجوب الاغتسال لكنه لابد أن ينظر يشوف الرائحة اللون فإذا تبين له أنه",
+        "end_time": 3642.256,
+        "formatted_timestamp": "1:00:22",
+        "highlighted_content": null,
+        "id": 22898900,
+        "start_time": 3622.502,
+        "url": "https://faqieh.com/ar/media/909000?t=3622.502"
+      },
+      {
+        "content": "من يجب عليه اغتسال؟ لم أجدها عندي سبحان الله كانت موجودة لكن ذكرني يا محمد أنزلها صفة الغسل",
+        "end_time": 3658.138,
+        "formatted_timestamp": "1:00:42",
+        "highlighted_content": null,
+        "id": 22898901,
+        "start_time": 3642.256,
+        "url": "https://faqieh.com/ar/media/909000?t=3642.256"
+      },
+      {
+        "content": "طيب اقرأ، اقرأ يا شيخ، اقرأ، عندنا اليوم كتاب جديد، وهو كتاب",
+        "end_time": 3668.602,
+        "formatted_timestamp": "1:00:59",
+        "highlighted_content": null,
+        "id": 22898902,
+        "start_time": 3659.718,
+        "url": "https://faqieh.com/ar/media/909000?t=3659.718"
+      },
+      {
+        "content": "مقدمة التفسير للشيخ عبد الرحمن بن محمد بن قاسم العاصمي القحطاني الحنبلي رحمه الله تعالى، نعم اقرأ",
+        "end_time": 3683.866,
+        "formatted_timestamp": "1:01:10",
+        "highlighted_content": null,
+        "id": 22898903,
+        "start_time": 3670.182,
+        "url": "https://faqieh.com/ar/media/909000?t=3670.182"
+      },
+      {
+        "content": "لعدة اسئله في في الفاصل الثالث بعد شوي بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاه والسلام على اشرف الانبياء والمرسلين اللهم اغفر لنا ولشيخنا وللحاضرين وللمسلمين قال رحمنا الله واياه بسم الله الرحمن الرحيم",
+        "end_time": 3704.24,
+        "formatted_timestamp": "1:01:24",
+        "highlighted_content": null,
+        "id": 22898904,
+        "start_time": 3684.486,
+        "url": "https://faqieh.com/ar/media/909000?t=3684.486"
+      },
+      {
+        "content": "الحمد لله الذي انزل الكتاب تبيانا لكل شيء وهدى، واشهد ان لا اله الا الله الحق المبين، واشهد ان محمدا عبده ورسوله الصادق الامين، صلى الله عليه وعلى اله واصحابه والتابعين، وسلم تسليما كثيرا.",
+        "end_time": 3723.872,
+        "formatted_timestamp": "1:01:44",
+        "highlighted_content": null,
+        "id": 22898905,
+        "start_time": 3704.24,
+        "url": "https://faqieh.com/ar/media/909000?t=3704.24"
+      },
+      {
+        "content": "أما بعد، فهذه مقدمة في التفسير تعين على فهم القرآن العظيم الجدير بأن تصرف له الهمم، ففيه الهدى والنور، ومن أخذ به هدي إلى صراط مستقيم.",
+        "end_time": 3739.578,
+        "formatted_timestamp": "1:02:03",
+        "highlighted_content": null,
+        "id": 22898906,
+        "start_time": 3723.872,
+        "url": "https://faqieh.com/ar/media/909000?t=3723.872"
+      },
+      {
+        "content": "طيب بسم الله الرحمن الرحيم الحمد لله وصلى الله وسلم على رسول الله وعلى اله واصحابه ومن اهتدى بهداه اما بعد هذا الكتاب كتاب مختصر نافع مفيد مبارك ومؤلفه ايضا عالم معروف من علماء اهل السنه الكبار وهو عالم",
+        "end_time": 3760.528,
+        "formatted_timestamp": "1:02:20",
+        "highlighted_content": null,
+        "id": 22898907,
+        "start_time": 3740.774,
+        "url": "https://faqieh.com/ar/media/909000?t=3740.774"
+      },
+      {
+        "content": "من نافع نفع الله بكتبه ومؤلفاته وهو الشيخ عبد الرحمن بن محمد بن قاسم رحمه الله تعالى وهو من كبار اهل العلم المعاصرين توفي رحمه الله تعالى عام 1393 هجريه وله كتب",
+        "end_time": 3780.048,
+        "formatted_timestamp": "1:02:40",
+        "highlighted_content": null,
+        "id": 22898908,
+        "start_time": 3760.528,
+        "url": "https://faqieh.com/ar/media/909000?t=3760.528"
+      },
+      {
+        "content": "مطبوعه ومشهوره اشهرها على الاطلاق وهو من اشهر الكتب المؤلفه في هذا العصر في الفقه كتاب الحاشيه المشهور حاشيه الشيخ عبد الرحمن بن قاسم على كتاب الروض المربع وهي حاشيه تعتبر من الطف واجمل ما كتب في الفقه في هذا العصر وقد جملها بكثير",
+        "end_time": 3799.568,
+        "formatted_timestamp": "1:03:00",
+        "highlighted_content": null,
+        "id": 22898909,
+        "start_time": 3780.048,
+        "url": "https://faqieh.com/ar/media/909000?t=3780.048"
+      },
+      {
+        "content": "من النقول عن محققي العلماء وبخاصه الشيخين ابن تيميه وابن القيم رحمه الله علينا وعليهم اجمعين وله ايضا المجموع العظيم الذي جمعه من مؤلفات ورسائل وكتب وفتاوى شيخ الاسلام ابن تيميه رحمه الله تعالى",
+        "end_time": 3819.296,
+        "formatted_timestamp": "1:03:19",
+        "highlighted_content": null,
+        "id": 22898910,
+        "start_time": 3799.568,
+        "url": "https://faqieh.com/ar/media/909000?t=3799.568"
+      },
+      {
+        "content": "وهو مجموع فتاوى شيخ الاسلام ابن تيميه المطبوع في 37 مجلد 35 كتاب ومجلدان للفهارس المفصله صنعها ابنه محمد رحمه الله",
+        "end_time": 3838.682,
+        "formatted_timestamp": "1:03:39",
+        "highlighted_content": null,
+        "id": 22898911,
+        "start_time": 3819.296,
+        "url": "https://faqieh.com/ar/media/909000?t=3819.296"
+      },
+      {
+        "content": "وله ايضا حاشيه على كتاب التوحيد نافعه ومفيده وله كتب اخرى غير هذا كتبه في الجمله كلها كتب نافعه ومفيده رحمه الله تعالى وتميز هو بحسن الجمع وحسن الترتيب وحسن التاليف فرحمه الله",
+        "end_time": 3860.56,
+        "formatted_timestamp": "1:03:58",
+        "highlighted_content": null,
+        "id": 22898912,
+        "start_time": 3838.854,
+        "url": "https://faqieh.com/ar/media/909000?t=3838.854"
+      },
+      {
+        "content": "وأجزل الله له المثوبة على ما نفع الأمة، الحقيقة كتبه كلها نافعة ومفيدة.",
+        "end_time": 3868.826,
+        "formatted_timestamp": "1:04:20",
+        "highlighted_content": null,
+        "id": 22898913,
+        "start_time": 3860.56,
+        "url": "https://faqieh.com/ar/media/909000?t=3860.56"
+      },
+      {
+        "content": "ومن هذه المقدمه الجميله النافعه اللطيفه المفيده مقدمه التفسير وهذه المقدمه هي للشيخ رحمه الله وحاشيتها ايضا المطبوعه معها هي ايضا للشيخ رحمه الله يتوهم بعض صغار طلبه العلم ان المقدمه",
+        "end_time": 3889.392,
+        "formatted_timestamp": "1:04:29",
+        "highlighted_content": null,
+        "id": 22898914,
+        "start_time": 3869.638,
+        "url": "https://faqieh.com/ar/media/909000?t=3869.638"
+      },
+      {
+        "content": "مقدمه هي مقدمه ابن تيميه، لا هذا مو بصحيح. مقدمه ابن تيميه له شيخ الاسلام ابن تيميه مقدمه على التفسير مستقله، تختلف عن مقدمه مقدمه الشيخ عبد الرحمن بن قاسم، هذا شيء وهذا لكن الاسم واحد. مقدمه التفسير لشيخ الاسلام ابن تيميه",
+        "end_time": 3908.912,
+        "formatted_timestamp": "1:04:49",
+        "highlighted_content": null,
+        "id": 22898915,
+        "start_time": 3889.392,
+        "url": "https://faqieh.com/ar/media/909000?t=3889.392"
+      },
+      {
+        "content": "هذه طبعت طبعات كثيرة وشرحت أيضا شروح كثيرة لكن لا أعرف لا أعرف ولا أذكر أن الشيخ بن قاسم شرحها أو حشا أو علق عليها",
+        "end_time": 3922.464,
+        "formatted_timestamp": "1:05:08",
+        "highlighted_content": null,
+        "id": 22898916,
+        "start_time": 3908.912,
+        "url": "https://faqieh.com/ar/media/909000?t=3908.912"
+      },
+      {
+        "content": "وكأنه رضي الله عنها موجوده ضمن المجلد رقم 13 المجلد الثالث عشر من الفتاوى موجوده كامله. ولعل الشيخ بن قاسم يعني ما رأى ان يعلق عليها ورأى ان يؤلف مؤلفا مستقلا لانه رأى ان شيخ الاسلام",
+        "end_time": 3942.032,
+        "formatted_timestamp": "1:05:22",
+        "highlighted_content": null,
+        "id": 22898917,
+        "start_time": 3922.464,
+        "url": "https://faqieh.com/ar/media/909000?t=3922.464"
+      },
+      {
+        "content": "اطال النفس في المقدمه وقد تكون مقدمه شيخ الاسلام لانها مرتجله ليس فيها يعني ذاك الترتيب والتدقيق فلعله راى ان يؤلف كتاب يضمنه مختصر لهذه المقدمه مع الترتيب والتقسيم",
+        "end_time": 3961.552,
+        "formatted_timestamp": "1:05:42",
+        "highlighted_content": null,
+        "id": 22898918,
+        "start_time": 3942.032,
+        "url": "https://faqieh.com/ar/media/909000?t=3942.032"
+      },
+      {
+        "content": "ولذلك كتاب الشيخ في الحقيقة هذا الذي بين أيدينا هو تقريبا أخذه من ثلاثة كتب",
+        "end_time": 3970.746,
+        "formatted_timestamp": "1:06:01",
+        "highlighted_content": null,
+        "id": 22898919,
+        "start_time": 3961.552,
+        "url": "https://faqieh.com/ar/media/909000?t=3961.552"
+      },
+      {
+        "content": "وقد يكون أضاف إليها غيرها، فأكثر ما فيه هو من كلام شيخ الإسلام بن تيمية، والثاني من كتاب الإتقان في علوم القرآن للسيوطي",
+        "end_time": 3985.146,
+        "formatted_timestamp": "1:06:11",
+        "highlighted_content": null,
+        "id": 22898920,
+        "start_time": 3971.11,
+        "url": "https://faqieh.com/ar/media/909000?t=3971.11"
+      },
+      {
+        "content": "والثالث وبخاصه اخر الكتاب من كتاب التبيان في اداب حملة القران للنووي فتقريبا مصادر مقدمه ابن جاسم هي هذه الكتب الثلاثه وفيه ربما من غيرها ولم اتتبعه لكن",
+        "end_time": 4005.712,
+        "formatted_timestamp": "1:06:25",
+        "highlighted_content": null,
+        "id": 22898921,
+        "start_time": 3985.958,
+        "url": "https://faqieh.com/ar/media/909000?t=3985.958"
+      },
+      {
+        "content": "لكن هذا الذي ظهر وهذا الذي أشار إليه بعض الباحثين",
+        "end_time": 4011.514,
+        "formatted_timestamp": "1:06:45",
+        "highlighted_content": null,
+        "id": 22898922,
+        "start_time": 4005.712,
+        "url": "https://faqieh.com/ar/media/909000?t=4005.712"
+      },
+      {
+        "content": "وتميزت هذه المقدمه بالتقسيم والترتيب والتفقيط فكانها مبوبه ولهذا الشيخ بن قاسم رحمه الله ذكر في هذه المقدمه ثماني عشره موضوعا او فصلا او بابا يعنون لها",
+        "end_time": 4033.776,
+        "formatted_timestamp": "1:06:54",
+        "highlighted_content": null,
+        "id": 22898923,
+        "start_time": 4014.022,
+        "url": "https://faqieh.com/ar/media/909000?t=4014.022"
+      },
+      {
+        "content": "بعناوين مستقله بدأها بتنزيل القرآن يعني انه منزل غير مخلوق وإجماع السلف على ان القرآن كلام الله على ان القرآن كلام الله جل وعلا منزل غير مخلوق وختمها بالتلاوه",
+        "end_time": 4053.53,
+        "formatted_timestamp": "1:07:13",
+        "highlighted_content": null,
+        "id": 22898924,
+        "start_time": 4033.776,
+        "url": "https://faqieh.com/ar/media/909000?t=4033.776"
+      },
+      {
+        "content": "وهو شيء من آداب التلاوة وضمنها مسائل أخرى سنشير إليها ستأتي طبعا في مواضيعها وإذا أردتم سردتنا موضوعاتها التي ذكرها تحبون هذا لكي بس نأخذ تصور عن الكتاب",
+        "end_time": 4075.802,
+        "formatted_timestamp": "1:07:33",
+        "highlighted_content": null,
+        "id": 22898925,
+        "start_time": 4053.766,
+        "url": "https://faqieh.com/ar/media/909000?t=4053.766"
+      },
+      {
+        "content": "أنا جردتها من الكتاب جرداً الأول تنزيل القرآن، الثاني والمراد بتنزيل القرآن نزوله وأنه كلام الله يعني أنه غير مخلوق. الثاني مواضع نزول القرآن، الثالث إنزال القرآن يعني كيف ومتى نزل القرآن.",
+        "end_time": 4096.656,
+        "formatted_timestamp": "1:07:56",
+        "highlighted_content": null,
+        "id": 22898926,
+        "start_time": 4076.742,
+        "url": "https://faqieh.com/ar/media/909000?t=4076.742"
+      },
+      {
+        "content": "الرابع اسباب النزول فهذه الاربعه الفصول في هذا الباب هي متعلقه بنزول القران الكريم وحقيقته. الخامس عامه وخاصه. السادس الناسخ والمنسوخ. السابع المحكم والمتشابه. الثامن التأويل.",
+        "end_time": 4116.336,
+        "formatted_timestamp": "1:08:16",
+        "highlighted_content": null,
+        "id": 22898927,
+        "start_time": 4096.656,
+        "url": "https://faqieh.com/ar/media/909000?t=4096.656"
+      },
+      {
+        "content": "تأويل ومعاني التأويل لأن التأويل مرتبط بالتفسير كما سيأتي. التاسع نفي المجاز. العاشر الإعجاز، إعجاز القرآن الكريم. الحادي عشر الأمثال في القرآن الكريم، الثاني عشر أقسام القرآن، يعني القسم في القرآن الكريم، إقسامات القرآن الكريم.",
+        "end_time": 4138.832,
+        "formatted_timestamp": "1:08:36",
+        "highlighted_content": null,
+        "id": 22898928,
+        "start_time": 4116.336,
+        "url": "https://faqieh.com/ar/media/909000?t=4116.336"
+      },
+      {
+        "content": "أو الأقسام بمعنى جمع القسم في القرآن الكريم الثالث عشر الخبر والإنشاء يعني أن القرآن فيه أخبار وفيه إنشاءات وهي الأوامر الرابع عشر طرق التفسير",
+        "end_time": 4155.738,
+        "formatted_timestamp": "1:08:58",
+        "highlighted_content": null,
+        "id": 22898929,
+        "start_time": 4138.832,
+        "url": "https://faqieh.com/ar/media/909000?t=4138.832"
+      },
+      {
+        "content": "وما يتعلق بها من انواع التفسير وانواع المفسرين وكتب التفسير وهذا من افضل الابواب في هذا الكتاب. الخامس عشر وهو الذي يليه عفوا التفاسير وانواع التفاسير واقسامها وعامه ما في هذا الكتاب اخذه من ابن تيميه",
+        "end_time": 4175.92,
+        "formatted_timestamp": "1:09:16",
+        "highlighted_content": null,
+        "id": 22898930,
+        "start_time": 4156.166,
+        "url": "https://faqieh.com/ar/media/909000?t=4156.166"
+      },
+      {
+        "content": "وأضاف إلى شيء يسير من غيره مثل ذكره لابن كثير ابن كثير ما ذكره شيخ الإسلام ابن تيميه إلا أنه جاء بعده السادس عشر سبب الاختلاف في التفسير وأنواعه السابع عشر حقيقة التفسير ومعناه",
+        "end_time": 4195.674,
+        "formatted_timestamp": "1:09:35",
+        "highlighted_content": null,
+        "id": 22898931,
+        "start_time": 4175.92,
+        "url": "https://faqieh.com/ar/media/909000?t=4175.92"
+      },
+      {
+        "content": "التلاوة وآداب التلاوة، هذه ثماني عشرة موضوع ذكرها ابن قاسم في المقدمة، في المقدمة",
+        "end_time": 4211.77,
+        "formatted_timestamp": "1:09:55",
+        "highlighted_content": null,
+        "id": 22898932,
+        "start_time": 4195.974,
+        "url": "https://faqieh.com/ar/media/909000?t=4195.974"
+      },
+      {
+        "content": "اشرت انا اشارات سريعه الى مزايا المقدمه وهي مزايا مهمه جدا يعني قد يؤخذ على مقدمه ابن قاسم رحمه الله بعض الماخذ التي لا تقلل من قيمتها لكنه طبيعه عمل البشر انه",
+        "end_time": 4233.936,
+        "formatted_timestamp": "1:10:14",
+        "highlighted_content": null,
+        "id": 22898933,
+        "start_time": 4214.182,
+        "url": "https://faqieh.com/ar/media/909000?t=4214.182"
+      },
+      {
+        "content": "لم يرتب الفصول هذه ترتيبا جيدا مناسبا فلو بدا بالتفسير لكان اولى ثم ينتقل منه الى غيره لانه الموضوع هو موضوع التفسير ثم انه فصل بين التفسير والتاويل فلو جمع بينهما فبدا بالتفسير ثم ثنى بالتاويل لكان اولى انما فصل",
+        "end_time": 4253.456,
+        "formatted_timestamp": "1:10:33",
+        "highlighted_content": null,
+        "id": 22898934,
+        "start_time": 4233.936,
+        "url": "https://faqieh.com/ar/media/909000?t=4233.936"
+      },
+      {
+        "content": "بينهما بعده فصول ومن ذاك انه تكلم عن القران نفسه بكلام كثير وهذا ما هو من علم التفسير اساسا انما هو من علوم القران",
+        "end_time": 4266.874,
+        "formatted_timestamp": "1:10:53",
+        "highlighted_content": null,
+        "id": 22898935,
+        "start_time": 4253.456,
+        "url": "https://faqieh.com/ar/media/909000?t=4253.456"
+      },
+      {
+        "content": "بل ربما كان كلامه عن القرآن نفسه أكثر من كلامه عن التفسير في بعض الفصول",
+        "end_time": 4275.408,
+        "formatted_timestamp": "1:11:07",
+        "highlighted_content": null,
+        "id": 22898936,
+        "start_time": 4267.622,
+        "url": "https://faqieh.com/ar/media/909000?t=4267.622"
+      },
+      {
+        "content": "ومنها انه توسع رحمه الله بادخال بعض الموضوعات التي ليست من صلب مقدمات التفسير واصول التفسير وان كانت لها به تعلق يعني مثل كلامه عن حقيقه القران وكلامه عن نزول القران الى بيت العزه",
+        "end_time": 4295.056,
+        "formatted_timestamp": "1:11:15",
+        "highlighted_content": null,
+        "id": 22898937,
+        "start_time": 4275.408,
+        "url": "https://faqieh.com/ar/media/909000?t=4275.408"
+      },
+      {
+        "content": "هذه موجوده في علوم القران لكنها ليست من ذات مقدمات التفسير او من اصول التفسير ايضا توسع بانه ادخل ما يتعلق بالتلاوه واداب التلاوه وبعض احكام المصحف في هذا وهي ايضا ليست ليس لها علاقه بموضوع",
+        "end_time": 4314.576,
+        "formatted_timestamp": "1:11:35",
+        "highlighted_content": null,
+        "id": 22898938,
+        "start_time": 4295.056,
+        "url": "https://faqieh.com/ar/media/909000?t=4295.056"
+      },
+      {
+        "content": "مقدمات التفسير حتى لو تكلم عن حكم السفر بالمصحف الى بلاد المحاربين الكفار المحاربين وهذا ما له علاقه بعلم اصول التفسير مما يمكن ان يؤخذ على مقدمه ابن كثير ابن ابن",
+        "end_time": 4334.096,
+        "formatted_timestamp": "1:11:54",
+        "highlighted_content": null,
+        "id": 22898939,
+        "start_time": 4314.576,
+        "url": "https://faqieh.com/ar/media/909000?t=4314.576"
+      },
+      {
+        "content": "بن قاسم رحمه الله انه لم يعتني بذكر قواعد التفسير قواعد التفسير يعني كثيره يعني لم يعتني بذكرها اشار اشارات الى بعضها في كلام مجمل لا على انه قواعد ايضا ومما",
+        "end_time": 4353.616,
+        "formatted_timestamp": "1:12:14",
+        "highlighted_content": null,
+        "id": 22898940,
+        "start_time": 4334.096,
+        "url": "https://faqieh.com/ar/media/909000?t=4334.096"
+      },
+      {
+        "content": "يمكن ان يؤخذ على الشيخ رحمه الله انه ايضا لم يتكلم عن قواعد الترجيح في التفسير وهي من اهم قواعد التفسير ومن اهم ما يتعلق باصول التفسير ومما يؤخذ ايضا على المقدمه ان الشيخ رحمه الله خلا كتابه",
+        "end_time": 4373.136,
+        "formatted_timestamp": "1:12:33",
+        "highlighted_content": null,
+        "id": 22898941,
+        "start_time": 4353.616,
+        "url": "https://faqieh.com/ar/media/909000?t=4353.616"
+      },
+      {
+        "content": "الا نادرا من الامثله يعني لابد من التمثيل وضرب الصور بالايات الكريمه وبالتفاسير الصحيحه والتفاسير الباطله فالكتاب يعني قليل جدا يذكر فيه الان ذكر امثله يسيره جدا",
+        "end_time": 4392.656,
+        "formatted_timestamp": "1:12:53",
+        "highlighted_content": null,
+        "id": 22898942,
+        "start_time": 4373.136,
+        "url": "https://faqieh.com/ar/media/909000?t=4373.136"
+      },
+      {
+        "content": "في بعض المواضع لكن الكتاب يعني يكاد يخلو من التمثيل هذه بعض المؤاخذات لكنها يعني",
+        "end_time": 4404.698,
+        "formatted_timestamp": "1:13:12",
+        "highlighted_content": null,
+        "id": 22898943,
+        "start_time": 4392.656,
+        "url": "https://faqieh.com/ar/media/909000?t=4392.656"
+      },
+      {
+        "content": "لا لا لا تقلل من قيمه هذا الكتاب العظيم لهذا المؤلف العظيم رحمه الله تعالى لكن هي طبيعه اي كتاب يكتبها البشر وهي ايضا انما نذكرها تنبيها للكاتبين في موضوع اصول التفسير او في موضوع",
+        "end_time": 4425.104,
+        "formatted_timestamp": "1:13:25",
+        "highlighted_content": null,
+        "id": 22898944,
+        "start_time": 4405.35,
+        "url": "https://faqieh.com/ar/media/909000?t=4405.35"
+      },
+      {
+        "content": "مقدمات التفسير انهم يعتنون بهذه الموضوعات التي او الامور التي لربما اخلت بها هذه المقدمه لكنها في المقدمه في الجنه تعتبر من احسن ما كتب في هذا الباب وبخاصه قد جملها الشيخ رحمه",
+        "end_time": 4444.624,
+        "formatted_timestamp": "1:13:45",
+        "highlighted_content": null,
+        "id": 22898945,
+        "start_time": 4425.104,
+        "url": "https://faqieh.com/ar/media/909000?t=4425.104"
+      },
+      {
+        "content": "رحمه الله بالحاشية التي كتبها فهي حاشيه جميله جدا وضافيه ووافيه وعظيمه الحقيقه فالشيخ رحمه الله لم يالو جهدا لا في اصله ولا في حاشيته هذه بعض اللطائف المتعلقه بالمقدمه",
+        "end_time": 4471.648,
+        "formatted_timestamp": "1:14:04",
+        "highlighted_content": null,
+        "id": 22898946,
+        "start_time": 4444.624,
+        "url": "https://faqieh.com/ar/media/909000?t=4444.624"
+      },
+      {
+        "content": "سوف نتكلم الآن عن مبادئ علم التفسير بإختصار شديد قدر ما نستطيع",
+        "end_time": 4485.21,
+        "formatted_timestamp": "1:14:31",
+        "highlighted_content": null,
+        "id": 22898947,
+        "start_time": 4471.648,
+        "url": "https://faqieh.com/ar/media/909000?t=4471.648"
+      },
+      {
+        "content": "والا المبادئ تحتاج وقت أطول الحقيقة لكني لا أريد أن أؤجلها إلى الأسبوع القادم حتى نبدأ بذكر الأسبوع القادم إن شاء الله نبدأ بالفصل الأول وهو تنزيل القر-تنزيل القرآن أو نزول القرآن",
+        "end_time": 4505.594,
+        "formatted_timestamp": "1:14:46",
+        "highlighted_content": null,
+        "id": 22898948,
+        "start_time": 4486.886,
+        "url": "https://faqieh.com/ar/media/909000?t=4486.886"
+      },
+      {
+        "content": "مبادئ أي علم عند العلماء عشرة ذكرها الشيخ اللغوي الأديب محمد بن علي الصبان من علماء القرن الثالث عشر في منظومة لطيفة ينبغي لطالب أن يحفظها سأذكرها لكم باختصار حاولوا تكتبونها واللي تفوته ممكن أنه يراجع في التسجيل",
+        "end_time": 4534.938,
+        "formatted_timestamp": "1:15:09",
+        "highlighted_content": null,
+        "id": 22898949,
+        "start_time": 4509.318,
+        "url": "https://faqieh.com/ar/media/909000?t=4509.318"
+      },
+      {
+        "content": "واللي بيحفظها ممن لم يكن حفظها الاسبوع القادم بجيب معي ثلاث كتب ان شاء الله يذكرني يا محمد جائزه موجود في جوائز؟ اوه هذه ثلاثه بثلاثه ان شاء الله وشو هذا؟ طيب ما شاء الله يجوز اني انا اجاوب على الاسئله كلها واخذ الثلاث",
+        "end_time": 4556.144,
+        "formatted_timestamp": "1:15:36",
+        "highlighted_content": null,
+        "id": 22898950,
+        "start_time": 4536.006,
+        "url": "https://faqieh.com/ar/media/909000?t=4536.006"
+      },
+      {
+        "content": "أنا أجاوب على أسئلتكم أنتم أنتم تسألون أجاوب الحمد لله أكثر إجاباتي صحيحة ما يكفي هذا أخذ هذه الجوائز",
+        "end_time": 4574.298,
+        "formatted_timestamp": "1:15:56",
+        "highlighted_content": null,
+        "id": 22898951,
+        "start_time": 4556.144,
+        "url": "https://faqieh.com/ar/media/909000?t=4556.144"
+      },
+      {
+        "content": "دائم يجيبون جوائز للطلبة ومساكين المعلم اللي يتعب ويحضن ما يجيبون له جوائز ها؟ الله اكبر وانتم مجركم مو على الله",
+        "end_time": 4592.73,
+        "formatted_timestamp": "1:16:14",
+        "highlighted_content": null,
+        "id": 22898952,
+        "start_time": 4574.886,
+        "url": "https://faqieh.com/ar/media/909000?t=4574.886"
+      },
+      {
+        "content": "أستغفر الله - نعم يقول: إن مبادئ كل فن عشرة، إن مبادئ كل فن عشرة",
+        "end_time": 4613.21,
+        "formatted_timestamp": "1:16:35",
+        "highlighted_content": null,
+        "id": 22898953,
+        "start_time": 4595.078,
+        "url": "https://faqieh.com/ar/media/909000?t=4595.078"
+      },
+      {
+        "content": "الحدُّ والموضوع ثم الثمرة. الحدُّ والموضوع ثم الثمرة. ونسبة وفضله والواضع. ونسبة وفضله والواضع.",
+        "end_time": 4634.682,
+        "formatted_timestamp": "1:16:55",
+        "highlighted_content": null,
+        "id": 22898954,
+        "start_time": 4615.11,
+        "url": "https://faqieh.com/ar/media/909000?t=4615.11"
+      },
+      {
+        "content": "الاسم الاستمداد حكم الشارع مسائل نعم، مسائل (والبعض بالبعض اكتفى ومن درى الجميع حاز الشرفا). مسائل (والبعض بالبعض اكتفى ومن درى الجميع حاز الشرفا).",
+        "end_time": 4675.546,
+        "formatted_timestamp": "1:17:15",
+        "highlighted_content": null,
+        "id": 22898955,
+        "start_time": 4635.91,
+        "url": "https://faqieh.com/ar/media/909000?t=4635.91"
+      },
+      {
+        "content": "طيب ناخذها واحده واحده قد ما نقدر من الاختصار الحد يعني التعريف التفسير لغه ماخوذ من الفسر وهو التبيين والايضاح والكشف ومعنى التفسير في اصطلاح العلماء هو الكشف والبيان عن معاني كلام الله",
+        "end_time": 4697.328,
+        "formatted_timestamp": "1:17:55",
+        "highlighted_content": null,
+        "id": 22898956,
+        "start_time": 4675.814,
+        "url": "https://faqieh.com/ar/media/909000?t=4675.814"
+      },
+      {
+        "content": "جل وعلا وما يتعلق بذلك من بيان احكامه واسباب نزوله الى غير ذلك موضوع علم التفسير هو كلام الله جل وعلا",
+        "end_time": 4714.362,
+        "formatted_timestamp": "1:18:17",
+        "highlighted_content": null,
+        "id": 22898957,
+        "start_time": 4697.328,
+        "url": "https://faqieh.com/ar/media/909000?t=4697.328"
+      },
+      {
+        "content": "من حيث بيان معانيه وما يتعلق بذلك من أسباب النزول والنسخ والمنسوخ والأحكام وما شابه ذلك ثمرة علم التفسير أول ثمرة وأهم ثمرة فهم كلام الله جل وعلا الثاني",
+        "end_time": 4731.482,
+        "formatted_timestamp": "1:18:34",
+        "highlighted_content": null,
+        "id": 22898958,
+        "start_time": 4714.406,
+        "url": "https://faqieh.com/ar/media/909000?t=4714.406"
+      },
+      {
+        "content": "تجنب الوقوع في المعاني الباطلة التي قد تقال في كلام الله جل وعلا فهو إذا استطعت أن",
+        "end_time": 4749.584,
+        "formatted_timestamp": "1:18:54",
+        "highlighted_content": null,
+        "id": 22898959,
+        "start_time": 4734.662,
+        "url": "https://faqieh.com/ar/media/909000?t=4734.662"
+      },
+      {
+        "content": "تدرك علم التفسير عرفت المعاني الصحيحه وميزتها عن المعاني الباطله الثالث ان يكون طريقا ووسيله الى تدبر كلام الله جل وعلا الثالث الرابع ان يكون وسيله الى العمل بما في كتاب الله جل وعلا وهو واجب على كل مسلم",
+        "end_time": 4769.402,
+        "formatted_timestamp": "1:19:09",
+        "highlighted_content": null,
+        "id": 22898960,
+        "start_time": 4749.584,
+        "url": "https://faqieh.com/ar/media/909000?t=4749.584"
+      },
+      {
+        "content": "الخامس أنه وسيلة إلى الدعوة إلى ما دعا إليه القرآن، لأنك لا يمكن أن تدعو إلى ما في القرآن حتى تفهمه.",
+        "end_time": 4781.146,
+        "formatted_timestamp": "1:19:29",
+        "highlighted_content": null,
+        "id": 22898961,
+        "start_time": 4769.926,
+        "url": "https://faqieh.com/ar/media/909000?t=4769.926"
+      },
+      {
+        "content": "هذه بعض الفوائد والا فله فوائد كثيره غير هذا. نسبه علم التفسير هو احد علوم الشريعه الخمسه. احد علوم الشريعه الخمسه فهو علم من علوم الشريعه الفاضله ومن اجل هذه العلوم. علوم الشريعه في الجمله خمسه.",
+        "end_time": 4801.168,
+        "formatted_timestamp": "1:19:41",
+        "highlighted_content": null,
+        "id": 22898962,
+        "start_time": 4781.382,
+        "url": "https://faqieh.com/ar/media/909000?t=4781.382"
+      },
+      {
+        "content": "الأول علم القرآن والقراءات الثاني علم التفسير الثالث علم التوحيد والعقيده الرابع علم الحديث الخامس علم الفقه فهذه علوم الشريعه الخمسه على التفصيل وما سوى ذلك اما هي علوم موصله اليها او علوم اله",
+        "end_time": 4823.194,
+        "formatted_timestamp": "1:20:01",
+        "highlighted_content": null,
+        "id": 22898963,
+        "start_time": 4801.168,
+        "url": "https://faqieh.com/ar/media/909000?t=4801.168"
+      },
+      {
+        "content": "فالتفسير أحد هذه العلوم الأساسية الخمسة وهي علوم الشريعة من عيوني من عيوني أعيدها أبشر",
+        "end_time": 4833.882,
+        "formatted_timestamp": "1:20:23",
+        "highlighted_content": null,
+        "id": 22898964,
+        "start_time": 4823.334,
+        "url": "https://faqieh.com/ar/media/909000?t=4823.334"
+      },
+      {
+        "content": "نقول علوم الشريعة خمسة أولها علم القرآن والقراءات وأنا أفردته",
+        "end_time": 4847.616,
+        "formatted_timestamp": "1:20:34",
+        "highlighted_content": null,
+        "id": 22898965,
+        "start_time": 4834.95,
+        "url": "https://faqieh.com/ar/media/909000?t=4834.95"
+      },
+      {
+        "content": "واكثر الناس لا يفردونه تعظيما لكلام الله وتعظيما لهذا العلم فهو يستحق منا ان نجعله علما مستقلا وله منذ فجر الاسلام الى هذا اليوم له علمه المستقل وعلمائه المستقلون فلا ينبغي ان نضعه او ان نجعله تابعا لغيره بل كل العلوم",
+        "end_time": 4867.28,
+        "formatted_timestamp": "1:20:47",
+        "highlighted_content": null,
+        "id": 22898966,
+        "start_time": 4847.616,
+        "url": "https://faqieh.com/ar/media/909000?t=4847.616"
+      },
+      {
+        "content": "أيش؟ تابعة وراجعة إليه، ألستم معي في هذا؟ الحمد لله الثاني",
+        "end_time": 4878.074,
+        "formatted_timestamp": "1:21:07",
+        "highlighted_content": null,
+        "id": 22898967,
+        "start_time": 4867.28,
+        "url": "https://faqieh.com/ar/media/909000?t=4867.28"
+      },
+      {
+        "content": "علم التفسير وهو علمنا هذا الذي نتحدث عنه، الثالث علم العقيدة والتوحيد، الرابع علم الحديث، الخامس علم الفقه، هذه علوم الشريعة الخمسة",
+        "end_time": 4895.546,
+        "formatted_timestamp": "1:21:18",
+        "highlighted_content": null,
+        "id": 22898968,
+        "start_time": 4878.406,
+        "url": "https://faqieh.com/ar/media/909000?t=4878.406"
+      },
+      {
+        "content": "فضل علم التفسير طبعا علم التفسير له فضائل كثيره فضائل عامه وفضائل خاصه فالفضائل العامه انه هو سيد علوم هذه الشريعه لارتباطه بكلام الله جل وعلا وشرف العلم بشرف المعلوم",
+        "end_time": 4918.8,
+        "formatted_timestamp": "1:21:39",
+        "highlighted_content": null,
+        "id": 22898969,
+        "start_time": 4899.046,
+        "url": "https://faqieh.com/ar/media/909000?t=4899.046"
+      },
+      {
+        "content": "كونك تتعلم هذا من اعظم فيدخل في قول النبي صلى الله عليه وسلم بل في قول الله جل وعلا يرفع الله الذين امنوا منكم والذين اوتوا العلم ايش؟ درجات وفي قول النبي صلى الله عليه وسلم من يرد الله به خيرا يفقهه في الدين وهو بخصوصه دل عليه ادله ايضا في فضله منها",
+        "end_time": 4938.32,
+        "formatted_timestamp": "1:21:58",
+        "highlighted_content": null,
+        "id": 22898970,
+        "start_time": 4918.8,
+        "url": "https://faqieh.com/ar/media/909000?t=4918.8"
+      },
+      {
+        "content": "أن النبي صلى الله عليه وسلم دعا لعبد الله بن عباس فقال اللهم فقهه في الدين ثم خص التأويل فقال وعلمه ايش؟ التأويل كما في روايه احمد وابن حبان واصل الحديث في الصحيحين دون هذه الزياده ومنها أن النبي صلى الله عليه وسلم قال ما اجتمع قوم في بيت من بيوت الله يتلون ايش؟",
+        "end_time": 4957.84,
+        "formatted_timestamp": "1:22:18",
+        "highlighted_content": null,
+        "id": 22898971,
+        "start_time": 4938.32,
+        "url": "https://faqieh.com/ar/media/909000?t=4938.32"
+      },
+      {
+        "content": "كتاب الله ويتدارسون بينهم الا نزلت عليهم السكينه وغشيتهم الرحمه حفتهم الملائكه وذكرهم الله فيمن عنده فهذا في تدارس علم التفسير بالذات وان كان الصحيح ايضا ان هذا يشمل جميع علوم الشريعه لكن المنصوص عليه هو هنا",
+        "end_time": 4977.36,
+        "formatted_timestamp": "1:22:37",
+        "highlighted_content": null,
+        "id": 22898972,
+        "start_time": 4957.84,
+        "url": "https://faqieh.com/ar/media/909000?t=4957.84"
+      },
+      {
+        "content": "علم التفسير وعلم القران ومنها قول النبي صلى الله عليه وسلم خيركم من تعلم القران وعلمه هذا يدخل في علم القران علم الفاظه وعلم القران علم ايش؟ معانيه وعلم تجويده كل ما يتعلق به يكفي هذا بقي عندنا واضع",
+        "end_time": 4996.88,
+        "formatted_timestamp": "1:22:57",
+        "highlighted_content": null,
+        "id": 22898973,
+        "start_time": 4977.36,
+        "url": "https://faqieh.com/ar/media/909000?t=4977.36"
+      },
+      {
+        "content": "علم التفسير والواضع من الذي وضع علم التفسير الذي وضع علم التفسير هم المفسرون من أصحاب رسول الله صلى الله عليه وسلم وعلى رأسهم ثلاثة",
+        "end_time": 5014.938,
+        "formatted_timestamp": "1:23:16",
+        "highlighted_content": null,
+        "id": 22898974,
+        "start_time": 4996.88,
+        "url": "https://faqieh.com/ar/media/909000?t=4996.88"
+      },
+      {
+        "content": "من كبار الصحابه الذين اشتهروا بالتفسير. اشهرهم عبد الله بن عباس رضي الله تعالى عنهما والثاني عبد الله بن مسعود رضي الله عنه والثالث ابي بن كعب الانصاري رضي الله عنه. مع غيرهم من كبار الصحابه كعلي بن ابي طالب فله",
+        "end_time": 5034.992,
+        "formatted_timestamp": "1:23:35",
+        "highlighted_content": null,
+        "id": 22898975,
+        "start_time": 5015.238,
+        "url": "https://faqieh.com/ar/media/909000?t=5015.238"
+      },
+      {
+        "content": "باع طويل في التفسير وروايات كثيرة في التفسير ورويت أيضا اشياء لا بأس بها عن عمر بن الخطاب وعن ابي بكر الصديق وعن عثمان لكن علي اكثر الخلفاء روايات في التفسير.",
+        "end_time": 5052.282,
+        "formatted_timestamp": "1:23:54",
+        "highlighted_content": null,
+        "id": 22898976,
+        "start_time": 5034.992,
+        "url": "https://faqieh.com/ar/media/909000?t=5034.992"
+      },
+      {
+        "content": "وغيرهم من الصحابه كعائشه وابن عمر وغيرهما. ومن هؤلاء الثلاثه نشات مدارس التفسير المشهوره. وهي ثلاث مدارس، مدرسه عبد الله بن عباس وهي اشهر هذه المدارس واجلها وافضلها حتى قال",
+        "end_time": 5072.784,
+        "formatted_timestamp": "1:24:13",
+        "highlighted_content": null,
+        "id": 22898977,
+        "start_time": 5053.03,
+        "url": "https://faqieh.com/ar/media/909000?t=5053.03"
+      },
+      {
+        "content": "شيخ الإسلام ابن تيمية في المقدمة قال: وأفضل وأما علم التفسير فأفضله تفسير أهل مكة لأنهم أخذوه عن عبد الله بن عباس رضي الله تعالى عنه",
+        "end_time": 5089.402,
+        "formatted_timestamp": "1:24:32",
+        "highlighted_content": null,
+        "id": 22898978,
+        "start_time": 5072.784,
+        "url": "https://faqieh.com/ar/media/909000?t=5072.784"
+      },
+      {
+        "content": "وتلاميذ ابن عباس كثيرون في التفسير لكن من اشهرهم مجاهد بن جبر المكي الذي يقول عرضت القرآن على ابن عباس ثلاث مرات اوقفوا عند كل آية و",
+        "end_time": 5106.586,
+        "formatted_timestamp": "1:24:51",
+        "highlighted_content": null,
+        "id": 22898979,
+        "start_time": 5091.814,
+        "url": "https://faqieh.com/ar/media/909000?t=5091.814"
+      },
+      {
+        "content": "أملى عليه أو كتب هو عن ابن عباس معاني التفسير رضي الله عنه لكن لا يعرف هذا عنه إلا أنه يروى عنه تفسير كثير لكن ككتاب مستقل يعني لا لا لا يوجد هذا فيما أعلم",
+        "end_time": 5124.432,
+        "formatted_timestamp": "1:25:06",
+        "highlighted_content": null,
+        "id": 22898980,
+        "start_time": 5106.63,
+        "url": "https://faqieh.com/ar/media/909000?t=5106.63"
+      },
+      {
+        "content": "ومنهم سعيد بن جبير الامام المعروف ومنهم عطاء بن ابي رباح امام اهل مكه ومنهم عكرمه مولى بن عباس ومنهم ايضا طاووس بن كيسان اليماني وهذه المدرسه تسمى مدرسه اهل مكه او المدرسه",
+        "end_time": 5144.08,
+        "formatted_timestamp": "1:25:24",
+        "highlighted_content": null,
+        "id": 22898981,
+        "start_time": 5124.432,
+        "url": "https://faqieh.com/ar/media/909000?t=5124.432"
+      },
+      {
+        "content": "المكيه لان ابن عباس اقام اخر عمره كثيرا منه في مكه فاخذ عنه الناس العلم. المدرسه الثانيه مدرسه اهل المدينه، مدرسه اهل المدينه او المدرسه المدنيه وعلى راسها ابي بن كعب رضي الله عنه.",
+        "end_time": 5163.6,
+        "formatted_timestamp": "1:25:44",
+        "highlighted_content": null,
+        "id": 22898982,
+        "start_time": 5144.08,
+        "url": "https://faqieh.com/ar/media/909000?t=5144.08"
+      },
+      {
+        "content": "وله تلاميذ اشهرهم اربعه. اولهم واشهرهم زيد بن اسلم، زيد بن اسلم العدوي مولى عمر بن الخطاب رضي الله تعالى عنه، والثاني ابو العالي رفيع بن مهران الرياحي، والثالث سعيد.",
+        "end_time": 5183.12,
+        "formatted_timestamp": "1:26:03",
+        "highlighted_content": null,
+        "id": 22898983,
+        "start_time": 5163.6,
+        "url": "https://faqieh.com/ar/media/909000?t=5163.6"
+      },
+      {
+        "content": "ابن المشيب رحمه الله تعالى والرابع محمد بن كعب القرظي",
+        "end_time": 5189.914,
+        "formatted_timestamp": "1:26:23",
+        "highlighted_content": null,
+        "id": 22898984,
+        "start_time": 5183.12,
+        "url": "https://faqieh.com/ar/media/909000?t=5183.12"
+      },
+      {
+        "content": "هؤلاء الاربعه هم اشهر تلاميذ هذه المدرسه المدرسه الثالثه مدرسه عبد الله بن مسعود وهي في العراق في البصره وفي الكوفه وكثر ايضا تلاميذه في العراق وتسمى المدرسه العراقيه",
+        "end_time": 5210.256,
+        "formatted_timestamp": "1:26:30",
+        "highlighted_content": null,
+        "id": 22898985,
+        "start_time": 5190.342,
+        "url": "https://faqieh.com/ar/media/909000?t=5190.342"
+      },
+      {
+        "content": "ومن ابرز تلاميذه النخعيان علقمه بن قيس النخعي والاسود بن يزيد النخعي رحمهما الله تعالى ومن اشهرهم ايضا مسروق بن الاجدع الهمداني وعامر بن شراحيل الشعبي والحسن البصري",
+        "end_time": 5229.936,
+        "formatted_timestamp": "1:26:50",
+        "highlighted_content": null,
+        "id": 22898986,
+        "start_time": 5210.256,
+        "url": "https://faqieh.com/ar/media/909000?t=5210.256"
+      },
+      {
+        "content": "وقتاده بن دعامه السدوسي ومره بن شراحيل الهمداني ايضا هؤلاء هم اشهر العلماء في التفسير في طبقه التابعين وبالذات في هذه المدارس الثلاث. اسماء علم التفسير يسمى علم علم التفسير ويسمى علم",
+        "end_time": 5249.472,
+        "formatted_timestamp": "1:27:09",
+        "highlighted_content": null,
+        "id": 22898987,
+        "start_time": 5229.936,
+        "url": "https://faqieh.com/ar/media/909000?t=5229.936"
+      },
+      {
+        "content": "تاويل استمداد علم التفسير استمد من خمس خمسه علوم او اصول وقد تزيد على هذا اولا يستمد من القران وهو ما يسمى تفسير القران بالقران الثاني يستمد من السنه النبويه",
+        "end_time": 5269.008,
+        "formatted_timestamp": "1:27:29",
+        "highlighted_content": null,
+        "id": 22898988,
+        "start_time": 5249.472,
+        "url": "https://faqieh.com/ar/media/909000?t=5249.472"
+      },
+      {
+        "content": "والسنه النبويه فسرت كثيرا من الايات الثالث من اقوال الصحابه رضي الله عنهم الرابع من اقوال التابعين رضي الله عنهم ورحم الله واياهم الخامس من اللغه العربيه بكل ما يتعلق بها من الفاظها وبيانها ومعانيها واشعارها ولغاتها وبلاغتها و",
+        "end_time": 5288.528,
+        "formatted_timestamp": "1:27:49",
+        "highlighted_content": null,
+        "id": 22898989,
+        "start_time": 5269.008,
+        "url": "https://faqieh.com/ar/media/909000?t=5269.008"
+      },
+      {
+        "content": "غير ذلك مما يتعلق بها وأيضا تستمد اصوله من علم اصول الفقه اصول الفقه ايضا يعتبر من الامداد لعلم التفسير بالقواعد فكثير من قواعد علم التفسير مستمده من علم اصول الفقه حكم الشارع في التفسير",
+        "end_time": 5311.76,
+        "formatted_timestamp": "1:28:08",
+        "highlighted_content": null,
+        "id": 22898990,
+        "start_time": 5288.528,
+        "url": "https://faqieh.com/ar/media/909000?t=5288.528"
+      },
+      {
+        "content": "هو فرض كفايه ويتعين في بعض الاحيان بشروط يعرفها اهل العلم مسائل علم التفسير هي الايات ايات الكتاب الكريم وما يتعلق بها من المعاني والاحكام ونحو ذلك بقي عندنا من",
+        "end_time": 5331.28,
+        "formatted_timestamp": "1:28:31",
+        "highlighted_content": null,
+        "id": 22898991,
+        "start_time": 5311.76,
+        "url": "https://faqieh.com/ar/media/909000?t=5311.76"
+      },
+      {
+        "content": "مسألة لعلنا يعني نختم بها هذا الدرس من أول من ألف في علم التفسير أول من ألف في التفسير من هو اختلف العلماء رضي الله عنهم في",
+        "end_time": 5349.376,
+        "formatted_timestamp": "1:28:51",
+        "highlighted_content": null,
+        "id": 22898992,
+        "start_time": 5331.28,
+        "url": "https://faqieh.com/ar/media/909000?t=5331.28"
+      },
+      {
+        "content": "أول من كتب في التفسير وخلافهم قريب يعني والمراد أول من كتب مدونة يعني كتب كتابا لا أول من فسر القرآن لكن أول من جمع التفسير في كتاب فاختلفوا يمكن في اثنين أولهما عبد الملك بن جريج",
+        "end_time": 5377.05,
+        "formatted_timestamp": "1:29:09",
+        "highlighted_content": null,
+        "id": 22898993,
+        "start_time": 5349.376,
+        "url": "https://faqieh.com/ar/media/909000?t=5349.376"
+      },
+      {
+        "content": "المكي تلميذ عطاء بن أبي رباح المشهور، فقد ذكروا أنه أول من جمع الحديث والتفسير",
+        "end_time": 5387.642,
+        "formatted_timestamp": "1:29:37",
+        "highlighted_content": null,
+        "id": 22898994,
+        "start_time": 5377.35,
+        "url": "https://faqieh.com/ar/media/909000?t=5377.35"
+      },
+      {
+        "content": "وكانت وفاته عام 149 وقيل 150 هجري، وقال آخرون أول من كتب في التفسير هو مقاتل بن سليمان البلخي المفسر المشهور.",
+        "end_time": 5404.154,
+        "formatted_timestamp": "1:29:47",
+        "highlighted_content": null,
+        "id": 22898995,
+        "start_time": 5387.814,
+        "url": "https://faqieh.com/ar/media/909000?t=5387.814"
+      },
+      {
+        "content": "وكتابه مطبوع اليوم في خمس مجلدات، أما تفسير ابن جريج فلا يعرف اليوم يعتبر من المفقودات، لكنه موجود في كثير من الكتب بأسانيد ضمنوها ضمن ضمنها كثير من المفسرين المسندين كتبهم في التفسير.",
+        "end_time": 5423.45,
+        "formatted_timestamp": "1:30:04",
+        "highlighted_content": null,
+        "id": 22898996,
+        "start_time": 5404.646,
+        "url": "https://faqieh.com/ar/media/909000?t=5404.646"
+      },
+      {
+        "content": "وقد يجمع بين الرأيين انهما كتبا في وقت واحد او ان ابن جريج اول من كتب في الحجاز ومقاتل اول من كتب في خراسان والعراق في المشرق",
+        "end_time": 5444.474,
+        "formatted_timestamp": "1:30:25",
+        "highlighted_content": null,
+        "id": 22898997,
+        "start_time": 5425.286,
+        "url": "https://faqieh.com/ar/media/909000?t=5425.286"
+      },
+      {
+        "content": "أو يقال أن ابن جريج هو أول من دون التفسير المسند لأن ابن جريج عامة تفسيره اللي ينقل هو روايات أسانيد حدثنا حدثنا ما فيه اجتهادات منه يعني",
+        "end_time": 5461.114,
+        "formatted_timestamp": "1:30:44",
+        "highlighted_content": null,
+        "id": 22898998,
+        "start_time": 5444.614,
+        "url": "https://faqieh.com/ar/media/909000?t=5444.614"
+      },
+      {
+        "content": "واما تفسير مقاتل فقليل جدا حدثنا فيه كله يفسر من راسه باللغه العربيه وقد ينقل بعض الاثار بالاسناد لكن ليست كثيره فيه كما هي في التفسير الماثور وهذا نوع من الجمع وليس مهما لكن هو مجرد يعني جمع بين هذه الاراء",
+        "end_time": 5481.136,
+        "formatted_timestamp": "1:31:01",
+        "highlighted_content": null,
+        "id": 22898999,
+        "start_time": 5461.382,
+        "url": "https://faqieh.com/ar/media/909000?t=5461.382"
+      },
+      {
+        "content": "ثم يلي ذلك اثنان من العلماء كتبوا بعد ابن جريج وهما ممن توفي عام 161 الأول سفيان الثوري رحمه الله والثاني زائدة بن قدامة الكوفي",
+        "end_time": 5497.946,
+        "formatted_timestamp": "1:31:21",
+        "highlighted_content": null,
+        "id": 22899000,
+        "start_time": 5481.136,
+        "url": "https://faqieh.com/ar/media/909000?t=5481.136"
+      },
+      {
+        "content": "ولهما تفاسير مشهوره لكن تفسير زائده لا يكاد يعرف تفسير سفيان مجموع موجود جاء بعدهما الامام مالك رحمه الله بن انس الاصبحي امام دار الهجره فكتب تفسيرا لكن تفسيره ايضا",
+        "end_time": 5519.408,
+        "formatted_timestamp": "1:31:39",
+        "highlighted_content": null,
+        "id": 22899001,
+        "start_time": 5499.654,
+        "url": "https://faqieh.com/ar/media/909000?t=5499.654"
+      },
+      {
+        "content": "مفقود وقد ذكر الداوودي في طبقات المفسرين في في ترجمه الامام مالك انه اول من كتب التفسير او اول من دون التفسير اول من دون والحقيقه كما قلت انه مسبوق بثلاثه الان من يعطيني الثلاثه هؤلاء ابن جريج",
+        "end_time": 5538.928,
+        "formatted_timestamp": "1:31:59",
+        "highlighted_content": null,
+        "id": 22899002,
+        "start_time": 5519.408,
+        "url": "https://faqieh.com/ar/media/909000?t=5519.408"
+      },
+      {
+        "content": "سفيان وزائدة بن قدامة الكوفي مقاتل قلنا انه ليس مدونا هو كاتب للتفسير هو اقرب ما يكون انه كتب ولم يدون وان كان هو مدونه بمعنى اخر لكن ليس تدوينا روائيا",
+        "end_time": 5557.312,
+        "formatted_timestamp": "1:32:18",
+        "highlighted_content": null,
+        "id": 22899003,
+        "start_time": 5538.928,
+        "url": "https://faqieh.com/ar/media/909000?t=5538.928"
+      },
+      {
+        "content": "ثم بعد ذلك كثرت التفاسير وسياتينا الكلام مفصلا ان شاء الله عن كتب التفسير التي ذكرها المؤلف ونذكر الكتب مما لم يذكره وقد يتيسر وضع بعض المقارنات وان كنت انا يعني لا احب الحقيقه ان اطيل لان هذه",
+        "end_time": 5576.88,
+        "formatted_timestamp": "1:32:37",
+        "highlighted_content": null,
+        "id": 22899004,
+        "start_time": 5557.312,
+        "url": "https://faqieh.com/ar/media/909000?t=5557.312"
+      },
+      {
+        "content": "تحتاج نوع من الاطاله والمناقشه لكن سنحاول ان نجمع باننا ما نمرها كذا بس لكن نفيدكم بفوائد وهذا ايضا تحتاج الي جهد في البحث والمراجعه",
+        "end_time": 5591.712,
+        "formatted_timestamp": "1:32:56",
+        "highlighted_content": null,
+        "id": 22899005,
+        "start_time": 5576.88,
+        "url": "https://faqieh.com/ar/media/909000?t=5576.88"
+      },
+      {
+        "content": "أكتفي اليوم بهذا القدر وقد قرأنا مقدمة المؤلف ووقفنا عند الفصل الأول نبدأ به إن شاء الله الأسبوع القادم والله أعلم صلى الله وسلم على نبينا محمد وعلى آله وصحبه أجمعين نسمع إذا عندكم أسئلة مختصرة",
+        "end_time": 5611.6,
+        "formatted_timestamp": "1:33:11",
+        "highlighted_content": null,
+        "id": 22899006,
+        "start_time": 5591.712,
+        "url": "https://faqieh.com/ar/media/909000?t=5591.712"
+      },
+      {
+        "content": "واللي دائم عنده السؤال يرفع صوته بالسؤال وإذا كان ليس في الصف المقدم يوقف واقف على أساس لا يضيع وقتنا يعني نبدأ بالمكتوب يقول أحسن الله إليكم",
+        "end_time": 5627.136,
+        "formatted_timestamp": "1:33:31",
+        "highlighted_content": null,
+        "id": 22899007,
+        "start_time": 5611.6,
+        "url": "https://faqieh.com/ar/media/909000?t=5611.6"
+      },
+      {
+        "content": "من ينزل منه قطرات بول اعزكم الله دون قصد ولا يستغثكم بها ما حكمه هذا حكم حكم صاحب السلس اذا كانت كثيره فيتحفظ ويتوضا لكل صلاه واذا اتسخت ملابسه بالنجاسه فلا بد ان يغسلها او يبدلها والله",
+        "end_time": 5646.8,
+        "formatted_timestamp": "1:33:47",
+        "highlighted_content": null,
+        "id": 22899008,
+        "start_time": 5627.136,
+        "url": "https://faqieh.com/ar/media/909000?t=5627.136"
+      },
+      {
+        "content": "نبدأ من هنا اللي عنده السؤال هنا اللي عنده السؤال وذكروني في نهاية ذا الثلاثة يقرؤون المنظومة ويأخذون هذه الجوائز الموجودة",
+        "end_time": 5658.128,
+        "formatted_timestamp": "1:34:06",
+        "highlighted_content": null,
+        "id": 22899009,
+        "start_time": 5646.8,
+        "url": "https://faqieh.com/ar/media/909000?t=5646.8"
+      },
+      {
+        "content": "طيب في احد هنا انت تفضل قوم واقف بسرعه بسرعه خليكم سريعين اللي بعده خليك واقف عشان بسرعه عقبه يلا اعطنا بسرعه شيل الوضوء نعم صحيح",
+        "end_time": 5675.354,
+        "formatted_timestamp": "1:34:18",
+        "highlighted_content": null,
+        "id": 22899010,
+        "start_time": 5658.128,
+        "url": "https://faqieh.com/ar/media/909000?t=5658.128"
+      },
+      {
+        "content": "صحيح اللي بعده اللي بعده يقوم واقف في احد هنا يقوم واقف اللي عنده سؤال هنا يقوم واقف اثنين ثلاثه خليهم واقفين نعم ها اللي هم اول من الف",
+        "end_time": 5693.05,
+        "formatted_timestamp": "1:34:36",
+        "highlighted_content": null,
+        "id": 22899011,
+        "start_time": 5676.262,
+        "url": "https://faqieh.com/ar/media/909000?t=5676.262"
+      },
+      {
+        "content": "يعني هذا لو تراجعون التسجيل عشان ما ترجعوننا للوراء قلنا ابن جريج أول واحد عبد الملك بن جريج الثاني مقاتل ابن سليمان البلخي",
+        "end_time": 5707.034,
+        "formatted_timestamp": "1:34:53",
+        "highlighted_content": null,
+        "id": 22899012,
+        "start_time": 5693.734,
+        "url": "https://faqieh.com/ar/media/909000?t=5693.734"
+      },
+      {
+        "content": "الثالث سفيان الثوري، الرابع زائده بن قدامه الكوفي، الخامس مالك بن انس هذه اول من الف التفسير، تفضل. اللي اللي عنده السؤال الاله هنا يقوم واقف، لن انظر الا للواقفين فقط. قم واقف لا تصحى، تفضل.",
+        "end_time": 5726.074,
+        "formatted_timestamp": "1:35:07",
+        "highlighted_content": null,
+        "id": 22899013,
+        "start_time": 5707.206,
+        "url": "https://faqieh.com/ar/media/909000?t=5707.206"
+      },
+      {
+        "content": "ايش ايش افضل هديه منهجيه انك تقرا على شيخ هذا افضل شيء يشوف لك شيخ تقرا عليه اما تيسر لك تاخذ بعض الكتب المختصره وتبدا فيها ومن افضل الكتب المتوسطه اشبه بالاختصار كتاب الشيخ فيصل المبارك اسمه توفيق الرحمن الى دروس القران",
+        "end_time": 5750.96,
+        "formatted_timestamp": "1:35:27",
+        "highlighted_content": null,
+        "id": 22899014,
+        "start_time": 5727.046,
+        "url": "https://faqieh.com/ar/media/909000?t=5727.046"
+      },
+      {
+        "content": "تقرأ هو وضع لك منهج تقرأ جمله يعني مقطع مقطع وتقرأ المقطع ثلاث مرات واللي ما تفهمه تسال عنه او تراجع تفسير اخر حتى تفهمه ولا تستعجل حتى تضبط المقطع هذا افضل منهجيه تكرر تراجع ليس المهم ان تنهي الكتاب",
+        "end_time": 5770.48,
+        "formatted_timestamp": "1:35:50",
+        "highlighted_content": null,
+        "id": 22899015,
+        "start_time": 5750.96,
+        "url": "https://faqieh.com/ar/media/909000?t=5750.96"
+      },
+      {
+        "content": "المهم ان تفهم كلام الله جل وعلا واللي يشكل تسال عنه المفسرين وتسال عنه الكتب الاخرى والمراجع الاخرى تفضل تفضل",
+        "end_time": 5781.242,
+        "formatted_timestamp": "1:36:10",
+        "highlighted_content": null,
+        "id": 22899016,
+        "start_time": 5770.48,
+        "url": "https://faqieh.com/ar/media/909000?t=5770.48"
+      },
+      {
+        "content": "التاريخ ليس من علوم الشريعه انما هو علم يشبه علوم الاله ويدخل فيه السيره النبويه كعلم من علوم الشريعه وهي داخله في علم الحديث والله اعلم. نعم وهكذا علم الانبياء السابقين الحقيقه انه يدخل في علوم الشريعه تاريخ الانبياء الس",
+        "end_time": 5803.184,
+        "formatted_timestamp": "1:36:23",
+        "highlighted_content": null,
+        "id": 22899017,
+        "start_time": 5783.43,
+        "url": "https://faqieh.com/ar/media/909000?t=5783.43"
+      },
+      {
+        "content": "سابقين واهتم به العلماء وكتبوا في المؤلفات الخاصه نعم تفضل اللي عنده السؤال هنا يقوم واقف تفضل إذا كان عليه جنابه يغتسل إذا كان ما عليه جنابه",
+        "end_time": 5821.594,
+        "formatted_timestamp": "1:36:43",
+        "highlighted_content": null,
+        "id": 22899018,
+        "start_time": 5803.184,
+        "url": "https://faqieh.com/ar/media/909000?t=5803.184"
+      },
+      {
+        "content": "الختان واجب ولكن ليس في بداية الإسلام إذا قوي يعوده في الإسلام يقال له ما في شيء ما في أحد تفضل أنت",
+        "end_time": 5833.53,
+        "formatted_timestamp": "1:37:01",
+        "highlighted_content": null,
+        "id": 22899019,
+        "start_time": 5821.798,
+        "url": "https://faqieh.com/ar/media/909000?t=5821.798"
+      },
+      {
+        "content": "موجود في كل مكان كل كل متداول جدا في عده طبعات في مجلد وفي مجلدين وفي مستقل وفي حاشيه المصحف موجود بكثره موجود بكثره طيب جزاكم الله خير والله اعلم صلى الله وسلم على ابينا محمد واله وصحبه اجمعين هذا سؤال مكتوب وبعدها",
+        "end_time": 5854.096,
+        "formatted_timestamp": "1:37:14",
+        "highlighted_content": null,
+        "id": 22899020,
+        "start_time": 5834.342,
+        "url": "https://faqieh.com/ar/media/909000?t=5834.342"
+      },
+      {
+        "content": "ثلاثه يقرؤون وبعدين خلاص لن نسمح باي سؤال لو استطعتم الدعاء لجدتي جزاكم اللهم اغفر لها واشفيها وعافيها وجميع المسلمين طيب من يحفظ نبي واحد من هنا واحد من هنا واحد من هنا في احد هنا في احد هنا واجد انتم",
+        "end_time": 5873.242,
+        "formatted_timestamp": "1:37:34",
+        "highlighted_content": null,
+        "id": 22899021,
+        "start_time": 5854.096,
+        "url": "https://faqieh.com/ar/media/909000?t=5854.096"
+      },
+      {
+        "content": "اللي بيقوم الأول هو اللي يقرأ، يالله، تفضل، ها طيب هنا واحد واحد كم فيه ما في ولا واحد في النص ما في الا انت تفضل قم واقف",
+        "end_time": 5903.514,
+        "formatted_timestamp": "1:37:55",
+        "highlighted_content": null,
+        "id": 22899022,
+        "start_time": 5875.174,
+        "url": "https://faqieh.com/ar/media/909000?t=5875.174"
+      },
+      {
+        "content": "مسائل مسائل هو البعض يقول احسنت تعال خذ جائزتك سبحانك اللهم وبحمدك أشهد أن لا إله إلا أنت أستغفرك وأتوب إليك تفضلي تفضلي افتح لي افتح لي خلني أقوم قبل ما يحشروننا احنا تعبنا اليوم الله يجزاك خير يا رب خذ جائزتك لحظة خذ الجائزة أنت وعليكم السلام",
+        "end_time": 5967.344,
+        "formatted_timestamp": "1:38:42",
+        "highlighted_content": null,
+        "id": 22899023,
+        "start_time": 5922.47,
+        "url": "https://faqieh.com/ar/media/909000?t=5922.47"
+      },
+      {
+        "content": "حياك الله حياك الله كيف حالكم مساكم بخير جزاكم الله خير طيبين",
+        "end_time": 5975.76,
+        "formatted_timestamp": "1:39:27",
+        "highlighted_content": null,
+        "id": 22899024,
+        "start_time": 5967.344,
+        "url": "https://faqieh.com/ar/media/909000?t=5967.344"
+      },
+      {
+        "content": "يا رب حياكم الله نراكم على خير ان شاء الله على خير ان شاء الله خير شلونك شيخ؟ الله يحفظك خلص علي اذا ما عندك كتاب من هنا من في في مجذوب",
+        "end_time": 5995.344,
+        "formatted_timestamp": "1:39:35",
+        "highlighted_content": null,
+        "id": 22899025,
+        "start_time": 5975.76,
+        "url": "https://faqieh.com/ar/media/909000?t=5975.76"
+      },
+      {
+        "content": "اخوي في قصيره في قصيره في قصيره قصيره ازيد من الانكليزي لو كنا معنا لو قدرك معنا في الحلقات",
+        "end_time": 6009.306,
+        "formatted_timestamp": "1:39:55",
+        "highlighted_content": null,
+        "id": 22899026,
+        "start_time": 5995.344,
+        "url": "https://faqieh.com/ar/media/909000?t=5995.344"
+      },
+      {
+        "content": "صوت المعلومات",
+        "end_time": 6036.186,
+        "formatted_timestamp": "1:40:26",
+        "highlighted_content": null,
+        "id": 22899027,
+        "start_time": 6026.502,
+        "url": "https://faqieh.com/ar/media/909000?t=6026.502"
+      }
+    ],
+    "segments_count": 321,
+    "url": "https://faqieh.com/ar/media/909000"
+  }
+}

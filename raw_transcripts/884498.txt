@@ -1,0 +1,80 @@
+# الرد على من لا ينصح بقراءة كتابي فتح الباري لابن حجر وشرح مسلم للنووي (15507)
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/884498/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/884498/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/884498/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 884498,
+    "segments": [
+      {
+        "content": "أَحْسَنَ اللَّهُ إِلَيْكُمْ يقول السائل: شخص يقول: لا تقرأ كتاب الإمام النووي في شرح صحيح مسلم وكتاب فتح الباري في شرح صحيح البخاري لوجود هفوات منهما رحمه",
+        "end_time": 23.12,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24423640,
+        "start_time": 0.614,
+        "url": "https://faqieh.com/ar/media/884498?t=0.614"
+      },
+      {
+        "content": "الله في باب الأسماء والصفات فما نصيحتكم لمثل هذا وما موقف العلماء من هذه الهفوات؟",
+        "end_time": 35.418,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 24423641,
+        "start_time": 23.12,
+        "url": "https://faqieh.com/ar/media/884498?t=23.12"
+      },
+      {
+        "content": "إذا تعلم العقيدة عقيدة أهل السنة في الأسماء والصفات فإذا تعلمت العقيدة تبين لك الخطأ فتجتنبه",
+        "end_time": 52.634,
+        "formatted_timestamp": "0:37",
+        "highlighted_content": null,
+        "id": 24423642,
+        "start_time": 37.094,
+        "url": "https://faqieh.com/ar/media/884498?t=37.094"
+      },
+      {
+        "content": "إذا علمت أن مذهب أهل السنة والجماعة إثبات صفة المحبة والرضا لله تعالى وصفة العلو والاستواء فإذا عرفت هذا",
+        "end_time": 73.088,
+        "formatted_timestamp": "0:54",
+        "highlighted_content": null,
+        "id": 24423643,
+        "start_time": 54.854,
+        "url": "https://faqieh.com/ar/media/884498?t=54.854"
+      },
+      {
+        "content": "إذا مر بك كلام للنووي أو غيره يتضمن خلاف ذلك عرفت أنه خطأ فتجتنبه ولا ولا ولا تعتقده فإن الأشاعرة",
+        "end_time": 90.01,
+        "formatted_timestamp": "1:13",
+        "highlighted_content": null,
+        "id": 24423644,
+        "start_time": 73.088,
+        "url": "https://faqieh.com/ar/media/884498?t=73.088"
+      },
+      {
+        "content": "ينفون حقيقة المحبة والرضا وكثير من الصفات ويؤولونها فيؤولون المحبة بالثواب يحبهم يعني يثيبهم ويجزيهم",
+        "end_time": 109.914,
+        "formatted_timestamp": "1:31",
+        "highlighted_content": null,
+        "id": 24423645,
+        "start_time": 91.814,
+        "url": "https://faqieh.com/ar/media/884498?t=91.814"
+      },
+      {
+        "content": "يحبهم بل قد يتأولون ويحبونه يعني يحبون الأعمال الصالحة فإذا عرفت عقيدة أهل السنة والجماعة أمنت من الغلط والوقوع في هذه الأخطاء - نعم",
+        "end_time": 141.626,
+        "formatted_timestamp": "1:50",
+        "highlighted_content": null,
+        "id": 24423646,
+        "start_time": 110.374,
+        "url": "https://faqieh.com/ar/media/884498?t=110.374"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/884498"
+  }
+}

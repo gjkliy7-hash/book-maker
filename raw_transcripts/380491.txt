@@ -1,0 +1,89 @@
+# أنواع التفسير الموضوعي للقرآن الكريم - صالح آل الشيخ
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/380491/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/380491/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/380491/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 380491,
+    "segments": [
+      {
+        "content": "ايها الاخوة موضوع هذه المحاضرة الامن والخوف في القرآن الكريم والامن والخوف في القرآن العظيم موضوع مهم بل وهو قرين وثمرة الايمان بالله جل وعلا وبرسوله صلى الله عليه وسلم وبالاسلام والقرآن",
+        "end_time": 34.3,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 10010429,
+        "start_time": 0.3,
+        "url": "https://faqieh.com/ar/media/380491?t=0.3"
+      },
+      {
+        "content": "ولذلك فان هذا الموضوع ليس بالموضوع السهل ان يؤتى على محاوره وما يشتمل عليه في درس واحد او محاضرة واحدة لانه داخل في التفسير والتفسير في مثل هذه الموضوعات يسمى التفسير الموضوعي للقرآن",
+        "end_time": 70.85,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 10010430,
+        "start_time": 35.6,
+        "url": "https://faqieh.com/ar/media/380491?t=35.6"
+      },
+      {
+        "content": "والتفسير له عدة علوم مختلفة يعلمها اهل الاختصاص ومنها التفسير الموضوعي للقرآن والتفسير الموضوعي ايضا على قسمين التفسير الموضوعي باعتبار موضوع ما كهذا الموضوع وكما نقول مثلا التوحيد في القرآن",
+        "end_time": 103.9,
+        "formatted_timestamp": "1:12",
+        "highlighted_content": null,
+        "id": 10010431,
+        "start_time": 72.25,
+        "url": "https://faqieh.com/ar/media/380491?t=72.25"
+      },
+      {
+        "content": "الرسالة في القرآن الايمان باليوم الاخر في القرآن القدر في القرآن الصلاة في القرآن الفتنة في القرآن الرجال كالقرآن النساء في القرآن وحتى ان بعض اهل العلم كتب الجبال في القرآن",
+        "end_time": 124.95,
+        "formatted_timestamp": "1:43",
+        "highlighted_content": null,
+        "id": 10010432,
+        "start_time": 103.95,
+        "url": "https://faqieh.com/ar/media/380491?t=103.95"
+      },
+      {
+        "content": "وهذه موضوعات كثيرة متنوعة كل موضوع جاء متكررا في القرآن من اهل العلم من يفرده ويجمع ما اشتمل عليه بشيء بشيء يسمى في علوم التفسير التفسير الموضوع للقرآن هذا نوع",
+        "end_time": 149.95,
+        "formatted_timestamp": "2:05",
+        "highlighted_content": null,
+        "id": 10010433,
+        "start_time": 125.25,
+        "url": "https://faqieh.com/ar/media/380491?t=125.25"
+      },
+      {
+        "content": "اما النوع الثاني فهو التفسير الموضوعي باعتبار سورة بعينها والاعتبار بالسورة يعني مثلا التفسير الموضوعي لسورة البقرة التفسير الموضوعي لسورة المائدة تفسير الموضوع لسورة الكهف وهكذا وهذا يسميه بعض اهل العلم المتأخرين الذين كتبوا في التفسير",
+        "end_time": 182.55,
+        "formatted_timestamp": "2:30",
+        "highlighted_content": null,
+        "id": 10010434,
+        "start_time": 150.3,
+        "url": "https://faqieh.com/ar/media/380491?t=150.3"
+      },
+      {
+        "content": "يسميه مقاصد السور مقاصد سورة البقرة وكما قال شيخ الاسلام ابن تيمية ومقصد سورة المائدة العقود وهكذا وهذا التفسير المقاصدي مما يختلف فيه اهل العلم اثباتا وعدما استيعابا او تجزئة مما",
+        "end_time": 213.35,
+        "formatted_timestamp": "3:02",
+        "highlighted_content": null,
+        "id": 10010435,
+        "start_time": 182.9,
+        "url": "https://faqieh.com/ar/media/380491?t=182.9"
+      },
+      {
+        "content": "ليس في هذا المقام وقت ايضاح",
+        "end_time": 219.371,
+        "formatted_timestamp": "3:33",
+        "highlighted_content": null,
+        "id": 10010436,
+        "start_time": 213.6,
+        "url": "https://faqieh.com/ar/media/380491?t=213.6"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/380491"
+  }
+}

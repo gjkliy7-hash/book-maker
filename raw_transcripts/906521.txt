@@ -1,0 +1,2933 @@
+# التقريب والتيسير للإمام النووي - 12 قسم 2 - الفصل الثامن عشر - د. حسن بادنجكي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/906521/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/906521/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/906521/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 906521,
+    "segments": [
+      {
+        "content": "دار الفقهاء مدى الزمن ترعى علم الأريب الفطن بسم الله الرحمن الرحيم الحمد لله رب العالمين وافضل الصلاه واكمل التسليم على اشرف الانبياء والمرسلين وحبيب رب العالمين سيدنا مولانا وحبيبنا وشفيعنا محمد القائل الراحمون يرحمهم الرحمن تبارك وتعالى ارحموا من في الارض يرحمكم من في السماء صلى الله عليه وعلى اله واصحابه وسلم",
+        "end_time": 32.368,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23033796,
+        "start_time": 0.678,
+        "url": "https://faqieh.com/ar/media/906521?t=0.678"
+      },
+      {
+        "content": "تسليما كثيرا اما بعد احبتي واخوتي وصلنا في كتاب التقريب والتيسير للامام النووي رحمه الله تعالى الى النوع الرابع والخمسين في المتفق والمفترق وصلنا الى القسم السادس من هذا النوع وهو",
+        "end_time": 52.122,
+        "formatted_timestamp": "0:32",
+        "highlighted_content": null,
+        "id": 23033797,
+        "start_time": 32.368,
+        "url": "https://faqieh.com/ar/media/906521?t=32.368"
+      },
+      {
+        "content": "ما كان فيه المتفق والمفترق في الاسم أو الكنيا. قال الإمام النووي رحمه الله تعالى بالإسناد المتصل إليه: قال: كحماد وعبد الله وشبهه، قال سلامة بن سليمان: إذا قيل بمكة عبد الله فهو ابن الزبير.",
+        "end_time": 76.09,
+        "formatted_timestamp": "0:52",
+        "highlighted_content": null,
+        "id": 23033798,
+        "start_time": 52.71,
+        "url": "https://faqieh.com/ar/media/906521?t=52.71"
+      },
+      {
+        "content": "أو بالمدينة فابن عمر وبالكوفة إذا أطلق مثلا كان الراوي... الرواة كان... كان الرواة كوفيين",
+        "end_time": 89.21,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 23033799,
+        "start_time": 76.55,
+        "url": "https://faqieh.com/ar/media/906521?t=76.55"
+      },
+      {
+        "content": "اي نعم وقالوا عبد الله فمن هو عبد الله؟ ابن مسعود طيب وبالكوفه ابن مسعود وبالبصره ابن عباس وبخراسان ابن المبارك رضي الله عنهم وقال الخليلي اذا قال المصري",
+        "end_time": 109.296,
+        "formatted_timestamp": "1:29",
+        "highlighted_content": null,
+        "id": 23033800,
+        "start_time": 89.35,
+        "url": "https://faqieh.com/ar/media/906521?t=89.35"
+      },
+      {
+        "content": "أيش قال المصري؟ عبد الله دون ما ينصبه لأبوه فهو من؟ ابن عمرو تمام عبد الله بن عمرو بن العاص طيب إذا قاله المصري فابن عمرو أو المكي يعني إذا قاله المكي فابن عباس نعم",
+        "end_time": 129.488,
+        "formatted_timestamp": "1:49",
+        "highlighted_content": null,
+        "id": 23033801,
+        "start_time": 109.296,
+        "url": "https://faqieh.com/ar/media/906521?t=109.296"
+      },
+      {
+        "content": "رضي الله عنهم، وقال بعض الحفاظ: إن شُعبة يروي عن سبعة",
+        "end_time": 139.312,
+        "formatted_timestamp": "2:09",
+        "highlighted_content": null,
+        "id": 23033802,
+        "start_time": 129.488,
+        "url": "https://faqieh.com/ar/media/906521?t=129.488"
+      },
+      {
+        "content": "عن ابن عباس اذا مكتوب عندكم سته خطا صوابه ماذا؟ سبعه. ان شعبه يروي عن سبعه كما في شرح السخاوي وتدريب الراوي وكما في المنهل العذب لابن جماعه اذا عن سته. عن ابن",
+        "end_time": 159.024,
+        "formatted_timestamp": "2:19",
+        "highlighted_content": null,
+        "id": 23033803,
+        "start_time": 139.312,
+        "url": "https://faqieh.com/ar/media/906521?t=139.312"
+      },
+      {
+        "content": "بن عباس إذا يروي عن سبعة يروي عن سبعة عن ابن عباس كلهم أبو حمزة بالحاء والزاي إلا أبا جمرة بالجيم والراء نصر بن عمران الضبعي",
+        "end_time": 180.25,
+        "formatted_timestamp": "2:39",
+        "highlighted_content": null,
+        "id": 23033804,
+        "start_time": 159.024,
+        "url": "https://faqieh.com/ar/media/906521?t=159.024"
+      },
+      {
+        "content": "وهو نصر بن عمران الضبعي البصري حدث عن ابن عباس وابن عمر رضي الله عنهم وتوفي سنه 27 و100 وانه اذا اطلقه فهو بالجيم يعني اذا شعبه اطلق",
+        "end_time": 200.218,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 23033805,
+        "start_time": 180.774,
+        "url": "https://faqieh.com/ar/media/906521?t=180.774"
+      },
+      {
+        "content": "نعم، فهو أبو حمزة أم أبو جمرة؟ جمرة بالمعجمة وإنه إذا أطلقه فهو بالجيم. طبعا عند قوله إذا أطلقه فهو بالجيم هناك استدراك لبعض المحدثين قال الحافظ العراقي وربما أطلق غيره أيضا",
+        "end_time": 226.496,
+        "formatted_timestamp": "3:21",
+        "highlighted_content": null,
+        "id": 23033806,
+        "start_time": 201.83,
+        "url": "https://faqieh.com/ar/media/906521?t=201.83"
+      },
+      {
+        "content": "وربما أطلق غيره أيضاً وربما أطلق غيره أيضا، ثم ذاق مثالا من مستد الإمام أحمد أن الإمام شعبة أطلق وأراد من حمزة تمام",
+        "end_time": 248.154,
+        "formatted_timestamp": "3:46",
+        "highlighted_content": null,
+        "id": 23033807,
+        "start_time": 226.496,
+        "url": "https://faqieh.com/ar/media/906521?t=226.496"
+      },
+      {
+        "content": "هلا هون قال وانه اذا اطلقه فهو بالجيم هي القاعده العامه ولكن هذه القاعده العامه استدرك عليها العلماء قال لا مو دائما كل ما اطلق شعبه اي نعم فالمراد به ابو جمره لا في مكان اطلق واراد به من ابو حمزه تمام",
+        "end_time": 268.72,
+        "formatted_timestamp": "4:08",
+        "highlighted_content": null,
+        "id": 23033808,
+        "start_time": 248.966,
+        "url": "https://faqieh.com/ar/media/906521?t=248.966"
+      },
+      {
+        "content": "نعم، إذن قال العراقي: وربما أطلق غيره أيضا، ثم ذاق مثالا من مسند الإمام أحمد، كما في تدريب الراوي.",
+        "end_time": 278.778,
+        "formatted_timestamp": "4:28",
+        "highlighted_content": null,
+        "id": 23033809,
+        "start_time": 268.72,
+        "url": "https://faqieh.com/ar/media/906521?t=268.72"
+      },
+      {
+        "content": "السابع أي القسم السابع من النوع نوع المؤتلف من النوع المتفق والمفترق، نعم المتفق والمفترق قال: السابع في النسبة كالآمُلي... كالآمُلي",
+        "end_time": 298.074,
+        "formatted_timestamp": "4:40",
+        "highlighted_content": null,
+        "id": 23033810,
+        "start_time": 280.038,
+        "url": "https://faqieh.com/ar/media/906521?t=280.038"
+      },
+      {
+        "content": "قال السمعاني أكثر علماء طبرستان طبرستان بفتح أوله وثانيه طبا افتحوا الطاء والباء واكسروا الراء أكثر علماء طبرستان كما في معجم البلدان طبعا من آملها يعني ايش؟ من آمل الموجودة وين؟",
+        "end_time": 324.41,
+        "formatted_timestamp": "4:58",
+        "highlighted_content": null,
+        "id": 23033811,
+        "start_time": 298.118,
+        "url": "https://faqieh.com/ar/media/906521?t=298.118"
+      },
+      {
+        "content": "في طبرستان وشهر بالنسبة إلى آمل جيحون... إلى آمل جيحون يعني في عندنا آمل موجودة أين؟",
+        "end_time": 336.544,
+        "formatted_timestamp": "5:24",
+        "highlighted_content": null,
+        "id": 23033812,
+        "start_time": 324.646,
+        "url": "https://faqieh.com/ar/media/906521?t=324.646"
+      },
+      {
+        "content": "بطبرستان طبالستان وفي امول موجوده اين بجيحون وشهر بالنسبه الى امول جيحون من عبد الله بن حماد الامولي روى عنه البخاري توفي سنه 273 اذا وشهر بالنسبه الى امول",
+        "end_time": 356.176,
+        "formatted_timestamp": "5:36",
+        "highlighted_content": null,
+        "id": 23033813,
+        "start_time": 336.544,
+        "url": "https://faqieh.com/ar/media/906521?t=336.544"
+      },
+      {
+        "content": "جيحون عبد الله بن حماد شيخ البخاري وخطئ أبو علي الغساني ثم القاضي عياض خطئوا في ماذا في قولهما إنه إلى آمر طبرستان",
+        "end_time": 371.056,
+        "formatted_timestamp": "5:56",
+        "highlighted_content": null,
+        "id": 23033814,
+        "start_time": 356.176,
+        "url": "https://faqieh.com/ar/media/906521?t=356.176"
+      },
+      {
+        "content": "فعبد الله بن حماد ينتسب هو آمري ولكن إلى آمل جيحون ولّا أم إلى آمل طبارستان إلى آمل جيحون",
+        "end_time": 383.962,
+        "formatted_timestamp": "6:11",
+        "highlighted_content": null,
+        "id": 23033815,
+        "start_time": 371.056,
+        "url": "https://faqieh.com/ar/media/906521?t=371.056"
+      },
+      {
+        "content": "طيب، إذن وشهر بالنسبة إلى آمُر جيحونة عبد الله بن حماد شيخ البخاري، وخطِّي أبو علي الغساني ثم القاضي عياض في قولهما: إنه إلى آمُر طبالستان.",
+        "end_time": 398.81,
+        "formatted_timestamp": "6:24",
+        "highlighted_content": null,
+        "id": 23033816,
+        "start_time": 384.326,
+        "url": "https://faqieh.com/ar/media/906521?t=384.326"
+      },
+      {
+        "content": "اذا نتكلم الان عن المتفق والمفترق المتعلق في ماذا؟ في النسبه قال ومن ذلك الحنفي الى بني حنيفه والى المذهب منقول حنفي اذا كان منتسب نسبه الى من؟ الى بني حنيفه وايضا اذا كان منتسب للمذهب",
+        "end_time": 418.736,
+        "formatted_timestamp": "6:38",
+        "highlighted_content": null,
+        "id": 23033817,
+        "start_time": 398.982,
+        "url": "https://faqieh.com/ar/media/906521?t=398.982"
+      },
+      {
+        "content": "الحنفي تمام ماذا نقول عنه الحنفي ومن ذلك الحنفي الى بني حنيفه والى المذهب وكثير من المحدثين ينسبون الى المذهب حنيفي بزياده بزياده ماذا يا",
+        "end_time": 438.256,
+        "formatted_timestamp": "6:58",
+        "highlighted_content": null,
+        "id": 23033818,
+        "start_time": 418.736,
+        "url": "https://faqieh.com/ar/media/906521?t=418.736"
+      },
+      {
+        "content": "حنيفيون ووافقهم من النحويين ابن الانباري وحده يعني يقول المذهب حنفي ماذا نقول حنيفي",
+        "end_time": 450.554,
+        "formatted_timestamp": "7:18",
+        "highlighted_content": null,
+        "id": 23033819,
+        "start_time": 438.256,
+        "url": "https://faqieh.com/ar/media/906521?t=438.256"
+      },
+      {
+        "content": "ثم ما وجد من هذا الباب غير مبين، يعني هلا الان تكلم الامام النووي الله يجزيه عنا كل خير واستفاض في بيان المتفق والمفترق والمؤتلف والمختلف فجزاه الله عنا كل خير، طيب هلا ربما يكون في اسماء",
+        "end_time": 470.512,
+        "formatted_timestamp": "7:30",
+        "highlighted_content": null,
+        "id": 23033820,
+        "start_time": 450.758,
+        "url": "https://faqieh.com/ar/media/906521?t=450.758"
+      },
+      {
+        "content": "ما ذكرها قال: ثم ما وجد من هذا الباب غير مبين فيعرف بماذا؟ بالراوي أو المروي عنه أو ببيانه في طريق آخر.",
+        "end_time": 484.954,
+        "formatted_timestamp": "7:50",
+        "highlighted_content": null,
+        "id": 23033821,
+        "start_time": 470.512,
+        "url": "https://faqieh.com/ar/media/906521?t=470.512"
+      },
+      {
+        "content": "تمام اذا اشتبه علينا امر ننظر الى ماذا الى اسانيد اخر ننظر الى اسانيد اخر بتبين معنا من هذا الرجل وما هي نسبته من هو هل هو مثلا الامل الاملي بطبرستان ام الامل الاملي في جيحون هل هو مثلا كما",
+        "end_time": 504.752,
+        "formatted_timestamp": "8:04",
+        "highlighted_content": null,
+        "id": 23033822,
+        "start_time": 484.998,
+        "url": "https://faqieh.com/ar/media/906521?t=484.998"
+      },
+      {
+        "content": "ما ذكرنا عبد الله بن مسعود هلا راينا فقط كلمه عبد الله هل هو عبد الله بن مسعود هل هو عبد الله بن عمر هذا يرجع الى ماذا؟ الى اما الراوي عنه اذا كان الراوي عنه كوفي فيكون من عبد الله بن مسعود تمام",
+        "end_time": 524.272,
+        "formatted_timestamp": "8:24",
+        "highlighted_content": null,
+        "id": 23033823,
+        "start_time": 504.752,
+        "url": "https://faqieh.com/ar/media/906521?t=504.752"
+      },
+      {
+        "content": "إما أن نرجع إلى الراوية، إما أن نرجع إلى طرق أخرى يكون قد صرح فيها بالنسبة وبيان الأسماء.",
+        "end_time": 535.744,
+        "formatted_timestamp": "8:44",
+        "highlighted_content": null,
+        "id": 23033824,
+        "start_time": 524.272,
+        "url": "https://faqieh.com/ar/media/906521?t=524.272"
+      },
+      {
+        "content": "النوع الخامس والخمسون المتشابه طبعا هذا بالنسبه للمتشابه هلا النوع الثالث والخمسون قلنا ما اسمه النوع الخامس النوع الثالث والخمسون المؤتلف والمختلف هذا اي نوع",
+        "end_time": 555.408,
+        "formatted_timestamp": "8:55",
+        "highlighted_content": null,
+        "id": 23033825,
+        "start_time": 535.744,
+        "url": "https://faqieh.com/ar/media/906521?t=535.744"
+      },
+      {
+        "content": "الثالث والخمسون النوع الرابع والخمسون ما هو؟ المتفق والمفترق طيب هلا الان صار في عندنا نوع خامس 55 وهو المتشابه وهو الذي يتركب من النوعين قبله يعني متركب",
+        "end_time": 574.928,
+        "formatted_timestamp": "9:15",
+        "highlighted_content": null,
+        "id": 23033826,
+        "start_time": 555.408,
+        "url": "https://faqieh.com/ar/media/906521?t=555.408"
+      },
+      {
+        "content": "بين المؤتلف والمختلف وبين المتفق والمفترق تمام فيتركب من النوعين قبله وللخطيب فيه كتاب كتاب سماه تلخيص المتشابه وهو ان يتفق اسماؤهما او شبههما هلا هنا في نسخه",
+        "end_time": 594.448,
+        "formatted_timestamp": "9:34",
+        "highlighted_content": null,
+        "id": 23033827,
+        "start_time": 574.928,
+        "url": "https://faqieh.com/ar/media/906521?t=574.928"
+      },
+      {
+        "content": "بدال شبههما نسبهما نسبهما كما في تدريب الراوي ويختلف وياتلف ذلك في ابويهما او عكسه طيب ناخذ مثال حتى يتبين لنا هذا النوع كموسى بن علي بالفتح",
+        "end_time": 613.968,
+        "formatted_timestamp": "9:54",
+        "highlighted_content": null,
+        "id": 23033828,
+        "start_time": 594.448,
+        "url": "https://faqieh.com/ar/media/906521?t=594.448"
+      },
+      {
+        "content": "كثيرون موسى بن علي فتح ايش؟ فتح العين وبضمها موسى بن علي بن رباح المصري ومنهم من فتحها موسى بن علي وقيل بالض",
+        "end_time": 633.488,
+        "formatted_timestamp": "10:13",
+        "highlighted_content": null,
+        "id": 23033829,
+        "start_time": 613.968,
+        "url": "https://faqieh.com/ar/media/906521?t=613.968"
+      },
+      {
+        "content": "ضم لقب علي وبالفتح اسم علي تمام وكمحمد بن عبد الله المخرمي بضمه اذا الم المخرمي ثم فتحه ثم كسره الى مخرم بغداد",
+        "end_time": 653.008,
+        "formatted_timestamp": "10:33",
+        "highlighted_content": null,
+        "id": 23033830,
+        "start_time": 633.488,
+        "url": "https://faqieh.com/ar/media/906521?t=633.488"
+      },
+      {
+        "content": "بغداد موجوده ببغداد ومشهور محمد بن عبد الله المخرمي وايضا في عندنا اسم اخر اسمه محمد بن عبد الله المخرمي المخرمي اذا هون اتفقوا مع بعضهم محمد بن عبد الله تمام اتفقوا مع بعضهم هذا ايش بنسميه محمد بن عبد الله",
+        "end_time": 672.762,
+        "formatted_timestamp": "10:53",
+        "highlighted_content": null,
+        "id": 23033831,
+        "start_time": 653.008,
+        "url": "https://faqieh.com/ar/media/906521?t=653.008"
+      },
+      {
+        "content": "علم ايش؟ المتفق والمفترق تمام؟ هن متفقين في الرسم ولكن متفقين ولكن مفترقين هم محمد بن عبد الله غير محمد بن عبد الله تمام؟ ولكن هنا جاءت معنى كلمه المخرمي والمخرمي رجعنا الى النوع الذي",
+        "end_time": 693.488,
+        "formatted_timestamp": "11:13",
+        "highlighted_content": null,
+        "id": 23033832,
+        "start_time": 673.734,
+        "url": "https://faqieh.com/ar/media/906521?t=673.734"
+      },
+      {
+        "content": "قبله الذي هو ماذا المؤتلف والمختلف تمام؟ فاجتمعوا مع بعض محمد بن عبد الله المخرمي ومحمد بن عبد الله المخرمي طبعا المخرمي الى مخرمه غير مشهور يعني مو مشهور هذا الرجل روى عن الشافعي",
+        "end_time": 718.32,
+        "formatted_timestamp": "11:33",
+        "highlighted_content": null,
+        "id": 23033833,
+        "start_time": 693.488,
+        "url": "https://faqieh.com/ar/media/906521?t=693.488"
+      },
+      {
+        "content": "وكثور بن يزيد الكلاعي وثور بن زيد الديري في الصحيحين والاول في صحيح مسلم نضيف كلمه صحيح والاول في صحيحه نضيف كلمه صحيح نكتب فوقها صح كما",
+        "end_time": 737.84,
+        "formatted_timestamp": "11:58",
+        "highlighted_content": null,
+        "id": 23033834,
+        "start_time": 718.32,
+        "url": "https://faqieh.com/ar/media/906521?t=718.32"
+      },
+      {
+        "content": "في تدريب الراوي والسخاوي. والاول في صحيح مسلم خاصه. طيب يا شباب هالكلمه والاول مين هو الاول؟ ثور بن يزيد ولا ثور بن زيد؟ الاول ثور بن يزيد.",
+        "end_time": 756.944,
+        "formatted_timestamp": "12:17",
+        "highlighted_content": null,
+        "id": 23033835,
+        "start_time": 737.84,
+        "url": "https://faqieh.com/ar/media/906521?t=737.84"
+      },
+      {
+        "content": "قال والاول في مسلم في صحيح مسلم خاصه هالكلام قال في مسلم خاصه تعقبه المحدثون وقالوا هو وهم بل في البخاري خاصه وليس في مسلم خاصه اذا اين نجد ثور بن",
+        "end_time": 776.624,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 23033836,
+        "start_time": 756.944,
+        "url": "https://faqieh.com/ar/media/906521?t=756.944"
+      },
+      {
+        "content": "يزيد في مسلم خاصه ام في البخاري خاصه؟ احسنتم في البخاري خاصه وهذا كان وهم من المؤلف وممن سبقه رحمهم الله جزاهم الله عنا كل خير. اذا عند قوله مسلم اكتبوا عندكم في اعلى الصفحه قال العراقي في اعلى الصفحه",
+        "end_time": 796.144,
+        "formatted_timestamp": "12:56",
+        "highlighted_content": null,
+        "id": 23033837,
+        "start_time": 776.624,
+        "url": "https://faqieh.com/ar/media/906521?t=776.624"
+      },
+      {
+        "content": "عندكم عند قوله والاول في صحيح مسلم عند قوله مسلم خاصه قال العراقي هذا وهم بل في البخاري خاصه بل في البخاري خاصه تدريب رجعنا الى صحيح مسلم واذ بالفعل",
+        "end_time": 815.776,
+        "formatted_timestamp": "13:16",
+        "highlighted_content": null,
+        "id": 23033838,
+        "start_time": 796.144,
+        "url": "https://faqieh.com/ar/media/906521?t=796.144"
+      },
+      {
+        "content": "ما في رجل اسمه ثور بن يزيد الكلاعي رجعنا إلى صحيح البخاري وإذ ثور بن يزيد الكلاعي موجود أين في صحيح البخاري",
+        "end_time": 830.042,
+        "formatted_timestamp": "13:35",
+        "highlighted_content": null,
+        "id": 23033839,
+        "start_time": 815.776,
+        "url": "https://faqieh.com/ar/media/906521?t=815.776"
+      },
+      {
+        "content": "وكأبي عمرو الشيباني التابعي بالمعجمة سعد بن إياس، بصير سعد وبصير سعدي ما في مشكلة، سعد بن إياس ومثله اللغوي إسحاق بن مرار",
+        "end_time": 850.618,
+        "formatted_timestamp": "13:50",
+        "highlighted_content": null,
+        "id": 23033840,
+        "start_time": 830.086,
+        "url": "https://faqieh.com/ar/media/906521?t=830.086"
+      },
+      {
+        "content": "كضرار، خطأ كضراب، كضرار صححوا كضرار كما في شرح السخاوي شرح التدريب تدريب الراوي",
+        "end_time": 866.97,
+        "formatted_timestamp": "14:11",
+        "highlighted_content": null,
+        "id": 23033841,
+        "start_time": 851.878,
+        "url": "https://faqieh.com/ar/media/906521?t=851.878"
+      },
+      {
+        "content": "فإذا في عندنا اسم أبو عمرو الشيباني كم واحد من الآن ذكر ذكر أسنان سعد بن إياس بن إياس وأيضا ذكر من إسحاق بن مرار كلاهما من هم أبو عمرو الشيباني",
+        "end_time": 894.746,
+        "formatted_timestamp": "14:36",
+        "highlighted_content": null,
+        "id": 23033842,
+        "start_time": 876.198,
+        "url": "https://faqieh.com/ar/media/906521?t=876.198"
+      },
+      {
+        "content": "إسحاق بن مرار أنك ضرار وقيل لك غزال يعني غزال مرار تمام وقيل لك عمار يعني مرار تمام نرجع معي",
+        "end_time": 911.77,
+        "formatted_timestamp": "14:56",
+        "highlighted_content": null,
+        "id": 23033843,
+        "start_time": 896.038,
+        "url": "https://faqieh.com/ar/media/906521?t=896.038"
+      },
+      {
+        "content": "مرار كضرار واضحه اذا قلنا كغزال صارت مرار غزال مرار الله يبعد عنا وعنكم المرار طيب وقيل كعمار ايش صارت مرار نعم مرار عمار مرار",
+        "end_time": 930.842,
+        "formatted_timestamp": "15:12",
+        "highlighted_content": null,
+        "id": 23033844,
+        "start_time": 912.518,
+        "url": "https://faqieh.com/ar/media/906521?t=912.518"
+      },
+      {
+        "content": "قيل: ماذا تفيد؟ تضعيف وأبي عمرو السيباني التابع بالمهملة زرعة والد يحيى",
+        "end_time": 942.842,
+        "formatted_timestamp": "15:32",
+        "highlighted_content": null,
+        "id": 23033845,
+        "start_time": 932.198,
+        "url": "https://faqieh.com/ar/media/906521?t=932.198"
+      },
+      {
+        "content": "إذا في عندنا أيضا زرعة أبو عمرو السيباني بالسين إذا أبي عمرو الشيباني في عندنا إسحاق بن مرار وعندنا سعد بن إياس",
+        "end_time": 954.842,
+        "formatted_timestamp": "15:43",
+        "highlighted_content": null,
+        "id": 23033846,
+        "start_time": 943.27,
+        "url": "https://faqieh.com/ar/media/906521?t=943.27"
+      },
+      {
+        "content": "وفي عنا رجل آخر كنيته أبي عمرو أبو عمرو السيباني التابعي بالمهملة من هو؟ هو زرعة والد يحيى",
+        "end_time": 968.026,
+        "formatted_timestamp": "15:55",
+        "highlighted_content": null,
+        "id": 23033847,
+        "start_time": 955.238,
+        "url": "https://faqieh.com/ar/media/906521?t=955.238"
+      },
+      {
+        "content": "وكعمرو بن زراره بفتح العين عمرو جماعه منهم شيخ مسلم ابو محمد النيسابوري وبضمها يعرف بالحدثي يعني بضمها ايش بنقول؟ عمر نعم عمر بن زراره من هو عمر بن زراره؟",
+        "end_time": 988.816,
+        "formatted_timestamp": "16:09",
+        "highlighted_content": null,
+        "id": 23033848,
+        "start_time": 969.062,
+        "url": "https://faqieh.com/ar/media/906521?t=969.062"
+      },
+      {
+        "content": "زرارة الحدثي، أما النيسابوري عمرو بن زرارة، طيب النوع السادس والخمسون: المتشابهون في الاسم والنسب والنسب.",
+        "end_time": 1006.938,
+        "formatted_timestamp": "16:28",
+        "highlighted_content": null,
+        "id": 23033849,
+        "start_time": 988.816,
+        "url": "https://faqieh.com/ar/media/906521?t=988.816"
+      },
+      {
+        "content": "المتمايزون بالتقديم والتأخير، مثال على ذلك: مثلا يزيد بن الأسود، تمام، مع الأسود بن يزيد",
+        "end_time": 1023.642,
+        "formatted_timestamp": "16:47",
+        "highlighted_content": null,
+        "id": 23033850,
+        "start_time": 1007.302,
+        "url": "https://faqieh.com/ar/media/906521?t=1007.302"
+      },
+      {
+        "content": "تقديم وتاخير يعني اسود بن يزيد ويزيد بن الاسود تقديم وتاخير ما الفائده يا اخوتي الكرام من دراسه هذا العلم ممكن انسان حفظان اسم راوي اسمه مثلا الاسود بن يزيد فعندما ياتي الى الكتاب يرى يزيد من الاسود يقول ما هذا",
+        "end_time": 1043.92,
+        "formatted_timestamp": "17:04",
+        "highlighted_content": null,
+        "id": 23033851,
+        "start_time": 1024.166,
+        "url": "https://faqieh.com/ar/media/906521?t=1024.166"
+      },
+      {
+        "content": "هذا التصحيف ما هذا الخطا والتحريف فيعود ايش يحولها لا هذا العلم جعل من اجل ان يحصن الانسان وان يعرفه عن ماذا عن اسماء الرواه والمتشابهين والمختلف والمؤتلف والمتفق وهكذا طيب من اجل ان يامن من الخطا والوهم",
+        "end_time": 1063.674,
+        "formatted_timestamp": "17:23",
+        "highlighted_content": null,
+        "id": 23033852,
+        "start_time": 1043.92,
+        "url": "https://faqieh.com/ar/media/906521?t=1043.92"
+      },
+      {
+        "content": "اذا كيزيد بن الاسود الصحابي الخزاعي طبعا سيدنا يزيد الاسود الصحابي عداده في اهل مكه كما قال ابن حبان ضعوا فاصله بعد قوله الخزاعي لانه بده يجي معنا ايضا اسم اخر اسمه ليزيد بن الاسود",
+        "end_time": 1083.632,
+        "formatted_timestamp": "17:43",
+        "highlighted_content": null,
+        "id": 23033853,
+        "start_time": 1063.878,
+        "url": "https://faqieh.com/ar/media/906521?t=1063.878"
+      },
+      {
+        "content": "الجرشي، تمام؟ والجرشي هذا اسم آخر ها يعني الخزاعي غير الجرشي، والجرشي المخضرمي",
+        "end_time": 1100.858,
+        "formatted_timestamp": "18:03",
+        "highlighted_content": null,
+        "id": 23033854,
+        "start_time": 1083.632,
+        "url": "https://faqieh.com/ar/media/906521?t=1083.632"
+      },
+      {
+        "content": "إذن اي وكي يزيد بن الاسود الجرشي ادرك الجاهليه واسلم سكن الشام، من الذي سكن الشام؟ يزيد بن الاسود الجرشي وذكر بالصلاح حتى استسقى به معاويه رضي الله عنه في اهل دمشق فسقوا ما رجعوا على بيوتهم الا و",
+        "end_time": 1123.792,
+        "formatted_timestamp": "18:22",
+        "highlighted_content": null,
+        "id": 23033855,
+        "start_time": 1102.662,
+        "url": "https://faqieh.com/ar/media/906521?t=1102.662"
+      },
+      {
+        "content": "كان ايش؟ الغيث قد نزل من السماء بمن استسقى؟ يزيد بن الأسود الجرشي من خضرم مشتهر بالصلاح وهو الذي استسقى به معاوية رضي الله عنه والأسود بن يزيد النخعي التابعي الفاضل",
+        "end_time": 1142.128,
+        "formatted_timestamp": "18:43",
+        "highlighted_content": null,
+        "id": 23033856,
+        "start_time": 1123.792,
+        "url": "https://faqieh.com/ar/media/906521?t=1123.792"
+      },
+      {
+        "content": "اذا صار هون المتشابه في الاسم والنسب مع ماذا؟ تقديم وتاخير يزيد بن الاسود كم واحد عندنا؟ اثنان اشتبهوا مع من؟ مع الاسود بن يزيد النخعي التابعي الفاضل طيب عندنا ايضا مثال اخر وكالوليد بن مسلم التابعي البصري",
+        "end_time": 1161.712,
+        "formatted_timestamp": "19:02",
+        "highlighted_content": null,
+        "id": 23033857,
+        "start_time": 1142.128,
+        "url": "https://faqieh.com/ar/media/906521?t=1142.128"
+      },
+      {
+        "content": "والمشهوري الدمشقي - عندنا رجل آخر اسمه المشهور الدمشقي صاحب الأوزاعي ومسلم بن الوليد بن رباح المدني",
+        "end_time": 1177.434,
+        "formatted_timestamp": "19:21",
+        "highlighted_content": null,
+        "id": 23033858,
+        "start_time": 1161.712,
+        "url": "https://faqieh.com/ar/media/906521?t=1161.712"
+      },
+      {
+        "content": "الوريد بن مسلم في عنا البصري وفي عنا أيضا الدمشقي ومسلم بن الوريد اذا وريد مسلم كم شخص عندنا؟ اثنان يقابلهم من؟ مسلم بن الوريد بن رباح المدني طيب النوع السابع والخمسون معرفه المنسوبين الى غير",
+        "end_time": 1204.4,
+        "formatted_timestamp": "19:37",
+        "highlighted_content": null,
+        "id": 23033859,
+        "start_time": 1177.83,
+        "url": "https://faqieh.com/ar/media/906521?t=1177.83"
+      },
+      {
+        "content": "غير آبائهم يعني هلا منقول مثال على ذلك يا شباب محمد بن الحنفية الحنفية أبوه ولا أمه؟ أمه طيب",
+        "end_time": 1219.002,
+        "formatted_timestamp": "20:04",
+        "highlighted_content": null,
+        "id": 23033860,
+        "start_time": 1204.4,
+        "url": "https://faqieh.com/ar/media/906521?t=1204.4"
+      },
+      {
+        "content": "وسياتي معنا ايضا امثله في هناك اناس نسبوا الى امهاتهم ومنهم من نسبوا الى جداتهم ومنهم من نسبوا الى اجنبي لسبب ما ومنهم من نسبوا الى اجدادهم طيب قال معرفه المنسوبين الى غير",
+        "end_time": 1239.632,
+        "formatted_timestamp": "20:19",
+        "highlighted_content": null,
+        "id": 23033861,
+        "start_time": 1219.878,
+        "url": "https://faqieh.com/ar/media/906521?t=1219.878"
+      },
+      {
+        "content": "آبائهم وهذا أيضا مهم وهم أقسام ضيفوا واو وهم أقسام الأول إلى أمه مثل مين نسب إلى أمه كمعاذ ومعوذ وعوذ ويقال عوف",
+        "end_time": 1259.322,
+        "formatted_timestamp": "20:39",
+        "highlighted_content": null,
+        "id": 23033862,
+        "start_time": 1239.632,
+        "url": "https://faqieh.com/ar/media/906521?t=1239.632"
+      },
+      {
+        "content": "بني عفراء هؤلاء الثلاثة نسبوا الى من؟ الى عفراء اللي هي امهم بني عفراء وابوهم من هو ابوهم؟ الحارث وبلال بن حمامه حمامه امه ايضا من ابوه؟ ابوه رباح سهيل",
+        "end_time": 1282.224,
+        "formatted_timestamp": "20:59",
+        "highlighted_content": null,
+        "id": 23033863,
+        "start_time": 1259.526,
+        "url": "https://faqieh.com/ar/media/906521?t=1259.526"
+      },
+      {
+        "content": "وَسَهْلٌ وَصَفْوَانُ بَنُو بَيْضَاءَ امهم مين هي؟ اسمها بيضاء، ابوهم من؟ ابوهم وهب، سكون الأء شرحبيل بن حسنه سمعانين هالاسم الصحابه شرحبيل بن حسنه مين حسنه؟ امه من ابوه؟ ابوها عبد الله",
+        "end_time": 1307.568,
+        "formatted_timestamp": "21:22",
+        "highlighted_content": null,
+        "id": 23033864,
+        "start_time": 1282.224,
+        "url": "https://faqieh.com/ar/media/906521?t=1282.224"
+      },
+      {
+        "content": "بن المطاع طيب ابن بحينة أيضا نسب إلى من؟ إلى أمه، أبوه من؟ مالك، محمد بن الحنفية من أبوه؟ سيدنا علي بن أبي طالب رضي الله عنه وكرم الله وجهه، إسماعيل بن علية",
+        "end_time": 1329.488,
+        "formatted_timestamp": "21:47",
+        "highlighted_content": null,
+        "id": 23033865,
+        "start_time": 1307.568,
+        "url": "https://faqieh.com/ar/media/906521?t=1307.568"
+      },
+      {
+        "content": "علي من هي؟ أمه، أبوه من؟ إبراهيم، إذن هذا القسم من نسب إلى من؟ إلى أمه، طيب، في عنا رواة نسبوا إلى جداتهم، الثاني إلى جدته",
+        "end_time": 1347.066,
+        "formatted_timestamp": "22:09",
+        "highlighted_content": null,
+        "id": 23033866,
+        "start_time": 1329.488,
+        "url": "https://faqieh.com/ar/media/906521?t=1329.488"
+      },
+      {
+        "content": "كيعل ابن منية منية ركبة يعني وزنا تمام منية كركبة وزنا هي أم أبيه وقيل أمه يعلم بن منية منية مين جدته بشير بن الخصاصية بتخفيف الياء قال هي أم الثالث من أجداده ما شاء الله",
+        "end_time": 1372.976,
+        "formatted_timestamp": "22:27",
+        "highlighted_content": null,
+        "id": 23033867,
+        "start_time": 1347.43,
+        "url": "https://faqieh.com/ar/media/906521?t=1347.43"
+      },
+      {
+        "content": "إذن بشير نسب إلى من؟ إلى أمه الثالثة إلى أم الثالث من أجداده يعني جده الثالث أم جده الثالث وقيل أمه خصاصية أمه من أبوه؟ معبد",
+        "end_time": 1391.386,
+        "formatted_timestamp": "22:52",
+        "highlighted_content": null,
+        "id": 23033868,
+        "start_time": 1372.976,
+        "url": "https://faqieh.com/ar/media/906521?t=1372.976"
+      },
+      {
+        "content": "الثالث الى جده، يعني من الرواة من نسب إلى جده. وهذا يعني مشهور ومعروف. أقرب مثال بنعرفه مين؟ سيدنا أحمد بن حنبل. منسوب لمين؟ لجده. هو أحمد بن محمد بن حنبل. تمام؟",
+        "end_time": 1411.642,
+        "formatted_timestamp": "23:11",
+        "highlighted_content": null,
+        "id": 23033869,
+        "start_time": 1391.654,
+        "url": "https://faqieh.com/ar/media/906521?t=1391.654"
+      },
+      {
+        "content": "مثال آخر سيدنا أبو عبيدة بن الجراح هو عامر بن عبد الله بن الجراح فأياما نسب إلى جده طيب",
+        "end_time": 1423.808,
+        "formatted_timestamp": "23:31",
+        "highlighted_content": null,
+        "id": 23033870,
+        "start_time": 1411.942,
+        "url": "https://faqieh.com/ar/media/906521?t=1411.942"
+      },
+      {
+        "content": "الثالث إلى جده أبو عبيدة بن الجراح رضي الله عنه ما اسمه؟ عامر بن عبد الله بن الجراح",
+        "end_time": 1433.914,
+        "formatted_timestamp": "23:43",
+        "highlighted_content": null,
+        "id": 23033871,
+        "start_time": 1423.808,
+        "url": "https://faqieh.com/ar/media/906521?t=1423.808"
+      },
+      {
+        "content": "حمل بن النابغة هو ابن مالك بن النابغة فنسب أيضا لمن؟ لجده",
+        "end_time": 1445.146,
+        "formatted_timestamp": "23:55",
+        "highlighted_content": null,
+        "id": 23033872,
+        "start_time": 1435.078,
+        "url": "https://faqieh.com/ar/media/906521?t=1435.078"
+      },
+      {
+        "content": "هون هي إضافة ما هي موجودة هلا مكتوب عندكم هو حمل بن مالك حمل غير ثابتة في المتن لا في السخاوي ولا في التدريب فصارت العبارة حمل بن النابغة هو ابن مالك",
+        "end_time": 1465.376,
+        "formatted_timestamp": "24:05",
+        "highlighted_content": null,
+        "id": 23033873,
+        "start_time": 1445.478,
+        "url": "https://faqieh.com/ar/media/906521?t=1445.478"
+      },
+      {
+        "content": "نعيد صارت العبارة حمل بن النابغة هو ابن مالك بن النابغة طيب مجمع بالفتح والكسر يعني بنقول مجمع مجمع ابن جارية بالجيم هو ابن يزيد بن جارية",
+        "end_time": 1486.112,
+        "formatted_timestamp": "24:25",
+        "highlighted_content": null,
+        "id": 23033874,
+        "start_time": 1465.376,
+        "url": "https://faqieh.com/ar/media/906521?t=1465.376"
+      },
+      {
+        "content": "يعني الاسم يلي راح مين؟ يزيد، تمام؟ قالوا مجمع ابن جارية، ولكن هو مجمع ابن مين؟ ابن يزيد ابن جارية، طيب ابن جريج",
+        "end_time": 1505.018,
+        "formatted_timestamp": "24:46",
+        "highlighted_content": null,
+        "id": 23033875,
+        "start_time": 1486.112,
+        "url": "https://faqieh.com/ar/media/906521?t=1486.112"
+      },
+      {
+        "content": "من هو؟ هو عبد الملك بن عبد العزيز بن جريج، نسب إلى جده",
+        "end_time": 1513.114,
+        "formatted_timestamp": "25:05",
+        "highlighted_content": null,
+        "id": 23033876,
+        "start_time": 1505.03,
+        "url": "https://faqieh.com/ar/media/906521?t=1505.03"
+      },
+      {
+        "content": "بنو الماجشون بكسر الجيم وضم الشين بنو الماجشون بكسر النون الماجشون منهم يوسف بن يعقوب بن ابي سلمه الماجشون وهو لقب يعقوب جرى على بنيه وبني اخيه",
+        "end_time": 1532.912,
+        "formatted_timestamp": "25:13",
+        "highlighted_content": null,
+        "id": 23033877,
+        "start_time": 1513.158,
+        "url": "https://faqieh.com/ar/media/906521?t=1513.158"
+      },
+      {
+        "content": "عبد الله بن أبي سلمة الماجشوني أيضا ضيفوا له: وبني أخيه عبد الله بن أبي سلمة الماجشوني",
+        "end_time": 1545.808,
+        "formatted_timestamp": "25:32",
+        "highlighted_content": null,
+        "id": 23033878,
+        "start_time": 1532.912,
+        "url": "https://faqieh.com/ar/media/906521?t=1532.912"
+      },
+      {
+        "content": "ومعناه الأبيض الأحمر يعني مثل ما بيقولوا باللغة العامية حمريوي أبيض مشرب بحمرة هذا من؟ الماجشون معنى الماجشون",
+        "end_time": 1559.674,
+        "formatted_timestamp": "25:45",
+        "highlighted_content": null,
+        "id": 23033879,
+        "start_time": 1545.808,
+        "url": "https://faqieh.com/ar/media/906521?t=1545.808"
+      },
+      {
+        "content": "طيب، ابن أبي ليلى الفقيه من هو؟ ابن أبي ليلى هو محمد بن عبد الرحمن ابن أبي ليلى",
+        "end_time": 1573.434,
+        "formatted_timestamp": "26:00",
+        "highlighted_content": null,
+        "id": 23033880,
+        "start_time": 1560.838,
+        "url": "https://faqieh.com/ar/media/906521?t=1560.838"
+      },
+      {
+        "content": "فالمحذوف من؟ عبد الرحمن اسم الاب نسب الى من؟ الى جده ابن ابي مليكه هو عبد الله بن عبيد الله بن ابي مليكه فالمحذوف من؟ عبيد الله نسب الى جده احمد بن حنبل هو ابن محمد بن حنبل بنو ابي",
+        "end_time": 1594,
+        "formatted_timestamp": "26:14",
+        "highlighted_content": null,
+        "id": 23033881,
+        "start_time": 1574.246,
+        "url": "https://faqieh.com/ar/media/906521?t=1574.246"
+      },
+      {
+        "content": "أبي شيبة، أبو بكر، وعثمان، والقاسم، بنو محمد بن أبي شيبة، فالمحذوف محمد، نعم",
+        "end_time": 1605.69,
+        "formatted_timestamp": "26:34",
+        "highlighted_content": null,
+        "id": 23033882,
+        "start_time": 1594,
+        "url": "https://faqieh.com/ar/media/906521?t=1594.0"
+      },
+      {
+        "content": "أبو بكر وعثمان والقاسم الرابع إلى أجنبي لسبب إذا هناك نوع أو هناك قسم من المنسوبين إلى غير آبائهم قال من نسب إلى أجنبي",
+        "end_time": 1626.33,
+        "formatted_timestamp": "26:46",
+        "highlighted_content": null,
+        "id": 23033883,
+        "start_time": 1606.342,
+        "url": "https://faqieh.com/ar/media/906521?t=1606.342"
+      },
+      {
+        "content": "لو أبوه ولو جده ولو أمه نسب الى انسان اجنبي عنه قال لسبب من الاسباب طيب مثل ايش؟ كالمقداد بن عمر الكندي يقال له ابن الاسود المقداد بن عمر الكندي ماذا يقال له؟ ابن الاسود قال لانه كان في حجر الاسود بن عبد يغوث فتبناه",
+        "end_time": 1649.296,
+        "formatted_timestamp": "27:06",
+        "highlighted_content": null,
+        "id": 23033884,
+        "start_time": 1626.374,
+        "url": "https://faqieh.com/ar/media/906521?t=1626.374"
+      },
+      {
+        "content": "ليش ابن الاسود؟ قال لانه كان في رعايه وحجر الاسود ابن عبد يغوث والحسن بن دينار ضيفوا واو وكما في السخاوي والتدريب والحسن بن دينار هو زوج امه",
+        "end_time": 1669.05,
+        "formatted_timestamp": "27:29",
+        "highlighted_content": null,
+        "id": 23033885,
+        "start_time": 1649.296,
+        "url": "https://faqieh.com/ar/media/906521?t=1649.296"
+      },
+      {
+        "content": "اذا دينار من هو دينار؟ زوج امه، ابوه مين؟ واصل نسب الى من؟ الى زوج امه، والحسن بن دينار هو زوج امه وابوه واصل، طيب ناتي الان الى النوع الثامن والخمسون قال الامام النووي رحمه الله",
+        "end_time": 1689.936,
+        "formatted_timestamp": "27:50",
+        "highlighted_content": null,
+        "id": 23033886,
+        "start_time": 1670.182,
+        "url": "https://faqieh.com/ar/media/906521?t=1670.182"
+      },
+      {
+        "content": "رواه الله تعالى في كتابه التقريب والتيسير النوع الثامن والخمسون النسب التي على خلاف ظاهرها",
+        "end_time": 1700.57,
+        "formatted_timestamp": "28:09",
+        "highlighted_content": null,
+        "id": 23033887,
+        "start_time": 1689.936,
+        "url": "https://faqieh.com/ar/media/906521?t=1689.936"
+      },
+      {
+        "content": "مثلا أعطيكم مثال على ذلك سليمان التيمي هو ليس من تيم وإنما نسبوه إلى تيم لكونه نزل فيهم نزل عندهم فقالوا له تعال أنت صرت مننا وفينا تمام",
+        "end_time": 1722.938,
+        "formatted_timestamp": "28:22",
+        "highlighted_content": null,
+        "id": 23033888,
+        "start_time": 1702.95,
+        "url": "https://faqieh.com/ar/media/906521?t=1702.95"
+      },
+      {
+        "content": "هذا على... إذا هذا علم ما اسمه النسب التي على خلاف ظاهرها",
+        "end_time": 1730.144,
+        "formatted_timestamp": "28:43",
+        "highlighted_content": null,
+        "id": 23033889,
+        "start_time": 1723.014,
+        "url": "https://faqieh.com/ar/media/906521?t=1723.014"
+      },
+      {
+        "content": "طيب ابو مسعود البدري ايش بتبادر لذهنك؟ انه قد شهد بدرا. قال لا ما شهد بدر بل نزل بدرا. يعني سكن له شوي ببدر فقالوا البدري عنده تمام اذا هذه نسب على خلاف ظاهرها. ابو مسعود البدري لم",
+        "end_time": 1749.776,
+        "formatted_timestamp": "28:50",
+        "highlighted_content": null,
+        "id": 23033890,
+        "start_time": 1730.144,
+        "url": "https://faqieh.com/ar/media/906521?t=1730.144"
+      },
+      {
+        "content": "لم يشهدها في قول الأكثرين بل نزلها أي نزل بدرا سليمان التيمي نزل فيهم ليس منهم أبو خالد الدالاني نزل في بني دالانة تحنون بطن من",
+        "end_time": 1765.37,
+        "formatted_timestamp": "29:09",
+        "highlighted_content": null,
+        "id": 23033891,
+        "start_time": 1749.776,
+        "url": "https://faqieh.com/ar/media/906521?t=1749.776"
+      },
+      {
+        "content": "وهو أسدي مولاهم اذا ليس من دال بل نزل فيهم ابراهيم الخوزي بضم المعجمه وبالزاي ليس من الخوز بل نزل شعبهم بمكه نزل عندن فسموه نسبوه الن",
+        "end_time": 1785.808,
+        "formatted_timestamp": "29:26",
+        "highlighted_content": null,
+        "id": 23033892,
+        "start_time": 1766.054,
+        "url": "https://faqieh.com/ar/media/906521?t=1766.054"
+      },
+      {
+        "content": "عبد الملك العرزمي نزل جبانة عرزم أو نوى نزل جبانة عرزم قبيلة من فزارة بالكوفة قالوا له نسبناك أن صار ايش؟ العرزمي",
+        "end_time": 1803.482,
+        "formatted_timestamp": "29:45",
+        "highlighted_content": null,
+        "id": 23033893,
+        "start_time": 1785.808,
+        "url": "https://faqieh.com/ar/media/906521?t=1785.808"
+      },
+      {
+        "content": "محمد بن سنان العوقي بفتحهما فتح العين والواو وبالقاف باهلي يعني ايش بدنا نقول؟ لازم نقول محمد بن سنان الباهلي ماذا قالوا محمد بن سنان العوقي قال لماذا؟ قال لانه نزل في العوقه بطن من عبد القيس",
+        "end_time": 1823.674,
+        "formatted_timestamp": "30:03",
+        "highlighted_content": null,
+        "id": 23033894,
+        "start_time": 1803.686,
+        "url": "https://faqieh.com/ar/media/906521?t=1803.686"
+      },
+      {
+        "content": "أحمد بن يوسف السلمي عنه مسلم يعني روى عنه مسلم هو أزدي ولكن نسبوه ماذا قالوا السلمي قال ليش قال لأن أمه كانت سلمية",
+        "end_time": 1841.338,
+        "formatted_timestamp": "30:24",
+        "highlighted_content": null,
+        "id": 23033895,
+        "start_time": 1824.038,
+        "url": "https://faqieh.com/ar/media/906521?t=1824.038"
+      },
+      {
+        "content": "تمام نسبوه لأمه أحمد بن يوسف السلمي عنه مسلم أي روى عنه مسلم هو أزدي وكانت أمه سلمية ونفس الشيء أيضا وأبو عمرو بن نجيد كمان أيضا السلمي",
+        "end_time": 1861.85,
+        "formatted_timestamp": "30:41",
+        "highlighted_content": null,
+        "id": 23033896,
+        "start_time": 1841.862,
+        "url": "https://faqieh.com/ar/media/906521?t=1841.862"
+      },
+      {
+        "content": "فإنه حافده أي ولد ولده ما معنى حافده؟ ولد ولده طيب وأبو عبد الرحمن السلمي الصوفي كذلك أيضا السلمي فإن جده",
+        "end_time": 1881.616,
+        "formatted_timestamp": "31:01",
+        "highlighted_content": null,
+        "id": 23033897,
+        "start_time": 1861.862,
+        "url": "https://faqieh.com/ar/media/906521?t=1861.862"
+      },
+      {
+        "content": "ابن عم أحمد بن يوسف كانت أمه بنت أبي عمرو المذكور أيضا لأمه يكون من السلمية مقسم مولى ابن عباس رضي الله عنهما",
+        "end_time": 1897.786,
+        "formatted_timestamp": "31:21",
+        "highlighted_content": null,
+        "id": 23033898,
+        "start_time": 1881.616,
+        "url": "https://faqieh.com/ar/media/906521?t=1881.616"
+      },
+      {
+        "content": "هو مولى عبد الله بن الحارث قيل مولى ابن عباس رضي الله عنهما قال للزومه إياه من كثرة ما كان يلازم ويجلس مع ابن عباس ماذا قالوا مولى ابن عباس",
+        "end_time": 1915.808,
+        "formatted_timestamp": "31:38",
+        "highlighted_content": null,
+        "id": 23033899,
+        "start_time": 1898.438,
+        "url": "https://faqieh.com/ar/media/906521?t=1898.438"
+      },
+      {
+        "content": "مع كونه هو مولى من؟ مولى عبد الله بن الحارث يزيد الفقير",
+        "end_time": 1926.938,
+        "formatted_timestamp": "31:55",
+        "highlighted_content": null,
+        "id": 23033900,
+        "start_time": 1915.808,
+        "url": "https://faqieh.com/ar/media/906521?t=1915.808"
+      },
+      {
+        "content": "يزيد الفقير قال ايش قال يعني فقير ولا غني قال لا هي الفقير قال لانه اصيب في فقار ظهره يعني كان معه مرض مثل مرض ديسك وكذا فسموه الفقير حسبوه ايش؟ قايز ذاتية اذا يزيد الفقير اصيب في فقار ظهره خالد الحزاء",
+        "end_time": 1946.832,
+        "formatted_timestamp": "32:07",
+        "highlighted_content": null,
+        "id": 23033901,
+        "start_time": 1927.078,
+        "url": "https://faqieh.com/ar/media/906521?t=1927.078"
+      },
+      {
+        "content": "قال الرجال ما كان له علاقة بعمل الأحذية أبدا قال ليش سموه الحزاء قال لأنه كان يجلس فيهم كان يبرك إيش مع الحزائين فقالوا يلا خالد الحزاء صار منهم وفيهم.",
+        "end_time": 1962.816,
+        "formatted_timestamp": "32:26",
+        "highlighted_content": null,
+        "id": 23033902,
+        "start_time": 1946.832,
+        "url": "https://faqieh.com/ar/media/906521?t=1946.832"
+      },
+      {
+        "content": "خالدني الحذاء لم يكن حذاء وكان يجلس فيهم فهذا القسم نعم هذا النوع الثامن والخمسون خاص بماذا؟ بالنسب التي على خلاف ظاهرها النوع التاسع والخمسون المبهمات",
+        "end_time": 1982.448,
+        "formatted_timestamp": "32:42",
+        "highlighted_content": null,
+        "id": 23033903,
+        "start_time": 1962.816,
+        "url": "https://faqieh.com/ar/media/906521?t=1962.816"
+      },
+      {
+        "content": "يعني ايش معناتها المبهمات مثلا سيدنا عبد الله بن عباس يقول ان رجلا قال يا رسول الله الحج كل عام رجل طيب من هو هذا الرجل؟ ان امراه اتت رسول الله صلى الله عليه وسلم من هي هذه المراه؟ هذا العلم ما اسمه علم ماذا؟ علم المبهم",
+        "end_time": 2002.032,
+        "formatted_timestamp": "33:02",
+        "highlighted_content": null,
+        "id": 23033904,
+        "start_time": 1982.448,
+        "url": "https://faqieh.com/ar/media/906521?t=1982.448"
+      },
+      {
+        "content": "مات ياتي الامام المحدث المصنف فيتكلم ويشتد ينظر بباقي الروايات ما اسم هذا الرجل الذي جاء تمام ينظر في باقي الروايات باقوال السلف الصالح ونحو ذلك من اجل ان يبين هذا المبهم طيب النوع التاسع والخمسون",
+        "end_time": 2021.552,
+        "formatted_timestamp": "33:22",
+        "highlighted_content": null,
+        "id": 23033905,
+        "start_time": 2002.032,
+        "url": "https://faqieh.com/ar/media/906521?t=2002.032"
+      },
+      {
+        "content": "المبهمات صنف فيه عبد الغني ثم الخطيب اي الخطيب البغدادي ثم غيرهما وقد اختصرت من الذي اختصر؟ الامام النووي رحمه الله تعالى وقد اختصرت انا كتاب الخطيب وهذبته ورتبته",
+        "end_time": 2041.072,
+        "formatted_timestamp": "33:41",
+        "highlighted_content": null,
+        "id": 23033906,
+        "start_time": 2021.552,
+        "url": "https://faqieh.com/ar/media/906521?t=2021.552"
+      },
+      {
+        "content": "تبته ترتيبا حسنا وضممت إليه نفائسه ويعرف بوروده مسمى في بعض الروايات يعني يعرف تعيين المبهم المبهم يعين بماذا؟",
+        "end_time": 2055.792,
+        "formatted_timestamp": "34:01",
+        "highlighted_content": null,
+        "id": 23033907,
+        "start_time": 2041.072,
+        "url": "https://faqieh.com/ar/media/906521?t=2041.072"
+      },
+      {
+        "content": "بوروده في بعض الروايات اذا وضممت اليه نفائس هالكتاب ما اسمه ما اسم هذا الكتاب الذي الفه الامام النووي اسمه المختصر اسمه المختصر كما في الرساله المستطرف الكتاني اسمه الاشارات الى المبهمات",
+        "end_time": 2075.706,
+        "formatted_timestamp": "34:15",
+        "highlighted_content": null,
+        "id": 23033908,
+        "start_time": 2055.792,
+        "url": "https://faqieh.com/ar/media/906521?t=2055.792"
+      },
+      {
+        "content": "إذا مو قال الإمام النووي عند قوله وقد اختصرت ضعوا إشارة واكتبوا في أعلى الصفحة عند قوله اختصرت اسم المختصر كما في الرسالة المستطرفة اسم المختصر كما في الرسالة المستطرفة للكتاني",
+        "end_time": 2095.504,
+        "formatted_timestamp": "34:35",
+        "highlighted_content": null,
+        "id": 23033909,
+        "start_time": 2075.718,
+        "url": "https://faqieh.com/ar/media/906521?t=2075.718"
+      },
+      {
+        "content": "نقطتين: الإشارات إلى المبهمات... الإشارات إلى المبهمات إذن قال: وقد اختصرت أنا كتاب الخطيب وهذبته ورتبته ترتيبا حسنا، وضممت إليه نفائس، طيب مين بيقول لي؟",
+        "end_time": 2123.546,
+        "formatted_timestamp": "34:55",
+        "highlighted_content": null,
+        "id": 23033910,
+        "start_time": 2095.504,
+        "url": "https://faqieh.com/ar/media/906521?t=2095.504"
+      },
+      {
+        "content": "ما اسم هذا الكتاب؟ آخر... نعم تفضل... نعم، أيش اسمه؟",
+        "end_time": 2133.85,
+        "formatted_timestamp": "35:23",
+        "highlighted_content": null,
+        "id": 23033911,
+        "start_time": 2123.814,
+        "url": "https://faqieh.com/ar/media/906521?t=2123.814"
+      },
+      {
+        "content": "لا يلي المختصر يلي الفه الامام النووي في الاسماء المبهمه الاشارات الاشارات الى المبهمات تمام وضممت اليه نفائس طيب ويعرف بوروده مسمى في بعض الروايات ما الذي يعرفون ما معنى",
+        "end_time": 2155.088,
+        "formatted_timestamp": "35:35",
+        "highlighted_content": null,
+        "id": 23033912,
+        "start_time": 2135.334,
+        "url": "https://faqieh.com/ar/media/906521?t=2135.334"
+      },
+      {
+        "content": "الجمله اي يعين المبهم ويعرف المبهم بوروده مسمى في بعض الروايات روايات اخرى وهو اقسام ممكن ان يكون يا شباب الابهام مثلا رجل ان رجلا جاء رسول الله ان امراه قالت يا رسول الله مثلا",
+        "end_time": 2174.842,
+        "formatted_timestamp": "35:55",
+        "highlighted_content": null,
+        "id": 23033913,
+        "start_time": 2155.088,
+        "url": "https://faqieh.com/ar/media/906521?t=2155.088"
+      },
+      {
+        "content": "ابن رسول الله بنت رسول الله اي نعم او فلان عم فلان او عمه فلان او مثلا زوج فلانه او زوجه فلان فهذا كله ما هذا مبهم وظيفه المحدث ان يبحث في باقي الروايات من اجل ان يعين",
+        "end_time": 2194.672,
+        "formatted_timestamp": "36:14",
+        "highlighted_content": null,
+        "id": 23033914,
+        "start_time": 2174.918,
+        "url": "https://faqieh.com/ar/media/906521?t=2174.918"
+      },
+      {
+        "content": "ذلك المبهم طيب وهو اقسام ابهمهما رجل او امراه يتعب اعرف رجل بالكرة الارضية بدك تعرف مين هذا الرجال نعم رجل او امراه هذا ابهمهما كحديث ابن عباس رضي الله عنهما ان",
+        "end_time": 2214.224,
+        "formatted_timestamp": "36:34",
+        "highlighted_content": null,
+        "id": 23033915,
+        "start_time": 2194.672,
+        "url": "https://faqieh.com/ar/media/906521?t=2194.672"
+      },
+      {
+        "content": "رجلا محل الشارد رجلا ان رجلا قال يا رسول الله الحج كل عام طيب مين هو هذا الرجل؟ قال هو الاقرع بن حابس رضي الله عنه هون اجت وظيفه المحدث ينظر في باقي الروايات هو الاقرع بن حابس و",
+        "end_time": 2233.776,
+        "formatted_timestamp": "36:54",
+        "highlighted_content": null,
+        "id": 23033916,
+        "start_time": 2214.224,
+        "url": "https://faqieh.com/ar/media/906521?t=2214.224"
+      },
+      {
+        "content": "حديث السائله عن غسل الحيض سالت سائله عن غسل الحيض ماذا قال لها رسول الله فقال صلى الله عليه وسلم خذي فرصه نعم يعني شيء من قطن مشان تطهر وتطيب فيه خذي فرصه",
+        "end_time": 2253.296,
+        "formatted_timestamp": "37:13",
+        "highlighted_content": null,
+        "id": 23033917,
+        "start_time": 2233.776,
+        "url": "https://faqieh.com/ar/media/906521?t=2233.776"
+      },
+      {
+        "content": "بكسر الفاء من هي السائلة قال هي أسماء بنت يزيد بن السكن وفي رواية لمسلم أسماء بنت شكر",
+        "end_time": 2269.072,
+        "formatted_timestamp": "37:33",
+        "highlighted_content": null,
+        "id": 23033918,
+        "start_time": 2253.296,
+        "url": "https://faqieh.com/ar/media/906521?t=2253.296"
+      },
+      {
+        "content": "القسم الثاني من المبهمات الابن والبنت كحديث ام عطيه في غسل بنت النبي صلى الله عليه وسلم بماء وسدر انه غسلوا بنت رسول الله صلى الله عليه وسلم لما توفيت بماذا؟ بماء",
+        "end_time": 2288.784,
+        "formatted_timestamp": "37:49",
+        "highlighted_content": null,
+        "id": 23033919,
+        "start_time": 2269.072,
+        "url": "https://faqieh.com/ar/media/906521?t=2269.072"
+      },
+      {
+        "content": "ماء وسدر طيب بنت رسول الله من هي بنت رسول الله؟ عجب السيده فاطمه وللسيده رقيه وللسيده ام كلثوم جاء المحدثون وبينوا ان هذا الاسم المبهم اللي هو بنت هي من؟ زينب رضي الله عنها ابن اللتويه عبد الله",
+        "end_time": 2308.538,
+        "formatted_timestamp": "38:08",
+        "highlighted_content": null,
+        "id": 23033920,
+        "start_time": 2288.784,
+        "url": "https://faqieh.com/ar/media/906521?t=2288.784"
+      },
+      {
+        "content": "إلى لتب... لا... صوابه إلى بني لتب... تبع عندكم إلى بني لتب... المتن كما في السخاوي والتدريب عبد الله إلى بني لتب... يعني النسبة ابن اللتبية",
+        "end_time": 2326.778,
+        "formatted_timestamp": "38:28",
+        "highlighted_content": null,
+        "id": 23033921,
+        "start_time": 2308.646,
+        "url": "https://faqieh.com/ar/media/906521?t=2308.646"
+      },
+      {
+        "content": "من هو ابن اللتبية؟ إيش اسمه؟ قال اسمه عبد الله، عبد الله إلى بني لتب بإسكان التاء، وقيل الأتبية",
+        "end_time": 2339.936,
+        "formatted_timestamp": "38:47",
+        "highlighted_content": null,
+        "id": 23033922,
+        "start_time": 2327.206,
+        "url": "https://faqieh.com/ar/media/906521?t=2327.206"
+      },
+      {
+        "content": "ولا يصح، إذا الصواب ماذا؟ اللترية، أين الإبهام هنا يا شباب؟ أين الإبهام؟ ابن، تمام؟ الإبهام في",
+        "end_time": 2352.288,
+        "formatted_timestamp": "38:59",
+        "highlighted_content": null,
+        "id": 23033923,
+        "start_time": 2339.936,
+        "url": "https://faqieh.com/ar/media/906521?t=2339.936"
+      },
+      {
+        "content": "ابن ابن اللتبيه طيب من هو ابن اللتبيه؟ اين هو بيناتهم؟ طيب ابن ام مكتوم ايضا اين الابهام كان؟ في ابن طيب ابن مكتوم ايش اسمه؟ عبد الله عمر غيره",
+        "end_time": 2372.192,
+        "formatted_timestamp": "39:12",
+        "highlighted_content": null,
+        "id": 23033924,
+        "start_time": 2352.288,
+        "url": "https://faqieh.com/ar/media/906521?t=2352.288"
+      },
+      {
+        "content": "وام مكتوم ايش اسمها ام مكتوم؟ قال اسمها عاتكه طيب اذا ابن ام مكتوم عبد الله وقيل عمرو وقيل غيره واسمها عاتكه طيب القسم الثالث من المبهمات العم والعمات طيب كرافع بن خديج عن عمه",
+        "end_time": 2391.92,
+        "formatted_timestamp": "39:32",
+        "highlighted_content": null,
+        "id": 23033925,
+        "start_time": 2372.192,
+        "url": "https://faqieh.com/ar/media/906521?t=2372.192"
+      },
+      {
+        "content": "يتفضل بقى أي نعم بيناتهم جاء المحدثون وبينوا أن العم هو من هو ظهير بن رافع ظهير بطوب الشكل زياد بن علاقة عن عمه",
+        "end_time": 2406.554,
+        "formatted_timestamp": "39:51",
+        "highlighted_content": null,
+        "id": 23033926,
+        "start_time": 2391.92,
+        "url": "https://faqieh.com/ar/media/906521?t=2391.92"
+      },
+      {
+        "content": "طيب اي نعم كمان لزيد بن علاقه قال هو من؟ قطبه بن مالك عمه جابر طيب مين هي عمه جابر؟ قال عمه جابر التي بكت اباه يوم احد لانه بتعرفوا",
+        "end_time": 2426.32,
+        "formatted_timestamp": "40:06",
+        "highlighted_content": null,
+        "id": 23033927,
+        "start_time": 2406.566,
+        "url": "https://faqieh.com/ar/media/906521?t=2406.566"
+      },
+      {
+        "content": "سيدنا جابر بن عبد الله استشهد ابوه في يوم احد خطا جاءه سهم من المسلمين بالخطا عم يقتلوا حسبوه هذا من الكفار فقتلوه المسلمين قتله واحد من المسلمين ظنه من الكفار فمن هذا جابر والد سيدنا جابر اسمه عبد الله بن حرام",
+        "end_time": 2445.856,
+        "formatted_timestamp": "40:26",
+        "highlighted_content": null,
+        "id": 23033928,
+        "start_time": 2426.32,
+        "url": "https://faqieh.com/ar/media/906521?t=2426.32"
+      },
+      {
+        "content": "فعمه جابر التي بكت اباه يوم احد من هي عمته التي بكته يوم احد؟ هي فاطمه بنت عمر وقيل هند ننتقل الى القسم الرابع من المبهمات وهو الزوج والزوجه زوج سبيعه من هو زوج سبيعه؟ سعد",
+        "end_time": 2465.392,
+        "formatted_timestamp": "40:45",
+        "highlighted_content": null,
+        "id": 23033929,
+        "start_time": 2445.856,
+        "url": "https://faqieh.com/ar/media/906521?t=2445.856"
+      },
+      {
+        "content": "بن خولة، طيب، زوج بروع فتح العين، زوج بروع بالفتح وعند المحدثين بالكسر بروع، نعم",
+        "end_time": 2482.272,
+        "formatted_timestamp": "41:05",
+        "highlighted_content": null,
+        "id": 23033930,
+        "start_time": 2465.392,
+        "url": "https://faqieh.com/ar/media/906521?t=2465.392"
+      },
+      {
+        "content": "اذا زوج بروع بالفتح وعين المحدثين بالكسر من هو زوجها؟ هلال بن مره النوع النوع الستون اذا ناتي الى انواع علم الحديث وفنون علم الحديث وهو المسمى بماذا؟ التواريخ والوفيات",
+        "end_time": 2501.968,
+        "formatted_timestamp": "41:22",
+        "highlighted_content": null,
+        "id": 23033931,
+        "start_time": 2482.272,
+        "url": "https://faqieh.com/ar/media/906521?t=2482.272"
+      },
+      {
+        "content": "الآيات، قال الإمام النووي رحمه الله تعالى: هو فن مهم به يعرف اتصال الحديث وانقطاعه، وقد ادعى قوم الرواية عن قوم",
+        "end_time": 2516.09,
+        "formatted_timestamp": "41:41",
+        "highlighted_content": null,
+        "id": 23033932,
+        "start_time": 2501.968,
+        "url": "https://faqieh.com/ar/media/906521?t=2501.968"
+      },
+      {
+        "content": "يعني قال فلان انا بروي عن فلان الفلاني هلا تصور يجي يقول لك واحد انا سمعت من الامام البخاري حديث عن رسول الله صلى الله عليه وسلم بتصدقه؟ ما بتصدقه وين مثلا او واحد مثلا من من 80 سنه ميت الانسان",
+        "end_time": 2536.24,
+        "formatted_timestamp": "41:56",
+        "highlighted_content": null,
+        "id": 23033933,
+        "start_time": 2516.486,
+        "url": "https://faqieh.com/ar/media/906521?t=2516.486"
+      },
+      {
+        "content": "اجى قال لك رايت بكتبه او بلغك حدا عنه انه يروي مثلا عن الامام مسلم مباشره هل تصدقه؟ لا تصدقه ليش؟ لانه في عندنا علم ايش؟ علم التواريخ والوفيات نعرف متى توفي الامام البخاري ومتى توفي الامام مسلم ومتى توفي",
+        "end_time": 2555.76,
+        "formatted_timestamp": "42:16",
+        "highlighted_content": null,
+        "id": 23033934,
+        "start_time": 2536.24,
+        "url": "https://faqieh.com/ar/media/906521?t=2536.24"
+      },
+      {
+        "content": "فلان اذا هو فن مهم به يعرف اتصال الحديث وانقطاعه وقد ادعى قوم روايه عن قوم فنظر في التاريخ فظهر انهم زعموا الروايه عنهم بعد وفاتهم بسنين يعني قالوا انا سمعت من فلان اي نعم واذا هذا الرجال ايمت سمعت؟",
+        "end_time": 2575.28,
+        "formatted_timestamp": "42:35",
+        "highlighted_content": null,
+        "id": 23033935,
+        "start_time": 2555.76,
+        "url": "https://faqieh.com/ar/media/906521?t=2555.76"
+      },
+      {
+        "content": "في منه قال باليوم الفلاني والساعه الفلانيه لما اجى على البلد الفلاني يقول له مرحبا هذا كان ميت صار له 10 سنين لما عم بتقول باليوم الفلاني والساعه الفلانيه طيب فظهر انهم زعموا الروايه عنهم بعد وفاتهم صححوا بعد وفاتهم بسنين كما في",
+        "end_time": 2594.8,
+        "formatted_timestamp": "42:55",
+        "highlighted_content": null,
+        "id": 23033936,
+        "start_time": 2575.28,
+        "url": "https://faqieh.com/ar/media/906521?t=2575.28"
+      },
+      {
+        "content": "في شرح السخاوي والتدريب طيب فروع اذا الان كان يتكلم لنا الامام النووي رحمه الله تعالى وجزاه الله عنا كل خير عن فنون الحديث وعلومه وانواعه الان سيتكلم لنا عن فروع مهمه",
+        "end_time": 2614.352,
+        "formatted_timestamp": "43:14",
+        "highlighted_content": null,
+        "id": 23033937,
+        "start_time": 2594.8,
+        "url": "https://faqieh.com/ar/media/906521?t=2594.8"
+      },
+      {
+        "content": "تتعلق بعلم الحديث ايضا وهي فروع مهمه جدا ما شاء الله ولطيفه ونكت جميله قال فروع الاول الصحيح في سن سيدنا محمد سيد البشر رسول الله صلى الله عليه وسلم يعني شهد عمر النبي عليه الصلاه والسلام لما توفي",
+        "end_time": 2633.904,
+        "formatted_timestamp": "43:34",
+        "highlighted_content": null,
+        "id": 23033938,
+        "start_time": 2614.352,
+        "url": "https://faqieh.com/ar/media/906521?t=2614.352"
+      },
+      {
+        "content": "في قال الصحيح في سن سيدنا محمد ضفوا كلمه محمد كما في السخاوي والتدريب الصحيح في سن سيدنا محمد سيد البشر رسول الله صلى الله عليه وسلم وصاحبيه ابي بكر وعمر رضي الله عنهما ثلاث و",
+        "end_time": 2653.424,
+        "formatted_timestamp": "43:53",
+        "highlighted_content": null,
+        "id": 23033939,
+        "start_time": 2633.904,
+        "url": "https://faqieh.com/ar/media/906521?t=2633.904"
+      },
+      {
+        "content": "60 يعني لما توفي رسول الله عليه الصلاه والسلام كم كان عمره؟ 63، سيدنا ابو بكر 63، سيدنا عمر 63 طيب وقوبض ضيفوا واو واو كما في السخافه والتدريب وقوبض رسول الله صلى الله عليه وسلم ضحى",
+        "end_time": 2672.944,
+        "formatted_timestamp": "44:13",
+        "highlighted_content": null,
+        "id": 23033940,
+        "start_time": 2653.424,
+        "url": "https://faqieh.com/ar/media/906521?t=2653.424"
+      },
+      {
+        "content": "يعني ضحوة يوم الاثنين في اثنتي عشرة خلت من شهر ربيع الأول صباح ١٢ ربيع الأول",
+        "end_time": 2685.338,
+        "formatted_timestamp": "44:32",
+        "highlighted_content": null,
+        "id": 23033941,
+        "start_time": 2672.944,
+        "url": "https://faqieh.com/ar/media/906521?t=2672.944"
+      },
+      {
+        "content": "صباح الإثنين، إثنا عشر ربيع الأول سنة إحدى عشرة من هجرته بعد إحدى عشر",
+        "end_time": 2693.04,
+        "formatted_timestamp": "44:45",
+        "highlighted_content": null,
+        "id": 23033942,
+        "start_time": 2685.574,
+        "url": "https://faqieh.com/ar/media/906521?t=2685.574"
+      },
+      {
+        "content": "من الهجره في الحادي عشر من الهجره سنه 11 من هجرته صلى الله عليه وسلم الى المدينه ومنها التاريخ منها التاريخ من ايش؟ من هجره رسول الله صلى الله عليه وسلم بدا التقويم الهجري ومن هو الذي س",
+        "end_time": 2712.624,
+        "formatted_timestamp": "44:53",
+        "highlighted_content": null,
+        "id": 23033943,
+        "start_time": 2693.04,
+        "url": "https://faqieh.com/ar/media/906521?t=2693.04"
+      },
+      {
+        "content": "ان التاريخ الهجري سيدنا عمر بن الخطاب رضي الله تعالى عنه. طيب وابو بكر رضي الله عنه هلا بدنا نقرا قراءه سريعه لانه معلومات يعني سهله. وابو بكر رضي الله عنه في جماذا الاولى سنه ثلاث عشره. ايش يعني هذا في جماذا",
+        "end_time": 2732.144,
+        "formatted_timestamp": "45:12",
+        "highlighted_content": null,
+        "id": 23033944,
+        "start_time": 2712.624,
+        "url": "https://faqieh.com/ar/media/906521?t=2712.624"
+      },
+      {
+        "content": "الاولى سنه 13 يعني توفي وفاته عم نتكلم عن ماذا عن وفياته وعمر رضي الله عنه في ذي الحجه سنه 23 وعثمان رضي الله عنه في سنه 35 ابن 82 سنه وقيل ابن",
+        "end_time": 2751.664,
+        "formatted_timestamp": "45:32",
+        "highlighted_content": null,
+        "id": 23033945,
+        "start_time": 2732.144,
+        "url": "https://faqieh.com/ar/media/906521?t=2732.144"
+      },
+      {
+        "content": "90 وقيل غيره فاذا سيدنا عثمان عمر تمام اكثر من سيدنا ابو بكر واكثر من سيدنا عمر واكثر من سيدنا علي سيدنا عثمان اكثر الخلفاء الراشدين اي نعم عمرا قال ابن اثنتين وثمانين سنه 82 سنه توفي وقيل ابن",
+        "end_time": 2771.184,
+        "formatted_timestamp": "45:51",
+        "highlighted_content": null,
+        "id": 23033946,
+        "start_time": 2751.664,
+        "url": "https://faqieh.com/ar/media/906521?t=2751.664"
+      },
+      {
+        "content": "وعلي رضي الله عنه في شهر رمضان سنه 40 اي من الهجره ابن 63 ايضا 63 من الهجره وقيل 40 وقيل خمس قيل 64 وقيل",
+        "end_time": 2790.704,
+        "formatted_timestamp": "46:11",
+        "highlighted_content": null,
+        "id": 23033947,
+        "start_time": 2771.184,
+        "url": "https://faqieh.com/ar/media/906521?t=2771.184"
+      },
+      {
+        "content": "65 اذا شد عمره توفي سيدنا علي عمره 63 عام توفي عن 63 سنه وطلحه والزبير رضي الله عنهما في جماد الاولى سنه 36 قال الحاكم كان ابني 64",
+        "end_time": 2810.458,
+        "formatted_timestamp": "46:30",
+        "highlighted_content": null,
+        "id": 23033948,
+        "start_time": 2790.704,
+        "url": "https://faqieh.com/ar/media/906521?t=2790.704"
+      },
+      {
+        "content": "وقيل غير قوله ما شاء الله على هذا التوافق بين وفاه سيدنا طلحه والزبير وسعد بن ابي وقاص رضي الله عنه سنه 55 على الاصح ابن ابن 73 73 سنه عمر وسعيد سعيد مين؟ اللي هو سيدنا سعيد بن زيد",
+        "end_time": 2830.608,
+        "formatted_timestamp": "46:50",
+        "highlighted_content": null,
+        "id": 23033949,
+        "start_time": 2810.854,
+        "url": "https://faqieh.com/ar/media/906521?t=2810.854"
+      },
+      {
+        "content": "العشر المبشرين بالجنه وسعيد رضي الله عنه سنه 51 ابن ثلاث او 74 وعبد الرحمن بن عوف رضي الله عنه سنه 32 ابن 75 75 سنه وابو عبيده يعني رضي الله عن سيدنا عبيد بن الجراح سنه 18",
+        "end_time": 2850.128,
+        "formatted_timestamp": "47:10",
+        "highlighted_content": null,
+        "id": 23033950,
+        "start_time": 2830.608,
+        "url": "https://faqieh.com/ar/media/906521?t=2830.608"
+      },
+      {
+        "content": "عمره ابن 58 وفي بعض هذا خلاف رضي الله عنه يعني في بعض السنين التي ذكرت او الاعمار في خلاف الثاني الفرع الثاني انظروا الى هذه الفائده صحابيان عاشا",
+        "end_time": 2869.648,
+        "formatted_timestamp": "47:30",
+        "highlighted_content": null,
+        "id": 23033951,
+        "start_time": 2850.128,
+        "url": "https://faqieh.com/ar/media/906521?t=2850.128"
+      },
+      {
+        "content": "هذا ممكن يكون أيش؟ تحذورة - طيب، صحابيان عاشا ستين في الجاهلية",
+        "end_time": 2879.328,
+        "formatted_timestamp": "47:49",
+        "highlighted_content": null,
+        "id": 23033952,
+        "start_time": 2869.648,
+        "url": "https://faqieh.com/ar/media/906521?t=2869.648"
+      },
+      {
+        "content": "و 60 في الاسلام بحذف سنه ما وارده في المتن صحابيان عاشا 60 في الجاهليه و 60 في الاسلام ما شاء الله 60 سنه بالجاهليه و 60 سنه بالاسلام مين هنن قال وماتا بالمدينه سنه اربع وخم",
+        "end_time": 2898.992,
+        "formatted_timestamp": "47:59",
+        "highlighted_content": null,
+        "id": 23033953,
+        "start_time": 2879.328,
+        "url": "https://faqieh.com/ar/media/906521?t=2879.328"
+      },
+      {
+        "content": "انظر إلى هذا التوافق، حكيم بن حزام وحسان بن ثابت بن المنذر بن حرام رضي الله عنهما",
+        "end_time": 2910.138,
+        "formatted_timestamp": "48:18",
+        "highlighted_content": null,
+        "id": 23033954,
+        "start_time": 2898.992,
+        "url": "https://faqieh.com/ar/media/906521?t=2898.992"
+      },
+      {
+        "content": "كم عاشوا؟ 60 سنة في الجاهلية و 60 سنة في الإسلام توفوا سنة 54، طيب، قال ابن إسحاق: عاش حسان وآباؤه الثلاثة كل واحد مائة وعشرين",
+        "end_time": 2928.378,
+        "formatted_timestamp": "48:30",
+        "highlighted_content": null,
+        "id": 23033955,
+        "start_time": 2910.246,
+        "url": "https://faqieh.com/ar/media/906521?t=2910.246"
+      },
+      {
+        "content": "اذا 120 ما في سنه ايضا بحذف ثنى بحذف سنه ولا يعرف لغيرهم من العرب مثله وقيل مات حسان سنه 50 طيب الثالث اصحاب المذاهب المتبوعه",
+        "end_time": 2949.344,
+        "formatted_timestamp": "48:49",
+        "highlighted_content": null,
+        "id": 23033956,
+        "start_time": 2929.542,
+        "url": "https://faqieh.com/ar/media/906521?t=2929.542"
+      },
+      {
+        "content": "ايضا بده يعطينا تواريخ وفياتهم وكم عمروا اصحاب المذاهب المتبوعه هلا نحن مشهور عندنا يا شباب اصحاب المذاهب ايش؟ الاربعه في قبل ايضا المذاهب الاربعه كان من قبل في مذهب مثلا سفيان الثوري سفيان ابن عيينه الليث ابن",
+        "end_time": 2968.912,
+        "formatted_timestamp": "49:09",
+        "highlighted_content": null,
+        "id": 23033957,
+        "start_time": 2949.344,
+        "url": "https://faqieh.com/ar/media/906521?t=2949.344"
+      },
+      {
+        "content": "سعد الاوزاعي هذه كلها كانت ايضا مذاهب ماذا؟ مذاهب متبعه ولكن لم يبقى في عصرنا من المذاهب مذاهب اهل السنه والجماعه الا هذه المذاهب الاربعه طيب اصحاب المذاهب المتبوعه سفيان الثوري مات بالبصره سنه 61 و100 مولده سنه 97",
+        "end_time": 2988.432,
+        "formatted_timestamp": "49:28",
+        "highlighted_content": null,
+        "id": 23033958,
+        "start_time": 2968.912,
+        "url": "https://faqieh.com/ar/media/906521?t=2968.912"
+      },
+      {
+        "content": "مالك بن أنس إمام المذهب مين؟ مالكي مات بالمدينة سنة تسع وسبعين ومائة قيل ولد سنة ثلاث وتسعين وقيل إحدى وقيل أربع وقيل سبع أبو حنيفة النعمان بن ثابت مات ببغداد سنة خمسين ومائة",
+        "end_time": 3008.186,
+        "formatted_timestamp": "49:48",
+        "highlighted_content": null,
+        "id": 23033959,
+        "start_time": 2988.432,
+        "url": "https://faqieh.com/ar/media/906521?t=2988.432"
+      },
+      {
+        "content": "ابن سبعين توفي ابن سبعين سنه ابو عبد الله محمد بن ادريس الشافعي مات بمصر اخر رجب سنه اربع ومائتين وولد سنه خمسين ومائه يعني اصبح شهد عمار 54 سنه",
+        "end_time": 3028.208,
+        "formatted_timestamp": "50:08",
+        "highlighted_content": null,
+        "id": 23033960,
+        "start_time": 3008.39,
+        "url": "https://faqieh.com/ar/media/906521?t=3008.39"
+      },
+      {
+        "content": "انظروا الى الامام الشافعي ويعني عمره علمه امتد الى الشرق والغرب كم عمر؟ 54 سنه، الله يرزقنا ايش؟ البركه باعمارنا ان شاء الله وينفع فينا وفيكم ان شاء الله. سامعين. ابو عبد الله",
+        "end_time": 3047.792,
+        "formatted_timestamp": "50:28",
+        "highlighted_content": null,
+        "id": 23033961,
+        "start_time": 3028.208,
+        "url": "https://faqieh.com/ar/media/906521?t=3028.208"
+      },
+      {
+        "content": "احمد بن حنبل مات ببغداد ولكن هلا الان قبره يعني اندثر بدجله قبره غير واضح غير ظاهر اندثر بدجله ابو عبد الله احمد بن حنبل مات ببغداد في شهر ربيع الاخر سنه احدي",
+        "end_time": 3067.312,
+        "formatted_timestamp": "50:47",
+        "highlighted_content": null,
+        "id": 23033962,
+        "start_time": 3047.792,
+        "url": "https://faqieh.com/ar/media/906521?t=3047.792"
+      },
+      {
+        "content": "40 و200 وورد ضف الواو وورد سنه 64 و100 الرابع اصحاب كتب الحديث المعتمده اذا انتهينا من وفيات اصحاب المذاهب المتبوعه ننتقل الى وفيات",
+        "end_time": 3086.832,
+        "formatted_timestamp": "51:07",
+        "highlighted_content": null,
+        "id": 23033963,
+        "start_time": 3067.312,
+        "url": "https://faqieh.com/ar/media/906521?t=3067.312"
+      },
+      {
+        "content": "يات اصحاب كتب الحديث المعتمده ابو عبد الله البخاري ولد يوم الجمعه ما شاء الله",
+        "end_time": 3094.864,
+        "formatted_timestamp": "51:26",
+        "highlighted_content": null,
+        "id": 23033964,
+        "start_time": 3086.832,
+        "url": "https://faqieh.com/ar/media/906521?t=3086.832"
+      },
+      {
+        "content": "مكتوب به من عنوانه ايمت وليد الامام البخاري يوم الجمعه في ثلاث عشره خلت من شوال شوال من اشهر الحرم شهر مبارك سنه 94 و100 ومات ليله الفطر ايمت توفي ليله عيد الفطر توفي الامام البخاري",
+        "end_time": 3114.448,
+        "formatted_timestamp": "51:34",
+        "highlighted_content": null,
+        "id": 23033965,
+        "start_time": 3094.864,
+        "url": "https://faqieh.com/ar/media/906521?t=3094.864"
+      },
+      {
+        "content": "سنه 56 و200 اصبح كم عمار قرابه 62 سنه ومسلم مات بنيسابوره لخمس بقين من رجب سنه 61 و200 ابن 55 كان شايفين امام مسلم ما شاء الله وعلمه",
+        "end_time": 3133.968,
+        "formatted_timestamp": "51:54",
+        "highlighted_content": null,
+        "id": 23033966,
+        "start_time": 3114.448,
+        "url": "https://faqieh.com/ar/media/906521?t=3114.448"
+      },
+      {
+        "content": "والحديث ما شاء الله الاحاديث التي رواها انتشرت في الشرق والغرب كم عمار؟ 55 وابو داوود السجستاني مات بالبصره في شوال سنه 75 و200 وابو عيسى الترمذي مات بتلميذه بثلاث عشره مضت من رجب سنه 79 و200 وابو عبد الرحم",
+        "end_time": 3153.488,
+        "formatted_timestamp": "52:13",
+        "highlighted_content": null,
+        "id": 23033967,
+        "start_time": 3133.968,
+        "url": "https://faqieh.com/ar/media/906521?t=3133.968"
+      },
+      {
+        "content": "عبدالرحمن النسائي مات سنة ثلاث وثلاثمائة بعد ذلك ماذا قال الإمام النووي ثم سبعة من الحفاظ في ساقتهم",
+        "end_time": 3165.914,
+        "formatted_timestamp": "52:33",
+        "highlighted_content": null,
+        "id": 23033968,
+        "start_time": 3153.488,
+        "url": "https://faqieh.com/ar/media/906521?t=3153.488"
+      },
+      {
+        "content": "ما معنى في ساقتهم اي على اثر السابقين في ساقتهم اي على اثر السابقين احسنوا التصنيف وعظم النفع بتصانيفهم ليعطينا ايضا وفياتهم من هم ابو الحسن الدارقطني مات ببغداد في ذي القعدة",
+        "end_time": 3186.224,
+        "formatted_timestamp": "52:46",
+        "highlighted_content": null,
+        "id": 23033969,
+        "start_time": 3166.47,
+        "url": "https://faqieh.com/ar/media/906521?t=3166.47"
+      },
+      {
+        "content": "سنه 85 و300 وولد فيه سنه 36 هي اي في الشهر او السنه ثم الحاكم ابو عبد الله النيسابوري مات في صفر سنه 45 وولد بها في شهر ربيع الاول",
+        "end_time": 3205.744,
+        "formatted_timestamp": "53:06",
+        "highlighted_content": null,
+        "id": 23033970,
+        "start_time": 3186.224,
+        "url": "https://faqieh.com/ar/media/906521?t=3186.224"
+      },
+      {
+        "content": "سنه 21 و300 ثم ابو محمد عبد الغني بن سعيد حافظ مصر ولد في ذي القعده سنه 32 و300 ومات بمصر في صفر سنه 49 ابو نعيم احمد بن عبد الله الاصبهاني ولد سنه 34 و3",
+        "end_time": 3225.264,
+        "formatted_timestamp": "53:25",
+        "highlighted_content": null,
+        "id": 23033971,
+        "start_time": 3205.744,
+        "url": "https://faqieh.com/ar/media/906521?t=3205.744"
+      },
+      {
+        "content": "ثلاثمئة ومات في صفر سنة ثلاثين وأربعمئة بأصبهان وبعدهم أبو عمر بن عبد البر حافظ المغرب صاحب كتاب ايش؟ الاستذكار صاحب كتاب الاستيعاب ما شاء الله والتمهيد وبعدهم أبو عمر بن عبد البر حافظ المغرب ولد في شهر ربيع",
+        "end_time": 3252.24,
+        "formatted_timestamp": "53:45",
+        "highlighted_content": null,
+        "id": 23033972,
+        "start_time": 3225.264,
+        "url": "https://faqieh.com/ar/media/906521?t=3225.264"
+      },
+      {
+        "content": "الآخر سنة 68 و300 وتوفي بشاطبة شاطبة وين بتقاع؟ وين؟ بالأندلس أليس كذلك؟ وتوفي بشاطبة فيه يعني إيش معناتها فيه؟ في ربيع الآخر نعم وتوفي بشاطبة فيه أي في ربيع الآخر سنة",
+        "end_time": 3271.76,
+        "formatted_timestamp": "54:12",
+        "highlighted_content": null,
+        "id": 23033973,
+        "start_time": 3252.24,
+        "url": "https://faqieh.com/ar/media/906521?t=3252.24"
+      },
+      {
+        "content": "ثلاث وستين وأربعمائة ثم ابو بكر البيهقي ما شاء الله يعني الامام البيهقي كان له فضل كبير جدا جدا في التدليل للمذهب الشافعي اي نعم وبيان ادله المذهب الشافعي جزاه الله عنا كل خير ثم ابو بكر البيهقي ولد سنه 84 و300 ومات بنيسى",
+        "end_time": 3294.832,
+        "formatted_timestamp": "54:31",
+        "highlighted_content": null,
+        "id": 23033974,
+        "start_time": 3271.76,
+        "url": "https://faqieh.com/ar/media/906521?t=3271.76"
+      },
+      {
+        "content": "في جماد الاولى سنه 58 و400 ثم ابو بكر الخطيب البغدادي الامام الخطيب البغدادي ما ترك فنا في علوم الحديث الا والف فيه ما شاء الله من المكثر من التصانيف في فنون علم الحديث ثم ابو بكر الخطيب البغدادي ولد في",
+        "end_time": 3314.352,
+        "formatted_timestamp": "54:54",
+        "highlighted_content": null,
+        "id": 23033975,
+        "start_time": 3294.832,
+        "url": "https://faqieh.com/ar/media/906521?t=3294.832"
+      },
+      {
+        "content": "وماذا الآخرة سنة سنة إحدى وتسعين وثلاثمائة خطأ إذا سنة إحدى كما في المتن والشرح لدى السخاوي وتدريب الراوي ظاهر خطأ طباعي",
+        "end_time": 3334.096,
+        "formatted_timestamp": "55:14",
+        "highlighted_content": null,
+        "id": 23033976,
+        "start_time": 3314.352,
+        "url": "https://faqieh.com/ar/media/906521?t=3314.352"
+      },
+      {
+        "content": "اذا ولد في جماد الاخره سنه 91 و300 ومات ببغداد في ذي الحجه سنه 63 و400 رضي الله عنهم اجمعين كم نوع بقي عنا من انواع الحديث حتى نختم",
+        "end_time": 3353.92,
+        "formatted_timestamp": "55:34",
+        "highlighted_content": null,
+        "id": 23033977,
+        "start_time": 3334.096,
+        "url": "https://faqieh.com/ar/media/906521?t=3334.096"
+      },
+      {
+        "content": "بقي خمس انواع الحادي والستون الثاني والستون الثالث والستون الرابع والستون الخامس والستون ثم ننهي ننهي ان شاء الله يعني تقريبا شغله ربع ساعه ننهي ان شاء الله النوع الحادي والستون معرفه الثقات و",
+        "end_time": 3373.52,
+        "formatted_timestamp": "55:53",
+        "highlighted_content": null,
+        "id": 23033978,
+        "start_time": 3353.92,
+        "url": "https://faqieh.com/ar/media/906521?t=3353.92"
+      },
+      {
+        "content": "الضعفاء هو من أجل الأنواع فبه وليس فيه فبه صححوا هو من اجل الانواع فبه يعرف الصحيح والضعيف وفيه تصانيف كثيره منها فاذا به يعرف الرجال الرجل الصحيح من الرجل الضعيف الثقه وكذلك ايضا يعرف الحديث الصحيح من الحديث الضعيف عن طريق ماذا؟",
+        "end_time": 3403.12,
+        "formatted_timestamp": "56:13",
+        "highlighted_content": null,
+        "id": 23033979,
+        "start_time": 3373.52,
+        "url": "https://faqieh.com/ar/media/906521?t=3373.52"
+      },
+      {
+        "content": "عن طريق هذه الكتب كتب الجرح والتعديل جزي الله عنا ائمه الحديث خير الجزاء",
+        "end_time": 3411.472,
+        "formatted_timestamp": "56:43",
+        "highlighted_content": null,
+        "id": 23033980,
+        "start_time": 3403.12,
+        "url": "https://faqieh.com/ar/media/906521?t=3403.12"
+      },
+      {
+        "content": "قال يعرف الصحيح والضعيف فبه يعرف الصحيح والضعيف فبه كما في السخاوي وتدريب الراي وفيه تصانيف كثيره منها مفرد في الضعفاء ككتاب البخاري، الامام البخاري الف كتابا خاصا في ماذا؟ في الرواه الضعفاء وكذلك ايضا",
+        "end_time": 3431.088,
+        "formatted_timestamp": "56:51",
+        "highlighted_content": null,
+        "id": 23033981,
+        "start_time": 3411.472,
+        "url": "https://faqieh.com/ar/media/906521?t=3411.472"
+      },
+      {
+        "content": "النسائي والنسائي والعقيلي والدار قطني وغيرها طيب وفي الثقات اذا هناك كتب مصنفه خاصه بماذا؟ بالثقات قال كالثقات لابن حبان، ابن حبان اتى الى الرجال الذين اجتهد بانهم من الثقه وجمعهم في كتاب واحد ومشترك كتاريخ البخاري تاريخ البخاري",
+        "end_time": 3458.16,
+        "formatted_timestamp": "57:11",
+        "highlighted_content": null,
+        "id": 23033982,
+        "start_time": 3431.088,
+        "url": "https://faqieh.com/ar/media/906521?t=3431.088"
+      },
+      {
+        "content": "فيه ماذا فيه الضعيف وفيه من يروي الحسن وفيه اهل الصحيح ومشترك كتاريخ البخاري وابن ابي خيثمه وما اغزر فوائده وابن ابي حاتم وما اجله طيب بجوز واحد",
+        "end_time": 3477.68,
+        "formatted_timestamp": "57:38",
+        "highlighted_content": null,
+        "id": 23033983,
+        "start_time": 3458.16,
+        "url": "https://faqieh.com/ar/media/906521?t=3458.16"
+      },
+      {
+        "content": "يسأل: هل يجوز أن نطعن في الراوي إذا كان مجروحا به؟",
+        "end_time": 3485.696,
+        "formatted_timestamp": "57:57",
+        "highlighted_content": null,
+        "id": 23033984,
+        "start_time": 3477.68,
+        "url": "https://faqieh.com/ar/media/906521?t=3477.68"
+      },
+      {
+        "content": "هل يجوز؟ مثلا اجى واحد سالك عن الراوي الفلاني الراوي الحديث الفلان الفلاني بتصير تقول انا والله من اجل يعني ما افضحه من اجل كذا اي نعم اقول يعني انه ثقه وانه عدل هل يجوز ذلك؟ لا هذه خيانه في الدين لانه بيجوز يكون هالانسان عم يروي احاديث عم بكذب فيها",
+        "end_time": 3505.392,
+        "formatted_timestamp": "58:05",
+        "highlighted_content": null,
+        "id": 23033985,
+        "start_time": 3485.696,
+        "url": "https://faqieh.com/ar/media/906521?t=3485.696"
+      },
+      {
+        "content": "رسول الله عليه الصلاه والسلام. نحن ما بنجي بنقول لك قل لي ايش يعني شفته عم بيساوي وما شابه ذلك، خلص اما ان تقول لا يؤخذ حديثه وانسان وضاح وانسان كذاب وانسان دجال ومثلا يكذب وهكذا، ما ضروري يتكلم. طيب ماذا قال الامام النووي؟",
+        "end_time": 3524.912,
+        "formatted_timestamp": "58:25",
+        "highlighted_content": null,
+        "id": 23033986,
+        "start_time": 3505.392,
+        "url": "https://faqieh.com/ar/media/906521?t=3505.392"
+      },
+      {
+        "content": "مبينا اهميه علم الجرح والتعديل قال رحمه الله وجوز الجرح والتعديل صيانه للشريعه ويجب على المتكلم فيه التثبت لانه بجوز ايش يجرح بما بما لا يجرح به تمام",
+        "end_time": 3544.432,
+        "formatted_timestamp": "58:44",
+        "highlighted_content": null,
+        "id": 23033987,
+        "start_time": 3524.912,
+        "url": "https://faqieh.com/ar/media/906521?t=3524.912"
+      },
+      {
+        "content": "قال مره قالوا له لواحد من ال يعني من يعني يتكلم في الرجال قالوا له ما رايك بفلان قال هذا فلان لا يؤخذ بحديثي قال لماذا قال لانه ذكر في مجلس فلان الفلاني فانتخر يعني ايش معناته هز انفه يعني اذا واحد هز انفه",
+        "end_time": 3563.952,
+        "formatted_timestamp": "59:04",
+        "highlighted_content": null,
+        "id": 23033988,
+        "start_time": 3544.432,
+        "url": "https://faqieh.com/ar/media/906521?t=3544.432"
+      },
+      {
+        "content": "جاء ذكر اسم من اسماء واحد هذا انفه معنى ذلك انه عم يجرح بذلك الرجل فاحيانا يجرح بما لا يقبل التجريح قال ويجب على المتكلم فيه التثبت فقد اخطا غير واحد بجرحهم بما لا يجرح او بما لا يجرح وتقدمت احكامه",
+        "end_time": 3583.472,
+        "formatted_timestamp": "59:23",
+        "highlighted_content": null,
+        "id": 23033989,
+        "start_time": 3563.952,
+        "url": "https://faqieh.com/ar/media/906521?t=3563.952"
+      },
+      {
+        "content": "أي أحكام ماذا الجرح والتعديل في الثالث والعشرين أين ثالث وعشرين في الفرع أو في النوع الثالث والعشرين وهو صفة من تقبل روايته وما يتعلق به",
+        "end_time": 3599.376,
+        "formatted_timestamp": "59:43",
+        "highlighted_content": null,
+        "id": 23033990,
+        "start_time": 3583.472,
+        "url": "https://faqieh.com/ar/media/906521?t=3583.472"
+      },
+      {
+        "content": "هذا كان اسم النوع الثالث والعشرين طيب النوع الثاني والستون من خلط من الثقات وهذا يدل على ماذا على ضعف الإنسان وعلى افتقاره وعلى عجزه",
+        "end_time": 3615.28,
+        "formatted_timestamp": "59:59",
+        "highlighted_content": null,
+        "id": 23033991,
+        "start_time": 3599.376,
+        "url": "https://faqieh.com/ar/media/906521?t=3599.376"
+      },
+      {
+        "content": "مهما بلغ الانسان من درجات العلم ممكن ان يرد الى ارذل العمر ممكن يعني الانسان عاجز ضعيف ممكن انسان يخرب في اخر عمره ولكن هذا الامر قليل لدى المحدثين النوع الثاني والستون من خلط من الثقات يعني كان",
+        "end_time": 3634.96,
+        "formatted_timestamp": "1:00:15",
+        "highlighted_content": null,
+        "id": 23033992,
+        "start_time": 3615.28,
+        "url": "https://faqieh.com/ar/media/906521?t=3615.28"
+      },
+      {
+        "content": "ثقه ثم اختلط عليه هذا فن او اختلط هذا فن مهم لا يعرف فيه تصنيف مفرد وهو حقيق به طبعا بعد ذلك صار في مصنفات خاصه بمن خلط من الثقات فمنهم من خلط لخرفه يعني منهم من اختلط",
+        "end_time": 3654.48,
+        "formatted_timestamp": "1:00:34",
+        "highlighted_content": null,
+        "id": 23033993,
+        "start_time": 3634.96,
+        "url": "https://faqieh.com/ar/media/906521?t=3634.96"
+      },
+      {
+        "content": "عليه الامر لكونه خرف او لذهاب بصره هذا الرجل كان يحدث من كتابه ثم عمي فاختلط عليه الامر ما بقى يضبط روايته فمجرد ما الانسان اختلط لا ناخذ لا يؤخذ بروايته تمام او لذهاب",
+        "end_time": 3674,
+        "formatted_timestamp": "1:00:54",
+        "highlighted_content": null,
+        "id": 23033994,
+        "start_time": 3654.48,
+        "url": "https://faqieh.com/ar/media/906521?t=3654.48"
+      },
+      {
+        "content": "بصره او بغيره فيقبل ما روي عنهم قبل الاختلاط يعني قبل ما يختلط عليهم قبل ما يختلط عليهم ماذا نقبل روايته اما بعد ذلك لا نقبل روايته ولا يقبل ما بعدها او شك فيه شكينا عجب هالروايه اللي",
+        "end_time": 3693.52,
+        "formatted_timestamp": "1:01:14",
+        "highlighted_content": null,
+        "id": 23033995,
+        "start_time": 3674,
+        "url": "https://faqieh.com/ar/media/906521?t=3674.0"
+      },
+      {
+        "content": "العبيرويه فلان مثلا عن عبد الرزاق في مصنفه عن عبد الرزاق مو في مصنفه لانه صنفه كان ما اختلط عليه. هل روايه العبيرويه فلان فلان عن عبد الرزاق كانت قبل الاختلاط ام بعد الاختلاط؟ شكينا وما تبين الامر فنتريس بهذه الروايه.",
+        "end_time": 3713.04,
+        "formatted_timestamp": "1:01:33",
+        "highlighted_content": null,
+        "id": 23033996,
+        "start_time": 3693.52,
+        "url": "https://faqieh.com/ar/media/906521?t=3693.52"
+      },
+      {
+        "content": "نتريث بهذه الروايه ولا نقبلها نتريث بها اذا صار في شك فنقف لا نقبل الروايه فمنهم عطاء بن السائب منهم من مين؟ ممن خلط من الثقات فمنهم عطاء بن السائب فاحتجوا بروايه ال",
+        "end_time": 3732.56,
+        "formatted_timestamp": "1:01:53",
+        "highlighted_content": null,
+        "id": 23033997,
+        "start_time": 3713.04,
+        "url": "https://faqieh.com/ar/media/906521?t=3713.04"
+      },
+      {
+        "content": "اكابر عنه كالثوري وشعبه قال ايش؟ قال اخي الثوري لما عم يروي عن عطاء بن السائب بناخذ بحديثه ولا ما ناخذ؟ ناخذ قال ليش؟ قال لانه هذول سمعانين فيهم بشبابه سمعانين منهم شبابه لسه ما كان اختلط عليه كبار اصحابه كث",
+        "end_time": 3752.08,
+        "formatted_timestamp": "1:02:12",
+        "highlighted_content": null,
+        "id": 23033998,
+        "start_time": 3732.56,
+        "url": "https://faqieh.com/ar/media/906521?t=3732.56"
+      },
+      {
+        "content": "الثوري وشعبة إلا حديثين سمعهما شعبة بأخرة يعني ايش معناتها بأخرة سمعها شعبة بن عطاء بآخر عمره فهل اللي سمعوا هالحديثين ما بنقبلهم ومنهم ابو اسحاق السبيعي ويقال سماع ابن عيينة منه بعد اختلاطه",
+        "end_time": 3771.776,
+        "formatted_timestamp": "1:02:32",
+        "highlighted_content": null,
+        "id": 23033999,
+        "start_time": 3752.08,
+        "url": "https://faqieh.com/ar/media/906521?t=3752.08"
+      },
+      {
+        "content": "يقال ومنهم سعيد الجريري منهم من مين؟ ممن اختلط وابن ابي عروبه وعبد الرحمن بن عبد الله بن عتبه بن عبد الله بن مسعود المسعودي وربيعه الراي شيخ الامام مالك شيخ مالك وصالح مولى التوأم وحصين",
+        "end_time": 3791.472,
+        "formatted_timestamp": "1:02:51",
+        "highlighted_content": null,
+        "id": 23034000,
+        "start_time": 3771.776,
+        "url": "https://faqieh.com/ar/media/906521?t=3771.776"
+      },
+      {
+        "content": "صيد بن عبد الرحمن الكوفي وعبد الوهاب الثقفي وسفيان بن عيينة قبل موته بسنتين متى اختلط سيدنا سفيان بن عيينة قبل وفاته بسنتين طيب روايته",
+        "end_time": 3807.386,
+        "formatted_timestamp": "1:03:11",
+        "highlighted_content": null,
+        "id": 23034001,
+        "start_time": 3791.472,
+        "url": "https://faqieh.com/ar/media/906521?t=3791.472"
+      },
+      {
+        "content": "قبل وفاته بسنه ناخذ بها ام لا ناخذ؟ لا ناخذ قبل ثلاث سنوات ناخذ وعبد الرزاق عمي في اخر عمره وكان يلقن فيتلقن عبد الرزاق مين هو؟ صاحبي صاحب المصنف قال واحد قال ضعف حديث من",
+        "end_time": 3827.824,
+        "formatted_timestamp": "1:03:28",
+        "highlighted_content": null,
+        "id": 23034002,
+        "start_time": 3808.07,
+        "url": "https://faqieh.com/ar/media/906521?t=3808.07"
+      },
+      {
+        "content": "الاحاديث قال لماذا قال لانه ورد في مصنف عبد الرزاق مصنف عبد الرزاق اختلط يعني عبد الرزاق ما هذا معقول انه انت تضرب بمصنف عبد الرزاق كله بكون عبد الرزاق اختلط في اخر عمره مع العرمر ان ومع العلم انه صنفه قبل الاخت",
+        "end_time": 3847.344,
+        "formatted_timestamp": "1:03:47",
+        "highlighted_content": null,
+        "id": 23034003,
+        "start_time": 3827.824,
+        "url": "https://faqieh.com/ar/media/906521?t=3827.824"
+      },
+      {
+        "content": "اختلاط يعني ما هذا الظلم والاجحاف وعبد الرزاق عمي في اخر عمره قبل ما يعمى روايته مقبوله ام لا؟ مقبوله وعارم وابو قلابه الرقاشي وابو احمد الغطريفي وابو طاهر حفيد الامام ابن خزيمه وابو بكر",
+        "end_time": 3866.864,
+        "formatted_timestamp": "1:04:07",
+        "highlighted_content": null,
+        "id": 23034004,
+        "start_time": 3847.344,
+        "url": "https://faqieh.com/ar/media/906521?t=3847.344"
+      },
+      {
+        "content": "القطيعي راوي مسند احمد ومن كان من هذا القبيل محتجا به في الصحيح فهو مما عرف روايته قبل الاختلاط بجوز واحد يعني يسال سؤال اخي بصحيح البخاري ومسلم موجود اسم",
+        "end_time": 3886.384,
+        "formatted_timestamp": "1:04:26",
+        "highlighted_content": null,
+        "id": 23034005,
+        "start_time": 3866.864,
+        "url": "https://faqieh.com/ar/media/906521?t=3866.864"
+      },
+      {
+        "content": "ممن اختلط في اخر عمره موجود اسم ممن اختلط في اخر عمره، كيف بيروي عنه الامام البخاري؟ كيف بيروي عنه الامام مسلم؟ بنقول لك هذا كان قبل ايش؟ قبل الاختلاط تمام؟ الامام البخاري والامام مسلم اصحى وادق واورع في دين الله من ذلك",
+        "end_time": 3905.904,
+        "formatted_timestamp": "1:04:46",
+        "highlighted_content": null,
+        "id": 23034006,
+        "start_time": 3886.384,
+        "url": "https://faqieh.com/ar/media/906521?t=3886.384"
+      },
+      {
+        "content": "النوع الثالث والستون طبقات العلماء والرواه اذا للعلماء في عندنا طبقات الصحابه في عندنا طبقه الصحابه وطبقه من؟ التابعين وطبقه تابع التابعين وهكذا حتى الصحابه",
+        "end_time": 3925.6,
+        "formatted_timestamp": "1:05:05",
+        "highlighted_content": null,
+        "id": 23034007,
+        "start_time": 3905.904,
+        "url": "https://faqieh.com/ar/media/906521?t=3905.904"
+      },
+      {
+        "content": "صار في الون تصنيف، صار في عنا كبار الصحابه واواسط الصحابه وصغار الصحابه. تمام؟ فاحيانا اهل الطبقه الواحده ممكن يكون فيهم ايش؟ عده طبقات. وهذه الطبقات تفيد في ماذا؟ في معرفه اتصال الاسناد او عدم اتصاله، يعني تصور واحد من من",
+        "end_time": 3945.296,
+        "formatted_timestamp": "1:05:25",
+        "highlighted_content": null,
+        "id": 23034008,
+        "start_time": 3925.6,
+        "url": "https://faqieh.com/ar/media/906521?t=3925.6"
+      },
+      {
+        "content": "اتباع التابعين عم يقول لك انا سمعت من رسول الله صلى الله عليه وسلم هذا القول او سمعت مثلا من ابي بكر الصديق رضي الله عنه هذا القول يقبل ام لا يقبل؟ لا يقبل اختلاف ايش؟ اختلاف الطبقات طيب والوفيات تفيدنا في ذلك هذا فن مهم وطبقات ابن سعد عظيم",
+        "end_time": 3964.816,
+        "formatted_timestamp": "1:05:45",
+        "highlighted_content": null,
+        "id": 23034009,
+        "start_time": 3945.296,
+        "url": "https://faqieh.com/ar/media/906521?t=3945.296"
+      },
+      {
+        "content": "كثير الفوائد وهو ثقه لكنه كثير الروايه فيه عن الضعفاء منهم شيخه محمد بن عمر الواقدي لا ينسبه اذا ابن سعد من هو شيخه؟ شيخ الواقدي اي نعم لا ينسبه",
+        "end_time": 3984.336,
+        "formatted_timestamp": "1:06:04",
+        "highlighted_content": null,
+        "id": 23034010,
+        "start_time": 3964.816,
+        "url": "https://faqieh.com/ar/media/906521?t=3964.816"
+      },
+      {
+        "content": "عندما يتكلم في طبقاتهم ابن سعد عندما يتكلم في الطبقات يتكلم يروي عن شيخه وممكن ان يقتصر على اسمه مثلا يقول مثلا قال محمد ممكن ان يقول قال محمد بن عمر ممكن ما يقول الواقدي تمام",
+        "end_time": 4003.856,
+        "formatted_timestamp": "1:06:24",
+        "highlighted_content": null,
+        "id": 23034011,
+        "start_time": 3984.336,
+        "url": "https://faqieh.com/ar/media/906521?t=3984.336"
+      },
+      {
+        "content": "فهذا منهجه في كتابه في طبقاته اذا معنى لا ينسبه ما معنى بل يقتصر على اسمه او اسم ابيه او على اسمه خاصه. طيب هذا معنى لا ينسبه. والطبقه ما معنى الطبقه؟ الطبقه القوم المتشابهون وقد يكونان من طبقه",
+        "end_time": 4023.44,
+        "formatted_timestamp": "1:06:43",
+        "highlighted_content": null,
+        "id": 23034012,
+        "start_time": 4003.856,
+        "url": "https://faqieh.com/ar/media/906521?t=4003.856"
+      },
+      {
+        "content": "باعتبار مثل ما قلنا صحابه طبقه كامله ومن طبقتين باعتبار يلي هو كبار الصحابه وصغار الصحابه صاروا ايش؟ طبقتين كانس وشبهه من اصاغر الصحابه هم مع العشره في طبقه الصحابه يعني سيدنا انس مع الصحابه",
+        "end_time": 4043.024,
+        "formatted_timestamp": "1:07:03",
+        "highlighted_content": null,
+        "id": 23034013,
+        "start_time": 4023.44,
+        "url": "https://faqieh.com/ar/media/906521?t=4023.44"
+      },
+      {
+        "content": "صحابه مع سيدنا ابو بكر وسيدنا عمر في طبقه ايش؟ انه هن صحابه من تابعين. طيب وهم ايش مثل ما قلنا من اعتبار اخر هل هو من كبار الصحابه ام من صغار الصحابه؟ من طبقه صغار الصحابه وعلى هذا الصح",
+        "end_time": 4062.544,
+        "formatted_timestamp": "1:07:23",
+        "highlighted_content": null,
+        "id": 23034014,
+        "start_time": 4043.024,
+        "url": "https://faqieh.com/ar/media/906521?t=4043.024"
+      },
+      {
+        "content": "الصحابه كلهم طبقه والتابعون ثانيه واتباعهم ثالثه وهلم جرا وباعتبار السوابق تكون الصحابه بضع عشره طبقه كما تقدم اذا هناك عده طبقات اي نعم باعتبار السوابق",
+        "end_time": 4082.064,
+        "formatted_timestamp": "1:07:42",
+        "highlighted_content": null,
+        "id": 23034015,
+        "start_time": 4062.544,
+        "url": "https://faqieh.com/ar/media/906521?t=4062.544"
+      },
+      {
+        "content": "التابعين تابع التابعين ويحتاج الناظر فيه الى معرفه المواريد والوفيات ومن رووا عنه وروى عنهم النوع الرابع والستون وهذا قبل الاخير قبل ان ننهي معرفه المواري",
+        "end_time": 4098.394,
+        "formatted_timestamp": "1:08:02",
+        "highlighted_content": null,
+        "id": 23034016,
+        "start_time": 4082.064,
+        "url": "https://faqieh.com/ar/media/906521?t=4082.064"
+      },
+      {
+        "content": "أهمه المنسوبون إلى القبائل مطلقا، لأنه الولاء ممكن أن يكون ولاء العتاقة. واحد كان عنده عبد فأعتقه.",
+        "end_time": 4112.538,
+        "formatted_timestamp": "1:08:19",
+        "highlighted_content": null,
+        "id": 23034017,
+        "start_time": 4099.398,
+        "url": "https://faqieh.com/ar/media/906521?t=4099.398"
+      },
+      {
+        "content": "تمام؟ فهذا بيبقى ايش؟ له نوع من الولاء لمن؟ لسيده الذي اعتقه تمام؟ في شيء اسمه ولاء ولاء الاسلام ولاء الاسلام، هلا الامام مثلا البخاري كان ابوه مجوسي اي نعم فاسلم على يد الج",
+        "end_time": 4132.624,
+        "formatted_timestamp": "1:08:32",
+        "highlighted_content": null,
+        "id": 23034018,
+        "start_time": 4112.87,
+        "url": "https://faqieh.com/ar/media/906521?t=4112.87"
+      },
+      {
+        "content": "جعفي فايش صار يقولوا عن الامام البخاري اي نعم مولاه الجعفي طيب فاذا مولى الجعفيين اذا في عندنا ولاء اسلام وفي عندنا ولاء ماذا ولاء عتاقه طيب ونوع اخر",
+        "end_time": 4150.608,
+        "formatted_timestamp": "1:08:52",
+        "highlighted_content": null,
+        "id": 23034019,
+        "start_time": 4132.624,
+        "url": "https://faqieh.com/ar/media/906521?t=4132.624"
+      },
+      {
+        "content": "اذا اهمه المنسوبون المنسوبون الى القبائل مطلقا كفلان القرشي ويكون مولى لهم ثم منهم من يقال مولى فلان ويراد مولى عتاقه وهو الغالب اذا الغالب مولى ايش؟ مولى العتاقه ومنهم مولى الاسلام كالبخاري",
+        "end_time": 4170.192,
+        "formatted_timestamp": "1:09:10",
+        "highlighted_content": null,
+        "id": 23034020,
+        "start_time": 4150.608,
+        "url": "https://faqieh.com/ar/media/906521?t=4150.608"
+      },
+      {
+        "content": "طاري الإمام مولى الجعفيين ولاء إسلام لأن جده مو أبوه لأن جده كان مجوسيا فأسلم على يد اليمان الجعفي",
+        "end_time": 4185.344,
+        "formatted_timestamp": "1:09:30",
+        "highlighted_content": null,
+        "id": 23034021,
+        "start_time": 4170.192,
+        "url": "https://faqieh.com/ar/media/906521?t=4170.192"
+      },
+      {
+        "content": "وكذلك الحسن الماسرجيسي الماسرجيسي الماسرجيسي مولى عبد الله بن المبارك كان نصرانيا فاسلم على يديه لذلك قال مولى عبد الله ولاء ماذا؟",
+        "end_time": 4205.21,
+        "formatted_timestamp": "1:09:45",
+        "highlighted_content": null,
+        "id": 23034022,
+        "start_time": 4185.344,
+        "url": "https://faqieh.com/ar/media/906521?t=4185.344"
+      },
+      {
+        "content": "ولا اسلام ومنهم مولى الحلف كمالك بن انس كمالك بن انس الامام ونثره اصبحيون صليبه يعني ايش معناتها صليبه؟ يعني هن نسبا بنتسبوا اباء عن اجدادن هن اصبحيون",
+        "end_time": 4225.754,
+        "formatted_timestamp": "1:10:05",
+        "highlighted_content": null,
+        "id": 23034023,
+        "start_time": 4205.766,
+        "url": "https://faqieh.com/ar/media/906521?t=4205.766"
+      },
+      {
+        "content": "أي نعم، موالي لتين قريش بالحلف، لأنهم حالفوهم وتعاهدوا معهم، أي نعم، فهم لتين قريش",
+        "end_time": 4236.912,
+        "formatted_timestamp": "1:10:25",
+        "highlighted_content": null,
+        "id": 23034024,
+        "start_time": 4225.766,
+        "url": "https://faqieh.com/ar/media/906521?t=4225.766"
+      },
+      {
+        "content": "ومن أمثلة مولى القبيلة - أي نعم واحد مولى للقبيلة - أبو البختري الطائي التابعي مولى طيء",
+        "end_time": 4248.474,
+        "formatted_timestamp": "1:10:36",
+        "highlighted_content": null,
+        "id": 23034025,
+        "start_time": 4236.912,
+        "url": "https://faqieh.com/ar/media/906521?t=4236.912"
+      },
+      {
+        "content": "وأبو العارية الرياحي التابعي مولى امرأة من بني رياح، والليث بن سعد المصري الفهمي مولاهم، إذن مولى للفهميين.",
+        "end_time": 4262.896,
+        "formatted_timestamp": "1:10:48",
+        "highlighted_content": null,
+        "id": 23034026,
+        "start_time": 4248.806,
+        "url": "https://faqieh.com/ar/media/906521?t=4248.806"
+      },
+      {
+        "content": "عبد الله بن المبارك الحنظلي مولاهم عبد الله بن وهب القرشي مولاهم يعني مولى القرشيين مولاهم بماذا؟ مولى القبيله عبد الله بن صالح الجهني مولاهم وربما نسب الى القبيله مولى مولاها",
+        "end_time": 4282.544,
+        "formatted_timestamp": "1:11:02",
+        "highlighted_content": null,
+        "id": 23034027,
+        "start_time": 4262.896,
+        "url": "https://faqieh.com/ar/media/906521?t=4262.896"
+      },
+      {
+        "content": "كأبي الحباب الهاشمي مولى شقران يعني شقران كان مولى عند رسول الله صلى الله عليه وسلم تمام فاجا ابو الحباب صار مولى عند مين عند شقران",
+        "end_time": 4302.208,
+        "formatted_timestamp": "1:11:22",
+        "highlighted_content": null,
+        "id": 23034028,
+        "start_time": 4282.544,
+        "url": "https://faqieh.com/ar/media/906521?t=4282.544"
+      },
+      {
+        "content": "فايش صاروا يقولوا عن ابي الحباب؟ صاروا يقولوا عنه ابو الحباب الهاشمي، مع العلم انه شقران هل هو هاشمي؟ مو هاشمي، اي نعم، وابو الحباب مو هاشمي، بس ولكن لكونه كان مولى مولى رسول الله قالوا عنه ايش؟ الهاشمي.",
+        "end_time": 4320.634,
+        "formatted_timestamp": "1:11:42",
+        "highlighted_content": null,
+        "id": 23034029,
+        "start_time": 4302.208,
+        "url": "https://faqieh.com/ar/media/906521?t=4302.208"
+      },
+      {
+        "content": "ومولى القوم منهم وابن اخت القوم منهم اذا وربما نسب الى القبيله مولى مولاها كابي الحباب الهاشمي مولى شكران مولى رسول الله صلى الله عليه وسلم النوع الخامس والستون وهذا اخر نوع ونختم به ان شاء الله تعالى هذا الكتاب",
+        "end_time": 4340.848,
+        "formatted_timestamp": "1:12:01",
+        "highlighted_content": null,
+        "id": 23034030,
+        "start_time": 4321.094,
+        "url": "https://faqieh.com/ar/media/906521?t=4321.094"
+      },
+      {
+        "content": "باب المبارك النوع الخامس والستون معرفه اوطان الرواه وبلدانهم اذا علم من العلوم الرواه لازم نعرف من اينا بلد اي نعم وطنن وين من اينا اقليم من اينا بلده من اينا من اي قرن",
+        "end_time": 4360.368,
+        "formatted_timestamp": "1:12:20",
+        "highlighted_content": null,
+        "id": 23034031,
+        "start_time": 4340.848,
+        "url": "https://faqieh.com/ar/media/906521?t=4340.848"
+      },
+      {
+        "content": "نعم حتى ما يكون في اشتباه بالاسماء قال هو مما يفتقر اليه حفاظ الحديث في تصرفاتهم ومصنفاتهم ومن مظانه الطبقات لابن سعد وقد كانت العرب انما تنسب",
+        "end_time": 4379.888,
+        "formatted_timestamp": "1:12:40",
+        "highlighted_content": null,
+        "id": 23034032,
+        "start_time": 4360.368,
+        "url": "https://faqieh.com/ar/media/906521?t=4360.368"
+      },
+      {
+        "content": "إلى قبائلها إذا العرب قديما كان ايش تنسب؟ للقبائل قبيله كذا مثلا الاوس والخزرج ونحو ذلك فلما جاء الاسلام وغلب عليهم سكنى القرى القرى او المدن وغلب عليهم سكنى القرى انتسبوا الى القرى كالعجم فصار عندنا المصري",
+        "end_time": 4403.056,
+        "formatted_timestamp": "1:12:59",
+        "highlighted_content": null,
+        "id": 23034033,
+        "start_time": 4379.888,
+        "url": "https://faqieh.com/ar/media/906521?t=4379.888"
+      },
+      {
+        "content": "وقاء المصري وصار عندنا البصري والدمشقي اي نعم واليماني وهكذا ثم من كان ناقله من بلد الى بلد لنفرض واحد رحاري تمام رحاري في علم الحديث هذا لوين بدنا نسبه ثم من كان ناقله من بلد إلى",
+        "end_time": 4422.576,
+        "formatted_timestamp": "1:13:23",
+        "highlighted_content": null,
+        "id": 23034034,
+        "start_time": 4403.056,
+        "url": "https://faqieh.com/ar/media/906521?t=4403.056"
+      },
+      {
+        "content": "الى بلد واراد الانتساب اليهما للبلدين فليبدا بالاول فيقول في ناقله مصر الى دمشق يعني انسان رحاله اول شيء كان بمصر بعدين راح اتي الى ماذا؟ الى دمشق واقام ايش بنقول عنه في النسبه؟ نقول",
+        "end_time": 4442.096,
+        "formatted_timestamp": "1:13:42",
+        "highlighted_content": null,
+        "id": 23034035,
+        "start_time": 4422.576,
+        "url": "https://faqieh.com/ar/media/906521?t=4422.576"
+      },
+      {
+        "content": "المصري الدمشقي ليش لانه اول شيء كان وين؟ فبنقول المصري الدمشقي والاحسن ما نقول الدمشقي نقول ثم الدمشقي ثم ماذا تفيد؟ الترتيب طيب والاحسن ثم الدمشقي ومن كان من اهل قريتي",
+        "end_time": 4461.696,
+        "formatted_timestamp": "1:14:02",
+        "highlighted_content": null,
+        "id": 23034036,
+        "start_time": 4442.096,
+        "url": "https://faqieh.com/ar/media/906521?t=4442.096"
+      },
+      {
+        "content": "بلدة ومن كان من اهل قرية بلدة فيجوز ان ينسب الى القرية والى البلدة لنفرض مثلا واحد بجبرين بصير نقول عنه الجبريني بصير نقول عنه الحلبي تمام بصير ننسبه للقرية",
+        "end_time": 4481.296,
+        "formatted_timestamp": "1:14:21",
+        "highlighted_content": null,
+        "id": 23034037,
+        "start_time": 4461.696,
+        "url": "https://faqieh.com/ar/media/906521?t=4461.696"
+      },
+      {
+        "content": "ويجوز أن ننسبه إلى ماذا؟ إلى البلدة أو الناحية ممكن نقول عنه الشامي كمان طيب أو الإقليم الشامي طيب ومن كان من أهل قرية بلدة فيجوز أن ينسب إلى القرية وإلى البلدة وإلى الناحية وإلى الإقليم",
+        "end_time": 4501.05,
+        "formatted_timestamp": "1:14:41",
+        "highlighted_content": null,
+        "id": 23034038,
+        "start_time": 4481.296,
+        "url": "https://faqieh.com/ar/media/906521?t=4481.296"
+      },
+      {
+        "content": "قال عبد الله بن المبارك وغيره انظروا إلى هذه الفائدة ما شاء الله تكتب بماء الذهب ماذا قال عبد الله بن المبارك وغيره من أقام في بلدة أربع سنين نسب إليها",
+        "end_time": 4518.426,
+        "formatted_timestamp": "1:15:01",
+        "highlighted_content": null,
+        "id": 23034039,
+        "start_time": 4501.158,
+        "url": "https://faqieh.com/ar/media/906521?t=4501.158"
+      },
+      {
+        "content": "من أقام في بلدة أربع سنين سوى، لنفرض ربي أكرمك مثلاً أقمت في المدينة المنورة أربع سنوات، فمنقدر بنقول عنك بننسبك بنقول إنه أنت المدني تمام؟ أقمت بدمشق أربع سنوات أي نعم فمننسبك بنقول إيش؟ أنت الدمشقي. هلق كان",
+        "end_time": 4538.96,
+        "formatted_timestamp": "1:15:19",
+        "highlighted_content": null,
+        "id": 23034040,
+        "start_time": 4519.206,
+        "url": "https://faqieh.com/ar/media/906521?t=4519.206"
+      },
+      {
+        "content": "شيخنا الشيخ نور الدين عتر يعني يتنازع فيو الحلبيون والدمشقيون الدمشقيون يقولو عنه دمشقي نحن نقول عنه الحلبي ويجوز اطلاق النسبتين اليه",
+        "end_time": 4554.32,
+        "formatted_timestamp": "1:15:38",
+        "highlighted_content": null,
+        "id": 23034041,
+        "start_time": 4538.96,
+        "url": "https://faqieh.com/ar/media/906521?t=4538.96"
+      },
+      {
+        "content": "والحديث اللي اجزناكم فيه المسلسل بالدمشقيين فقيل اقمت في دمشق يعني اذا جمعنا السنوات اكثر من اربع سنوات نعم وقد قال الامام النووي رحمه الله تعالى وقد رويت في الارشاد هنا ثلاثه احاديث باسانيد كلهم دمشقيون مع العلم ان",
+        "end_time": 4574,
+        "formatted_timestamp": "1:15:54",
+        "highlighted_content": null,
+        "id": 23034042,
+        "start_time": 4554.32,
+        "url": "https://faqieh.com/ar/media/906521?t=4554.32"
+      },
+      {
+        "content": "سيدنا الامام النووي اين ولد؟ بنوى وهي اقرب الى ماذا؟ اقرب لدرعا تمام نعم والى بصرى الشام فيعني ذكر انه باسانيده كلهم دمشقيون مني الى رسول الله فاعتبر نفسه ايضا دمشقي دمشقيا",
+        "end_time": 4593.52,
+        "formatted_timestamp": "1:16:14",
+        "highlighted_content": null,
+        "id": 23034043,
+        "start_time": 4574,
+        "url": "https://faqieh.com/ar/media/906521?t=4574.0"
+      },
+      {
+        "content": "وقد رويت في الارشاد هنا ثلاثه احاديث باسانيد كلهم دمشقيون مني الى رسول الله صلى الله عليه وسلم، طبعا الاحاديث هي يا عبادي اني حرمت الظلما وايضا حديث انكم ستجندون اجنادا جند بالشام والحديث ان النبي عليه الصلاه والسلام",
+        "end_time": 4613.04,
+        "formatted_timestamp": "1:16:33",
+        "highlighted_content": null,
+        "id": 23034044,
+        "start_time": 4593.52,
+        "url": "https://faqieh.com/ar/media/906521?t=4593.52"
+      },
+      {
+        "content": "نفذ الثلث اي احاديث ثلاثه قال باسانيد الدمشقيين قال وانا دمشقي حماها الله تعالى وصانها وسائر بلاد الاسلام واهله امين امين يا رب العالمين الحمد لله رب العالمين حق حمده حمد",
+        "end_time": 4632.56,
+        "formatted_timestamp": "1:16:53",
+        "highlighted_content": null,
+        "id": 23034045,
+        "start_time": 4613.04,
+        "url": "https://faqieh.com/ar/media/906521?t=4613.04"
+      },
+      {
+        "content": "يوافي نعمه ويكافئ مزيده وصلواته وسلامه على سيدنا محمد وعلى اله وسائر النبيين والصالحين كلما ذكره الذاكرون وغفل عن ذكره الغافلون حسبنا الله ونعم الوكيل ولا",
+        "end_time": 4652.08,
+        "formatted_timestamp": "1:17:12",
+        "highlighted_content": null,
+        "id": 23034046,
+        "start_time": 4632.56,
+        "url": "https://faqieh.com/ar/media/906521?t=4632.56"
+      },
+      {
+        "content": "لا حول ولا قوة الا بالله العلي العظيم ولا حول ولا قوة الا بالله العزيز الحكيم اما بعد الحمد لله رب العالمين وافضل الصلاة واكمل التسليم على سيدنا مولانا محمد وعلى اله وصحبه اجمعين نذكر لكم ان شاء الله تعالى",
+        "end_time": 4671.6,
+        "formatted_timestamp": "1:17:32",
+        "highlighted_content": null,
+        "id": 23034047,
+        "start_time": 4652.08,
+        "url": "https://faqieh.com/ar/media/906521?t=4652.08"
+      },
+      {
+        "content": "الاجازه اا طبعا الاجازه اا نجيز ان شاء الله تعالي بالاجازه الخطيه قل من حضر وحقق اكثر من خمسين بالمائه من ساعات الدوام ان شاء الله تعالي",
+        "end_time": 4688.896,
+        "formatted_timestamp": "1:17:51",
+        "highlighted_content": null,
+        "id": 23034048,
+        "start_time": 4671.6,
+        "url": "https://faqieh.com/ar/media/906521?t=4671.6"
+      },
+      {
+        "content": "اكثر 50% وما فوق هذه الاجازه الخطيه اما الاجازه الشفهيه فنجيز بها ان شاء الله الان كل من حضر هذا المجلس مجلس الختم وقد اكرمنا الله سبحانه وتعالى بفضله وكرمه الحمد لله بختم هذا الكتاب",
+        "end_time": 4708.624,
+        "formatted_timestamp": "1:18:08",
+        "highlighted_content": null,
+        "id": 23034049,
+        "start_time": 4688.896,
+        "url": "https://faqieh.com/ar/media/906521?t=4688.896"
+      },
+      {
+        "content": "فنقول وبالله التوفيق الحمد لله الفتاح المنان ذي الطول والفضل والاحسان، طبعا هذه المقدمه ماخوذه من مقدمه ماذا؟ من مقدمه كتاب التقريب والتيسير. الحمد لله الفتاح المنان ذي الطول والفضل والاحسان الذي من",
+        "end_time": 4728.144,
+        "formatted_timestamp": "1:18:28",
+        "highlighted_content": null,
+        "id": 23034050,
+        "start_time": 4708.624,
+        "url": "https://faqieh.com/ar/media/906521?t=4708.624"
+      },
+      {
+        "content": "علينا بالايمان وفضل ديننا على سائر الاديان ومحى بحبيبه وخليله وعبده ورسوله سيدنا محمد صلى الله عليه وسلم عباده الاوساد. نعم وخصه بالمعجزه والسنن المستمره على تعاقب الازمان صلى الله عليه وعلى سائر النبي",
+        "end_time": 4747.664,
+        "formatted_timestamp": "1:18:48",
+        "highlighted_content": null,
+        "id": 23034051,
+        "start_time": 4728.144,
+        "url": "https://faqieh.com/ar/media/906521?t=4728.144"
+      },
+      {
+        "content": "وآل كل ما اختلف الملاوان وما تكررت حكمه وذكره وتعاقب الجديدان أما بعد فإن علم الحديث من أفضل القرب إلى رب العالمين",
+        "end_time": 4762.202,
+        "formatted_timestamp": "1:19:07",
+        "highlighted_content": null,
+        "id": 23034052,
+        "start_time": 4747.664,
+        "url": "https://faqieh.com/ar/media/906521?t=4747.664"
+      },
+      {
+        "content": "وكيف لا يكون وهو بيان طريق خير الخلق واكرم الاولين والاخرين صلى الله عليه وسلم ويقول العبد العاجز المفتقر الى مولاه الغني حسن بن السيد عبد الرحمن الباذنجيكي القدوه الحسيني النباني نسبا الشافعي مذهبا ان كتاب",
+        "end_time": 4782,
+        "formatted_timestamp": "1:19:22",
+        "highlighted_content": null,
+        "id": 23034053,
+        "start_time": 4762.246,
+        "url": "https://faqieh.com/ar/media/906521?t=4762.246"
+      },
+      {
+        "content": "التقريب والتيسير لمعرفه سنن البشير النذير صلى الله عليه وسلم لشيخ الاسلام الامام ابي زكريا يحيى بن شرف النووي من اجل المختصرات في علوم الحديث وقد قال عنه مؤلفه رحمه الله اختصرته من كتاب الارشاد",
+        "end_time": 4801.52,
+        "formatted_timestamp": "1:19:42",
+        "highlighted_content": null,
+        "id": 23034054,
+        "start_time": 4782,
+        "url": "https://faqieh.com/ar/media/906521?t=4782.0"
+      },
+      {
+        "content": "الارشاد هو ايضا لامام النووي ارشاد طلاب الحقائق اختصرته من كتاب الارشاد الذي اختصرته من علوم الحديث للشيخ الامام الحافظ المتقن المحقق ابي عمر عثمان بن عبد الرحمن المعروف بابن الصلاح رضي الله عنه انتهى وقد تلقاه العلماء بالقبول وشرحه",
+        "end_time": 4821.04,
+        "formatted_timestamp": "1:20:01",
+        "highlighted_content": null,
+        "id": 23034055,
+        "start_time": 4801.52,
+        "url": "https://faqieh.com/ar/media/906521?t=4801.52"
+      },
+      {
+        "content": "غير واحد منهم اي من العلماء كالحافظ السخاوي والحافظ السيوطي في كتابه الشهير تدريب الراوي في شرح تقريب النواوي وقد من الله علي بروايه كتاب التقريب للامام النووي بالاجازه العامه عن عدد من خيار",
+        "end_time": 4840.56,
+        "formatted_timestamp": "1:20:21",
+        "highlighted_content": null,
+        "id": 23034056,
+        "start_time": 4821.04,
+        "url": "https://faqieh.com/ar/media/906521?t=4821.04"
+      },
+      {
+        "content": "العلماء والمحدثين كإجازة فضيلة العلامة بركة الديار الشامية سيدي المحدث الشيخ عبد الله سراج الدين الحسيني الحلبي فأرويه عنه مسلسلا أي بالكتاب هذا الكتاب التقريب والتيسير فأرويه عنه مسلسلا بالحلبيين",
+        "end_time": 4860.08,
+        "formatted_timestamp": "1:20:40",
+        "highlighted_content": null,
+        "id": 23034057,
+        "start_time": 4840.56,
+        "url": "https://faqieh.com/ar/media/906521?t=4840.56"
+      },
+      {
+        "content": "وهو عن والده حجه الاسلام الشيخ محمد نجيب سراج الدين الحسيني الحلبي وهو عن المحدث الشيخ محمد كامل المؤقت الحلبي وهو عن والده الشيخ احمد المؤقت الحلبي وهو عن والده الشيخ عبد الرحمن المؤقت الحلبي عن والده الشيخ عبد الله موفق",
+        "end_time": 4879.6,
+        "formatted_timestamp": "1:21:00",
+        "highlighted_content": null,
+        "id": 23034058,
+        "start_time": 4860.08,
+        "url": "https://faqieh.com/ar/media/906521?t=4860.08"
+      },
+      {
+        "content": "الدين الحلبي عن والده الشيخ عبد الرحمن الشامي الحلبي عن الشيخ صالح المواهبي الحلبي عن الشيخ قاسم الخاني الحلبي عن ابي الوفاء العرضي الحلبي عن والده الشيخ عمر العرضي الحلبي عن والده الشيخ عبد الوهاب",
+        "end_time": 4899.12,
+        "formatted_timestamp": "1:21:19",
+        "highlighted_content": null,
+        "id": 23034059,
+        "start_time": 4879.6,
+        "url": "https://faqieh.com/ar/media/906521?t=4879.6"
+      },
+      {
+        "content": "العرضي الحلبي عن شيخ الاسلام زكريا الانصاري عن الحافظ ابن حجر العسقلاني قال في المعجم المفهرس من الذي قال؟ الحافظ ابن حجر العسقلاني امير المؤمنين في علم الحديث التقريب والتيسير في",
+        "end_time": 4918.64,
+        "formatted_timestamp": "1:21:39",
+        "highlighted_content": null,
+        "id": 23034060,
+        "start_time": 4899.12,
+        "url": "https://faqieh.com/ar/media/906521?t=4899.12"
+      },
+      {
+        "content": "في علوم الحديث أي هذا الكتاب له لمن الإمام النووي أخبرنا شرف الدين أبو بكر بن عبد العزيز بن محمد بن إبراهيم بن سعد الله بن جماعة إذنا مشافهة عن جده",
+        "end_time": 4936.154,
+        "formatted_timestamp": "1:21:58",
+        "highlighted_content": null,
+        "id": 23034061,
+        "start_time": 4918.64,
+        "url": "https://faqieh.com/ar/media/906521?t=4918.64"
+      },
+      {
+        "content": "عن جده الذي هو من؟ محمد بن ابراهيم بن جماعه. عن جده اجازه ان لم يكن سماعا. يعني ايش؟ هو شيكك، عم بقول انا بتذكر انه سمعته بس مشان الورع في الدين عم بقول اجازه. اجازه ان لم يكن سماعا. انبانا النووي.",
+        "end_time": 4957.136,
+        "formatted_timestamp": "1:22:17",
+        "highlighted_content": null,
+        "id": 23034062,
+        "start_time": 4937.382,
+        "url": "https://faqieh.com/ar/media/906521?t=4937.382"
+      },
+      {
+        "content": "بقراءتي عليه، ما شاء الله كما اروي كتاب التقريب باسناد اعلى بالاجازه العامه عن استاذ محدث الديار الشاميه شيخ الاسلام الاستاذ الدكتور نور الدين عطر الحسني الحلبي رحمه الله تعالى وجزاه الله عنا خير الجزاء وهو عن مسند العصر ابي الف",
+        "end_time": 4982.928,
+        "formatted_timestamp": "1:22:37",
+        "highlighted_content": null,
+        "id": 23034063,
+        "start_time": 4957.136,
+        "url": "https://faqieh.com/ar/media/906521?t=4957.136"
+      },
+      {
+        "content": "فيض الشيخ محمد ياسين الفاداني عن الشيخ عبد القادر شلبي كما في ثبت الروض الفائح عن الشيخ عبد الله بن درويش السكري عن الوجيه عبد الرحمن الكزبري عن الشيخ مصطفى الرحمتي ح وارويه اي اروي كتاب التقريب والتيسير باسناد اعلى من سار",
+        "end_time": 5002.448,
+        "formatted_timestamp": "1:23:02",
+        "highlighted_content": null,
+        "id": 23034064,
+        "start_time": 4982.928,
+        "url": "https://faqieh.com/ar/media/906521?t=4982.928"
+      },
+      {
+        "content": "عن بعض الشيوخ اجازه كروايتي بالاجازه العامه عن المحدث المعمر الشيخ محمد الشاذلي نيفر التونسي والمحدث المعمر مسند الديار اللبنانيه الشيخ حسين حسيران الاسدي البيروتي كلاهما عن المحدث السيد الشيخ محمد عبد الحي الكتاني وروايتي بالاجازه",
+        "end_time": 5021.968,
+        "formatted_timestamp": "1:23:22",
+        "highlighted_content": null,
+        "id": 23034065,
+        "start_time": 5002.448,
+        "url": "https://faqieh.com/ar/media/906521?t=5002.448"
+      },
+      {
+        "content": "العامه عن الشيخ محمد الشاذلي نيفر والمسند المعمر الشيخ عبد الله الناخبي كلاهما عن المحدث عمر بن حمدان المحرسي. ويروي السيد محمد عبد الحي الكتاني والشيخ عمر بن حمدان المحرسي كلاهما عن مسند الشام المحدث المعمر محمد ابي النصر بن عبد القادر بن صالح الخطيب الش",
+        "end_time": 5041.488,
+        "formatted_timestamp": "1:23:41",
+        "highlighted_content": null,
+        "id": 23034066,
+        "start_time": 5021.968,
+        "url": "https://faqieh.com/ar/media/906521?t=5021.968"
+      },
+      {
+        "content": "شافعي الدمشقي، وهو عن الشيخ عمر الغزي الدمشقي، عن الشيخ مصطفى بن عبد بن محمد الرحمه الايوبي الانصاري الدمشقي، عن العارف الشهير الشيخ عبد الغني بن اسماعيل النابلسي، عن الامام نجم الدين محمد بن محمد الغزي، عن ابيه الحافظ بدر الدين محمد بن محمد الغزي، عن شيخ الاسلام زكريا",
+        "end_time": 5061.008,
+        "formatted_timestamp": "1:24:01",
+        "highlighted_content": null,
+        "id": 23034067,
+        "start_time": 5041.488,
+        "url": "https://faqieh.com/ar/media/906521?t=5041.488"
+      },
+      {
+        "content": "الانصاري عن الحافظ ابي الفضل احمد بن علي بن حجر العسقلاني بالاسناد المتقدم طبعا بالنسبه لرجال الاسناد بيني وبين الفقير الى الله تعالى اللي عند الامام النووي اذا اعتبرنا عدينا اسم الامام النووي يكون 13 واسطه",
+        "end_time": 5080.762,
+        "formatted_timestamp": "1:24:21",
+        "highlighted_content": null,
+        "id": 23034068,
+        "start_time": 5061.008,
+        "url": "https://faqieh.com/ar/media/906521?t=5061.008"
+      },
+      {
+        "content": "13 واسطة بين الفقير إلى الله عز وجل. أي نعم والإمام النووي، إذا عددنا الإمام النووي بدون ما أعد الفقير إلى الله عز وجل، إذا عددنا اسم الإمام النووي يكون كم واسطة؟ 13 واسطة وبهذه الإجازة يوجد 14 واسطة ويوجد أكثر من ذلك، ولكن أقلها ماذا؟",
+        "end_time": 5100.96,
+        "formatted_timestamp": "1:24:41",
+        "highlighted_content": null,
+        "id": 23034069,
+        "start_time": 5081.19,
+        "url": "https://faqieh.com/ar/media/906521?t=5081.19"
+      },
+      {
+        "content": "13 واسطة حا ويروي البدر الغزي عن الحافظ جلال الدين السيوطي قال في تدريب الراوي من الذي قال في تدريب الراوي؟ الإمام السيوطي أخبرني شيخنا شيخ الإسلام والمسلمين قاضي القضاة علم الدين صالح بن شيخ الإسلام سراج الدين عمر بن رستان البلقيني",
+        "end_time": 5120.624,
+        "formatted_timestamp": "1:25:00",
+        "highlighted_content": null,
+        "id": 23034070,
+        "start_time": 5100.96,
+        "url": "https://faqieh.com/ar/media/906521?t=5100.96"
+      },
+      {
+        "content": "وغير واحد يعني هو بس الملقيني وغير واحد اجازه منهم كلهم عن ابي اسحاق ابراهيم بن احمد التنوخي ان ابا الحسن ابن العطار ابن العطار مين ايش بيقرا الامام النووي تلميذه ان ابا الحسن ابن العطار الدمشقي اخبره قال",
+        "end_time": 5140.272,
+        "formatted_timestamp": "1:25:20",
+        "highlighted_content": null,
+        "id": 23034071,
+        "start_time": 5120.624,
+        "url": "https://faqieh.com/ar/media/906521?t=5120.624"
+      },
+      {
+        "content": "قال اخبرني شيخ الاسلام الحافظ ابو زكريا النووي النواوي وذكر عاد ذكر الامام جلال الدين السيوطي ذكر التقريب وشرحه كما اروي كتاب التقريب وسائر مصنفات الامام النووي باسانيد باسانيد السابقه الى الشيخ عمر الغزي وهو يروي كما في",
+        "end_time": 5159.792,
+        "formatted_timestamp": "1:25:40",
+        "highlighted_content": null,
+        "id": 23034072,
+        "start_time": 5140.272,
+        "url": "https://faqieh.com/ar/media/906521?t=5140.272"
+      },
+      {
+        "content": "ثبت الانوار الجريه للشيخ راغب الطباخ عن الشيخ مصطفى الرحمتي وعن عبد الكريم الشرباتي صاحب ثبت ناره الطالبين عن ابي المواهب محمد الحنبلي عن ابي عبد الباقي صاحب ثبت رياض اهل الجنه عن الشمس محمد الميداني عن احمد بن احمد الطيبي الكبير عن كمال الدين",
+        "end_time": 5179.312,
+        "formatted_timestamp": "1:25:59",
+        "highlighted_content": null,
+        "id": 23034073,
+        "start_time": 5159.792,
+        "url": "https://faqieh.com/ar/media/906521?t=5159.792"
+      },
+      {
+        "content": "دين محمد بن حمزه الحسيني عن جمال الدين عبد الله بن جماعه عن البرهان ابراهيم التنوخي الشامي عن ابن العطار عن مؤلف الامام النووي رضي الله عنه",
+        "end_time": 5190.65,
+        "formatted_timestamp": "1:26:19",
+        "highlighted_content": null,
+        "id": 23034074,
+        "start_time": 5179.312,
+        "url": "https://faqieh.com/ar/media/906521?t=5179.312"
+      },
+      {
+        "content": "ولي في كتاب التقريب والتيسير وسائر مصنفات الامام النووي اسانيد اخر ولله الحمد والمنه وقد اكرمنا الله عز وجل بقراءه هذا الكتاب في اثني عشر مجلسا بدايته بدايه المجلس الاول كان",
+        "end_time": 5210.8,
+        "formatted_timestamp": "1:26:31",
+        "highlighted_content": null,
+        "id": 23034075,
+        "start_time": 5191.046,
+        "url": "https://faqieh.com/ar/media/906521?t=5191.046"
+      },
+      {
+        "content": "في اليوم الثلاثين من جمادى في يوم 30 من جمادة الأولى لسنة 47 و400 وألف آخر جمادة الأولى والختم كان الختم إن شاء الله تعالى كما سنذكره لكم إذا عن كم مجلس؟ اثني عشر مجلسا",
+        "end_time": 5237.178,
+        "formatted_timestamp": "1:26:50",
+        "highlighted_content": null,
+        "id": 23034076,
+        "start_time": 5210.8,
+        "url": "https://faqieh.com/ar/media/906521?t=5210.8"
+      },
+      {
+        "content": "وقد اجزت ااا كل من حضر مجلس الختم بهذا الكتاب وبسائر مصنفات الامام النووي واني لاعلم اني لست من اهل هذا الشان ولكن رغبه بتبليغ الاحا",
+        "end_time": 5257.008,
+        "formatted_timestamp": "1:27:17",
+        "highlighted_content": null,
+        "id": 23034077,
+        "start_time": 5237.254,
+        "url": "https://faqieh.com/ar/media/906521?t=5237.254"
+      },
+      {
+        "content": "أحاديث النبويه واتصال الاسانيد قد اجزتكم ولكل من يسمع الان على الشابكه بهذا الكتاب وسائر مصنفات الامام النووي بالشرط المعتبر عند اهل الحديث والاثر وهو حسن الضبط والتصحيح والاعتماد على النسخ الصحيحه المقابله مع التحلي بالاداب الشرعيه والتخلق بالاخلاق",
+        "end_time": 5276.528,
+        "formatted_timestamp": "1:27:37",
+        "highlighted_content": null,
+        "id": 23034078,
+        "start_time": 5257.008,
+        "url": "https://faqieh.com/ar/media/906521?t=5257.008"
+      },
+      {
+        "content": "المحمد اياها اما الاجازه المكتوبه فستكون ان شاء الله تعالي اجازه مكتوبه لمن حضر نصف المجالس واكثر واوصي المجاز كل المجازين بتولانا الله واياهم بولايته",
+        "end_time": 5294.896,
+        "formatted_timestamp": "1:27:56",
+        "highlighted_content": null,
+        "id": 23034079,
+        "start_time": 5276.528,
+        "url": "https://faqieh.com/ar/media/906521?t=5276.528"
+      },
+      {
+        "content": "بتقوى الله تعالى ومراقبته والتمسك بكتابه والاهتداء بهدي نبيه وعترته صلى الله عليه وسلم وبالاخلاص والحلم والتواضع والتوكل على الله تعالى ومراقبته وكثره ذكره ومحاسبه النفس وتفريغ القلب عن الاغيار واوصي كل فرد",
+        "end_time": 5314.768,
+        "formatted_timestamp": "1:28:14",
+        "highlighted_content": null,
+        "id": 23034080,
+        "start_time": 5294.896,
+        "url": "https://faqieh.com/ar/media/906521?t=5294.896"
+      },
+      {
+        "content": "وأوصي نفسي بتمكين الصله بالحبيب المصطفى صلى الله عليه وسلم وكثره الصلاه عليه والجد والاجتهاد في نفع العباد وان يذكرني والال ورجال الاسناد بدعوات صالحات في اوقات الاجابه ولا سيما بالعفو والعافيه وحسن الخاتمه والقبول",
+        "end_time": 5334.416,
+        "formatted_timestamp": "1:28:34",
+        "highlighted_content": null,
+        "id": 23034081,
+        "start_time": 5314.768,
+        "url": "https://faqieh.com/ar/media/906521?t=5314.768"
+      },
+      {
+        "content": "فتح الله علينا وعليكم ولا احوجنا الا اليه سبحانه وتعالى امين وصح ذلك الختم لقراءه الكتاب كاملا ختم الكتاب عصر يوم الخميس الرابع عشر من شهر شوال من سنه",
+        "end_time": 5353.936,
+        "formatted_timestamp": "1:28:54",
+        "highlighted_content": null,
+        "id": 23034082,
+        "start_time": 5334.416,
+        "url": "https://faqieh.com/ar/media/906521?t=5334.416"
+      },
+      {
+        "content": "سبع وأربعين وأربعمائة وألف من الهجرة النبوية الشريفة وذلك في مدرسة الفردوس بحلب الشهباء هذه المدرسة المباركة في دورة دار الفقهاء ونسأل الله سبحانه وتعالى القبول والتوفيق وصلى الله مولانا العظيم على سيدنا و",
+        "end_time": 5373.456,
+        "formatted_timestamp": "1:29:13",
+        "highlighted_content": null,
+        "id": 23034083,
+        "start_time": 5353.936,
+        "url": "https://faqieh.com/ar/media/906521?t=5353.936"
+      },
+      {
+        "content": "مولانا وحبيبنا وشفيعنا محمد وعلى اله وصحبه اجمعين قاله بفمه الفقير الى عفو ربه الغني حسن سائر من السيد عبد الرحمن بادنشي الحسين نسبا الشافعي مذهبا غفر الله له وعفى عنه قبلتم الاجازه بارك الله لنا ولكم ونسال الله عز وجل القبول والتوفيق باسرار سوره",
+        "end_time": 5392.976,
+        "formatted_timestamp": "1:29:33",
+        "highlighted_content": null,
+        "id": 23034084,
+        "start_time": 5373.456,
+        "url": "https://faqieh.com/ar/media/906521?t=5373.456"
+      },
+      {
+        "content": "الفاتحة ونسأل الله سبحانه وتعالى أن يوفق إدارة هذه الدورة المباركة",
+        "end_time": 5406.432,
+        "formatted_timestamp": "1:29:52",
+        "highlighted_content": null,
+        "id": 23034085,
+        "start_time": 5392.976,
+        "url": "https://faqieh.com/ar/media/906521?t=5392.976"
+      },
+      {
+        "content": "ان يوفقها لما يحبه ويرضاه وان يجزيها خيرا عن هذه هذا المجلس وعن باقي المجالس في هذه الدورات المباركه دوره دار الفقهاء نسال الله سبحانه وتعالى ان يوفقهم لما يرضيه وان يكلل مساعيهم بالقبول والتوفيق والنجاح",
+        "end_time": 5426.064,
+        "formatted_timestamp": "1:30:06",
+        "highlighted_content": null,
+        "id": 23034086,
+        "start_time": 5406.432,
+        "url": "https://faqieh.com/ar/media/906521?t=5406.432"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين وافضل الصلاه واكمل التسليم على اشرف الانبياء والمرسلين وحبيب رب العالمين سيدنا محمد وعلى اله وصحبه اجمعين اللهم لك الحمد كما ينبغي لجلال وجهك ولعظيم سلطانك الحمد لله حمدا يوافي نعمه ويكافئ مزيدا",
+        "end_time": 5445.728,
+        "formatted_timestamp": "1:30:26",
+        "highlighted_content": null,
+        "id": 23034087,
+        "start_time": 5426.064,
+        "url": "https://faqieh.com/ar/media/906521?t=5426.064"
+      },
+      {
+        "content": "نحمدك اللهم بجميع محامدك كلها ما علمنا منها وما لم نعلم ونشكرك على جميع نعمك كلها ما علمنا منها وما لم نعلم الحمد لله الذي بنعمته تتم الصالحات اللهم يا ربنا لا نحصي عليك ثناء انت كما اثنيت على نفسك عز",
+        "end_time": 5465.392,
+        "formatted_timestamp": "1:30:45",
+        "highlighted_content": null,
+        "id": 23034088,
+        "start_time": 5445.728,
+        "url": "https://faqieh.com/ar/media/906521?t=5445.728"
+      },
+      {
+        "content": "جارك وجل ثناؤك ولا اله غيرك اللهم انت احق من عبد وانصر من ابتغي وارأف من ملك واجود من سئل واوسع من اعطى انت الملك لا شريك لك والفرد لا ند لك كل شيء هالك الا وجهك لن تطاع الا باذنك ولن تعصي",
+        "end_time": 5484.912,
+        "formatted_timestamp": "1:31:05",
+        "highlighted_content": null,
+        "id": 23034089,
+        "start_time": 5465.392,
+        "url": "https://faqieh.com/ar/media/906521?t=5465.392"
+      },
+      {
+        "content": "الا بعلمك وطاعة فتشكر وتعصي فتغفر اقرب شهيد وادع حفيظ حلت دون النفوس واخذت بالنواصي وكتبت الاثار وفسخت الاجال القلوب لك مبضيه والسر عندك علانيه والحلال ما حللته والحرام ما حرمته والدين",
+        "end_time": 5504.432,
+        "formatted_timestamp": "1:31:24",
+        "highlighted_content": null,
+        "id": 23034090,
+        "start_time": 5484.912,
+        "url": "https://faqieh.com/ar/media/906521?t=5484.912"
+      },
+      {
+        "content": "ما شرعته والامر ما قضيته والخلق خلقك والعبيد عبيدك وانت الله الرؤوف الرحيم اسالك اللهم بنور وجهك الذي اشرقت له السماوات والارض وصلح علي امر الدنيا والاخره ان تصلي على سيدنا محمد صلى الله عليه وسلم واله واصحابه اجمعين وعلى اخوان",
+        "end_time": 5523.952,
+        "formatted_timestamp": "1:31:44",
+        "highlighted_content": null,
+        "id": 23034091,
+        "start_time": 5504.432,
+        "url": "https://faqieh.com/ar/media/906521?t=5504.432"
+      },
+      {
+        "content": "من الانبياء والمرسلين وان تجعلنا من المقهورين في هذه الليله يا رب العالمين وان تجعلنا يا ربنا من المقهورين اللهم ما كان في هذا الدرس وفي هذه",
+        "end_time": 5535.04,
+        "formatted_timestamp": "1:32:03",
+        "highlighted_content": null,
+        "id": 23034092,
+        "start_time": 5523.952,
+        "url": "https://faqieh.com/ar/media/906521?t=5523.952"
+      },
+      {
+        "content": "المحاضرات من خلل او خطا او نسيان او نقصان او تقصير او رياء او سمعه اللهم تحمله عنا يا رب العالمين واجعلنا من المقولين يا رب العالمين يا حي يا قيوم اللهم اجز عنا سلف هذه الامه خير الجزاء يا رب العالمين اجز عنا سيدنا رسول الله",
+        "end_time": 5554.64,
+        "formatted_timestamp": "1:32:15",
+        "highlighted_content": null,
+        "id": 23034093,
+        "start_time": 5535.04,
+        "url": "https://faqieh.com/ar/media/906521?t=5535.04"
+      },
+      {
+        "content": "صلى الله عليه واله وسلم خيرا واصحابه وال بيته يا رب العالمين والتابعين وتابعيهم باحسان الى يوم الدين اللهم انا نشهد انه قد بلغ الرساله وادى الامانه ونصح الامه وجاهد في الله حق جهاده فاجزيه اللهم عنا خير ما تجزي رسولا عن امته ونبيا عن قومه",
+        "end_time": 5574.16,
+        "formatted_timestamp": "1:32:34",
+        "highlighted_content": null,
+        "id": 23034094,
+        "start_time": 5554.64,
+        "url": "https://faqieh.com/ar/media/906521?t=5554.64"
+      },
+      {
+        "content": "اللهم انا نسالك ايمانا لا يرتد. ربنا اتنا في الدنيا حسنه وفي الاخره حسنه وقنا عذاب النار. ربنا اتمم لنا نورنا اغفر لنا انك على كل شيء قدير. ربنا ظلمنا انفسنا وان لم تغفر لنا وترحمنا.",
+        "end_time": 5593.68,
+        "formatted_timestamp": "1:32:54",
+        "highlighted_content": null,
+        "id": 23034095,
+        "start_time": 5574.16,
+        "url": "https://faqieh.com/ar/media/906521?t=5574.16"
+      },
+      {
+        "content": "لنكونن من الخاسرين اللهم اجزي عنا نبينا صلى الله عليه وسلم خير الجزاء يا رب العالمين نسالك يا ربنا ايمانا لا يرتد ونعيما لا ينفد وقره عين لا تنقطع ومرافقه نبيك سيدنا محمد صلى الله عليه وسلم في اعلى",
+        "end_time": 5613.2,
+        "formatted_timestamp": "1:33:13",
+        "highlighted_content": null,
+        "id": 23034096,
+        "start_time": 5593.68,
+        "url": "https://faqieh.com/ar/media/906521?t=5593.68"
+      },
+      {
+        "content": "جنة جنة الخلد اللهم زدنا ولا تنقصنا اكرمنا ولا تهنا واعطنا ولا تحرمنا واثرنا ولا تؤثر علينا وارضنا وارضنا وارضي قلب سيدنا محمد صلى الله عليه وسلم عنا الله",
+        "end_time": 5632.72,
+        "formatted_timestamp": "1:33:33",
+        "highlighted_content": null,
+        "id": 23034097,
+        "start_time": 5613.2,
+        "url": "https://faqieh.com/ar/media/906521?t=5613.2"
+      },
+      {
+        "content": "اللهم ربنا ات نفوسنا تقواها وزكها انت خير من زكاها انت وليها ومولاها اللهم وفقنا لخدمه دينك يا رب خدمه كتابك وسنه رسولك صلى الله عليه وسلم على النحو الذي يرضيك عنا يا رب العالمين اللهم انا نسالك يا ربنا",
+        "end_time": 5652.24,
+        "formatted_timestamp": "1:33:52",
+        "highlighted_content": null,
+        "id": 23034098,
+        "start_time": 5632.72,
+        "url": "https://faqieh.com/ar/media/906521?t=5632.72"
+      },
+      {
+        "content": "يا ذا الجلال والاكرام فنحن عبيدك وابناء عبيدك وابناء امائك نواصينا بيدك نواصينا بيدك يا رب ماض فينا حكمك عدل فينا قضاؤك نسالك بكل اسم هو لك سميت به نفسك وانزلته في كتابك وعلمته احدا من خلقك",
+        "end_time": 5671.76,
+        "formatted_timestamp": "1:34:12",
+        "highlighted_content": null,
+        "id": 23034099,
+        "start_time": 5652.24,
+        "url": "https://faqieh.com/ar/media/906521?t=5652.24"
+      },
+      {
+        "content": "او استاثرت به في علم الغيب عندك ان تجعل القران العظيم ربيع قلوبنا ونور ابصارنا وجلاء احزاننا وذهاب همومنا وغمومنا اللهم ذكرنا منه ما نسينا وعلمنا منه ما جهلنا واجعله حجه لنا لا حجه علينا واجعله مؤنسا",
+        "end_time": 5691.28,
+        "formatted_timestamp": "1:34:31",
+        "highlighted_content": null,
+        "id": 23034100,
+        "start_time": 5671.76,
+        "url": "https://faqieh.com/ar/media/906521?t=5671.76"
+      },
+      {
+        "content": "لنا في قبورنا وهاديا لنا الى طريق الجنه يا رب العالمين. اللهم يا ربنا وكل من سعى لخدمه دينك وكتابك وسنه رسولك، اللهم فتولهم واقبلهم يا ذا الجلال والاكرام. نسالك يا ربنا الا تدع لنا في هذه الساعه المباركه",
+        "end_time": 5710.992,
+        "formatted_timestamp": "1:34:51",
+        "highlighted_content": null,
+        "id": 23034101,
+        "start_time": 5691.28,
+        "url": "https://faqieh.com/ar/media/906521?t=5691.28"
+      },
+      {
+        "content": "التي مننت علينا فيها رب العالمين بخدمه سنه رسولك صلى الله عليه واله وسلم الا تدع لنا فيها ولاحد من المسلمين في هذه البقعه المباركه وفي هذا الشهر المبارك هذه الساعه المباركه نسألك يا ربنا الا تدع لنا فيها ولاحد من المسلمين ذنبا الا",
+        "end_time": 5730.704,
+        "formatted_timestamp": "1:35:10",
+        "highlighted_content": null,
+        "id": 23034102,
+        "start_time": 5710.992,
+        "url": "https://faqieh.com/ar/media/906521?t=5710.992"
+      },
+      {
+        "content": "لا غفرته اللهم ولا هما الا فرجته ولا ضرا الا كشفته ولا مبتلا الا عافيته ولا اسير مسلما الا فككته ولا اسير مسلما الا فككته ولا اسير مسلما الا فككته وامنته اللهم ولا مظلوما الا",
+        "end_time": 5750.224,
+        "formatted_timestamp": "1:35:30",
+        "highlighted_content": null,
+        "id": 23034103,
+        "start_time": 5730.704,
+        "url": "https://faqieh.com/ar/media/906521?t=5730.704"
+      },
+      {
+        "content": "نصرته ولا ظالما الا هديته ولا عدو للاسلام والمسلمين الا قصمته ودمرته وخذلته اللهم ولا زوجا وولدا الا باللطف ربيته ولا حاجه من حوائج الدنيا والاخره هي لك رضا ولنا فيها صلاح الا تفضلت عليك",
+        "end_time": 5769.744,
+        "formatted_timestamp": "1:35:50",
+        "highlighted_content": null,
+        "id": 23034104,
+        "start_time": 5750.224,
+        "url": "https://faqieh.com/ar/media/906521?t=5750.224"
+      },
+      {
+        "content": "إنا بقضائها يا قاضي الحاجات يا قاضي الحاجات يا سامع الأصوات اسمع أصوات إخوتنا الأسري في فلسطين يا رب العالمين يا سامع الأصوات",
+        "end_time": 5784.432,
+        "formatted_timestamp": "1:36:09",
+        "highlighted_content": null,
+        "id": 23034105,
+        "start_time": 5769.744,
+        "url": "https://faqieh.com/ar/media/906521?t=5769.744"
+      },
+      {
+        "content": "اسمع أصوات إخوتنا الأسرى يا ربنا في فلسطين وانصر إخوتنا المستضعفين والمجاهدين في مشارق الأرض ومغاربها يا رب العالمين يا سامع الأصوات يا مجيب الدعوات يا رب الأراضين والسماوات يا شاهدا غير غائب",
+        "end_time": 5804.064,
+        "formatted_timestamp": "1:36:24",
+        "highlighted_content": null,
+        "id": 23034106,
+        "start_time": 5784.432,
+        "url": "https://faqieh.com/ar/media/906521?t=5784.432"
+      },
+      {
+        "content": "يا قريبا غير بعيد يا الهنا الحقيق يا ركننا الوثيق يا رب البيت العتيق مولانا هذا ذلنا ظاهر بين يديك وحالنا لا تخفى عليك امرتنا فتركنا ونهيتنا فارتكبنا ولا يسعنا الا عفوك ولا يسعنا الا",
+        "end_time": 5823.6,
+        "formatted_timestamp": "1:36:44",
+        "highlighted_content": null,
+        "id": 23034107,
+        "start_time": 5804.064,
+        "url": "https://faqieh.com/ar/media/906521?t=5804.064"
+      },
+      {
+        "content": "الا عفوك ولا يسعنا الا عفوك فاعف عنا يا خير مامور واكرم مسؤول اللهم انك عفو كريم تحب العفو فاعف عنا اللهم انك عفو كريم تحب العفو فاعف عنا اللهم اجعلنا من المقهورين اللهم اجعلنا من المقهورين اللهم اجعلنا من",
+        "end_time": 5843.12,
+        "formatted_timestamp": "1:37:03",
+        "highlighted_content": null,
+        "id": 23034108,
+        "start_time": 5823.6,
+        "url": "https://faqieh.com/ar/media/906521?t=5823.6"
+      },
+      {
+        "content": "المقبولين اللهم لا تجعل فينا ولا معنا شقيا ولا مفتونا ولا مطرودا اللهم اذا اردت بقوم فتنه فاقبضنا اليك غير مفتونين يا رب العالمين نسالك علما نافعا وقلبا خاشعا وقلبا خاشعا وقلبا خاشعا وعلما نافعا",
+        "end_time": 5862.874,
+        "formatted_timestamp": "1:37:23",
+        "highlighted_content": null,
+        "id": 23034109,
+        "start_time": 5843.12,
+        "url": "https://faqieh.com/ar/media/906521?t=5843.12"
+      },
+      {
+        "content": "اللهم وشفاء من كل داء أسالك ايمانا لا يرتد اللهم ربنا اتنا ولدنك رحمة وهيئ لنا من امرنا رشدا اللهم انزل رحماتك يا رب العالمين وبركاتك على واقف هذا المكان اللهم وعلى",
+        "end_time": 5882.736,
+        "formatted_timestamp": "1:37:42",
+        "highlighted_content": null,
+        "id": 23034110,
+        "start_time": 5862.982,
+        "url": "https://faqieh.com/ar/media/906521?t=5862.982"
+      },
+      {
+        "content": "من دفن فيه يا رب العالمين انزل عليهم رحماتك وبركاتك يا رب العالمين اللهم انزل عليهم من سحائب رحمتك اللهم اسكنهم فسيح جنتك يا رب العالمين اللهم اجمعنا معهم تحت لواء الحبيب الاكرم سيدنا محمد صلى الله عليه واله وسلم اللهم",
+        "end_time": 5902.256,
+        "formatted_timestamp": "1:38:02",
+        "highlighted_content": null,
+        "id": 23034111,
+        "start_time": 5882.736,
+        "url": "https://faqieh.com/ar/media/906521?t=5882.736"
+      },
+      {
+        "content": "وشفيعي الحبيب الاعظم صلى الله عليه وسلم فينا يا رب العالمين اللهم احنا على سنتي وتوفنا على ملتي واحشرنا في زمرتي وتحت لوائي ولا تحل بيننا وبينه يا رب العالمين اللهم قد وعدت خدام حديث رسولك صلى الله عليه وسلم بنضاره الوجه اسالك يا ربنا ان",
+        "end_time": 5921.776,
+        "formatted_timestamp": "1:38:22",
+        "highlighted_content": null,
+        "id": 23034112,
+        "start_time": 5902.256,
+        "url": "https://faqieh.com/ar/media/906521?t=5902.256"
+      },
+      {
+        "content": "ونضر وجوهنا في الدارين يا رب العالمين يا حي يا قيوم اغفر بكرمك لنا ولابائنا وامهاتنا ولمشايخنا ولاصحاب الحقوق علينا اللهم اعط لكل ذي حاجه من الحاضرين والسامعين حاجته يا رب العالمين بلطف وفضل وعافيه وكرم",
+        "end_time": 5941.296,
+        "formatted_timestamp": "1:38:41",
+        "highlighted_content": null,
+        "id": 23034113,
+        "start_time": 5921.776,
+        "url": "https://faqieh.com/ar/media/906521?t=5921.776"
+      },
+      {
+        "content": "يا رب العالمين اللهم ان لنا حاجات لم تبلغها السنتنا يا رب العالمين اقضها لنا يا حي يا قيوم نسالك من خير ما سالك منه عبدك ورسولك سيدنا وامامنا ونبينا محمد صلى الله عليه وسلم نعوذ بك من شر ما استعاذك منه سيدنا محمد صلى الله عليه وسلم",
+        "end_time": 5960.816,
+        "formatted_timestamp": "1:39:01",
+        "highlighted_content": null,
+        "id": 23034114,
+        "start_time": 5941.296,
+        "url": "https://faqieh.com/ar/media/906521?t=5941.296"
+      },
+      {
+        "content": "نسألك فعل الخيرات وترك المنكرات وحب المساكين اللهم واغفر بكرمك لجميع المسلمين والمسلمات المؤمنات ولآبائنا وامهاتنا ربي اغفر لي ولوالدي ربي ارحمهما كما ربياني صغيرا ربي اغفر لي ولوالدي ربي ارحمهما كما ربياني",
+        "end_time": 5980.336,
+        "formatted_timestamp": "1:39:20",
+        "highlighted_content": null,
+        "id": 23034115,
+        "start_time": 5960.816,
+        "url": "https://faqieh.com/ar/media/906521?t=5960.816"
+      },
+      {
+        "content": "ربيان صغيرا ربي اغفر لي ولوالدي ربي ارحمهما كما ربيان صغيرا اللهم لا تقطعنا عن سيدنا محمد صلى الله عليه وسلم في جميع العوارم اللهم وفقنا لما يرضيك عنا اللهم ولا تجعل الدنيا اكبر همنا ولا مبلغ علمنا ولا تجعل مصيبتنا في ديننا",
+        "end_time": 5999.856,
+        "formatted_timestamp": "1:39:40",
+        "highlighted_content": null,
+        "id": 23034116,
+        "start_time": 5980.336,
+        "url": "https://faqieh.com/ar/media/906521?t=5980.336"
+      },
+      {
+        "content": "يا رب العالمين اللهم افردنا لما خلقتنا لاجله ولا تشغلنا بما تكفلت لنا به يا رب العالمين واغفر لجميع المسلمين والمسلمات المؤمنات الاحياء منهم والاموات انك يا مولانا السميع القريب مجيب الدعوات وصلى الله على سيدنا محمد وعلى اله وصحبه وسلم",
+        "end_time": 6019.376,
+        "formatted_timestamp": "1:39:59",
+        "highlighted_content": null,
+        "id": 23034117,
+        "start_time": 5999.856,
+        "url": "https://faqieh.com/ar/media/906521?t=5999.856"
+      },
+      {
+        "content": "وباسرار سوره الفاتحه. سبحان ربك رب العزه عما يصفون وسلام على المرسلين والحمد لله رب العالمين. تقبل الله.",
+        "end_time": 6038.544,
+        "formatted_timestamp": "1:40:19",
+        "highlighted_content": null,
+        "id": 23034118,
+        "start_time": 6019.376,
+        "url": "https://faqieh.com/ar/media/906521?t=6019.376"
+      },
+      {
+        "content": "دار الفقهاء مدى الزمن ترعى علم الأريب الفطن",
+        "end_time": 6049.626,
+        "formatted_timestamp": "1:40:38",
+        "highlighted_content": null,
+        "id": 23034119,
+        "start_time": 6038.544,
+        "url": "https://faqieh.com/ar/media/906521?t=6038.544"
+      }
+    ],
+    "segments_count": 324,
+    "url": "https://faqieh.com/ar/media/906521"
+  }
+}

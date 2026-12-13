@@ -1,8 +1,8 @@
 {
-  "raw_transcripts_count": 161,
-  "saved_this_run": 31,
-  "newly_short_skipped": 0,
+  "raw_transcripts_count": 2593,
+  "saved_this_run": 2432,
+  "newly_short_skipped": 60,
   "newly_empty_skipped": 0,
   "cached_no_transcript": 0,
-  "cached_short_transcript": 5
+  "cached_short_transcript": 65
 }

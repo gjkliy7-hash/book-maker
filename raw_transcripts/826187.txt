@@ -1,0 +1,1979 @@
+# الدروس العلمية لفضيلة الشيخ أ.د. مسعود بن بشير المحمدي - كتاب صحيح مسلم
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/826187/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/826187/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/826187/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 826187,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمه الله وبركاته. الحمد لله رب العالمين اللهم صل وسلم وبارك على عبدك ورسولك محمد واله وصحبه ومن تبعه باحسان الى يوم الدين اما بعد فمرحبا بكم احبتي في درس جديد من سلسله تدري",
+        "end_time": 26.256,
+        "formatted_timestamp": "0:06",
+        "highlighted_content": null,
+        "id": 25118957,
+        "start_time": 6.502,
+        "url": "https://faqieh.com/ar/media/826187?t=6.502"
+      },
+      {
+        "content": "دارسنا لصحيح الامام مسلم وما زلنا في كتاب النكاح والليله كان المفترض ان يكون عندنا باب نبدا به لكني احذفه ليس تركا لحديث رسول الله لكن لعدم المناسبه طرح مسائله",
+        "end_time": 45.776,
+        "formatted_timestamp": "0:26",
+        "highlighted_content": null,
+        "id": 25118958,
+        "start_time": 26.256,
+        "url": "https://faqieh.com/ar/media/826187?t=26.256"
+      },
+      {
+        "content": "في درس عام ونبدا بالباب الذي بعده وهو باب تحريم امتناع المراه من فراش زوجها وهو باب يبدا",
+        "end_time": 59.6,
+        "formatted_timestamp": "0:45",
+        "highlighted_content": null,
+        "id": 25118959,
+        "start_time": 45.776,
+        "url": "https://faqieh.com/ar/media/826187?t=45.776"
+      },
+      {
+        "content": "بالحديث ذي الرقم 3538 كذا عندك يا شيخ عبد الله؟ نعم يا شيخ تفضل من هنا نبدا بسم الله فكره طيب بالنسبه للكتاب الباب الذي لن نتدارسه ليس حذفا مني وانما اقصد ترك تدارسه ومن اراد ان يراجع",
+        "end_time": 79.28,
+        "formatted_timestamp": "0:59",
+        "highlighted_content": null,
+        "id": 25118960,
+        "start_time": 59.6,
+        "url": "https://faqieh.com/ar/media/826187?t=59.6"
+      },
+      {
+        "content": "يراجعه في الشروح عندك المفهم للقرطبي وعندك شرح النووي على مسلم وعندك ايضا شرح عياض لمسلم وكذلك عندك شرح الشيخ ابن عثيمين رحمه الله على صحيح مسلم نعم",
+        "end_time": 98.8,
+        "formatted_timestamp": "1:19",
+        "highlighted_content": null,
+        "id": 25118961,
+        "start_time": 79.28,
+        "url": "https://faqieh.com/ar/media/826187?t=79.28"
+      },
+      {
+        "content": "وغير ذلك تفضل الشيخ بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاه والسلام على نبينا محمد وعلى اله وصحبه اجمعين اللهم اغفر لنا ولوالدينا ولشيخنا وللمسلمين امين ساق الامام مسلم رحمه الله تعالى باسناده الى ابي هريره رضي الله عنه عن النبي صلى",
+        "end_time": 118.32,
+        "formatted_timestamp": "1:38",
+        "highlighted_content": null,
+        "id": 25118962,
+        "start_time": 98.8,
+        "url": "https://faqieh.com/ar/media/826187?t=98.8"
+      },
+      {
+        "content": "صلى الله عليه وسلم قال: إذا باتت المرأة هاجرة فراش زوجها لعنتها الملائكة حتى تصبح. عن أبي هريرة رضي الله تعالى عنه عن النبي صلى الله عليه وسلم قال: إذا باتت المرأة. وفي رواية عن أبي هريرة ويعني",
+        "end_time": 137.84,
+        "formatted_timestamp": "1:58",
+        "highlighted_content": null,
+        "id": 25118963,
+        "start_time": 118.32,
+        "url": "https://faqieh.com/ar/media/826187?t=118.32"
+      },
+      {
+        "content": "عند البخاري إذا دعا الرجل امرأته إلى فراشه فأبت أن تجيء",
+        "end_time": 146.298,
+        "formatted_timestamp": "2:17",
+        "highlighted_content": null,
+        "id": 25118964,
+        "start_time": 137.84,
+        "url": "https://faqieh.com/ar/media/826187?t=137.84"
+      },
+      {
+        "content": "وقوله هنا فأبت أن تجيء زاد أبو عوانه عن الأعمش فبات غضبان عليها وبهذه الزيادة يتجه وقوع اللعن",
+        "end_time": 159.482,
+        "formatted_timestamp": "2:26",
+        "highlighted_content": null,
+        "id": 25118965,
+        "start_time": 146.822,
+        "url": "https://faqieh.com/ar/media/826187?t=146.822"
+      },
+      {
+        "content": "لأن حينئذ يتحقق ثبوت معصيتها بخلاف ما لم يغضب من ذلك",
+        "end_time": 168.304,
+        "formatted_timestamp": "2:39",
+        "highlighted_content": null,
+        "id": 25118966,
+        "start_time": 159.59,
+        "url": "https://faqieh.com/ar/media/826187?t=159.59"
+      },
+      {
+        "content": "يعني اعتذرت اليه فقبل فانه يكون اما لانه عذرها قبل عذرها واما لانه ترك حقه من ذلك قال اذا باتت المراه هاجره لماذا نصب هاجره منصوب على الحال وهو اسم فاعله",
+        "end_time": 187.92,
+        "formatted_timestamp": "2:48",
+        "highlighted_content": null,
+        "id": 25118967,
+        "start_time": 168.304,
+        "url": "https://faqieh.com/ar/media/826187?t=168.304"
+      },
+      {
+        "content": "فاعل من هجره هجر وهجران بالكسر إذا صرمه وترك الشيء يقال هاجر له إذا كانت إذا باتت هاجرة فراش زوجها",
+        "end_time": 208.442,
+        "formatted_timestamp": "3:07",
+        "highlighted_content": null,
+        "id": 25118968,
+        "start_time": 187.92,
+        "url": "https://faqieh.com/ar/media/826187?t=187.92"
+      },
+      {
+        "content": "فراشا منصوب على المفعولية لهاجر ما هو عقابها قال لعنتها الملائكة وهنا مسألة من من الملائكة يلعن من تفعل ذلك",
+        "end_time": 225.242,
+        "formatted_timestamp": "3:29",
+        "highlighted_content": null,
+        "id": 25118969,
+        "start_time": 209.19,
+        "url": "https://faqieh.com/ar/media/826187?t=209.19"
+      },
+      {
+        "content": "هل هم الحفظة أو غيرهم من الملائكة يحتمل الأمرين كما قال غير واحد والحافظ ابن حجر يقول يحتمل أن يكون اللاعن بعض الملائكة فهو موكل بذلك",
+        "end_time": 242.042,
+        "formatted_timestamp": "3:45",
+        "highlighted_content": null,
+        "id": 25118970,
+        "start_time": 225.382,
+        "url": "https://faqieh.com/ar/media/826187?t=225.382"
+      },
+      {
+        "content": "ويرشد إلى التعميم قوله في الرواية الآتية يلعنها الذي في السماء إن كان المراد به سكانها",
+        "end_time": 254.586,
+        "formatted_timestamp": "4:02",
+        "highlighted_content": null,
+        "id": 25118971,
+        "start_time": 242.79,
+        "url": "https://faqieh.com/ar/media/826187?t=242.79"
+      },
+      {
+        "content": "قال تلعنها الملائكه حتى تصبح يعني هذه المراه التي باتت هاجره لزوجها تلعنها الملائكه حتى تصبح معنى الحديث ان اللعنه تستمر عليها حتى تزول المعصيه بطلوع الفجر واستغناء",
+        "end_time": 274.736,
+        "formatted_timestamp": "4:14",
+        "highlighted_content": null,
+        "id": 25118972,
+        "start_time": 254.982,
+        "url": "https://faqieh.com/ar/media/826187?t=254.982"
+      },
+      {
+        "content": "الرجل أو بتوبتها ورجوعها إلى الفراش كما ذكر ذلك النووي وغيره وفي رواية شعبة بلفظ حتى ترجع وهذه الرواية فيها زيادة",
+        "end_time": 290.714,
+        "formatted_timestamp": "4:34",
+        "highlighted_content": null,
+        "id": 25118973,
+        "start_time": 274.736,
+        "url": "https://faqieh.com/ar/media/826187?t=274.736"
+      },
+      {
+        "content": "والأولى محمولة على الغالب يعني أنه في الصباح هو يشتغل بعمله.",
+        "end_time": 298.97,
+        "formatted_timestamp": "4:51",
+        "highlighted_content": null,
+        "id": 25118974,
+        "start_time": 291.782,
+        "url": "https://faqieh.com/ar/media/826187?t=291.782"
+      },
+      {
+        "content": "مما يستفاد من هذا الحديث تحريم امتناع المراه من فراش زوجها لغير عذر شرعي عذر شرعي مثل المرض مثل المرض هذا عذر شرعي وفي الحديث دليل على قبول دعاء الملائكه",
+        "end_time": 317.818,
+        "formatted_timestamp": "4:59",
+        "highlighted_content": null,
+        "id": 25118975,
+        "start_time": 299.142,
+        "url": "https://faqieh.com/ar/media/826187?t=299.142"
+      },
+      {
+        "content": "من خير أو شر لكونه صلى الله عليه وسلم خوف بذلك وفي هذا الحديث الإرشاد إلى حق الزوج على الزوجة وأنه يجب عليها أن تطلب مرضاته",
+        "end_time": 334.362,
+        "formatted_timestamp": "5:18",
+        "highlighted_content": null,
+        "id": 25118976,
+        "start_time": 318.31,
+        "url": "https://faqieh.com/ar/media/826187?t=318.31"
+      },
+      {
+        "content": "وفي هذا الحديث أن إغضاب المرأة لزوجها حتى يبيت ساخطا عليها من الكبائر وهذا إذا غضب بحق وكذلك نوصي الأزواج بالحلم والأناة والرفق",
+        "end_time": 353.594,
+        "formatted_timestamp": "5:34",
+        "highlighted_content": null,
+        "id": 25118977,
+        "start_time": 334.95,
+        "url": "https://faqieh.com/ar/media/826187?t=334.95"
+      },
+      {
+        "content": "وبعضهم يذكر لها هذا الحديث يهددها به لا ينبغي هذا بل الرفق والرحمة لأنه لا يريد العاقل لا يريد لزوجته أن",
+        "end_time": 367.706,
+        "formatted_timestamp": "5:53",
+        "highlighted_content": null,
+        "id": 25118978,
+        "start_time": 353.798,
+        "url": "https://faqieh.com/ar/media/826187?t=353.798"
+      },
+      {
+        "content": "تبيت والملائكة تلعنها هو حريص عليها من اي مرض صحي في بدنها فكيف في شيء يضر بدينها ناخذ الحديث الذي بعده 3539 تفضل يا شيخ وسقى باسناده الى شعبه بهذا الاسناد وقال حتى ترجع",
+        "end_time": 387.792,
+        "formatted_timestamp": "6:08",
+        "highlighted_content": null,
+        "id": 25118979,
+        "start_time": 368.038,
+        "url": "https://faqieh.com/ar/media/826187?t=368.038"
+      },
+      {
+        "content": "هذا بدل ايش الرواية اللي قبلها اخر رواية اللي قبلها ايش قال حتى ايش حتى تصبح حتى ايش تصبح تصبح وهنا حتى ترجع حتى ترجع اعم من الصباح",
+        "end_time": 402.394,
+        "formatted_timestamp": "6:27",
+        "highlighted_content": null,
+        "id": 25118980,
+        "start_time": 387.792,
+        "url": "https://faqieh.com/ar/media/826187?t=387.792"
+      },
+      {
+        "content": "وتصبح يعني ينتهي رغبه الزوج في ذلك وحتي ترجع ترجع عن هجرها لزوجها هجرها لزوجها",
+        "end_time": 414.586,
+        "formatted_timestamp": "6:43",
+        "highlighted_content": null,
+        "id": 25118981,
+        "start_time": 403.014,
+        "url": "https://faqieh.com/ar/media/826187?t=403.014"
+      },
+      {
+        "content": "والرجل ينبغي ان يكون حليم حتى لو هجرته الزوجه يكون رحيم بها يعني بعضهن اذا غضبت حتى طهي الطعام والعنايه بالبيت والاطفال تمتنع عنه كل شيء يعني ايقاف خدمات",
+        "end_time": 434.458,
+        "formatted_timestamp": "6:55",
+        "highlighted_content": null,
+        "id": 25118982,
+        "start_time": 415.174,
+        "url": "https://faqieh.com/ar/media/826187?t=415.174"
+      },
+      {
+        "content": "داخل المنزل هل الرجل العاقل يعاملها بالبغض والشتم لا يدعها تغضب ثم تعود ان كان هناك ثمه موعظه فالحمد لله ما يستطيع الموعظه يتركها",
+        "end_time": 450.16,
+        "formatted_timestamp": "7:14",
+        "highlighted_content": null,
+        "id": 25118983,
+        "start_time": 434.662,
+        "url": "https://faqieh.com/ar/media/826187?t=434.662"
+      },
+      {
+        "content": "ومن يعامل المرأة على أن عقلها عقل رجل يتعب في هذا ترى عقل المرأة ما يستوعب كثير",
+        "end_time": 458.65,
+        "formatted_timestamp": "7:30",
+        "highlighted_content": null,
+        "id": 25118984,
+        "start_time": 450.16,
+        "url": "https://faqieh.com/ar/media/826187?t=450.16"
+      },
+      {
+        "content": "من جلب المصالح ودفع المفاسد عقلها كعقل الطفل حقيقه فالرجل العاقل يعامل المراه على انها خاصه في المسائل التي تتحكم فيها المشاعر يمكن تعرف تحسب ممكن متقنه في وظيفتها طبيبه كانت او مهندسه او",
+        "end_time": 478.576,
+        "formatted_timestamp": "7:38",
+        "highlighted_content": null,
+        "id": 25118985,
+        "start_time": 458.822,
+        "url": "https://faqieh.com/ar/media/826187?t=458.822"
+      },
+      {
+        "content": "لكن اذا جاء الامر الى المشاعر يطيش ايش؟ العقل. اما الرجل تحكمه حكمته ورفقه واناته فليتنبه لهذا. حديث 3540 تفضل ساق الامام مسلم رحمه الله تعالى باسناده",
+        "end_time": 498.096,
+        "formatted_timestamp": "7:58",
+        "highlighted_content": null,
+        "id": 25118986,
+        "start_time": 478.576,
+        "url": "https://faqieh.com/ar/media/826187?t=478.576"
+      },
+      {
+        "content": "إلى أبي هريرة رضي الله عنه قال قال رسول الله صلى الله عليه وسلم والذي نفسي بيده ما من رجل يدعو امرأته إلى فراشها فتأبى عليه إلا كان الذي في السماء ساخطا عليها حتى يرضى عنها",
+        "end_time": 516.378,
+        "formatted_timestamp": "8:18",
+        "highlighted_content": null,
+        "id": 25118987,
+        "start_time": 498.096,
+        "url": "https://faqieh.com/ar/media/826187?t=498.096"
+      },
+      {
+        "content": "والذي نفسي بيده هذا قسم بالله تعالى أي والذي هو مالك أو قادر عليها وهذا فيه دليل",
+        "end_time": 527.93,
+        "formatted_timestamp": "8:38",
+        "highlighted_content": null,
+        "id": 25118988,
+        "start_time": 518.118,
+        "url": "https://faqieh.com/ar/media/826187?t=518.118"
+      },
+      {
+        "content": "أن الحلف بالألفاظ المبهمة المراد بها اسم الله تعالى تكون يمينا جائزة حكمها حكم اليمين",
+        "end_time": 540.346,
+        "formatted_timestamp": "8:48",
+        "highlighted_content": null,
+        "id": 25118989,
+        "start_time": 528.07,
+        "url": "https://faqieh.com/ar/media/826187?t=528.07"
+      },
+      {
+        "content": "كما ذكر ذلك غير واحد كالقرطبي وغيره وفي ايضا اثبات صفه اليد لله تعالى على ما يليق بجلاله سبحانه دون تعطيل ولا تحريف ولا تشبيه ولا تكييف",
+        "end_time": 556.09,
+        "formatted_timestamp": "9:00",
+        "highlighted_content": null,
+        "id": 25118990,
+        "start_time": 540.966,
+        "url": "https://faqieh.com/ar/media/826187?t=540.966"
+      },
+      {
+        "content": "وقول إلا إلا كان الذي في السماء قال جمع من العلماء هم الملائكة كما فسرته الرواية ايش",
+        "end_time": 568.32,
+        "formatted_timestamp": "9:16",
+        "highlighted_content": null,
+        "id": 25118991,
+        "start_time": 556.806,
+        "url": "https://faqieh.com/ar/media/826187?t=556.806"
+      },
+      {
+        "content": "السابقه والتي ستاتي ايضا وقال بعض اهل العلم الا الذي في السماء الا الذي كان الذي في السماء يعني يقصد الله جل وعلا ويكون معناه بمعنى قوله تعالى امنتم من في السماء ويحتمل ان يراد",
+        "end_time": 588.016,
+        "formatted_timestamp": "9:28",
+        "highlighted_content": null,
+        "id": 25118992,
+        "start_time": 568.32,
+        "url": "https://faqieh.com/ar/media/826187?t=568.32"
+      },
+      {
+        "content": "به هنا الملائكه كما جاء في الروايه الاخري لعنتها الملائكه حتى تصبح كم قول عندنا قولان الا الذي كان في السماء ساخطا عليها المراد به ايش الملائكه او ان المراد به رب العالمين جل وعلا",
+        "end_time": 606.618,
+        "formatted_timestamp": "9:48",
+        "highlighted_content": null,
+        "id": 25118993,
+        "start_time": 588.016,
+        "url": "https://faqieh.com/ar/media/826187?t=588.016"
+      },
+      {
+        "content": "والذي بعده حديث 3541 تفضل عن ابي هريره. عن ابي هريره رضي الله عنه قال قال رسول الله صلى الله صلى الله عليه وسلم اذا دعا الرجل اذا دعا الرجل امراته الى القبر احسنت الاولى ما هي صح الثاني صح ما شاء الله تفضل اذا",
+        "end_time": 629.776,
+        "formatted_timestamp": "10:07",
+        "highlighted_content": null,
+        "id": 25118994,
+        "start_time": 607.078,
+        "url": "https://faqieh.com/ar/media/826187?t=607.078"
+      },
+      {
+        "content": "اذا دعا الرجل امراته الى فراشه فلم تاته فبات غضبان عليها لعنتها الملائكه حتى تصبح. قوله فبات غضبان بعض النسخ بات غضبانا بالتنوين بالصرف يعني والظاهر ان الاولى هي",
+        "end_time": 649.296,
+        "formatted_timestamp": "10:29",
+        "highlighted_content": null,
+        "id": 25118995,
+        "start_time": 629.776,
+        "url": "https://faqieh.com/ar/media/826187?t=629.776"
+      },
+      {
+        "content": "الصحيحه لان غضبان مما لا يجوز صرفه لان مؤنثه غضبى لا غضبانه وما كان كذلك يجب منع صرفه واضح هنا مساله اذا دعت المراه زوجها فلم يجبها",
+        "end_time": 668.848,
+        "formatted_timestamp": "10:49",
+        "highlighted_content": null,
+        "id": 25118996,
+        "start_time": 649.296,
+        "url": "https://faqieh.com/ar/media/826187?t=649.296"
+      },
+      {
+        "content": "تبيت الملائكه غضبانه تبيت الملائكه يبيت هذا الرجل الملائكه ساخطه عليه وتلعنه لا عرفتم لان الحق له وليس لها هو الذي دفع المهر",
+        "end_time": 683.514,
+        "formatted_timestamp": "11:08",
+        "highlighted_content": null,
+        "id": 25118997,
+        "start_time": 668.848,
+        "url": "https://faqieh.com/ar/media/826187?t=668.848"
+      },
+      {
+        "content": "ها؟ وهو الذي له درجة عليها عرفتم؟ ها؟ أي هذا هو ناخذ الباب الذي بعده تحريم... باب تحريم إفشاء سر... سر المرأة",
+        "end_time": 700.186,
+        "formatted_timestamp": "11:23",
+        "highlighted_content": null,
+        "id": 25118998,
+        "start_time": 683.782,
+        "url": "https://faqieh.com/ar/media/826187?t=683.782"
+      },
+      {
+        "content": "يعني انه لا يجوز للرجل ولا حتي المراه أن تذكر ما يكون بينها وبين زوجها، ولا يجوز للرجل أن يذكر ما بينه وبين زوجته في تلك الأمور التي تعلمونها. نستعمل ايش؟ الكناية لوجود أبنائنا الصغار ويعني توقيرا للمسجد و",
+        "end_time": 725.312,
+        "formatted_timestamp": "11:40",
+        "highlighted_content": null,
+        "id": 25118999,
+        "start_time": 700.454,
+        "url": "https://faqieh.com/ar/media/826187?t=700.454"
+      },
+      {
+        "content": "عرفتم فلا يجوز للزوج ان يتحدث بشيء ولا هي تتحدث بشيء وجاء الوعيد لمن يتحدث بشيء من الزوجين بذلك والمروءه تابي ذلك تابي الحديث به والنفس الزاكيه",
+        "end_time": 742.16,
+        "formatted_timestamp": "12:05",
+        "highlighted_content": null,
+        "id": 25119000,
+        "start_time": 725.312,
+        "url": "https://faqieh.com/ar/media/826187?t=725.312"
+      },
+      {
+        "content": "تابى ذلك ومكارم الاخلاق تابى ذلك ناخذ الحديث الاول 3542 تفضل عن ابي سعيد قال عن ابي سعيد الخدري رضي الله عنه قال رسول الله صلى الله عليه وسلم ان من اشر الناس عند الله منزله يوم القيامه",
+        "end_time": 761.888,
+        "formatted_timestamp": "12:22",
+        "highlighted_content": null,
+        "id": 25119001,
+        "start_time": 742.16,
+        "url": "https://faqieh.com/ar/media/826187?t=742.16"
+      },
+      {
+        "content": "الرجل يقظي يفضي الى امرأته وتفضي اليه ثم ينشر سرها احسنت عن عبد الرحمن بن سعد انه قال سمعت ابا سعيد الخدري رضي الله تعالى عنه يقول قال رسول الله صلى الله عليه وسلم ان من شر الناس وكلمه",
+        "end_time": 782.8,
+        "formatted_timestamp": "12:41",
+        "highlighted_content": null,
+        "id": 25119002,
+        "start_time": 761.888,
+        "url": "https://faqieh.com/ar/media/826187?t=761.888"
+      },
+      {
+        "content": "كلمة شر وخير للمفاضلة وغير المفاضلة وشر هنا للمفاضلة بمعنى أشر ومن هنا زائدة على شر يعني إن شر الناس عند الله",
+        "end_time": 801.402,
+        "formatted_timestamp": "13:02",
+        "highlighted_content": null,
+        "id": 25119003,
+        "start_time": 782.8,
+        "url": "https://faqieh.com/ar/media/826187?t=782.8"
+      },
+      {
+        "content": "هذه الجمله المتعلقه بأشر ان من اشر الناس منزله عند الله منزله هذه منصوبه على التمييز يعني مكانه وحال شر الناس منزله يوم القيامه عند الله",
+        "end_time": 820.858,
+        "formatted_timestamp": "13:21",
+        "highlighted_content": null,
+        "id": 25119004,
+        "start_time": 801.414,
+        "url": "https://faqieh.com/ar/media/826187?t=801.414"
+      },
+      {
+        "content": "الرجل يفضي إلى امرأته يعني يفضي بمعنى ما هو يقول لها سر لا يصل إليها وهذه كناية عن أمر تعلمونه",
+        "end_time": 836.026,
+        "formatted_timestamp": "13:42",
+        "highlighted_content": null,
+        "id": 25119005,
+        "start_time": 822.982,
+        "url": "https://faqieh.com/ar/media/826187?t=822.982"
+      },
+      {
+        "content": "كما قال تعالى في سورة النساء وقد أفضى بعضكم إلى بعض تعرفون معنى وقد أفضى بعضكم إلى بعض لا يحتاج إلى شرح قال وتفضي إليه أي تصل إليه ثم ينشر سرها",
+        "end_time": 852.826,
+        "formatted_timestamp": "13:56",
+        "highlighted_content": null,
+        "id": 25119006,
+        "start_time": 836.486,
+        "url": "https://faqieh.com/ar/media/826187?t=836.486"
+      },
+      {
+        "content": "المراد بالسر وصف ما يجري من الأمور تلك ومقصود هذا الحديث أن الرجل له مع أهله خلوة يم",
+        "end_time": 868.602,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 25119007,
+        "start_time": 852.998,
+        "url": "https://faqieh.com/ar/media/826187?t=852.998"
+      },
+      {
+        "content": "هذه الخلوة يقبح ان يذكر شيئا مما حدث فيها بل الرجل الغيور تحمله غيرته على ستر ما يكون فلا يكشف شيئا وهكذا اهل الحياه واهل المروءه",
+        "end_time": 887.674,
+        "formatted_timestamp": "14:28",
+        "highlighted_content": null,
+        "id": 25119008,
+        "start_time": 868.614,
+        "url": "https://faqieh.com/ar/media/826187?t=868.614"
+      },
+      {
+        "content": "عرفتم؟ وحتى ان النبي صلى الله عليه وسلم قال: لا تعمد المراه فتصف المراه لزوجها حتى كانه ينظر اليها. يعني دائما هذه الامور ما يخبر بها.",
+        "end_time": 909.786,
+        "formatted_timestamp": "14:50",
+        "highlighted_content": null,
+        "id": 25119009,
+        "start_time": 890.15,
+        "url": "https://faqieh.com/ar/media/826187?t=890.15"
+      },
+      {
+        "content": "لأن الإنسان إذا أخبر بما كان فقد بلغ عن طريق السمع ما كان كذلك لو بلغ بما وصل بما رأى وفي هذا الحديث تحريم افشاء سر الرجل ما يجري بينه وبين امرأته من امور",
+        "end_time": 933.658,
+        "formatted_timestamp": "15:11",
+        "highlighted_content": null,
+        "id": 25119010,
+        "start_time": 911.686,
+        "url": "https://faqieh.com/ar/media/826187?t=911.686"
+      },
+      {
+        "content": "عرفتم ما يحتاج تفصيل وهذا واضح لكم لكن لو مثلا رجل عنده مشكله مع امرأته وذهب الى طبيب هل ينكر عليه هل هو واقع في هذا؟ لا. امراه عندها مشكله وذهبت الى طبيبه متعلقه بتلك الامور مع زوجها هل يحرم عليها ان تذكر ذلك للطبيبه؟",
+        "end_time": 964.736,
+        "formatted_timestamp": "15:35",
+        "highlighted_content": null,
+        "id": 25119011,
+        "start_time": 935.366,
+        "url": "https://faqieh.com/ar/media/826187?t=935.366"
+      },
+      {
+        "content": "لا يحرم عليها انما المقصود لغير حاجه فالستر في هذه الامور واجب لا بد ومن لا يستر هو يناقض",
+        "end_time": 980.784,
+        "formatted_timestamp": "16:04",
+        "highlighted_content": null,
+        "id": 25119012,
+        "start_time": 964.736,
+        "url": "https://faqieh.com/ar/media/826187?t=964.736"
+      },
+      {
+        "content": "الفطرة السليمة والأخلاق الكريمة فإظهار مثل هذه الأمور التي تكون بين الزوجين أمام الناس وقاحة كما قال الحافظ العراقي ومجن",
+        "end_time": 996.858,
+        "formatted_timestamp": "16:20",
+        "highlighted_content": null,
+        "id": 25119013,
+        "start_time": 980.784,
+        "url": "https://faqieh.com/ar/media/826187?t=980.784"
+      },
+      {
+        "content": "عرفتم فالإنسان هذه الأمور خفية وسرية لا يعلن بها أحد أبدا كائنا من كان",
+        "end_time": 1004.848,
+        "formatted_timestamp": "16:37",
+        "highlighted_content": null,
+        "id": 25119014,
+        "start_time": 997.574,
+        "url": "https://faqieh.com/ar/media/826187?t=997.574"
+      },
+      {
+        "content": "الا كما قلت لكم ان كان هناك مشكله طبيه تعالج انتهينا من هذا الحديث واضح لكم والفوائد واضحه منه ناخذ الحديث الذي بعده رقم 3500 وكم و43 نعم تفضل ساق الامام مسلم رحمه الله تعالى باسناده الى عبد الرحمن بن سعد",
+        "end_time": 1024.688,
+        "formatted_timestamp": "16:44",
+        "highlighted_content": null,
+        "id": 25119015,
+        "start_time": 1004.848,
+        "url": "https://faqieh.com/ar/media/826187?t=1004.848"
+      },
+      {
+        "content": "قال سمعت أبا سعيد الخدري رضي الله عنه يقول قال رسول الله صلى الله عليه وسلم إن من أعظم الأمانة عند الله يوم القيامة الرجل يفضي إلى امرأته وتفضي إليه ثم ينشر سرها",
+        "end_time": 1042.736,
+        "formatted_timestamp": "17:04",
+        "highlighted_content": null,
+        "id": 25119016,
+        "start_time": 1024.688,
+        "url": "https://faqieh.com/ar/media/826187?t=1024.688"
+      },
+      {
+        "content": "قال ابن نمير ان اعظم قوله ان من اعظم الامانه يعني اوكدها يعني اوكدها واكبرها في مقصود الشرع وقوله وقال ابن نمير ان اعظم",
+        "end_time": 1062.074,
+        "formatted_timestamp": "17:22",
+        "highlighted_content": null,
+        "id": 25119017,
+        "start_time": 1042.736,
+        "url": "https://faqieh.com/ar/media/826187?t=1042.736"
+      },
+      {
+        "content": "أشار به إلى بيان اختلاف شيخيه شيخي مسلم فأبو كُريب قال إن من أعظم ومحمد بن نُمير قال إن أعظم بإسقاط من",
+        "end_time": 1078.778,
+        "formatted_timestamp": "17:42",
+        "highlighted_content": null,
+        "id": 25119018,
+        "start_time": 1062.662,
+        "url": "https://faqieh.com/ar/media/826187?t=1062.662"
+      },
+      {
+        "content": "وإثباتها هو الصواب كما قال المحققون فتكون رواية ابن نمير بتقديرها انتهينا من هذا الباب ولله الحمد ندخل إلى باب جديد كذا شيخ نعم باب حكم العزل",
+        "end_time": 1097.792,
+        "formatted_timestamp": "18:00",
+        "highlighted_content": null,
+        "id": 25119019,
+        "start_time": 1080.23,
+        "url": "https://faqieh.com/ar/media/826187?t=1080.23"
+      },
+      {
+        "content": "العزل بفتح العين وسكون الزاي مصدر عزل يقال عزلت الشيء عن غيره عزلا اذا نحيته عنه اما المراد به في الاحاديث سياتي شيء من الاشاره اليه لا نستطيع ان نصرح بالكيفيه",
+        "end_time": 1117.722,
+        "formatted_timestamp": "18:17",
+        "highlighted_content": null,
+        "id": 25119020,
+        "start_time": 1097.792,
+        "url": "https://faqieh.com/ar/media/826187?t=1097.792"
+      },
+      {
+        "content": "وبما ذكره الشراح لكن نلمح تلميح نعم ناخذ الحديث الاول 3544 تفضل. ساق الامام مسلم رحمه الله تعالى باسناده لابن محيريز انه قال دخلت انا وابو صرمه على ابي سعيد الخدري رضي الله عنه فساله ابو صرمه فقال",
+        "end_time": 1144.56,
+        "formatted_timestamp": "18:38",
+        "highlighted_content": null,
+        "id": 25119021,
+        "start_time": 1118.374,
+        "url": "https://faqieh.com/ar/media/826187?t=1118.374"
+      },
+      {
+        "content": "فقال يا أبا سعيد هل سمعت رسول الله صلى الله عليه وسلم يذكر العزل فقال نعم غزونا مع رسول الله صلى الله عليه وسلم غزوة بالمصطلق فسبينا كرائم العرب",
+        "end_time": 1161.408,
+        "formatted_timestamp": "19:04",
+        "highlighted_content": null,
+        "id": 25119022,
+        "start_time": 1144.56,
+        "url": "https://faqieh.com/ar/media/826187?t=1144.56"
+      },
+      {
+        "content": "فطالت علينا العزبه ورغبنا في الفداء فاردنا ان نستمتع ونعزل فقلنا نفعل ورسول الله صلى الله عليه وسلم بين اظهرنا لا نساله فسالنا رسول الله صلى الله عليه وسلم فقال لا عليكم",
+        "end_time": 1181.232,
+        "formatted_timestamp": "19:21",
+        "highlighted_content": null,
+        "id": 25119023,
+        "start_time": 1161.408,
+        "url": "https://faqieh.com/ar/media/826187?t=1161.408"
+      },
+      {
+        "content": "أَلَّا تَفْعَلُوا مَا كَتَبَ اللَّهُ خَلْقَ نَسَمَةٍ هِيَ كَائِنَةٌ إِلَى يَوْمِ الْقِيَامَةِ إِلَّا سَتَكُونُ أحسنتُ عن ابن محيريز:",
+        "end_time": 1193.594,
+        "formatted_timestamp": "19:41",
+        "highlighted_content": null,
+        "id": 25119024,
+        "start_time": 1181.232,
+        "url": "https://faqieh.com/ar/media/826187?t=1181.232"
+      },
+      {
+        "content": "قال في الفتح بالحاء ثم راء ثم زاي مصغر اسمه عبد الله مدني سكن الشام قال دخلت انا وابو صيرمه بكسر الصاء وسكون الراء",
+        "end_time": 1212.474,
+        "formatted_timestamp": "19:53",
+        "highlighted_content": null,
+        "id": 25119025,
+        "start_time": 1193.926,
+        "url": "https://faqieh.com/ar/media/826187?t=1193.926"
+      },
+      {
+        "content": "وهو مازني انصاري صحابي شهد بدرا وما بعدها وكان شاعرا قال ابن عبد البر لم يختلف العلماء في شهوده بدرا تفرد به البخاري في الادب المفرد وين في الادب المفرد",
+        "end_time": 1232.528,
+        "formatted_timestamp": "20:12",
+        "highlighted_content": null,
+        "id": 25119026,
+        "start_time": 1212.774,
+        "url": "https://faqieh.com/ar/media/826187?t=1212.774"
+      },
+      {
+        "content": "ليس الصحيح ومسلم ذكره عنده هنا في الصحيح وله حديث واحد سياتي في كتاب التوبه واضح هذا",
+        "end_time": 1244.794,
+        "formatted_timestamp": "20:32",
+        "highlighted_content": null,
+        "id": 25119027,
+        "start_time": 1232.528,
+        "url": "https://faqieh.com/ar/media/826187?t=1232.528"
+      },
+      {
+        "content": "قال لولا أنكم الحديث الذي سيأتي لولا أنكم تذنبون لخلق الله خلقا يذنبون فيغفر لهم",
+        "end_time": 1257.264,
+        "formatted_timestamp": "20:45",
+        "highlighted_content": null,
+        "id": 25119028,
+        "start_time": 1245.894,
+        "url": "https://faqieh.com/ar/media/826187?t=1245.894"
+      },
+      {
+        "content": "إذا هذا دخل على أبي سعيد الخدري فسأله أبو صرمة فقال يا أبا سعيد هل سمعت رسول الله صلى الله عليه وسلم يذكر العزل يعني المراد بيان حكم العزل",
+        "end_time": 1273.242,
+        "formatted_timestamp": "20:57",
+        "highlighted_content": null,
+        "id": 25119029,
+        "start_time": 1257.264,
+        "url": "https://faqieh.com/ar/media/826187?t=1257.264"
+      },
+      {
+        "content": "فقال ابو سعيد نعم يعني سمعته يذكره ثم ذكر القصه قال غزونا مع رسول الله صلى الله عليه وسلم غزوه بالمصطلق هذه الكلمه منحوته من بني المصطلق وهي غزوه المريسيع",
+        "end_time": 1293.242,
+        "formatted_timestamp": "21:13",
+        "highlighted_content": null,
+        "id": 25119030,
+        "start_time": 1273.254,
+        "url": "https://faqieh.com/ar/media/826187?t=1273.254"
+      },
+      {
+        "content": "بنو المصطلق قوم من خزاعة كانت الوقعة بهم في موضع يقال له المريسيع",
+        "end_time": 1302.65,
+        "formatted_timestamp": "21:34",
+        "highlighted_content": null,
+        "id": 25119031,
+        "start_time": 1294.15,
+        "url": "https://faqieh.com/ar/media/826187?t=1294.15"
+      },
+      {
+        "content": "سنة كم السنة السادسة من الهجرة قال فسبين يعني أسروا فسبين كرائم العرب يعني نفيسات العرب وخيرات وخيرات من العرب و",
+        "end_time": 1320.57,
+        "formatted_timestamp": "21:42",
+        "highlighted_content": null,
+        "id": 25119032,
+        "start_time": 1302.854,
+        "url": "https://faqieh.com/ar/media/826187?t=1302.854"
+      },
+      {
+        "content": "بني المصطلق هؤلاء وثنيون وهذا بلا شك عند المحققين قال الصحابي فطالت علينا العزبة يعني تعذر النكاح عليهم بتعذر أسبابه لا لطول إقامتهم في الغزوة",
+        "end_time": 1338.074,
+        "formatted_timestamp": "22:01",
+        "highlighted_content": null,
+        "id": 25119033,
+        "start_time": 1321.158,
+        "url": "https://faqieh.com/ar/media/826187?t=1321.158"
+      },
+      {
+        "content": "فغيبتهم عن المدينة لم تكن طويلة كما قال ذلك القرطبي رحمه الله تعالى قال ورغبنا في الفداء يعني في أخذ المال عوضا عن السبايا عرفت",
+        "end_time": 1354.746,
+        "formatted_timestamp": "22:18",
+        "highlighted_content": null,
+        "id": 25119034,
+        "start_time": 1338.31,
+        "url": "https://faqieh.com/ar/media/826187?t=1338.31"
+      },
+      {
+        "content": "قال النووي معناه احتجنا الى الوطئ وخفنا من ان تحمل الجواري فتصير الواحدة ام ولد يمتنع عليه على الواحد منا بيعها واخذ الفداء فيها",
+        "end_time": 1374.394,
+        "formatted_timestamp": "22:34",
+        "highlighted_content": null,
+        "id": 25119035,
+        "start_time": 1354.95,
+        "url": "https://faqieh.com/ar/media/826187?t=1354.95"
+      },
+      {
+        "content": "لأنه إذا صارت أم ولد يمتنع أيش فيستنبط منه منع بيع أم الولد",
+        "end_time": 1383.066,
+        "formatted_timestamp": "22:54",
+        "highlighted_content": null,
+        "id": 25119036,
+        "start_time": 1374.63,
+        "url": "https://faqieh.com/ar/media/826187?t=1374.63"
+      },
+      {
+        "content": "وهذا يقول النووي كان مشهورا عندهم قال فاردنا ان نستمتع ونعزل ورسول الله صلى الله عليه وسلم بين اظهرنا لا نساله فسالنا رسول الله صلى الله عليه وسلم فقال رسول الله صلى الله عليه وسلم لا عليكم الا تفعلوا",
+        "end_time": 1403.088,
+        "formatted_timestamp": "23:03",
+        "highlighted_content": null,
+        "id": 25119037,
+        "start_time": 1383.27,
+        "url": "https://faqieh.com/ar/media/826187?t=1383.27"
+      },
+      {
+        "content": "يعني ليس عليكم ضرر في الترك وهذا فيه إشارة أن ترك العزل أحسن من فعله أو المعنى على النهي أي لا تفعلوا العزلا وفي رما رواية مالك",
+        "end_time": 1419.162,
+        "formatted_timestamp": "23:23",
+        "highlighted_content": null,
+        "id": 25119038,
+        "start_time": 1403.088,
+        "url": "https://faqieh.com/ar/media/826187?t=1403.088"
+      },
+      {
+        "content": "عن الزهري الاتيه قال لنا وانكم لتفعلون هذه عند مسلم ايضا ستاتي وانكم لتفعلون وانكم لتفعلون وفي روايه البخاري في صحيحه او انكم لتفعلون بدون تكرار",
+        "end_time": 1438.266,
+        "formatted_timestamp": "23:40",
+        "highlighted_content": null,
+        "id": 25119039,
+        "start_time": 1420.742,
+        "url": "https://faqieh.com/ar/media/826187?t=1420.742"
+      },
+      {
+        "content": "ثم قال النبي صلى الله عليه وسلم ما كتب الله خلق نسمة هي كائن... كائنة إلى يوم القيامة إلا ستكون أي ستوجد",
+        "end_time": 1452.698,
+        "formatted_timestamp": "23:58",
+        "highlighted_content": null,
+        "id": 25119040,
+        "start_time": 1438.854,
+        "url": "https://faqieh.com/ar/media/826187?t=1438.854"
+      },
+      {
+        "content": "واختلف في معنى قوله ما عليكم ألا تفعلوا فقيل ما عليكم في العزل ولا في امتناعكم منه شيء",
+        "end_time": 1463.258,
+        "formatted_timestamp": "24:13",
+        "highlighted_content": null,
+        "id": 25119041,
+        "start_time": 1453.862,
+        "url": "https://faqieh.com/ar/media/826187?t=1453.862"
+      },
+      {
+        "content": "فاعتزلوا او لا فاعزلوا او لا تعزلوا فقد فرغ من الخلق واعدادهم وما قضي وسبق في علم الله فلا بد ان يكون لا محاله وقيل معناه لا تفعلوا العزل كانه نهى عنه",
+        "end_time": 1484.794,
+        "formatted_timestamp": "24:25",
+        "highlighted_content": null,
+        "id": 25119042,
+        "start_time": 1465.03,
+        "url": "https://faqieh.com/ar/media/826187?t=1465.03"
+      },
+      {
+        "content": "وطائفة فهمت الإباحة وهذا التأويل أولى بدليل قوله ما من أيش حديث نعم وبقوله فإنما هو القدر",
+        "end_time": 1501.978,
+        "formatted_timestamp": "24:45",
+        "highlighted_content": null,
+        "id": 25119043,
+        "start_time": 1485.382,
+        "url": "https://faqieh.com/ar/media/826187?t=1485.382"
+      },
+      {
+        "content": "وبقوله إذا أراد الله خلق شيء لم يمنعه شيء",
+        "end_time": 1507.866,
+        "formatted_timestamp": "25:02",
+        "highlighted_content": null,
+        "id": 25119044,
+        "start_time": 1502.086,
+        "url": "https://faqieh.com/ar/media/826187?t=1502.086"
+      },
+      {
+        "content": "وبهذا تمسك من راى اباحه العزل مطلقا عن الزوجه والجاريه وبهذا قال كثير من الصحابه والتابعين والفقهاء من بعدهم وكرهه اخرون تمسكوا بما ذكرته سابقا وبقوله",
+        "end_time": 1528.08,
+        "formatted_timestamp": "25:08",
+        "highlighted_content": null,
+        "id": 25119045,
+        "start_time": 1508.326,
+        "url": "https://faqieh.com/ar/media/826187?t=1508.326"
+      },
+      {
+        "content": "صلى الله عليه وسلم ذلك الواد الخفي ناخذ ما يستفاد من حديث يعني هذا الباب الامام مسلم اتى باحاديث بطرق والفاظ متقاربه فلا ياخذنكم الملل لكن لا بد ان ننهي هذا الباب",
+        "end_time": 1547.712,
+        "formatted_timestamp": "25:28",
+        "highlighted_content": null,
+        "id": 25119046,
+        "start_time": 1528.08,
+        "url": "https://faqieh.com/ar/media/826187?t=1528.08"
+      },
+      {
+        "content": "لا ها؟ ما في تعارض سيأتي سيأتي الحل وسيذهب الإشكال يا خالد فلا تعجل علينا",
+        "end_time": 1561.21,
+        "formatted_timestamp": "25:47",
+        "highlighted_content": null,
+        "id": 25119047,
+        "start_time": 1547.712,
+        "url": "https://faqieh.com/ar/media/826187?t=1547.712"
+      },
+      {
+        "content": "ناخذ ما استفاد من الحديث حكم العزل وهو مختلف فيه وسياتي يا خالد الخلاف فيه الكراهة",
+        "end_time": 1572.122,
+        "formatted_timestamp": "26:01",
+        "highlighted_content": null,
+        "id": 25119048,
+        "start_time": 1561.414,
+        "url": "https://faqieh.com/ar/media/826187?t=1561.414"
+      },
+      {
+        "content": "ام المنع وقرب المايك يا شيخ عبد الله الصوت من عندك ما هو من عندي ترى انا عندي خبره بهندسه الصوت وذلك بسبب تعاوني المديد الطويل مع الاذاعه السعوديه عرفت",
+        "end_time": 1589.722,
+        "formatted_timestamp": "26:12",
+        "highlighted_content": null,
+        "id": 25119049,
+        "start_time": 1572.166,
+        "url": "https://faqieh.com/ar/media/826187?t=1572.166"
+      },
+      {
+        "content": "فجزاهم الله خير هم علموني ترى انا بدات مع الاذاعه من عام 1400 تقريبا و 20 كذا يعني 27 سنه 28 سنه فاخذت خبره اذا في الحديث",
+        "end_time": 1608.122,
+        "formatted_timestamp": "26:30",
+        "highlighted_content": null,
+        "id": 25119050,
+        "start_time": 1590.502,
+        "url": "https://faqieh.com/ar/media/826187?t=1590.502"
+      },
+      {
+        "content": "هل يجوز للإنسان أن يكره حمل زوجته لسبب من الأسباب؟ رجح الشيخ",
+        "end_time": 1616.048,
+        "formatted_timestamp": "26:48",
+        "highlighted_content": null,
+        "id": 25119051,
+        "start_time": 1608.198,
+        "url": "https://faqieh.com/ar/media/826187?t=1608.198"
+      },
+      {
+        "content": "محمد علي ادم صاحب البحر المحيط الثجاج في شرح صحيح مسلم بن الحجاج رجح الجواز واقول اذا كان كراهه حمله حمل المراه بسبب كرهه لها فهذا لا ينبغي لكن اذا كان يكره الحمل",
+        "end_time": 1635.696,
+        "formatted_timestamp": "26:56",
+        "highlighted_content": null,
+        "id": 25119052,
+        "start_time": 1616.048,
+        "url": "https://faqieh.com/ar/media/826187?t=1616.048"
+      },
+      {
+        "content": "من المرأة لمرضها وضعفها أو تخوفه من أن يتضرر الجنين فهذه الكراهة النفسية لا لا إشكال فيها وفي هذه الأحاديث",
+        "end_time": 1654.586,
+        "formatted_timestamp": "27:15",
+        "highlighted_content": null,
+        "id": 25119053,
+        "start_time": 1635.696,
+        "url": "https://faqieh.com/ar/media/826187?t=1635.696"
+      },
+      {
+        "content": "ذكر علم الله جل وعلا ومشيئته وإرادته وخلقه وكتابته كل شيء هذه مراتب ايش",
+        "end_time": 1673.594,
+        "formatted_timestamp": "27:36",
+        "highlighted_content": null,
+        "id": 25119054,
+        "start_time": 1656.262,
+        "url": "https://faqieh.com/ar/media/826187?t=1656.262"
+      },
+      {
+        "content": "مراتب الإيمان بالقضاء والقدر الإيمان بالعلم والكتابة والخلق وايش والإرادة والمشي هذه كلها مشار إليها",
+        "end_time": 1687.898,
+        "formatted_timestamp": "27:53",
+        "highlighted_content": null,
+        "id": 25119055,
+        "start_time": 1673.99,
+        "url": "https://faqieh.com/ar/media/826187?t=1673.99"
+      },
+      {
+        "content": "ناخذ هذا الحديث الذي هو رقم 3545 كذا؟ نعم تفضل ساق الامام مسلم رحمه الله تعالى باسناده الى محمد بن يحيى بن حبان بهذا الاسناد في معنى حديث ربيعه",
+        "end_time": 1708.592,
+        "formatted_timestamp": "28:08",
+        "highlighted_content": null,
+        "id": 25119056,
+        "start_time": 1688.838,
+        "url": "https://faqieh.com/ar/media/826187?t=1688.838"
+      },
+      {
+        "content": "غير انه قال فان الله كتب من من هو خالق الي يوم القيامه يعني من هو مخلوق يعني من هو خالقه سبحانه يعني من سيخلقه سبحانه",
+        "end_time": 1722.17,
+        "formatted_timestamp": "28:28",
+        "highlighted_content": null,
+        "id": 25119057,
+        "start_time": 1708.592,
+        "url": "https://faqieh.com/ar/media/826187?t=1708.592"
+      },
+      {
+        "content": "النفوس مكتوبه واضحه؟ لا هذه هذا هو الوأد الخفي لا يعني التحريم سياتي مناقشه هذا ناخذ الحديث الذي بعده 3546 قرب يا خالد قرب عندي قرب اقترب",
+        "end_time": 1742.112,
+        "formatted_timestamp": "28:42",
+        "highlighted_content": null,
+        "id": 25119058,
+        "start_time": 1722.31,
+        "url": "https://faqieh.com/ar/media/826187?t=1722.31"
+      },
+      {
+        "content": "عشان ما قال عن ابي سعيد الخدري رضي الله عنه انه اخبره قال اصبنا سبايا فكنا نعزل ثم سالنا رسول الله صلى الله عليه وسلم عن ذلك فقال لنا وانكم لتفعلون وانكم لتفعلون",
+        "end_time": 1761.68,
+        "formatted_timestamp": "29:02",
+        "highlighted_content": null,
+        "id": 25119059,
+        "start_time": 1742.112,
+        "url": "https://faqieh.com/ar/media/826187?t=1742.112"
+      },
+      {
+        "content": "وَإِنَّكُمْ لَتَفْعَلُونَ مَا مِن نَّسَمَةٍ كَائِنَةٍ إِلَى يَوْمِ الْقِيَامَةِ إِلَّا هِيَ كَائِنَةٌ نعم قَوْلُ فَكُنَّا نَعْزِلُ",
+        "end_time": 1773.402,
+        "formatted_timestamp": "29:21",
+        "highlighted_content": null,
+        "id": 25119060,
+        "start_time": 1761.68,
+        "url": "https://faqieh.com/ar/media/826187?t=1761.68"
+      },
+      {
+        "content": "يعني ان منهم من وقع سؤاله قبل ان يعزل ومنهم من وقع سؤاله بعد ان عزل ويحتمل ان يكون معنى قوله كنا نعزل اي عزمنا على ذلك فيرجع معناه الى الاول وقوله وانكم لتفعلون وانكم لتفعلون",
+        "end_time": 1793.328,
+        "formatted_timestamp": "29:33",
+        "highlighted_content": null,
+        "id": 25119061,
+        "start_time": 1773.574,
+        "url": "https://faqieh.com/ar/media/826187?t=1773.574"
+      },
+      {
+        "content": "وإنكم لتفعلون ظاهره الإنكار والزجر ولا ظاهره الإباحة الإنكار والزجر غير أنه يضعف التحريم أنه للتحريم قال ما من نسمة كائنة",
+        "end_time": 1809.05,
+        "formatted_timestamp": "29:53",
+        "highlighted_content": null,
+        "id": 25119062,
+        "start_time": 1793.328,
+        "url": "https://faqieh.com/ar/media/826187?t=1793.328"
+      },
+      {
+        "content": "إلا وهي كائنة فإذا معناه الاستبعاد لفعلهم له بدليل ما جاء في الرواية الأخرى ولم يفعل ذلك أحدكم أو ولم يفعل ذلك أحدكم",
+        "end_time": 1826.522,
+        "formatted_timestamp": "30:09",
+        "highlighted_content": null,
+        "id": 25119063,
+        "start_time": 1809.126,
+        "url": "https://faqieh.com/ar/media/826187?t=1809.126"
+      },
+      {
+        "content": "قال الراوي ولم يقل فلا يفعل ذلك أحدكم عرفتم ففهم الصحابة أنه ليس نهي",
+        "end_time": 1839.546,
+        "formatted_timestamp": "30:26",
+        "highlighted_content": null,
+        "id": 25119064,
+        "start_time": 1826.822,
+        "url": "https://faqieh.com/ar/media/826187?t=1826.822"
+      },
+      {
+        "content": "وهم اعلم بالحال والايش؟ والمقال من النبي صلى الله عليه وسلم يعني هم يعلمون من النبي ما يريد من المقال وهو وهم اعلم بحال النبي يريد نهي ولا لا؟ واضح سؤال هنا قبل ان نكمل اذا رجل",
+        "end_time": 1859.578,
+        "formatted_timestamp": "30:39",
+        "highlighted_content": null,
+        "id": 25119065,
+        "start_time": 1839.846,
+        "url": "https://faqieh.com/ar/media/826187?t=1839.846"
+      },
+      {
+        "content": "يريد أن تستعمل امرأته الموانع هل يجوز له نعم اذا فيه مصلحه ودفع مفسده في الصحه متعلقه بالصحه اما ان كانت في الرزق يقول نرتب من اجل لا يكثر المصروف لا",
+        "end_time": 1883.136,
+        "formatted_timestamp": "31:00",
+        "highlighted_content": null,
+        "id": 25119066,
+        "start_time": 1860.774,
+        "url": "https://faqieh.com/ar/media/826187?t=1860.774"
+      },
+      {
+        "content": "الله تعالى قال نحن نرزقكم وايش؟ واياهم لكن اذا كان في مصالح تحصل صحيه ومفاسد تدرى عن المراه وعن الاجنه فلا باس بذلك فهمت الفرق بين هذه وهذه؟ اي واضح الامر",
+        "end_time": 1902.362,
+        "formatted_timestamp": "31:23",
+        "highlighted_content": null,
+        "id": 25119067,
+        "start_time": 1883.136,
+        "url": "https://faqieh.com/ar/media/826187?t=1883.136"
+      },
+      {
+        "content": "وبشتي انواع الموانع التي تستعملها المراه كل امراه وما يناسبها طبيا هذا من شان الطبيبات وليس من شاننا نتكلم فيه نحن في دروسنا ناخذ الحديث 3547 كذا يا شيخ نعم تفضل قال عن ابي سعيد الخدري رضي الله عنه",
+        "end_time": 1928.272,
+        "formatted_timestamp": "31:43",
+        "highlighted_content": null,
+        "id": 25119068,
+        "start_time": 1903.174,
+        "url": "https://faqieh.com/ar/media/826187?t=1903.174"
+      },
+      {
+        "content": "عنه قال قلت عن معد عن معبد بن سيرين عن ابي سعيد الخدري قال قلت له سمعته من ابي سعيد قال نعم عن النبي صلى الله عليه وسلم قال لا عليكم الا تفعلوا فانما هو القدر قوله",
+        "end_time": 1947.792,
+        "formatted_timestamp": "32:08",
+        "highlighted_content": null,
+        "id": 25119069,
+        "start_time": 1928.272,
+        "url": "https://faqieh.com/ar/media/826187?t=1928.272"
+      },
+      {
+        "content": "قال قلت له سمعته من ابي سعيد القائل شعبه والظاهر ان الضمير في له",
+        "end_time": 1955.424,
+        "formatted_timestamp": "32:27",
+        "highlighted_content": null,
+        "id": 25119070,
+        "start_time": 1947.792,
+        "url": "https://faqieh.com/ar/media/826187?t=1947.792"
+      },
+      {
+        "content": "لمعبد بن سيرين ومعناه ان شعبه لقيه بعد ان سمع الحديث بواسطه اخيه انس فساله للتاكد اسمعته من ابي سعيد الخدري مباشره فقال له نعم",
+        "end_time": 1975.216,
+        "formatted_timestamp": "32:35",
+        "highlighted_content": null,
+        "id": 25119071,
+        "start_time": 1955.424,
+        "url": "https://faqieh.com/ar/media/826187?t=1955.424"
+      },
+      {
+        "content": "ويحتمل ان يكون الضمير لانس بن سيرين شيخ شعبه فيكون مما سمعه عن اخيه عن ابي سعيد ثم سمعه من ابي سعيد نفسه ويقوي هذا الاحتمال ما تقدم عن ابن المديني انه لم يروي",
+        "end_time": 1994.8,
+        "formatted_timestamp": "32:55",
+        "highlighted_content": null,
+        "id": 25119072,
+        "start_time": 1975.216,
+        "url": "https://faqieh.com/ar/media/826187?t=1975.216"
+      },
+      {
+        "content": "هذا معبد لم يروي هذا عن معبد الا اخوه انس وقول النبي صلى الله عليه وسلم هنا لا عليكم الا تفعلوا ذاكم اي ما عليكم ضرر في الترك",
+        "end_time": 2011.962,
+        "formatted_timestamp": "33:14",
+        "highlighted_content": null,
+        "id": 25119073,
+        "start_time": 1994.8,
+        "url": "https://faqieh.com/ar/media/826187?t=1994.8"
+      },
+      {
+        "content": "اشار به الي ان ترك العزل احسن وقوله فانما هو القدر اي المؤثر في وجود الولد وعدم وجود الولد ما هو المؤثر قدر الله",
+        "end_time": 2025.018,
+        "formatted_timestamp": "33:32",
+        "highlighted_content": null,
+        "id": 25119074,
+        "start_time": 2012.166,
+        "url": "https://faqieh.com/ar/media/826187?t=2012.166"
+      },
+      {
+        "content": "لا العزل فأي حاجة إليه هذا المراد بالحديث نأخذ الحديث الذي بعده 3548",
+        "end_time": 2039.648,
+        "formatted_timestamp": "33:45",
+        "highlighted_content": null,
+        "id": 25119075,
+        "start_time": 2025.51,
+        "url": "https://faqieh.com/ar/media/826187?t=2025.51"
+      },
+      {
+        "content": "ساق الإمام مسلم رحمه الله تعالى إلى شعبة عن أنس بن سيرين بهذا الإسناد مثله غير أن في حديثهم عن النبي صلى الله عليه وسلم قال في العزل لا عليكم ألا تفعلوا ذاكم فإنما هو القدر",
+        "end_time": 2056.794,
+        "formatted_timestamp": "33:59",
+        "highlighted_content": null,
+        "id": 25119076,
+        "start_time": 2039.648,
+        "url": "https://faqieh.com/ar/media/826187?t=2039.648"
+      },
+      {
+        "content": "وفي روايه وفي روايه بهز قال شعبه قلت له هل سمعته من ابي سعيد قال نعم نعم واضح هذا شرحته ما يحتاج اعيد الذي بعده عن عبد الرحمن وساق باسناده الى عبد الرحمن بن بشر ساق باسناده الى عبد الرحمن بن بشر بن مسعود رده الى ابي سعيد",
+        "end_time": 2077.232,
+        "formatted_timestamp": "34:17",
+        "highlighted_content": null,
+        "id": 25119077,
+        "start_time": 2057.478,
+        "url": "https://faqieh.com/ar/media/826187?t=2057.478"
+      },
+      {
+        "content": "بن الخدري رضي الله عنه قال سئل النبي صلى الله عليه وسلم عن العزل فقال لا عليكم الا تفعلوا ذاكم فانما هو القدر قال محمد وقوله لا عليكم اقرب الى النهي سئل النبي صلى الله عليه وسلم عن",
+        "end_time": 2096.752,
+        "formatted_timestamp": "34:37",
+        "highlighted_content": null,
+        "id": 25119078,
+        "start_time": 2077.232,
+        "url": "https://faqieh.com/ar/media/826187?t=2077.232"
+      },
+      {
+        "content": "السائل من هو؟ هو ابو سعيد ومن معه من الصحابه رضي الله عنهم جميعا كما قال في الروايه السابقه فسالنا رسول الله صلى الله عليه وسلم وقوله قال محمد هو ابن سيرين وقوله لا عليكم",
+        "end_time": 2116.506,
+        "formatted_timestamp": "34:56",
+        "highlighted_content": null,
+        "id": 25119079,
+        "start_time": 2096.752,
+        "url": "https://faqieh.com/ar/media/826187?t=2096.752"
+      },
+      {
+        "content": "لا عليكم ثم قال اقرب الى النهي يعني فهم ان لا عليكم اقرب الى النهي يعني انه يفهم من قوله صلى الله عليه وسلم لا عليكم النهي عن فعل العزل والقرطبي يقول فهمت طائفه النهي عن العزل",
+        "end_time": 2135.706,
+        "formatted_timestamp": "35:17",
+        "highlighted_content": null,
+        "id": 25119080,
+        "start_time": 2117.094,
+        "url": "https://faqieh.com/ar/media/826187?t=2117.094"
+      },
+      {
+        "content": "ومنهم الحسن البصري ومحمد بن سيرين وكأن هؤلاء فهموا من لا اللي في لا عليكم فهموا منها النهي عما سئل عنه وحذف بعد قوله لا",
+        "end_time": 2154.554,
+        "formatted_timestamp": "35:35",
+        "highlighted_content": null,
+        "id": 25119081,
+        "start_time": 2135.878,
+        "url": "https://faqieh.com/ar/media/826187?t=2135.878"
+      },
+      {
+        "content": "فكأنه قال: لا تعزلوا وقوله علي... وعلي... عليكم ألا تفعلوا تأكيد لذلك النهي هكذا فهمه بعض السلف لكن فهمت الطائفة الأخرى الإباحة",
+        "end_time": 2171.504,
+        "formatted_timestamp": "35:55",
+        "highlighted_content": null,
+        "id": 25119082,
+        "start_time": 2155.654,
+        "url": "https://faqieh.com/ar/media/826187?t=2155.654"
+      },
+      {
+        "content": "وكانها جعلت جواب السؤال قوله صلى الله عليه وسلم لا عليكم الا تفعلوا اي ليس عليكم جناح في الا تفعلوا وهذا التاويل يقول القرطبي وغيره اولي",
+        "end_time": 2187.546,
+        "formatted_timestamp": "36:11",
+        "highlighted_content": null,
+        "id": 25119083,
+        "start_time": 2171.504,
+        "url": "https://faqieh.com/ar/media/826187?t=2171.504"
+      },
+      {
+        "content": "وأصح وقد تقدم وجه كونه أو لا ناخذ حديث ثلاثة آلاف",
+        "end_time": 2196.25,
+        "formatted_timestamp": "36:28",
+        "highlighted_content": null,
+        "id": 25119084,
+        "start_time": 2188.006,
+        "url": "https://faqieh.com/ar/media/826187?t=2188.006"
+      },
+      {
+        "content": "و550 وساق بإسناده إلى عبد الرحمن بن بشر الأنصاري. اتفضل. ساق بإسناده إلى عبد الرحمن بن بشر الأنصاري قال فرد الحديث حتى رده إلى أبي سعيد الخدري قال ذكر العزل عند النبي صلى الله عليه وسلم فقال.",
+        "end_time": 2216.88,
+        "formatted_timestamp": "36:37",
+        "highlighted_content": null,
+        "id": 25119085,
+        "start_time": 2197.126,
+        "url": "https://faqieh.com/ar/media/826187?t=2197.126"
+      },
+      {
+        "content": "وَمَا ذَاكُمْ؟ قَالُوا: الرَّجُلُ تَكُونُ لَهُ الْمَرْأَةُ تُرْضِعُ فَيُصِيبُ بِمِنْهَا وَيَكْرَهُ أَنْ تَحْمِلَ مِنْهُ.",
+        "end_time": 2226.81,
+        "formatted_timestamp": "36:56",
+        "highlighted_content": null,
+        "id": 25119086,
+        "start_time": 2216.88,
+        "url": "https://faqieh.com/ar/media/826187?t=2216.88"
+      },
+      {
+        "content": "والرجل تكون له الأمه فيصيب منها ويكره ان تحمل منه قال فلا عليكم الا تفعلوا ذاكم فانما هو القدر قال ابن عون",
+        "end_time": 2240.016,
+        "formatted_timestamp": "37:07",
+        "highlighted_content": null,
+        "id": 25119087,
+        "start_time": 2227.174,
+        "url": "https://faqieh.com/ar/media/826187?t=2227.174"
+      },
+      {
+        "content": "فحدثت به الحسن فقال والله لكأن هذا زجر قوله عن محمد هو ابن سيرين وقوله قال فرد الحديث الظاهر ان القائل هو ابن عون وفي روايه ابي عوان عن ابن عون",
+        "end_time": 2258.8,
+        "formatted_timestamp": "37:20",
+        "highlighted_content": null,
+        "id": 25119088,
+        "start_time": 2240.016,
+        "url": "https://faqieh.com/ar/media/826187?t=2240.016"
+      },
+      {
+        "content": "رفع الحديث حتى رده إلى أبي سعيد الخدري قوله حتى رده الى ابي سعيد الخدري يعني انه نسبه الى ابي سعيد الخدري رضي الله تعالى عنه وانما عدل عن قوله سمعت ابا سعيد ونحو هذا من الجمل لكونه نسي الصيغه فاتى بما يشمل جميع الصيغ عرفت",
+        "end_time": 2283.248,
+        "formatted_timestamp": "37:38",
+        "highlighted_content": null,
+        "id": 25119089,
+        "start_time": 2258.8,
+        "url": "https://faqieh.com/ar/media/826187?t=2258.8"
+      },
+      {
+        "content": "السبب يا شيخ رجب هذا هو الدقه الدقه في النقل وقوله ذكر ذكر العزل عند النبي صلى الله عليه وسلم ذكر ببناء الفعل للمفعول والذاكر هو ابو سعيد ومن معه من الصحابه كما قال في الروايه السابقه",
+        "end_time": 2302.784,
+        "formatted_timestamp": "38:03",
+        "highlighted_content": null,
+        "id": 25119090,
+        "start_time": 2283.248,
+        "url": "https://faqieh.com/ar/media/826187?t=2283.248"
+      },
+      {
+        "content": "قال فيها فسالنا رسول الله صلى الله عليه وسلم وقوله الرجل تكون له المراه ترضع فيصيب فيصيب منها ويكره ان تحمل فيصيب منها",
+        "end_time": 2316.602,
+        "formatted_timestamp": "38:22",
+        "highlighted_content": null,
+        "id": 25119091,
+        "start_time": 2302.784,
+        "url": "https://faqieh.com/ar/media/826187?t=2302.784"
+      },
+      {
+        "content": "ويكره أن تحمل منه معناه أن الرجل تكون امرأته حرة زوجته حرة وهي ترضع ولده",
+        "end_time": 2326.33,
+        "formatted_timestamp": "38:36",
+        "highlighted_content": null,
+        "id": 25119092,
+        "start_time": 2316.742,
+        "url": "https://faqieh.com/ar/media/826187?t=2316.742"
+      },
+      {
+        "content": "فيحصل بينهما ما يحصل بين الزوجين ويكره أن تحمل هذه المرأة من ذلك الجماع لأن العرب كانوا يزعمون أن لبن الحامل في حال الإرضاع مضر بالولد",
+        "end_time": 2341.248,
+        "formatted_timestamp": "38:46",
+        "highlighted_content": null,
+        "id": 25119093,
+        "start_time": 2326.63,
+        "url": "https://faqieh.com/ar/media/826187?t=2326.63"
+      },
+      {
+        "content": "المحمول فهمتم كما سياتي بعد باب ان شاء الله تعالى وقوله والرجل تكون له الامه فيصيب منها ويكره ان تحمل منه يعني لئلا يمتنع عليه بيعها اذا حملت منه",
+        "end_time": 2359.546,
+        "formatted_timestamp": "39:01",
+        "highlighted_content": null,
+        "id": 25119094,
+        "start_time": 2341.248,
+        "url": "https://faqieh.com/ar/media/826187?t=2341.248"
+      },
+      {
+        "content": "لكونها أم ولد له وقوله قال ابن عون فحدثت به الحسن اي البصري فقال الحسن البصري والله لكان هذا زجر يعني ان الحسن البصري فهم من هذا الحديث ايش؟ ما فهمه ابن سيرين من معنى النهي عن العزل وهذا بحثناه سابقا وقلنا الصواب ليس النهي",
+        "end_time": 2384.048,
+        "formatted_timestamp": "39:19",
+        "highlighted_content": null,
+        "id": 25119095,
+        "start_time": 2359.558,
+        "url": "https://faqieh.com/ar/media/826187?t=2359.558"
+      },
+      {
+        "content": "ليس انه هذا الحديث من افراد مسلم ناخذ الحديث الذي بعده 3551 تفضل وساق باسناده الى ابن عون",
+        "end_time": 2399.674,
+        "formatted_timestamp": "39:44",
+        "highlighted_content": null,
+        "id": 25119096,
+        "start_time": 2384.048,
+        "url": "https://faqieh.com/ar/media/826187?t=2384.048"
+      },
+      {
+        "content": "ساق الإمام مسلم رحمه الله تعالى بإسناده إلى إبراهيم بحديث عبد الرحمن بن بشر يعني حديث العزل فقال: إياي حدثه عبد الرحمن بن بشر.",
+        "end_time": 2414.618,
+        "formatted_timestamp": "39:59",
+        "highlighted_content": null,
+        "id": 25119097,
+        "start_time": 2399.814,
+        "url": "https://faqieh.com/ar/media/826187?t=2399.814"
+      },
+      {
+        "content": "نعم، قوله قال حدثت محمدا عن إبراهيم القائل هو ابن عون يعني انه حدث محمد بن سيرين بهذا الحديث عن ابراهيم النخعي تعرفون ابراهيم النخعي الفقيه فقال له محمد بن سيرين اياي حدث هذا الحديث عبد الرحمن بن بشر الذي رواه عنه ابراهيم",
+        "end_time": 2442.064,
+        "formatted_timestamp": "40:15",
+        "highlighted_content": null,
+        "id": 25119098,
+        "start_time": 2415.43,
+        "url": "https://faqieh.com/ar/media/826187?t=2415.43"
+      },
+      {
+        "content": "النخعي فصار لابن عون فيه سندان سند ابراهيم عن عبد الرحمن عن ابي سعيد وسند ابن سيرين عن عبد الرحمن عن ابي سعيد رضي الله تعالى عنه انتهينا من هذا الحديث ناخذ حديث 3500 اثنين",
+        "end_time": 2461.584,
+        "formatted_timestamp": "40:42",
+        "highlighted_content": null,
+        "id": 25119099,
+        "start_time": 2442.064,
+        "url": "https://faqieh.com/ar/media/826187?t=2442.064"
+      },
+      {
+        "content": "٢٥٠ تفضل ساق الإمام مسلم رحمه الله إلى معبد إلى معبد ابن سيرين قال قلنا لأبي سعيد هل سمعت رسول الله صلى الله عليه وسلم يذكر في العزل شيئا قال نعم وساق الحديث بمعنى حديث ابن عون إلى قوله القدر",
+        "end_time": 2481.104,
+        "formatted_timestamp": "41:01",
+        "highlighted_content": null,
+        "id": 25119100,
+        "start_time": 2461.584,
+        "url": "https://faqieh.com/ar/media/826187?t=2461.584"
+      },
+      {
+        "content": "نعم، وساق الحديث الفاعل ساق ضمير هشام بن حسان انتهينا من هذا الحديث ناخذ اللي بعده لان الحديث متقاربه في المعنى مختلفه الاسانيد والطرق لكن كلها معانيها متقاربه ما يحتاج اقف مع كل حديث تفضل الذي بعده قال عن ابي سعيد الخدري رضي الله عنه قال ذكر العزل عند رسول الله صلى الله عليه وسلم فقال ولم يف",
+        "end_time": 2511.696,
+        "formatted_timestamp": "41:21",
+        "highlighted_content": null,
+        "id": 25119101,
+        "start_time": 2481.104,
+        "url": "https://faqieh.com/ar/media/826187?t=2481.104"
+      },
+      {
+        "content": "يفعل ذلك احدكم ولم يقل فلا يفعل ذلك احدكم فانه ليست نفس مخلوقه الا الله خالقها خالقها ولم يقل فلا يفعل ذلك احدكم يعني اراد به انه صلى الله",
+        "end_time": 2531.216,
+        "formatted_timestamp": "41:51",
+        "highlighted_content": null,
+        "id": 25119102,
+        "start_time": 2511.696,
+        "url": "https://faqieh.com/ar/media/826187?t=2511.696"
+      },
+      {
+        "content": "صلى الله عليه وسلم لم يصرح بالنهي وإنما أشار إلى أن الأولى ترك العزل",
+        "end_time": 2539.29,
+        "formatted_timestamp": "42:11",
+        "highlighted_content": null,
+        "id": 25119103,
+        "start_time": 2531.216,
+        "url": "https://faqieh.com/ar/media/826187?t=2531.216"
+      },
+      {
+        "content": "لأن العزل إنما كان خشية حصول الولد فلا فائدة في ذلك لأن الله تعالى إن كان قدر خلق الولد لم يمنع العزل منه",
+        "end_time": 2552.538,
+        "formatted_timestamp": "42:19",
+        "highlighted_content": null,
+        "id": 25119104,
+        "start_time": 2539.398,
+        "url": "https://faqieh.com/ar/media/826187?t=2539.398"
+      },
+      {
+        "content": "ولا راد لمقضاه سبحانه وتعالى وقوله فإنه ليست نفس مخلوقة الا الله خالقها الضمير فإنه هذا ايش للشأن ليس نفس مخلوقة",
+        "end_time": 2567.066,
+        "formatted_timestamp": "42:32",
+        "highlighted_content": null,
+        "id": 25119105,
+        "start_time": 2552.614,
+        "url": "https://faqieh.com/ar/media/826187?t=2552.614"
+      },
+      {
+        "content": "قدر الله تعالى أن تخلق إلا الله خالقها يعني موجدها بريئها من العدم إلى الوجود",
+        "end_time": 2578.618,
+        "formatted_timestamp": "42:47",
+        "highlighted_content": null,
+        "id": 25119106,
+        "start_time": 2567.206,
+        "url": "https://faqieh.com/ar/media/826187?t=2567.206"
+      },
+      {
+        "content": "والحديث هذا من افراد المصنف ناخذ الحديث الذي بعده تفضل قال عن ابي سعيد الخدري رضي الله عنه سمعه يقول سئل رسول الله صلى الله عليه وسلم عن العزل فقال ما من كل الماء يكون الولد",
+        "end_time": 2596.634,
+        "formatted_timestamp": "42:58",
+        "highlighted_content": null,
+        "id": 25119107,
+        "start_time": 2578.79,
+        "url": "https://faqieh.com/ar/media/826187?t=2578.79"
+      },
+      {
+        "content": "وإذا أراد الله خلق شيء لم يمنعه شيء قوله ما من قوله ما من كل الماء يكون الولد يعني أنه الولد هذا ينعقد في الرحم من جزء يسير من الماء من ماء الرجل",
+        "end_time": 2616.058,
+        "formatted_timestamp": "43:16",
+        "highlighted_content": null,
+        "id": 25119108,
+        "start_time": 2596.71,
+        "url": "https://faqieh.com/ar/media/826187?t=2596.71"
+      },
+      {
+        "content": "ولا يشعر العازل بخروجه وهذا فيه إعجاز والطب اكتشفه مؤخرا يعني في علم شيسمونه",
+        "end_time": 2633.882,
+        "formatted_timestamp": "43:38",
+        "highlighted_content": null,
+        "id": 25119109,
+        "start_time": 2618.694,
+        "url": "https://faqieh.com/ar/media/826187?t=2618.694"
+      },
+      {
+        "content": "الاجنه كيف يحصل ها التقاء الحيوان المنوي والبويضه الى اخره علم انتم تعرفونه ارجع له في علم الاحياء والاحياء هناك",
+        "end_time": 2649.658,
+        "formatted_timestamp": "43:54",
+        "highlighted_content": null,
+        "id": 25119110,
+        "start_time": 2634.918,
+        "url": "https://faqieh.com/ar/media/826187?t=2634.918"
+      },
+      {
+        "content": "تجد أنهم فرحوا باكتشافات تحدث عنها الرسول قبل 1400 سنة لا مجهر ولا شيء إنما علمه رب العالمين عرفتم فيخلق الله الولد",
+        "end_time": 2667.36,
+        "formatted_timestamp": "44:09",
+        "highlighted_content": null,
+        "id": 25119111,
+        "start_time": 2649.958,
+        "url": "https://faqieh.com/ar/media/826187?t=2649.958"
+      },
+      {
+        "content": "من ذلك الجزء اللطيف عرفتم؟ بقدرته سبحانه وتعالى. ناخذ الحديث الذي بعده 3555 تفضل. عن جابر رضي الله عنهما ان رجلا اتى رجلا عن جابر ولا عن ابي سعيد؟ ابي سعيد؟ نعم نعم عن ابي سعيد الخدري رضي الله عنه عن النبي صلى الله عليه وسلم",
+        "end_time": 2691.6,
+        "formatted_timestamp": "44:27",
+        "highlighted_content": null,
+        "id": 25119112,
+        "start_time": 2667.36,
+        "url": "https://faqieh.com/ar/media/826187?t=2667.36"
+      },
+      {
+        "content": "بمثله بمثله يعني بنفس اللفظ ونفس السند الذي بعده 3556 انا اذكر لك الرقم عشان ما يفوتنا حديث جزاك الله واللي معه كتاب يتابع معنا ايضا سواء بالجوال او اتى بالكتاب مكتوبا مطبوعا تفضل عن جابر بارك الله فيكم",
+        "end_time": 2711.232,
+        "formatted_timestamp": "44:51",
+        "highlighted_content": null,
+        "id": 25119113,
+        "start_time": 2691.6,
+        "url": "https://faqieh.com/ar/media/826187?t=2691.6"
+      },
+      {
+        "content": "عن جابر رضي الله عنهما أن رجلا أتى رسول الله صلى الله عليه وسلم فقال: إن لي جارية هي خادمنا وسانيتنا",
+        "end_time": 2724.24,
+        "formatted_timestamp": "45:11",
+        "highlighted_content": null,
+        "id": 25119114,
+        "start_time": 2711.232,
+        "url": "https://faqieh.com/ar/media/826187?t=2711.232"
+      },
+      {
+        "content": "وأنا أطوف عليها وأنا أكره أن تحمل فقال أعزل عنها إن شئت فإنه سيأتيها ما قدر لها",
+        "end_time": 2733.376,
+        "formatted_timestamp": "45:24",
+        "highlighted_content": null,
+        "id": 25119115,
+        "start_time": 2724.24,
+        "url": "https://faqieh.com/ar/media/826187?t=2724.24"
+      },
+      {
+        "content": "فلبث الرجل ثم اتاه فقال ان الجاريه قد حبلت فقال قد اخبرتك انه سياتيها ما قدر لها. احسنت عن جابر رضي الله تعالى عنه ان رجلا اتى رسول الله صلى الله عليه وسلم من هو الرجل لا يعرف.",
+        "end_time": 2752.25,
+        "formatted_timestamp": "45:33",
+        "highlighted_content": null,
+        "id": 25119116,
+        "start_time": 2733.376,
+        "url": "https://faqieh.com/ar/media/826187?t=2733.376"
+      },
+      {
+        "content": "اسمه لا يعرف وحتى الجاريه التي سأل عن خبرها لم يسمها الشراح فقال الرجل للرسول صلى الله عليه وسلم ان لي جاريه هذه الجاريه غير معروفه الاسم جاريه",
+        "end_time": 2770.17,
+        "formatted_timestamp": "45:52",
+        "highlighted_content": null,
+        "id": 25119117,
+        "start_time": 2752.614,
+        "url": "https://faqieh.com/ar/media/826187?t=2752.614"
+      },
+      {
+        "content": "إن لي جارية أما مملوكة قال هي خادمنا هكذا بلا تاء أنت تتوقع أنه يقول خادمتنا لكن خادمنا هو الأفصح",
+        "end_time": 2785.658,
+        "formatted_timestamp": "46:11",
+        "highlighted_content": null,
+        "id": 25119118,
+        "start_time": 2771.43,
+        "url": "https://faqieh.com/ar/media/826187?t=2771.43"
+      },
+      {
+        "content": "يعني يجوز تقول شخص عنده شغاله ايش يقول لها هذه هي الخادم ويقول الخادم يجوز هذا وهذا الافصح ايش؟ الخادم بدون تاء قال وسانيتنا يعني التي تسقي لنا شبهها ب",
+        "end_time": 2804.922,
+        "formatted_timestamp": "46:25",
+        "highlighted_content": null,
+        "id": 25119119,
+        "start_time": 2785.766,
+        "url": "https://faqieh.com/ar/media/826187?t=2785.766"
+      },
+      {
+        "content": "البعير ونحوه في شغله والإفادة منه في السقيا تعرفون السواقي سابقا ها كيف يتحملها ما الحيوان من بعير أو نحوه",
+        "end_time": 2822.074,
+        "formatted_timestamp": "46:45",
+        "highlighted_content": null,
+        "id": 25119120,
+        "start_time": 2805.574,
+        "url": "https://faqieh.com/ar/media/826187?t=2805.574"
+      },
+      {
+        "content": "وهذا ليس اهانه للجاريه لكن قصده الصحابي ان هي التي قائمه بهذا الامر تخدم في البيت ومسؤوله عن الماء وجلبه ليس اهانه لها يقول وانا اطوف عليها يعني له حظ",
+        "end_time": 2841.184,
+        "formatted_timestamp": "47:02",
+        "highlighted_content": null,
+        "id": 25119121,
+        "start_time": 2822.95,
+        "url": "https://faqieh.com/ar/media/826187?t=2822.95"
+      },
+      {
+        "content": "مما اباحه الله له وانتم تفهمون الكلام مقصوده قال وانا اكره بفتح الراء ان تحمل يعني تحبل منه فقال صلى الله عليه وسلم لماذا لان اذا صرتم ولد ما يقدر ايش يبيع",
+        "end_time": 2859.84,
+        "formatted_timestamp": "47:21",
+        "highlighted_content": null,
+        "id": 25119122,
+        "start_time": 2841.184,
+        "url": "https://faqieh.com/ar/media/826187?t=2841.184"
+      },
+      {
+        "content": "قال النبي صلى الله عليه وسلم: اعزل عنها ان شئت وهذا نص في الاباحه ولا في التحريم ولا في الكراهه يا خالد؟ في الكراهه ولا في الاباحه؟ في الاباحه يعني ان شئت العزل فاعزل هذا يجوز لك",
+        "end_time": 2879.034,
+        "formatted_timestamp": "47:39",
+        "highlighted_content": null,
+        "id": 25119123,
+        "start_time": 2859.84,
+        "url": "https://faqieh.com/ar/media/826187?t=2859.84"
+      },
+      {
+        "content": "ولكن لا ينفعك العزل ثم علله صلى الله عليه وسلم بقوله فإنه إنه الها هذه ايش ضمير الشأن إنه سيأتيها ما قدر لها",
+        "end_time": 2891.824,
+        "formatted_timestamp": "47:59",
+        "highlighted_content": null,
+        "id": 25119124,
+        "start_time": 2879.462,
+        "url": "https://faqieh.com/ar/media/826187?t=2879.462"
+      },
+      {
+        "content": "اي ما قدره الله تعالى لها من الحمل وغيره سواء عزلت انت ايها السيد ام لم تعزل قال فلبث الرجل لبث بكسر الباء فلبث الرجل ثم اتاه اتى النبي صلى الله عليه وسلم هذا الرجل اتى الى النبي صلى الله عليه وسلم فقال ان الج",
+        "end_time": 2911.536,
+        "formatted_timestamp": "48:11",
+        "highlighted_content": null,
+        "id": 25119125,
+        "start_time": 2891.824,
+        "url": "https://faqieh.com/ar/media/826187?t=2891.824"
+      },
+      {
+        "content": "أريح يعني التي ذكر خبرها وقصتها والسؤال عنها إن الجارية ولاحظ هنا النكرة إذا أعيدت معرفة تكون عين الأولى عرفت فهمت هذه الجارية",
+        "end_time": 2930.842,
+        "formatted_timestamp": "48:31",
+        "highlighted_content": null,
+        "id": 25119126,
+        "start_time": 2911.536,
+        "url": "https://faqieh.com/ar/media/826187?t=2911.536"
+      },
+      {
+        "content": "لما قال له ايش؟ ان ايش قال الصحابي؟ قال ان الجاريه من هي الجاريه هذه التي يطوف عليها ها؟ النكره اذا اعيدت معرفه تكون عين الاولى قد حبلت يعني حملت",
+        "end_time": 2951.866,
+        "formatted_timestamp": "48:53",
+        "highlighted_content": null,
+        "id": 25119127,
+        "start_time": 2933.894,
+        "url": "https://faqieh.com/ar/media/826187?t=2933.894"
+      },
+      {
+        "content": "قال الرسول صلى الله عليه وسلم مجيبا له قد اخبرتك انه سياتيها ما قدر لها يعني ما قدره الله تعالى لها ما استفاد من الحديث جواز العزل عن الامه وكذا الحره",
+        "end_time": 2973.242,
+        "formatted_timestamp": "49:13",
+        "highlighted_content": null,
+        "id": 25119128,
+        "start_time": 2953.478,
+        "url": "https://faqieh.com/ar/media/826187?t=2953.478"
+      },
+      {
+        "content": "علي ما تقدم بيانه من تفاصيل وبعض العلماء فرقوا بين الحره والجاريه الان ما في جواري لكن في الزمن السابق فروي عن ابن عباس رضي الله عنهما انه قال تستامر الحره تستاذن يعني",
+        "end_time": 2990.81,
+        "formatted_timestamp": "49:33",
+        "highlighted_content": null,
+        "id": 25119129,
+        "start_time": 2973.766,
+        "url": "https://faqieh.com/ar/media/826187?t=2973.766"
+      },
+      {
+        "content": "الزوجه الحره تستامر في العزل ولا تستامر الجاريه المملوكه واليه ذهب الامام احمد بن حنبل وقال مالك لا يعزل عن الحره الا باذنها ولا يعزل عن الجاريه اذا كانت زوجه الا باذن اهلها",
+        "end_time": 3010.138,
+        "formatted_timestamp": "49:51",
+        "highlighted_content": null,
+        "id": 25119130,
+        "start_time": 2991.206,
+        "url": "https://faqieh.com/ar/media/826187?t=2991.206"
+      },
+      {
+        "content": "يعني واحد متزوج جارية ويعزل عن امته بغير اذن مملوكه له بغير اذن وهذا الحديث ايضا فيه دلاله على الحاق النسب مع العزل لان الماء قد سبق ناخذ الحديث الذي بعده 3557 كذا يا شيخ نعم",
+        "end_time": 3032.432,
+        "formatted_timestamp": "50:10",
+        "highlighted_content": null,
+        "id": 25119131,
+        "start_time": 3010.694,
+        "url": "https://faqieh.com/ar/media/826187?t=3010.694"
+      },
+      {
+        "content": "نعم قال عن جابر بن عبد الله رضي الله عنهما قال سأل رجل النبي صلى الله عليه وسلم فقال إني عندي جارية لي",
+        "end_time": 3044.4,
+        "formatted_timestamp": "50:32",
+        "highlighted_content": null,
+        "id": 25119132,
+        "start_time": 3032.432,
+        "url": "https://faqieh.com/ar/media/826187?t=3032.432"
+      },
+      {
+        "content": "وانا اعزل عنها فقال رسول الله صلى الله عليه وسلم ان ذلك لن يمنع شيئا اراده الله",
+        "end_time": 3054.266,
+        "formatted_timestamp": "50:44",
+        "highlighted_content": null,
+        "id": 25119133,
+        "start_time": 3044.4,
+        "url": "https://faqieh.com/ar/media/826187?t=3044.4"
+      },
+      {
+        "content": "قال فجاء الرجل فقال يا رسول الله ان الجاريه التي كنت ذكرتها لك حملت فقال رسول الله صلى الله عليه وسلم انا عبد الله ورسوله الرسول لما اخبره الرسول صلى الله عليه وسلم لما اخبره الرجل ان",
+        "end_time": 3074.128,
+        "formatted_timestamp": "50:54",
+        "highlighted_content": null,
+        "id": 25119134,
+        "start_time": 3054.374,
+        "url": "https://faqieh.com/ar/media/826187?t=3054.374"
+      },
+      {
+        "content": "جارية حملت ماذا قال أنا عبد الله وإيش ورسوله قال النووي معناه هنا أن النبي صلى الله عليه وسلم أراد الإخبار بأن ما يقول للناس حق",
+        "end_time": 3092.186,
+        "formatted_timestamp": "51:14",
+        "highlighted_content": null,
+        "id": 25119135,
+        "start_time": 3074.128,
+        "url": "https://faqieh.com/ar/media/826187?t=3074.128"
+      },
+      {
+        "content": "فاعتمدوه واستيقنوه فإنه يأتي مثل فلق الصبح وهذا يقوي إيمان المؤمن",
+        "end_time": 3105.562,
+        "formatted_timestamp": "51:32",
+        "highlighted_content": null,
+        "id": 25119136,
+        "start_time": 3092.262,
+        "url": "https://faqieh.com/ar/media/826187?t=3092.262"
+      },
+      {
+        "content": "ما اخبر به الرسول ولذلك كلما يكتشف العلم الحديث شيء ونحن نعرفه في النصوص الشرعيه عندنا في الكتاب والسنه هذا يقوي ايماننا ونفرح به لكننا من قبله ولله الحمد مستيقنون لكن يقوي ايماننا شيء جديد",
+        "end_time": 3123.994,
+        "formatted_timestamp": "51:45",
+        "highlighted_content": null,
+        "id": 25119137,
+        "start_time": 3105.734,
+        "url": "https://faqieh.com/ar/media/826187?t=3105.734"
+      },
+      {
+        "content": "يكتشفونه نعم عن جابر بن عبد الله وساق باسناده الى جابر رضي الله عنه عن جابر بن عبد الله رضي الله عنهما قال جاء رجل الى النبي صلى الله عليه وسلم بمعنى حديث سفيان بمعنى ما الفرق بين بمثله وبمعنى؟ بمعنى يعني نفس المعنى لكن بمثل",
+        "end_time": 3144.368,
+        "formatted_timestamp": "52:04",
+        "highlighted_content": null,
+        "id": 25119138,
+        "start_time": 3124.614,
+        "url": "https://faqieh.com/ar/media/826187?t=3124.614"
+      },
+      {
+        "content": "اللفظ هو اللفظ ناخذ الذي بعده 3559 تفضل نعم قال عن جابر رضي الله عنهما قال كنا نعزل والقران ينزل زاد اسحاق قال سفيان لو لو كان شيئا ينهى عنه لنهانا عنه",
+        "end_time": 3163.888,
+        "formatted_timestamp": "52:24",
+        "highlighted_content": null,
+        "id": 25119139,
+        "start_time": 3144.368,
+        "url": "https://faqieh.com/ar/media/826187?t=3144.368"
+      },
+      {
+        "content": "انه القرآن نعم عن جابر رضي الله تعالى عنه قال رضي الله عن جابر وابيه وعن الصحابه قال كنا نعزل سبق الشرح معنى العزل تلميحا والقران ينزل هذه جمله في محل نصب على الحال يعني القران يتنزل على الرسول فلو كان فيه شيء",
+        "end_time": 3184.89,
+        "formatted_timestamp": "52:43",
+        "highlighted_content": null,
+        "id": 25119140,
+        "start_time": 3163.888,
+        "url": "https://faqieh.com/ar/media/826187?t=3163.888"
+      },
+      {
+        "content": "من النهي لصرح به ايش الرسول ولجاءت فيه آية",
+        "end_time": 3192.474,
+        "formatted_timestamp": "53:05",
+        "highlighted_content": null,
+        "id": 25119141,
+        "start_time": 3185.158,
+        "url": "https://faqieh.com/ar/media/826187?t=3185.158"
+      },
+      {
+        "content": "زاد إسحاق بن إبراهيم وهو شيخ مسلم الثاني قال سفيان لو كان شيء ينهى عنه لنهانا عنه القرآن أي يعني لو كان حراما",
+        "end_time": 3205.498,
+        "formatted_timestamp": "53:13",
+        "highlighted_content": null,
+        "id": 25119142,
+        "start_time": 3193.094,
+        "url": "https://faqieh.com/ar/media/826187?t=3193.094"
+      },
+      {
+        "content": "لنزل القرآن بتحريمه عرفتم واستشكل بعض بعض العلماء يعني قال هل كل ما قال الصحابة كنا نفعل على عهد رسول الله يكون كله مرفوع حديث ها",
+        "end_time": 3227.962,
+        "formatted_timestamp": "53:25",
+        "highlighted_content": null,
+        "id": 25119143,
+        "start_time": 3205.51,
+        "url": "https://faqieh.com/ar/media/826187?t=3205.51"
+      },
+      {
+        "content": "هذا الصحيح انه حديث لكن بعض العلماء استثنى بعض الامور ليس هذا مجال التفصيل ان شاء الله سياتي التفصيل ناخذ حديث 3560 وساق باسناده الى عطاء ساق باسناده الى عطاء قال سمعت جابرا يقول لقد كنا نعزل على عهد رسول الله صلى الله عليه وسلم",
+        "end_time": 3248.176,
+        "formatted_timestamp": "53:48",
+        "highlighted_content": null,
+        "id": 25119144,
+        "start_time": 3228.422,
+        "url": "https://faqieh.com/ar/media/826187?t=3228.422"
+      },
+      {
+        "content": "الله صلى الله عليه وسلم. الحديث هذا متفق عليه ومضى شرحه وبيان مسائله، ناخذ اللي بعده 3561 تفضل. قال عن جابر رضي الله عنهما قال كنا نعزل على عهد رسول الله صلى الله عليه وسلم فبلغ ذلك نبي الله صلى الله عليه وسلم",
+        "end_time": 3267.696,
+        "formatted_timestamp": "54:08",
+        "highlighted_content": null,
+        "id": 25119145,
+        "start_time": 3248.176,
+        "url": "https://faqieh.com/ar/media/826187?t=3248.176"
+      },
+      {
+        "content": "فلم ينهنا يعني هذا دليل أن الحديث أن الخبر وصل للرسول فلو كان هناك ثمه نهي صريح لحصل لمن للصحابه بلغ النبي صلى الله عليه وسلم خبرهم وكل الاحاديث التي رايتم ليس فيها نص صريح في المنع وإنما تفهم بعض السلف",
+        "end_time": 3293.52,
+        "formatted_timestamp": "54:27",
+        "highlighted_content": null,
+        "id": 25119146,
+        "start_time": 3267.696,
+        "url": "https://faqieh.com/ar/media/826187?t=3267.696"
+      },
+      {
+        "content": "المنع من بعض الالفاظ التي تلمح الي ذلك لكن هل هناك نص لا تعزلوا محرم عليكم العزل لا تفعلوه ما تدرسناه الان ليس فيه شيء من ذلك اا",
+        "end_time": 3311.578,
+        "formatted_timestamp": "54:53",
+        "highlighted_content": null,
+        "id": 25119147,
+        "start_time": 3293.52,
+        "url": "https://faqieh.com/ar/media/826187?t=3293.52"
+      },
+      {
+        "content": "ناخذ كم باقي عن الاذان؟ 10 دقائق 10 دقائق ناخذ الحديث الذي بعده تفضل انا باب تحريم وطئ الحامل المسبيه لا النسبيه ايوه احسنت",
+        "end_time": 3331.098,
+        "formatted_timestamp": "55:12",
+        "highlighted_content": null,
+        "id": 25119148,
+        "start_time": 3312.262,
+        "url": "https://faqieh.com/ar/media/826187?t=3312.262"
+      },
+      {
+        "content": "أهم تحريم وطء الحامل النسبية نعم هذا الحديث رقمه عندي 3562 كذا تفضل عن ابي الدرداء قال عن ابي الدرداء رضي الله عنه عن النبي صلى الله عليه وسلم انه اتى بامراه مُجه",
+        "end_time": 3355.408,
+        "formatted_timestamp": "55:31",
+        "highlighted_content": null,
+        "id": 25119149,
+        "start_time": 3331.75,
+        "url": "https://faqieh.com/ar/media/826187?t=3331.75"
+      },
+      {
+        "content": "مُجح. على باب فسطاط فقال لعله يريد ان يلم بها فقالوا نعم فقال رسول الله صلى الله عليه وسلم لقد هممت ان العنه لعنا يدخل معه قبره كيف يورثه وهو لا يحل له",
+        "end_time": 3376.208,
+        "formatted_timestamp": "55:55",
+        "highlighted_content": null,
+        "id": 25119150,
+        "start_time": 3355.408,
+        "url": "https://faqieh.com/ar/media/826187?t=3355.408"
+      },
+      {
+        "content": "كيف يستخدمه وهو لا يحل له؟ نعم هذا الباب مترابطه احاديثه ولذلك ارى اننا نجعله غدا ان شاء الله البدايه فيه",
+        "end_time": 3395.546,
+        "formatted_timestamp": "56:16",
+        "highlighted_content": null,
+        "id": 25119151,
+        "start_time": 3376.208,
+        "url": "https://faqieh.com/ar/media/826187?t=3376.208"
+      },
+      {
+        "content": "هذا احسن حتي لو بدات اشرح الان ما راح يكمل كم دقيقه باقي حديث حديث واحد يا شيخ ها حديث واحد حديث واحد طيب عن يزيد",
+        "end_time": 3412.304,
+        "formatted_timestamp": "56:36",
+        "highlighted_content": null,
+        "id": 25119152,
+        "start_time": 3396.23,
+        "url": "https://faqieh.com/ar/media/826187?t=3396.23"
+      },
+      {
+        "content": "ابن خمير بضم الخاء بصيغه التصغير انه قال سمعت عبد الرحمن بن جبير مصغر جبير مصغر يحدث عن ابيه جبير بن نفير عن ابي الدرداء وهو عويمر بن قيس",
+        "end_time": 3432.016,
+        "formatted_timestamp": "56:52",
+        "highlighted_content": null,
+        "id": 25119153,
+        "start_time": 3412.304,
+        "url": "https://faqieh.com/ar/media/826187?t=3412.304"
+      },
+      {
+        "content": "رضي الله تعالى عنه عن النبي صلى الله عليه وسلم انه أُتي بامرأه يعني مر عليها الباب بمعنى على او اتى على امراه انه اتى بامراه يعني مر على امراه",
+        "end_time": 3451.13,
+        "formatted_timestamp": "57:12",
+        "highlighted_content": null,
+        "id": 25119154,
+        "start_time": 3432.016,
+        "url": "https://faqieh.com/ar/media/826187?t=3432.016"
+      },
+      {
+        "content": "فالباء بمعنى على وأتى بفتح الهمزة والتاء بمعنى جاز ومر اتى بامراه يعني على امراه فلا اشكال وهذا تعبير وهذه المراه لا يعرف اسمها وقلنا ان الشيخ ابن عثيمين له منهج جيد",
+        "end_time": 3477.786,
+        "formatted_timestamp": "57:31",
+        "highlighted_content": null,
+        "id": 25119155,
+        "start_time": 3451.302,
+        "url": "https://faqieh.com/ar/media/826187?t=3451.302"
+      },
+      {
+        "content": "يقول إذا هناك شخص في الحديث لا يعرف اسمه واشير اليه ولا يترتب على معرفه اسمه حكم شرعي فلا يحتاج المدرس للدرس ان يبحث ويتعب نفسه في معرفه هذا الاسم وهذا منهج للشيخ لكن تعرفون الحافظ ابن حجر والنووي",
+        "end_time": 3505.552,
+        "formatted_timestamp": "57:57",
+        "highlighted_content": null,
+        "id": 25119156,
+        "start_time": 3477.958,
+        "url": "https://faqieh.com/ar/media/826187?t=3477.958"
+      },
+      {
+        "content": "وابن رجب يحرصون على معرفه الاسم فاذا قال لك ابن حجر العسقلاني لا اعرفه لم اقف عليه او قال لك صاحب التنبيه لا اعرفه فانت ماذا تستريح ها",
+        "end_time": 3524.538,
+        "formatted_timestamp": "58:25",
+        "highlighted_content": null,
+        "id": 25119157,
+        "start_time": 3505.552,
+        "url": "https://faqieh.com/ar/media/826187?t=3505.552"
+      },
+      {
+        "content": "نعم اقرا لنا الحديث شيخ وان وصلتنا قال اتى بامراتي مجح على باب فسطاط لا الجيم مكسوره مجح اي مجح بضم الميم وكسر الجيم مجح",
+        "end_time": 3546.17,
+        "formatted_timestamp": "58:50",
+        "highlighted_content": null,
+        "id": 25119158,
+        "start_time": 3530.054,
+        "url": "https://faqieh.com/ar/media/826187?t=3530.054"
+      },
+      {
+        "content": "أو الحاء مجح أيوه الحاء مشددة أي يعني بضم الميم وكسر الجيم ثم حاء مشددة مجح مجح أيوه",
+        "end_time": 3568.378,
+        "formatted_timestamp": "59:09",
+        "highlighted_content": null,
+        "id": 25119159,
+        "start_time": 3549.702,
+        "url": "https://faqieh.com/ar/media/826187?t=3549.702"
+      },
+      {
+        "content": "عرفت مجح وهي الحامل التي قربت ولادتها على باب فسطاط يعني خباء صغير وأيضا فيه لغات",
+        "end_time": 3582.65,
+        "formatted_timestamp": "59:29",
+        "highlighted_content": null,
+        "id": 25119160,
+        "start_time": 3569.734,
+        "url": "https://faqieh.com/ar/media/826187?t=3569.734"
+      },
+      {
+        "content": "ولغات كثيره وهو نحو بيت الشعر المراد به هنا نحو بيت الشعر وتعرفون بيوت الشعر فقال صلى الله عليه وسلم لعله يريد ان يلم بها بضم الياء وكسر اللام يلم بها",
+        "end_time": 3602.08,
+        "formatted_timestamp": "59:42",
+        "highlighted_content": null,
+        "id": 25119161,
+        "start_time": 3582.758,
+        "url": "https://faqieh.com/ar/media/826187?t=3582.758"
+      },
+      {
+        "content": "من الالمام وأصله النزول عرفتم الالمام والمعنى لعله يريد أن يطأها مع كونها حامل مسبيه لا يحل جماعها حتى ايش حتى تضع",
+        "end_time": 3620.474,
+        "formatted_timestamp": "1:00:02",
+        "highlighted_content": null,
+        "id": 25119162,
+        "start_time": 3602.08,
+        "url": "https://faqieh.com/ar/media/826187?t=3602.08"
+      },
+      {
+        "content": "فقالوا: نعم. فقال رسول الله صلى الله عليه وسلم: لقد هممت أن ألعنه لعنا، إيش؟ يدخل معه قبره",
+        "end_time": 3635.482,
+        "formatted_timestamp": "1:00:20",
+        "highlighted_content": null,
+        "id": 25119163,
+        "start_time": 3620.806,
+        "url": "https://faqieh.com/ar/media/826187?t=3620.806"
+      },
+      {
+        "content": "هذا وعيد شديد من النبي صلى الله عليه وسلم على وجه على هذا الرجل لهذا الرجل على أنه هم أو كان سيفعل هذا الأمر لو فعل و وطأ الحبلى",
+        "end_time": 3653.402,
+        "formatted_timestamp": "1:00:36",
+        "highlighted_content": null,
+        "id": 25119164,
+        "start_time": 3636.934,
+        "url": "https://faqieh.com/ar/media/826187?t=3636.934"
+      },
+      {
+        "content": "وهذا دليل علي تحريم ذلك مطلقا سواء كان كان الحمل من وطئ صحيح او فاسد عرفتم او من زنا حتى",
+        "end_time": 3668.25,
+        "formatted_timestamp": "1:00:55",
+        "highlighted_content": null,
+        "id": 25119165,
+        "start_time": 3655.206,
+        "url": "https://faqieh.com/ar/media/826187?t=3655.206"
+      },
+      {
+        "content": "فالنبي صلى الله عليه وسلم لم يستفصل عن سبب أيش؟ الحمل",
+        "end_time": 3676.384,
+        "formatted_timestamp": "1:01:09",
+        "highlighted_content": null,
+        "id": 25119166,
+        "start_time": 3669.414,
+        "url": "https://faqieh.com/ar/media/826187?t=3669.414"
+      },
+      {
+        "content": "وهذا الظاهر ذهب إليه جماهير العلماء غير أن عياض قال في المرأة التي تزني فتحمل ويبين حملها أن أشهب من المالكية أجاز",
+        "end_time": 3692.336,
+        "formatted_timestamp": "1:01:16",
+        "highlighted_content": null,
+        "id": 25119167,
+        "start_time": 3676.384,
+        "url": "https://faqieh.com/ar/media/826187?t=3676.384"
+      },
+      {
+        "content": "لزوجها وطئها لكن كرهه الامام مالك وغيره من اصحابه فاتفقوا على كراهته ومنعه منع الزوج من وطئها في ماء الزنا ما لم يتبين الحمل وهذا الذي حكاه عن اشهب يرده هذا الحديث",
+        "end_time": 3712.282,
+        "formatted_timestamp": "1:01:32",
+        "highlighted_content": null,
+        "id": 25119168,
+        "start_time": 3692.336,
+        "url": "https://faqieh.com/ar/media/826187?t=3692.336"
+      },
+      {
+        "content": "وكراهة مالك يعني التحريم والله تعالى اعلم. لماذا لم يوقع النبي صلى الله عليه وسلم ما هم به من اللعن؟ لان الرجل ما بعد تقدم في ذلك بشيء و",
+        "end_time": 3732.218,
+        "formatted_timestamp": "1:01:52",
+        "highlighted_content": null,
+        "id": 25119169,
+        "start_time": 3712.486,
+        "url": "https://faqieh.com/ar/media/826187?t=3712.486"
+      },
+      {
+        "content": "أما بعد أن تقدم هذا الوعيد ففعل ذلك يعني إنسان فعل هذا معرض لهذا اللعن يدخل معه قبره وهذا وعيد شديد فإذا هذا العمل كبيرة",
+        "end_time": 3751.136,
+        "formatted_timestamp": "1:02:14",
+        "highlighted_content": null,
+        "id": 25119170,
+        "start_time": 3734.054,
+        "url": "https://faqieh.com/ar/media/826187?t=3734.054"
+      },
+      {
+        "content": "كيف تعرف الكبيره ان يتوعد فاعلها بايش بعذاب في الدنيا او الاخره او لعن عرفتم وهذا المتوعد باللعن من يفعل هذا نعم يكفي هذا",
+        "end_time": 3769.658,
+        "formatted_timestamp": "1:02:31",
+        "highlighted_content": null,
+        "id": 25119171,
+        "start_time": 3751.136,
+        "url": "https://faqieh.com/ar/media/826187?t=3751.136"
+      },
+      {
+        "content": "وكم باقي باقي باقي كم دقيقه واحده طيب اقرا اقرا ونوصل كيف كيف يورثه وهو لا يحل له نعم كيف يستخدمه وهو لا يحل له ايه النووي يقول معناه انه",
+        "end_time": 3793.946,
+        "formatted_timestamp": "1:02:52",
+        "highlighted_content": null,
+        "id": 25119172,
+        "start_time": 3772.582,
+        "url": "https://faqieh.com/ar/media/826187?t=3772.582"
+      },
+      {
+        "content": "قد تتأخر ولادتها ستة أشهر حيث يحتمل كون الولد من هذا السابي ويحتمل أنه كان ممن قبله",
+        "end_time": 3807.93,
+        "formatted_timestamp": "1:03:14",
+        "highlighted_content": null,
+        "id": 25119173,
+        "start_time": 3794.278,
+        "url": "https://faqieh.com/ar/media/826187?t=3794.278"
+      },
+      {
+        "content": "فعلى تقدير كونه من السابي يكون ولدا له ويتوارثان والتقدير الثاني نكمل غدا ان شاء الله هذا ما تيسر صلى الله عليه وسلم",
+        "end_time": 3823.674,
+        "formatted_timestamp": "1:03:28",
+        "highlighted_content": null,
+        "id": 25119174,
+        "start_time": 3808.262,
+        "url": "https://faqieh.com/ar/media/826187?t=3808.262"
+      }
+    ],
+    "segments_count": 218,
+    "url": "https://faqieh.com/ar/media/826187"
+  }
+}

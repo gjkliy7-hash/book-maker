@@ -1,0 +1,80 @@
+# ماذا لو كان الدين بالرأي؟ | الشيخ عبد القادر شيبة الحمد رحمه الله
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/316626/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/316626/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/316626/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 316626,
+    "segments": [
+      {
+        "content": "يعني ميز الله امة محمد عليه الصلاة والسلام على جميع امم باساس واحد وهي ان امة محمد لا يثبت عندها حكم الا اذا كان من كتاب الله او من سنة رسول الله",
+        "end_time": 21.8,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 14257554,
+        "start_time": 1.25,
+        "url": "https://faqieh.com/ar/media/316626?t=1.25"
+      },
+      {
+        "content": "ووضع علماء الشريعة هاي اصول الفقه اصول الفقه اصول الفقه معناها ان لم يكن له اصل في هذا ما هو فقه حتى ولو سماها اهل فقه فجعل الكتاب الكريم القرآن العظيم",
+        "end_time": 41.6,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 14257555,
+        "start_time": 23.35,
+        "url": "https://faqieh.com/ar/media/316626?t=23.35"
+      },
+      {
+        "content": "والسنة النبوية السنة النبوية ودليل العقل المبكي على براءة الذمه اللي هو النفي الاصلي واجماع الصحابة طبعا هذا هو طبعا اكثر اهل العلم على الاجماع العامة ما هو اجماع الصحابة لحالهم. اجماع الصحابة واجماع غير الصحابة فان محمد لا تجتمع على ظلال",
+        "end_time": 61.65,
+        "formatted_timestamp": "0:42",
+        "highlighted_content": null,
+        "id": 14257556,
+        "start_time": 42.05,
+        "url": "https://faqieh.com/ar/media/316626?t=42.05"
+      },
+      {
+        "content": "وشرع من قبلنا اذا لم يرد في شرعنا ما يناقضه الشرع من قبلان المنسوب لعيسى وموسى والانبياء اذا لم يجز في شرعنا ما يناقضه ما يناقضه والقياس والمصالح المرسلة هذي كلها تعتبر وان كان في اكثرها خلاف وانما المجمع عليه انه لا يكون فقها الا اذا كان مبني على الكتاب والسنة",
+        "end_time": 90.1,
+        "formatted_timestamp": "1:03",
+        "highlighted_content": null,
+        "id": 14257557,
+        "start_time": 63.75,
+        "url": "https://faqieh.com/ar/media/316626?t=63.75"
+      },
+      {
+        "content": "اجماع الصحابة ودليل العقل المبكى على براءة الذمة على براءة الذمة. هذا معروف عند علماء الاصول ويقول بعض علمائنا من السلف الصالح لو كان الدين بالرائي لك الظاهر الباطن يعني جهة الارض اولى بمسح الخف من اعلاه",
+        "end_time": 109,
+        "formatted_timestamp": "1:30",
+        "highlighted_content": null,
+        "id": 14257558,
+        "start_time": 90.1,
+        "url": "https://faqieh.com/ar/media/316626?t=90.1"
+      },
+      {
+        "content": "انت بتمشي على الارض خف على الارض اللي يلامس الاب يحتاج الى طهارة اسفله لكن انت ما تمسح يقول علي ابن ابي طالب لو كان الدين بالرأي كان باطن الخف اعلم اولى من ظاهره",
+        "end_time": 124.4,
+        "formatted_timestamp": "1:49",
+        "highlighted_content": null,
+        "id": 14257559,
+        "start_time": 109.6,
+        "url": "https://faqieh.com/ar/media/316626?t=109.6"
+      },
+      {
+        "content": "يعني ما كانت تمسح الظاهر من فوق تمسح الباطن من تحت لكن احنا علينا الاتباع بشرط ان يكون الخبر صحيحا. هذه الفرق اللي بيننا وبين جميع الامم",
+        "end_time": 136.65,
+        "formatted_timestamp": "2:04",
+        "highlighted_content": null,
+        "id": 14257560,
+        "start_time": 124.65,
+        "url": "https://faqieh.com/ar/media/316626?t=124.65"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/316626"
+  }
+}
