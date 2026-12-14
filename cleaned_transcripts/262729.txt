@@ -1,0 +1,440 @@
+# 01 | دورة في العقيدة الطحاوية
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/262729/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/262729/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/262729/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 262729،
+"segments": [
+{
+"content": "بسم الله الرحمن الرحيم. الحمد لله رب العالمين وصلواته وسلامته وعشرين. أما بعد قال المصنف رحمه الله في بدايتها قال الإمام أبو جعفر أحمد الطحاوي الوراق"،
+"end_time": 14. 736،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 24757568،
+"start_time": 0. 934،
+"url": "https://faqieh. com/ar/media/262729؟ t=0. 934"
+}،
+{
+"content": "هذا ذكر بيان معتقد أهل السنة والجماعة على فقهاء الملة هذه العقيدة تسمى العقيدة الطحاوية"،
+"end_time": 24. 464،
+"formatted_timestamp": "0: 14"،
+"highlighted_content": null،
+"id": 24757569،
+"start_time": 14. 736،
+"url": "https://faqieh. com/ar/media/262729؟ t=14. 736"
+}،
+{
+"content": "نسبة لمصنفها رحمه الله وهو الإمام أحمد بن محمد بن سلامة الأزدي من أزد الطحاوي نسبة إلى قرية في مصر اسمها طحا وهو من أعلام الإسلام قال عنه الإمام الذهبي"،
+"end_time": 41. 76،
+"formatted_timestamp": "0: 24"،
+"highlighted_content": null،
+"id": 24757570،
+"start_time": 24. 464،
+"url": "https://faqieh. com/ar/media/262729؟ t=24. 464"
+}،
+{
+"content": "الإمام الثقة، وأثنى عليه ابن كثير أيضا في البداية والنهاية، قال: ثقة عدل إمام حجة."،
+"end_time": 54. 896،
+"formatted_timestamp": "0: 41"،
+"highlighted_content": null،
+"id": 24757571،
+"start_time": 41. 76،
+"url": "https://faqieh. com/ar/media/262729؟ t=41. 76"
+}،
+{
+"content": "وهو أحد الجهاد من الحفاظ، والإمام أبو جعفر فقيه ومحدث وممن صنف في العقيدة."،
+"end_time": 70. 266،
+"formatted_timestamp": "0: 54"،
+"highlighted_content": null،
+"id": 24757572،
+"start_time": 54. 896،
+"url": "https://faqieh. com/ar/media/262729؟ t=54. 896"
+}،
+{
+"content": "مصنفاته مثلا في الحديث مشكل الآثار كتاب معاني الآثار أيضا وفي الفقه نوادر الفقهاء وفي العقيدة الطحاوية ومما يميز"،
+"end_time": 85. 146،
+"formatted_timestamp": "1: 10"،
+"highlighted_content": null،
+"id": 24757573،
+"start_time": 70. 374،
+"url": "https://faqieh. com/ar/media/262729؟ t=70. 374"
+}،
+{
+"content": "هذا المصنف، أولا أنه من المتون المتقدمة جدا في هذه الأمة."،
+"end_time": 94. 362،
+"formatted_timestamp": "1: 25"،
+"highlighted_content": null،
+"id": 24757574،
+"start_time": 85. 222،
+"url": "https://faqieh. com/ar/media/262729؟ t=85. 222"
+}،
+{
+"content": "الإمام الصحابي رحمه الله توفي سنة ثلاثمئة وواحد وعشرين يعني يكاد يكون قد شارف القرون المفضلة ثلاثمئة وواحد وعشرين"،
+"end_time": 106. 618،
+"formatted_timestamp": "1: 34"،
+"highlighted_content": null،
+"id": 24757575،
+"start_time": 94. 822،
+"url": "https://faqieh. com/ar/media/262729؟ t=94. 822"
+}،
+{
+"content": "وأجمعت الأمة على جلالته والثناء عليه ومدحه رحمه الله، ولأن المصنف رحمه الله حنفي وعاش في بيئة حنفية،"،
+"end_time": 121. 952،
+"formatted_timestamp": "1: 47"،
+"highlighted_content": null،
+"id": 24757576،
+"start_time": 107. 174،
+"url": "https://faqieh. com/ar/media/262729؟ t=107. 174"
+}،
+{
+"content": "صدر عقيدته بأن هذه العقيدة هو ما يعتقده أئمتكم أيها الأحناف من إمامهم أبي حنيفة ومن تلميذيه أبي يوسف ومحمد بن الحسن الشيباني كان يقول هذا ما يعتقده الإمام أبو حنيفة وتلامذته"،
+"end_time": 141. 68،
+"formatted_timestamp": "2: 01"،
+"highlighted_content": null،
+"id": 24757577،
+"start_time": 121. 952،
+"url": "https://faqieh. com/ar/media/262729؟ t=121. 952"
+}،
+{
+"content": "فخذوا هذا المعتقد واعتقدوه. وهذه هي الميزة الأولى للطحاوية. متقدمة الميزة الثانية أنها مختصرة فليست عقيدة طويلة وإنما هي مختصرة شاملة جامعة الأمر الثالث أنها سهلة الحفظ ألفاظها سهلة واضحة ليست فيها صعوبة"،
+"end_time": 169. 594،
+"formatted_timestamp": "2: 21"،
+"highlighted_content": null،
+"id": 24757578،
+"start_time": 141. 68،
+"url": "https://faqieh. com/ar/media/262729؟ t=141. 68"
+}،
+{
+"content": "الأمر الرابع أنها شاملة، كيف شاملة؟ شاملة لموضوعين اثنين ذكرها المصنف رحمه الله في المقدمة قال: معتقدين في أصول الدين مثل الإيمان بالله واليوم الآخر والملائكة وكتب النبيين"،
+"end_time": 189. 36،
+"formatted_timestamp": "2: 49"،
+"highlighted_content": null،
+"id": 24757579،
+"start_time": 169. 606،
+"url": "https://faqieh. com/ar/media/262729؟ t=169. 606"
+}،
+{
+"content": "إذا قال معتقدين في اصول الدين والامر الثاني في معتقد أهل السنه والجماعه في الاسماء والصفات وغيرها في الاسماء والصفات ولا شيء مثله واثبات ان الله عز وجل يتكلم كما سياتي وشمع"،
+"end_time": 208. 88،
+"formatted_timestamp": "3: 09"،
+"highlighted_content": null،
+"id": 24757580،
+"start_time": 189. 36،
+"url": "https://faqieh. com/ar/media/262729؟ t=189. 36"
+}،
+{
+"content": "أصول الدين من أركان الإيمان الستة وغيرها فشملت أحكام السحرة والكهان ونحو ذلك كما سيأتي فهي شاملة هذا مما يميز"،
+"end_time": 224. 544،
+"formatted_timestamp": "3: 28"،
+"highlighted_content": null،
+"id": 24757581،
+"start_time": 208. 88،
+"url": "https://faqieh. com/ar/media/262729؟ t=208. 88"
+}،
+{
+"content": "العقيدة، وكتب الله عز وجل لها القبول، فحفظها طلاب العلم على مر العصور، وتسابقوا على شرحها تصنيفا وشرحا لفظيا."،
+"end_time": 239. 6،
+"formatted_timestamp": "3: 44"،
+"highlighted_content": null،
+"id": 24757582،
+"start_time": 224. 544،
+"url": "https://faqieh. com/ar/media/262729؟ t=224. 544"
+}،
+{
+"content": "لغزير فائدتها وجزالة ألفاظها -رحمه الله-، وإذا قيل: ما هو موضوع العقيدة الفحاوية؟ موضوعها أمران اثنان:"،
+"end_time": 251. 136،
+"formatted_timestamp": "3: 59"،
+"highlighted_content": null،
+"id": 24757583،
+"start_time": 239. 6،
+"url": "https://faqieh. com/ar/media/262729؟ t=239. 6"
+}،
+{
+"content": "الامر الاول هو ما ذكره قال هذا ذكر بيان معتقد أهل السنه والجماعه ثم بعد ذلك ذكر ما هو هذا الموضوع الذي شمله وهو ما يعتقدون في اصول الدين قال وما يعتقدون من اصول"،
+"end_time": 270. 864،
+"formatted_timestamp": "4: 11"،
+"highlighted_content": null،
+"id": 24757584،
+"start_time": 251. 136،
+"url": "https://faqieh. com/ar/media/262729؟ t=251. 136"
+}،
+{
+"content": "فهذا هو موضوع العقيده الطحاويه اصول الدين ذكر اصول الدين وذكر معتقد أهل السنه والجماعه في غير اصول الدين كما يظهر في العقيده كما سياتي ذلك قال هذا ذكر بيان معتقد أهل السنه والجماعه على فقهاء"،
+"end_time": 290. 384،
+"formatted_timestamp": "4: 30"،
+"highlighted_content": null،
+"id": 24757585،
+"start_time": 270. 864،
+"url": "https://faqieh. com/ar/media/262729؟ t=270. 864"
+}،
+{
+"content": "فقهاء الملة يعني على فقهاء ملة الإسلام وكأنه يقول لهم هذا معتقد الإمام أبي حنيفة وتلامذته فخذوا به قال الإمام"،
+"end_time": 306. 592،
+"formatted_timestamp": "4: 50"،
+"highlighted_content": null،
+"id": 24757586،
+"start_time": 290. 384،
+"url": "https://faqieh. com/ar/media/262729؟ t=290. 384"
+}،
+{
+"content": "أبي حنيفة النعمان بن ثابت الكوفي وإليه ينسب المذهب وهو إمام عظيم جليل نفع الله عز وجل به، قال الإمام الشافعي: ما من فقيه في يده محبره إلا والإمام أبي حنيفة له عليه فضل، وآخذ بآرائه ثلة كثيرة من المسلمين."،
+"end_time": 332. 026،
+"formatted_timestamp": "5: 06"،
+"highlighted_content": null،
+"id": 24757587،
+"start_time": 306. 592،
+"url": "https://faqieh. com/ar/media/262729؟ t=306. 592"
+}،
+{
+"content": "وهو رحمه الله من كبار العباد إضافة إلى أنه من العلماء قالوا وأبي يوسف يعقوب بن إبراهيم الأنصاري هذا تلميذ الإمام أبي حنيفة"،
+"end_time": 347. 29،
+"formatted_timestamp": "5: 32"،
+"highlighted_content": null،
+"id": 24757588،
+"start_time": 332. 486،
+"url": "https://faqieh. com/ar/media/262729؟ t=332. 486"
+}،
+{
+"content": "وقد كان قاضيا ولقب بقاضي القضاة وان كان هذا اللفظ لا يصح لكن لقب في عصره بهذا اللفظ يعني رئيس القضاة في عصره وكان من قضاة الحذاق الاذكياء"،
+"end_time": 359. 28،
+"formatted_timestamp": "5: 47"،
+"highlighted_content": null،
+"id": 24757589،
+"start_time": 347. 43،
+"url": "https://faqieh. com/ar/media/262729؟ t=347. 43"
+}،
+{
+"content": "قال وأبي عبد الله محمد بن الحسن الشيباني، هذا من تلاميذ أيضا أبي حنيفة، وهذان من أبرز طلاب وتلاميذ أبي حنيفة رحمه الله، قال: رضوان الله عليهم أجمعين."،
+"end_time": 375. 216،
+"formatted_timestamp": "5: 59"،
+"highlighted_content": null،
+"id": 24757590،
+"start_time": 359. 28،
+"url": "https://faqieh. com/ar/media/262729؟ t=359. 28"
+}،
+{
+"content": "وهذه اللفظه اللي رضوان الله عليه اجمعين تصح للصحابه ولغير الصحابه لكن اصطلح أنها تكون للصحابه لان الله قال عن الصحابه رضي الله عنهم وارضوا عنهم ومعنى رضوان الله عليهم اجمعين يعني يا رب ارضى عنهم فهو دعاء ويصح ان تقول لصاحبك الله يرضى عنك"،
+"end_time": 394. 928،
+"formatted_timestamp": "6: 15"،
+"highlighted_content": null،
+"id": 24757591،
+"start_time": 375. 216،
+"url": "https://faqieh. com/ar/media/262729؟ t=375. 216"
+}،
+{
+"content": "أو رضي الله عنك يعني يا رب ارضى عن هذا الرجل وهو دعاء ما في باس يعني لو يعني ان هذه الدعوه ليست خاصه بالصحابه فقط بل يجوز لمن بعدهم من باب الدعاء على الخبر أما الصحابه من باب الخبر وتدعو"،
+"end_time": 414. 448،
+"formatted_timestamp": "6: 34"،
+"highlighted_content": null،
+"id": 24757592،
+"start_time": 394. 928،
+"url": "https://faqieh. com/ar/media/262729؟ t=394. 928"
+}،
+{
+"content": "ادعو وقد فعل الله سبحانه يعني ان تقول يا ربي ارضى عنهم وقد اخبرتنا في كتابك بانك قد رضيت عنهم قال وما يعتقدون من اصول الدين هذا ما ذكر في العقيده الطحاويه الاول أهل السنه والجماعه هنا اصول الدين"،
+"end_time": 433. 968،
+"formatted_timestamp": "6: 54"،
+"highlighted_content": null،
+"id": 24757593،
+"start_time": 414. 448،
+"url": "https://faqieh. com/ar/media/262729؟ t=414. 448"
+}،
+{
+"content": "من الإيمان بالله واليوم الاخر الملائكه والكتاب والنبيين والقدر قال وما يعتقدون من اصول الدين ويدينون به رب العالمين يدينون به رب العالمين يعني اعتقدوا واتخذوا ذلك دينا لهم اعتقدوا اصول الدين واعتقدوا مذهب أهل السنه"،
+"end_time": 453. 488،
+"formatted_timestamp": "7: 13"،
+"highlighted_content": null،
+"id": 24757594،
+"start_time": 433. 968،
+"url": "https://faqieh. com/ar/media/262729؟ t=433. 968"
+}،
+{
+"content": "أنه جماعة واتخذوه دينا لهم وأعلنوه فقوله ذكر بيان ذكر مذهب أهل السنة وذكر أصول الدين قالوا بأن هذين الأمرين قد دانوا به هؤلاء أبو حنيفة وأبو يوسف ومحمد بن الحسن الشيباني"،
+"end_time": 473. 232،
+"formatted_timestamp": "7: 33"،
+"highlighted_content": null،
+"id": 24757595،
+"start_time": 453. 488،
+"url": "https://faqieh. com/ar/media/262729؟ t=453. 488"
+}،
+{
+"content": "فاحتذوا حذوهم، قال: فنقول في توحيد الله معتقدين بتوفيق الله. هنا أمران: الأمر الأول القول، والأمر الثاني الاعتقاد. وهذا هو الإيمان مع العمل بالجوارح."،
+"end_time": 493. 136،
+"formatted_timestamp": "7: 53"،
+"highlighted_content": null،
+"id": 24757596،
+"start_time": 473. 232،
+"url": "https://faqieh. com/ar/media/262729؟ t=473. 232"
+}،
+{
+"content": "نقول ونعتقد. فالإيمان لابد من إقرار ولابد من اعتقاد مع عمل جوارح."،
+"end_time": 503. 418،
+"formatted_timestamp": "8: 13"،
+"highlighted_content": null،
+"id": 24757597،
+"start_time": 493. 136،
+"url": "https://faqieh. com/ar/media/262729؟ t=493. 136"
+}،
+{
+"content": "فنقول ذلك ونحن معتقدونه ونعمل بالجوارح أيضا. نقول في توحيد الله معتقدين بتوفيق الله، يعني بما من الله عز وجل علينا فيه من التوفيق لهذا الدين والسداد له."،
+"end_time": 522. 096،
+"formatted_timestamp": "8: 23"،
+"highlighted_content": null،
+"id": 24757598،
+"start_time": 503. 43،
+"url": "https://faqieh. com/ar/media/262729؟ t=503. 43"
+}،
+{
+"content": "نقول ونحن مفتخرون بذلك قل بفضل الله ورحمتك بذلك فليفرحوا هو خير مما يجمعون ان الله واحد لا شريك له يعني نقول ونعتقد ونعمل بما تضمنته تلك الكلمه وذلك الاعتقاد نقول"،
+"end_time": 541. 792،
+"formatted_timestamp": "8: 42"،
+"highlighted_content": null،
+"id": 24757599،
+"start_time": 522. 096،
+"url": "https://faqieh. com/ar/media/262729؟ t=522. 096"
+}،
+{
+"content": "ان الله واحد لا شريك له تمام كما قال سبحانه وما امروا إلا ليعبدوا الله مخلصين له الدين وقال سبحانه أنهم كانوا إذا قيل أنهم لا اله إلا الله يستكبرون والنبي صلى الله عليه وسلم كان يقول"،
+"end_time": 561. 36،
+"formatted_timestamp": "9: 01"،
+"highlighted_content": null،
+"id": 24757600،
+"start_time": 541. 792،
+"url": "https://faqieh. com/ar/media/262729؟ t=541. 792"
+}،
+{
+"content": "صلاة الفجر كان سلم يقول من قال لا اله إلا الله وحده لا شريك له ملك وحده وعن كل شيء قدير عشر مرات وفي اللفظ الاخر من قاله مئة مرة حصل له كذا جره الله من الشيطان كنت له ميت حسن حطانا من خطيئة كان كعاشق عشر رقاب وقوله"،
+"end_time": 580. 88،
+"formatted_timestamp": "9: 21"،
+"highlighted_content": null،
+"id": 24757601،
+"start_time": 561. 36،
+"url": "https://faqieh. com/ar/media/262729؟ t=561. 36"
+}،
+{
+"content": "إن الله واحد كما قال سبحانه قل هو الله أحد وقال وهو الواحد القهار سبحانه فأنا أعتقد بأن الله واحد لا معبود بحق سواه لا شريك له تأكيد الجملة الأولى"،
+"end_time": 599. 168،
+"formatted_timestamp": "9: 40"،
+"highlighted_content": null،
+"id": 24757602،
+"start_time": 580. 88،
+"url": "https://faqieh. com/ar/media/262729؟ t=580. 88"
+}،
+{
+"content": "فإذا كان واحد معناه لا شريك له، لكن صيغة هذه الكلمة لا شريك له من باب التأكيد كما قال سبحانه وما أمروا إلا ليعبدوا إلهاً واحداً لا إله إلا هو سبحانه عما يشركون وقال سبحانه قل إن صلاتي ونسكي ومحياي"،
+"end_time": 618. 896،
+"formatted_timestamp": "9: 59"،
+"highlighted_content": null،
+"id": 24757603،
+"start_time": 599. 168،
+"url": "https://faqieh. com/ar/media/262729؟ t=599. 168"
+}،
+{
+"content": "مماتي لله رب العالمين لا شريك له بذلك امرت وانا أول مسلم ان الله واحد لا شريك له ولا شيء مثله ولا شيء يعجزه ولا اله إلا الله ولا شيء مثله كما قال سبحانه ليس كمثله شيء وهو السميع البصير ليس كمثل"،
+"end_time": 638. 416،
+"formatted_timestamp": "10: 18"،
+"highlighted_content": null،
+"id": 24757604،
+"start_time": 618. 896،
+"url": "https://faqieh. com/ar/media/262729؟ t=618. 896"
+}،
+{
+"content": "شيء في ذاته، ولا في أسمائه وصفاته، ولا في افعاله في هذه الامور الثلاثه الله سبحانه ليس كمثله شيء والكاف هنا للتاكيد وليس للتشبيه يعني ليس شيء مثله البته سبحانه ليس كمثله شيء وهو السميع البصير وقال سبحانه ولم يكن له كفوا أحد الله ليس له"،
+"end_time": 663. 536،
+"formatted_timestamp": "10: 38"،
+"highlighted_content": null،
+"id": 24757605،
+"start_time": 638. 416،
+"url": "https://faqieh. com/ar/media/262729؟ t=638. 416"
+}،
+{
+"content": "ولا مثيل ولا نظير ولا شيء مثله ولا شيء يعجزه يعني هو القوي قال سبحانه وهو القوي"،
+"end_time": 675. 952،
+"formatted_timestamp": "11: 03"،
+"highlighted_content": null،
+"id": 24757606،
+"start_time": 663. 536،
+"url": "https://faqieh. com/ar/media/262729؟ t=663. 536"
+}،
+{
+"content": "العزيز، وقال: إن الله هو الرزاق ذو القوة المتين، وقال: إنما أمره إذا أراد شيء أن يقول له: كن فيكون."،
+"end_time": 687. 168،
+"formatted_timestamp": "11: 15"،
+"highlighted_content": null،
+"id": 24757607،
+"start_time": 675. 952،
+"url": "https://faqieh. com/ar/media/262729؟ t=675. 952"
+}،
+{
+"content": "تمام هو قال سبحان الجبار المتكبر سبحان الله عما يشركون وقال ان الله على كل شيء قدير والجن عجبت من ذلك وقالت وانا ظننا ان لن نعجز الله في الارض ولن نعجزه هربا ظنينا ظننا ذلك"،
+"end_time": 706. 768،
+"formatted_timestamp": "11: 27"،
+"highlighted_content": null،
+"id": 24757608،
+"start_time": 687. 168،
+"url": "https://faqieh. com/ar/media/262729؟ t=687. 168"
+}،
+{
+"content": "والله عز وجل لا يعجزه شيء ياتي بما يخطر علي العقول وبما لا يخطر علي العقول وياتي بالامر المعتاد وبما"،
+"end_time": 720. 944،
+"formatted_timestamp": "11: 46"،
+"highlighted_content": null،
+"id": 24757609،
+"start_time": 706. 768،
+"url": "https://faqieh. com/ar/media/262729؟ t=706. 768"
+}،
+{
+"content": "ليس بمعتاد كالايات والمعجزات ولا شيء يعجزه ولا اله غيره قوله ولا اله غيره تاكيد الجمله الاولى ان الله واحد هنا ولا اله غيره يعني مستحق للعباده فلانه لا شيء"،
+"end_time": 740. 592،
+"formatted_timestamp": "12: 00"،
+"highlighted_content": null،
+"id": 24757610،
+"start_time": 720. 944،
+"url": "https://faqieh. com/ar/media/262729؟ t=720. 944"
+}،
+{
+"content": "مثله ولا شيء يعجزه فلا إله غيره اعتقادا جازما لا إله غيره يعني لا معبود سواه قال سبحانه"،
+"end_time": 751. 616،
+"formatted_timestamp": "12: 20"،
+"highlighted_content": null،
+"id": 24757611،
+"start_time": 740. 592،
+"url": "https://faqieh. com/ar/media/262729؟ t=740. 592"
+}،
+{
+"content": "وهو الذي في السماء اله وفي الارض اله يعني مالوف في السماء معبود في السماء ومعبود في الارض يعني يعبده أهل السماوات ويعبده أهل الارض وهو الذي في السماء اله وفي الارض اله وهو الحكيم العليم سبحانه ولا اله غيره كما قال لا اله إلا هو"،
+"end_time": 771. 216،
+"formatted_timestamp": "12: 31"،
+"highlighted_content": null،
+"id": 24757612،
+"start_time": 751. 616،
+"url": "https://faqieh. com/ar/media/262729؟ t=751. 616"
+}،
+{
+"content": "سبحانه عما يشركون وقال سبحانه رفيع الدرجات ذو العرش وقال سبحانه أيضاً ولا اله غيره قل هو الله أحد وهو الواحد القهار وهكذا فتبين ما سبق"،
+"end_time": 790. 976،
+"formatted_timestamp": "12: 51"،
+"highlighted_content": null،
+"id": 24757613،
+"start_time": 771. 216،
+"url": "https://faqieh. com/ar/media/262729؟ t=771. 216"
+}،
+{
+"content": "أن المصنف رحمه الله وضع هذه العقيدة المختصرة الجامعة الشاملة على معتقد أهل السنة والجماعة وذكر فيها أصول الدين وذكر في صدرها ومطلعها أصول الدين. الله أعلم وصلى الله وسلم على نبينا محمد وعلى آله وأصحابه أجمعين."،
+"end_time": 810. 17،
+"formatted_timestamp": "13: 10"،
+"highlighted_content": null،
+"id": 24757614،
+"start_time": 790. 976،
+"url": "https://faqieh. com/ar/media/262729؟ t=790. 976"
+}
+]،
+"segments_count": 47،
+"url": "https://faqieh. com/ar/media/262729"
+}
+}

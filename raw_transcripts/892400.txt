@@ -1,0 +1,80 @@
+# 53 - سبب تفضيل القرآن الكريم على غيره من الكتب السماوية - عثمان الخميس
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/892400/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/892400/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/892400/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 892400,
+    "segments": [
+      {
+        "content": "بعد ان ذكر كتاب موسى واتينا موسى الكتاب وجعلنا هدى لبني اسرائيل الان ذكر الكتاب الذي ارسله الى انزله على محمد صلى الله عليه وسلم وهو اعظم من كتاب موسى وان كان كتاب موسى كلام الله فكذلك كلام كتاب محمد ايضا هو كلام",
+        "end_time": 19.888,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24020956,
+        "start_time": 0.07,
+        "url": "https://faqieh.com/ar/media/892400?t=0.07"
+      },
+      {
+        "content": "الله جل وعلا ولكنه افضل من حيث ما تضمنه لانه به كملت الشريعه وهو الكتاب الخاتم القران الكريم افضل من التوراه وافضل من الانجيل وافضل من الزبور وافضل من الصحف افضل كتاب انزله الله تبارك وتعالى وتعهد بحفظه",
+        "end_time": 39.536,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 24020957,
+        "start_time": 19.888,
+        "url": "https://faqieh.com/ar/media/892400?t=19.888"
+      },
+      {
+        "content": "جل في علاه يقول ان هذا القران وفيه قراءتان القران والقران القران بهمزه بدون ند القران والقران قرا بهما النبي صلى الله عليه وسلم ان هذا القران يهدي للتي هي اقوم",
+        "end_time": 59.354,
+        "formatted_timestamp": "0:39",
+        "highlighted_content": null,
+        "id": 24020958,
+        "start_time": 39.536,
+        "url": "https://faqieh.com/ar/media/892400?t=39.536"
+      },
+      {
+        "content": "كما قال سبحانه وتعالى الحمد لله الذي أنزل على عبده الكتاب ولم يجعل له عوجا قيما قيم يهدي للتي هي أقوم أي التي هي أصح وأظهر",
+        "end_time": 74.976,
+        "formatted_timestamp": "0:59",
+        "highlighted_content": null,
+        "id": 24020959,
+        "start_time": 59.59,
+        "url": "https://faqieh.com/ar/media/892400?t=59.59"
+      },
+      {
+        "content": "وفيها الصلاح وفيها الاحسان وفيها قوام كما يقولون في العباده في المعاملات في حياتكم كلها كيف كيف تبيعون كيف تشترون كيف تتزوجون كيف تطلقون",
+        "end_time": 94.672,
+        "formatted_timestamp": "1:14",
+        "highlighted_content": null,
+        "id": 24020960,
+        "start_time": 74.976,
+        "url": "https://faqieh.com/ar/media/892400?t=74.976"
+      },
+      {
+        "content": "كيف تتعاملون مع بعضكم البعض؟ كيف تعبدون الله تبارك وتعالى؟ دين كامل اليوم اكملت لكم دينكم واتممت عليكم نعمتي ورضيت لكم الاسلام دينا فهذه منه من الله تبارك وتعالى يمتن بها على عباده انه انزل على",
+        "end_time": 114.192,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 24020961,
+        "start_time": 94.672,
+        "url": "https://faqieh.com/ar/media/892400?t=94.672"
+      },
+      {
+        "content": "محمد الكتاب الذي يهدي للتي هي أقوم أي أصلح وأفضل وأفضل من غيرها نعم",
+        "end_time": 124.8,
+        "formatted_timestamp": "1:54",
+        "highlighted_content": null,
+        "id": 24020962,
+        "start_time": 114.192,
+        "url": "https://faqieh.com/ar/media/892400?t=114.192"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/892400"
+  }
+}

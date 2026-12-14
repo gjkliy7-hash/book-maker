@@ -1,0 +1,89 @@
+# فتاوى الألباني {{4911}} هل التهليلات العَشر مقيَّدة بِدُبُرِ الصلوات؟
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/792478/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/792478/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/792478/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 792478,
+    "segments": [
+      {
+        "content": "شيخي في صغير الشمري وتهليلات العشر بعد صلاه الفجر وبعد صلاه المغرب يقول حكوما بان هذه التهليلات من عرض الاذكار في الصباح والمساء وليست مقيده قبل الصلوات مباشره ولعلكم",
+        "end_time": 19.536,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24888422,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/792478?t=0.0"
+      },
+      {
+        "content": "ما اطلعتم على كتابه في هذه المسألة؟ كتاب من؟ صغير الشمري، صغير الشمري. أي نعم. أي نعم. كتاب التوحيد ما اطلعتم عليه؟ ما اطلعتم عليه. رأيكم في هذا القول",
+        "end_time": 36.128,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 24888423,
+        "start_time": 19.536,
+        "url": "https://faqieh.com/ar/media/792478?t=19.536"
+      },
+      {
+        "content": "وخلاصة القول أن هل التهليلات العشر مقيده قبل الصلوات؟ نعم، نحن كنا نقول بفرش القيد.",
+        "end_time": 51.92,
+        "formatted_timestamp": "0:36",
+        "highlighted_content": null,
+        "id": 24888424,
+        "start_time": 36.128,
+        "url": "https://faqieh.com/ar/media/792478?t=36.128"
+      },
+      {
+        "content": "وجدنا له شاهدا من حديث أبي الدرداء وضمناه إلى ما تقدم من مشهود له فيه ضعف لأنه المشهود له فيه ضعف كنا لا نقول بالخير لما وجدنا له الشاهد",
+        "end_time": 71.536,
+        "formatted_timestamp": "0:51",
+        "highlighted_content": null,
+        "id": 24888425,
+        "start_time": 51.92,
+        "url": "https://faqieh.com/ar/media/792478?t=51.92"
+      },
+      {
+        "content": "وهو في معجم الطبراني الكبير سنة بالحي، حديث أبي الدرداء في معجم الطبراني",
+        "end_time": 79.616,
+        "formatted_timestamp": "1:11",
+        "highlighted_content": null,
+        "id": 24888426,
+        "start_time": 71.536,
+        "url": "https://faqieh.com/ar/media/792478?t=71.536"
+      },
+      {
+        "content": "والله احنا عندما اصدر هذا الكتاب توقفنا حتى نرى الكتاب ايش عنوانه؟ ضعيف كتاب التوحيد. سبحان الله هذا نهي عنه فتره. كتاب التوحيد ضعيف كتاب التوحيد. ضعيف كتاب التوحيد. ايوه يعني خرج الاحاديث.",
+        "end_time": 99.216,
+        "formatted_timestamp": "1:19",
+        "highlighted_content": null,
+        "id": 24888427,
+        "start_time": 79.616,
+        "url": "https://faqieh.com/ar/media/792478?t=79.616"
+      },
+      {
+        "content": "الحديث التي في كتاب التوحيد وتكلم عنها. انا اظن هذا تقريبه تقريب يعني من قريب نعم بتوسعه. لا لا ليس محقق يعني كما يستشهد بك ويستشهد باخونا الدوسري في تصحيحه ولكن لم يعني كانه يريد المقارنه",
+        "end_time": 118.736,
+        "formatted_timestamp": "1:39",
+        "highlighted_content": null,
+        "id": 24888428,
+        "start_time": 99.216,
+        "url": "https://faqieh.com/ar/media/792478?t=99.216"
+      },
+      {
+        "content": "خصوصا في التهليلات العشر لأنها ليست مقيدة بدروس السرطان {الله يصلي وي",
+        "end_time": 140.058,
+        "formatted_timestamp": "1:58",
+        "highlighted_content": null,
+        "id": 24888429,
+        "start_time": 118.736,
+        "url": "https://faqieh.com/ar/media/792478?t=118.736"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/792478"
+  }
+}

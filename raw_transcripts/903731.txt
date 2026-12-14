@@ -1,0 +1,1646 @@
+# الدروس العلمية لفضيلة الشيخ أ.د. سليمان بن سليم الله الرحيلي - كتاب التوحيد
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/903731/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/903731/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/903731/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 903731,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته الحمد لله رب العالمين والصلاة والسلام الأتمان الأكملان على المبعوث رحمة للعالمين وعلى آله وصحبه أجمعين أما بعد فمعاشر الفضلاء",
+        "end_time": 29.786,
+        "formatted_timestamp": "0:06",
+        "highlighted_content": null,
+        "id": 23191291,
+        "start_time": 6.2780000000000005,
+        "url": "https://faqieh.com/ar/media/903731?t=6.2780000000000005"
+      },
+      {
+        "content": "يا من أكرمكم الله عز وجل بأن تكونوا في مسجد رسول الله صلى الله عليه وسلم وقد صليتم فيه الفجر ونحن نرجو جميعا ان نكون في ذمة الله عز وجل ثم جلستم في مجلس علم",
+        "end_time": 53.808,
+        "formatted_timestamp": "0:30",
+        "highlighted_content": null,
+        "id": 23191292,
+        "start_time": 30.502,
+        "url": "https://faqieh.com/ar/media/903731?t=30.502"
+      },
+      {
+        "content": "ترجونا فضله وبركته وما أعده الله عز وجل لمن جلس مثله",
+        "end_time": 66.074,
+        "formatted_timestamp": "0:53",
+        "highlighted_content": null,
+        "id": 23191293,
+        "start_time": 53.808,
+        "url": "https://faqieh.com/ar/media/903731?t=53.808"
+      },
+      {
+        "content": "ينبغي علينا ونحن كذلك أن نستشعر عظم نعمة ربنا علينا وأن نشكره على هذه النعمة العظيمة",
+        "end_time": 81.946,
+        "formatted_timestamp": "1:08",
+        "highlighted_content": null,
+        "id": 23191294,
+        "start_time": 68.838,
+        "url": "https://faqieh.com/ar/media/903731?t=68.838"
+      },
+      {
+        "content": "نجتمع في هذا الدرس على شرح كتاب التوحيد لشيخ الاسلام محمد بن عبد الوهاب رحمه الله عز وجل وسائر علماء المسلمين ودرس التوحيد درس",
+        "end_time": 102.192,
+        "formatted_timestamp": "1:22",
+        "highlighted_content": null,
+        "id": 23191295,
+        "start_time": 82.438,
+        "url": "https://faqieh.com/ar/media/903731?t=82.438"
+      },
+      {
+        "content": "درس لعموم المسلمين والمسلمات. درس للعوام من المسلمين والمسلمات. ولطلاب العلم من المسلمين والمسلمات. بل وللعلماء",
+        "end_time": 120.736,
+        "formatted_timestamp": "1:42",
+        "highlighted_content": null,
+        "id": 23191296,
+        "start_time": 102.192,
+        "url": "https://faqieh.com/ar/media/903731?t=102.192"
+      },
+      {
+        "content": "من المسلمين والمسلمات درس التوحيد لا يعلو عليه أحد ولا يستغني عنه فرد درس التوحيد درس العمر",
+        "end_time": 138.97,
+        "formatted_timestamp": "2:00",
+        "highlighted_content": null,
+        "id": 23191297,
+        "start_time": 120.736,
+        "url": "https://faqieh.com/ar/media/903731?t=120.736"
+      },
+      {
+        "content": "وينبغي على المسلم وهو يدرس التوحيد أن يستحضر أربعة مقاصد الأول أن يحرس توحيده فإن أثمن",
+        "end_time": 158.682,
+        "formatted_timestamp": "2:19",
+        "highlighted_content": null,
+        "id": 23191298,
+        "start_time": 139.878,
+        "url": "https://faqieh.com/ar/media/903731?t=139.878"
+      },
+      {
+        "content": "ما عند الإنسان على الإطلاق هو التوحيد والشيء الثمين يحرص صاحبه على حراسته وألا يغفل عنه طرفة عين",
+        "end_time": 175.77,
+        "formatted_timestamp": "2:39",
+        "highlighted_content": null,
+        "id": 23191299,
+        "start_time": 159.174,
+        "url": "https://faqieh.com/ar/media/903731?t=159.174"
+      },
+      {
+        "content": "فكيف إذا علم أن في المنطقة لصوصا يريدون سرقة ما عنده من الأشياء الثمينة واليوم؟",
+        "end_time": 190.784,
+        "formatted_timestamp": "2:56",
+        "highlighted_content": null,
+        "id": 23191300,
+        "start_time": 176.038,
+        "url": "https://faqieh.com/ar/media/903731?t=176.038"
+      },
+      {
+        "content": "نحن نعيش في زمن كثر فيه اللصوص الذين يحاولون ان يسرقوا توحيدنا وان يحرمونا من هذه النعمه لا كثرهم الله ولا حقق لهم غايه فينبغي",
+        "end_time": 210.448,
+        "formatted_timestamp": "3:10",
+        "highlighted_content": null,
+        "id": 23191301,
+        "start_time": 190.784,
+        "url": "https://faqieh.com/ar/media/903731?t=190.784"
+      },
+      {
+        "content": "ينبغي علينا أن نستحضر هذا المقصد عند دراسة التوحيد، أن نحرس توحيدنا، وتوحيد من تحت رعايتنا من أهلينا.",
+        "end_time": 226.81,
+        "formatted_timestamp": "3:30",
+        "highlighted_content": null,
+        "id": 23191302,
+        "start_time": 210.448,
+        "url": "https://faqieh.com/ar/media/903731?t=210.448"
+      },
+      {
+        "content": "والأمر الثاني تقوية توحيد المسلم، فإن التوحيد والإيمان يخلقان ويضعفان",
+        "end_time": 247.024,
+        "formatted_timestamp": "3:47",
+        "highlighted_content": null,
+        "id": 23191303,
+        "start_time": 227.782,
+        "url": "https://faqieh.com/ar/media/903731?t=227.782"
+      },
+      {
+        "content": "إذا لم يتعاهدهما المسلم فالتوحيد والإيمان كالشجرة عظيمة الثمر",
+        "end_time": 261.338,
+        "formatted_timestamp": "4:07",
+        "highlighted_content": null,
+        "id": 23191304,
+        "start_time": 247.024,
+        "url": "https://faqieh.com/ar/media/903731?t=247.024"
+      },
+      {
+        "content": "إذا لم يتعاهدها صاحبها بالسقي والرعاية والحماية من الأعشاب الضارة",
+        "end_time": 275.136,
+        "formatted_timestamp": "4:22",
+        "highlighted_content": null,
+        "id": 23191305,
+        "start_time": 262.982,
+        "url": "https://faqieh.com/ar/media/903731?t=262.982"
+      },
+      {
+        "content": "وإزالة الأعشاب الضارة من حولها فإنها تبدأ بالجفاف وإذا حصل لها شيء من الجفاف سهل كسرها وأما الأمر الثالث",
+        "end_time": 294.714,
+        "formatted_timestamp": "4:35",
+        "highlighted_content": null,
+        "id": 23191306,
+        "start_time": 275.136,
+        "url": "https://faqieh.com/ar/media/903731?t=275.136"
+      },
+      {
+        "content": "فهو تقوية العلم بالتوحيد. فالعلم بالتوحيد رأس العلوم. وتقوية العلم بالتوحيد سلاح الموحد يواجه به الشبهات",
+        "end_time": 313.946,
+        "formatted_timestamp": "4:54",
+        "highlighted_content": null,
+        "id": 23191307,
+        "start_time": 294.918,
+        "url": "https://faqieh.com/ar/media/903731?t=294.918"
+      },
+      {
+        "content": "ويجاهد في سبيل الله بالذب عن التوحيد ومدافعة كلام أهل الباطل والأمر الرابع إغاظة شياطين الجن والإنس",
+        "end_time": 334.074,
+        "formatted_timestamp": "5:14",
+        "highlighted_content": null,
+        "id": 23191308,
+        "start_time": 314.502,
+        "url": "https://faqieh.com/ar/media/903731?t=314.502"
+      },
+      {
+        "content": "فإن أعظم ما يغيظ الشيطان التوحيد وإن الشيطان يغتاظ غيظا شديدا",
+        "end_time": 347.312,
+        "formatted_timestamp": "5:35",
+        "highlighted_content": null,
+        "id": 23191309,
+        "start_time": 335.078,
+        "url": "https://faqieh.com/ar/media/903731?t=335.078"
+      },
+      {
+        "content": "إذا ذكر المسلمون التوحيد وتذاكروا التوحيد وكذلك شياطين الإنس الذين جعلوا جهدهم في دعوة الناس إلى الشرك وإلى عبادة القبور فإنه يغيظهم",
+        "end_time": 367.056,
+        "formatted_timestamp": "5:47",
+        "highlighted_content": null,
+        "id": 23191310,
+        "start_time": 347.312,
+        "url": "https://faqieh.com/ar/media/903731?t=347.312"
+      },
+      {
+        "content": "أيضا شديدا أن يدرس التوحيد وأن يتذاكر التوحيد فينبغي علينا ونحن ندرس التوحيد أن نستحضر هذه المقاصد الأربعة وأن",
+        "end_time": 384.858,
+        "formatted_timestamp": "6:07",
+        "highlighted_content": null,
+        "id": 23191311,
+        "start_time": 367.056,
+        "url": "https://faqieh.com/ar/media/903731?t=367.056"
+      },
+      {
+        "content": "نتقرب بها إلى الله سبحانه وتعالى لا زلنا معاشر الفضلاء نشرح في باب فضل التوحيد وما يكفر من الذنوب",
+        "end_time": 400.752,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 23191312,
+        "start_time": 386.086,
+        "url": "https://faqieh.com/ar/media/903731?t=386.086"
+      },
+      {
+        "content": "ولا زلنا نشرح في حديث عبادة رضي الله عنه حيث شرحنا جملة منه ولم نكمله فيتفضل الابن فايز وفقه الله والسامعين يذكرنا بالحديث",
+        "end_time": 419.29,
+        "formatted_timestamp": "6:40",
+        "highlighted_content": null,
+        "id": 23191313,
+        "start_time": 400.752,
+        "url": "https://faqieh.com/ar/media/903731?t=400.752"
+      },
+      {
+        "content": "الحمد لله رب العالمين والصلاة والسلام على المبعوث رحمة للعالمين",
+        "end_time": 425.136,
+        "formatted_timestamp": "6:59",
+        "highlighted_content": null,
+        "id": 23191314,
+        "start_time": 419.302,
+        "url": "https://faqieh.com/ar/media/903731?t=419.302"
+      },
+      {
+        "content": "نبينا محمد وعلى آله وصحبه أجمعين اللهم اغفر لنا ولشيخنا وللمسلمين والمسلمات أما بعد فيقول المصنف رحمه الله وعن عبادة بن الصامت رضي الله عنه قال قال رسول الله صلى الله عليه وسلم",
+        "end_time": 444.528,
+        "formatted_timestamp": "7:05",
+        "highlighted_content": null,
+        "id": 23191315,
+        "start_time": 425.136,
+        "url": "https://faqieh.com/ar/media/903731?t=425.136"
+      },
+      {
+        "content": "من شهد أن لا إله إلا الله وحده لا شريك له",
+        "end_time": 448.864,
+        "formatted_timestamp": "7:24",
+        "highlighted_content": null,
+        "id": 23191316,
+        "start_time": 444.528,
+        "url": "https://faqieh.com/ar/media/903731?t=444.528"
+      },
+      {
+        "content": "وأن محمدا عبده ورسوله وأن عيسى عبد الله ورسوله وكلمته ألقاها إلى مريم وروح منه والجنة حق والنار حق أدخله الله الجنة على ما كان من العمل أخرجاه",
+        "end_time": 465.466,
+        "formatted_timestamp": "7:28",
+        "highlighted_content": null,
+        "id": 23191317,
+        "start_time": 448.864,
+        "url": "https://faqieh.com/ar/media/903731?t=448.864"
+      },
+      {
+        "content": "نعم هذا الحديث العظيم الصحيح في غاية الصحة المتفق عليه بين الشيخين فيه بشارة عظيمة",
+        "end_time": 481.818,
+        "formatted_timestamp": "7:45",
+        "highlighted_content": null,
+        "id": 23191318,
+        "start_time": 465.542,
+        "url": "https://faqieh.com/ar/media/903731?t=465.542"
+      },
+      {
+        "content": "وقد شرعنا في شرحه في المجلس الماضي وشرحنا جملا منه وشرحنا قول نبينا صلى الله عليه وسلم وان محمدا عبده ورسوله وقلنا",
+        "end_time": 501.082,
+        "formatted_timestamp": "8:02",
+        "highlighted_content": null,
+        "id": 23191319,
+        "start_time": 482.022,
+        "url": "https://faqieh.com/ar/media/903731?t=482.022"
+      },
+      {
+        "content": "إن محمدا صلى الله عليه وسلم بشر ليس له من الألوهية شيء ولكنه شرف بالرسالة فهو عبد لا يعبد",
+        "end_time": 519.258,
+        "formatted_timestamp": "8:21",
+        "highlighted_content": null,
+        "id": 23191320,
+        "start_time": 501.094,
+        "url": "https://faqieh.com/ar/media/903731?t=501.094"
+      },
+      {
+        "content": "ورسول شرِّف بالرسالة، يُتَّبَع ويُصدَّق صلى الله عليه وسلم، وقلنا",
+        "end_time": 532.896,
+        "formatted_timestamp": "8:39",
+        "highlighted_content": null,
+        "id": 23191321,
+        "start_time": 519.846,
+        "url": "https://faqieh.com/ar/media/903731?t=519.846"
+      },
+      {
+        "content": "إن في هذه الجملة الشريفة العظيمة أن محمدا عبده ورسوله ردا على طائفتين طائفة الغلاة",
+        "end_time": 548.218,
+        "formatted_timestamp": "8:52",
+        "highlighted_content": null,
+        "id": 23191322,
+        "start_time": 532.896,
+        "url": "https://faqieh.com/ar/media/903731?t=532.896"
+      },
+      {
+        "content": "في النبي صلى الله عليه وسلم الذين يجعلون له ما لم يجعله الله له وعلى الجفاة",
+        "end_time": 561.178,
+        "formatted_timestamp": "9:08",
+        "highlighted_content": null,
+        "id": 23191323,
+        "start_time": 548.774,
+        "url": "https://faqieh.com/ar/media/903731?t=548.774"
+      },
+      {
+        "content": "الذين ينزلون رسولنا صلى الله عليه وسلم عن منزلته اللائقة به فهناك غلاة",
+        "end_time": 575.258,
+        "formatted_timestamp": "9:22",
+        "highlighted_content": null,
+        "id": 23191324,
+        "start_time": 562.246,
+        "url": "https://faqieh.com/ar/media/903731?t=562.246"
+      },
+      {
+        "content": "في نبينا صلى الله عليه وسلم يرفعونه فوق منزلته التي شرفه الله بها ويجعلون له ما لله سبحانه وتعالى",
+        "end_time": 593.306,
+        "formatted_timestamp": "9:35",
+        "highlighted_content": null,
+        "id": 23191325,
+        "start_time": 575.782,
+        "url": "https://faqieh.com/ar/media/903731?t=575.782"
+      },
+      {
+        "content": "فمثلا يقولون ويرددون وينشدون إن النبي صلى الله عليه وسلم يملك الدنيا وضرتها فيملك الدنيا والآخرة وهي من جوده",
+        "end_time": 614.202,
+        "formatted_timestamp": "9:54",
+        "highlighted_content": null,
+        "id": 23191326,
+        "start_time": 594.726,
+        "url": "https://faqieh.com/ar/media/903731?t=594.726"
+      },
+      {
+        "content": "يعطي الدنيا والآخرة لمن يشاء وأنه يعلم الغيط فهو صلى الله عليه وسلم بزعمهم يعلم ما في اللوح المحفوظ",
+        "end_time": 632.346,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 23191327,
+        "start_time": 614.47,
+        "url": "https://faqieh.com/ar/media/903731?t=614.47"
+      },
+      {
+        "content": "وما جرى به القلم بل هذا من بعض علمه وليس كل علمه وأنه لا نجاة لأحد يوم القيامة إلا بفضله",
+        "end_time": 652.026,
+        "formatted_timestamp": "10:33",
+        "highlighted_content": null,
+        "id": 23191328,
+        "start_time": 633.478,
+        "url": "https://faqieh.com/ar/media/903731?t=633.478"
+      },
+      {
+        "content": "ويجعلون له ما لله من العبادة كلها أو بعضها وينشدون ذلك كما تعلمون في البردة وهم إما",
+        "end_time": 670.874,
+        "formatted_timestamp": "10:52",
+        "highlighted_content": null,
+        "id": 23191329,
+        "start_time": 652.134,
+        "url": "https://faqieh.com/ar/media/903731?t=652.134"
+      },
+      {
+        "content": "أناس يهدون بما لا يفهمون وهذا بعيد وإما أناس بالله يشركون",
+        "end_time": 682.682,
+        "formatted_timestamp": "11:12",
+        "highlighted_content": null,
+        "id": 23191330,
+        "start_time": 672.294,
+        "url": "https://faqieh.com/ar/media/903731?t=672.294"
+      },
+      {
+        "content": "ويرفعون النبي صلى الله عليه وسلم فوق منزلته فيالله العجب ما تركوا شيئا لله إلا جعلوه لرسول الله",
+        "end_time": 697.466,
+        "formatted_timestamp": "11:23",
+        "highlighted_content": null,
+        "id": 23191331,
+        "start_time": 683.686,
+        "url": "https://faqieh.com/ar/media/903731?t=683.686"
+      },
+      {
+        "content": "صلى الله عليه وسلم وخالفوا ما جاء به رسول الله",
+        "end_time": 704.986,
+        "formatted_timestamp": "11:37",
+        "highlighted_content": null,
+        "id": 23191332,
+        "start_time": 697.798,
+        "url": "https://faqieh.com/ar/media/903731?t=697.798"
+      },
+      {
+        "content": "صلى الله عليه وسلم، فما اتبعوه في اعظم ما جاء به صلى الله عليه وسلم و وقعوا فيما نهى عنه رسول الله صلى الله عليه وسلم واشتد نكيره على من",
+        "end_time": 723.898,
+        "formatted_timestamp": "11:45",
+        "highlighted_content": null,
+        "id": 23191333,
+        "start_time": 705.158,
+        "url": "https://faqieh.com/ar/media/903731?t=705.158"
+      },
+      {
+        "content": "فعل أقل القليل منه ولم يجعلوه عبدا لله بل جعلوه شريكا لله حتى في الربوبية والعياذ بالله",
+        "end_time": 742.426,
+        "formatted_timestamp": "12:04",
+        "highlighted_content": null,
+        "id": 23191334,
+        "start_time": 724.326,
+        "url": "https://faqieh.com/ar/media/903731?t=724.326"
+      },
+      {
+        "content": "وهو صلى الله عليه وسلم ورب الكعبه منهم ومن اعتقادهم بريء ليس منهم وليسوا منه صلى الله عليه وسلم بل هو لهم عدو مباين",
+        "end_time": 763.472,
+        "formatted_timestamp": "12:24",
+        "highlighted_content": null,
+        "id": 23191335,
+        "start_time": 744.326,
+        "url": "https://faqieh.com/ar/media/903731?t=744.326"
+      },
+      {
+        "content": "صلى الله عليه وسلم وفيها رد على الجفاة الذين ينزلون رسولنا صلى الله عليه وسلم عن منزلته اللائقة به فمنهم من لا يقيم لقوله وزنا",
+        "end_time": 783.04,
+        "formatted_timestamp": "12:43",
+        "highlighted_content": null,
+        "id": 23191336,
+        "start_time": 763.472,
+        "url": "https://faqieh.com/ar/media/903731?t=763.472"
+      },
+      {
+        "content": "ويقول إنه كلام بشر كسائر البشر لسنا مطالبين بالعمل به وإنما نعمل بالقرآن وهؤلاء كذابون كفار",
+        "end_time": 802.042,
+        "formatted_timestamp": "13:03",
+        "highlighted_content": null,
+        "id": 23191337,
+        "start_time": 783.04,
+        "url": "https://faqieh.com/ar/media/903731?t=783.04"
+      },
+      {
+        "content": "كذابون لأنهم لو كانوا يعملون بالقرآن لعملوا بسنة النبي صلى الله عليه وسلم كفار لأنهم ما حققوا شهادة أن محمدا رسول الله صلى الله عليه وسلم",
+        "end_time": 825.082,
+        "formatted_timestamp": "13:23",
+        "highlighted_content": null,
+        "id": 23191338,
+        "start_time": 803.59,
+        "url": "https://faqieh.com/ar/media/903731?t=803.59"
+      },
+      {
+        "content": "ولا يقيمون ومنهم من لا يقيم لهديه وزنا فنجدهم معظمين للبدع مسارعين إليها",
+        "end_time": 841.946,
+        "formatted_timestamp": "13:46",
+        "highlighted_content": null,
+        "id": 23191339,
+        "start_time": 826.502,
+        "url": "https://faqieh.com/ar/media/903731?t=826.502"
+      },
+      {
+        "content": "وبمقدار ذلك فيهم ينقص حبهم للسنة أبى الله أن يجتمع حب البدعة",
+        "end_time": 856.41,
+        "formatted_timestamp": "14:02",
+        "highlighted_content": null,
+        "id": 23191340,
+        "start_time": 842.95,
+        "url": "https://faqieh.com/ar/media/903731?t=842.95"
+      },
+      {
+        "content": "وحب السنة الصادق على درجة سواء بل كلما عظم حب البدعة في القلب قل حب السنة في القلب",
+        "end_time": 877.05,
+        "formatted_timestamp": "14:17",
+        "highlighted_content": null,
+        "id": 23191341,
+        "start_time": 857.254,
+        "url": "https://faqieh.com/ar/media/903731?t=857.254"
+      },
+      {
+        "content": "وكلما عمل العبد بالبدع كلما قلّ عمله بالسنن بل إن بعض الغلاة",
+        "end_time": 893.306,
+        "formatted_timestamp": "14:37",
+        "highlighted_content": null,
+        "id": 23191342,
+        "start_time": 877.318,
+        "url": "https://faqieh.com/ar/media/903731?t=877.318"
+      },
+      {
+        "content": "يرفعون بشرا فوق النبي صلى الله عليه وسلم من جهه كونه رسولا فبعض الغلاه يقولون ان الاولياء اعظم قدرا ومنزله عند الله",
+        "end_time": 913.754,
+        "formatted_timestamp": "14:53",
+        "highlighted_content": null,
+        "id": 23191343,
+        "start_time": 893.798,
+        "url": "https://faqieh.com/ar/media/903731?t=893.798"
+      },
+      {
+        "content": "من الرسل والأنبياء من جهة كونهم رسلا وأنبياء كما قال قائلهم مقام النبوة في برزخ فويق الرسول ودون الولي فالمراتب عندهم الرسول ثم أعلى منه النبي ثم أعلى الولي",
+        "end_time": 939.898,
+        "formatted_timestamp": "15:13",
+        "highlighted_content": null,
+        "id": 23191344,
+        "start_time": 913.798,
+        "url": "https://faqieh.com/ar/media/903731?t=913.798"
+      },
+      {
+        "content": "فهم يرون أن الولي فوق رسول الله صلى الله عليه وسلم من جهة كونه رسولا",
+        "end_time": 952.41,
+        "formatted_timestamp": "15:40",
+        "highlighted_content": null,
+        "id": 23191345,
+        "start_time": 940.774,
+        "url": "https://faqieh.com/ar/media/903731?t=940.774"
+      },
+      {
+        "content": "ولكن يقولون النبي صلى الله عليه وسلم سيد الاولياء فهو شرف من حيث كونه وليا لا من جهه كونه نبيا رسولا تعالى الله عما يقول الظالمون",
+        "end_time": 971.674,
+        "formatted_timestamp": "15:52",
+        "highlighted_content": null,
+        "id": 23191346,
+        "start_time": 952.902,
+        "url": "https://faqieh.com/ar/media/903731?t=952.902"
+      },
+      {
+        "content": "وشرف الله رسوله صلى الله عليه وسلم عن هذه المقامات التي هي دون قدره ودون منزلته صلى الله عليه وسلم",
+        "end_time": 991.84,
+        "formatted_timestamp": "16:12",
+        "highlighted_content": null,
+        "id": 23191347,
+        "start_time": 972.614,
+        "url": "https://faqieh.com/ar/media/903731?t=972.614"
+      },
+      {
+        "content": "فأولئك غلاة وهؤلاء جفاة وأهل الحق والسنة",
+        "end_time": 1000.186,
+        "formatted_timestamp": "16:31",
+        "highlighted_content": null,
+        "id": 23191348,
+        "start_time": 991.84,
+        "url": "https://faqieh.com/ar/media/903731?t=991.84"
+      },
+      {
+        "content": "الذين يسيرون في طريق الجنه متبعين لمن دل عليها صلى الله عليه وسلم يشهدون ان محمدا صلى الله عليه وسلم عبد",
+        "end_time": 1021.216,
+        "formatted_timestamp": "16:41",
+        "highlighted_content": null,
+        "id": 23191349,
+        "start_time": 1001.478,
+        "url": "https://faqieh.com/ar/media/903731?t=1001.478"
+      },
+      {
+        "content": "ليس له من الالوهية شيء ورسول كان أشرف الأنبياء والمرسلين وأشرف بني آدم بل وعلى التحقيق",
+        "end_time": 1039.93,
+        "formatted_timestamp": "17:01",
+        "highlighted_content": null,
+        "id": 23191350,
+        "start_time": 1021.216,
+        "url": "https://faqieh.com/ar/media/903731?t=1021.216"
+      },
+      {
+        "content": "أشرف خلق الله أجمعين صلى الله عليه وسلم لا يوجد موحد يقول إنا",
+        "end_time": 1055.866,
+        "formatted_timestamp": "17:19",
+        "highlighted_content": null,
+        "id": 23191351,
+        "start_time": 1039.942,
+        "url": "https://faqieh.com/ar/media/903731?t=1039.942"
+      },
+      {
+        "content": "محمدا صلى الله عليه وسلم بشر كسائر البشر مطلقا هكذا بل يقول هو بشر",
+        "end_time": 1069.434,
+        "formatted_timestamp": "17:36",
+        "highlighted_content": null,
+        "id": 23191352,
+        "start_time": 1056.934,
+        "url": "https://faqieh.com/ar/media/903731?t=1056.934"
+      },
+      {
+        "content": "كسائر البشر من جهة صفات البشرية ومن جهة كونه عبدا لله سبحانه وتعالى ليس له من الألوهية شيء",
+        "end_time": 1085.68,
+        "formatted_timestamp": "17:50",
+        "highlighted_content": null,
+        "id": 23191353,
+        "start_time": 1070.022,
+        "url": "https://faqieh.com/ar/media/903731?t=1070.022"
+      },
+      {
+        "content": "ولكنه بشر شرفه الله بالرساله صلى الله عليه وسلم كما قال ربنا سبحانه قل انما انا بشر مثلكم يوحى الي انما الهكم اله",
+        "end_time": 1105.392,
+        "formatted_timestamp": "18:05",
+        "highlighted_content": null,
+        "id": 23191354,
+        "start_time": 1085.68,
+        "url": "https://faqieh.com/ar/media/903731?t=1085.68"
+      },
+      {
+        "content": "إله واحد. قل إنما أنا بشر مثلكم ليس لي من الألوهية شيء ولكني لست كسائر البشر وإنما أنا رسول يوحى إلي وأعظم ما يوحى إلي أنما إلهكم إله واحد",
+        "end_time": 1126.042,
+        "formatted_timestamp": "18:25",
+        "highlighted_content": null,
+        "id": 23191355,
+        "start_time": 1105.392,
+        "url": "https://faqieh.com/ar/media/903731?t=1105.392"
+      },
+      {
+        "content": "وهذا سبحان الله فيه تقرير الحق والرد على الغلاه والرد على الجفا في آية واحدة وقوله صلى الله عليه وسلم وأن عيسى عبد الله ورسوله",
+        "end_time": 1149.69,
+        "formatted_timestamp": "18:49",
+        "highlighted_content": null,
+        "id": 23191356,
+        "start_time": 1129.734,
+        "url": "https://faqieh.com/ar/media/903731?t=1129.734"
+      },
+      {
+        "content": "المسلمون يؤمنون بالرسل والأنبياء عليهم السلام جميعا يؤمنون بمن عرفوهم على وجه التفصيل",
+        "end_time": 1170.874,
+        "formatted_timestamp": "19:10",
+        "highlighted_content": null,
+        "id": 23191357,
+        "start_time": 1150.118,
+        "url": "https://faqieh.com/ar/media/903731?t=1150.118"
+      },
+      {
+        "content": "ومن لم يعرفوهم على وجه التفصيل يؤمنون بهم على وجه الاجمال وليس هذا الا في امه محمد صلى الله عليه وسلم لا توجد امه تؤمن بالانبياء عليهم السلام جميعا",
+        "end_time": 1191.802,
+        "formatted_timestamp": "19:32",
+        "highlighted_content": null,
+        "id": 23191358,
+        "start_time": 1172.23,
+        "url": "https://faqieh.com/ar/media/903731?t=1172.23"
+      },
+      {
+        "content": "إلا أمة محمد صلى الله عليه وسلم نحن نؤمن ونشهد أن محمدا عبد الله ورسوله",
+        "end_time": 1204.896,
+        "formatted_timestamp": "19:53",
+        "highlighted_content": null,
+        "id": 23191359,
+        "start_time": 1193.062,
+        "url": "https://faqieh.com/ar/media/903731?t=1193.062"
+      },
+      {
+        "content": "وأن عيسى عليه السلام عبد الله ورسوله وأن موسى عليه السلام عبد الله ورسوله وهكذا في سائر الأنبياء نعرف لهم فضلهم ونحرم تنقصهم",
+        "end_time": 1223.322,
+        "formatted_timestamp": "20:04",
+        "highlighted_content": null,
+        "id": 23191360,
+        "start_time": 1204.896,
+        "url": "https://faqieh.com/ar/media/903731?t=1204.896"
+      },
+      {
+        "content": "ولو في سبيل مدح رسول الله صلى الله عليه وسلم فتفضيل النبي صلى الله عليه وسلم على الأنبياء إن كان من باب القدح في بعض الأنبياء فهو حرام",
+        "end_time": 1241.968,
+        "formatted_timestamp": "20:24",
+        "highlighted_content": null,
+        "id": 23191361,
+        "start_time": 1224.23,
+        "url": "https://faqieh.com/ar/media/903731?t=1224.23"
+      },
+      {
+        "content": "وإن كان من باب بيان منزلة النبي صلى الله عليه وسلم التي جعلها الله له فهو حق وقول صدق عيسى عليه السلام نشهد أنه عبد الله",
+        "end_time": 1260.314,
+        "formatted_timestamp": "20:41",
+        "highlighted_content": null,
+        "id": 23191362,
+        "start_time": 1241.968,
+        "url": "https://faqieh.com/ar/media/903731?t=1241.968"
+      },
+      {
+        "content": "وأنه رسول الله هو عبد لله لا يعبد ورسول صادق عليه السلام وفي هذا أيضا رد على الغلاة",
+        "end_time": 1278.682,
+        "formatted_timestamp": "21:01",
+        "highlighted_content": null,
+        "id": 23191363,
+        "start_time": 1261.542,
+        "url": "https://faqieh.com/ar/media/903731?t=1261.542"
+      },
+      {
+        "content": "والجفاة في حق عيسى عليه السلام فالغلاة أهل الإفراط النصارى الذين يقولون إن عيسى ابن الله وأنه ثالث ثلاثة",
+        "end_time": 1297.978,
+        "formatted_timestamp": "21:18",
+        "highlighted_content": null,
+        "id": 23191364,
+        "start_time": 1278.982,
+        "url": "https://faqieh.com/ar/media/903731?t=1278.982"
+      },
+      {
+        "content": "وبعضهم يقول من عيسى خلق الخلق وبعضهم يقول إن عيسى عليه السلام ما خلق في رحم أمه",
+        "end_time": 1319.258,
+        "formatted_timestamp": "21:40",
+        "highlighted_content": null,
+        "id": 23191365,
+        "start_time": 1300.358,
+        "url": "https://faqieh.com/ar/media/903731?t=1300.358"
+      },
+      {
+        "content": "وإنما هو ابن الله خلق في خارج رحمها ثم جاء فاستأذنها فدخل في رحمها ولا شك أن من قال هذا",
+        "end_time": 1336.346,
+        "formatted_timestamp": "21:59",
+        "highlighted_content": null,
+        "id": 23191366,
+        "start_time": 1319.718,
+        "url": "https://faqieh.com/ar/media/903731?t=1319.718"
+      },
+      {
+        "content": "لا يكون مسلما بل هو كافر ومن علم بهذه المقولات فلم ينفها بل أقرها لا يكون مسلما",
+        "end_time": 1354.426,
+        "formatted_timestamp": "22:18",
+        "highlighted_content": null,
+        "id": 23191367,
+        "start_time": 1338.534,
+        "url": "https://faqieh.com/ar/media/903731?t=1338.534"
+      },
+      {
+        "content": "ونحن نشهد أن عيسى عليه السلام عبد الله فليس ولدا لله ولا شريكا لله وأنه عبد خلقه الله من أم عفيفة بلا أب",
+        "end_time": 1373.402,
+        "formatted_timestamp": "22:36",
+        "highlighted_content": null,
+        "id": 23191368,
+        "start_time": 1356.39,
+        "url": "https://faqieh.com/ar/media/903731?t=1356.39"
+      },
+      {
+        "content": "أنه عبد خلقه الله من أم عفيفة بلا أب وأنه رسول من رسل الله تعالى",
+        "end_time": 1386.01,
+        "formatted_timestamp": "22:54",
+        "highlighted_content": null,
+        "id": 23191369,
+        "start_time": 1374.246,
+        "url": "https://faqieh.com/ar/media/903731?t=1374.246"
+      },
+      {
+        "content": "ولذا جاء في الحديث في رواية عند مسلم وأن عيسى عبد الله ورسوله وابن أمته وابن أمته فليس ابنا لله تعالى وابن",
+        "end_time": 1404.122,
+        "formatted_timestamp": "23:07",
+        "highlighted_content": null,
+        "id": 23191370,
+        "start_time": 1387.526,
+        "url": "https://faqieh.com/ar/media/903731?t=1387.526"
+      },
+      {
+        "content": "وإنما هو ابن مريم وليس ابن زنا والعياذ بالله وقوله صلى الله عليه وسلم",
+        "end_time": 1417.37,
+        "formatted_timestamp": "23:24",
+        "highlighted_content": null,
+        "id": 23191371,
+        "start_time": 1404.518,
+        "url": "https://faqieh.com/ar/media/903731?t=1404.518"
+      },
+      {
+        "content": "أيضا الجفاة نسيت أن أذكرهم وهم اليهود الذين يقولون إن عيسى عليه السلام ابن زنا وينسبونه إلى رجل",
+        "end_time": 1441.37,
+        "formatted_timestamp": "23:43",
+        "highlighted_content": null,
+        "id": 23191372,
+        "start_time": 1423.974,
+        "url": "https://faqieh.com/ar/media/903731?t=1423.974"
+      },
+      {
+        "content": "زنا بتلك المرأة العفيفة بمريم ويزعمون أنه يستحق القتل وأنهم صلبوه ويفخرون بهذا",
+        "end_time": 1458.234,
+        "formatted_timestamp": "24:01",
+        "highlighted_content": null,
+        "id": 23191373,
+        "start_time": 1441.894,
+        "url": "https://faqieh.com/ar/media/903731?t=1441.894"
+      },
+      {
+        "content": "ولا شك أن من قال هذا أيضا ليس بمؤمن بل هو كافر ومن علم بهذه المقالات ولم ينفها فإنه ليس مؤمنا",
+        "end_time": 1472.858,
+        "formatted_timestamp": "24:18",
+        "highlighted_content": null,
+        "id": 23191374,
+        "start_time": 1458.63,
+        "url": "https://faqieh.com/ar/media/903731?t=1458.63"
+      },
+      {
+        "content": "وقوله صلى الله عليه وسلم وكلمته اي ان عيسى عليه السلام خلق بالكلمه التي ارسل الله عز وجل بها جبريل عليه السلام الى مريم العذراء البتول",
+        "end_time": 1494.528,
+        "formatted_timestamp": "24:35",
+        "highlighted_content": null,
+        "id": 23191375,
+        "start_time": 1475.142,
+        "url": "https://faqieh.com/ar/media/903731?t=1475.142"
+      },
+      {
+        "content": "وهي كن، فكان بقول الله له بما تميز عيسى عليه السلام في هذه الكلمة؟ تميز بأن الله أرسل جبريل عليه السلام بهذه الكلمة إلى مريم عليها السلام",
+        "end_time": 1520.794,
+        "formatted_timestamp": "24:54",
+        "highlighted_content": null,
+        "id": 23191376,
+        "start_time": 1494.528,
+        "url": "https://faqieh.com/ar/media/903731?t=1494.528"
+      },
+      {
+        "content": "فقال هذه الكلمة فكان عيسى عليه السلام في رحم أمه كسائر من يكونون في الأرحام ثم وُلد",
+        "end_time": 1541.658,
+        "formatted_timestamp": "25:21",
+        "highlighted_content": null,
+        "id": 23191377,
+        "start_time": 1521.734,
+        "url": "https://faqieh.com/ar/media/903731?t=1521.734"
+      },
+      {
+        "content": "كما يولد المولود وهو عليه السلام من البشر وعاش عيشة البشر وكان يأكل الطعام عليه السلام",
+        "end_time": 1562.01,
+        "formatted_timestamp": "25:43",
+        "highlighted_content": null,
+        "id": 23191378,
+        "start_time": 1543.366,
+        "url": "https://faqieh.com/ar/media/903731?t=1543.366"
+      },
+      {
+        "content": "فهو ليس كلمة كن ليس الكلمة بل كن من كلام الله عز وجل ليست مخلوقة",
+        "end_time": 1576.826,
+        "formatted_timestamp": "26:02",
+        "highlighted_content": null,
+        "id": 23191379,
+        "start_time": 1562.406,
+        "url": "https://faqieh.com/ar/media/903731?t=1562.406"
+      },
+      {
+        "content": "وعيسى عليه السلام بشر مخلوق كما قال ربنا ما المسيح ابن مريم إلا رسول قد خلت من قبله الرسل وأمه صديقة كانا يأكلان الطعام",
+        "end_time": 1594.81,
+        "formatted_timestamp": "26:17",
+        "highlighted_content": null,
+        "id": 23191380,
+        "start_time": 1577.222,
+        "url": "https://faqieh.com/ar/media/903731?t=1577.222"
+      },
+      {
+        "content": "كانا يأكلان الطعام فليس لهما من الألوهية شيء لكنه عليه السلام اختص عن سائر البشر بجزء مما اختص به آدم",
+        "end_time": 1614.362,
+        "formatted_timestamp": "26:35",
+        "highlighted_content": null,
+        "id": 23191381,
+        "start_time": 1595.622,
+        "url": "https://faqieh.com/ar/media/903731?t=1595.622"
+      },
+      {
+        "content": "في خلقه فإن آدم عليه السلام خلق بالكلمة كن فكان ولكنه خلق من تراب من غير أب ولا أم",
+        "end_time": 1633.722,
+        "formatted_timestamp": "26:54",
+        "highlighted_content": null,
+        "id": 23191382,
+        "start_time": 1614.598,
+        "url": "https://faqieh.com/ar/media/903731?t=1614.598"
+      },
+      {
+        "content": "أما عيسى عليه السلام فخلق بالكلمة كن فكان لكنه خلق في رحم أمه بدون أب",
+        "end_time": 1650.138,
+        "formatted_timestamp": "27:17",
+        "highlighted_content": null,
+        "id": 23191383,
+        "start_time": 1637.382,
+        "url": "https://faqieh.com/ar/media/903731?t=1637.382"
+      },
+      {
+        "content": "فاختص بجزء مما اختص به ادم عليه السلام في خلقه ولم يشارك احد من بني ادم عيسى عليه السلام في هذا ولذلك هو كلمه الله",
+        "end_time": 1670.938,
+        "formatted_timestamp": "27:31",
+        "highlighted_content": null,
+        "id": 23191384,
+        "start_time": 1651.27,
+        "url": "https://faqieh.com/ar/media/903731?t=1651.27"
+      },
+      {
+        "content": "بهذا المعنى وقوله صلى الله عليه وسلم ألقاها إلى مريم يدل على أن عيسى عليه السلام خلق في رحم مريم عليها السلام",
+        "end_time": 1689.146,
+        "formatted_timestamp": "27:51",
+        "highlighted_content": null,
+        "id": 23191385,
+        "start_time": 1671.238,
+        "url": "https://faqieh.com/ar/media/903731?t=1671.238"
+      },
+      {
+        "content": "وليس كما يقول الغلاه النصارى في كتبهم المحرفه ان عيسى عليه السلام جاء الى مريم فاستاذنها يعني جاء مخلوقا وهو ابن الله",
+        "end_time": 1708.73,
+        "formatted_timestamp": "28:09",
+        "highlighted_content": null,
+        "id": 23191386,
+        "start_time": 1689.382,
+        "url": "https://faqieh.com/ar/media/903731?t=1689.382"
+      },
+      {
+        "content": "إلى مريم فاستأذنها فأذنت له فدخل تعالى الله عما يقول الظالمون علوا كبيرا ويزعمون أن استئذانه انما هو من باب الأدب",
+        "end_time": 1727.034,
+        "formatted_timestamp": "28:28",
+        "highlighted_content": null,
+        "id": 23191387,
+        "start_time": 1708.998,
+        "url": "https://faqieh.com/ar/media/903731?t=1708.998"
+      },
+      {
+        "content": "وانه عندما دخل رحم امه فرش فراشا في رحم امه وقال لا يكلمني احد الا بعد تسعه اشهر فاعجب من هذه الخرافات",
+        "end_time": 1746.426,
+        "formatted_timestamp": "28:47",
+        "highlighted_content": null,
+        "id": 23191388,
+        "start_time": 1727.366,
+        "url": "https://faqieh.com/ar/media/903731?t=1727.366"
+      },
+      {
+        "content": "وكيف لعب الشيطان بالقوم. وانظر الى ضعف عقولهم. عيسى عليه السلام خلق بكلمه كن القيت الى مريم عليها السلام فخلق في رحم امه.",
+        "end_time": 1769.434,
+        "formatted_timestamp": "29:10",
+        "highlighted_content": null,
+        "id": 23191389,
+        "start_time": 1750.022,
+        "url": "https://faqieh.com/ar/media/903731?t=1750.022"
+      },
+      {
+        "content": "ولذلك هو ابن مريم عليهما السلام وقوله صلى الله عليه وسلم وروح منه يعني روح من الله سبحانه وتعالى اي نفخت فيه الروح التي هي من امر الله",
+        "end_time": 1789.274,
+        "formatted_timestamp": "29:29",
+        "highlighted_content": null,
+        "id": 23191390,
+        "start_time": 1769.99,
+        "url": "https://faqieh.com/ar/media/903731?t=1769.99"
+      },
+      {
+        "content": "سبحانه وتعالى فعيسى عليه السلام كلمة الله وروح الله ففي حديث الشفاعة يوم القيامة يقول موسى عليه السلام للناس ولكن ائتوا عيسى عبد الله ورسوله وكلمة الله وروحه",
+        "end_time": 1825.082,
+        "formatted_timestamp": "29:49",
+        "highlighted_content": null,
+        "id": 23191391,
+        "start_time": 1789.446,
+        "url": "https://faqieh.com/ar/media/903731?t=1789.446"
+      },
+      {
+        "content": "ولكن اتوا عيسى عبد الله ورسوله وكلمة الله وروحه هذا عند البخاري وعند مسلم ولكن اتوا عيسى روح الله وكلمته",
+        "end_time": 1843.706,
+        "formatted_timestamp": "30:26",
+        "highlighted_content": null,
+        "id": 23191392,
+        "start_time": 1826.534,
+        "url": "https://faqieh.com/ar/media/903731?t=1826.534"
+      },
+      {
+        "content": "قال النبي صلى الله عليه وسلم: فيأتون عيسى روح الله وكلمته وهذه الإضافة إضافة تشريف لأن المقام",
+        "end_time": 1861.146,
+        "formatted_timestamp": "30:44",
+        "highlighted_content": null,
+        "id": 23191393,
+        "start_time": 1844.038,
+        "url": "https://faqieh.com/ar/media/903731?t=1844.038"
+      },
+      {
+        "content": "مقام تشريف وتكريم وكل مخلوق أضيف إلى الله لمزية خصه بها",
+        "end_time": 1874.074,
+        "formatted_timestamp": "31:01",
+        "highlighted_content": null,
+        "id": 23191394,
+        "start_time": 1861.19,
+        "url": "https://faqieh.com/ar/media/903731?t=1861.19"
+      },
+      {
+        "content": "ككعبة الله وبيت الله وناقة الله فهذه الإضافة إضافة تشريف وتكريم إضافة مخلوق إلى خالقه",
+        "end_time": 1889.338,
+        "formatted_timestamp": "31:14",
+        "highlighted_content": null,
+        "id": 23191395,
+        "start_time": 1874.502,
+        "url": "https://faqieh.com/ar/media/903731?t=1874.502"
+      },
+      {
+        "content": "تشريفا له وتكريما له لمزية فيه وقد قال العلماء",
+        "end_time": 1899.482,
+        "formatted_timestamp": "31:30",
+        "highlighted_content": null,
+        "id": 23191396,
+        "start_time": 1890.086,
+        "url": "https://faqieh.com/ar/media/903731?t=1890.086"
+      },
+      {
+        "content": "إن الإضافة إلى الله عز وجل على ثلاثة أنحاء، الأول إضافة ما لا يقوم بنفسه، إضافة ما لا يقوم بنفسه،",
+        "end_time": 1916.762,
+        "formatted_timestamp": "31:40",
+        "highlighted_content": null,
+        "id": 23191397,
+        "start_time": 1900.646,
+        "url": "https://faqieh.com/ar/media/903731?t=1900.646"
+      },
+      {
+        "content": "كيد الله اليد لا تقوم بنفسها وحياة الله وعلم الله وقدرة الله",
+        "end_time": 1932.794,
+        "formatted_timestamp": "31:59",
+        "highlighted_content": null,
+        "id": 23191398,
+        "start_time": 1919.142,
+        "url": "https://faqieh.com/ar/media/903731?t=1919.142"
+      },
+      {
+        "content": "فهذه إضافة صفة إلى متصف بها وهذا يا أخوة ما الذي يضبطه؟ يضبطه أنه لا يقوم بنفسه وأضيف إلى الله سواء كان معنى أو عينا",
+        "end_time": 1952.794,
+        "formatted_timestamp": "32:12",
+        "highlighted_content": null,
+        "id": 23191399,
+        "start_time": 1932.806,
+        "url": "https://faqieh.com/ar/media/903731?t=1932.806"
+      },
+      {
+        "content": "ليس خاصا بالمعاني سواء كان عينا مثل يد الله وجه الله أو معنى مثل علم الله",
+        "end_time": 1968.634,
+        "formatted_timestamp": "32:33",
+        "highlighted_content": null,
+        "id": 23191400,
+        "start_time": 1953.126,
+        "url": "https://faqieh.com/ar/media/903731?t=1953.126"
+      },
+      {
+        "content": "فهذه إضافة صفة إلى موصوف فهذه صفات الله عز وجل",
+        "end_time": 1983.514,
+        "formatted_timestamp": "32:51",
+        "highlighted_content": null,
+        "id": 23191401,
+        "start_time": 1971.046,
+        "url": "https://faqieh.com/ar/media/903731?t=1971.046"
+      },
+      {
+        "content": "بعض أهل العلم يقول إضافة معنى من المعاني والأمر أوسع من المعاني",
+        "end_time": 1996.432,
+        "formatted_timestamp": "33:10",
+        "highlighted_content": null,
+        "id": 23191402,
+        "start_time": 1990.47,
+        "url": "https://faqieh.com/ar/media/903731?t=1990.47"
+      },
+      {
+        "content": "وإنما هو إضافة ما لا يقوم بنفسه إلى الله قد يكون معنى وقد يكون عينا لكن ضابطه أنه لا يقوم بنفسه فاليد",
+        "end_time": 2014.96,
+        "formatted_timestamp": "33:16",
+        "highlighted_content": null,
+        "id": 23191403,
+        "start_time": 1996.432,
+        "url": "https://faqieh.com/ar/media/903731?t=1996.432"
+      },
+      {
+        "content": "لا بد لها من ذات والوجه لا بد له من ذات والعلم لا بد له من عالم والحياة لا بد لها من حي",
+        "end_time": 2028.912,
+        "formatted_timestamp": "33:34",
+        "highlighted_content": null,
+        "id": 23191404,
+        "start_time": 2014.96,
+        "url": "https://faqieh.com/ar/media/903731?t=2014.96"
+      },
+      {
+        "content": "وهكذا والثاني إضافة مخلوق إلى الله لمزية جعلها الله فيه مثل ما قلنا كعبة الله بيت الله",
+        "end_time": 2047.642,
+        "formatted_timestamp": "33:48",
+        "highlighted_content": null,
+        "id": 23191405,
+        "start_time": 2028.912,
+        "url": "https://faqieh.com/ar/media/903731?t=2028.912"
+      },
+      {
+        "content": "روح الله هنا فهذه إضافة تشريف وتكريم والثالث إضافة مخلوق إلى خالقه مثل أرض الله",
+        "end_time": 2066.97,
+        "formatted_timestamp": "34:08",
+        "highlighted_content": null,
+        "id": 23191406,
+        "start_time": 2048.582,
+        "url": "https://faqieh.com/ar/media/903731?t=2048.582"
+      },
+      {
+        "content": "وسماء الله وهذه لا تقتضي تشريفا وانما هي اضافه مخلوق الى من خلقه هذا تقسيم حاصر لكل ما اضيف الى الله ومميز لهذا عن هذا",
+        "end_time": 2087.194,
+        "formatted_timestamp": "34:27",
+        "highlighted_content": null,
+        "id": 23191407,
+        "start_time": 2067.206,
+        "url": "https://faqieh.com/ar/media/903731?t=2067.206"
+      },
+      {
+        "content": "اذا قلنا ان الضابط الاول هو اضافه كل ما لا يقوم بنفسه الى الله سبحانه وتعالى وضابط الثاني والثالث انه اضافه ما يقوم بنفسه الى الله تعالى",
+        "end_time": 2109.05,
+        "formatted_timestamp": "34:49",
+        "highlighted_content": null,
+        "id": 23191408,
+        "start_time": 2089.286,
+        "url": "https://faqieh.com/ar/media/903731?t=2089.286"
+      },
+      {
+        "content": "الكعبة موجودة قائمة نقول كعبة الله هذه إضافة مخلوق إلى الخالق إن كان ذلك لمزية في المضاف إلى الله فهذه إضافة تشريف وتكريم وإن لم يكن لمزية فهذه إضافة خلق",
+        "end_time": 2134.32,
+        "formatted_timestamp": "35:10",
+        "highlighted_content": null,
+        "id": 23191409,
+        "start_time": 2110.342,
+        "url": "https://faqieh.com/ar/media/903731?t=2110.342"
+      },
+      {
+        "content": "أن الله خلقها أو خلقها وقوله صلى الله عليه وسلم والجنة والجنة حق الجنة حق حق وجودها",
+        "end_time": 2150.426,
+        "formatted_timestamp": "35:34",
+        "highlighted_content": null,
+        "id": 23191410,
+        "start_time": 2134.32,
+        "url": "https://faqieh.com/ar/media/903731?t=2134.32"
+      },
+      {
+        "content": "وحق نعيمها خلقها الله وهي موجودة يرحم بها من يشاء من عباده نشهد أن الجنة حق في وجودها",
+        "end_time": 2170.554,
+        "formatted_timestamp": "35:50",
+        "highlighted_content": null,
+        "id": 23191411,
+        "start_time": 2150.886,
+        "url": "https://faqieh.com/ar/media/903731?t=2150.886"
+      },
+      {
+        "content": "موجودة خلقها الله سبحانه وتعالى وزُيِّنَت لأهلها وحق في نعيمها فو الله كل ما ذكره الله عز وجل من النعيم في كتابه او على لسان رسوله صلى الله عليه وسلم في الجنة موجود في الجنة",
+        "end_time": 2196.026,
+        "formatted_timestamp": "36:10",
+        "highlighted_content": null,
+        "id": 23191412,
+        "start_time": 2170.822,
+        "url": "https://faqieh.com/ar/media/903731?t=2170.822"
+      },
+      {
+        "content": "وليس منه في الدنيا إلا الأسماء أما المرأى والطعم والنعيم فلا يخطر على قلب بشر في الجنة نخل نعم",
+        "end_time": 2215.642,
+        "formatted_timestamp": "36:37",
+        "highlighted_content": null,
+        "id": 23191413,
+        "start_time": 2197.606,
+        "url": "https://faqieh.com/ar/media/903731?t=2197.606"
+      },
+      {
+        "content": "ولكنه في مرآه ومذاق ثمره لا يخطر على قلبك أبدا مهما تخيلت حلاوته",
+        "end_time": 2230.202,
+        "formatted_timestamp": "36:56",
+        "highlighted_content": null,
+        "id": 23191414,
+        "start_time": 2216.966,
+        "url": "https://faqieh.com/ar/media/903731?t=2216.966"
+      },
+      {
+        "content": "يعني تخيل حلاوة الرطب من هذا النخل، تخيل تخيل تخيل تخيل تخيل حتى تصل إلى العجز التام، اعلم أنه ما خطر على قلبك",
+        "end_time": 2248.314,
+        "formatted_timestamp": "37:11",
+        "highlighted_content": null,
+        "id": 23191415,
+        "start_time": 2231.302,
+        "url": "https://faqieh.com/ar/media/903731?t=2231.302"
+      },
+      {
+        "content": "نؤمن بهذا والله ونعتقده اعتقادا جازما والنار حق حق وجودها حق عذابها",
+        "end_time": 2267.29,
+        "formatted_timestamp": "37:30",
+        "highlighted_content": null,
+        "id": 23191416,
+        "start_time": 2250.31,
+        "url": "https://faqieh.com/ar/media/903731?t=2250.31"
+      },
+      {
+        "content": "خلقها الله وهي موجودة الآن يعذب الله بها الكفار عذابا شرمديا والعصاة إن لم تكفر ذنوبهم أو يعفو عنهم",
+        "end_time": 2286.32,
+        "formatted_timestamp": "37:47",
+        "highlighted_content": null,
+        "id": 23191417,
+        "start_time": 2267.302,
+        "url": "https://faqieh.com/ar/media/903731?t=2267.302"
+      },
+      {
+        "content": "سبحانه وتعالى من أهل التوحيد عذابا مؤقتا جاءت البشارة جاء جواب الشرط",
+        "end_time": 2301.882,
+        "formatted_timestamp": "38:06",
+        "highlighted_content": null,
+        "id": 23191418,
+        "start_time": 2286.32,
+        "url": "https://faqieh.com/ar/media/903731?t=2286.32"
+      },
+      {
+        "content": "أدخله الله الجنة على ما كان من العمل وعند مسلم أدخله الله من أي أبواب الجنة الثمانية شاء",
+        "end_time": 2319.258,
+        "formatted_timestamp": "38:22",
+        "highlighted_content": null,
+        "id": 23191419,
+        "start_time": 2302.342,
+        "url": "https://faqieh.com/ar/media/903731?t=2302.342"
+      },
+      {
+        "content": "وجاء عند البخاري زيادة \"أدخله الله الجنة على ما كان من العمل من أبواب الجنة الثمانية أيها شاء\"",
+        "end_time": 2333.402,
+        "formatted_timestamp": "38:39",
+        "highlighted_content": null,
+        "id": 23191420,
+        "start_time": 2319.43,
+        "url": "https://faqieh.com/ar/media/903731?t=2319.43"
+      },
+      {
+        "content": "طيب النبي صلى الله عليه وسلم يقول أدخله الله الجنة وهذا ظاهر",
+        "end_time": 2342.138,
+        "formatted_timestamp": "38:54",
+        "highlighted_content": null,
+        "id": 23191421,
+        "start_time": 2334.95,
+        "url": "https://faqieh.com/ar/media/903731?t=2334.95"
+      },
+      {
+        "content": "على ما كان من العمل ما مراد النبي صلى الله عليه وسلم بقوله على ما كان من العمل للعلماء اقوال تعود الى اقوال ثلاثه الاول ان المعنى",
+        "end_time": 2361.274,
+        "formatted_timestamp": "39:02",
+        "highlighted_content": null,
+        "id": 23191422,
+        "start_time": 2342.214,
+        "url": "https://faqieh.com/ar/media/903731?t=2342.214"
+      },
+      {
+        "content": "على ما كان من صلاح أو فساد من عمله هو سيدخل الجنة سواء كان عمله كله صالحا",
+        "end_time": 2377.274,
+        "formatted_timestamp": "39:21",
+        "highlighted_content": null,
+        "id": 23191423,
+        "start_time": 2361.446,
+        "url": "https://faqieh.com/ar/media/903731?t=2361.446"
+      },
+      {
+        "content": "أو كان خلط عملا صالحا وآخر سيئا، لكن إن كان عمله كله صالحا دخل الجنة ابتداء",
+        "end_time": 2396.346,
+        "formatted_timestamp": "39:38",
+        "highlighted_content": null,
+        "id": 23191424,
+        "start_time": 2378.342,
+        "url": "https://faqieh.com/ar/media/903731?t=2378.342"
+      },
+      {
+        "content": "وإن كان في عمله فساد ولم يكفر ولم يعف الله عنه",
+        "end_time": 2404.698,
+        "formatted_timestamp": "39:56",
+        "highlighted_content": null,
+        "id": 23191425,
+        "start_time": 2396.902,
+        "url": "https://faqieh.com/ar/media/903731?t=2396.902"
+      },
+      {
+        "content": "فإنه يدخل الجنة مآلا، إذا ما فائدة على ما كان من العمل بيان أنه قد يدخل الجنة ابتداء وقد يدخل الجنة مآلا بحسب",
+        "end_time": 2422.832,
+        "formatted_timestamp": "40:04",
+        "highlighted_content": null,
+        "id": 23191426,
+        "start_time": 2404.87,
+        "url": "https://faqieh.com/ar/media/903731?t=2404.87"
+      },
+      {
+        "content": "عمله الذي ينال به فضل الله بدخول الجنه القول الثاني ان معناها ان درجات الموحدين في الجنه على حسب اعمالهم العلماء يقولون",
+        "end_time": 2441.626,
+        "formatted_timestamp": "40:22",
+        "highlighted_content": null,
+        "id": 23191427,
+        "start_time": 2422.832,
+        "url": "https://faqieh.com/ar/media/903731?t=2422.832"
+      },
+      {
+        "content": "لا يدخل الناس الجنة إلا بفضل الله لن يدخلوا بعمله لن يدخل احد الجنة بعمله لكن العمل سبب لنيل فضل الله ثم إذا دخلوا الجنة يتفاوتون في درجات الجنة بأعمالهم",
+        "end_time": 2465.37,
+        "formatted_timestamp": "40:41",
+        "highlighted_content": null,
+        "id": 23191428,
+        "start_time": 2441.67,
+        "url": "https://faqieh.com/ar/media/903731?t=2441.67"
+      },
+      {
+        "content": "حتى قراء القرآن من الموحدين ليسوا على درجة واحدة في الجنة يقال له اقرأ وارتق ورتل",
+        "end_time": 2482.752,
+        "formatted_timestamp": "41:06",
+        "highlighted_content": null,
+        "id": 23191429,
+        "start_time": 2466.854,
+        "url": "https://faqieh.com/ar/media/903731?t=2466.854"
+      },
+      {
+        "content": "فإن منزلتك عند آخر آية كنت تقرأها إذا كان حافظ جزءا ما",
+        "end_time": 2491.36,
+        "formatted_timestamp": "41:22",
+        "highlighted_content": null,
+        "id": 23191430,
+        "start_time": 2482.752,
+        "url": "https://faqieh.com/ar/media/903731?t=2482.752"
+      },
+      {
+        "content": "عند اخر ايه اذا كان يحفظ نصف القران عند اخر ايه اذا كان يحفظ القران كله عند اخر ايه اذا كان يقرا عاملا متدبرا على وجه التمام عند اخر ايه",
+        "end_time": 2510.49,
+        "formatted_timestamp": "41:31",
+        "highlighted_content": null,
+        "id": 23191431,
+        "start_time": 2491.36,
+        "url": "https://faqieh.com/ar/media/903731?t=2491.36"
+      },
+      {
+        "content": "كما كان يقرأ في الدنيا تلاوة وتدبرا وعملا الإنسان في الدنيا يعد",
+        "end_time": 2530.496,
+        "formatted_timestamp": "41:51",
+        "highlighted_content": null,
+        "id": 23191432,
+        "start_time": 2511.526,
+        "url": "https://faqieh.com/ar/media/903731?t=2511.526"
+      },
+      {
+        "content": "مرتبته في الجنة إن كان موحدا كما يقول العلماء يزرع زرعه الزائد",
+        "end_time": 2541.818,
+        "formatted_timestamp": "42:10",
+        "highlighted_content": null,
+        "id": 23191433,
+        "start_time": 2530.496,
+        "url": "https://faqieh.com/ar/media/903731?t=2530.496"
+      },
+      {
+        "content": "الجنة مليئة بالأشجار لكن الإنسان يزيد أشجاره بكثرة ذكر الله سبحانه وتعالى",
+        "end_time": 2554.624,
+        "formatted_timestamp": "42:22",
+        "highlighted_content": null,
+        "id": 23191434,
+        "start_time": 2542.918,
+        "url": "https://faqieh.com/ar/media/903731?t=2542.918"
+      },
+      {
+        "content": "ويرتفع في مرتبته في الجنة بأعماله فانتبه يا عبد الله انتبه أنت الآن عندما تزين عملك الصالح وتجتهد أن يكون ذلك على وجه الكمال أنت",
+        "end_time": 2572.506,
+        "formatted_timestamp": "42:34",
+        "highlighted_content": null,
+        "id": 23191435,
+        "start_time": 2554.624,
+        "url": "https://faqieh.com/ar/media/903731?t=2554.624"
+      },
+      {
+        "content": "تُعد لمرتبتك في الجنة إذا أردت أن تكون في الفردوس مع الأنبياء والصديقين والشهداء",
+        "end_time": 2588.41,
+        "formatted_timestamp": "42:53",
+        "highlighted_content": null,
+        "id": 23191436,
+        "start_time": 2573.83,
+        "url": "https://faqieh.com/ar/media/903731?t=2573.83"
+      },
+      {
+        "content": "فاجتهد اجتهادا كاملا بحسب استطاعتك في تزيين عبادتك وأهم شي أن تتخلص من الشرك كله الكبير والصغير",
+        "end_time": 2606.522,
+        "formatted_timestamp": "43:10",
+        "highlighted_content": null,
+        "id": 23191437,
+        "start_time": 2590.63,
+        "url": "https://faqieh.com/ar/media/903731?t=2590.63"
+      },
+      {
+        "content": "واسأل الله الفردوس دائما اجتهد في عملك واسأل الله الفردوس دائما والقول الثالث وهو قريب من الاول",
+        "end_time": 2625.274,
+        "formatted_timestamp": "43:28",
+        "highlighted_content": null,
+        "id": 23191438,
+        "start_time": 2608.998,
+        "url": "https://faqieh.com/ar/media/903731?t=2608.998"
+      },
+      {
+        "content": "أن دخوله الجنة مبني على ما كان من عمله فقد يدخل الجنة ابتداء وقد يدخل الجنة مآلا وهذا في الحقيقة يكاد يكون هو الأول",
+        "end_time": 2642.81,
+        "formatted_timestamp": "43:45",
+        "highlighted_content": null,
+        "id": 23191439,
+        "start_time": 2625.958,
+        "url": "https://faqieh.com/ar/media/903731?t=2625.958"
+      },
+      {
+        "content": "وبهذا تعرف يا عبد الله أن العمل لا بد منه وأنه لا يتكل كما يقول المغرورون على قول هذا فقط قول ما ورد في الحديث",
+        "end_time": 2663.696,
+        "formatted_timestamp": "44:04",
+        "highlighted_content": null,
+        "id": 23191440,
+        "start_time": 2644.358,
+        "url": "https://faqieh.com/ar/media/903731?t=2644.358"
+      },
+      {
+        "content": "وهذا الحديث مطلق والحديث الذي بعده مقيد اقرأ أحسن الله إليكم قال رحمه الله",
+        "end_time": 2676.346,
+        "formatted_timestamp": "44:23",
+        "highlighted_content": null,
+        "id": 23191441,
+        "start_time": 2663.696,
+        "url": "https://faqieh.com/ar/media/903731?t=2663.696"
+      },
+      {
+        "content": "ولهما في حديث عتبان: فإن الله حرم على النار من قال لا إله إلا الله يبتغي بذلك وجه الله. نعم هذا الحديث أيضا في الصحيحين. حديث صحيح.",
+        "end_time": 2692.122,
+        "formatted_timestamp": "44:37",
+        "highlighted_content": null,
+        "id": 23191442,
+        "start_time": 2677.094,
+        "url": "https://faqieh.com/ar/media/903731?t=2677.094"
+      },
+      {
+        "content": "قال النبي صلى الله عليه وسلم: فإن الله حرم على النار من قال لا إله إلا الله يبتغي بذلك وجه الله وهذا في معنى دخل الجنة لأن من حرم الله عليه النار",
+        "end_time": 2712.026,
+        "formatted_timestamp": "44:53",
+        "highlighted_content": null,
+        "id": 23191443,
+        "start_time": 2693.734,
+        "url": "https://faqieh.com/ar/media/903731?t=2693.734"
+      },
+      {
+        "content": "دخل... دخل الجنة لكن هذا مقيد بقيد يبتغي بذلك وجه الله كأن الشيخ هنا يقول لك",
+        "end_time": 2726.874,
+        "formatted_timestamp": "45:12",
+        "highlighted_content": null,
+        "id": 23191444,
+        "start_time": 2712.294,
+        "url": "https://faqieh.com/ar/media/903731?t=2712.294"
+      },
+      {
+        "content": "ذاك الوعد في الحديث السابق حديث عبادة مقيد وليس مطلقا يبتغي بذلك وجه الله",
+        "end_time": 2737.722,
+        "formatted_timestamp": "45:27",
+        "highlighted_content": null,
+        "id": 23191445,
+        "start_time": 2727.078,
+        "url": "https://faqieh.com/ar/media/903731?t=2727.078"
+      },
+      {
+        "content": "وقوله صلى الله عليه وسلم فإن الله حرم على النار التحريم هو المنع والحجز والتحريم هنا إما تحريم خلود",
+        "end_time": 2754.928,
+        "formatted_timestamp": "45:39",
+        "highlighted_content": null,
+        "id": 23191446,
+        "start_time": 2739.238,
+        "url": "https://faqieh.com/ar/media/903731?t=2739.238"
+      },
+      {
+        "content": "وإما تحريم دخول أما تحريم الخلود فهو حاصل لكل موحد كل موحد يحرم عليه الخلود في النار",
+        "end_time": 2774.01,
+        "formatted_timestamp": "45:54",
+        "highlighted_content": null,
+        "id": 23191447,
+        "start_time": 2754.928,
+        "url": "https://faqieh.com/ar/media/903731?t=2754.928"
+      },
+      {
+        "content": "وأما تحريم الدخول فإنما هو لبعض الموحدين وسيأتي بيان ذلك نعله في الدرس القادم إن شاء الله إذا يا أخوة هذا وعد صادق",
+        "end_time": 2795.258,
+        "formatted_timestamp": "46:15",
+        "highlighted_content": null,
+        "id": 23191448,
+        "start_time": 2775.558,
+        "url": "https://faqieh.com/ar/media/903731?t=2775.558"
+      },
+      {
+        "content": "مشروط بشرط وهو مجمل ومبيّن في الأدلة الأخرى شرطه يبتغي بذلك وجه الله",
+        "end_time": 2812.784,
+        "formatted_timestamp": "46:36",
+        "highlighted_content": null,
+        "id": 23191449,
+        "start_time": 2796.038,
+        "url": "https://faqieh.com/ar/media/903731?t=2796.038"
+      },
+      {
+        "content": "وبيانه جاء في أدلة أخرى فإن النبي صلى الله عليه وسلم لم يكتفي بقوله من قال لا إله إلا الله بل قيد ذلك بهذا القيد",
+        "end_time": 2829.082,
+        "formatted_timestamp": "46:52",
+        "highlighted_content": null,
+        "id": 23191450,
+        "start_time": 2812.784,
+        "url": "https://faqieh.com/ar/media/903731?t=2812.784"
+      },
+      {
+        "content": "هذا الشرط العظيم أن يقصد بذلك وجه الله والمراد به الإخلاص ووجه الله عز وجل صفة من صفات ربنا فربنا سبحانه له وجه",
+        "end_time": 2849.082,
+        "formatted_timestamp": "47:09",
+        "highlighted_content": null,
+        "id": 23191451,
+        "start_time": 2829.094,
+        "url": "https://faqieh.com/ar/media/903731?t=2829.094"
+      },
+      {
+        "content": "ليس كمثله شيء يراه أهل الجنة، وهو أعظم نعيم للموحدين",
+        "end_time": 2866.81,
+        "formatted_timestamp": "47:30",
+        "highlighted_content": null,
+        "id": 23191452,
+        "start_time": 2850.15,
+        "url": "https://faqieh.com/ar/media/903731?t=2850.15"
+      },
+      {
+        "content": "كل ما ذكر لنا من نعيم الجنة وما لم يخطر في قلوبنا من نعيم الجنة النظر إلى وجه ربنا",
+        "end_time": 2890.106,
+        "formatted_timestamp": "47:50",
+        "highlighted_content": null,
+        "id": 23191453,
+        "start_time": 2870.406,
+        "url": "https://faqieh.com/ar/media/903731?t=2870.406"
+      },
+      {
+        "content": "أنعم منه. وأكرم منه. أعظم اللذائذ. وأعلى النعيم. وأعظم السرور.",
+        "end_time": 2910.682,
+        "formatted_timestamp": "48:10",
+        "highlighted_content": null,
+        "id": 23191454,
+        "start_time": 2890.982,
+        "url": "https://faqieh.com/ar/media/903731?t=2890.982"
+      },
+      {
+        "content": "ما يكون في قلوب المؤمنين إذا نظروا إلى وجه ربهم سبحانه وتعالى إذا دخل الموحدون الجنة جعلنا الله منهم",
+        "end_time": 2930.426,
+        "formatted_timestamp": "48:32",
+        "highlighted_content": null,
+        "id": 23191455,
+        "start_time": 2912.646,
+        "url": "https://faqieh.com/ar/media/903731?t=2912.646"
+      },
+      {
+        "content": "تجلى لهم ربهم وكشف الحجاب فرأوا وجه ربهم الكريم سبحانه وتعالى فآمنوا",
+        "end_time": 2947.866,
+        "formatted_timestamp": "48:50",
+        "highlighted_content": null,
+        "id": 23191456,
+        "start_time": 2930.726,
+        "url": "https://faqieh.com/ar/media/903731?t=2930.726"
+      },
+      {
+        "content": "بأن لربكم سبحانه وتعالى وجها ولا تمثلوا فليس كمثله شيء، واعتقدوا أن المؤمنين",
+        "end_time": 2964.634,
+        "formatted_timestamp": "49:09",
+        "highlighted_content": null,
+        "id": 23191457,
+        "start_time": 2949.222,
+        "url": "https://faqieh.com/ar/media/903731?t=2949.222"
+      },
+      {
+        "content": "سيتجلى لهم ربهم ويكشف الحجاب ويرون وجه ربهم سبحانه وتعالى وقول النبي صلى الله عليه وسلم هنا يبتغي بذلك وجه الله",
+        "end_time": 2984.89,
+        "formatted_timestamp": "49:26",
+        "highlighted_content": null,
+        "id": 23191458,
+        "start_time": 2966.726,
+        "url": "https://faqieh.com/ar/media/903731?t=2966.726"
+      },
+      {
+        "content": "يعني مخلصا أن يقولها مخلصا ولازم ذلك أن يبتغي رضا الله أن يقصد رضا الله سبحانه",
+        "end_time": 3004.826,
+        "formatted_timestamp": "49:44",
+        "highlighted_content": null,
+        "id": 23191459,
+        "start_time": 2984.966,
+        "url": "https://faqieh.com/ar/media/903731?t=2984.966"
+      },
+      {
+        "content": "وتعالى فلا اله الا الله لا تنفع قائلها الا اذا كان مبتغيا بها وجه الله سبحانه وتعالى",
+        "end_time": 3025.498,
+        "formatted_timestamp": "50:05",
+        "highlighted_content": null,
+        "id": 23191460,
+        "start_time": 3005.958,
+        "url": "https://faqieh.com/ar/media/903731?t=3005.958"
+      },
+      {
+        "content": "وسيأتي إن شاء الله بيان الإجمال الذي في هذا الوعد بالنصوص لأن قلنا إن هذا الوعد مشروط وشرطه هنا يبتغي بذلك وجه الله",
+        "end_time": 3045.338,
+        "formatted_timestamp": "50:25",
+        "highlighted_content": null,
+        "id": 23191461,
+        "start_time": 3025.926,
+        "url": "https://faqieh.com/ar/media/903731?t=3025.926"
+      },
+      {
+        "content": "وليس كل من قال لا اله الا الله يبتغي بذلك وجه الله وهذا الوعد فيه اجمال وقد جاء بيان هذا الاجمال في نصوص اخرى",
+        "end_time": 3064.122,
+        "formatted_timestamp": "50:45",
+        "highlighted_content": null,
+        "id": 23191462,
+        "start_time": 3045.638,
+        "url": "https://faqieh.com/ar/media/903731?t=3045.638"
+      },
+      {
+        "content": "سنبسطها إن شاء الله في الدرس القادم، لأنها متصلة ببعضها، وهذا مهم جدا يا أخوة،",
+        "end_time": 3077.754,
+        "formatted_timestamp": "51:04",
+        "highlighted_content": null,
+        "id": 23191463,
+        "start_time": 3064.358,
+        "url": "https://faqieh.com/ar/media/903731?t=3064.358"
+      },
+      {
+        "content": "لنبين لمن غر بكلام دعاة الشرك والباطل أن الزعم أن من قال لا إله إلا الله دخل الجنة مهما كان اعتقاده",
+        "end_time": 3099.386,
+        "formatted_timestamp": "51:21",
+        "highlighted_content": null,
+        "id": 23191464,
+        "start_time": 3081.094,
+        "url": "https://faqieh.com/ar/media/903731?t=3081.094"
+      },
+      {
+        "content": "قل لا اله الا الله واعتقد في المقبور واسال المقبور فانك تدخل الجنه لانك قلت لا اله الا الله يغشون الناس",
+        "end_time": 3120.154,
+        "formatted_timestamp": "51:40",
+        "highlighted_content": null,
+        "id": 23191465,
+        "start_time": 3100.838,
+        "url": "https://faqieh.com/ar/media/903731?t=3100.838"
+      },
+      {
+        "content": "ويجعلونهم يبقون على الشرك بالله. اذا عرفنا ان هذا الوعد العظيم الشريف بدخول الجنه وبالتحريم على على النار",
+        "end_time": 3139.642,
+        "formatted_timestamp": "52:00",
+        "highlighted_content": null,
+        "id": 23191466,
+        "start_time": 3120.23,
+        "url": "https://faqieh.com/ar/media/903731?t=3120.23"
+      },
+      {
+        "content": "مقيد بقيود ومبين ما فيه من اجمال في احاديث اخرى لرسول الله صلى الله عليه وسلم انكشف الغطاء وبان الحق التوحيد",
+        "end_time": 3159.706,
+        "formatted_timestamp": "52:20",
+        "highlighted_content": null,
+        "id": 23191467,
+        "start_time": 3140.454,
+        "url": "https://faqieh.com/ar/media/903731?t=3140.454"
+      },
+      {
+        "content": "حق الله على العبيد ما أجمله وما ألذ الكلام فيه إذا سمع المؤمن الكلام عن التوحيد",
+        "end_time": 3179.738,
+        "formatted_timestamp": "52:41",
+        "highlighted_content": null,
+        "id": 23191468,
+        "start_time": 3161.51,
+        "url": "https://faqieh.com/ar/media/903731?t=3161.51"
+      },
+      {
+        "content": "انبسط قلبه، وابتسم وجهه، وظهر الرضا على حاله، لأنه يعظم ربه سبحانه وتعالى",
+        "end_time": 3197.658,
+        "formatted_timestamp": "53:00",
+        "highlighted_content": null,
+        "id": 23191469,
+        "start_time": 3180.038,
+        "url": "https://faqieh.com/ar/media/903731?t=3180.038"
+      },
+      {
+        "content": "ويفرح بتقرير حق الله سبحانه وتعالى على عبيده أسأل الله أن يجعلنا من أولئك العباد الموحدين العاملين بالتوحيد",
+        "end_time": 3213.946,
+        "formatted_timestamp": "53:18",
+        "highlighted_content": null,
+        "id": 23191470,
+        "start_time": 3198.534,
+        "url": "https://faqieh.com/ar/media/903731?t=3198.534"
+      },
+      {
+        "content": "المسرورين به الحريصين على تقريره وبثه وعلى كشف الشبهات التي تلقي يلقيها شياطين الانس والجن حوله والله تعالى اعلى واعلم وصلى الله على نبينا وسلم",
+        "end_time": 3233.434,
+        "formatted_timestamp": "53:34",
+        "highlighted_content": null,
+        "id": 23191471,
+        "start_time": 3214.31,
+        "url": "https://faqieh.com/ar/media/903731?t=3214.31"
+      }
+    ],
+    "segments_count": 181,
+    "url": "https://faqieh.com/ar/media/903731"
+  }
+}

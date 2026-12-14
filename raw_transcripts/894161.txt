@@ -1,0 +1,2033 @@
+# الدروس العلمية لفضيلة الشيخ أ.د. مسعود بن بشير المحمدي - كتاب صحيح مسلم
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/894161/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/894161/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/894161/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 894161,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته الحمد لله رب العالمين اللهم صل وسلم وبارك على عبدك ورسولك محمد واله وصحبه ومن تبعه باحسان الى يوم الدين اما بعد فمرحبا بكم احبتي في درس جديد",
+        "end_time": 28.026,
+        "formatted_timestamp": "0:06",
+        "highlighted_content": null,
+        "id": 23932163,
+        "start_time": 6.502,
+        "url": "https://faqieh.com/ar/media/894161?t=6.502"
+      },
+      {
+        "content": "من سلسله تدارسنا لصحيح الامام مسلم وما زلنا في بدايات كتاب البيوع وصلنا عند باب نبدا به الليله وهو باب",
+        "end_time": 47.162,
+        "formatted_timestamp": "0:28",
+        "highlighted_content": null,
+        "id": 23932164,
+        "start_time": 28.038,
+        "url": "https://faqieh.com/ar/media/894161?t=28.038"
+      },
+      {
+        "content": "بطلان بيع الحصاة والبيع الذي فيه غرر ورقم الحديث عندي هو 3801 من حديث ابي هريره رضي الله تعالى عنه قال نهى رسول الله صلى الله عليه وسلم عن بيع الحصاه وعن بيع الغرر",
+        "end_time": 73.146,
+        "formatted_timestamp": "0:47",
+        "highlighted_content": null,
+        "id": 23932165,
+        "start_time": 47.59,
+        "url": "https://faqieh.com/ar/media/894161?t=47.59"
+      },
+      {
+        "content": "عندك يا عبد الله الشيخ عبد الله موجود؟ اي نعم. تفضل اقرا الحديث. بسم الله الرحمن الرحيم، الحمد لله رب العالمين والصلاه والسلام على نبينا محمد وعلى اله وصحبه اجمعين. اللهم اغفر لنا ولشيخنا وللمسلمين اجمعين. ساق الامام مسلم الرحيم",
+        "end_time": 93.712,
+        "formatted_timestamp": "1:13",
+        "highlighted_content": null,
+        "id": 23932166,
+        "start_time": 73.958,
+        "url": "https://faqieh.com/ar/media/894161?t=73.958"
+      },
+      {
+        "content": "رحمه الله تعالى بإسناده إلى أبي هريرة رضي الله عنه قال: نهى رسول الله صلى الله عليه وسلم عن بيع الحصى وعن بيع الغرر. نهى هذا نهي والنهي يقتضي التحريم.",
+        "end_time": 112.474,
+        "formatted_timestamp": "1:33",
+        "highlighted_content": null,
+        "id": 23932167,
+        "start_time": 93.712,
+        "url": "https://faqieh.com/ar/media/894161?t=93.712"
+      },
+      {
+        "content": "نهى عن بيع الحصى والحصى بفتح الحاء واحدة الحصى وقيل هي من إضافة المصدر إلى نوعه وصفته.",
+        "end_time": 128.026,
+        "formatted_timestamp": "1:52",
+        "highlighted_content": null,
+        "id": 23932168,
+        "start_time": 112.678,
+        "url": "https://faqieh.com/ar/media/894161?t=112.678"
+      },
+      {
+        "content": "وبيع الحصى له عدة صور منها ان يقول البائع للمشتري ارمي هذه الحصاه فأي ثوب وقعت عليه فهو لك بكذا او ان يبيعه من ارضه",
+        "end_time": 146.906,
+        "formatted_timestamp": "2:08",
+        "highlighted_content": null,
+        "id": 23932169,
+        "start_time": 128.166,
+        "url": "https://faqieh.com/ar/media/894161?t=128.166"
+      },
+      {
+        "content": "ما انتهت إليه الحصاة التي يرميها يعني مثلا يكون عند البائع أرض واسعة ويقول له",
+        "end_time": 157.21,
+        "formatted_timestamp": "2:27",
+        "highlighted_content": null,
+        "id": 23932170,
+        "start_time": 147.174,
+        "url": "https://faqieh.com/ar/media/894161?t=147.174"
+      },
+      {
+        "content": "ارمي بالحصاه وحيث وقفت الحصاه فهو لك هذا فيه غرر لانه اذا كانت الارض 3000 كيلو اا 3000 متر وهذا رميه ضعيف يمكن ما يحصل الا 100 متر",
+        "end_time": 178.128,
+        "formatted_timestamp": "2:38",
+        "highlighted_content": null,
+        "id": 23932171,
+        "start_time": 158.374,
+        "url": "https://faqieh.com/ar/media/894161?t=158.374"
+      },
+      {
+        "content": "50 متر وهكذا ففيه غرر أو أن يقول له إذا نبذت إليك الحصاه فقد وجب البيع وكل هذه الصور فاسده لأنها من بيوع الغرر",
+        "end_time": 196.794,
+        "formatted_timestamp": "2:58",
+        "highlighted_content": null,
+        "id": 23932172,
+        "start_time": 178.128,
+        "url": "https://faqieh.com/ar/media/894161?t=178.128"
+      },
+      {
+        "content": "وقد كان يعمل بها الجاهليون فإذا من جهة هي بيع من بيوع الجاهلية التي لم يقرها الإسلام ونهى عنها ومن جهة هذا البيع فيه غرر",
+        "end_time": 211.482,
+        "formatted_timestamp": "3:17",
+        "highlighted_content": null,
+        "id": 23932173,
+        "start_time": 197.574,
+        "url": "https://faqieh.com/ar/media/894161?t=197.574"
+      },
+      {
+        "content": "قال نهى عن بيع الحصاة وبيع الغرر الغرر هذا عام ايهما اعم الان بيع الحصا بيع الحصاة ولا او بيع الغرر",
+        "end_time": 226.138,
+        "formatted_timestamp": "3:33",
+        "highlighted_content": null,
+        "id": 23932174,
+        "start_time": 213.318,
+        "url": "https://faqieh.com/ar/media/894161?t=213.318"
+      },
+      {
+        "content": "بيع الغرر يشمل بيوع كثيرة والغرر بفتح الغين والراء معناه الخطر",
+        "end_time": 236.954,
+        "formatted_timestamp": "3:46",
+        "highlighted_content": null,
+        "id": 23932175,
+        "start_time": 226.278,
+        "url": "https://faqieh.com/ar/media/894161?t=226.278"
+      },
+      {
+        "content": "وقيل هو ايضا من اضافه المصدر الى نوعه من غر يغر بالضم واختلف في تحديد معناه فقيل هو ما كان له ظاهر يغر المشتري وباطن مجهول وقيل هو",
+        "end_time": 257.008,
+        "formatted_timestamp": "3:57",
+        "highlighted_content": null,
+        "id": 23932176,
+        "start_time": 237.254,
+        "url": "https://faqieh.com/ar/media/894161?t=237.254"
+      },
+      {
+        "content": "ما كان علي غير عهده ولا ثقه وبهذا كما قلت لكم تدخل فيه كل البيوع الايش المجهوله",
+        "end_time": 270.618,
+        "formatted_timestamp": "4:17",
+        "highlighted_content": null,
+        "id": 23932177,
+        "start_time": 257.008,
+        "url": "https://faqieh.com/ar/media/894161?t=257.008"
+      },
+      {
+        "content": "التي لا يحيط بها المتبايعان وقيل هو البيع المشتمل علي غرر مقصود كبيع الاجنه في بطون امهاتها",
+        "end_time": 283.994,
+        "formatted_timestamp": "4:30",
+        "highlighted_content": null,
+        "id": 23932178,
+        "start_time": 270.982,
+        "url": "https://faqieh.com/ar/media/894161?t=270.982"
+      },
+      {
+        "content": "وبيع السمك في الماء والطير في الهواء وما أشبه ذلك",
+        "end_time": 292.314,
+        "formatted_timestamp": "4:44",
+        "highlighted_content": null,
+        "id": 23932179,
+        "start_time": 284.486,
+        "url": "https://faqieh.com/ar/media/894161?t=284.486"
+      },
+      {
+        "content": "وقال الفقهاء أما الغرر اليسير غير المقصود فلا يشمله هذا النهي فإذا في هذا الحديث تحريم كل ما فيه غرر مقصود ولذلك الحكم تحريم بيع الغرر",
+        "end_time": 312.282,
+        "formatted_timestamp": "4:52",
+        "highlighted_content": null,
+        "id": 23932180,
+        "start_time": 292.614,
+        "url": "https://faqieh.com/ar/media/894161?t=292.614"
+      },
+      {
+        "content": "وكذلك بيع الحصى محرم هذا ما في هذا الحديث ناخذ الباب الذي بعده باب اظن ها نعم باب تحريم بيع حبل الحبله تفضل قال عن عبد الله عن رسول الله صلى الله عليه وسلم",
+        "end_time": 332.688,
+        "formatted_timestamp": "5:12",
+        "highlighted_content": null,
+        "id": 23932181,
+        "start_time": 312.934,
+        "url": "https://faqieh.com/ar/media/894161?t=312.934"
+      },
+      {
+        "content": "صلى الله عليه وسلم أنه نهى عن بيع حبل الحبلة",
+        "end_time": 336.794,
+        "formatted_timestamp": "5:32",
+        "highlighted_content": null,
+        "id": 23932182,
+        "start_time": 332.688,
+        "url": "https://faqieh.com/ar/media/894161?t=332.688"
+      },
+      {
+        "content": "قوله نهى رسول الله صلى الله عليه وسلم قلت لكم قلت لكم النهي للتحريم وحبل الحبله حبل بفتح الحاء والباء والحبله ايضا بفتح الحاء والباء اذا في الكلمتين",
+        "end_time": 357.168,
+        "formatted_timestamp": "5:37",
+        "highlighted_content": null,
+        "id": 23932183,
+        "start_time": 337.414,
+        "url": "https://faqieh.com/ar/media/894161?t=337.414"
+      },
+      {
+        "content": "فتح الحاء وأيش والباء ومعناه محبول المحبولة",
+        "end_time": 365.434,
+        "formatted_timestamp": "5:57",
+        "highlighted_content": null,
+        "id": 23932184,
+        "start_time": 357.168,
+        "url": "https://faqieh.com/ar/media/894161?t=357.168"
+      },
+      {
+        "content": "في الحال على ان الكلمتين مصدر اريد بهما اسم المفعول اذا الهاء لماذا الهاء في الحبله للدلاله على التانيث ويقول الفيومي قال",
+        "end_time": 386.042,
+        "formatted_timestamp": "6:06",
+        "highlighted_content": null,
+        "id": 23932185,
+        "start_time": 366.246,
+        "url": "https://faqieh.com/ar/media/894161?t=366.246"
+      },
+      {
+        "content": "حبلت المرأة وكل بهيل كل بهيمة تلد حبلى إذا حملت بالولد فهي حبلى وكانت الجاهلية تبيع أولاد ما في بطون الحوامل يعني من الإبل وغيرها",
+        "end_time": 406.384,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 23932186,
+        "start_time": 386.566,
+        "url": "https://faqieh.com/ar/media/894161?t=386.566"
+      },
+      {
+        "content": "فنهى الشارع الحكيم عن بيع حبل الحبلة وعن بيوع المضامين والملاقيح وهذان نوعان آخران من بيوع الجاهلية",
+        "end_time": 421.914,
+        "formatted_timestamp": "6:46",
+        "highlighted_content": null,
+        "id": 23932187,
+        "start_time": 406.384,
+        "url": "https://faqieh.com/ar/media/894161?t=406.384"
+      },
+      {
+        "content": "حيث نهى عن بيع أجنة لم تخلق بعد وقال أبو عبيد حبل الحبلة",
+        "end_time": 434.138,
+        "formatted_timestamp": "7:04",
+        "highlighted_content": null,
+        "id": 23932188,
+        "start_time": 424.55,
+        "url": "https://faqieh.com/ar/media/894161?t=424.55"
+      },
+      {
+        "content": "ولد الجنين الذي في بطن الناقه واضحه هذه ولد الجنين الذي في ايش؟ بطن الناقه هل هو موجود او معدوم لما تم البيع بينهما معدوم غير موجود ما وجد ولهذا قيل الحبله بالهاء لانها انثى",
+        "end_time": 454.672,
+        "formatted_timestamp": "7:14",
+        "highlighted_content": null,
+        "id": 23932189,
+        "start_time": 434.918,
+        "url": "https://faqieh.com/ar/media/894161?t=434.918"
+      },
+      {
+        "content": "فإذا ولدت فولدها حبل بغيرها والقاضي عياض غلط من ضبط كلمة حبل بسكون الباء لان بعضهم قال حبل الحبله حبل الحبله و",
+        "end_time": 473.402,
+        "formatted_timestamp": "7:34",
+        "highlighted_content": null,
+        "id": 23932190,
+        "start_time": 454.672,
+        "url": "https://faqieh.com/ar/media/894161?t=454.672"
+      },
+      {
+        "content": "بعضهم قال هذا مختص بالآدميات واما غير الادميات من البهائم والشجر فيقال فيه حمل يعني حبل الحبل مخصوص بالادميات. واما غير الادميات فيقال حمل لكن ذكر صاحب المحكم اثبات القول العام في الاناث كله",
+        "end_time": 497.616,
+        "formatted_timestamp": "7:53",
+        "highlighted_content": null,
+        "id": 23932191,
+        "start_time": 473.478,
+        "url": "https://faqieh.com/ar/media/894161?t=473.478"
+      },
+      {
+        "content": "لها لا خاص بالآدميات مستشهدا ببيت من الشعر يفيد التعميم",
+        "end_time": 506.65,
+        "formatted_timestamp": "8:17",
+        "highlighted_content": null,
+        "id": 23932192,
+        "start_time": 497.616,
+        "url": "https://faqieh.com/ar/media/894161?t=497.616"
+      },
+      {
+        "content": "وفي هذا تعقب على ما قاله النووي انهم اتفقوا يعني اهل اللغه على التخصيص بالآدميات فاذا هو ليس في الآدميات بل شامل وسيأتي بيان صوره هذا البيع الذي كانت الجاهليه تتعامل به",
+        "end_time": 527.12,
+        "formatted_timestamp": "8:27",
+        "highlighted_content": null,
+        "id": 23932193,
+        "start_time": 507.27,
+        "url": "https://faqieh.com/ar/media/894161?t=507.27"
+      },
+      {
+        "content": "ياتي ان شاء الله معنا في الحديث الاتي تفضل يا شيخ. قال عن ابن عمر رضي الله عنهما قال كان اهل الجاهليه يتبايعون لحم الجزور الى حبل الحبله وحبل الحبله ان تنتج الناقه الناقه ثم",
+        "end_time": 546.736,
+        "formatted_timestamp": "8:47",
+        "highlighted_content": null,
+        "id": 23932194,
+        "start_time": 527.12,
+        "url": "https://faqieh.com/ar/media/894161?t=527.12"
+      },
+      {
+        "content": "تحمل التي نتجت فنهاهم رسول الله صلى الله عليه وسلم عن ذلك يخبرنا ابن عمر رضي الله عنهما ان اهل الجاهليه",
+        "end_time": 560.442,
+        "formatted_timestamp": "9:06",
+        "highlighted_content": null,
+        "id": 23932195,
+        "start_time": 546.736,
+        "url": "https://faqieh.com/ar/media/894161?t=546.736"
+      },
+      {
+        "content": "كانوا يتبايعون لحم الجزور إلى حبل الحبله وحبل الحبله وحبل الحبله أن تنتج الناقه ثم تحمل التي نتجت وأشير إلى ضبط",
+        "end_time": 579.61,
+        "formatted_timestamp": "9:20",
+        "highlighted_content": null,
+        "id": 23932196,
+        "start_time": 560.87,
+        "url": "https://faqieh.com/ar/media/894161?t=560.87"
+      },
+      {
+        "content": "كلمه وفعل فاما الكلمه فهي الجزور وضبطها بفتح الجيم وضم الزاي جزور والجزور ما هو البعير ذكرا كان او انثى وان كان لفظه مؤنثا",
+        "end_time": 598.49,
+        "formatted_timestamp": "9:39",
+        "highlighted_content": null,
+        "id": 23932197,
+        "start_time": 579.814,
+        "url": "https://faqieh.com/ar/media/894161?t=579.814"
+      },
+      {
+        "content": "وقيل: الجزور هي الناقة التي تنحر خاصة لكن الأول أصح أنها تشمل الذكر والأنثى وأما الفعل الذي نريد الإشارة إلى ضبطه فهو تنتج بضم التاء الأولى وفتح التاء الثانية",
+        "end_time": 619.898,
+        "formatted_timestamp": "9:59",
+        "highlighted_content": null,
+        "id": 23932198,
+        "start_time": 599.718,
+        "url": "https://faqieh.com/ar/media/894161?t=599.718"
+      },
+      {
+        "content": "و وردت في هذه ورد في هذا الحديث كلمة تنتج مسندة إلى فاعل ظاهر مع كونها مبنية للمجهول",
+        "end_time": 636.698,
+        "formatted_timestamp": "10:20",
+        "highlighted_content": null,
+        "id": 23932199,
+        "start_time": 620.486,
+        "url": "https://faqieh.com/ar/media/894161?t=620.486"
+      },
+      {
+        "content": "وهذا استعمال نادر في لغة العرب كما نبهوا له وهناك تفاصيل لغوية مضافة حول",
+        "end_time": 649.434,
+        "formatted_timestamp": "10:37",
+        "highlighted_content": null,
+        "id": 23932200,
+        "start_time": 637.382,
+        "url": "https://faqieh.com/ar/media/894161?t=637.382"
+      },
+      {
+        "content": "تصريف الفعل لكن نكتفي بما اشرت اليه المهم ان هذا لا يؤثر في معنى الحديث العام وصوره هذا البيع توضحه روايه ابن عمر هذه",
+        "end_time": 669.552,
+        "formatted_timestamp": "10:49",
+        "highlighted_content": null,
+        "id": 23932201,
+        "start_time": 649.798,
+        "url": "https://faqieh.com/ar/media/894161?t=649.798"
+      },
+      {
+        "content": "به أو رواية نافع على ما رجحه بعض العلماء الروايه اوضحت صوره هذا البيع حيث كان اهل الجاهليه يبيعون لحم الجزور ايش الجزور قرنا معناه اي بعير او الناقه الى اجل غير محدد يقولون الى ان تنتج الناقه الحائل",
+        "end_time": 696.154,
+        "formatted_timestamp": "11:09",
+        "highlighted_content": null,
+        "id": 23932202,
+        "start_time": 669.552,
+        "url": "https://faqieh.com/ar/media/894161?t=669.552"
+      },
+      {
+        "content": "يعني تلد ثم تحمل تلك المولودة نفسها ومن ثم تلد",
+        "end_time": 705.53,
+        "formatted_timestamp": "11:36",
+        "highlighted_content": null,
+        "id": 23932203,
+        "start_time": 696.902,
+        "url": "https://faqieh.com/ar/media/894161?t=696.902"
+      },
+      {
+        "content": "فيكون الأجل مرتبطا بحدثين مستقبلين مجهولي الوقت ما هما ولاده الناقه ومن ثم ان تحمل المولوده وتلد فنهى النبي صلى الله عليه وسلم عن هذا البيت",
+        "end_time": 725.872,
+        "formatted_timestamp": "11:46",
+        "highlighted_content": null,
+        "id": 23932204,
+        "start_time": 706.118,
+        "url": "https://faqieh.com/ar/media/894161?t=706.118"
+      },
+      {
+        "content": "ديع لكونه من بيوع الجاهلية المشتملة علي الجهالة ومشتمله على الغرر العظيم. والشيخ ابن عثيمين اشار الى صوره اخرى ان يؤجل الثمن. عرفت؟ ان يؤجل الثمن. وفي بعض النسخ ثم تنتج التي في بطنها بدل ثم",
+        "end_time": 751.088,
+        "formatted_timestamp": "12:05",
+        "highlighted_content": null,
+        "id": 23932205,
+        "start_time": 725.872,
+        "url": "https://faqieh.com/ar/media/894161?t=725.872"
+      },
+      {
+        "content": "تحمل وهذه زيادة على رواية عبيد الله بن عمر التي اقتصرت على ثم تحمل التي في بطنها وجاءت رواية جويرية اخسر من الجميع بلفظ أن تنتج الناقة",
+        "end_time": 768.922,
+        "formatted_timestamp": "12:31",
+        "highlighted_content": null,
+        "id": 23932206,
+        "start_time": 751.088,
+        "url": "https://faqieh.com/ar/media/894161?t=751.088"
+      },
+      {
+        "content": "أن تنتج الناقة ما في بطنها فإذن على هذه الرواية الأخيرة ذهب الشافعية والمالكية وجماعة من أهل العلم إلى أن المعنى هو أن يباع الشيء بثمن إلى أجل",
+        "end_time": 786.848,
+        "formatted_timestamp": "12:49",
+        "highlighted_content": null,
+        "id": 23932207,
+        "start_time": 769.606,
+        "url": "https://faqieh.com/ar/media/894161?t=769.606"
+      },
+      {
+        "content": "وهو ولادة ولد الناقة الحالية لا ولد ولدها واضحة لكم انتهينا من هذا في إشكال في هذه ولا واضحة؟ واضحة ناخذ الحديث الذي بعده كتاب البيوع يحتاج منا إلى التركيز في الصعوبة",
+        "end_time": 808.442,
+        "formatted_timestamp": "13:06",
+        "highlighted_content": null,
+        "id": 23932208,
+        "start_time": 786.848,
+        "url": "https://faqieh.com/ar/media/894161?t=786.848"
+      },
+      {
+        "content": "لكن إن شاء الله نبسط ونسهل أمس أنا غبت لأن عندي حلقات متأخرة في برنامج التفسير أسجلها للإذاعة إذاعة نداء الإسلام وصلنا الحمد لله إلى نهاية سورة التوبة ونسأل الله أن ييسر طبع هذا التفسير فيكون تفسيرا متداولا مطبوعا إن شاء الله أول ننتهي من",
+        "end_time": 832.624,
+        "formatted_timestamp": "13:28",
+        "highlighted_content": null,
+        "id": 23932209,
+        "start_time": 808.454,
+        "url": "https://faqieh.com/ar/media/894161?t=808.454"
+      },
+      {
+        "content": "تسجيله صوتيا ثم لانه هو هذا التفسير اعتمدت فيه الكتب الموثوقه مثل ابن كثير وابن جرير وتفسير الشيخ السعدي والبغوي وهو تفسير مختصر ليس في ذكر اسباب نزول وليس في",
+        "end_time": 852.144,
+        "formatted_timestamp": "13:52",
+        "highlighted_content": null,
+        "id": 23932210,
+        "start_time": 832.624,
+        "url": "https://faqieh.com/ar/media/894161?t=832.624"
+      },
+      {
+        "content": "في ذكر تفسير القران بالقران ولا تفسير القران بالحديث ولا تفسير الاقوال القران باقوال الصحابه وانما ذكر معني الايه وما يستفاد منها بحيث يكون مختصر تمر علي تفسير الايه في ايجاز",
+        "end_time": 868.154,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 23932211,
+        "start_time": 852.144,
+        "url": "https://faqieh.com/ar/media/894161?t=852.144"
+      },
+      {
+        "content": "وهو ليس مثل ايسر التفاسير او للشيخ ابو بكر اختلف ابو بكر الجزائري لان ذاك في اسباب النزول مع الكلمات المعنى الاجمالي المستفاد لا هذا ما فيه الا المعنى الاجمالي اذكره ثم المستفاد وليس مثل التفسير الميسر",
+        "end_time": 889.328,
+        "formatted_timestamp": "14:29",
+        "highlighted_content": null,
+        "id": 23932212,
+        "start_time": 869.574,
+        "url": "https://faqieh.com/ar/media/894161?t=869.574"
+      },
+      {
+        "content": "الذي طبعه مجمع الملك فهد ذاك مختصر جدا لا هذا الايه يمكن نطيل في شرحها وبيانها لكن ما نخرج عن التفاسير الموثوقه ان شاء الله اننا ننتهي منه مطبوعا",
+        "end_time": 908.848,
+        "formatted_timestamp": "14:49",
+        "highlighted_content": null,
+        "id": 23932213,
+        "start_time": 889.328,
+        "url": "https://faqieh.com/ar/media/894161?t=889.328"
+      },
+      {
+        "content": "بحول الله الآن انتهينا من سورة التوبة نبدأ إن شاء الله في سورة يونس تفضل يا شيخ",
+        "end_time": 917.424,
+        "formatted_timestamp": "15:08",
+        "highlighted_content": null,
+        "id": 23932214,
+        "start_time": 908.848,
+        "url": "https://faqieh.com/ar/media/894161?t=908.848"
+      },
+      {
+        "content": "بارك الله فيكم ونفع الله بعلمكم قال باب تحريم بيع الرجل على بيع اخيه وصومه على صومه وتحريم النجش وتحريم التصرية نعم تفضل",
+        "end_time": 932.016,
+        "formatted_timestamp": "15:17",
+        "highlighted_content": null,
+        "id": 23932215,
+        "start_time": 917.424,
+        "url": "https://faqieh.com/ar/media/894161?t=917.424"
+      },
+      {
+        "content": "قال عن ابن عمر رضي الله عنهما ان رسول الله صلى الله عليه وسلم قال لا يبع بعضكم على بيع بعض نعم هذا الحديث شرحنا هذه الجمله التي فيه فيما مضى معنا",
+        "end_time": 949.786,
+        "formatted_timestamp": "15:32",
+        "highlighted_content": null,
+        "id": 23932216,
+        "start_time": 932.016,
+        "url": "https://faqieh.com/ar/media/894161?t=932.016"
+      },
+      {
+        "content": "لكن هذا الحديث فيه بيان أن النبي صلى الله عليه وسلم نهى أن يبيع أحد على بيع أخيه",
+        "end_time": 958.33,
+        "formatted_timestamp": "15:49",
+        "highlighted_content": null,
+        "id": 23932217,
+        "start_time": 949.958,
+        "url": "https://faqieh.com/ar/media/894161?t=949.958"
+      },
+      {
+        "content": "وجاء بمعناه في روايه يحيى التي ستاتي بلفظ لا يبع الرجل على بيع اخيه ولا يخطب على خطبه اخيه ولا يخطب على خطبه اخيه الا ان يؤذن له وفي حديث ابي هريره بلفظ لا يسم",
+        "end_time": 978.832,
+        "formatted_timestamp": "15:59",
+        "highlighted_content": null,
+        "id": 23932218,
+        "start_time": 959.078,
+        "url": "https://faqieh.com/ar/media/894161?t=959.078"
+      },
+      {
+        "content": "المسلم على سوم أخيه ومعنى البيع على بيع الاخ ان يقول لمن اشترى شيئا وهو بعده في مده الخيار افسخ هذا البيع وانا ابيعك مثله بارخص من الثمن الذي تبايعت عليه مع من",
+        "end_time": 1001.776,
+        "formatted_timestamp": "16:18",
+        "highlighted_content": null,
+        "id": 23932219,
+        "start_time": 978.832,
+        "url": "https://faqieh.com/ar/media/894161?t=978.832"
+      },
+      {
+        "content": "بايعك او ابيعك اجود منه بنفس الثمن وهذا حكمه حرام ولا مكروه بيع الرجع بيع اخيه حرام ويحرم كذلك الشراء على شراء الاخ",
+        "end_time": 1017.306,
+        "formatted_timestamp": "16:41",
+        "highlighted_content": null,
+        "id": 23932220,
+        "start_time": 1001.776,
+        "url": "https://faqieh.com/ar/media/894161?t=1001.776"
+      },
+      {
+        "content": "وهو أن يقول للبائع في مدة الخيار: افسخ هذا البيع وأنا أشتري منك السلعة بأكثر من هذا الثمن",
+        "end_time": 1028.794,
+        "formatted_timestamp": "16:57",
+        "highlighted_content": null,
+        "id": 23932221,
+        "start_time": 1017.67,
+        "url": "https://faqieh.com/ar/media/894161?t=1017.67"
+      },
+      {
+        "content": "عرفتم هذا واضح ولن احتاج امثله ما ما يحتاج لانه مر معنا سابقا تفضل قال عن ابن عمر رضي الله عنهما عن النبي صلى الله عليه وسلم قال لا يبع الرجل",
+        "end_time": 1046.704,
+        "formatted_timestamp": "17:09",
+        "highlighted_content": null,
+        "id": 23932222,
+        "start_time": 1029.51,
+        "url": "https://faqieh.com/ar/media/894161?t=1029.51"
+      },
+      {
+        "content": "على بيع أخيه ولا يخطب على خطبة أخيه إلا أن يأذن له",
+        "end_time": 1053.178,
+        "formatted_timestamp": "17:26",
+        "highlighted_content": null,
+        "id": 23932223,
+        "start_time": 1046.704,
+        "url": "https://faqieh.com/ar/media/894161?t=1046.704"
+      },
+      {
+        "content": "هذا الحديث بمعنى الحديث السابق وشرحه مر معنا وكذلك مر معنا شرحه في كتاب النكاح وقلنا ان يخطب على خطبه على خطبه اخيه يعني علم ان فلان خطب من اناس",
+        "end_time": 1074.992,
+        "formatted_timestamp": "17:35",
+        "highlighted_content": null,
+        "id": 23932224,
+        "start_time": 1055.238,
+        "url": "https://faqieh.com/ar/media/894161?t=1055.238"
+      },
+      {
+        "content": "ولم يصله الرد منهم فهو يأتي ويتقدم وقد يكون هو اقرب الى القبول لجاهه لماله وهكذا خطب على خطبة ايش اخيه لكن ان علم انهم",
+        "end_time": 1091.994,
+        "formatted_timestamp": "17:54",
+        "highlighted_content": null,
+        "id": 23932225,
+        "start_time": 1074.992,
+        "url": "https://faqieh.com/ar/media/894161?t=1074.992"
+      },
+      {
+        "content": "رده ذلك الخاطب فلا بأس أن يخطب إذا علم أو أذن له الخاطب الأول أو قال له أهل المخطوبة",
+        "end_time": 1105.434,
+        "formatted_timestamp": "18:12",
+        "highlighted_content": null,
+        "id": 23932226,
+        "start_time": 1092.71,
+        "url": "https://faqieh.com/ar/media/894161?t=1092.71"
+      },
+      {
+        "content": "نحن لم نقبل بفلان وصله خبر في هذه الحالات يجوز لكن ما دام انه ما وصله الخطب الاول ما وصله رد لا يجوز ان يخطب على خطبته",
+        "end_time": 1119.866,
+        "formatted_timestamp": "18:25",
+        "highlighted_content": null,
+        "id": 23932227,
+        "start_time": 1105.766,
+        "url": "https://faqieh.com/ar/media/894161?t=1105.766"
+      },
+      {
+        "content": "بالنسبه للبيع والشراء لا يبع احدكم على بيع اخيه ويشمل قلنا حتي الشراء",
+        "end_time": 1130.234,
+        "formatted_timestamp": "18:40",
+        "highlighted_content": null,
+        "id": 23932228,
+        "start_time": 1120.646,
+        "url": "https://faqieh.com/ar/media/894161?t=1120.646"
+      },
+      {
+        "content": "هل هذا يشمل ما يكون في ما يسمى الحراج؟ لا لانه ما تم العقد هذا واحد واثنين انهم ما زالوا يسومون السلعه",
+        "end_time": 1145.05,
+        "formatted_timestamp": "18:50",
+        "highlighted_content": null,
+        "id": 23932229,
+        "start_time": 1130.47,
+        "url": "https://faqieh.com/ar/media/894161?t=1130.47"
+      },
+      {
+        "content": "وكل يرفع في ثمن السلعه السلعه لعلها تؤول اليه ويكون هو المالك ولا يقصد النجش اما اذا قصد النجش ففعله نج",
+        "end_time": 1160.122,
+        "formatted_timestamp": "19:06",
+        "highlighted_content": null,
+        "id": 23932230,
+        "start_time": 1146.214,
+        "url": "https://faqieh.com/ar/media/894161?t=1146.214"
+      },
+      {
+        "content": "من النجش فهذا حرام لا يجوز لأنه فيه إضرار والإضرار محرم وسيأتي عن النهي عن بيع النجش تفضل",
+        "end_time": 1172.432,
+        "formatted_timestamp": "19:21",
+        "highlighted_content": null,
+        "id": 23932231,
+        "start_time": 1161.318,
+        "url": "https://faqieh.com/ar/media/894161?t=1161.318"
+      },
+      {
+        "content": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: لا يصوم المسلم على صوم أخيه",
+        "end_time": 1181.466,
+        "formatted_timestamp": "19:32",
+        "highlighted_content": null,
+        "id": 23932232,
+        "start_time": 1172.432,
+        "url": "https://faqieh.com/ar/media/894161?t=1172.432"
+      },
+      {
+        "content": "هذا اللفظ جاء هكذا كما في نسخه الابي وبعض النسخ وجاء في بعض النسخ على سوم اخيه والفاعل ليسم يسم بفتح الياء حرف المضارعه",
+        "end_time": 1201.754,
+        "formatted_timestamp": "19:41",
+        "highlighted_content": null,
+        "id": 23932233,
+        "start_time": 1181.83,
+        "url": "https://faqieh.com/ar/media/894161?t=1181.83"
+      },
+      {
+        "content": "وضم السين يسم من قولهم سام البائع السلعة سوما يعني عرضها للبيع وسامها المشتري واستامها أي طلب شراءها ومنه لا يسوم أحدكم على سوم أخيه",
+        "end_time": 1221.434,
+        "formatted_timestamp": "20:03",
+        "highlighted_content": null,
+        "id": 23932234,
+        "start_time": 1203.494,
+        "url": "https://faqieh.com/ar/media/894161?t=1203.494"
+      },
+      {
+        "content": "يعني لا يشتري ويجوز حمل النهي على البائع أيضا",
+        "end_time": 1228.538,
+        "formatted_timestamp": "20:21",
+        "highlighted_content": null,
+        "id": 23932235,
+        "start_time": 1221.574,
+        "url": "https://faqieh.com/ar/media/894161?t=1221.574"
+      },
+      {
+        "content": "بأن يعرض رجل على المشتري سلعته بثمن فيقول له آخر عندي مثلها بأقل من هذا الثمن فيكون النهي عاما في البائع وماذا والمشتري والحديث هنا قال",
+        "end_time": 1247.45,
+        "formatted_timestamp": "20:29",
+        "highlighted_content": null,
+        "id": 23932236,
+        "start_time": 1229.318,
+        "url": "https://faqieh.com/ar/media/894161?t=1229.318"
+      },
+      {
+        "content": "المسلم يعني ذكر اقرا الحديث لنا لا يسئم تفضل لا لا يسئم المسلم لاحظ المسلم لماذا ذكر المسلم بعض الشراح قال خرج مخرج الغالب فلا مفهوم له عند الجمهور لكن نقول قال المسلم تذكيرا بحق اخيه ايش المسلم",
+        "end_time": 1270.96,
+        "formatted_timestamp": "20:48",
+        "highlighted_content": null,
+        "id": 23932237,
+        "start_time": 1248.518,
+        "url": "https://faqieh.com/ar/media/894161?t=1248.518"
+      },
+      {
+        "content": "وهنا مسأله لو انه سام على سوم الذم مثلا انت في بلد في نصارى فهل يجوز لك ان تسوم على سوم اليهودي او النصراني لا يجوز لان هؤلاء الذمه فهمتم لكن",
+        "end_time": 1290.906,
+        "formatted_timestamp": "21:10",
+        "highlighted_content": null,
+        "id": 23932238,
+        "start_time": 1270.96,
+        "url": "https://faqieh.com/ar/media/894161?t=1270.96"
+      },
+      {
+        "content": "هو قال المسلم ان الغالب البيوع تكون بين ايش؟ بين المسلمين لكن في بعض البلدان فيه بل وفيها احيانا الشركات شركه تعرض عرض وفي شركه لواحد مسلم شخص مسلم وفي شركه لليهودي او او",
+        "end_time": 1310.8,
+        "formatted_timestamp": "21:31",
+        "highlighted_content": null,
+        "id": 23932239,
+        "start_time": 1291.046,
+        "url": "https://faqieh.com/ar/media/894161?t=1291.046"
+      },
+      {
+        "content": "نصراني ما دام ان هذه الشركه داخله بعهد الذمه بالذمه كلهم ذميون هؤلاء ولهم عهد دخلوا البلاد لا يسام علي سومهم عرفتم",
+        "end_time": 1325.146,
+        "formatted_timestamp": "21:50",
+        "highlighted_content": null,
+        "id": 23932240,
+        "start_time": 1310.8,
+        "url": "https://faqieh.com/ar/media/894161?t=1310.8"
+      },
+      {
+        "content": "الذي بعده تفضل. وعن ابي هريره وهذا فيه سماحه الاسلام ووسطيه الاسلام ودائما المسلم يراعي حقوق الاخرين حتى لو كانوا غير مسلمين اذكر لكم قصه يذكرها احد الدعاه",
+        "end_time": 1345.072,
+        "formatted_timestamp": "22:05",
+        "highlighted_content": null,
+        "id": 23932241,
+        "start_time": 1325.318,
+        "url": "https://faqieh.com/ar/media/894161?t=1325.318"
+      },
+      {
+        "content": "يقول كنت في بلد ما فتعطلت سيارتنا في الصحراء فيقولون نحن منقطعون ما عندنا احد فمر علينا قسيس فقلنا له نريد المساعده في اصلاح هذه السياره قال لا انتم تخرجون الناس من ديننا وسعيكم هذا في اخراج الناس من دين",
+        "end_time": 1368.368,
+        "formatted_timestamp": "22:25",
+        "highlighted_content": null,
+        "id": 23932242,
+        "start_time": 1345.072,
+        "url": "https://faqieh.com/ar/media/894161?t=1345.072"
+      },
+      {
+        "content": "فمضى ولم يعنهم بشيء فيسر الله اصلاح هذه السيارة بعد مضيهم عدة كيلوات وجدوا سيارة القسيس متعطلة",
+        "end_time": 1386.49,
+        "formatted_timestamp": "22:48",
+        "highlighted_content": null,
+        "id": 23932243,
+        "start_time": 1368.368,
+        "url": "https://faqieh.com/ar/media/894161?t=1368.368"
+      },
+      {
+        "content": "فساعدوه وأصلحوا سيارته فكان ذلك سببا في إسلامه هكذا المسلم بأخلاقه وحسن تعامله تفضل يا شيخ اقرأ قال عن ابي هريره رضي الله عنه ان رسول الله صلى الله عليه وسلم نهى",
+        "end_time": 1406.704,
+        "formatted_timestamp": "23:06",
+        "highlighted_content": null,
+        "id": 23932244,
+        "start_time": 1386.95,
+        "url": "https://faqieh.com/ar/media/894161?t=1386.95"
+      },
+      {
+        "content": "ان يستام الرجل على سوم اخيه وفي روايه الدورقي على سيمه اخيه اقرا لنا السند في فائده اريد ان انبه عليها نعم",
+        "end_time": 1425.05,
+        "formatted_timestamp": "23:26",
+        "highlighted_content": null,
+        "id": 23932245,
+        "start_time": 1406.704,
+        "url": "https://faqieh.com/ar/media/894161?t=1406.704"
+      },
+      {
+        "content": "قال ساق باسناده الى عدي وهو ابن ثابت عن ابي حازم عن ابي هريره رضي الله عنه. لا لا من الاول من البدايه. نعم. قال حدثنيه احمد بن ابراهيم الدورقي حدثني عبد الصمد حدثنا شعبه عن العلاء وسهيل عن ابيهما. ايوه.",
+        "end_time": 1444.848,
+        "formatted_timestamp": "23:45",
+        "highlighted_content": null,
+        "id": 23932246,
+        "start_time": 1425.094,
+        "url": "https://faqieh.com/ar/media/894161?t=1425.094"
+      },
+      {
+        "content": "هذه عن أبيهما أشكلت على الشراح في إسناد هذا الحديث فالنووي يقول هي مشكلة كيف عن أبيهما لأن العلاء هو ابن عبد الرحمن",
+        "end_time": 1461.024,
+        "formatted_timestamp": "24:04",
+        "highlighted_content": null,
+        "id": 23932247,
+        "start_time": 1444.848,
+        "url": "https://faqieh.com/ar/media/894161?t=1444.848"
+      },
+      {
+        "content": "وسهيل هو ابن أبي صالح وليس أخا له هل هو أخ له لا فلا يقال عن أبيهما بكسر الباء",
+        "end_time": 1471.354,
+        "formatted_timestamp": "24:21",
+        "highlighted_content": null,
+        "id": 23932248,
+        "start_time": 1461.024,
+        "url": "https://faqieh.com/ar/media/894161?t=1461.024"
+      },
+      {
+        "content": "بل كان حقه أن يقول عن أبويهما وينبغي أن تقرأ كذلك وتفتح الباب في أبيهما على أنها تثنية تثنية أب وهذه لغة",
+        "end_time": 1491.77,
+        "formatted_timestamp": "24:32",
+        "highlighted_content": null,
+        "id": 23932249,
+        "start_time": 1472.358,
+        "url": "https://faqieh.com/ar/media/894161?t=1472.358"
+      },
+      {
+        "content": "إذا هذا هو حل الإشكال حتى هذه مهمة في السند ما أستطيع أن أتجاوزها لأنه إذا تجاوزتها إذا يتعين أن تقرأ بفتح الباء تثنية أب",
+        "end_time": 1512.474,
+        "formatted_timestamp": "24:54",
+        "highlighted_content": null,
+        "id": 23932250,
+        "start_time": 1494.95,
+        "url": "https://faqieh.com/ar/media/894161?t=1494.95"
+      },
+      {
+        "content": "على لغة بعضهم ولا تقرا بكسر الباء لان المعنى عند القراءه بالكسر بالباء ان العلاء وسهيل اخوان وهذا غلط ظاهر اذا الحديث قال اقرا النص الحديث نها نها ان ان ان رسول الله صلى الله عليه وسلم",
+        "end_time": 1536.944,
+        "formatted_timestamp": "25:13",
+        "highlighted_content": null,
+        "id": 23932251,
+        "start_time": 1513.542,
+        "url": "https://faqieh.com/ar/media/894161?t=1513.542"
+      },
+      {
+        "content": "لم نهى أن يستآمر رجل أن يستآمر يعني يشتري أن يشتري وأي استدعى من البائع أن يخبره",
+        "end_time": 1554.65,
+        "formatted_timestamp": "25:36",
+        "highlighted_content": null,
+        "id": 23932252,
+        "start_time": 1536.944,
+        "url": "https://faqieh.com/ar/media/894161?t=1536.944"
+      },
+      {
+        "content": "بصوم السلعه او ثمنها سيمه اقرا نهى ان يشتري ان يسلم ايوه قال على سيمه اخيه سيمه اخيه بكسر السين واسكان الياء هذه لغه في الصوم ذكرها الجوهري ويقال",
+        "end_time": 1574.24,
+        "formatted_timestamp": "25:54",
+        "highlighted_content": null,
+        "id": 23932253,
+        "start_time": 1554.886,
+        "url": "https://faqieh.com/ar/media/894161?t=1554.886"
+      },
+      {
+        "content": "سمتك بعيرك سي سيمه حسنه وانه لغالي السيمه وقال القرطبي يقال سامه بسلعه كذا يسومه سوما والمره سومه",
+        "end_time": 1594.042,
+        "formatted_timestamp": "26:14",
+        "highlighted_content": null,
+        "id": 23932254,
+        "start_time": 1574.24,
+        "url": "https://faqieh.com/ar/media/894161?t=1574.24"
+      },
+      {
+        "content": "وقد يكسر ما قبل الواو على كل حال الحديث واضح بمعنى الحديث الماضي الحديث الماضي لا يستام هنا على سومه اخيه على سيمه اخيه بمعنى ايش؟ ها اي",
+        "end_time": 1614.256,
+        "formatted_timestamp": "26:34",
+        "highlighted_content": null,
+        "id": 23932255,
+        "start_time": 1594.502,
+        "url": "https://faqieh.com/ar/media/894161?t=1594.502"
+      },
+      {
+        "content": "لا يسوم على سوم أخيه تفضل الذي بعده تفضل. قال عن ابي هريره رضي الله عنه ان رسول الله صلى الله عليه وسلم قال: لا يتلقى الركبان لبيع ولا يبع بعضكم على بيع بعض ولا تناجشوا ولا يبع حاضر لباد.",
+        "end_time": 1636.096,
+        "formatted_timestamp": "26:54",
+        "highlighted_content": null,
+        "id": 23932256,
+        "start_time": 1614.256,
+        "url": "https://faqieh.com/ar/media/894161?t=1614.256"
+      },
+      {
+        "content": "وَلَا تُصَرُّوا الْإِبِلَ وَالْغَنَمَ الْإِبَلَ الابل ايوه والغنم فمن ابتاعها بعد ذلك فهو بخير النظرين بعد ان يحلبها فان رضيها امسكها وان سخطها وان سخط وان سخطها ردها وصاعا من تمر هذا الحديث يجمع",
+        "end_time": 1664.154,
+        "formatted_timestamp": "27:16",
+        "highlighted_content": null,
+        "id": 23932257,
+        "start_time": 1636.096,
+        "url": "https://faqieh.com/ar/media/894161?t=1636.096"
+      },
+      {
+        "content": "النهي عن أمور الأول قال الاول النهي عن تلقي الركبان تلقي الركبان بالبناء المجهول الركبان ما معنى الركبان الركبان اولا مرفوع على انه نائب فاعل ما معنى تلقي الركبان يعني لا تستقبل القافله",
+        "end_time": 1689.456,
+        "formatted_timestamp": "27:44",
+        "highlighted_content": null,
+        "id": 23932258,
+        "start_time": 1664.614,
+        "url": "https://faqieh.com/ar/media/894161?t=1664.614"
+      },
+      {
+        "content": "جالبة للطعام قبل أن تقدم الأسواق وذكر الركبان هنا خرج مخرج الغالب فلو كان الجالب واحدا إنسان معه بضاعة واحد",
+        "end_time": 1705.274,
+        "formatted_timestamp": "28:09",
+        "highlighted_content": null,
+        "id": 23932259,
+        "start_time": 1689.456,
+        "url": "https://faqieh.com/ar/media/894161?t=1689.456"
+      },
+      {
+        "content": "وأتى راكبا أو ماشيا يشمله الحديث ولا ما يشمله يشمله إذا الركبان للغالب وقوله لبيع يشمل البيع لهم والبيع منهم",
+        "end_time": 1722.618,
+        "formatted_timestamp": "28:26",
+        "highlighted_content": null,
+        "id": 23932260,
+        "start_time": 1706.726,
+        "url": "https://faqieh.com/ar/media/894161?t=1706.726"
+      },
+      {
+        "content": "ويشترط القصد بالتلقي يعني لو قابل الركبان وهم جاء... قادمون من البادية أو من القرية",
+        "end_time": 1735.514,
+        "formatted_timestamp": "28:43",
+        "highlighted_content": null,
+        "id": 23932261,
+        "start_time": 1723.942,
+        "url": "https://faqieh.com/ar/media/894161?t=1723.942"
+      },
+      {
+        "content": "للترحيب بهم او ايضاح محل السوق هل هذا حرام؟ لا وانما هذا المنهي عنه يشترط من اجل ان يكون منهي عنه ان يقصد بالتلقي البيع وايش؟ والشراء",
+        "end_time": 1756.058,
+        "formatted_timestamp": "28:56",
+        "highlighted_content": null,
+        "id": 23932262,
+        "start_time": 1736.838,
+        "url": "https://faqieh.com/ar/media/894161?t=1736.838"
+      },
+      {
+        "content": "وشرط بعضهم أن يبتدئ المتلقي بطلب البيع من الجالب وهذا النهي عن تلقي الركبان له صور منها ان يكذب في سعر البلد يعني تاتي القافله ويقول لهم سعر البلد مثلا لكيلو السمن بتسعين ريال والحقيقه انه بكم؟",
+        "end_time": 1786.192,
+        "formatted_timestamp": "29:18",
+        "highlighted_content": null,
+        "id": 23932263,
+        "start_time": 1758.502,
+        "url": "https://faqieh.com/ar/media/894161?t=1758.502"
+      },
+      {
+        "content": "ب150 ريال أو يخبرهم بكثرة المؤونة في الدخول إلى المدينة يقول ستتعبون وتصلون إلى السوق بمشقة وكذا فيثبطهم ليبيعوه",
+        "end_time": 1804.442,
+        "formatted_timestamp": "29:46",
+        "highlighted_content": null,
+        "id": 23932264,
+        "start_time": 1786.192,
+        "url": "https://faqieh.com/ar/media/894161?t=1786.192"
+      },
+      {
+        "content": "أو يخبرهم بكساد ما معهم ليغبنهم في السعر يقول لهم هذا الاقط الذي معكم تعرفون الاقط هذا الاقط الذي معكم او التمر الرطب الذي معكم السوق مليء به وهو كثير لا احد يشتري هو يريد بذلك ان ياخذه بسعر ايش اقل",
+        "end_time": 1829.402,
+        "formatted_timestamp": "30:05",
+        "highlighted_content": null,
+        "id": 23932265,
+        "start_time": 1805.51,
+        "url": "https://faqieh.com/ar/media/894161?t=1805.51"
+      },
+      {
+        "content": "وقال الفقهاء المعتبر في ثبوت الخيار لجالبي الإنسان ظهور الغبن لا مجرد الكذب إذا تبين أنه أضر به وصار مغبونا فإنه له الخيار",
+        "end_time": 1856.032,
+        "formatted_timestamp": "30:31",
+        "highlighted_content": null,
+        "id": 23932266,
+        "start_time": 1831.654,
+        "url": "https://faqieh.com/ar/media/894161?t=1831.654"
+      },
+      {
+        "content": "عرفتم النهي عن تلقي الركبان؟ وقوله: ولا يبع بعضكم على بيع بعض، هذا شرحته احتاج اعيده ولا لا؟ ما احتاج اعيد، وقوله: ولا تناجشوا هذا مر معنا يعني لا تفعلوا النجش، وهو بنون مفتوحه ثم جيم ساكنه النجش",
+        "end_time": 1875.994,
+        "formatted_timestamp": "30:56",
+        "highlighted_content": null,
+        "id": 23932267,
+        "start_time": 1856.032,
+        "url": "https://faqieh.com/ar/media/894161?t=1856.032"
+      },
+      {
+        "content": "ثم شين والنجش قلت لكم هو أن يزيد أحد في ثمن السلعة لا للرغبة فيها بل ليخدع غيره فيزيد ويشتريها وهذا حرام بالإجماع",
+        "end_time": 1891.866,
+        "formatted_timestamp": "31:16",
+        "highlighted_content": null,
+        "id": 23932268,
+        "start_time": 1876.134,
+        "url": "https://faqieh.com/ar/media/894161?t=1876.134"
+      },
+      {
+        "content": "يعني مثاله إنسان دخل الحرج ورأى سيارة وحولها ناس",
+        "end_time": 1904.826,
+        "formatted_timestamp": "31:32",
+        "highlighted_content": null,
+        "id": 23932269,
+        "start_time": 1892.902,
+        "url": "https://faqieh.com/ar/media/894161?t=1892.902"
+      },
+      {
+        "content": "فهو رفع السعر لا يريد الشراء الا لمصلحه شخص معين او يريد الاضرار لكن لو دخل قاصدا ان يشتري وجدها ب 45 الف وزاد الفا حرام لا عرفتم الفرق انه اراد ان يشتري لا يريد الا الاضرار",
+        "end_time": 1924.282,
+        "formatted_timestamp": "31:45",
+        "highlighted_content": null,
+        "id": 23932270,
+        "start_time": 1905.99,
+        "url": "https://faqieh.com/ar/media/894161?t=1905.99"
+      },
+      {
+        "content": "هل البيع صحيح لو صار نجش؟ ها؟ البيع لو انسان وقع في النجش البيع يصح ولا ما يصح؟ قالوا البيع صحيح والاثم يختص بمن بالناجش ان لم يعلم به البائع انتبه لهذا القيد فان",
+        "end_time": 1945.872,
+        "formatted_timestamp": "32:06",
+        "highlighted_content": null,
+        "id": 23932271,
+        "start_time": 1926.118,
+        "url": "https://faqieh.com/ar/media/894161?t=1926.118"
+      },
+      {
+        "content": "إن واطأه أثم جميعا ولا خيار للمشتري إن لم يكن من البائع مواطأه قوله صلى الله عليه وسلم هذا المنهي كم رقم كم الثالث صحيح ها الثالث",
+        "end_time": 1964.346,
+        "formatted_timestamp": "32:25",
+        "highlighted_content": null,
+        "id": 23932272,
+        "start_time": 1945.872,
+        "url": "https://faqieh.com/ar/media/894161?t=1945.872"
+      },
+      {
+        "content": "ولا يبع حاضر لباد حاضر يعني المقيم في المدينة والباد",
+        "end_time": 1974.778,
+        "formatted_timestamp": "32:44",
+        "highlighted_content": null,
+        "id": 23932273,
+        "start_time": 1964.582,
+        "url": "https://faqieh.com/ar/media/894161?t=1964.582"
+      },
+      {
+        "content": "الذي يأتي من البادية بدوي هل هذا عيب فيه؟ لا إنما صفة لحال إقامة مقيم في البادية كيف يبيع حاضر لباد؟",
+        "end_time": 1986.522,
+        "formatted_timestamp": "32:54",
+        "highlighted_content": null,
+        "id": 23932274,
+        "start_time": 1974.79,
+        "url": "https://faqieh.com/ar/media/894161?t=1974.79"
+      },
+      {
+        "content": "أن يقدم هذا البدوي من البادية أو من بلد آخر بمتاع تعم الحاجة إليه ليبيعه بسعر السوق",
+        "end_time": 2002.01,
+        "formatted_timestamp": "33:07",
+        "highlighted_content": null,
+        "id": 23932275,
+        "start_time": 1987.174,
+        "url": "https://faqieh.com/ar/media/894161?t=1987.174"
+      },
+      {
+        "content": "فيقول له أهل البلد اتركه أحد أهل البلد يقول اتركه عندي أبيعه لك بالتدريج بأعلى من ذلك يعني هذا الذي جاء من البادية ومعه قمح",
+        "end_time": 2020.858,
+        "formatted_timestamp": "33:22",
+        "highlighted_content": null,
+        "id": 23932276,
+        "start_time": 2002.758,
+        "url": "https://faqieh.com/ar/media/894161?t=2002.758"
+      },
+      {
+        "content": "فـ يقابله احد سكان المدينه ويقول دعه عندي انت ما تعرف تبيع ما تعرف الاسعار ما تعرف السوق دعه عندي انا ابيعه لك في الوقت المناسب وبالسعر المناسب هذا نهى عنه ايش؟ الرسول صلى الله عليه وسلم لا يبيع حاضر لباد",
+        "end_time": 2043.738,
+        "formatted_timestamp": "33:42",
+        "highlighted_content": null,
+        "id": 23932277,
+        "start_time": 2022.246,
+        "url": "https://faqieh.com/ar/media/894161?t=2022.246"
+      },
+      {
+        "content": "وقوله ولا تصروا الإبل والغنم تصر بضم التاء وفتح الصاد ونصب كلمة الإبل والغنم",
+        "end_time": 2063.066,
+        "formatted_timestamp": "34:03",
+        "highlighted_content": null,
+        "id": 23932278,
+        "start_time": 2043.974,
+        "url": "https://faqieh.com/ar/media/894161?t=2043.974"
+      },
+      {
+        "content": "من التصرية التصريه ما هي في اللغه الجمع يقال صرا يصري تصريه وصراها يصريها تصريه فهي مسراه لماذا لم يذكر البقر ذكر هنا الابل وايش؟ والغنم لان اهل الحجاز",
+        "end_time": 2086.064,
+        "formatted_timestamp": "34:23",
+        "highlighted_content": null,
+        "id": 23932279,
+        "start_time": 2063.686,
+        "url": "https://faqieh.com/ar/media/894161?t=2063.686"
+      },
+      {
+        "content": "غالبا لا يفيدون من البقر وإنما معيشتهم على الإبل والغنم بل بعضكم لا يعرف أنه كان بعض القبائل في الحجاز سابقا إذا اقتنى أحدهم بقرة يعاب عليه",
+        "end_time": 2106.138,
+        "formatted_timestamp": "34:46",
+        "highlighted_content": null,
+        "id": 23932280,
+        "start_time": 2086.064,
+        "url": "https://faqieh.com/ar/media/894161?t=2086.064"
+      },
+      {
+        "content": "بينما البقره لها قيمتها ومكانتها في اماكن اخرى من البلاد بحسب لكن كان في المدينه ومكه وما حولها نادرا ينتفعون بالبقر بلبنها فهمتم انما كان",
+        "end_time": 2126.042,
+        "formatted_timestamp": "35:06",
+        "highlighted_content": null,
+        "id": 23932281,
+        "start_time": 2106.63,
+        "url": "https://faqieh.com/ar/media/894161?t=2106.63"
+      },
+      {
+        "content": "كل الإفادة من لبن الإبل والغنم عرفتم وهذه الامور تتغير لكن هل البقر تحمل تاخذ هذا الحكم نفسه؟ تاخذ نفس الحكم بل قالوا حتى الاتان ايش الاتان؟ من يعرف الاتان؟ ها انثى الحمير طيب ايش يستفاد من لبنها؟ اذا كان الانسان عنده حمير يريد",
+        "end_time": 2158.768,
+        "formatted_timestamp": "35:26",
+        "highlighted_content": null,
+        "id": 23932282,
+        "start_time": 2126.758,
+        "url": "https://faqieh.com/ar/media/894161?t=2126.758"
+      },
+      {
+        "content": "ايش ان تكبر هذه الحمير ويستفيد منها الحمير كانت سلع سلع يستفاد منها ها اي اذا عرفنا هذا",
+        "end_time": 2177.498,
+        "formatted_timestamp": "35:58",
+        "highlighted_content": null,
+        "id": 23932283,
+        "start_time": 2158.768,
+        "url": "https://faqieh.com/ar/media/894161?t=2158.768"
+      },
+      {
+        "content": "ما معنى التصرية؟ جمع اللبن في الضرع ضرع الناقه او البقره او الشاه عند اراده البيع لماذا يجمعه البائع حتى يعظم الضرع في نظر من المشتري فيظن المشتري ان ذلك عاده مستمره وان هذه الناقه",
+        "end_time": 2200.634,
+        "formatted_timestamp": "36:18",
+        "highlighted_content": null,
+        "id": 23932284,
+        "start_time": 2178.598,
+        "url": "https://faqieh.com/ar/media/894161?t=2178.598"
+      },
+      {
+        "content": "لبنها غزير حليبها غزير وتلك الشاه لبنها غزير يجمع اللبن فإذا اشترى المشتري وحلب هذه الناقة أو تلك الشاه",
+        "end_time": 2217.754,
+        "formatted_timestamp": "36:40",
+        "highlighted_content": null,
+        "id": 23932285,
+        "start_time": 2200.934,
+        "url": "https://faqieh.com/ar/media/894161?t=2200.934"
+      },
+      {
+        "content": "وينتظر بعد ذلك أن يكون ضرعها مليء باللبن مثل المرة الأولى فلا يجد إذا غش ولا ما غش صار غش ها أي",
+        "end_time": 2233.242,
+        "formatted_timestamp": "36:58",
+        "highlighted_content": null,
+        "id": 23932286,
+        "start_time": 2218.63,
+        "url": "https://faqieh.com/ar/media/894161?t=2218.63"
+      },
+      {
+        "content": "فماذا ما هو الحكم الشرعي الحكم الشرعي هنا هو مخير بين أمرين هذا المشتري إما أن يرد الناقة أو البقرة أو الشاة ومعها صاع من أيش",
+        "end_time": 2251.104,
+        "formatted_timestamp": "37:13",
+        "highlighted_content": null,
+        "id": 23932287,
+        "start_time": 2233.286,
+        "url": "https://faqieh.com/ar/media/894161?t=2233.286"
+      },
+      {
+        "content": "من تمر لماذا؟ مقابل اللبن الذي ها؟ أخذه لأن الضرع كان مليء عرفتم؟ أو أنه يقبل هذه البيعة بما فيها من ضرر عليه فأقرها الشارع يقبلها عرفتم؟ فإذا له هذا وله هذا",
+        "end_time": 2274.266,
+        "formatted_timestamp": "37:31",
+        "highlighted_content": null,
+        "id": 23932288,
+        "start_time": 2251.104,
+        "url": "https://faqieh.com/ar/media/894161?t=2251.104"
+      },
+      {
+        "content": "واختلف العلماء على كل حال في تفسير هذا فقال بعض العلماء التصرية هي ربط أخلاف الناقة أو الشاه وترك حلبها اليومين والثلاثة",
+        "end_time": 2290.24,
+        "formatted_timestamp": "37:55",
+        "highlighted_content": null,
+        "id": 23932289,
+        "start_time": 2275.526,
+        "url": "https://faqieh.com/ar/media/894161?t=2275.526"
+      },
+      {
+        "content": "حتى يجتمع اللبن وقيل هي من صر اللبن في الضرع أي حبسه فيه",
+        "end_time": 2299.098,
+        "formatted_timestamp": "38:10",
+        "highlighted_content": null,
+        "id": 23932290,
+        "start_time": 2290.24,
+        "url": "https://faqieh.com/ar/media/894161?t=2290.24"
+      },
+      {
+        "content": "والخطابي رجح قول أبي عبيد في الاشتقاق مع تصحيح قول الشافعي في المعنى مستدلا بأن العرب كانت تصر أو تصر دروع المحلوبات",
+        "end_time": 2318.074,
+        "formatted_timestamp": "38:19",
+        "highlighted_content": null,
+        "id": 23932291,
+        "start_time": 2299.91,
+        "url": "https://faqieh.com/ar/media/894161?t=2299.91"
+      },
+      {
+        "content": "فإذا عرفنا هذا عرفنا هذا إذا ما هو الحكم ما هو الحكم ماذا يفعل هذا الذي حصل عليه",
+        "end_time": 2334.01,
+        "formatted_timestamp": "38:39",
+        "highlighted_content": null,
+        "id": 23932292,
+        "start_time": 2319.43,
+        "url": "https://faqieh.com/ar/media/894161?t=2319.43"
+      },
+      {
+        "content": "الذي حصل عليه الغش هذا المشتري له أيش له خياران يقبل البيعة زي ما هي ومشي الأمور أو أنه يرد",
+        "end_time": 2348.154,
+        "formatted_timestamp": "38:55",
+        "highlighted_content": null,
+        "id": 23932293,
+        "start_time": 2335.046,
+        "url": "https://faqieh.com/ar/media/894161?t=2335.046"
+      },
+      {
+        "content": "الناقه التي اشتراها أو الشاه أو البقره أو الجموسه يا شيخ رجب أيضا أو الجموسه يردها لأن لبن الجموسه يقولون أفضل من لبن البقر صحيح يقولون أفضل يردها ومعها صاع من ايش",
+        "end_time": 2365.888,
+        "formatted_timestamp": "39:08",
+        "highlighted_content": null,
+        "id": 23932294,
+        "start_time": 2348.422,
+        "url": "https://faqieh.com/ar/media/894161?t=2348.422"
+      },
+      {
+        "content": "من تمر وقلنا الصاع مقابل ماذا اللبن الذي حلبه واستفاده لكن فيه ضرر عليه فيه ضرر عليه لكن له الاختيار في أن يمسك",
+        "end_time": 2383.322,
+        "formatted_timestamp": "39:25",
+        "highlighted_content": null,
+        "id": 23932295,
+        "start_time": 2365.888,
+        "url": "https://faqieh.com/ar/media/894161?t=2365.888"
+      },
+      {
+        "content": "أو أن يرد ومعها صاع أيهما أفضل هو يقرر هذا هو يرضى بهذا أو هذا فإذا لم يذكر البقر والجاموس",
+        "end_time": 2396.41,
+        "formatted_timestamp": "39:44",
+        "highlighted_content": null,
+        "id": 23932296,
+        "start_time": 2384.102,
+        "url": "https://faqieh.com/ar/media/894161?t=2384.102"
+      },
+      {
+        "content": "لغلبة الإبل والغنم عند العرب ولا الحكم أبدا كحكمه لكن داوود الظاهري له رأي في هذا ما نحتاج ناقصه... ناقصه معه",
+        "end_time": 2412.762,
+        "formatted_timestamp": "39:57",
+        "highlighted_content": null,
+        "id": 23932297,
+        "start_time": 2397.158,
+        "url": "https://faqieh.com/ar/media/894161?t=2397.158"
+      },
+      {
+        "content": "ثم قال عليه الصلاه والسلام فمن ابتاعها اشمعنى ابتاعها بعد ذلك يعني اشترى فمن ابتاع المصراه بعد التصريه متى تبدا عمليه التصريه مده متى تبدا عمليه",
+        "end_time": 2435.632,
+        "formatted_timestamp": "40:15",
+        "highlighted_content": null,
+        "id": 23932298,
+        "start_time": 2415.878,
+        "url": "https://faqieh.com/ar/media/894161?t=2415.878"
+      },
+      {
+        "content": "متى تبدا مده الخيار عند جمع من العلماء من وقت",
+        "end_time": 2445.296,
+        "formatted_timestamp": "40:35",
+        "highlighted_content": null,
+        "id": 23932299,
+        "start_time": 2435.632,
+        "url": "https://faqieh.com/ar/media/894161?t=2435.632"
+      },
+      {
+        "content": "اتضاح التصريه اكتشف التصريه وعند بعض العلماء من حين العقد وقيل من التفرق هذه المده تبدا من هنا فهو بخير النظرين يقول عليه الصلاه والسلام بعد ان يحلبها",
+        "end_time": 2463.706,
+        "formatted_timestamp": "40:45",
+        "highlighted_content": null,
+        "id": 23932300,
+        "start_time": 2445.296,
+        "url": "https://faqieh.com/ar/media/894161?t=2445.296"
+      },
+      {
+        "content": "وظاهره أن الخيار لا يثبت إلا بعد الحلب والجمهور على ان الخيار يثبت بمجرد العلم بالتصريه علم انه في تصريه يثبت له ايش؟ الخيار ولو لم يحلب لكن لما كانت التصريه لا تعرف غالبا الا بعد ايش؟ الحلب ذكر هذا القيد صلى الله عليه وسلم",
+        "end_time": 2490.586,
+        "formatted_timestamp": "41:05",
+        "highlighted_content": null,
+        "id": 23932301,
+        "start_time": 2465.35,
+        "url": "https://faqieh.com/ar/media/894161?t=2465.35"
+      },
+      {
+        "content": "والذي رجحه بعض المحققين ان الخيار انما يثبت بعد الحلب بظاهر النص لانه ما يستطيع ان يعرف هذه مصراه ولا لا ما يستطيع ما يعرف قال اللي عنده سؤال بعد الدرس يا احبتي بعد الدرس لاني انا ما اسمعك ولو اجبتك",
+        "end_time": 2512.432,
+        "formatted_timestamp": "41:32",
+        "highlighted_content": null,
+        "id": 23932302,
+        "start_time": 2492.678,
+        "url": "https://faqieh.com/ar/media/894161?t=2492.678"
+      },
+      {
+        "content": "مثلا التفت لك الكلام ما يسمعه الاخرون بالمايك فاجعلوه بعد الدرس انا اقف من الاذان الى الاقامه انتظر اسئلتكم فاعتذر عن الاجابه اثناء الدرس لانه قد تاتي المعلومه مقطوعه مقصوصه ناقصه",
+        "end_time": 2532.128,
+        "formatted_timestamp": "41:52",
+        "highlighted_content": null,
+        "id": 23932303,
+        "start_time": 2512.432,
+        "url": "https://faqieh.com/ar/media/894161?t=2512.432"
+      },
+      {
+        "content": "عرفتم ثم قال عليه الصلاة والسلام فإن رضيها أمسكها يعني أبقى هذه الشاه أو تلك البقرة أو تلك الناقة في ملكه",
+        "end_time": 2545.082,
+        "formatted_timestamp": "42:12",
+        "highlighted_content": null,
+        "id": 23932304,
+        "start_time": 2532.128,
+        "url": "https://faqieh.com/ar/media/894161?t=2532.128"
+      },
+      {
+        "content": "وهذا فيه دليل على صحة بيع المصراة مع ثبوت الخيار للمشتري قال: وإن سخطها ردها.",
+        "end_time": 2554.49,
+        "formatted_timestamp": "42:25",
+        "highlighted_content": null,
+        "id": 23932305,
+        "start_time": 2545.478,
+        "url": "https://faqieh.com/ar/media/894161?t=2545.478"
+      },
+      {
+        "content": "هذا ظاهره اشتراط الفور في الرد لكن ورد في رواية أخرى أن له الخيار كم يوم ثلاثة أيام ثلاثة أيام معه وهذه رواية صحيحة",
+        "end_time": 2570.874,
+        "formatted_timestamp": "42:35",
+        "highlighted_content": null,
+        "id": 23932306,
+        "start_time": 2555.206,
+        "url": "https://faqieh.com/ar/media/894161?t=2555.206"
+      },
+      {
+        "content": "هذه رواية صحيحة بالنص بالنص ليست بالقياس نص من النبي صلى الله عليه وسلم قال يردها يعني وصاع من تمر صاع منصوب على الضمير في ردها",
+        "end_time": 2589.306,
+        "formatted_timestamp": "42:54",
+        "highlighted_content": null,
+        "id": 23932307,
+        "start_time": 2574.47,
+        "url": "https://faqieh.com/ar/media/894161?t=2574.47"
+      },
+      {
+        "content": "وهذا يفيد فوريه رد الصاع مع رد الشا ما يؤخر يقول خذ شاتك وانا بعد كم يوم اجيب لك صاع من تمر اتيك بصاع من تمر لا فوريه يرد الشاة او الناقه",
+        "end_time": 2604.762,
+        "formatted_timestamp": "43:10",
+        "highlighted_content": null,
+        "id": 23932308,
+        "start_time": 2590.374,
+        "url": "https://faqieh.com/ar/media/894161?t=2590.374"
+      },
+      {
+        "content": "التي اكتشف أنها مسراة ومعها صاع من أيش؟ من تمر و",
+        "end_time": 2613.594,
+        "formatted_timestamp": "43:25",
+        "highlighted_content": null,
+        "id": 23932309,
+        "start_time": 2605.062,
+        "url": "https://faqieh.com/ar/media/894161?t=2605.062"
+      },
+      {
+        "content": "هنا مسألة طرحت على الشيخ ابن عثيمين أذكرها لكم أحد طلابه قال له إذا كنت في بلد ليس فيه تمر في بعض البلدان ما فيها تمر فماذا أفعل؟ قال الشيخ",
+        "end_time": 2628.826,
+        "formatted_timestamp": "43:33",
+        "highlighted_content": null,
+        "id": 23932310,
+        "start_time": 2613.638,
+        "url": "https://faqieh.com/ar/media/894161?t=2613.638"
+      },
+      {
+        "content": "تبحث عن أشبه شيء عن أشبه شيء بالتمر وتعطيه بدلا منه لابد أن يعوض صاحب الشاه الأصلي",
+        "end_time": 2643.898,
+        "formatted_timestamp": "43:48",
+        "highlighted_content": null,
+        "id": 23932311,
+        "start_time": 2628.998,
+        "url": "https://faqieh.com/ar/media/894161?t=2628.998"
+      },
+      {
+        "content": "الذي باع أولا يعوض عن اللبن الذي حلبه المشتري، عرفتم؟ إذا كنت في بلد ما فيه تمر",
+        "end_time": 2656.058,
+        "formatted_timestamp": "44:04",
+        "highlighted_content": null,
+        "id": 23932312,
+        "start_time": 2644.134,
+        "url": "https://faqieh.com/ar/media/894161?t=2644.134"
+      },
+      {
+        "content": "ولماذا اختار النبي صلى الله عليه وسلم التمر خاصة لماذا قال وصاع من تمر لم يقل وصاع من بر وصاع من شعير لأن التمر هو الغالب",
+        "end_time": 2674.458,
+        "formatted_timestamp": "44:16",
+        "highlighted_content": null,
+        "id": 23932313,
+        "start_time": 2656.486,
+        "url": "https://faqieh.com/ar/media/894161?t=2656.486"
+      },
+      {
+        "content": "عندهم في المدينة والمدينة بلد ذات ايش نخل وذات تمر قالوا ولأن التمر لا يطبخ",
+        "end_time": 2686.778,
+        "formatted_timestamp": "44:35",
+        "highlighted_content": null,
+        "id": 23932314,
+        "start_time": 2675.238,
+        "url": "https://faqieh.com/ar/media/894161?t=2675.238"
+      },
+      {
+        "content": "كما ان اللبن لا يحتاج الى طبخ فكان هذا هو سبب اختيار اللبن والتمر فيما يظهر كما اشار الى ذلك الشيخ ابن عثيمين رحمه الله تعالى وهذه فائده نادره لم اجدها عند كثير من الشراح عرفتم",
+        "end_time": 2705.978,
+        "formatted_timestamp": "44:46",
+        "highlighted_content": null,
+        "id": 23932315,
+        "start_time": 2686.79,
+        "url": "https://faqieh.com/ar/media/894161?t=2686.79"
+      },
+      {
+        "content": "وإذا اختار... إذا اختار المشتري أنه يقبل بالأمر ولا إشكال لا... لا إشكال في ذلك ولا حرج فيه",
+        "end_time": 2726.522,
+        "formatted_timestamp": "45:10",
+        "highlighted_content": null,
+        "id": 23932316,
+        "start_time": 2710.31,
+        "url": "https://faqieh.com/ar/media/894161?t=2710.31"
+      },
+      {
+        "content": "ناخذ ما يستفاد من الحديث الفائدة الأولى النهي عن تلقي الركبان وهذا سيأتي فيه بحث في الباب التالي إن شاء الله",
+        "end_time": 2738.01,
+        "formatted_timestamp": "45:27",
+        "highlighted_content": null,
+        "id": 23932317,
+        "start_time": 2727.206,
+        "url": "https://faqieh.com/ar/media/894161?t=2727.206"
+      },
+      {
+        "content": "في هذا الحديث تحريم البيع على تحريم أن يبيع الإنسان على بيع أخيه وهذا شرحته في حديث ابن عمر وفي هذا الحديث تحريم التناجش وقلت لكم ركزوا بين المزادات",
+        "end_time": 2756.176,
+        "formatted_timestamp": "45:38",
+        "highlighted_content": null,
+        "id": 23932318,
+        "start_time": 2738.246,
+        "url": "https://faqieh.com/ar/media/894161?t=2738.246"
+      },
+      {
+        "content": "بدل ما تسميه حراج مزاد احسن مزاد ما يحصل في المزادات هذا بيع وشراء لا حرج فيه حتى لو كان علي الاراضي او العمائر او",
+        "end_time": 2770.394,
+        "formatted_timestamp": "45:56",
+        "highlighted_content": null,
+        "id": 23932319,
+        "start_time": 2756.176,
+        "url": "https://faqieh.com/ar/media/894161?t=2756.176"
+      },
+      {
+        "content": "اذا الانسان يزيد وهو يريد الشراء لا يجيد لا يريد الاضرار هذا لا حرج فيه اما النجش والنجش فذكرت لكم حكمه وصورته وفي هذا الحديث النهي عن بيع الحاضر للبادي وفي مساله هنا ذكرها الشيخ ابن عثيمين",
+        "end_time": 2790.682,
+        "formatted_timestamp": "46:10",
+        "highlighted_content": null,
+        "id": 23932320,
+        "start_time": 2770.694,
+        "url": "https://faqieh.com/ar/media/894161?t=2770.694"
+      },
+      {
+        "content": "افيدكم بها وهو قلنا ان النبي صلى الله عليه وسلم نهى ان يبيع الحاضر للباديه، عرفنا معناها هذه ولا نسينا؟ انه يقول له الحاضر هذا الذي هو من المدينه هات بضاعتك ودعها عندي انا ابيعها لك.",
+        "end_time": 2810.848,
+        "formatted_timestamp": "46:30",
+        "highlighted_content": null,
+        "id": 23932321,
+        "start_time": 2790.886,
+        "url": "https://faqieh.com/ar/media/894161?t=2790.886"
+      },
+      {
+        "content": "يقول للبدوي للب الذي من الباديه عرفتم لكن اذا جاء هذا الذي من الباديه وقصد هذا الرجل بعينه وقال انا اريدك ان تبيع لي هذه",
+        "end_time": 2830.234,
+        "formatted_timestamp": "46:50",
+        "highlighted_content": null,
+        "id": 23932322,
+        "start_time": 2810.848,
+        "url": "https://faqieh.com/ar/media/894161?t=2810.848"
+      },
+      {
+        "content": "البضاعة هل يجوز أو لا؟ هذا فيه خلاف كما ذكر الشيخ ويقول الشيخ الظاهر أن النص يمنع لعمومه",
+        "end_time": 2842.874,
+        "formatted_timestamp": "47:10",
+        "highlighted_content": null,
+        "id": 23932323,
+        "start_time": 2830.662,
+        "url": "https://faqieh.com/ar/media/894161?t=2830.662"
+      },
+      {
+        "content": "وفي هذا الحديث تحريم تصرية الإبل والغنم والبقر وأن من اشترى المصراة له الخيار بعد حلبها فإن شاء أمسكها وإن شاء ردها مع صاع من تمر",
+        "end_time": 2859.066,
+        "formatted_timestamp": "47:23",
+        "highlighted_content": null,
+        "id": 23932324,
+        "start_time": 2843.398,
+        "url": "https://faqieh.com/ar/media/894161?t=2843.398"
+      },
+      {
+        "content": "ناخذ الحديث الذي بعده تفضل يا شيخ تبويب ولا ولا حديث لا حديث تفضل عن ابي هريره رضي الله عنه ان رسول الله صلى الله عليه وسلم نهي عن التلقي للركبان",
+        "end_time": 2875.194,
+        "formatted_timestamp": "47:41",
+        "highlighted_content": null,
+        "id": 23932325,
+        "start_time": 2861.478,
+        "url": "https://faqieh.com/ar/media/894161?t=2861.478"
+      },
+      {
+        "content": "وأن يبيع حاضر لباب، وأن تسأل المرأة المرأة طلاق أختها، وعن النجش والتصرية، وأن يستام الرجل على سوم أخيه،",
+        "end_time": 2888.218,
+        "formatted_timestamp": "47:55",
+        "highlighted_content": null,
+        "id": 23932326,
+        "start_time": 2875.238,
+        "url": "https://faqieh.com/ar/media/894161?t=2875.238"
+      },
+      {
+        "content": "جاء في هذا الحديث زيادة على ما سبق وهو قوله وأن تسأل المرأة طلاق أختها",
+        "end_time": 2897.178,
+        "formatted_timestamp": "48:08",
+        "highlighted_content": null,
+        "id": 23932327,
+        "start_time": 2888.806,
+        "url": "https://faqieh.com/ar/media/894161?t=2888.806"
+      },
+      {
+        "content": "وهذا مر معنا في كتاب ايش؟ النكاح ما يحتاج ان اعيد ولا اعيد هو نهي للمخطوبه ان تسال الخاطب طلاق زوجته واحد يريد ان يتزوج الثانيه الزوجه الثانيه فقالت المخطوبه لا اقبل حتى انك تطلق الاولى",
+        "end_time": 2917.434,
+        "formatted_timestamp": "48:17",
+        "highlighted_content": null,
+        "id": 23932328,
+        "start_time": 2897.446,
+        "url": "https://faqieh.com/ar/media/894161?t=2897.446"
+      },
+      {
+        "content": "وكذلك النهي يشمل أن تسأل المرأة طلاق ضرتها واحد متزوج زوجتين فأكثر فلا يجوز للمرأة أن تسأل طلاق ضرتها والأخت هنا لماذا هي أختها قريبتها لا الأخت في الله الأخت في الدين",
+        "end_time": 2941.344,
+        "formatted_timestamp": "48:37",
+        "highlighted_content": null,
+        "id": 23932329,
+        "start_time": 2917.83,
+        "url": "https://faqieh.com/ar/media/894161?t=2917.83"
+      },
+      {
+        "content": "وفي التعبير بالأخت تشنيع على من يفعل هذا الفعل الذميم من النساء وتأكيد للنهي وتحريض على اجتناب هذا المنهي عنه",
+        "end_time": 2958.202,
+        "formatted_timestamp": "49:01",
+        "highlighted_content": null,
+        "id": 23932330,
+        "start_time": 2941.344,
+        "url": "https://faqieh.com/ar/media/894161?t=2941.344"
+      },
+      {
+        "content": "واضح فإذا هذا شرحناه واضح الامر فيه وايضا اقول حتى المراه لا يجوز لها ان تسعى في تحريض زوجها على ضرتها فيه نوع من الكلام الجارح",
+        "end_time": 2975.706,
+        "formatted_timestamp": "49:18",
+        "highlighted_content": null,
+        "id": 23932331,
+        "start_time": 2958.566,
+        "url": "https://faqieh.com/ar/media/894161?t=2958.566"
+      },
+      {
+        "content": "ترصد لها أخطاء وتعرضها على الزوج تقول فلانه عملت كذا وفلانه عملت كذا هذا حرام هذا تخبيب ما يجوز تأثم به المرأة",
+        "end_time": 2988.832,
+        "formatted_timestamp": "49:35",
+        "highlighted_content": null,
+        "id": 23932332,
+        "start_time": 2975.942,
+        "url": "https://faqieh.com/ar/media/894161?t=2975.942"
+      },
+      {
+        "content": "والواجب عليها ان تتغافل والواجب على الزوج انه اذا سمع مثل هذا الكلام للمعددين اذا سمع مثل هذا يعرض عنه ولا يقبل ويصدق يقبل ويصدق غالبا كلام الحريم كلام النساء ارمي منه خمسين في المئه من الخبر",
+        "end_time": 3007.568,
+        "formatted_timestamp": "49:48",
+        "highlighted_content": null,
+        "id": 23932333,
+        "start_time": 2988.832,
+        "url": "https://faqieh.com/ar/media/894161?t=2988.832"
+      },
+      {
+        "content": "أي خبر يأتيك من امرأة غالبا لها حظ فيه او حتى ما تتحرى في مصداقيه الخبر فلا تصدق الخبر المعدد ينبغي عليه اذا سمع من احدى الزوجات كلاما في الاخرى او تنقص لها لا يبالي به وهو يبحث الامر ويعالجه بطريقته انتهينا",
+        "end_time": 3031.984,
+        "formatted_timestamp": "50:07",
+        "highlighted_content": null,
+        "id": 23932334,
+        "start_time": 3007.568,
+        "url": "https://faqieh.com/ar/media/894161?t=3007.568"
+      },
+      {
+        "content": "من هذا ناخذ الحديث الذي بعده تفضل يا شيخ استغرق الامام مسلم رحمه الله تعالى باسناده الى شعبه بهذا الاسناد في حديث غندر ووهب نهي وفي حديث عبد الصمد ان رسول الله صلى الله عليه وسلم نهى بمثل حديث معاذ عن شعبه",
+        "end_time": 3051.504,
+        "formatted_timestamp": "50:31",
+        "highlighted_content": null,
+        "id": 23932335,
+        "start_time": 3031.984,
+        "url": "https://faqieh.com/ar/media/894161?t=3031.984"
+      },
+      {
+        "content": "يعني هذا الحديث يبين اختلاف الرواه الثلاثه غندر ووهب بن جرير وعبد الصمد بن عبد الوارث اختلفوا في لفظ الروايه عن شعبه فرواه غندر ووهب بلفظ نهي بالبنال المفعول",
+        "end_time": 3071.258,
+        "formatted_timestamp": "50:51",
+        "highlighted_content": null,
+        "id": 23932336,
+        "start_time": 3051.504,
+        "url": "https://faqieh.com/ar/media/894161?t=3051.504"
+      },
+      {
+        "content": "من غير تسميه الفاعل ورواه عبد الصمد بلفظ ان رسول الله صلى الله عليه وسلم نهى يعني مبني للفاعل مسند الى من النهي الى النبي صلى الله عليه وسلم صراحه كروايه معاذ السابقه هل يتاثر الحكم بهذا",
+        "end_time": 3091.376,
+        "formatted_timestamp": "51:11",
+        "highlighted_content": null,
+        "id": 23932337,
+        "start_time": 3071.622,
+        "url": "https://faqieh.com/ar/media/894161?t=3071.622"
+      },
+      {
+        "content": "وهذا لا وانما هذا من دقه النقل وامانه الامام مسلم في روايه الحديث ناخذ الذي بعده تفضل. قال علي بن عمر رضي الله عنهما ان رسول الله صلى الله عليه وسلم نهى عن النجش",
+        "end_time": 3111.13,
+        "formatted_timestamp": "51:31",
+        "highlighted_content": null,
+        "id": 23932338,
+        "start_time": 3091.376,
+        "url": "https://faqieh.com/ar/media/894161?t=3091.376"
+      },
+      {
+        "content": "نعم النجش النجش بنون مفتوحة ثم جيم ساكن نجش هو أن يزيد الرجل في ثمن السلعة قلنا لا لرغبة فيها بل ليخدع غيره ويغره ليزيد فيشتريها",
+        "end_time": 3132.336,
+        "formatted_timestamp": "51:51",
+        "highlighted_content": null,
+        "id": 23932339,
+        "start_time": 3111.59,
+        "url": "https://faqieh.com/ar/media/894161?t=3111.59"
+      },
+      {
+        "content": "والاصل في النج الاستثاره من قولهم نجشت الصيد انجشه اي استثرته وابن قتيبة يقول اصله الختل وهو الخداع وحكي عن ابي بكر",
+        "end_time": 3151.002,
+        "formatted_timestamp": "52:12",
+        "highlighted_content": null,
+        "id": 23932340,
+        "start_time": 3132.336,
+        "url": "https://faqieh.com/ar/media/894161?t=3132.336"
+      },
+      {
+        "content": "اللغوي أن النجش المدح والإطراء وعليه يكون معنى الحديث لا يمدح أحدكم السلعة ويزيد في ثمنها بلا رغبة والصحيح المعنى ايش الأول اللي هو الزيادة بدون رغبة في الشراء ليس المدح",
+        "end_time": 3173.248,
+        "formatted_timestamp": "52:31",
+        "highlighted_content": null,
+        "id": 23932341,
+        "start_time": 3151.334,
+        "url": "https://faqieh.com/ar/media/894161?t=3151.334"
+      },
+      {
+        "content": "وقد يقع النجش بمواطأة البائع فيشترك معه في الإثم مع من نجش وقد يقع بغير علم البائع فيختص به الناجش هو الذي يأثم وحده",
+        "end_time": 3188.058,
+        "formatted_timestamp": "52:53",
+        "highlighted_content": null,
+        "id": 23932342,
+        "start_time": 3173.248,
+        "url": "https://faqieh.com/ar/media/894161?t=3173.248"
+      },
+      {
+        "content": "وقد يفعله البائع نفسه بأن يخبر أنه اشترى السلعة بأكثر مما اشتراها يكذب يعني ليغر غيره",
+        "end_time": 3198.938,
+        "formatted_timestamp": "53:08",
+        "highlighted_content": null,
+        "id": 23932343,
+        "start_time": 3188.614,
+        "url": "https://faqieh.com/ar/media/894161?t=3188.614"
+      },
+      {
+        "content": "وفسره الحنفية والشافعية والمالكية والحنابلة بأن يزيد في الثمن لا لرغبة بل ليضر غيره",
+        "end_time": 3210.394,
+        "formatted_timestamp": "53:19",
+        "highlighted_content": null,
+        "id": 23932344,
+        "start_time": 3199.91,
+        "url": "https://faqieh.com/ar/media/894161?t=3199.91"
+      },
+      {
+        "content": "واضح عندكم هذا بعض العلماء قيد ذلك بان تكون مثل ابن العربي والترمذي ابن العربي المالكي قيدوا ذلك بان تكون الزياده اكثر مما يساوي وقال ابن العربي لو زاد فيها حتى بلغ قيمتها",
+        "end_time": 3231.984,
+        "formatted_timestamp": "53:32",
+        "highlighted_content": null,
+        "id": 23932345,
+        "start_time": 3212.23,
+        "url": "https://faqieh.com/ar/media/894161?t=3212.23"
+      },
+      {
+        "content": "الحقيقية فهو مأجور بذلك لكن نحن ناخذ قول الجمهور انسان لا يزيد في ثمن السعه وهو لا يريد الشراء هذا هو المناط في النهي انتهينا من هذا ناخذ باب جديد نعم تفضل باب تحريم تلقي الجلد",
+        "end_time": 3254.746,
+        "formatted_timestamp": "53:51",
+        "highlighted_content": null,
+        "id": 23932346,
+        "start_time": 3231.984,
+        "url": "https://faqieh.com/ar/media/894161?t=3231.984"
+      },
+      {
+        "content": "باب تحريم تلقي الجلب الجلب بفتحتين جيم مفتوحه ولام مفتوحه وهو بمعنى مفعول جلب بمعنى مفعول مجلوب وهو ما يجلب من بلد الى بلد اخر",
+        "end_time": 3272.608,
+        "formatted_timestamp": "54:15",
+        "highlighted_content": null,
+        "id": 23932347,
+        "start_time": 3255.27,
+        "url": "https://faqieh.com/ar/media/894161?t=3255.27"
+      },
+      {
+        "content": "وقال المجد جلبه يجلبه جلبا بالسكون وجلبا بفتحتين واجتلبه ساقه من موضع إلى آخر",
+        "end_time": 3285.818,
+        "formatted_timestamp": "54:32",
+        "highlighted_content": null,
+        "id": 23932348,
+        "start_time": 3272.608,
+        "url": "https://faqieh.com/ar/media/894161?t=3272.608"
+      },
+      {
+        "content": "وجلب في اللغه طلب ان يجلب له اجلب لي يعني يطلب ان يجلب له والجلب بفتحتين ايضا ما جلب من خيل او غيرها جمعه اجلاب الجلب هنا كما قلت لكم بفتحتين بمعنى المجلوب ومن الشراح من ضبطه",
+        "end_time": 3307.056,
+        "formatted_timestamp": "54:47",
+        "highlighted_content": null,
+        "id": 23932349,
+        "start_time": 3287.302,
+        "url": "https://faqieh.com/ar/media/894161?t=3287.302"
+      },
+      {
+        "content": "بفتح اللام وسكون اللام جلب الجلب لكن هذا خطا لماذا لان جواز الوجهين انما هو في المصدر",
+        "end_time": 3321.306,
+        "formatted_timestamp": "55:07",
+        "highlighted_content": null,
+        "id": 23932350,
+        "start_time": 3307.056,
+        "url": "https://faqieh.com/ar/media/894161?t=3307.056"
+      },
+      {
+        "content": "لا في الجلب بمعنى المجلوب واضح لكم ويحتمل ايضا ان يكون الجلب بمعنى القوم الذين يجلبون بمعنى القوم الجالبين انتهينا من هذا التعريف",
+        "end_time": 3341.306,
+        "formatted_timestamp": "55:22",
+        "highlighted_content": null,
+        "id": 23932351,
+        "start_time": 3322.15,
+        "url": "https://faqieh.com/ar/media/894161?t=3322.15"
+      },
+      {
+        "content": "قرأت الحديث أن ابن عمر... نعم أيوه لا لا ما قرأت الحديث. قرأت الحديث؟ طيب ها؟ عن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم أنت قرأت الحديث، نعم تفضل. عن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم نهى أن تتلقى السلع حتى تبلغ الأسواق.",
+        "end_time": 3365.808,
+        "formatted_timestamp": "55:41",
+        "highlighted_content": null,
+        "id": 23932352,
+        "start_time": 3341.318,
+        "url": "https://faqieh.com/ar/media/894161?t=3341.318"
+      },
+      {
+        "content": "وهذا لفظ ابن نمير وقال الآخر... الآخران إن النبي صلى الله عليه وسلم نهى عن التلقي",
+        "end_time": 3374.65,
+        "formatted_timestamp": "56:05",
+        "highlighted_content": null,
+        "id": 23932353,
+        "start_time": 3365.808,
+        "url": "https://faqieh.com/ar/media/894161?t=3365.808"
+      },
+      {
+        "content": "يعني نهى النبي صلى الله عليه وسلم أن تتلقى أيش السلع تتلقى بالبناء للمجهول والمقصود أن يتلقاها الناس والسلع بفتح السين",
+        "end_time": 3389.786,
+        "formatted_timestamp": "56:14",
+        "highlighted_content": null,
+        "id": 23932354,
+        "start_time": 3374.822,
+        "url": "https://faqieh.com/ar/media/894161?t=3374.822"
+      },
+      {
+        "content": "بفتح السين أيوا س- ها سي... لا عفوا بفتح... بكسر السين وفتح اللام لماذا مرفوعة على أنها نائب فاعل وهي جمع سلعة",
+        "end_time": 3413.53,
+        "formatted_timestamp": "56:31",
+        "highlighted_content": null,
+        "id": 23932355,
+        "start_time": 3391.846,
+        "url": "https://faqieh.com/ar/media/894161?t=3391.846"
+      },
+      {
+        "content": "سلعه بكسر السين ثم سكون اللام مثل سدره ما هي السلعه؟ البضاعه معروف عندكم اقرا الحديث يا شيخ قال لها ان ان تتلقى السلع حتى تبلغ الاسواق تبلغ",
+        "end_time": 3433.594,
+        "formatted_timestamp": "56:54",
+        "highlighted_content": null,
+        "id": 23932356,
+        "start_time": 3414.246,
+        "url": "https://faqieh.com/ar/media/894161?t=3414.246"
+      },
+      {
+        "content": "تبناء للفاعل والأسواق منصوب على المفعوليه يعني هذه السلع تصل الى ايش؟ الاسواق وهذا اللفظ رواه شيخ الامام مسلم وهو ابن نمير بينما رواه شيخاه ابن ابي شيبه وابن المثنى بلفظ نهى عن التلقي",
+        "end_time": 3456.752,
+        "formatted_timestamp": "57:15",
+        "highlighted_content": null,
+        "id": 23932357,
+        "start_time": 3435.558,
+        "url": "https://faqieh.com/ar/media/894161?t=3435.558"
+      },
+      {
+        "content": "يعني تلقي الركبان وجمع من العلماء فسروا تلقي الركبان بأن يتلقوا هؤلاء الذين في المدن من يحمل طعاما الى البلد فيشتريه",
+        "end_time": 3475.77,
+        "formatted_timestamp": "57:36",
+        "highlighted_content": null,
+        "id": 23932358,
+        "start_time": 3456.752,
+        "url": "https://faqieh.com/ar/media/894161?t=3456.752"
+      },
+      {
+        "content": "هذا الذي من المدينه اشتريه من القادم قبل قدومه البلد ومعرفه سرعه سعره لكن الارجح ان المنع غا عام غير مقيد بالطعام لظاهر النص",
+        "end_time": 3490.49,
+        "formatted_timestamp": "57:55",
+        "highlighted_content": null,
+        "id": 23932359,
+        "start_time": 3475.814,
+        "url": "https://faqieh.com/ar/media/894161?t=3475.814"
+      },
+      {
+        "content": "اشترط للتحريم العلم بالنهي وهذا قاله جمع من أهل العلم أنه لا بد أن يكون عنده علم بالنحي... بالنهي واختلف في اشتراط قصد التلقي",
+        "end_time": 3512.192,
+        "formatted_timestamp": "58:11",
+        "highlighted_content": null,
+        "id": 23932360,
+        "start_time": 3491.238,
+        "url": "https://faqieh.com/ar/media/894161?t=3491.238"
+      },
+      {
+        "content": "يعني هل يشترط من اجل ان يكون هذا الامر هذا الفعل حرام ان يكون قاصد للتلقي يعني لو خرج لشغل ثم اشترى منهم وجدهم هم قادمون الى المدينه وجدهم مستريحين في مكان واشترى منهم هل هذا حرام؟",
+        "end_time": 3532.058,
+        "formatted_timestamp": "58:32",
+        "highlighted_content": null,
+        "id": 23932361,
+        "start_time": 3512.192,
+        "url": "https://faqieh.com/ar/media/894161?t=3512.192"
+      },
+      {
+        "content": "الاصح عند جمع من اهل العلم التحريم لوجود المعنى لانه اشترط لانه اشترى من اناس لا يعرفون السعر لا يعرفون ما في السوق كم السعر اليوم ولهذا حرم فعله هذا",
+        "end_time": 3552.058,
+        "formatted_timestamp": "58:52",
+        "highlighted_content": null,
+        "id": 23932362,
+        "start_time": 3532.23,
+        "url": "https://faqieh.com/ar/media/894161?t=3532.23"
+      },
+      {
+        "content": "واشترط بعضهم أن يبتدئ المتلقي القافلة بطلب الشراء منهم وهذا",
+        "end_time": 3562.266,
+        "formatted_timestamp": "59:12",
+        "highlighted_content": null,
+        "id": 23932363,
+        "start_time": 3552.678,
+        "url": "https://faqieh.com/ar/media/894161?t=3552.678"
+      },
+      {
+        "content": "ذكره جمع من الفقهاء انتهينا من هذا الحديث اذا في هذا الحديث ان الانسان لا يتلقى السلع قبل وصولها المزاد السوق الاسواق فانه لابد",
+        "end_time": 3581.434,
+        "formatted_timestamp": "59:23",
+        "highlighted_content": null,
+        "id": 23932364,
+        "start_time": 3563.43,
+        "url": "https://faqieh.com/ar/media/894161?t=3563.43"
+      },
+      {
+        "content": "وهذا في زمن ليس فيه تسعير، التسعير او توضيح ال القيمه هذا من اختصاص ولي الامر او من ينيبه فاذا الناس كفوا هذا الامر الحمد لله لكن في الزمن السابق كان فيه يعني ما في معرفه اسعار ولا في ضبط شيء ولا يعني الان لو انسان مر",
+        "end_time": 3607.728,
+        "formatted_timestamp": "59:41",
+        "highlighted_content": null,
+        "id": 23932365,
+        "start_time": 3581.894,
+        "url": "https://faqieh.com/ar/media/894161?t=3581.894"
+      },
+      {
+        "content": "وعلي سوبر ماركت وجد انهم يبيعون مثلا كيلو الجبن بثلاثين ريال مثلا",
+        "end_time": 3615.706,
+        "formatted_timestamp": "1:00:07",
+        "highlighted_content": null,
+        "id": 23932366,
+        "start_time": 3607.728,
+        "url": "https://faqieh.com/ar/media/894161?t=3607.728"
+      },
+      {
+        "content": "ويعرف ان كيلو الجبن بكم مثلا ب 20 مباشره يبلغ عنهم لان في سعر عام وهذا في ضبط لاحوال الناس خاصه في هذا الزمان لكن قد يكون في بعض البلدان او كما كان في الزمن السابق ما فيه تسعير فالانسان ياتي مثلا",
+        "end_time": 3635.696,
+        "formatted_timestamp": "1:00:15",
+        "highlighted_content": null,
+        "id": 23932367,
+        "start_time": 3615.942,
+        "url": "https://faqieh.com/ar/media/894161?t=3615.942"
+      },
+      {
+        "content": "بسمن بقط بقمح بشعير فيتلقاه بعض الناس ويضر به يعطيه سعر غير سعر السوق ناخذ الحديث الذي بعده تفضل يا شيخ قال عن ابن عمر رضي الله عنهما عن النبي صلى الله عليه وسلم",
+        "end_time": 3655.216,
+        "formatted_timestamp": "1:00:35",
+        "highlighted_content": null,
+        "id": 23932368,
+        "start_time": 3635.696,
+        "url": "https://faqieh.com/ar/media/894161?t=3635.696"
+      },
+      {
+        "content": "بمثل حديث ابن نمير عن عبيد الله هذا الحديث بمثل الحديث السابق من طريق اخرى عن عبيد الله ناخذ الحديث الذي بعده قال عن عبد الله رضي الله عنهما عن النبي صلى الله عليه وسلم انه نهى عن تلقي البيوع",
+        "end_time": 3673.824,
+        "formatted_timestamp": "1:00:55",
+        "highlighted_content": null,
+        "id": 23932369,
+        "start_time": 3655.216,
+        "url": "https://faqieh.com/ar/media/894161?t=3655.216"
+      },
+      {
+        "content": "عن تلقي البيوع نهى صلى الله عليه وسلم عن تلقي البيوع بضم الباء البيوع جمع بيع بمعنى مبيع يعني نهى عن تلقي ما يباع المعنى",
+        "end_time": 3689.434,
+        "formatted_timestamp": "1:01:13",
+        "highlighted_content": null,
+        "id": 23932370,
+        "start_time": 3673.824,
+        "url": "https://faqieh.com/ar/media/894161?t=3673.824"
+      },
+      {
+        "content": "أنه نهى صلى الله عليه وسلم أن تتلقى السلع الواردة قبل أن تصل محل بيعها",
+        "end_time": 3701.178,
+        "formatted_timestamp": "1:01:30",
+        "highlighted_content": null,
+        "id": 23932371,
+        "start_time": 3690.31,
+        "url": "https://faqieh.com/ar/media/894161?t=3690.31"
+      },
+      {
+        "content": "وهذا يقتضي أن النهي المطلق عن تلقي الجلب مقيد بما إذا كان التلقي لأجل المبايعة",
+        "end_time": 3710.682,
+        "formatted_timestamp": "1:01:41",
+        "highlighted_content": null,
+        "id": 23932372,
+        "start_time": 3701.222,
+        "url": "https://faqieh.com/ar/media/894161?t=3701.222"
+      },
+      {
+        "content": "لكن اذا كان لغير المبايعه ما في بيع مثل تلقى الناس للسلام عليهم او لغرض اخر شخص يعرفه يريد ان يذهب اليه ياخذه معه يضيفه فلا نهي وهذا النهي الذي فيه النهي عن تلقي",
+        "end_time": 3728.826,
+        "formatted_timestamp": "1:01:50",
+        "highlighted_content": null,
+        "id": 23932373,
+        "start_time": 3710.726,
+        "url": "https://faqieh.com/ar/media/894161?t=3710.726"
+      },
+      {
+        "content": "البيوع يعني السلع قبل وصولها محل بيعها نهي للتحريم ولا الكراهة للتحريم ها اي نعم لكن هل يمنع صحة البيع",
+        "end_time": 3742.298,
+        "formatted_timestamp": "1:02:09",
+        "highlighted_content": null,
+        "id": 23932374,
+        "start_time": 3729.254,
+        "url": "https://faqieh.com/ar/media/894161?t=3729.254"
+      },
+      {
+        "content": "يثبت للبيع اولا هل يعني صح هل يؤثر على صحة البيع قال جمع من العلماء لا يؤثر على صحة البيع لكن هل يثبت للجالب الخيار اذا رأى انه غبن",
+        "end_time": 3759.29,
+        "formatted_timestamp": "1:02:23",
+        "highlighted_content": null,
+        "id": 23932375,
+        "start_time": 3743.782,
+        "url": "https://faqieh.com/ar/media/894161?t=3743.782"
+      },
+      {
+        "content": "هذا هو محل خلاف أيضا هل يثبت له أن يقول والله أنا أغرني هذا وكذب علي وأنا أتيت",
+        "end_time": 3769.84,
+        "formatted_timestamp": "1:02:40",
+        "highlighted_content": null,
+        "id": 23932376,
+        "start_time": 3760.23,
+        "url": "https://faqieh.com/ar/media/894161?t=3760.23"
+      },
+      {
+        "content": "بسلع واشتراها مني وتبينت بعد دخول السوق انني غبنت هذه مساله اخرى هل يثبت له الخيار في ذلك وان يبطل البيع او لا ها اي اي طيب باقي معنا كم دقيقه",
+        "end_time": 3789.402,
+        "formatted_timestamp": "1:02:49",
+        "highlighted_content": null,
+        "id": 23932377,
+        "start_time": 3769.84,
+        "url": "https://faqieh.com/ar/media/894161?t=3769.84"
+      },
+      {
+        "content": "دقيقتان طيب اقرا اقرا حديث ابي هريره تفضل طيب عن ابي هريره رضي الله عنه قال نهي رسول الله صلى الله عليه وسلم ان يتلقي الجلب يتلقي نهي ان يتلقي يعني نهي الرسول نهي تحريم",
+        "end_time": 3810.49,
+        "formatted_timestamp": "1:03:13",
+        "highlighted_content": null,
+        "id": 23932378,
+        "start_time": 3793.606,
+        "url": "https://faqieh.com/ar/media/894161?t=3793.606"
+      },
+      {
+        "content": "يتلقى بالبناء للمفعول والجلب قلنا بفتحتين بمعنى المجلوب او الجلب يعني بمعنى القوم الجالبين المعنى انه صلى الله عليه وسلم نهى عن الخروج للقاء القادمين من خارج البلده",
+        "end_time": 3830.394,
+        "formatted_timestamp": "1:03:31",
+        "highlighted_content": null,
+        "id": 23932379,
+        "start_time": 3811.27,
+        "url": "https://faqieh.com/ar/media/894161?t=3811.27"
+      },
+      {
+        "content": "الذين قدموا بالسلع هذا خرج ليقابلهم ويشتري منهم قبل ان تبلغ سلعهم الاسواق عرفتم؟ وهذا منهي عنه تفضل اللي بعده ساق الامام مسلم رحمه الله تعالى باسناده الى ابن سيرين قال سمعت اباه",
+        "end_time": 3850.416,
+        "formatted_timestamp": "1:03:50",
+        "highlighted_content": null,
+        "id": 23932380,
+        "start_time": 3830.662,
+        "url": "https://faqieh.com/ar/media/894161?t=3830.662"
+      },
+      {
+        "content": "هريرة رضي الله عنه يقول: إن رسول الله صلى الله عليه وسلم قال: لا تلقوا لا تلقوا الجلب فمن تلقاه فاشترى منه فإذا أتى سيده السوق فهو بالخيار. نعم.",
+        "end_time": 3866.714,
+        "formatted_timestamp": "1:04:10",
+        "highlighted_content": null,
+        "id": 23932381,
+        "start_time": 3850.416,
+        "url": "https://faqieh.com/ar/media/894161?t=3850.416"
+      },
+      {
+        "content": "هذا الحديث... ما أدري أريد أن أشرحه ولا... إيش رأيك يا شيخ؟",
+        "end_time": 3877.53,
+        "formatted_timestamp": "1:04:28",
+        "highlighted_content": null,
+        "id": 23932382,
+        "start_time": 3868.678,
+        "url": "https://faqieh.com/ar/media/894161?t=3868.678"
+      },
+      {
+        "content": "اشرح ولا نخليه بكره؟ خليها بكره ها؟ طيب خلاص نختم بدعوات، نسال الله تعالى في ختام هذا الدرس ان يجعل هذا الدرس في موازين حسناتنا. آمين اللهم زدنا به علما وفقها في الدين وتقبله منا يا رب العالمين. آمين اللهم اغفر لنا ذنوبنا",
+        "end_time": 3899.472,
+        "formatted_timestamp": "1:04:39",
+        "highlighted_content": null,
+        "id": 23932383,
+        "start_time": 3879.718,
+        "url": "https://faqieh.com/ar/media/894161?t=3879.718"
+      },
+      {
+        "content": "وفرج همومنا ونفس كروبنا واصلح شؤوننا واحوالنا ويسر لنا امورنا واقض لنا حاجاتنا التي هي لك رضا ولنا فيها صلاح اللهم يا رب العالمين وفق ولاة امورنا لما تحبه وترضاه واحفظهم بحفظك اللهم واحفظ بلادنا من كل سوء ومكروه",
+        "end_time": 3918.992,
+        "formatted_timestamp": "1:04:59",
+        "highlighted_content": null,
+        "id": 23932384,
+        "start_time": 3899.472,
+        "url": "https://faqieh.com/ar/media/894161?t=3899.472"
+      },
+      {
+        "content": "وعم بلاد المسلمين بالخير والفضل منك يا رب العالمين اللهم اغفر لوالدينا واحسن اليهم واصلح لنا زوجاتنا وذرياتنا اللهم يا رب العالمين من كان في هذا الجمع مهموما ففرج همه ومن كان في كربة فنفس عنه كربته ومن كان",
+        "end_time": 3938.512,
+        "formatted_timestamp": "1:05:18",
+        "highlighted_content": null,
+        "id": 23932385,
+        "start_time": 3918.992,
+        "url": "https://faqieh.com/ar/media/894161?t=3918.992"
+      },
+      {
+        "content": "مريضا فاشفه وعافه اللهم تقبل منا انك انت السميع العليم وتب علينا انك انت التواب الرحيم زدنا علما وزدنا فقها في الدين وصلى الله وسلم وبارك على نبي محمد واله وصحبه",
+        "end_time": 3955.994,
+        "formatted_timestamp": "1:05:38",
+        "highlighted_content": null,
+        "id": 23932386,
+        "start_time": 3938.512,
+        "url": "https://faqieh.com/ar/media/894161?t=3938.512"
+      }
+    ],
+    "segments_count": 224,
+    "url": "https://faqieh.com/ar/media/894161"
+  }
+}

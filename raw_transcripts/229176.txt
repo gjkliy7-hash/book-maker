@@ -1,0 +1,2258 @@
+# الدلالات وتطبيقاتها من كتابَي تفسير أضواء البيان وفتح الباري الدرس 5
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/229176/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/229176/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/229176/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 229176,
+    "segments": [
+      {
+        "content": "إن الحمد لله نحمده ونستعينه ونستغفره ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا",
+        "end_time": 19.418,
+        "formatted_timestamp": "0:06",
+        "highlighted_content": null,
+        "id": 25151762,
+        "start_time": 6.342,
+        "url": "https://faqieh.com/ar/media/229176?t=6.342"
+      },
+      {
+        "content": "من يهده الله فلا مضل له ومن يضلل فلا هادي له وأشهد أن لا إله إلا الله",
+        "end_time": 31.322,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 25151763,
+        "start_time": 20.966,
+        "url": "https://faqieh.com/ar/media/229176?t=20.966"
+      },
+      {
+        "content": "وحده لا شريك له وأشهد أن محمدا عبده ورسوله أما بعد",
+        "end_time": 41.018,
+        "formatted_timestamp": "0:31",
+        "highlighted_content": null,
+        "id": 25151764,
+        "start_time": 31.526,
+        "url": "https://faqieh.com/ar/media/229176?t=31.526"
+      },
+      {
+        "content": "فقد تبين لنا أن الدلالات منها المنصوص الواضح الجلي الذي ساق الشرع النص من أجل معنى خاص وقد يكون فيه أكثر من حكم",
+        "end_time": 61.466,
+        "formatted_timestamp": "0:41",
+        "highlighted_content": null,
+        "id": 25151765,
+        "start_time": 41.542,
+        "url": "https://faqieh.com/ar/media/229176?t=41.542"
+      },
+      {
+        "content": "وكلها مراد ابتداء للشرع فهذا يسميه أهل العلم دلالة المنطوق عبارة النص وقد يكون هنالك إشارة أو لازم ذاتي",
+        "end_time": 81.882,
+        "formatted_timestamp": "1:02",
+        "highlighted_content": null,
+        "id": 25151766,
+        "start_time": 62.374,
+        "url": "https://faqieh.com/ar/media/229176?t=62.374"
+      },
+      {
+        "content": "متأخر غير مقصودة أصالة من سياق الحكم فحينئذ تكون الدلالة دلالة إشارية أو دلالة لازم والشرع",
+        "end_time": 101.722,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 25151767,
+        "start_time": 81.958,
+        "url": "https://faqieh.com/ar/media/229176?t=81.958"
+      },
+      {
+        "content": "جعل الألفاظ قوالب المعاني وحك وعلق الحكم على المعنى، فالمعنى إن كان مفهوما من",
+        "end_time": 120.09,
+        "formatted_timestamp": "1:42",
+        "highlighted_content": null,
+        "id": 25151768,
+        "start_time": 102.63,
+        "url": "https://faqieh.com/ar/media/229176?t=102.63"
+      },
+      {
+        "content": "النص ويفهمه كل عربي أو كل من يتقن العربية فهذا يسمى دلالة النص ويسميه العلماء فحو الخطاب و",
+        "end_time": 138.234,
+        "formatted_timestamp": "2:00",
+        "highlighted_content": null,
+        "id": 25151769,
+        "start_time": 120.198,
+        "url": "https://faqieh.com/ar/media/229176?t=120.198"
+      },
+      {
+        "content": "المعاصرون، ولا سيما الذين يجارون الناس، وفي هذا الكلام من حيث الاستعمال، قد يكون عليه بعض الملحوظات ولا مشاحتة في الاصطلاح. يقولون: روح النص، دلالة النص، أو روح النص.",
+        "end_time": 170.874,
+        "formatted_timestamp": "2:19",
+        "highlighted_content": null,
+        "id": 25151770,
+        "start_time": 139.27,
+        "url": "https://faqieh.com/ar/media/229176?t=139.27"
+      },
+      {
+        "content": "الألفاظ الواردة في النصوص الشرعية لغة ذات مقاصد وأغراض، ويدرك هذه المقاصد والأغراض كل فاهم للغة العربية.",
+        "end_time": 192.09,
+        "formatted_timestamp": "2:54",
+        "highlighted_content": null,
+        "id": 25151771,
+        "start_time": 174.406,
+        "url": "https://faqieh.com/ar/media/229176?t=174.406"
+      },
+      {
+        "content": "الأحكام تتعلق على المعاني فالعبرة بالحقائق والمعاني لا بالألفاظ والمباني فقد يكون هناك شيء مسكوت عنه",
+        "end_time": 215.546,
+        "formatted_timestamp": "3:16",
+        "highlighted_content": null,
+        "id": 25151772,
+        "start_time": 196.23,
+        "url": "https://faqieh.com/ar/media/229176?t=196.23"
+      },
+      {
+        "content": "وشيء منطوق في النص وقد يكون المعنى في المسكوت عنه أظهر من المعنى المنطوق في النص كقول الله عز وجل",
+        "end_time": 234.554,
+        "formatted_timestamp": "3:36",
+        "highlighted_content": null,
+        "id": 25151773,
+        "start_time": 216.07,
+        "url": "https://faqieh.com/ar/media/229176?t=216.07"
+      },
+      {
+        "content": "فلا تقل لهما أف ولا تنهرهما واقف اللهما جناح الذل من الرحمة وقل رب ارحمهما رب ارحمهما كما ربياني صغيرا",
+        "end_time": 252.794,
+        "formatted_timestamp": "3:55",
+        "highlighted_content": null,
+        "id": 25151774,
+        "start_time": 235.334,
+        "url": "https://faqieh.com/ar/media/229176?t=235.334"
+      },
+      {
+        "content": "مهما بلغت منزلتك وارتفعت في هذه الدنيا وعلت مرتبتك أمام الوالدين اخفض لهما جناح الذل من الرحمن",
+        "end_time": 272.666,
+        "formatted_timestamp": "4:12",
+        "highlighted_content": null,
+        "id": 25151775,
+        "start_time": 252.838,
+        "url": "https://faqieh.com/ar/media/229176?t=252.838"
+      },
+      {
+        "content": "كان قتادة يتكلم مع أمه بذل ورحمه ولما ياتي موعد الطعام يفتت لها الطعام ولا ياكل فيقال له لم لا تاكل مع امك فكان رحمه الله يقول اخشى ان اكل لقمه تشتهيها امي",
+        "end_time": 299.418,
+        "formatted_timestamp": "4:33",
+        "highlighted_content": null,
+        "id": 25151776,
+        "start_time": 273.414,
+        "url": "https://faqieh.com/ar/media/229176?t=273.414"
+      },
+      {
+        "content": "وأخفض لهما جناح الذل من الرحمة مهما كان حال الوالدين حتى لو كانا كفار",
+        "end_time": 313.744,
+        "formatted_timestamp": "5:03",
+        "highlighted_content": null,
+        "id": 25151777,
+        "start_time": 303.782,
+        "url": "https://faqieh.com/ar/media/229176?t=303.782"
+      },
+      {
+        "content": "فاخفض لهما جناح الذل من الرحمه الذل والرحمه الله عز وجل في سياق التشريع يقول سبحانه وتعالى في الآيات فلا تقل لهما أف ولا تنهرهما",
+        "end_time": 333.658,
+        "formatted_timestamp": "5:13",
+        "highlighted_content": null,
+        "id": 25151778,
+        "start_time": 313.744,
+        "url": "https://faqieh.com/ar/media/229176?t=313.744"
+      },
+      {
+        "content": "فطريقة فهم الآية والغاية ليست الاقتصار على المنع من \"أُف\" بل هناك ما هو أقوى من \"أُف\" وأبلغ من \"أُف\" والمعنى أظهر من \"أُف\"",
+        "end_time": 350.56,
+        "formatted_timestamp": "5:34",
+        "highlighted_content": null,
+        "id": 25151779,
+        "start_time": 334.694,
+        "url": "https://faqieh.com/ar/media/229176?t=334.694"
+      },
+      {
+        "content": "مثل الضرب مثلا، يستحيل أن تفرق الشريعة بين المنع من قول أف وبين جواز ضرب الأبوين",
+        "end_time": 366.112,
+        "formatted_timestamp": "5:50",
+        "highlighted_content": null,
+        "id": 25151780,
+        "start_time": 350.56,
+        "url": "https://faqieh.com/ar/media/229176?t=350.56"
+      },
+      {
+        "content": "بل في التوراة - كما أخبرنا بعض الصحاب - من لطم أحد أبويه فيقتل",
+        "end_time": 381.594,
+        "formatted_timestamp": "6:06",
+        "highlighted_content": null,
+        "id": 25151781,
+        "start_time": 366.112,
+        "url": "https://faqieh.com/ar/media/229176?t=366.112"
+      },
+      {
+        "content": "عند من قبلنا، وفي شرعنا الله جل في علاه حرم قول الأف بدليل الخطاب بفحوى الخطاب بدليل المعنى",
+        "end_time": 400.442,
+        "formatted_timestamp": "6:23",
+        "highlighted_content": null,
+        "id": 25151782,
+        "start_time": 383.59,
+        "url": "https://faqieh.com/ar/media/229176?t=383.59"
+      },
+      {
+        "content": "فمن باب أولى أن تضرب الوالدين أو أحدهما هذا الذي يسميه العلماء دلالة النص وكذا يلحق بهذا أحكام كثيرة كالتجويع",
+        "end_time": 426.48,
+        "formatted_timestamp": "6:45",
+        "highlighted_content": null,
+        "id": 25151783,
+        "start_time": 405.222,
+        "url": "https://faqieh.com/ar/media/229176?t=405.222"
+      },
+      {
+        "content": "أن تتقصد تجويعهما، أو أن تحبسهما، أو أن تشتمهما، فالضرب، والشتم، والتجويع، والحبس،",
+        "end_time": 445.626,
+        "formatted_timestamp": "7:06",
+        "highlighted_content": null,
+        "id": 25151784,
+        "start_time": 426.48,
+        "url": "https://faqieh.com/ar/media/229176?t=426.48"
+      },
+      {
+        "content": "محرم بدلالة النص بدلالة لأولى فالعلة في قوله ولا تقل له ما أُف يفهم منها كل عربي أن ما هو أولى منها محرم",
+        "end_time": 464.634,
+        "formatted_timestamp": "7:25",
+        "highlighted_content": null,
+        "id": 25151785,
+        "start_time": 445.926,
+        "url": "https://faqieh.com/ar/media/229176?t=445.926"
+      },
+      {
+        "content": "من باب أولى فعندنا في دلالة النص صورتان صورة منصوص عليها وصورة مسكوت عنها",
+        "end_time": 484.57,
+        "formatted_timestamp": "7:44",
+        "highlighted_content": null,
+        "id": 25151786,
+        "start_time": 464.678,
+        "url": "https://faqieh.com/ar/media/229176?t=464.678"
+      },
+      {
+        "content": "وبما أن الشرع أقام الأحكام على المعاني والحقائق لا على الألفاظ المباني فقد تكون الصورة المسكوت عنها محرمة من باب أولى عن الصورة المنصوص عليها",
+        "end_time": 502.522,
+        "formatted_timestamp": "8:04",
+        "highlighted_content": null,
+        "id": 25151787,
+        "start_time": 484.934,
+        "url": "https://faqieh.com/ar/media/229176?t=484.934"
+      },
+      {
+        "content": "كسوره الايذاء للابوين او سوره الشتم او سوره الحبس او سوره التجويع فهذه من باب اولى حرام لان الشرع حرم له وهذا النوع من دلاله النص يسميه",
+        "end_time": 524.304,
+        "formatted_timestamp": "8:24",
+        "highlighted_content": null,
+        "id": 25151788,
+        "start_time": 504.55,
+        "url": "https://faqieh.com/ar/media/229176?t=504.55"
+      },
+      {
+        "content": "علماء الأصول القياس الجلي فالقياس عندهم قياسان: قياس جلي يعرفه كل عربي، وهذه التسمية قال بها الإمام الشافعي رحمه الله في كتابه الرسالة",
+        "end_time": 548.314,
+        "formatted_timestamp": "8:44",
+        "highlighted_content": null,
+        "id": 25151789,
+        "start_time": 524.304,
+        "url": "https://faqieh.com/ar/media/229176?t=524.304"
+      },
+      {
+        "content": "ويا ليتكم ترجعون إلى كتاب الرسالة وتنظرون في هذا الكتاب المبارك أول كتاب وضع في علم المصطلح وفي علم الأصول وكان علم المصطلح وعلم الأصول مندمجين في طبع",
+        "end_time": 568.08,
+        "formatted_timestamp": "9:08",
+        "highlighted_content": null,
+        "id": 25151790,
+        "start_time": 548.326,
+        "url": "https://faqieh.com/ar/media/229176?t=548.326"
+      },
+      {
+        "content": "طبعة العلامة أحمد شاكر تنظرون صفحة 512 وصفحة 516 من طبعة العلامة أحمد شاكر رحمه الله تعالى",
+        "end_time": 583.856,
+        "formatted_timestamp": "9:28",
+        "highlighted_content": null,
+        "id": 25151791,
+        "start_time": 568.08,
+        "url": "https://faqieh.com/ar/media/229176?t=568.08"
+      },
+      {
+        "content": "القياس الجلي غير القياس الخفي. القياس الخفي قياس وعر ووقع فيه خلاف بين أهل العلم.",
+        "end_time": 597.626,
+        "formatted_timestamp": "9:43",
+        "highlighted_content": null,
+        "id": 25151792,
+        "start_time": 583.856,
+        "url": "https://faqieh.com/ar/media/229176?t=583.856"
+      },
+      {
+        "content": "ولما التقى الإمام أحمد بالإمام الشافعي فكان الإمام أحمد يشغله القياس فسأل أحمد الشافعي رحمهما الله تعالى القياس حجة أم لا؟",
+        "end_time": 619.216,
+        "formatted_timestamp": "9:59",
+        "highlighted_content": null,
+        "id": 25151793,
+        "start_time": 599.718,
+        "url": "https://faqieh.com/ar/media/229176?t=599.718"
+      },
+      {
+        "content": "فقال الشافعي: القياس حجة عند الضرورة، فأخطأ في القياس إثنان",
+        "end_time": 630.992,
+        "formatted_timestamp": "10:19",
+        "highlighted_content": null,
+        "id": 25151794,
+        "start_time": 619.216,
+        "url": "https://faqieh.com/ar/media/229176?t=619.216"
+      },
+      {
+        "content": "من أنكره كالظاهرية ومن أقام الأحكام على المباني ولم يقمها على المعاني ومن توسع فيه وتجاوزه وتعدى فيه على",
+        "end_time": 647.706,
+        "formatted_timestamp": "10:30",
+        "highlighted_content": null,
+        "id": 25151795,
+        "start_time": 630.992,
+        "url": "https://faqieh.com/ar/media/229176?t=630.992"
+      },
+      {
+        "content": "النصوص الأخرى وذكرت لكم في المحاضرة الأولى أخطاء الموسعين في المعاني المتجاوزين الألفاظ ثم ذكرت أخطاء الألفاظ الجامدين على الأخطاء الجامدين على الألفاظ تاركي المعاني",
+        "end_time": 670.234,
+        "formatted_timestamp": "10:50",
+        "highlighted_content": null,
+        "id": 25151796,
+        "start_time": 650.246,
+        "url": "https://faqieh.com/ar/media/229176?t=650.246"
+      },
+      {
+        "content": "وهذا مبحث نفيس جدا فصله وأصله ومثل عليه الإمام ابن القيم رحمه الله تعالى في كتابه «إعلام الموقعين»",
+        "end_time": 686.704,
+        "formatted_timestamp": "11:10",
+        "highlighted_content": null,
+        "id": 25151797,
+        "start_time": 670.598,
+        "url": "https://faqieh.com/ar/media/229176?t=670.598"
+      },
+      {
+        "content": "هذه الفائده يرحل اليها تساوي تساوي رحله اقرا هذه هذا ال هذا المبحث اعلام الموقعين اخطاء الموسعين في المعاني اخطاء الجامدين على الالفاظ وافه الاسلام وتظهر هذه الافه هذه الايام",
+        "end_time": 706.352,
+        "formatted_timestamp": "11:26",
+        "highlighted_content": null,
+        "id": 25151798,
+        "start_time": 686.704,
+        "url": "https://faqieh.com/ar/media/229176?t=686.704"
+      },
+      {
+        "content": "ام في صنفين الجامد والجاحد وفصل في هذه الافه تفصيلا بديعا مع ذكره ل",
+        "end_time": 720.634,
+        "formatted_timestamp": "11:46",
+        "highlighted_content": null,
+        "id": 25151799,
+        "start_time": 706.352,
+        "url": "https://faqieh.com/ar/media/229176?t=706.352"
+      },
+      {
+        "content": "ما ينزل بالأمة من نوازل شكيب أرسلان في كتابه لماذا تأخر المسلمون وتقدم غيرهم",
+        "end_time": 733.2,
+        "formatted_timestamp": "12:01",
+        "highlighted_content": null,
+        "id": 25151800,
+        "start_time": 721.094,
+        "url": "https://faqieh.com/ar/media/229176?t=721.094"
+      },
+      {
+        "content": "ورد تاخر المسلمين الى الجامد والجاحد وما زال بين للاسف بين بعض المنسوبين للعلم يجمد على اشياء ما ينبغي ان يجمد عليها ويجمد عليها في اوقات",
+        "end_time": 753.024,
+        "formatted_timestamp": "12:13",
+        "highlighted_content": null,
+        "id": 25151801,
+        "start_time": 733.2,
+        "url": "https://faqieh.com/ar/media/229176?t=733.2"
+      },
+      {
+        "content": "لو جاز الجمود في مثل هذه الأقوات لا يجوز الجمود",
+        "end_time": 758.714,
+        "formatted_timestamp": "12:33",
+        "highlighted_content": null,
+        "id": 25151802,
+        "start_time": 753.024,
+        "url": "https://faqieh.com/ar/media/229176?t=753.024"
+      },
+      {
+        "content": "فهنالك فرق بين القياس الجلي الذي يعرف كل عربي ان الشرع علق الحكم على معنى فان تحقق هذا المعنى في صوره غير منصوص عليها فالحرمه اولى او الواجب",
+        "end_time": 783.408,
+        "formatted_timestamp": "12:43",
+        "highlighted_content": null,
+        "id": 25151803,
+        "start_time": 763.654,
+        "url": "https://faqieh.com/ar/media/229176?t=763.654"
+      },
+      {
+        "content": "وأولى وهكذا وبين القياس الذي هو مذكور في كتب علم الاصول فالقياس المذكور في كتب علم الاصول له اربعه اركان اصل وفرع وعلة",
+        "end_time": 806.138,
+        "formatted_timestamp": "13:03",
+        "highlighted_content": null,
+        "id": 25151804,
+        "start_time": 783.408,
+        "url": "https://faqieh.com/ar/media/229176?t=783.408"
+      },
+      {
+        "content": "وسريان العلة من الأصل إلى الفرع فإن تمت هذه الأركان الأربعة فحينئذ يكون القياس والعلامة البارزة",
+        "end_time": 822.426,
+        "formatted_timestamp": "13:26",
+        "highlighted_content": null,
+        "id": 25151805,
+        "start_time": 806.502,
+        "url": "https://faqieh.com/ar/media/229176?t=806.502"
+      },
+      {
+        "content": "بين مذهب اهل الحديث وبين الظاهرية انما هو اعمال القياس لا يجمدون الالفاظ ولذا هذه سمه بارزه مثلا في صحيح البخاري",
+        "end_time": 842.778,
+        "formatted_timestamp": "13:42",
+        "highlighted_content": null,
+        "id": 25151806,
+        "start_time": 822.79,
+        "url": "https://faqieh.com/ar/media/229176?t=822.79"
+      },
+      {
+        "content": "وتحتاج الى افراد ودراسه. فالبخاري يرى القياس ولكن لا يرى التوسع فيه وهذا مذهب الامام احمد، وهذا مذهب الامام الشافعي ومذهب الامام مالك. اما الامام ابو حنيفه رحمه الله تعالى فقد توسع في القياس. ولكن لله حكمه.",
+        "end_time": 863.226,
+        "formatted_timestamp": "14:03",
+        "highlighted_content": null,
+        "id": 25151807,
+        "start_time": 843.238,
+        "url": "https://faqieh.com/ar/media/229176?t=843.238"
+      },
+      {
+        "content": "أن الذي يتوسع في أشياء يضيق في أشياء لما ذكرنا قول النبي صلى الله عليه وسلم في الصحيحين من حديث أبي هريرة: قال: الولد للفراش وللعاهر الحجر",
+        "end_time": 884.736,
+        "formatted_timestamp": "14:23",
+        "highlighted_content": null,
+        "id": 25151808,
+        "start_time": 863.302,
+        "url": "https://faqieh.com/ar/media/229176?t=863.302"
+      },
+      {
+        "content": "الامام ابو حنيفه جمد على الولد للفراش على وجه غير مرضي غير مقبول والمحررون المحققون من العلماء ما قبلوا قوله قالوا الولد للفراش لو ان المراه في",
+        "end_time": 904.336,
+        "formatted_timestamp": "14:44",
+        "highlighted_content": null,
+        "id": 25151809,
+        "start_time": 884.736,
+        "url": "https://faqieh.com/ar/media/229176?t=884.736"
+      },
+      {
+        "content": "الشرق والرجل في أقصى المغرب وطال الغياب بينهما أكثر من سنة الأصل أقل الحمل ستة أشهر",
+        "end_time": 919.642,
+        "formatted_timestamp": "15:04",
+        "highlighted_content": null,
+        "id": 25151810,
+        "start_time": 904.336,
+        "url": "https://faqieh.com/ar/media/229176?t=904.336"
+      },
+      {
+        "content": "أو عفوا سبعة أشهر فيقول أبو حنيفة الولد الفراش معنى المعنى لا يأذى له بذلك لبعد المسافة ولطول المدة",
+        "end_time": 938.426,
+        "formatted_timestamp": "15:20",
+        "highlighted_content": null,
+        "id": 25151811,
+        "start_time": 920.198,
+        "url": "https://faqieh.com/ar/media/229176?t=920.198"
+      },
+      {
+        "content": "الشاهد أن الذي يضع الأشياء في أماكنها يبقى متزنا فإن أخطأت في شيء فينبغي أن تعود إلى الحق متى ظهر لك",
+        "end_time": 955.834,
+        "formatted_timestamp": "15:40",
+        "highlighted_content": null,
+        "id": 25151812,
+        "start_time": 940.038,
+        "url": "https://faqieh.com/ar/media/229176?t=940.038"
+      },
+      {
+        "content": "دلالة النص تعليق الحكم بالمعنى على وجه ظاهر وليس على وجه خفي فإن كان التعليق والعلة",
+        "end_time": 970.832,
+        "formatted_timestamp": "15:56",
+        "highlighted_content": null,
+        "id": 25151813,
+        "start_time": 956.39,
+        "url": "https://faqieh.com/ar/media/229176?t=956.39"
+      },
+      {
+        "content": "غير منصوصة ان كانت العله غير منصوصة فحينئذ يصبح الامر من دلاله النص من فحوى الخطاب من القياس الجلي يصبح قياسا خفيا يصبح قياسا",
+        "end_time": 990.65,
+        "formatted_timestamp": "16:10",
+        "highlighted_content": null,
+        "id": 25151814,
+        "start_time": 970.832,
+        "url": "https://faqieh.com/ar/media/229176?t=970.832"
+      },
+      {
+        "content": "لا يقدر عليه إلا الأصولي ولذا من أعوص مباحث علم أصول الفقه كما هو معلوم مبحث العلة وكيف تعرف العلة معرفة مسالك العلة",
+        "end_time": 1013.85,
+        "formatted_timestamp": "16:30",
+        "highlighted_content": null,
+        "id": 25151815,
+        "start_time": 990.822,
+        "url": "https://faqieh.com/ar/media/229176?t=990.822"
+      },
+      {
+        "content": "الفرق بين القياس الجلي والقياس الخفي، القياس المأخوذ من الدلالة دلالة النص والقياس الأصولي المحض",
+        "end_time": 1028.016,
+        "formatted_timestamp": "16:55",
+        "highlighted_content": null,
+        "id": 25151816,
+        "start_time": 1015.462,
+        "url": "https://faqieh.com/ar/media/229176?t=1015.462"
+      },
+      {
+        "content": "أن القياس لا تثبت به العقوبات ولا الحدود ولا القصاص ولا الكفارات فالحدود والكفارات من الأشياء المقدرات ولا مدخل للعقل فيها",
+        "end_time": 1047.386,
+        "formatted_timestamp": "17:08",
+        "highlighted_content": null,
+        "id": 25151817,
+        "start_time": 1028.016,
+        "url": "https://faqieh.com/ar/media/229176?t=1028.016"
+      },
+      {
+        "content": "والحدود والقصاص والكفارات تدرى بالشبهات والقياس تعتريه شبهة قياس الأصول المحض أما المعنى فلا تعتريه الشبهة",
+        "end_time": 1064.464,
+        "formatted_timestamp": "17:27",
+        "highlighted_content": null,
+        "id": 25151818,
+        "start_time": 1047.654,
+        "url": "https://faqieh.com/ar/media/229176?t=1047.654"
+      },
+      {
+        "content": "فالقياس فيه ظن بخلاف دلالة الأولى وبخلاف فحو الخطاب أو دلالة النص",
+        "end_time": 1077.37,
+        "formatted_timestamp": "17:44",
+        "highlighted_content": null,
+        "id": 25151819,
+        "start_time": 1064.464,
+        "url": "https://faqieh.com/ar/media/229176?t=1064.464"
+      },
+      {
+        "content": "الأمثلة على موضوع الدلالات كثيرة، نرجع إلى: حُرِّمت عليكم أمهاتكم وبناتكم وأخواتكم وعماتكم وخالاتكم،",
+        "end_time": 1096.768,
+        "formatted_timestamp": "18:01",
+        "highlighted_content": null,
+        "id": 25151820,
+        "start_time": 1081.414,
+        "url": "https://faqieh.com/ar/media/229176?t=1081.414"
+      },
+      {
+        "content": "وبنات الأخ وبنات الأخت، الناظر في المسميات المذكورة المحرمات يجد",
+        "end_time": 1112.954,
+        "formatted_timestamp": "18:16",
+        "highlighted_content": null,
+        "id": 25151821,
+        "start_time": 1096.768,
+        "url": "https://faqieh.com/ar/media/229176?t=1096.768"
+      },
+      {
+        "content": "أن القرابة وشدة القرابة هي سبب التحريم ذكرت لكم حرمت أنها من دلالة الاقتضاع",
+        "end_time": 1127.514,
+        "formatted_timestamp": "18:33",
+        "highlighted_content": null,
+        "id": 25151822,
+        "start_time": 1113.318,
+        "url": "https://faqieh.com/ar/media/229176?t=1113.318"
+      },
+      {
+        "content": "وأن المراد بقوله حرمت النكاح فالنكاح غير مذكور في الآية ولكن لا يفهم عربي من السياق والسباق إلا النكاح. حرمت عليكم أي حرم نكاحه. طيب.",
+        "end_time": 1150.298,
+        "formatted_timestamp": "18:47",
+        "highlighted_content": null,
+        "id": 25151823,
+        "start_time": 1127.75,
+        "url": "https://faqieh.com/ar/media/229176?t=1127.75"
+      },
+      {
+        "content": "الجده غير مذكوره سواء كانت جده من جهه الاب او جده من جهه الام هل الجده محرمه؟ نعم",
+        "end_time": 1169.626,
+        "formatted_timestamp": "19:10",
+        "highlighted_content": null,
+        "id": 25151824,
+        "start_time": 1150.374,
+        "url": "https://faqieh.com/ar/media/229176?t=1150.374"
+      },
+      {
+        "content": "محرمة بالآية؟ نعم بأي دلالة من الدلالات الجدة محرمة بدلالة نص العمة",
+        "end_time": 1186.682,
+        "formatted_timestamp": "19:30",
+        "highlighted_content": null,
+        "id": 25151825,
+        "start_time": 1170.214,
+        "url": "https://faqieh.com/ar/media/229176?t=1170.214"
+      },
+      {
+        "content": "بنت الجدة من جهة الأب. العمة بنت الجدة من جهة الأب، والخالة بنت الجدة من جهة الأم.",
+        "end_time": 1203.712,
+        "formatted_timestamp": "19:47",
+        "highlighted_content": null,
+        "id": 25151826,
+        "start_time": 1187.558,
+        "url": "https://faqieh.com/ar/media/229176?t=1187.558"
+      },
+      {
+        "content": "فإذا كانت ابنتها محرمة فمن باب أولى أن تحرمها هي، ولذا أجمع أهل العلم على أن الجدة محرمة",
+        "end_time": 1218.682,
+        "formatted_timestamp": "20:03",
+        "highlighted_content": null,
+        "id": 25151827,
+        "start_time": 1203.712,
+        "url": "https://faqieh.com/ar/media/229176?t=1203.712"
+      },
+      {
+        "content": "ويذكرون على تحريمها ادله ومن بين الادله التي يذكرونها هذه الايه قول الله عز وجل حرمت عليكم امهاتكم وبناتكم واخواتكم وعماتكم وخالاتكم وبنات الاخ وبنات الاخت الايه",
+        "end_time": 1239.312,
+        "formatted_timestamp": "20:19",
+        "highlighted_content": null,
+        "id": 25151828,
+        "start_time": 1219.558,
+        "url": "https://faqieh.com/ar/media/229176?t=1219.558"
+      },
+      {
+        "content": "كيف عرفنا تحريم الجدة؟ بفحوى الخطاب بالقياس الجلي لأن قرابة الجدة للرجل أمتن وأظهر من متانة من قرابة الخالة والعمة فالجدة أم",
+        "end_time": 1266.778,
+        "formatted_timestamp": "20:39",
+        "highlighted_content": null,
+        "id": 25151829,
+        "start_time": 1239.312,
+        "url": "https://faqieh.com/ar/media/229176?t=1239.312"
+      },
+      {
+        "content": "البخاري في كتاب الميراث قال الجد أب ثم قرأ قول الله عز وجل واتبعت آبائي إبراهيم وإسحاق",
+        "end_time": 1282.362,
+        "formatted_timestamp": "21:08",
+        "highlighted_content": null,
+        "id": 25151830,
+        "start_time": 1268.038,
+        "url": "https://faqieh.com/ar/media/229176?t=1268.038"
+      },
+      {
+        "content": "ويعقوب ما كان لنا أن نشرك بالله ثم قال قال ابن عباس علق قول ابن عباس قال قال ابن عباس الجد أب",
+        "end_time": 1299.674,
+        "formatted_timestamp": "21:23",
+        "highlighted_content": null,
+        "id": 25151831,
+        "start_time": 1283.526,
+        "url": "https://faqieh.com/ar/media/229176?t=1283.526"
+      },
+      {
+        "content": "الجد أب، الجدة أم، الجدة أم، فمنهم من نازع في الدلالة، قال: الجدة محرمة",
+        "end_time": 1321.306,
+        "formatted_timestamp": "21:43",
+        "highlighted_content": null,
+        "id": 25151832,
+        "start_time": 1303.27,
+        "url": "https://faqieh.com/ar/media/229176?t=1303.27"
+      },
+      {
+        "content": "في الآية بعبارة النص وليس بدلالة النص كيف الجدة محرمة بعبارة النص؟",
+        "end_time": 1337.008,
+        "formatted_timestamp": "22:01",
+        "highlighted_content": null,
+        "id": 25151833,
+        "start_time": 1321.542,
+        "url": "https://faqieh.com/ar/media/229176?t=1321.542"
+      },
+      {
+        "content": "يعني بالدلاله الاولى وهي اقوى الدلالات قال انها داخله حرمت عليكم امهاتكم فالمراد بالامهات الام التي ولدتك والام التي ولدتها",
+        "end_time": 1355.856,
+        "formatted_timestamp": "22:17",
+        "highlighted_content": null,
+        "id": 25151834,
+        "start_time": 1337.008,
+        "url": "https://faqieh.com/ar/media/229176?t=1337.008"
+      },
+      {
+        "content": "التي ولدت امك والتي ولدت امك هي الجده لكن الامر يهود ان قلنا ان دلاله النص ودلاله الاشاره ودلاله اللازم",
+        "end_time": 1375.706,
+        "formatted_timestamp": "22:35",
+        "highlighted_content": null,
+        "id": 25151835,
+        "start_time": 1355.856,
+        "url": "https://faqieh.com/ar/media/229176?t=1355.856"
+      },
+      {
+        "content": "كلها من الدلالات المأخوذة من منطوق النص على الاختلاف في ترتيب قوتها وليست من دلالة المفهوم.",
+        "end_time": 1392.794,
+        "formatted_timestamp": "22:56",
+        "highlighted_content": null,
+        "id": 25151836,
+        "start_time": 1376.262,
+        "url": "https://faqieh.com/ar/media/229176?t=1376.262"
+      },
+      {
+        "content": "نحن الآن نتكلم عن دلالة المفهوم المنطوق والإشارة واللازم دلالة المنطوق المفهوم أضعف",
+        "end_time": 1406.01,
+        "formatted_timestamp": "23:13",
+        "highlighted_content": null,
+        "id": 25151837,
+        "start_time": 1393.478,
+        "url": "https://faqieh.com/ar/media/229176?t=1393.478"
+      },
+      {
+        "content": "على خلاف بين أهل العلم يظهر في تزاحم الدلالات لما يتزاحم المعنى المُستنبط من دلالات مختلفة، وقع خلاف بين أهل العلم في طريقة ترتيب الدلالات.",
+        "end_time": 1428.09,
+        "formatted_timestamp": "23:26",
+        "highlighted_content": null,
+        "id": 25151838,
+        "start_time": 1406.502,
+        "url": "https://faqieh.com/ar/media/229176?t=1406.502"
+      },
+      {
+        "content": "وهذا من أسباب الخلاف المستساغة عند العلماء وأكثر ما يظهر ذلك في مسألة",
+        "end_time": 1447.002,
+        "formatted_timestamp": "23:49",
+        "highlighted_content": null,
+        "id": 25151839,
+        "start_time": 1429.862,
+        "url": "https://faqieh.com/ar/media/229176?t=1429.862"
+      },
+      {
+        "content": "تندرج تحتها كثير من الفروع وهذه المسألة يقول عنها العلماء الكفارات جوابر أم زواجر الكفارات الواردة في الشرع هي جوابر أم زواجر",
+        "end_time": 1470.656,
+        "formatted_timestamp": "24:07",
+        "highlighted_content": null,
+        "id": 25151840,
+        "start_time": 1447.046,
+        "url": "https://faqieh.com/ar/media/229176?t=1447.046"
+      },
+      {
+        "content": "اتفق أهل العلم أن الكفارات فيها المعنيان فيها معنى الزجر وفيها معنى الجبر",
+        "end_time": 1485.37,
+        "formatted_timestamp": "24:30",
+        "highlighted_content": null,
+        "id": 25151841,
+        "start_time": 1470.656,
+        "url": "https://faqieh.com/ar/media/229176?t=1470.656"
+      },
+      {
+        "content": "ولكن اختلفوا أيهما أقوى والشرع علق الحكم على الجبر أم على الزاجر ويظهر هذا في مسائل",
+        "end_time": 1508.922,
+        "formatted_timestamp": "24:50",
+        "highlighted_content": null,
+        "id": 25151842,
+        "start_time": 1490.054,
+        "url": "https://faqieh.com/ar/media/229176?t=1490.054"
+      },
+      {
+        "content": "من بين هذه المسائل كفارة اليمين الغاموس كفارة القتل العمد وكفارة",
+        "end_time": 1525.53,
+        "formatted_timestamp": "25:09",
+        "highlighted_content": null,
+        "id": 25151843,
+        "start_time": 1509.926,
+        "url": "https://faqieh.com/ar/media/229176?t=1509.926"
+      },
+      {
+        "content": "من زنى في نهار رمضان - نسأل الله العافية رجل زنا في رمضان رجل ضعف أمام شهوته فأتى أهله التي أحلها الشرع له في نهار رمضان عليه الكفارة بنص القرآن",
+        "end_time": 1550.202,
+        "formatted_timestamp": "25:26",
+        "highlighted_content": null,
+        "id": 25151844,
+        "start_time": 1526.246,
+        "url": "https://faqieh.com/ar/media/229176?t=1526.246"
+      },
+      {
+        "content": "ضعف فزنى، فهل عليه كفارة؟ الشافعية يقولون: من باب أولى",
+        "end_time": 1566.592,
+        "formatted_timestamp": "25:52",
+        "highlighted_content": null,
+        "id": 25151845,
+        "start_time": 1552.422,
+        "url": "https://faqieh.com/ar/media/229176?t=1552.422"
+      },
+      {
+        "content": "إذا أتى زوجه التي أحلها الله فجامعها في نهار ربضات فعليه كفارة، فمن باب أولى إن وضع الشهوة في حرام بالزنا",
+        "end_time": 1585.466,
+        "formatted_timestamp": "26:06",
+        "highlighted_content": null,
+        "id": 25151846,
+        "start_time": 1566.592,
+        "url": "https://faqieh.com/ar/media/229176?t=1566.592"
+      },
+      {
+        "content": "لأن الغالب على الكفارات وأقام الشرع معنى الزاجر في الكفارات لا معنى الجبر فمن باب اولى ان الذي يزني يكفر ومثل هذا من حلف يمين غاموس اليمين المنعقده اتفق اهل العلم",
+        "end_time": 1615.29,
+        "formatted_timestamp": "26:25",
+        "highlighted_content": null,
+        "id": 25151847,
+        "start_time": 1585.734,
+        "url": "https://faqieh.com/ar/media/229176?t=1585.734"
+      },
+      {
+        "content": "فكفارته اطعام عشره مساكين من اوسط ما تطعمون به اهليكم او كسوتهم الى اخره. لكن من حلف يمين غموس هل عليه كفاره ام لا؟ فالشافعيه يقولون الكفاره الغالب عليها",
+        "end_time": 1635.568,
+        "formatted_timestamp": "26:55",
+        "highlighted_content": null,
+        "id": 25151848,
+        "start_time": 1615.814,
+        "url": "https://faqieh.com/ar/media/229176?t=1615.814"
+      },
+      {
+        "content": "الزجر فمن حلف يمينا يمينا منعقدة فلم يفِ بها فحنث فمن باب أولى أن",
+        "end_time": 1650.8,
+        "formatted_timestamp": "27:15",
+        "highlighted_content": null,
+        "id": 25151849,
+        "start_time": 1635.568,
+        "url": "https://faqieh.com/ar/media/229176?t=1635.568"
+      },
+      {
+        "content": "حلف يمين غموس أن تكون عليه كفارة وكذلك القتل العمد من قتل عمدا فعليه كفارة عليه الدية",
+        "end_time": 1664.794,
+        "formatted_timestamp": "27:30",
+        "highlighted_content": null,
+        "id": 25151850,
+        "start_time": 1650.8,
+        "url": "https://faqieh.com/ar/media/229176?t=1650.8"
+      },
+      {
+        "content": "وعليه الكفارة الدية في حق دية مسلمة إلى أهله بحق المقتول أولياء الدم دم المقتول أو الكفارة لله عز وجل",
+        "end_time": 1680.602,
+        "formatted_timestamp": "27:44",
+        "highlighted_content": null,
+        "id": 25151851,
+        "start_time": 1664.966,
+        "url": "https://faqieh.com/ar/media/229176?t=1664.966"
+      },
+      {
+        "content": "تحلول الرقبة صيام شهرين متتابعين طيب من قتل عمدا الشافعي يقولون الزجر من قتل عمدا فهو أحق بالزجر ممن قتل خطأ",
+        "end_time": 1702.362,
+        "formatted_timestamp": "28:01",
+        "highlighted_content": null,
+        "id": 25151852,
+        "start_time": 1681.03,
+        "url": "https://faqieh.com/ar/media/229176?t=1681.03"
+      },
+      {
+        "content": "جماهير أهل العلم قالوا: لا، الغالب في الكفارات ليس الزجر، فيها زجر، نعم، لكن الغالب في الكفارات الجبر",
+        "end_time": 1716.496,
+        "formatted_timestamp": "28:23",
+        "highlighted_content": null,
+        "id": 25151853,
+        "start_time": 1703.014,
+        "url": "https://faqieh.com/ar/media/229176?t=1703.014"
+      },
+      {
+        "content": "فكان الرجل ان ارتكب ذنبا عظيما فيه كفاره كان ياتي لرسول الله صلى الله عليه وسلم ويقول يا رسول الله طهرني فكان النبي يشيح عنه فمعنى ان يشيح النبي عنه",
+        "end_time": 1736.314,
+        "formatted_timestamp": "28:36",
+        "highlighted_content": null,
+        "id": 25151854,
+        "start_time": 1716.496,
+        "url": "https://faqieh.com/ar/media/229176?t=1716.496"
+      },
+      {
+        "content": "ما كان يتطلب اقامه التعذير او اقامه الكف اقامه الحج كان يريد منه ان يتوب جاء رجل للنبي صلى الله عليه وسلم فقال يا رسول الله اني زنيت طهرني فاشاح النبي بوجهه فجاءه",
+        "end_time": 1756.464,
+        "formatted_timestamp": "28:56",
+        "highlighted_content": null,
+        "id": 25151855,
+        "start_time": 1736.55,
+        "url": "https://faqieh.com/ar/media/229176?t=1736.55"
+      },
+      {
+        "content": "فقال يا رسول الله اني زنيت طهرني فاشاح النبي وجهه يا رسول الله اني زنيت طهرني فقال النبي صلى الله عليه وسلم لاصحابه شموه انهكوه شموه لعله مخمور",
+        "end_time": 1773.882,
+        "formatted_timestamp": "29:16",
+        "highlighted_content": null,
+        "id": 25151856,
+        "start_time": 1756.464,
+        "url": "https://faqieh.com/ar/media/229176?t=1756.464"
+      },
+      {
+        "content": "يا رسول الله إني زنيت طهرني قال لعلك فخت لعلك قبلت لعلك فخت قال يا رسول الله إني زنيت",
+        "end_time": 1787.194,
+        "formatted_timestamp": "29:35",
+        "highlighted_content": null,
+        "id": 25151857,
+        "start_time": 1775.686,
+        "url": "https://faqieh.com/ar/media/229176?t=1775.686"
+      },
+      {
+        "content": "فاستفاد العلماء من إشارة دلالات لا تخص فقط الأقوال دلالات تخص الإشارات والأفعال والأفعال في بعض الأحيين أقوي منها من الأقوال",
+        "end_time": 1805.306,
+        "formatted_timestamp": "29:48",
+        "highlighted_content": null,
+        "id": 25151858,
+        "start_time": 1788.39,
+        "url": "https://faqieh.com/ar/media/229176?t=1788.39"
+      },
+      {
+        "content": "فدل الحديث أن النبي ما كان حريصا على إقامة الزج ودل الحديث هذا على أن الصحابي كان حريصا على أن أن يطهر أن يطهر",
+        "end_time": 1829.594,
+        "formatted_timestamp": "30:10",
+        "highlighted_content": null,
+        "id": 25151859,
+        "start_time": 1810.854,
+        "url": "https://faqieh.com/ar/media/229176?t=1810.854"
+      },
+      {
+        "content": "فقال الجماهير الغالب على الكفارة على الكفارات أنها جوابر وليست بجوابر والجوابر أمرها ليس معقولا هو أمر من عند الله هذه هذا الجبر هو أمر من عند الله",
+        "end_time": 1850.65,
+        "formatted_timestamp": "30:30",
+        "highlighted_content": null,
+        "id": 25151860,
+        "start_time": 1830.15,
+        "url": "https://faqieh.com/ar/media/229176?t=1830.15"
+      },
+      {
+        "content": "فقالوا من حلف يمين غاموس ارتكب ذنبا عظيما يكفر قالوا لا يتوب لماذا لا يكفر قد ارتكب امرا ارتكب ذنبا اعظم من ان يكفر طيب من جن",
+        "end_time": 1871.28,
+        "formatted_timestamp": "30:51",
+        "highlighted_content": null,
+        "id": 25151861,
+        "start_time": 1851.526,
+        "url": "https://faqieh.com/ar/media/229176?t=1851.526"
+      },
+      {
+        "content": "في رمضان قال ليس عليه كفاره لماذا ليس عليه كفاره قالوا ما في شيء يجوره الزاني في رمضان انت رجل زنا رجل جامع اهله",
+        "end_time": 1886.656,
+        "formatted_timestamp": "31:11",
+        "highlighted_content": null,
+        "id": 25151862,
+        "start_time": 1871.28,
+        "url": "https://faqieh.com/ar/media/229176?t=1871.28"
+      },
+      {
+        "content": "في نهار رمضان فضعف فهذا يغفر ذنبه بالكفاره اما رجل صائم ويزني بامراه اجنبيه فالجميع قالوا لا هذا ارتكب ظنبا ذنبا اعظم من ان يكفر",
+        "end_time": 1906.352,
+        "formatted_timestamp": "31:26",
+        "highlighted_content": null,
+        "id": 25151863,
+        "start_time": 1886.656,
+        "url": "https://faqieh.com/ar/media/229176?t=1886.656"
+      },
+      {
+        "content": "ماذا يفعل؟ قالوا يتوب وامره الى الله طب رجل قتل وقتل عبدا قال هذاك قتل قتل خطا اراد ان يصيد طيرا او ان يصيد حيوانا فاطلق للصيد فمر",
+        "end_time": 1925.872,
+        "formatted_timestamp": "31:46",
+        "highlighted_content": null,
+        "id": 25151864,
+        "start_time": 1906.352,
+        "url": "https://faqieh.com/ar/media/229176?t=1906.352"
+      },
+      {
+        "content": "رجل فجاء فجاءت الرصاصه به فمات لا يزال الرجل في فسحه من امره مهما فعل ما لم يصب دما ما لم يقتل يتقصد القتل قال هذا الذي قتل ارتكب ذنبا اعظم من ان يكفر ولو كفر",
+        "end_time": 1945.488,
+        "formatted_timestamp": "32:05",
+        "highlighted_content": null,
+        "id": 25151865,
+        "start_time": 1925.872,
+        "url": "https://faqieh.com/ar/media/229176?t=1925.872"
+      },
+      {
+        "content": "قالوا الذنب أصلا الكفارة أصلا لم تأتي للزجر إنما جاءت الكفارات للجبر وهذا ارتكب شيئا أعظم من أن يجبر",
+        "end_time": 1961.754,
+        "formatted_timestamp": "32:25",
+        "highlighted_content": null,
+        "id": 25151866,
+        "start_time": 1945.488,
+        "url": "https://faqieh.com/ar/media/229176?t=1945.488"
+      },
+      {
+        "content": "فقول الجماهير الذين قالوا ان الكفارات جوابر هم في حقيقه امرهم اشد ممن قال انها زواجر هم اشد ممن قال ان الكفارات جوابر",
+        "end_time": 1981.744,
+        "formatted_timestamp": "32:42",
+        "highlighted_content": null,
+        "id": 25151867,
+        "start_time": 1962.758,
+        "url": "https://faqieh.com/ar/media/229176?t=1962.758"
+      },
+      {
+        "content": "فهنا يقع الخلاف بين أهل العلم، دلالة الإشارية، ودلالة المعنى.",
+        "end_time": 1992.192,
+        "formatted_timestamp": "33:01",
+        "highlighted_content": null,
+        "id": 25151868,
+        "start_time": 1981.744,
+        "url": "https://faqieh.com/ar/media/229176?t=1981.744"
+      },
+      {
+        "content": "دلاله الفحوى دلاله القياس الجلي ان وقع تزاحم بينهما ايهما يقدم هذا مما وقع فيه خلاف والخلاف قائم على النظر وعلى الاجتهاد وليس على النص فهذا النوع من الخلاف",
+        "end_time": 2011.92,
+        "formatted_timestamp": "33:12",
+        "highlighted_content": null,
+        "id": 25151869,
+        "start_time": 1992.192,
+        "url": "https://faqieh.com/ar/media/229176?t=1992.192"
+      },
+      {
+        "content": "خلاف مستساغ ليس كذاك الخلاف الذي يقع بين الفقهاء واحدهما استحضر الدليل والاخر لم يستحضره او لم يقف عليه بحكم ان السنه قديما لم تكن مدونه واما الان فهي مدونه",
+        "end_time": 2031.44,
+        "formatted_timestamp": "33:31",
+        "highlighted_content": null,
+        "id": 25151870,
+        "start_time": 2011.92,
+        "url": "https://faqieh.com/ar/media/229176?t=2011.92"
+      },
+      {
+        "content": "كثير من الخلاف ينبغي ان يرفع في حق من اراد التحكيم الشرعي تحكيم قال الله قال رسول الله صلى الله عليه وسلم الامام مالك سئل عن تخليل الاصابع قال غير مشروع فقام رجل من طلبه العلم في مجلسه",
+        "end_time": 2056.218,
+        "formatted_timestamp": "33:51",
+        "highlighted_content": null,
+        "id": 25151871,
+        "start_time": 2031.44,
+        "url": "https://faqieh.com/ar/media/229176?t=2031.44"
+      },
+      {
+        "content": "فاسند له حديثا كان النبي صلى الله عليه وسلم يخلل اصابع قدميه بخنصر اصبعه قال هذا يعني رويته عن فلان قال نعم قال هو سنه مالك قال هذا سنه وقبلها قال كما ما بلغه الحديث",
+        "end_time": 2076.282,
+        "formatted_timestamp": "34:16",
+        "highlighted_content": null,
+        "id": 25151872,
+        "start_time": 2056.294,
+        "url": "https://faqieh.com/ar/media/229176?t=2056.294"
+      },
+      {
+        "content": "فنحن نحب علماءنا ولكن حبنا للحق أشد من حبنا لعلمائنا",
+        "end_time": 2087.472,
+        "formatted_timestamp": "34:38",
+        "highlighted_content": null,
+        "id": 25151873,
+        "start_time": 2078.47,
+        "url": "https://faqieh.com/ar/media/229176?t=2078.47"
+      },
+      {
+        "content": "ولا نرى التعصب ولا التحزب قديما كانوا متعصبين وكانت الاسلام كان الاسلام قائما فلما ضاع الاسلام وكثير من الدول ما تحكم بالاسلام ظهر التحزب ونحن ننكر التحزب والتعصب",
+        "end_time": 2107.12,
+        "formatted_timestamp": "34:47",
+        "highlighted_content": null,
+        "id": 25151874,
+        "start_time": 2087.472,
+        "url": "https://faqieh.com/ar/media/229176?t=2087.472"
+      },
+      {
+        "content": "والاسباب التي قامت قديما في للتعصب هي موجوده الان للتحزب. والحزبيون يرون ان الاسلام يقوم على دين الفكر بخلاف طلبه العلم يرون ان",
+        "end_time": 2126.64,
+        "formatted_timestamp": "35:07",
+        "highlighted_content": null,
+        "id": 25151875,
+        "start_time": 2107.12,
+        "url": "https://faqieh.com/ar/media/229176?t=2107.12"
+      },
+      {
+        "content": "إسلام انما يقوم على دين الوحي وفرق كبير بين دين الفكر ودين الوحي فاستمسك بالذي أوحي إليك انك على صراط مستقيم",
+        "end_time": 2145.562,
+        "formatted_timestamp": "35:26",
+        "highlighted_content": null,
+        "id": 25151876,
+        "start_time": 2126.64,
+        "url": "https://faqieh.com/ar/media/229176?t=2126.64"
+      },
+      {
+        "content": "وَإِنَّهُ لَذِكْرٌ لَكَ وَلِقَوْمِكَ وَسَوْفَ تُسْأَلُونَ - قَالَ اللَّهُ لِنَبِّيِّهِ آمِرًا فَاسْتَمْسِكْ بِالَّذِي أُوحِيَ إِلَيْكَ - دِينَ الْوَحْيِ -",
+        "end_time": 2162.394,
+        "formatted_timestamp": "35:46",
+        "highlighted_content": null,
+        "id": 25151877,
+        "start_time": 2146.054,
+        "url": "https://faqieh.com/ar/media/229176?t=2146.054"
+      },
+      {
+        "content": "فاستمسك بالذي أوحي إليك إنك على طريق مستقيم. فإذا المعاني التي يفهمها",
+        "end_time": 2183.834,
+        "formatted_timestamp": "36:04",
+        "highlighted_content": null,
+        "id": 25151878,
+        "start_time": 2164.038,
+        "url": "https://faqieh.com/ar/media/229176?t=2164.038"
+      },
+      {
+        "content": "كل عارف العربية وأقام الشرع الحكم عليها تحصل في صور قد تكون منصوصة ويلحق بها غير المنصوص",
+        "end_time": 2200.634,
+        "formatted_timestamp": "36:24",
+        "highlighted_content": null,
+        "id": 25151879,
+        "start_time": 2184.294,
+        "url": "https://faqieh.com/ar/media/229176?t=2184.294"
+      },
+      {
+        "content": "والعلماء يذكرون أمثلة كثيرة: المطلقات يتربصن بأنفسهن ثلاثة قرون، المرأة المطلقة يجب عليها أن تعتد،",
+        "end_time": 2218.97,
+        "formatted_timestamp": "36:41",
+        "highlighted_content": null,
+        "id": 25151880,
+        "start_time": 2201.126,
+        "url": "https://faqieh.com/ar/media/229176?t=2201.126"
+      },
+      {
+        "content": "وعدتها ثلاثة قروب نفهم الآية فهم تفصيلي، لأن الفهم القائم عند كثير من طلبة العلم فهم إجمالي، ما معنى ثلاثة قروء؟",
+        "end_time": 2244.858,
+        "formatted_timestamp": "37:00",
+        "highlighted_content": null,
+        "id": 25151881,
+        "start_time": 2220.134,
+        "url": "https://faqieh.com/ar/media/229176?t=2220.134"
+      },
+      {
+        "content": "اختلف العلماء في ثلاثة قروء، ثلاثة أشهر أو ثلاثة حيض أو ثلاث حيضات من ألطف المناظرات",
+        "end_time": 2267.77,
+        "formatted_timestamp": "37:28",
+        "highlighted_content": null,
+        "id": 25151882,
+        "start_time": 2248.486,
+        "url": "https://faqieh.com/ar/media/229176?t=2248.486"
+      },
+      {
+        "content": "التي وقعت في تاريخ الإسلام، تلك المناظرة الجديدة التي ذكرها ابن السبكي في كتابه طبقات الشافعية الكبرى،",
+        "end_time": 2283.098,
+        "formatted_timestamp": "37:48",
+        "highlighted_content": null,
+        "id": 25151883,
+        "start_time": 2268.326,
+        "url": "https://faqieh.com/ar/media/229176?t=2268.326"
+      },
+      {
+        "content": "في ترجمة الإمام أبي عبيد القاسم بن سلام الهروي المتوفى سنة 211، قال: اجتمع أبو عبيد الشافعي",
+        "end_time": 2302.768,
+        "formatted_timestamp": "38:03",
+        "highlighted_content": null,
+        "id": 25151884,
+        "start_time": 2283.27,
+        "url": "https://faqieh.com/ar/media/229176?t=2283.27"
+      },
+      {
+        "content": "قالوا مقولة جميلة نقولها لبعض أحبائنا ممن أكرمنا الله بلقائهم في هذه الدورة كم من شخص لا نجالسه أحب إلينا",
+        "end_time": 2318.704,
+        "formatted_timestamp": "38:22",
+        "highlighted_content": null,
+        "id": 25151885,
+        "start_time": 2302.768,
+        "url": "https://faqieh.com/ar/media/229176?t=2302.768"
+      },
+      {
+        "content": "من كثير ممن ممن نجالس قال بعويد الشافعي فنظرا في القرء ما معنى القرء وكلاهما إمام متبحر في الأثر ومتبحر في العربية",
+        "end_time": 2338.65,
+        "formatted_timestamp": "38:38",
+        "highlighted_content": null,
+        "id": 25151886,
+        "start_time": 2318.704,
+        "url": "https://faqieh.com/ar/media/229176?t=2318.704"
+      },
+      {
+        "content": "وَالْحَافِظُ بْنُ حَجَرٍ فِي فَتْحِ الْبَارِيِّ لما استقرأ مذهب الإمام البخاري قال كلمة بديعة قال الحافظ في الفتح أظن سنة 217 قال مذهب",
+        "end_time": 2361.696,
+        "formatted_timestamp": "38:59",
+        "highlighted_content": null,
+        "id": 25151887,
+        "start_time": 2339.206,
+        "url": "https://faqieh.com/ar/media/229176?t=2339.206"
+      },
+      {
+        "content": "الإمام البخاري يوافق في الجملة مذهب إمامين الأول الإمام الشافعي والثاني الإمام أبي عبيد قال والموافقة موافقة دلالة",
+        "end_time": 2378.938,
+        "formatted_timestamp": "39:21",
+        "highlighted_content": null,
+        "id": 25151888,
+        "start_time": 2361.696,
+        "url": "https://faqieh.com/ar/media/229176?t=2361.696"
+      },
+      {
+        "content": "وليست موافقة تقليد، يعني القرائح اتفقت على أقوال سديدة سمعت شيخنا الألباني رحمه الله يقول: لو جاز لي أن أقلد أحدا ما قلدت إلا الشافعي",
+        "end_time": 2401.792,
+        "formatted_timestamp": "39:39",
+        "highlighted_content": null,
+        "id": 25151889,
+        "start_time": 2379.174,
+        "url": "https://faqieh.com/ar/media/229176?t=2379.174"
+      },
+      {
+        "content": "هذا كلام شيخنا الألباني رحمه الله خلاصة طالت المناظرة بين الشافعي وأبي عبيد الشافعي بدأ المناظرة ويقول أن القارئ الشهر",
+        "end_time": 2417.488,
+        "formatted_timestamp": "40:01",
+        "highlighted_content": null,
+        "id": 25151890,
+        "start_time": 2401.792,
+        "url": "https://faqieh.com/ar/media/229176?t=2401.792"
+      },
+      {
+        "content": "أن القرأ الشهر وأبو عبيد بدأت المناظرة بقوله إن القرأ الحيض وأخذوا يورد بعضهم على بعض الشواهد والأشعار والآيات",
+        "end_time": 2437.264,
+        "formatted_timestamp": "40:17",
+        "highlighted_content": null,
+        "id": 25151891,
+        "start_time": 2417.488,
+        "url": "https://faqieh.com/ar/media/229176?t=2417.488"
+      },
+      {
+        "content": "والاحاديث فانتهت المناظره ان الشافعي ترك قوله فاصبح يقول الشافعي بدا يقول الحيض وابو عبيد كان يقول الشهر فترك الشافعي قوله الحيض وقال ثلاثه قروء",
+        "end_time": 2456.88,
+        "formatted_timestamp": "40:37",
+        "highlighted_content": null,
+        "id": 25151892,
+        "start_time": 2437.264,
+        "url": "https://faqieh.com/ar/media/229176?t=2437.264"
+      },
+      {
+        "content": "اي ثلاث حيض اي ثلاث اشهر كان يقول حيضا ثم اصبح يقول شهورا وابو عبيد ترك قوله بانه حيض وقال شهر فالمناظره اثمرت ان كل واحد منهما ترك قوله اخذ بقوله",
+        "end_time": 2476.4,
+        "formatted_timestamp": "40:56",
+        "highlighted_content": null,
+        "id": 25151893,
+        "start_time": 2456.88,
+        "url": "https://faqieh.com/ar/media/229176?t=2456.88"
+      },
+      {
+        "content": "الآخر هذه المناظرة العلمية التي يبتغي أصحابها الحق لا ينتصرون لأنفسهم إنما يحكمون الحق طيب",
+        "end_time": 2489.69,
+        "formatted_timestamp": "41:16",
+        "highlighted_content": null,
+        "id": 25151894,
+        "start_time": 2476.4,
+        "url": "https://faqieh.com/ar/media/229176?t=2476.4"
+      },
+      {
+        "content": "والمطلقات يتربصن بانفسهن ثلاثه قروء اختلف اهل العلم على القر بمعنى الحيض بمعنى النفاس تفصيل اذكر لكم القولين رجل طلق امراته",
+        "end_time": 2509.338,
+        "formatted_timestamp": "41:30",
+        "highlighted_content": null,
+        "id": 25151895,
+        "start_time": 2490.63,
+        "url": "https://faqieh.com/ar/media/229176?t=2490.63"
+      },
+      {
+        "content": "بعد الطلاق يحرم عليه أن يمسها حتى يرجعها، والإرجاع ينبغي أن يكون بشهود اثنين عدلين،",
+        "end_time": 2522.906,
+        "formatted_timestamp": "41:51",
+        "highlighted_content": null,
+        "id": 25151896,
+        "start_time": 2511.11,
+        "url": "https://faqieh.com/ar/media/229176?t=2511.11"
+      },
+      {
+        "content": "طلقها وأصر على طلاقها فمضت الحيض الأولى حيض الثانية من قال إن القروء حيض مجرد ما ترى أول قطرة من الدم في الحيض يحرم عليها أن تخلو به",
+        "end_time": 2541.306,
+        "formatted_timestamp": "42:04",
+        "highlighted_content": null,
+        "id": 25151897,
+        "start_time": 2524.614,
+        "url": "https://faqieh.com/ar/media/229176?t=2524.614"
+      },
+      {
+        "content": "ويحرم عليها أن يظهر شيء من عورتها لأن القر الحيض من قال أن",
+        "end_time": 2556.666,
+        "formatted_timestamp": "42:21",
+        "highlighted_content": null,
+        "id": 25151898,
+        "start_time": 2541.798,
+        "url": "https://faqieh.com/ar/media/229176?t=2541.798"
+      },
+      {
+        "content": "ثلاثة قروء ثلاثة أشهر في فترة حيضتها تبقى عنده وتتكشف عليه.",
+        "end_time": 2567.36,
+        "formatted_timestamp": "42:37",
+        "highlighted_content": null,
+        "id": 25151899,
+        "start_time": 2557.35,
+        "url": "https://faqieh.com/ar/media/229176?t=2557.35"
+      },
+      {
+        "content": "وتدخل المغتسل تغتسل من الحي لما تطهر فبمجرد لباسها لثيابها",
+        "end_time": 2580.474,
+        "formatted_timestamp": "42:47",
+        "highlighted_content": null,
+        "id": 25151900,
+        "start_time": 2567.36,
+        "url": "https://faqieh.com/ar/media/229176?t=2567.36"
+      },
+      {
+        "content": "بعد الحيض مباشرة بلباسها لثيابها تصبح أجنبية عن على القول ثلاثة قروء أي ثلاثة أشهر وليست ثلاث حيضات وأثر هذا عن عمر وأثر الاغتسال عن عمر أنها تغتسل",
+        "end_time": 2601.168,
+        "formatted_timestamp": "43:01",
+        "highlighted_content": null,
+        "id": 25151901,
+        "start_time": 2581.318,
+        "url": "https://faqieh.com/ar/media/229176?t=2581.318"
+      },
+      {
+        "content": "وبعد أن تغتسل تحرم عليه، الشاهد: الشرع أقام الحكم على وجوب التربص بالعدة ثلاثة قروء",
+        "end_time": 2617.114,
+        "formatted_timestamp": "43:21",
+        "highlighted_content": null,
+        "id": 25151902,
+        "start_time": 2601.168,
+        "url": "https://faqieh.com/ar/media/229176?t=2601.168"
+      },
+      {
+        "content": "والمعنى أن يخلو الرحم حتى لا تختلط الأنساب، والنبي صلى الله عليه وسلم صح عنه قوله",
+        "end_time": 2635.61,
+        "formatted_timestamp": "43:41",
+        "highlighted_content": null,
+        "id": 25151903,
+        "start_time": 2621.574,
+        "url": "https://faqieh.com/ar/media/229176?t=2621.574"
+      },
+      {
+        "content": "من كان يؤمن بالله واليوم الآخر فلا يسقي ماءه زرع غيره فالمرأة الحامل والمرأة الحائض لا يجوز أن تكون",
+        "end_time": 2652.282,
+        "formatted_timestamp": "43:55",
+        "highlighted_content": null,
+        "id": 25151904,
+        "start_time": 2635.814,
+        "url": "https://faqieh.com/ar/media/229176?t=2635.814"
+      },
+      {
+        "content": "نكاحها إن كانت ذات بعل، وأما إن لم تكن ذات بعل، وأمن عدم اختلاط الأنساب،",
+        "end_time": 2662.32,
+        "formatted_timestamp": "44:12",
+        "highlighted_content": null,
+        "id": 25151905,
+        "start_time": 2652.71,
+        "url": "https://faqieh.com/ar/media/229176?t=2652.71"
+      },
+      {
+        "content": "فقد تدخل بامرأة بكر وتكون حائض لا حرج في هذا ولكن يحرم عليك شرعا أن تمسها حتى تطهر طيب",
+        "end_time": 2680.09,
+        "formatted_timestamp": "44:22",
+        "highlighted_content": null,
+        "id": 25151906,
+        "start_time": 2662.32,
+        "url": "https://faqieh.com/ar/media/229176?t=2662.32"
+      },
+      {
+        "content": "رجل لعن امرأة أو لعن زوجته أو امرأة خلعت زوجها",
+        "end_time": 2706.426,
+        "formatted_timestamp": "44:46",
+        "highlighted_content": null,
+        "id": 25151907,
+        "start_time": 2686.854,
+        "url": "https://faqieh.com/ar/media/229176?t=2686.854"
+      },
+      {
+        "content": "فهل يجوز لها أن تنتح غيره؟ الواجب عليها أن تتربص لدلالة النص في المعنى،",
+        "end_time": 2724.122,
+        "formatted_timestamp": "45:09",
+        "highlighted_content": null,
+        "id": 25151908,
+        "start_time": 2709.958,
+        "url": "https://faqieh.com/ar/media/229176?t=2709.958"
+      },
+      {
+        "content": "فلا يجوز للرجل يتزوج امرأة لعنها زوجها ويكون قد وطأها في ذاك اللعان؟",
+        "end_time": 2737.466,
+        "formatted_timestamp": "45:27",
+        "highlighted_content": null,
+        "id": 25151909,
+        "start_time": 2727.91,
+        "url": "https://faqieh.com/ar/media/229176?t=2727.91"
+      },
+      {
+        "content": "فلا بد أن يتربص والمرأة التي تختلع من زوجها لا يجوز بمجرد أن تختلع من زوجها أن تمكن رجلا آخر من أن يجامعها",
+        "end_time": 2754.202,
+        "formatted_timestamp": "45:37",
+        "highlighted_content": null,
+        "id": 25151910,
+        "start_time": 2737.766,
+        "url": "https://faqieh.com/ar/media/229176?t=2737.766"
+      },
+      {
+        "content": "دون أن تتأكد من خلو رحيمها من الحمل فهذا المعنى ظاهر والخلاف بين أهل العلم",
+        "end_time": 2770.042,
+        "formatted_timestamp": "45:54",
+        "highlighted_content": null,
+        "id": 25151911,
+        "start_time": 2754.374,
+        "url": "https://faqieh.com/ar/media/229176?t=2754.374"
+      },
+      {
+        "content": "بناء على قاعدة يذكرها الفقهاء وهي أقل ما قيل هل تعتد بحيضة أم تعتد بثلاث هذا مما وقع فيه الخلاف",
+        "end_time": 2788.25,
+        "formatted_timestamp": "46:10",
+        "highlighted_content": null,
+        "id": 25151912,
+        "start_time": 2770.086,
+        "url": "https://faqieh.com/ar/media/229176?t=2770.086"
+      },
+      {
+        "content": "والراجح عند المحققين انها تعتد بحيضه وخلو الرحم اقل ما قيل فيه الحيضه والراجح عند المحققين من المحدثين حتى من الائمه الاربعه من علماء الائمه الاربعه يقولون ان الخلع شيء",
+        "end_time": 2808.656,
+        "formatted_timestamp": "46:28",
+        "highlighted_content": null,
+        "id": 25151913,
+        "start_time": 2788.902,
+        "url": "https://faqieh.com/ar/media/229176?t=2788.902"
+      },
+      {
+        "content": "شيء زائد عن الطلاق والمرأة تعتد بحيضة واحدة فالشاهد أن قوله سبحانه وتعالى والمطلقات يتربصن بأنفسهن ثلاثة قروء هذا التربص له معنى وهذا المعنى ظاهر من دلالة النص وهو خلو الرحم فهنالك صور",
+        "end_time": 2841.85,
+        "formatted_timestamp": "46:48",
+        "highlighted_content": null,
+        "id": 25151914,
+        "start_time": 2808.656,
+        "url": "https://faqieh.com/ar/media/229176?t=2808.656"
+      },
+      {
+        "content": "غير منصوصة تلحق بهذه الصور المنصوصة وهذه الصور الخلع واللعان فلا يجوز للرجل أن",
+        "end_time": 2855.386,
+        "formatted_timestamp": "47:22",
+        "highlighted_content": null,
+        "id": 25151915,
+        "start_time": 2842.662,
+        "url": "https://faqieh.com/ar/media/229176?t=2842.662"
+      },
+      {
+        "content": "يخلص نسبه بنسب غيره. على ذكر الطلاق المراه قد تكون يائس والمراه قد تكون صغيره فاذكر لكم آية",
+        "end_time": 2875.546,
+        "formatted_timestamp": "47:35",
+        "highlighted_content": null,
+        "id": 25151916,
+        "start_time": 2855.558,
+        "url": "https://faqieh.com/ar/media/229176?t=2855.558"
+      },
+      {
+        "content": "ونعود إلى دلالة اللازم، نذكر الآية، ثم نذكر الذي يستفاد منها بدلالة النص، ثم ما يستفاد منها بدلالة اللازم، ونذكر الآية",
+        "end_time": 2895.098,
+        "formatted_timestamp": "47:55",
+        "highlighted_content": null,
+        "id": 25151917,
+        "start_time": 2875.846,
+        "url": "https://faqieh.com/ar/media/229176?t=2875.846"
+      },
+      {
+        "content": "أفحصوا خواطركم وأنتم تسمعون الآية أرجو الله أن نكون قد وجدنا في أنفسنا تقدما أنا لا أذكر المسائل",
+        "end_time": 2910.144,
+        "formatted_timestamp": "48:16",
+        "highlighted_content": null,
+        "id": 25151918,
+        "start_time": 2896.23,
+        "url": "https://faqieh.com/ar/media/229176?t=2896.23"
+      },
+      {
+        "content": "إلا لتقوية القريحة وأن تنمو عندنا بإذن الله تعالى الدلالات وأن نتكلم بهذه الدلالات على مهيع العلماء ولا آذن لأحد ممن استمع هذه الدورة سواء مشافهة أو على",
+        "end_time": 2934.266,
+        "formatted_timestamp": "48:30",
+        "highlighted_content": null,
+        "id": 25151919,
+        "start_time": 2910.144,
+        "url": "https://faqieh.com/ar/media/229176?t=2910.144"
+      },
+      {
+        "content": "أجهزة التواصل وسائل التواصل أن يبدأ يعني استنبط وحده افحص خاطرك ثم اعرض من قدح في خاطرك على تقريرات العلماء فان وجدت انك مصيبا فاحمد الله فانك ارتقيت وتقدمت وليس مع الحب والاحترام",
+        "end_time": 2962.544,
+        "formatted_timestamp": "48:54",
+        "highlighted_content": null,
+        "id": 25151920,
+        "start_time": 2934.886,
+        "url": "https://faqieh.com/ar/media/229176?t=2934.886"
+      },
+      {
+        "content": "رامي للجميع ليس جميعكم سواء فمنكم من تقدم ومنكم ما زال انه يحتاج لا يجوز لك ان تعتمد علي ما سمعت في هذه الدوره وتبدا تستخرج انت ما شئت من الاحكام",
+        "end_time": 2982.064,
+        "formatted_timestamp": "49:22",
+        "highlighted_content": null,
+        "id": 25151921,
+        "start_time": 2962.544,
+        "url": "https://faqieh.com/ar/media/229176?t=2962.544"
+      },
+      {
+        "content": "نعم كثير من الناس عندهم ما سميناه التفسير دخيل وذكرت لكم امثله كثيره وسبب التفسير الدخيل انه بمعزل عن الدلالات الحقيقيه المذكوره في كتب اهل العلم اذكر الان ما ذكره السيوطي في الاكليل في الاستنباط بالتنزيل عند قول الله عز وجل وجعلنا الليل لباسا",
+        "end_time": 3009.616,
+        "formatted_timestamp": "49:42",
+        "highlighted_content": null,
+        "id": 25151922,
+        "start_time": 2982.064,
+        "url": "https://faqieh.com/ar/media/229176?t=2982.064"
+      },
+      {
+        "content": "\"وَجَعَلْنَا لَيْلَ لِبَاسًا\"، قال السيوطي: قد استنبط بعض الفقهاء من هذه الآية أنه يجوز الصلاة العاري بالليل،",
+        "end_time": 3027.162,
+        "formatted_timestamp": "50:09",
+        "highlighted_content": null,
+        "id": 25151923,
+        "start_time": 3009.616,
+        "url": "https://faqieh.com/ar/media/229176?t=3009.616"
+      },
+      {
+        "content": "تقوم تصلي وأنت عاري هل هذا صحيح؟ ليس بصحيح هذا ليس فيه اعمال للدلالات على الوجه المطلوب جعلنا الليل لباسا يعني اللباس الليل الليل لباس يستر عورتك في الصلاه هذا يخالف منطوق النص استر عورتك عن زوجك",
+        "end_time": 3051.952,
+        "formatted_timestamp": "50:28",
+        "highlighted_content": null,
+        "id": 25151924,
+        "start_time": 3028.038,
+        "url": "https://faqieh.com/ar/media/229176?t=3028.038"
+      },
+      {
+        "content": "أو أماتك. الآية قول الله عز وجل: \"وَلَّا يَيَئِسْنَ مِنَ الْمَحِيضِ مِنْ نِسَائِكُمْ",
+        "end_time": 3065.114,
+        "formatted_timestamp": "50:51",
+        "highlighted_content": null,
+        "id": 25151925,
+        "start_time": 3051.952,
+        "url": "https://faqieh.com/ar/media/229176?t=3051.952"
+      },
+      {
+        "content": "من نسائكم إن من نسائكم إن ارتبتم فعدتهن ثلاثة أشهر واللائي لم يحظ دلت الآية بمنطوقها أن المرأة الميؤوس منها عليها العدة",
+        "end_time": 3087.546,
+        "formatted_timestamp": "51:07",
+        "highlighted_content": null,
+        "id": 25151926,
+        "start_time": 3067.942,
+        "url": "https://faqieh.com/ar/media/229176?t=3067.942"
+      },
+      {
+        "content": "وعدتها ثلاثة أشهر والاشهر كما ثبت عن النبي صلى الله عليه وسلم اشهر هكذا اشار باصبع باصبع يديه الشريفتين ثلاثا واشار بالمرة الثانية مرتين وقبض او خنس او صفق في روايات كثيرة في صحيح",
+        "end_time": 3113.04,
+        "formatted_timestamp": "51:28",
+        "highlighted_content": null,
+        "id": 25151927,
+        "start_time": 3088.55,
+        "url": "https://faqieh.com/ar/media/229176?t=3088.55"
+      },
+      {
+        "content": "بابهام احدى يديه قال الراوي لا ندري اب اليمنى ام اليسرى كان المحدثون يدققون شديدا في افعال النبي صلى الله عليه وسلم هكذا شهر ثلاثه اشهر شهر بالعربي لا بالهجري",
+        "end_time": 3132.272,
+        "formatted_timestamp": "51:53",
+        "highlighted_content": null,
+        "id": 25151928,
+        "start_time": 3113.04,
+        "url": "https://faqieh.com/ar/media/229176?t=3113.04"
+      },
+      {
+        "content": "بالهجري لا بالشمسي لا بالميلادي في الشرع الاحكام معلقه بالاشهر القمريه فلا يوجد حكم معلق بشهر ثماني وعشرين يوم ولا بشهر واحد وثلاثين يوم انما الاشهر اما تسع",
+        "end_time": 3151.92,
+        "formatted_timestamp": "52:12",
+        "highlighted_content": null,
+        "id": 25151929,
+        "start_time": 3132.272,
+        "url": "https://faqieh.com/ar/media/229176?t=3132.272"
+      },
+      {
+        "content": "عن وعشرين واما ثلاثين فالله عز وجل يقول واللائي يأسن من المحيض من نسائكم ان ارتبتم فعدتهن ثلاثه اشهر واللائي لم يحضن اللائي من الفاظ العموم عند علماء الاصول باتفاق",
+        "end_time": 3171.44,
+        "formatted_timestamp": "52:31",
+        "highlighted_content": null,
+        "id": 25151930,
+        "start_time": 3151.92,
+        "url": "https://faqieh.com/ar/media/229176?t=3151.92"
+      },
+      {
+        "content": "كل امرأة يئست ومتى تكون المرأة يائسا لما تكبر والحيض لا يأتيها",
+        "end_time": 3186.234,
+        "formatted_timestamp": "52:51",
+        "highlighted_content": null,
+        "id": 25151931,
+        "start_time": 3171.44,
+        "url": "https://faqieh.com/ar/media/229176?t=3171.44"
+      },
+      {
+        "content": "لكبرها هذه اليائسة فرجل طلق امرأته وكانت من اليائسات ما هي عدتها؟ ثلاثة أشهر واللائي لم يئسن",
+        "end_time": 3206.01,
+        "formatted_timestamp": "53:07",
+        "highlighted_content": null,
+        "id": 25151932,
+        "start_time": 3187.078,
+        "url": "https://faqieh.com/ar/media/229176?t=3187.078"
+      },
+      {
+        "content": "كذلك، كم عدتها؟ ثلاثة أشهر، هذه دلالة المنطوق من النص",
+        "end_time": 3221.85,
+        "formatted_timestamp": "53:26",
+        "highlighted_content": null,
+        "id": 25151933,
+        "start_time": 3206.534,
+        "url": "https://faqieh.com/ar/media/229176?t=3206.534"
+      },
+      {
+        "content": "طيب الدلالات الأخرى من النص. هذه خفية دلالة المنطوق يعرفها كل من يعرف العربية الدلالات الخفية لا يعرفها إلا الفقهاء إلا العلماء",
+        "end_time": 3241.786,
+        "formatted_timestamp": "53:43",
+        "highlighted_content": null,
+        "id": 25151934,
+        "start_time": 3223.43,
+        "url": "https://faqieh.com/ar/media/229176?t=3223.43"
+      },
+      {
+        "content": "\"ولا إن يئست من المحيض من نسائكم إن ارتبتم فعدتهن ثلاثة أشهر، واللائي لم يحقن\" قال أهل العلم لما رتب الله تعالى",
+        "end_time": 3264.09,
+        "formatted_timestamp": "54:07",
+        "highlighted_content": null,
+        "id": 25151935,
+        "start_time": 3247.174,
+        "url": "https://faqieh.com/ar/media/229176?t=3247.174"
+      },
+      {
+        "content": "عدة على المرأة التي لم تحض دل ذلك على مشروعية نكاحها فنكاح الصغيرة مشروع بالنص بمنطوق النص",
+        "end_time": 3284.602,
+        "formatted_timestamp": "54:24",
+        "highlighted_content": null,
+        "id": 25151936,
+        "start_time": 3264.902,
+        "url": "https://faqieh.com/ar/media/229176?t=3264.902"
+      },
+      {
+        "content": "القرآن كله حق وجميع الدلالات تُعمل في القرآن ومن درس مبحث الدلالات صوَّر القرآن",
+        "end_time": 3303.45,
+        "formatted_timestamp": "54:50",
+        "highlighted_content": null,
+        "id": 25151937,
+        "start_time": 3290.342,
+        "url": "https://faqieh.com/ar/media/229176?t=3290.342"
+      },
+      {
+        "content": "ودخل تحت مقولة ابن مسعود من أحب الله فليثور القرآن واللائي لم يحضر فدل دلت الآية",
+        "end_time": 3322.586,
+        "formatted_timestamp": "55:04",
+        "highlighted_content": null,
+        "id": 25151938,
+        "start_time": 3304.23,
+        "url": "https://faqieh.com/ar/media/229176?t=3304.23"
+      },
+      {
+        "content": "بدلالة الإشارة إلى جواز نكاح صغيرة، بعض العلماء يزيد فيقولون ودلت هذه الآية بدلالة اللازم",
+        "end_time": 3341.658,
+        "formatted_timestamp": "55:23",
+        "highlighted_content": null,
+        "id": 25151939,
+        "start_time": 3323.622,
+        "url": "https://faqieh.com/ar/media/229176?t=3323.622"
+      },
+      {
+        "content": "أن الأصل في القرء هو الحيض، فلما منع الحيض بسبب صغر أو بسبب يأس فنقل الشرع الحكم من الحيض إلى الأشهر إلى ثلاثة أشهر فلما خصَّ",
+        "end_time": 3366.874,
+        "formatted_timestamp": "55:43",
+        "highlighted_content": null,
+        "id": 25151940,
+        "start_time": 3343.462,
+        "url": "https://faqieh.com/ar/media/229176?t=3343.462"
+      },
+      {
+        "content": "الله عز وجل المرأة اليائسة في العدة بالأشهر الثلاثة، والمرأة التي",
+        "end_time": 3379.322,
+        "formatted_timestamp": "56:07",
+        "highlighted_content": null,
+        "id": 25151941,
+        "start_time": 3367.27,
+        "url": "https://faqieh.com/ar/media/229176?t=3367.27"
+      },
+      {
+        "content": "لم تحض بثلاثة أشهر دل هذا لو أنها كانت تحيض لكان الشرع قد علقها بالحيضة لا بالأشهر فإذا الدلالات",
+        "end_time": 3397.818,
+        "formatted_timestamp": "56:19",
+        "highlighted_content": null,
+        "id": 25151942,
+        "start_time": 3379.334,
+        "url": "https://faqieh.com/ar/media/229176?t=3379.334"
+      },
+      {
+        "content": "منها الظاهر ومنها الخفي وبراءة الرحم دلالة ظاهرة فوجوب",
+        "end_time": 3410.842,
+        "formatted_timestamp": "56:38",
+        "highlighted_content": null,
+        "id": 25151943,
+        "start_time": 3398.118,
+        "url": "https://faqieh.com/ar/media/229176?t=3398.118"
+      },
+      {
+        "content": "براءة الرحم الصور المسكوت عنها في الآية وهي اللعان أو الخلع يظهر لكل من يعلق الحكم بالمعنى",
+        "end_time": 3427.738,
+        "formatted_timestamp": "56:51",
+        "highlighted_content": null,
+        "id": 25151944,
+        "start_time": 3411.302,
+        "url": "https://faqieh.com/ar/media/229176?t=3411.302"
+      },
+      {
+        "content": "وبعد ذلك المسألة تبقى كما قلت في حيز الخلاف",
+        "end_time": 3437.018,
+        "formatted_timestamp": "57:08",
+        "highlighted_content": null,
+        "id": 25151945,
+        "start_time": 3428.806,
+        "url": "https://faqieh.com/ar/media/229176?t=3428.806"
+      },
+      {
+        "content": "قول الله عز وجل: «إِنَّ الَّذِينَ يَأْكُلُونَ أَمْوَالَ الْيَتَامَى ظُلْمًا إِنَّمَا يَأْكُلُونَ فِي بُطُونِهِمْ نَارًا وَسَيَصْلَوْنَ سَعِيرًا» إِنَّ الَّذِينَ",
+        "end_time": 3455.994,
+        "formatted_timestamp": "57:18",
+        "highlighted_content": null,
+        "id": 25151946,
+        "start_time": 3438.118,
+        "url": "https://faqieh.com/ar/media/229176?t=3438.118"
+      },
+      {
+        "content": "يأكلون أموال اليتامى ظلمة قال الله عز وجل إنما يأكلون في بطونهم نارا كل ذنب ترتب عليه وعيد بالنار فهو من الكبائر",
+        "end_time": 3482.746,
+        "formatted_timestamp": "57:44",
+        "highlighted_content": null,
+        "id": 25151947,
+        "start_time": 3464.454,
+        "url": "https://faqieh.com/ar/media/229176?t=3464.454"
+      },
+      {
+        "content": "ماذا يستفاد من منطوق الايه؟ يستفاد من منطوق الايه حرمت اكل اموال اليتامى ظلما منطوق الايه",
+        "end_time": 3506.138,
+        "formatted_timestamp": "58:06",
+        "highlighted_content": null,
+        "id": 25151948,
+        "start_time": 3486.598,
+        "url": "https://faqieh.com/ar/media/229176?t=3486.598"
+      },
+      {
+        "content": "وساق الله تعالى هذا... هذه الآية لهذا المعنى أنه يحرم على الوصي أو على الولي وصي اليتيم أو ولي اليتيم إن ترك له أبوه مالا وأصبح يتصرف فيه",
+        "end_time": 3532.474,
+        "formatted_timestamp": "58:26",
+        "highlighted_content": null,
+        "id": 25151949,
+        "start_time": 3506.598,
+        "url": "https://faqieh.com/ar/media/229176?t=3506.598"
+      },
+      {
+        "content": "أن يأكل مال هذا اليتيم، واليتيم من لم يبلغ ومن فقد أباه، واللطيم",
+        "end_time": 3548.698,
+        "formatted_timestamp": "58:52",
+        "highlighted_content": null,
+        "id": 25151950,
+        "start_time": 3532.582,
+        "url": "https://faqieh.com/ar/media/229176?t=3532.582"
+      },
+      {
+        "content": "من لم يبلغ وفقد أمه، العرب تفرق بين يتيم ولطيم، فاليتيم الذي فقد الأب",
+        "end_time": 3560.73,
+        "formatted_timestamp": "59:09",
+        "highlighted_content": null,
+        "id": 25151951,
+        "start_time": 3549.318,
+        "url": "https://faqieh.com/ar/media/229176?t=3549.318"
+      },
+      {
+        "content": "فرجل يتيم لم يبلغ ترك له أبوه مالا ولم يوجد له أحد فأقام القاضي عليه وصيا أو له ولي",
+        "end_time": 3579.162,
+        "formatted_timestamp": "59:21",
+        "highlighted_content": null,
+        "id": 25151952,
+        "start_time": 3561.414,
+        "url": "https://faqieh.com/ar/media/229176?t=3561.414"
+      },
+      {
+        "content": "كالعم أو الجد، فأصبح يأكل ماله، فالذي يأكل مال اليتيم في نص الآية بمنطوقها الذي يأكله ظلما،",
+        "end_time": 3596.922,
+        "formatted_timestamp": "59:39",
+        "highlighted_content": null,
+        "id": 25151953,
+        "start_time": 3579.75,
+        "url": "https://faqieh.com/ar/media/229176?t=3579.75"
+      },
+      {
+        "content": "إنما يأكل نارا هذا دلالة منطوق الآية دلالة النص من الآية... دلالة النص من الآية",
+        "end_time": 3632.986,
+        "formatted_timestamp": "59:59",
+        "highlighted_content": null,
+        "id": 25151954,
+        "start_time": 3599.11,
+        "url": "https://faqieh.com/ar/media/229176?t=3599.11"
+      },
+      {
+        "content": "أن من أتلف مال اليتيم ولم يأكله ومهدد بالنار أو من أسرف في أكل مال اليتيم قبل أن يبلغ أراد أن ينفقه حتى لا يطالبه",
+        "end_time": 3655.216,
+        "formatted_timestamp": "1:00:35",
+        "highlighted_content": null,
+        "id": 25151955,
+        "start_time": 3635.302,
+        "url": "https://faqieh.com/ar/media/229176?t=3635.302"
+      },
+      {
+        "content": "فأسرف في النفقة عليه أو من لا يحتاج إلى أكله ليكون يكون الوصي غنيا فأذن الله للأكل بقيد فليأكل بالمعروف",
+        "end_time": 3674.368,
+        "formatted_timestamp": "1:00:55",
+        "highlighted_content": null,
+        "id": 25151956,
+        "start_time": 3655.216,
+        "url": "https://faqieh.com/ar/media/229176?t=3655.216"
+      },
+      {
+        "content": "فكل سورة من إتلاف المال تدل بدلالة النص على المنع والحرمة",
+        "end_time": 3685.562,
+        "formatted_timestamp": "1:01:14",
+        "highlighted_content": null,
+        "id": 25151957,
+        "start_time": 3674.368,
+        "url": "https://faqieh.com/ar/media/229176?t=3674.368"
+      },
+      {
+        "content": "وعلى أن من صنع ذلك سواء بأكل أو إتلاف أو إسراف إنما يأكل في بطنه نارا وسيصلون سعيرا فالمعنى ظاهر بأن",
+        "end_time": 3704.474,
+        "formatted_timestamp": "1:01:25",
+        "highlighted_content": null,
+        "id": 25151958,
+        "start_time": 3685.83,
+        "url": "https://faqieh.com/ar/media/229176?t=3685.83"
+      },
+      {
+        "content": "ترد هذه الأموال لأصحابها فإذا دلالة النص دلالة تقسم إلى قسمين",
+        "end_time": 3725.37,
+        "formatted_timestamp": "1:01:46",
+        "highlighted_content": null,
+        "id": 25151959,
+        "start_time": 3706.342,
+        "url": "https://faqieh.com/ar/media/229176?t=3706.342"
+      },
+      {
+        "content": "دلالة المساواة دلالة الأولى. فإن كان المعنى في المنطوق يساوي المعنى في المسألة المسكوت عنها فهذه تسمى دلالة المساواة. وإن كان المعنى في",
+        "end_time": 3744.442,
+        "formatted_timestamp": "1:02:05",
+        "highlighted_content": null,
+        "id": 25151960,
+        "start_time": 3725.446,
+        "url": "https://faqieh.com/ar/media/229176?t=3725.446"
+      },
+      {
+        "content": "لصورة المسكوت عنها كالضرب والإيذاء والشتم والسجن في حق الأبوين، وهذه المعاني أظهر",
+        "end_time": 3763.152,
+        "formatted_timestamp": "1:02:24",
+        "highlighted_content": null,
+        "id": 25151961,
+        "start_time": 3744.742,
+        "url": "https://faqieh.com/ar/media/229176?t=3744.742"
+      },
+      {
+        "content": "من المنع من قول أف لهما فتدل ذلك على الحرمة بدلالة الأولى",
+        "end_time": 3777.914,
+        "formatted_timestamp": "1:02:43",
+        "highlighted_content": null,
+        "id": 25151962,
+        "start_time": 3763.152,
+        "url": "https://faqieh.com/ar/media/229176?t=3763.152"
+      },
+      {
+        "content": "دلالة النص أو مفهوم الموافقة أو فحوى الخطاب قسمان دلالة مساواة ودلالة أو لا",
+        "end_time": 3793.018,
+        "formatted_timestamp": "1:02:59",
+        "highlighted_content": null,
+        "id": 25151963,
+        "start_time": 3779.718,
+        "url": "https://faqieh.com/ar/media/229176?t=3779.718"
+      },
+      {
+        "content": "بذا نكون قد وقفنا على مجموعة من الدلالات دلالة المنطوق ودلالة الإشارة ودلالة اللازم ومفهوم الموافقة بقسميه",
+        "end_time": 3815.354,
+        "formatted_timestamp": "1:03:15",
+        "highlighted_content": null,
+        "id": 25151964,
+        "start_time": 3795.366,
+        "url": "https://faqieh.com/ar/media/229176?t=3795.366"
+      },
+      {
+        "content": "نبقى مع بعض الأمثلة لتقوى قريحتنا وتتضح معنا الأمور على وجه حسن",
+        "end_time": 3828.602,
+        "formatted_timestamp": "1:03:36",
+        "highlighted_content": null,
+        "id": 25151965,
+        "start_time": 3816.454,
+        "url": "https://faqieh.com/ar/media/229176?t=3816.454"
+      },
+      {
+        "content": "يقول الله عز وجل: أحل لكم ليلة الصيام الرفث إلى نسائكم، هن لباس لكم وأنتم لباس لهم.",
+        "end_time": 3843.29,
+        "formatted_timestamp": "1:03:49",
+        "highlighted_content": null,
+        "id": 25151966,
+        "start_time": 3829.254,
+        "url": "https://faqieh.com/ar/media/229176?t=3829.254"
+      },
+      {
+        "content": "وحل الرفث للنساء كحل الطعام والشراب. قال الله عز وجل: \"وكلوا واشربوا حتى يتبين لكم الخيط الأبيض من الخيط الأسود من الفجر\".",
+        "end_time": 3861.05,
+        "formatted_timestamp": "1:04:03",
+        "highlighted_content": null,
+        "id": 25151967,
+        "start_time": 3843.398,
+        "url": "https://faqieh.com/ar/media/229176?t=3843.398"
+      },
+      {
+        "content": "فيجوز للرجل الرفث أي الجماع أن يجامع أهله وهو صائم",
+        "end_time": 3875.514,
+        "formatted_timestamp": "1:04:21",
+        "highlighted_content": null,
+        "id": 25151968,
+        "start_time": 3861.222,
+        "url": "https://faqieh.com/ar/media/229176?t=3861.222"
+      },
+      {
+        "content": "ويكون ذلك في الليل ويبدأ الجماع من متى حين من ذا المغرب ومتى ينتهي ظهر الفجر من لطائف",
+        "end_time": 3896.826,
+        "formatted_timestamp": "1:04:39",
+        "highlighted_content": null,
+        "id": 25151969,
+        "start_time": 3879.302,
+        "url": "https://faqieh.com/ar/media/229176?t=3879.302"
+      },
+      {
+        "content": "أنه صح عن ابن عمر كما في مسند من أبي شيء كما في مصنف من أبي شيبة",
+        "end_time": 3916.058,
+        "formatted_timestamp": "1:04:58",
+        "highlighted_content": null,
+        "id": 25151970,
+        "start_time": 3898.342,
+        "url": "https://faqieh.com/ar/media/229176?t=3898.342"
+      },
+      {
+        "content": "كان ابن عمر وهو صائم في رمضان ينتظر متى يؤذن المؤذن فكان يفطر على جماع على جماع زوجته قبل الأكل والشرب",
+        "end_time": 3933.722,
+        "formatted_timestamp": "1:05:17",
+        "highlighted_content": null,
+        "id": 25151971,
+        "start_time": 3917.51,
+        "url": "https://faqieh.com/ar/media/229176?t=3917.51"
+      },
+      {
+        "content": "وكان يقول: أوتيت من قوة الجماع ما لم يؤته أحد إلا رسول الله صلى الله عليه وسلم",
+        "end_time": 3943.514,
+        "formatted_timestamp": "1:05:33",
+        "highlighted_content": null,
+        "id": 25151972,
+        "start_time": 3933.766,
+        "url": "https://faqieh.com/ar/media/229176?t=3933.766"
+      },
+      {
+        "content": "الرسول صلى الله عليه وسلم كان يطوف على نسائه ويغتسل غسلا واحدا، طيب",
+        "end_time": 3954.362,
+        "formatted_timestamp": "1:05:43",
+        "highlighted_content": null,
+        "id": 25151973,
+        "start_time": 3943.942,
+        "url": "https://faqieh.com/ar/media/229176?t=3943.942"
+      },
+      {
+        "content": "الآية: \"أحل لكم ليلة الصيام انرفثوا لنسائكم\" على ما دلت بمنطوقها، منطوق الآية على ما يدل؟",
+        "end_time": 3971.546,
+        "formatted_timestamp": "1:05:54",
+        "highlighted_content": null,
+        "id": 25151974,
+        "start_time": 3954.886,
+        "url": "https://faqieh.com/ar/media/229176?t=3954.886"
+      },
+      {
+        "content": "دلت على حل إتيان الرجل أهله وهو صائم في الليل وهذا الحل ممتد من غروب الشمس إلى",
+        "end_time": 3989.888,
+        "formatted_timestamp": "1:06:12",
+        "highlighted_content": null,
+        "id": 25151975,
+        "start_time": 3972.166,
+        "url": "https://faqieh.com/ar/media/229176?t=3972.166"
+      },
+      {
+        "content": "طلوع الفجر دلالة اللازم منها على ما تدل؟ دلالة اللازم وقع خلاف بين الأصحاب",
+        "end_time": 4004.378,
+        "formatted_timestamp": "1:06:29",
+        "highlighted_content": null,
+        "id": 25151976,
+        "start_time": 3989.888,
+        "url": "https://faqieh.com/ar/media/229176?t=3989.888"
+      },
+      {
+        "content": "وهذا الخلاف ثابت في صحيح الإمام مسلم واستدركت فيه عائشة رضي الله تعالى عنها على أبي هريرة",
+        "end_time": 4023.098,
+        "formatted_timestamp": "1:06:45",
+        "highlighted_content": null,
+        "id": 25151977,
+        "start_time": 4005.158,
+        "url": "https://faqieh.com/ar/media/229176?t=4005.158"
+      },
+      {
+        "content": "فأخرج مسلم في صحيحه أن أبا هريرة رضي الله تعالى عنه كان يقول: من أصبح جنوبا فقد أفطر",
+        "end_time": 4039.834,
+        "formatted_timestamp": "1:07:05",
+        "highlighted_content": null,
+        "id": 25151978,
+        "start_time": 4025.99,
+        "url": "https://faqieh.com/ar/media/229176?t=4025.99"
+      },
+      {
+        "content": "يعني من طلع للفجر وجنوب فقد أفطر فبلغ عائشة رضي الله تعالى عنها ذلك القول فقالت عائشة: سبحان الله! ما أدراه! ما أدراه!",
+        "end_time": 4063.706,
+        "formatted_timestamp": "1:07:20",
+        "highlighted_content": null,
+        "id": 25151979,
+        "start_time": 4040.71,
+        "url": "https://faqieh.com/ar/media/229176?t=4040.71"
+      },
+      {
+        "content": "والله إن رسول الله صلى الله عليه وسلم كان يصبح جنوبا وهو صائم",
+        "end_time": 4072.09,
+        "formatted_timestamp": "1:07:44",
+        "highlighted_content": null,
+        "id": 25151980,
+        "start_time": 4064.934,
+        "url": "https://faqieh.com/ar/media/229176?t=4064.934"
+      },
+      {
+        "content": "قولها والله إن رسول الله صلى الله عليه وسلم يصبح جنبا وهو صائم منطوق النص دل على أن الجنب انطلع عليه الفجر فصيامه صحيح",
+        "end_time": 4092.922,
+        "formatted_timestamp": "1:07:53",
+        "highlighted_content": null,
+        "id": 25151981,
+        "start_time": 4073.51,
+        "url": "https://faqieh.com/ar/media/229176?t=4073.51"
+      },
+      {
+        "content": "وصيام الجنوب إن طلعوا عليه الفجر مأخوذ من دلالة اللازم في الآية",
+        "end_time": 4104.176,
+        "formatted_timestamp": "1:08:14",
+        "highlighted_content": null,
+        "id": 25151982,
+        "start_time": 4094.086,
+        "url": "https://faqieh.com/ar/media/229176?t=4094.086"
+      },
+      {
+        "content": "لأن الآية أحلت المرأة حلت للرجل أن يأتي امرأته إلى آخر لحظة فإن أتاها في آخر لحظة فسيؤذن المؤذن وهو جنون",
+        "end_time": 4123.792,
+        "formatted_timestamp": "1:08:24",
+        "highlighted_content": null,
+        "id": 25151983,
+        "start_time": 4104.176,
+        "url": "https://faqieh.com/ar/media/229176?t=4104.176"
+      },
+      {
+        "content": "يؤذن المؤذن وهو جنب فعائشة رضي الله تعالى عنها ذكرت منطوق حديث فيه صراحة",
+        "end_time": 4134.682,
+        "formatted_timestamp": "1:08:43",
+        "highlighted_content": null,
+        "id": 25151984,
+        "start_time": 4123.792,
+        "url": "https://faqieh.com/ar/media/229176?t=4123.792"
+      },
+      {
+        "content": "أن النبي صلى الله عليه وسلم كان يصبح وهو جنو، وهذا المنطوق أخذه رسول الله صلى الله عليه وسلم من دلالة اللازم للآية",
+        "end_time": 4149.754,
+        "formatted_timestamp": "1:08:54",
+        "highlighted_content": null,
+        "id": 25151985,
+        "start_time": 4134.726,
+        "url": "https://faqieh.com/ar/media/229176?t=4134.726"
+      },
+      {
+        "content": "يجوز للرجل ان ياتي اهله الى طلوع الفجر فان اتيت اهلك طلوع الفجر اذن الفجر وانت جنوب لكن يحرم عليك ان تجامع اهلك في في النهار لكن يكون الجماع في الليل واثر",
+        "end_time": 4171.248,
+        "formatted_timestamp": "1:09:11",
+        "highlighted_content": null,
+        "id": 25151986,
+        "start_time": 4151.494,
+        "url": "https://faqieh.com/ar/media/229176?t=4151.494"
+      },
+      {
+        "content": "أثر الجماعي وهو الجنابة يكون في النهار فأثر الجماعي",
+        "end_time": 4179.2,
+        "formatted_timestamp": "1:09:31",
+        "highlighted_content": null,
+        "id": 25151987,
+        "start_time": 4171.248,
+        "url": "https://faqieh.com/ar/media/229176?t=4171.248"
+      },
+      {
+        "content": "وهو الجنابه في النهار هذا امر مشروع وليس بممنوع واستدراك عائشه رضي الله تعالى عنها على ابي هريره هو في حقيقه امره اعمال لدليل القران وان لو وان لم يكن",
+        "end_time": 4198.864,
+        "formatted_timestamp": "1:09:39",
+        "highlighted_content": null,
+        "id": 25151988,
+        "start_time": 4179.2,
+        "url": "https://faqieh.com/ar/media/229176?t=4179.2"
+      },
+      {
+        "content": "الإعمال اعمالا يعرفه كل فقيه فان كل فقيه يعرف قولها ان رسول الله صلى الله عليه وسلم كان يصبح جنوبا وهو صائم هذا كل كل عربي يعرفه كل من يعرف العربيه يعرف هذا لكن استنباط الحكم من دلاله",
+        "end_time": 4220.24,
+        "formatted_timestamp": "1:09:58",
+        "highlighted_content": null,
+        "id": 25151989,
+        "start_time": 4198.864,
+        "url": "https://faqieh.com/ar/media/229176?t=4198.864"
+      },
+      {
+        "content": "الإشارة: أحل لكم ليلة الصيام الرفث إلى نسائكم، هذا إيش؟ هذا لا يعرفه إلا الفقيه، ومن إعجاز الشريعة أنها في أحكامها بجميع دلالاتها",
+        "end_time": 4238.064,
+        "formatted_timestamp": "1:10:20",
+        "highlighted_content": null,
+        "id": 25151990,
+        "start_time": 4220.24,
+        "url": "https://faqieh.com/ar/media/229176?t=4220.24"
+      },
+      {
+        "content": "متفقه غير مختلفه لا يمكن ان تجد تعارض في الشريعه ان وجدت تعارضا كما كان يقول امام الائمه ابن خزيمه من وجد تعارضا بين ايه وحديث وبين ايه وايه وبين ايه وحديث وحديث فلياتني به",
+        "end_time": 4258.01,
+        "formatted_timestamp": "1:10:38",
+        "highlighted_content": null,
+        "id": 25151991,
+        "start_time": 4238.064,
+        "url": "https://faqieh.com/ar/media/229176?t=4238.064"
+      },
+      {
+        "content": "فأنا أجمع له بينهما. الفهم يكون دخيلا، الفهم يكون خطأا، قل لو كان من عند غير الله لوجدوا فيه اختلافا كبيرا.",
+        "end_time": 4272.698,
+        "formatted_timestamp": "1:10:58",
+        "highlighted_content": null,
+        "id": 25151992,
+        "start_time": 4258.374,
+        "url": "https://faqieh.com/ar/media/229176?t=4258.374"
+      },
+      {
+        "content": "نأتي أيضا لمثل آخر يقول الله عز وجل لا جناه عليكم إن طلقتم النساء ما لم تمسوهن أو تفرضوا لهن فريضة",
+        "end_time": 4303.93,
+        "formatted_timestamp": "1:11:25",
+        "highlighted_content": null,
+        "id": 25151993,
+        "start_time": 4285.254,
+        "url": "https://faqieh.com/ar/media/229176?t=4285.254"
+      },
+      {
+        "content": "دلت لها بمنطوقها ما هو الطلاق؟ فسخ عقدة النكاح طلاق فسخ عقدة النكاح وذكرت لكم",
+        "end_time": 4319.008,
+        "formatted_timestamp": "1:11:45",
+        "highlighted_content": null,
+        "id": 25151994,
+        "start_time": 4305.158,
+        "url": "https://faqieh.com/ar/media/229176?t=4305.158"
+      },
+      {
+        "content": "في مثل وسبت فيه أن النكاح في الشريعة يطلق على العقد ويطلق على الدخول",
+        "end_time": 4333.242,
+        "formatted_timestamp": "1:11:59",
+        "highlighted_content": null,
+        "id": 25151995,
+        "start_time": 4319.008,
+        "url": "https://faqieh.com/ar/media/229176?t=4319.008"
+      },
+      {
+        "content": "الله يقول ها هنا في الآية: لا جناح عليكم إن طلقتم النساء ما لم تمسوهن",
+        "end_time": 4347.994,
+        "formatted_timestamp": "1:12:17",
+        "highlighted_content": null,
+        "id": 25151996,
+        "start_time": 4337.83,
+        "url": "https://faqieh.com/ar/media/229176?t=4337.83"
+      },
+      {
+        "content": "ومعنى ما لم تمسوهن ما لم تجامعوهن إذن ما المراد بالنكاح في الآية العقد لا جناح عليكم إن",
+        "end_time": 4362.81,
+        "formatted_timestamp": "1:12:28",
+        "highlighted_content": null,
+        "id": 25151997,
+        "start_time": 4348.55,
+        "url": "https://faqieh.com/ar/media/229176?t=4348.55"
+      },
+      {
+        "content": "\"طلقتم النساء ما لم تمسهن. الطلاق لا يكون إلا بعد فسخ عقدة النكاح.\"",
+        "end_time": 4370.874,
+        "formatted_timestamp": "1:12:42",
+        "highlighted_content": null,
+        "id": 25151998,
+        "start_time": 4362.95,
+        "url": "https://faqieh.com/ar/media/229176?t=4362.95"
+      },
+      {
+        "content": "فدلت الآية ما لم تمسهن أن النكاح يراد به في القرآن أحيانا الوطأ ويراد به الدخول الوطأ ويراد به أحيانا العقد طيب",
+        "end_time": 4388.026,
+        "formatted_timestamp": "1:12:51",
+        "highlighted_content": null,
+        "id": 25151999,
+        "start_time": 4371.558,
+        "url": "https://faqieh.com/ar/media/229176?t=4371.558"
+      },
+      {
+        "content": "هذا معنى لا يدركه الا الفقيه لكن لا جناح عليكم ان طلقتم النساء ما لم تمسوهن او تفرضوا لهن فريضه رجل",
+        "end_time": 4408.09,
+        "formatted_timestamp": "1:13:08",
+        "highlighted_content": null,
+        "id": 25152000,
+        "start_time": 4388.582,
+        "url": "https://faqieh.com/ar/media/229176?t=4388.582"
+      },
+      {
+        "content": "عقد على امرأة ولم يسمي المهرة هل تسمية المهر ركن من أركان العقد هل النكاح صحيح؟",
+        "end_time": 4424.698,
+        "formatted_timestamp": "1:13:28",
+        "highlighted_content": null,
+        "id": 25152001,
+        "start_time": 4408.326,
+        "url": "https://faqieh.com/ar/media/229176?t=4408.326"
+      },
+      {
+        "content": "دلت الآية بإشارتها أن النكاح صحيح لأن الله رتب على من طلق",
+        "end_time": 4436.826,
+        "formatted_timestamp": "1:13:45",
+        "highlighted_content": null,
+        "id": 25152002,
+        "start_time": 4425.126,
+        "url": "https://faqieh.com/ar/media/229176?t=4425.126"
+      },
+      {
+        "content": "امرأة ولم يمسها ولم يفرض لها مهرا محددا ما سمى المهر",
+        "end_time": 4450.842,
+        "formatted_timestamp": "1:13:57",
+        "highlighted_content": null,
+        "id": 25152003,
+        "start_time": 4437.286,
+        "url": "https://faqieh.com/ar/media/229176?t=4437.286"
+      },
+      {
+        "content": "فالآية دلت بمنطوقها أن من طلق امرأة ولم يمسها ولم يفرض لها فريضة أن يمتعها فمتعوهن",
+        "end_time": 4469.914,
+        "formatted_timestamp": "1:14:17",
+        "highlighted_content": null,
+        "id": 25152004,
+        "start_time": 4457.062,
+        "url": "https://faqieh.com/ar/media/229176?t=4457.062"
+      },
+      {
+        "content": "ودلت بإشارتها أن من عقد على امرأة ولم يسم المهر لها فالعقد صحيح وحينئذ ما لها",
+        "end_time": 4484.378,
+        "formatted_timestamp": "1:14:30",
+        "highlighted_content": null,
+        "id": 25152005,
+        "start_time": 4470.118,
+        "url": "https://faqieh.com/ar/media/229176?t=4470.118"
+      },
+      {
+        "content": "قال العلماء: لها مهر مثيلاتها تبدأ بأخواتها فإن لم يكن لها أخوات متزوجات أو عدمت الخوات فلها مهر بنات عمها",
+        "end_time": 4507.29,
+        "formatted_timestamp": "1:14:44",
+        "highlighted_content": null,
+        "id": 25152006,
+        "start_time": 4484.998,
+        "url": "https://faqieh.com/ar/media/229176?t=4484.998"
+      },
+      {
+        "content": "أو مهر مثيلاتها فالآية لم ترد في النكاح أصلاً، وإنما الآية وردت في طلاق من لم تمس ولم تفرض لها فريضة، فلازم ذلك أن النكاح صحيح.",
+        "end_time": 4528.864,
+        "formatted_timestamp": "1:15:07",
+        "highlighted_content": null,
+        "id": 25152007,
+        "start_time": 4507.526,
+        "url": "https://faqieh.com/ar/media/229176?t=4507.526"
+      },
+      {
+        "content": "وأنه ليس شرطا لصحة الوطء ولحله أن يسمى المهر فإن لم يسمى المهر فالشرع علق الحكم على المثيلات وهذا فيه أيضا إعمال لدلالة النص",
+        "end_time": 4556.41,
+        "formatted_timestamp": "1:15:28",
+        "highlighted_content": null,
+        "id": 25152008,
+        "start_time": 4528.864,
+        "url": "https://faqieh.com/ar/media/229176?t=4528.864"
+      },
+      {
+        "content": "أكون بهذا قد مررت على دليل الموافقة بقسمين وبالأمثلة، وتبين لنا أن الشرع يعمل المعاني،",
+        "end_time": 4570.816,
+        "formatted_timestamp": "1:15:57",
+        "highlighted_content": null,
+        "id": 25152009,
+        "start_time": 4557.478,
+        "url": "https://faqieh.com/ar/media/229176?t=4557.478"
+      },
+      {
+        "content": "للمباني في أمثلة كثيرة تفي بهذا القدر وصلى الله وسلم وبارك على نبينا محمد وآخر دعوانا أن الحمد لله رب العالمين",
+        "end_time": 4586.104,
+        "formatted_timestamp": "1:16:10",
+        "highlighted_content": null,
+        "id": 25152010,
+        "start_time": 4570.816,
+        "url": "https://faqieh.com/ar/media/229176?t=4570.816"
+      }
+    ],
+    "segments_count": 249,
+    "url": "https://faqieh.com/ar/media/229176"
+  }
+}

@@ -1,0 +1,674 @@
+# الإيمان بالقَدَر {{90}} فضيلة الشيخ الدكتور عبد الرزاق بن عبد المحسن البدر
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/905200/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/905200/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/905200/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 905200,
+    "segments": [
+      {
+        "content": "الحمد لله العليم القدير الحكيم الخبير وأشهد أن لا إله إلا الله وحده لا شريك له",
+        "end_time": 14.17,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23108388,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/905200?t=0.0"
+      },
+      {
+        "content": "ليس كمثله شيء وهو السميع البصير وأشهد أن محمدا عبده ورسوله البشير النذير والسراج المنير",
+        "end_time": 33.338,
+        "formatted_timestamp": "0:14",
+        "highlighted_content": null,
+        "id": 23108389,
+        "start_time": 14.854,
+        "url": "https://faqieh.com/ar/media/905200?t=14.854"
+      },
+      {
+        "content": "صلى الله وسلم عليه وعلى آله وصحبه وعلى كل من على نهجه يسير",
+        "end_time": 47.706,
+        "formatted_timestamp": "0:34",
+        "highlighted_content": null,
+        "id": 23108390,
+        "start_time": 34.022,
+        "url": "https://faqieh.com/ar/media/905200?t=34.022"
+      },
+      {
+        "content": "أما بعد أيها المؤمنون عباد الله اتقوا الله تعالى وراقبوه سبحانه",
+        "end_time": 59.802,
+        "formatted_timestamp": "0:48",
+        "highlighted_content": null,
+        "id": 23108391,
+        "start_time": 48.358,
+        "url": "https://faqieh.com/ar/media/905200?t=48.358"
+      },
+      {
+        "content": "في الغيب والشهادة والسر والعلانية مراقبة من يعلم أن ربه يسمعه ويراه أيها المؤمنون",
+        "end_time": 77.21,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 23108392,
+        "start_time": 60.23,
+        "url": "https://faqieh.com/ar/media/905200?t=60.23"
+      },
+      {
+        "content": "إن من أصول الإيمان العظيمة وأسس المعتقد المتينة الإيمان بالقضاء والقدر وأن ما شاء الله كان",
+        "end_time": 94.97,
+        "formatted_timestamp": "1:17",
+        "highlighted_content": null,
+        "id": 23108393,
+        "start_time": 77.926,
+        "url": "https://faqieh.com/ar/media/905200?t=77.926"
+      },
+      {
+        "content": "وما لم يشأ لم يكن وأن ما أصابك أيها العبد لم يكن ليخطئك وما أخطأك لم يكن ليصيبك وأن هذا الخلق كله طوع تدبير",
+        "end_time": 115.568,
+        "formatted_timestamp": "1:35",
+        "highlighted_content": null,
+        "id": 23108394,
+        "start_time": 95.814,
+        "url": "https://faqieh.com/ar/media/905200?t=95.814"
+      },
+      {
+        "content": "لخالقه وتصريف موجده جل في علاه وآية القدرة على الخلق إيجاد هذه المخلوقات علويها وسفليها الله الذي خلق سبع سماوات ومن الأرض مثلهن يتنزل الأمر",
+        "end_time": 143.632,
+        "formatted_timestamp": "1:55",
+        "highlighted_content": null,
+        "id": 23108395,
+        "start_time": 115.568,
+        "url": "https://faqieh.com/ar/media/905200?t=115.568"
+      },
+      {
+        "content": "بينهن لتعلموا أن الله على كل شيء قدير وأن الله قد أحاط بكل شيء علما",
+        "end_time": 157.242,
+        "formatted_timestamp": "2:23",
+        "highlighted_content": null,
+        "id": 23108396,
+        "start_time": 143.632,
+        "url": "https://faqieh.com/ar/media/905200?t=143.632"
+      },
+      {
+        "content": "أيها المؤمنون ولقد تكاثرت الدلائل في كتاب الله وسنة نبيه ومصطفاه صلى الله عليه وسلم على تقرير هذا الأصل وإثباته في موا",
+        "end_time": 177.136,
+        "formatted_timestamp": "2:37",
+        "highlighted_content": null,
+        "id": 23108397,
+        "start_time": 157.382,
+        "url": "https://faqieh.com/ar/media/905200?t=157.382"
+      },
+      {
+        "content": "مواطن كثيرة، قال الله عز وجل إنا كل شيء خلقناه بقدر وقال تعالى فقدرنا فنعم القادرون",
+        "end_time": 194.048,
+        "formatted_timestamp": "2:57",
+        "highlighted_content": null,
+        "id": 23108398,
+        "start_time": 177.136,
+        "url": "https://faqieh.com/ar/media/905200?t=177.136"
+      },
+      {
+        "content": "وقال تعالى: \"ثم جئت على قدر يا موسى\" وقال تعالى: \"إن الله على كل شيء قدير\" وقال تعالى: \"سبح اسم ربك الأعلى الذي خلق فسوى والذي قدر\"",
+        "end_time": 213.616,
+        "formatted_timestamp": "3:14",
+        "highlighted_content": null,
+        "id": 23108399,
+        "start_time": 194.048,
+        "url": "https://faqieh.com/ar/media/905200?t=194.048"
+      },
+      {
+        "content": "قدر فهدى وقال تعالى: وكان أمر الله قدرا مقدورا، والآيات في هذا المعنى كثيرة",
+        "end_time": 226.784,
+        "formatted_timestamp": "3:33",
+        "highlighted_content": null,
+        "id": 23108400,
+        "start_time": 213.616,
+        "url": "https://faqieh.com/ar/media/905200?t=213.616"
+      },
+      {
+        "content": "أيها المؤمنون إن الإيمان بالقدر نظام التوحيد فلا يستقيم توحيد امرئ ولا يصح إيمانه إلا بالإيمان بالقدر قال ابن عباس",
+        "end_time": 246.48,
+        "formatted_timestamp": "3:46",
+        "highlighted_content": null,
+        "id": 23108401,
+        "start_time": 226.784,
+        "url": "https://faqieh.com/ar/media/905200?t=226.784"
+      },
+      {
+        "content": "رضي الله عنهما الإيمان بالقدر نظام التوحيد فمن وحد الله وكذب بالقدر نقض تكذيبه توحيده",
+        "end_time": 263.808,
+        "formatted_timestamp": "4:06",
+        "highlighted_content": null,
+        "id": 23108402,
+        "start_time": 246.48,
+        "url": "https://faqieh.com/ar/media/905200?t=246.48"
+      },
+      {
+        "content": "وإذا كان الإيمان بالقدر نظام التوحيد فإن التوحيد يا معاشر العباد",
+        "end_time": 273.402,
+        "formatted_timestamp": "4:23",
+        "highlighted_content": null,
+        "id": 23108403,
+        "start_time": 263.808,
+        "url": "https://faqieh.com/ar/media/905200?t=263.808"
+      },
+      {
+        "content": "نظام الحياة فلا تستقيم حياة المرء إلا بالإيمان وتوحيد الرحمن وإخلاص الدين له جل في علاه وإذا لم يكن المرء موحدا",
+        "end_time": 293.44,
+        "formatted_timestamp": "4:33",
+        "highlighted_content": null,
+        "id": 23108404,
+        "start_time": 273.67,
+        "url": "https://faqieh.com/ar/media/905200?t=273.67"
+      },
+      {
+        "content": "لا تنتظم حياته بل تذهب فرطا وتضيع سبهللا لا نفع فيها ولا فائده لا في دنياه ولا في اخراه ايها المؤمنون",
+        "end_time": 313.018,
+        "formatted_timestamp": "4:53",
+        "highlighted_content": null,
+        "id": 23108405,
+        "start_time": 293.44,
+        "url": "https://faqieh.com/ar/media/905200?t=293.44"
+      },
+      {
+        "content": "روى الإمام أحمد في مسنده عن الوليد ابن الصحابي الجليل عبادة بن الصامت رضي الله عنه قال: دخلت على والدي وهو مريض",
+        "end_time": 332.346,
+        "formatted_timestamp": "5:13",
+        "highlighted_content": null,
+        "id": 23108406,
+        "start_time": 313.798,
+        "url": "https://faqieh.com/ar/media/905200?t=313.798"
+      },
+      {
+        "content": "أتخايل فيه الموت، فقلت: يا أبتاه، أوصني واجتهد لي",
+        "end_time": 343.68,
+        "formatted_timestamp": "5:32",
+        "highlighted_content": null,
+        "id": 23108407,
+        "start_time": 332.486,
+        "url": "https://faqieh.com/ar/media/905200?t=332.486"
+      },
+      {
+        "content": "فقال اجلسوني فأجلسوه فقال يا بني انك لن تطعم طعم الايمان ولن تبلغ حقيقه المعرفه بالله حتى تؤمن بالقلب",
+        "end_time": 363.408,
+        "formatted_timestamp": "5:43",
+        "highlighted_content": null,
+        "id": 23108408,
+        "start_time": 343.68,
+        "url": "https://faqieh.com/ar/media/905200?t=343.68"
+      },
+      {
+        "content": "قدر خيره وشره قلت يا أبتاه وكيف لي أن أعلم خير القدر من شره؟ قال أن تعلم أن ما أصابك لم يكن ليخطئك وأن ما أخطأك لم يكن ليصيبك",
+        "end_time": 386.832,
+        "formatted_timestamp": "6:03",
+        "highlighted_content": null,
+        "id": 23108409,
+        "start_time": 363.408,
+        "url": "https://faqieh.com/ar/media/905200?t=363.408"
+      },
+      {
+        "content": "يصيبك يا بني إني سمعت رسول الله صلى الله عليه وسلم يقول أول ما خلق الله القلم ثم قال له اكتب فجرى",
+        "end_time": 406.352,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 23108410,
+        "start_time": 386.832,
+        "url": "https://faqieh.com/ar/media/905200?t=386.832"
+      },
+      {
+        "content": "في تلك الساعة بما هو كائن إلى يوم القيامة يا بني إنك إن مت ولست على ذلك دخلت النار",
+        "end_time": 421.946,
+        "formatted_timestamp": "6:46",
+        "highlighted_content": null,
+        "id": 23108411,
+        "start_time": 406.352,
+        "url": "https://faqieh.com/ar/media/905200?t=406.352"
+      },
+      {
+        "content": "وروى مسلم في صحيحه عن عبد الله بن عمر رضي الله عنهما أن النبي صلى الله عليه وسلم قال كل شيء بقدر حتى العجز والكيس",
+        "end_time": 443.152,
+        "formatted_timestamp": "7:03",
+        "highlighted_content": null,
+        "id": 23108412,
+        "start_time": 423.174,
+        "url": "https://faqieh.com/ar/media/905200?t=423.174"
+      },
+      {
+        "content": "وفي الصحيحين عن عبد الله بن عمرو بن العاص رضي الله عنهما أن النبي صلى الله عليه وسلم قال: كتب الله مقادير الخلائق قبل أن يخلق السماوات والأرض",
+        "end_time": 462.896,
+        "formatted_timestamp": "7:23",
+        "highlighted_content": null,
+        "id": 23108413,
+        "start_time": 443.152,
+        "url": "https://faqieh.com/ar/media/905200?t=443.152"
+      },
+      {
+        "content": "ب 50 الف سنه وفي الصحيحين عن عبد الله بن مسعود رضي الله عنه قال حدثنا رسول الله صلى الله عليه وسلم وهو الصادق المصدوق",
+        "end_time": 482.416,
+        "formatted_timestamp": "7:42",
+        "highlighted_content": null,
+        "id": 23108414,
+        "start_time": 462.896,
+        "url": "https://faqieh.com/ar/media/905200?t=462.896"
+      },
+      {
+        "content": "قال إن أحدكم يجمع خلقه في بطن أمه أربعين يوما نطفة ثم يكون علقة مثل ذلك ثم يكون مضغة مثل ذلك ثم يرسل إليه الملك",
+        "end_time": 501.936,
+        "formatted_timestamp": "8:02",
+        "highlighted_content": null,
+        "id": 23108415,
+        "start_time": 482.416,
+        "url": "https://faqieh.com/ar/media/905200?t=482.416"
+      },
+      {
+        "content": "فيؤمر بكتب أربع كلمات بكتب رزقه وأجله وعمله وشقي هو أو سعيد فوالذي نفسي بيده إن أحدكم ليعمل",
+        "end_time": 521.456,
+        "formatted_timestamp": "8:21",
+        "highlighted_content": null,
+        "id": 23108416,
+        "start_time": 501.936,
+        "url": "https://faqieh.com/ar/media/905200?t=501.936"
+      },
+      {
+        "content": "بعمل أهل الجنة حتى ما يكون بينه وبينها إلا ذراع فيسبق عليه الكتاب فيعمل بعمل أهل النار فيدخلها وإن أحدكم ليعمل",
+        "end_time": 540.976,
+        "formatted_timestamp": "8:41",
+        "highlighted_content": null,
+        "id": 23108417,
+        "start_time": 521.456,
+        "url": "https://faqieh.com/ar/media/905200?t=521.456"
+      },
+      {
+        "content": "بعمل أهل النار حتى ما يكون بينه وبينها إلا ذراع فيسبق عليه الكتاب",
+        "end_time": 551.034,
+        "formatted_timestamp": "9:00",
+        "highlighted_content": null,
+        "id": 23108418,
+        "start_time": 540.976,
+        "url": "https://faqieh.com/ar/media/905200?t=540.976"
+      },
+      {
+        "content": "فيعمل بعمل اهل الجنة فيدخلها ولهذا كان يشتد خوف السلف رحمهم الله من السوابق والخواتيم السوابق اي لا يعلمون ما سبق لهم في علم الله",
+        "end_time": 571.066,
+        "formatted_timestamp": "9:11",
+        "highlighted_content": null,
+        "id": 23108419,
+        "start_time": 551.078,
+        "url": "https://faqieh.com/ar/media/905200?t=551.078"
+      },
+      {
+        "content": "وما كتب عليهم في اللوح المحفوظ والخواتيم اي بما يختم لهم في نهايه الحياه وامر ذلك كله بيد الله عز وجل الامر امره والخلق خلقه",
+        "end_time": 590.928,
+        "formatted_timestamp": "9:31",
+        "highlighted_content": null,
+        "id": 23108420,
+        "start_time": 571.174,
+        "url": "https://faqieh.com/ar/media/905200?t=571.174"
+      },
+      {
+        "content": "ولا يكون شيء إلا بقضائه وقدره أيها المؤمنون فإن قال قائل",
+        "end_time": 602.01,
+        "formatted_timestamp": "9:50",
+        "highlighted_content": null,
+        "id": 23108421,
+        "start_time": 590.928,
+        "url": "https://faqieh.com/ar/media/905200?t=590.928"
+      },
+      {
+        "content": "إذا كانت الأمور كلها بقدر الله، ففيم العمل؟ أفلا يتكل الناس على الكتاب؟ وهذا سؤال كما يقال",
+        "end_time": 617.082,
+        "formatted_timestamp": "10:02",
+        "highlighted_content": null,
+        "id": 23108422,
+        "start_time": 602.47,
+        "url": "https://faqieh.com/ar/media/905200?t=602.47"
+      },
+      {
+        "content": "يطرح نفسه في هذا الموطن وقد اجاب عنه النبي صلى الله عليه وسلم جوابا وافيا كافيا شافيا لمن من الله عليه بفهمه والعمل به",
+        "end_time": 637.328,
+        "formatted_timestamp": "10:17",
+        "highlighted_content": null,
+        "id": 23108423,
+        "start_time": 617.478,
+        "url": "https://faqieh.com/ar/media/905200?t=617.478"
+      },
+      {
+        "content": "ففي الصحيحين عن علي رضي الله عنه قال كنا مع النبي صلى الله عليه وسلم في بقيع الغرقد في جنازه فقال صلى الله عليه وسلم ما من احد منكم الا وقد كتب",
+        "end_time": 662.48,
+        "formatted_timestamp": "10:37",
+        "highlighted_content": null,
+        "id": 23108424,
+        "start_time": 637.328,
+        "url": "https://faqieh.com/ar/media/905200?t=637.328"
+      },
+      {
+        "content": "مقعده من الجنة أو مقعده من النار فقالوا يا رسول الله أفلا نتكل قال اعملوا",
+        "end_time": 676.506,
+        "formatted_timestamp": "11:02",
+        "highlighted_content": null,
+        "id": 23108425,
+        "start_time": 662.48,
+        "url": "https://faqieh.com/ar/media/905200?t=662.48"
+      },
+      {
+        "content": "فكل ميسر لما خلق له فمن كان من أهل السعاده يسره الله لعمل أهل السعاده ومن كان من أهل الشقاوه يسره الله لعمل أهل الشقاوه ثم",
+        "end_time": 696.4,
+        "formatted_timestamp": "11:16",
+        "highlighted_content": null,
+        "id": 23108426,
+        "start_time": 676.646,
+        "url": "https://faqieh.com/ar/media/905200?t=676.646"
+      },
+      {
+        "content": "تلا فأما من أعطى واتقى وصدق بالحسنى فسنيسره لليسرى وأما من بخل واستغنى وكذب بالحسنى فسنيسره للعسرى",
+        "end_time": 715.92,
+        "formatted_timestamp": "11:36",
+        "highlighted_content": null,
+        "id": 23108427,
+        "start_time": 696.4,
+        "url": "https://faqieh.com/ar/media/905200?t=696.4"
+      },
+      {
+        "content": "نسأل الله جل في علا أن ييسرنا أجمعين لليسرى وأن يجنبنا العسرى وأن يهدينا إليه صراطا مستقيما وأن يجعل كل قضاء قضاه لنا",
+        "end_time": 735.44,
+        "formatted_timestamp": "11:55",
+        "highlighted_content": null,
+        "id": 23108428,
+        "start_time": 715.92,
+        "url": "https://faqieh.com/ar/media/905200?t=715.92"
+      },
+      {
+        "content": "خيرا وأن يحسن لنا العواقب والخواتيم إنه تبارك وتعالى سميع الدعاء وهو أهل الرجاء وهو حسبنا ونعم الوكيل",
+        "end_time": 752.698,
+        "formatted_timestamp": "12:15",
+        "highlighted_content": null,
+        "id": 23108429,
+        "start_time": 735.44,
+        "url": "https://faqieh.com/ar/media/905200?t=735.44"
+      },
+      {
+        "content": "الحمد لله كثيرا وأشهد أن لا إله إلا الله وحده لا شريك له وأشهد أن محمدا عبده ورسوله",
+        "end_time": 773.242,
+        "formatted_timestamp": "12:38",
+        "highlighted_content": null,
+        "id": 23108430,
+        "start_time": 758.854,
+        "url": "https://faqieh.com/ar/media/905200?t=758.854"
+      },
+      {
+        "content": "صلى الله وسلم عليه وعلى آله وصحبه أجمعين أما بعد أيها المؤمنون اتقوا الله تعالى واعلموا رعاكم الله أن الإيمان بأق",
+        "end_time": 793.328,
+        "formatted_timestamp": "12:53",
+        "highlighted_content": null,
+        "id": 23108431,
+        "start_time": 773.574,
+        "url": "https://faqieh.com/ar/media/905200?t=773.574"
+      },
+      {
+        "content": "وأقدار الله عز وجل طمأنينة للمؤمن وفلاح له وسعادة في دنياه وأخراه إن الإيمان بالقدر عباد الله يطرد عن العبد الأوهام والمخاوف والقلق",
+        "end_time": 816.176,
+        "formatted_timestamp": "13:13",
+        "highlighted_content": null,
+        "id": 23108432,
+        "start_time": 793.328,
+        "url": "https://faqieh.com/ar/media/905200?t=793.328"
+      },
+      {
+        "content": "في مواطن تشتد بها الخطوب على العباد فيكون المؤمن بالقدر مطمئنا بإيمانه عالما أن ما أصابه لم يكن ليخطئه",
+        "end_time": 832.154,
+        "formatted_timestamp": "13:36",
+        "highlighted_content": null,
+        "id": 23108433,
+        "start_time": 816.176,
+        "url": "https://faqieh.com/ar/media/905200?t=816.176"
+      },
+      {
+        "content": "وأن ما أخطأه لم يكن ليصيبه والمؤمن بقدر الله جل وعلا إذا حل به المصاب ونزلت به البلوى علم أن ما أصابه بإذن الله",
+        "end_time": 852.336,
+        "formatted_timestamp": "13:52",
+        "highlighted_content": null,
+        "id": 23108434,
+        "start_time": 832.39,
+        "url": "https://faqieh.com/ar/media/905200?t=832.39"
+      },
+      {
+        "content": "فيرضى ويسلم بقضاء الله ويرجو الله جل في علاه على ما أعده من موعود كريم",
+        "end_time": 864.026,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 23108435,
+        "start_time": 852.336,
+        "url": "https://faqieh.com/ar/media/905200?t=852.336"
+      },
+      {
+        "content": "وثواب عظيم للصابرين وبشر الصابرين الذين إذا أصابتهم مصيبة قالوا إنا لله وإنا إليه راجعون",
+        "end_time": 880.72,
+        "formatted_timestamp": "14:24",
+        "highlighted_content": null,
+        "id": 23108436,
+        "start_time": 864.166,
+        "url": "https://faqieh.com/ar/media/905200?t=864.166"
+      },
+      {
+        "content": "أي أمرنا بيده وطوع تدبيره وتسخيره ولا مناص لنا ولا مفر من قضائه وقدره",
+        "end_time": 891.706,
+        "formatted_timestamp": "14:40",
+        "highlighted_content": null,
+        "id": 23108437,
+        "start_time": 880.72,
+        "url": "https://faqieh.com/ar/media/905200?t=880.72"
+      },
+      {
+        "content": "أيها المؤمنون، والمؤمن بقدر الله لا يعجب بأعماله مهما كثرت أعماله وتنوعت طاعاته ولا يعجب أيضا بدنياه وإن اتسعت لأنه",
+        "end_time": 911.664,
+        "formatted_timestamp": "14:51",
+        "highlighted_content": null,
+        "id": 23108438,
+        "start_time": 891.91,
+        "url": "https://faqieh.com/ar/media/905200?t=891.91"
+      },
+      {
+        "content": "أعلم أن هذا فضل الله ومنه وأن الفضل بيد الله يؤتيه من يشاء والله ذو الفضل العظيم والمؤمن بقضاء الله وقدره هو في حياته كلها متوكل",
+        "end_time": 932.464,
+        "formatted_timestamp": "15:11",
+        "highlighted_content": null,
+        "id": 23108439,
+        "start_time": 911.664,
+        "url": "https://faqieh.com/ar/media/905200?t=911.664"
+      },
+      {
+        "content": "متكل على الله مستعين بالله ملتجئ إلى الله جل في علاه",
+        "end_time": 940.864,
+        "formatted_timestamp": "15:32",
+        "highlighted_content": null,
+        "id": 23108440,
+        "start_time": 932.464,
+        "url": "https://faqieh.com/ar/media/905200?t=932.464"
+      },
+      {
+        "content": "كثير الدعاء كثير السؤال كثير الطلب كثير الالحاح على الله سبحانه وتعالى وكان من اعظم واكثر دعاء نبينا صلى الله عليه وسلم يا مقلب القلوب",
+        "end_time": 960.704,
+        "formatted_timestamp": "15:40",
+        "highlighted_content": null,
+        "id": 23108441,
+        "start_time": 940.864,
+        "url": "https://faqieh.com/ar/media/905200?t=940.864"
+      },
+      {
+        "content": "ثبت قلبي على دينك وهذا من الإيمان بالقدر وأن الأمور كلها بيد الله جل في علاه",
+        "end_time": 971.706,
+        "formatted_timestamp": "16:00",
+        "highlighted_content": null,
+        "id": 23108442,
+        "start_time": 960.704,
+        "url": "https://faqieh.com/ar/media/905200?t=960.704"
+      },
+      {
+        "content": "نسأل الله عز وجل بأسمائه الحسنى وصفاته العليا وأنه جل وعلا على كل شيء قدير أن يجعل كل قضاء قضاه لنا خيرا",
+        "end_time": 991.824,
+        "formatted_timestamp": "16:12",
+        "highlighted_content": null,
+        "id": 23108443,
+        "start_time": 972.006,
+        "url": "https://faqieh.com/ar/media/905200?t=972.006"
+      },
+      {
+        "content": "وصلوا وسلموا رعاكم الله على محمد بن عبد الله كما أمركم الله بذلك في كتابه فقال إن الله وملائكته يصلون على النبي يا أيها الذين آمنوا",
+        "end_time": 1009.392,
+        "formatted_timestamp": "16:31",
+        "highlighted_content": null,
+        "id": 23108444,
+        "start_time": 991.824,
+        "url": "https://faqieh.com/ar/media/905200?t=991.824"
+      },
+      {
+        "content": "صلوا عليه وسلموا تسليما وقال صلى الله عليه وسلم من صلى علي صلاه صلى الله عليه بها عشرا اللهم صل على محمد وعلى ال محمد كما صليت على ابراهيم وعلى ال",
+        "end_time": 1029.136,
+        "formatted_timestamp": "16:49",
+        "highlighted_content": null,
+        "id": 23108445,
+        "start_time": 1009.392,
+        "url": "https://faqieh.com/ar/media/905200?t=1009.392"
+      },
+      {
+        "content": "آل إبراهيم إنك حميد مجيد وبارك على محمد وعلى آل محمد كما باركت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد",
+        "end_time": 1043.872,
+        "formatted_timestamp": "17:09",
+        "highlighted_content": null,
+        "id": 23108446,
+        "start_time": 1029.136,
+        "url": "https://faqieh.com/ar/media/905200?t=1029.136"
+      },
+      {
+        "content": "وارض اللهم عن الخلفاء الراشدين ابي بكر وعمر وعثمان وعلي وارض اللهم عن الصحابه اجمعين وعن التابعين ومن تبعهم باحسان الى يوم الدين وعنا معهم بمنك وكرمك واحسانك",
+        "end_time": 1063.6,
+        "formatted_timestamp": "17:23",
+        "highlighted_content": null,
+        "id": 23108447,
+        "start_time": 1043.872,
+        "url": "https://faqieh.com/ar/media/905200?t=1043.872"
+      },
+      {
+        "content": "يا اكرم الاكرمين اللهم اعز الاسلام والمسلمين اللهم انصر من نصر دينك وكتابك وسنه نبيك محمد صلى الله عليه وسلم اللهم وعليك باعداء الدين فانهم لا",
+        "end_time": 1083.12,
+        "formatted_timestamp": "17:43",
+        "highlighted_content": null,
+        "id": 23108448,
+        "start_time": 1063.6,
+        "url": "https://faqieh.com/ar/media/905200?t=1063.6"
+      },
+      {
+        "content": "يعجزونك اللهم امنا في اوطاننا واصلح ائمتنا وولاه امورنا اللهم وفق ولي امرنا لهداك واجعل عمله في رضاك اللهم وفقه وولي عهده لما تحبه",
+        "end_time": 1102.64,
+        "formatted_timestamp": "18:03",
+        "highlighted_content": null,
+        "id": 23108449,
+        "start_time": 1083.12,
+        "url": "https://faqieh.com/ar/media/905200?t=1083.12"
+      },
+      {
+        "content": "وترضاه من سديد الأقوال وصالح الأعمال اللهم آت نفوسنا تقواها زكها أنت خير من زكاها أنت وليها ومولاها اللهم إنا نسألك من الخير كله عاجله وآجله ما علمنا منه وما لم نعلم",
+        "end_time": 1127.328,
+        "formatted_timestamp": "18:22",
+        "highlighted_content": null,
+        "id": 23108450,
+        "start_time": 1102.64,
+        "url": "https://faqieh.com/ar/media/905200?t=1102.64"
+      },
+      {
+        "content": "ونعوذ بك من الشر كله عاجله وآجله ما علمنا منه وما لم نعلم",
+        "end_time": 1136.224,
+        "formatted_timestamp": "18:47",
+        "highlighted_content": null,
+        "id": 23108451,
+        "start_time": 1127.328,
+        "url": "https://faqieh.com/ar/media/905200?t=1127.328"
+      },
+      {
+        "content": "اللهم انا نسألك الجنه وما قرب اليها من قول او عمل ونعوذ بك من النار وما قرب اليها من قول او عمل اللهم انا نسألك من خير ما سألك منه عبدك ورسولك محمد",
+        "end_time": 1155.888,
+        "formatted_timestamp": "18:56",
+        "highlighted_content": null,
+        "id": 23108452,
+        "start_time": 1136.224,
+        "url": "https://faqieh.com/ar/media/905200?t=1136.224"
+      },
+      {
+        "content": "صلى الله عليه وسلم ونعوذ بك من شر ما استعاذك منه عبدك ورسولك محمد صلى الله عليه وسلم وان تجعل كل قضاء قضيته لنا خيرا اللهم اغفر لنا ذنبنا كله",
+        "end_time": 1175.44,
+        "formatted_timestamp": "19:15",
+        "highlighted_content": null,
+        "id": 23108453,
+        "start_time": 1155.888,
+        "url": "https://faqieh.com/ar/media/905200?t=1155.888"
+      },
+      {
+        "content": "دقه وجله أوله وآخره علانيته وسره اللهم اغفر لنا",
+        "end_time": 1184.544,
+        "formatted_timestamp": "19:35",
+        "highlighted_content": null,
+        "id": 23108454,
+        "start_time": 1175.44,
+        "url": "https://faqieh.com/ar/media/905200?t=1175.44"
+      },
+      {
+        "content": "ولوالدينا ووالديهم وذرياتهم وللمسلمين والمسلمات والمؤمنين والمؤمنات الاحياء منهم والاموات اللهم انا نسألك بانك انت الله لا اله الا انت",
+        "end_time": 1203.648,
+        "formatted_timestamp": "19:44",
+        "highlighted_content": null,
+        "id": 23108455,
+        "start_time": 1184.544,
+        "url": "https://faqieh.com/ar/media/905200?t=1184.544"
+      },
+      {
+        "content": "يا رحمن يا رحيم يا حي يا قيوم يا ذا الجلال والاكرام ان تسقينا الغيث ولا تجعلنا من القانطين اللهم اسقنا واغثنا اللهم اسقنا واغثنا اللهم اسقنا واغثنا اللهم انا نسأل",
+        "end_time": 1223.28,
+        "formatted_timestamp": "20:03",
+        "highlighted_content": null,
+        "id": 23108456,
+        "start_time": 1203.648,
+        "url": "https://faqieh.com/ar/media/905200?t=1203.648"
+      },
+      {
+        "content": "غيثا مغيثا هنيئا مريئا سحا طبقا نافعا غير ضار عاجلا غير اجل اللهم اغث قلوبنا بالايمان وديارنا بالمطر اللهم انا نسالك سقيا رحمه لا سقيا هد",
+        "end_time": 1242.8,
+        "formatted_timestamp": "20:23",
+        "highlighted_content": null,
+        "id": 23108457,
+        "start_time": 1223.28,
+        "url": "https://faqieh.com/ar/media/905200?t=1223.28"
+      },
+      {
+        "content": "من ولا عذاب ولا غرق اللهم أغيثنا اللهم أغيثنا اللهم أغيثنا اللهم أعطنا ولا تحرمنا وزدنا ولا تنقصنا وآثرنا ولا تؤثر علينا ربنا آتينا",
+        "end_time": 1262.32,
+        "formatted_timestamp": "20:42",
+        "highlighted_content": null,
+        "id": 23108458,
+        "start_time": 1242.8,
+        "url": "https://faqieh.com/ar/media/905200?t=1242.8"
+      },
+      {
+        "content": "اتنا في الدنيا حسنه وفي الاخره حسنه وقنا عذاب النار سبحان ربك رب العزه عما يصفون وسلام على المرسلين والحمد لله رب العالمين. خزائن الرحمن تاخذ بيد",
+        "end_time": 1281.84,
+        "formatted_timestamp": "21:02",
+        "highlighted_content": null,
+        "id": 23108459,
+        "start_time": 1262.32,
+        "url": "https://faqieh.com/ar/media/905200?t=1262.32"
+      },
+      {
+        "content": "بِكَ إِلَى الْجَنَّةِ",
+        "end_time": 1283.738,
+        "formatted_timestamp": "21:21",
+        "highlighted_content": null,
+        "id": 23108460,
+        "start_time": 1281.84,
+        "url": "https://faqieh.com/ar/media/905200?t=1281.84"
+      }
+    ],
+    "segments_count": 73,
+    "url": "https://faqieh.com/ar/media/905200"
+  }
+}

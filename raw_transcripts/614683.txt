@@ -1,0 +1,89 @@
+# 41. ما النصيحة لمن ختم القرآن الكريم حفظًا؟
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/614683/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/614683/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/614683/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 614683,
+    "segments": [
+      {
+        "content": "الحمد لله حق حمده والصلاة والسلام على نبيه وعبده واله وصحبه من بعده وبعد. ما النصيحة لمن ختم كتاب الله عز وجل حفظا  نقول له لقد اراد الله عز وجل بك الخير",
+        "end_time": 20.5,
+        "formatted_timestamp": "0:04",
+        "highlighted_content": null,
+        "id": 15292143,
+        "start_time": 4.1,
+        "url": "https://faqieh.com/ar/media/614683?t=4.1"
+      },
+      {
+        "content": "وهذه علامة لحفظك. فان القرآن محفوظ وحافظ المحفوظ محفوظ قال الله عز وجل عن القرآن العظيم القرآن المجيد القرآن زي الزكر القرآن المحفوظ هذه اوصاف القرآن فانت قد اتصفت بهذه الاوصاف بحفظك لكتاب الله سبحانه وتعالى",
+        "end_time": 47.75,
+        "formatted_timestamp": "0:21",
+        "highlighted_content": null,
+        "id": 15292144,
+        "start_time": 21.05,
+        "url": "https://faqieh.com/ar/media/614683?t=21.05"
+      },
+      {
+        "content": "وبقدر اخزك من القرآن يكون اخذك من هذه الاوصاف فاولا ينبغي عليك ان تحرص الا يتفلت منك هذا الحفظ. لان القرآن يتفلت بسرعة. النبي عليه الصلاة والسلام يقول تعاهدوا القرآن",
+        "end_time": 64.2,
+        "formatted_timestamp": "0:47",
+        "highlighted_content": null,
+        "id": 15292145,
+        "start_time": 47.8,
+        "url": "https://faqieh.com/ar/media/614683?t=47.8"
+      },
+      {
+        "content": "فوالذي نفسي بيده لهو اشد تفصيا تفلتا من الابل في عقولها القرآن العظيم الانسان لو لم يحافظ عليه فانه يتفلت منه بسرعة. يبقى اولا لابد ان تكثر من مراجعة القرآن العظيم",
+        "end_time": 83.95,
+        "formatted_timestamp": "1:04",
+        "highlighted_content": null,
+        "id": 15292146,
+        "start_time": 64.6,
+        "url": "https://faqieh.com/ar/media/614683?t=64.6"
+      },
+      {
+        "content": "من اكساء الاكثار من تلاوة القرآن المجيد. الامر الثاني ان تتخلق باخلاق حملة القرآن انك انت تتخلق باخلاق حملة القرآن لا يستمع الى باطل ولا ويجتهد ان هو يبتعد عن معاصي الله سبحانه وتعالى لئلا يذهب الله عز وجل هزا النور آآ من قلبه",
+        "end_time": 104.7,
+        "formatted_timestamp": "1:24",
+        "highlighted_content": null,
+        "id": 15292147,
+        "start_time": 84,
+        "url": "https://faqieh.com/ar/media/614683?t=84.0"
+      },
+      {
+        "content": "الامر الامر الثالث ان تجتهد في فهم هذا القرآن ان هو ده المقصود كما ذكرنا عن شيخ الاسلام ابن تيمية رحمه الله تعالى في مسألة حفظ القرآن. ان المقصود من حفظ القرآن ان تفهم المعاني",
+        "end_time": 118.9,
+        "formatted_timestamp": "1:45",
+        "highlighted_content": null,
+        "id": 15292148,
+        "start_time": 105.55,
+        "url": "https://faqieh.com/ar/media/614683?t=105.55"
+      },
+      {
+        "content": "فان لم تفهم المعاني فلن تكون من اهل العلم والدين. يبقى هي ثلاث نصائح. النصيحة الاولى ان تحفظ هذا القرآن وان تكثر من مراجعة هذا القرآن لئلا يتفلت منك. النصيحة الثانية ان تجتهد في التخلق باخلاق حملة القرآن. النصيحة الثالثة",
+        "end_time": 138.95,
+        "formatted_timestamp": "1:58",
+        "highlighted_content": null,
+        "id": 15292149,
+        "start_time": 118.95,
+        "url": "https://faqieh.com/ar/media/614683?t=118.95"
+      },
+      {
+        "content": "ان تقبل على القرآن فهما وعملا به. هذا وصلى الله على نبينا محمد واله. والحمد لله رب العالمين",
+        "end_time": 148.5,
+        "formatted_timestamp": "2:18",
+        "highlighted_content": null,
+        "id": 15292150,
+        "start_time": 138.95,
+        "url": "https://faqieh.com/ar/media/614683?t=138.95"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/614683"
+  }
+}

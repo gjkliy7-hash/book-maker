@@ -1,0 +1,2555 @@
+# التعليق على منهج السالكين (الشرح الأول) -الجزء الأول- الشيخ فهد بن سليمان الفهيد
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/898676/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/898676/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/898676/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 898676،
+"segments": [
+{
+"content": "السلام عليكم ورحمة الله وبركاته بسم الله الرحمن الرحيم الحمد لله رب العالمين"،
+"end_time": 12. 576،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 23547794،
+"start_time": 0. 678،
+"url": "https://faqieh. com/ar/media/898676؟ t=0. 678"
+}،
+{
+"content": "اللهم صل وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين أما بعد"،
+"end_time": 21. 498،
+"formatted_timestamp": "0: 12"،
+"highlighted_content": null،
+"id": 23547795،
+"start_time": 12. 576،
+"url": "https://faqieh. com/ar/media/898676؟ t=12. 576"
+}،
+{
+"content": "فاني احمد الله سبحانه وتعالى واشكره واثني عليه الخير كله فلله الحمد أولاً واخرا وظاهرا وباطنا والحمد لله رب العالمين واصلي واسلم على نبينا محمد"،
+"end_time": 41. 178،
+"formatted_timestamp": "0: 21"،
+"highlighted_content": null،
+"id": 23547796،
+"start_time": 21. 926،
+"url": "https://faqieh. com/ar/media/898676؟ t=21. 926"
+}،
+{
+"content": "خاتم النبيين وإمام المرسلين وسيد الأولين والآخرين صلى الله وسلم وبارك عليه وعلى آله وصحبه أجمعين ومن اتبعهم بإحسان إلى يوم الدين"،
+"end_time": 57. 882،
+"formatted_timestamp": "0: 41"،
+"highlighted_content": null،
+"id": 23547797،
+"start_time": 41. 286،
+"url": "https://faqieh. com/ar/media/898676؟ t=41. 286"
+}،
+{
+"content": "ثم بعد شكر الله والثناء عليه نشكر صاحب الفضيله رئيس هذه الجامعه الشيخ الدكتور محمد بن عبد الحميد الرحماني حفظه الله وجزاه الله خيرا رئيس"،
+"end_time": 78. 256،
+"formatted_timestamp": "0: 58"،
+"highlighted_content": null،
+"id": 23547798،
+"start_time": 58. 502،
+"url": "https://faqieh. com/ar/media/898676؟ t=58. 502"
+}،
+{
+"content": "الجامعة الإسلامية بسنابل ورئيس المركز الإسلامي مركز أبو الكلام أزاد في نيوده ورحم الله والده الشيخ الفاضل والعالم الجليل الشيخ عبد الحميد الرحماني نسأل الله"،
+"end_time": 97. 776،
+"formatted_timestamp": "1: 18"،
+"highlighted_content": null،
+"id": 23547799،
+"start_time": 78. 256،
+"url": "https://faqieh. com/ar/media/898676؟ t=78. 256"
+}،
+{
+"content": "أن يغفر له ولجميع علماء المسلمين وكذلك الشكر موصول لـ"،
+"end_time": 107. 962،
+"formatted_timestamp": "1: 37"،
+"highlighted_content": null،
+"id": 23547800،
+"start_time": 97. 776،
+"url": "https://faqieh. com/ar/media/898676؟ t=97. 776"
+}،
+{
+"content": "سفاره المملكه العربيه السعوديه والملحقيه الدينيه في جمهوريه الهند وكذلك الشكر لوزاره الشؤون الاسلاميه والدعوه والارشاد في المملكه العربيه السعوديه والتي نظمت هذه الدوره العلميه"،
+"end_time": 127. 952،
+"formatted_timestamp": "1: 48"،
+"highlighted_content": null،
+"id": 23547801،
+"start_time": 108. 198،
+"url": "https://faqieh. com/ar/media/898676؟ t=108. 198"
+}،
+{
+"content": "جزاهم الله خيرا وفي مقدمه من نشكر وندعو له معالي وزير الشؤون الاسلاميه والدعوه والارشاد الشيخ الدكتور عبد اللطيف بن عبد العزيز ال الشيخ حفظه الله ورعاه وجزاه الله خيرا"،
+"end_time": 147. 354،
+"formatted_timestamp": "2: 07"،
+"highlighted_content": null،
+"id": 23547802،
+"start_time": 127. 952،
+"url": "https://faqieh. com/ar/media/898676؟ t=127. 952"
+}،
+{
+"content": "ثم بعد هذه المقدمة أنا مسرور أن التقي بكم معاشر طلبة العلم وإني إذ أراكم في هذه الجامعة أتذكر قول النبي صلى الله عليه وسلم من سب"،
+"end_time": 172. 944،
+"formatted_timestamp": "2: 30"،
+"highlighted_content": null،
+"id": 23547803،
+"start_time": 150. 374،
+"url": "https://faqieh. com/ar/media/898676؟ t=150. 374"
+}،
+{
+"content": "لك طريقا يلتمس فيه علما سهل الله له به طريقا إلى الجنة وإني أرجو الله أن يجعلكم في الجنة وتسيرون على طريق الجنة"،
+"end_time": 188. 464،
+"formatted_timestamp": "2: 52"،
+"highlighted_content": null،
+"id": 23547804،
+"start_time": 172. 944،
+"url": "https://faqieh. com/ar/media/898676؟ t=172. 944"
+}،
+{
+"content": "وقد هداكم الله إلى الإسلام ومن عليكم باتباع النبي عليه الصلاه والسلام فعرفتم الإسلام الحق الصافي من البدع الصافي من الشرك هذه نعمه كبرى ان وفقتم إلى هذا وفي هذه الجامعه"،
+"end_time": 208. 208،
+"formatted_timestamp": "3: 08"،
+"highlighted_content": null،
+"id": 23547805،
+"start_time": 188. 464،
+"url": "https://faqieh. com/ar/media/898676؟ t=188. 464"
+}،
+{
+"content": "المباركه التي يتولاها امناء حريصون علي تحقيق التوحيد والبعد عن الشرك وتعليم الطلاب ما في كتاب الله وسنه رسوله صلى الله عليه وسلم وما سار عليه سلف هذه"،
+"end_time": 227. 728،
+"formatted_timestamp": "3: 28"،
+"highlighted_content": null،
+"id": 23547806،
+"start_time": 208. 208،
+"url": "https://faqieh. com/ar/media/898676؟ t=208. 208"
+}،
+{
+"content": "الأمة رحمة الله عليهم ورضي عنهم. فالحمد لله الذي يسر لكم الدراسة في الجامعة وإني أوصيكم بالإخلاص لله تبارك وتعالى وإصلاح النية ومراجعتها وتصحيحها"،
+"end_time": 247. 482،
+"formatted_timestamp": "3: 47"،
+"highlighted_content": null،
+"id": 23547807،
+"start_time": 227. 728،
+"url": "https://faqieh. com/ar/media/898676؟ t=227. 728"
+}،
+{
+"content": "فإن الأعمال الصالحة لا بد أن تكون خالصة لله لا رياء ولا سمعة"،
+"end_time": 257. 946،
+"formatted_timestamp": "4: 08"،
+"highlighted_content": null،
+"id": 23547808،
+"start_time": 248. 102،
+"url": "https://faqieh. com/ar/media/898676؟ t=248. 102"
+}،
+{
+"content": "والأمر الثاني أوصيكم بالجد والاجتهاد في الدراسة فهذه البلاد بلاد الهند"،
+"end_time": 268. 944،
+"formatted_timestamp": "4: 18"،
+"highlighted_content": null،
+"id": 23547809،
+"start_time": 258. 118،
+"url": "https://faqieh. com/ar/media/898676؟ t=258. 118"
+}،
+{
+"content": "قد سمعنا كثيرا ان فيها اكبر علماء الحديث ولله الحمد وهذا يدل على ان هذه نبته طيبه مباركه والخير في هذه الامه باق إلى قيام الساعه ولعل الله عز وجل يخرج منكم"،
+"end_time": 288. 768،
+"formatted_timestamp": "4: 28"،
+"highlighted_content": null،
+"id": 23547810،
+"start_time": 268. 944،
+"url": "https://faqieh. com/ar/media/898676؟ t=268. 944"
+}،
+{
+"content": "من يكون على هذه المسيرة المباركة في نصرة حديث رسول الله صلى الله عليه وسلم تعلما وتعليما وتفهيما لعموم الناس وعموم المسلمين"،
+"end_time": 304. 976،
+"formatted_timestamp": "4: 48"،
+"highlighted_content": null،
+"id": 23547811،
+"start_time": 288. 768،
+"url": "https://faqieh. com/ar/media/898676؟ t=288. 768"
+}،
+{
+"content": "الحمد لله الذي وفقكم وأسأل الله الثبات... أسأل الله الثبات"،
+"end_time": 312. 826،
+"formatted_timestamp": "5: 04"،
+"highlighted_content": null،
+"id": 23547812،
+"start_time": 304. 976،
+"url": "https://faqieh. com/ar/media/898676؟ t=304. 976"
+}،
+{
+"content": "تقول أم سلمة رضي الله عنها كان أكثر دعاء النبي صلى الله عليه وسلم عندي يا مقلب القلوب ثبت قلبي على دينك"،
+"end_time": 330. 17،
+"formatted_timestamp": "5: 13"،
+"highlighted_content": null،
+"id": 23547813،
+"start_time": 313. 83،
+"url": "https://faqieh. com/ar/media/898676؟ t=313. 83"
+}،
+{
+"content": "لا سيما مع كثرة الشبهات والشبهات هي أمور فاسدة مخالفة للعقل والشرع والفطرة ولكن الشبهة ناتجة عن الاشتباه وخفاء الأمر والتلبية"،
+"end_time": 355. 664،
+"formatted_timestamp": "5: 31"،
+"highlighted_content": null،
+"id": 23547814،
+"start_time": 331. 494،
+"url": "https://faqieh. com/ar/media/898676؟ t=331. 494"
+}،
+{
+"content": "بيس والخداع يتولى هذا الشيطان ابليس وجنوده واعوانه وشياطين الانس في الشبهات يقوم بها من يعبد الاصنام ويقوم بها من"،
+"end_time": 375. 184،
+"formatted_timestamp": "5: 55"،
+"highlighted_content": null،
+"id": 23547815،
+"start_time": 355. 664،
+"url": "https://faqieh. com/ar/media/898676؟ t=355. 664"
+}،
+{
+"content": "يعبد المسيح ويقوم بها كل من خرج عن الإسلام وأيضا الشبهات تعرض لبعض أهل الإسلام فيقع في البدعة"،
+"end_time": 391. 322،
+"formatted_timestamp": "6: 15"،
+"highlighted_content": null،
+"id": 23547816،
+"start_time": 375. 184،
+"url": "https://faqieh. com/ar/media/898676؟ t=375. 184"
+}،
+{
+"content": "وما ظل الخوارج الذين خرجوا وسفكوا الدم الحرام إلا بسبب ماذا؟ الشهوات ام شبهات؟ اجيبوني أنتم الشبهات احسنت بارك الله فيك الخوارج ما خرجوا نتاج"،
+"end_time": 411. 92،
+"formatted_timestamp": "6: 32"،
+"highlighted_content": null،
+"id": 23547817،
+"start_time": 392. 166،
+"url": "https://faqieh. com/ar/media/898676؟ t=392. 166"
+}،
+{
+"content": "شهوة الشهوة الميل إلى الامور الملاذ أو الانتقام كالقتل أو الثار هذه شهوة أو حب الزعامة والرئاسة هذه شهوة أو الزنا واللواط هذه شهوة"،
+"end_time": 431. 674،
+"formatted_timestamp": "6: 51"،
+"highlighted_content": null،
+"id": 23547818،
+"start_time": 411. 92،
+"url": "https://faqieh. com/ar/media/898676؟ t=411. 92"
+}،
+{
+"content": "فهي ناتجة عن ضعف في الإرادة أما الشبهة فهي ناتجة عن اشتباه وخفاء والتباس نسأل الله العافية والسلامة ولهذا الخوارج ما سلم منهم المسلمون ما سلم منهم المسلمون"،
+"end_time": 457. 36،
+"formatted_timestamp": "7: 11"،
+"highlighted_content": null،
+"id": 23547819،
+"start_time": 431. 878،
+"url": "https://faqieh. com/ar/media/898676؟ t=431. 878"
+}،
+{
+"content": "آذوا المسلمين وأول من آذاه الخوارج اصلهم وراسهم ذو الخويصره الذي قال للنبي صلى الله عليه وسلم اعدل فانك لم تعدل وقال ان هذه قسمه ما اريد بها وجه الله فحذر منهم النبي صلى الله عليه وسلم واخبر أنهم موجودون وليس"،
+"end_time": 483. 6،
+"formatted_timestamp": "7: 37"،
+"highlighted_content": null،
+"id": 23547820،
+"start_time": 457. 36،
+"url": "https://faqieh. com/ar/media/898676؟ t=457. 36"
+}،
+{
+"content": "الخوارج فقط يعني أخبر أنهم موجودون إلى قيام الساعه يعني سيبقى هذا النوع من الناس خرجوا على علي رضي الله عنه وكفروه وقاتلوه هو امير المؤمنين علي بن ابي طالب ثم خرجوا على ملوك الإسلام إلى يومنا هذا"،
+"end_time": 508. 314،
+"formatted_timestamp": "8: 03"،
+"highlighted_content": null،
+"id": 23547821،
+"start_time": 483. 6،
+"url": "https://faqieh. com/ar/media/898676؟ t=483. 6"
+}،
+{
+"content": "طيب، كيف نعالج هذا؟ بالعلم واللجوء إلى الله تقول أم المؤمنين عائشة بنت أبي بكر الصديق رضي الله عنها وعن أبيها كان رسول الله صلى الله عليه وسلم إذا قام يصلي من الليل يستفتح صلاته"،
+"end_time": 535. 194،
+"formatted_timestamp": "8: 30"،
+"highlighted_content": null،
+"id": 23547822،
+"start_time": 510. 63،
+"url": "https://faqieh. com/ar/media/898676؟ t=510. 63"
+}،
+{
+"content": "استفتحوا ساعات ماذا يقول في الدعاء؟ اللهم رب جبرائيل وميكائيل واسرافيل فاطر السماوات والارض عالم الغيب والشهاده أنت تحكم بين عبادك فيما كان"،
+"end_time": 556. 048،
+"formatted_timestamp": "8: 56"،
+"highlighted_content": null،
+"id": 23547823،
+"start_time": 536. 294،
+"url": "https://faqieh. com/ar/media/898676؟ t=536. 294"
+}،
+{
+"content": "{ كانوا فيه يختلفون اهدني لما اختلف فيه من الحق بإذنك إنك تهدي من تشاء إلى صراط مستقيم"،
+"end_time": 569. 914،
+"formatted_timestamp": "9: 16"،
+"highlighted_content": null،
+"id": 23547824،
+"start_time": 556. 048،
+"url": "https://faqieh. com/ar/media/898676؟ t=556. 048"
+}،
+{
+"content": "المسلم وأعظم طالب العلم المسلم يحتاج إلى هذا الدعاء وهو موجود في الفاتحة \"اهدنا الصراط المستقيم\"."،
+"end_time": 582. 128،
+"formatted_timestamp": "9: 30"،
+"highlighted_content": null،
+"id": 23547825،
+"start_time": 570. 374،
+"url": "https://faqieh. com/ar/media/898676؟ t=570. 374"
+}،
+{
+"content": "صراط الذين انعمت عليهم مع كثره الشبهات وقع اناس في غير مذهب الخوارج وقعوا في مذهب الروافض والشيعه بسبب الشبهه واخرون وقعوا في مذهب القدريه فانكروا القدر"،
+"end_time": 601. 792،
+"formatted_timestamp": "9: 42"،
+"highlighted_content": null،
+"id": 23547826،
+"start_time": 582. 128،
+"url": "https://faqieh. com/ar/media/898676؟ t=582. 128"
+}،
+{
+"content": "وعكسهم الجبرية وآخرون وقعوا في مذهب المرجئة أخرجوا الأعمال وبعضهم أخرج حتى الأقوال عن الإيمان"،
+"end_time": 617. 21،
+"formatted_timestamp": "10: 01"،
+"highlighted_content": null،
+"id": 23547827،
+"start_time": 601. 792،
+"url": "https://faqieh. com/ar/media/898676؟ t=601. 792"
+}،
+{
+"content": "وجاء بعدهم الجهمية فقالوا إن الله عز وجل لا يسمى باسم ولا يوصف بصفة نسأل الله العافية والسلامة من أين أتاهم هذا الشبهة الشبهات خطيرة"،
+"end_time": 634. 432،
+"formatted_timestamp": "10: 17"،
+"highlighted_content": null،
+"id": 23547828،
+"start_time": 617. 446،
+"url": "https://faqieh. com/ar/media/898676؟ t=617. 446"
+}،
+{
+"content": "وكذلك جاء بعدهم المتصوفه فعبدوا بجهل ابتدعوا في العباده هذه الضلالات مستمره فأنتم يا معاشر طلبه العلم احوج الناس"،
+"end_time": 654. 16،
+"formatted_timestamp": "10: 34"،
+"highlighted_content": null،
+"id": 23547829،
+"start_time": 634. 432،
+"url": "https://faqieh. com/ar/media/898676؟ t=634. 432"
+}،
+{
+"content": "إلى السلامة من الشبهات وكذلك الشهوات وقد بين الله سبحانه وتعالى"،
+"end_time": 666. 416،
+"formatted_timestamp": "10: 54"،
+"highlighted_content": null،
+"id": 23547830،
+"start_time": 654. 16،
+"url": "https://faqieh. com/ar/media/898676؟ t=654. 16"
+}،
+{
+"content": "أن نبيه محمدا صلى الله عليه وسلم عافاه الله من هذا والنجم إذا هوى ما ضلّ صاحبكم وما غوى"،
+"end_time": 679. 706،
+"formatted_timestamp": "11: 06"،
+"highlighted_content": null،
+"id": 23547831،
+"start_time": 666. 416،
+"url": "https://faqieh. com/ar/media/898676؟ t=666. 416"
+}،
+{
+"content": "هلاك النصارى بالضلال وهلاك اليهود بالغوايه وليس هذا خاص بالنصارى واليهود بل في كل أحد يضل أما أنه يكون يعرف الحق ثم يعاند هذا غوايه"،
+"end_time": 700. 576،
+"formatted_timestamp": "11: 20"،
+"highlighted_content": null،
+"id": 23547832،
+"start_time": 680. 774،
+"url": "https://faqieh. com/ar/media/898676؟ t=680. 774"
+}،
+{
+"content": "وهذا شأن المغضوب عليهم وإما أنه لا يعرف الحق لتفريطه فهذا ضلال وهذا شأن النصارى والضالين وغير النصارى كل من عبد الله بجهل"،
+"end_time": 718. 234،
+"formatted_timestamp": "11: 40"،
+"highlighted_content": null،
+"id": 23547833،
+"start_time": 700. 576،
+"url": "https://faqieh. com/ar/media/898676؟ t=700. 576"
+}،
+{
+"content": "ولذلك التفقه في الدين علامة إرادة الله بالعبد الخير قال صلى الله عليه وسلم من يرد الله به خيرا يفقهه في الدين الله الجد"،
+"end_time": 733. 392،
+"formatted_timestamp": "11: 58"،
+"highlighted_content": null،
+"id": 23547834،
+"start_time": 718. 79،
+"url": "https://faqieh. com/ar/media/898676؟ t=718. 79"
+}،
+{
+"content": "والاجتهاد في الدراسة والحفظ والضبط والمراجعة والمثابرة والصبر اصبر يا طالب العلم على الدراسة اصبر على كل الأشياء التي تتعبك يا أيها الذين آمنوا"،
+"end_time": 752. 992،
+"formatted_timestamp": "12: 13"،
+"highlighted_content": null،
+"id": 23547835،
+"start_time": 733. 392،
+"url": "https://faqieh. com/ar/media/898676؟ t=733. 392"
+}،
+{
+"content": "اصبروا وصابروا ورابطوا واتقوا الله لعلكم تفلحون والحديث كما يقال ذو شجون ومتوسع لكن نحن بين ايدينا كتاب نافع ومختصر في الفقه الفه الشيخ عبد الرحمن بن ناصر السعدي رحمه الله هل تعرف"،
+"end_time": 785. 872،
+"formatted_timestamp": "12: 32"،
+"highlighted_content": null،
+"id": 23547836،
+"start_time": 752. 992،
+"url": "https://faqieh. com/ar/media/898676؟ t=752. 992"
+}،
+{
+"content": "مشهور عندكم الحمد لله هو صاحب كتب نافعه جدا من كتبه النافعه المشهوره تفسير القرآن العظيم تفسير السعدي وهو في ظني اجود تفسير"،
+"end_time": 805. 392،
+"formatted_timestamp": "13: 05"،
+"highlighted_content": null،
+"id": 23547837،
+"start_time": 785. 872،
+"url": "https://faqieh. com/ar/media/898676؟ t=785. 872"
+}،
+{
+"content": "المختصر اجود تفسير المختصر واسلم تفسير فليس فيه اغلاط أهل التاويل ولا غيرهم وايضا من مؤلفات الشيخ"،
+"end_time": 824. 858،
+"formatted_timestamp": "13: 25"،
+"highlighted_content": null،
+"id": 23547838،
+"start_time": 805. 392،
+"url": "https://faqieh. com/ar/media/898676؟ t=805. 392"
+}،
+{
+"content": "كتاب يمكن ثلاثمائة صفحة اسمه توضيح الكافية الشافية الكافية الشافية في اعتقاد الفرقة الناجية لابن الخيم هي النونية هي نونية ابن الخيم ستة آلاف بيت إلا قليلا"،
+"end_time": 849. 776،
+"formatted_timestamp": "13: 46"،
+"highlighted_content": null،
+"id": 23547839،
+"start_time": 826. 47،
+"url": "https://faqieh. com/ar/media/898676؟ t=826. 47"
+}،
+{
+"content": "غير أسلوبها بالنثر وليس بالشعر هذا التوضيح هو خلاصة للعقيدة الصحيحة"،
+"end_time": 861. 21،
+"formatted_timestamp": "14: 09"،
+"highlighted_content": null،
+"id": 23547840،
+"start_time": 849. 776،
+"url": "https://faqieh. com/ar/media/898676؟ t=849. 776"
+}،
+{
+"content": "ويقول الشيخ محمد بن صالح بن عثيمين تلميذ الشيخ السعدي رحمهم الله جميعا يقول هذا التوضيح هذا الكتاب من أنفع كتب الشيخ عبد الرحمن السعدي"،
+"end_time": 879. 824،
+"formatted_timestamp": "14: 22"،
+"highlighted_content": null،
+"id": 23547841،
+"start_time": 862. 502،
+"url": "https://faqieh. com/ar/media/898676؟ t=862. 502"
+}،
+{
+"content": "وقد شرحته أنا في مجالس في حدود عشر ساعات أو احدعش ساعة موجودة في اليوتيوب كتاب نافع جدا ومن كتب الشيخ المفيدة"،
+"end_time": 897. 626،
+"formatted_timestamp": "14: 39"،
+"highlighted_content": null،
+"id": 23547842،
+"start_time": 879. 824،
+"url": "https://faqieh. com/ar/media/898676؟ t=879. 824"
+}،
+{
+"content": "الرد على الإلحاد الشيخ له نشاط عظيم في الرد على الملاحدة"،
+"end_time": 905. 786،
+"formatted_timestamp": "14: 58"،
+"highlighted_content": null،
+"id": 23547843،
+"start_time": 898. 182،
+"url": "https://faqieh. com/ar/media/898676؟ t=898. 182"
+}،
+{
+"content": "في عدة كتب ومن هذه الكتب كتاب اسمه الأدلة القواطع والبراهين في إبطال أصول الملحدين"،
+"end_time": 923. 872،
+"formatted_timestamp": "15: 05"،
+"highlighted_content": null،
+"id": 23547844،
+"start_time": 905. 926،
+"url": "https://faqieh. com/ar/media/898676؟ t=905. 926"
+}،
+{
+"content": "الأدلة القواطع والبراهين في إبطال أصول الملحدين وما أجمله من كتاب والله"،
+"end_time": 935. 386،
+"formatted_timestamp": "15: 23"،
+"highlighted_content": null،
+"id": 23547845،
+"start_time": 923. 872،
+"url": "https://faqieh. com/ar/media/898676؟ t=923. 872"
+}،
+{
+"content": "لم يعني لم أجد مثله في الرد على الملاحدة كيف وما السبب لأنه يستقي من كلام الله عز وجل ويأخذ من الآيات ثم يرد"،
+"end_time": 949. 072،
+"formatted_timestamp": "15: 35"،
+"highlighted_content": null،
+"id": 23547846،
+"start_time": 935. 398،
+"url": "https://faqieh. com/ar/media/898676؟ t=935. 398"
+}،
+{
+"content": "هذه من احسن الطرق ان ترد على اعداء الله بما ورد في كتاب الله من الحجج العقليه القويه الموصله للحق ومن احسن الله حديثا وبالمناسبه الشيء بالشيء يذكر ذكر في الكتاب"،
+"end_time": 968. 656،
+"formatted_timestamp": "15: 49"،
+"highlighted_content": null،
+"id": 23547847،
+"start_time": 949. 072،
+"url": "https://faqieh. com/ar/media/898676؟ t=949. 072"
+}،
+{
+"content": "82 وجه في الرد على الملاحده من ضمن هذه الاوجه الآيات التي قرات في صلاه الفجر قبل قليل في سوره الطور من عند قوله ام يقولون شاعر نتربص به المن ريب المنون كم ام وردت من الذي يجيب"،
+"end_time": 988. 176،
+"formatted_timestamp": "16: 08"،
+"highlighted_content": null،
+"id": 23547848،
+"start_time": 968. 656،
+"url": "https://faqieh. com/ar/media/898676؟ t=968. 656"
+}،
+{
+"content": "يرفع يده أم كم عددها من يعرف"،
+"end_time": 995. 386،
+"formatted_timestamp": "16: 28"،
+"highlighted_content": null،
+"id": 23547849،
+"start_time": 988. 176،
+"url": "https://faqieh. com/ar/media/898676؟ t=988. 176"
+}،
+{
+"content": "سبعة؟ لا ها تسعة؟ لا من يجيب ليس بالاختيار حاول إذا كنت تعلم أو يا رب اهديهم علمهم كم أم؟"،
+"end_time": 1013. 274،
+"formatted_timestamp": "16: 35"،
+"highlighted_content": null،
+"id": 23547850،
+"start_time": 995. 75،
+"url": "https://faqieh. com/ar/media/898676؟ t=995. 75"
+}،
+{
+"content": "أقول لكم ما الجواب خمسة عشر أمر عددها خمسة عشر"،
+"end_time": 1020. 688،
+"formatted_timestamp": "16: 53"،
+"highlighted_content": null،
+"id": 23547851،
+"start_time": 1013. 478،
+"url": "https://faqieh. com/ar/media/898676؟ t=1013. 478"
+}،
+{
+"content": "يقول العلماء ومنهم الشيخ عبد الرحمن كل واحده منها دليل عقلي مستقل في الرد على اعداء الله كل واحد منها ويخرج لك وجه الدلاله إلى ومن اظهرها عند كل من يعقل ام خلقوا"،
+"end_time": 1040. 336،
+"formatted_timestamp": "17: 00"،
+"highlighted_content": null،
+"id": 23547852،
+"start_time": 1020. 688،
+"url": "https://faqieh. com/ar/media/898676؟ t=1020. 688"
+}،
+{
+"content": "من غير شيء ام هم الخالقون ام خلقوا السماء كم ام في هذا الموضع بس ام خلقوا من غير شيء ماذا يقول الملحد هي حار يعرف أنه على باطل ام هم الخالقون هو مخلوق كيف يقول خالق ام خلقوا السماوات والارض"،
+"end_time": 1060،
+"formatted_timestamp": "17: 20"،
+"highlighted_content": null،
+"id": 23547853،
+"start_time": 1040. 336،
+"url": "https://faqieh. com/ar/media/898676؟ t=1040. 336"
+}،
+{
+"content": "بل لا يوقنون ولهذا كل استفهام في القرآن فهو دليل عقلي"،
+"end_time": 1072. 752،
+"formatted_timestamp": "17: 40"،
+"highlighted_content": null،
+"id": 23547854،
+"start_time": 1060،
+"url": "https://faqieh. com/ar/media/898676؟ t=1060. 0"
+}،
+{
+"content": "كل استفهام مثل قل الحمد لله والسلام على عباده الذين اصطفى جاء الاستفهام الآن الله خير أما يشركون"،
+"end_time": 1088. 186،
+"formatted_timestamp": "17: 52"،
+"highlighted_content": null،
+"id": 23547855،
+"start_time": 1072. 752،
+"url": "https://faqieh. com/ar/media/898676؟ t=1072. 752"
+}،
+{
+"content": "خطاب عقلي ولا لا الجواب معروف ما أحتاج فيبهت المشرك ويبهت الملحد"،
+"end_time": 1097. 178،
+"formatted_timestamp": "18: 08"،
+"highlighted_content": null،
+"id": 23547856،
+"start_time": 1088. 422،
+"url": "https://faqieh. com/ar/media/898676؟ t=1088. 422"
+}،
+{
+"content": "مثال آخر دليل عقلي بالاستفهام واسأل من أرسلنا من قبلك من رسلنا أجعلنا استفهام هنا أجعلنا من دون الرحمن آلهة يعبدون"،
+"end_time": 1113. 85،
+"formatted_timestamp": "18: 17"،
+"highlighted_content": null،
+"id": 23547857،
+"start_time": 1097. 606،
+"url": "https://faqieh. com/ar/media/898676؟ t=1097. 606"
+}،
+{
+"content": "وهذا تكرر في القرآن كثيرا في إبطال الشرك كيف؟ كل الرسالات وكل الرسل لم ياذن الله عز وجل لهم ولم يشرع لهم ان يشركوا بالله فكيف تفعلون هذا من أين اخذتم هذا ومثل قوله ما لم ينزل به سلطانه ومثل قوله ومن يدع مع الله الها آخر لا برهان له به لا برهان"،
+"end_time": 1140. 336،
+"formatted_timestamp": "18: 34"،
+"highlighted_content": null،
+"id": 23547858،
+"start_time": 1114. 662،
+"url": "https://faqieh. com/ar/media/898676؟ t=1114. 662"
+}،
+{
+"content": "برهان له ما عندك برهان أنت يا مشرك يا من تعبد الوثن أو تعبد صاحب القبر ما عندك برهان ما عندك سلطان إلى اخره فالشيخ عبد الرحمن السعدي مؤلفاته أنا انصحكم بها حقيقه يعني مفيده جدا تفيدك في"،
+"end_time": 1159. 856،
+"formatted_timestamp": "19: 00"،
+"highlighted_content": null،
+"id": 23547859،
+"start_time": 1140. 336،
+"url": "https://faqieh. com/ar/media/898676؟ t=1140. 336"
+}،
+{
+"content": "العقيده تفيدك في الفقه أيضاً الشيخ من العلماء الذين يعتنون بالاخلاق وطالب العلم في امس الحاجه إلى ان يتخلق باخلاق الإسلام حقا في قلبه ولسانه وجوارحه"،
+"end_time": 1179. 376،
+"formatted_timestamp": "19: 19"،
+"highlighted_content": null،
+"id": 23547860،
+"start_time": 1159. 856،
+"url": "https://faqieh. com/ar/media/898676؟ t=1159. 856"
+}،
+{
+"content": "فالشيخ رحمه الله له رسائل في ترقيق القلوب واصلاح النفوس وتزكيتها وفي الاخلاق الاسلاميه والاداب فهو حقيقه من كبار العلماء عبد الرحمن السعدي ولد الف و"،
+"end_time": 1198. 896،
+"formatted_timestamp": "19: 39"،
+"highlighted_content": null،
+"id": 23547861،
+"start_time": 1179. 376،
+"url": "https://faqieh. com/ar/media/898676؟ t=1179. 376"
+}،
+{
+"content": "307 هجري وتوفي 1376 رحمه الله رحمه واسعه ورحم الله جميع علمائنا وجزاهم الله عنا خير الجزاء حاولت ان يعني اعرج على الشيخ حتى تشتاقوا لمؤلفاته"،
+"end_time": 1218. 496،
+"formatted_timestamp": "19: 58"،
+"highlighted_content": null،
+"id": 23547862،
+"start_time": 1198. 896،
+"url": "https://faqieh. com/ar/media/898676؟ t=1198. 896"
+}،
+{
+"content": "ولعلكم تقرؤونها وانا اتمنى امنيه قديمه عندي ان ياتي شباب متميزين يلخصوا كتاب الادله القواطع والبراهين في ابطال اصول الملحدين لان هذا سيربط الطالب بالقران فكل وجه"،
+"end_time": 1238. 096،
+"formatted_timestamp": "20: 18"،
+"highlighted_content": null،
+"id": 23547863،
+"start_time": 1218. 496،
+"url": "https://faqieh. com/ar/media/898676؟ t=1218. 496"
+}،
+{
+"content": "من الاوجه الشيخ ياتي بدليل قراني ثم يرد على الملحدين ما شاء الله فيكون هذا تعليم للطالب ان يحتج بكلام الله في الرد على اعداء الله وما احسن هذا والله عز وجل يقول في سوره الفرقان ولا ياتونك بمثل"،
+"end_time": 1257. 616،
+"formatted_timestamp": "20: 38"،
+"highlighted_content": null،
+"id": 23547864،
+"start_time": 1238. 096،
+"url": "https://faqieh. com/ar/media/898676؟ t=1238. 096"
+}،
+{
+"content": "كمل ولا يأتونك بمثل إلا جئناك بالحق وأحسن تفسيرا الحمد لله قال العلماء في كل شبهة يدلي بها كافر إلى يوم القيامة في القرآن رد عليها الحمد لله"،
+"end_time": 1277. 152،
+"formatted_timestamp": "20: 57"،
+"highlighted_content": null،
+"id": 23547865،
+"start_time": 1257. 616،
+"url": "https://faqieh. com/ar/media/898676؟ t=1257. 616"
+}،
+{
+"content": "أولم يكفهم أنا أنزلنا عليك الكتاب يتلى عليهم فما نحتاج إلى"،
+"end_time": 1285. 658،
+"formatted_timestamp": "21: 17"،
+"highlighted_content": null،
+"id": 23547866،
+"start_time": 1277. 152،
+"url": "https://faqieh. com/ar/media/898676؟ t=1277. 152"
+}،
+{
+"content": "علوم اخرى مثل المنطق أو الجدل أو الفلسفه حتى نرد على الملاحده لا نكتفي بتدبر كلام الله عز وجل ويظهر هذا جليا نسال الله لنا ولكم العلم النافع والعمل الصالح"،
+"end_time": 1303. 706،
+"formatted_timestamp": "21: 25"،
+"highlighted_content": null،
+"id": 23547867،
+"start_time": 1285. 894،
+"url": "https://faqieh. com/ar/media/898676؟ t=1285. 894"
+}،
+{
+"content": "نأخذ ما تيسر من الكتاب يعني نقرأ المقدمة يقول الشيخ رحمه الله تعالى في المقدمة بسم الله الرحمن الرحيم وبه نستعين الحمد لله نحمده ونستعينه ونستغفره ونتوب اليه ونعوذ بالله من شرور انفسنا ومن سيئات اعمالنا"،
+"end_time": 1329. 84،
+"formatted_timestamp": "21: 44"،
+"highlighted_content": null،
+"id": 23547868،
+"start_time": 1304. 998،
+"url": "https://faqieh. com/ar/media/898676؟ t=1304. 998"
+}،
+{
+"content": "أعمارنا من يهده الله فلا مضل له ومن يضلل فلا هادي له واشهد ان لا اله إلا الله وحده لا شريك له واشهد ان محمدا عبده ورسوله صلى الله عليه واله وسلم أما بعد فهذا كتاب مختصر في الفقه جمعت فيه بين المسائل"،
+"end_time": 1349. 36،
+"formatted_timestamp": "22: 09"،
+"highlighted_content": null،
+"id": 23547869،
+"start_time": 1329. 84،
+"url": "https://faqieh. com/ar/media/898676؟ t=1329. 84"
+}،
+{
+"content": "والدلائل يعني اذكر الدليل وهو مختصر واقتصرت فيه على أهم الامور واعظمها نفعا لشده الضروره إلى هذا الموضوع وكثيرا ما اقتصر على النص إذا كان الحكم فيه واضحا لسهوله"،
+"end_time": 1368. 88،
+"formatted_timestamp": "22: 29"،
+"highlighted_content": null،
+"id": 23547870،
+"start_time": 1349. 36،
+"url": "https://faqieh. com/ar/media/898676؟ t=1349. 36"
+}،
+{
+"content": "بطولة حفظه وفهمه على المبتدئين لأن العلم معرفة الحق بدليله لأن العلم معرفة الحق بإيش؟ بدليله طيب إذا عرفت الحق بدون دليل الحمد لله هدي"،
+"end_time": 1388. 4،
+"formatted_timestamp": "22: 48"،
+"highlighted_content": null،
+"id": 23547871،
+"start_time": 1368. 88،
+"url": "https://faqieh. com/ar/media/898676؟ t=1368. 88"
+}،
+{
+"content": "لكن إذا اخذت قول غيرك بدون دليل هذا لا تدري ما هو مصيب ام لا أما إذا عرفت الحق وعرفت الدليل على الحق فانت هديت قال والفقه معرفه الاحكام الشرعيه الفرعيه بادلتها من الكتاب"،
+"end_time": 1407. 92،
+"formatted_timestamp": "23: 08"،
+"highlighted_content": null،
+"id": 23547872،
+"start_time": 1388. 4،
+"url": "https://faqieh. com/ar/media/898676؟ t=1388. 4"
+}،
+{
+"content": "ب والسنه والاجماع والقياس الصحيح إذا الاحكام الشرعيه الفرعيه خرج من هذا مسائل ايش الاصول الكبار اركان الإيمان السته هذا عقيده بالمناسبه أنا استاذنت"،
+"end_time": 1427. 44،
+"formatted_timestamp": "23: 27"،
+"highlighted_content": null،
+"id": 23547873،
+"start_time": 1407. 92،
+"url": "https://faqieh. com/ar/media/898676؟ t=1407. 92"
+}،
+{
+"content": "من شيخنا رئيس الجامعه ورتبنا ان هناك درس آخر في العقيده ما دام ذكرنا العقيده لكن اليوم أو الآن سنقتصر على يعني جزء يسير من هذا الكتاب ونقف حتى لا نطيل عليكم يمكن ناخذ الآن خمس دقائق اتعبتكم أنا"،
+"end_time": 1446. 96،
+"formatted_timestamp": "23: 47"،
+"highlighted_content": null،
+"id": 23547874،
+"start_time": 1427. 44،
+"url": "https://faqieh. com/ar/media/898676؟ t=1427. 44"
+}،
+{
+"content": "على هذا الصباح فلا... لا نطيل عليكم إن شاء الله"،
+"end_time": 1451. 328،
+"formatted_timestamp": "24: 06"،
+"highlighted_content": null،
+"id": 23547875،
+"start_time": 1446. 96،
+"url": "https://faqieh. com/ar/media/898676؟ t=1446. 96"
+}،
+{
+"content": "لكن درس قبل الظهر يكون فيه فقه ويكون فيه شيء من العقيده إن شاء الله هذا قال ادلتها من الكتاب والسنه والاجماع والقياس الصحيح هذه الادله هي التي يعني يتكئ عليها و"،
+"end_time": 1470. 928،
+"formatted_timestamp": "24: 11"،
+"highlighted_content": null،
+"id": 23547876،
+"start_time": 1451. 328،
+"url": "https://faqieh. com/ar/media/898676؟ t=1451. 328"
+}،
+{
+"content": "استعمل في الاستدلال في الفقه هي الادله الاصول المجمع عليها القياس الصحيح يعني بعضهم قد ينازع فيه لكن الذي عليه جماهير أهل العلم هذه الادله أما الكتاب والسنه والاجماع فبالاتفاق"،
+"end_time": 1488. 976،
+"formatted_timestamp": "24: 30"،
+"highlighted_content": null،
+"id": 23547877،
+"start_time": 1470. 928،
+"url": "https://faqieh. com/ar/media/898676؟ t=1470. 928"
+}،
+{
+"content": "قال: واقتصر على الادله المشهوره خوفا من التطويل واذا كانت المساله خلافيه اقتصرت على القول الذي ترجح عندي تبعا للادله الشرعيه قال الاحكام خمسه الاحكام الشرعيه خمسه"،
+"end_time": 1508. 72،
+"formatted_timestamp": "24: 48"،
+"highlighted_content": null،
+"id": 23547878،
+"start_time": 1488. 976،
+"url": "https://faqieh. com/ar/media/898676؟ t=1488. 976"
+}،
+{
+"content": "الواجب وهو ما اثيب فاعله وعوقب تاركه والحرام ضده وهو ما عوقب فاعله واثيب تاركه إذا تركه احتسابه الثالث المكروه ما اثيب تاركه ولم يعاقب فاعله"،
+"end_time": 1528. 506،
+"formatted_timestamp": "25: 08"،
+"highlighted_content": null،
+"id": 23547879،
+"start_time": 1508. 72،
+"url": "https://faqieh. com/ar/media/898676؟ t=1508. 72"
+}،
+{
+"content": "والمسنون ضده ما أثيب فاعله ولم يعاقب تاركه والمباح وهو الذي فعله وتركه على حد سواء قال ويجب على المكلف أن يتعلم منه"،
+"end_time": 1546. 362،
+"formatted_timestamp": "25: 29"،
+"highlighted_content": null،
+"id": 23547880،
+"start_time": 1529. 51،
+"url": "https://faqieh. com/ar/media/898676؟ t=1529. 51"
+}،
+{
+"content": "كل ما يحتاج إليه في عباداته ومعاملاته وغيرها قال صلى الله عليه وسلم من يرد الله به خيرا يفقهه في الدين متفق عليه"،
+"end_time": 1560. 954،
+"formatted_timestamp": "25: 46"،
+"highlighted_content": null،
+"id": 23547881،
+"start_time": 1546. 47،
+"url": "https://faqieh. com/ar/media/898676؟ t=1546. 47"
+}،
+{
+"content": "ثم قال كتاب الطهاره قال النبي صلى الله عليه وسلم بني الإسلام على خمس شهادتي ان لا اله إلا الله وان محمدا رسول الله واقام الصلاه وايتاء الزكاه وحج البيت وصوم رمضان متفق عليه فشهاده"،
+"end_time": 1584. 304،
+"formatted_timestamp": "26: 04"،
+"highlighted_content": null،
+"id": 23547882،
+"start_time": 1564. 55،
+"url": "https://faqieh. com/ar/media/898676؟ t=1564. 55"
+}،
+{
+"content": "أن لا إله إلا الله علم العبد واعتقاده والتزامه أنه لا يستحق الألوهية والعبودية إلا الله وحده لا شريك له"،
+"end_time": 1596. 944،
+"formatted_timestamp": "26: 24"،
+"highlighted_content": null،
+"id": 23547883،
+"start_time": 1584. 304،
+"url": "https://faqieh. com/ar/media/898676؟ t=1584. 304"
+}،
+{
+"content": "فيوجب ذلك على العبد إخلاص جميع الدين لله تعالى وأن تكون عباداته الظاهرة والباطنة"،
+"end_time": 1608. 09،
+"formatted_timestamp": "26: 36"،
+"highlighted_content": null،
+"id": 23547884،
+"start_time": 1596. 944،
+"url": "https://faqieh. com/ar/media/898676؟ t=1596. 944"
+}،
+{
+"content": "كلها لله وحده الظاهرة معروفة الصلاة الصوم الباطنة ما هي عبادات الباطنة"،
+"end_time": 1618. 496،
+"formatted_timestamp": "26: 48"،
+"highlighted_content": null،
+"id": 23547885،
+"start_time": 1608. 358،
+"url": "https://faqieh. com/ar/media/898676؟ t=1608. 358"
+}،
+{
+"content": "ها؟ الخوف التوكل الرجاء حب العبادة وكذلك الإخبات والوجل وجلت قلوبهم"،
+"end_time": 1634. 848،
+"formatted_timestamp": "26: 58"،
+"highlighted_content": null،
+"id": 23547886،
+"start_time": 1618. 496،
+"url": "https://faqieh. com/ar/media/898676؟ t=1618. 496"
+}،
+{
+"content": "بشر المخبتين الانابه التوبه هذه عبادات وين باطنه قال وألا يشرك به شيئا في جميع أمور الدين وهذا اصل دين جميع المرسلين واتباعهم كما قال تعالى وما ارسلنا من قبلك من رسول إلا نوحي"،
+"end_time": 1654. 512،
+"formatted_timestamp": "27: 14"،
+"highlighted_content": null،
+"id": 23547887،
+"start_time": 1634. 848،
+"url": "https://faqieh. com/ar/media/898676؟ t=1634. 848"
+}،
+{
+"content": "إِلَيْهِ أَنَّهُ لَا إِلَهَ إِلَّا أَنَا فَاعْبُدُونِ قال وشهادة ان محمدا رسول الله ان يعتقد العبد ان الله أرسل محمدا صلى الله عليه وسلم إلى جميع الثقلين الانس والجن بشيرا ونذيرا يدعوهم إلى توحيد الله وطاعته بتصديق خبره"،
+"end_time": 1678. 736،
+"formatted_timestamp": "27: 34"،
+"highlighted_content": null،
+"id": 23547888،
+"start_time": 1654. 512،
+"url": "https://faqieh. com/ar/media/898676؟ t=1654. 512"
+}،
+{
+"content": "وامتثال أمره واجتناب نهيه وأنه لا سعادة ولا صلاح في الدنيا والآخرة إلا بالإيمان به وطاعته"،
+"end_time": 1692. 048،
+"formatted_timestamp": "27: 58"،
+"highlighted_content": null،
+"id": 23547889،
+"start_time": 1678. 736،
+"url": "https://faqieh. com/ar/media/898676؟ t=1678. 736"
+}،
+{
+"content": "صلى الله عليه وسلم وأنه يجب تقديم محبته محبة النبي عليه الصلاة والسلام على محبة النفس والولد والناس أجمعين وأن الله عز وجل أيده بالمعجزات الدالة على رسالته سمت"،
+"end_time": 1711. 728،
+"formatted_timestamp": "28: 12"،
+"highlighted_content": null،
+"id": 23547890،
+"start_time": 1692. 048،
+"url": "https://faqieh. com/ar/media/898676؟ t=1692. 048"
+}،
+{
+"content": "دلائل ايش؟ دلائل النبوه وبما جبله الله عليه من العلوم الكامله والاخلاق العاليه وبما اشتمل عليه دينه من الهدى والرحمه والحق والمصالح الدينيه والدنيويه وايته"،
+"end_time": 1731. 248،
+"formatted_timestamp": "28: 31"،
+"highlighted_content": null،
+"id": 23547891،
+"start_time": 1711. 728،
+"url": "https://faqieh. com/ar/media/898676؟ t=1711. 728"
+}،
+{
+"content": "الكبرى عليه الصلاة والسلام القر... هذا القرآن العظيم بما فيه من الحق في الأخبار والأمر والنهي والله أعلم"،
+"end_time": 1743. 962،
+"formatted_timestamp": "28: 51"،
+"highlighted_content": null،
+"id": 23547892،
+"start_time": 1731. 248،
+"url": "https://faqieh. com/ar/media/898676؟ t=1731. 248"
+}،
+{
+"content": "هذا من جميل تصنيف الشيخ في الفقه أنه قدم مقدمه في ماذا؟ في تفسير الشهادتين وانا سمعت شيخنا عبد العزيز بن باز رحمه الله وجميع علماء المسلمين يقول من أسباب"،
+"end_time": 1766. 704،
+"formatted_timestamp": "29: 06"،
+"highlighted_content": null،
+"id": 23547893،
+"start_time": 1746. 95،
+"url": "https://faqieh. com/ar/media/898676؟ t=1746. 95"
+}،
+{
+"content": "انتشار الشركيات في بعض البلدان أنه تجد في بعض العلماء في تلك البلدان من هو ضابط وعارف بالفقه ولكنه لا يدري عن العقيده شيء فيبدا في الفقه بالطهاره ثم التيمم ثم الصلاه"،
+"end_time": 1786. 224،
+"formatted_timestamp": "29: 26"،
+"highlighted_content": null،
+"id": 23547894،
+"start_time": 1766. 704،
+"url": "https://faqieh. com/ar/media/898676؟ t=1766. 704"
+}،
+{
+"content": "صلاة ثم الزكاة ثم الصوم عن ظهر قلب يحفظها لكن مسألة التوحيد وإخلاص العبادة لله واتباع النبي صلى الله عليه وسلم ومعرفة دلائل النبوة خالي من هذا خالي وقال ولذلك دخل عليهم الشرك"،
+"end_time": 1805. 744،
+"formatted_timestamp": "29: 46"،
+"highlighted_content": null،
+"id": 23547895،
+"start_time": 1786. 224،
+"url": "https://faqieh. com/ar/media/898676؟ t=1786. 224"
+}،
+{
+"content": "وهم لا يشعرون ولهذا من نعمه الله عليكم ان هديتم لمعرفه التوحيد فعظوا على هذا بالنواجذ واعرفوا قيمته وقدره فليس الانسان يتفقه في أحكام الشريعه ويهمل الاصل الكبير ولهذا يذكر ان"،
+"end_time": 1825. 376،
+"formatted_timestamp": "30: 05"،
+"highlighted_content": null،
+"id": 23547896،
+"start_time": 1805. 744،
+"url": "https://faqieh. com/ar/media/898676؟ t=1805. 744"
+}،
+{
+"content": "إمام أبي حنيفة أبا حنيفة رحمه الله ألف وهو من الفقهاء الكبار رحمة الله عليه كتاب الفقه الأكبر في ماذا؟ في العقيدة ونوه بهذا ابن أبي العز الحنفي رحمه الله في شرح الطحاوية"،
+"end_time": 1845. 242،
+"formatted_timestamp": "30: 25"،
+"highlighted_content": null،
+"id": 23547897،
+"start_time": 1825. 376،
+"url": "https://faqieh. com/ar/media/898676؟ t=1825. 376"
+}،
+{
+"content": "فالعلماء يسمون هذا الفقه الاكبر فنسال الله ان يثبتنا واياكم على عقيده أهل السنه والجماعه عقيده السلف الصالح وان يجعلنا نحيا عليها ونموت عليها وهي ما كان عليه النبي صلى الله عليه وسلم والصحابه ومن تبعهم باحسان لعلي اقتصر على هذا"،
+"end_time": 1865. 85،
+"formatted_timestamp": "30: 45"،
+"highlighted_content": null،
+"id": 23547898،
+"start_time": 1845. 862،
+"url": "https://faqieh. com/ar/media/898676؟ t=1845. 862"
+}،
+{
+"content": "لان الوقت المحدد تقريبا ربع إلى الثلث وانا تجاوزت هذا الوقت واذا كان لدى الشيخ حفظه الله يعني توجيه فيما يتعلق باسئله أو كذا فنحن مع ما يراه الشيخ وصلى الله وسلم وبارك على نبينا محمد"،
+"end_time": 1885. 872،
+"formatted_timestamp": "31: 06"،
+"highlighted_content": null،
+"id": 23547899،
+"start_time": 1866. 118،
+"url": "https://faqieh. com/ar/media/898676؟ t=1866. 118"
+}،
+{
+"content": "وعلى آله وصحبه أجمعين بسم الله الرحمن الرحيم الحمد لله رب العالمين"،
+"end_time": 1898. 97،
+"formatted_timestamp": "31: 25"،
+"highlighted_content": null،
+"id": 23547900،
+"start_time": 1885. 872،
+"url": "https://faqieh. com/ar/media/898676؟ t=1885. 872"
+}،
+{
+"content": "والصلاة والسلام على أشرف الأنبياء والمرسلين نبينا محمد وعلى آله وصحبه أجمعين أما بعد فإني أشكر الله سبحانه وتعالى"،
+"end_time": 1916. 026،
+"formatted_timestamp": "31: 39"،
+"highlighted_content": null،
+"id": 23547901،
+"start_time": 1899. 686،
+"url": "https://faqieh. com/ar/media/898676؟ t=1899. 686"
+}،
+{
+"content": "وأثني عليه الخير كله وأحمده فهو أهل الحمد والثناء سبحانه وتعالى ثم أشكر"،
+"end_time": 1926. 608،
+"formatted_timestamp": "31: 56"،
+"highlighted_content": null،
+"id": 23547902،
+"start_time": 1916. 326،
+"url": "https://faqieh. com/ar/media/898676؟ t=1916. 326"
+}،
+{
+"content": "صاحب المعالي رئيس المركز ورئيس الجامعه الاسلاميه بسنابل فضيلة الشيخ الاستاذ الدكتور محمد بن عبد الحميد الرحماني جزاه الله خيرا و"،
+"end_time": 1945. 36،
+"formatted_timestamp": "32: 06"،
+"highlighted_content": null،
+"id": 23547903،
+"start_time": 1926. 608،
+"url": "https://faqieh. com/ar/media/898676؟ t=1926. 608"
+}،
+{
+"content": "أيضاً اشكر القائمين على هذا المركز المبارك واعضاء هيئه التدريس جزاهم الله خيرا وبارك في جهودهم نبدا ايها الاخوه في الدراسه في الكتاب الذي بين ايدينا"،
+"end_time": 1965. 178،
+"formatted_timestamp": "32: 25"،
+"highlighted_content": null،
+"id": 23547904،
+"start_time": 1945. 36،
+"url": "https://faqieh. com/ar/media/898676؟ t=1945. 36"
+}،
+{
+"content": "وعندنا في هذا المجلس نقسمه إلى ثلاثة أقسام بقي على وقت أذان الظهر ساعة"،
+"end_time": 1978. 992،
+"formatted_timestamp": "32: 45"،
+"highlighted_content": null،
+"id": 23547905،
+"start_time": 1965. 19،
+"url": "https://faqieh. com/ar/media/898676؟ t=1965. 19"
+}،
+{
+"content": "صلاة الظهر واحدة وربع ها أو واحدة الساعة الواحدة يعني بقي ساعة ونصف تقريبا ساعتين"،
+"end_time": 1993. 018،
+"formatted_timestamp": "32: 58"،
+"highlighted_content": null،
+"id": 23547906،
+"start_time": 1978. 992،
+"url": "https://faqieh. com/ar/media/898676؟ t=1978. 992"
+}،
+{
+"content": "واحدة وربع يعني ساعتين إلا ربع ايوه تقريبا فنحن نقسم هذا الوقت وتساعدونني إذا غلطت في الوقت نقسمه إلى ثلاثه اقسام القسم الاول في كتاب الفقه للشيخ عبد الرحمن السعدي"،
+"end_time": 2013. 402،
+"formatted_timestamp": "33: 13"،
+"highlighted_content": null،
+"id": 23547907،
+"start_time": 1993. 414،
+"url": "https://faqieh. com/ar/media/898676؟ t=1993. 414"
+}،
+{
+"content": "والقسم الثاني في كتاب الشيخ سماحه الشيخ صالح الفوزان والقسم الثالث في الاسئله لان الشيخ شيخنا الشيخ محمد الرحماني اخبرني ان الطلبه يحبون الاسئله نعم وهذا يسرني جدا طيب أنا افرح بهذا"،
+"end_time": 2033. 344،
+"formatted_timestamp": "33: 33"،
+"highlighted_content": null،
+"id": 23547908،
+"start_time": 2013. 51،
+"url": "https://faqieh. com/ar/media/898676؟ t=2013. 51"
+}،
+{
+"content": "فما رأيكم بهذا التقسيم الذي قلته لكم مناسب؟ توكلنا على الله"،
+"end_time": 2039. 29،
+"formatted_timestamp": "33: 53"،
+"highlighted_content": null،
+"id": 23547909،
+"start_time": 2033. 344،
+"url": "https://faqieh. com/ar/media/898676؟ t=2033. 344"
+}،
+{
+"content": "طيب نحن قرانا في هذا الكتاب اليوم المقدمه ننتقل الآن إلى ما بعد ذلك قال المؤلف الشيخ عبد الرحمن السعدي رحمه الله تعالى في كتاب الطهاره فصل في المياه"،
+"end_time": 2061. 808،
+"formatted_timestamp": "34: 01"،
+"highlighted_content": null،
+"id": 23547910،
+"start_time": 2041. 958،
+"url": "https://faqieh. com/ar/media/898676؟ t=2041. 958"
+}،
+{
+"content": "قال وأما الصلاة فلها شروط تتقدم عليها شروط صحة الصلاة الشرط يعني يكون متقدم على الشيء لأنه يطلب أن يكون موجودا قبل الشيء"،
+"end_time": 2081. 424،
+"formatted_timestamp": "34: 21"،
+"highlighted_content": null،
+"id": 23547911،
+"start_time": 2061. 808،
+"url": "https://faqieh. com/ar/media/898676؟ t=2061. 808"
+}،
+{
+"content": "فإذا كان معدوما لم ينفع العبادة مثال ذلك دخول الوقت"،
+"end_time": 2091. 456،
+"formatted_timestamp": "34: 41"،
+"highlighted_content": null،
+"id": 23547912،
+"start_time": 2081. 424،
+"url": "https://faqieh. com/ar/media/898676؟ t=2081. 424"
+}،
+{
+"content": "شرط في صحه الصلاه فلو صلى قبل دخول الوقت لم تصح ايش؟ الصلاه من ضمن الشروط الطهاره قال فمنها الطهاره كما قال النبي صلى الله عليه وسلم لا يقبل الله صلاه بغير طهور"،
+"end_time": 2111. 418،
+"formatted_timestamp": "34: 51"،
+"highlighted_content": null،
+"id": 23547913،
+"start_time": 2091. 456،
+"url": "https://faqieh. com/ar/media/898676؟ t=2091. 456"
+}،
+{
+"content": "بضم الطاء لماذا لا نقول لا نقول بغير طهور الطهور بالفتح هو الماء الذي يتوضا به ويطهر به وبالضم هو نفس فعل عباده الوضوء"،
+"end_time": 2130. 746،
+"formatted_timestamp": "35: 11"،
+"highlighted_content": null،
+"id": 23547914،
+"start_time": 2111. 622،
+"url": "https://faqieh. com/ar/media/898676؟ t=2111. 622"
+}،
+{
+"content": "فلو راينا رجلا يتوضا يغسل وجهه ويديه يمسح راسه ويغسل رجليه نقول هذا رجل يقوم بالوضوء الآن بضم الواو وقبل ذلك احضروا له الماء لماذا احضروا الماء قالوا هذا"،
+"end_time": 2150. 656،
+"formatted_timestamp": "35: 30"،
+"highlighted_content": null،
+"id": 23547915،
+"start_time": 2130. 758،
+"url": "https://faqieh. com/ar/media/898676؟ t=2130. 758"
+}،
+{
+"content": "وضوء فتح الواو ومثلها طهور وطهور طيب قوله صلى الله عليه وسلم لا يقبل الله صلاة بغير طهور متفق عليه"،
+"end_time": 2165. 946،
+"formatted_timestamp": "35: 50"،
+"highlighted_content": null،
+"id": 23547916،
+"start_time": 2150. 656،
+"url": "https://faqieh. com/ar/media/898676؟ t=2150. 656"
+}،
+{
+"content": "قال فمن لم يتطهر من الحدث الأكبر والأصغر والنجاسة فلا صلاة له يعني لا تصح صلاته إذا ثلاثة أشياء الأول الحدث الأكبر الحدث الأكبر الجنابة والحدث الأكبر يكون"،
+"end_time": 2192. 41،
+"formatted_timestamp": "36: 10"،
+"highlighted_content": null،
+"id": 23547917،
+"start_time": 2170. 214،
+"url": "https://faqieh. com/ar/media/898676؟ t=2170. 214"
+}،
+{
+"content": "مثل أن يجامع الرجل امرأته سواء أنزل أم لم ينزل أو يخرج منه المني هذا يعتبر أجنب حصلت له جنابه حتى لو كان نائما وكذلك"،
+"end_time": 2211. 744،
+"formatted_timestamp": "36: 32"،
+"highlighted_content": null،
+"id": 23547918،
+"start_time": 2192. 422،
+"url": "https://faqieh. com/ar/media/898676؟ t=2192. 422"
+}،
+{
+"content": "إذا نزل الحيض بالمرأة فإنها تعتبر في حدث أكبر فإذا توقف الدم تماما فقد"،
+"end_time": 2226. 81،
+"formatted_timestamp": "36: 51"،
+"highlighted_content": null،
+"id": 23547919،
+"start_time": 2211. 744،
+"url": "https://faqieh. com/ar/media/898676؟ t=2211. 744"
+}،
+{
+"content": "طهرت لكنها لا تصلي حتى تغتسل لانها قد قام بها حدث اكبر وهو الحيض ثم كذلك يقال ومثله النفاس قال والاصغر والحدث الاصغر وهو"،
+"end_time": 2246. 906،
+"formatted_timestamp": "37: 06"،
+"highlighted_content": null،
+"id": 23547920،
+"start_time": 2226. 918،
+"url": "https://faqieh. com/ar/media/898676؟ t=2226. 918"
+}،
+{
+"content": "يعني ما يوجب الوضوء ولا يوجب الغسل مثل خروج البول والغائط والريح"،
+"end_time": 2258. 298،
+"formatted_timestamp": "37: 28"،
+"highlighted_content": null،
+"id": 23547921،
+"start_time": 2248. 198،
+"url": "https://faqieh. com/ar/media/898676؟ t=2248. 198"
+}،
+{
+"content": "قال والنجاسة يعني لابد ان يتطهر من النجاسة في ثلاث أمور في البدن وفي الثوب وفي البقعة التي يصلي عليها فلابد ان يتخلص من النجاسة"،
+"end_time": 2282. 608،
+"formatted_timestamp": "37: 42"،
+"highlighted_content": null،
+"id": 23547922،
+"start_time": 2262. 854،
+"url": "https://faqieh. com/ar/media/898676؟ t=2262. 854"
+}،
+{
+"content": "في هذه الامور الثلاثه فاذا كانت نجاسه في بدنه على يده اثار البول على يده اثار البول وهو متوضئ قبل ان يصيبه البول ثم أراد يصلي نقول لا لابد تزيل تغسل هذا البول"،
+"end_time": 2302. 362،
+"formatted_timestamp": "38: 02"،
+"highlighted_content": null،
+"id": 23547923،
+"start_time": 2282. 608،
+"url": "https://faqieh. com/ar/media/898676؟ t=2282. 608"
+}،
+{
+"content": "كذلك الغائط وكذلك نقول على الثوب ليس على البدن أيضاً إذا كان على البدن هذا واحد إذا كان على الثوب أيضاً يجب ان يتطهر منه الثالث في البقعه التي يصلي فيها إذا كانت البقعه فيها نجاسه يسجد عليها أو يجلس عليها نقول لا"،
+"end_time": 2325. 744،
+"formatted_timestamp": "38: 22"،
+"highlighted_content": null،
+"id": 23547924،
+"start_time": 2302. 79،
+"url": "https://faqieh. com/ar/media/898676؟ t=2302. 79"
+}،
+{
+"content": "لا بد ان تصلي في مكان طاهر قال والطهاره نوعان احدهما الطهاره بالماء وهي الاصل"،
+"end_time": 2339. 546،
+"formatted_timestamp": "38: 45"،
+"highlighted_content": null،
+"id": 23547925،
+"start_time": 2325. 744،
+"url": "https://faqieh. com/ar/media/898676؟ t=2325. 744"
+}،
+{
+"content": "وهناك طهارة بغير الماء عند العجز عن الماء أو"،
+"end_time": 2349. 242،
+"formatted_timestamp": "39: 01"،
+"highlighted_content": null،
+"id": 23547926،
+"start_time": 2341. 51،
+"url": "https://faqieh. com/ar/media/898676؟ t=2341. 51"
+}،
+{
+"content": "الاعذار الاخرى كما سياتي قال الطهاره بالماء هي الاصل يعني الوضوء يكون بالماء الغسل يكون بالماء الغسل من الجنابه الغسل من الحيض يكون بالماء ازاله النجاسات بالبدن أو بالثوب أو ببقعه تكون بايش؟ بالماء"،
+"end_time": 2369. 232،
+"formatted_timestamp": "39: 09"،
+"highlighted_content": null،
+"id": 23547927،
+"start_time": 2349. 478،
+"url": "https://faqieh. com/ar/media/898676؟ t=2349. 478"
+}،
+{
+"content": "فالماء سبحان الله كما سماه الله عز وجل ها ماء ايش طهورا وانزلنا من السماء ماء طهورا وقال النبي صلى الله عليه وسلم في البحر هو الطهور ماؤه الحل ميتته فالاصل في المطهرات الماء"،
+"end_time": 2391. 194،
+"formatted_timestamp": "39: 29"،
+"highlighted_content": null،
+"id": 23547928،
+"start_time": 2369. 232،
+"url": "https://faqieh. com/ar/media/898676؟ t=2369. 232"
+}،
+{
+"content": "فكل ماء نزل من السماء أو نبع من الأرض فهو طهور يطهر من الأحداث والأخباث ولو تغير لونه"،
+"end_time": 2405. 536،
+"formatted_timestamp": "39: 51"،
+"highlighted_content": null،
+"id": 23547929،
+"start_time": 2391. 526،
+"url": "https://faqieh. com/ar/media/898676؟ t=2391. 526"
+}،
+{
+"content": "أو طعمه أو ريحه بشيء طاهر كما قال النبي صلى الله عليه وسلم إن الماء طهور لا ينجسه شيء رواه أهل السنن وهو صحيح فالماء فيه هذه الخاصية"،
+"end_time": 2424. 986،
+"formatted_timestamp": "40: 05"،
+"highlighted_content": null،
+"id": 23547930،
+"start_time": 2405. 536،
+"url": "https://faqieh. com/ar/media/898676؟ t=2405. 536"
+}،
+{
+"content": "القدرية والشرعية أيضا الحمد لله الذي يعني جعل هذا الماء وخلقه ونعمة كبرى ومنة عظمى"،
+"end_time": 2446. 042،
+"formatted_timestamp": "40: 27"،
+"highlighted_content": null،
+"id": 23547931،
+"start_time": 2427. 174،
+"url": "https://faqieh. com/ar/media/898676؟ t=2427. 174"
+}،
+{
+"content": "ولعلي أخرج قليلا أروح عنكم شيئا يسيرا انظر إلى الإنسان واحتياجاته"،
+"end_time": 2455. 712،
+"formatted_timestamp": "40: 46"،
+"highlighted_content": null،
+"id": 23547932،
+"start_time": 2446. 662،
+"url": "https://faqieh. com/ar/media/898676؟ t=2446. 662"
+}،
+{
+"content": "ما اشد احتياج ننظر هل أنت تحتاج إلى كذا وكذا نعم أنا احتاج حتى اعيش إلى اشياء بدونها اموت طيب نقارن بينها الاول الهواء و"،
+"end_time": 2475. 44،
+"formatted_timestamp": "40: 55"،
+"highlighted_content": null،
+"id": 23547933،
+"start_time": 2455. 712،
+"url": "https://faqieh. com/ar/media/898676؟ t=2455. 712"
+}،
+{
+"content": "الثاني الماء أيها أشد احتياجا الهواء كلاهما لا شك بس أيها أشد لو توقف الهواء عنك دقيقتين هلكت صح"،
+"end_time": 2491. 184،
+"formatted_timestamp": "41: 15"،
+"highlighted_content": null،
+"id": 23547934،
+"start_time": 2475. 44،
+"url": "https://faqieh. com/ar/media/898676؟ t=2475. 44"
+}،
+{
+"content": "لكن الماء لو يتاخر عنك يوم تنتقل إلى اشياء اخرى إذا أنت تحتاج الهواء أكثر انظر إلى رحمه الله كيف الهواء والماء وجدت ان الهواء بذله الله ويسره لك في كل مكان حتى لو تدخل غرفه"،
+"end_time": 2510. 768،
+"formatted_timestamp": "41: 31"،
+"highlighted_content": null،
+"id": 23547935،
+"start_time": 2491. 184،
+"url": "https://faqieh. com/ar/media/898676؟ t=2491. 184"
+}،
+{
+"content": "مغلقه فيها هواء هذا رحمه من الله انك تحتاجه ننتقل بعد ذلك إلى درجه اخرى الماء نحتاجه بدون الماء يعني عده ايام نموت من العطش الماء ام الطعام نجد ان الخبز"،
+"end_time": 2530. 288،
+"formatted_timestamp": "41: 50"،
+"highlighted_content": null،
+"id": 23547936،
+"start_time": 2510. 768،
+"url": "https://faqieh. com/ar/media/898676؟ t=2510. 768"
+}،
+{
+"content": "والاكل واللحم ونحوها هذه اطعمه والماء شراب نجد ان الجسد يحتاج الماء أكثر من ايش الاطعمه وكلها محتاج اليها بدونها يموت لكن احتياجه إلى الماء اشد اليس كذلك وانظر إلى رحمه"،
+"end_time": 2549. 808،
+"formatted_timestamp": "42: 10"،
+"highlighted_content": null،
+"id": 23547937،
+"start_time": 2530. 288،
+"url": "https://faqieh. com/ar/media/898676؟ t=2530. 288"
+}،
+{
+"content": "رحمه الله بالعباد أكثر ما يكون الاطعمه ام الماء أكثر انظر إلى رحمه الله ننتقل درجه اخرى الاطعمه من خبز ولحم ولبن إلى اخره والالبسه اللباس أنت تحتاج اللباس"،
+"end_time": 2569. 328،
+"formatted_timestamp": "42: 29"،
+"highlighted_content": null،
+"id": 23547938،
+"start_time": 2549. 808،
+"url": "https://faqieh. com/ar/media/898676؟ t=2549. 808"
+}،
+{
+"content": "بدون اللباس لو تمشي عريان تستحي من الناس ويعيرك الناس أو تموت من البرد أو الشمس أو الاشياء الضاره بك لكن هذا اللباس حمايه لك لكن ايها أكثر احتياجا الطعام من غذاء"،
+"end_time": 2588. 096،
+"formatted_timestamp": "42: 49"،
+"highlighted_content": null،
+"id": 23547939،
+"start_time": 2569. 328،
+"url": "https://faqieh. com/ar/media/898676؟ t=2569. 328"
+}،
+{
+"content": "ولحم واكل وخبز ام اللباس الطعام أكثر احتياج ولذلك تجد ان الطعام مقارنه باللباس قد وفره الله لك في الزروع والثمار وبهائم بهيمه الانعام فانظر إلى كثره الطعام"،
+"end_time": 2607. 664،
+"formatted_timestamp": "43: 08"،
+"highlighted_content": null،
+"id": 23547940،
+"start_time": 2588. 096،
+"url": "https://faqieh. com/ar/media/898676؟ t=2588. 096"
+}،
+{
+"content": "مقارنة باللباس تجد ان الطعام أكثر طيب ننتقل درجه اخرى هذه الالبسه نحتاجها كلنا وقد سترنا الله والله يديم علينا وعليكم ستره ايها أكثر احتياجا هي ام المراكب كالبغال والحمير والسيارات والدبابات والدراجات والسيكل ايها أكثر احتياجا اللي"،
+"end_time": 2630. 896،
+"formatted_timestamp": "43: 27"،
+"highlighted_content": null،
+"id": 23547941،
+"start_time": 2607. 664،
+"url": "https://faqieh. com/ar/media/898676؟ t=2607. 664"
+}،
+{
+"content": "لباس أكثر ولذلك تجد ان الله سبحانه وتعالى يسر الالبسه والاقمشه من القطن وغيره أكثر من ايش المراكب ثم المراكب والالبسه وما فوقها ايها أكثر احتياجا والدواء أكثر احتياجا"،
+"end_time": 2650. 416،
+"formatted_timestamp": "43: 50"،
+"highlighted_content": null،
+"id": 23547942،
+"start_time": 2630. 896،
+"url": "https://faqieh. com/ar/media/898676؟ t=2630. 896"
+}،
+{
+"content": "أخذ اغلب الناس يعني في صحه مستقره في مرضى نعم لكن عددهم قليل والانسان قد يمرض فالدواء أقل ولكن الله يسره لكن ليس بكثره الطعام والشراب ولا بكثره كذا بدانا بايش؟ هواء ثم"،
+"end_time": 2669. 936،
+"formatted_timestamp": "44: 10"،
+"highlighted_content": null،
+"id": 23547943،
+"start_time": 2650. 416،
+"url": "https://faqieh. com/ar/media/898676؟ t=2650. 416"
+}،
+{
+"content": "الماء ثم الأطعمة ثم الألبسة كلها وفرها الله للعباد لأنهم يحتاجون إليها صح ولا لا؟"،
+"end_time": 2682. 554،
+"formatted_timestamp": "44: 29"،
+"highlighted_content": null،
+"id": 23547944،
+"start_time": 2669. 936،
+"url": "https://faqieh. com/ar/media/898676؟ t=2669. 936"
+}،
+{
+"content": "في شيء أعظم احتياج إليها وقد وفره الله ما هو الهوى قلنا في شيء أعظم أنهم يعرفون ربهم عز وجل فيعبدون وأنهم يعرفون نبيه محمدا صلى الله عليه وسلم فيتبعون"،
+"end_time": 2702. 64،
+"formatted_timestamp": "44: 45"،
+"highlighted_content": null،
+"id": 23547945،
+"start_time": 2685. 318،
+"url": "https://faqieh. com/ar/media/898676؟ t=2685. 318"
+}،
+{
+"content": "وقد أقام الله عز وجل البراهين على الله وعلى أنه الخالق وأقام البراهين على صدق النبي صلى الله عليه وسلم أكثر من الهواء والماء والطعام والشراب واللباس والمساكن وغيرها"،
+"end_time": 2720. 122،
+"formatted_timestamp": "45: 02"،
+"highlighted_content": null،
+"id": 23547946،
+"start_time": 2702. 64،
+"url": "https://faqieh. com/ar/media/898676؟ t=2702. 64"
+}،
+{
+"content": "ففي كل شيء له آية تدل على أنه واحد ولذلك إذا تدبرت في مخلوقات الله عرفت ان لها خالق فآيات دالة على الخالق أكثر توفرا من الهواء لكن أين من يتدبر؟"،
+"end_time": 2740. 506،
+"formatted_timestamp": "45: 20"،
+"highlighted_content": null،
+"id": 23547947،
+"start_time": 2720. 518،
+"url": "https://faqieh. com/ar/media/898676؟ t=2720. 518"
+}،
+{
+"content": "فهمت هذا؟ فحاجه العباد إلى معرفه خالقهم اقوى من حاجتهم للهواء وحاجه العباد إلى معرفه النبي الكريم محمد صلى الله عليه وسلم واتباعه أكثر من الهواء والماء ولذلك براهين"،
+"end_time": 2760. 752،
+"formatted_timestamp": "45: 40"،
+"highlighted_content": null،
+"id": 23547948،
+"start_time": 2740. 998،
+"url": "https://faqieh. com/ar/media/898676؟ t=2740. 998"
+}،
+{
+"content": "ومعجزات النبوه كثيره جدا حسيه ومعنويه وكل الشريعه مشتمله علي البراهين هذا يعني فاصل ونواصل نرجع إلى موضوعنا"،
+"end_time": 2777. 338،
+"formatted_timestamp": "46: 00"،
+"highlighted_content": null،
+"id": 23547949،
+"start_time": 2760. 752،
+"url": "https://faqieh. com/ar/media/898676؟ t=2760. 752"
+}،
+{
+"content": "قال الشيخ: فإن تغير أحد أوصافه بنجاسة فهو نجس يجب اجتنابه"،
+"end_time": 2787. 642،
+"formatted_timestamp": "46: 19"،
+"highlighted_content": null،
+"id": 23547950،
+"start_time": 2779. 462،
+"url": "https://faqieh. com/ar/media/898676؟ t=2779. 462"
+}،
+{
+"content": "يعني متى نتقي الماء فلا نستعمله إذا صار فاسدا إذا صار ايش؟ نجسا أما صار فيه بول أو غائط أو سقط فيه ميت"،
+"end_time": 2807. 856،
+"formatted_timestamp": "46: 28"،
+"highlighted_content": null،
+"id": 23547951،
+"start_time": 2788. 102،
+"url": "https://faqieh. com/ar/media/898676؟ t=2788. 102"
+}،
+{
+"content": "مثل فأر أو قط فأتلفه وأفسده وتعفن ويعرف الفساد بثلاثة أشياء اللون أو الطعم أو الرائحة"،
+"end_time": 2821. 552،
+"formatted_timestamp": "46: 47"،
+"highlighted_content": null،
+"id": 23547952،
+"start_time": 2807. 856،
+"url": "https://faqieh. com/ar/media/898676؟ t=2807. 856"
+}،
+{
+"content": "أما إذا كان الماء كثير جدا كالبحر والنهر فان مكان موت الفار صغير جدا بالنسبه لهذا البحر والماء يغمره ويتلاشى فلا يضره النهر الجاري أو البحر هذا لا يضره"،
+"end_time": 2841. 136،
+"formatted_timestamp": "47: 01"،
+"highlighted_content": null،
+"id": 23547953،
+"start_time": 2821. 552،
+"url": "https://faqieh. com/ar/media/898676؟ t=2821. 552"
+}،
+{
+"content": "لا يضره مثل هذه الامور أما إذا كان اناء صغير مثل هذا قاروره الماء الصغيره هذه وسقط فيها قطره بول نقول خلاص هذا صغير يتنجس بسرعه لا"،
+"end_time": 2860. 656،
+"formatted_timestamp": "47: 21"،
+"highlighted_content": null،
+"id": 23547954،
+"start_time": 2841. 136،
+"url": "https://faqieh. com/ar/media/898676؟ t=2841. 136"
+}،
+{
+"content": "لكن لو كان مثل خزان كبير جدا بركه كبيره سقطت فيها قطره بول نقول لا يضر ما يتاثر لكن لا يجوز لاحد ان يبول كما سياتي لان النبي صلى الله عليه وسلم قال لا يبولن احدكم في الماء الدائم الذي لا يجري"،
+"end_time": 2880. 41،
+"formatted_timestamp": "47: 40"،
+"highlighted_content": null،
+"id": 23547955،
+"start_time": 2860. 656،
+"url": "https://faqieh. com/ar/media/898676؟ t=2860. 656"
+}،
+{
+"content": "لانك إذا قلت لن يؤثر شيء يسير أنا والماء يعني قل لا سياتي غيرك ويفعل مثلك وغيرك يفعل مثلك ثم تصبح ايش؟ محل نجاسه قذرتها على الناس هذا حرام عليك اذيت المسلمين هذا الماء كانوا يشربون منه ويغتسلون منه"،
+"end_time": 2900. 176،
+"formatted_timestamp": "48: 00"،
+"highlighted_content": null،
+"id": 23547956،
+"start_time": 2880. 422،
+"url": "https://faqieh. com/ar/media/898676؟ t=2880. 422"
+}،
+{
+"content": "وجد أفسدته عليه طيب قال والاصل في الاشياء الطهاره والاباحه اللهم لك الحمد اللهم لك الحمد هذا من سعه الشريعه وسماحه الإسلام الاصل في الاشياء ايش؟ الطهاره والاباحه فرق بينهما نعم مثال ذلك جئت تصلي في مكان لا تدري"،
+"end_time": 2926. 384،
+"formatted_timestamp": "48: 20"،
+"highlighted_content": null،
+"id": 23547957،
+"start_time": 2900. 176،
+"url": "https://faqieh. com/ar/media/898676؟ t=2900. 176"
+}،
+{
+"content": "أهو فيه نجاسة أم ليس فيه نجاسة ما نقول الأصل الطهارة"،
+"end_time": 2933. 376،
+"formatted_timestamp": "48: 46"،
+"highlighted_content": null،
+"id": 23547958،
+"start_time": 2926. 384،
+"url": "https://faqieh. com/ar/media/898676؟ t=2926. 384"
+}،
+{
+"content": "جينا نصلي في البر أو جينا نصلي في بقعه في فندق في سفينه ركبنا السفينه نصلي قال واحد يمكن هنا في نجاسه يمكن هنا اناس مشوا نقول اصل ايش؟ الطهاره الاصل الطهاره"،
+"end_time": 2952. 384،
+"formatted_timestamp": "48: 53"،
+"highlighted_content": null،
+"id": 23547959،
+"start_time": 2933. 376،
+"url": "https://faqieh. com/ar/media/898676؟ t=2933. 376"
+}،
+{
+"content": "إلا إذا خالف الأصل شيء رأيناه تحققنا منه يقينا أن هذه نجاسه نقول لا كان نرى مثلا يعني بعينينا نرى بول الكلب على المكان نقول لا هذه نجاسه اتقوها أو ضعوا سجاده أو فرشه فتصلوا فوقها"،
+"end_time": 2972. 186،
+"formatted_timestamp": "49: 12"،
+"highlighted_content": null،
+"id": 23547960،
+"start_time": 2952. 384،
+"url": "https://faqieh. com/ar/media/898676؟ t=2952. 384"
+}،
+{
+"content": "فالاصل الطهاره والاصل أيضاً الاباحه الاصل ايش؟ الاباحه يعني الله عز وجل وسع علينا في المحرمات هي مقصوصه علينا متلوه علينا ما الدليل؟ قال تعالى قل تعالوا اتلوا ما حرم"،
+"end_time": 2991. 984،
+"formatted_timestamp": "49: 32"،
+"highlighted_content": null،
+"id": 23547961،
+"start_time": 2972. 23،
+"url": "https://faqieh. com/ar/media/898676؟ t=2972. 23"
+}،
+{
+"content": "رَبُّكُمْ عَلَيْكُمْ فَبَيَّنَهَا لَنَا قُلْ لَا أَجِدُ فِيمَا أُوحِي إِلَيَّ مُحَرَّمًا عَلَى طَاعِمٍ يَطْعَمُهُ إِلَّا ذَكَرَهَا"،
+"end_time": 3002. 48،
+"formatted_timestamp": "49: 51"،
+"highlighted_content": null،
+"id": 23547962،
+"start_time": 2991. 984،
+"url": "https://faqieh. com/ar/media/898676؟ t=2991. 984"
+}،
+{
+"content": "أن يكون ميتا أو إلى آخره فإذا الأصل أنها مباحه الأمور لكن تأتي تمشي في الطريق في دكاكين مفتوحه وفيها بضائع تقول الأصل إباحه تأخذ لا"،
+"end_time": 3022. 298،
+"formatted_timestamp": "50: 02"،
+"highlighted_content": null،
+"id": 23547963،
+"start_time": 3002. 48،
+"url": "https://faqieh. com/ar/media/898676؟ t=3002. 48"
+}،
+{
+"content": "هذا ليس لك هذا ملك غيرك فالاباحه يعني أنها مباحه فيما خلقه الله عز وجل في البر في كذا أما الاملاك الخاصه فهي املاك لغيرك حتى لو كان غير مسلم لا يجوز لك ان تاخذ منها إلا بالثمن ورضا صاحبها"،
+"end_time": 3043. 034،
+"formatted_timestamp": "50: 23"،
+"highlighted_content": null،
+"id": 23547964،
+"start_time": 3023. 046،
+"url": "https://faqieh. com/ar/media/898676؟ t=3023. 046"
+}،
+{
+"content": "طيب قال فإذا شك المسلم في نجاسة ماء أو ثوب أو بقعة أو غيرها فهو طاهر الشك لا يزيل اليقين الشك لا يزيل الأصل هو اليقين الطهارة خلاص تبقى الطهارة تقول أنا"،
+"end_time": 3065. 2،
+"formatted_timestamp": "50: 45"،
+"highlighted_content": null،
+"id": 23547965،
+"start_time": 3045. 446،
+"url": "https://faqieh. com/ar/media/898676؟ t=3045. 446"
+}،
+{
+"content": "عندي خمسه اثواب ها عندي خمسه اثواب ما ادري يمكن اصابها واحد منها بول أو اصابها كذا أنا كنت اعمل احدها كنت اعمل فيه يا اخي ما ادري كيف الاصل ايش؟ الطهاره البس ما شئت إلا إذا رأيت"،
+"end_time": 3086. 736،
+"formatted_timestamp": "51: 05"،
+"highlighted_content": null،
+"id": 23547966،
+"start_time": 3065. 2،
+"url": "https://faqieh. com/ar/media/898676؟ t=3065. 2"
+}،
+{
+"content": "بعينك تأكدت أن هذا نجاسة قال أو تيقن الطهارة وشك في الحدث فهو طاهر"،
+"end_time": 3098. 138،
+"formatted_timestamp": "51: 26"،
+"highlighted_content": null،
+"id": 23547967،
+"start_time": 3086. 736،
+"url": "https://faqieh. com/ar/media/898676؟ t=3086. 736"
+}،
+{
+"content": "رجل توضأ بعد صلاه المغرب صلى المغرب وتوضأ وجلس ينتظر صلاه العشاء ساعه ونصف أو ساعتين واثناء الحديث وكذا يقول أنا ما ادري هل احدثت أنا بعد المغرب ام لا أنا اتذكر"،
+"end_time": 3118. 192،
+"formatted_timestamp": "51: 38"،
+"highlighted_content": null،
+"id": 23547968،
+"start_time": 3098. 438،
+"url": "https://faqieh. com/ar/media/898676؟ t=3098. 438"
+}،
+{
+"content": "أني متوضئ لكن أنا أشك هل أحدثت أم لم أحدث نقول أنت على طهارة لا تقلق صل"،
+"end_time": 3129. 488،
+"formatted_timestamp": "51: 58"،
+"highlighted_content": null،
+"id": 23547969،
+"start_time": 3118. 192،
+"url": "https://faqieh. com/ar/media/898676؟ t=3118. 192"
+}،
+{
+"content": "على طهارتك لان الاصل ايش؟ الطهاره وشككت في ايش؟ الحدث فتعمل بالاصل يقول الشيخ فاذا تيقن الطهاره وشك في الحدث فهو طاهر حكم ما الدليل عليه؟ قال لقوله صلى الله عليه وسلم"،
+"end_time": 3149. 072،
+"formatted_timestamp": "52: 09"،
+"highlighted_content": null،
+"id": 23547970،
+"start_time": 3129. 488،
+"url": "https://faqieh. com/ar/media/898676؟ t=3129. 488"
+}،
+{
+"content": "في الرجل الذي يخيل اليه أنه يجد شيء في الصلاة لا ينصرف حتى يسمع صوتا أو يجد ريحا متفق عليه"،
+"end_time": 3159. 008،
+"formatted_timestamp": "52: 29"،
+"highlighted_content": null،
+"id": 23547971،
+"start_time": 3149. 072،
+"url": "https://faqieh. com/ar/media/898676؟ t=3149. 072"
+}،
+{
+"content": "هذا حكم النبي صلى الله عليه وسلم ونحن نستجيب لحكمه ونرضى به ونسلم له تسليما وتنشرح صدورا به ولا ناخذ يعني من التشكيكات ولا الوساوس ولا نقبلها فاذا جاء الشيطان يوسوس لنا نقول اعوذ بالله"،
+"end_time": 3178. 608،
+"formatted_timestamp": "52: 39"،
+"highlighted_content": null،
+"id": 23547972،
+"start_time": 3159. 008،
+"url": "https://faqieh. com/ar/media/898676؟ t=3159. 008"
+}،
+{
+"content": "من الشيطان الرجيم ونحن نعمل بحكم النبي صلى الله عليه وسلم النبي صلى الله عليه وسلم سئل عن رجل يقول أنا اجد شيء في الصلاه كيف؟ ما معنى اجد الشيء في الصلاه؟ يعني يقول احس أنه خرج مني شيء احس"،
+"end_time": 3198. 128،
+"formatted_timestamp": "52: 58"،
+"highlighted_content": null،
+"id": 23547973،
+"start_time": 3178. 608،
+"url": "https://faqieh. com/ar/media/898676؟ t=3178. 608"
+}،
+{
+"content": "اشعر كان بطني من اسفل خرج مني ريح احس بهذا فالنبي صلى الله عليه وسلم قطع دابر هذه الاحساسات والوساوس فقال لا ينصرف ابقى في صلاتك ابقى في صلاتك لا تنصرف حتى يسمع"،
+"end_time": 3217. 648،
+"formatted_timestamp": "53: 18"،
+"highlighted_content": null،
+"id": 23547974،
+"start_time": 3198. 128،
+"url": "https://faqieh. com/ar/media/898676؟ t=3198. 128"
+}،
+{
+"content": "صوتا صوت الريح الظرطه قوي معروف أو يجد ايش؟ ريحا ريحها حتى لو لم يسمع الصوت لكنه عرف ريحها حينئذ قد احدث إذا النبي صلى الله عليه وسلم يعطينا قاعده عظيمه في الطهاره في الصلاه"،
+"end_time": 3237. 168،
+"formatted_timestamp": "53: 37"،
+"highlighted_content": null،
+"id": 23547975،
+"start_time": 3217. 648،
+"url": "https://faqieh. com/ar/media/898676؟ t=3217. 648"
+}،
+{
+"content": "فالأصل البقاء على اليقين ولا نستجيب للشكوك والوساوس"،
+"end_time": 3244. 826،
+"formatted_timestamp": "53: 57"،
+"highlighted_content": null،
+"id": 23547976،
+"start_time": 3237. 168،
+"url": "https://faqieh. com/ar/media/898676؟ t=3237. 168"
+}،
+{
+"content": "وأقول لكم بكل صدق مرحلة الشباب الثانوي الجامعة تهجم الوساوس كثيرا في الوضوء تهجم الوساوس في الصلاة الله لا تستجيب"،
+"end_time": 3265. 808،
+"formatted_timestamp": "54: 07"،
+"highlighted_content": null،
+"id": 23547977،
+"start_time": 3247. 846،
+"url": "https://faqieh. com/ar/media/898676؟ t=3247. 846"
+}،
+{
+"content": "لا تستجيب لهذه الوساوس انتبه تقول أنا لابد أخرج حرف الهمزة لابد أخرج حرف الراء أنا ما تأكدت أني نطقت بها سوف أعيدها لا يا أخي الكريم"،
+"end_time": 3281. 146،
+"formatted_timestamp": "54: 25"،
+"highlighted_content": null،
+"id": 23547978،
+"start_time": 3265. 808،
+"url": "https://faqieh. com/ar/media/898676؟ t=3265. 808"
+}،
+{
+"content": "رحمك الله وغفر الله لك رجاء امضي إذا كبرت تكبيرتك صحيحه حتى لو الهمزه سقطت الله عز الغفور الرحيم حتى وللراء سقطت الله غفور رحيم لا تجلس تعيد وتزيد لانك إذا اطعت نفسك"،
+"end_time": 3301. 136،
+"formatted_timestamp": "54: 41"،
+"highlighted_content": null،
+"id": 23547979،
+"start_time": 3281. 222،
+"url": "https://faqieh. com/ar/media/898676؟ t=3281. 222"
+}،
+{
+"content": "واستجبت لها الآن سوف يأتيك الشيطان مرة ثانية ولا يتركك حتى تكره الصلاة"،
+"end_time": 3310. 778،
+"formatted_timestamp": "55: 01"،
+"highlighted_content": null،
+"id": 23547980،
+"start_time": 3301. 136،
+"url": "https://faqieh. com/ar/media/898676؟ t=3301. 136"
+}،
+{
+"content": "حتى تكره الوضوء فرجاء من ابتلي بشيء من هذا فليستعن بالله يستعين بالله عز وجل ويدعوه ان الله يعافيه من الوسواس و وليمضي في اموره اعزم وتوكل على الله رحيم الله لا يريد ان يعذبك"،
+"end_time": 3330. 736،
+"formatted_timestamp": "55: 10"،
+"highlighted_content": null،
+"id": 23547981،
+"start_time": 3310. 982،
+"url": "https://faqieh. com/ar/media/898676؟ t=3310. 982"
+}،
+{
+"content": "فقد راينا بعض الاخوه اذكر واحدا في الرياض من جيراني من طلاب العلم في الثانوي هذه المرحله سبحان الله مع اكتمال الجسم والافرازات في الجسم يبدا الانسان لا يضبط نفسه ومشاعره"،
+"end_time": 3350. 256،
+"formatted_timestamp": "55: 30"،
+"highlighted_content": null،
+"id": 23547982،
+"start_time": 3330. 736،
+"url": "https://faqieh. com/ar/media/898676؟ t=3330. 736"
+}،
+{
+"content": "دائره فكان هذا الرجل المسكين جاري ياتيني بعد صلاه الفجر ولم يصلي مع أنه مستيقظ يقول ما عرفت اتوضا ما ادري كيف نويت ان اتوضا ثم قطعت نيتي ايش قطعت نيتي؟ قال أنا قلت"،
+"end_time": 3369. 776،
+"formatted_timestamp": "55: 50"،
+"highlighted_content": null،
+"id": 23547983،
+"start_time": 3350. 256،
+"url": "https://faqieh. com/ar/media/898676؟ t=3350. 256"
+}،
+{
+"content": "أنا ولد تعال يا ولدي اسمه عمار الله يحفظه فأتي معه"،
+"end_time": 3376. 314،
+"formatted_timestamp": "56: 09"،
+"highlighted_content": null،
+"id": 23547984،
+"start_time": 3369. 776،
+"url": "https://faqieh. com/ar/media/898676؟ t=3369. 776"
+}،
+{
+"content": "هذا الميضا يقول كيف اتوضأ؟ اصبر لازم انوي لا يا اخي هذا عذاب لا تعذب نفسك ثم ناخذ قليلا يتوضأ ثم يقول أنا ما ادري توضأت ام لا أنا كذا أنا كذا والله هذا اعرفه"،
+"end_time": 3396. 41،
+"formatted_timestamp": "56: 16"،
+"highlighted_content": null،
+"id": 23547985،
+"start_time": 3376. 422،
+"url": "https://faqieh. com/ar/media/898676؟ t=3376. 422"
+}،
+{
+"content": "فلماذا؟ قد يكون مرض يحتاج إلى دواء في المستشفى بعض الامراض وقد يكون هو بسبب الوسواس نعوذ بالله منه والنبي صلى الله عليه وسلم أمر بالاستعاذه منه وامر إلا تستجيب له"،
+"end_time": 3416. 544،
+"formatted_timestamp": "56: 36"،
+"highlighted_content": null،
+"id": 23547986،
+"start_time": 3396. 774،
+"url": "https://faqieh. com/ar/media/898676؟ t=3396. 774"
+}،
+{
+"content": "فنقول سمعنا واطعنا فلا وربك لا يؤمنون ها هو صاحب الشرع ورسول رب العالمين صلى الله وسلم عليه ما ناتي نعارض نقول لا أنا ما طهرت أنا اشك أنا كذا خذ بالتيسير خذ بسماحه الدين"،
+"end_time": 3436. 08،
+"formatted_timestamp": "56: 56"،
+"highlighted_content": null،
+"id": 23547987،
+"start_time": 3416. 544،
+"url": "https://faqieh. com/ar/media/898676؟ t=3416. 544"
+}،
+{
+"content": "فكم واحد يتوضا يجلس في الحمام يتوضا ساعتين لماذا؟ مسكين لانه استجاب للوسواس آخر الله اكبر ولا في الفاتحه غيري المخطوط لا"،
+"end_time": 3455. 898،
+"formatted_timestamp": "57: 16"،
+"highlighted_content": null،
+"id": 23547988،
+"start_time": 3436. 08،
+"url": "https://faqieh. com/ar/media/898676؟ t=3436. 08"
+}،
+{
+"content": "ما الحل؟ انتبه ان نحن لا نضحك من هذا لان هذا مبتلى ونخاف نخاف على انفسنا أو على اولادنا واحبابنا وانما الحل نعلمه وناخذ بيده أنه لا يوسوس ويمضي حتى لو وجد خطا نقول الله يرحمك ويغفر لك"،
+"end_time": 3475. 728،
+"formatted_timestamp": "57: 35"،
+"highlighted_content": null،
+"id": 23547989،
+"start_time": 3455. 942،
+"url": "https://faqieh. com/ar/media/898676؟ t=3455. 942"
+}،
+{
+"content": "لا تظن ان الله سيعذبك لا تظن ان الله سيعذبك لا تظن بالله ظن السوء امضي قال أنا هذا ما غسلته لازم نقول لا الله رحيم بك امضي حتى لو ما غسل امشي حتى يشفى من هذا الوسواس فهي مرحله عمريه"،
+"end_time": 3495. 28،
+"formatted_timestamp": "57: 55"،
+"highlighted_content": null،
+"id": 23547990،
+"start_time": 3475. 728،
+"url": "https://faqieh. com/ar/media/898676؟ t=3475. 728"
+}،
+{
+"content": "إذا تجاوزها سلم كل حياته يسلم يرتاح في كل حياته وإذا لم يتجاوزها بالوسوسة ماذا يحدث له كل حياته يتعب"،
+"end_time": 3509. 76،
+"formatted_timestamp": "58: 15"،
+"highlighted_content": null،
+"id": 23547991،
+"start_time": 3495. 28،
+"url": "https://faqieh. com/ar/media/898676؟ t=3495. 28"
+}،
+{
+"content": "ولذلك انظر على سبيل المثال يعني ذكر ابن القيم هذه المسائل في إغاثه اللهفان من مصايد الشيطان سمعتم عن هذا الكتاب؟ إغاثه اللهفان من مصايد الشيطان ذكر الوسواس أنه من مصايد الشيطان أطلت قليلا لعظم الحاجه له"،
+"end_time": 3529. 328،
+"formatted_timestamp": "58: 29"،
+"highlighted_content": null،
+"id": 23547992،
+"start_time": 3509. 76،
+"url": "https://faqieh. com/ar/media/898676؟ t=3509. 76"
+}،
+{
+"content": "يقول أن واحدا منهم يقول إذا جاء يسلم في الصلاة السلام... السلام..."،
+"end_time": 3538. 176،
+"formatted_timestamp": "58: 49"،
+"highlighted_content": null،
+"id": 23547993،
+"start_time": 3529. 328،
+"url": "https://faqieh. com/ar/media/898676؟ t=3529. 328"
+}،
+{
+"content": "السلام يقول هكذا ما يستطيع يسلم بسبب ايش؟ الوسواس يقول ما قلت جيدا فجاء يستفتي عند واحد وقال يا استاذ يا شيخ أنا إذا جئت اقول السلام عليكم ورحمه الله لا استطيع ان اقول قال ها أنت قلتها الآن في"،
+"end_time": 3557. 872،
+"formatted_timestamp": "58: 58"،
+"highlighted_content": null،
+"id": 23547994،
+"start_time": 3538. 176،
+"url": "https://faqieh. com/ar/media/898676؟ t=3538. 176"
+}،
+{
+"content": "سؤالك ها أنت قلتها في سؤالك فإذا يعني بعضهم يوسوس في حرف أو في شيء ثم بقية الصلاة ماذا يفعل؟ ماذا يفعل؟"،
+"end_time": 3572. 448،
+"formatted_timestamp": "59: 17"،
+"highlighted_content": null،
+"id": 23547995،
+"start_time": 3557. 872،
+"url": "https://faqieh. com/ar/media/898676؟ t=3557. 872"
+}،
+{
+"content": "افعل هكذا نقول له في أول فنسأل الله ان ينجينا واياكم وانا والله اقول هذا الكلام لاهميته لان الوسواس إذا دخل الشاب أو الشابه اتعبها"،
+"end_time": 3587. 034،
+"formatted_timestamp": "59: 32"،
+"highlighted_content": null،
+"id": 23547996،
+"start_time": 3572. 448،
+"url": "https://faqieh. com/ar/media/898676؟ t=3572. 448"
+}،
+{
+"content": "قال الشيخ رحمه الله باب الانيه وجميع الاواني مباحه إلا انيه الذهب والفضه وما فيه شيء منهما إلا اليسير من الفضه للحاجه لقوله صلى الله عليه وسلم لا تشربوا في انيه الذهب والفضه ولا تاكلوا في"،
+"end_time": 3609. 008،
+"formatted_timestamp": "59: 49"،
+"highlighted_content": null،
+"id": 23547997،
+"start_time": 3589. 254،
+"url": "https://faqieh. com/ar/media/898676؟ t=3589. 254"
+}،
+{
+"content": "زحافها فإنها لهم في الدنيا ولكم في الآخرة متفق عليه"،
+"end_time": 3615. 802،
+"formatted_timestamp": "1: 00: 09"،
+"highlighted_content": null،
+"id": 23547998،
+"start_time": 3609. 008،
+"url": "https://faqieh. com/ar/media/898676؟ t=3609. 008"
+}،
+{
+"content": "هذا الحديث العظيم يتعلق بالاواني انيه الذهب وانيه الفضه الانيه معروفه ما يشرب به ما يوضع فيه المرق ما يوضع فيه الماء ويدخل فيها الكأس والفنجان"،
+"end_time": 3635. 84،
+"formatted_timestamp": "1: 00: 16"،
+"highlighted_content": null،
+"id": 23547999،
+"start_time": 3616. 07،
+"url": "https://faqieh. com/ar/media/898676؟ t=3616. 07"
+}،
+{
+"content": "و.. ها؟ أيش تسوونها أنتم؟ الكوب الكؤوس الصغيره فناجيل أو كبيره بياله أو إلى اخره هذه تسمى اواني تسمى اواني فيحرم استعمال الذهب والفضه فيها الاواني قديما إذا انشطرت ليس عندهم اواني كثيره فالفضه لها"،
+"end_time": 3661. 008،
+"formatted_timestamp": "1: 00: 35"،
+"highlighted_content": null،
+"id": 23548000،
+"start_time": 3635. 84،
+"url": "https://faqieh. com/ar/media/898676؟ t=3635. 84"
+}،
+{
+"content": "خاصيه يجوز صب الفضه القليله اليسيره لاصلاح الكسر واذا لم يحتج اليها لا يجوز هذا فقط جائز للحاجه والحمد لله الآن الاواني متوفره ولا نحتاج إلى هذا لكن لو وجدت للحاجه"،
+"end_time": 3680. 56،
+"formatted_timestamp": "1: 01: 01"،
+"highlighted_content": null،
+"id": 23548001،
+"start_time": 3661. 008،
+"url": "https://faqieh. com/ar/media/898676؟ t=3661. 008"
+}،
+{
+"content": "فهذه اليسير مرخص فيه والعقوبة شديدة جدا أنها يعني"،
+"end_time": 3692. 416،
+"formatted_timestamp": "1: 01: 20"،
+"highlighted_content": null،
+"id": 23548002،
+"start_time": 3680. 56،
+"url": "https://faqieh. com/ar/media/898676؟ t=3680. 56"
+}،
+{
+"content": " لا يشرب أو من شرب في انيه الذهب ولم يشرب بها في الاخره، وهل هذا معناه أنه يحرم من دخول الجنه فلا يشربها أو أنه يمنع منها في الجنه فلا يتنعم بها وينقص نعيمه؟"،
+"end_time": 3712. 282،
+"formatted_timestamp": "1: 01: 32"،
+"highlighted_content": null،
+"id": 23548003،
+"start_time": 3692. 416،
+"url": "https://faqieh. com/ar/media/898676؟ t=3692. 416"
+}،
+{
+"content": "على كل حال هذا يدل على أنها من كبائر ايش؟ الذنوب الشرب في انيه الذهب والحكمه الشريعه معلله بالحكم بعض الحكم تظهر لنا وبعضها قد لا تظهر لنا لكن مما يظهر لنا أنه والله أعلم"،
+"end_time": 3732. 08،
+"formatted_timestamp": "1: 01: 52"،
+"highlighted_content": null،
+"id": 23548004،
+"start_time": 3712. 326،
+"url": "https://faqieh. com/ar/media/898676؟ t=3712. 326"
+}،
+{
+"content": "أنها من علامات الاستكبار والكبر والترفع عن الناس وكسر قلوب الفقراء"،
+"end_time": 3742. 074،
+"formatted_timestamp": "1: 02: 12"،
+"highlighted_content": null،
+"id": 23548005،
+"start_time": 3732. 08،
+"url": "https://faqieh. com/ar/media/898676؟ t=3732. 08"
+}،
+{
+"content": "وأيضا إضاعة المال فيما لا فائدة فيه بدل ما يكون في شيء ينفع وضع في شيء لا أثر له"،
+"end_time": 3753. 21،
+"formatted_timestamp": "1: 02: 22"،
+"highlighted_content": null،
+"id": 23548006،
+"start_time": 3742. 214،
+"url": "https://faqieh. com/ar/media/898676؟ t=3742. 214"
+}،
+{
+"content": "قال: باب الاستنجاء وآداب قضاء الحاجة انظر إلى يعني عظم شأن الشريعه الاسلاميه حتى قضاء الحاجه جاءت الشريعه بتعليمنا هذا الامر فما تركنا النبي صلى الله عليه وسلم إلا على البيضاء ليلها كنهارها لا يزيغ عنها إلا هالك وما ترك شيء نحتاج اليه"،
+"end_time": 3783. 888،
+"formatted_timestamp": "1: 02: 36"،
+"highlighted_content": null،
+"id": 23548007،
+"start_time": 3756. 422،
+"url": "https://faqieh. com/ar/media/898676؟ t=3756. 422"
+}،
+{
+"content": "إلا علمنا اياه اللهم صل وسلم عليه اليوم اكملت لكم دينكم واتممت عليكم نعمتي ورضيت لكم الإسلام دينا فجميع ما يحتاجه العباد في حياتهم ودينهم وما يصلحهم بين لهم حتى يعني يعملوا به"،
+"end_time": 3803. 408،
+"formatted_timestamp": "1: 03: 03"،
+"highlighted_content": null،
+"id": 23548008،
+"start_time": 3783. 888،
+"url": "https://faqieh. com/ar/media/898676؟ t=3783. 888"
+}،
+{
+"content": "فينجو في الاخره من النار قال يستحب إذا دخل الخلاء ان يقدم رجله اليسرى ويقول بسم الله اللهم اني اعوذ بك من الخبث والخبائث نحن يا اخوتي لا نتوسع في الشرح لاجل ان الوقت ضيق ما عندنا وقت كثير"،
+"end_time": 3822. 928،
+"formatted_timestamp": "1: 03: 23"،
+"highlighted_content": null،
+"id": 23548009،
+"start_time": 3803. 408،
+"url": "https://faqieh. com/ar/media/898676؟ t=3803. 408"
+}،
+{
+"content": "فنحن نقتصر على الاشياء العامه أما التفصيل أنتم ما شاء الله هنا أنا جئت بين احضان العلماء هنا وعندكم من العلماء من يتوسع في جميع هذه التفاصيل ويشرحها شرحا قد لا نجده في جامعاتنا"،
+"end_time": 3842. 48،
+"formatted_timestamp": "1: 03: 42"،
+"highlighted_content": null،
+"id": 23548010،
+"start_time": 3822. 928،
+"url": "https://faqieh. com/ar/media/898676؟ t=3822. 928"
+}،
+{
+"content": "ولذلك قلت لكم اليوم في درس الفجر احمدوا الله على هذه النعمه التي أنتم فيها ولكن جدوا واجتهدوا واضبطوا العلم قال واذا خرج منه يعني من الخلاء قدم اليمنى وقال غفرانك الحمد لله الذي اذهب عني الاذى وع"،
+"end_time": 3862. 032،
+"formatted_timestamp": "1: 04: 02"،
+"highlighted_content": null،
+"id": 23548011،
+"start_time": 3842. 48،
+"url": "https://faqieh. com/ar/media/898676؟ t=3842. 48"
+}،
+{
+"content": "قال ويعتمد في جلوسه على رجله اليسرى وينصب اليمنى ويستتر بحائط أو غيره ويبعد ان كان في الفضاء يعني إذا كان في الصحراء يبتعد حتى لا يراه الناس هذا كان من فعل النبي صلى الله عليه وسلم أما إذا كان في العمران في"،
+"end_time": 3881. 552،
+"formatted_timestamp": "1: 04: 22"،
+"highlighted_content": null،
+"id": 23548012،
+"start_time": 3862. 032،
+"url": "https://faqieh. com/ar/media/898676؟ t=3862. 032"
+}،
+{
+"content": "البيوت داخل البلد فيكفي ان يدخل الكنيف ويغلق على نفسه الكنيف هو نسميه الآن الحمام أو دوره المياه لكن انبه كلمه الحمام مستعمله الآن غير الحمام المستعمله عند الفقهاء الحمام قديما"،
+"end_time": 3901. 072،
+"formatted_timestamp": "1: 04: 41"،
+"highlighted_content": null،
+"id": 23548013،
+"start_time": 3881. 552،
+"url": "https://faqieh. com/ar/media/898676؟ t=3881. 552"
+}،
+{
+"content": "إذا قرات في كتب الفقه الحمام هو مكان لاغتسال فقط وليس مكان لقضاء الحاجه فيدخلون الحمام أو ما حكم استعمال الحمام إذا كان المتكلم بهذا قبل 100 سنه هذا يقصدون به اماكن الاغتسال ففي بعض"،
+"end_time": 3920. 592،
+"formatted_timestamp": "1: 05: 01"،
+"highlighted_content": null،
+"id": 23548014،
+"start_time": 3901. 072،
+"url": "https://faqieh. com/ar/media/898676؟ t=3901. 072"
+}،
+{
+"content": "البلدان يوجد حمامات عامه لانه المكان بارد يكون برد شديد والناس ليس عندهم ما يسخنون به الماء فيحتاجون إلى هذه الاماكن يدخلونها يجدون الماء مسخن ودافئ وجاهز فيدخلون هذا المكان يسمي"،
+"end_time": 3940. 112،
+"formatted_timestamp": "1: 05: 20"،
+"highlighted_content": null،
+"id": 23548015،
+"start_time": 3920. 592،
+"url": "https://faqieh. com/ar/media/898676؟ t=3920. 592"
+}،
+{
+"content": "حمام ليس فيه بول ولا غائط ومع ذلك يكره الصلاة فيه ويمنع من الصلاة فيه لأنه قد تلابسه ايش النجاسات والقاذورات هذا يسمى الذي قضاء الحاجة الذي فيه البغل والغائط يسمى قديما ايش الكنيف"،
+"end_time": 3964. 784،
+"formatted_timestamp": "1: 05: 40"،
+"highlighted_content": null،
+"id": 23548016،
+"start_time": 3940. 112،
+"url": "https://faqieh. com/ar/media/898676؟ t=3940. 112"
+}،
+{
+"content": "جمعها كنف قال: ولا يحل له أن يقضي حاجته في طريق أو محل جلوس الناس أو تحت الأشجار المثمرة أو في محل يؤذي به الناس لأن النبي صلى الله عليه وسلم قال اتقوا اللعانين"،
+"end_time": 3990. 064،
+"formatted_timestamp": "1: 06: 04"،
+"highlighted_content": null،
+"id": 23548017،
+"start_time": 3964. 784،
+"url": "https://faqieh. com/ar/media/898676؟ t=3964. 784"
+}،
+{
+"content": "ولأن هذا فيه أذى عظيم للمؤمنين والمسلمين والذين يؤذون المؤمنين والمؤمنات بغير ما اكتسبوا فقد احتملوا بهتانا وإثما مبينا ومن الأذى أنك تتغوط في الطريق الذي يمشي فيه الناس هذا أذى عظيم"،
+"end_time": 4011. 152،
+"formatted_timestamp": "1: 06: 30"،
+"highlighted_content": null،
+"id": 23548018،
+"start_time": 3990. 064،
+"url": "https://faqieh. com/ar/media/898676؟ t=3990. 064"
+}،
+{
+"content": "كذلك البول إذا كان اشجار مثمره الاشجار على نوعين في شيء مثمر وفي شيء غير مثمر الذي غير مثمر يعني هذا يعني يكون اهون إلا إذا كان يستخدم ظل إذا كان"،
+"end_time": 4030. 672،
+"formatted_timestamp": "1: 06: 51"،
+"highlighted_content": null،
+"id": 23548019،
+"start_time": 4011. 152،
+"url": "https://faqieh. com/ar/media/898676؟ t=4011. 152"
+}،
+{
+"content": "كان له ظل فلا يجوز أما إذا لم يكن هكذا فيجوز محل جلوس الناس لهم مجلس يجلسون فيه في الضحى مثلا فياتي واحد الصباح يتغوط فيه هذا يستحق اللعنه هذا"،
+"end_time": 4050. 192،
+"formatted_timestamp": "1: 07: 10"،
+"highlighted_content": null،
+"id": 23548020،
+"start_time": 4030. 672،
+"url": "https://faqieh. com/ar/media/898676؟ t=4030. 672"
+}،
+{
+"content": "يستحق اللعنه وهذا كبير من كبائر الذنوب ونستفيد من هذا قاعده الشريعه في حفظ المصالح العامه للناس الطرق الجسور القطارات المطارات الاسواق الممتلكات العامه"،
+"end_time": 4069. 712،
+"formatted_timestamp": "1: 07: 30"،
+"highlighted_content": null،
+"id": 23548021،
+"start_time": 4050. 192،
+"url": "https://faqieh. com/ar/media/898676؟ t=4050. 192"
+}،
+{
+"content": "المدارس المساجد الجسور إلى اخره اشياء كثيره في المجتمع أي اذى يحصل لها سيكون اذى على اناس كثيرين فيحرم الافساد فيها ويحرم اتلاف"،
+"end_time": 4089. 232،
+"formatted_timestamp": "1: 07: 49"،
+"highlighted_content": null،
+"id": 23548022،
+"start_time": 4069. 712،
+"url": "https://faqieh. com/ar/media/898676؟ t=4069. 712"
+}،
+{
+"content": "ويحرم تقذيرها هذه قاعده عظيمه نستفيدها من هذا الحكم الشرعي ولهذا من سماحه الإسلام وحكم الشريعه الاسلاميه أنها اتت بمنع كل ما يضر بالمجتمع"،
+"end_time": 4108. 986،
+"formatted_timestamp": "1: 08: 09"،
+"highlighted_content": null،
+"id": 23548023،
+"start_time": 4089. 232،
+"url": "https://faqieh. com/ar/media/898676؟ t=4089. 232"
+}،
+{
+"content": "وكل ما يفسد أمر الناس أو يضايقهم أو يؤذيهم هو حرام في الشريعة الإسلامية واضح نستفيد من هذا"،
+"end_time": 4119. 322،
+"formatted_timestamp": "1: 08: 29"،
+"highlighted_content": null،
+"id": 23548024،
+"start_time": 4109. 734،
+"url": "https://faqieh. com/ar/media/898676؟ t=4109. 734"
+}،
+{
+"content": "قال ولا يستقبل القبله أو يستدبرها حال قضاء الحاجه لقوله صلى الله عليه وسلم إذا اتيتم الغائط فلا تستقبلوا القبله بغائط ولا بول ولا تستدبروها ولكن شرقوا أو غربوا متفق عليه لان النبي صلى الله عليه وسلم لما قال هذا الحديث"،
+"end_time": 4141. 904،
+"formatted_timestamp": "1: 08: 42"،
+"highlighted_content": null،
+"id": 23548025،
+"start_time": 4122. 15،
+"url": "https://faqieh. com/ar/media/898676؟ t=4122. 15"
+}،
+{
+"content": "في المدينة والمدينة القبلة بالنسبة للمدينة هي الجنوب إذا أرادوا أن يصلوا لمكة يصلون جهة ايش الجنوب"،
+"end_time": 4155. 456،
+"formatted_timestamp": "1: 09: 01"،
+"highlighted_content": null،
+"id": 23548026،
+"start_time": 4141. 904،
+"url": "https://faqieh. com/ar/media/898676؟ t=4141. 904"
+}،
+{
+"content": "ولذلك يقول شرقوا أو غربوا يعني أنت إذا جلست لقضاء الحاجة يكون وجهك للشرق أو يكون وجهك لايش؟ للغرب هذا لا بأس به أما إذا صار وجهك للشمال بيت المقدس الشمال مدينة"،
+"end_time": 4175. 344،
+"formatted_timestamp": "1: 09: 15"،
+"highlighted_content": null،
+"id": 23548027،
+"start_time": 4155. 456،
+"url": "https://faqieh. com/ar/media/898676؟ t=4155. 456"
+}،
+{
+"content": "فحينئذ الكعبه خلف ظهرك أو العكس إذا اتجهت للكعبه تكون في وجهك إذا اتجهت جنوب طيب الآن نحن القبله هنا في هذا البلد أين؟ الشرق ولا الغرب؟ الغرب ولهذا نقول يعني لا يستقبل الغرب ولا"،
+"end_time": 4195. 088،
+"formatted_timestamp": "1: 09: 35"،
+"highlighted_content": null،
+"id": 23548028،
+"start_time": 4175. 344،
+"url": "https://faqieh. com/ar/media/898676؟ t=4175. 344"
+}،
+{
+"content": "يستدبره وإنما الشمال أو الجنوب والمسألة فيها تفاصيل كثيرة لا نخوض فيها"،
+"end_time": 4204. 986،
+"formatted_timestamp": "1: 09: 55"،
+"highlighted_content": null،
+"id": 23548029،
+"start_time": 4195. 088،
+"url": "https://faqieh. com/ar/media/898676؟ t=4195. 088"
+}،
+{
+"content": "قال: فإذا قضى حاجته استجمر بثلاثة أحجار ونحوها تنقي المحل ثم استنجى بالماء ويكفي الاقتصار على أحدهما"،
+"end_time": 4221. 984،
+"formatted_timestamp": "1: 10: 07"،
+"highlighted_content": null،
+"id": 23548030،
+"start_time": 4207. 942،
+"url": "https://faqieh. com/ar/media/898676؟ t=4207. 942"
+}،
+{
+"content": "لإزالة النجاسة من البول أو الغائط ثلاث أحوال الأول بالحجارة وما قام مقام الحجارة مثل المناديل أو الورق الناشف ونحوها"،
+"end_time": 4240. 602،
+"formatted_timestamp": "1: 10: 21"،
+"highlighted_content": null،
+"id": 23548031،
+"start_time": 4221. 984،
+"url": "https://faqieh. com/ar/media/898676؟ t=4221. 984"
+}،
+{
+"content": "الورق هذا منديل إذا كان رطب ما يصلح إذا كان ناشف يصلح والاوراق الناشفه التي ليس فيها ذكر الله اوراق فارغه أو تعرفون الورقه الورق تعرفون ما يكتب عليه مثل هذا"،
+"end_time": 4260. 592،
+"formatted_timestamp": "1: 10: 40"،
+"highlighted_content": null،
+"id": 23548032،
+"start_time": 4240. 838،
+"url": "https://faqieh. com/ar/media/898676؟ t=4240. 838"
+}،
+{
+"content": "إذا كان ليس في كتابه هذا أيضاً يزيل القذر وكذلك الحجر وهي الاستجمار هذا الاستجمار بالحجر وما يقوم ايش؟ مقام الحجر النوع الثاني الاستنجاء بالماء"،
+"end_time": 4280. 346،
+"formatted_timestamp": "1: 11: 00"،
+"highlighted_content": null،
+"id": 23548033،
+"start_time": 4260. 592،
+"url": "https://faqieh. com/ar/media/898676؟ t=4260. 592"
+}،
+{
+"content": "الثالث هو الذي ابتدأه الشيخ وهو أن يجمع بينهما أن يبدأ بالحجارة ثلاثة أحجار"،
+"end_time": 4293. 312،
+"formatted_timestamp": "1: 11: 22"،
+"highlighted_content": null،
+"id": 23548034،
+"start_time": 4282. 15،
+"url": "https://faqieh. com/ar/media/898676؟ t=4282. 15"
+}،
+{
+"content": "أو نحوها قلنا يعني مثل المناديل وكذا ثم بعد ذلك يتبعه الماء من أين أخذوا هذا؟ من الآية التي نزلت في سورة التوبة"،
+"end_time": 4311. 29،
+"formatted_timestamp": "1: 11: 33"،
+"highlighted_content": null،
+"id": 23548035،
+"start_time": 4293. 312،
+"url": "https://faqieh. com/ar/media/898676؟ t=4293. 312"
+}،
+{
+"content": "أنا السؤال موجه لكم أين الايه التي نزلت في سوره التوبه فيها تعلق بهذا الموضوع الله يفتح عليك يا حبيبي الله يفتح عليك قال الله عز وجل في شان أهل قباء رضي الله عنهم فيه رجال يحبون"،
+"end_time": 4332. 304،
+"formatted_timestamp": "1: 11: 52"،
+"highlighted_content": null،
+"id": 23548036،
+"start_time": 4312. 39،
+"url": "https://faqieh. com/ar/media/898676؟ t=4312. 39"
+}،
+{
+"content": "أن يتطهروا والله يحب المتطهرين وورد في سبب النزول أنهم قالوا إننا نستجمر بالحجاره ثم نتبعها بالماء رضي الله عنهم وأرضاهم قال ويكفي الاقتصار على أحدهما كما تقدم يعني الاستجمار"،
+"end_time": 4351. 984،
+"formatted_timestamp": "1: 12: 12"،
+"highlighted_content": null،
+"id": 23548037،
+"start_time": 4332. 304،
+"url": "https://faqieh. com/ar/media/898676؟ t=4332. 304"
+}،
+{
+"content": "بالحجارة يكفي لكن يشترط ان ينقي المحل كيف ينقي المحل؟ يعني مكان خروج الغائط يكون أقل شيء ثلاث احجار الحجر الثالث يكون نقي يخرج نقيا ليس فيه اثر الغائط إذا تكفي الثلاثه"،
+"end_time": 4374. 192،
+"formatted_timestamp": "1: 12: 31"،
+"highlighted_content": null،
+"id": 23548038،
+"start_time": 4351. 984،
+"url": "https://faqieh. com/ar/media/898676؟ t=4351. 984"
+}،
+{
+"content": "ما كفى خرج الغائط في الثالث شيء من اثار الغائط في الثالث يزيد ها خمسه ما يزيد واحد لازم يقطعها على وتر كما قال النبي صلى الله عليه وسلم يقطعها على وتر يزيد خمسه فاذا الخامس ظهر معه اثر"،
+"end_time": 4393. 712،
+"formatted_timestamp": "1: 12: 54"،
+"highlighted_content": null،
+"id": 23548039،
+"start_time": 4374. 192،
+"url": "https://faqieh. com/ar/media/898676؟ t=4374. 192"
+}،
+{
+"content": "ما نقل المحل يعني بقي اثر غائط يزيد اثنين سبعه هذا يعني أو تسعه لكن إذا كان يعني هذا مثل البول لا ينقطع فيه أحياناً مرض اسمه سلس البول فهذا"،
+"end_time": 4413. 232،
+"formatted_timestamp": "1: 13: 13"،
+"highlighted_content": null،
+"id": 23548040،
+"start_time": 4393. 712،
+"url": "https://faqieh. com/ar/media/898676؟ t=4393. 712"
+}،
+{
+"content": "يستجمر ثم يغطي الذكر بشيء ولا يضره السلس البول حتى تنتهي وقت الصلاة هذه أحكام سلس البول"،
+"end_time": 4426. 362،
+"formatted_timestamp": "1: 13: 33"،
+"highlighted_content": null،
+"id": 23548041،
+"start_time": 4413. 232،
+"url": "https://faqieh. com/ar/media/898676؟ t=4413. 232"
+}،
+{
+"content": "قال: ولا يستجمر بالروث والعظام كما نهى النبي عنه صلى الله عليه وسلم وكذلك كل ماله حرمة الروث"،
+"end_time": 4441. 952،
+"formatted_timestamp": "1: 13: 47"،
+"highlighted_content": null،
+"id": 23548042،
+"start_time": 4427. 718،
+"url": "https://faqieh. com/ar/media/898676؟ t=4427. 718"
+}،
+{
+"content": "ما يخرج منها بهيمه الانعام من الغنم أو البقر أو الابل هذا لا يجوز ان يستجمر به الثاني العظام عظام خروف أو عظام بعير أو عظام بقره أو عظام أي عظام"،
+"end_time": 4461. 52،
+"formatted_timestamp": "1: 14: 01"،
+"highlighted_content": null،
+"id": 23548043،
+"start_time": 4441. 952،
+"url": "https://faqieh. com/ar/media/898676؟ t=4441. 952"
+}،
+{
+"content": "في الأرض لا يجوز أن يستجمر بها لأن النبي صلى الله عليه وسلم نهى عن ذلك"،
+"end_time": 4470. 906،
+"formatted_timestamp": "1: 14: 21"،
+"highlighted_content": null،
+"id": 23548044،
+"start_time": 4461. 52،
+"url": "https://faqieh. com/ar/media/898676؟ t=4461. 52"
+}،
+{
+"content": "وأخبر أنها طعام الروث لدواب الجن اخواننا من الجن وأن العظام تكون اوفر ما تكون لحما لهم إذا ذكر عليها اسم الله قال وكذلك كل ما له حرمه يعني الاوراق المحترمه"،
+"end_time": 4492. 602،
+"formatted_timestamp": "1: 14: 32"،
+"highlighted_content": null،
+"id": 23548045،
+"start_time": 4472. 614،
+"url": "https://faqieh. com/ar/media/898676؟ t=4472. 614"
+}،
+{
+"content": "الأشياء المحترمة مثل ما فيه ذكر الله عز ولا يجوز أن يستجمر به ولا يفعل ذلك من لا خلق له إنما يفعل ذلك السحرة الكفرة وأمثالهم لقصد إهانة القرآن أو نحو ذلك"،
+"end_time": 4511. 488،
+"formatted_timestamp": "1: 14: 52"،
+"highlighted_content": null،
+"id": 23548046،
+"start_time": 4492. 742،
+"url": "https://faqieh. com/ar/media/898676؟ t=4492. 742"
+}،
+{
+"content": "لكن الكلام هنا أوسع من ذكر الله عز وجل وقرآن كل ما له أيش حرمة أوسع من هذا يعني هذا نوع لكن في أنواع أخرى مثالها ثياب جيدة"،
+"end_time": 4525. 85،
+"formatted_timestamp": "1: 15: 11"،
+"highlighted_content": null،
+"id": 23548047،
+"start_time": 4511. 488،
+"url": "https://faqieh. com/ar/media/898676؟ t=4511. 488"
+}،
+{
+"content": "أنت تريد أن تلبسها هذه لها حرمة أو نقود اوراق نقديه مثل يعني الروبيه أو نحوها أو الريال لا يجوز انك تجعلها في الاستجمار لها حرمه وكذلك الاطعمه لو كان هناك خبز ناشف ونحو ذلك هذا لا يجوز له ان يستجمر بها كل ما له ايش؟"،
+"end_time": 4551. 376،
+"formatted_timestamp": "1: 15: 26"،
+"highlighted_content": null،
+"id": 23548048،
+"start_time": 4526. 054،
+"url": "https://faqieh. com/ar/media/898676؟ t=4526. 054"
+}،
+{
+"content": "حرمة قال فصل ازاله النجاسه والاشياء النجسه ويكفي في غسل جميع النجاسات على البدن أو الثوب أو البقعه أو غيرها ان تزول عينها عن المحل لان الشارع لم يشترط في جميع غسل النجاسات عددا إلا في نجاسه الكلب فاشترط فيها سبع غسلات"،
+"end_time": 4576. 304،
+"formatted_timestamp": "1: 15: 51"،
+"highlighted_content": null،
+"id": 23548049،
+"start_time": 4551. 376،
+"url": "https://faqieh. com/ar/media/898676؟ t=4551. 376"
+}،
+{
+"content": "يهداها بالتراب في الحديث المتفق عليه إذا لو كان عندنا ثوب أو ارض فيها نجاسه ثم مع مرور الازمنه يعني الارض الشمس والمطر"،
+"end_time": 4595. 28،
+"formatted_timestamp": "1: 16: 16"،
+"highlighted_content": null،
+"id": 23548050،
+"start_time": 4576. 304،
+"url": "https://faqieh. com/ar/media/898676؟ t=4576. 304"
+}،
+{
+"content": "أو كذا مع الوقت زالت ايش؟ اثار النجاسه أو ثوب اصيب به اصابه بول فعلق على الحبال في الشمس ثم جاء المطر وانت لم تنوي المطر مطر"،
+"end_time": 4614. 96،
+"formatted_timestamp": "1: 16: 35"،
+"highlighted_content": null،
+"id": 23548051،
+"start_time": 4595. 28،
+"url": "https://faqieh. com/ar/media/898676؟ t=4595. 28"
+}،
+{
+"content": "طاهر غسله وهكذا إذا زال عين النجاسة حصلت ايش الكفاية حصلت الكفاية والحمد لله هذا في الثوب أو البقعة أو البدن"،
+"end_time": 4630. 202،
+"formatted_timestamp": "1: 16: 54"،
+"highlighted_content": null،
+"id": 23548052،
+"start_time": 4614. 96،
+"url": "https://faqieh. com/ar/media/898676؟ t=4614. 96"
+}،
+{
+"content": "قال: إلا نجاسة الكلب إذا ولغ في الإناء ولغ أخرج لسانه و وضعه في الإناء لأن الكلب يخرج لسانه وفيه حكم عظيمة في يعني تحريم الإسلام للإناء"،
+"end_time": 4654. 97،
+"formatted_timestamp": "1: 17: 12"،
+"highlighted_content": null،
+"id": 23548053،
+"start_time": 4632. 87،
+"url": "https://faqieh. com/ar/media/898676؟ t=4632. 87"
+}،
+{
+"content": "عفوا للشيء الذي ولغ فيه الكلب والامر بغسله سبع مرات احداها بالتراب لماذا؟ لانه فيه نجاسه عظيمه هذا تلزق لزقا شديدا بالاواني فلا يخرجها إلا مثل هذا الصنيع سبع مرات احداها بالتراب يعفر بالتراب"،
+"end_time": 4675. 098،
+"formatted_timestamp": "1: 17: 35"،
+"highlighted_content": null،
+"id": 23548054،
+"start_time": 4655. 11،
+"url": "https://faqieh. com/ar/media/898676؟ t=4655. 11"
+}،
+{
+"content": "واشد من اللعاب بوله أو غائط الكلب الذي يخرج منه روثه قال والاشياء النجسه بول الادمي وعذرته والدم إلا أنه يعفى عن الدم اليسير ومثله الدم المسفوح من الحيوان الماكول دون الذي يبقى في"،
+"end_time": 4697. 072،
+"formatted_timestamp": "1: 17: 57"،
+"highlighted_content": null،
+"id": 23548055،
+"start_time": 4677. 318،
+"url": "https://faqieh. com/ar/media/898676؟ t=4677. 318"
+}،
+{
+"content": "اللحم والعروق فانه طاهر ومن النجاسات بول وروث كل حيوان محرم اكله والسباع كلها نجسه وكذلك الميتات إلا ميته الادمي وما لا نفس له سائله والسمك والجراد لانها طاهره سيذكر الادله أما"،
+"end_time": 4716. 592،
+"formatted_timestamp": "1: 18: 17"،
+"highlighted_content": null،
+"id": 23548056،
+"start_time": 4697. 072،
+"url": "https://faqieh. com/ar/media/898676؟ t=4697. 072"
+}،
+{
+"content": "أما بول الآدمي وعذرته فظاهر جدا الدم... الدم نجس إلا أنه يعفى عن أيش؟ اليسير منه"،
+"end_time": 4730. 202،
+"formatted_timestamp": "1: 18: 36"،
+"highlighted_content": null،
+"id": 23548057،
+"start_time": 4716. 592،
+"url": "https://faqieh. com/ar/media/898676؟ t=4716. 592"
+}،
+{
+"content": "ومثله الدم المسفوح إلا أن يكون دما مسفوحا وهو الذي يسيل ويخرج بعد ذبح البهيمة يعفى عن ما في اللحم والعروق يعفى عنه"،
+"end_time": 4749. 648،
+"formatted_timestamp": "1: 18: 51"،
+"highlighted_content": null،
+"id": 23548058،
+"start_time": 4731. 27،
+"url": "https://faqieh. com/ar/media/898676؟ t=4731. 27"
+}،
+{
+"content": "أما اللحم الذي مشبع بالدم والدم لا يزال فيه ولا يطبخونه طبخا جيدا حتى يخرج الدم منه فإنه يعتبر دم ايش؟ مسفوح بعض يسمونه ستيك تسمعون عنها؟ نعم. الستيك هذه قطعه من اللحم"،
+"end_time": 4774. 81،
+"formatted_timestamp": "1: 19: 09"،
+"highlighted_content": null،
+"id": 23548059،
+"start_time": 4749. 648،
+"url": "https://faqieh. com/ar/media/898676؟ t=4749. 648"
+}،
+{
+"content": "وأحيانا لا يخرجون الدم منها يكون فيها آثار الدم فوقها إذا جاء الطبخ الجيد هذا طيب لا بأس يأكلها طبخت أما إذا طبخت طبخا خفيفا فلا يأكلها حتى يعني لأن الدم هذا يضر بالجسم إلا"،
+"end_time": 4795. 344،
+"formatted_timestamp": "1: 19: 35"،
+"highlighted_content": null،
+"id": 23548060،
+"start_time": 4775. 462،
+"url": "https://faqieh. com/ar/media/898676؟ t=4775. 462"
+}،
+{
+"content": "الكبد والطحال هذا مرخص جاء فيه قال ومن النجاسات بول وروث كل حيوان محرم أكله فالفأر"،
+"end_time": 4811. 648،
+"formatted_timestamp": "1: 19: 55"،
+"highlighted_content": null،
+"id": 23548061،
+"start_time": 4795. 344،
+"url": "https://faqieh. com/ar/media/898676؟ t=4795. 344"
+}،
+{
+"content": "والقطة والسنور وكذلك الذئب والحمار والبغل هذه كلها يعتبر ايش؟ روثها وبولها نجس قال والسباع كلها نجسة"،
+"end_time": 4830. 714،
+"formatted_timestamp": "1: 20: 11"،
+"highlighted_content": null،
+"id": 23548062،
+"start_time": 4811. 648،
+"url": "https://faqieh. com/ar/media/898676؟ t=4811. 648"
+}،
+{
+"content": "الأسود والفهود والثعالب والذئاب هذه من أحكام الشريعة أنها تعتبر نجسة قال وكذلك الميتات إلا ميتة الآدمي"،
+"end_time": 4847. 578،
+"formatted_timestamp": "1: 20: 30"،
+"highlighted_content": null،
+"id": 23548063،
+"start_time": 4830. 79،
+"url": "https://faqieh. com/ar/media/898676؟ t=4830. 79"
+}،
+{
+"content": "الآدمي إذا مات لا يعتبر نجس وما لا نفس له سائلة"،
+"end_time": 4857. 434،
+"formatted_timestamp": "1: 20: 47"،
+"highlighted_content": null،
+"id": 23548064،
+"start_time": 4847. 654،
+"url": "https://faqieh. com/ar/media/898676؟ t=4847. 654"
+}،
+{
+"content": "الذي ليس له نفس سائلة مثل البعوض والنملة ونحوها هذا لا يعتبر ايش له دم"،
+"end_time": 4870. 906،
+"formatted_timestamp": "1: 20: 58"،
+"highlighted_content": null،
+"id": 23548065،
+"start_time": 4858. 246،
+"url": "https://faqieh. com/ar/media/898676؟ t=4858. 246"
+}،
+{
+"content": "حتى لو رأينا شيئا يسيرا يخرج منه هذا يعتبر عند العلماء لا نفس له أيش سائلة والسمك هو الجراد لأنها طاهرة"،
+"end_time": 4882. 49،
+"formatted_timestamp": "1: 21: 11"،
+"highlighted_content": null،
+"id": 23548066،
+"start_time": 4871. 526،
+"url": "https://faqieh. com/ar/media/898676؟ t=4871. 526"
+}،
+{
+"content": "السمك بجميع انواعه والجراد أيضاً طاهر قال تعالى حرمت عليكم الميته والدم ولحم الخنزير إلى آخر الايه وقال تعالى المؤمن لا ينجس حيا ولا ميتا وقال صلى الله عليه وسلم احل لنا ميتتان ودمان فاما الميتتان فالحوت والجراد واما الدمان فالكبد والطحال"،
+"end_time": 4902. 352،
+"formatted_timestamp": "1: 21: 22"،
+"highlighted_content": null،
+"id": 23548067،
+"start_time": 4882. 598،
+"url": "https://faqieh. com/ar/media/898676؟ t=4882. 598"
+}،
+{
+"content": "وأما أرواث الحيوانات المكوره وأبوالها فهي طاهره ومني الآدم طاهر كان النبي صلى الله عليه وسلم يغسل رطبه ويفرك يابسه"،
+"end_time": 4914. 906،
+"formatted_timestamp": "1: 21: 42"،
+"highlighted_content": null،
+"id": 23548068،
+"start_time": 4902. 352،
+"url": "https://faqieh. com/ar/media/898676؟ t=4902. 352"
+}،
+{
+"content": "وبول الغلام الصغير الذي لم يأكل الطعام لشهوة يكفي فيه النضح ما معنى شهوة؟ يعني الطعام مثل التمر أو الخبز"،
+"end_time": 4935. 034،
+"formatted_timestamp": "1: 21: 57"،
+"highlighted_content": null،
+"id": 23548069،
+"start_time": 4917. 894،
+"url": "https://faqieh. com/ar/media/898676؟ t=4917. 894"
+}،
+{
+"content": "أو القطع الصغيرة من اللحم الطفل الرضيع لا يأكلها إنما يشرب الحليب حليب من ثدي أمه فإذا كان يشرب الحليب من ثدي أمه فهذا بوله نجاسته مخففة يكفي فيه ايش النضح ما نق"،
+"end_time": 4955. 184،
+"formatted_timestamp": "1: 22: 15"،
+"highlighted_content": null،
+"id": 23548070،
+"start_time": 4935. 43،
+"url": "https://faqieh. com/ar/media/898676؟ t=4935. 43"
+}،
+{
+"content": "أقول أنه طاهر لكن نجاسته مخففة يكفي فيها النضح يعني الرش أن تصب الماء صبا بدون غسل يكفي هذا إذا صار يأكل الطعام لا حكمه حكم بول الآدمي"،
+"end_time": 4971. 824،
+"formatted_timestamp": "1: 22: 35"،
+"highlighted_content": null،
+"id": 23548071،
+"start_time": 4955. 184،
+"url": "https://faqieh. com/ar/media/898676؟ t=4955. 184"
+}،
+{
+"content": "قوله لم ياكل الطعام لشهوه يعني ربما رضيع امه تعطيه خبزه تذوبها تعطيه خبزه لكنه لا ياكلها فهذا لا يؤثر يبقى على الحكم أنه لم ياكل الطعام يعني حكمه قوله نجاسته مخففه كما قال النبي"،
+"end_time": 4991. 568،
+"formatted_timestamp": "1: 22: 51"،
+"highlighted_content": null،
+"id": 23548072،
+"start_time": 4971. 824،
+"url": "https://faqieh. com/ar/media/898676؟ t=4971. 824"
+}،
+{
+"content": "صلى الله عليه وسلم يغسل من بور جاريه ويرش من بور غلام واذا زالت عين النجاسه طهر المحل ولم يضر بقاء اللون والريح لقوله صلى الله عليه وسلم لخوله في دم الحيض يكفيك ماء ولا يضرك اثره لانها لما غسلت الدم الحيض من الثوب الذي تلبسه"،
+"end_time": 5011. 088،
+"formatted_timestamp": "1: 23: 11"،
+"highlighted_content": null،
+"id": 23548073،
+"start_time": 4991. 568،
+"url": "https://faqieh. com/ar/media/898676؟ t=4991. 568"
+}،
+{
+"content": "لم يذهب اللون وتعبت في الغسل فقال يكفيك الماء ولا يضرك ايش اثره والاثر هذا لا يضر إذا غسل والحمد لله على هذه النعمه نسال الله ان يفقهنا واياكم في الدين نقف عند هذا المقدار لان تجاوزنا الحصه المقرره ولم تنبهوني غفر"،
+"end_time": 5030. 608،
+"formatted_timestamp": "1: 23: 31"،
+"highlighted_content": null،
+"id": 23548074،
+"start_time": 5011. 088،
+"url": "https://faqieh. com/ar/media/898676؟ t=5011. 088"
+}،
+{
+"content": "الله لكم طلبت منكم التنبيه طيب"،
+"end_time": 5036. 794،
+"formatted_timestamp": "1: 23: 50"،
+"highlighted_content": null،
+"id": 23548075،
+"start_time": 5030. 608،
+"url": "https://faqieh. com/ar/media/898676؟ t=5030. 608"
+}
+]،
+"segments_count": 282،
+"url": "https://faqieh. com/ar/media/898676"
+}
+}

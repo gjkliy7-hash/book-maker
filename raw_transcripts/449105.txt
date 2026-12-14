@@ -1,0 +1,71 @@
+# ‏من جمع القرآن في صدره فكأنما أدرجت النبوة بين كتفيه إلا إنه لا يوحى إليه
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/449105/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/449105/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/449105/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 449105,
+    "segments": [
+      {
+        "content": "قال ايضا من فضائل القرآن ان الذي يحمل القرآن ويحفظ القرآن وهذا خاص ايضا في اهل القرآن الذين يحفظونه قال من من حمل القرآن في صدره او من جمع القرآن في صدره فكأنما ادرجت النبوة بين جنبيه او بين كتفيه ادرجت النبوة",
+        "end_time": 21.55,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 14753774,
+        "start_time": 0.4,
+        "url": "https://faqieh.com/ar/media/449105?t=0.4"
+      },
+      {
+        "content": "بين كتفيه يعني الا انه لا يوحى اليه. فهذا فضل ان تكون بمنزلة من يوحى اليه من الانبياء. ان تكون بمنزلة هؤلاء. وهذا ايضا في ماذا؟ في في الذين يحفظون القرآن الكريم",
+        "end_time": 36.05,
+        "formatted_timestamp": "0:21",
+        "highlighted_content": null,
+        "id": 14753775,
+        "start_time": 21.55,
+        "url": "https://faqieh.com/ar/media/449105?t=21.55"
+      },
+      {
+        "content": "بدليل انه قال هنا قال من جمع القرآن وجمع القرآن هنا معناه جمعه في الصدور جمعه في الصدور لحديث ابن عمر ابن حديث عبد الله بن عمرو بن العاص انه قال جمعت القرآن في صدري فكنت اقرأه كل ليلة",
+        "end_time": 53.45,
+        "formatted_timestamp": "0:36",
+        "highlighted_content": null,
+        "id": 14753776,
+        "start_time": 36.1,
+        "url": "https://faqieh.com/ar/media/449105?t=36.1"
+      },
+      {
+        "content": "وقال صلى الله عليه وسلم اقرأه في شهر ثم قال اقرأه في عشرين ثم نزل معه الى ان قال اقرأه في سبع. في اقرأه في سبع ليال الشاهد كلام من كلام هنا انه قال جمعت القرآن في صدري. وجمع القرآن في الصدور معناه حفظه. معناه حفظه. هذا",
+        "end_time": 74.85,
+        "formatted_timestamp": "0:53",
+        "highlighted_content": null,
+        "id": 14753777,
+        "start_time": 53.7,
+        "url": "https://faqieh.com/ar/media/449105?t=53.7"
+      },
+      {
+        "content": "في هذه الاحاديث التي ذكرها المؤلف وتلاحظ ان المؤلف لا يتحدث عن هذا الحديث من حيث يعني من اسانيده وصحة الاسانيد لان هذه الفضائل والفظائل يتوسع فيها يتوسع والا حديث عائشة هذا الذي قال قالت فيه ان عدد درج الجنة او نحو ذلك تكلم العلماء وحكموا عليه بالضعف ولكنه في الحقيقة هو",
+        "end_time": 97.75,
+        "formatted_timestamp": "1:14",
+        "highlighted_content": null,
+        "id": 14753778,
+        "start_time": 74.85,
+        "url": "https://faqieh.com/ar/media/449105?t=74.85"
+      },
+      {
+        "content": "يعني وان كان فيه ما فيه من الكلام في اسناده الا ان الاحاديث الواردة في الفضائل في الفضائل فانها اوسع",
+        "end_time": 107.032,
+        "formatted_timestamp": "1:37",
+        "highlighted_content": null,
+        "id": 14753779,
+        "start_time": 97.75,
+        "url": "https://faqieh.com/ar/media/449105?t=97.75"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/449105"
+  }
+}

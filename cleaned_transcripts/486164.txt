@@ -1,0 +1,89 @@
+# 5898 - الكتب المفيدة لطالب العلم - نور على الدرب
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/486164/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/486164/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/486164/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 486164،
+"segments": [
+{
+"content": "ان اتفقه في الدين وانا طالب علم شرعي فحبذا لو ذكر لنا سماحة الشيخ عبد العزيز بعض الكتب في الفقه التي توصونني بقراءتها ان يوصيك بالقرآن الكريم والاكثار من تلاوته"،
+"end_time": 16. 65،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 18481729،
+"start_time": 0. 05،
+"url": "https://faqieh. com/ar/media/486164؟ t=0. 05"
+}،
+{
+"content": "هذا واعظم كتاب واشرف كتاب وفيه العلم العظيم يعلمك اصول دينك ونعلمك الاحكام الشرعية في صلاتهم وغيرها فلنمسك بالقرآن الكريم والاكثار من تلاوته تدبر معانيه ثم نوصيك أيضاً بالسنة حزمة تيسر من السنة مثل البلوغ والمرار"،
+"end_time": 38. 45،
+"formatted_timestamp": "0: 16"،
+"highlighted_content": null،
+"id": 18481730،
+"start_time": 16. 9،
+"url": "https://faqieh. com/ar/media/486164؟ t=16. 9"
+}،
+{
+"content": "من عمدة الحديث هذان كتابان عظيم ان مختصران وفائدتهما عظيمة فنوصيك بحفظ ما تيسر منهما أو بحفظهما جميعا مع الاربعين النووية وتتمة رجب خمسين حديثا من جوامع الكلم فائدتها عظيمة"،
+"end_time": 56،
+"formatted_timestamp": "0: 38"،
+"highlighted_content": null،
+"id": 18481731،
+"start_time": 38. 55،
+"url": "https://faqieh. com/ar/media/486164؟ t=38. 55"
+}،
+{
+"content": "ونوصيك بكتب العقيدة من كتاب التوحيد كشف الشبهات للشيخ محمد ابن عبد الوهاب رحمه الله كانت الاصول الاربعة القواعد له أيضاً العقيدة الوسطية شيخ الإسلام ابن تيمية كتاب عظيم مفيد في العقيدة"،
+"end_time": 72. 75،
+"formatted_timestamp": "0: 56"،
+"highlighted_content": null،
+"id": 18481732،
+"start_time": 56. 35،
+"url": "https://faqieh. com/ar/media/486164؟ t=56. 35"
+}،
+{
+"content": "نوصي جميع الطلبة بهذه الكتب لانها مفيدة جدا والحاجة اليها ماسة ونوصي الجميع أيضاً كتب شيخ الإسلام ابن تيمية الاخرى مثل التدويرية والحموية من كتب ابن القيم رحمه الله فانهم من أهل السنة والجماعة"،
+"end_time": 91. 55،
+"formatted_timestamp": "1: 12"،
+"highlighted_content": null،
+"id": 18481733،
+"start_time": 72. 8،
+"url": "https://faqieh. com/ar/media/486164؟ t=72. 8"
+}،
+{
+"content": "مثل شرف الطهاوية في بلاد العز كتاب عظيم مفيد كتاب التوحيد ابن خزيمة واما الفقه فكتبه كثيرة فاذا حفظ مثل هذا المستقنع الحجاوي مثل كتاب الفقه الموفق أو دليل الطالب المقصود إذا تيسر له أحد كتب المؤلفة في الفقه"،
+"end_time": 121. 8،
+"formatted_timestamp": "1: 31"،
+"highlighted_content": null،
+"id": 18481734،
+"start_time": 91. 6،
+"url": "https://faqieh. com/ar/media/486164؟ t=91. 6"
+}،
+{
+"content": "للائمة المعروفين من أهل السنة فلا بأس يستعين بها على فهم النصوص نستعين بهذا الكتاب لكن لا يقلد ولا يتعصب انما يستعين به على فهم النصوص فهذا لا بأس به"،
+"end_time": 136. 15،
+"formatted_timestamp": "2: 01"،
+"highlighted_content": null،
+"id": 18481735،
+"start_time": 121. 85،
+"url": "https://faqieh. com/ar/media/486164؟ t=121. 85"
+}،
+{
+"content": "وما اشبه ذلك من الكتب التي الفت في الفقه. جزاكم الله خيرا"،
+"end_time": 143. 2،
+"formatted_timestamp": "2: 16"،
+"highlighted_content": null،
+"id": 18481736،
+"start_time": 136. 7،
+"url": "https://faqieh. com/ar/media/486164؟ t=136. 7"
+}
+]،
+"segments_count": 8،
+"url": "https://faqieh. com/ar/media/486164"
+}
+}

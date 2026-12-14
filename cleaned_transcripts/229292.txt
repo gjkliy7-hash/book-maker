@@ -1,0 +1,2789 @@
+# الدلالات وتطبيقاتها من كتابَي تفسير أضواء البيان وفتح الباري الدرس ٢
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/229292/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/229292/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/229292/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 229292،
+"segments": [
+{
+"content": "نحمده ونستعينه ونستغفره ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا من يهده الله فلا مضل له ومن يضلل فلا هادي له وأشهد أن لا إله إلا الله"،
+"end_time": 21. 754،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 25221375،
+"start_time": 0. 838،
+"url": "https://faqieh. com/ar/media/229292؟ t=0. 838"
+}،
+{
+"content": "وحده لا شريك له وأشهد أن محمدا عبده ورسوله أما بعد"،
+"end_time": 30. 192،
+"formatted_timestamp": "0: 21"،
+"highlighted_content": null،
+"id": 25221376،
+"start_time": 21. 894،
+"url": "https://faqieh. com/ar/media/229292؟ t=21. 894"
+}،
+{
+"content": "وصل بنا المقام إلى قول الله عز وجل فانكحوا ما طاب لكم من النساء مثنى وثلاثى ورباع فإن خفتم ألا تعدلوا فواحدة."،
+"end_time": 46. 138،
+"formatted_timestamp": "0: 30"،
+"highlighted_content": null،
+"id": 25221377،
+"start_time": 30. 192،
+"url": "https://faqieh. com/ar/media/229292؟ t=30. 192"
+}،
+{
+"content": "ما هي الأحكام المستفادة من هذه الآية بدلالة منطوقها وإشارتها ومفهومها؟"،
+"end_time": 67. 61،
+"formatted_timestamp": "0: 50"،
+"highlighted_content": null،
+"id": 25221378،
+"start_time": 50. 438،
+"url": "https://faqieh. com/ar/media/229292؟ t=50. 438"
+}،
+{
+"content": "نبدأ دلالة المنطوق، ودلالة المنطوق هو أقوى الدلالات، فإن ألصق شيء غريب بدلالة المنطوق مع فهم"،
+"end_time": 88. 378،
+"formatted_timestamp": "1: 08"،
+"highlighted_content": null،
+"id": 25221379،
+"start_time": 68. 646،
+"url": "https://faqieh. com/ar/media/229292؟ t=68. 646"
+}،
+{
+"content": "لم يقله أحد من السابقين فهذا زور وشين وكذب وهذا يمارس في كثير من الأحايين قديما عند أهل الفرق الضالة ولا سيما"،
+"end_time": 108. 368،
+"formatted_timestamp": "1: 28"،
+"highlighted_content": null،
+"id": 25221380،
+"start_time": 88. 614،
+"url": "https://faqieh. com/ar/media/229292؟ t=88. 614"
+}،
+{
+"content": "الباطنية وحديثا عند من يسمون بالحداثيين والليبراليين والعلمانيين وكشف زيفهم"،
+"end_time": 127. 578،
+"formatted_timestamp": "1: 48"،
+"highlighted_content": null،
+"id": 25221381،
+"start_time": 108. 368،
+"url": "https://faqieh. com/ar/media/229292؟ t=108. 368"
+}،
+{
+"content": "وهو كثير ومنتشر في الصحف لا يقدر عليه إلا من كان عارفا"،
+"end_time": 136. 496،
+"formatted_timestamp": "2: 07"،
+"highlighted_content": null،
+"id": 25221382،
+"start_time": 127. 814،
+"url": "https://faqieh. com/ar/media/229292؟ t=127. 814"
+}،
+{
+"content": "معرفة مفصلة دقيقة في موضوع الدلالات. من غير معرفة الدلالات يبقى الخلط وسبب انتشار وترداد بعض العوام"،
+"end_time": 154. 064،
+"formatted_timestamp": "2: 16"،
+"highlighted_content": null،
+"id": 25221383،
+"start_time": 136. 496،
+"url": "https://faqieh. com/ar/media/229292؟ t=136. 496"
+}،
+{
+"content": "لشوبهم أنهم لا يعرفون الدلالات فانا اربأ بكم ان تخرجوا عن العوام وان تكلمتم في أي مساله تفندوها وتبحثونها بحثا علميا صحيحا"،
+"end_time": 172. 384،
+"formatted_timestamp": "2: 34"،
+"highlighted_content": null،
+"id": 25221384،
+"start_time": 154. 064،
+"url": "https://faqieh. com/ar/media/229292؟ t=154. 064"
+}،
+{
+"content": "وفق علم الدلالات فعلم الدلالات مهم ومهم كيف لا يكون مهما وفيه ربط بين"،
+"end_time": 185. 104،
+"formatted_timestamp": "2: 52"،
+"highlighted_content": null،
+"id": 25221385،
+"start_time": 172. 384،
+"url": "https://faqieh. com/ar/media/229292؟ t=172. 384"
+}،
+{
+"content": "الدليل والوجه المستدل والحكم المستدل منه وجه الدلاله يسميه العلماء وجه الدلاله الربط بين الدليل المنطوق من الايه أو الحديث وبين الحكم المستنبط وبين الحكم المستنبط"،
+"end_time": 204. 784،
+"formatted_timestamp": "3: 05"،
+"highlighted_content": null،
+"id": 25221386،
+"start_time": 185. 104،
+"url": "https://faqieh. com/ar/media/229292؟ t=185. 104"
+}،
+{
+"content": "من الآية أو الحديث فهذا التوجيه ولذا سرعان ما يظهر الدخيل"،
+"end_time": 213. 082،
+"formatted_timestamp": "3: 24"،
+"highlighted_content": null،
+"id": 25221387،
+"start_time": 204. 784،
+"url": "https://faqieh. com/ar/media/229292؟ t=204. 784"
+}،
+{
+"content": "ونحن بحاجة أن نعالج الشيء الذي يسميه علماء التفسير الدخيل، في تفسير دخيل كثير،"،
+"end_time": 225. 84،
+"formatted_timestamp": "3: 33"،
+"highlighted_content": null،
+"id": 25221388،
+"start_time": 213. 766،
+"url": "https://faqieh. com/ar/media/229292؟ t=213. 766"
+}،
+{
+"content": "موجود اليوم بل بعضهم كتب كتبا في تاذن للباحث ان يستنبط منها شيئا كثيرا من التفسير الدخيل لغه الارقام لاستنباط الاحكام الفقهيه"،
+"end_time": 245. 52،
+"formatted_timestamp": "3: 45"،
+"highlighted_content": null،
+"id": 25221389،
+"start_time": 225. 84،
+"url": "https://faqieh. com/ar/media/229292؟ t=225. 84"
+}،
+{
+"content": "التفسير الذي سمي زورا وبهتانا الاعجاز العددي وهنالك اعتداء علي مبحث الدلالات فيما يسمي بالاعجاز العلمي"،
+"end_time": 260. 346،
+"formatted_timestamp": "4: 05"،
+"highlighted_content": null،
+"id": 25221390،
+"start_time": 245. 52،
+"url": "https://faqieh. com/ar/media/229292؟ t=245. 52"
+}،
+{
+"content": "وكذلك أكثر ما يظهر في الأحداث العامة التي تشغل الأمة في موضوع إسقاط الأحاديث على الأحداث."،
+"end_time": 272. 762،
+"formatted_timestamp": "4: 20"،
+"highlighted_content": null،
+"id": 25221391،
+"start_time": 260. 902،
+"url": "https://faqieh. com/ar/media/229292؟ t=260. 902"
+}،
+{
+"content": "اسقاط الاحاديث أنه اسقاط الاحداث التي تجري في ديار المسلمين على الاحداث التي تعصف بالامه في وقت الفتنه هذا الاسقاط له ضوابط وهذه الضوابط محكومه"،
+"end_time": 291. 578،
+"formatted_timestamp": "4: 32"،
+"highlighted_content": null،
+"id": 25221392،
+"start_time": 272. 838،
+"url": "https://faqieh. com/ar/media/229292؟ t=272. 838"
+}،
+{
+"content": "في علم الدلالات فمن لم يعلم علم الدلالات فلا يستطيع ان يعرف الزيف وان يكشف الخطل والخلل والكذب الذي يقع في هذه الاشياء"،
+"end_time": 306. 778،
+"formatted_timestamp": "4: 51"،
+"highlighted_content": null،
+"id": 25221393،
+"start_time": 291. 622،
+"url": "https://faqieh. com/ar/media/229292؟ t=291. 622"
+}،
+{
+"content": "بلونا هذا في ديارنا ديار أهل السنة قبل غيرها في بلاد المسلمين وظهر على وجه جلي جدا في كتاب سماه صاحبه هرمجدون"،
+"end_time": 326. 106،
+"formatted_timestamp": "5: 07"،
+"highlighted_content": null،
+"id": 25221394،
+"start_time": 307. 27،
+"url": "https://faqieh. com/ar/media/229292؟ t=307. 27"
+}،
+{
+"content": "وما أدري أحوال بلدتكم وكيف يعبث بهذا وماذا تذكر الصحف والجرائد والمجلات لكن لابد أن يكون هذا أيضا موجودا"،
+"end_time": 341. 402،
+"formatted_timestamp": "5: 26"،
+"highlighted_content": null،
+"id": 25221395،
+"start_time": 326. 214،
+"url": "https://faqieh. com/ar/media/229292؟ t=326. 214"
+}،
+{
+"content": "فموضوع الدلالات موضوع خطير ومهم وطويل ويحتاج لوقت ويحتاج المعاني التي اذكرها تنمو في انفسكم مع مضي الزمن"،
+"end_time": 354. 394،
+"formatted_timestamp": "5: 41"،
+"highlighted_content": null،
+"id": 25221396،
+"start_time": 341. 926،
+"url": "https://faqieh. com/ar/media/229292؟ t=341. 926"
+}،
+{
+"content": "ولكننا محكومون بوقت قصير، والمباحث يعني سأطوف... بجولة متنوعة من هذه الأشياء وأبدأ بالأشياء المنصوصة المذكورة في كتب العلماء لتكون لنا نموذجا لغير المذكورة والعلم قواعد"،
+"end_time": 383. 226،
+"formatted_timestamp": "5: 54"،
+"highlighted_content": null،
+"id": 25221397،
+"start_time": 354. 662،
+"url": "https://faqieh. com/ar/media/229292؟ t=354. 662"
+}،
+{
+"content": "وإحسان إلحاق غير المنصوص بالمنصوص هذا من واجبات الوقت. وهذا الذي علقه الشرع بالعلماء يلحقون الاشياء الغير المنصوصه بالمنصوصه وفق قواعد ومن اشهر القواعد التي تأذن بالالحاق ولو الالحاق كان بإلغاء الفارق"،
+"end_time": 412. 506،
+"formatted_timestamp": "6: 23"،
+"highlighted_content": null،
+"id": 25221398،
+"start_time": 383. 974،
+"url": "https://faqieh. com/ar/media/229292؟ t=383. 974"
+}،
+{
+"content": "ولو كان الإلحاق بإلقاء الفارق هذا هو صنيع العلماء فنحن نتدرب بنتجول في جنات معروشات وغير معروشات من نصوص"،
+"end_time": 433. 84،
+"formatted_timestamp": "6: 53"،
+"highlighted_content": null،
+"id": 25221399،
+"start_time": 413. 862،
+"url": "https://faqieh. com/ar/media/229292؟ t=413. 862"
+}،
+{
+"content": "الكتاب والسنه لنقف على انواع من الدلالات ثم بعد ذلك نتقدم قليلا إن شاء الله تعالى فيما ياذن لي فهمي لاحوالكم اسال الله عز وجل ان يوفقني واياكم للحق والعدل"،
+"end_time": 453. 616،
+"formatted_timestamp": "7: 13"،
+"highlighted_content": null،
+"id": 25221400،
+"start_time": 433. 84،
+"url": "https://faqieh. com/ar/media/229292؟ t=433. 84"
+}،
+{
+"content": "فالشرع قائم على الحق والعدل. من غير علم الدلالات، قد نقول حقا، ولكننا نبتعد عن العدل."،
+"end_time": 466. 042،
+"formatted_timestamp": "7: 33"،
+"highlighted_content": null،
+"id": 25221401،
+"start_time": 453. 616،
+"url": "https://faqieh. com/ar/media/229292؟ t=453. 616"
+}،
+{
+"content": "أمامي أمثلة حتى نفهم ما نريد. أذكر لكم مثالا مثلا، المطر نازل، فأنا أسأل أحدكم، فأقول له، كيف حالك؟"،
+"end_time": 486. 138،
+"formatted_timestamp": "7: 49"،
+"highlighted_content": null،
+"id": 25221402،
+"start_time": 469. 83،
+"url": "https://faqieh. com/ar/media/229292؟ t=469. 83"
+}،
+{
+"content": "فيقول لي المطر نازل قال حقا ام باطلا قال حقا ام باطلا مطر نازل قال حقا صنع عدلا في جواب سؤالي ام انك لا"،
+"end_time": 507. 536،
+"formatted_timestamp": "8: 07"،
+"highlighted_content": null،
+"id": 25221403،
+"start_time": 487. 782،
+"url": "https://faqieh. com/ar/media/229292؟ t=487. 782"
+}،
+{
+"content": "لا صلة له بالسؤال صنع عدلا لم يصنع عدلا أنا اسالك كيف حالك وانت تقول المطر نازل فلا صله بين نزول المطر وبين سؤالي انتقل لمثل آخر اسال احدكم سؤالا اقول له مد"،
+"end_time": 530. 64،
+"formatted_timestamp": "8: 27"،
+"highlighted_content": null،
+"id": 25221404،
+"start_time": 507. 536،
+"url": "https://faqieh. com/ar/media/229292؟ t=507. 536"
+}،
+{
+"content": "دليل على أن من نام انتقض وضوءه ما الدليل الشرعي على أن من نام انتقض وضوءه"،
+"end_time": 545. 018،
+"formatted_timestamp": "8: 50"،
+"highlighted_content": null،
+"id": 25221405،
+"start_time": 530. 64،
+"url": "https://faqieh. com/ar/media/229292؟ t=530. 64"
+}،
+{
+"content": "فقال لي قال الله عز وجل بسم الله الرحمن الرحيم قل هو الله أحد الله الصمد"،
+"end_time": 556. 048،
+"formatted_timestamp": "9: 05"،
+"highlighted_content": null،
+"id": 25221406،
+"start_time": 545. 542،
+"url": "https://faqieh. com/ar/media/229292؟ t=545. 542"
+}،
+{
+"content": "لم يلد ولم يولد ولم يكن له كفوا ايش اقول؟ قلت حقا أنت في ذكرك للايه قلت حقا لكنك ما صنعت عدلا لا صله بين الايه الشريفه"،
+"end_time": 575. 728،
+"formatted_timestamp": "9: 16"،
+"highlighted_content": null،
+"id": 25221407،
+"start_time": 556. 048،
+"url": "https://faqieh. com/ar/media/229292؟ t=556. 048"
+}،
+{
+"content": "وهي ثلث القرآن وفيها الفوائد عجيبه ساذكر ساذكرها لكم بعد قليل وحملها المتكلمون ضروبا والوانا وانواعا من البدع العقديه ساذكرها إن شاء الله في هذا الدرس"،
+"end_time": 595. 482،
+"formatted_timestamp": "9: 35"،
+"highlighted_content": null،
+"id": 25221408،
+"start_time": 575. 728،
+"url": "https://faqieh. com/ar/media/229292؟ t=575. 728"
+}،
+{
+"content": "لكن ما صنعت عدلا أنا انتظر منك دليلا على ان من نام فقد وضوءه قال قل هو الله أعلم. فاذا موضوع الدلالات الربط بين الايه والحديث والحكم الشرعي المترتب ولا يجوز ان يكون ال"،
+"end_time": 616. 208،
+"formatted_timestamp": "9: 56"،
+"highlighted_content": null،
+"id": 25221409،
+"start_time": 596. 454،
+"url": "https://faqieh. com/ar/media/229292؟ t=596. 454"
+}،
+{
+"content": "الصله بين الايه أو الحديث والحكم ان يكون اجنبيا ان يكون بمعزل ان تنقطع وان تنبت الصله بين الايه وبين الحكم فهذا هو"،
+"end_time": 635. 354،
+"formatted_timestamp": "10: 16"،
+"highlighted_content": null،
+"id": 25221410،
+"start_time": 616. 208،
+"url": "https://faqieh. com/ar/media/229292؟ t=616. 208"
+}،
+{
+"content": "مبحثنا وكذلك ينبغي أن نفهم الكلام بمراد صاحبه وألا نفرغه من معناه وألا"،
+"end_time": 652. 784،
+"formatted_timestamp": "10: 35"،
+"highlighted_content": null،
+"id": 25221411،
+"start_time": 635. 974،
+"url": "https://faqieh. com/ar/media/229292؟ t=635. 974"
+}،
+{
+"content": "فالألفاظ هي قوالب المعاني، وأشهر فرق بين مذهب أهل الحديث ومذهب أهل الظاهر"،
+"end_time": 667. 61،
+"formatted_timestamp": "10: 52"،
+"highlighted_content": null،
+"id": 25221412،
+"start_time": 652. 784،
+"url": "https://faqieh. com/ar/media/229292؟ t=652. 784"
+}،
+{
+"content": "أن أهل الحديث يعملون المعاني وأن أهل الظاهر يجمدون على الألفاظ والمباني أهل الحديث يعملون المعاني الحقائق والمعاني"،
+"end_time": 686. 746،
+"formatted_timestamp": "11: 08"،
+"highlighted_content": null،
+"id": 25221413،
+"start_time": 668. 806،
+"url": "https://faqieh. com/ar/media/229292؟ t=668. 806"
+}،
+{
+"content": "وأهل الظاهر يجمدون على الألفاظ والمباني طيب أضرب لكم مثلا ذكره ابن القيم رحمه الله في كتابه إعلام الموقعين أنصحكم بقراءة كتابه إعلام الموقعين."،
+"end_time": 710. 144،
+"formatted_timestamp": "11: 27"،
+"highlighted_content": null،
+"id": 25221414،
+"start_time": 687. 11،
+"url": "https://faqieh. com/ar/media/229292؟ t=687. 11"
+}،
+{
+"content": "كنت مترددا في تحقيق هذا الكتاب فاتصل بي الشيخ بكر ابو زيد اسال الله عز وجل ان يرحمه ما تجاوز عنه فسالته عن علم الموقعي فقال لي سمعت العلامه"،
+"end_time": 729. 744،
+"formatted_timestamp": "11: 50"،
+"highlighted_content": null،
+"id": 25221415،
+"start_time": 710. 144،
+"url": "https://faqieh. com/ar/media/229292؟ t=710. 144"
+}،
+{
+"content": "مثل والد الشيخ ابن باز رحمه الله تعالى يقول: كتاب الإسلام إعلام الموقع، أول ما سمعت هذه الكلمة صدمتني،"،
+"end_time": 745. 946،
+"formatted_timestamp": "12: 09"،
+"highlighted_content": null،
+"id": 25221416،
+"start_time": 729. 744،
+"url": "https://faqieh. com/ar/media/229292؟ t=729. 744"
+}،
+{
+"content": "يعني كتب كثيرة! اختار كتاب علم الموقعين من كتب أهل الإسلام"،
+"end_time": 755. 664،
+"formatted_timestamp": "12: 27"،
+"highlighted_content": null،
+"id": 25221417،
+"start_time": 747. 398،
+"url": "https://faqieh. com/ar/media/229292؟ t=747. 398"
+}،
+{
+"content": "فعزمت ان اخدم الكتاب فجمعت نسخ جمعت خمس نسخ خطيه للكتاب وجمعت الطبعات وقرات الكتاب وقابلت النسخ قرات الكتاب 20 أو 30 مره وانا احقق في الكتاب فوجدت عمقا وب"،
+"end_time": 775. 408،
+"formatted_timestamp": "12: 35"،
+"highlighted_content": null،
+"id": 25221418،
+"start_time": 755. 664،
+"url": "https://faqieh. com/ar/media/229292؟ t=755. 664"
+}،
+{
+"content": "كلام الشيخ بن باز رحمه الله ان كتاب الإسلام هو اعلام الموقعين يا ليت بعض اخواننا يترجمون اعلام الموقعين إلى اللغه الدارجه في هذه الديار"،
+"end_time": 789. 85،
+"formatted_timestamp": "12: 55"،
+"highlighted_content": null،
+"id": 25221419،
+"start_time": 775. 408،
+"url": "https://faqieh. com/ar/media/229292؟ t=775. 408"
+}،
+{
+"content": "فهو مشروع جدير بالترجمة. ابن القيم يقول في إعلام الموقعين يذكر مثلا لإعمال المعاني ولضرورة ربط المعنى بالمبنى وأن تريد"،
+"end_time": 807. 728،
+"formatted_timestamp": "13: 11"،
+"highlighted_content": null،
+"id": 25221420،
+"start_time": 791. 11،
+"url": "https://faqieh. com/ar/media/229292؟ t=791. 11"
+}،
+{
+"content": "أن تفهم كلام الشرع وأنت تراعي تحقيق المعاني ولذا يوجد في الكتاب مبحث طويل بوَّبت عليه من معكوفتين في الكتاب العبرة بـ"،
+"end_time": 828. 256،
+"formatted_timestamp": "13: 27"،
+"highlighted_content": null،
+"id": 25221421،
+"start_time": 807. 728،
+"url": "https://faqieh. com/ar/media/229292؟ t=807. 728"
+}،
+{
+"content": "الحقائق والمعاني لا بالألفاظ والمباني العبر في الشرع في كل الأشياء بالحقائق والمعاني لا بالألفاظ والمباني"،
+"end_time": 843. 45،
+"formatted_timestamp": "13: 48"،
+"highlighted_content": null،
+"id": 25221422،
+"start_time": 828. 256،
+"url": "https://faqieh. com/ar/media/229292؟ t=828. 256"
+}،
+{
+"content": "يقول الإمام ابن القيم: جندي معه جنود كثر يسيرون في حرارة من الشمس، جو مشمس وحار"،
+"end_time": 858. 074،
+"formatted_timestamp": "14: 04"،
+"highlighted_content": null،
+"id": 25221423،
+"start_time": 844. 806،
+"url": "https://faqieh. com/ar/media/229292؟ t=844. 806"
+}،
+{
+"content": "وقطعوا مسافات وهم يمشون ثم قربوا على نهر وأصبح النهر قريبا منهم عدة كيلوات قليلات فقال القائد للجند اجمعوا الآنية"،
+"end_time": 878. 096،
+"formatted_timestamp": "14: 20"،
+"highlighted_content": null،
+"id": 25221424،
+"start_time": 860. 71،
+"url": "https://faqieh. com/ar/media/229292؟ t=860. 71"
+}،
+{
+"content": "واذهبوا واملئوها من النهر فجمعوا الانيه الموجوده مع الجيش وذهبوا للنهر واملئوها بالماء ورجعوا ولم ياتوا بالانيه ملئوا الانيه وابقوها"،
+"end_time": 898. 032،
+"formatted_timestamp": "14: 38"،
+"highlighted_content": null،
+"id": 25221425،
+"start_time": 878. 096،
+"url": "https://faqieh. com/ar/media/229292؟ t=878. 096"
+}،
+{
+"content": "فسالهم القائد بعد ان رجعوا أي الآن هي قال أنت ما قلت لنا املاؤها ما قلت لنا احضروها قلت لنا املاؤها فملأناها وتركناها قال أنت قلت لنا املاؤها ما قلت لنا احضروها"،
+"end_time": 917. 488،
+"formatted_timestamp": "14: 58"،
+"highlighted_content": null،
+"id": 25221426،
+"start_time": 898. 032،
+"url": "https://faqieh. com/ar/media/229292؟ t=898. 032"
+}،
+{
+"content": "هذا صنيعهم يوافق مقصد الآمر مقصد القائد يوافق هذا المقصد قرائن الأحوال تريد من الملء الحضور ما الفائدة من ملئها وتركها على النار؟"،
+"end_time": 933. 946،
+"formatted_timestamp": "15: 17"،
+"highlighted_content": null،
+"id": 25221427،
+"start_time": 917. 488،
+"url": "https://faqieh. com/ar/media/229292؟ t=917. 488"
+}،
+{
+"content": "قال فكثير من الفقهاء يجمدون على الألفاظ على نحو فهم هؤلاء الجند لأوامر ذاك القائد"،
+"end_time": 944. 346،
+"formatted_timestamp": "15: 33"،
+"highlighted_content": null،
+"id": 25221428،
+"start_time": 933. 99،
+"url": "https://faqieh. com/ar/media/229292؟ t=933. 99"
+}،
+{
+"content": "يجمدون على الالفاظ هكذا قال املائها ملأناها خلاص ملأناها طيب املائها لماذا ملأناها حتى نتوضأ وحتى نغتسل وحتى نشرب حتى نطبخ وحتى ملأوها املاؤها ليس للملأ بذاتها املاؤها هذا لفظ هذا اللفظ قالب معنى"،
+"end_time": 964. 24،
+"formatted_timestamp": "15: 44"،
+"highlighted_content": null،
+"id": 25221429،
+"start_time": 944. 422،
+"url": "https://faqieh. com/ar/media/229292؟ t=944. 422"
+}،
+{
+"content": "المعنى تحقيق المعنى انما الذي يراد المعاني فالجمود على المباني هذه آفه هذه الافه التي افتتحت بها هذه الدوره وقلت آفه المسلمين هذه الايام تذكرون ماذا قلت؟ آفه المسلمين امران"،
+"end_time": 984. 058،
+"formatted_timestamp": "16: 04"،
+"highlighted_content": null،
+"id": 25221430،
+"start_time": 964. 24،
+"url": "https://faqieh. com/ar/media/229292؟ t=964. 24"
+}،
+{
+"content": "جَامِدٌ وَجَاحِدٌ فبعض طلبه العلم جاحد جامد والذين يهربون من الاحكام الشرعيه يجحد ويقول هذا بعض منتسب العلم قال ايش تتعبوا حالكم يا طلبه العلم وتبحثون في الكتب وتحققون الاحاديث وتغربلون الاقوال وترجحون"،
+"end_time": 1008. 72،
+"formatted_timestamp": "16: 24"،
+"highlighted_content": null،
+"id": 25221431،
+"start_time": 984. 134،
+"url": "https://faqieh. com/ar/media/229292؟ t=984. 134"
+}،
+{
+"content": "الراجح وتتعبون الامر سهل قال ايش الحل؟ قال الحل الاحكام الفقهيه التي نريد ان نحكم بها نلقيها على مجلس الامه بالانتخاب نحكم راي الاكثريه هذا حكم الله"،
+"end_time": 1028. 474،
+"formatted_timestamp": "16: 48"،
+"highlighted_content": null،
+"id": 25221432،
+"start_time": 1008. 72،
+"url": "https://faqieh. com/ar/media/229292؟ t=1008. 72"
+}،
+{
+"content": "هذا ليس حكم الله، حكم الله ان تعلم الاحكام الشرعيه وان تذكر الاحكام وادلتها وان تحسن توجيهها. وان تعرف كيف الربط بين الحكم بين الايه وبين الحكم، أما الاكثريه ليس صوابا فالقران الكريم ما ذكر الكثره"،
+"end_time": 1048. 944،
+"formatted_timestamp": "17: 09"،
+"highlighted_content": null،
+"id": 25221433،
+"start_time": 1029. 19،
+"url": "https://faqieh. com/ar/media/229292؟ t=1029. 19"
+}،
+{
+"content": "إلا في موضع عدم القبول والاستهجان العبره ليست بالكثره العبره بالحق ان تكون على الحق ولذا السلف قالوا لنا لا تستوحش ابن مسعود يقول الجماعه من كان على الحق ولو كان وحده وقرا قول"،
+"end_time": 1078. 352،
+"formatted_timestamp": "17: 28"،
+"highlighted_content": null،
+"id": 25221434،
+"start_time": 1048. 944،
+"url": "https://faqieh. com/ar/media/229292؟ t=1048. 944"
+}،
+{
+"content": "قول الله عز وجل إن إبراهيم كان أمه واحد أمه لا تستوحش"،
+"end_time": 1089. 498،
+"formatted_timestamp": "17: 58"،
+"highlighted_content": null،
+"id": 25221435،
+"start_time": 1078. 352،
+"url": "https://faqieh. com/ar/media/229292؟ t=1078. 352"
+}،
+{
+"content": "ان وجدت الباطل كثير لا تستوحش ان كنت على يقين وتعرف الادله معرفه شرعيه صحيحه فانت تستقر لا تستوحش تبقى ثابت وان كنت في شك من أمر دينك سرعان ما تتقلب وسرعان ما"،
+"end_time": 1110. 576،
+"formatted_timestamp": "18: 10"،
+"highlighted_content": null،
+"id": 25221436،
+"start_time": 1090. 822،
+"url": "https://faqieh. com/ar/media/229292؟ t=1090. 822"
+}،
+{
+"content": "أي رائحة فتنة ولو جاءت من بعيد تغير وتبدل، أما من كان على الحق يثبت على الحق الذي عده"،
+"end_time": 1124. 72،
+"formatted_timestamp": "18: 30"،
+"highlighted_content": null،
+"id": 25221437،
+"start_time": 1110. 576،
+"url": "https://faqieh. com/ar/media/229292؟ t=1110. 576"
+}،
+{
+"content": "ولذا موضوع الدلالات ومعرفة الدلالات وان تكون على يقين هذا سبب من أسباب كونك إماما في الدين كما قال الله عز وجل وجعلنا منهم أئمة"،
+"end_time": 1140. 32،
+"formatted_timestamp": "18: 44"،
+"highlighted_content": null،
+"id": 25221438،
+"start_time": 1124. 72،
+"url": "https://faqieh. com/ar/media/229292؟ t=1124. 72"
+}،
+{
+"content": "يَهْدُونَ بِأَمْرِنَا لَمَّا صَبَرُوا وَكَانُوا بِآيَاتِنَا يُوقِنُونَ متى يكون الانسان اماما في الدين لابد له من الصبر ولابد له من اليقين ولذا شيخ الإسلام ابن تيميه كان يردد مقوله مهمه ينبغي ان تكون محفوظه عند كل طالب علم يقول الامامه"،
+"end_time": 1170. 256،
+"formatted_timestamp": "19: 00"،
+"highlighted_content": null،
+"id": 25221439،
+"start_time": 1140. 32،
+"url": "https://faqieh. com/ar/media/229292؟ t=1140. 32"
+}،
+{
+"content": "بالدين تنال بالصبر واليقين. الإمامة بالدين تنال بالصبر، تصبر على الناس."،
+"end_time": 1183. 834،
+"formatted_timestamp": "19: 30"،
+"highlighted_content": null،
+"id": 25221440،
+"start_time": 1170. 256،
+"url": "https://faqieh. com/ar/media/229292؟ t=1170. 256"
+}،
+{
+"content": "أن تصبر على الحق الذي عندك ولا تستوحش. الإمام بالدين تناله الصبر واليقين. واليقين لا يمكن لك أن تحصله إلا وأنت معتقد اعتقادا جازما أن الحق في كتاب الله وأن هذا التوجيه الحق هو الذي عليه العلماء."،
+"end_time": 1203. 872،
+"formatted_timestamp": "19: 43"،
+"highlighted_content": null،
+"id": 25221441،
+"start_time": 1183. 942،
+"url": "https://faqieh. com/ar/media/229292؟ t=1183. 942"
+}،
+{
+"content": "وانا فرد من افراد هذه الامه وان كثرت الغربه وان كثر الشاردون وان ابتعد الكثيرون فانا اسير على ما هي عن العلماء السابقين وهذا الذي دعانا لان ندرس مثل هذه المسائل"،
+"end_time": 1222. 906،
+"formatted_timestamp": "20: 03"،
+"highlighted_content": null،
+"id": 25221442،
+"start_time": 1203. 872،
+"url": "https://faqieh. com/ar/media/229292؟ t=1203. 872"
+}،
+{
+"content": "نعود حيث ابتدأنا سنعود للآية فانكحوا ما طاب لكم من النساء مثنى وثلاث ورباع يقول الله عز وجل بعدها يقول فإن خفتم"،
+"end_time": 1243. 28،
+"formatted_timestamp": "20: 23"،
+"highlighted_content": null،
+"id": 25221443،
+"start_time": 1223. 75،
+"url": "https://faqieh. com/ar/media/229292؟ t=1223. 75"
+}،
+{
+"content": "ألا تعدلوا فواحده في سورة النساء في أوائل سورة النساء أولا نبدأ بالمنطوق منطوق فانكحوا الأصل في الأمر يدل على ماذا؟"،
+"end_time": 1261. 786،
+"formatted_timestamp": "20: 43"،
+"highlighted_content": null،
+"id": 25221444،
+"start_time": 1243. 28،
+"url": "https://faqieh. com/ar/media/229292؟ t=1243. 28"
+}،
+{
+"content": "الاصل في الاوامر أنها تدل على الوجوب. والاصل في النواهي أنها تدل على الحرمه. والسلف الصالح ان قالوا اكره كذا يريدون بها الحرمه. سئل الشافعي رحمه الله عن الجمع بين المراه واختها."،
+"end_time": 1282. 16،
+"formatted_timestamp": "21: 02"،
+"highlighted_content": null،
+"id": 25221445،
+"start_time": 1262. 214،
+"url": "https://faqieh. com/ar/media/229292؟ t=1262. 214"
+}،
+{
+"content": "فقال: أكره ذلك، ومعنى نهى النبي صلى الله عليه وسلم أي حرّم"،
+"end_time": 1292. 602،
+"formatted_timestamp": "21: 22"،
+"highlighted_content": null،
+"id": 25221446،
+"start_time": 1282. 16،
+"url": "https://faqieh. com/ar/media/229292؟ t=1282. 16"
+}،
+{
+"content": "الأمر الأصل فيه للوجوب إلا إن جاءت قرينة فصرفت الوجوب إلى الند."،
+"end_time": 1304. 432،
+"formatted_timestamp": "21: 34"،
+"highlighted_content": null،
+"id": 25221447،
+"start_time": 1294. 182،
+"url": "https://faqieh. com/ar/media/229292؟ t=1294. 182"
+}،
+{
+"content": "كم واحد منكم معجّد؟ أنا لست معجّداً وأنتم كم واحد معجّد؟ هل أنتم يا من لم تعجّدوا آثمون؟ أم أنه لستم آثمين؟"،
+"end_time": 1320. 432،
+"formatted_timestamp": "21: 44"،
+"highlighted_content": null،
+"id": 25221448،
+"start_time": 1304. 432،
+"url": "https://faqieh. com/ar/media/229292؟ t=1304. 432"
+}،
+{
+"content": "طيب، ما هي القرينة؟ تبي الله يسمع، عدل كرر الآية في ذهنك"،
+"end_time": 1330. 202،
+"formatted_timestamp": "22: 00"،
+"highlighted_content": null،
+"id": 25221449،
+"start_time": 1320. 432،
+"url": "https://faqieh. com/ar/media/229292؟ t=1320. 432"
+}،
+{
+"content": "فانكحوا ايش؟ فانكحوا ما طاب لكم قد تطيب لي واحده صحيح؟ فلو ان الله قال فانكحوا من النساء مثنى وثلاث ورباع لكان التعداد واجبا"،
+"end_time": 1350. 144،
+"formatted_timestamp": "22: 11"،
+"highlighted_content": null،
+"id": 25221450،
+"start_time": 1331. 046،
+"url": "https://faqieh. com/ar/media/229292؟ t=1331. 046"
+}،
+{
+"content": "لكن الله قال فانكحوا ما طاب فما طاب قرينة هذا المثل أراني أسنان عدد من الإخوة بخلاف غيره من الأمثلة فانكحوا ما طاب كلمة ما طاب قرينة صرفت فانكحوا من الوجوب للندم"،
+"end_time": 1378. 522،
+"formatted_timestamp": "22: 30"،
+"highlighted_content": null،
+"id": 25221451،
+"start_time": 1350. 144،
+"url": "https://faqieh. com/ar/media/229292؟ t=1350. 144"
+}،
+{
+"content": "فالتعداد من محاسن شرعنا والتعداد هو الحل لكثره النساء السائد في الامه وذكر هذا الجاحظ في كتابه الحيوان قال إذا اردت ان تعرف ان النساء أكثر من أكثر عددا من عدد"،
+"end_time": 1398. 416،
+"formatted_timestamp": "22: 58"،
+"highlighted_content": null،
+"id": 25221452،
+"start_time": 1378. 662،
+"url": "https://faqieh. com/ar/media/229292؟ t=1378. 662"
+}،
+{
+"content": "للرجال فاعطاه قاعده من قواعد الذي يسمى الاحصاء احصاء السكان كان معروفا قديما فالجاحظ يقول خذ اربعين دارا من امامك واربعين من خلفك واربعين عن شمالك واربعين عن يسارك واسال"،
+"end_time": 1417. 936،
+"formatted_timestamp": "23: 18"،
+"highlighted_content": null،
+"id": 25221453،
+"start_time": 1398. 416،
+"url": "https://faqieh. com/ar/media/229292؟ t=1398. 416"
+}،
+{
+"content": "وابحث عن عدد الرجال والنساء فانك ولا بد ان تجد النساء أكثر من عدد الرجال هذه سنه لله ومن سنه الله ان المراه المباركه التي تبدا بالانثى كما قال قتاده بن زعامه السدوسي تابعي الجليل"،
+"end_time": 1437. 456،
+"formatted_timestamp": "23: 37"،
+"highlighted_content": null،
+"id": 25221454،
+"start_time": 1417. 936،
+"url": "https://faqieh. com/ar/media/229292؟ t=1417. 936"
+}،
+{
+"content": "لما قرأ قول الله عز وجل في أواخر الشورى يهب لمن يشاء إناثا ويهب لمن يشاء الذكور أو يزوجهم ذكرانا وإناثا ويجعل من يشاء عقيما"،
+"end_time": 1457. 21،
+"formatted_timestamp": "23: 57"،
+"highlighted_content": null،
+"id": 25221455،
+"start_time": 1437. 456،
+"url": "https://faqieh. com/ar/media/229292؟ t=1437. 456"
+}،
+{
+"content": "قال من بركة المرأة ويمنها أن تبدأ بما بدأ به الله من يمن المرأة وبركتها أن تبدأ بالأنثى"،
+"end_time": 1470. 352،
+"formatted_timestamp": "24: 17"،
+"highlighted_content": null،
+"id": 25221456،
+"start_time": 1457. 446،
+"url": "https://faqieh. com/ar/media/229292؟ t=1457. 446"
+}،
+{
+"content": "له لمن يشاء اناثا ولو فكرت لما تبدا زوجتك بالانثى تجد بركات لا حصر لها ولا عد. لا حصر لها ولا عد. تصبح مطوعا كاخواته وان جاءت الانثى وتسبقها الذكور تصبح مشاكسه"،
+"end_time": 1490. 064،
+"formatted_timestamp": "24: 30"،
+"highlighted_content": null،
+"id": 25221457،
+"start_time": 1470. 352،
+"url": "https://faqieh. com/ar/media/229292؟ t=1470. 352"
+}،
+{
+"content": "كإخوانها فمن بركة المرأة أن تبدأ بالأنثى لا تبدأ بالذكر هذه بركة من بركات كثيرة الشايب"،
+"end_time": 1500. 336،
+"formatted_timestamp": "24: 50"،
+"highlighted_content": null،
+"id": 25221458،
+"start_time": 1490. 064،
+"url": "https://faqieh. com/ar/media/229292؟ t=1490. 064"
+}،
+{
+"content": "فالله عز وجل حث على التعداد والتعداد عدد النبي صلى الله عليه وسلم وعدد الصحابه والخلفاء الراشدون الاربعه معددون والمبشرون بالجنه العشره معددون واهل البدر كلهم معددون يعني التعداد هو السائد هو السائد عند الصحابه رضي الله تعالى عنهم لكن التعداد ليس واجبا"،
+"end_time": 1520. 016،
+"formatted_timestamp": "25: 00"،
+"highlighted_content": null،
+"id": 25221459،
+"start_time": 1500. 336،
+"url": "https://faqieh. com/ar/media/229292؟ t=1500. 336"
+}،
+{
+"content": "إذا دلت الايه الحكم الاول من الدلاله مشروعيه النكاح وان التعداد ليس بواجب والتعداد يكون مثنى و"،
+"end_time": 1538. 874،
+"formatted_timestamp": "25: 20"،
+"highlighted_content": null،
+"id": 25221460،
+"start_time": 1520. 016،
+"url": "https://faqieh. com/ar/media/229292؟ t=1520. 016"
+}،
+{
+"content": "ثلاث وربع، هذا منطوق الآية فإن خفتم ألا تعجلوا فواحدة، إن كنت تميل إن عددت تميل ميل ظاهر"،
+"end_time": 1555. 2،
+"formatted_timestamp": "25: 38"،
+"highlighted_content": null،
+"id": 25221461،
+"start_time": 1538. 886،
+"url": "https://faqieh. com/ar/media/229292؟ t=1538. 886"
+}،
+{
+"content": "وليس الحب والقلب لواحده تميل ميل ظاهر وتظلم الاخريات فالايه دلت على حرمه التعداد ان ملت ميلا ظاهرا لواحده دونهن واما اللهم ان هذا قسمي فيما املك فلا تلمني فيما لا املك"،
+"end_time": 1574. 96،
+"formatted_timestamp": "25: 55"،
+"highlighted_content": null،
+"id": 25221462،
+"start_time": 1555. 2،
+"url": "https://faqieh. com/ar/media/229292؟ t=1555. 2"
+}،
+{
+"content": "النساء كالطعام كل لهن طعم وكل لهن مزاج والرجل يميل إلى امراه غير الاخرى فهذا الميل القلبي ليس فيه حرج هذا شيء لا نقدر عليه لذا قال النبي صلى الله عليه وسلم اللهم لا تلمني فيما لا املك الذي"،
+"end_time": 1594. 576،
+"formatted_timestamp": "26: 14"،
+"highlighted_content": null،
+"id": 25221463،
+"start_time": 1574. 96،
+"url": "https://faqieh. com/ar/media/229292؟ t=1574. 96"
+}،
+{
+"content": "لا املكه الميل القلبي لا احرجه أما الميل الظاهر لامراه دون غيرها فهذا حرام وهذا المراد بقول الله فان خفتم إلا تعدلوا فواعده اياك ان تنكر"،
+"end_time": 1608. 128،
+"formatted_timestamp": "26: 34"،
+"highlighted_content": null،
+"id": 25221464،
+"start_time": 1594. 576،
+"url": "https://faqieh. com/ar/media/229292؟ t=1594. 576"
+}،
+{
+"content": "فتجعل قوله تعالى فان خفتم إلا تعجلوا فواحده هو ناسخ فانكحوا ما طاب لكم من النساء اللجوء للنسخ الغاء واللجوء للنسخ الغاء لبعض النصوص وهذا حرام"،
+"end_time": 1628. 09،
+"formatted_timestamp": "26: 48"،
+"highlighted_content": null،
+"id": 25221465،
+"start_time": 1608. 128،
+"url": "https://faqieh. com/ar/media/229292؟ t=1608. 128"
+}،
+{
+"content": "فنحن نعمل بالايه بطرفيها إذا كان الميل ظاهرا والشخصيه ضعيفه وان كانت عندك أكثر من زوجه فواحده تلعب بك كيفما شاءت لا تعدل أنت لست من المعدلين أنت لا تقدر على التعدد واما ان بقيت أنت السائد وانت القائد وانت"،
+"end_time": 1648. 144،
+"formatted_timestamp": "27: 08"،
+"highlighted_content": null،
+"id": 25221466،
+"start_time": 1628. 39،
+"url": "https://faqieh. com/ar/media/229292؟ t=1628. 39"
+}،
+{
+"content": "الذي تقود المسيره ولك ان تعدد ولك ان تعالج كل توجه تضعه في مكانه وتبقي أنت السائد والجميع يتبعونك فانت تصلح للتعداد"،
+"end_time": 1663. 706،
+"formatted_timestamp": "27: 28"،
+"highlighted_content": null،
+"id": 25221467،
+"start_time": 1648. 144،
+"url": "https://faqieh. com/ar/media/229292؟ t=1648. 144"
+}،
+{
+"content": "طيب، نعود للآية، نعود لمنطوق الآية، منطوق الآية على ما دلت مشروعية التعداد"،
+"end_time": 1676. 026،
+"formatted_timestamp": "27: 43"،
+"highlighted_content": null،
+"id": 25221468،
+"start_time": 1663. 942،
+"url": "https://faqieh. com/ar/media/229292؟ t=1663. 942"
+}،
+{
+"content": "الحكم الثاني التعداد الوان ولونه مثنى وثلاث وربع عند بعض الفرق الضالة التي ما زالت موجودة أراح الله المسلمين من شرهم وهم الرافضة يقولون التعداد تسع"،
+"end_time": 1702. 81،
+"formatted_timestamp": "27: 58"،
+"highlighted_content": null،
+"id": 25221469،
+"start_time": 1678. 726،
+"url": "https://faqieh. com/ar/media/229292؟ t=1678. 726"
+}،
+{
+"content": "تعداد تسعة مثنى ثلاث خمسة ورباع تسعة التعداد من شيم أهل الإسلام، فالنصارى يحرمون التعداد، واليهود يعددون بلا قيد،"،
+"end_time": 1736. 634،
+"formatted_timestamp": "28: 24"،
+"highlighted_content": null،
+"id": 25221470،
+"start_time": 1704. 454،
+"url": "https://faqieh. com/ar/media/229292؟ t=1704. 454"
+}،
+{
+"content": "يهودي يتزوج ما شاء قد يتزوج خمسين امرأة تكون على ذمته الشرع فيه الوسطية"،
+"end_time": 1748. 346،
+"formatted_timestamp": "28: 56"،
+"highlighted_content": null،
+"id": 25221471،
+"start_time": 1736. 966،
+"url": "https://faqieh. com/ar/media/229292؟ t=1736. 966"
+}،
+{
+"content": "فهو امتاز عن النصرانيه بالتعداد وامتاز عن اليهوديه بان حدد التعداد باربعه. وثبت في مسند الامام احمد وغيره ان غيلان بن اسلم الثقفي"،
+"end_time": 1768. 282،
+"formatted_timestamp": "29: 08"،
+"highlighted_content": null،
+"id": 25221472،
+"start_time": 1748. 358،
+"url": "https://faqieh. com/ar/media/229292؟ t=1748. 358"
+}،
+{
+"content": "كان يهوديا فاسلم اليهود في المدينه كانوا في المدينه في زمن النبي صلى الله عليه وسلم فكان بعض الصحابه كانوا يهودا كعبد الله بن سلام اسلم وغيلان بن عبد وغيلان بن اسلم الثقفي كان يهوديا فاسلم ففي الحديث"،
+"end_time": 1788. 24،
+"formatted_timestamp": "29: 28"،
+"highlighted_content": null،
+"id": 25221473،
+"start_time": 1768. 486،
+"url": "https://faqieh. com/ar/media/229292؟ t=1768. 486"
+}،
+{
+"content": "أسلم غيلان وتحته عشرة من النسوة أسلم عنده عشرة"،
+"end_time": 1799. 328،
+"formatted_timestamp": "29: 48"،
+"highlighted_content": null،
+"id": 25221474،
+"start_time": 1788. 24،
+"url": "https://faqieh. com/ar/media/229292؟ t=1788. 24"
+}،
+{
+"content": "فجاء للنبي صلى الله عليه وسلم يستفتيه، فقال له النبي صلى الله عليه وسلم: أمسك أربعا وفارق سائرهن،"،
+"end_time": 1815. 29،
+"formatted_timestamp": "29: 59"،
+"highlighted_content": null،
+"id": 25221475،
+"start_time": 1799. 328،
+"url": "https://faqieh. com/ar/media/229292؟ t=1799. 328"
+}،
+{
+"content": "قال له: أمسك أربعة انتبه على فرض صحة الاستدلال مثنى وثلاث ورباع كأقوال أهل البدع بتسع فمنطوق قول النبي صلى الله عليه وسلم هذا مثنى وثلاث ورباع التسع لو جاز لنا أن نخرجه"،
+"end_time": 1840. 282،
+"formatted_timestamp": "30: 15"،
+"highlighted_content": null،
+"id": 25221476،
+"start_time": 1815. 846،
+"url": "https://faqieh. com/ar/media/229292؟ t=1815. 846"
+}،
+{
+"content": "على قاعدة دلالات فهذا من اللازم دلالة اللازم كل دلالة من الدلالات إن خالفت منطوقا فالمنطوق مقدم عليها"،
+"end_time": 1858. 522،
+"formatted_timestamp": "30: 40"،
+"highlighted_content": null،
+"id": 25221477،
+"start_time": 1840. 39،
+"url": "https://faqieh. com/ar/media/229292؟ t=1840. 39"
+}،
+{
+"content": "فقوله صلى الله عليه وسلم لغيلان بن أسلم: أمسك أربعا وفارق سائرهن، دل بمنطوقه على حرمة الزيادة على الأربعة."،
+"end_time": 1875. 61،
+"formatted_timestamp": "30: 59"،
+"highlighted_content": null،
+"id": 25221478،
+"start_time": 1859. 078،
+"url": "https://faqieh. com/ar/media/229292؟ t=1859. 078"
+}،
+{
+"content": "فإذن، دل المنطوق مع مثنى وثلاثى ورباع أن فهم مثنى وثلاثى ورباع أنها تدل على التسع فهم باطل."،
+"end_time": 1890. 586،
+"formatted_timestamp": "31: 15"،
+"highlighted_content": null،
+"id": 25221479،
+"start_time": 1875. 782،
+"url": "https://faqieh. com/ar/media/229292؟ t=1875. 782"
+}،
+{
+"content": "طيب كيف كشفنا باطله من يكشف باطل مثنى وثلاث ورباع باطل من أين اخذناه؟ اخذناه من سوره فاطر من يحفظ فاطر؟"،
+"end_time": 1912. 09،
+"formatted_timestamp": "31: 32"،
+"highlighted_content": null،
+"id": 25221480،
+"start_time": 1892. 198،
+"url": "https://faqieh. com/ar/media/229292؟ t=1892. 198"
+}،
+{
+"content": "طيب لما ذكر الله في فاطر الملائكه ماذا قال الله عن الملائكه اولي اجنحه مثني وثلاث وربع فالملائكه ما في ملك إلا اثنين ملك آخر ثلاث اجنحه"،
+"end_time": 1932. 08،
+"formatted_timestamp": "31: 52"،
+"highlighted_content": null،
+"id": 25221481،
+"start_time": 1912. 326،
+"url": "https://faqieh. com/ar/media/229292؟ t=1912. 326"
+}،
+{
+"content": "لك ثالث اربع اجنحه فدلت قوله مثنى وثلاث ورباع عن الملائكه ان المراد ليس الجمع في قوله مثنى فانكحوا من النساء فانكحوا ما طاب لكم من النساء مثنى وثلاث ورباع"،
+"end_time": 1951. 6،
+"formatted_timestamp": "32: 12"،
+"highlighted_content": null،
+"id": 25221482،
+"start_time": 1932. 08،
+"url": "https://faqieh. com/ar/media/229292؟ t=1932. 08"
+}،
+{
+"content": "ان هذا الجمع اثنين ثلاث اربعه المجموع يساوي تسعه هذا باطل لان الملائكه اقسام فالمعددون اقسام فانت اليوم صاحب واحده تزوجت الثانيه تصبح الثانيه تنتقل من الدرجه الاولى إلى الثانيه ان تزوجت الثالثه تنتقل من الثانيه إلى الدرجه"،
+"end_time": 1975. 152،
+"formatted_timestamp": "32: 31"،
+"highlighted_content": null،
+"id": 25221483،
+"start_time": 1951. 6،
+"url": "https://faqieh. com/ar/media/229292؟ t=1951. 6"
+}،
+{
+"content": "ولي زوجات ثلاث ولي أجنحة ثلاث تنتقل مرتب، أما الجمع بينها هذا باطل، انتبه الآن دقة الاستدلال في الآية"،
+"end_time": 1992. 698،
+"formatted_timestamp": "32: 55"،
+"highlighted_content": null،
+"id": 25221484،
+"start_time": 1975. 152،
+"url": "https://faqieh. com/ar/media/229292؟ t=1975. 152"
+}،
+{
+"content": "دقة فكفه ليس واجب التعداد والتعداد يحتاج إلى إذن ولي الامر أحياناً علي بن ابي طالب والقصه في صحيح البخاري"،
+"end_time": 2007. 898،
+"formatted_timestamp": "33: 13"،
+"highlighted_content": null،
+"id": 25221485،
+"start_time": 1993. 766،
+"url": "https://faqieh. com/ar/media/229292؟ t=1993. 766"
+}،
+{
+"content": "أراد أن يعدد على فاطمة فاختار امرأة ابنة أبي جهل أعجبته ابنة أبي جهل فأخبر فاطمة ففاطمة رضي الله عنها أخبرت النبي صلى الله عليه وسلم والقصة في صحيح البخاري"،
+"end_time": 2028. 09،
+"formatted_timestamp": "33: 28"،
+"highlighted_content": null،
+"id": 25221486،
+"start_time": 2008. 102،
+"url": "https://faqieh. com/ar/media/229292؟ t=2008. 102"
+}،
+{
+"content": "فلما سمع النبي صلى الله عليه وسلم أن عليا اختار إمنة أبي جهل غضب وكان النبي صلى الله عليه وسلم ولي أمر لعلي ليس لأنه الحاكم أو أنه النبي هو ولي أمر"،
+"end_time": 2047. 392،
+"formatted_timestamp": "33: 49"،
+"highlighted_content": null،
+"id": 25221487،
+"start_time": 2029. 254،
+"url": "https://faqieh. com/ar/media/229292؟ t=2029. 254"
+}،
+{
+"content": "فقال: والله لا أقبل، والله لا أقبل، والله لا أقبل، إن فاطمة بضعة مني، فأنا منها وهي مني."،
+"end_time": 2060. 032،
+"formatted_timestamp": "34: 07"،
+"highlighted_content": null،
+"id": 25221488،
+"start_time": 2047. 392،
+"url": "https://faqieh. com/ar/media/229292؟ t=2047. 392"
+}،
+{
+"content": "كيف تجتمع بنت رسول الله مع بنت عدو الله؟ والله لا أقبل ومنهم من قال أن عليا أن النبي رد عليا"،
+"end_time": 2076. 016،
+"formatted_timestamp": "34: 20"،
+"highlighted_content": null،
+"id": 25221489،
+"start_time": 2060. 032،
+"url": "https://faqieh. com/ar/media/229292؟ t=2060. 032"
+}،
+{
+"content": "من التعداد قالوا هذا خاص ببنات النبي صلى الله عليه وسلم لقوله هي بضعه مني قال أنها بضعه مني ومنهم من قال ان سبب الرد سوء اختيار علي لقوله صلى الله عليه"،
+"end_time": 2095. 76،
+"formatted_timestamp": "34: 36"،
+"highlighted_content": null،
+"id": 25221490،
+"start_time": 2076. 016،
+"url": "https://faqieh. com/ar/media/229292؟ t=2076. 016"
+}،
+{
+"content": "لا تجتمع بنت رسول الله مع بنت عدو الله. والتجربه العمليه بالصبر ان ازواج بنات النبي صلى الله عليه وسلم ما عددوا عليهن إلا بعد وفاتهن. فعلي ما عدد على فاطمه إلا بعد ان ماتت."،
+"end_time": 2115. 408،
+"formatted_timestamp": "34: 55"،
+"highlighted_content": null،
+"id": 25221491،
+"start_time": 2095. 76،
+"url": "https://faqieh. com/ar/media/229292؟ t=2095. 76"
+}،
+{
+"content": "فنكح غيرها. الشاهد. واتكلم بال لا اريد ان ابقى اتكلم في التعداد لكن أنا اريد ان اذكر الادله الماخوذه من المنطوق والاشاره والمفهوم."،
+"end_time": 2135. 2،
+"formatted_timestamp": "35: 15"،
+"highlighted_content": null،
+"id": 25221492،
+"start_time": 2115. 408،
+"url": "https://faqieh. com/ar/media/229292؟ t=2115. 408"
+}،
+{
+"content": "فنجحوا ما طاب لكم من النساء مثنى وثلاث ورباع استنبط من الايه ثلاثه أحكام حكمان صحيحان وحكم باطل مشروعيه التعداد يكون مثنى وثلاث ورباع الحكم الباطل من منطوق الايه ان التعداد يجوز"،
+"end_time": 2154. 928،
+"formatted_timestamp": "35: 35"،
+"highlighted_content": null،
+"id": 25221493،
+"start_time": 2135. 2،
+"url": "https://faqieh. com/ar/media/229292؟ t=2135. 2"
+}،
+{
+"content": "يجوز أن يكون تسعاً هذا باصل والحكم الرابع أو الثالث على وجه الصحة: فإن شفتم ألا تعدلوا فواحدة، فالتعداد ليس مشروعا لكل أحد من لم يخف"،
+"end_time": 2175. 034،
+"formatted_timestamp": "35: 54"،
+"highlighted_content": null،
+"id": 25221494،
+"start_time": 2154. 928،
+"url": "https://faqieh. com/ar/media/229292؟ t=2154. 928"
+}،
+{
+"content": "الظلم فله أن يعدد والظلم أن يكون ظلما ظاهرا"،
+"end_time": 2183. 674،
+"formatted_timestamp": "36: 15"،
+"highlighted_content": null،
+"id": 25221495،
+"start_time": 2175. 302،
+"url": "https://faqieh. com/ar/media/229292؟ t=2175. 302"
+}،
+{
+"content": "مفهوم الآية منطوق الآية طيب الآن المفهوم الذي يؤخذ من الآية بالإشارة ما هو أهل العلم أخذوا حكما بالإشارة من الآية ما هو"،
+"end_time": 2204. 378،
+"formatted_timestamp": "36: 25"،
+"highlighted_content": null،
+"id": 25221496،
+"start_time": 2185. 606،
+"url": "https://faqieh. com/ar/media/229292؟ t=2185. 606"
+}،
+{
+"content": "أغلب الأحكام الإشارية من الآيات أو النصوص الشرعية تأتي منطوقا بها في نصوص أخرى"،
+"end_time": 2216. 09،
+"formatted_timestamp": "36: 44"،
+"highlighted_content": null،
+"id": 25221497،
+"start_time": 2204. 71،
+"url": "https://faqieh. com/ar/media/229292؟ t=2204. 71"
+}،
+{
+"content": "وهذا هو الاعجاز التشريعي أنه الشريعه من عند الله وان الشريعه لا تعارض بينها وان التعارض ان حصل فانما يكون من خلل في الفهم يكون الانسان الذي استخرج الحكم غفل عن شيء كما قلنا في التسع"،
+"end_time": 2236. 218،
+"formatted_timestamp": "36: 56"،
+"highlighted_content": null،
+"id": 25221498،
+"start_time": 2216. 23،
+"url": "https://faqieh. com/ar/media/229292؟ t=2216. 23"
+}،
+{
+"content": "غفل عن الملائكه ولي اجنحه ولي اجنحه المثنى وثلاثه ومثله كل حكم يستنبط من الشرع باي دلاله تخالف منطوقا الحكم ليس بصحيح الفهم ليس بصحيح فعلامه ان تستخرج حكما بدلالات الاخرى"،
+"end_time": 2256. 464،
+"formatted_timestamp": "37: 16"،
+"highlighted_content": null،
+"id": 25221499،
+"start_time": 2236. 71،
+"url": "https://faqieh. com/ar/media/229292؟ t=2236. 71"
+}،
+{
+"content": "وأن يكون استنباطك صحيحا، يدل على ذلك إن وجدت منطوقا، أو إن سبقت."،
+"end_time": 2266. 298،
+"formatted_timestamp": "37: 36"،
+"highlighted_content": null،
+"id": 25221500،
+"start_time": 2256. 464،
+"url": "https://faqieh. com/ar/media/229292؟ t=2256. 464"
+}،
+{
+"content": "إن سبقك السلف أقوال الصحابة والتابعين وهذه فائدة سآتي أنوه عليها بعد قليل وهي مهمة ومهمة للغاية ولها ثمرة عظيمة في فهم الصحيح لشرع الله عز وجل"،
+"end_time": 2284. 186،
+"formatted_timestamp": "37: 46"،
+"highlighted_content": null،
+"id": 25221501،
+"start_time": 2266. 342،
+"url": "https://faqieh. com/ar/media/229292؟ t=2266. 342"
+}،
+{
+"content": "متى تطيب لك المرأة؟ تخيل نفسك انك ستعدد ولا حتى التخيل ممنوع التخيل ممنوع أيضاً متى تطيب لك المراه ان اردت ان تعدد عليها ان تعدد على زوجتك الاولى متى تطيب لك ان نظرت اليها"،
+"end_time": 2311. 194،
+"formatted_timestamp": "38: 07"،
+"highlighted_content": null،
+"id": 25221502،
+"start_time": 2287. 654،
+"url": "https://faqieh. com/ar/media/229292؟ t=2287. 654"
+}،
+{
+"content": "صحيح فاستنبط أهل العلم من قوله فانكحوا ما طاب قال كلمة طاب تدل على مشروعية النظر للمخطوبة والآية ما جاءت لبيان حكم النظر"،
+"end_time": 2332. 602،
+"formatted_timestamp": "38: 31"،
+"highlighted_content": null،
+"id": 25221503،
+"start_time": 2311. 942،
+"url": "https://faqieh. com/ar/media/229292؟ t=2311. 942"
+}،
+{
+"content": "لكن فيها دلالة إشارية فدلت الآية بإشارتها على جواز النظر للمخطوبه، هل النظر بالمخطوبه وارد في منطوق نصوص اخرى؟ نعم وارد في أي حديث قول النبي صلى الله عليه وسلم لجابر قال انظر اليها فان في اعين الانصار شيئا فان"،
+"end_time": 2362. 128،
+"formatted_timestamp": "38: 52"،
+"highlighted_content": null،
+"id": 25221504،
+"start_time": 2332. 902،
+"url": "https://faqieh. com/ar/media/229292؟ t=2332. 902"
+}،
+{
+"content": "أنه احرى ان يؤدم بينكما لو ان رجلا جاء يسالك عن قريبه لك عن اختك أو عن قريبه لك أو ابنتك فلا حرج ان تقول انظر إلى كذا فان فيها شيئا دل جابر قال انظر"،
+"end_time": 2381. 882،
+"formatted_timestamp": "39: 22"،
+"highlighted_content": null،
+"id": 25221505،
+"start_time": 2362. 128،
+"url": "https://faqieh. com/ar/media/229292؟ t=2362. 128"
+}،
+{
+"content": "قال انظر اليها فان في اعين الانصار شيئا، تركز على العين. لعل العين ما تعجبك. هذا من وفاء النبي صلى الله عليه وسلم ومن تمام نصحه لاصحابه تمام النصح هذه لا مساله مرتبه لا يقدر عليها أحد. انظر اليها."،
+"end_time": 2402. 33،
+"formatted_timestamp": "39: 42"،
+"highlighted_content": null،
+"id": 25221506،
+"start_time": 2382. 342،
+"url": "https://faqieh. com/ar/media/229292؟ t=2382. 342"
+}،
+{
+"content": "فانظر إليها دل بمنطوقه على أيش؟ دل بمنطوقه على جواز النظر في المخطوبة"،
+"end_time": 2413. 114،
+"formatted_timestamp": "40: 02"،
+"highlighted_content": null،
+"id": 25221507،
+"start_time": 2402. 47،
+"url": "https://faqieh. com/ar/media/229292؟ t=2402. 47"
+}،
+{
+"content": "فإن في أعين الأنصار شيئاً، دلّ أنك تذكر ذكراً عاماً من غير تفصيل، عيباً قد يكون موجوداً، بالمنطوق، فإنه"،
+"end_time": 2430. 298،
+"formatted_timestamp": "40: 13"،
+"highlighted_content": null،
+"id": 25221508،
+"start_time": 2413. 798،
+"url": "https://faqieh. com/ar/media/229292؟ t=2413. 798"
+}،
+{
+"content": "أَحْرَى أَنْ يُؤْجَمَ بَيْنَكُمَا صاحب اللي تزوج لا يمكن ان ينسى اللحظه الاولى التي نظر فيها لزوجته انظر اليها فبركه النظر للزوجه للمخطوبه تبقى في نفسك طوال حياتك اتفقد نفسك تجد هذا"،
+"end_time": 2455. 536،
+"formatted_timestamp": "40: 30"،
+"highlighted_content": null،
+"id": 25221509،
+"start_time": 2430. 854،
+"url": "https://faqieh. com/ar/media/229292؟ t=2430. 854"
+}،
+{
+"content": "أول ما رأيت زوجتك نظرت إليها النبي يقول فإنه أحرى أن يؤدم بينكما وهذا حديث منطوق النص صريح فدلت الآية ما طاب"،
+"end_time": 2474. 266،
+"formatted_timestamp": "40: 55"،
+"highlighted_content": null،
+"id": 25221510،
+"start_time": 2455. 536،
+"url": "https://faqieh. com/ar/media/229292؟ t=2455. 536"
+}،
+{
+"content": "بالإشارة إلى جواز النظر للمغيبة، طيب ننتقل إلى ما دلت عليه الآية بمفهومها"،
+"end_time": 2487. 226،
+"formatted_timestamp": "41: 14"،
+"highlighted_content": null،
+"id": 25221511،
+"start_time": 2474. 918،
+"url": "https://faqieh. com/ar/media/229292؟ t=2474. 918"
+}،
+{
+"content": "ما هي الأحكام التي دلت عليها الآية بمفهومها؟ حُرمت النكاح فوق الأربعة"،
+"end_time": 2500. 25،
+"formatted_timestamp": "41: 30"،
+"highlighted_content": null،
+"id": 25221512،
+"start_time": 2490. 79،
+"url": "https://faqieh. com/ar/media/229292؟ t=2490. 79"
+}،
+{
+"content": "تخيلت أن مثنى وثلاث ورباع تسع ففي منطوق حديث غيلان بن أسلم الثقفي أمسك أربعا فقوله أمسك أربعا منطوق حديث صحيح"،
+"end_time": 2518. 032،
+"formatted_timestamp": "41: 41"،
+"highlighted_content": null،
+"id": 25221513،
+"start_time": 2501. 51،
+"url": "https://faqieh. com/ar/media/229292؟ t=2501. 51"
+}،
+{
+"content": "يوافق مفهوم المأخوذ من قوله عز وجل مثنى وثلاث ورباع فمفهوم الآية يحرم أن تعدد على الزوجة أكثر من ايش؟ من أربع"،
+"end_time": 2537. 626،
+"formatted_timestamp": "41: 58"،
+"highlighted_content": null،
+"id": 25221514،
+"start_time": 2518. 032،
+"url": "https://faqieh. com/ar/media/229292؟ t=2518. 032"
+}،
+{
+"content": "أذكر لكم لغزا حتى تقوى القريحة، رجل عدو أربع زوجات"،
+"end_time": 2546. 458،
+"formatted_timestamp": "42: 17"،
+"highlighted_content": null،
+"id": 25221515،
+"start_time": 2537. 702،
+"url": "https://faqieh. com/ar/media/229292؟ t=2537. 702"
+}،
+{
+"content": "طلق امرأة متى يحل له أن يتزوج الرابعة بعد أن طلقها؟ متى يحل له أن يتزوجها؟"،
+"end_time": 2559. 834،
+"formatted_timestamp": "42: 27"،
+"highlighted_content": null،
+"id": 25221516،
+"start_time": 2547. 494،
+"url": "https://faqieh. com/ar/media/229292؟ t=2547. 494"
+}،
+{
+"content": "طيب، أعيد السؤال بصيغة أخرى، هل على الرجل عدة؟ لا، يوجد عدة، الرجل له عدة،"،
+"end_time": 2580. 41،
+"formatted_timestamp": "42: 46"،
+"highlighted_content": null،
+"id": 25221517،
+"start_time": 2566. 662،
+"url": "https://faqieh. com/ar/media/229292؟ t=2566. 662"
+}،
+{
+"content": "متى تجب العدة على الرجل؟ الجواب عند ابن رجب في كتابه القواعد تحرير القواعد"،
+"end_time": 2594. 33،
+"formatted_timestamp": "43: 03"،
+"highlighted_content": null،
+"id": 25221518،
+"start_time": 2583. 75،
+"url": "https://faqieh. com/ar/media/229292؟ t=2583. 75"
+}،
+{
+"content": "إذا طلق الرجل امرأته الرابعة وأراد أن ينتقل في الزواج إلى أختها أو عمتها أو خالتها فعليه العدة"،
+"end_time": 2616. 154،
+"formatted_timestamp": "43: 18"،
+"highlighted_content": null،
+"id": 25221519،
+"start_time": 2598. 31،
+"url": "https://faqieh. com/ar/media/229292؟ t=2598. 31"
+}،
+{
+"content": "حتى تفرغ عدتها فيتزوج أختها أو يتزوج عمتها أو يتزوج خالتها لأن نبي نهى أن يجمع بين المرأة وأختها"،
+"end_time": 2628. 73،
+"formatted_timestamp": "43: 36"،
+"highlighted_content": null،
+"id": 25221520،
+"start_time": 2616. 966،
+"url": "https://faqieh. com/ar/media/229292؟ t=2616. 966"
+}،
+{
+"content": "ونهى صلى الله عليه وسلم ان يجمع بين المراه وعمتها وخالتها فان طلقت زوجه من زوجاتك واردت ان تنتقل إلى اختها أو ماتت فعليها عده العده وين؟ على الزوجه"،
+"end_time": 2648. 864،
+"formatted_timestamp": "43: 48"،
+"highlighted_content": null،
+"id": 25221521،
+"start_time": 2628. 998،
+"url": "https://faqieh. com/ar/media/229292؟ t=2628. 998"
+}،
+{
+"content": "الآن عده الوفاه على زوجه. العده الكلام عن عده الطلاق وليس عن عده الوفاه. الكلام عن عده الطلاق فان انتقلت إلى اختها أو إلى عمتها أو إلى خالتها فلا يحل لك ان تنتقل حتى تنتهي عده من طلقت. فعليك عده"،
+"end_time": 2668. 496،
+"formatted_timestamp": "44: 08"،
+"highlighted_content": null،
+"id": 25221522،
+"start_time": 2648. 864،
+"url": "https://faqieh. com/ar/media/229292؟ t=2648. 864"
+}،
+{
+"content": "فقط في هذه الصورة في هذه الصورة لا تكون عدة على الرجال ولنا كلام عن العدة ياتي لاحقا إن شاء الله تعالى طيب اسال سؤالا والجواب في الايه"،
+"end_time": 2686. 938،
+"formatted_timestamp": "44: 28"،
+"highlighted_content": null،
+"id": 25221523،
+"start_time": 2668. 496،
+"url": "https://faqieh. com/ar/media/229292؟ t=2668. 496"
+}،
+{
+"content": "حكم العدل ممن تحته زوجة واحدة ما هو؟ دلت الآية بمنطوقها على أيش؟"،
+"end_time": 2708. 346،
+"formatted_timestamp": "44: 52"،
+"highlighted_content": null،
+"id": 25221524،
+"start_time": 2692. 23،
+"url": "https://faqieh. com/ar/media/229292؟ t=2692. 23"
+}،
+{
+"content": "على وجوب العدل إن كان عندك أكثر من زوجة وهذه الدلالة التي سأذكرها مأخوذة من الآية بمفهوم الموافقة أو"،
+"end_time": 2728. 442،
+"formatted_timestamp": "45: 09"،
+"highlighted_content": null،
+"id": 25221525،
+"start_time": 2709. 958،
+"url": "https://faqieh. com/ar/media/229292؟ t=2709. 958"
+}،
+{
+"content": "ما يسميه الأصوليون دليل الخطاب، قالوا: ما دام أن العدل واجب في حق من عنده أكثر من زوجة، فهو واجب على من عنده زوجة،"،
+"end_time": 2746. 138،
+"formatted_timestamp": "45: 28"،
+"highlighted_content": null،
+"id": 25221526،
+"start_time": 2728. 806،
+"url": "https://faqieh. com/ar/media/229292؟ t=2728. 806"
+}،
+{
+"content": "فمن ليس عنده إلا زوجة فالواجب عليه أن يعدل واخذ هذا المعنى من أي دلاله من الدلالات من دلاله مفهوم الموافقه ان عندك أكثر من زوجه الواجب عليك إلا تعدل يجب عليك ان تعدل فان كان عندك زوجه واحده يحرم عليك ظلمها ويجب عليك ان تعدلها ان تعدل"،
+"end_time": 2773. 712،
+"formatted_timestamp": "45: 46"،
+"highlighted_content": null،
+"id": 25221527،
+"start_time": 2746. 854،
+"url": "https://faqieh. com/ar/media/229292؟ t=2746. 854"
+}،
+{
+"content": "لتعطيها حقها وعاشروهن بالمعروف واقام الشرع العدل على ان تعاملها كما تتعامل سائر الرجال مع سائر النساء المعروف عند الناس معروفا فانت واجب عليك"،
+"end_time": 2793. 232،
+"formatted_timestamp": "46: 13"،
+"highlighted_content": null،
+"id": 25221528،
+"start_time": 2773. 712،
+"url": "https://faqieh. com/ar/media/229292؟ t=2773. 712"
+}،
+{
+"content": "ان تفعله الكسوه والطعام والشراب بنوعيته ومقداره وزياره اهلها وارحامها فهذا كله داخل تحت عموم بالمعروف والمعروف المتعارف عليه بينكم"،
+"end_time": 2811. 674،
+"formatted_timestamp": "46: 33"،
+"highlighted_content": null،
+"id": 25221529،
+"start_time": 2793. 232،
+"url": "https://faqieh. com/ar/media/229292؟ t=2793. 232"
+}،
+{
+"content": "المتعارف عليه في مجتمعاتكم وعاشروهن بالماضي كذلك النفقة فيجب على الرجل أن يعزل مع الزوجة الواحدة بمفهوم"،
+"end_time": 2829. 498،
+"formatted_timestamp": "46: 52"،
+"highlighted_content": null،
+"id": 25221530،
+"start_time": 2812. 134،
+"url": "https://faqieh. com/ar/media/229292؟ t=2812. 134"
+}،
+{
+"content": "الموافقة المأخوذ من الآية إذا الذي اريد ان اصل ان اصل اليه انك إذا فهمت الدلالات سننطبق عليك قول سفيان الثوري رحمه الله قال من احب الله فليثور القرآن"،
+"end_time": 2852. 602،
+"formatted_timestamp": "47: 09"،
+"highlighted_content": null،
+"id": 25221531،
+"start_time": 2829. 67،
+"url": "https://faqieh. com/ar/media/229292؟ t=2829. 67"
+}،
+{
+"content": "يثوّر يثور فليثور كيف شيء يثور يقوى ويشتد ويظهر فاذا كنت تحب الله اقرا القرآن واقراه بتمعن واستنبط كل ما يمكن ان يستنبط وفق القواعد"،
+"end_time": 2874. 672،
+"formatted_timestamp": "47: 33"،
+"highlighted_content": null،
+"id": 25221532،
+"start_time": 2853. 318،
+"url": "https://faqieh. com/ar/media/229292؟ t=2853. 318"
+}،
+{
+"content": "القواعد الصحيحة الشرعية فإذا فهمت القرآن وأنت تقرأه، أقول لكم شيئاً وهو غريب: لا يوجد شيء إلى قيام الساعة إلا وأصله مذكور في القرآن."،
+"end_time": 2894. 746،
+"formatted_timestamp": "47: 54"،
+"highlighted_content": null،
+"id": 25221533،
+"start_time": 2874. 672،
+"url": "https://faqieh. com/ar/media/229292؟ t=2874. 672"
+}،
+{
+"content": "لا يوجد شيء إلى قيام الساعة لماذا؟ لأن الذي أنزل القرآن يعلم ما كان"،
+"end_time": 2903. 36،
+"formatted_timestamp": "48: 14"،
+"highlighted_content": null،
+"id": 25221534،
+"start_time": 2894. 95،
+"url": "https://faqieh. com/ar/media/229292؟ t=2894. 95"
+}،
+{
+"content": "وما هو حاصل وما سيكون إلى قيام الساعة إذا الإمام الشاطبي في كتابه الموافقات يقول كلمة عجيبة قال علامة الراسخ في العلم"،
+"end_time": 2919. 898،
+"formatted_timestamp": "48: 23"،
+"highlighted_content": null،
+"id": 25221535،
+"start_time": 2903. 36،
+"url": "https://faqieh. com/ar/media/229292؟ t=2903. 36"
+}،
+{
+"content": "إن سئل عن أي مسألة أجاب ابتدأ جوابه بالقرآن الراسخ في العلم علامة الراسخ في العلم إن سئل عن أي مسألة"،
+"end_time": 2937. 914،
+"formatted_timestamp": "48: 40"،
+"highlighted_content": null،
+"id": 25221536،
+"start_time": 2920. 07،
+"url": "https://faqieh. com/ar/media/229292؟ t=2920. 07"
+}،
+{
+"content": "أجاب بقال الله ثم يبدأ يفرع فالذي يربط الناس في فتاويه بالقرآن هذا راسخ"،
+"end_time": 2954. 81،
+"formatted_timestamp": "49: 00"،
+"highlighted_content": null،
+"id": 25221537،
+"start_time": 2940. 87،
+"url": "https://faqieh. com/ar/media/229292؟ t=2940. 87"
+}،
+{
+"content": "والراسخون في العلم قله للاسف. ومن العلامات الرسوخ في العلم حادثه ذكرها الاء بري حافظ قديم له كتاب ظفرنا كان ضائعا فظفرنا بقطعه منه يا ليت نظفر به كاملا ظفرنا بقطعه منه"،
+"end_time": 2976. 176،
+"formatted_timestamp": "49: 16"،
+"highlighted_content": null،
+"id": 25221538،
+"start_time": 2956. 262،
+"url": "https://faqieh. com/ar/media/229292؟ t=2956. 262"
+}،
+{
+"content": "وحققه بعض اخواننا من أهل الحديث في الجزائر ويسر الله لي يد أنا العبد الضعيف نشرت الكتاب سماه مناقب الشافعي فذكر منقبه وما أكثر مناقب الامام الشافعي رحمه الله ذكر منقبه عظيمه للامام الشافعي وهذه المنقبه"،
+"end_time": 2995. 856،
+"formatted_timestamp": "49: 36"،
+"highlighted_content": null،
+"id": 25221539،
+"start_time": 2976. 176،
+"url": "https://faqieh. com/ar/media/229292؟ t=2976. 176"
+}،
+{
+"content": "الشافعي خرج من مكة المكرمة طالب علم فأخذ الحديث عن شيخها أبي محمد الهلالي من أبو محمد الهلالي سكان بن عيينة حافظ الكبير وأخذ الفقه عن مفتيها مستمع بن خالد الزنجي"،
+"end_time": 3020. 992،
+"formatted_timestamp": "49: 55"،
+"highlighted_content": null،
+"id": 25221540،
+"start_time": 2995. 856،
+"url": "https://faqieh. com/ar/media/229292؟ t=2995. 856"
+}،
+{
+"content": "ثم خرج إلى العراق ثم انتقل من العراق إلى مصر ثم رجع من مصر إلى مكة فخرج الإمام الشافعي رحمه الله من مكة طالب علم ورجع إليها في هذه النوبة عالما"،
+"end_time": 3039. 93،
+"formatted_timestamp": "50: 20"،
+"highlighted_content": null،
+"id": 25221541،
+"start_time": 3020. 992،
+"url": "https://faqieh. com/ar/media/229292؟ t=3020. 992"
+}،
+{
+"content": "فجلس في بيت الله الحرام ليدرس الناس، فجلس وقال كلاما غريبا"،
+"end_time": 3051. 322،
+"formatted_timestamp": "50: 42"،
+"highlighted_content": null،
+"id": 25221542،
+"start_time": 3042. 214،
+"url": "https://faqieh. com/ar/media/229292؟ t=3042. 214"
+}،
+{
+"content": "الشافعي صاحب عقل راجح، لا يوجد كلام عنده يعني لغو وحشو، فأجاب فسأل الناس فقال لهم: قل سلوني"،
+"end_time": 3065. 37،
+"formatted_timestamp": "50: 51"،
+"highlighted_content": null،
+"id": 25221543،
+"start_time": 3051. 462،
+"url": "https://faqieh. com/ar/media/229292؟ t=3051. 462"
+}،
+{
+"content": "ولا يسألني أحد منكم عن مسألة إلا وأجبته بكلام الله. شرط صعب، جدا صعب الشرط. اسألوني،"،
+"end_time": 3082. 496،
+"formatted_timestamp": "51: 06"،
+"highlighted_content": null،
+"id": 25221544،
+"start_time": 3066. 566،
+"url": "https://faqieh. com/ar/media/229292؟ t=3066. 566"
+}،
+{
+"content": "يقول الإمام الشافعي: \"ولا يسأل ولا يسألني أحد منكم عن مسألة إلا أجبت سهيل\". لكن أن يقول إلا أجبته بكتاب الله شرط صعب، فقام رجل عامي يلبس ملابس الإحرام."،
+"end_time": 3102. 33،
+"formatted_timestamp": "51: 22"،
+"highlighted_content": null،
+"id": 25221545،
+"start_time": 3082. 496،
+"url": "https://faqieh. com/ar/media/229292؟ t=3082. 496"
+}،
+{
+"content": "يعني محرم قال يا أبا عبد الله دست وأنا داخل بيت الله الحرام على زنبور الزنبور حشرة فقتلتها"،
+"end_time": 3120. 986،
+"formatted_timestamp": "51: 42"،
+"highlighted_content": null،
+"id": 25221546،
+"start_time": 3102. 694،
+"url": "https://faqieh. com/ar/media/229292؟ t=3102. 694"
+}،
+{
+"content": "دست على ذنبور فقتلتها فما جوابي ايش جواب ايش شرط الشافعي إلا اجبته بكتاب الله انظروا إلى كتاب الله ما احلاه وما اعلاه وما اغلاه"،
+"end_time": 3139. 45،
+"formatted_timestamp": "52: 01"،
+"highlighted_content": null،
+"id": 25221547،
+"start_time": 3121. 03،
+"url": "https://faqieh. com/ar/media/229292؟ t=3121. 03"
+}،
+{
+"content": "وما هو معناه ابن القيم يقول كتاب الله غير القرآن. كتاب الله الكتاب والسنة. الكتاب الله القرآن والسنة. كتاب الله القرآن والسنة. وقد نضطر أن نقول قرآن والسنة وفهم السلف الصالح. يقول داخل في كتاب الله."،
+"end_time": 3161. 978،
+"formatted_timestamp": "52: 19"،
+"highlighted_content": null،
+"id": 25221548،
+"start_time": 3139. 622،
+"url": "https://faqieh. com/ar/media/229292؟ t=3139. 622"
+}،
+{
+"content": "فحمد الله وحمد الشافعي الله تعالى ثم صلى على النبي صلى الله عليه وسلم، ثم اسند حديث لعرواض ابن ساريه. وفي حديث لعرواض ابن ساريه قوله صلى الله عليه وسلم: عليكم بسنتي وايش؟ وسنتي الخلفاء ما هي الراشدين"،
+"end_time": 3189. 952،
+"formatted_timestamp": "52: 43"،
+"highlighted_content": null،
+"id": 25221549،
+"start_time": 3163. 75،
+"url": "https://faqieh. com/ar/media/229292؟ t=3163. 75"
+}،
+{
+"content": "\"المهديين من بعدي عضوا عليها بالنواجذ - انتبه معي - انتبه- انتبه عليكم بسنتي\""،
+"end_time": 3206. 138،
+"formatted_timestamp": "53: 09"،
+"highlighted_content": null،
+"id": 25221550،
+"start_time": 3189. 952،
+"url": "https://faqieh. com/ar/media/229292؟ t=3189. 952"
+}،
+{
+"content": "وسنة الخلفاء المهديين الراشدين من بعدي، إيش بعدها؟ عضوا عليها ولا عضوا عليهما؟ عضوا عليها، مش عليهما."،
+"end_time": 3220. 218،
+"formatted_timestamp": "53: 26"،
+"highlighted_content": null،
+"id": 25221551،
+"start_time": 3206. 79،
+"url": "https://faqieh. com/ar/media/229292؟ t=3206. 79"
+}،
+{
+"content": "الحديث واضح عضوا عليها شو يعني عضوا عليها؟ لانه حكمهما واحد إذا اختلفت ان اصحاب محمد النبي يقول اقتدوا بالذين من بعدي ابو بكر وعمر افقه اصحاب رسول الله صلى الله عليه وسلم وابو بكر وعمر لا تلتفتوا لغيرهما"،
+"end_time": 3241. 84،
+"formatted_timestamp": "53: 41"،
+"highlighted_content": null،
+"id": 25221552،
+"start_time": 3221. 958،
+"url": "https://faqieh. com/ar/media/229292؟ t=3221. 958"
+}،
+{
+"content": "اقتدوا باللذين من بعد ابو بكر وعمر ولذا علماؤنا السابقون يقولون أعلم الخلق ابو بكر وعمر مع ان فقه ابي بكر وعمر قليل لو اردت ان تجمع فقههما من المعلمات والمطولات من كتب الفقه"،
+"end_time": 3261. 52،
+"formatted_timestamp": "54: 01"،
+"highlighted_content": null،
+"id": 25221553،
+"start_time": 3241. 84،
+"url": "https://faqieh. com/ar/media/229292؟ t=3241. 84"
+}،
+{
+"content": "لوجدته قليلا لكن فقه ابي بكر وعمر ان نظام الحياه في عهدهما بقي كما كان في عهد رسول الله صلى الله عليه وسلم ما غيره"،
+"end_time": 3276. 186،
+"formatted_timestamp": "54: 21"،
+"highlighted_content": null،
+"id": 25221554،
+"start_time": 3261. 52،
+"url": "https://faqieh. com/ar/media/229292؟ t=3261. 52"
+}،
+{
+"content": "فكان شعار ابي بكر الاصرار على انفاذ بعث اسامه لان النبي صلى الله عليه وسلم هو الذي اختار اسامه وهذا شعار ابي بكر أنه على السنه"،
+"end_time": 3295. 994،
+"formatted_timestamp": "54: 36"،
+"highlighted_content": null،
+"id": 25221555،
+"start_time": 3276. 518،
+"url": "https://faqieh. com/ar/media/229292؟ t=3276. 518"
+}،
+{
+"content": "ثار عليه الناس وخرجوا عليه وقالوا الزكاه خطا وخطا الزكاه وان الزكاه معلقه بالنبي صلى الله عليه وسلم غفله عن اصل فقه عن اصل في الاصول وابى إلى ان يقاتله شعاره ان يبقى ان تبقى"،
+"end_time": 3316. 432،
+"formatted_timestamp": "54: 56"،
+"highlighted_content": null،
+"id": 25221556،
+"start_time": 3296. 678،
+"url": "https://faqieh. com/ar/media/229292؟ t=3296. 678"
+}،
+{
+"content": "الحياه بنظامها العام على زمان رسول الله صلى الله عليه وسلم هذا هو الفقه فقه العمل ليس الفقه ان تضرع وان الفقه العمل ان يبقى الامر لكن لما نصبح تفسد الحياه ويتغير نظام الحياه الآن دور الفقهاء"،
+"end_time": 3332. 848،
+"formatted_timestamp": "55: 16"،
+"highlighted_content": null،
+"id": 25221557،
+"start_time": 3316. 432،
+"url": "https://faqieh. com/ar/media/229292؟ t=3316. 432"
+}،
+{
+"content": "ودور الفقهاء أن يردوا كل شيء إلى محله في الشرع، ولن تصل الأمة إلى ما وصل إليه الخلفاء الراشدون الأربعة."،
+"end_time": 3344. 768،
+"formatted_timestamp": "55: 32"،
+"highlighted_content": null،
+"id": 25221558،
+"start_time": 3332. 848،
+"url": "https://faqieh. com/ar/media/229292؟ t=3332. 848"
+}،
+{
+"content": "وفي هذا التفصيل لست الآن بصدده لكن مرادي قول الشافعي لما سال لست جنبورا فقال رحمه الله بعد ان حمد الله واثنى عليه وبدا بالجواب فبدا بالجواب"،
+"end_time": 3364. 496،
+"formatted_timestamp": "55: 44"،
+"highlighted_content": null،
+"id": 25221559،
+"start_time": 3344. 768،
+"url": "https://faqieh. com/ar/media/229292؟ t=3344. 768"
+}،
+{
+"content": "أولا قرأ الآية الحشر وليس الحديث قرأ قول الله تعالى في الحشر وما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا ثم ثنى بالحديث وما ما آتاكم الرسول فخذوه ثنى بالحديث قل عليكم بسنتي"،
+"end_time": 3384. 25،
+"formatted_timestamp": "56: 04"،
+"highlighted_content": null،
+"id": 25221560،
+"start_time": 3364. 496،
+"url": "https://faqieh. com/ar/media/229292؟ t=3364. 496"
+}،
+{
+"content": "وسنه الخلفاء المهديين الراشدين من بعد عضوا عليها. ما قال عليهما وسنه الراشدين سنه النبي صلى الله عليه وسلم. عضوا عليها بالنواجذ. ثم اسند الشافعي قال دخل عمر رضي الله تعالى عنه إلى بيت الله الحرام"،
+"end_time": 3404. 336،
+"formatted_timestamp": "56: 24"،
+"highlighted_content": null،
+"id": 25221561،
+"start_time": 3384. 582،
+"url": "https://faqieh. com/ar/media/229292؟ t=3384. 582"
+}،
+{
+"content": "حرام فقام رجل فساله قام اعرابي فساله يا امير المؤمنين لقد دست زنبورا لقد دست زنبورا ماذا علي وانا محرم نفس السؤال الذي سئله"،
+"end_time": 3424،
+"formatted_timestamp": "56: 44"،
+"highlighted_content": null،
+"id": 25221562،
+"start_time": 3404. 336،
+"url": "https://faqieh. com/ar/media/229292؟ t=3404. 336"
+}،
+{
+"content": "الشافعي لقد دست جنبورا وانا محرم فقال له عمر الشاعر الاعرابي قال ليس عليك شيء ليس عليك شيء ما عليك كفاره ما عليك فديه هذا الزنبور يؤذي وحشره ونفس"،
+"end_time": 3443. 664،
+"formatted_timestamp": "57: 04"،
+"highlighted_content": null،
+"id": 25221563،
+"start_time": 3424،
+"url": "https://faqieh. com/ar/media/229292؟ t=3424. 0"
+}،
+{
+"content": "لا ما فيها ليس عليك شيء فقال الشافعي للسائل رحمه الله قال هذا جوابي من كتاب الله"،
+"end_time": 3456. 784،
+"formatted_timestamp": "57: 23"،
+"highlighted_content": null،
+"id": 25221564،
+"start_time": 3443. 664،
+"url": "https://faqieh. com/ar/media/229292؟ t=3443. 664"
+}،
+{
+"content": "هذا جوابه، هذا من يقدر عليه؟ الذي يقدر عليه من كان حافظا للكتاب وللسنة، عارفا للآثار، هذا الذي يجيب بكتاب الله، ولذا من بركات"،
+"end_time": 3474. 522،
+"formatted_timestamp": "57: 36"،
+"highlighted_content": null،
+"id": 25221565،
+"start_time": 3456. 784،
+"url": "https://faqieh. com/ar/media/229292؟ t=3456. 784"
+}،
+{
+"content": "مبحث الجلالات. أن مبحث الجلالات يوسع لك في مفهوم الآيات والأحاديث يوسع لك مفهوم الوحي"،
+"end_time": 3495. 674،
+"formatted_timestamp": "57: 56"،
+"highlighted_content": null،
+"id": 25221566،
+"start_time": 3476. 166،
+"url": "https://faqieh. com/ar/media/229292؟ t=3476. 166"
+}،
+{
+"content": "فإن كنت متبعا للصحابة رضي الله تعالى عنهم تحسن توسيع الفهم، وأضرب مثلا على هذا بقول الله عز وجل"،
+"end_time": 3512. 474،
+"formatted_timestamp": "58: 16"،
+"highlighted_content": null،
+"id": 25221567،
+"start_time": 3496. 87،
+"url": "https://faqieh. com/ar/media/229292؟ t=3496. 87"
+}،
+{
+"content": "عن عباد الله المتقين وذكر الله صفاتهم في اواخر سوره الفرقان ومما ذكر الله عز وجل من صفاتهم قوله سبحانه والذين يجتنبون الزور واذا مروا باللغو مروا"،
+"end_time": 3532. 24،
+"formatted_timestamp": "58: 32"،
+"highlighted_content": null،
+"id": 25221568،
+"start_time": 3512. 486،
+"url": "https://faqieh. com/ar/media/229292؟ t=3512. 486"
+}،
+{
+"content": "زور كرامة، الصالح إذا ذكر الزور، وإذا ذكر \"الشر وإطالة الألسنة يمر مر الكريم لا يخوض ولا يسأل، الذين يجتنبون زوره،"،
+"end_time": 3555. 226،
+"formatted_timestamp": "58: 52"،
+"highlighted_content": null،
+"id": 25221569،
+"start_time": 3532. 24،
+"url": "https://faqieh. com/ar/media/229292؟ t=3532. 24"
+}،
+{
+"content": "اقرأ كتب التفسير بالمأثور وما صح عن الصحابة صح عن الصحابة كلمات لا يمكن لك أن تردها إلى أنهم وسعوا الوحي"،
+"end_time": 3572. 122،
+"formatted_timestamp": "59: 16"،
+"highlighted_content": null،
+"id": 25221570،
+"start_time": 3556. 422،
+"url": "https://faqieh. com/ar/media/229292؟ t=3556. 422"
+}،
+{
+"content": "وسعوا الفهم ولا يعرف هذا الأمر إلا من عرف تاريخ الإسلام كيف ابتدأ وكيف انتهى"،
+"end_time": 3586. 72،
+"formatted_timestamp": "59: 33"،
+"highlighted_content": null،
+"id": 25221571،
+"start_time": 3573. 51،
+"url": "https://faqieh. com/ar/media/229292؟ t=3573. 51"
+}،
+{
+"content": "اقرأ كلام ابن كثير، البغوي، ابن جرير، التفسير المأثور، در المنثور، التفسير المعاصر الذي جمعه مجموعة من الأفاضل،"،
+"end_time": 3603. 872،
+"formatted_timestamp": "59: 46"،
+"highlighted_content": null،
+"id": 25221572،
+"start_time": 3586. 72،
+"url": "https://faqieh. com/ar/media/229292؟ t=3586. 72"
+}،
+{
+"content": "تفسير القرآن الكريم بالمأثور تجد: والذين يجتنبون الزور قالوا: عياد المشركين"،
+"end_time": 3613. 146،
+"formatted_timestamp": "1: 00: 03"،
+"highlighted_content": null،
+"id": 25221573،
+"start_time": 3603. 872،
+"url": "https://faqieh. com/ar/media/229292؟ t=3603. 872"
+}،
+{
+"content": "ولو فصلت في أعياد المشركين تجد تسمية يقول يجتنبون النيروز والمهرجان النيروز والمهرجان من أعياد المشركين"،
+"end_time": 3631. 162،
+"formatted_timestamp": "1: 00: 13"،
+"highlighted_content": null،
+"id": 25221574،
+"start_time": 3613. 766،
+"url": "https://faqieh. com/ar/media/229292؟ t=3613. 766"
+}،
+{
+"content": "الذين يجتنبون الزور، الزور هكذا؟ نعم هكذا وزيادة، فالزور مفرد"،
+"end_time": 3644. 986،
+"formatted_timestamp": "1: 00: 31"،
+"highlighted_content": null،
+"id": 25221575،
+"start_time": 3631. 206،
+"url": "https://faqieh. com/ar/media/229292؟ t=3631. 206"
+}،
+{
+"content": "محلَّى بالألف واللام، والألف واللام في قوله الزور في الجنس، والألف واللام في الجنس إن دخلت على المفرد فهي من ألفاظ العموم،"،
+"end_time": 3661. 882،
+"formatted_timestamp": "1: 00: 45"،
+"highlighted_content": null،
+"id": 25221576،
+"start_time": 3645. 83،
+"url": "https://faqieh. com/ar/media/229292؟ t=3645. 83"
+}،
+{
+"content": "فأدخلوا أعياد المشركين من ضمن الزور والذين يجتنبون الزور كما أن النبي صلى الله عليه وسلم أدخل الزور ما تستخدمه النساء في عهده"،
+"end_time": 3679. 738،
+"formatted_timestamp": "1: 01: 01"،
+"highlighted_content": null،
+"id": 25221577،
+"start_time": 3661. 99،
+"url": "https://faqieh. com/ar/media/229292؟ t=3661. 99"
+}،
+{
+"content": "واشتهر في عصر الصحابة في أواخر عصر الصحابة الذي يسميه الناس اليوم الباروكة والباروكة هو الشعر المستعار"،
+"end_time": 3693. 344،
+"formatted_timestamp": "1: 01: 20"،
+"highlighted_content": null،
+"id": 25221578،
+"start_time": 3680. 742،
+"url": "https://faqieh. com/ar/media/229292؟ t=3680. 742"
+}،
+{
+"content": "جاءت امراه في صحيح البخاري تسال النبي صلى الله عليه وسلم عن قال ان ابنتي تمعط شعرها هكذا تمعط شعرها وبعد شعرها يسقط وهي عروس فهل لها ان تلبس باروكه؟"،
+"end_time": 3712. 922،
+"formatted_timestamp": "1: 01: 33"،
+"highlighted_content": null،
+"id": 25221579،
+"start_time": 3693. 344،
+"url": "https://faqieh. com/ar/media/229292؟ t=3693. 344"
+}،
+{
+"content": "فقال نهى النبي صلى الله عليه وسلم عن قال فنهى عن الزور هذا الذي تضعه المراه شعر العيره النبي سماه زورا وهذا جعل لما وجد معاويه رضي الله عنه ان الامر قد شاع في الشام واهل الشام أهل"،
+"end_time": 3732. 688،
+"formatted_timestamp": "1: 01: 52"،
+"highlighted_content": null،
+"id": 25221580،
+"start_time": 3712. 934،
+"url": "https://faqieh. com/ar/media/229292؟ t=3712. 934"
+}،
+{
+"content": "البوق ينظرون للذوق والاشياء يعترون بها عنايه زائده ففي الشام اشتهر الباروكه فصعد معاويه المنبر حفص البخاري وبيده الباروكه وخطب وقال نهى النبي عن الزور"،
+"end_time": 3754. 106،
+"formatted_timestamp": "1: 02: 12"،
+"highlighted_content": null،
+"id": 25221581،
+"start_time": 3732. 688،
+"url": "https://faqieh. com/ar/media/229292؟ t=3732. 688"
+}،
+{
+"content": "اليوم اخوانا بيسالونا عن تركيب الاظافر تركيب الرموش ها فتركيب الاظافر العيره هذه الطويله التي تجعل المراه كالوحش في موطا مالك بل في البخاري أيضاً كان ابن عمر كل جمعه يقص اظافره ويقول اخشى ان اكون كالوحش يعني تطول اظافر تصبح الوحش"،
+"end_time": 3786. 064،
+"formatted_timestamp": "1: 02: 34"،
+"highlighted_content": null،
+"id": 25221582،
+"start_time": 3754. 118،
+"url": "https://faqieh. com/ar/media/229292؟ t=3754. 118"
+}،
+{
+"content": "فزور بدلالة مفهوم الموافقة وقد تكون الرموش بدلالة الأولى، تطويل شعر الرمش أولى من تزوير شعر الرأس، الحكم يكون هو"،
+"end_time": 3812. 826،
+"formatted_timestamp": "1: 03: 06"،
+"highlighted_content": null،
+"id": 25221583،
+"start_time": 3786. 064،
+"url": "https://faqieh. com/ar/media/229292؟ t=3786. 064"
+}،
+{
+"content": "فدل على حرمة، لكن الشاهد من إيراد الآية، الصحابة رضي الله عنهم"،
+"end_time": 3822. 522،
+"formatted_timestamp": "1: 03: 33"،
+"highlighted_content": null،
+"id": 25221584،
+"start_time": 3813. 478،
+"url": "https://faqieh. com/ar/media/229292؟ t=3813. 478"
+}،
+{
+"content": "ظهرت هذه المسألة الاحتفال بأعياد المشركين، ظهرت لما نقل عمر بن الخطاب"،
+"end_time": 3836. 346،
+"formatted_timestamp": "1: 03: 43"،
+"highlighted_content": null،
+"id": 25221585،
+"start_time": 3823. 718،
+"url": "https://faqieh. com/ar/media/229292؟ t=3823. 718"
+}،
+{
+"content": "رضي الله تعالى عنه عاصمة الإسلام الذي نقل العاصمة علي والذي فتح العراق عمر. عمر هو الذي فتح العراق."،
+"end_time": 3856. 25،
+"formatted_timestamp": "1: 03: 56"،
+"highlighted_content": null،
+"id": 25221586،
+"start_time": 3836. 39،
+"url": "https://faqieh. com/ar/media/229292؟ t=3836. 39"
+}،
+{
+"content": "بعد وفاة رسول الله صلى الله عليه وسلم، رمى بالإسلام إلى الأمام أبو بكر رمية مباركة"،
+"end_time": 3870. 464،
+"formatted_timestamp": "1: 04: 16"،
+"highlighted_content": null،
+"id": 25221587،
+"start_time": 3856. 934،
+"url": "https://faqieh. com/ar/media/229292؟ t=3856. 934"
+}،
+{
+"content": "رمية أبي بكر كانت لبلاد الشام، وبلاد الشام منها ينشر الإسلام في آخر الزمان، وعمر"،
+"end_time": 3888. 922،
+"formatted_timestamp": "1: 04: 30"،
+"highlighted_content": null،
+"id": 25221588،
+"start_time": 3870. 464،
+"url": "https://faqieh. com/ar/media/229292؟ t=3870. 464"
+}،
+{
+"content": "على شدته رمى بالإسلام رمية جهة العراق ويقول علماء الجغرافيا العراق قسمان عراق العرب وعراق العجم والعراق من العرج"،
+"end_time": 3907. 386،
+"formatted_timestamp": "1: 04: 49"،
+"highlighted_content": null،
+"id": 25221589،
+"start_time": 3889. 222،
+"url": "https://faqieh. com/ar/media/229292؟ t=3889. 222"
+}،
+{
+"content": "والعرك الذي تتقلب فيه الأشياء لما سقطت بغ بغداد والعراق في أيدي الرافضة قلت ستعود بإذن الله ولم أهدأ قلت ستعود فسنة الله في العراق أنها تعرك"،
+"end_time": 3925. 274،
+"formatted_timestamp": "1: 05: 07"،
+"highlighted_content": null،
+"id": 25221590،
+"start_time": 3907. 974،
+"url": "https://faqieh. com/ar/media/229292؟ t=3907. 974"
+}،
+{
+"content": "وهذا على مر الزمان. إذا قال بعض علماء الاجتماع قال لقد ظلم بغداد من سماها دار السلام. أين السلام بغداد؟ ما مرت بسلام. لما سقطت اليمن بأيدي الرافضة حزنت."،
+"end_time": 3945. 434،
+"formatted_timestamp": "1: 05: 25"،
+"highlighted_content": null،
+"id": 25221591،
+"start_time": 3925. 446،
+"url": "https://faqieh. com/ar/media/229292؟ t=3925. 446"
+}،
+{
+"content": "حزنت حزنا شديدا، اليمن غير العراق، الشاهد، عمر رضي الله تعالى عنه"،
+"end_time": 3959. 92،
+"formatted_timestamp": "1: 05: 46"،
+"highlighted_content": null،
+"id": 25221592،
+"start_time": 3946. 598،
+"url": "https://faqieh. com/ar/media/229292؟ t=3946. 598"
+}،
+{
+"content": "رمى بالإسلام إلى العراق وبدأت الفتوحات علي رضي الله تعالى عنه لما بويع خلا خلاف خليفة وكما تعلمون هو الخليفة الرابع نظر في أحوال الأمة فوجد أن المدينة أصبحت في طرف الأمة"،
+"end_time": 3979. 834،
+"formatted_timestamp": "1: 05: 59"،
+"highlighted_content": null،
+"id": 25221593،
+"start_time": 3959. 92،
+"url": "https://faqieh. com/ar/media/229292؟ t=3959. 92"
+}،
+{
+"content": "فاضطر علي بعد 20 سنه حكم علي 25 سنه بعد مضي 20 سنه من خلافته نقل عاصمه الخلافه من المدينه النبويه إلى"،
+"end_time": 4000. 816،
+"formatted_timestamp": "1: 06: 21"،
+"highlighted_content": null،
+"id": 25221594،
+"start_time": 3981. 062،
+"url": "https://faqieh. com/ar/media/229292؟ t=3981. 062"
+}،
+{
+"content": "أو الكوفة فالعاصمة الثانية للإسلام الكوفة وتحول مع علي لما انتقل للكوفة أكثر من ألف وخمسمائة صحابي"،
+"end_time": 4016. 186،
+"formatted_timestamp": "1: 06: 40"،
+"highlighted_content": null،
+"id": 25221595،
+"start_time": 4000. 816،
+"url": "https://faqieh. com/ar/media/229292؟ t=4000. 816"
+}،
+{
+"content": "وسماهم العجلي في كتابه أسماء أهل الكوفة من الصحابة وقبل العجلي سماهم الإمام مسلم"،
+"end_time": 4029. 466،
+"formatted_timestamp": "1: 06: 57"،
+"highlighted_content": null،
+"id": 25221596،
+"start_time": 4017. 094،
+"url": "https://faqieh. com/ar/media/229292؟ t=4017. 094"
+}،
+{
+"content": "ابن الحجاج في كتابه الطبقات ومسلم في منهجه في صحيحه بني الشيخان البخاري ومسلم يبدؤون بالمدنيين ثم بعد المدنيين ينتقلون إلى المكيين وحوالين مكه في الطائف ثم مباشره"،
+"end_time": 4049. 296،
+"formatted_timestamp": "1: 07: 09"،
+"highlighted_content": null،
+"id": 25221597،
+"start_time": 4029. 542،
+"url": "https://faqieh. com/ar/media/229292؟ t=4029. 542"
+}،
+{
+"content": "ينتقلون إلى الكوفة والبصرة ولو نظرت إلى بلدان التابعين"،
+"end_time": 4057. 946،
+"formatted_timestamp": "1: 07: 29"،
+"highlighted_content": null،
+"id": 25221598،
+"start_time": 4049. 296،
+"url": "https://faqieh. com/ar/media/229292؟ t=4049. 296"
+}،
+{
+"content": "طبقه التابعين وتابعي التابعين في الصحيحين جلهم من أهل البصره والكوفه. قال ابو يعلى الخليلي في كتابه الارشاد قال مقوله بديعه يفرح بها طالب علم الحديث. قال علم الحديث شجره"،
+"end_time": 4079. 642،
+"formatted_timestamp": "1: 07: 39"،
+"highlighted_content": null،
+"id": 25221599،
+"start_time": 4059. 654،
+"url": "https://faqieh. com/ar/media/229292؟ t=4059. 654"
+}،
+{
+"content": "بذرتها في المدينة في المدينة ونمت وترعرعت في البصرة والكوفة وأينعت وقطف ثمارها ما وراء النهر"،
+"end_time": 4095. 354،
+"formatted_timestamp": "1: 08: 00"،
+"highlighted_content": null،
+"id": 25221600،
+"start_time": 4080. 134،
+"url": "https://faqieh. com/ar/media/229292؟ t=4080. 134"
+}،
+{
+"content": "البخاري من بخارى ومسلم من نيسابور وابو داوود من سجستان والنسائي من نسا وابن ماجه من قزوين والترمذي من ترمل وترمذي اليوم في اوزبكستان فكلها ما وراء النهر"،
+"end_time": 4114. 48،
+"formatted_timestamp": "1: 08: 16"،
+"highlighted_content": null،
+"id": 25221601،
+"start_time": 4096. 006،
+"url": "https://faqieh. com/ar/media/229292؟ t=4096. 006"
+}،
+{
+"content": "طيب، نرجع في الذين اجتنبوا الزور صفاتهم اجتنبوا الزور الصحابه رضي الله عنهم انتقلوا للكوفه لما رحل اليها علي وانتقل معه كبار الصحابه كان عثمان له تدبير واختلف تدبير عثمان عن تدبير علي تدبير عثمان رضي الله تعالى عنه حبس الاصحاب البدريين ان يخرجوا من المدينه"،
+"end_time": 4143. 728،
+"formatted_timestamp": "1: 08: 34"،
+"highlighted_content": null،
+"id": 25221602،
+"start_time": 4114. 48،
+"url": "https://faqieh. com/ar/media/229292؟ t=4114. 48"
+}،
+{
+"content": "قال إذا نزلت به نازله شاورما فمنعه من السفر فلما مات عثمان إذن لهم عليه بالسفر إذن لهم عليه بالسفر ثم راى أنه يذهب إلى الكوفه هو بنفسه ذهب إلى الكوفه"،
+"end_time": 4160. 56،
+"formatted_timestamp": "1: 09: 03"،
+"highlighted_content": null،
+"id": 25221603،
+"start_time": 4143. 728،
+"url": "https://faqieh. com/ar/media/229292؟ t=4143. 728"
+}،
+{
+"content": "فبدأ الإسلام ينتشر في العراق ومن العراق بدأ ينتشر إلى ما وراء النهر اللي هي مناطق إيران هذه الأيام وبدأت أعياد الفرس تظهر"،
+"end_time": 4174. 586،
+"formatted_timestamp": "1: 09: 20"،
+"highlighted_content": null،
+"id": 25221604،
+"start_time": 4160. 56،
+"url": "https://faqieh. com/ar/media/229292؟ t=4160. 56"
+}،
+{
+"content": "وعياد الفرس، الناي رجل مهرجان، فكان ابن مسعود يسأل: ما حكم أكل الطعام؟ فقال الحلال: ما أحل الله الحرام،"،
+"end_time": 4194. 33،
+"formatted_timestamp": "1: 09: 39"،
+"highlighted_content": null،
+"id": 25221605،
+"start_time": 4179. 302،
+"url": "https://faqieh. com/ar/media/229292؟ t=4179. 302"
+}،
+{
+"content": "إن جاءك وأنت في بيتك طعام حلال، كله، فلما رأى طغيان الاحتفال بالأعياد،"،
+"end_time": 4206. 298،
+"formatted_timestamp": "1: 09: 54"،
+"highlighted_content": null،
+"id": 25221606،
+"start_time": 4194. 822،
+"url": "https://faqieh. com/ar/media/229292؟ t=4194. 822"
+}،
+{
+"content": "بدات تطغي الاعياد على وجه تريد ان تصبغ هذه البلده أنها ليست بلده محكومه بالاسلام فغير جوابه"،
+"end_time": 4219. 632،
+"formatted_timestamp": "1: 10: 07"،
+"highlighted_content": null،
+"id": 25221607،
+"start_time": 4207. 078،
+"url": "https://faqieh. com/ar/media/229292؟ t=4207. 078"
+}،
+{
+"content": "ففي أواخر حياته كان ابن مسعود يسأل عن أعياد المشركين كان يقول وعن أكل طعامهم فكان يقول وهو الورع الصحابي الفقيه كان يقول أكل طعامهم"،
+"end_time": 4239. 392،
+"formatted_timestamp": "1: 10: 19"،
+"highlighted_content": null،
+"id": 25221608،
+"start_time": 4219. 632،
+"url": "https://faqieh. com/ar/media/229292؟ t=4219. 632"
+}،
+{
+"content": "من حزازات القلوب. هذا عندي من ابي شيبه في مصنف كان يقول اكل طعام المشركين من حزازات القلوب يعني ما تاكل ثم بدات تطغى"،
+"end_time": 4258. 832،
+"formatted_timestamp": "1: 10: 39"،
+"highlighted_content": null،
+"id": 25221609،
+"start_time": 4239. 392،
+"url": "https://faqieh. com/ar/media/229292؟ t=4239. 392"
+}،
+{
+"content": "مظاهر الاحتفال باعياد الكفار فادخلها جمع كبير من التابعين فلما كانوا يسالون عن اعياد الكفار كانوا يقولون والذين يجتنبون الزور"،
+"end_time": 4278. 544،
+"formatted_timestamp": "1: 10: 58"،
+"highlighted_content": null،
+"id": 25221610،
+"start_time": 4258. 832،
+"url": "https://faqieh. com/ar/media/229292؟ t=4258. 832"
+}،
+{
+"content": "اعملوا حديث رسول الله صلى الله عليه وسلم في الباروكة زور"،
+"end_time": 4286. 33،
+"formatted_timestamp": "1: 11: 18"،
+"highlighted_content": null،
+"id": 25221611،
+"start_time": 4278. 544،
+"url": "https://faqieh. com/ar/media/229292؟ t=4278. 544"
+}،
+{
+"content": "فدل هذا الكلام على أن فهم الدلالات يوسع الوحي، ولا سيما الدلالات الإشارية،"،
+"end_time": 4300. 794،
+"formatted_timestamp": "1: 11: 27"،
+"highlighted_content": null،
+"id": 25221612،
+"start_time": 4287. 526،
+"url": "https://faqieh. com/ar/media/229292؟ t=4287. 526"
+}،
+{
+"content": "والنبي طلبة العلم والمرجو من الله أن تكونوا جميعا نبهاء اقرأوا أقوال السلف في الزهديات"،
+"end_time": 4316. 432،
+"formatted_timestamp": "1: 11: 41"،
+"highlighted_content": null،
+"id": 25221613،
+"start_time": 4301. 478،
+"url": "https://faqieh. com/ar/media/229292؟ t=4301. 478"
+}،
+{
+"content": "واربطوها بنصوص الكتاب والسنه تجد دلاله الاشاره واضحه جدا في كثير من اقوالهم وان بركه هذه الاقوال ما صدرت إلا ممن يعظم كلام الله وكلام رسوله صلى الله عليه وسلم"،
+"end_time": 4335. 642،
+"formatted_timestamp": "1: 11: 56"،
+"highlighted_content": null،
+"id": 25221614،
+"start_time": 4316. 432،
+"url": "https://faqieh. com/ar/media/229292؟ t=4316. 432"
+}،
+{
+"content": "فلولا أن السلف معظمون لكلام الله ولكلام رسوله صلى الله عليه وسلم ما نطقوا بهذه الكلمات وأشار لهذا كثيرا الإمام ابن القيم في كتابه مدارج السالكين"،
+"end_time": 4352. 602،
+"formatted_timestamp": "1: 12: 15"،
+"highlighted_content": null،
+"id": 25221615،
+"start_time": 4335. 75،
+"url": "https://faqieh. com/ar/media/229292؟ t=4335. 75"
+}،
+{
+"content": "أديتم الواجب الذي طلبته منكم المره الماضيه. نظرتم في خرج مخرج الغالب. الآن أريد منكم في الدرس القادم أن تذكروا مقوله للسلف وأن تربطوها بآيه."،
+"end_time": 4372. 608،
+"formatted_timestamp": "1: 12: 32"،
+"highlighted_content": null،
+"id": 25221616،
+"start_time": 4352. 742،
+"url": "https://faqieh. com/ar/media/229292؟ t=4352. 742"
+}،
+{
+"content": "وستجدون ان هذه المقوله ماخوذه من الكتاب أو السنه وماخوذه بدلاله الاشاره وهذا مصداق قولي ان من بركات مبحث الدلالات ان الوحي"،
+"end_time": 4392. 24،
+"formatted_timestamp": "1: 12: 52"،
+"highlighted_content": null،
+"id": 25221617،
+"start_time": 4372. 608،
+"url": "https://faqieh. com/ar/media/229292؟ t=4372. 608"
+}،
+{
+"content": "يبقى موصولا ان الواحد يبقى موصولا وانك توسع المعاني وهذا باب دقيق وفيه حاجب رقيق ولا يقدر على التمييز المشروع من الممنوع إلا الفحول من العلماء الكبار"،
+"end_time": 4414. 352،
+"formatted_timestamp": "1: 13: 12"،
+"highlighted_content": null،
+"id": 25221618،
+"start_time": 4392. 24،
+"url": "https://faqieh. com/ar/media/229292؟ t=4392. 24"
+}،
+{
+"content": "التفسير الإشاري دخل فيه أهل الباطل وذكروا كثيرا من الباطل"،
+"end_time": 4426. 65،
+"formatted_timestamp": "1: 13: 34"،
+"highlighted_content": null،
+"id": 25221619،
+"start_time": 4414. 352،
+"url": "https://faqieh. com/ar/media/229292؟ t=4414. 352"
+}،
+{
+"content": "تحت مسمى التفسير الاشاري واقبح انواع التفسير الاشاري التفسير الباطني الذي تقول به الفرق الباطنيه وايضا هذا يحتاج إلى تامل يحتاج إلى دراسه وهذا"،
+"end_time": 4446. 928،
+"formatted_timestamp": "1: 13: 47"،
+"highlighted_content": null،
+"id": 25221620،
+"start_time": 4427. 174،
+"url": "https://faqieh. com/ar/media/229292؟ t=4427. 174"
+}،
+{
+"content": "يحتاج إلى معرفه الحد من التفسير الدخيل في تفسير دخيل كثير مرت بالامم فتن وهذه الفتن جعلتهم ينظرون للنصوص بحكم البعد عن"،
+"end_time": 4466. 144،
+"formatted_timestamp": "1: 14: 06"،
+"highlighted_content": null،
+"id": 25221621،
+"start_time": 4446. 928،
+"url": "https://faqieh. com/ar/media/229292؟ t=4446. 928"
+}،
+{
+"content": "مفهوم الدلالات اصبحوا ينظرون إلى النصوص الشرعيه للايات والاحاديث على طريقه ليست صحيحه بل قامت بعض الفرق الباطنيه على راسها البهائيه الذين عظموا رقم 19"،
+"end_time": 4485. 21،
+"formatted_timestamp": "1: 14: 26"،
+"highlighted_content": null،
+"id": 25221622،
+"start_time": 4466. 144،
+"url": "https://faqieh. com/ar/media/229292؟ t=4466. 144"
+}،
+{
+"content": "وخاضوا في موضوع التفسير الإعجاز العددي وأحيانا يذكرون آيات ولو أنك عددتها لم لوجدت أنهم في العد ما"،
+"end_time": 4504. 602،
+"formatted_timestamp": "1: 14: 46"،
+"highlighted_content": null،
+"id": 25221623،
+"start_time": 4486. 278،
+"url": "https://faqieh. com/ar/media/229292؟ t=4486. 278"
+}،
+{
+"content": "كانوا على قاعده واحده فتاره الحرف المضعف يعدونه حرفا وتاره يعدونه حرفين وتاره الاعداد التسع عشر ليست بصحيحه وكشف عن هذا جمع ممن كتب في اعجاز القرآن أنا الفت النظر وانتم ينبغي ان تتابعوا"،
+"end_time": 4524. 528،
+"formatted_timestamp": "1: 15: 04"،
+"highlighted_content": null،
+"id": 25221624،
+"start_time": 4504. 774،
+"url": "https://faqieh. com/ar/media/229292؟ t=4504. 774"
+}،
+{
+"content": "ما الفت نظركم اليه فكل كلمه كل كلام يحتاج لبسط تفصيل تفسير الباطل قديم وسيء"،
+"end_time": 4535. 68،
+"formatted_timestamp": "1: 15: 24"،
+"highlighted_content": null،
+"id": 25221625،
+"start_time": 4524. 528،
+"url": "https://faqieh. com/ar/media/229292؟ t=4524. 528"
+}،
+{
+"content": "الصوفية غلاة الصوفية دخلوا في تفسير الباطن وظهر هذا شديدا وكبيرا في تفسير ابن عربي الصوفي \"وَنُرِي إِبْرَ ِيمَ مَلَكُوتَ السَّمَأوَاتِ وَالْأَرْضِ\""،
+"end_time": 4553. 306،
+"formatted_timestamp": "1: 15: 35"،
+"highlighted_content": null،
+"id": 25221626،
+"start_time": 4535. 68،
+"url": "https://faqieh. com/ar/media/229292؟ t=4535. 68"
+}،
+{
+"content": "إبراهيم رأى ملكوت السماوات والأرض وكان يسأل ما زال الصوفية، غلاة الصوفية يسألون هذا النط والرقص في أذكاركم"،
+"end_time": 4567. 84،
+"formatted_timestamp": "1: 15: 54"،
+"highlighted_content": null،
+"id": 25221627،
+"start_time": 4554. 278،
+"url": "https://faqieh. com/ar/media/229292؟ t=4554. 278"
+}،
+{
+"content": "على ما تعتمدون؟ بالعربي قال قول الله نري ابراهيم ملكوت السماوات والارض فابراهيم راى ملكوت السماوات كيف يذكره فنحن نذكر كذكر الملائكه فنحن نرقص كرقصهم ونعبث كعبثهم ونذكر"،
+"end_time": 4587. 44،
+"formatted_timestamp": "1: 16: 07"،
+"highlighted_content": null،
+"id": 25221628،
+"start_time": 4567. 84،
+"url": "https://faqieh. com/ar/media/229292؟ t=4567. 84"
+}،
+{
+"content": "أخذها من ملف سير باصر كيف نظرت ملكوت السماوات والملائكه الروافض بعد فرق الباطنيه كالاسماعيليه عندهم مصائب في تفسير الباطن ان الله يامركم ان تذ"،
+"end_time": 4616. 288،
+"formatted_timestamp": "1: 16: 27"،
+"highlighted_content": null،
+"id": 25221629،
+"start_time": 4587. 44،
+"url": "https://faqieh. com/ar/media/229292؟ t=4587. 44"
+}،
+{
+"content": "أن تذبحوا بقرة قال هذه آية ما أحد يفهمها قال إيش فهمها قال فهمها إن الله يأمركم أن تذبحوا عائشة البقرة عائشة"،
+"end_time": 4632. 976،
+"formatted_timestamp": "1: 16: 56"،
+"highlighted_content": null،
+"id": 25221630،
+"start_time": 4616. 288،
+"url": "https://faqieh. com/ar/media/229292؟ t=4616. 288"
+}،
+{
+"content": "إذن مفهوم الدلالات مفهوم مهم جدا والشاطبي له مبحث يرحل اليه وقبيح بطالب العلم ان لا يعرف ان لا يقرا كتاب الموافقات الشاطبي في الموافقات يقول كلاما بديعا يقول الشاطبي هنالك ضابطان من تعداهما"،
+"end_time": 4659. 418،
+"formatted_timestamp": "1: 17: 12"،
+"highlighted_content": null،
+"id": 25221631،
+"start_time": 4632. 976،
+"url": "https://faqieh. com/ar/media/229292؟ t=4632. 976"
+}،
+{
+"content": "ففهم الآية والحديث دونهما فهو ضال مضل الضابط الأول أن تفهم"،
+"end_time": 4672. 032،
+"formatted_timestamp": "1: 17: 40"،
+"highlighted_content": null،
+"id": 25221632،
+"start_time": 4660. 134،
+"url": "https://faqieh. com/ar/media/229292؟ t=4660. 134"
+}،
+{
+"content": "كلام الله وكلام نبيه صلى الله عليه وسلم على وفق اللغه العربيه. تصير تعد حروف وحروف الجمل هذه طريقه مقيته لم تثبت في الشرع البته وهذه تحذف لاعجاز العدل"،
+"end_time": 4691. 632،
+"formatted_timestamp": "1: 17: 52"،
+"highlighted_content": null،
+"id": 25221633،
+"start_time": 4672. 032،
+"url": "https://faqieh. com/ar/media/229292؟ t=4672. 032"
+}،
+{
+"content": "جديد أصلا من الوجود الطريقة الثانية الضابط الثاني الضابط الأول أن تفهم الكلام على وفق اللغة العربية والضابط الثاني أن تفهم الكلام"،
+"end_time": 4712. 698،
+"formatted_timestamp": "1: 18: 11"،
+"highlighted_content": null،
+"id": 25221634،
+"start_time": 4691. 632،
+"url": "https://faqieh. com/ar/media/229292؟ t=4691. 632"
+}،
+{
+"content": "كما فهمه المخاطبون وهم الصحابة رضي الله تعالى عنه. فكل فهم لآية أو حديث يخالف فهم الصحابة من باب من باب أولى يخالف فهم رسول الله صلى الله عليه وسلم وكذلك الصحابة فهو مرفوض وليس بصحيح."،
+"end_time": 4739. 002،
+"formatted_timestamp": "1: 18: 33"،
+"highlighted_content": null،
+"id": 25221635،
+"start_time": 4713. 318،
+"url": "https://faqieh. com/ar/media/229292؟ t=4713. 318"
+}،
+{
+"content": "ففهم الدلالات يجب أن يقيد بهذين الأمرين لا يجوز لك ان تخرج فان اعملوا المعاني تعمل والمعنى الظاهر مفهوم الموافقه ومفهوم المخالفه مفهوم الموافقه ومفهوم المخالفه يحتاج إلى يعني كلمات ويحتاج إلى"،
+"end_time": 4767. 088،
+"formatted_timestamp": "1: 18: 59"،
+"highlighted_content": null،
+"id": 25221636،
+"start_time": 4739. 11،
+"url": "https://faqieh. com/ar/media/229292؟ t=4739. 11"
+}،
+{
+"content": "بيان الثورة الفرنسية التي قامت في مطلع القرن التاسع عشر في أواخر القرن التاسع عشر 1800 ونيف كان لها أثر على بعض المفسرين يوجد عالم في مصر لا أقول عالم مفسر اسمه طنطاوي جوهري"،
+"end_time": 4797. 274،
+"formatted_timestamp": "1: 19: 27"،
+"highlighted_content": null،
+"id": 25221637،
+"start_time": 4767. 088،
+"url": "https://faqieh. com/ar/media/229292؟ t=4767. 088"
+}،
+{
+"content": "له تفسير كبير في عدة مجلدات اسم تفسيره مطبوع الجواهر في تفسير القرآن"،
+"end_time": 4812. 602،
+"formatted_timestamp": "1: 19: 59"،
+"highlighted_content": null،
+"id": 25221638،
+"start_time": 4799. 846،
+"url": "https://faqieh. com/ar/media/229292؟ t=4799. 846"
+}،
+{
+"content": "لا ادري هل هو موجود في هذه الديار ان كان غير موجود فيبقى معدوما لكن التفسير موجود. اغتر بالثوره الفرنسيه بماذا تمتاز الثوره الفرنسيه؟ تمتاز بالعلم انطلاق العلم"،
+"end_time": 4833. 242،
+"formatted_timestamp": "1: 20: 13"،
+"highlighted_content": null،
+"id": 25221639،
+"start_time": 4813. 254،
+"url": "https://faqieh. com/ar/media/229292؟ t=4813. 254"
+}،
+{
+"content": "لعالم تونسي اسمه الحجار. غاب ذهني رحلة له كتاب \"رحلة إلى بيت الله الحرام\""،
+"end_time": 4848. 576،
+"formatted_timestamp": "1: 20: 33"،
+"highlighted_content": null،
+"id": 25221640،
+"start_time": 4833. 318،
+"url": "https://faqieh. com/ar/media/229292؟ t=4833. 318"
+}،
+{
+"content": "مطبوع في ثلاث مجلدات في تونس لما زار تونس أول من تكلم عن النوازل الطبيه هذا الرحاله كتب الرحلات اصحابها ان كانوا علماء يفيدون الامه افاده عظيمه"،
+"end_time": 4868. 378،
+"formatted_timestamp": "1: 20: 48"،
+"highlighted_content": null،
+"id": 25221641،
+"start_time": 4848. 576،
+"url": "https://faqieh. com/ar/media/229292؟ t=4848. 576"
+}،
+{
+"content": "وممن أفاد الأمة في مبحث الدلالات العلامة الأصولي الكبير في هذا الزمان الشيخ محمد أمين الشنقيطي صاحب كتاب أضواء البيان ومن أراد التبحر"،
+"end_time": 4887. 162،
+"formatted_timestamp": "1: 21: 09"،
+"highlighted_content": null،
+"id": 25221642،
+"start_time": 4869. 35،
+"url": "https://faqieh. com/ar/media/229292؟ t=4869. 35"
+}،
+{
+"content": "في علم أصول الفقه وفي معرفة الدلالات، فعليه بكتب محمد الأمين الشنقيطي."،
+"end_time": 4899. 888،
+"formatted_timestamp": "1: 21: 27"،
+"highlighted_content": null،
+"id": 25221643،
+"start_time": 4887. 302،
+"url": "https://faqieh. com/ar/media/229292؟ t=4887. 302"
+}،
+{
+"content": "ادركه مشايخنا وفي كتيبي هذا الذي بين ايديكم في صفحه 45 من هذا الكتاب في صفحه 45 ورقتين أو ثلاثه بيان بركه اخرى"،
+"end_time": 4919. 504،
+"formatted_timestamp": "1: 21: 39"،
+"highlighted_content": null،
+"id": 25221644،
+"start_time": 4899. 888،
+"url": "https://faqieh. com/ar/media/229292؟ t=4899. 888"
+}،
+{
+"content": "تعرض لها لاحقا في موضوع الدلالات. سئل في رحلته في له كتاب مطبوع اسمه الرحله إلى بيت الله الحرام رحله إلى الحج سئل هل يوجد في نصوص الكتاب والسنه قيام دوله يهود؟ بعيدا"،
+"end_time": 4939. 024،
+"formatted_timestamp": "1: 21: 59"،
+"highlighted_content": null،
+"id": 25221645،
+"start_time": 4919. 504،
+"url": "https://faqieh. com/ar/media/229292؟ t=4919. 504"
+}،
+{
+"content": "دلاله فاجر فالدلالات تعين علي ضوابط شرعيه في معرفه استشراف المستقبل علي الوجه الماذون به في الشرع"،
+"end_time": 4955. 866،
+"formatted_timestamp": "1: 22: 19"،
+"highlighted_content": null،
+"id": 25221646،
+"start_time": 4939. 024،
+"url": "https://faqieh. com/ar/media/229292؟ t=4939. 024"
+}،
+{
+"content": "ولهذا ضوابط تاتينا كلمه عنها طنطاوي جوهري في تفسيره الجواهر اقرا فيه في صور كله اعجاز علمي كله اعجاز علمي"،
+"end_time": 4976. 56،
+"formatted_timestamp": "1: 22: 37"،
+"highlighted_content": null،
+"id": 25221647،
+"start_time": 4957. 638،
+"url": "https://faqieh. com/ar/media/229292؟ t=4957. 638"
+}،
+{
+"content": "وفيه إسقاط للآيات والأحاديث... الآيات التي تفسر القرآن على معرفة"،
+"end_time": 4985. 53،
+"formatted_timestamp": "1: 22: 56"،
+"highlighted_content": null،
+"id": 25221648،
+"start_time": 4976. 56،
+"url": "https://faqieh. com/ar/media/229292؟ t=4976. 56"
+}،
+{
+"content": "ما تعارف عليه العلم اليوم على مذهب محمد عبده، تعرفون محمد عبده؟ محمد عبده الذي كان في مصر اغتروا بالعلم الحديث ومحمد عبده يعتبروه سلفي واعتبار محمد عبده"،
+"end_time": 5006. 224،
+"formatted_timestamp": "1: 23: 06"،
+"highlighted_content": null،
+"id": 25221649،
+"start_time": 4986. 47،
+"url": "https://faqieh. com/ar/media/229292؟ t=4986. 47"
+}،
+{
+"content": "العبد سلفي بأنه ما كان مقلدا فقط أما أصوله ليست سلفية"،
+"end_time": 5016. 16،
+"formatted_timestamp": "1: 23: 26"،
+"highlighted_content": null،
+"id": 25221650،
+"start_time": 5006. 224،
+"url": "https://faqieh. com/ar/media/229292؟ t=5006. 224"
+}،
+{
+"content": "وتاثر به محمد رشيد رضا محمد رشيد رضا صاحب تفسير المنار وتفسير المنار فيه ميزه جميله في التفسير السنني"،
+"end_time": 5029. 536،
+"formatted_timestamp": "1: 23: 36"،
+"highlighted_content": null،
+"id": 25221651،
+"start_time": 5016. 16،
+"url": "https://faqieh. com/ar/media/229292؟ t=5016. 16"
+}،
+{
+"content": "ربط الآيات بالسنن الماضيه والباقيه لله. فالذي يقرا تفسير المنار تقوى يقوى علمه في علم الاجتماع ويعرف كيف تصلح المجتمعات. وفيه بركه وخير تفسير المنار وفيه اخطاء والاخطاء لما كانت"،
+"end_time": 5049. 168،
+"formatted_timestamp": "1: 23: 49"،
+"highlighted_content": null،
+"id": 25221652،
+"start_time": 5029. 536،
+"url": "https://faqieh. com/ar/media/229292؟ t=5029. 536"
+}،
+{
+"content": "تابعا لمحمد يرشد رضا قل أعوذ برب الناس ملك الناس إله الناس شر الوسواس الخناس"،
+"end_time": 5062. 33،
+"formatted_timestamp": "1: 24: 09"،
+"highlighted_content": null،
+"id": 25221653،
+"start_time": 5049. 168،
+"url": "https://faqieh. com/ar/media/229292؟ t=5049. 168"
+}،
+{
+"content": "قال الخناس والناس قال هذا كله هذه عباره عن جراثيم تنقل الامراض على ما اكتشفت على ما ظهرت في ايش؟ في الثوره الفرنسيه طنطاوي جوهري في تفسير الم"،
+"end_time": 5082. 096،
+"formatted_timestamp": "1: 24: 22"،
+"highlighted_content": null،
+"id": 25221654،
+"start_time": 5062. 342،
+"url": "https://faqieh. com/ar/media/229292؟ t=5062. 342"
+}،
+{
+"content": "اسد في عمل ممدده قال هذه اعمده الكهرباء في عمل ممدده اعمده الكهرباء في الطرقات اعمده ممدده اغتروا بالثوره العلميه فخرجوا عن موضوع الدلالات وفهموا الآيات وال"،
+"end_time": 5101. 616،
+"formatted_timestamp": "1: 24: 42"،
+"highlighted_content": null،
+"id": 25221655،
+"start_time": 5082. 096،
+"url": "https://faqieh. com/ar/media/229292؟ t=5082. 096"
+}،
+{
+"content": "الأحاديث فهما ليس صحيحا فهما أجنبي لا تأذن به القواعد العلميه والتحريرات الدقيقه عند العلماء وخرج لنا رجل كتب كتاب سماه التفسير العصري للقران اسمه مصطفى محمود أيضاً مصري واتى بطماات"،
+"end_time": 5132. 794،
+"formatted_timestamp": "1: 25: 01"،
+"highlighted_content": null،
+"id": 25221656،
+"start_time": 5101. 616،
+"url": "https://faqieh. com/ar/media/229292؟ t=5101. 616"
+}،
+{
+"content": "وهرب وشرد وابتعد عن موضوع الدلالات المذكوره في كتب العلماء يقول مصطفى محمود"،
+"end_time": 5152. 378،
+"formatted_timestamp": "1: 25: 33"،
+"highlighted_content": null،
+"id": 25221657،
+"start_time": 5133. 062،
+"url": "https://faqieh. com/ar/media/229292؟ t=5133. 062"
+}،
+{
+"content": "أختم بهذا المثل، يقول الله عز وجل في سورة النور \"والسارق والسارقة فاقطعوا أيديهما"،
+"end_time": 5171. 29،
+"formatted_timestamp": "1: 25: 53"،
+"highlighted_content": null،
+"id": 25221658،
+"start_time": 5153. 318،
+"url": "https://faqieh. com/ar/media/229292؟ t=5153. 318"
+}،
+{
+"content": "جزاءها، طيب، أيش دلت الآية بمنطوقها؟ أيش دلت؟ لا، لا ما دلت، السارق"،
+"end_time": 5187. 024،
+"formatted_timestamp": "1: 26: 11"،
+"highlighted_content": null،
+"id": 25221659،
+"start_time": 5171. 91،
+"url": "https://faqieh. com/ar/media/229292؟ t=5171. 91"
+}،
+{
+"content": "الذي ينتهك حرزا سواء كان ذكر ام انثى والسرقه في الرجال أكثر من النساء عندهن النشل ليس اختراق لا تخترق إلا النادر النساء فاطلعوا ايديهما"،
+"end_time": 5206. 938،
+"formatted_timestamp": "1: 26: 27"،
+"highlighted_content": null،
+"id": 25221660،
+"start_time": 5187. 024،
+"url": "https://faqieh. com/ar/media/229292؟ t=5187. 024"
+}،
+{
+"content": "استفاد علماء الأصول من الآية أن فعل النبي صلى الله عليه وسلم المتكرر الذي فعله على جهة واحدة فهو واجب خلافا للأصل فالأصل في فعل رسول الله صلى الله عليه وسلم سنية والنبي صلى"،
+"end_time": 5235. 696،
+"formatted_timestamp": "1: 26: 52"،
+"highlighted_content": null،
+"id": 25221661،
+"start_time": 5212. 806،
+"url": "https://faqieh. com/ar/media/229292؟ t=5212. 806"
+}،
+{
+"content": "صلى الله عليه وسلم وأصحابه من بعده ما قطعوا يد سارق إلا اليمين من الرسخ. فالمراد بقوله فاقطعوا أيديهما القطع باليمين من ايش؟ من الرسخ."،
+"end_time": 5255. 482،
+"formatted_timestamp": "1: 27: 15"،
+"highlighted_content": null،
+"id": 25221662،
+"start_time": 5235. 696،
+"url": "https://faqieh. com/ar/media/229292؟ t=5235. 696"
+}،
+{
+"content": "هذا المراد في التعودية مع أن اليد في اللغة تطلق على اليد من الرشد وتطلق على اليد من المرفق وتطلق على اليد من الابط كلها يد فاقطعوا ايديهما لكن لما النبي قطع صلى الله عليه وسلم ولم يقطع إلا من الرشد والصحابه من بعده"،
+"end_time": 5279. 76،
+"formatted_timestamp": "1: 27: 35"،
+"highlighted_content": null،
+"id": 25221663،
+"start_time": 5255. 622،
+"url": "https://faqieh. com/ar/media/229292؟ t=5255. 622"
+}،
+{
+"content": "بنقطع ولا بنرسل فدل هذا على تقييد المطلق فاقطعوا ايديهما مطلق اطلاق فالقطع لا يكون إلا من اليمين على من الرسل دون سواه فاقطعوا ايديهما والقطع بين النبي صلى الله عليه وسلم"،
+"end_time": 5299. 28،
+"formatted_timestamp": "1: 27: 59"،
+"highlighted_content": null،
+"id": 25221664،
+"start_time": 5279. 76،
+"url": "https://faqieh. com/ar/media/229292؟ t=5279. 76"
+}،
+{
+"content": "أن حد السرقه لا يقام إلا ان قطع إلا من سرق ربع دينار فاكثر ربع دينار والدينار المراد به في زمنه صلى الله عليه وسلم والدينار في زمنه مثقال ونصاب الزكاه 20 مثقال أي 20 دينار والمراد بالدينار دينار ذهب"،
+"end_time": 5318. 8،
+"formatted_timestamp": "1: 28: 19"،
+"highlighted_content": null،
+"id": 25221665،
+"start_time": 5299. 28،
+"url": "https://faqieh. com/ar/media/229292؟ t=5299. 28"
+}،
+{
+"content": "ودينار الذهب اربعه فاصله اثنين اربعه فاصله اربعه وعشرين بالمئه من غرام الذهب الخالص وعيار الذهب الخالص هو عيار اربعه وعشرين"،
+"end_time": 5336. 314،
+"formatted_timestamp": "1: 28: 38"،
+"highlighted_content": null،
+"id": 25221666،
+"start_time": 5318. 8،
+"url": "https://faqieh. com/ar/media/229292؟ t=5318. 8"
+}،
+{
+"content": "ولذا نصاب الزكاة 24 4 ضرب 20 يساوي 85 غرام ذهب خالص عيار 24 85 عيار 24 يساوي 91 من عيار"،
+"end_time": 5359. 824،
+"formatted_timestamp": "1: 28: 59"،
+"highlighted_content": null،
+"id": 25221667،
+"start_time": 5339. 942،
+"url": "https://faqieh. com/ar/media/229292؟ t=5339. 942"
+}،
+{
+"content": "21 ليس 24 فهذا هو نصاب الزكاة والربع الربع ربع الدينار من سرق ربع 4. 24 فهذا هو الذي يقام عليه الحج"،
+"end_time": 5374. 586،
+"formatted_timestamp": "1: 29: 19"،
+"highlighted_content": null،
+"id": 25221668،
+"start_time": 5359. 824،
+"url": "https://faqieh. com/ar/media/229292؟ t=5359. 824"
+}،
+{
+"content": "فالتدلت الايه بمنطوقها على القطع والقطع اطلق ومراد الله من القطع قطع من الرسغ من اليمين والمراد الله من السرقه سرقه الربع دينار ربع الاربعه و24% هذا مراد الله عز وجل السارق والساق"،
+"end_time": 5395. 824،
+"formatted_timestamp": "1: 29: 36"،
+"highlighted_content": null،
+"id": 25221669،
+"start_time": 5376. 07،
+"url": "https://faqieh. com/ar/media/229292؟ t=5376. 07"
+}،
+{
+"content": "«الطريقة فاقطعوا أيديهما» مصطفي محمود صاحب شطحات قال هذه آية ما فهمها أحد أعوذ بالله"،
+"end_time": 5405. 85،
+"formatted_timestamp": "1: 29: 55"،
+"highlighted_content": null،
+"id": 25221670،
+"start_time": 5395. 824،
+"url": "https://faqieh. com/ar/media/229292؟ t=5395. 824"
+}،
+{
+"content": "واحد يزعم أن آية ما فهمها رسول الله ونزلت على قلبه ولم يفهمها الأصحاب، هذا ضلال كبير، قال هذه الآية ما فهمها أحد"،
+"end_time": 5419. 034،
+"formatted_timestamp": "1: 30: 05"،
+"highlighted_content": null،
+"id": 25221671،
+"start_time": 5405. 862،
+"url": "https://faqieh. com/ar/media/229292؟ t=5405. 862"
+}،
+{
+"content": "طيب علمنا ما هو مفهومك قال المراد بقول الله عز وجل \"والسارق والسارقة فقطعوا أيديهما أي كافئوهما\""،
+"end_time": 5434. 528،
+"formatted_timestamp": "1: 30: 19"،
+"highlighted_content": null،
+"id": 25221672،
+"start_time": 5419. 558،
+"url": "https://faqieh. com/ar/media/229292؟ t=5419. 558"
+}،
+{
+"content": "وَأَعْطُوهُمَا مَالًا حَتَّى تَقْطَعُوا أَيْدِيَهُمَا عَنِ السَّرِقَةِ هذا مرد آية قال والسارق والسارقة يعني هذا السرقة محمودة على كلامي محمودة والذي يصنع السرقة ينبغي أن يأخذ جائزة وهذه الجائزة نعطيه مالا فإن أعطيناه مالا"،
+"end_time": 5459. 92،
+"formatted_timestamp": "1: 30: 34"،
+"highlighted_content": null،
+"id": 25221673،
+"start_time": 5434. 528،
+"url": "https://faqieh. com/ar/media/229292؟ t=5434. 528"
+}،
+{
+"content": "قطعنا ايديه عن السرقه طيب زيف هذا الاستدلال كيف تزيفه في مبحث الدلالات كيف تزيف هذا الاستدلال نتعلم حتى نكون على الجاده نبقى على طريق العلماء لا نغتر"،
+"end_time": 5479. 44،
+"formatted_timestamp": "1: 30: 59"،
+"highlighted_content": null،
+"id": 25221674،
+"start_time": 5459. 92،
+"url": "https://faqieh. com/ar/media/229292؟ t=5459. 92"
+}،
+{
+"content": "بالمشوشين والمعكرين والضالين المضلين بعض الناس ضال مضل طب النبي صلى الله عليه وسلم يقول قال وايم والله لو ان فاطمه بنت محمد سرقت لقطعت يدها شو المعنى؟ قطعت يدها"،
+"end_time": 5498. 96،
+"formatted_timestamp": "1: 31: 19"،
+"highlighted_content": null،
+"id": 25221675،
+"start_time": 5479. 44،
+"url": "https://faqieh. com/ar/media/229292؟ t=5479. 44"
+}،
+{
+"content": "كافأتها لا قطعت يدها قطع اليد فإذا فاقطعوا إليهم القطع الحقيقي، طب التطبيق النبي صلى الله عليه وسلم العملي، تطبيق الصحابة العملي، ما أعطوهما ولا كافأوهما، ثم شروط السرقة ووجوب"،
+"end_time": 5520. 512،
+"formatted_timestamp": "1: 31: 38"،
+"highlighted_content": null،
+"id": 25221676،
+"start_time": 5498. 96،
+"url": "https://faqieh. com/ar/media/229292؟ t=5498. 96"
+}،
+{
+"content": "انتهاك الحرز الوارد في الاحاديث الكثيره تدلل علي بطلان ان المراد فقطعوا ايديهما أي اعطوهما مالا ثم تحديد"،
+"end_time": 5533. 722،
+"formatted_timestamp": "1: 32: 00"،
+"highlighted_content": null،
+"id": 25221677،
+"start_time": 5520. 512،
+"url": "https://faqieh. com/ar/media/229292؟ t=5520. 512"
+}،
+{
+"content": "الكميه المسروقه بربع دينار فهذه كلها دلالات واضحه تدل علي فساد المراد فاقطعوا ايديهما أي ايش اقطعوا ايديهما أي عن السرقه"،
+"end_time": 5549. 658،
+"formatted_timestamp": "1: 32: 13"،
+"highlighted_content": null،
+"id": 25221678،
+"start_time": 5533. 862،
+"url": "https://faqieh. com/ar/media/229292؟ t=5533. 862"
+}،
+{
+"content": "ايش مطلوب منا؟ ليس الدرس القادم، الدرس الذي بعده اليوم القادم. الدرس القادم مطلوب منا ان نذكر دلاله اشاريه لقول من أقوال السلف الصحابه والتابعين ونربطه بدلاله من دلالات الآيات استعينوا بكتاب اعلام كتاب دار السالفه."،
+"end_time": 5569. 808،
+"formatted_timestamp": "1: 32: 30"،
+"highlighted_content": null،
+"id": 25221679،
+"start_time": 5550. 054،
+"url": "https://faqieh. com/ar/media/229292؟ t=5550. 054"
+}،
+{
+"content": "للامام ابن القيم وانا الآن استلم منكم الاوراق التي طلبتها في الدرس الماضي من كتب شيئا فلياتني به أو اخ من الاخوه يمر بالاخوه واحد منكم يمر بالاخوه ياتيني بالاوراق قم يا اخي بارك الله فيك قم اتيني بالاوراق"،
+"end_time": 5589. 552،
+"formatted_timestamp": "1: 32: 49"،
+"highlighted_content": null،
+"id": 25221680،
+"start_time": 5569. 808،
+"url": "https://faqieh. com/ar/media/229292؟ t=5569. 808"
+}،
+{
+"content": "من عنده ورق يعطيك اياه ما تكتب اسمك كتبت أو ما كتبت عندي سيان الآن القادم الواجبات القادمة اريد الاسم هذا الواجب لا اريد اسمه"،
+"end_time": 5602. 426،
+"formatted_timestamp": "1: 33: 09"،
+"highlighted_content": null،
+"id": 25221681،
+"start_time": 5589. 552،
+"url": "https://faqieh. com/ar/media/229292؟ t=5589. 552"
+}،
+{
+"content": "جزاك ربي خير، بارك فيك."،
+"end_time": 5743. 578،
+"formatted_timestamp": "1: 35: 14"،
+"highlighted_content": null،
+"id": 25221682،
+"start_time": 5714. 886،
+"url": "https://faqieh. com/ar/media/229292؟ t=5714. 886"
+}
+]،
+"segments_count": 308،
+"url": "https://faqieh. com/ar/media/229292"
+}
+}

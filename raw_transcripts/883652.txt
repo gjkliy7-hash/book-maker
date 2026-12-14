@@ -1,0 +1,2276 @@
+# تعظيم قدر الصلاة للمروزي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/883652/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/883652/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/883652/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 883652,
+    "segments": [
+      {
+        "content": "سلم على نبينا محمد وعلى اله واصحابه اجمعين. اللهم لا علم لنا الا ما علمتنا فعلمنا ما ينفعنا وانفعنا وانفعنا بما علمتنا وارزقنا العلم النافع والعمل الصالح المقبول المحظي عندك يا عفو",
+        "end_time": 19.504,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24444890,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/883652?t=0.0"
+      },
+      {
+        "content": "فو يا كريم، ما زالت المدارسة في كتاب تعظيم قدر الصلاة للحافظ أبي عبدالله،",
+        "end_time": 31.728,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 24444891,
+        "start_time": 19.504,
+        "url": "https://faqieh.com/ar/media/883652?t=19.504"
+      },
+      {
+        "content": "محمد بن نصر المروزي الفقيه الشافعي الثاني المتوفى في سنه 294 وهذا المجلس الذي نحن بصدده هو المجلس الثالث والأربعون نعم اقسم بالله",
+        "end_time": 51.706,
+        "formatted_timestamp": "0:31",
+        "highlighted_content": null,
+        "id": 24444892,
+        "start_time": 31.728,
+        "url": "https://faqieh.com/ar/media/883652?t=31.728"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم سيدنا محمد قال بعض أصحاب المسلمين وأمر بالعلم بشكل أو بآخر جميل وسنة بعدها قال حفظ ربك لأن محمد رسول الله صلى الله عليه وسلم قال تعالى بكلمة السلام في سياق العبادة جلسة من المسلمين",
+        "end_time": 80.784,
+        "formatted_timestamp": "0:51",
+        "highlighted_content": null,
+        "id": 24444893,
+        "start_time": 51.878,
+        "url": "https://faqieh.com/ar/media/883652?t=51.878"
+      },
+      {
+        "content": "قال رحمة الله عنهما. فإن الإسلام حدثنا بعد أن طلب المروءة أحدثنا عنها عنها. قال حماد بن حسين رضي الله عنهما.",
+        "end_time": 98.778,
+        "formatted_timestamp": "1:20",
+        "highlighted_content": null,
+        "id": 24444894,
+        "start_time": 80.784,
+        "url": "https://faqieh.com/ar/media/883652?t=80.784"
+      },
+      {
+        "content": "عمران صحابي وأبوه كذلك صحابي. رضي الله عنهما، نعم. قال عمران رضي الله عنهما، وأبوه صلى الله عليه وسلم يقول الحياة كلها خير، وغذاء بلا بشيء من الخير، وقال مسعودة بعد قليل تجده يكون حين نعمه، وقال",
+        "end_time": 118.576,
+        "formatted_timestamp": "1:38",
+        "highlighted_content": null,
+        "id": 24444895,
+        "start_time": 98.822,
+        "url": "https://faqieh.com/ar/media/883652?t=98.822"
+      },
+      {
+        "content": "فقال أسألك الحديث عن رسول الله صلى الله عليه وسلم ويحدثني عن المزور إلى أبد الإبن ويعلمه.",
+        "end_time": 131.664,
+        "formatted_timestamp": "1:58",
+        "highlighted_content": null,
+        "id": 24444896,
+        "start_time": 118.576,
+        "url": "https://faqieh.com/ar/media/883652?t=118.576"
+      },
+      {
+        "content": "هذا حديث عمران بن حصين رضي الله عنهما أن النبي صلى الله عليه وسلم قال الحياء كله خير برواية الحياء لا يأتي إلا بخير وسبق لنا أن الحياء نوعان",
+        "end_time": 151.28,
+        "formatted_timestamp": "2:11",
+        "highlighted_content": null,
+        "id": 24444897,
+        "start_time": 131.664,
+        "url": "https://faqieh.com/ar/media/883652?t=131.664"
+      },
+      {
+        "content": "حياء من الله ومداره على تعظيمه جل وعلا وخشيته وحبه ورجائه وهي أصول عبادته وحياء من الناس",
+        "end_time": 166.138,
+        "formatted_timestamp": "2:31",
+        "highlighted_content": null,
+        "id": 24444898,
+        "start_time": 151.28,
+        "url": "https://faqieh.com/ar/media/883652?t=151.28"
+      },
+      {
+        "content": "أن ينقدوا عليه خلق ذميم أو فعلا غير سوي أو قولا لا يليق به ويدل على الثاني أن رجلا مر به النبي صلى الله عليه وسلم وهو يعظ أخاه على الحياء فاستحي",
+        "end_time": 186.448,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 24444899,
+        "start_time": 166.694,
+        "url": "https://faqieh.com/ar/media/883652?t=166.694"
+      },
+      {
+        "content": "خجلتنا وما الى ذلك فقال له النبي صلى الله عليه وسلم دعه فان الحياء لا ياتي الا بخير في روايه ان الحياء كله خير والحياء من الناس ان ينقموا عليه",
+        "end_time": 205.968,
+        "formatted_timestamp": "3:06",
+        "highlighted_content": null,
+        "id": 24444900,
+        "start_time": 186.448,
+        "url": "https://faqieh.com/ar/media/883652?t=186.448"
+      },
+      {
+        "content": "ما لا يليق به مما جاء الدين إما بالمنع منه أو بكراهته أو بالحث عليه أو بوجوبه ولا يتعارض الحياء من الله مع الحياء من النفس",
+        "end_time": 222.042,
+        "formatted_timestamp": "3:25",
+        "highlighted_content": null,
+        "id": 24444901,
+        "start_time": 205.968,
+        "url": "https://faqieh.com/ar/media/883652?t=205.968"
+      },
+      {
+        "content": "فإن تعارض وقدم الحياء من الناس على الحياء من الله اوقعه ذلك في براثن الرياء فقال رجل انا نجد في كتاب الله منه وقار ومنه ضعف كالمعترض على حديث النبي عليه الصلاه والسلام في قوله الحياء كله خير لا",
+        "end_time": 242.224,
+        "formatted_timestamp": "3:42",
+        "highlighted_content": null,
+        "id": 24444902,
+        "start_time": 222.47,
+        "url": "https://faqieh.com/ar/media/883652?t=222.47"
+      },
+      {
+        "content": "لا ياتي الا بخير فقال من هذا فقال رجل منا قال يسمعني احدث عن رسول الله ويحدثني عن الكتب اي يعارض كلام رسول الله بكلام غيره لا احدثكم اليوم حديثا وهذا من الزجر وتاديب",
+        "end_time": 261.744,
+        "formatted_timestamp": "4:02",
+        "highlighted_content": null,
+        "id": 24444903,
+        "start_time": 242.224,
+        "url": "https://faqieh.com/ar/media/883652?t=242.224"
+      },
+      {
+        "content": "سلف الصالح لمن أساء الأدب مع حديث وسنة النبي صلى الله عليه وسلم، نعم",
+        "end_time": 278.976,
+        "formatted_timestamp": "4:21",
+        "highlighted_content": null,
+        "id": 24444904,
+        "start_time": 261.744,
+        "url": "https://faqieh.com/ar/media/883652?t=261.744"
+      },
+      {
+        "content": "فتكون الصحة الصغيرة فقال ابن عمر قال صلى الله عليه وسلم ان كان في كل فقال فقال رسول الله انني مسلمه وغار منه وعفا كذلك نجد في كتابه",
+        "end_time": 301.616,
+        "formatted_timestamp": "4:38",
+        "highlighted_content": null,
+        "id": 24444905,
+        "start_time": 278.976,
+        "url": "https://faqieh.com/ar/media/883652?t=278.976"
+      },
+      {
+        "content": "يعني يتعذرون له يتعذرون له وفي فيه غضب العالم إذا وقع موجبه كالتعدي",
+        "end_time": 327.194,
+        "formatted_timestamp": "5:01",
+        "highlighted_content": null,
+        "id": 24444906,
+        "start_time": 301.616,
+        "url": "https://faqieh.com/ar/media/883652?t=301.616"
+      },
+      {
+        "content": "على حدود الله بالاستخفاف بها أو معارضتها معارضة الأدلة بعضها ببعض أو إيقاع الناس في الإشكال كما فعل عمر رضي الله عنه مع صبيق بن عسل التميمي",
+        "end_time": 347.226,
+        "formatted_timestamp": "5:27",
+        "highlighted_content": null,
+        "id": 24444907,
+        "start_time": 327.238,
+        "url": "https://faqieh.com/ar/media/883652?t=327.238"
+      },
+      {
+        "content": "لما كان يبحث عن الاغاليط والاشكالات ادبه عمر حتى قال اكتفيت يا امير المؤمنين ثم نفاه الى العراق فهنا غضب او غضب عمران رضي الله عنه لما عارض بشير بن كعب العدوي",
+        "end_time": 367.312,
+        "formatted_timestamp": "5:47",
+        "highlighted_content": null,
+        "id": 24444908,
+        "start_time": 347.558,
+        "url": "https://faqieh.com/ar/media/883652?t=347.558"
+      },
+      {
+        "content": "حديث النبي صلى الله عليه وسلم بغيره لما يحصل من هذه المعارضه من اهان الادله ومن عدم القناعه بها ومن التشكيك بالعمل بها فالغضب اذا تجوزت حدود الله من شعيره الاسلام كان",
+        "end_time": 386.832,
+        "formatted_timestamp": "6:07",
+        "highlighted_content": null,
+        "id": 24444909,
+        "start_time": 367.312,
+        "url": "https://faqieh.com/ar/media/883652?t=367.312"
+      },
+      {
+        "content": "النبي صلى الله عليه وسلم لا ينتصر لنفسه فاذا تعدّيت حدود الله غضب غضبا عظيما وهذا مواقفه في سنته المضطرده على هذا النهر فان ابن اللتبيه لما قال هذا لكم",
+        "end_time": 406.352,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 24444910,
+        "start_time": 386.832,
+        "url": "https://faqieh.com/ar/media/883652?t=386.832"
+      },
+      {
+        "content": "وهذا اهدي الي وكان بعثه عاملا ياتي بالزكاه فغضب عليه الصلاه والسلام ورقى المنبر وقال ما بال الرجل نبعثه به لحاجتنا او لامرنا ثم ياتي ويقول هذا لكم وهذا اهدي لي هل",
+        "end_time": 425.872,
+        "formatted_timestamp": "6:46",
+        "highlighted_content": null,
+        "id": 24444911,
+        "start_time": 406.352,
+        "url": "https://faqieh.com/ar/media/883652?t=406.352"
+      },
+      {
+        "content": "لا جلس في بيت امه هذا من وجه التعزير بالقول فنظر ان يهدى له او لا يهدى له وفي سنن النسائي وغيره ان النبي صلى الله عليه وسلم كان جالسا مع الانصار فقال رجل",
+        "end_time": 445.626,
+        "formatted_timestamp": "7:05",
+        "highlighted_content": null,
+        "id": 24444912,
+        "start_time": 425.872,
+        "url": "https://faqieh.com/ar/media/883652?t=425.872"
+      },
+      {
+        "content": "فسال النبي عليه الصلاه والسلام عمن طلق امراته ثلاثا قال فغضب النبي صلى الله عليه وسلم غضبا عظيما شديدا ثم قال ايتلاعب بكتاب الله وانا بين اظهركم ثم قام اذا انكر",
+        "end_time": 465.52,
+        "formatted_timestamp": "7:25",
+        "highlighted_content": null,
+        "id": 24444913,
+        "start_time": 445.766,
+        "url": "https://faqieh.com/ar/media/883652?t=445.766"
+      },
+      {
+        "content": "ذلك بقوله وبفعله بفعله مرتين لما غضب غضبا شديدا ولما قام وبقوله ايتلاعب بكتاب الله وانا بين اظهركم فقال رجل يا رسول الله افاضرب عنقه فهذا",
+        "end_time": 485.04,
+        "formatted_timestamp": "7:45",
+        "highlighted_content": null,
+        "id": 24444914,
+        "start_time": 465.52,
+        "url": "https://faqieh.com/ar/media/883652?t=465.52"
+      },
+      {
+        "content": "غضب لله عز وجل ولدينه اذا تعدت حدوده واستهين بامره. نعم. وحينما حدثنا عن حديث الشيخ عن حديث الشيخ بن محمد قال: فتمت الحجر فتبت ان السنه من السنه من الصلاه والعين",
+        "end_time": 504.848,
+        "formatted_timestamp": "8:05",
+        "highlighted_content": null,
+        "id": 24444915,
+        "start_time": 485.04,
+        "url": "https://faqieh.com/ar/media/883652?t=485.04"
+      },
+      {
+        "content": "أنه سيدنا رسول الله صلى الله عليه وسلم وأن يصلي عليه الصلاة والسلام حتى يهبط إلى الخير، فقال رسول الله صلى الله عليه وسلم: \"أن يقصد الناس صلى الله عليه وسلم وتحبهم الناس وغيرهم\".",
+        "end_time": 524.544,
+        "formatted_timestamp": "8:24",
+        "highlighted_content": null,
+        "id": 24444916,
+        "start_time": 504.848,
+        "url": "https://faqieh.com/ar/media/883652?t=504.848"
+      },
+      {
+        "content": "أي لا يعارض حديث النبي عليه الصلاة والسلام بأي شيء آخر",
+        "end_time": 531.674,
+        "formatted_timestamp": "8:44",
+        "highlighted_content": null,
+        "id": 24444917,
+        "start_time": 524.544,
+        "url": "https://faqieh.com/ar/media/883652?t=524.544"
+      },
+      {
+        "content": "ولو كان ذلك موجود في القرآن وإنما إذا حصل عنده استشكال يرفعه إلى أهل العلم فيزيلونه والحياء جاء",
+        "end_time": 545.92,
+        "formatted_timestamp": "8:52",
+        "highlighted_content": null,
+        "id": 24444918,
+        "start_time": 532.198,
+        "url": "https://faqieh.com/ar/media/883652?t=532.198"
+      },
+      {
+        "content": "ممدوحا وجاء في مواطن مذموما فمن مواطن ذمه ما كان حياء عن انكار المنكر وعن الامر بالمعروف فهذا مذموم ومنه اعطاء الدنيه في دين الله ومن الحياء المذموم الحياء عن اداء العباده على",
+        "end_time": 565.616,
+        "formatted_timestamp": "9:05",
+        "highlighted_content": null,
+        "id": 24444919,
+        "start_time": 545.92,
+        "url": "https://faqieh.com/ar/media/883652?t=545.92"
+      },
+      {
+        "content": "وجهها الشرعي الصحيح لو قال قائل ما أستحي أن أصلي مع الجماعة يقول حياءك مذموم أستحي أني",
+        "end_time": 577.6,
+        "formatted_timestamp": "9:25",
+        "highlighted_content": null,
+        "id": 24444920,
+        "start_time": 565.616,
+        "url": "https://faqieh.com/ar/media/883652?t=565.616"
+      },
+      {
+        "content": "أتجرد من لباسي وألبس الإزار والريدان وحياءك مذموم في الحج والعمرة أو قال إني أستحي عن طلب العلم الحياء مذموم لا ينال العلم مستح ولا مستكبر نعم",
+        "end_time": 595.52,
+        "formatted_timestamp": "9:37",
+        "highlighted_content": null,
+        "id": 24444921,
+        "start_time": 577.6,
+        "url": "https://faqieh.com/ar/media/883652?t=577.6"
+      },
+      {
+        "content": "أتمنى لكم التعليقات التي تتم التعصب في ظل هذه الظروف في بعض السنوات والأخرى",
+        "end_time": 603.024,
+        "formatted_timestamp": "9:55",
+        "highlighted_content": null,
+        "id": 24444922,
+        "start_time": 595.52,
+        "url": "https://faqieh.com/ar/media/883652?t=595.52"
+      },
+      {
+        "content": "سيدنا عمر بن سلمة رضي الله عنه، فقد أصبح صلوات المسلمين في الحياة اليومية، فقال رجل: أتينا بفتنة من دون أن يكون مع بعض، فقالوا: إطاع الله بهم بعض.",
+        "end_time": 615.802,
+        "formatted_timestamp": "10:03",
+        "highlighted_content": null,
+        "id": 24444923,
+        "start_time": 603.024,
+        "url": "https://faqieh.com/ar/media/883652?t=603.024"
+      },
+      {
+        "content": "وقال أن القرآن من نبيكم ورسول الله صلى الله عليه وسلم ومعارضة الوحي",
+        "end_time": 629.552,
+        "formatted_timestamp": "10:15",
+        "highlighted_content": null,
+        "id": 24444924,
+        "start_time": 615.878,
+        "url": "https://faqieh.com/ar/media/883652?t=615.878"
+      },
+      {
+        "content": "لها صور الصوره الاولى ان يعارض الوحي بعضه ببعض فان ثمره ذلك ضعف اليقين بما جاء في الوحي والتشكيك فيه والريبه وهذه طريقه اهل النفاق ثانيا يعارض الوحي",
+        "end_time": 649.264,
+        "formatted_timestamp": "10:29",
+        "highlighted_content": null,
+        "id": 24444925,
+        "start_time": 629.552,
+        "url": "https://faqieh.com/ar/media/883652?t=629.552"
+      },
+      {
+        "content": "باحاديث ظنها هذا المعارض انها متعارضه ونقطع ان دين الله لا يتعارض بنفسه وانما التعارض اذا وقع اذا وجد ووقع في ذهن اهله لانهم لم يستطيعوا الجمع او تفاوتوا في بيان",
+        "end_time": 668.816,
+        "formatted_timestamp": "10:49",
+        "highlighted_content": null,
+        "id": 24444926,
+        "start_time": 649.264,
+        "url": "https://faqieh.com/ar/media/883652?t=649.264"
+      },
+      {
+        "content": "هذا الجمع بين الادله. ودين الله لا يتعارض لانهم مشكاه واحده هي وحي ربنا. ومن هذا الباب ظهر منكر السنه والمشككون فيها حيث توهموا التعارض بين الكتاب والسنه. النوع الثالث وهو الاخطر معارض",
+        "end_time": 688.336,
+        "formatted_timestamp": "11:08",
+        "highlighted_content": null,
+        "id": 24444927,
+        "start_time": 668.816,
+        "url": "https://faqieh.com/ar/media/883652?t=668.816"
+      },
+      {
+        "content": "الوحي بالعقول وزبالات الافهام تولى ذلك اهل البدع على اختلاف بدعهم فان ائمتهم ودعاتهم عارضوا شرع الله بعقولهم وبفهمومهم",
+        "end_time": 708.08,
+        "formatted_timestamp": "11:28",
+        "highlighted_content": null,
+        "id": 24444928,
+        "start_time": 688.336,
+        "url": "https://faqieh.com/ar/media/883652?t=688.336"
+      },
+      {
+        "content": "الخوارج قرأوا القرآن لم يجاوز حناجرهم ولم يفهموه حتى انزلوا آيات الله التي جاءت الكفار فجعلوها في المؤمنين كما روى ذلك البخاري عن ابن عمر رضي الله عنهما والقدريه المعتزله فعلوا ذلك والروافض كذلك",
+        "end_time": 727.984,
+        "formatted_timestamp": "11:48",
+        "highlighted_content": null,
+        "id": 24444929,
+        "start_time": 708.08,
+        "url": "https://faqieh.com/ar/media/883652?t=708.08"
+      },
+      {
+        "content": "حتى اتوا بما تضحك منه عقول الصبيان فضلا عن عقول الاسوياء كل من عارض شرع الله بعقله فله نصيب من هذا الهوى ومن هذا النفاق الذي هذه سمه اهله ومنهم من يعارض شرع",
+        "end_time": 747.664,
+        "formatted_timestamp": "12:07",
+        "highlighted_content": null,
+        "id": 24444930,
+        "start_time": 727.984,
+        "url": "https://faqieh.com/ar/media/883652?t=727.984"
+      },
+      {
+        "content": "الله ب بفعله لا بعقله يعرف الحكم ولا يمتثله يعرف الحلال ويتركه الى الحرام عنده زوجته ويذهب يبحث عن الحرام هذا عارض الوحي بفعله تباعا لهواه وشهوته",
+        "end_time": 767.296,
+        "formatted_timestamp": "12:27",
+        "highlighted_content": null,
+        "id": 24444931,
+        "start_time": 747.664,
+        "url": "https://faqieh.com/ar/media/883652?t=747.664"
+      },
+      {
+        "content": "أو لا يأتي الطاعة ويأتي المعصية أو يحرم على نفسه المباح فيقع في المحرم نعم",
+        "end_time": 784.602,
+        "formatted_timestamp": "12:47",
+        "highlighted_content": null,
+        "id": 24444932,
+        "start_time": 767.296,
+        "url": "https://faqieh.com/ar/media/883652?t=767.296"
+      },
+      {
+        "content": "نعم. أبداً نسأل الله أن يقول: أبداً، وأ نعم، الفحش ومنه الشدة.",
+        "end_time": 813.786,
+        "formatted_timestamp": "13:04",
+        "highlighted_content": null,
+        "id": 24444933,
+        "start_time": 784.646,
+        "url": "https://faqieh.com/ar/media/883652?t=784.646"
+      },
+      {
+        "content": "والحياء ومنه الرفق في الصحيحين ما كان الرفق بشيء الا زانه وما نزع الرفق من شيء الا شانه وهذه اوجه تفسر تفسر الروايات بعضها بعضا نعم",
+        "end_time": 833.114,
+        "formatted_timestamp": "13:34",
+        "highlighted_content": null,
+        "id": 24444934,
+        "start_time": 814.31,
+        "url": "https://faqieh.com/ar/media/883652?t=814.31"
+      },
+      {
+        "content": "بل كان هذا الكلام قد أفضل من صلى الله عليه وسلم غير أفضل من النبي صلى الله عليه وسلم",
+        "end_time": 841.104,
+        "formatted_timestamp": "13:53",
+        "highlighted_content": null,
+        "id": 24444935,
+        "start_time": 833.894,
+        "url": "https://faqieh.com/ar/media/883652?t=833.894"
+      },
+      {
+        "content": "وأصله كله من ملكه في كلمته وليست وليست من قي وليست من غيره. لقد ربطت حتى بين الجنود ونصف الدين، أما الملك فقد زاد في كل جنديه، وأن الفلسفة كاملة على التفسير والتدين، وإنما أحدث الأدعاء بين المتين وكذا.",
+        "end_time": 860.688,
+        "formatted_timestamp": "14:01",
+        "highlighted_content": null,
+        "id": 24444936,
+        "start_time": 841.104,
+        "url": "https://faqieh.com/ar/media/883652?t=841.104"
+      },
+      {
+        "content": "صفاء صفاء صفاء صفاء صفاء صفاء صفاء صفاء صفاء صفاء صفاء صفاء صفاء",
+        "end_time": 880.208,
+        "formatted_timestamp": "14:20",
+        "highlighted_content": null,
+        "id": 24444937,
+        "start_time": 860.688,
+        "url": "https://faqieh.com/ar/media/883652?t=860.688"
+      },
+      {
+        "content": "نعم، وهذا أمر نفسي فإن الحياء يدعيه الصادق والكاذب يدعي",
+        "end_time": 899.728,
+        "formatted_timestamp": "14:40",
+        "highlighted_content": null,
+        "id": 24444938,
+        "start_time": 880.208,
+        "url": "https://faqieh.com/ar/media/883652?t=880.208"
+      },
+      {
+        "content": "عليه البر والفاجر وليس العبره بالدعوى الحياء اصله غريزه في النفوس الكريمه ثم يتطرق اليه الرياء ومن اوضح صوره اذا قدم الحياء من الناس على الحياء من الله",
+        "end_time": 919.248,
+        "formatted_timestamp": "14:59",
+        "highlighted_content": null,
+        "id": 24444939,
+        "start_time": 899.728,
+        "url": "https://faqieh.com/ar/media/883652?t=899.728"
+      },
+      {
+        "content": "نعم. قال ذكر المحشي شيء على الحديث ما لم يكن شيء الحياء من الله أولى به فيه. عندكم شيء يا أخواني؟ ها؟",
+        "end_time": 939.226,
+        "formatted_timestamp": "15:19",
+        "highlighted_content": null,
+        "id": 24444940,
+        "start_time": 919.248,
+        "url": "https://faqieh.com/ar/media/883652?t=919.248"
+      },
+      {
+        "content": "في شيء محمود؟ نعم ها؟ شانه أي شيّنه حطّبه أو سخه أي نعم",
+        "end_time": 957.21,
+        "formatted_timestamp": "15:40",
+        "highlighted_content": null,
+        "id": 24444941,
+        "start_time": 940.774,
+        "url": "https://faqieh.com/ar/media/883652?t=940.774"
+      },
+      {
+        "content": "قالوا نسر لهم بعض الناس في الزيتونه وياتي من الناس وياتي من بعض أيضاً، أو لكن في أمرين أبداً وما أبدأ من بعض مسجد ويستجيب من الناس، وكانت الإطلاع على السجد غيرهم من ذلك، لأنه روي النبي صلى الله عليه وسلم ما سبق وضعها.",
+        "end_time": 978.096,
+        "formatted_timestamp": "15:58",
+        "highlighted_content": null,
+        "id": 24444942,
+        "start_time": 958.342,
+        "url": "https://faqieh.com/ar/media/883652?t=958.342"
+      },
+      {
+        "content": "نعم. نعم. إذاً: إذاً في نادي اليوم إذاً فات من المسلمين السوريين بعضهم وسأل عن مسلمين المسلمين السوريين بعضهم فمنع من لا يكتب المشروع ونصفه. أن يتحرك به وقد بقيت منه وجدت له الدعاء، فقال أعطي إلا أن أقول من المسلمين فقالوا من حديث",
+        "end_time": 1017.136,
+        "formatted_timestamp": "16:18",
+        "highlighted_content": null,
+        "id": 24444943,
+        "start_time": 978.096,
+        "url": "https://faqieh.com/ar/media/883652?t=978.096"
+      },
+      {
+        "content": "في قضية اللغة العربية فأعتقد ذلك وأعتقد ذلك لأنه عقل في وجود هذا المسجد فإنه وجد على خبر أخر يأتي الباب وقال هذا بيد الله عوضا من راس وجاء من قلة الحياة",
+        "end_time": 1036.656,
+        "formatted_timestamp": "16:57",
+        "highlighted_content": null,
+        "id": 24444944,
+        "start_time": 1017.136,
+        "url": "https://faqieh.com/ar/media/883652?t=1017.136"
+      },
+      {
+        "content": "وأخذوا الصوفية في هذا في كل أوقات إذا عندك خطرة",
+        "end_time": 1063.792,
+        "formatted_timestamp": "17:16",
+        "highlighted_content": null,
+        "id": 24444945,
+        "start_time": 1036.656,
+        "url": "https://faqieh.com/ar/media/883652?t=1036.656"
+      },
+      {
+        "content": "عند تصحفت ولم يقبل حضرة رياء كله واحد هذا صحيح وغير صحيح فإن أصل الرياء خواطر ومعنى حضرة رياء يعني حضر الرياء في قلبه نعم ها مخففة",
+        "end_time": 1082.714,
+        "formatted_timestamp": "17:43",
+        "highlighted_content": null,
+        "id": 24444946,
+        "start_time": 1063.792,
+        "url": "https://faqieh.com/ar/media/883652?t=1063.792"
+      },
+      {
+        "content": "حضرت رياء يعني حضور الرياء نعم وحيث أن يأتي يعني خروج من الرزانة إلى الخفة، خروج من التعب.",
+        "end_time": 1135.472,
+        "formatted_timestamp": "18:03",
+        "highlighted_content": null,
+        "id": 24444947,
+        "start_time": 1083.462,
+        "url": "https://faqieh.com/ar/media/883652?t=1083.462"
+      },
+      {
+        "content": "قل إلى الطيشان والخفة فهو يفعل ذلك هياء من الناس",
+        "end_time": 1141.338,
+        "formatted_timestamp": "18:55",
+        "highlighted_content": null,
+        "id": 24444948,
+        "start_time": 1135.472,
+        "url": "https://faqieh.com/ar/media/883652?t=1135.472"
+      },
+      {
+        "content": "والأمور المباحة أمرها سهل لكن بالنية الصحيحة تغدو الأمور المباحة إلى طاعات وعبادات والرياء أشد أمراض القلوب إفسادا لها نعم",
+        "end_time": 1160.026,
+        "formatted_timestamp": "19:01",
+        "highlighted_content": null,
+        "id": 24444949,
+        "start_time": 1141.574,
+        "url": "https://faqieh.com/ar/media/883652?t=1141.574"
+      },
+      {
+        "content": "طالب فوتوغرافي في السعودية من الجزائر ليس وراء المشروع. أو يقال عن الشيخ سلمان، لأنه في المدينة المنورة، ويقال أن الشيخ سلمان، هو من يريد أن يقبل بإسرائيل في المجتمع المدني، ويشعر أن الشيخ سلمان، ويشعر أن الشيخ سلمان، هو من يريد أن يقبل بإسرائيل في المجتمع المنور، ويشعر أن الشيخ سلمان",
+        "end_time": 1184.144,
+        "formatted_timestamp": "19:20",
+        "highlighted_content": null,
+        "id": 24444950,
+        "start_time": 1160.07,
+        "url": "https://faqieh.com/ar/media/883652?t=1160.07"
+      },
+      {
+        "content": "نعم، إذا استحييت من ذي شيبة وذي سلطان فهذا خير، وإذا استحييت من ذي شيبة وذي سلطان",
+        "end_time": 1194.16,
+        "formatted_timestamp": "19:44",
+        "highlighted_content": null,
+        "id": 24444951,
+        "start_time": 1184.144,
+        "url": "https://faqieh.com/ar/media/883652?t=1184.144"
+      },
+      {
+        "content": "فان كان هذا الحياء مانعا من امره بالمعروف ونهي عن المنكر صار مذموما ولهذا جاء في الحديث ان من اجلال الله اكرام ذي الشيبه المسلم نعم وقد يقول ابن سفيان رضي الله عنه وسلم عن رضي الله عنه",
+        "end_time": 1212.608,
+        "formatted_timestamp": "19:54",
+        "highlighted_content": null,
+        "id": 24444952,
+        "start_time": 1194.16,
+        "url": "https://faqieh.com/ar/media/883652?t=1194.16"
+      },
+      {
+        "content": "( وَأَنَّ الشَّيْطَانَ وَمَا عَلَىٰكَ بِمَتَّسْتِ وَعَلَىٰ يَوْمَانُ وَالْبَيْنَ وَالْبَيْنَ وَالْأَرْضَ فَلْيُؤْفِيكَ يَوْمَانُ سَوْتِ الْمَعْلَمَةِ وَأَنَّهُ يَوْمَانُ وَيَأْتِيكَ آخَرَ فَلْيُؤْفِيكَ يَوْمَانُ سَوْتِ الْمَعْلَمَةِ)",
+        "end_time": 1228.762,
+        "formatted_timestamp": "20:12",
+        "highlighted_content": null,
+        "id": 24444953,
+        "start_time": 1212.608,
+        "url": "https://faqieh.com/ar/media/883652?t=1212.608"
+      },
+      {
+        "content": "خرج الحديث عندك من إنا من أجلال الله قام به الشيبة خرجه المحشي شيقول",
+        "end_time": 1245.498,
+        "formatted_timestamp": "20:32",
+        "highlighted_content": null,
+        "id": 24444954,
+        "start_time": 1232.39,
+        "url": "https://faqieh.com/ar/media/883652?t=1232.39"
+      },
+      {
+        "content": "قال عليه الصلاة والسلام إن كنتم لله أحكمتم في حفظ القرآن وأن كنتم أحكمتم في حفظ القرآن وأن كنتم أحكمتم في حفظ القرآن وأن كنتم أحكمتم في حفظ القرآن وأن كنتم أحكمتم في حفظ القرآن",
+        "end_time": 1266.682,
+        "formatted_timestamp": "20:51",
+        "highlighted_content": null,
+        "id": 24444955,
+        "start_time": 1251.846,
+        "url": "https://faqieh.com/ar/media/883652?t=1251.846"
+      },
+      {
+        "content": "الأول من طريق من؟ أبي موسى، والثاني من طريق من؟ أي نعم",
+        "end_time": 1283.866,
+        "formatted_timestamp": "21:07",
+        "highlighted_content": null,
+        "id": 24444956,
+        "start_time": 1267.654,
+        "url": "https://faqieh.com/ar/media/883652?t=1267.654"
+      },
+      {
+        "content": "إذا الآن أربعة من الصحابة، أبو موسى و و جابر وبني عمر وأبو موسى الباحث ما شاء الله ما شاء الله نعم",
+        "end_time": 1314.938,
+        "formatted_timestamp": "21:24",
+        "highlighted_content": null,
+        "id": 24444957,
+        "start_time": 1284.102,
+        "url": "https://faqieh.com/ar/media/883652?t=1284.102"
+      },
+      {
+        "content": "نسأل الله أن يسلم الصحابة على أن يسلم في معاركهم في الدنيا وفي تجربة أخرى في المدينة الراحلة القادمة، وجاء رسول الله صلى الله عليه وسلم في المعارك، وجاء رسول الله صلى الله عليه وسلم في المعارك، وجاء رسول الله صلى الله عليه وسلم في المعارك، وجاء رسول الله صلى الله عليه وسلم في المعارك، وجاء رسول الله صلى الله عليه وسلم في المعارك، وجاء رسول الله صلى الله عليه وسلم في المعارك، وجاء رسول الله بها في المعارك.",
+        "end_time": 1337.616,
+        "formatted_timestamp": "21:57",
+        "highlighted_content": null,
+        "id": 24444958,
+        "start_time": 1317.862,
+        "url": "https://faqieh.com/ar/media/883652?t=1317.862"
+      },
+      {
+        "content": "نعم وهذا دليل على ان من كان خاليا لم يصح يتجرأ حتى تظهر عورته المغلظه حياء من الله اولا في هذا الحديث الله",
+        "end_time": 1357.136,
+        "formatted_timestamp": "22:17",
+        "highlighted_content": null,
+        "id": 24444959,
+        "start_time": 1337.616,
+        "url": "https://faqieh.com/ar/media/883652?t=1337.616"
+      },
+      {
+        "content": "الله احق ان يستحي من الناس ان تستحي منهم وللحديث الثاني ان ان معك من الملائكه فان معكم من لا يفارقكم الا عند الخلاء قضاء الحاجه واباح الله العوره المغلظه لزوجتك",
+        "end_time": 1376.736,
+        "formatted_timestamp": "22:37",
+        "highlighted_content": null,
+        "id": 24444960,
+        "start_time": 1357.136,
+        "url": "https://faqieh.com/ar/media/883652?t=1357.136"
+      },
+      {
+        "content": "ولملك يمينك، نعم، ولملك يمينك، أيضاً عن عبد الله رضي الله عنه، نعم.",
+        "end_time": 1403.44,
+        "formatted_timestamp": "22:56",
+        "highlighted_content": null,
+        "id": 24444961,
+        "start_time": 1376.736,
+        "url": "https://faqieh.com/ar/media/883652?t=1376.736"
+      },
+      {
+        "content": "يعني جاء من حديث حذيفه ومن حديث عبد الله بن مسعود رضي الله عنهم نعم. من صلى خلافه نجا له فيه اذا راته صفر من قبل من استعاذه كبار الا يستطيع",
+        "end_time": 1423.056,
+        "formatted_timestamp": "23:23",
+        "highlighted_content": null,
+        "id": 24444962,
+        "start_time": 1403.44,
+        "url": "https://faqieh.com/ar/media/883652?t=1403.44"
+      },
+      {
+        "content": "ولا يكن الله جل وعلا اهون الناظرين اليك ايها المكلف وهذا دارج في ترك المحرمات ودارج في فعل الطاعات",
+        "end_time": 1441.914,
+        "formatted_timestamp": "23:43",
+        "highlighted_content": null,
+        "id": 24444963,
+        "start_time": 1423.056,
+        "url": "https://faqieh.com/ar/media/883652?t=1423.056"
+      },
+      {
+        "content": "أَلَمْ يَسْهَرُوا إِلَى اللَّهِ وَالْأَرْضِ وَالْقَبْلِ وَالْأَرْض أعوذ بالله، وشغل المحشي على تقريبه؟",
+        "end_time": 1467.162,
+        "formatted_timestamp": "24:03",
+        "highlighted_content": null,
+        "id": 24444964,
+        "start_time": 1443.814,
+        "url": "https://faqieh.com/ar/media/883652?t=1443.814"
+      },
+      {
+        "content": "(وَلَا تَبَاطِنُوا بِالْشَعَبَةِ وَالْبَوْت من الهجري علته، حسنه الحافظ في المطالبة، أي نعم ويدل على",
+        "end_time": 1500.122,
+        "formatted_timestamp": "24:29",
+        "highlighted_content": null,
+        "id": 24444965,
+        "start_time": 1469.446,
+        "url": "https://faqieh.com/ar/media/883652?t=1469.446"
+      },
+      {
+        "content": "هذا الحديث الاصول الاخرى فان في قوله صلى الله عليه وسلم من حسن صلاته حين من حسن صلاته حين يراه الناس واساءها اذا خلا ان لم يره الناس فانما تلك استهانه يستهين بها ربه فلا يكن الله عز وجل اهون الناظرين اليه",
+        "end_time": 1520.304,
+        "formatted_timestamp": "25:00",
+        "highlighted_content": null,
+        "id": 24444966,
+        "start_time": 1500.55,
+        "url": "https://faqieh.com/ar/media/883652?t=1500.55"
+      },
+      {
+        "content": "نعم الحافظ بن حجر حسنه يمكن لان ضعفه منجبر او له طريق اخرى. اي نعم. وإلا إبراهيم بن مسلم الحجري العلماء تكلموا فيه في في ضبطه، نعم.",
+        "end_time": 1546.864,
+        "formatted_timestamp": "25:20",
+        "highlighted_content": null,
+        "id": 24444967,
+        "start_time": 1520.304,
+        "url": "https://faqieh.com/ar/media/883652?t=1520.304"
+      },
+      {
+        "content": "عبيد بن عمير هذا من التابعين وكان واعظا قاصا في الحرم حتى قال ابن عباس",
+        "end_time": 1572.24,
+        "formatted_timestamp": "25:46",
+        "highlighted_content": null,
+        "id": 24444968,
+        "start_time": 1546.864,
+        "url": "https://faqieh.com/ar/media/883652?t=1546.864"
+      },
+      {
+        "content": "رضي الله عنهما لا يقص في الحرم إلا عبيد بن عمير الليثي أي وعظه كان ابن عباس وابن عمر رضي الله عنهم يحضران وعظه وقصصه في الحرم ويبكيان نعم",
+        "end_time": 1590.874,
+        "formatted_timestamp": "26:12",
+        "highlighted_content": null,
+        "id": 24444969,
+        "start_time": 1572.24,
+        "url": "https://faqieh.com/ar/media/883652?t=1572.24"
+      },
+      {
+        "content": "وَقَالَ فَقَدْ قَدْ أَنَّ مَنْ يَسْتَعِينَ مَا أَعْلَمَ يَرَاحُ لَهُمْ مِنْ قَدْ غَيْرِهِمْ",
+        "end_time": 1599.354,
+        "formatted_timestamp": "26:31",
+        "highlighted_content": null,
+        "id": 24444970,
+        "start_time": 1591.814,
+        "url": "https://faqieh.com/ar/media/883652?t=1591.814"
+      },
+      {
+        "content": "في القرآن الكريم، نحن نعلم أننا نحن نسلم في ذلك، ونحن نعلم أننا نحن",
+        "end_time": 1619.888,
+        "formatted_timestamp": "26:40",
+        "highlighted_content": null,
+        "id": 24444971,
+        "start_time": 1600.134,
+        "url": "https://faqieh.com/ar/media/883652?t=1600.134"
+      },
+      {
+        "content": "صلى الله عليه وسلم عليه كما وصفه بذلك ابو سعيد الخدري وغيره رضي الله عنهم انه كان اشد",
+        "end_time": 1639.408,
+        "formatted_timestamp": "26:59",
+        "highlighted_content": null,
+        "id": 24444972,
+        "start_time": 1619.888,
+        "url": "https://faqieh.com/ar/media/883652?t=1619.888"
+      },
+      {
+        "content": "ياء من العذراء في خدرها والعذراء البنت التي لم تتزوج في خدرها أي أنها تخفى في قعر بيتها. نعم.",
+        "end_time": 1656.112,
+        "formatted_timestamp": "27:19",
+        "highlighted_content": null,
+        "id": 24444973,
+        "start_time": 1639.408,
+        "url": "https://faqieh.com/ar/media/883652?t=1639.408"
+      },
+      {
+        "content": "لا تخبرون تبع النبي عليه الصلاه والسلام إلى قولنا غير ناظرين إناه إلى قولنا ذلكم كان يؤذي النبي فيستحيي منك فيستحيي منكم نعم إلى قولنا استودعكم منكم كان يؤذي النبي صلى الله عليه وسلم",
+        "end_time": 1675.61,
+        "formatted_timestamp": "27:36",
+        "highlighted_content": null,
+        "id": 24444974,
+        "start_time": 1656.112,
+        "url": "https://faqieh.com/ar/media/883652?t=1656.112"
+      },
+      {
+        "content": "وَلَمَا جَاءَ عَنْهُمْ وَلَمَا جَاءَ عَنْهُمْ وَلَا سَبِيلَ اللّهِ صَلَّى اللّهِ وَسَلَّمَ الْمَسِّنِينَ رَحِمَ اللهُ",
+        "end_time": 1685.722,
+        "formatted_timestamp": "27:56",
+        "highlighted_content": null,
+        "id": 24444975,
+        "start_time": 1676.646,
+        "url": "https://faqieh.com/ar/media/883652?t=1676.646"
+      },
+      {
+        "content": "نعم وراءك يعني خلاص وارخاء الحجاب وارخاء الستر ما كان على ابواب بيوتهم ابوابا حتى توسعوا بها و",
+        "end_time": 1704.752,
+        "formatted_timestamp": "28:05",
+        "highlighted_content": null,
+        "id": 24444976,
+        "start_time": 1685.734,
+        "url": "https://faqieh.com/ar/media/883652?t=1685.734"
+      },
+      {
+        "content": "كانوا يدخلون على عليه فلما نزل الحجاب صار الاستئذان اولا واغلاق الباب عدم اذن للداخل وانس قال له النبي وراءك لانه من اشد الناس ملازمه للنبي عليه الصلاه والسلام يخدمه ويقوم على اموره",
+        "end_time": 1724.698,
+        "formatted_timestamp": "28:24",
+        "highlighted_content": null,
+        "id": 24444977,
+        "start_time": 1704.752,
+        "url": "https://faqieh.com/ar/media/883652?t=1704.752"
+      },
+      {
+        "content": "وقوله كذلك يجب على أهل الدين أن يفعلوا أي في الحياء من الله وألا يجاملوا على حساب دين الله عز وجل. نعم",
+        "end_time": 1741.626,
+        "formatted_timestamp": "28:45",
+        "highlighted_content": null,
+        "id": 24444978,
+        "start_time": 1725.574,
+        "url": "https://faqieh.com/ar/media/883652?t=1725.574"
+      },
+      {
+        "content": "فهذه الأحاديث التي تتعلق بها بابن سينا رضي الله عنه",
+        "end_time": 1751.552,
+        "formatted_timestamp": "29:04",
+        "highlighted_content": null,
+        "id": 24444979,
+        "start_time": 1744.614,
+        "url": "https://faqieh.com/ar/media/883652?t=1744.614"
+      },
+      {
+        "content": "اللهم صل وسلم عليه. ذا في البخاري وفي... وفي مسلم في الصحيحين كان اشد حياء من العذراء في خدرها واذا كره شيئا عرفوه في وجهه صلى الله عليه وسلم نعم. قال رسول الله صلى الله عليه وسلم",
+        "end_time": 1787.77,
+        "formatted_timestamp": "29:11",
+        "highlighted_content": null,
+        "id": 24444980,
+        "start_time": 1751.552,
+        "url": "https://faqieh.com/ar/media/883652?t=1751.552"
+      },
+      {
+        "content": "(قبل أن ينسجم منكم إلى الأردن، إن كنتم تستطيعون التحدث معكم في هذه المواضيع)",
+        "end_time": 1793.53,
+        "formatted_timestamp": "29:47",
+        "highlighted_content": null,
+        "id": 24444981,
+        "start_time": 1787.814,
+        "url": "https://faqieh.com/ar/media/883652?t=1787.814"
+      },
+      {
+        "content": "من زينب؟ زينب وبنت وجحش. وهي أسدية من رهط من رهط خديجه رضي الله عنها تزوجها النبي صلى الله عليه وسلم في المدينه وهي ابنه عمه ابنه عمته اميمه بنت عبد المطلب وكان قد تزوجها قبل زيد بن حارثه مولاه ثم لم",
+        "end_time": 1838.576,
+        "formatted_timestamp": "29:53",
+        "highlighted_content": null,
+        "id": 24444982,
+        "start_time": 1793.894,
+        "url": "https://faqieh.com/ar/media/883652?t=1793.894"
+      },
+      {
+        "content": "اما فارقها زيد وخرجت من عدتها انكحها الله عز وجل رسوله ففي ايه الاحزاب فلما قضى زيد منها وطرا زوجناكها وهي رضي الله عنها من اكمل الناس في خلقها",
+        "end_time": 1858.096,
+        "formatted_timestamp": "30:38",
+        "highlighted_content": null,
+        "id": 24444983,
+        "start_time": 1838.576,
+        "url": "https://faqieh.com/ar/media/883652?t=1838.576"
+      },
+      {
+        "content": "وفي دينها واثنت عليها عائشه رضي الله عنها وكانت تساميها لم يمنعها ما بينهما من التغاير عن على انصافها وانزالها منزلتها وقد قال صلى الله عليه وسلم لامهات المؤمنين اولكن لحوق",
+        "end_time": 1877.616,
+        "formatted_timestamp": "30:58",
+        "highlighted_content": null,
+        "id": 24444984,
+        "start_time": 1858.096,
+        "url": "https://faqieh.com/ar/media/883652?t=1858.096"
+      },
+      {
+        "content": "قنبي اطولكن يدا تقول عائشه فتطاولت امهات المؤمنين ايديهن ايهن اطول يدا وكانت زينب هي اطولهن يدا اي من كثره صدقتها فانها كانت رضي الله عنها تعمل بيدها وتحترف وتجد",
+        "end_time": 1897.136,
+        "formatted_timestamp": "31:17",
+        "highlighted_content": null,
+        "id": 24444985,
+        "start_time": 1877.616,
+        "url": "https://faqieh.com/ar/media/883652?t=1877.616"
+      },
+      {
+        "content": "في ذلك لتتصدق به و... يقال لها ام المساكين ويقال ام المساكين لزينب بنت خزيمه فزيانب من امهات المؤنيثنتان زينب بنت جحش القرشيه الاسديه القرشيه من بني قصي بن كلاب وزينب",
+        "end_time": 1923.536,
+        "formatted_timestamp": "31:37",
+        "highlighted_content": null,
+        "id": 24444986,
+        "start_time": 1897.136,
+        "url": "https://faqieh.com/ar/media/883652?t=1897.136"
+      },
+      {
+        "content": "بنت خزيمة الهلالية العامرية وهي من أبناء وهي من بنات عمومتي ميمونة بنت الحارث المؤمنين الهلالية العامرية نعم",
+        "end_time": 1940.282,
+        "formatted_timestamp": "32:03",
+        "highlighted_content": null,
+        "id": 24444987,
+        "start_time": 1923.536,
+        "url": "https://faqieh.com/ar/media/883652?t=1923.536"
+      },
+      {
+        "content": "وَلَمْ يَكُنْ مَثْلُ اللَّهُ عَلَيْهِمْ يَكُنْ شَكْرَهُ إِلَّا تَسْلَمُ إِلَّا أَهْلَ مِنَ الْمُسْلِمِينَ (2) وَلَا يَكُنْ مَثْلُ اللَّهُ عَلَيْهِمْ يَكُنْ مَا يَكُنْ مَثْلُ اللَّهُ عَلَيْهِمْ",
+        "end_time": 1949.104,
+        "formatted_timestamp": "32:20",
+        "highlighted_content": null,
+        "id": 24444988,
+        "start_time": 1940.806,
+        "url": "https://faqieh.com/ar/media/883652?t=1940.806"
+      },
+      {
+        "content": "فلما قرأ قام بجوز الخلق بعد أن استنسخ الانجليزي فلم يجد عبده وقال له نصحني سبحانه وتعالى سلام عليكم كيف أصبحتم مثل جديد فيكون الغيب مشروعًا في الغيب فيقول فيه فلما أرى قاطعة وأرى معه فتنبأ بها",
+        "end_time": 1968.848,
+        "formatted_timestamp": "32:29",
+        "highlighted_content": null,
+        "id": 24444989,
+        "start_time": 1949.104,
+        "url": "https://faqieh.com/ar/media/883652?t=1949.104"
+      },
+      {
+        "content": "أرسل حجاب بيني وبينه وضع رجله في أسكفة الباب أي في عتبته",
+        "end_time": 1990,
+        "formatted_timestamp": "32:48",
+        "highlighted_content": null,
+        "id": 24444990,
+        "start_time": 1968.848,
+        "url": "https://faqieh.com/ar/media/883652?t=1968.848"
+      },
+      {
+        "content": "داخلا ارخى الحجاب وكان انس ملازما للنبي عليه الصلاه والسلام وفيه قول الله جل وعلا لا تدخلوا بيوت النبي الا ان يؤذن لكم نعم قال",
+        "end_time": 2008.346,
+        "formatted_timestamp": "33:10",
+        "highlighted_content": null,
+        "id": 24444991,
+        "start_time": 1990,
+        "url": "https://faqieh.com/ar/media/883652?t=1990.0"
+      },
+      {
+        "content": "في المدينة المنورة، فإذا كانت المدينة مدينة مصنعة في السلامة، فإذا كانت المدينة مدينة مصنعة في الدرس",
+        "end_time": 2022.208,
+        "formatted_timestamp": "33:29",
+        "highlighted_content": null,
+        "id": 24444992,
+        "start_time": 2009.766,
+        "url": "https://faqieh.com/ar/media/883652?t=2009.766"
+      },
+      {
+        "content": "أن سمعوا عن سيدنا موسى رضي الله عنه قال: لما طلب من سيدنا موسى رضي الله عنه قال رسول الله صلى الله عليه وسلم بن زيد رضي الله عنه، إلا ذكرها عليه، فطلب زيد موسى رضي الله عنه من خير الخير، قال: ولما رضي الله عنه أن يكون له حادثة في اللغة",
+        "end_time": 2041.904,
+        "formatted_timestamp": "33:42",
+        "highlighted_content": null,
+        "id": 24444993,
+        "start_time": 2022.208,
+        "url": "https://faqieh.com/ar/media/883652?t=2022.208"
+      },
+      {
+        "content": "حين عبد رسول الله صلى الله عليه وسلم كان أمرنا بالنص على عقله فهو البيت المضاعف في الكل يزيد ونصفه وسلم على صفه وسلم على سيرة جديدة قال كان يكسب حتى يصبح في الشركة حتى يؤمر الرقيق بأمر الله بهذا السيرة",
+        "end_time": 2061.424,
+        "formatted_timestamp": "34:01",
+        "highlighted_content": null,
+        "id": 24444994,
+        "start_time": 2041.904,
+        "url": "https://faqieh.com/ar/media/883652?t=2041.904"
+      },
+      {
+        "content": "سلطان صلى الله عليه وسلم في البيت قال حسن رضي الله عنه، قال حضرة حين دخلت رسول الله صلى الله عليه وسلم، وعملت له دور لحم، فانتدى الدماء وقال رسول الله صلى الله عليه وسلم، وظل يراه في حين سلم، وحضرة صلى الله عليه وسلم، ولدي في غزة، وإنسان رسول كريم، ورجل وجدته",
+        "end_time": 2086.512,
+        "formatted_timestamp": "34:21",
+        "highlighted_content": null,
+        "id": 24444995,
+        "start_time": 2061.424,
+        "url": "https://faqieh.com/ar/media/883652?t=2061.424"
+      },
+      {
+        "content": "ونسأل الله عنه فرحا ما خطب من قوم قالوا اختلافا قالوا بل عبرت بحق بين السوق فلا تزال جاءوا وعبرتم بهم وعبرتم لا تكونوا بوجه به إلا فلان",
+        "end_time": 2106.032,
+        "formatted_timestamp": "34:46",
+        "highlighted_content": null,
+        "id": 24444996,
+        "start_time": 2086.512,
+        "url": "https://faqieh.com/ar/media/883652?t=2086.512"
+      },
+      {
+        "content": "غير ناظرين إليه كذا، ولا إناه؟ غير ناظرين إناه، أي نعم.",
+        "end_time": 2115.962,
+        "formatted_timestamp": "35:06",
+        "highlighted_content": null,
+        "id": 24444997,
+        "start_time": 2106.032,
+        "url": "https://faqieh.com/ar/media/883652?t=2106.032"
+      },
+      {
+        "content": "إذا بركت على أنفسهم ينذر الله إلى سيدنا محمد وفيه أنه أولم على نسائه فلم يتجاوز وليمة رسول الله صلى الله عليه وسلم على نسائه الشاة",
+        "end_time": 2135.424,
+        "formatted_timestamp": "35:16",
+        "highlighted_content": null,
+        "id": 24444998,
+        "start_time": 2116.39,
+        "url": "https://faqieh.com/ar/media/883652?t=2116.39"
+      },
+      {
+        "content": "جاة واحدة والخبز واللحم هو الثريد الذي هو أطيب الطعام ولا يعارض هذا أنه أولم على",
+        "end_time": 2149.696,
+        "formatted_timestamp": "35:35",
+        "highlighted_content": null,
+        "id": 24444999,
+        "start_time": 2135.424,
+        "url": "https://faqieh.com/ar/media/883652?t=2135.424"
+      },
+      {
+        "content": "صفية بنت حُيَي مرجعه من غزوة خيبر أنه أولم عليها الحيص ما الحيص؟ التمر والأقط والسمن يحاس جميعا ثم",
+        "end_time": 2166.81,
+        "formatted_timestamp": "35:49",
+        "highlighted_content": null,
+        "id": 24445000,
+        "start_time": 2149.696,
+        "url": "https://faqieh.com/ar/media/883652?t=2149.696"
+      },
+      {
+        "content": "يغدو طعامًا نافعًا، وهي المسماة عند الناس اليوم بالعبيطة أو بالخبيصة، وتسمى عند كثير من الناس بـ\"الشعثاء\".",
+        "end_time": 2183.514,
+        "formatted_timestamp": "36:06",
+        "highlighted_content": null,
+        "id": 24445001,
+        "start_time": 2166.982,
+        "url": "https://faqieh.com/ar/media/883652?t=2166.982"
+      },
+      {
+        "content": "وهي طعام مكتمل تمر وسمن وأقط. الأقط أصله ماذا؟ لبن والسمن معلوم والتمر معلوم اجتمعت فيه الخصائص الثلاث. نعم.",
+        "end_time": 2200.698,
+        "formatted_timestamp": "36:24",
+        "highlighted_content": null,
+        "id": 24445002,
+        "start_time": 2184.87,
+        "url": "https://faqieh.com/ar/media/883652?t=2184.87"
+      },
+      {
+        "content": "في الماضي كان يجب أن تكون أيضاً مستقبلاً في المدرسة العربية. في الماضي كان يجب أن تكون أيضاً مستقبلاً في المدرسة العربية. في الماضي كان يجب أن تكون أيضاً مستقبلاً في المدرسة العربية.",
+        "end_time": 2219.92,
+        "formatted_timestamp": "36:42",
+        "highlighted_content": null,
+        "id": 24445003,
+        "start_time": 2202.502,
+        "url": "https://faqieh.com/ar/media/883652?t=2202.502"
+      },
+      {
+        "content": "فكان حجراً صلى الله عليه وسلم، وكان أهل بيته وأنا معه، فأنت من أهل بيته وأنا ليس من جارٍ من بيته، فلا ننصر الله أبداً إلا الله.",
+        "end_time": 2232.48,
+        "formatted_timestamp": "36:59",
+        "highlighted_content": null,
+        "id": 24445004,
+        "start_time": 2219.92,
+        "url": "https://faqieh.com/ar/media/883652?t=2219.92"
+      },
+      {
+        "content": "وكان هذا في السنه الخامسه من الهجره. وقيل في اول السادسه وفيها اثبات ان الله يستحيي حياء يليق ب",
+        "end_time": 2252.048,
+        "formatted_timestamp": "37:12",
+        "highlighted_content": null,
+        "id": 24445005,
+        "start_time": 2232.48,
+        "url": "https://faqieh.com/ar/media/883652?t=2232.48"
+      },
+      {
+        "content": "بجلاله وعظمته كما ان المخلوق يستحيي حياء يليق به وليس حياء الله كحياء المخلوق والاستحياء ان الله لا يستحيي من الحق ان الله لا يستحيي ان يضرب مثلا ما بعث فما فوقها وامثالها",
+        "end_time": 2271.6,
+        "formatted_timestamp": "37:32",
+        "highlighted_content": null,
+        "id": 24445006,
+        "start_time": 2252.048,
+        "url": "https://faqieh.com/ar/media/883652?t=2252.048"
+      },
+      {
+        "content": "من صفات افعاله جل وعلا المرتبطه بمشيئته واختياره نعم فقال: وراءك يا بني، وأنا أذكر أن رسول الله صلى الله عليه وسلم، فقال: وراءك يا بني.",
+        "end_time": 2300,
+        "formatted_timestamp": "37:51",
+        "highlighted_content": null,
+        "id": 24445007,
+        "start_time": 2271.6,
+        "url": "https://faqieh.com/ar/media/883652?t=2271.6"
+      },
+      {
+        "content": "اي لابد من الاستئذان ولا يكون الدخول كما كان قبل نزول اية اتجاه وكان اذا دخل بيته وارخى وراءه الستر واغلق الباب علامه على عدم اذنه بالدخول عليه صلى الله عليه وسلم ولان الرجل",
+        "end_time": 2319.6,
+        "formatted_timestamp": "38:20",
+        "highlighted_content": null,
+        "id": 24445008,
+        "start_time": 2300,
+        "url": "https://faqieh.com/ar/media/883652?t=2300.0"
+      },
+      {
+        "content": "يكون في بيته على حالة لا يصلح أن يراه عليها غير أهله، نعم.",
+        "end_time": 2328.698,
+        "formatted_timestamp": "38:39",
+        "highlighted_content": null,
+        "id": 24445009,
+        "start_time": 2319.6,
+        "url": "https://faqieh.com/ar/media/883652?t=2319.6"
+      },
+      {
+        "content": "قال سيدنا موسى رضي الله عنه، فجاء النبي صلى الله عليه وسلم، في واحد من غيرهم يشهد يوماً، ياسر إذا كنت أدخل كنت قلت فقال رضاك قليلاً، وقد كتبت لك أن الأمر فاتك بهذا الجديد.",
+        "end_time": 2350.368,
+        "formatted_timestamp": "38:54",
+        "highlighted_content": null,
+        "id": 24445010,
+        "start_time": 2334.822,
+        "url": "https://faqieh.com/ar/media/883652?t=2334.822"
+      },
+      {
+        "content": "في قول الله جل وعلا لا تدخلوا بيوت النبي الا ان يؤذن لكم فلابد من الاستئذان نعم ونحن نحفظكم عن بلد الله جل وعلا اي استقرار",
+        "end_time": 2368.794,
+        "formatted_timestamp": "39:10",
+        "highlighted_content": null,
+        "id": 24445011,
+        "start_time": 2350.368,
+        "url": "https://faqieh.com/ar/media/883652?t=2350.368"
+      },
+      {
+        "content": "في الماضي كان يجب أن يكون في المدينة الأموية أو",
+        "end_time": 2388.624,
+        "formatted_timestamp": "39:28",
+        "highlighted_content": null,
+        "id": 24445012,
+        "start_time": 2368.87,
+        "url": "https://faqieh.com/ar/media/883652?t=2368.87"
+      },
+      {
+        "content": "وقال: وما الذي ترى من صاحبك؟ لا ندرى. وهذا فيه علم اهل الكتاب بالتوحيد. فانه لما انتقد على اليهود دعواهم ان عزيز ابن الله",
+        "end_time": 2427.712,
+        "formatted_timestamp": "39:48",
+        "highlighted_content": null,
+        "id": 24445013,
+        "start_time": 2388.624,
+        "url": "https://faqieh.com/ar/media/883652?t=2388.624"
+      },
+      {
+        "content": "وان صار دعواهم ان المسيح ابن الله رجعوا بالملامه انتم تقولون ما شاء الله وشاء محمد لانه خلل في التوحيد في الجمع بين الخالق والمخلوق في لفظ واحد وهو لفظ المشيئه ومثله قوله انا بالله وبك انا داخل على الله",
+        "end_time": 2447.28,
+        "formatted_timestamp": "40:27",
+        "highlighted_content": null,
+        "id": 24445014,
+        "start_time": 2427.712,
+        "url": "https://faqieh.com/ar/media/883652?t=2427.712"
+      },
+      {
+        "content": "وعليك انا مالي الا الله وانت هذا من فضل الله وفضلك فانه لا يسوى بين الخالق والمخلوق ولو كان المخلوق كريما شريفا عظيما كنبينا محمد صلى الله عليه وسلم وهذا ما نهى عنه النبي صلى الله عليه وسلم صريحا في حديث قتيله بنت صيفي",
+        "end_time": 2466.96,
+        "formatted_timestamp": "40:47",
+        "highlighted_content": null,
+        "id": 24445015,
+        "start_time": 2447.28,
+        "url": "https://faqieh.com/ar/media/883652?t=2447.28"
+      },
+      {
+        "content": "الأنصارية فإنه روى أبو داود وغيره أن رجلا من اليهود روى",
+        "end_time": 2477.52,
+        "formatted_timestamp": "41:06",
+        "highlighted_content": null,
+        "id": 24445016,
+        "start_time": 2466.96,
+        "url": "https://faqieh.com/ar/media/883652?t=2466.96"
+      },
+      {
+        "content": "ابو داوود وغيره من حديث قتيلة بنت صيف الانصاريه رضي الله عنها ان رجلا من اليهود جاء فقال يا محمد انكم تشركون فقال عليه الصلاه والسلام مه وما ذاك؟ قال تقولون ما ش",
+        "end_time": 2497.136,
+        "formatted_timestamp": "41:17",
+        "highlighted_content": null,
+        "id": 24445017,
+        "start_time": 2477.52,
+        "url": "https://faqieh.com/ar/media/883652?t=2477.52"
+      },
+      {
+        "content": "شاء الله وشاء محمد وتقرون والكعبه اذا يعرفون الشرك وهذا ما مقتضى انه انزل عليه في دينهم التوحيد تفصيلا والشرك تفصيلا قبل النبي صلى الله عليه وسلم هذا الامر هذه الملاحظه فنهاهم",
+        "end_time": 2516.656,
+        "formatted_timestamp": "41:37",
+        "highlighted_content": null,
+        "id": 24445018,
+        "start_time": 2497.136,
+        "url": "https://faqieh.com/ar/media/883652?t=2497.136"
+      },
+      {
+        "content": "ان يقولوا والكعبه واتى بالبديل قولوا ورب الكعبه ونهاهم ان يقولوا ما شاء الله وشاء محمد قال قولوا ما شاء الله وحده ما شاء الله وحده هذا كان في اول الامر ثم رخص لهم في اخره ان يقولوا ما شاء الله ثم",
+        "end_time": 2536.176,
+        "formatted_timestamp": "41:56",
+        "highlighted_content": null,
+        "id": 24445019,
+        "start_time": 2516.656,
+        "url": "https://faqieh.com/ar/media/883652?t=2516.656"
+      },
+      {
+        "content": "وما شاء فلان لماذا لم يرخص لهم بالامر من اوله حتى يرسخ في قلوب الناس توحيد الله وان لا يسوى بين الخالق والمخلوق وهذا هو الاكمل ان يقول ما شاء الله وحده هذا من فضل الله وحده انا داخل",
+        "end_time": 2555.696,
+        "formatted_timestamp": "42:16",
+        "highlighted_content": null,
+        "id": 24445020,
+        "start_time": 2536.176,
+        "url": "https://faqieh.com/ar/media/883652?t=2536.176"
+      },
+      {
+        "content": "على الله وحده وأمثال ذلك. نعم، فلما قال الصحيح نعم، قال صلى الله عليه وسلم وهو قرانا عظيما من حديث المغاربة، أما ذلك إنه خبر أو أخبر كان من قريبكم أنكم أنتم تابعون في المتابع، وإن لم نجتهد منكم في التحقق فلا يقولوا شكراً لكم.",
+        "end_time": 2590.352,
+        "formatted_timestamp": "42:35",
+        "highlighted_content": null,
+        "id": 24445021,
+        "start_time": 2555.696,
+        "url": "https://faqieh.com/ar/media/883652?t=2555.696"
+      },
+      {
+        "content": "اللهم صل وسلم عليه قال قولوا ما شاء الله وحده هذا كان في اول الامر ثم اذن لهم ان يرتب المشيئه وغيرها بثم لان الواو تاتي لمطلق الجمع اما ثم تاتي للترتيب",
+        "end_time": 2609.936,
+        "formatted_timestamp": "43:10",
+        "highlighted_content": null,
+        "id": 24445022,
+        "start_time": 2590.352,
+        "url": "https://faqieh.com/ar/media/883652?t=2590.352"
+      },
+      {
+        "content": "والواو وثم كلاهما من حروف العطف لكن الواو لمطلق الجمع والتسويه وثم فيها الترتيب والشريعه كما اللغه فرقت بين هذه الادوات نعم",
+        "end_time": 2629.754,
+        "formatted_timestamp": "43:29",
+        "highlighted_content": null,
+        "id": 24445023,
+        "start_time": 2609.936,
+        "url": "https://faqieh.com/ar/media/883652?t=2609.936"
+      },
+      {
+        "content": "نعم وفيه انه لا يتكلم في الشريعه في اصولها وفروعها الا بوحي كان في نفسه يكره ان",
+        "end_time": 2653.082,
+        "formatted_timestamp": "43:53",
+        "highlighted_content": null,
+        "id": 24445024,
+        "start_time": 2633.862,
+        "url": "https://faqieh.com/ar/media/883652?t=2633.862"
+      },
+      {
+        "content": "ان يقولوا ما شاء الله وشاء محمد فلما نزل عليه الوحي صرح به نظيره ماذا قد نرى تقلب وجهك في السماء فان النبي عليه الصلاه والسلام استقبل بيت المقدس سنه وخمسه اشهر",
+        "end_time": 2673.338,
+        "formatted_timestamp": "44:13",
+        "highlighted_content": null,
+        "id": 24445025,
+        "start_time": 2653.35,
+        "url": "https://faqieh.com/ar/media/883652?t=2653.35"
+      },
+      {
+        "content": "أو ستة أشهر وكان يتمنى أن يستقبل الكعبة ولم يأمرهم بذلك حتى نزل عليه الوحي صلى الله عليه وسلم وكان يحب أن يحجب نساءه فلم يحجبهم حتى نزل عليه الوحي ففيه أنه",
+        "end_time": 2693.52,
+        "formatted_timestamp": "44:33",
+        "highlighted_content": null,
+        "id": 24445026,
+        "start_time": 2673.766,
+        "url": "https://faqieh.com/ar/media/883652?t=2673.766"
+      },
+      {
+        "content": "لا يتكلم الا بوحي يوحيه الله اليه لا بمطلق ما تشتهيه نفسه صلى الله عليه وسلم نعم",
+        "end_time": 2710.608,
+        "formatted_timestamp": "44:53",
+        "highlighted_content": null,
+        "id": 24445027,
+        "start_time": 2693.52,
+        "url": "https://faqieh.com/ar/media/883652?t=2693.52"
+      },
+      {
+        "content": "فكانوا يصرفون عن غيرهم من الناس نعم اثر ما هو اولى به مما امره به ربه والحياء هذا الخلق الكريم يعمل به ما لم يعارض الوحي فان جاء الوحي موافقا له صار",
+        "end_time": 2734.032,
+        "formatted_timestamp": "45:10",
+        "highlighted_content": null,
+        "id": 24445028,
+        "start_time": 2710.608,
+        "url": "https://faqieh.com/ar/media/883652?t=2710.608"
+      },
+      {
+        "content": "في قلبه الحياء من الله مقدما على الحياء من غير الله نعم ولو ان الله من يتبع من اضحى من قلبه صلى الله عليه وسلم حكم المؤمنين من الصدق والحرام",
+        "end_time": 2748.288,
+        "formatted_timestamp": "45:34",
+        "highlighted_content": null,
+        "id": 24445029,
+        "start_time": 2734.032,
+        "url": "https://faqieh.com/ar/media/883652?t=2734.032"
+      },
+      {
+        "content": "وهذا المراد به الخلق المستحب، الخلق المستحب من صبر وعفو وشجاعة وإيثار وكرم وبذل",
+        "end_time": 2760.73,
+        "formatted_timestamp": "45:48",
+        "highlighted_content": null,
+        "id": 24445030,
+        "start_time": 2748.288,
+        "url": "https://faqieh.com/ar/media/883652?t=2748.288"
+      },
+      {
+        "content": "أن هذا من التطوع أي ليس من الأمر الواجب فيكمن به إيمان العبد نعم عن حسن الخلق نعم",
+        "end_time": 2779.002,
+        "formatted_timestamp": "46:01",
+        "highlighted_content": null,
+        "id": 24445031,
+        "start_time": 2761.51,
+        "url": "https://faqieh.com/ar/media/883652?t=2761.51"
+      },
+      {
+        "content": "هذا معنى جامع من معاني حسن الخلق فإن حسن الخلق ليس فقط بالكرم وإن كان الكرم يغدو عند الناس من باب",
+        "end_time": 2798.842,
+        "formatted_timestamp": "46:20",
+        "highlighted_content": null,
+        "id": 24445032,
+        "start_time": 2780.998,
+        "url": "https://faqieh.com/ar/media/883652?t=2780.998"
+      },
+      {
+        "content": "الرياء او من باب الحياء من الناس حسن الخلق جامعه كف الاذى وبذل المعروف ما يتعارف الناس في بذله وبسط الوجه وطلاقته والا يغضب وقالوا في الكرم انه بذل الندى وكف",
+        "end_time": 2818.896,
+        "formatted_timestamp": "46:39",
+        "highlighted_content": null,
+        "id": 24445033,
+        "start_time": 2799.142,
+        "url": "https://faqieh.com/ar/media/883652?t=2799.142"
+      },
+      {
+        "content": "كف الأذى وما تيسر مما تهيأ لهذا يقولون في في اشعارهم شبت النار نصف الجماله اي التجمل والانستار من الناس شبت النار نصف الجماله والنصف الاخر ما تهيا من الزاد اي من غير تكلف ولا تبطر ولا",
+        "end_time": 2845.68,
+        "formatted_timestamp": "46:58",
+        "highlighted_content": null,
+        "id": 24445034,
+        "start_time": 2818.896,
+        "url": "https://faqieh.com/ar/media/883652?t=2818.896"
+      },
+      {
+        "content": "(رياح)، نعم نعم المبتدع والفاجر لا يظهر لهما طلاقة الوجه وبشره وتبسمه لأنه مأمور بإنكار المنكر ومن إنكار المنكر تغيظه في قلبه من هذا المنكر وأشد المناكر البدعة",
+        "end_time": 2875.568,
+        "formatted_timestamp": "47:25",
+        "highlighted_content": null,
+        "id": 24445035,
+        "start_time": 2845.68,
+        "url": "https://faqieh.com/ar/media/883652?t=2845.68"
+      },
+      {
+        "content": "ثم الفجور، وهي الذنوب الكبيرة كبائر، فإذا لان وأطلق وجهه للمبتدع والفاجر، دل على أنه لم يتأثر",
+        "end_time": 2890.778,
+        "formatted_timestamp": "47:55",
+        "highlighted_content": null,
+        "id": 24445036,
+        "start_time": 2875.568,
+        "url": "https://faqieh.com/ar/media/883652?t=2875.568"
+      },
+      {
+        "content": "لم يتاثر قلبه ولا محياه في ما قارفوه من هذه الكبائر. نعم. ولم يتاثروا من نصركم ونصركم إلا وصفكم ولم يكن السامعين إلا الذين قروا عملوا",
+        "end_time": 2910.586,
+        "formatted_timestamp": "48:11",
+        "highlighted_content": null,
+        "id": 24445037,
+        "start_time": 2891.046,
+        "url": "https://faqieh.com/ar/media/883652?t=2891.046"
+      },
+      {
+        "content": "وقدرنا أن نسمع أحد إلى تغيير تغيير المنتج أو أخذ إرادة المرور في ذاك نعم ال..",
+        "end_time": 2922.074,
+        "formatted_timestamp": "48:31",
+        "highlighted_content": null,
+        "id": 24445038,
+        "start_time": 2911.046,
+        "url": "https://faqieh.com/ar/media/883652?t=2911.046"
+      },
+      {
+        "content": "الحالات التي يصلح فيها طلاقه الوجه وبشاشته مع الفاجر اذا كان يستحي ويكون سببا ذلك في كفه عن المعصيه ومثله المبتدع مع ان الغالب ان المبتدع لا يعتقد بدعته دينا ولهذا",
+        "end_time": 2942.064,
+        "formatted_timestamp": "48:42",
+        "highlighted_content": null,
+        "id": 24445039,
+        "start_time": 2922.31,
+        "url": "https://faqieh.com/ar/media/883652?t=2922.31"
+      },
+      {
+        "content": "فجاء الخبر لا يعرف لصاحب بدعة توبة والعفو عن الزالين المخطئين مقدم إلا",
+        "end_time": 2952.176,
+        "formatted_timestamp": "49:02",
+        "highlighted_content": null,
+        "id": 24445040,
+        "start_time": 2942.064,
+        "url": "https://faqieh.com/ar/media/883652?t=2942.064"
+      },
+      {
+        "content": "تأديبا فإن كان تأديبهم يردعهم كان مقدما التأديب ومثله إقامة الحد لا مجاملة فيه نعم",
+        "end_time": 2967.066,
+        "formatted_timestamp": "49:12",
+        "highlighted_content": null,
+        "id": 24445041,
+        "start_time": 2952.176,
+        "url": "https://faqieh.com/ar/media/883652?t=2952.176"
+      },
+      {
+        "content": "أسأل الله أن يكون إذا أراد أن يكون أحد السلوك بين أولاد الأمويين الذين يؤمنون بما أراد الله أن يكون أحد",
+        "end_time": 2979.312,
+        "formatted_timestamp": "49:31",
+        "highlighted_content": null,
+        "id": 24445042,
+        "start_time": 2971.462,
+        "url": "https://faqieh.com/ar/media/883652?t=2971.462"
+      },
+      {
+        "content": "وَالَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ الْجَاهِلُونَ قَالُوا سَلَامًا هَوْنًا أي من غير كِبْرٍ وَلَا تَعَالِي وَثِقَةً بِمَا عِندَ اللَّهِ",
+        "end_time": 2995.162,
+        "formatted_timestamp": "49:39",
+        "highlighted_content": null,
+        "id": 24445043,
+        "start_time": 2979.312,
+        "url": "https://faqieh.com/ar/media/883652?t=2979.312"
+      },
+      {
+        "content": "وإذا خاطبهم الجاهلون قالوا قولا سالما من العيب والنقص. نعم. \"وما قالكم الله انك بدأت من كتب ربهم قالت السفن والقرآن بقول الله تعالى",
+        "end_time": 3013.69,
+        "formatted_timestamp": "49:55",
+        "highlighted_content": null,
+        "id": 24445044,
+        "start_time": 2995.27,
+        "url": "https://faqieh.com/ar/media/883652?t=2995.27"
+      },
+      {
+        "content": "وعليكم السلام والمندوب عليهم جل جل جل أهل الحمد ويوصيهم بإحسانهم ولما اعطى وانقطع وصفه وصفه أولئك نعم وإن قطع وصل أولئك القاطعين وهذا كله على جهة الكمال لا على جهة الإيجاب نعم",
+        "end_time": 3035.642,
+        "formatted_timestamp": "50:13",
+        "highlighted_content": null,
+        "id": 24445045,
+        "start_time": 3013.702,
+        "url": "https://faqieh.com/ar/media/883652?t=3013.702"
+      },
+      {
+        "content": "أَلَّا مَا رَبِّنَا لَهُمْ مُسْتَعَاوَنَا مَا شَكِّرُوا وَلَا عَلَيْهِمْ فِيهِ بَلْ هَلْ مَرَكَ لَهُمْ مُسْتَعَاوَنَا مُسْتَعَاوَنَا مُسْتَعَاوَنَا أَيْضًا مَعْنَيْنِ",
+        "end_time": 3050.97,
+        "formatted_timestamp": "50:35",
+        "highlighted_content": null,
+        "id": 24445046,
+        "start_time": 3035.91,
+        "url": "https://faqieh.com/ar/media/883652?t=3035.91"
+      },
+      {
+        "content": "قالوا السفور ثم إذا عرفوا أن بعيد عنه وقالوا السفور ثم إذا عرفوا أن بعيد عنه وقالوا السفور ثم إذا عرفوا أن هذه المرة نصف التدين بحبل الأقامة فتبدأ إليه رسول الله صلى الله عليه وسلم وقالوا إن هذا الإفطار",
+        "end_time": 3069.84,
+        "formatted_timestamp": "50:51",
+        "highlighted_content": null,
+        "id": 24445047,
+        "start_time": 3051.014,
+        "url": "https://faqieh.com/ar/media/883652?t=3051.014"
+      },
+      {
+        "content": "لا تنقاد يعني لا تفهم نعم الله أكبر حسن الخلق جامعها أربعة أحاديث",
+        "end_time": 3089.562,
+        "formatted_timestamp": "51:09",
+        "highlighted_content": null,
+        "id": 24445048,
+        "start_time": 3069.84,
+        "url": "https://faqieh.com/ar/media/883652?t=3069.84"
+      },
+      {
+        "content": "منها قول النبي صلى الله عليه وسلم من كان يؤمن بالله واليوم الاخر فليقل خيرا وليسكت هذا واحد من جوامعها قوله عليه الصلاه والسلام لما استوصاه رجل قال لا تغضب قال اصير قال لا تغضب قال اصير قال لا تقبل",
+        "end_time": 3110.33,
+        "formatted_timestamp": "51:30",
+        "highlighted_content": null,
+        "id": 24445049,
+        "start_time": 3090.342,
+        "url": "https://faqieh.com/ar/media/883652?t=3090.342"
+      },
+      {
+        "content": "من جوامعها ثالثا قوله عليه الصلاه والسلام من كان يؤمن بالله واليوم الاخر فليكرم ضيفه من جوامعها رابعا قوله صلى الله عليه وسلم من كان يؤمن بالله واليوم الاخر فليؤدي الى الناس ما يحب ان يؤدى اليه",
+        "end_time": 3131.45,
+        "formatted_timestamp": "51:51",
+        "highlighted_content": null,
+        "id": 24445050,
+        "start_time": 3111.462,
+        "url": "https://faqieh.com/ar/media/883652?t=3111.462"
+      },
+      {
+        "content": "لا يؤمن احدكم حتى يحب اليقين ما يحب لنفسه. هذه اربعه كلها في الصحيحين ومن جوامعها قوله صلى الله عليه وسلم خامسا ان مما ادرك الناس من كلام النبوه الاولى ان اذا لم تستحي فاصنع ما شئت. دارت احاديث الخلق على هذه",
+        "end_time": 3151.536,
+        "formatted_timestamp": "52:11",
+        "highlighted_content": null,
+        "id": 24445051,
+        "start_time": 3131.782,
+        "url": "https://faqieh.com/ar/media/883652?t=3131.782"
+      },
+      {
+        "content": "هي الاحاديث الخمسه فهي جوامعها. نعم. نعم ابو عبد الله هو محمد بن نصر المروزي. اي نعم المؤلف. مؤلف كتاب تعظيم قدر الصلاه. نعم.",
+        "end_time": 3170.234,
+        "formatted_timestamp": "52:31",
+        "highlighted_content": null,
+        "id": 24445052,
+        "start_time": 3151.536,
+        "url": "https://faqieh.com/ar/media/883652?t=3151.536"
+      },
+      {
+        "content": "هذا حديث انس في الصحيحين يصف هذه الملازمه عشر سنوات مع النبي عليه الصلاه والسلام الداله على كمال",
+        "end_time": 3200.464,
+        "formatted_timestamp": "52:50",
+        "highlighted_content": null,
+        "id": 24445053,
+        "start_time": 3170.31,
+        "url": "https://faqieh.com/ar/media/883652?t=3170.31"
+      },
+      {
+        "content": "خلقه وحسن دله وعظيم شمائله قال رضي الله عنه ما قال لي اف قط ولا قال لشيء صنعته لما صنعته ولا لشيء تركته لما لما تركته وهذا فيه انه عليه الصلاه والسلام كان",
+        "end_time": 3219.984,
+        "formatted_timestamp": "53:20",
+        "highlighted_content": null,
+        "id": 24445054,
+        "start_time": 3200.464,
+        "url": "https://faqieh.com/ar/media/883652?t=3200.464"
+      },
+      {
+        "content": "متمكنا من اين من طباعه ومن تصرفاته ومن اقواله ولحظه ومن افعاله صلى الله عليه وسلم نعم قال ربنا ان الله يحفظه في قلبه ان الله",
+        "end_time": 3238.458,
+        "formatted_timestamp": "53:39",
+        "highlighted_content": null,
+        "id": 24445055,
+        "start_time": 3219.984,
+        "url": "https://faqieh.com/ar/media/883652?t=3219.984"
+      },
+      {
+        "content": "هذا عند اهل السنن لكن فيه مشكله ان ابا قلابه ما عرف له سماع من عائشه رضي الله عنها فاعلوه بذلك وان كان الحديث جاء من وجوه اخرى تشهد له",
+        "end_time": 3261.84,
+        "formatted_timestamp": "54:00",
+        "highlighted_content": null,
+        "id": 24445056,
+        "start_time": 3240.23,
+        "url": "https://faqieh.com/ar/media/883652?t=3240.23"
+      },
+      {
+        "content": "من اكمل المؤمنين ايمانا احسنهم اخلاقا والطفهم باهله اي غير شديد مع اهله وش يقول في تخريجه عندك",
+        "end_time": 3280.442,
+        "formatted_timestamp": "54:21",
+        "highlighted_content": null,
+        "id": 24445057,
+        "start_time": 3261.84,
+        "url": "https://faqieh.com/ar/media/883652?t=3261.84"
+      },
+      {
+        "content": "وَلَا تَجِدُّهُمْ عَلَيْهِمْ إِلَّا هُوَ يَعْمَلُونَ وَلَا تَجِدُّهُمْ عَلَيْهِمْ وَلَا تَفْلِحُوا إِلَّا أَسْتَنَا مَا لَعَلَيْهِمْ",
+        "end_time": 3294.496,
+        "formatted_timestamp": "54:41",
+        "highlighted_content": null,
+        "id": 24445058,
+        "start_time": 3281.894,
+        "url": "https://faqieh.com/ar/media/883652?t=3281.894"
+      },
+      {
+        "content": "طيب كيف يصححه الترمذي ولا يعرف لأبي قلابة سماعا من عائشة ليش صححه الترمذي يا حمود؟ ها؟",
+        "end_time": 3308.25,
+        "formatted_timestamp": "54:54",
+        "highlighted_content": null,
+        "id": 24445059,
+        "start_time": 3294.496,
+        "url": "https://faqieh.com/ar/media/883652?t=3294.496"
+      },
+      {
+        "content": "من وجه آخر وينه أطراها الترمذي الوجه الآخر ها هي ها",
+        "end_time": 3322.714,
+        "formatted_timestamp": "55:08",
+        "highlighted_content": null,
+        "id": 24445060,
+        "start_time": 3308.518,
+        "url": "https://faqieh.com/ar/media/883652?t=3308.518"
+      },
+      {
+        "content": "نعم الحديث ثابت واصله في في الصحيحين لكن من هذا الوجه جاء من روايه ابي قلابه عن عائشه فذكر صحه الحديث وذكر العله في هذا الاسناد الذي ساقه وهذا ملحظ عند اهل العلم",
+        "end_time": 3343.632,
+        "formatted_timestamp": "55:23",
+        "highlighted_content": null,
+        "id": 24445061,
+        "start_time": 3323.878,
+        "url": "https://faqieh.com/ar/media/883652?t=3323.878"
+      },
+      {
+        "content": "بعض الناس يجعله تناقضا حاشاهم من ذلك وانما صححوا الحديث لما اشتهر من طرقه واصوله الصحيحه لكن هذا الاسناد الذي ساقه الترمذي فيه هذه العله ونبه عليها نعم",
+        "end_time": 3363.386,
+        "formatted_timestamp": "55:43",
+        "highlighted_content": null,
+        "id": 24445062,
+        "start_time": 3343.632,
+        "url": "https://faqieh.com/ar/media/883652?t=3343.632"
+      },
+      {
+        "content": "فقد عددنا قرآن الكتاب في مجالس الرسول صلى الله عليه وسلم كل بعضهم أصدقاء منهم أن يأتي بعضهم بهذا الأمر",
+        "end_time": 3381.658,
+        "formatted_timestamp": "56:04",
+        "highlighted_content": null,
+        "id": 24445063,
+        "start_time": 3364.998,
+        "url": "https://faqieh.com/ar/media/883652?t=3364.998"
+      },
+      {
+        "content": "الوجه الطلق الوجه البشوش، الوجه المستنير، غير المنعقد أو الغضوب أو الكاره لاجتماعه.",
+        "end_time": 3394.032,
+        "formatted_timestamp": "56:21",
+        "highlighted_content": null,
+        "id": 24445064,
+        "start_time": 3381.894,
+        "url": "https://faqieh.com/ar/media/883652?t=3381.894"
+      },
+      {
+        "content": "إلا أن يكون ذلك طبيعة له وتغييرها سنة. نعم. هذا رد على أهل الإرجاع.",
+        "end_time": 3410.842,
+        "formatted_timestamp": "56:34",
+        "highlighted_content": null,
+        "id": 24445065,
+        "start_time": 3394.032,
+        "url": "https://faqieh.com/ar/media/883652?t=3394.032"
+      },
+      {
+        "content": "لو كان النوافل والقربات من الايمان ما اصاب احد الايمان هذا غلط الايمان له اصول وله واجبات وله مستحبات تفيد الكمال المستحب وجمله ما يقال",
+        "end_time": 3431.152,
+        "formatted_timestamp": "56:51",
+        "highlighted_content": null,
+        "id": 24445066,
+        "start_time": 3411.398,
+        "url": "https://faqieh.com/ar/media/883652?t=3411.398"
+      },
+      {
+        "content": "الإيمان يضاده الكفر هذا واحد وكمال الإيمان الواجب يضاده البدعة والمعصية بما فيها الكبيرة",
+        "end_time": 3448.528,
+        "formatted_timestamp": "57:11",
+        "highlighted_content": null,
+        "id": 24445067,
+        "start_time": 3431.152,
+        "url": "https://faqieh.com/ar/media/883652?t=3431.152"
+      },
+      {
+        "content": "ما لم تكن البدعة مكفرة. الثالث كمال الإيمان المستحب. فمن اتى به اتى بالكمال المستحب. وهي المراد ها هنا بالنوافل. فان لم ياتي بها ما نقص الايمان النقص الواجب النقص الواجب وانما نقص عن الكمال المستحب. نعم. طيب",
+        "end_time": 3474.736,
+        "formatted_timestamp": "57:28",
+        "highlighted_content": null,
+        "id": 24445068,
+        "start_time": 3448.528,
+        "url": "https://faqieh.com/ar/media/883652?t=3448.528"
+      },
+      {
+        "content": "( هل إمام المتنور أن يصنع روحاً ويمنعها ، وعمل أيضاً يتنور أن يصنع كثيراً من الأرض ))",
+        "end_time": 3481.52,
+        "formatted_timestamp": "57:54",
+        "highlighted_content": null,
+        "id": 24445069,
+        "start_time": 3474.736,
+        "url": "https://faqieh.com/ar/media/883652?t=3474.736"
+      },
+      {
+        "content": "يا اخي في الحاله من يرسل الغيث ومن اصبح ما يجب عليه من سكت الدم ولم يسبق من يرسل للمسلمين ناقضا حتى يمر عليه فسدر عبدا وان كان غيره فطره فما كان من خالفنا يجب ان نتجنب الغيث والسنة",
+        "end_time": 3501.168,
+        "formatted_timestamp": "58:01",
+        "highlighted_content": null,
+        "id": 24445070,
+        "start_time": 3481.52,
+        "url": "https://faqieh.com/ar/media/883652?t=3481.52"
+      },
+      {
+        "content": "نعم، والله جل وعلا يقول: ثم أورثنا الكتاب الذين اصطفينا",
+        "end_time": 3520.688,
+        "formatted_timestamp": "58:21",
+        "highlighted_content": null,
+        "id": 24445071,
+        "start_time": 3501.168,
+        "url": "https://faqieh.com/ar/media/883652?t=3501.168"
+      },
+      {
+        "content": "من عبادنا فمنهم ظالم لنفسه ومنهم مقتصد ومنهم سابق بالخيرات الظالم لنفسه مؤمن جعل مع ايمانه معصيه وجعل مع طاعته اجور والمقتصد من",
+        "end_time": 3540.208,
+        "formatted_timestamp": "58:40",
+        "highlighted_content": null,
+        "id": 24445072,
+        "start_time": 3520.688,
+        "url": "https://faqieh.com/ar/media/883652?t=3520.688"
+      },
+      {
+        "content": "اقتصر على الفرائض والواجبات. والسابق بالخيرات من جمع بين النوافل والفرائض. وفيها الحديث حديث ابي هريره رضي الله عنه رواه الامام البخاري وغيره قال قال النبي صلى الله عليه",
+        "end_time": 3559.728,
+        "formatted_timestamp": "59:00",
+        "highlighted_content": null,
+        "id": 24445073,
+        "start_time": 3540.208,
+        "url": "https://faqieh.com/ar/media/883652?t=3540.208"
+      },
+      {
+        "content": "صلى الله عليه وسلم قال الله عز وجل من عادى لي وليا فقد برزني بالمحاربه وما تقرب الي عبدي بشيء احب الي مما افترضته عليه اذا الله يحب من عباده فرائضه ومن فرائضه ترك",
+        "end_time": 3579.248,
+        "formatted_timestamp": "59:19",
+        "highlighted_content": null,
+        "id": 24445074,
+        "start_time": 3559.728,
+        "url": "https://faqieh.com/ar/media/883652?t=3559.728"
+      },
+      {
+        "content": "وادعو مناهيه ومحرماته ثم قال ولا يزال عبدي يتقرب الي بالنوافل اي مع الفرائض حتى احبه فاذا احببته كنت سمعه الذي يسمع به وبصره الذي يبصر به ويده التي يبطش بها ورجله التي",
+        "end_time": 3598.768,
+        "formatted_timestamp": "59:39",
+        "highlighted_content": null,
+        "id": 24445075,
+        "start_time": 3579.248,
+        "url": "https://faqieh.com/ar/media/883652?t=3579.248"
+      },
+      {
+        "content": "يمشي عليها يعني ان الله يحفظ على هذا العبد جوارحه فلا تكون الجوارح الا في مرادات الله ومحبوباته قال جل وعلا وما ترددت في شيء ترددي في قبض نفس عبد المؤمن هذا التردد ليس ناشئا عن جهل",
+        "end_time": 3618.522,
+        "formatted_timestamp": "59:58",
+        "highlighted_content": null,
+        "id": 24445076,
+        "start_time": 3598.768,
+        "url": "https://faqieh.com/ar/media/883652?t=3598.768"
+      },
+      {
+        "content": "وانما تردد يليق بجلال الله لئلا يسيء الى عبده حيث علم انه يكره الموت وما ترددت في شيء ترددي عن قبض نفس عبد المؤمن يكره الموت واكره مساءته قال ولئن سالني لاعطينه وان استعين",
+        "end_time": 3638.48,
+        "formatted_timestamp": "1:00:18",
+        "highlighted_content": null,
+        "id": 24445077,
+        "start_time": 3618.726,
+        "url": "https://faqieh.com/ar/media/883652?t=3618.726"
+      },
+      {
+        "content": "عاذني لاعيذنه فجمعت بين هذه المراتب الثلاث السابق بالخيرات والمقتصد والظالم لنفسه نعم وهذه نقول انها مراتب هؤلاء المؤمنين لان الله قال في الايه",
+        "end_time": 3658,
+        "formatted_timestamp": "1:00:38",
+        "highlighted_content": null,
+        "id": 24445078,
+        "start_time": 3638.48,
+        "url": "https://faqieh.com/ar/media/883652?t=3638.48"
+      },
+      {
+        "content": "ثم اورثنا الكتاب الذين اصطفيناه فخرج بهم من لم يصطفهم ربي من الكافرين والمشركين والمنافقين نعم. وليس لكم المسلمين",
+        "end_time": 3677.536,
+        "formatted_timestamp": "1:00:58",
+        "highlighted_content": null,
+        "id": 24445079,
+        "start_time": 3658,
+        "url": "https://faqieh.com/ar/media/883652?t=3658.0"
+      },
+      {
+        "content": "إذا أنتم كنتم عليهم بسنة وندمتم عليهم بأن ينزلوا على العصر الآن",
+        "end_time": 3683.248,
+        "formatted_timestamp": "1:01:17",
+        "highlighted_content": null,
+        "id": 24445080,
+        "start_time": 3677.536,
+        "url": "https://faqieh.com/ar/media/883652?t=3677.536"
+      },
+      {
+        "content": "اذا النقص نقصان النقص الاول نقص وجوب وهذا فارق المؤمن من العاصي الثاني نقص استحباب وهذا من نقص عنه الكمال المستحب",
+        "end_time": 3702.912,
+        "formatted_timestamp": "1:01:23",
+        "highlighted_content": null,
+        "id": 24445081,
+        "start_time": 3683.248,
+        "url": "https://faqieh.com/ar/media/883652?t=3683.248"
+      },
+      {
+        "content": "كما تدل عليه الأدلة وليس النقص هذا كالنقص الثاني، نعم الأذان وعليكم السلام",
+        "end_time": 3715.898,
+        "formatted_timestamp": "1:01:42",
+        "highlighted_content": null,
+        "id": 24445082,
+        "start_time": 3702.912,
+        "url": "https://faqieh.com/ar/media/883652?t=3702.912"
+      },
+      {
+        "content": "[أي] صوت المؤمنين موسوعة النابلسي للعلوم الإسلامية أشهدُ أن لا إله إلا الله وحده لا شريك له",
+        "end_time": 3786.96,
+        "formatted_timestamp": "1:02:03",
+        "highlighted_content": null,
+        "id": 24445083,
+        "start_time": 3723.846,
+        "url": "https://faqieh.com/ar/media/883652?t=3723.846"
+      },
+      {
+        "content": "موسوعة النابلسي للعلوم الإسلامية موسوعة النابلسي للعلوم الإسلامية موسوعة النابلسي للعلوم الإسلامية",
+        "end_time": 3824.858,
+        "formatted_timestamp": "1:03:06",
+        "highlighted_content": null,
+        "id": 24445084,
+        "start_time": 3786.96,
+        "url": "https://faqieh.com/ar/media/883652?t=3786.96"
+      },
+      {
+        "content": "صلاة القيام باتمة ، وبعث المقام ، الحمد لله رب العفو والعافية ، نعم",
+        "end_time": 3841.114,
+        "formatted_timestamp": "1:03:46",
+        "highlighted_content": null,
+        "id": 24445085,
+        "start_time": 3826.022,
+        "url": "https://faqieh.com/ar/media/883652?t=3826.022"
+      },
+      {
+        "content": "وَالْحَقِّ لَهُمْ وَالْحَقِّ لَهُمْ وَالْحَقِّ لَهُمْ وَالْحَقِّ لَهُمْ وَالْحَقِّ لَهُمْ وَالْوَجْدُ إِلَّا بِالْحَقِّ لَهُمْ وَالْحَقِّ لَهُمْ وَالْوَجْدُ إِلَّا بِالْحَقِّ لَهُمْ وَالْحَقِّ لَهُمْ وَالْوَجْدُ إِلَّا بِالْحَقِّ لَهُمْ وَالْحَقِّ لَهُمْ وَالْوَجْدُ إِلَا بِالحَقِّ",
+        "end_time": 3854.816,
+        "formatted_timestamp": "1:04:02",
+        "highlighted_content": null,
+        "id": 24445086,
+        "start_time": 3842.438,
+        "url": "https://faqieh.com/ar/media/883652?t=3842.438"
+      },
+      {
+        "content": "حدثنا عبد الله بن عمير عبد الله بن عبيد بن عمير الليثي عبد الله حدث عن أبيه عبيد الخاص المشهور عبيد رواه عن من؟",
+        "end_time": 3873.088,
+        "formatted_timestamp": "1:04:14",
+        "highlighted_content": null,
+        "id": 24445087,
+        "start_time": 3854.816,
+        "url": "https://faqieh.com/ar/media/883652?t=3854.816"
+      },
+      {
+        "content": "عن أبيه عمير، إذن عمير الليثي صحابي رضي الله عنه، نعم.",
+        "end_time": 3882.138,
+        "formatted_timestamp": "1:04:33",
+        "highlighted_content": null,
+        "id": 24445088,
+        "start_time": 3873.088,
+        "url": "https://faqieh.com/ar/media/883652?t=3873.088"
+      },
+      {
+        "content": "جاء رسول الله صلى الله عليه وسلم قال يا رسول الله اني اسلم قال يتعامل معانا كبير من ذنب قال يا رسول الله من نعم قال السلام والصوم قال يا رسول الله صلى الله عليه وسلم من قال ان تقع الى سجد مسجود من سجد ولد قال يا رسول الله اي من دين احمد قال احسنت كل بعض",
+        "end_time": 3905.968,
+        "formatted_timestamp": "1:04:46",
+        "highlighted_content": null,
+        "id": 24445089,
+        "start_time": 3886.214,
+        "url": "https://faqieh.com/ar/media/883652?t=3886.214"
+      },
+      {
+        "content": "قال يعني في الجهاد طريق دمه وعقر جواده في في الجهاد في سبيل الله. وهذا الاسناد علته ابو حاتم سويد فان فيه ضعف لكن معنى الحديث له شواهده التي جاءت في الادله الكثيره، نعم.",
+        "end_time": 3936.826,
+        "formatted_timestamp": "1:05:05",
+        "highlighted_content": null,
+        "id": 24445090,
+        "start_time": 3905.968,
+        "url": "https://faqieh.com/ar/media/883652?t=3905.968"
+      },
+      {
+        "content": "(فقط) بات بالاقوال والاعمال الظاهره من واجبات ومن مستحبات وهذا فيه ان الاسلام يتبعض وان الايمان يتبعض وان بعضه افضل من بعض وبعضه اكمل من بعض وهذا",
+        "end_time": 3976.368,
+        "formatted_timestamp": "1:05:37",
+        "highlighted_content": null,
+        "id": 24445091,
+        "start_time": 3937.094,
+        "url": "https://faqieh.com/ar/media/883652?t=3937.094"
+      },
+      {
+        "content": "واصل عظيم بين اهل السنه وبين المرجئ فان المرجئه لا يتبعض الايمان عندهم الايمان شيء واحد نعم وش قال المحشي عليه",
+        "end_time": 3995.098,
+        "formatted_timestamp": "1:06:16",
+        "highlighted_content": null,
+        "id": 24445092,
+        "start_time": 3976.368,
+        "url": "https://faqieh.com/ar/media/883652?t=3976.368"
+      },
+      {
+        "content": "ما ذكر علة سويد أبو حاتم؟ ها؟ ذكرها عندكم نسختكم واحدة أنتم؟ أيوه أنت يا حمود؟ أيوه",
+        "end_time": 4008.602,
+        "formatted_timestamp": "1:06:35",
+        "highlighted_content": null,
+        "id": 24445093,
+        "start_time": 3995.27,
+        "url": "https://faqieh.com/ar/media/883652?t=3995.27"
+      },
+      {
+        "content": "الإرسال عندهم من الضعيف المنجبر لكن العلة في أبو حاتم بن سويداء لمضاعف والحديث له شواهده على كل حال الكثيرة إيش تقول؟ ها؟",
+        "end_time": 4041.658,
+        "formatted_timestamp": "1:07:00",
+        "highlighted_content": null,
+        "id": 24445094,
+        "start_time": 4020.134,
+        "url": "https://faqieh.com/ar/media/883652?t=4020.134"
+      },
+      {
+        "content": "نعم جهد المقل رجال أعطيك إياها بالمثال جهده وان كان قليلا فان الله يبارك فيه ويقبله. وانسان راس ماله كله 1000 ريال وتصدق ب 500 افضل ممن راس ماله مليون تصدق ب 100000.",
+        "end_time": 4068.688,
+        "formatted_timestamp": "1:07:21",
+        "highlighted_content": null,
+        "id": 24445095,
+        "start_time": 4041.894,
+        "url": "https://faqieh.com/ar/media/883652?t=4041.894"
+      },
+      {
+        "content": "لأن صاحب الألف لما تصدق بال 500 تصدق بماذا؟ يا محمد سكر المكيف هذا لما تصدق ب 500 هذه نصف ماله وصاحب المليون تصدق ب 100000 تصدق بعشر ماله فالأول جهده",
+        "end_time": 4088.272,
+        "formatted_timestamp": "1:07:48",
+        "highlighted_content": null,
+        "id": 24445096,
+        "start_time": 4068.688,
+        "url": "https://faqieh.com/ar/media/883652?t=4068.688"
+      },
+      {
+        "content": "جهده المقل يعني أن هذا تصدق بقليل عنده فهو أفضل ممن تصدق بقليل وعنده الكثير مقل يعني هو قليل في لا لا",
+        "end_time": 4105.882,
+        "formatted_timestamp": "1:08:08",
+        "highlighted_content": null,
+        "id": 24445097,
+        "start_time": 4088.272,
+        "url": "https://faqieh.com/ar/media/883652?t=4088.272"
+      },
+      {
+        "content": "سكر ها وضحت نعم هذا هذا أنتم بردتم مثلي! ها؟! ايه! ما عاد إلا خير! دخل عليكم النجم الثاني من نجوم سهيل! النجم الأول الصرفة، وأنتم الآن في الجبهة! نعم!",
+        "end_time": 4142.32,
+        "formatted_timestamp": "1:08:26",
+        "highlighted_content": null,
+        "id": 24445098,
+        "start_time": 4106.278,
+        "url": "https://faqieh.com/ar/media/883652?t=4106.278"
+      },
+      {
+        "content": "أي أن بعضهم يحب المقام في المصير، وي لا، فقعد في واحدة وقعدني في الأخرى. اللهم صل وسلم عليه.",
+        "end_time": 4175.93,
+        "formatted_timestamp": "1:09:02",
+        "highlighted_content": null,
+        "id": 24445099,
+        "start_time": 4142.32,
+        "url": "https://faqieh.com/ar/media/883652?t=4142.32"
+      },
+      {
+        "content": "يعني في وكر جلس في وكر طير وانا جلست في الوكر الثاني فجرت فيها مثل وكر اي الطير اي مكان مثل المجوف والعش هذا رؤيا منام ورؤيا منام النبي حق وهو وحي نعم",
+        "end_time": 4196.474,
+        "formatted_timestamp": "1:09:36",
+        "highlighted_content": null,
+        "id": 24445100,
+        "start_time": 4176.486,
+        "url": "https://faqieh.com/ar/media/883652?t=4176.486"
+      },
+      {
+        "content": "وَأَنْصَرَ اللَّهُ إِلَى مَجْرَمٍ أَنْ يُوَفِّي الْغَيْبِ وَعَدَ الْمَجْرِمِ وَقَعَلَ الْمُقَاصِدَةُ فِي الْكُلِّ بَعْدَ",
+        "end_time": 4205.84,
+        "formatted_timestamp": "1:09:57",
+        "highlighted_content": null,
+        "id": 24445101,
+        "start_time": 4197.702,
+        "url": "https://faqieh.com/ar/media/883652?t=4197.702"
+      },
+      {
+        "content": "الحلس اللاطئ هو متاع البيت البالي. يكون في بيتك فراش أو وسادة بالي من كثر ما وهو عندك نظرت إلى جبريل وإذا هو كالحلس البالي",
+        "end_time": 4240.442,
+        "formatted_timestamp": "1:10:05",
+        "highlighted_content": null,
+        "id": 24445102,
+        "start_time": 4205.84,
+        "url": "https://faqieh.com/ar/media/883652?t=4205.84"
+      },
+      {
+        "content": "أو الحس اللاطئ يعني من كثرة ما لطئ باد في البيت",
+        "end_time": 4251.77,
+        "formatted_timestamp": "1:10:41",
+        "highlighted_content": null,
+        "id": 24445103,
+        "start_time": 4241.19,
+        "url": "https://faqieh.com/ar/media/883652?t=4241.19"
+      },
+      {
+        "content": "وذلك لأنه خشع لله عز وجل خاشع لله كأنه حرص بال حرص لاطئ نعم",
+        "end_time": 4265.466,
+        "formatted_timestamp": "1:10:53",
+        "highlighted_content": null,
+        "id": 24445104,
+        "start_time": 4253.638,
+        "url": "https://faqieh.com/ar/media/883652?t=4253.638"
+      },
+      {
+        "content": "قال الرسول فهو يغفر له ما أثر ذلك من علمه بالله كان كالحلص اللاطئ",
+        "end_time": 4275.674,
+        "formatted_timestamp": "1:11:05",
+        "highlighted_content": null,
+        "id": 24445105,
+        "start_time": 4265.606,
+        "url": "https://faqieh.com/ar/media/883652?t=4265.606"
+      },
+      {
+        "content": "لما قام في قلبه من كمال الخشية والخضوع والذلة والانكسار بين يدي ربه حتى غدا كالحلس اللاطئ.",
+        "end_time": 4291.962,
+        "formatted_timestamp": "1:11:16",
+        "highlighted_content": null,
+        "id": 24445106,
+        "start_time": 4276.102,
+        "url": "https://faqieh.com/ar/media/883652?t=4276.102"
+      },
+      {
+        "content": "ولقد كانت تجاه ما راه ربكم من الناس فاحبوه من لم تدركه سبحانه لا اله الا هو وهذا له اصوله فان النبي صلى الله عليه وسلم راى ربه في المنام راى ربه",
+        "end_time": 4313.232,
+        "formatted_timestamp": "1:11:33",
+        "highlighted_content": null,
+        "id": 24445107,
+        "start_time": 4293.478,
+        "url": "https://faqieh.com/ar/media/883652?t=4293.478"
+      },
+      {
+        "content": "ثم حجب بينه وبين الله بالحجب وفيه قوله صلى الله عليه وسلم في حديث معاذ وغيره رأيت ربي في أحسن صورة",
+        "end_time": 4327.898,
+        "formatted_timestamp": "1:11:53",
+        "highlighted_content": null,
+        "id": 24445108,
+        "start_time": 4313.232,
+        "url": "https://faqieh.com/ar/media/883652?t=4313.232"
+      },
+      {
+        "content": "فهي رؤيا مناميه لا رؤيا بصريه وقد بسط عليها الكلام ابن رجب الحنبلي في كتاب اختيار الاولى في شرح حديث اختصام الملأ الاعلى وقوله فرأيت النور الاعظم اي نور الله سبحانه وتعالى",
+        "end_time": 4348.634,
+        "formatted_timestamp": "1:12:08",
+        "highlighted_content": null,
+        "id": 24445109,
+        "start_time": 4328.646,
+        "url": "https://faqieh.com/ar/media/883652?t=4328.646"
+      },
+      {
+        "content": "ثم لا طا دوني اي حجب بيني وبينه بحجاب حجاب النور. واوحى الله الى عبده ما اوحى، اما في ليله المعراج فانه عليه الصلاه والسلام لم يرى ربه بعيني راسه. لان المعراج رؤيا بصريه",
+        "end_time": 4371.322,
+        "formatted_timestamp": "1:12:29",
+        "highlighted_content": null,
+        "id": 24445110,
+        "start_time": 4349.318,
+        "url": "https://faqieh.com/ar/media/883652?t=4349.318"
+      },
+      {
+        "content": "والمعراج ليس مناما قال الله جل وعلا بسم الله الرحمن الرحيم سبحان الذي اسرى بعبده ليلا من المسجد الحرام الى المسجد الاقصى الذي باركنا حوله فقوله بعبده العبد اسم لمجموع البدن مع الروح الجسد",
+        "end_time": 4391.184,
+        "formatted_timestamp": "1:12:51",
+        "highlighted_content": null,
+        "id": 24445111,
+        "start_time": 4371.43,
+        "url": "https://faqieh.com/ar/media/883652?t=4371.43"
+      },
+      {
+        "content": "مع الروح وقد سأل أبو ذر فيما أخرجه مسلم في الصحيح سأل أبو ذر رضي الله عنه النبي صلى الله عليه وسلم قال يا رسول الله أرأيت ربك أيت المعراج",
+        "end_time": 4409.472,
+        "formatted_timestamp": "1:13:11",
+        "highlighted_content": null,
+        "id": 24445112,
+        "start_time": 4391.184,
+        "url": "https://faqieh.com/ar/media/883652?t=4391.184"
+      },
+      {
+        "content": "فقال: نور أنا أراه في رواية رأيت نورا ما النور الذي راه النبي عليه الصلاه والسلام؟ نور الحجب نور الحجاب حجابه النور في روايه حجابه النار لو كشفه لاحرقت سبحات وجهه ما انتهى اليه بصره من خلقه ومثله ما جاء في حديث",
+        "end_time": 4436.784,
+        "formatted_timestamp": "1:13:29",
+        "highlighted_content": null,
+        "id": 24445113,
+        "start_time": 4409.472,
+        "url": "https://faqieh.com/ar/media/883652?t=4409.472"
+      },
+      {
+        "content": "في عائشه رضي الله عنها لما سالها مولاها قالت يا قال يا اماه هل راى النبي صلى الله عليه وسلم ربه يد المعراج؟ قال من اخبرك انه راى ان محمدا راى ربه قالت لقد خف شعري مما",
+        "end_time": 4456.304,
+        "formatted_timestamp": "1:13:56",
+        "highlighted_content": null,
+        "id": 24445114,
+        "start_time": 4436.784,
+        "url": "https://faqieh.com/ar/media/883652?t=4436.784"
+      },
+      {
+        "content": "قلت اي اصابته القشعريره من اخبرك ان محمدا راى ربه في المعراج فقد اعظم على الله الفريان. ان الله يقول لا تدركه الابصار وهو يدرك الابصار وهو اللطيف الخبير. لان رؤيه الله في العين الباصره",
+        "end_time": 4475.984,
+        "formatted_timestamp": "1:14:16",
+        "highlighted_content": null,
+        "id": 24445115,
+        "start_time": 4456.304,
+        "url": "https://faqieh.com/ar/media/883652?t=4456.304"
+      },
+      {
+        "content": "غير واقعه في الدنيا لا لخفاء ربي ولكن لعجز الرائين ان ينظروا فضلا ان يتمتعوا ويتلذذوا بالنظر اليه. اما رؤيا غير البسط الرؤيا القلبيه فهذه ممكنه وقد قال عليه الصلاه والسلام رايت ربي",
+        "end_time": 4495.824,
+        "formatted_timestamp": "1:14:35",
+        "highlighted_content": null,
+        "id": 24445116,
+        "start_time": 4475.984,
+        "url": "https://faqieh.com/ar/media/883652?t=4475.984"
+      },
+      {
+        "content": "في احسن صوره وقال يا محمد فيم يختصم الملأ الاعلى فقلت الله اعلم فوضع يده بين ظهر بين كتفي وجدت برد انامله في صدري",
+        "end_time": 4515.664,
+        "formatted_timestamp": "1:14:55",
+        "highlighted_content": null,
+        "id": 24445117,
+        "start_time": 4495.824,
+        "url": "https://faqieh.com/ar/media/883652?t=4495.824"
+      },
+      {
+        "content": "وَقُلْتُ يَا رَبِّي فِي الدَّرَجَاتِ وَالْكَفَّارَاتِ وكون جبريل كالحلس اللاطئ اي من كمال ما فيه من خشيه الله والخشوع له وفيه ان الخشيه والخشوع هي معيار العلم كثره ولهذا قال النبي صلى الله عليه وسلم وكان",
+        "end_time": 4543.152,
+        "formatted_timestamp": "1:15:15",
+        "highlighted_content": null,
+        "id": 24445118,
+        "start_time": 4515.664,
+        "url": "https://faqieh.com/ar/media/883652?t=4515.664"
+      },
+      {
+        "content": "أنا أي جبريل أعلم مني أي أعلم بالله مني لأن العلم الذي يورث الخشيه في القرآن إنما يخشى الله من عباده العلماء لأن العلم يري العالم ما لا يري الجاحظ",
+        "end_time": 4562.906,
+        "formatted_timestamp": "1:15:43",
+        "highlighted_content": null,
+        "id": 24445119,
+        "start_time": 4543.152,
+        "url": "https://faqieh.com/ar/media/883652?t=4543.152"
+      },
+      {
+        "content": "فتكون الخشية معه أظهر والحالة هذه، نعم - عليه الصلاة والسلام -",
+        "end_time": 4581.37,
+        "formatted_timestamp": "1:16:03",
+        "highlighted_content": null,
+        "id": 24445120,
+        "start_time": 4563.27,
+        "url": "https://faqieh.com/ar/media/883652?t=4563.27"
+      },
+      {
+        "content": "وَكُنْسَهُمْ مَا رَبُّنَا فَإِذَا قُلْبَتْ فَرَحَتْ مَا رَحَمَتْ فَإِذَا قُلْبَتْ فَإِذَا قُلْبَتْ فَإِنَّ الْحَيَاءُ وَإِيشَ وَالْإِيمَانُ",
+        "end_time": 4592.154,
+        "formatted_timestamp": "1:16:22",
+        "highlighted_content": null,
+        "id": 24445121,
+        "start_time": 4582.022,
+        "url": "https://faqieh.com/ar/media/883652?t=4582.022"
+      },
+      {
+        "content": "هذا الحياء من الله وكلاهما في القلب ويظهران على الجوارح الحياء والايمان قلنا جميعا فاذا رفع احدهما رفع الاخر ولهذا جاء في حديث ابي هريره رضي الله عنه قال ردي في الص",
+        "end_time": 4612.624,
+        "formatted_timestamp": "1:16:32",
+        "highlighted_content": null,
+        "id": 24445122,
+        "start_time": 4592.87,
+        "url": "https://faqieh.com/ar/media/883652?t=4592.87"
+      },
+      {
+        "content": "صحيحين قال النبي صلى الله عليه وسلم الايمان بضع وستون شعبه بروايه الايمان بضع وسبعون شعبه اعلاها قول لا اله الا الله وادناها اماطه الاذى من الطريق قال والحياء شعبه من شعب الايمان",
+        "end_time": 4632.378,
+        "formatted_timestamp": "1:16:52",
+        "highlighted_content": null,
+        "id": 24445123,
+        "start_time": 4612.624,
+        "url": "https://faqieh.com/ar/media/883652?t=4612.624"
+      },
+      {
+        "content": "اي منه ما يبلغ اصله ومنها ما يبلغ من الحياء كمال الايمان الواجب وهو الحياء الذي يحجز صاحبه عن المعاصي او تفريطا في الفرائض والواجبات ومنه حياء هو من كمال الايمان المستحب فلهذا قرن بالايمان اذا",
+        "end_time": 4652.528,
+        "formatted_timestamp": "1:17:12",
+        "highlighted_content": null,
+        "id": 24445124,
+        "start_time": 4632.774,
+        "url": "https://faqieh.com/ar/media/883652?t=4632.774"
+      },
+      {
+        "content": "ارتفع احدهما ارتفع الاخر واذا قل الحياء قل معه الايمان ان مما ادرك الناس من كلام النبوه الاولى ان اذا لم تستحي فاصنع ما شئت الله المستعان نعم",
+        "end_time": 4669.594,
+        "formatted_timestamp": "1:17:32",
+        "highlighted_content": null,
+        "id": 24445125,
+        "start_time": 4652.528,
+        "url": "https://faqieh.com/ar/media/883652?t=4652.528"
+      },
+      {
+        "content": "حتى كان أحمد وليد من سبورة الدر وكان يوسف أسد في مدينة حفلة من شعب السيد وكان يوسف أن قال له حتى أن يأتي أبداً من مدينة الساعة وأنت تبعها",
+        "end_time": 4689.658,
+        "formatted_timestamp": "1:17:53",
+        "highlighted_content": null,
+        "id": 24445126,
+        "start_time": 4673.062,
+        "url": "https://faqieh.com/ar/media/883652?t=4673.062"
+      },
+      {
+        "content": "وهذا فيه رد على المرجئه الذين اخرجوا الحياء عن الايمان ولم يجعلوا الحياء من الايمان ولا مما يدل عليه لان الايمان عندهم اما معرفه كما هي عند المرجئه المحضه الجهميه او يكون الايمان تصديق",
+        "end_time": 4709.52,
+        "formatted_timestamp": "1:18:09",
+        "highlighted_content": null,
+        "id": 24445127,
+        "start_time": 4689.766,
+        "url": "https://faqieh.com/ar/media/883652?t=4689.766"
+      },
+      {
+        "content": "القلب فقط كما هو عند جمهور المتكلمين من الأشعرية وغيرهم أو يكون الحال إيمانه مجرد نطق باللسان",
+        "end_time": 4722.33,
+        "formatted_timestamp": "1:18:29",
+        "highlighted_content": null,
+        "id": 24445128,
+        "start_time": 4709.52,
+        "url": "https://faqieh.com/ar/media/883652?t=4709.52"
+      },
+      {
+        "content": "كما هو عند الكراميه او يكون الايمان مجرد اعتقاد بالقلب كما هو عند عامه الماتريديه حيث جعلوا ان النطق باللسان ركن زائد ليس باصله او جعل",
+        "end_time": 4743.28,
+        "formatted_timestamp": "1:18:43",
+        "highlighted_content": null,
+        "id": 24445129,
+        "start_time": 4723.526,
+        "url": "https://faqieh.com/ar/media/883652?t=4723.526"
+      },
+      {
+        "content": "الإيمان اعتقادا بالقلب وقولا باللسان كما هو عند مرجئة الفقهاء من مرجئة الحنفية",
+        "end_time": 4758.138,
+        "formatted_timestamp": "1:19:03",
+        "highlighted_content": null,
+        "id": 24445130,
+        "start_time": 4743.28,
+        "url": "https://faqieh.com/ar/media/883652?t=4743.28"
+      },
+      {
+        "content": "وفي كل اخرجوا العمل ان ان يكون مؤثرا في الايمان ومن اعظم العمل الحياء فانه عمل قلب وعمل جوارح باللسان وعمل جوارح في الاركان ولهذا تجلل الحياء",
+        "end_time": 4778.554,
+        "formatted_timestamp": "1:19:18",
+        "highlighted_content": null,
+        "id": 24445131,
+        "start_time": 4758.566,
+        "url": "https://faqieh.com/ar/media/883652?t=4758.566"
+      },
+      {
+        "content": "هذه الأقوال والأعمال والمقاصد إيش قال المخشي عندك على الحديث؟ ها؟ في حديث إبن",
+        "end_time": 4798.49,
+        "formatted_timestamp": "1:19:38",
+        "highlighted_content": null,
+        "id": 24445132,
+        "start_time": 4778.79,
+        "url": "https://faqieh.com/ar/media/883652?t=4778.79"
+      },
+      {
+        "content": "حديث ابن أثر ابن عباس وأثر ابن عمر. أي. زين. وخبر ابن عباس.",
+        "end_time": 4817.85,
+        "formatted_timestamp": "1:19:59",
+        "highlighted_content": null,
+        "id": 24445133,
+        "start_time": 4799.174,
+        "url": "https://faqieh.com/ar/media/883652?t=4799.174"
+      },
+      {
+        "content": "في يوسف بن خالد ما هو الاسلوب اللي عندنا؟ الاسلوب اللي عندنا من حديث عبد الله بن الوليد عن بكير بن شهاب عن سعيد بن جبيل. نعم. أيش وقفت عليه؟",
+        "end_time": 4849.978,
+        "formatted_timestamp": "1:20:18",
+        "highlighted_content": null,
+        "id": 24445134,
+        "start_time": 4818.95,
+        "url": "https://faqieh.com/ar/media/883652?t=4818.95"
+      },
+      {
+        "content": "تارك الصلاة كافر بقول عامه اهل العلم من السلف الصالح تركها جحدا لوجوبها فهو اشد كفرا فان الجاحد لوجوبها ولو صلى يكون كافرا او تركها تهاونا وكسلا في ادائها فانه يكون كافرا",
+        "end_time": 4877.146,
+        "formatted_timestamp": "1:20:53",
+        "highlighted_content": null,
+        "id": 24445135,
+        "start_time": 4853.318,
+        "url": "https://faqieh.com/ar/media/883652?t=4853.318"
+      },
+      {
+        "content": "لعموم الادله الداله على كفره. ان الله جل وعلا يقول في ايتي سوره براءه فان تابوا واقاموا الصلاه واتوا الزكاه فخلوا سبيلهم. الايه الاخرى فاخوانكم في الدين. وفي حديث النبي صلى الله عليه وسلم لجابر بن",
+        "end_time": 4897.04,
+        "formatted_timestamp": "1:21:17",
+        "highlighted_content": null,
+        "id": 24445136,
+        "start_time": 4877.286,
+        "url": "https://faqieh.com/ar/media/883652?t=4877.286"
+      },
+      {
+        "content": "عبد الله بن حرام في صحيح مسلم بين الرجل وبين الكفر والشرك ترك الصلاه حديث بريده عند اهل السنه العهد الذي بيننا وبينهم الصلاه فمن تركها فقد كفر واطلق عليه الصلاه والسلام ولم يميز تركها كفرا او تركها جحدا او تركها تهاونا",
+        "end_time": 4916.794,
+        "formatted_timestamp": "1:21:37",
+        "highlighted_content": null,
+        "id": 24445137,
+        "start_time": 4897.04,
+        "url": "https://faqieh.com/ar/media/883652?t=4897.04"
+      },
+      {
+        "content": "ومثله قول عبد الله بن شقيق العقيلي ادركت اصحاب النبي صلى الله عليه وسلم لا يرون شيئا من الاعمال تركه كفر الا الصلاه نكمل الباب ان شاء الله في الدرس القادم نسال الله لنا ولكم العلم النافع والعمل الصالح وان يسلك بنا وبكم صراطه المستقيم",
+        "end_time": 4936.592,
+        "formatted_timestamp": "1:21:56",
+        "highlighted_content": null,
+        "id": 24445138,
+        "start_time": 4916.838,
+        "url": "https://faqieh.com/ar/media/883652?t=4916.838"
+      },
+      {
+        "content": "وأن يخالفنا ليعيدنا من طريقة ومآل أصحاب الجحيم وصلى الله وسلم على نبينا محمد وعلى آله وأصحابه أجمعين",
+        "end_time": 4947.802,
+        "formatted_timestamp": "1:22:16",
+        "highlighted_content": null,
+        "id": 24445139,
+        "start_time": 4936.592,
+        "url": "https://faqieh.com/ar/media/883652?t=4936.592"
+      },
+      {
+        "content": "واو",
+        "end_time": 4956.826,
+        "formatted_timestamp": "1:22:35",
+        "highlighted_content": null,
+        "id": 24445140,
+        "start_time": 4955.622,
+        "url": "https://faqieh.com/ar/media/883652?t=4955.622"
+      }
+    ],
+    "segments_count": 251,
+    "url": "https://faqieh.com/ar/media/883652"
+  }
+}

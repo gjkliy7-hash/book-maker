@@ -1,0 +1,107 @@
+# 1098 - ذكر بعض الكتب النافعة - نور على الدرب
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/541479/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/541479/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/541479/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 541479،
+"segments": [
+{
+"content": "الأخت جوهرة عبد الرحمن أيضاً تقول ارجو من سماحتكم ان تدلوني على الكتب المفيدة النافعة في والدنيا وان تدلوني على المكتبة الموجود فيها هذه الكتب أو ترسلوا لي إذا تكرمتم شيئا من هذه"،
+"end_time": 20. 05،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 17410100،
+"start_time": 0. 05،
+"url": "https://faqieh. com/ar/media/541479؟ t=0. 05"
+}،
+{
+"content": "كتب جزاكم الله خيرا الكتب النافعة كثيرة ومنها بل اعظمها واهمها كتاب الله سبحانه واهم كتب واعظمها فيه الهدى والنور وفيه الدعوة إلى كل خير وفيه بيان مكارم الاخلاق ومحاسن الاعمال"،
+"end_time": 45. 55،
+"formatted_timestamp": "0: 20"،
+"highlighted_content": null،
+"id": 17410101،
+"start_time": 20. 05،
+"url": "https://faqieh. com/ar/media/541479؟ t=20. 05"
+}،
+{
+"content": "وفي بيان ما اوجب الله وبيان ما اعد الله لاهله من الخير ما حرم الله وما اعد لاهله من العقوبة فاعظم كتاب واشرف كتاب وانفع كتاب هو كتاب الله العظيم للقرآن"،
+"end_time": 62. 95،
+"formatted_timestamp": "0: 45"،
+"highlighted_content": null،
+"id": 17410102،
+"start_time": 45. 85،
+"url": "https://faqieh. com/ar/media/541479؟ t=45. 85"
+}،
+{
+"content": "ثم كتب السنة الصحيحة كالبخاري ومسلم وما بعدهما من كتب السنن المعروفة ابي داوود والترمذي والنسائي وابن ماجه وسنن الداري ومسند احمد رحمه الله وموطأ مالك هذه كتب ومن انفع الكتب لكن بالنسبة إلى طلبة العلم الذين لم يتمكنوا من العلم"،
+"end_time": 91. 15،
+"formatted_timestamp": "1: 03"،
+"highlighted_content": null،
+"id": 17410103،
+"start_time": 63. 45،
+"url": "https://faqieh. com/ar/media/541479؟ t=63. 45"
+}،
+{
+"content": "وطالبات العلم في المتوسط والثانوي هؤلاء لهم كتب ينبغي ان يحفظوها أولاً حتى تكثر علوم حتى يتأهلوا لكتب العظيمة الكبيرة التي تحتاج إلى مزيد عناية وعلم بما قاله أهل العلم في شأنها"،
+"end_time": 111. 3،
+"formatted_timestamp": "1: 31"،
+"highlighted_content": null،
+"id": 17410104،
+"start_time": 91. 3،
+"url": "https://faqieh. com/ar/media/541479؟ t=91. 3"
+}،
+{
+"content": "كتاب التوحيد لشيخ الامام محمد بن عبد الوهاب رحمه الله هذا كتاب عظيم في العقيدة في الاصول ينبغي ان يحفظ من الطلبة والطالبات طلبة المتوسطة والابتدائي كذلك حتى يكون عندهم"،
+"end_time": 131. 3،
+"formatted_timestamp": "1: 51"،
+"highlighted_content": null،
+"id": 17410105،
+"start_time": 111. 3،
+"url": "https://faqieh. com/ar/media/541479؟ t=111. 3"
+}،
+{
+"content": "اساس في العقيدة كذلك العقيدة الواسطية لشيخ الإسلام ابن تيمية كتاب عظيم مختصر لكنه مهم في العقيدة. كتاب بلوغ المرام للحافظ ابن حجر الحديث كتاب عمدة الحديث للشيخ عبد الغني من سور المقدسي في حديث مهم. النووية وتكبيرها لابن رجب الجميع خمسون حديثا"،
+"end_time": 161. 3،
+"formatted_timestamp": "2: 11"،
+"highlighted_content": null،
+"id": 17410106،
+"start_time": 131. 3،
+"url": "https://faqieh. com/ar/media/541479؟ t=131. 3"
+}،
+{
+"content": "كتاب جيد مهم نافع في الفقه عمدة الفقه الموفق ابن قدامة كلام جيد الفقه الشرعي الفقه الاسلامي وهو في فقه الحنبلي لكنه يعين على معرفة الفقه الاسلامي بالادلة الشرعية دليل الطالب الشيخ مرعي ابن يوسف الحنبلي مختصر المقنع المسمى زاد المستقنى الحجاوي هذه كتب في الفقه"،
+"end_time": 191. 3،
+"formatted_timestamp": "2: 41"،
+"highlighted_content": null،
+"id": 17410107،
+"start_time": 161. 3،
+"url": "https://faqieh. com/ar/media/541479؟ t=161. 3"
+}،
+{
+"content": "مختصرة ومن الكتب النافعة المفيدة لطلبة العلم وللعامة جميعا رياض الصالحين النووي رحمه الله الوابل الصيب ابن القيم رحمه الله هذه كتب مفيدة لا بالمعاد أو في هدي في هدي خير العباد ابن القيم رحمه الله هذه الكتب واشباهها فيها نفع كبير"،
+"end_time": 221. 75،
+"formatted_timestamp": "3: 11"،
+"highlighted_content": null،
+"id": 17410108،
+"start_time": 191. 55،
+"url": "https://faqieh. com/ar/media/541479؟ t=191. 55"
+}،
+{
+"content": "نعم بارك الله فيكم"،
+"end_time": 224. 432،
+"formatted_timestamp": "3: 41"،
+"highlighted_content": null،
+"id": 17410109،
+"start_time": 221. 75،
+"url": "https://faqieh. com/ar/media/541479؟ t=221. 75"
+}
+]،
+"segments_count": 10،
+"url": "https://faqieh. com/ar/media/541479"
+}
+}

@@ -1,0 +1,71 @@
+# 9754 - أفضل كتابٍ لتفسير القرآن الكريمأفضل كتابٍ لتفسير القرآن الكريمأفضل كتابٍ لتفسير القرآن الكريم
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/513471/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/513471/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/513471/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 513471,
+    "segments": [
+      {
+        "content": "يسألون عن افضل كتاب لتفسير القرآن الكريم ويسألون سماحتكم عن رأيكم في تفسير ابن كثير احسن كتاب فيما علمت في التفسير تفسير ابن جديد وتفسير ابن كثير وتفسير البغوي هذه الثلاثة احسن التفاسير. ثم يليها تفسير القرطبي جيد مفيد تفسير الشوكاني جيد مفيد. ولكن",
+        "end_time": 30,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 18169139,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/513471?t=0.0"
+      },
+      {
+        "content": "كل واحد لا يغني عن الاخر. كل واحد لا يغني عن الاخر. وطالب العلم يميز بين الاخطاء. فقد يقع اخطاء في بعض الروايات يعتمدها بعضهم ان تكون احاديث ضعيفة عند ابن جرير او عند ابن غفير او عند",
+        "end_time": 50,
+        "formatted_timestamp": "0:30",
+        "highlighted_content": null,
+        "id": 18169140,
+        "start_time": 30,
+        "url": "https://faqieh.com/ar/media/513471?t=30.0"
+      },
+      {
+        "content": "طالب علم لابد ينظر في الاسانيد ويعتني اذا كان من اهل الفن. يعرف صحة السند وعدم صحة السند. كذلك الاقوال يعبرها على الاصول الشرعية وقواعد الشرعية اذا كانت الاقوال مختلفة حتى يتميز لها الصواب من غيره وهذا",
+        "end_time": 70,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 18169141,
+        "start_time": 50,
+        "url": "https://faqieh.com/ar/media/513471?t=50.0"
+      },
+      {
+        "content": "هذا بعض المفسرين يؤولون الصفات كما قد يقع في تفسير قرطبي فلا بد يكون طالب العلم عنده بصيرة في من يتأول الصفات او يرجح بعض الاقوال المرجوحة حتى يختار ما هو الافضل",
+        "end_time": 90,
+        "formatted_timestamp": "1:10",
+        "highlighted_content": null,
+        "id": 18169142,
+        "start_time": 70,
+        "url": "https://faqieh.com/ar/media/513471?t=70.0"
+      },
+      {
+        "content": "وحتى ينبه على الخطأ. ولاهل كتاب يسلم من الاخطاء الا كتاب الرب جل وعلا. اذا كتاب الله سبحانه وتعالى هو المعصوم المحفوظ. لكن ليس اما كتب الناس فقد يقع فيها خطأ من جهة المؤلف وقد يقع فيها خطأ من جهة الكاتب ولا يقع فيها خطأ من جهة",
+        "end_time": 110,
+        "formatted_timestamp": "1:30",
+        "highlighted_content": null,
+        "id": 18169143,
+        "start_time": 90,
+        "url": "https://faqieh.com/ar/media/513471?t=90.0"
+      },
+      {
+        "content": "طالب العلم ينظر ويتحرى ويشتبه عليه شيء سأل اهل العلم حتى يتميز له الحق من الباطل جزاكم الله خير",
+        "end_time": 122.176,
+        "formatted_timestamp": "1:50",
+        "highlighted_content": null,
+        "id": 18169144,
+        "start_time": 110,
+        "url": "https://faqieh.com/ar/media/513471?t=110.0"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/513471"
+  }
+}

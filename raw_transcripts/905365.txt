@@ -1,0 +1,2843 @@
+# كيف تفهم موجز سورة من القرآن الكريم (سورة الصافات)
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/905365/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/905365/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/905365/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 905365,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمه الله وبركاته، الحمد لله رب العالمين وصلي اللهم على محمد وعلى اله وصحبه وسلم. هذا هو المجلس الثاني من مخيم سعيد بن زيد رضي الله عنه وهو في الاجتماع على مدارسه سوره الصافات المباركه.",
+        "end_time": 23.808,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23266746,
+        "start_time": 0.102,
+        "url": "https://faqieh.com/ar/media/905365?t=0.102"
+      },
+      {
+        "content": "وهذا اول ما نجتمع عليه باذن الله تبارك وتعالى ونسال الله تبارك وتعالى ان يفتح علينا فتحا مباركا وان يهدينا لنوره وان يهدينا بنوره وان يجعلنا هادينا لنوره. سنستمع الى السوره كامله ان شاء الله تبارك وتعالى ثم نستعين الله تبارك وتعالى ونستهديه في مدارستها. احب من كل",
+        "end_time": 43.536,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 23266747,
+        "start_time": 23.808,
+        "url": "https://faqieh.com/ar/media/905365?t=23.808"
+      },
+      {
+        "content": "كل من يستمع من الطلاب وعبر الانترنت ان يفتح المصحف وان ينظر الى الايات تفضل يا عبد الرحمن بسم الله الرحمن الرحيم",
+        "end_time": 60.762,
+        "formatted_timestamp": "0:43",
+        "highlighted_content": null,
+        "id": 23266748,
+        "start_time": 43.536,
+        "url": "https://faqieh.com/ar/media/905365?t=43.536"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم والصافات صفا فالزاجرات زجرا التاليات ذكرا",
+        "end_time": 80.496,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 23266749,
+        "start_time": 60.774,
+        "url": "https://faqieh.com/ar/media/905365?t=60.774"
+      },
+      {
+        "content": "إِنَّ إِلَهَكُمْ لَوَاحِدٌ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا وَرَبُّ الْمَشَارِقِ",
+        "end_time": 94,
+        "formatted_timestamp": "1:20",
+        "highlighted_content": null,
+        "id": 23266750,
+        "start_time": 80.496,
+        "url": "https://faqieh.com/ar/media/905365?t=80.496"
+      },
+      {
+        "content": "إنا زينا السماء الدنيا بزينة الكواكب وحفظا من كل شيطان مارد",
+        "end_time": 111.648,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 23266751,
+        "start_time": 94,
+        "url": "https://faqieh.com/ar/media/905365?t=94.0"
+      },
+      {
+        "content": "لا يسمعون إلى الملأ الأعلى ويقذفون من كل جانب دحورا ولهم عذاب واصب إلا من خطف",
+        "end_time": 131.248,
+        "formatted_timestamp": "1:51",
+        "highlighted_content": null,
+        "id": 23266752,
+        "start_time": 111.648,
+        "url": "https://faqieh.com/ar/media/905365?t=111.648"
+      },
+      {
+        "content": "فأتبعه شهاب فاستفتهم أهم أشد خلقا أم من خلقنا",
+        "end_time": 147.008,
+        "formatted_timestamp": "2:11",
+        "highlighted_content": null,
+        "id": 23266753,
+        "start_time": 131.248,
+        "url": "https://faqieh.com/ar/media/905365?t=131.248"
+      },
+      {
+        "content": "إنا خلقناهم من طين لازب بل عجبت ويسخرون وإذا ذكروا لا يذكرون",
+        "end_time": 166.608,
+        "formatted_timestamp": "2:27",
+        "highlighted_content": null,
+        "id": 23266754,
+        "start_time": 147.008,
+        "url": "https://faqieh.com/ar/media/905365?t=147.008"
+      },
+      {
+        "content": "وإذا رأوا آية يستسخرون وقالوا إن هذا إلا سحر مبين",
+        "end_time": 182.586,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 23266755,
+        "start_time": 166.608,
+        "url": "https://faqieh.com/ar/media/905365?t=166.608"
+      },
+      {
+        "content": "أإذا متنا وكنا ترابا وعظاما أإنا لمبعوثون أوآباؤنا الأولون قل نعم وأنتم آخرون فإنما هي زجرة واحدة",
+        "end_time": 213.114,
+        "formatted_timestamp": "3:03",
+        "highlighted_content": null,
+        "id": 23266756,
+        "start_time": 183.046,
+        "url": "https://faqieh.com/ar/media/905365?t=183.046"
+      },
+      {
+        "content": "فَإِنَّمَا هِيَ زَجْرَةٌ وَاحِدَةٌ فَإِذَا هُمْ يَرُونَ وقالوا يا ويلنا هذا يوم الفصل الذي كنتم به تكذبون",
+        "end_time": 240.698,
+        "formatted_timestamp": "3:33",
+        "highlighted_content": null,
+        "id": 23266757,
+        "start_time": 213.83,
+        "url": "https://faqieh.com/ar/media/905365?t=213.83"
+      },
+      {
+        "content": "احشروا الذين ظلموا وأزواجهم وما كانوا يعبدون من دون الله فاهدوهم إلى صراط الجحيم",
+        "end_time": 260.186,
+        "formatted_timestamp": "4:01",
+        "highlighted_content": null,
+        "id": 23266758,
+        "start_time": 241.67,
+        "url": "https://faqieh.com/ar/media/905365?t=241.67"
+      },
+      {
+        "content": "وقفروهم إنهم مسئولون ما لكم لا تناصرون بل هم اليوم مستسلمون",
+        "end_time": 278.65,
+        "formatted_timestamp": "4:20",
+        "highlighted_content": null,
+        "id": 23266759,
+        "start_time": 260.294,
+        "url": "https://faqieh.com/ar/media/905365?t=260.294"
+      },
+      {
+        "content": "وأقبل بعضهم على بعض يتساءلون قالوا إنكم كنتم تأتوننا عن اليمين قالوا بل لم تكونوا مؤمنين",
+        "end_time": 303.936,
+        "formatted_timestamp": "4:39",
+        "highlighted_content": null,
+        "id": 23266760,
+        "start_time": 279.494,
+        "url": "https://faqieh.com/ar/media/905365?t=279.494"
+      },
+      {
+        "content": "وما كان لنا عليكم من سلطان بل كنتم قوما طاغين فحق علينا قول ربنا إن",
+        "end_time": 323.504,
+        "formatted_timestamp": "5:03",
+        "highlighted_content": null,
+        "id": 23266761,
+        "start_time": 303.936,
+        "url": "https://faqieh.com/ar/media/905365?t=303.936"
+      },
+      {
+        "content": "إِنَّا لَذَائِقُونَ فأرويناكم إنا كنا راوين فإنهم يومئذ في العذاب مشتركون",
+        "end_time": 346.928,
+        "formatted_timestamp": "5:23",
+        "highlighted_content": null,
+        "id": 23266762,
+        "start_time": 323.504,
+        "url": "https://faqieh.com/ar/media/905365?t=323.504"
+      },
+      {
+        "content": "إنا كذلك نفعل بالمجرمين إنهم كانوا إذا قيل لهم لا إله إلا الله يستكبرون",
+        "end_time": 366.112,
+        "formatted_timestamp": "5:46",
+        "highlighted_content": null,
+        "id": 23266763,
+        "start_time": 346.928,
+        "url": "https://faqieh.com/ar/media/905365?t=346.928"
+      },
+      {
+        "content": "ويقولون أئنا لتاركو آلهتنا لشاعر مجذوب بل جاء بالحق وصدق المرسلين",
+        "end_time": 385.776,
+        "formatted_timestamp": "6:06",
+        "highlighted_content": null,
+        "id": 23266764,
+        "start_time": 366.112,
+        "url": "https://faqieh.com/ar/media/905365?t=366.112"
+      },
+      {
+        "content": "إِنَّكُمْ لَذَائِقُو الْعَذَابِ الْأَلِيمِ وما تجزون إلا ما كنتم تعملون إلا عباد الله المخلصين أولئك لهم رزق مع",
+        "end_time": 415.632,
+        "formatted_timestamp": "6:25",
+        "highlighted_content": null,
+        "id": 23266765,
+        "start_time": 385.776,
+        "url": "https://faqieh.com/ar/media/905365?t=385.776"
+      },
+      {
+        "content": "معلوم فواكه وهم مكرمون في جنات النعيم على سرر متقابلين يطاف عليهم",
+        "end_time": 439.408,
+        "formatted_timestamp": "6:55",
+        "highlighted_content": null,
+        "id": 23266766,
+        "start_time": 415.632,
+        "url": "https://faqieh.com/ar/media/905365?t=415.632"
+      },
+      {
+        "content": "بكأس من معين بيضاء لذة للشاربين لا فيها غول ولا هم عنها ينزفون",
+        "end_time": 458.928,
+        "formatted_timestamp": "7:19",
+        "highlighted_content": null,
+        "id": 23266767,
+        "start_time": 439.408,
+        "url": "https://faqieh.com/ar/media/905365?t=439.408"
+      },
+      {
+        "content": "وَعِندَهُمْ قَاصِرَاتُ الطَّرْفِ عِينَ وعندهم قاصرات الطرفين كأنهن بيض مكنون فأقبل بعضهم على بعض يتساءل",
+        "end_time": 487.184,
+        "formatted_timestamp": "7:38",
+        "highlighted_content": null,
+        "id": 23266768,
+        "start_time": 458.928,
+        "url": "https://faqieh.com/ar/media/905365?t=458.928"
+      },
+      {
+        "content": "قال قائل منهم إني كان لي قريب يقول أئنك لمن المصدقين",
+        "end_time": 506.704,
+        "formatted_timestamp": "8:07",
+        "highlighted_content": null,
+        "id": 23266769,
+        "start_time": 487.184,
+        "url": "https://faqieh.com/ar/media/905365?t=487.184"
+      },
+      {
+        "content": "أإذا متنا وكنا ترابا وعظاما أإنا لمدينون قال هل أنتم مطلعون",
+        "end_time": 526.458,
+        "formatted_timestamp": "8:26",
+        "highlighted_content": null,
+        "id": 23266770,
+        "start_time": 506.704,
+        "url": "https://faqieh.com/ar/media/905365?t=506.704"
+      },
+      {
+        "content": "فاطلع فرآه في سواء الجحيم قال تالله إن كدت لتردين ولولا نعمة ربي لكن",
+        "end_time": 546.768,
+        "formatted_timestamp": "8:47",
+        "highlighted_content": null,
+        "id": 23266771,
+        "start_time": 527.014,
+        "url": "https://faqieh.com/ar/media/905365?t=527.014"
+      },
+      {
+        "content": "وَكُنْتُ مِنَ الْمُحْضَرِينَ أَفَمَا نَحْنُ بِمَيِّتِينَ إِلَّا مَوْتَتَنَا الْأُولَى وَمَا نَحْنُ بِمُعَذَّبِينَ",
+        "end_time": 564.224,
+        "formatted_timestamp": "9:06",
+        "highlighted_content": null,
+        "id": 23266772,
+        "start_time": 546.768,
+        "url": "https://faqieh.com/ar/media/905365?t=546.768"
+      },
+      {
+        "content": "إِنَّ هَذَا لَهُوَ الْفَوْزُ الْعَظِيمُ ۖ لِمِثْلِ هَذَا فَلْيَعْمَلِ الْعَامِلُونَ",
+        "end_time": 578.368,
+        "formatted_timestamp": "9:24",
+        "highlighted_content": null,
+        "id": 23266773,
+        "start_time": 564.224,
+        "url": "https://faqieh.com/ar/media/905365?t=564.224"
+      },
+      {
+        "content": "أذلك خير نزلا أم شجرة الزقوم إنا جعلناها فتنة للظالمين إنها شجرة تخرج في أصل",
+        "end_time": 598.096,
+        "formatted_timestamp": "9:38",
+        "highlighted_content": null,
+        "id": 23266774,
+        "start_time": 578.368,
+        "url": "https://faqieh.com/ar/media/905365?t=578.368"
+      },
+      {
+        "content": "جحيم قلعها كأنه رؤوس الشياطين فإنهم لآكلون منها فمالئون منها البطون ثم إن لهم عليها لشوبا",
+        "end_time": 620.56,
+        "formatted_timestamp": "9:58",
+        "highlighted_content": null,
+        "id": 23266775,
+        "start_time": 598.096,
+        "url": "https://faqieh.com/ar/media/905365?t=598.096"
+      },
+      {
+        "content": "من حبيب ثم إن مرجعهم لإلى الجحيم إنهم ألفوا آباءهم ضالين",
+        "end_time": 640.08,
+        "formatted_timestamp": "10:20",
+        "highlighted_content": null,
+        "id": 23266776,
+        "start_time": 620.56,
+        "url": "https://faqieh.com/ar/media/905365?t=620.56"
+      },
+      {
+        "content": "فهم على آثارهم يهرعون ولقد ضل قبلهم أكثر الأولين ولقد أرسلنا فيهم منذرين فانظر كيف كان عاقبة المنذر",
+        "end_time": 667.984,
+        "formatted_timestamp": "10:40",
+        "highlighted_content": null,
+        "id": 23266777,
+        "start_time": 640.08,
+        "url": "https://faqieh.com/ar/media/905365?t=640.08"
+      },
+      {
+        "content": "موسوعة النابلسي للعلوم الاسلامية ولقد نادانا نوح فلنعم المجيبون ونجيناه وأهله من الكرب العظيم",
+        "end_time": 694.074,
+        "formatted_timestamp": "11:07",
+        "highlighted_content": null,
+        "id": 23266778,
+        "start_time": 667.984,
+        "url": "https://faqieh.com/ar/media/905365?t=667.984"
+      },
+      {
+        "content": "وجعلنا ذريته هم الباقين وتركنا عليه في الاخرين سلام على نوح في العالمين اننا",
+        "end_time": 714.192,
+        "formatted_timestamp": "11:34",
+        "highlighted_content": null,
+        "id": 23266779,
+        "start_time": 694.438,
+        "url": "https://faqieh.com/ar/media/905365?t=694.438"
+      },
+      {
+        "content": "وكذلك نجزي المحسنين إنه من عبادنا المؤمنين ثم أغرقنا الآخرين",
+        "end_time": 732.89,
+        "formatted_timestamp": "11:54",
+        "highlighted_content": null,
+        "id": 23266780,
+        "start_time": 714.192,
+        "url": "https://faqieh.com/ar/media/905365?t=714.192"
+      },
+      {
+        "content": "وإن من شيعته لإبراهيم إذ جاء ربه بقلب سليم إذ قال لأبيه وقومه ماذا تعبدون",
+        "end_time": 752.752,
+        "formatted_timestamp": "12:12",
+        "highlighted_content": null,
+        "id": 23266781,
+        "start_time": 732.998,
+        "url": "https://faqieh.com/ar/media/905365?t=732.998"
+      },
+      {
+        "content": "أئفكا آلهة دون الله تريدون فما ظنكم برب العالمين فنظر نظرة في النار",
+        "end_time": 772.272,
+        "formatted_timestamp": "12:32",
+        "highlighted_content": null,
+        "id": 23266782,
+        "start_time": 752.752,
+        "url": "https://faqieh.com/ar/media/905365?t=752.752"
+      },
+      {
+        "content": "فَقَالَ إِنِّي سَقِيمٌ فتولوا عنه مدبرين فراغ إلى آلهتهم فقال ألا تأكلون ما لكم لا تنطقون فراغ عليهم ضربا باليمين",
+        "end_time": 800.144,
+        "formatted_timestamp": "12:52",
+        "highlighted_content": null,
+        "id": 23266783,
+        "start_time": 772.272,
+        "url": "https://faqieh.com/ar/media/905365?t=772.272"
+      },
+      {
+        "content": "190 فأقبلوا إليه يزفون قال أتعبدون ما تنحتون والله خلقكم وما تعملون قالوا ابنوا له بنيانا",
+        "end_time": 819.664,
+        "formatted_timestamp": "13:20",
+        "highlighted_content": null,
+        "id": 23266784,
+        "start_time": 800.144,
+        "url": "https://faqieh.com/ar/media/905365?t=800.144"
+      },
+      {
+        "content": "قالوا ابنوا له بنيانا فألقوه في الجحيم فأرادوا به كيدا فجعلناهم الأسفلين",
+        "end_time": 838.33,
+        "formatted_timestamp": "13:39",
+        "highlighted_content": null,
+        "id": 23266785,
+        "start_time": 819.664,
+        "url": "https://faqieh.com/ar/media/905365?t=819.664"
+      },
+      {
+        "content": "وقال إني ذاهب إلى ربي سيهدين ربي هب لي من الصالحين فبشرناه بغلام حليم فلما بلغ معه السعي قال يا بني إن",
+        "end_time": 858.768,
+        "formatted_timestamp": "13:59",
+        "highlighted_content": null,
+        "id": 23266786,
+        "start_time": 839.014,
+        "url": "https://faqieh.com/ar/media/905365?t=839.014"
+      },
+      {
+        "content": "إني أرى في المنام أني أذبحك فانظر ماذا ترى",
+        "end_time": 873.856,
+        "formatted_timestamp": "14:18",
+        "highlighted_content": null,
+        "id": 23266787,
+        "start_time": 858.768,
+        "url": "https://faqieh.com/ar/media/905365?t=858.768"
+      },
+      {
+        "content": "قال يا أبت افعل ما تؤمر ستجدني إن شاء الله من الصابرين",
+        "end_time": 885.306,
+        "formatted_timestamp": "14:33",
+        "highlighted_content": null,
+        "id": 23266788,
+        "start_time": 873.856,
+        "url": "https://faqieh.com/ar/media/905365?t=873.856"
+      },
+      {
+        "content": "فلما أسلم وتل رجل الجبين وناديناه أن يا إبراهيم قد صدقت الرؤيا",
+        "end_time": 901.434,
+        "formatted_timestamp": "14:45",
+        "highlighted_content": null,
+        "id": 23266789,
+        "start_time": 885.702,
+        "url": "https://faqieh.com/ar/media/905365?t=885.702"
+      },
+      {
+        "content": "إنا كذلك نجزي المحسنين إن هذا لهو البلاء المبين وفديناه بذبح عظيم",
+        "end_time": 917.984,
+        "formatted_timestamp": "15:01",
+        "highlighted_content": null,
+        "id": 23266790,
+        "start_time": 901.542,
+        "url": "https://faqieh.com/ar/media/905365?t=901.542"
+      },
+      {
+        "content": "وتركنا عليه في الآخرين سلام على إبراهيم كذلك نجزي المحسنين إنه من عبادنا المؤمنين",
+        "end_time": 937.712,
+        "formatted_timestamp": "15:17",
+        "highlighted_content": null,
+        "id": 23266791,
+        "start_time": 917.984,
+        "url": "https://faqieh.com/ar/media/905365?t=917.984"
+      },
+      {
+        "content": "وَبَشَّرْنَاهُ بِإِسْحَاقَ نَبِيًّا مِنَ الصَّالِحِينَ وَبَارَكْنَا عَلَيْهِ وَعَلَى إِسْحَاقَ وَمِنْ ذُرِّيَّتِهِمَا مُحْسِنٌ وَظَالِمٌ لِنَفْسِهِ",
+        "end_time": 959.93,
+        "formatted_timestamp": "15:37",
+        "highlighted_content": null,
+        "id": 23266792,
+        "start_time": 937.712,
+        "url": "https://faqieh.com/ar/media/905365?t=937.712"
+      },
+      {
+        "content": "ولقد مننا على موسى وهارون ونجيناهما وقومهما من الكرب العظيم ونصرناهم فكانوا هم الغالبين واتيناهما الكتاب",
+        "end_time": 981.168,
+        "formatted_timestamp": "16:01",
+        "highlighted_content": null,
+        "id": 23266793,
+        "start_time": 961.414,
+        "url": "https://faqieh.com/ar/media/905365?t=961.414"
+      },
+      {
+        "content": "المستبين. وهديناهما الصراط المستقيم. وتركنا عليهما في الآخرين. سلام على موسى وهارون.",
+        "end_time": 1000.794,
+        "formatted_timestamp": "16:21",
+        "highlighted_content": null,
+        "id": 23266794,
+        "start_time": 981.168,
+        "url": "https://faqieh.com/ar/media/905365?t=981.168"
+      },
+      {
+        "content": "إنا كذلك نجزي المحسنين إنهما من عبادنا المؤمنين وإن إلياس لمن المرسلين إذ قال لقومه ألا تتقون أتدعون بعدا وتذرون أحسن الخالقين",
+        "end_time": 1033.402,
+        "formatted_timestamp": "16:41",
+        "highlighted_content": null,
+        "id": 23266795,
+        "start_time": 1001.67,
+        "url": "https://faqieh.com/ar/media/905365?t=1001.67"
+      },
+      {
+        "content": "الله ربكم ورب آبائكم الأولين فكذبوه فإنهم لمحضرون إلا عباد الله المخلصين وتركنا عليه في الآخرين سلام على إلياسين",
+        "end_time": 1064.058,
+        "formatted_timestamp": "17:13",
+        "highlighted_content": null,
+        "id": 23266796,
+        "start_time": 1033.926,
+        "url": "https://faqieh.com/ar/media/905365?t=1033.926"
+      },
+      {
+        "content": "إنا كذلك نجزي المحسنين إنه من عبادنا المؤمنين \"وإن لوطا لمن المرسلين إذ نجيناه وأهله أجمعين إلا عجوزا في الغابرين ثم دمرنا الآخرين\"",
+        "end_time": 1096.538,
+        "formatted_timestamp": "17:44",
+        "highlighted_content": null,
+        "id": 23266797,
+        "start_time": 1064.646,
+        "url": "https://faqieh.com/ar/media/905365?t=1064.646"
+      },
+      {
+        "content": "وإنكم لتمرون عليهم مصبحين وبالليل أفلا تعقلون وإن يونس لمن المرسلين إذ أبق إلى الفلك المشحون فساهم فكان من المدحضين فالتقمه الحوت وهو منيم فلولا أن",
+        "end_time": 1130.192,
+        "formatted_timestamp": "18:16",
+        "highlighted_content": null,
+        "id": 23266798,
+        "start_time": 1096.87,
+        "url": "https://faqieh.com/ar/media/905365?t=1096.87"
+      },
+      {
+        "content": "إِنَّهُ كَانَ مِنَ الْمُسَبِّحِينَ لَلَبِثَ فِي بَطْنِهِ إِلَى يَوْمِ يُبْعَثُونَ",
+        "end_time": 1146.714,
+        "formatted_timestamp": "18:50",
+        "highlighted_content": null,
+        "id": 23266799,
+        "start_time": 1130.192,
+        "url": "https://faqieh.com/ar/media/905365?t=1130.192"
+      },
+      {
+        "content": "فنبذناه بالعراء وهو سقيم وأنبتنا عليه شجرة من يقطير",
+        "end_time": 1162.266,
+        "formatted_timestamp": "19:07",
+        "highlighted_content": null,
+        "id": 23266800,
+        "start_time": 1147.878,
+        "url": "https://faqieh.com/ar/media/905365?t=1147.878"
+      },
+      {
+        "content": "وأرسلناه إلى مائة ألف أو يزيدون فآمنوا فمتعناهم إلى حين",
+        "end_time": 1176.954,
+        "formatted_timestamp": "19:22",
+        "highlighted_content": null,
+        "id": 23266801,
+        "start_time": 1162.47,
+        "url": "https://faqieh.com/ar/media/905365?t=1162.47"
+      },
+      {
+        "content": "فاستفتهم ألربك البنات ولهم البنون أم خلقنا الملائكة إناثا وهم شاهدون",
+        "end_time": 1194.586,
+        "formatted_timestamp": "19:37",
+        "highlighted_content": null,
+        "id": 23266802,
+        "start_time": 1177.414,
+        "url": "https://faqieh.com/ar/media/905365?t=1177.414"
+      },
+      {
+        "content": "ألا إنهم من إفكهم ليقولون ألا إنهم من إفكهم ليقولون ولد الله وإنهم لكاذبون",
+        "end_time": 1215.898,
+        "formatted_timestamp": "19:55",
+        "highlighted_content": null,
+        "id": 23266803,
+        "start_time": 1195.142,
+        "url": "https://faqieh.com/ar/media/905365?t=1195.142"
+      },
+      {
+        "content": "أصطفى البنات على البنين ما لكم كيف تحكمون أفلا تذكرون أم لكم سلطان مبين فأتوا بكتابكم إن كنتم صادقين",
+        "end_time": 1244.634,
+        "formatted_timestamp": "20:16",
+        "highlighted_content": null,
+        "id": 23266804,
+        "start_time": 1216.038,
+        "url": "https://faqieh.com/ar/media/905365?t=1216.038"
+      },
+      {
+        "content": "وجعلوا بينه وبين الجنة نسبا ولقد علمت الجنة إنهم لمحضرون سبحان الله عما يصفون",
+        "end_time": 1264.346,
+        "formatted_timestamp": "20:45",
+        "highlighted_content": null,
+        "id": 23266805,
+        "start_time": 1245.99,
+        "url": "https://faqieh.com/ar/media/905365?t=1245.99"
+      },
+      {
+        "content": "إلا عباد الله المخلصين فإنكم وما تعبدون ما أنتم عليه بفاتنين إلا من هو صاري الجحيم",
+        "end_time": 1283.648,
+        "formatted_timestamp": "21:04",
+        "highlighted_content": null,
+        "id": 23266806,
+        "start_time": 1264.518,
+        "url": "https://faqieh.com/ar/media/905365?t=1264.518"
+      },
+      {
+        "content": "وما منا إلا له مقام معلوم وإنا لنحن الصاقون وإنا لنحن المسبحون وإن كانوا ليقولون",
+        "end_time": 1303.248,
+        "formatted_timestamp": "21:23",
+        "highlighted_content": null,
+        "id": 23266807,
+        "start_time": 1283.648,
+        "url": "https://faqieh.com/ar/media/905365?t=1283.648"
+      },
+      {
+        "content": "لو أن عندنا ذكرا من الأولين لكنا عباد الله المخلصين",
+        "end_time": 1315.866,
+        "formatted_timestamp": "21:43",
+        "highlighted_content": null,
+        "id": 23266808,
+        "start_time": 1303.248,
+        "url": "https://faqieh.com/ar/media/905365?t=1303.248"
+      },
+      {
+        "content": "فكفروا به فسوف يعلمون ولقد سبقت كلمتنا لعبادنا المرسلين",
+        "end_time": 1329.914,
+        "formatted_timestamp": "21:56",
+        "highlighted_content": null,
+        "id": 23266809,
+        "start_time": 1316.134,
+        "url": "https://faqieh.com/ar/media/905365?t=1316.134"
+      },
+      {
+        "content": "إنهم لهم المنصورون وإن جندنا لهم الغالبون إنهم لهم المنصورون وإن جندنا لهم الغالبون فتول عنهم حتى حين وأبصرهم فسوف يبصرون",
+        "end_time": 1363.13,
+        "formatted_timestamp": "22:10",
+        "highlighted_content": null,
+        "id": 23266810,
+        "start_time": 1330.374,
+        "url": "https://faqieh.com/ar/media/905365?t=1330.374"
+      },
+      {
+        "content": "أفبعذابنا يستعجلون فإذا نزل بساحتهم فساء صلاح المنذرين وتولى عنهم حتى حين",
+        "end_time": 1381.616,
+        "formatted_timestamp": "22:43",
+        "highlighted_content": null,
+        "id": 23266811,
+        "start_time": 1363.238,
+        "url": "https://faqieh.com/ar/media/905365?t=1363.238"
+      },
+      {
+        "content": "وأبصر فسوف يبصرون سبحان ربك رب العزة عما يصفون وسلام على المرسلين",
+        "end_time": 1400.794,
+        "formatted_timestamp": "23:01",
+        "highlighted_content": null,
+        "id": 23266812,
+        "start_time": 1381.616,
+        "url": "https://faqieh.com/ar/media/905365?t=1381.616"
+      },
+      {
+        "content": "والحمد لله رب العالمين قال الله تبارك وتعالى: لقد من الله على المؤمنين اذ بعث فيهم رسولا من انفسهم يتلو عليهم اياته ويزكيهم ويعلمهم الكتاب والحكمه وان كانوا من قبل لفي ضلال مبين. الله تبارك وتعالى اول ما ذكرها من اول ما ذكر من منته ونعمته انه",
+        "end_time": 1430.832,
+        "formatted_timestamp": "23:21",
+        "highlighted_content": null,
+        "id": 23266813,
+        "start_time": 1401.19,
+        "url": "https://faqieh.com/ar/media/905365?t=1401.19"
+      },
+      {
+        "content": "ارسل رسولا يتلو علينا ايات الله تبارك وتعالى ويزكينا بها ويعلمنا الكتاب والحكمه فتلاوه كتاب الله تبارك وتعالى قبل مدارسته والاستماع اليه هذا اصل ينبغي ان يشاع بين الناس فكثير من الناس قد يتدارسون شيئا من القران لكنهم",
+        "end_time": 1450.352,
+        "formatted_timestamp": "23:50",
+        "highlighted_content": null,
+        "id": 23266814,
+        "start_time": 1430.832,
+        "url": "https://faqieh.com/ar/media/905365?t=1430.832"
+      },
+      {
+        "content": "لا يكثرون من تلاوته ومن الاستماع اليه. هذه المحاضره هي مدخل لسوره الصافات ولكني ساحاول ان ادرب الطالب ان شاء الله تبارك وتعالى كيف يدرس السوره من القران وما هي الامور التي ينبغي ان يلاحظها منها بسم الله",
+        "end_time": 1469.872,
+        "formatted_timestamp": "24:10",
+        "highlighted_content": null,
+        "id": 23266815,
+        "start_time": 1450.352,
+        "url": "https://faqieh.com/ar/media/905365?t=1450.352"
+      },
+      {
+        "content": "عند مدرسة السورة في أمران رئيسان تكلمنا عنهما كثيرا وفي أمر يخص السورة الأمر الأول ما يمكن أن نسميه مدخل إيماني للعلم بالقرآن والاهتداء به والثاني علوم أساسية",
+        "end_time": 1489.626,
+        "formatted_timestamp": "24:29",
+        "highlighted_content": null,
+        "id": 23266816,
+        "start_time": 1469.872,
+        "url": "https://faqieh.com/ar/media/905365?t=1469.872"
+      },
+      {
+        "content": "والثالث مفاتيح دراسة السورة، لو نظرنا إلى المدخل الإيماني الثابت هو إخلاص الدين لله",
+        "end_time": 1510.362,
+        "formatted_timestamp": "24:51",
+        "highlighted_content": null,
+        "id": 23266817,
+        "start_time": 1491.654,
+        "url": "https://faqieh.com/ar/media/905365?t=1491.654"
+      },
+      {
+        "content": "يعني أن يكون طلبك للقرآن لله هذا أصل ثابت يهدي به العبد والثاني كثرة سؤال الله",
+        "end_time": 1524.474,
+        "formatted_timestamp": "25:10",
+        "highlighted_content": null,
+        "id": 23266818,
+        "start_time": 1510.534,
+        "url": "https://faqieh.com/ar/media/905365?t=1510.534"
+      },
+      {
+        "content": "أن يفتح عليك من علم القرآن. والثالث تقوى الله. هذه الأمور الثلاثة أعظم مدخل للعلم بكتاب الله، أن يكون طلبك للعلم القرآن لوجه الله.",
+        "end_time": 1544.506,
+        "formatted_timestamp": "25:26",
+        "highlighted_content": null,
+        "id": 23266819,
+        "start_time": 1526.598,
+        "url": "https://faqieh.com/ar/media/905365?t=1526.598"
+      },
+      {
+        "content": "ولذلك قال النبي صلى الله عليه وسلم اول ثلاثه من الناس يقضى عليهم اولهم رجل علمه الله القرآن فقال ماذا عملت فيه؟ قال تعلمت فيك القرآن وعلمته قال كذبت بل تعلمت ليقال هو قارئ وقد قيل في",
+        "end_time": 1564.496,
+        "formatted_timestamp": "25:44",
+        "highlighted_content": null,
+        "id": 23266820,
+        "start_time": 1544.742,
+        "url": "https://faqieh.com/ar/media/905365?t=1544.742"
+      },
+      {
+        "content": "ينبغي ان يكون تعلمك لله تلاوتك لله وحسن صوتك لله وتعليمك لله وقيامك بالقران في صلاه الليل لله والفوائد التي تفتح لك",
+        "end_time": 1579.024,
+        "formatted_timestamp": "26:04",
+        "highlighted_content": null,
+        "id": 23266821,
+        "start_time": 1564.496,
+        "url": "https://faqieh.com/ar/media/905365?t=1564.496"
+      },
+      {
+        "content": "وتحدث بها الناس تقولها لوجه الله هذا اصل اذا لم يكن هذا الاصل فلن يبقى لك هذا العمل فهذا اصل ينبغي ان يكون في كل الاعمال عامه وفي القران خاصه. الثاني كثره دعاء الله لماذا؟ ولا يحيطون بشيء من علمه الا بما شاء.",
+        "end_time": 1598.608,
+        "formatted_timestamp": "26:19",
+        "highlighted_content": null,
+        "id": 23266822,
+        "start_time": 1579.024,
+        "url": "https://faqieh.com/ar/media/905365?t=1579.024"
+      },
+      {
+        "content": "إِلَّا بِمَا شَاءَ فلن يتعلم العبد من القران بقدر ما فيه وانما بقدر ما شاء الله كما ذكر العبد الصالح الخضر لموسى قال اني على علم من علم الله علمنيه لا تعلمه وانت على علم لا اعلمه ولما نقر العصفور نقره قال ما علمي وعلمك لعلم الله الا",
+        "end_time": 1622.544,
+        "formatted_timestamp": "26:38",
+        "highlighted_content": null,
+        "id": 23266823,
+        "start_time": 1598.608,
+        "url": "https://faqieh.com/ar/media/905365?t=1598.608"
+      },
+      {
+        "content": "الا كما نقر هذا العصفور فانت انما تنال من من من علم القران هو بتعليم الله ولذلك ربنا قال الرحمن علم القران وقال للنبي صلى الله عليه وسلم وعلمك ما لم تكن تعلم",
+        "end_time": 1638.202,
+        "formatted_timestamp": "27:02",
+        "highlighted_content": null,
+        "id": 23266824,
+        "start_time": 1622.544,
+        "url": "https://faqieh.com/ar/media/905365?t=1622.544"
+      },
+      {
+        "content": "وكان فضل الله عليك عظيما تقوى الله تقوى الله هي أعظم برهان لانتفاعك بعلم القرآن وأعظم ما يهدي به العبد تقوى الله إن تتقوا الله يجعل لكم فرقانا",
+        "end_time": 1653.434,
+        "formatted_timestamp": "27:18",
+        "highlighted_content": null,
+        "id": 23266825,
+        "start_time": 1638.278,
+        "url": "https://faqieh.com/ar/media/905365?t=1638.278"
+      },
+      {
+        "content": "هذه الأمور هي ثابتة بقدر ما تستزيد منها بقدر ما يفتح عليك. الثاني العلوم الأساسية. أول علم هو العلم باللسان الذي نزل به القرآن لسان العرب.",
+        "end_time": 1668.474,
+        "formatted_timestamp": "27:34",
+        "highlighted_content": null,
+        "id": 23266826,
+        "start_time": 1654.022,
+        "url": "https://faqieh.com/ar/media/905365?t=1654.022"
+      },
+      {
+        "content": "كلما ازددت من علمك بلسان العرب وسنن العرب في الكلام فتح لك في القران ان شاء الله العلم بهدى رسول الله صلى الله عليه وسلم الاحاديث العلم بالاثار لان هدى النبي صلى الله عليه وسلم هو بيان وانزلنا اليك الذكر",
+        "end_time": 1688.912,
+        "formatted_timestamp": "27:49",
+        "highlighted_content": null,
+        "id": 23266827,
+        "start_time": 1669.158,
+        "url": "https://faqieh.com/ar/media/905365?t=1669.158"
+      },
+      {
+        "content": "لتبين للناس ما نزل اليهم كان يبينه صلى الله عليه وسلم ببلاغه وبقوله وعمله وباثار الصحابه. فالصحابه هم المؤمنون الذين نزل القران فيهم ونزل القران يثني عليهم ويذكر خصالهم وهم",
+        "end_time": 1708.432,
+        "formatted_timestamp": "28:08",
+        "highlighted_content": null,
+        "id": 23266828,
+        "start_time": 1688.912,
+        "url": "https://faqieh.com/ar/media/905365?t=1688.912"
+      },
+      {
+        "content": "اعلم الناس به وهم اعظم من حقق الاسلام من امه المسلمين ولذلك ربنا ماذا قال؟ كنتم خير امه اخرجت للناس هذه في سوره ال عمران ذكر الله امما قائمه بالدين ليسوا سواء من اهل الكتاب امه قائمه فربنا قال انتم كنتم خير امه اخرج",
+        "end_time": 1727.952,
+        "formatted_timestamp": "28:28",
+        "highlighted_content": null,
+        "id": 23266829,
+        "start_time": 1708.432,
+        "url": "https://faqieh.com/ar/media/905365?t=1708.432"
+      },
+      {
+        "content": "جت للناس فهم خير امه اخرجت للناس فاعمال الصحابه واقوالهم في كل ابواب الدين اصل في العلم بالقران عندنا ايضا العلم بسيره النبي صلى الله عليه وسلم",
+        "end_time": 1746.234,
+        "formatted_timestamp": "28:47",
+        "highlighted_content": null,
+        "id": 23266830,
+        "start_time": 1727.952,
+        "url": "https://faqieh.com/ar/media/905365?t=1727.952"
+      },
+      {
+        "content": "وعندنا ايضا بعد ذلك كتب التفسير. وهذه الكتب لها مناهج وكلام كثير جدا فيها وكل كتاب له مقاصد وله طريقه في الانتفاع به ربما يكون عندنا محاضره خاصه فكل كتب تكلمت عن اعراب القران وتفسير القران وغريب القران",
+        "end_time": 1767.504,
+        "formatted_timestamp": "29:07",
+        "highlighted_content": null,
+        "id": 23266831,
+        "start_time": 1747.75,
+        "url": "https://faqieh.com/ar/media/905365?t=1747.75"
+      },
+      {
+        "content": "ومشكل القران اصناف تكلمنا قبل ذلك عن كتاب يعني خفي يعني كتاب موجز للدكتور مساعد الطيار حفظه الله اسمه انواع التصنيف في القران هو هذا الكتاب ليس شاملا لكل الاصناف ولكن هو مدخل جيد يبين لك ان العلماء لما صنفوا الكلام عن تفسير القران اكثر",
+        "end_time": 1787.024,
+        "formatted_timestamp": "29:27",
+        "highlighted_content": null,
+        "id": 23266832,
+        "start_time": 1767.504,
+        "url": "https://faqieh.com/ar/media/905365?t=1767.504"
+      },
+      {
+        "content": "من ذلك في امثال القران واحكام القران وايمان القران مشكل القران وهكذا ناتي بقى للسوره التي نريد ان ندرسها اولا انت عندك اول شيء ينبغي ان تساله هو زمنها وفيما",
+        "end_time": 1806.272,
+        "formatted_timestamp": "29:47",
+        "highlighted_content": null,
+        "id": 23266833,
+        "start_time": 1787.024,
+        "url": "https://faqieh.com/ar/media/905365?t=1787.024"
+      },
+      {
+        "content": "وفي من نزلت السورة هذا الامر مهم جدا يعني عندك اما قبل الهجره قبل الهجره او بعدها ويمكن ان يكون بعضها نزل قبل وبعضها نزل بعد بعد ذلك عندك مطلع السوره كما ان الشهور تعرف باهلتها فكذلك السور تعرف بمطالعها مطلع السوره هذا امر اساسي",
+        "end_time": 1830.8,
+        "formatted_timestamp": "30:06",
+        "highlighted_content": null,
+        "id": 23266834,
+        "start_time": 1806.272,
+        "url": "https://faqieh.com/ar/media/905365?t=1806.272"
+      },
+      {
+        "content": "اساسي في النظر الى السوره ايضا عندك اكثر امر تكرر في السوره كلمه تكرر احسن احنا نخليها ثني ذكره لان هذا هو الكلمه التي جاءت في القران مثاني تثنيه ما ثني ذكره اكثر ما ذكر احنا لو قرانا مثلا سوره",
+        "end_time": 1850.32,
+        "formatted_timestamp": "30:30",
+        "highlighted_content": null,
+        "id": 23266835,
+        "start_time": 1830.8,
+        "url": "https://faqieh.com/ar/media/905365?t=1830.8"
+      },
+      {
+        "content": "هود سنجد في سوره هود كلمه البينه اكثر ما ذكر تمام افمن كان على بينه من ربه ويتلوه شاهد منه وكذلك يا هود ما جئتنا ببينه وهكذا ايات كثيره جدا ارايتم ان كنت على بينه من ربي قالها نوح وقالها صالح وكذلك ذكرها شعيب عليه السلام فاكثر",
+        "end_time": 1869.84,
+        "formatted_timestamp": "30:50",
+        "highlighted_content": null,
+        "id": 23266836,
+        "start_time": 1850.32,
+        "url": "https://faqieh.com/ar/media/905365?t=1850.32"
+      },
+      {
+        "content": "ما ثني ذكره في السوره من الكلمات سواء من الكلمات او من الامور يعني ربنا تكلم عن اخلاص العباده مثلا طيب عندك ايضا من اهم الامور فيها ما جاء عن الله العلم بالله",
+        "end_time": 1883.824,
+        "formatted_timestamp": "31:09",
+        "highlighted_content": null,
+        "id": 23266837,
+        "start_time": 1869.84,
+        "url": "https://faqieh.com/ar/media/905365?t=1869.84"
+      },
+      {
+        "content": "هذا تكلمنا عنه في المحاضره التي كانت قبل الجمعه. العلم بالله واسمائه وافعاله ومحامده كل علم لله. ايضا الكلام عن رسول الله صلى الله عليه وسلم. خطاب الله للنبي صلى الله عليه وسلم في اول السوره ووسطها وفي اخرها. كذلك الكلام عن خصال المؤمنين.",
+        "end_time": 1903.6,
+        "formatted_timestamp": "31:23",
+        "highlighted_content": null,
+        "id": 23266838,
+        "start_time": 1883.824,
+        "url": "https://faqieh.com/ar/media/905365?t=1883.824"
+      },
+      {
+        "content": "الكلام عن الكفار الأقوال والأفعال في الدنيا والاخره. ماذا كانوا يقولون في الدنيا وماذا سيقولون في الاخره؟ كذلك المحكمات المحكمات القواعد لا يحق المكر السيء الا باهله من يتق الله يجعل له مخرجا لا يهدي كيد الخائنين لا يصلح عمل المفسدين امور كثيره جدا ايضا المقابلات يعني عندنا مثلا ربنا تبارك وتعالى مثلا يقول افمن",
+        "end_time": 1931.184,
+        "formatted_timestamp": "31:43",
+        "highlighted_content": null,
+        "id": 23266839,
+        "start_time": 1903.6,
+        "url": "https://faqieh.com/ar/media/905365?t=1903.6"
+      },
+      {
+        "content": "أن أفمن كان مؤمنا كمن كان فاسقا لا يستوون من الناس من يعجبك قوله في الحياة الدنيا ويشهد الله على ما في قلبه وهو الد الخصام ثم يقول ومن الناس من يشري نفسه ابتغاء مرضاه الله احيانا يقول من الناس من يعبد الله على حرف في مقابل وبشر المخبتين فهذه المقابلات عظيمه جدا",
+        "end_time": 1950.704,
+        "formatted_timestamp": "32:11",
+        "highlighted_content": null,
+        "id": 23266840,
+        "start_time": 1931.184,
+        "url": "https://faqieh.com/ar/media/905365?t=1931.184"
+      },
+      {
+        "content": "ايضا عندنا يعني احنا ذكرنا اكثر من اكثر من 25 علما من العلوم التي نطلبها من السوره. نحن لا نريد ان نطيل في هذا، اريد منك ان تستحضر كل ما ذكرته في المحاضره الاولى. الان نحن لما ندخل على سوره الصافات.",
+        "end_time": 1969.69,
+        "formatted_timestamp": "32:30",
+        "highlighted_content": null,
+        "id": 23266841,
+        "start_time": 1950.704,
+        "url": "https://faqieh.com/ar/media/905365?t=1950.704"
+      },
+      {
+        "content": "لا بد أن تعلم أن العبد ياخذ من علم السوره بقدر ما فتح الله له وبقدر استعداده هو فكلما كثرت خلفيات طالب علم القران ظهر له من السوره ما لم يظهر لغيره ممن ليس عنده ذلك فمثلا الذي كان",
+        "end_time": 1992.848,
+        "formatted_timestamp": "32:50",
+        "highlighted_content": null,
+        "id": 23266842,
+        "start_time": 1970.534,
+        "url": "https://faqieh.com/ar/media/905365?t=1970.534"
+      },
+      {
+        "content": "عالما بلسان العرب لا شك انه سينتبه لدقائق في لسان العرب قد لا تخطر على بال غيره طيب الذي مثلا لم يعلم سيره النبي صلى الله عليه وسلم فهو لن يهتم بزمن السوره ولن يفرق بين الخطاب الذي",
+        "end_time": 2012.368,
+        "formatted_timestamp": "33:12",
+        "highlighted_content": null,
+        "id": 23266843,
+        "start_time": 1992.848,
+        "url": "https://faqieh.com/ar/media/905365?t=1992.848"
+      },
+      {
+        "content": "ربنا يتكلم فيه عن المؤمنين كافراد من الناس من يعبد الله على حرف من الناس من يقول امنا بالله جاء رجل من اقصى المدينه وبين القران المدني الذي يقول يا ايها الذين امنوا يتكلم عن مسلمين صار لهم حكم وصار لهم مدينه ويجاهدون في سبيل الله فهذا",
+        "end_time": 2031.888,
+        "formatted_timestamp": "33:32",
+        "highlighted_content": null,
+        "id": 23266844,
+        "start_time": 2012.368,
+        "url": "https://faqieh.com/ar/media/905365?t=2012.368"
+      },
+      {
+        "content": "هذه الملاحظه متى ستاتيك اذا كنت مهتما بسيره النبي صلى الله عليه وسلم. طيب اذا كنت انت عالما بالاحاديث النبويه فلا شك انك ستتعلم هذا القران عمليا لان النبي صلى الله عليه وسلم بين هذا القران بعمله بعمله",
+        "end_time": 2051.408,
+        "formatted_timestamp": "33:51",
+        "highlighted_content": null,
+        "id": 23266845,
+        "start_time": 2031.888,
+        "url": "https://faqieh.com/ar/media/905365?t=2031.888"
+      },
+      {
+        "content": "اقيموا الصلاه اتوا الزكاه بماذا يؤمنون بماذا يكفرون ولذلك ربنا ذكر فمن يكفر بالطاغوت ويؤمن بالله يبقى هذه ايضا كلما كثرت طيب تصور بقى انك انت في عندك خلفيه اخرى علمك علمك بكتب اهل الكتاب وما حصل فيها من تحريف مثلا",
+        "end_time": 2070.928,
+        "formatted_timestamp": "34:11",
+        "highlighted_content": null,
+        "id": 23266846,
+        "start_time": 2051.408,
+        "url": "https://faqieh.com/ar/media/905365?t=2051.408"
+      },
+      {
+        "content": "تعرفون ان كل العلماء من المفسرين الذين اعتنوا بكتب السابقين ولاحظوا ما حصل فيها من تحريف يبصرون من عظمه القران واياته وبراهينه ما لا يبصره غيرهم",
+        "end_time": 2088.858,
+        "formatted_timestamp": "34:30",
+        "highlighted_content": null,
+        "id": 23266847,
+        "start_time": 2070.928,
+        "url": "https://faqieh.com/ar/media/905365?t=2070.928"
+      },
+      {
+        "content": "لماذا؟ لأنه هو يعلم أن الله تبارك وتعالى لما ذكر هذه التفصيلة في هذه السورة فهو يبطل كلام هؤلاء في التوراة أو في الإنجيل",
+        "end_time": 2101.376,
+        "formatted_timestamp": "34:48",
+        "highlighted_content": null,
+        "id": 23266848,
+        "start_time": 2088.902,
+        "url": "https://faqieh.com/ar/media/905365?t=2088.902"
+      },
+      {
+        "content": "كما سياتي معنا مثلا في القصه المشهوره التي ما كان ينبغي ان يختلف فيها احد ان الذي راى ابراهيم انه سيذبحه هو اسماعيل ما كان ينبغي ابدا ان يمتري احد فيها لها اكثر من 20 حجه فكيف ينتشر في كثير من كتب التفسير حتى في تفسير الطبري الذي",
+        "end_time": 2121.104,
+        "formatted_timestamp": "35:01",
+        "highlighted_content": null,
+        "id": 23266849,
+        "start_time": 2101.376,
+        "url": "https://faqieh.com/ar/media/905365?t=2101.376"
+      },
+      {
+        "content": "سنقراه ان الذبيح هو اسحاق، كيف هذا؟ هذا دخل عليه من اهل الكتاب لان هذا اعظم من اعظم التحريفات في هذا الكتاب لانهم ظنوا ان يكون هذا الفضل لاسماعيل وان ارادوا ان يكون هذا الفضل لاسحاق لانه اسحاق والد يعقوب وهم ابناء اسرائيل فاهم؟ فانت",
+        "end_time": 2140.624,
+        "formatted_timestamp": "35:21",
+        "highlighted_content": null,
+        "id": 23266850,
+        "start_time": 2121.104,
+        "url": "https://faqieh.com/ar/media/905365?t=2121.104"
+      },
+      {
+        "content": "كلما اتسع علمك بالمذاهب الباطله وبالتحريف الذي حصل عند اهل الكتاب تبصر من الايات ما لا يبصره غيرك تمام ولذلك مثلا كما ذكرت لكم كمثال واحد لما ياتي في اكثر من اربع مواضع من التوراه ان اليهود لم",
+        "end_time": 2160.144,
+        "formatted_timestamp": "35:40",
+        "highlighted_content": null,
+        "id": 23266851,
+        "start_time": 2140.624,
+        "url": "https://faqieh.com/ar/media/905365?t=2140.624"
+      },
+      {
+        "content": "يلتزم بالتوراه لان التوراه كانت مكتوبه على احجار ثم كسرت هذه الاحجار. هذه المعلومه انت لما تقراه في هذه الكتب طبعا ليس معنى كلامي يا شباب ان انا اقول ان اي واحد يقرا في هذه الكتب انا فقط ابين لك كما نفس الطريقه هنا ان ليس اي واحد لمجرد انه درس الفعل والفعل",
+        "end_time": 2179.664,
+        "formatted_timestamp": "36:00",
+        "highlighted_content": null,
+        "id": 23266852,
+        "start_time": 2160.144,
+        "url": "https://faqieh.com/ar/media/905365?t=2160.144"
+      },
+      {
+        "content": "المفعول به كده بقى عالما بلسان العرب لا هذا ليس لسان العرب يا شباب هذا هذه السليقه اللي هي النحو موقع الكلمه في الاعراب هذا مش لسان العرب هذا يعني شيء نقطه انما لسان العرب هي سنه العرب في الكلام كيف كانوا يتكلمون فهمنا فنفس الشيء انا لا اقصد من ذلك ان الطالب يبتدئ بهذا لا",
+        "end_time": 2199.184,
+        "formatted_timestamp": "36:19",
+        "highlighted_content": null,
+        "id": 23266853,
+        "start_time": 2179.664,
+        "url": "https://faqieh.com/ar/media/905365?t=2179.664"
+      },
+      {
+        "content": "ولكن الطالب الذي تتسع خلفياته في لسان العرب وفي السيره وفي الاحاديث النبويه وفي اثار الصحابه وفي علوم الحديث وفي اصول الفقه وفي القراءه في المذاهب الباطله او في الكتب التي حرفت لا شك انه سيبصر هذا فانت لما تقرا هذا ثم تقرا قول الله تبارك وتعالى في سوره الاعراف ولما",
+        "end_time": 2223.12,
+        "formatted_timestamp": "36:39",
+        "highlighted_content": null,
+        "id": 23266854,
+        "start_time": 2199.184,
+        "url": "https://faqieh.com/ar/media/905365?t=2199.184"
+      },
+      {
+        "content": "ما سكت عن موسى الغضب اخذ الالواح وفي نسختها هدى ورحمه للذين هم لربهم يرهبون ستعلم ان هذا تكذيب لهم في ان التوراه كانت على احجار وكسرت يبقى اذا هل انت كنت يمكن ستفهم هذا دون هذه التفصيله؟ لا فكلما كثرت خلفياتك",
+        "end_time": 2242.64,
+        "formatted_timestamp": "37:03",
+        "highlighted_content": null,
+        "id": 23266855,
+        "start_time": 2223.12,
+        "url": "https://faqieh.com/ar/media/905365?t=2223.12"
+      },
+      {
+        "content": "كلما ظهر لك من السوره ما لم يكن يظهر لك لو لو لم يكن عندك هذا العلم يبقى هي الفكره بقى عندنا هنا شباب انا ساشبه لك هذا لاحظوا شوفوا المطر قد ايه شوفوا المطر اعتبروا انه كل هذا مطر بس انت هذا هو واديك فقط هذا هو الوادي ما",
+        "end_time": 2262.16,
+        "formatted_timestamp": "37:22",
+        "highlighted_content": null,
+        "id": 23266856,
+        "start_time": 2242.64,
+        "url": "https://faqieh.com/ar/media/905365?t=2242.64"
+      },
+      {
+        "content": "مهما كان المطر غزيرا ما الذي سيبقى في واديك؟ هو هذا فقط ولذلك قال فسالت اوديه بقدرها انزل من السماء ماء ولذلك النبي صلى الله عليه وسلم قال مثل ما بعثني الله به من الهدى والعلم كمثل الغيث الكثير",
+        "end_time": 2281.914,
+        "formatted_timestamp": "37:42",
+        "highlighted_content": null,
+        "id": 23266857,
+        "start_time": 2262.16,
+        "url": "https://faqieh.com/ar/media/905365?t=2262.16"
+      },
+      {
+        "content": "اصاب ارضا فذكر ان هذا نقاء صحيح ارض نقيه قبلت الماء لكن كم قبلت من الماء كم قبلت الارض من الماء هذا بقدر واديها بقدر اتساعه وعمقه وبقدر طهارته يبقى انت عندك اتساع وعمق وطهاره وطيب يبقى",
+        "end_time": 2301.776,
+        "formatted_timestamp": "38:02",
+        "highlighted_content": null,
+        "id": 23266858,
+        "start_time": 2282.022,
+        "url": "https://faqieh.com/ar/media/905365?t=2282.022"
+      },
+      {
+        "content": "تؤتي اكلها كل حين باذن ربها يبقى هذا النقاء هذا يمثله هذا الجزء الاول هذا هو النقاء لكن الاتساع هذا خلفيات هذه العلم",
+        "end_time": 2315.36,
+        "formatted_timestamp": "38:21",
+        "highlighted_content": null,
+        "id": 23266859,
+        "start_time": 2301.776,
+        "url": "https://faqieh.com/ar/media/905365?t=2301.776"
+      },
+      {
+        "content": "وهذه المطالب التي تدخل انت بها كانك انت معك مجموعه حقائب وانت داخل هذه الحقيبه الاقلام هذه الدفاتر هذه لكذا وهذه لكذا الخضروات الفواكه كلما كثرت حقائبك جمعت اكثر من غيرك يبقى اذا انت لما تدخل على السوره لابد",
+        "end_time": 2335.088,
+        "formatted_timestamp": "38:35",
+        "highlighted_content": null,
+        "id": 23266860,
+        "start_time": 2315.36,
+        "url": "https://faqieh.com/ar/media/905365?t=2315.36"
+      },
+      {
+        "content": "بد ان يكون عندك اسئله كثيره جدا متى نزلت؟ في من نزلت؟ لماذا سميت بالصفات؟ لماذا تسمى بالعنكبوت؟ البقره ال عمران النساء الفرقان لماذا؟ طالب العلم يسال عن لماذا؟ فكلما كثرت اسئلتك طلبت الجواب والطالب بصير.",
+        "end_time": 2354.608,
+        "formatted_timestamp": "38:55",
+        "highlighted_content": null,
+        "id": 23266861,
+        "start_time": 2335.088,
+        "url": "https://faqieh.com/ar/media/905365?t=2335.088"
+      },
+      {
+        "content": "يعني تصوروا يا شباب لو انا ماشي الان في انا ماشي في هذا المسجد فلا انتبه للتحت لكن اذا ضاع مني شيء وانا ابحث عنه يبقى انا سأبصره يبقى بقدر ما تطلب تبصر تمام فاحنا لما ندخل على سوره الصافات اول ما يقابلنا زمنها هي سوره مكيه بالاتفاق",
+        "end_time": 2374.352,
+        "formatted_timestamp": "39:14",
+        "highlighted_content": null,
+        "id": 23266862,
+        "start_time": 2354.608,
+        "url": "https://faqieh.com/ar/media/905365?t=2354.608"
+      },
+      {
+        "content": "لكن خلونا ننظر في في اسم السوره الصافات هو اول كلمه جاءت فيها يعني انت اسم السوره هذا بحث يا شباب اسماء سور القران بحث عظيم قد يعني تسمى السوره باسم ولم يذكر هذا الاسم في السوره مثل ماذا يا شباب سوره الاخلاص تمام هي سوره",
+        "end_time": 2394.096,
+        "formatted_timestamp": "39:34",
+        "highlighted_content": null,
+        "id": 23266863,
+        "start_time": 2374.352,
+        "url": "https://faqieh.com/ar/media/905365?t=2374.352"
+      },
+      {
+        "content": "قل هو الله احد الله الصمد وغيرها تمام السوره قد تسمى بحرف صاد قاف قد تسمى السوره مثلا مريم مع اني ذكر فيها انبياء اخرون صح سوره يوسف سوره يونس لم يذكر فيها يونس انما ذكر فيها قوم يونس فهذا سؤال لابد ان يخطر ببالك",
+        "end_time": 2413.744,
+        "formatted_timestamp": "39:54",
+        "highlighted_content": null,
+        "id": 23266864,
+        "start_time": 2394.096,
+        "url": "https://faqieh.com/ar/media/905365?t=2394.096"
+      },
+      {
+        "content": "يعني ما وجه تسميه هذه السوره بهذا الاسم واضح كده طيب احنا طبعا لن نتكلم عن هذه حد يا شباب مع حاجه نمسح بها ايوه هات من هنا لا لا هات نمسح خفيفا سريعا",
+        "end_time": 2428.666,
+        "formatted_timestamp": "40:13",
+        "highlighted_content": null,
+        "id": 23266865,
+        "start_time": 2413.744,
+        "url": "https://faqieh.com/ar/media/905365?t=2413.744"
+      },
+      {
+        "content": "طيب لما ناتي ننظر الى السوره يا شباب خلاص هذا الاسم نحن هذه الاسئله سنفجرها الان لكن الاجوبه سنعرفها ان شاء الله في الدرس والصافات صفا خلينا نبدا بدايه كالتالي نبدا السوره هكذا عندنا قسم والصافات صفا",
+        "end_time": 2451.61,
+        "formatted_timestamp": "40:31",
+        "highlighted_content": null,
+        "id": 23266866,
+        "start_time": 2431.622,
+        "url": "https://faqieh.com/ar/media/905365?t=2431.622"
+      },
+      {
+        "content": "فالزاجرات زجرا فالتاليات ذكرى هذا ربنا أقسم به على ماذا إن ربكم إن إلهكم لواحد لاحظوا هذا",
+        "end_time": 2469.85,
+        "formatted_timestamp": "40:51",
+        "highlighted_content": null,
+        "id": 23266867,
+        "start_time": 2451.75,
+        "url": "https://faqieh.com/ar/media/905365?t=2451.75"
+      },
+      {
+        "content": "يبقى اول علم جاءنا في هذه السوره اسم السوره مطلعها هذا المطلع يشبه الهلال اول ما نشوف الهلال عرفنا الشهر اول ما ننظر الى مطلع السوره نبصر ان السوره تتكلم عن الصفات قلنا ان فيها خلاف ولكن الصواب ان هم الملائكه فاذا ربنا",
+        "end_time": 2489.904,
+        "formatted_timestamp": "41:10",
+        "highlighted_content": null,
+        "id": 23266868,
+        "start_time": 2470.15,
+        "url": "https://faqieh.com/ar/media/905365?t=2470.15"
+      },
+      {
+        "content": "يتكلم هنا عن الملئ الاعلى عندك المرسلات والنازعات في سور تتكلم في مطلعها عن الملائكه في سور تبدا قاف والقران المجيد ذلك الكتاب لا ريب فيه احسب الناس ان يتركوا ان يقولوا امنا وهم لا يفتنون يا ايها الناس اتقوا ربكم ان زلزله الساعه صح",
+        "end_time": 2509.424,
+        "formatted_timestamp": "41:29",
+        "highlighted_content": null,
+        "id": 23266869,
+        "start_time": 2489.904,
+        "url": "https://faqieh.com/ar/media/905365?t=2489.904"
+      },
+      {
+        "content": "اقترب للناس حسابهم مطلع السوره كيف لا يكون مؤثرا في فهمي للسوره وفي علمي بها كيف لا يكون؟ طيب اذا عندنا ربنا اقسم بالصافات لم يقسم بالملائكه لا الحمد لله فاطر السماوات والارض جاء للملائكه رسلا لا ليس المراد هنا الكلام هنا عن اشياء خاصه",
+        "end_time": 2528.944,
+        "formatted_timestamp": "41:49",
+        "highlighted_content": null,
+        "id": 23266870,
+        "start_time": 2509.424,
+        "url": "https://faqieh.com/ar/media/905365?t=2509.424"
+      },
+      {
+        "content": "في الملائكه صافات زاجرات تاليات اقسم بماذا واقسم على ماذا هذا اول سؤال اقسم بماذا وعلى ماذا ان رب ان الهكم لواحد ربوه",
+        "end_time": 2546.49,
+        "formatted_timestamp": "42:08",
+        "highlighted_content": null,
+        "id": 23266871,
+        "start_time": 2528.944,
+        "url": "https://faqieh.com/ar/media/905365?t=2528.944"
+      },
+      {
+        "content": "اذا هذا المقسم عليه ستاتي حججه واياته الان حججه واياته. ان الهكم لواحد هذا امر متفق عليه في السوره او متنازع فيه؟ متنازع فيه ولذلك ابراهيم عليه السلام ماذا سيقول لقومه؟ ايفكن الهه دون الله تريدون؟ ماذا يقول الياس؟",
+        "end_time": 2566.576,
+        "formatted_timestamp": "42:26",
+        "highlighted_content": null,
+        "id": 23266872,
+        "start_time": 2546.662,
+        "url": "https://faqieh.com/ar/media/905365?t=2546.662"
+      },
+      {
+        "content": "ماذا يقول؟ اتدعون بعلا وتذرون احسن الخالقين؟ اذا هذا امر في السوره متنازع فيه الان يبقى لابد ان تقيم السوره براهينه واياته وحججه هذا لازم لا يمكن ان يامر الله احدا بالايمان بشيء الا ويقيم براهينه فالان ان الهكم لواحد هذه",
+        "end_time": 2586.256,
+        "formatted_timestamp": "42:46",
+        "highlighted_content": null,
+        "id": 23266873,
+        "start_time": 2566.576,
+        "url": "https://faqieh.com/ar/media/905365?t=2566.576"
+      },
+      {
+        "content": "البراهين رب السماوات والأرض وما بينهما ورب المشارق ربو إن إلهكم ربو",
+        "end_time": 2597.056,
+        "formatted_timestamp": "43:06",
+        "highlighted_content": null,
+        "id": 23266874,
+        "start_time": 2586.256,
+        "url": "https://faqieh.com/ar/media/905365?t=2586.256"
+      },
+      {
+        "content": "إذا الكلمة الكلام عن أن الله هو الرب وكلمة الرب تدل على أنه الخالق الذي يدبر يملك الضر والنفع وهو القائم عليها",
+        "end_time": 2608.378,
+        "formatted_timestamp": "43:17",
+        "highlighted_content": null,
+        "id": 23266875,
+        "start_time": 2597.056,
+        "url": "https://faqieh.com/ar/media/905365?t=2597.056"
+      },
+      {
+        "content": "إن إلهكم لواحد رب السماوات والأرض وما بينهما ورب المشارق لاحظ هو الكلام أولا كان على الإيه كان عن الملأ الأعلى",
+        "end_time": 2620.144,
+        "formatted_timestamp": "43:28",
+        "highlighted_content": null,
+        "id": 23266876,
+        "start_time": 2608.71,
+        "url": "https://faqieh.com/ar/media/905365?t=2608.71"
+      },
+      {
+        "content": "ذكر الله سبحانه وتعالى عبادتهم يصفون لله صفا هذا يدل على ان هؤلاء الملائكه عباد مكرمون هم عباد لله ليسوا معبودين هم عباد لله قائمون لامر الله كما قال الله سبحانه وتعالى بل عباد مكرمون لا يسبقونه بالقول وهم بامره",
+        "end_time": 2639.888,
+        "formatted_timestamp": "43:40",
+        "highlighted_content": null,
+        "id": 23266877,
+        "start_time": 2620.144,
+        "url": "https://faqieh.com/ar/media/905365?t=2620.144"
+      },
+      {
+        "content": "يعملون ايات كثيره جدا تاتي في الثناء عن الملائكه وعن عباده الملائكه هذا جاء كثيرا وذكر اعمالهم رب السماوات والارض وما بينهما ورب المشارق انا زينا السماء الدنيا الان ربنا يتكلم عن ماذا عن تزيين وعن حفظ يبقى هذه السوره هي تكلمت",
+        "end_time": 2659.408,
+        "formatted_timestamp": "43:59",
+        "highlighted_content": null,
+        "id": 23266878,
+        "start_time": 2639.888,
+        "url": "https://faqieh.com/ar/media/905365?t=2639.888"
+      },
+      {
+        "content": "عن الملئ الاعلى وعن امور بالنسبه لنا غيب، هل نحن راينا هذا؟ غيب، لكن الله يبين لنا ان من في السماوات يعبدونه تبارك وتعالى ويعظمونه ويطيعون امره وهو ربهم وكذلك زينا انا انا زينا السماء الدنيا بزينه",
+        "end_time": 2678.928,
+        "formatted_timestamp": "44:19",
+        "highlighted_content": null,
+        "id": 23266879,
+        "start_time": 2659.408,
+        "url": "https://faqieh.com/ar/media/905365?t=2659.408"
+      },
+      {
+        "content": "للكواكب وحفظا يبقى عندنا تزيين وعندنا حفظ هذا يدل على الاحكام الذي احسن كل شيء خلقه فاذا السوره هي انت الان احنا لم نتكلم عن تفسير الان خالص يعني لم نتكلم احنا بنتكلم فقط كيف نسير زي ما تكون رحله في السوره انت في رحله الان",
+        "end_time": 2698.448,
+        "formatted_timestamp": "44:38",
+        "highlighted_content": null,
+        "id": 23266880,
+        "start_time": 2678.928,
+        "url": "https://faqieh.com/ar/media/905365?t=2678.928"
+      },
+      {
+        "content": "كل هذه الدقائق سياتي الكلام عنها ان شاء الله. إنا زينا السماء الدنيا بزينة الكواكب وحفظا من كل شيطان مارد اذا هذا الملأ الاعلى محفوظ وحفظا من كل شيطان مارد اللي هو يعتبر يعني هو اعلى لاحظوا يا شباب السوره اصلا",
+        "end_time": 2718.048,
+        "formatted_timestamp": "44:58",
+        "highlighted_content": null,
+        "id": 23266881,
+        "start_time": 2698.448,
+        "url": "https://faqieh.com/ar/media/905365?t=2698.448"
+      },
+      {
+        "content": "انت حتى تفهم السوره انظر الى الامور التي تكررت ليس فقط الكلمات. الان نحن ربنا يتكلم عن مضلين فانكم وما تعبدون ما انتم عليه بفاتنين فالكلام هنا عن المضلين. ما هو اقوى المضل؟ اقوى المضلين هو الشيطان والمرده من",
+        "end_time": 2737.648,
+        "formatted_timestamp": "45:18",
+        "highlighted_content": null,
+        "id": 23266882,
+        "start_time": 2718.048,
+        "url": "https://faqieh.com/ar/media/905365?t=2718.048"
+      },
+      {
+        "content": "الشياطين شيطان مارد فربنا يقول هذه السماء محفوظه وحفظا من كل شيطان مارد لا يستمعون الى الملئ الاعلى ويقذفون من كل جانب دحورا ولهم عذاب واصب الا من خطف الخطف فاتباعه شهاب ثاقب هذا يدل على الحفظ حفظ السماوات وحفظ الوحي وتكذيب للمشركين ان الذي",
+        "end_time": 2757.168,
+        "formatted_timestamp": "45:37",
+        "highlighted_content": null,
+        "id": 23266883,
+        "start_time": 2737.648,
+        "url": "https://faqieh.com/ar/media/905365?t=2737.648"
+      },
+      {
+        "content": "يتنزل على النبي صلى الله عليه وسلم هو شيطان رجيم هذا جاء كثيرا شوفوا الانتقال يا شباب شوفوا الانتقال الا من خطف الخطفه فاتبعه شهاب ثاقب اول امر سياتي للنبي صلى الله عليه وسلم ما هو فاستفتهم الان فاستفتهم هذه ستاتي في موضعين",
+        "end_time": 2776.688,
+        "formatted_timestamp": "45:57",
+        "highlighted_content": null,
+        "id": 23266884,
+        "start_time": 2757.168,
+        "url": "https://faqieh.com/ar/media/905365?t=2757.168"
+      },
+      {
+        "content": "هذان الموضعان من اهم ما نزلت به السوره فاستفتهم اهم اهم اشد خلقا هم هذا لازم اعرف الضمائر تعود على من الضمائر تعود على مشركي قريش الذين ينازعونك في كل ما جاء في السوره طيب اهم اشد خلقا ام من خلق",
+        "end_time": 2796.208,
+        "formatted_timestamp": "46:16",
+        "highlighted_content": null,
+        "id": 23266885,
+        "start_time": 2776.688,
+        "url": "https://faqieh.com/ar/media/905365?t=2776.688"
+      },
+      {
+        "content": "انا خلقناهم من طين لازم، هذه الكلمه وحدها تدل على امور كثيره. اولا ما ما فوق هذه الكلمه يدل على ان الله رب السماوات والارض وانه اله واحد يدل كذلك على تعظيم الله يدل على احكام خلقه واحسانه صنع الله صنع الله الذي اتقن كل شيء يدل كذلك",
+        "end_time": 2815.728,
+        "formatted_timestamp": "46:36",
+        "highlighted_content": null,
+        "id": 23266886,
+        "start_time": 2796.208,
+        "url": "https://faqieh.com/ar/media/905365?t=2796.208"
+      },
+      {
+        "content": "على قدره الله على البعث وهذا مهم جدا اهم اشد خلقا ام من خلقنا ام من خلقنا يعود على كل هذا ويدل ايضا على ان الله خلق الخلق النشاه الاولى انا خلقناهم من طين لازب هذا ربنا يبين انه ابتدا خلقهم من طين فهو قادر على احياء",
+        "end_time": 2835.248,
+        "formatted_timestamp": "46:55",
+        "highlighted_content": null,
+        "id": 23266887,
+        "start_time": 2815.728,
+        "url": "https://faqieh.com/ar/media/905365?t=2815.728"
+      },
+      {
+        "content": "تمام انا خلقناهم من طين لازب لاحظوا كيف تحصل انتقالات في السوره الان سياتي امر اخر ما هو بل عجبت او عجبت ويسخرون قراءتان",
+        "end_time": 2851.226,
+        "formatted_timestamp": "47:15",
+        "highlighted_content": null,
+        "id": 23266888,
+        "start_time": 2835.248,
+        "url": "https://faqieh.com/ar/media/905365?t=2835.248"
+      },
+      {
+        "content": "بل عجبت ويسخرون يبقى الان ربنا بيتكلم عن حال النبي صلى الله عليه وسلم تجاه هؤلاء الذين جاءهم بكل هذه الايات البينات ومع ذلك هم ليسوا فقط كفروا هم يسخرون من هنا سينتقل الكلام عن هؤلاء اول شيء",
+        "end_time": 2871.568,
+        "formatted_timestamp": "47:31",
+        "highlighted_content": null,
+        "id": 23266889,
+        "start_time": 2851.814,
+        "url": "https://faqieh.com/ar/media/905365?t=2851.814"
+      },
+      {
+        "content": "يسخرون عد وإذا ذكروا لا يذكرون وإذا رأوا آية يستسخرون وقالوا إن هذا إلا سحر مبين",
+        "end_time": 2883.77,
+        "formatted_timestamp": "47:51",
+        "highlighted_content": null,
+        "id": 23266890,
+        "start_time": 2871.568,
+        "url": "https://faqieh.com/ar/media/905365?t=2871.568"
+      },
+      {
+        "content": "أئذا متنا سحر مبين هذا تكملته أئذا متنا وكنا ترابا وعظاما أئنا لمبعوثون أو آباؤنا الأولون ربنا علمه أن يجيبهم قل نعم",
+        "end_time": 2896.442,
+        "formatted_timestamp": "48:03",
+        "highlighted_content": null,
+        "id": 23266891,
+        "start_time": 2883.91,
+        "url": "https://faqieh.com/ar/media/905365?t=2883.91"
+      },
+      {
+        "content": "وانتم داخرون انتقل الكلام هنا عن حال هؤلاء في الاخره فانما هي زجره واحده فاذا هم ينظرون وقالوا يا ويلنا هذا يوم الدين هذا يوم الدين تذكرك بماذا؟ انا لمدينون هذا يوم الحساب تفاجاوا ان في حساب لم يكن",
+        "end_time": 2916.304,
+        "formatted_timestamp": "48:16",
+        "highlighted_content": null,
+        "id": 23266892,
+        "start_time": 2896.55,
+        "url": "https://faqieh.com/ar/media/905365?t=2896.55"
+      },
+      {
+        "content": "تصور ان في حساب ولذلك ربنا يقول اكذبتم باياتي ولم تحيطوا بها علما ام ماذا كنتم تعملون؟ ايحسب الانسان ان يترك سدى فاكر انك مش هتتحاسب على كل هذا؟ فتفاجؤوا يا ويلنا هذا يوم الدين هذا يوم الدين هذه اول ما تتذكرها تتذكر موضعين واحد",
+        "end_time": 2935.856,
+        "formatted_timestamp": "48:36",
+        "highlighted_content": null,
+        "id": 23266893,
+        "start_time": 2916.304,
+        "url": "https://faqieh.com/ar/media/905365?t=2916.304"
+      },
+      {
+        "content": "الموضع الاول لما ربنا قال وقفوا هم انهم مسؤولون هو كان فاكر ان هو لن يسال لن يسال عن شيء لا ربنا قال ينبئ الانسان يومئذ بما قدم واخر طيب والموضع الثاني يا شباب قال قائل منهم اني كان",
+        "end_time": 2955.408,
+        "formatted_timestamp": "48:55",
+        "highlighted_content": null,
+        "id": 23266894,
+        "start_time": 2935.856,
+        "url": "https://faqieh.com/ar/media/905365?t=2935.856"
+      },
+      {
+        "content": "لي قرين يقول ائنك لمن المصدقين؟ ائذا متنا وكنا ترابا وعظاما ائنا لمدينون مدينون محاسبون فهنا قل نعم وانتم داخرون فانما هي زجره واحده فاذا هم ينظرون وقالوا يا ويلنا هذا يوم الدين هذا يوم الفصل الذي كنتم به تكذبون",
+        "end_time": 2974.928,
+        "formatted_timestamp": "49:15",
+        "highlighted_content": null,
+        "id": 23266895,
+        "start_time": 2955.408,
+        "url": "https://faqieh.com/ar/media/905365?t=2955.408"
+      },
+      {
+        "content": "إذا السورة تتكلم عن التكذيب بالبعث لاحظ أفعال المشركين نحن أتينا هنا سخرية ذكروا ذكروا هذه تذكرنا بماذا يا شباب في آخر السورة وإن كانوا ليقولون لو ايه",
+        "end_time": 2990.458,
+        "formatted_timestamp": "49:34",
+        "highlighted_content": null,
+        "id": 23266896,
+        "start_time": 2974.928,
+        "url": "https://faqieh.com/ar/media/905365?t=2974.928"
+      },
+      {
+        "content": "لو ان عندنا ذكرا من الاولين طب ما اجلك هذا الذكر ما جاء جاءكم هذا الذكر اذا ذكروا لا يذكرون لو ان عندنا ذكرا من الاولين لكنا عباد الله المخلصين طب ما جاءهم هذا الذكر لاحظ يسخرون واذا راوا ايه يعني تاتي ايه",
+        "end_time": 3007.68,
+        "formatted_timestamp": "49:50",
+        "highlighted_content": null,
+        "id": 23266897,
+        "start_time": 2990.534,
+        "url": "https://faqieh.com/ar/media/905365?t=2990.534"
+      },
+      {
+        "content": "يعني تبين لهم الحق يستسخرون وهذا فيه اقوال يستسخرون يزيدون في السخريه يطلبون سخريه غيرهم يتكلفون السخريه والاستهزاء تمام وقالوا ان هذا الا سحر مبين سحر مبين هو البعث والتوحيد كل ما جاء به النبي صلى الله عليه وسلم ولكن",
+        "end_time": 3027.312,
+        "formatted_timestamp": "50:07",
+        "highlighted_content": null,
+        "id": 23266898,
+        "start_time": 3007.68,
+        "url": "https://faqieh.com/ar/media/905365?t=3007.68"
+      },
+      {
+        "content": "اكثر ما يخص به في هذا الموضع هو البعث البعث والحساب والجزاء هذا شيء وهذا شيء وهذا شيء البعث معناه انهم ينشرون من موتهم والحساب يحاسبون على كل شيء والجزاء هذا هو عاقبه الحساب طيب لاحظوا الان شوفوا احنا بن",
+        "end_time": 3046.832,
+        "formatted_timestamp": "50:27",
+        "highlighted_content": null,
+        "id": 23266899,
+        "start_time": 3027.312,
+        "url": "https://faqieh.com/ar/media/905365?t=3027.312"
+      },
+      {
+        "content": "الان احنا لم نتكلم في السوره فقط احنا نسير في رحله في السوره وصلنا الى ماذا؟ هذا يوم الفصل الذي كنتم به تكذبون اه احشروا الذين ظلموا الان ربنا نقلك من من وضع هؤلاء في الدنيا الى الحديث عنهم في الاخره كيف سيكون حال هؤلاء؟",
+        "end_time": 3066.432,
+        "formatted_timestamp": "50:46",
+        "highlighted_content": null,
+        "id": 23266900,
+        "start_time": 3046.832,
+        "url": "https://faqieh.com/ar/media/905365?t=3046.832"
+      },
+      {
+        "content": "نعم احشروا الذين ظلموا وازواجهم اختلف في ازواجهم اشباههم امثالهم طبعا لا يقصد منها ابدا الزوج اللي هي زوج الرجل لا ابدا قد قد يكون كافرا وهي مؤمنه مثل امراه فرعون وقد تكون مؤمنه هي وزوجها مثل زوجات النبي صلى الله عليه وسلم وقد يكون",
+        "end_time": 3086.032,
+        "formatted_timestamp": "51:06",
+        "highlighted_content": null,
+        "id": 23266901,
+        "start_time": 3066.432,
+        "url": "https://faqieh.com/ar/media/905365?t=3066.432"
+      },
+      {
+        "content": "يعني معروف مثل نوح زوجة نوح وزوجة لوط تمام لكن الأزواج هنا الذي يناسب السورة أن الأزواج هم الأتباع",
+        "end_time": 3097.008,
+        "formatted_timestamp": "51:26",
+        "highlighted_content": null,
+        "id": 23266902,
+        "start_time": 3086.032,
+        "url": "https://faqieh.com/ar/media/905365?t=3086.032"
+      },
+      {
+        "content": "يعني الأزواج يأتون في أكثر من ايه من من موضع بس هنا الأتباع لأن الحديث انتقل عن الكلام عن الأتباع وهم يلومون المتبوعين",
+        "end_time": 3109.146,
+        "formatted_timestamp": "51:37",
+        "highlighted_content": null,
+        "id": 23266903,
+        "start_time": 3097.008,
+        "url": "https://faqieh.com/ar/media/905365?t=3097.008"
+      },
+      {
+        "content": "طيب احشروا الذين ظلموا وازواجهم وما كانوا يعبدون من دون الله فاهدوهم الى صراط الجحيم، كل من لم يهدى الى الصراط المستقيم في الدنيا يهدى الى صراط الجحيم في الاخره. واقفوهم انهم مسؤولون ما لكم لا تناصرون، لاحظ الان انت كيف انتقلت كان كان الحديث عنهم في الدنيا الان سياتي الحديث عنهم",
+        "end_time": 3128.912,
+        "formatted_timestamp": "51:49",
+        "highlighted_content": null,
+        "id": 23266904,
+        "start_time": 3109.158,
+        "url": "https://faqieh.com/ar/media/905365?t=3109.158"
+      },
+      {
+        "content": "في الاخره بل هم اليوم مستسلمون شوف قلت لك كل امر يذكره الله عن الكفار في الاخره لابد ان تكتبه وان تتدبره هم اليوم ماذا ينفعهم الاستسلام في اليوم اذا عرف الطالب الاجوبه",
+        "end_time": 3148.432,
+        "formatted_timestamp": "52:08",
+        "highlighted_content": null,
+        "id": 23266905,
+        "start_time": 3128.912,
+        "url": "https://faqieh.com/ar/media/905365?t=3128.912"
+      },
+      {
+        "content": "كلها بعدما تسحب منه ورقه الامتحان، ماذا استفاد؟ ولا شيء. ولذلك كل الكفار سيؤمنون ويتذكرون ويلقون السلم في الاخره، بل هم اليوم مستسلمون، كان يراد منهم ان يسلموا لله تبارك وتعالى في الدنيا فلم يستسلموا، يومئذ يتذكر الانسان وان له الذكرى وهذا جاء كثيرا.",
+        "end_time": 3167.952,
+        "formatted_timestamp": "52:28",
+        "highlighted_content": null,
+        "id": 23266906,
+        "start_time": 3148.432,
+        "url": "https://faqieh.com/ar/media/905365?t=3148.432"
+      },
+      {
+        "content": "في القران مواضع في سوره ابراهيم وفي سوره الاعراف وفي سوره الغافر لما ربنا تبارك وتعالى قال فلما راوا باسنا قالوا امنا بالله وحده وكفرنا بما كنا به مشركين فلم يكن ينفعهم ايمانهم لما راوا باسنا سوره يونس قال الان وقد عصيت قبل اثم اذا ما وقع امنتم به ما هذا؟ تصور واحد بيقول لك ان في",
+        "end_time": 3187.472,
+        "formatted_timestamp": "52:47",
+        "highlighted_content": null,
+        "id": 23266907,
+        "start_time": 3167.952,
+        "url": "https://faqieh.com/ar/media/905365?t=3167.952"
+      },
+      {
+        "content": "قطار سيدهسك ابعد عن قضيب القط القطار فانت تقول له لا لما يدهسني هصدقك لا ما هو بيقول لك كده عشان ما يدوسكش ورايحنا من من شكلك وخلقتك فهمت كده يعني هو بيقول لك كده عشان تبعد فاهم ربنا بيقول أثم يعني قل أرأيتم إن أتاكم عذاب",
+        "end_time": 3206.992,
+        "formatted_timestamp": "53:07",
+        "highlighted_content": null,
+        "id": 23266908,
+        "start_time": 3187.472,
+        "url": "https://faqieh.com/ar/media/905365?t=3187.472"
+      },
+      {
+        "content": "عذابه بياتا او نهارا، ماذا يستعجل منه المجرمون؟ الطالب البليد بيستعجل الامتحان ليه؟ يقول للمدرس امتى الامتحان بقى؟ انت عايز الامتحان تعمل بيه ايه؟ يعني الطالب المجتهد عاوز عشان يجاوب انما انت عاوز ليه؟ أثم إذا ما وقع آمنتم به؟ قال الآن",
+        "end_time": 3226.512,
+        "formatted_timestamp": "53:26",
+        "highlighted_content": null,
+        "id": 23266909,
+        "start_time": 3206.992,
+        "url": "https://faqieh.com/ar/media/905365?t=3206.992"
+      },
+      {
+        "content": "الان بعد ما نزل بك بل هم اليوم مستسلمون لاحظ بل هم اليوم مستسلمون اول ما تسمع تستحضر ايه فلما اسلم وتله للجبين ذكر اعلى استسلام لله تبارك وتعالى ذكر في هذه السوره على الاطلاق ولذلك هذه السوره هي التي جمع فيها بلاء ابراهيم عليه السلام في سوره في القران ذكرت",
+        "end_time": 3246.032,
+        "formatted_timestamp": "53:46",
+        "highlighted_content": null,
+        "id": 23266910,
+        "start_time": 3226.512,
+        "url": "https://faqieh.com/ar/media/905365?t=3226.512"
+      },
+      {
+        "content": "إبراهيم بالرؤيا التي رآها بذبح ابنه هي سورة الصفات فقط جمعت فيه شفتوا هذا الاستسلام فلما اسلم وتله للجبين ذكر اعلى شيء ولذلك ربنا جعل له لسان صدق في الاخرين ولذلك ولقد نادانا نوح فلنعم المجيبون كلما دخل العبد طوعا في الاستسلام لله كان الله تبارك وتعالى قائما عليه بذلك تبارك وتعالى",
+        "end_time": 3265.552,
+        "formatted_timestamp": "54:06",
+        "highlighted_content": null,
+        "id": 23266911,
+        "start_time": 3246.032,
+        "url": "https://faqieh.com/ar/media/905365?t=3246.032"
+      },
+      {
+        "content": "بل هم اليوم مستسلمون فلما اسلم وتله للجبين اسلم لله تبارك وتعالى. اه بل هم اليوم مستسلمون هنا بقى ربنا يذكر لك واقبل بعضهم على بعض يتساءلون. قالوا ما دام قالوا يبقى من؟ اول دائما القول بياتي من مين؟ من الاتباع. وهذا جاء",
+        "end_time": 3285.072,
+        "formatted_timestamp": "54:25",
+        "highlighted_content": null,
+        "id": 23266912,
+        "start_time": 3265.552,
+        "url": "https://faqieh.com/ar/media/905365?t=3265.552"
+      },
+      {
+        "content": "جاء الشباب في سور كثيره جدا جاء في سوره ابراهيم وفي سوره غافر وفي سوره كذلك الاعراف سور كثيره جدا اللي هو الاتباع وسوره سبأ هنا الاتباع نحن لن نفصل لان هذا سياتينا ان شاء الله ولكن فقط انا الفت نظرك الان قالوا انكم كنتم تاتون",
+        "end_time": 3304.592,
+        "formatted_timestamp": "54:45",
+        "highlighted_content": null,
+        "id": 23266913,
+        "start_time": 3285.072,
+        "url": "https://faqieh.com/ar/media/905365?t=3285.072"
+      },
+      {
+        "content": "يدلوننا عن اليمين يعني الان يعاتبون هؤلاء يلومونهم لما قالوا انا كنا لكم تبعا فهل انتم مغنون عنا في سوره ابراهيم وغافر وغيرها سوره سبق انحن صددناكم عن الهدى بعد اذ جاءكم فربنا سبحانه وتعالى شوفوا لا يمكن يا شباب يثنى ذكر شيء ويكون مجرد تكرار ابدا",
+        "end_time": 3324.112,
+        "formatted_timestamp": "55:04",
+        "highlighted_content": null,
+        "id": 23266914,
+        "start_time": 3304.592,
+        "url": "https://faqieh.com/ar/media/905365?t=3304.592"
+      },
+      {
+        "content": "لابد ان يكون هناك مشهد تنفرد به السوره تمام وهذا ان شاء الله سياتينا لما نجمعه من سوره البقره اذ تبرأ الذين اتبعوا من الذين اتبعوا ورأوا العذاب لما ياتينا مثلا انا كنا لكم تبعا فهل انتم مغنون عنا من عذاب الله من شيء ما انتم مغنون عنا نصيبا من النار لما قالوا ربنا هؤلاء اضلونا ف",
+        "end_time": 3343.632,
+        "formatted_timestamp": "55:24",
+        "highlighted_content": null,
+        "id": 23266915,
+        "start_time": 3324.112,
+        "url": "https://faqieh.com/ar/media/905365?t=3324.112"
+      },
+      {
+        "content": "تيم عذابا ضعفا من النار قال لكل ضعف لهم ضعف الاغواء ولكم ضعف الاستجابه ليه لان كان هذا الاغواء مقابل ولقد اجئناهم بكتاب فصلناه على علم لماذا انتم تركتم هذا الكتاب فكل موضع له نوره كل موضع يراد منه شيء شوف لما مثلا لولا انتم لكنا مؤمنين",
+        "end_time": 3363.152,
+        "formatted_timestamp": "55:43",
+        "highlighted_content": null,
+        "id": 23266916,
+        "start_time": 3343.632,
+        "url": "https://faqieh.com/ar/media/905365?t=3343.632"
+      },
+      {
+        "content": "هم بيقولوا هذا في سوره السبع قالوا ا نحن صددناكم عن الهدي بعد اذ جاءكم بل كنتم مجرمين فالذين استكبروا ماذا قالوا بل مكر الليل والنهار اه فربنا يجعل لا يجعل اغواء الغاوي",
+        "end_time": 3378.202,
+        "formatted_timestamp": "56:03",
+        "highlighted_content": null,
+        "id": 23266917,
+        "start_time": 3363.152,
+        "url": "https://faqieh.com/ar/media/905365?t=3363.152"
+      },
+      {
+        "content": "حجه او عذرا للذي غوى ابدا لكل ضعف طيب فياتي هذا المشهد بقى انكم كنتم تاتوننا عن اليمين خلاف اليمين يعني بالقوه والاجبار ولا تزينون لنا الباطل فاهمنا كده وهكذا قالوا بل لم تكونوا مؤمنين اه اول ما اشوف بل بل",
+        "end_time": 3398.288,
+        "formatted_timestamp": "56:18",
+        "highlighted_content": null,
+        "id": 23266918,
+        "start_time": 3378.534,
+        "url": "https://faqieh.com/ar/media/905365?t=3378.534"
+      },
+      {
+        "content": "لم تكونوا مؤمنين لم تكونوا مؤمنين سأتذكر شيئا أهل الجنة فأقبل بعضهم على بعض يتساءلون قال قائل منهم إني كان لي قرين احنا عندنا متبوعين اهم المتبوعين دول الغاوون اللي هم الفاتنون ما أنتم",
+        "end_time": 3417.808,
+        "formatted_timestamp": "56:38",
+        "highlighted_content": null,
+        "id": 23266919,
+        "start_time": 3398.288,
+        "url": "https://faqieh.com/ar/media/905365?t=3398.288"
+      },
+      {
+        "content": "عليهم فاتنين قال قائل منهم إني كان لي قرين أنا كمان كان لي قرين مضل فاتن",
+        "end_time": 3425.498,
+        "formatted_timestamp": "56:57",
+        "highlighted_content": null,
+        "id": 23266920,
+        "start_time": 3417.808,
+        "url": "https://faqieh.com/ar/media/905365?t=3417.808"
+      },
+      {
+        "content": "يقول أئنك لمن المصدقين أئذا متنا وكنا ترابا وعظاما أئنا لمدينون لكنه لم يطعه يبقى هؤلاء ليسوا معذورين لان هذا ايضا اغواه هذا الغاوي لكنه لم يقبل هذا الغوايه كان مؤمنا واضح كده طيب قالوا بل لم تكونوا مؤمنين",
+        "end_time": 3446.32,
+        "formatted_timestamp": "57:06",
+        "highlighted_content": null,
+        "id": 23266921,
+        "start_time": 3426.566,
+        "url": "https://faqieh.com/ar/media/905365?t=3426.566"
+      },
+      {
+        "content": "وما كان لنا عليكم من سلطان بل كنتم قوما طاغين فحق علينا قول ربنا انا لذائقون فاغويناكم انا كنا غاوين فانهم يومئذ في العذاب مشتركون انا كذلك نفعل بالمجرمين تمام انا كذلك نفعل بالمجرمين انا عايزك تشوف بقى الانتقاله اللي هي حتبين لك سبب هذا انا قلت لك قبل ذلك اي",
+        "end_time": 3465.84,
+        "formatted_timestamp": "57:26",
+        "highlighted_content": null,
+        "id": 23266922,
+        "start_time": 3446.32,
+        "url": "https://faqieh.com/ar/media/905365?t=3446.32"
+      },
+      {
+        "content": "عقوبه في الدنيا او في الاخره لا يمكن تذكر من غير ما تذكر سبب العبد. اركسهم بما كسبوا. معروف فلما زاغوا ازاغ الله قلوبهم. صرف الله قلوبهم بانهم قوم لا يفقهون مما خطيئاتهم اغرقوا فادخلوا نارا. فالان ربنا سبحانه وتعالى ذكر هؤلاء فحق علينا قول ربنا",
+        "end_time": 3485.36,
+        "formatted_timestamp": "57:45",
+        "highlighted_content": null,
+        "id": 23266923,
+        "start_time": 3465.84,
+        "url": "https://faqieh.com/ar/media/905365?t=3465.84"
+      },
+      {
+        "content": "إنا لذائقون فأغويناكم إنا كنا غاوين فإنهم يومئذ في العذاب مشتركون إنا كذلك نفعل بالمجرمين آه ما شوف كلمة المجرمين هنا هذا هو الإجرام إنهم كانوا إذا قيل لهم لا إله إلا الله يستكبرون تتذكر على طول إن إلهكم لواحد",
+        "end_time": 3504.928,
+        "formatted_timestamp": "58:05",
+        "highlighted_content": null,
+        "id": 23266924,
+        "start_time": 3485.36,
+        "url": "https://faqieh.com/ar/media/905365?t=3485.36"
+      },
+      {
+        "content": "على طول ان الهكم لواحد هذا هو هذا هو الاصل هذا هو الاصل ولذلك ربنا سيذكر عن المخلص الا عباد الله المخلصين هذا هو الاصل بالضبط ان الهكم لواحد انهم كانوا اذا قيل لهم لا اله الا الله يستكبرون ضم",
+        "end_time": 3524.496,
+        "formatted_timestamp": "58:24",
+        "highlighted_content": null,
+        "id": 23266925,
+        "start_time": 3504.928,
+        "url": "https://faqieh.com/ar/media/905365?t=3504.928"
+      },
+      {
+        "content": "هذا مع هذا يسخرون اذا ذكروا لا يذكرون اذا رايت يستسخرون تمام انهم كانوا اذا قيل له لهم لا اله الا الله يستكبرون ويقولون انا لتاركو الهتنا لشاعر مجنون يبقى هذا بيان على السخريه والكذب فربنا كذب هؤلاء بل جاء بالحق وان",
+        "end_time": 3544.016,
+        "formatted_timestamp": "58:44",
+        "highlighted_content": null,
+        "id": 23266926,
+        "start_time": 3524.496,
+        "url": "https://faqieh.com/ar/media/905365?t=3524.496"
+      },
+      {
+        "content": "ايه وصدق المرسلين يبقى لابد ان تكون انباء الرسل تصدقه لابد ان تكون انباء الرسل في السوره تاتي بنفس الدعوه التي جاءت هنا بالضبط ولذلك ربنا ذكر من الذي فصل اكثر رسول ربنا فصل في ذكره في السوره ابراهيم صح لان هؤلاء العرب كانوا ينتسبون لابراهيم ف",
+        "end_time": 3563.536,
+        "formatted_timestamp": "59:04",
+        "highlighted_content": null,
+        "id": 23266927,
+        "start_time": 3544.016,
+        "url": "https://faqieh.com/ar/media/905365?t=3544.016"
+      },
+      {
+        "content": "ربنا يقول لهم هذا النبي الكريم هو تابع لابيه ابراهيم يدعو بدعوته ويقيم حججه وانتم تسيرون على سنن قوم ابراهيم ابي ابراهيم وقوم ابراهيم فشوف هنا يبقى بل جاء بالحق وايه وصدق يبقى عندنا حق وصدق",
+        "end_time": 3583.056,
+        "formatted_timestamp": "59:23",
+        "highlighted_content": null,
+        "id": 23266928,
+        "start_time": 3563.536,
+        "url": "https://faqieh.com/ar/media/905365?t=3563.536"
+      },
+      {
+        "content": "المرسلين تدرون يعني ما معنى صدق المرسلين؟ دعا الى نفس ما دعوا اليه واستقام على ما استقاموا عليه تمام بل جاء بالحق وصدق المرسلين انكم لذائق العذاب الاليم وما تجزون الا ما كنتم تعملون الا عباد الله المخلصين ها شوف الا عباد الله المخلصين هذا هو",
+        "end_time": 3602.576,
+        "formatted_timestamp": "59:43",
+        "highlighted_content": null,
+        "id": 23266929,
+        "start_time": 3583.056,
+        "url": "https://faqieh.com/ar/media/905365?t=3583.056"
+      },
+      {
+        "content": "اصل يبقى الا عباد الله هذه الكلمه ستتكرر كثيرا ولا لا يا شباب الا عباد الله المخلصين وذكر الله تفصيل نعيم الجنه لهؤلاء ثم جاء هذا المشهد المشهد قال ربنا يبين لك السمر والمذاكره اللي بين اهل الجنه طب انت ربنا يذكر هذا كثيرا انا كنا قبل في اهلنا مشفقين",
+        "end_time": 3622.096,
+        "formatted_timestamp": "1:00:02",
+        "highlighted_content": null,
+        "id": 23266930,
+        "start_time": 3602.576,
+        "url": "https://faqieh.com/ar/media/905365?t=3602.576"
+      },
+      {
+        "content": "فمن الله علينا مهم جدا يا شباب انك تجمع اقوال المؤمنين في اهل في الجنه الحمد لله الذي اذهب عنا الحزن واحد، الحمد لله الذي صدقنا وعده، الحمد لله الذي هدانا لهذا صح ولا لا؟ في كل في كل موضع بس كل موضع لازم يكون متصل بالسوره الان احنا عندنا ايه؟",
+        "end_time": 3641.664,
+        "formatted_timestamp": "1:00:22",
+        "highlighted_content": null,
+        "id": 23266931,
+        "start_time": 3622.096,
+        "url": "https://faqieh.com/ar/media/905365?t=3622.096"
+      },
+      {
+        "content": "فأقبل بعضهم على بعض يتساءلون، قال قائل منهم: إني كان لي قرين، واحد ربنا نجاه",
+        "end_time": 3650.368,
+        "formatted_timestamp": "1:00:41",
+        "highlighted_content": null,
+        "id": 23266932,
+        "start_time": 3641.664,
+        "url": "https://faqieh.com/ar/media/905365?t=3641.664"
+      },
+      {
+        "content": "من هذه الفتنه فبيقول اني كان لي قرين يقول انك لمن المصدقين لاحظوا هذا القرين يغوي ويفتن وهذا كان يمكن ان يفتتن فربنا ذكر هذا حتى يقطع الحجه عن هؤلاء يعني هؤلاء يقطع ربنا تبارك وتعالى الحجه عليهم ليه؟ لان هو بيقول ان لو هدانا",
+        "end_time": 3670.032,
+        "formatted_timestamp": "1:00:50",
+        "highlighted_content": null,
+        "id": 23266933,
+        "start_time": 3650.368,
+        "url": "https://faqieh.com/ar/media/905365?t=3650.368"
+      },
+      {
+        "content": "الله لهديناكم يعني هو عنده حجه لو شاء الله ما اشركنا فربنا يقول طيب ما هذا ايضا اغواه غاو لكنه لم يستمع الى غوايته يقول اي انك لمن المصدقين ا اذا متنا وكنا ترابا وعظاما ا اذا متنا وكنا ترابا وعظاما هذا بالضبط اللي هو ايه من طين لازب",
+        "end_time": 3689.648,
+        "formatted_timestamp": "1:01:10",
+        "highlighted_content": null,
+        "id": 23266934,
+        "start_time": 3670.032,
+        "url": "https://faqieh.com/ar/media/905365?t=3670.032"
+      },
+      {
+        "content": "لانه هم قالوا نفس الشيء كيف يخلقنا الله او كيف يعيد الله خلقنا وكيف يحيينا. إنا لمدينون لم يقل مبعوثون مدينون لان هو الكلام في السوره ليس عن البعث وانما عن الدين هذا يوم الدين ده في حساب فالكلام هنا ليس فقط ان الله سيبعثنا وسيحاسبنا إنا لمدينون",
+        "end_time": 3709.264,
+        "formatted_timestamp": "1:01:29",
+        "highlighted_content": null,
+        "id": 23266935,
+        "start_time": 3689.648,
+        "url": "https://faqieh.com/ar/media/905365?t=3689.648"
+      },
+      {
+        "content": "نون قال هل انتم مطلعون يعني هو ربنا تبارك وتعالى اراه ذلك الغاوي في وسط الجحيم فاطلع فراه في سواء الجحيم نعوذ بالله من النار قال تالله ان ايه ان كدت لتردين",
+        "end_time": 3723.44,
+        "formatted_timestamp": "1:01:49",
+        "highlighted_content": null,
+        "id": 23266936,
+        "start_time": 3709.264,
+        "url": "https://faqieh.com/ar/media/905365?t=3709.264"
+      },
+      {
+        "content": "لتردين اللي هي ايه؟ اول ما تسمع تردين تذكرك بماذا؟ ان الساعه اتيه اكاد اخفيها لتجزى كل نفس بما تسعى فلا يصدنك عنها من لا يؤمن بها واتبع هواه فايه؟ فتردى يبقى انت اللي هتهلك لو اتبعت هواه لذلك ربنا يقول فاعرض عمن تولى عن ذكرنا ولم يرد الا الحياه الدنيا ذلك مبلغهم من",
+        "end_time": 3743.184,
+        "formatted_timestamp": "1:02:03",
+        "highlighted_content": null,
+        "id": 23266937,
+        "start_time": 3723.44,
+        "url": "https://faqieh.com/ar/media/905365?t=3723.44"
+      },
+      {
+        "content": "العلم هذا هذا هذا اصل وهو ان تعرض عن كل من من لا يؤمن بالاخره ومن يصدك عنها طيب قال تالله ان كدت لتردين ولولا نعمه ربي لكنت من المحضرين كنت كان يمكن ان اكون مكانك تمام ثم يقبل بقى على هؤلاء شوف المشهد شوف المشهد",
+        "end_time": 3762.704,
+        "formatted_timestamp": "1:02:23",
+        "highlighted_content": null,
+        "id": 23266938,
+        "start_time": 3743.184,
+        "url": "https://faqieh.com/ar/media/905365?t=3743.184"
+      },
+      {
+        "content": "العظيم هذا شخص نجا وعلم انه لن يموت وسيبقى في هذا النعيم شوف فرحته زي اللي بيقول هاؤم اقراوا كتابيه اني ظننت اني ملاقي حسابيه هذا ايضا لابد ان يجمعه طالب علم القران اقوال اهل الجنه في الجنه لان هذا من اعظم ما يحثه على العمل لها ولذلك كل القصه",
+        "end_time": 3782.224,
+        "formatted_timestamp": "1:02:42",
+        "highlighted_content": null,
+        "id": 23266939,
+        "start_time": 3762.704,
+        "url": "https://faqieh.com/ar/media/905365?t=3762.704"
+      },
+      {
+        "content": "ستختم بالقاعده اللي هي خلاصه السوره خلاصه السوره في هذه الايه لمثل هذا فليعمل العاملون شوف فليعمل لمثل هذا فليعمل ان كنت عاملا في الدنيا فلتعمل لهذا يعني انك كادح الى ربك شوف كدح سع",
+        "end_time": 3801.744,
+        "formatted_timestamp": "1:03:02",
+        "highlighted_content": null,
+        "id": 23266940,
+        "start_time": 3782.224,
+        "url": "https://faqieh.com/ar/media/905365?t=3782.224"
+      },
+      {
+        "content": "وعي عمل نصب ربنا يقول هذا هو الذي يستحق ان يعمل له كما قال قل بفضل الله وبرحمته فبذلك فليفرحوا ربنا يعلمك ما الذي تطلبه ما الذي تفرحه شوف لمثل هذا فليعمل هذا هو الذي يستحق ان تعمل تمضي عمرك في ماذا؟ تمضي عمرك في ماذا؟ ما الذي يستحق ان",
+        "end_time": 3821.264,
+        "formatted_timestamp": "1:03:21",
+        "highlighted_content": null,
+        "id": 23266941,
+        "start_time": 3801.744,
+        "url": "https://faqieh.com/ar/media/905365?t=3801.744"
+      },
+      {
+        "content": "تستهلك فيه قوتك ووقتك ومالك انسان ينفق مئات الدولارات والاف الدولارات في اشياء تافهه واول ما ياتي شيء فيه خير له يضن عليه باقل شيء فاهمنا هل يمكن ان يكون هذا يستعد للاخيره لا يمكن ابدا لمثل هذا فليعمل حط بقى تحتها كل فعل فلينفق فليج",
+        "end_time": 3840.784,
+        "formatted_timestamp": "1:03:41",
+        "highlighted_content": null,
+        "id": 23266942,
+        "start_time": 3821.264,
+        "url": "https://faqieh.com/ar/media/905365?t=3821.264"
+      },
+      {
+        "content": "اجتهد فليفكر فليدبر هذا هذا هو الذي يستحق طيب وصلنا الى هذا المشهد احنا قلت قلت لك مهم جدا انك انت تجمع كل شيء يقابلك في السوره ثم تجمع ثم تنظر فيه يعني عندك ثلاث نظرات في كل مشهد في كل موقف في كل ايه",
+        "end_time": 3860.352,
+        "formatted_timestamp": "1:04:00",
+        "highlighted_content": null,
+        "id": 23266943,
+        "start_time": 3840.784,
+        "url": "https://faqieh.com/ar/media/905365?t=3840.784"
+      },
+      {
+        "content": "اول شيء سياقها القريب الايه اللي قبلها واللي بعدها وبعدين السوره ونظائرها من القران كله. الان احنا عندنا مشهد هذا المشهد تكرر كثيرا في القران. اولا هذا المشهد ما اثره في السوره ثم نظائره في القران، مره يقولون الحمد لله الذي هدانا لهذا وما كنا لنهتدي لولا ان هدانا",
+        "end_time": 3879.92,
+        "formatted_timestamp": "1:04:20",
+        "highlighted_content": null,
+        "id": 23266944,
+        "start_time": 3860.352,
+        "url": "https://faqieh.com/ar/media/905365?t=3860.352"
+      },
+      {
+        "content": "الله، مره اخرى الحمد لله الذي اذهب عنا الحزن، مره ثالثه الحمد لله الذي صدقنا وعده، مره رابعه ها قوموا اقراوا كتابية، يبقى لابد ان اجمع هذا واتدبر فيه، ربنا ما ذكره الا ليعمل له العامل. افما نحن بميتين الا موتتنا الاولى وما نحن بمعذبين ان هذا لهو الايه؟",
+        "end_time": 3899.44,
+        "formatted_timestamp": "1:04:39",
+        "highlighted_content": null,
+        "id": 23266945,
+        "start_time": 3879.92,
+        "url": "https://faqieh.com/ar/media/905365?t=3879.92"
+      },
+      {
+        "content": "الفوز العظيم لمثل هذا فليعمل العاملون، اذلك خير نزلا ام شجره الزقوم؟ شجره الزقوم ربنا يذكرها لان هي كانت فتنه للظالمين، ازاي شجره تخرج في اصل الجحيم، هؤلاء السفهاء الذين يكذبون يكذبون انباء القران ويكفرون بالغيب لما يقول لهم شجره",
+        "end_time": 3918.96,
+        "formatted_timestamp": "1:04:59",
+        "highlighted_content": null,
+        "id": 23266946,
+        "start_time": 3899.44,
+        "url": "https://faqieh.com/ar/media/905365?t=3899.44"
+      },
+      {
+        "content": "ت تخرج في النار لا شك ان الكافر لا يؤمن بهذا انما انما المؤمن يؤمن يؤمن بان الشياطين من نار وربنا يعذبها بالنار عادي جدا هذا يؤمن ربنا تبارك وتعالى على كل شيء قدير فهمنا فالشاهد ان نفس الايات التي يعتبر بها المؤمن لا يهتدي بها الكافر",
+        "end_time": 3938.528,
+        "formatted_timestamp": "1:05:18",
+        "highlighted_content": null,
+        "id": 23266947,
+        "start_time": 3918.96,
+        "url": "https://faqieh.com/ar/media/905365?t=3918.96"
+      },
+      {
+        "content": "واخدين بالكم يا شباب؟ يعني المؤمن يهتدي بها ويصدق وينتفع والكافر تكون له فتنه تمام؟ أذلك خير النزل أم أم شجرة الزقوم إنا جعلناها فتنة للظالمين إنها شجرة تخرج في أصل الجحيم طلعوها كأنه رؤوس الشياطين، ذكر أقبح شيء مع أنهم لم يروا الشياطين ولكن هم يعلمون ذلك ولذلك النسوة",
+        "end_time": 3958.096,
+        "formatted_timestamp": "1:05:38",
+        "highlighted_content": null,
+        "id": 23266948,
+        "start_time": 3938.528,
+        "url": "https://faqieh.com/ar/media/905365?t=3938.528"
+      },
+      {
+        "content": "قلنا ما هذا بشرا ان هذا الا ملك كريم فهو في فطر الناس يعرفون قبح سوره الشيطان طلعوها كانه رؤوس الشياطين فانهم لاكلون منها فمالئون منها البطون ثم ان لهم عليها لشوبا من حميم ثم ان مرجعهم لالى الجحيم بينما هؤلاء لا يموتون ويبقون في النعيم اولئك مرجعهم لالى الجحيم",
+        "end_time": 3977.616,
+        "formatted_timestamp": "1:05:58",
+        "highlighted_content": null,
+        "id": 23266949,
+        "start_time": 3958.096,
+        "url": "https://faqieh.com/ar/media/905365?t=3958.096"
+      },
+      {
+        "content": "بعد ذلك يستمر الكلام، ربنا يبين ان هؤلاء ليس عندهم ادنى حجه انهم الفوا اباءهم ضالين فهم على اثارهم يهرعون ولذلك ذكر بالضبط قصه ابراهيم فهؤلاء لا حجه لهم جاءهم ذكر لو ان عندنا ذكرا من الاولين جاءكم",
+        "end_time": 3997.136,
+        "formatted_timestamp": "1:06:17",
+        "highlighted_content": null,
+        "id": 23266950,
+        "start_time": 3977.616,
+        "url": "https://faqieh.com/ar/media/905365?t=3977.616"
+      },
+      {
+        "content": "ذكر هذا ذكر جاءكم كما قالوا لما ذكر الله سبحانه وتعالى انما انزل كتابه على طائفتين من قبلنا وكنا ايه عن دراستهم وان كنا عن دراستهم لغافلين طيب ما هو ربنا جاءكم بالبينات وكفرتم هذا نفس الشيء يبقى لا حجه لهم انهم الفوا اباءهم ضالين فهم على",
+        "end_time": 4016.656,
+        "formatted_timestamp": "1:06:37",
+        "highlighted_content": null,
+        "id": 23266951,
+        "start_time": 3997.136,
+        "url": "https://faqieh.com/ar/media/905365?t=3997.136"
+      },
+      {
+        "content": "تاريهم يهرعون يدل على انهم يسيرون سير الاسير الذي لا يعقل تمام ولقد ظل قبلهم اكثر الاولين ولقد ارسلنا فيهم منذرين كلمه ان ارسلنا فيهم منذرين هذه التي تبطل كلام هؤلاء انكم كنتم تاتوننا عن اليمين لماذا يا شباب؟ لان اغواء الغاوي",
+        "end_time": 4036.176,
+        "formatted_timestamp": "1:06:56",
+        "highlighted_content": null,
+        "id": 23266952,
+        "start_time": 4016.656,
+        "url": "https://faqieh.com/ar/media/905365?t=4016.656"
+      },
+      {
+        "content": "كان مقابلا بانذار المنذر غاوي لا حجه معه ومنذر معه اعظم حجه، يعني ما فيش حجه له ابدا ولذلك ربنا لما ذكر في سوره الاعراف ذكر الكفار في النار ماذا قال؟ ولقد جئناهم بكتاب فصلناه على علم جئناهم بكتاب لماذا تركوا هذا الكتاب؟ ولذلك ربنا يقول ام لم يعرفوا رسولهم فهم له",
+        "end_time": 4058.864,
+        "formatted_timestamp": "1:07:16",
+        "highlighted_content": null,
+        "id": 23266953,
+        "start_time": 4036.176,
+        "url": "https://faqieh.com/ar/media/905365?t=4036.176"
+      },
+      {
+        "content": "منكر منكرون ثم يقول ايه وانك لتدعوهم الى صراط مستقيم وان الذين لا يؤمنون بالاخره عن الصراط لناكبون اصلا لا يطلبون الصراط فلا يلتفتون له ولا لمن يدعو له فهم ولقد ارسلنا فيهم منذرين فانظر كيف كان عاقبه المنذرين سيتكرر معنى ثاني الا عباد الله المخلصون",
+        "end_time": 4078.384,
+        "formatted_timestamp": "1:07:38",
+        "highlighted_content": null,
+        "id": 23266954,
+        "start_time": 4058.864,
+        "url": "https://faqieh.com/ar/media/905365?t=4058.864"
+      },
+      {
+        "content": "الصين تمام طيب ناتي بقي ايه الان الانباء لا بد ان تاتي",
+        "end_time": 4085.84,
+        "formatted_timestamp": "1:07:58",
+        "highlighted_content": null,
+        "id": 23266955,
+        "start_time": 4078.384,
+        "url": "https://faqieh.com/ar/media/905365?t=4078.384"
+      },
+      {
+        "content": "بما جاء في السوره فننظر الى هذه الانباء سريعا طبعا احنا مش التفصيل ان شاء الله ياتي في في درس التفسير لكن هذا فقط مدخل اول نبأ شوفوا يا شباب احنا الان عندنا نوح عليه السلام لا يصح ابدا ان انا ادخل على هذا النبأ واقول والله القصه بتتكلم عن نوح وعن",
+        "end_time": 4105.52,
+        "formatted_timestamp": "1:08:05",
+        "highlighted_content": null,
+        "id": 23266956,
+        "start_time": 4085.84,
+        "url": "https://faqieh.com/ar/media/905365?t=4085.84"
+      },
+      {
+        "content": "الثناء الحسن لنوح لا ركز الاول احنا عندنا سور احيانا تبدا بموسى يعني هي الكلام يبدا بموسى سوره النمل الشعراء القصص هي بدات بموسى طه لكن احيانا السوره تبدا مثلا بنوح عليه اتفضل",
+        "end_time": 4125.136,
+        "formatted_timestamp": "1:08:25",
+        "highlighted_content": null,
+        "id": 23266957,
+        "start_time": 4105.52,
+        "url": "https://faqieh.com/ar/media/905365?t=4105.52"
+      },
+      {
+        "content": "اه اه طبعا ما هو ده احنا قلنا ان كل الانباء جاءت عشان تبين تصديقه انه صدق المرسلين دعا الى النفس ما دعوا اليه. فهنا عندنا نوح عليه السلام المدخل للكلام عن نوح هذا مهم جدا المدخل ممكن مثلا ربنا سبحانه وتعالى قال ونوحا اذ نادى من قبل فاستجبنا له ونوحا اذ نادى",
+        "end_time": 4144.8,
+        "formatted_timestamp": "1:08:45",
+        "highlighted_content": null,
+        "id": 23266958,
+        "start_time": 4125.136,
+        "url": "https://faqieh.com/ar/media/905365?t=4125.136"
+      },
+      {
+        "content": "مره كذبت قبلهم قوم نوح فكذبوا عبدنا وقالوا مجنون وازدجر. مره ثالثه لقد ارسلنا نوحا في الاعراف مثلا ولقد ارسلنا نوحا كما جاءت في سور كثيره. المدخل هذا يهم جدا طالب العلم القراني المدقق. هذا المدخل يا شباب ركزوا فيه لم يقل ان نوحا لمن المرسلين.",
+        "end_time": 4164.368,
+        "formatted_timestamp": "1:09:04",
+        "highlighted_content": null,
+        "id": 23266959,
+        "start_time": 4144.8,
+        "url": "https://faqieh.com/ar/media/905365?t=4144.8"
+      },
+      {
+        "content": "ولا لقد أرسلنا نوحا إلى قومه لا لا الكلام هنا ليس عن هذا الكلام ليس عن هذا الكلام هنا عن ماذا يعمل الله لعبده",
+        "end_time": 4173.584,
+        "formatted_timestamp": "1:09:24",
+        "highlighted_content": null,
+        "id": 23266960,
+        "start_time": 4164.368,
+        "url": "https://faqieh.com/ar/media/905365?t=4164.368"
+      },
+      {
+        "content": "وان الله ولي العبد ولي العبد العبد بعمله يتولاه بعمله ولقد نادانا نوح كلمه لقد ستكثر جدا في السوره ولقد ضل قبلهم اكثر الاولين قد صدقت الرؤيا هذه ستتكرر معك كثير ولقد سبقت كلمتنا لعبادنا المرسلين شوف شوف هنا ولقد نادانا",
+        "end_time": 4193.434,
+        "formatted_timestamp": "1:09:33",
+        "highlighted_content": null,
+        "id": 23266961,
+        "start_time": 4173.584,
+        "url": "https://faqieh.com/ar/media/905365?t=4173.584"
+      },
+      {
+        "content": "نوح فلنعم المجيبون يا سلام على هذا الكلام نعم المجيبون طيب ما هو ربنا تبارك وتعالى يعني هو ربنا يجيب المضطر اذا دعاه بس هنا الذي نادى هو نوح فبعمل نوح كانت استجابه الله تبارك وتعالى فاذا ربنا هنا يتكلم عن ماذا يتكلم انه تولاهم باعمالهم ولذلك سيخص نوح",
+        "end_time": 4219.984,
+        "formatted_timestamp": "1:09:53",
+        "highlighted_content": null,
+        "id": 23266962,
+        "start_time": 4193.606,
+        "url": "https://faqieh.com/ar/media/905365?t=4193.606"
+      },
+      {
+        "content": "بالذكر ثم ابراهيم ثم اسماعيل ثم موسى وهارون هذا الكلام المفصل بعد ذلك سيقول وان الياس لمن المرسلين وان لوطا لمن المرسلين وان يونس لمن المرسلين لكن هل هذا قال وان نوحا لمن المرسلين؟ هل الكلام هنا عن ان نوح مرسل؟ لا ليس الكلام عن",
+        "end_time": 4239.504,
+        "formatted_timestamp": "1:10:19",
+        "highlighted_content": null,
+        "id": 23266963,
+        "start_time": 4219.984,
+        "url": "https://faqieh.com/ar/media/905365?t=4219.984"
+      },
+      {
+        "content": "انه نوح مرسل لا لا فعلشان كده انا عايزك تنتبه ان انت اول ما تاتي لهذه التفصيله على طول تشغل الجوجل بتاعك في جمع كل الانباء اللي فيها نوح عليه السلام هتجد مثلا سوره مثلا اعراف هتجد سوره يونس صح الاعراف لقد ارسلنا نوح دعوته",
+        "end_time": 4259.024,
+        "formatted_timestamp": "1:10:39",
+        "highlighted_content": null,
+        "id": 23266964,
+        "start_time": 4239.504,
+        "url": "https://faqieh.com/ar/media/905365?t=4239.504"
+      },
+      {
+        "content": "ويونس ان كان كبر عليكم مقامي وتذكيري بايات الله وبعد ذلك ياتي هود وهذا بقى وانت وانت ماشي والشعراء وغيرها والانبياء تمام وبعدين تاتيك سوره نوح سوره نوح جمعت خلاصه هذه الدعوه انا بقى تصور واحد يا جماعه فتح",
+        "end_time": 4278.544,
+        "formatted_timestamp": "1:10:59",
+        "highlighted_content": null,
+        "id": 23266965,
+        "start_time": 4259.024,
+        "url": "https://faqieh.com/ar/media/905365?t=4259.024"
+      },
+      {
+        "content": "امام المصاحف وينظر في ما الذي ذكره الله عن نوح في سوره الاعراف ما الذي ذكره عن نوح في سوره يونس ما الذي ذكره عنه في سوره الانبياء سوره نوح طيب موضع موضع العنكبوت فيه فكره واحده فقط ان لبث في قومه الف سنه الا 50 عاما شوف هذه التفصيله طيب قوم نوح من",
+        "end_time": 4298.064,
+        "formatted_timestamp": "1:11:18",
+        "highlighted_content": null,
+        "id": 23266966,
+        "start_time": 4278.544,
+        "url": "https://faqieh.com/ar/media/905365?t=4278.544"
+      },
+      {
+        "content": "قبل انهم كانوا هم اظلم واطغى طيب مره اخرى انا ارسلنا نوحا الى قومه ان انذر قومك من قبل ان ياتيهم قال رب اني دعوت اه يبقى انت بقى لما تجمع هذه المواضع ستعلم ما هو اهم ما تعلمه عن نوح عليه السلام",
+        "end_time": 4315.856,
+        "formatted_timestamp": "1:11:38",
+        "highlighted_content": null,
+        "id": 23266967,
+        "start_time": 4298.064,
+        "url": "https://faqieh.com/ar/media/905365?t=4298.064"
+      },
+      {
+        "content": "كل هذا انه كان عبدا شكورا كل كلمه ذكرها الله عن نوح هو علم نافع للمسلم عموما وللداعي الى الله خصوصا لذلك من المخاطب بهذه الانباء يا شباب النبي صلى الله عليه وسلم هو اول واحد ولذلك ربنا يختمها وكذلك كذلك نجزي المحسنين وكذلك نجزي لان الله يقول كما جازيته باحسان",
+        "end_time": 4335.568,
+        "formatted_timestamp": "1:11:55",
+        "highlighted_content": null,
+        "id": 23266968,
+        "start_time": 4315.856,
+        "url": "https://faqieh.com/ar/media/905365?t=4315.856"
+      },
+      {
+        "content": "ساجازيك واجازي كل محسن واضح وياتي طيب طبعا احنا بقى الان سندقق طيب ولقد نادانا نوح فلنعم المجيبون تمام فلنعم المجيبون طب ما عندنا موضع سوره الانبياء ونوحا اذ نادى من قبل فاستجاب له فنجيناه لكن هنا ونجيناه",
+        "end_time": 4355.296,
+        "formatted_timestamp": "1:12:15",
+        "highlighted_content": null,
+        "id": 23266969,
+        "start_time": 4335.568,
+        "url": "https://faqieh.com/ar/media/905365?t=4335.568"
+      },
+      {
+        "content": "الذي لا يدقق ما يفرقش معاه اصلا هو هو بيتصور ان الانباء دي كلها معروفه هي قصه واحده لا ليس كذلك فنى الله ذكرها لان كل موضع منها فيه علم جديد فهمنا فيفكر يعني هنا مثلا ربنا تبارك وتعالى قال ونوحا اذ نادى من قبل فاستجبنا",
+        "end_time": 4375.024,
+        "formatted_timestamp": "1:12:35",
+        "highlighted_content": null,
+        "id": 23266970,
+        "start_time": 4355.296,
+        "url": "https://faqieh.com/ar/media/905365?t=4355.296"
+      },
+      {
+        "content": "له فنجيناه لكن هنا اذ نجيناه واهله من الكرب العظيم ونجيناه واهله لم يقل فنجيناه ولكن واهنا بقى يبدا يفكر هنا فاء وهنا واو يبدا يفكر فلما دخلوا على يوسف ولما دخلوا على يوسف المدقق يا شباب",
+        "end_time": 4394.544,
+        "formatted_timestamp": "1:12:55",
+        "highlighted_content": null,
+        "id": 23266971,
+        "start_time": 4375.024,
+        "url": "https://faqieh.com/ar/media/905365?t=4375.024"
+      },
+      {
+        "content": "ما يفوتش هذه ابدا لا يمكن ابدا يقول كيف يعني ما كانوا ليؤمنوا بما كذبوا من قبل ما كذبوا به من قبل كل تفصيله عنده لازم يكون لان خلفها علم لان الله احكم اياته كتاب احكمت اياته حتى انت لو لم تعلم يعني انت مثلا لما ترى في الانعام حكيم عليم وبعدين في يونس",
+        "end_time": 4414.064,
+        "formatted_timestamp": "1:13:14",
+        "highlighted_content": null,
+        "id": 23266972,
+        "start_time": 4394.544,
+        "url": "https://faqieh.com/ar/media/905365?t=4394.544"
+      },
+      {
+        "content": "العليم الحكيم يعني هنا الحكيم العليم وفي يوسف اقصد يعني في في الانعام الحكيم العليم وفي يوسف العليم الحكيم انت ممكن تقول ما هو العليم هو الحكيم والواو هي تقتضي العطف لا انت المؤمن يعلم ان وراء هذا التفرقه شيء حتى انا ممكن لا اعلمه",
+        "end_time": 4433.664,
+        "formatted_timestamp": "1:13:34",
+        "highlighted_content": null,
+        "id": 23266973,
+        "start_time": 4414.064,
+        "url": "https://faqieh.com/ar/media/905365?t=4414.064"
+      },
+      {
+        "content": "مش لازم انك من الذي قال الشباب ان كل ما وصلت اليه من هذه الامور يكون قطعيا انت هذا اجتهاد لكنك متقن موقن ان ان خلف هذا علما طيب يستمر معنا هذا النبا لنوح عليه السلام لن نفصل فيه ثم تاتي هذه الانتقاله طبعا ربنا ذكر هنا عن نوح ما لم يذكره في سور اخرى",
+        "end_time": 4453.264,
+        "formatted_timestamp": "1:13:53",
+        "highlighted_content": null,
+        "id": 23266974,
+        "start_time": 4433.664,
+        "url": "https://faqieh.com/ar/media/905365?t=4433.664"
+      },
+      {
+        "content": "تمام وتركنا عليه في الاخرين سلام على نوح في العالمين صح وبعدين قبلها وجعلنا ذريته هم الباقين طيب ثم اغرقنا الاخرين شوفوا الانتقال لابراهيم عليه السلام لو انا نظرت الى ابراهيم عليه السلام ابراهيم هو الحجه على المشركين وعلى اهل الكتاب فلذلك هو اكثر ما يحتج",
+        "end_time": 4472.784,
+        "formatted_timestamp": "1:14:13",
+        "highlighted_content": null,
+        "id": 23266975,
+        "start_time": 4453.264,
+        "url": "https://faqieh.com/ar/media/905365?t=4453.264"
+      },
+      {
+        "content": "به على كل الناس لانه كان امه تمام فشوف ربنا لما يذكره في سوره البقره ماذا قال؟ اذ قال له ربه اسلم من يرغب عن مله ابراهيم الا من سفه نفسه هذا كلام طيب شوف مثلا سوره الانعام واذ قال ابراهيم لابيه ازر اتتخذ اصناما الهه اني اراك وقومك في ضلال مبين شوف شوف",
+        "end_time": 4492.304,
+        "formatted_timestamp": "1:14:32",
+        "highlighted_content": null,
+        "id": 23266976,
+        "start_time": 4472.784,
+        "url": "https://faqieh.com/ar/media/905365?t=4472.784"
+      },
+      {
+        "content": "هذا الكلام طيب شوف سوره مريم واذكر في الكتاب ابراهيم انه كان صديقا النبي اذ قال لابيه ابت لما تعبد ما لا يسمع ولا يبصر ولا يغني عنك شيئا شوف شوف الكلام شوف الفرق الكبير لان هذا خطاب النبوه هو يتكلم عن لكن خطاب الانعام هو خطاب الفطره يبين انه انكر عليهم حتى قبل النبوه اصلا تمام طيب",
+        "end_time": 4511.824,
+        "formatted_timestamp": "1:14:52",
+        "highlighted_content": null,
+        "id": 23266977,
+        "start_time": 4492.304,
+        "url": "https://faqieh.com/ar/media/905365?t=4492.304"
+      },
+      {
+        "content": "انتقل باقي معي كده الى سوره الانبياء ولقد اتينا ابراهيم رشده من قبل وكنا به عالمين ولقد اتينا شفت المدخل يعني شفت المدخل كيف يكون ولقد اتينا اه لانه ربنا يتكلم عن عما اتى الانبياء ولقد اتينا موسى وهارون الفرقان وضياء وذكره وقال وكلا اتينا حكما وعلما تمام وهكذا",
+        "end_time": 4531.344,
+        "formatted_timestamp": "1:15:11",
+        "highlighted_content": null,
+        "id": 23266978,
+        "start_time": 4511.824,
+        "url": "https://faqieh.com/ar/media/905365?t=4511.824"
+      },
+      {
+        "content": "يبقى شوف طيب بعد كده واتلو عليهم نبأ إبراهيم في الشعراء واتلو عليهم نبأ إبراهيم إذ قال لأبيه وقومه ما تعبدون",
+        "end_time": 4541.792,
+        "formatted_timestamp": "1:15:31",
+        "highlighted_content": null,
+        "id": 23266979,
+        "start_time": 4531.344,
+        "url": "https://faqieh.com/ar/media/905365?t=4531.344"
+      },
+      {
+        "content": "مش ماذا تعبدون يسالهم بدايه ما تعبدون لم يقل ماذا تعبدون كانكار لا لا ما تعبدون قالوا نعبد اصناما فنظل لها عاكفين بدا الحجج هل يسمعونكم اذ تدعون او ينفعونكم لكن هل في سوره الصافات في حجج لا ماذا تعبدون ائفكا الهه دون الله تريدون فما ظنكم برب العالمين فنظر نظره في النجوم وهكذا",
+        "end_time": 4561.52,
+        "formatted_timestamp": "1:15:41",
+        "highlighted_content": null,
+        "id": 23266980,
+        "start_time": 4541.792,
+        "url": "https://faqieh.com/ar/media/905365?t=4541.792"
+      },
+      {
+        "content": "فاهمين يا شباب يعني انا عايزك تلاحظ كل هذا لاحظ ان هذه المداخل ليست سواء ابدا ابدا هنا المدخل ما هو بقى يا شباب وان من شيعته لابراهيم يا سلام على هذا",
+        "end_time": 4578.01,
+        "formatted_timestamp": "1:16:01",
+        "highlighted_content": null,
+        "id": 23266981,
+        "start_time": 4561.52,
+        "url": "https://faqieh.com/ar/media/905365?t=4561.52"
+      },
+      {
+        "content": "من شيعتنا اذ جاء ربه بقلب سليم اذ قال لابيه وقومه ماذا تعبدون؟ ائفكا الهه دون الله تريدون؟ فما ظنكم برب العالمين؟ فنظر نظره في النجوم لم تاتي اصلا في اي سوره كل هذا كل هذا لم ياتي في اي سوره فقال اني سقيم فتولوا عنه مدبرين فراغ",
+        "end_time": 4597.808,
+        "formatted_timestamp": "1:16:18",
+        "highlighted_content": null,
+        "id": 23266982,
+        "start_time": 4578.054,
+        "url": "https://faqieh.com/ar/media/905365?t=4578.054"
+      },
+      {
+        "content": "الى الهه فقال الا تاكلون لاحظوا هذا الغضب غضب لله السوره تتكلم عن غضب ابراهيم لله تبارك وتعالى ولاخلاص الدين لله ولتوحيد الله كيف غضب ولذلك لما هو كسر الاصنام هل اختبا منهم وهرب؟ هل انتظر واعتذر؟ ابدا ده هو اللي قابلهم اصلا يعني هم اقبلوا اليه يزفون",
+        "end_time": 4617.328,
+        "formatted_timestamp": "1:16:37",
+        "highlighted_content": null,
+        "id": 23266983,
+        "start_time": 4597.808,
+        "url": "https://faqieh.com/ar/media/905365?t=4597.808"
+      },
+      {
+        "content": "هو هو واجههم يعني اقبلوا اليه يزفون قال اتعبدون ما تنحتون والله خلقكم وما تعملون لاحظوا هذا المقام يا شباب هذا المقام هو الذي نال به ابراهيم عليه السلام ما نال فهمتوا يا شباب يبقى لاحظ اقبلوا اليه يزفون لم يقل اعتذر انا لم اعمل لم اقصد لا لا لا لاحظ خطاب القوه",
+        "end_time": 4636.848,
+        "formatted_timestamp": "1:16:57",
+        "highlighted_content": null,
+        "id": 23266984,
+        "start_time": 4617.328,
+        "url": "https://faqieh.com/ar/media/905365?t=4617.328"
+      },
+      {
+        "content": "وهنا تمام اتعبدون ما تنحتون والله خلقكم وما تعملون؟ طيب قالوا ابنوا له بنيانا فالقوه في الجحيم فالقوه فارادوا به كيدا ما دام هم بنوا بنيانا وارادوا سفوله فجعلناهم الاسفلين لكن هناك في الانبياء حر",
+        "end_time": 4656.368,
+        "formatted_timestamp": "1:17:16",
+        "highlighted_content": null,
+        "id": 23266985,
+        "start_time": 4636.848,
+        "url": "https://faqieh.com/ar/media/905365?t=4636.848"
+      },
+      {
+        "content": "قوه وانصروا الهتكم يبقى الاخسرين فاهمنا كده؟ يبقى وارادوا به كيدا فجعلناهم الاخسرين لا ده الانبياء عايزين ينصروا الالهه فجعلناهم الاخسرين انما هنا ابنوا له بنيانا فالقوه في الجحيم فارادوا به كيدا فجعلناهم الاسفلين. هل انتهت القصه؟ لا شوف القصه",
+        "end_time": 4675.888,
+        "formatted_timestamp": "1:17:36",
+        "highlighted_content": null,
+        "id": 23266986,
+        "start_time": 4656.368,
+        "url": "https://faqieh.com/ar/media/905365?t=4656.368"
+      },
+      {
+        "content": "شوف هنا الاول هو قال ايه هنا؟ اذ جاء ربه هنا قال اني ذاهب الى ربي شوفوا الكلام يا جماعه شوفوا الكلام البيان ذاهب الى ربي كل افعاله لربه اني اسكنت من ذريتي بواد غير ذي زرع ليه؟ يقيم الصلاه كل كل كل كل شيء يفعله ل",
+        "end_time": 4695.408,
+        "formatted_timestamp": "1:17:55",
+        "highlighted_content": null,
+        "id": 23266987,
+        "start_time": 4675.888,
+        "url": "https://faqieh.com/ar/media/905365?t=4675.888"
+      },
+      {
+        "content": "لربه شوف الكلمه اذ جاء ربه بقلب سليم يعني لو احنا نظرنا مثلا يا سوره ابراهيم شوف شوف هذا المشهد ربنا اني اسكنت من ذريتي بواد غير ذي زرع عند بيتك المحرم ربنا ليقيم الصلاه فيقول يا رب انا ما عملت هذا الا ليقيم الصلاه ثم قال",
+        "end_time": 4714.928,
+        "formatted_timestamp": "1:18:15",
+        "highlighted_content": null,
+        "id": 23266988,
+        "start_time": 4695.408,
+        "url": "https://faqieh.com/ar/media/905365?t=4695.408"
+      },
+      {
+        "content": "ربنا انك تعلم ما نخفي وما نعلن يعني انت تعلم صدقي في هذا فربنا سبحانه وتعالى ذكر عن ابراهيم عليه السلام في هذه السوره يعني اصنافا من الابتلاء ربنا تبارك وتعالى سماها ان هذا لهو البلاء المبين بعد ما انتهى هذا دخل في امر اخر اني ذاهب الى ربي ذاهب الى ربي",
+        "end_time": 4734.448,
+        "formatted_timestamp": "1:18:34",
+        "highlighted_content": null,
+        "id": 23266989,
+        "start_time": 4714.928,
+        "url": "https://faqieh.com/ar/media/905365?t=4714.928"
+      },
+      {
+        "content": "والله العظيم هذه الكلمه ما اعرف ماذا اقول فيها اني ذاهب الى ربي طالب العلم لما ينظر الى هذه مثلا وينظر الى موضع سوره العنكبوت في سوره العنكبوت مهاجر الى ربي ان سوره العنكبوت تتكلم عن الهجره تتكلم هي كانت",
+        "end_time": 4753.968,
+        "formatted_timestamp": "1:18:54",
+        "highlighted_content": null,
+        "id": 23266990,
+        "start_time": 4734.448,
+        "url": "https://faqieh.com/ar/media/905365?t=4734.448"
+      },
+      {
+        "content": "كانت قبيل الهجره تكلم عن هجره النبي صلى الله عليه وسلم ولذلك ربنا سبحانه وتعالى قال ان ارضي واسعه لان الصحابه كانوا يتركون بيوتهم فربنا سبحانه وتعالى ذكر لهم ابراهيم وذكر هجرته وكئيب من دابه لا تحمل رزقها الله يرزقها فهنا هنا سبحان الله",
+        "end_time": 4773.536,
+        "formatted_timestamp": "1:19:13",
+        "highlighted_content": null,
+        "id": 23266991,
+        "start_time": 4753.968,
+        "url": "https://faqieh.com/ar/media/905365?t=4753.968"
+      },
+      {
+        "content": "ذاهب الى ربي لان هذه السوره مكيه لم تتكلم عن الهجره لم تكن توطئه لها انما سوره العنكبوت هي تمهيد للهجره ولذلك ربنا ذكر فيها تفصيله مهمه جدا وهي من الناس ما يقول امنا بالله فاذا اوذى في الله جعل فتنه الناس كعذاب الله ولئن جاء نصر من ربك هذا دل على ان نصر الله قريب لا يقولون انا كنا معكم يعني",
+        "end_time": 4793.104,
+        "formatted_timestamp": "1:19:33",
+        "highlighted_content": null,
+        "id": 23266992,
+        "start_time": 4773.536,
+        "url": "https://faqieh.com/ar/media/905365?t=4773.536"
+      },
+      {
+        "content": "هذا الذي افتتن يدعي انه كان معهم، المهم ان هذا طالب العلم ينظر هنا مهاجر وهنا ذاهب لان ذاهب هذه في بدايه في بدايه الدعوه انما مهاجر هذه قبيل الهجره فهنا كما ان رحله موسى عليه السلام لمدين ذكرت في القصص لان",
+        "end_time": 4812.624,
+        "formatted_timestamp": "1:19:53",
+        "highlighted_content": null,
+        "id": 23266993,
+        "start_time": 4793.104,
+        "url": "https://faqieh.com/ar/media/905365?t=4793.104"
+      },
+      {
+        "content": "اصلا نزلت على النبي صلى الله عليه وسلم في هذا الوقت لما خرج من مكه كما جاء ان الذي فرض عليك القران لرادك الى معاد اني ذاهب الى ربي سيهدين ربي هب لي من الصالحين فبشرناه بغلام حليم فلما بلغ معه السعي لاحظوا شوفوا الانتقال شوفوا الانتقال من تعرفوا انه في",
+        "end_time": 4832.144,
+        "formatted_timestamp": "1:20:12",
+        "highlighted_content": null,
+        "id": 23266994,
+        "start_time": 4812.624,
+        "url": "https://faqieh.com/ar/media/905365?t=4812.624"
+      },
+      {
+        "content": "في في كتب التوراه ان ابراهيم عليه السلام تغير اسمه. يعني هو تغير اسمه اكثر من مره والاسم الاخير هذا ابراهيم معناه اب اب كبير للناس قدوه امه للناس هذا في اخر عمره سماه الله بذلك بعدما وفى كل هذا وابراهيم الذي وفى كلمه واحده فقط.",
+        "end_time": 4851.664,
+        "formatted_timestamp": "1:20:32",
+        "highlighted_content": null,
+        "id": 23266995,
+        "start_time": 4832.144,
+        "url": "https://faqieh.com/ar/media/905365?t=4832.144"
+      },
+      {
+        "content": "ابراهيم الذي وفى في كل مقام كان محسنا. ربي هب لي من من الصالحين فبشرناه بغلام حليم فلما بلغ معه السعي هذا ابتلاء جديد تماما قال يا بني اني ارى في المنام اني اذبحك فانظر ماذا ترى وفي قراءه ماذا تري ماذا تري له فقال يا ابت افعل ما تؤمر لم يقل افعل ما شئت افعل ما تؤمر",
+        "end_time": 4871.184,
+        "formatted_timestamp": "1:20:51",
+        "highlighted_content": null,
+        "id": 23266996,
+        "start_time": 4851.664,
+        "url": "https://faqieh.com/ar/media/905365?t=4851.664"
+      },
+      {
+        "content": "ستجدون ان شاء الله من الصابرين تستمر السوره هكذا عشان احنا يعني نحاول ان احنا نتجاوز هذا ان هذا هو البلاء المبين بعد ذلك لاحظوا الانباء كلها جاء بالحق وصدق المرسلين بعد ذلك بشره الله ذكر الله كل ما ترتب على هذا بشره الله باسحاق نبيا بعد كده تكلم عن ولقد بننا",
+        "end_time": 4890.704,
+        "formatted_timestamp": "1:21:11",
+        "highlighted_content": null,
+        "id": 23266997,
+        "start_time": 4871.184,
+        "url": "https://faqieh.com/ar/media/905365?t=4871.184"
+      },
+      {
+        "content": "على موسى وهارون وبعد ذلك ذكر الياس وإن الياس لمن المرسلين اذ قال لقومه الا تتقون اتدعون بعلا وتذرون أحسن الخالقين الله ربكم ها نفس الشيء هنا إن إلهكم لواحد رب",
+        "end_time": 4906.592,
+        "formatted_timestamp": "1:21:30",
+        "highlighted_content": null,
+        "id": 23266998,
+        "start_time": 4890.704,
+        "url": "https://faqieh.com/ar/media/905365?t=4890.704"
+      },
+      {
+        "content": "نفس الشيء جاء بالحق وصدق المرسلين هذا هو الذي دعا له المرسلون. اتدعون بعلا وتذرون احسن الخالقين الله ربكم ورب ابائكم الاولين فكذبوه فانهم لمحضرون الا عباد الله المخلصين نفس الشيء ثم ياتي نبأ لوط ولم يفصل فيه وطبعا طالب العلم يركز ده هو لم يقل سلام على لوط في العالمين اه لان",
+        "end_time": 4926.288,
+        "formatted_timestamp": "1:21:46",
+        "highlighted_content": null,
+        "id": 23266999,
+        "start_time": 4906.592,
+        "url": "https://faqieh.com/ar/media/905365?t=4906.592"
+      },
+      {
+        "content": "لم يبقى اصلا واحد يؤمن به من قومه اصلا ولم يذكر له عملا ولا ولا دعوه ذكر فقط ان جاءه وذكر يونس عليه السلام يونس عليه السلام ذكر هنا كمثال حتى يعني النبي صلى الله عليه وسلم لا يكن لا يفعل مثل فعله كما قال ولا تكن كصاحب الحوت فربنا ذكر له هنا",
+        "end_time": 4945.808,
+        "formatted_timestamp": "1:22:06",
+        "highlighted_content": null,
+        "id": 23267000,
+        "start_time": 4926.288,
+        "url": "https://faqieh.com/ar/media/905365?t=4926.288"
+      },
+      {
+        "content": "يعني من صبر من الرسل وكيف جعل الله له هذا كل هذا الجزاء على صبره ثم ذكر له يونس عليه السلام طبعا يا شباب كل هذا لا يذكر ابدا انتقاصا من هذا النبي الكريم واكيد اي مؤمن يهدي لهذه للعبره من هذه القصص القصص لان هذه القصص هي ايات من الله سبحانه وتعالى يعلمنا بها",
+        "end_time": 4965.328,
+        "formatted_timestamp": "1:22:25",
+        "highlighted_content": null,
+        "id": 23267001,
+        "start_time": 4945.808,
+        "url": "https://faqieh.com/ar/media/905365?t=4945.808"
+      },
+      {
+        "content": "والنبي صلى الله عليه وسلم قال لا ينبغي لعبد ان يقول انا خير من يونس ابن متى. ولا ينبغي ابدا وانما نحن نتعلم من ذلك. ربنا ذكره في مواضع ثلاثه في سوره الانبياء وفي سوره الصافات وفي سوره القلم وفي كل هذه المواضع ربنا تبارك وتعالى يثني عليه في عاقبه الامر لكن",
+        "end_time": 4984.848,
+        "formatted_timestamp": "1:22:45",
+        "highlighted_content": null,
+        "id": 23267002,
+        "start_time": 4965.328,
+        "url": "https://faqieh.com/ar/media/905365?t=4965.328"
+      },
+      {
+        "content": "لكن الله سبحانه وتعالى يبين انه ما كان ينبغي ان يفعل هذا لانه فعل شيئا بغير اذن الله فربنا يبين الفرق بين من صبر هم اولو العزم وبين من لم يصبر فربنا يعني لم يصبر في هذا الموضع فربنا تبارك وتعالى بين اثار ذلك ولذلك قالوا اصبر لحكم ربك بعد ذلك بقى ياتي بقى",
+        "end_time": 5004.368,
+        "formatted_timestamp": "1:23:04",
+        "highlighted_content": null,
+        "id": 23267003,
+        "start_time": 4984.848,
+        "url": "https://faqieh.com/ar/media/905365?t=4984.848"
+      },
+      {
+        "content": "اي هذا هذا السؤال الثاني احنا عندنا هنا فاستفتهم صح؟ عندنا فاستفتهم ثانيه فاستفتهم اهم اشد خلقا اما من خلقنا هذا يخص البعث لكن هنا بقى فاستفتهم اليربك البنات ولهم البنون هذا يدل على ماذا؟ هذا يجيب عن سؤال الصافات",
+        "end_time": 5024.032,
+        "formatted_timestamp": "1:23:24",
+        "highlighted_content": null,
+        "id": 23267004,
+        "start_time": 5004.368,
+        "url": "https://faqieh.com/ar/media/905365?t=5004.368"
+      },
+      {
+        "content": "هؤلاء يقولون ان ان الملائكه بنات الله ويجعلون لله ما يكرهون فربنا ذكر ان الملائكه هم عباد لله ال ربك البنات ولهم البنون ام خلقنا الملائكه اناثا وهم شاهدون فربنا يبين الملائكه ويبين اعمالهم ويبين عباداتهم ثم تستمر السوره الى ان يذكر وجعلوا بينه وبين الجنه ناس",
+        "end_time": 5043.696,
+        "formatted_timestamp": "1:23:44",
+        "highlighted_content": null,
+        "id": 23267005,
+        "start_time": 5024.032,
+        "url": "https://faqieh.com/ar/media/905365?t=5024.032"
+      },
+      {
+        "content": "سبا ولقد علمت الجنه انهم لمحضرون سبحان الله عما يصفون ثم تاتي هذه القاعده فانكم وما تعبدون ما انتم عليه بفاتنين الا من هو صالي الجحيم فانكم وما تعبدون المضلون الكلام هنا الكلام هنا للمضلين",
+        "end_time": 5063.232,
+        "formatted_timestamp": "1:24:03",
+        "highlighted_content": null,
+        "id": 23267006,
+        "start_time": 5043.696,
+        "url": "https://faqieh.com/ar/media/905365?t=5043.696"
+      },
+      {
+        "content": "من الانس والجن والاصنام فانكم وما تعبدون ما انتم عليه لن تفتنوا على الله الا من هو صالي الجحيم ولذلك هذا الرجل الذي كان له قرين هل فتن لم يفتن ابدا لكن هؤلاء فتنوا يبقى هذه قاعده اساسيه في السوره فانكم وما تعبدون ما انتم عليه",
+        "end_time": 5082.768,
+        "formatted_timestamp": "1:24:23",
+        "highlighted_content": null,
+        "id": 23267007,
+        "start_time": 5063.232,
+        "url": "https://faqieh.com/ar/media/905365?t=5063.232"
+      },
+      {
+        "content": "فاتنين تجد واحد مثلا يعني في افريقيا ولا في اوروبا ولا في امريكا ايا كان وتلاقي ابوه كافر وعيلته كلها كافره ويطلع هو متقن للقران وطالب علم وداعي الى الله كثير جدا جدا والغلام اللي هو في قصه الغلام والساحر هكذا كثير جدا جدا من هؤلاء من اراد الله هدايته",
+        "end_time": 5102.288,
+        "formatted_timestamp": "1:24:42",
+        "highlighted_content": null,
+        "id": 23267008,
+        "start_time": 5082.768,
+        "url": "https://faqieh.com/ar/media/905365?t=5082.768"
+      },
+      {
+        "content": "فلا يمكن ابدا ان يضله احد كما العكس من يرد الله لما قال الله سبحانه وتعالى من يرد الله فتنته فلن تملك له من الله شيئا لا يمكن ابدا تملك تملك ماذا تملك؟ افرايت من اتخذ الها هو واضله الله عليهم الى ان قال فمن يهدي من بعد الله طيب ما انتم عليه بفاتنين الا",
+        "end_time": 5121.808,
+        "formatted_timestamp": "1:25:02",
+        "highlighted_content": null,
+        "id": 23267009,
+        "start_time": 5102.288,
+        "url": "https://faqieh.com/ar/media/905365?t=5102.288"
+      },
+      {
+        "content": "من هو صالي الجحيم وما منا الا له مقام معلوم رجع الكلام بقى لايه للملائكه وانا لنحن الصافون مره ثانيه اهو وانا لنحن المسبحون وانا لنحن المسبحون اه تتذكر فلولا انه كان من المسبحين للبث في بطنه لان السوره تتكلم عن التسبيح تتكلم عن تسبيح الله تعظيم",
+        "end_time": 5141.344,
+        "formatted_timestamp": "1:25:21",
+        "highlighted_content": null,
+        "id": 23267010,
+        "start_time": 5121.808,
+        "url": "https://faqieh.com/ar/media/905365?t=5121.808"
+      },
+      {
+        "content": "ونفي النقص عن الله تبارك وتعالى سبحان ربك رب العزه عما يصفون وانا نحن المسبحون وان كانوا ليقولون لو ان عندنا ذكرا من الاولين لكنا عباد الله المخلصين جاءكم هذا الذكر تمام ولم تؤمنوا به طيب فكفروا به فسوف يعلمون ياتي بقى هنا الكلام للنبي عليه الصلاه والسلام ولقد سبقت كلمتنا لعبادنا المرسلين ان",
+        "end_time": 5160.88,
+        "formatted_timestamp": "1:25:41",
+        "highlighted_content": null,
+        "id": 23267011,
+        "start_time": 5141.344,
+        "url": "https://faqieh.com/ar/media/905365?t=5141.344"
+      },
+      {
+        "content": "انهم لهم المنصورون لهم كما ان هذا لهو الفوز انهم لهم المنصورون ما لكم لا تناصرون انهم لهم المنصورون لن لن ينصروا لا في الدنيا وفي الاخره وان جندنا لهم الغالبون تمام بعد هذا لابد ان تختم السوره ما دام فيها انباء يبقى لابد",
+        "end_time": 5180.4,
+        "formatted_timestamp": "1:26:00",
+        "highlighted_content": null,
+        "id": 23267012,
+        "start_time": 5160.88,
+        "url": "https://faqieh.com/ar/media/905365?t=5160.88"
+      },
+      {
+        "content": "دي تختم بامر ونهي للنبي عليه الصلاه والسلام دي تحفظها كده سوره الاعراف خذ العفو وامر بالعرف واعرض عن الجاهلين سوره يونس ان اتبع الا ما يوحى الي ختمت اتبع ما يوحى اليك واصبر حتى يحكم الله سوره يوسف قل هذه سبيلي ادعو الى الله سوره هود",
+        "end_time": 5199.92,
+        "formatted_timestamp": "1:26:20",
+        "highlighted_content": null,
+        "id": 23267013,
+        "start_time": 5180.4,
+        "url": "https://faqieh.com/ar/media/905365?t=5180.4"
+      },
+      {
+        "content": "استقم كما امرت ومن تاب معك ولا تطغوا واضح وهكذا بقى كل ما تجي ولقد نعلم انك يضيق فاصدع بما تؤمر فاصدع بما تؤمر هذه في في ختام سوره الحج وهكذا ما دام في انباء يبقى في امر ونهي حتى لو ما فيش انباء كثير من السور تختم بهذا مثلا",
+        "end_time": 5219.44,
+        "formatted_timestamp": "1:26:39",
+        "highlighted_content": null,
+        "id": 23267014,
+        "start_time": 5199.92,
+        "url": "https://faqieh.com/ar/media/905365?t=5199.92"
+      },
+      {
+        "content": "ادع الى سبيل ربك بالحكمه والموعظه الحسنه وجاهدهم بالتي هي احسن واضح كده وبعد ذلك واصبر وما صبرك الا بالله فهنا ما هو ختام هذه السوره يعني بعد كل هذا الذي ذكره الله سبحانه وتعالى من البينات والهدى والذكرى والموعظه يعني ماذا ينبغي ان يتصرف النبي صلى الله عليه وسلم",
+        "end_time": 5238.96,
+        "formatted_timestamp": "1:26:59",
+        "highlighted_content": null,
+        "id": 23267015,
+        "start_time": 5219.44,
+        "url": "https://faqieh.com/ar/media/905365?t=5219.44"
+      },
+      {
+        "content": "لم فتول عنهم حتى حين شوفوا هذه الكلمه شوف كلمه فتولى تفريع هذا فتولى عنهم حتى حين وأبصرهم فسوف يبصرون",
+        "end_time": 5251.296,
+        "formatted_timestamp": "1:27:18",
+        "highlighted_content": null,
+        "id": 23267016,
+        "start_time": 5238.96,
+        "url": "https://faqieh.com/ar/media/905365?t=5238.96"
+      },
+      {
+        "content": "فتولى عنهم هي فرعت على ماذا يا شباب؟ ما هو التفريع لابد يكون له صله بالمفرع عنه. ولقد سبقت كلمتنا لعبادنا المرسلين انهم لهم المنصورون وان جندنا لهم الغالبون فتولى عنهم فكل هذا بشرى للنبي صلى الله عليه وسلم فتولى عنهم حتى حين يدل على قرب اخذ الله",
+        "end_time": 5270.992,
+        "formatted_timestamp": "1:27:31",
+        "highlighted_content": null,
+        "id": 23267017,
+        "start_time": 5251.296,
+        "url": "https://faqieh.com/ar/media/905365?t=5251.296"
+      },
+      {
+        "content": "لهؤلاء وهو ما حصل في بدر وفي غيرها وابصرهم كلمه ابصرهم يعني تدل على ماذا؟ تصور لما انا اقول لك شوف فلان ده هيحصل له ايه؟ ده يدل على قرب حصوله ام لا؟ قرب حصوله فتولى عنهم حتى حين وابصرهم فسوف يبصرون افبعذابنا يستعجلون الى اخر السوره الى ان تنتهي سبحان ربك رب العزه عما",
+        "end_time": 5290.512,
+        "formatted_timestamp": "1:27:50",
+        "highlighted_content": null,
+        "id": 23267018,
+        "start_time": 5270.992,
+        "url": "https://faqieh.com/ar/media/905365?t=5270.992"
+      },
+      {
+        "content": "يصفون اللي هو انهم جعلوا بينه وبين الجنه نسبا وقالوا ان هو لا يقدر على البعث وقالوا ان القران كلمه يصف في القران هي الكذب الوصف في القران هو معناه الكذب تمام وتصف السنتهم الكذب ان لهم الحسنى سبحان الله عما يصفون سبحان ربك رب العزه عما يصفون اسرها يوسف في نفسه ولم يبدها لهم",
+        "end_time": 5310.266,
+        "formatted_timestamp": "1:28:10",
+        "highlighted_content": null,
+        "id": 23267019,
+        "start_time": 5290.512,
+        "url": "https://faqieh.com/ar/media/905365?t=5290.512"
+      },
+      {
+        "content": "آيات كثيرة جدا، فإذا: سبحان ربك رب العزة عما يصفون وسلام على المرسلين، والحمد لله رب العالمين، الحمد لله هي أصدق ما قاله العبد",
+        "end_time": 5325.466,
+        "formatted_timestamp": "1:28:30",
+        "highlighted_content": null,
+        "id": 23267020,
+        "start_time": 5310.406,
+        "url": "https://faqieh.com/ar/media/905365?t=5310.406"
+      },
+      {
+        "content": "اصدق ما قال العبد واحق ما قال العبد كما في الحديث ما هو احق شيء يقوله العبد الحمد لله رب العالمين ده احق شيء ولذلك سوره الفاتحه افتتحت به وهذا اخر كلام اهل الجنه واخر دعواهم ان الحمد لله رب العالمين انت هكذا يعني",
+        "end_time": 5343.168,
+        "formatted_timestamp": "1:28:45",
+        "highlighted_content": null,
+        "id": 23267021,
+        "start_time": 5325.478,
+        "url": "https://faqieh.com/ar/media/905365?t=5325.478"
+      },
+      {
+        "content": "بدأت تفتح امامك ابواب كثيره في السوره لما تفتح لك داخل السوره انت ستجمع نظائرها واشباهها من الايه؟ من باقي السور فكل مشهد من هذا سيتقاطع المرسلات الصافات ستاتي الصافات المرسلات النازعات تمام كده يبقى انت",
+        "end_time": 5362.736,
+        "formatted_timestamp": "1:29:03",
+        "highlighted_content": null,
+        "id": 23267022,
+        "start_time": 5343.168,
+        "url": "https://faqieh.com/ar/media/905365?t=5343.168"
+      },
+      {
+        "content": "تاتي لهذا ذكر الملائكه بماذا ذكرهم الله؟ مره يذكر عباد مكرمون يعبدون الله لا يعصون الله ما امرهم فتجمع كلام عن الملائكه تمام بعد كده جاء الكلام عن الملئ الاعلى جاء الكلام عن ايات الله تبارك وتعالى جاء الكلام في السوره عن اقوال هؤلاء في الدنيا واعمال واعمالهم و",
+        "end_time": 5382.256,
+        "formatted_timestamp": "1:29:22",
+        "highlighted_content": null,
+        "id": 23267023,
+        "start_time": 5362.736,
+        "url": "https://faqieh.com/ar/media/905365?t=5362.736"
+      },
+      {
+        "content": "في الاخره يتكلم عن احوالهم يتكلم عن الاتباع والمتبوعين على طول اول ما الاتباع والمتبوعين ستتذكر ابراهيم وبرزوا لله جميعا وقال الضعفاء صح والثانيه ستتذكر سوره غافر وسبق والاعراف صح انا اطعنا سادتنا وكبراءنا في الاحزاب كل هذا سيجتمع معك ليه؟",
+        "end_time": 5401.776,
+        "formatted_timestamp": "1:29:42",
+        "highlighted_content": null,
+        "id": 23267024,
+        "start_time": 5382.256,
+        "url": "https://faqieh.com/ar/media/905365?t=5382.256"
+      },
+      {
+        "content": "لان انت اصبح عندك شيء تطلبه ما هو اللوم التلاوم اللي بين هؤلاء فتقوم انت تاخذ هذه التفصيله تطلعها من السوره وتجمع نظائرها وتبدا بقى تنظر بقى وتركز انت الان عندك مشهد هنا انا اطعنا سادتنا وكبراءنا فاضلونا السبيلا تمام اه لان السوره",
+        "end_time": 5421.296,
+        "formatted_timestamp": "1:30:01",
+        "highlighted_content": null,
+        "id": 23267025,
+        "start_time": 5401.776,
+        "url": "https://faqieh.com/ar/media/905365?t=5401.776"
+      },
+      {
+        "content": "تكلم عن طاعه النبي عليه الصلاه والسلام وما كان لمؤمن ولا مؤمنه اذا قضى الله ورسوله امرا ان يكون لهم الخيره من امرهم. طب موضع ثاني يتكلم عن ماذا؟ انحن صدناكم عن الهدى بعد اذ جاءكم بل كنتم مجرمين جاء فيها انهم كانوا يصدون عن النبي صلى الله عليه وسلم وهكذا واخد بالك كل ما تاتي لتفصيله تجيب ما",
+        "end_time": 5440.816,
+        "formatted_timestamp": "1:30:21",
+        "highlighted_content": null,
+        "id": 23267026,
+        "start_time": 5421.296,
+        "url": "https://faqieh.com/ar/media/905365?t=5421.296"
+      },
+      {
+        "content": "يشبهها تاتي هنا مثلا لكلام اهل الجنه مره الحمد لله الذي اذهب عنا الحزن الحزن مره الحمد لله الذي هدانا لهذا الحمد لله الذي صدقنا وعده ها قم اقراوا كتابيه تمام مره ثالثه تدخل على نبأ نوح تجمعه نبأ ابراهيم تجمعه وتنظر وتركز المدخل ولقد اتينا ابراهيم رشده لكن هنا لا ان من",
+        "end_time": 5460.336,
+        "formatted_timestamp": "1:30:40",
+        "highlighted_content": null,
+        "id": 23267027,
+        "start_time": 5440.816,
+        "url": "https://faqieh.com/ar/media/905365?t=5440.816"
+      },
+      {
+        "content": "كعته الى ابراهيم، مره اخرى واتلو عليهم نبا ابراهيم. مره ثالثه اذ قال له ربه اسلم وهكذا كل هذه الفروق الشباب هذه التفاصيل هي العلم. يعني هذه التفاصيل هي العلم، ما الذي ذكره الله عنه؟ ولا بد ان يكون الذي ذكره الله عنه له صله بالسوره. فهمت كده يا شباب؟",
+        "end_time": 5479.856,
+        "formatted_timestamp": "1:31:00",
+        "highlighted_content": null,
+        "id": 23267028,
+        "start_time": 5460.336,
+        "url": "https://faqieh.com/ar/media/905365?t=5460.336"
+      },
+      {
+        "content": "طيب يا شباب الان احنا يعني يعني حاولنا ان احنا نطوف في السوره المباركه ولكن يعني احب ان انا انبه لما انت تريد انك انت تدرس سوره كما اتفقنا احنا عندنا تفسير الطبري كاصل ان احنا نريد ان نختم هذا الكتاب لكن نحن عندنا ايضا خط اخر في التفسير",
+        "end_time": 5499.472,
+        "formatted_timestamp": "1:31:19",
+        "highlighted_content": null,
+        "id": 23267029,
+        "start_time": 5479.856,
+        "url": "https://faqieh.com/ar/media/905365?t=5479.856"
+      },
+      {
+        "content": "وهو التفسير المحرر وصلنا فيه الحمد لله الى سوره الانبياء بفضل الله. ااا اريد ان انبه الطالب ان في دراستنا للقران المبارك وفي التفسير نحن عندنا اكثر من باب. يعني في علوم القران عموما عندنا طبعا التجويد وعندنا ضبط التلاوه والحفظ",
+        "end_time": 5519.28,
+        "formatted_timestamp": "1:31:39",
+        "highlighted_content": null,
+        "id": 23267030,
+        "start_time": 5499.472,
+        "url": "https://faqieh.com/ar/media/905365?t=5499.472"
+      },
+      {
+        "content": "والصلاه بالسور وتعليم القران اشياء كثيره لكن في التفسير تحديدا يا شباب احنا عندنا اكثر من شيء في عندنا كتب نقراها بالترتيب وانا اخترت هذا الكتاب الجامع اللي هو المتاخر هذا 44 مجلد هو اللي هو كتاب التفسير المحرر وهذا الكتاب جيد وبذل فيه جهد",
+        "end_time": 5538.992,
+        "formatted_timestamp": "1:31:59",
+        "highlighted_content": null,
+        "id": 23267031,
+        "start_time": 5519.28,
+        "url": "https://faqieh.com/ar/media/905365?t=5519.28"
+      },
+      {
+        "content": "جهد كبير جدا في جمع الاقوال وفي اختصار الاقوال. فانا عن نفسي انصح الطالب به جدا ان يكون معه على الاقل من نسخه الدرر السنيه حتى لو لم تستطع ان تشتريهه ان تشتريه يكفي انك انت تراجع وخصوصا الحواشي يا شباب والملحقات.",
+        "end_time": 5558.512,
+        "formatted_timestamp": "1:32:18",
+        "highlighted_content": null,
+        "id": 23267032,
+        "start_time": 5538.992,
+        "url": "https://faqieh.com/ar/media/905365?t=5538.992"
+      },
+      {
+        "content": "يعني كتاب التفسير المحرر يا شباب كتاب التفسير المحرر الكتاب هو 44 مجلد فكرته كالتالي ان هو بيعمل مدخل للسوره للكلام عن فضائلها واسمائها وموضوعاتها طبعا الاشياء دي هذه انت نفسك ربما تستخرج اكثر منها بكثير",
+        "end_time": 5578.032,
+        "formatted_timestamp": "1:32:38",
+        "highlighted_content": null,
+        "id": 23267033,
+        "start_time": 5558.512,
+        "url": "https://faqieh.com/ar/media/905365?t=5558.512"
+      },
+      {
+        "content": "كتير تمام ان شاء الله يعني لكن انت لما تنظر هنا لما تنظر يبقى ده بالترتيب بعد ذلك يجيبوا المعنى العام للايات اولا شيء اول شيء يقسمون الايات الى مقاطع السوره يقسمونها مقاطع بعد ذلك ياتي للمقطع هذا ويذكر المعنى العام",
+        "end_time": 5597.552,
+        "formatted_timestamp": "1:32:58",
+        "highlighted_content": null,
+        "id": 23267034,
+        "start_time": 5578.032,
+        "url": "https://faqieh.com/ar/media/905365?t=5578.032"
+      },
+      {
+        "content": "وبعد المعنى العام يذكر لك الكلمات معاني الكلمات اللي هو بنسميه غريب القرآن، الكلمات اللي هي تحتاج ان تفهم معناها، ثم بعد ذلك يتكلم عن الايه المعنى العام وبعد ذلك يدخل في السوره يذكر لك وجها واحدا في تفسير الآيه، وفي الحاشيه يذكر لك اهم الاختلافات",
+        "end_time": 5617.072,
+        "formatted_timestamp": "1:33:17",
+        "highlighted_content": null,
+        "id": 23267035,
+        "start_time": 5597.552,
+        "url": "https://faqieh.com/ar/media/905365?t=5597.552"
+      },
+      {
+        "content": "في معنى الايه وده مهم جدا يا شباب لطالب القران ولذلك انا اقول لك انك اي كتاب ستقراه في التفسير يعني مثلا انت الان عندك قلت والله انا ساخذ كتاب الطبري كاملا انهيته تقول والله ساخذ كتاب ابن عطيه او الطاهر بن عاشور او حتى تفسير ابن تيميه المجموع او تفسير ابن القيم",
+        "end_time": 5636.592,
+        "formatted_timestamp": "1:33:37",
+        "highlighted_content": null,
+        "id": 23267036,
+        "start_time": 5617.072,
+        "url": "https://faqieh.com/ar/media/905365?t=5617.072"
+      },
+      {
+        "content": "وجود هذا الكتاب معك جيد جدا ليه؟ لانه كلما جاء قول اختلف فيه وكان مؤثر يذكره فين؟ في الحاشيه. بعد بقى ما يخلص يا شباب الكلام عن المقطع مثلا هو عنده اول خمس ايات اخذها بعد ما ذكر كل هذا يختمها بايه بقى؟ بالفوائد التربويه والايمانيه وال",
+        "end_time": 5656.112,
+        "formatted_timestamp": "1:33:56",
+        "highlighted_content": null,
+        "id": 23267037,
+        "start_time": 5636.592,
+        "url": "https://faqieh.com/ar/media/905365?t=5636.592"
+      },
+      {
+        "content": "فوائد البلاغيه وهكذا فالكتاب جيد جدا من هذا الباب شباب. طيب الان كما قلت لك في عندنا بقى في الدراسه ان شاء الله وهذا سيكون في المخيم القادم باذن الله. لان احنا عندنا خطوط دراسيه انا ان شاء الله قريبا عملت لكم زي باور بوينت اللي هو يعني الخطوط الدراسيه في المخيمات.",
+        "end_time": 5675.632,
+        "formatted_timestamp": "1:34:16",
+        "highlighted_content": null,
+        "id": 23267038,
+        "start_time": 5656.112,
+        "url": "https://faqieh.com/ar/media/905365?t=5656.112"
+      },
+      {
+        "content": "السابقه والاتيه لان بعض الشباب فاتوا مخيمات كثيره ده المخيم رقم 52 او 53 في هذه المجموعه فالان بعض الشباب اللي فاتهم مخيمات يريد ان يستدرك فاحنا عملنا له كل المخيمات اللي فاتت بايه بالبي دي اف والصوتيات طيب",
+        "end_time": 5695.152,
+        "formatted_timestamp": "1:34:35",
+        "highlighted_content": null,
+        "id": 23267039,
+        "start_time": 5675.632,
+        "url": "https://faqieh.com/ar/media/905365?t=5675.632"
+      },
+      {
+        "content": "المخيمات القادمه بقى المخيمات القادمه تهم من؟ تهم الطالب الذي يريد ان يتجهز لها ويريد ان هو يجمع الكتب لان العبره في اقتناء الكتاب يا شباب هو انك تقتني الكتاب الذي تحتاجه انت الان عندك دراسه مثلا في كتاب فتح الباري يبقى هو اولى ما تقتنيه في فرق بين انك بتكون مكان",
+        "end_time": 5714.672,
+        "formatted_timestamp": "1:34:55",
+        "highlighted_content": null,
+        "id": 23267040,
+        "start_time": 5695.152,
+        "url": "https://faqieh.com/ar/media/905365?t=5695.152"
+      },
+      {
+        "content": "وبين انك انت بتقتني كتاب لانك محتاجه فالان احنا ان شاء الله عندنا خطوط في القران كثيره في عندنا خطان ثابتان الى الان بفضل الله ما هما الخط الاول بالترتيب في التفسير المحرر وصلنا الى الجزء السادس عشر بحمد الله والان عندنا كتاب الطبري اخذنا منه تقريبا",
+        "end_time": 5734.192,
+        "formatted_timestamp": "1:35:14",
+        "highlighted_content": null,
+        "id": 23267041,
+        "start_time": 5714.672,
+        "url": "https://faqieh.com/ar/media/905365?t=5714.672"
+      },
+      {
+        "content": "يعني اظن نصف القران ايضا ولكن ليس بالترتيب يعني اخذنا البقره وال عمران البقره لوحدها في خمس اجزاء من الطبري تمام اخذنا الخمس اجزاء وعندنا سوره ال عمران في مجلدين وبعد ذلك بقى اخذنا غافر والزمر والجاثيه وفصلت والاسراء والقصص والشعراء",
+        "end_time": 5753.712,
+        "formatted_timestamp": "1:35:34",
+        "highlighted_content": null,
+        "id": 23267042,
+        "start_time": 5734.192,
+        "url": "https://faqieh.com/ar/media/905365?t=5734.192"
+      },
+      {
+        "content": "والنمل وغيرها غيرها كثير بفضل الله تمام فاحنا عندنا خط الطبري لماذا اخترت الطبري يا شباب؟ لانه هو الكتاب الذي يجمع لك صنفين من التفسير كان قبل الطبري تفسير اهل الذين يسميهم الطبري اهل التاويل اللي هم من؟ اللي هم الصحابه والتابعون واتباع التابعين اللي هم",
+        "end_time": 5773.264,
+        "formatted_timestamp": "1:35:53",
+        "highlighted_content": null,
+        "id": 23267043,
+        "start_time": 5753.712,
+        "url": "https://faqieh.com/ar/media/905365?t=5753.712"
+      },
+      {
+        "content": "يتكلمون في القرآن. ابن عباس وأبي بن كعب ومثلاً قتادة وسعيد بن جبير والحسن البصري وهكذا. طيب الخط الثاني المفسرون من اللغويين اللي هو أبو عبيدة معمر بن المثنى وهكذا والفراق وغيره وكمان الطبري هو ملأه بماذا؟ بالأحاديث.",
+        "end_time": 5792.816,
+        "formatted_timestamp": "1:36:13",
+        "highlighted_content": null,
+        "id": 23267044,
+        "start_time": 5773.264,
+        "url": "https://faqieh.com/ar/media/905365?t=5773.264"
+      },
+      {
+        "content": "الحديث والاثار وكذلك يذكر اختياره يذكر اختياراته فهذا هو القصد انك انت تقرا هذا الكتاب حتى تتعود على لغه اهل العلم لكن ان شاء الله النيه ايضا ان احنا بعد ذلك نقرا تفسيرا كاملا تفسير ابن عطيه تفسير ابن تيميه كاملا تفسير ابن القيم تفسير الطاهر بن عاشور وهكذا ان شاء الله",
+        "end_time": 5812.336,
+        "formatted_timestamp": "1:36:32",
+        "highlighted_content": null,
+        "id": 23267045,
+        "start_time": 5792.816,
+        "url": "https://faqieh.com/ar/media/905365?t=5792.816"
+      },
+      {
+        "content": "يعني ان ان اكرمنا الله سبحانه وتعالى واعلنا على ذلك ونسال الله من فضله لكن في خط اخر بقى مهم جدا يا شباب وهذا هو القادم باذن الله ايه هو؟ اختيار الايات التي توسع فيها بعض المفسرين وبحثوها بحثا مطولا وتكون هذه الايه من الايات",
+        "end_time": 5831.856,
+        "formatted_timestamp": "1:36:52",
+        "highlighted_content": null,
+        "id": 23267046,
+        "start_time": 5812.336,
+        "url": "https://faqieh.com/ar/media/905365?t=5812.336"
+      },
+      {
+        "content": "تدريب لك كيف تتوسع في الايه. كما اخذناها مثلا في توبه قوم يونس وكما اخذناها في من ما اصابك من حسنه فمن الله وما اصابك من سيئه فمن نفسك واخذناها في ايه لا اله الا انت سبحانك اني كنت من الظالمين واخذناها في ايات كثيره تمام عندنا بقى الخط الموازي له ايضا اعراب",
+        "end_time": 5851.376,
+        "formatted_timestamp": "1:37:11",
+        "highlighted_content": null,
+        "id": 23267047,
+        "start_time": 5831.856,
+        "url": "https://faqieh.com/ar/media/905365?t=5831.856"
+      },
+      {
+        "content": "القرآن وأثره فعندنا كتاب اسمه الأثر العقدي في تعدد التوجيه الإعرابي لآيات القرآن الكريم بحث مهم جدا لعبد الله السيف ثلاث مجلدات يبين لك لماذا يختلف المعربون في الآيات تمام هذا بحث عندنا مغني اللبيب لابن هشام يعني أنفس كتاب في قواعد",
+        "end_time": 5870.896,
+        "formatted_timestamp": "1:37:31",
+        "highlighted_content": null,
+        "id": 23267048,
+        "start_time": 5851.376,
+        "url": "https://faqieh.com/ar/media/905365?t=5851.376"
+      },
+      {
+        "content": "اعراب القران واختار اهم الامثله واشكل الامثله واضح؟ طيب هذه خط عندنا بقى خط مهم جدا وهو الاشهر الايات التي حصل فيها خلاف وكيف اختار ابن تيميه قولا فيها وما حججه؟ وهذا ثلاث مجلدات مهمه جدا يا شباب وان شاء الله نحطها",
+        "end_time": 5890.416,
+        "formatted_timestamp": "1:37:50",
+        "highlighted_content": null,
+        "id": 23267049,
+        "start_time": 5870.896,
+        "url": "https://faqieh.com/ar/media/905365?t=5870.896"
+      },
+      {
+        "content": "بالكم في انا قلت قلت لكم انا عاملكم زي زي خارطه لما سياتي ان شاء الله فاحنا عندنا مجلدات ثلاثه اجزاء ثلاثه من الفاتحه الي النساء ومن المائده الى الايه الى الاسراء او الى الكهف اظن وبعد ذلك من الكهف الى الناس هذه المجلدات الثلاثه نفيسه",
+        "end_time": 5909.936,
+        "formatted_timestamp": "1:38:10",
+        "highlighted_content": null,
+        "id": 23267050,
+        "start_time": 5890.416,
+        "url": "https://faqieh.com/ar/media/905365?t=5890.416"
+      },
+      {
+        "content": "جدا جدا يا شباب ليه بقى؟ لان هي تاتي تاتي لك للايات التي حصل فيها خلاف في السوره وتبين لك ان ابن تيميه رحمه الله اختار هذا الاختيار بهذه الحجه ثم هذا المؤلف الذي جمع ذلك يعمل دراسه مقارنه بين الاقوال ويعلمك كيف يحتج كل واحد منهم على الاخر فهمنا؟",
+        "end_time": 5929.456,
+        "formatted_timestamp": "1:38:29",
+        "highlighted_content": null,
+        "id": 23267051,
+        "start_time": 5909.936,
+        "url": "https://faqieh.com/ar/media/905365?t=5909.936"
+      },
+      {
+        "content": "عندنا باب آخر الآيات التي يوهم ظاهرها التعارض عند بعض الناس",
+        "end_time": 5934.512,
+        "formatted_timestamp": "1:38:49",
+        "highlighted_content": null,
+        "id": 23267052,
+        "start_time": 5929.456,
+        "url": "https://faqieh.com/ar/media/905365?t=5929.456"
+      },
+      {
+        "content": "بعض الناس ياتي لايه يقول كيف نجمع بين هذه وذاك؟ ايضا هذا بحث فهمنا؟ فهذه الابواب يا شباب بجوار الخط المستمر اللي هو دراسه الايه؟ دراسه كتب التفسير بالترتيب. طيب احنا الان حنقف علشان لما نبدا في السوره نكون بدانا فيها من اولها ونجعل هذه المقدمه وحدها تقريبا المقدمه اخي تواتي قد ايه؟",
+        "end_time": 5954.224,
+        "formatted_timestamp": "1:38:54",
+        "highlighted_content": null,
+        "id": 23267053,
+        "start_time": 5934.512,
+        "url": "https://faqieh.com/ar/media/905365?t=5934.512"
+      },
+      {
+        "content": "شباب ساعه وخمسه واربعين دقيقه جيد هنخلي هذه المقدمه يبقى الان احنا اخذنا مقدمتين الاولى في الصباح اللي هي علوم سور القران وتكلمنا عن اكثر من 27 علما والاول كانت كانت المحاضره جزئين الجزء الاول في الكلام عن تعظيم القران وتعظيم طلبه والجزء الثاني",
+        "end_time": 5973.744,
+        "formatted_timestamp": "1:39:14",
+        "highlighted_content": null,
+        "id": 23267054,
+        "start_time": 5954.224,
+        "url": "https://faqieh.com/ar/media/905365?t=5954.224"
+      },
+      {
+        "content": "ثاني الجزء الثاني علوم القرآن في السورة وهذه المقدمة هي دراسة يعني الأول كان فيها مقدمة عن أهم الأمور التي تبصر بها في علم القرآن والأمر الثاني يعني زي ممكن تكون رحلة في سورة الايه؟ الصفات يعني إن هي يعني إحنا أخذناها بالترتيب",
+        "end_time": 5993.408,
+        "formatted_timestamp": "1:39:33",
+        "highlighted_content": null,
+        "id": 23267055,
+        "start_time": 5973.744,
+        "url": "https://faqieh.com/ar/media/905365?t=5973.744"
+      },
+      {
+        "content": "لكن بعد صلاه العصر باذن الله سنبدا ان شاء الله في تفسير الطبري وسيكون بجوارنا بعض التفاسير احيانا نرجع الى تفسير ابن القيم احيانا تفسير ابن تيميه احيانا تفسير الطاهر بن عاشور احيانا تفسير التفسير المحرر لكن الاصل ان احنا نقرا كتاب تفسير الطبري وان شاء الله ارجو ان الليله سننهي دراسه",
+        "end_time": 6013.072,
+        "formatted_timestamp": "1:39:53",
+        "highlighted_content": null,
+        "id": 23267056,
+        "start_time": 5993.408,
+        "url": "https://faqieh.com/ar/media/905365?t=5993.408"
+      },
+      {
+        "content": "السوره حتى لو فضلنا لحد الساعه 11 او 12 ننهي الان ان شاء الله الليله السوره وغدا معنا كتاب طريق الهجرتين وهذا بالذات ما اريد من كل المتابعين لان نحن يتابعون عدد كبير هم يعني لم يدرسوا كتب السنن والاثار فبالتالي كتاب الحجه على اهل المدينه هذا ربما لا يكون من اهتماماتهم",
+        "end_time": 6032.592,
+        "formatted_timestamp": "1:40:13",
+        "highlighted_content": null,
+        "id": 23267057,
+        "start_time": 6013.072,
+        "url": "https://faqieh.com/ar/media/905365?t=6013.072"
+      },
+      {
+        "content": "اهتماماتهم اصلا فانا احببت ان احنا ننهي هذه الكتب يعني ننهي ان شاء الله هذه السوره باذن الله بما يفتح الله به وبعدين كتاب طريق الهجرتين وبعد ذلك ما بقي من الوقت نجعله لكتاب الحجه فيبقى احنا كده اتممنا يعني بدل ما نفرق الدروس فنسال الله سبحانه وتعالى ان يبارك لنا في هذا المخيم وان يدخلنا فيه",
+        "end_time": 6052.112,
+        "formatted_timestamp": "1:40:32",
+        "highlighted_content": null,
+        "id": 23267058,
+        "start_time": 6032.592,
+        "url": "https://faqieh.com/ar/media/905365?t=6032.592"
+      },
+      {
+        "content": "مدخل صدق وان يخرجنا منه مخرج صدق وان يجعل لنا من لدنه سلطانا نصيرا والحمد لله رب العالمين",
+        "end_time": 6060.698,
+        "formatted_timestamp": "1:40:52",
+        "highlighted_content": null,
+        "id": 23267059,
+        "start_time": 6052.112,
+        "url": "https://faqieh.com/ar/media/905365?t=6052.112"
+      }
+    ],
+    "segments_count": 314,
+    "url": "https://faqieh.com/ar/media/905365"
+  }
+}

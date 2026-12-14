@@ -1,0 +1,125 @@
+# فتاوى الألباني {{880}} ما هي الكتب التي تنصح بها طالب العلم المبتديء في الحديث والفقه والعقيدة
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/788469/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/788469/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/788469/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 788469،
+"segments": [
+{
+"content": "هذا يأتي ما عليك به هذا يأتي مع الزمن والزمن البعيد والبعيد جدا كذلك لا يمكنهم ان يعرفوا الحق والصواب مما اختلف فيه الناس في كل مسألة كبيرها وصغيرها لا يمكنهم فورا"،
+"end_time": 25. 25،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 16961880،
+"start_time": 0. 3،
+"url": "https://faqieh. com/ar/media/788469؟ t=0. 3"
+}،
+{
+"content": "هذا ايه؟ معزوم لكن ما الذي يمكنهم؟ وما الذي يجب عليهم ان يختاروا الكتب الاقرب إلى صواب فاذا طب ولو المرام هو من اقرب الكتب المؤلفة في احاديث الاحكام"،
+"end_time": 46. 45،
+"formatted_timestamp": "0: 25"،
+"highlighted_content": null،
+"id": 16961881،
+"start_time": 25. 35،
+"url": "https://faqieh. com/ar/media/788469؟ t=25. 35"
+}،
+{
+"content": "فكونه يوجد فيه بعض الاحاديث الضعيفة هذا ما يضر وبخاصة ان الحافظ ابن حجر يبين ضعفها وهذا علم يكتسبه الانسان قال يا اخي أنا انصح فيما يتعلق كتب الاحاديث المختصرة"،
+"end_time": 74،
+"formatted_timestamp": "0: 46"،
+"highlighted_content": null،
+"id": 16961882،
+"start_time": 46. 85،
+"url": "https://faqieh. com/ar/media/788469؟ t=46. 85"
+}،
+{
+"content": "ولطلاب العلم فيما يتعلق في احاديث أحكام هذا أولاً ولو المرض ثانيا واعتقد أنه اصفى من الاول لكن لعله الكتاب مش مشهور كثيرا لكنه كان طبع عندنا في دمشق"،
+"end_time": 107. 65،
+"formatted_timestamp": "1: 14"،
+"highlighted_content": null،
+"id": 16961883،
+"start_time": 74. 05،
+"url": "https://faqieh. com/ar/media/788469؟ t=74. 05"
+}،
+{
+"content": "اسمه الالمام باحاديث الاحكام هذا انقى من الاول لكن هذا ليس مشروعا ثم هناك كتاب آخر لا يزال في عالم المخلوقات لعل بعض الشباب يسعى لاخراجه إلى عين المطبوعات وهو الاحكام الصغرى"،
+"end_time": 135. 25،
+"formatted_timestamp": "1: 48"،
+"highlighted_content": null،
+"id": 16961884،
+"start_time": 108. 2،
+"url": "https://faqieh. com/ar/media/788469؟ t=108. 2"
+}،
+{
+"content": "لعبد الحق الاشبيلي نعم الله يهديك عدة كتب فيما يتعلق باحاديث الاحكام طب منين صح فيما يتعلق باحاديث الاخلاق والسلوك برياض الصالحين الامام النووي وكتاب الترغيب وترهيب للنزري ثم انصح"،
+"end_time": 177. 05،
+"formatted_timestamp": "2: 15"،
+"highlighted_content": null،
+"id": 16961885،
+"start_time": 135. 6،
+"url": "https://faqieh. com/ar/media/788469؟ t=135. 6"
+}،
+{
+"content": "من فقه السنة بكتاب اثنين احدهما المشهور فقه السنة للسيد سابق مع الاستهانة عليه بتمام المنة الاخر ايش طبعا الصديق حسن قال الروضة الرباهية هذا مختصر الذرة البهيمة الروضة النجية الشرح"،
+"end_time": 212. 2،
+"formatted_timestamp": "2: 57"،
+"highlighted_content": null،
+"id": 16961886،
+"start_time": 177. 85،
+"url": "https://faqieh. com/ar/media/788469؟ t=177. 85"
+}،
+{
+"content": "قال الشرف يأتي من الادلة لكل مسألة تعرض لها الماكن والماتن هو الشوكاني فاذا طالب العلم تدرج في هذه الفتن يكون اقرب ما يكون فقهه وعلمه مصفى أما ان يكون بالمئة مئة فهذا أمر مستحيل"،
+"end_time": 237. 45،
+"formatted_timestamp": "3: 32"،
+"highlighted_content": null،
+"id": 16961887،
+"start_time": 212. 75،
+"url": "https://faqieh. com/ar/media/788469؟ t=212. 75"
+}،
+{
+"content": "العقيدة الطحاوية ويبتدأ العقيدة نفسها وعليها بعض تعليقات مني أنا ان فيما بعد إذا قيد له رجل طالب علم قوي أو عالم فاضل ينتقل بهم إلى الشرع بالعد الحنفي هذا فانه شرع سلفي"،
+"end_time": 271. 15،
+"formatted_timestamp": "3: 57"،
+"highlighted_content": null،
+"id": 16961888،
+"start_time": 237. 75،
+"url": "https://faqieh. com/ar/media/788469؟ t=237. 75"
+}،
+{
+"content": " وكتب ابن تيمية وابن تيم الجوزي بصورة عامة العقيدة في العقيدة ايه يعني العسل المصفى احنا بدهم أما كتب التفسير فليس لدينا إلا حافظ ابن كثير وكتاب الشوكاني بس القدير"،
+"end_time": 303. 35،
+"formatted_timestamp": "4: 32"،
+"highlighted_content": null،
+"id": 16961889،
+"start_time": 272. 25،
+"url": "https://faqieh. com/ar/media/788469؟ t=272. 25"
+}،
+{
+"content": "وكان هناك فتح البيان بتأخير القرآن لصديق حسن خان كان ارتفع على هامش التفسير روح المعاني من الروسي والان يطبع في الرياض اظن مقصودا على حدى اتى البيان للصديق حسن الخالق"،
+"end_time": 328. 25،
+"formatted_timestamp": "5: 03"،
+"highlighted_content": null،
+"id": 16961890،
+"start_time": 303. 4،
+"url": "https://faqieh. com/ar/media/788469؟ t=303. 4"
+}،
+{
+"content": "وهو أيضاً مسلك سلفي فهذه الكتب هي التي ننصح بها فيما يتعلق بعلم التفسير اهلا وعليكم السلام. وين أنت اعانك الله ونفع بك نعم طيب عليكم السلام خزائن الرحمن تأخذ بيدك إلى الجنة"،
+"end_time": 366. 45،
+"formatted_timestamp": "5: 28"،
+"highlighted_content": null،
+"id": 16961891،
+"start_time": 328. 65،
+"url": "https://faqieh. com/ar/media/788469؟ t=328. 65"
+}
+]،
+"segments_count": 12،
+"url": "https://faqieh. com/ar/media/788469"
+}
+}

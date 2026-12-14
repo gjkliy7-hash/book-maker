@@ -1,0 +1,89 @@
+# أفضل ما فسر به القرآن بعد القرآن السنة
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/178206/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/178206/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/178206/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 178206,
+    "segments": [
+      {
+        "content": "الموقع الرسمي لفضيلة الشيخ وليد بن راشد السعيدان حفظه الله. يقدم ومن المسائل ايضا ان فيه على قاعدة تفسيرية وهي ان افضل ما فسر به القرآن بعد القرآن هو السنة. فالسنة طريق لمعرفة",
+        "end_time": 20.35,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 2169462,
+        "start_time": 0.35,
+        "url": "https://faqieh.com/ar/media/178206?t=0.35"
+      },
+      {
+        "content": "مجملات القرآن فهي تبين مجمله تقيد مطلقه وتخصص عمومه وتعبر عنه وتوضح ما فيه كما قال الله عز وجل وانزلنا اليك الذكر لتبين للناس ما نزل اليهم والمقصود بالذكر هنا هو السنة على احد التفسيرات. فان قلت ومن اين اخذت هذا؟ فاقول من حديث كعب بن عجرة الذي جعل",
+        "end_time": 50.35,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 2169463,
+        "start_time": 20.35,
+        "url": "https://faqieh.com/ar/media/178206?t=20.35"
+      },
+      {
+        "content": "تفسيرا لقول الله عز وجل فمن كان منكم مريضا او به اذى من رأسه ففدية من صيام او صدقة او نسك فقوله ففدية من صيام اطلقها القرآن لكن ايدها رسول الله بانها فلذة ايام",
+        "end_time": 70.35,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 2169464,
+        "start_time": 50.35,
+        "url": "https://faqieh.com/ar/media/178206?t=50.35"
+      },
+      {
+        "content": "وقول الله عز وجل او صدقة فدية من صيام او صدقة اطلقه القرآن ولكن بينها رسول الله صلى الله عليه وسلم في قوله او اطعم ستة مساكين مساكين لكل مسكين نصف صاد. ثم قال او نسك",
+        "end_time": 90.35,
+        "formatted_timestamp": "1:10",
+        "highlighted_content": null,
+        "id": 2169465,
+        "start_time": 70.35,
+        "url": "https://faqieh.com/ar/media/178206?t=70.35"
+      },
+      {
+        "content": "وبينه النبي صلى الله عليه وسلم بقوله قوله انزك شاة يعني اذبح شاة فاذا السنة تفسر القرآن ولا غنى للقرآن عن السنة ولا للسنة عن القرآن. فهذا اعظم طريق يفسر به القرآن بعد القرآن. ولذلك ذكر العلماء",
+        "end_time": 110.35,
+        "formatted_timestamp": "1:30",
+        "highlighted_content": null,
+        "id": 2169466,
+        "start_time": 90.35,
+        "url": "https://faqieh.com/ar/media/178206?t=90.35"
+      },
+      {
+        "content": "ان طرق تفسير القرآن على الترتيب كما يلي. تفسير القرآن بالقرآن وهو اعظم الاشياء. واعظم من الف في هذا على حسب علمي الامام الشنقيطي رحمه الله في اضواء البيان في تفسير القرآن بالقرآن. ثم بعد ذلك يأتي تفسير القرآن",
+        "end_time": 130.35,
+        "formatted_timestamp": "1:50",
+        "highlighted_content": null,
+        "id": 2169467,
+        "start_time": 110.35,
+        "url": "https://faqieh.com/ar/media/178206?t=110.35"
+      },
+      {
+        "content": "طبيب السنة وابدع من فعله الامام ابن كثير رحمه الله تعالى واستكثر منه الامام السيوطي رحمه الله تعالى وكلاهما عيال على الايمان ابن جرير الطبري. رحمه الله رحم الله الجميع رحمة واسعة. ثم بعد ذلك",
+        "end_time": 150.35,
+        "formatted_timestamp": "2:10",
+        "highlighted_content": null,
+        "id": 2169468,
+        "start_time": 130.35,
+        "url": "https://faqieh.com/ar/media/178206?t=130.35"
+      },
+      {
+        "content": "يأتي تفسير القرآن باقوال الصحابة والاثر. ثم بعد ذلك يأتي تفسير القرآن باقوال التابعين. رحمهم الله تعالى",
+        "end_time": 160.218,
+        "formatted_timestamp": "2:30",
+        "highlighted_content": null,
+        "id": 2169469,
+        "start_time": 150.35,
+        "url": "https://faqieh.com/ar/media/178206?t=150.35"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/178206"
+  }
+}
