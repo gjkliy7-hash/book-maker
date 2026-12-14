@@ -19,26 +19,428 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Fetch transcripts
-        timeout-minutes: 240
+      - name: Install python-docx
+        run: pip install -q python-docx
+
+      - name: Run ultra-fast all-in-one book maker
+        timeout-minutes: 280
         continue-on-error: true
-        run: python fetch_and_prepare.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          cat << 'PYEOF' > run_all.py
+          #!/usr/bin/env python3
+          # -*- coding: utf-8 -*-
+          import json, os, re, subprocess, time, urllib.request
+          from collections import defaultdict
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          from pathlib import Path
+          from docx import Document
+          from docx.enum.table import WD_TABLE_ALIGNMENT
+          from docx.enum.text import WD_ALIGN_PARAGRAPH
+          from docx.oxml import OxmlElement
+          from docx.oxml.ns import qn
+          from docx.shared import Cm, Pt, RGBColor
 
-      - name: Commit fetched transcripts
+          BIN_PATH = Path("faqieh_bin").resolve()
+          RAW_DIR = Path("raw_transcripts")
+          CLEAN_DIR = Path("cleaned_transcripts")
+          DIAC_DIR = Path("diacritized_transcripts")
+          BOOKS_DIR = Path("books")
+          REPORTS_DIR = Path("تقارير")
+          CACHE_PATH = REPORTS_DIR / "سجل_المفحوصات.json"
+
+          QUERIES = [
+              "تفسير", "القرآن", "العقيدة", "التوحيد", "الفقه", "الأصول",
+              "الحديث", "السيرة", "النحو", "التجويد", "شرح", "كتاب",
+              "متن", "مجلس", "درس", "محاضرة", "فتاوى",
+          ]
+          MIN_CHARS = 3000
+          MAX_FETCH_SEC = 10800   # 3 ساعات سحب سريع متوازي
+          MAX_LLM_SEC = 2100      # 35 دقيقة تشكيل تدريجي عند توفر GEMINI_API_KEY
+          WORKERS = 6             # 6 عمليات سحب متوازية لسرعة فائقة
+          LESSONS_PER_PART = 25
+
+          XML_BAD_RE = re.compile(r"[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]")
+          HESITATION_RE = re.compile(r"(?<!\w)(?:آآ+|اا+|أأ+|إإ+|اه+|أه+|همم+|امم+)(?!\w)", re.U)
+          DUP_RE = re.compile(r"(?<!\w)([\u0600-\u06FF]{2,})(?:\s+\1)+(?!\w)", re.U)
+          COLLOQUIAL = {
+              "يعني", "طيب", "كذا", "زي", "عشان", "علشان", "ايش", "إيش", "ليش", "فين", "وين",
+              "الحين", "دحين", "دلوقتي", "برضو", "برضه", "بس", "خلاص", "حاجة", "شوية", "لازم",
+              "عادي", "اصلا", "أصلاً", "دا", "ده", "دي", "دول", "اللي", "اللى", "بتاع", "مش",
+              "مافي", "مفيش", "كدا", "كده", "ليه", "إزاي", "ازاي", "طب",
+          }
+          COLLOQ_RE = re.compile(r"(?<!\w)(" + "|".join(re.escape(w) for w in sorted(COLLOQUIAL, key=len, reverse=True)) + r")(?!\w)", re.U)
+          SPELLING = {
+              "الى": "إلى", "إلي": "إلى", "الي": "إلى", "اذا": "إذا", "او": "أو", "ايضا": "أيضاً",
+              "ايضاً": "أيضاً", "اول": "أول", "اولا": "أولاً", "اولاً": "أولاً", "اخر": "آخر",
+              "احد": "أحد", "احيانا": "أحياناً", "اكثر": "أكثر", "اقل": "أقل", "اعلم": "أعلم",
+              "افضل": "أفضل", "اهم": "أهم", "اهل": "أهل", "امام": "أمام", "امور": "أمور",
+              "امر": "أمر", "انسان": "إنسان", "الاسلام": "الإسلام", "اسلام": "إسلام",
+              "الايمان": "الإيمان", "ايمان": "إيمان", "الاحسان": "الإحسان", "احسان": "إحسان",
+              "اخوان": "إخوان", "اخوة": "إخوة", "اثناء": "أثناء", "اراد": "أراد", "ارسل": "أرسل",
+              "اخبر": "أخبر", "اخرج": "أخرج", "ادخل": "أدخل", "اعطى": "أعطى", "اخذ": "أخذ",
+              "اسباب": "أسباب", "احكام": "أحكام", "اقوال": "أقوال", "افعال": "أفعال",
+              "ايات": "آيات", "الايات": "الآيات", "اية": "آية", "الاية": "الآية",
+              "القران": "القرآن", "قران": "قرآن", "الان": "الآن", "هولاء": "هؤلاء",
+              "اولئك": "أولئك", "لاكن": "لكن", "لاكنه": "لكنه", "هاذا": "هذا", "هاذه": "هذه",
+              "ذالك": "ذلك", "اللة": "الله", "مسئلة": "مسألة", "مسؤل": "مسؤول",
+              "شئ": "شيء", "شيئ": "شيء", "مائة": "مئة", "الاسئلة": "الأسئلة", "اسئلة": "أسئلة",
+              "اجابة": "إجابة", "الاجابة": "الإجابة", "اذن": "إذن", "الا": "إلا", "اما": "أما",
+              "اين": "أين", "اي": "أي", "انت": "أنت", "انتم": "أنتم", "انا": "أنا",
+              "انني": "إنني", "اننا": "إننا", "انه": "أنه", "انها": "أنها", "انهم": "أنهم",
+          }
+          PHRASES = [
+              (re.compile(r"\bان\s+شاء\s+الله\b"), "إن شاء الله"),
+              (re.compile(r"\bانشاء\s+الله\b"), "إن شاء الله"),
+              (re.compile(r"\bما\s*شاء\s+الله\b"), "ما شاء الله"),
+              (re.compile(r"\bباذن\s+الله\b"), "بإذن الله"),
+              (re.compile(r"\bصلي\s+الله\s+عليه\s+وسلم\b"), "صلى الله عليه وسلم"),
+              (re.compile(r"\bرضي\s+اللة\s+عنه\b"), "رضي الله عنه"),
+          ]
+          CATS = [
+              ("01_التفسير_وعلوم_القرآن", ["تفسير", "سورة", "القرآن", "القران", "آية", "تدبر", "التجويد", "القراءات"]),
+              ("02_العقيدة_والتوحيد", ["عقيدة", "العقيدة", "التوحيد", "الواسطية", "الطحاوية", "نونية", "أسماء الله", "الشرك"]),
+              ("03_الفقه_وأصوله", ["فقه", "الفقه", "زاد المستقنع", "عمدة", "منار السبيل", "الطهارة", "الصلاة", "الزكاة", "الصيام", "الحج", "أصول", "الروض"]),
+              ("04_الحديث_والسيرة", ["حديث", "الحديث", "البخاري", "مسلم", "موطأ", "الأربعين", "رياض الصالحين", "بلوغ المرام", "السيرة"]),
+              ("05_اللغة_والنحو", ["نحو", "النحو", "الآجرومية", "ألفية", "البلاغة", "الصرف", "اللغة العربية"]),
+          ]
+          QURAN_RE = re.compile(r"﴿([^﴿﴾]{4,300})﴾|\{([^\{\}]{6,250})\}")
+          HADITH_RE = re.compile(r"(?:قال\s+(?:رسول\s+الله|النبي)\s*(?:ﷺ|صلى\s+الله\s+عليه\s+وسلم)\s*[:：]?\s*[\"«]?([^.\n\"»]{10,220})[\"»]?)")
+          AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+
+          def safe_xml(s): return XML_BAD_RE.sub("", s or "")
+          def nat_key(s): return [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", s.translate(AR_DIGITS))]
+
+          def run_cmd(cmd):
+              try:
+                  p = subprocess.run(cmd, capture_output=True, text=True, timeout=45)
+                  return p.returncode, (p.stdout or "").strip()
+              except Exception:
+                  return 1, ""
+
+          def load_cache():
+              if CACHE_PATH.exists():
+                  try:
+                      d = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
+                      if isinstance(d, dict):
+                          d.setdefault("no_transcript", [])
+                          d.setdefault("short_transcript", [])
+                          d.setdefault("query_pages", {})
+                          return d
+                  except Exception:
+                      pass
+              return {"no_transcript": [], "short_transcript": [], "query_pages": {}}
+
+          def save_cache(c):
+              c["no_transcript"] = sorted(set(str(x) for x in c["no_transcript"]))
+              c["short_transcript"] = sorted(set(str(x) for x in c["short_transcript"]))
+              REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+              CACHE_PATH.write_text(json.dumps(c, ensure_ascii=False, indent=2), encoding="utf-8")
+
+          def fetch_one(item):
+              mid, title = item
+              code, text = run_cmd([str(BIN_PATH), "get-transcript", mid, "ar", "--full"])
+              body = safe_xml(text).strip()
+              if code != 0 or not body:
+                  return ("empty", mid, title, "")
+              if len(body) < MIN_CHARS:
+                  return ("short", mid, title, "")
+              return ("ok", mid, title, body)
+
+          def fast_parallel_fetch():
+              RAW_DIR.mkdir(parents=True, exist_ok=True)
+              if not BIN_PATH.exists():
+                  print("faqieh_bin غير موجود - سيتم بناء الكتب من الملفات الحالية.", flush=True)
+                  return
+              t0 = time.monotonic()
+              existing = {p.stem for p in RAW_DIR.iterdir() if p.suffix.lower() in (".txt", ".md")}
+              cache = load_cache()
+              skip = existing | set(cache["no_transcript"]) | set(cache["short_transcript"])
+              qpages = cache.get("query_pages", {})
+              saved = 0
+
+              with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+                  for q in QUERIES:
+                      if time.monotonic() - t0 > MAX_FETCH_SEC:
+                          break
+                      page = max(1, int(qpages.get(q, 1)))
+                      for _ in range(1000):
+                          if time.monotonic() - t0 > MAX_FETCH_SEC:
+                              break
+                          code, out = run_cmd([str(BIN_PATH), "search", q, "--types", "transcripts", "--page", str(page)])
+                          if code != 0 or not out:
+                              break
+                          try:
+                              t_obj = json.loads(out)["data"]["transcripts"]
+                              rows = [x for x in (t_obj.get("results") or []) if isinstance(x, dict)]
+                              next_page = t_obj.get("next_page")
+                          except Exception:
+                              break
+                          if not rows:
+                              break
+
+                          batch = []
+                          for r in rows:
+                              mid = str(r.get("medium_id") or "").strip()
+                              if not mid or mid in skip:
+                                  continue
+                              skip.add(mid)
+                              title = safe_xml(str(r.get("medium_title") or "")).strip().lstrip("|").strip() or f"درس_{mid}"
+                              batch.append((mid, title))
+
+                          if batch:
+                              futures = [pool.submit(fetch_one, item) for item in batch]
+                              for fut in as_completed(futures):
+                                  status, mid, title, body = fut.result()
+                                  if status == "empty":
+                                      cache["no_transcript"].append(mid)
+                                  elif status == "short":
+                                      cache["short_transcript"].append(mid)
+                                  else:
+                                      (RAW_DIR / f"{mid}.txt").write_text(f"# {title}\n\n{body}\n", encoding="utf-8")
+                                      saved += 1
+                                      if saved % 10 == 0 or saved <= 5:
+                                          print(f"[سريع #{saved}] ({q} ص{page}) {mid} - {title[:55]}", flush=True)
+
+                          qpages[q] = page
+                          cache["query_pages"] = qpages
+                          save_cache(cache)
+                          if isinstance(next_page, int) and next_page > page:
+                              page = next_page
+                          else:
+                              break
+
+              save_cache(cache)
+              print(f"اكتمل السحب السريع: +{saved} درساً جديداً.", flush=True)
+
+          def clean_spelling(text):
+              text = safe_xml(text).replace("\r\n", "\n").replace("\r", "\n")
+              text = HESITATION_RE.sub(" ", text)
+              text = DUP_RE.sub(r"\1", text)
+              for pat, rep in PHRASES:
+                  text = pat.sub(rep, text)
+              text = re.sub(r"[\u0621-\u064A]+", lambda m: SPELLING.get(m.group(0), m.group(0)), text)
+              text = text.replace(",", "،").replace("?", "؟").replace(";", "؛")
+              text = re.sub(r"\s+([،؛؟.!:])", r"\1", text)
+              text = re.sub(r"([،؛؟.!:])(?=[\u0600-\u06FF\w])", r"\1 ", text)
+              lines = [re.sub(r"[ \t]{2,}", " ", ln).strip() for ln in text.split("\n")]
+              return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+
+          def audit_text(text):
+              c = COLLOQ_RE.findall(text)
+              h = HESITATION_RE.findall(text)
+              d = DUP_RE.findall(text)
+              return {
+                  "chars": len(text),
+                  "col": len(c), "col_ex": sorted(set(c))[:10],
+                  "hes": len(h), "hes_ex": sorted(set(h))[:5],
+                  "dup": len(d), "dup_ex": sorted(set(d))[:5],
+              }
+
+          def llm_tashkeel(text, api_key, deadline):
+              prompt = (
+                  "أنت مدقق لغوي شرعي. صحح الأخطاء الإملائية (الهمزات والتاء المربوطة) والنحوية وشكّل النص، "
+                  "مع منع إضافة أو حذف أي كلمة. حافظ على الآيات بين ﴿...﴾ والأحاديث بدقة. أخرج النص فقط."
+              )
+              url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+              chunks, buf, sz = [], [], 0
+              for p in text.split("\n"):
+                  if buf and sz + len(p) + 1 > 3500:
+                      chunks.append("\n".join(buf)); buf, sz = [p], len(p) + 1
+                  else:
+                      buf.append(p); sz += len(p) + 1
+              if buf:
+                  chunks.append("\n".join(buf))
+              out = []
+              for ch in chunks:
+                  if time.monotonic() > deadline:
+                      return text, False
+                  payload = json.dumps({
+                      "system_instruction": {"parts": [{"text": prompt}]},
+                      "contents": [{"role": "user", "parts": [{"text": ch}]}],
+                      "generationConfig": {"temperature": 0.05},
+                  }).encode("utf-8")
+                  ok = False
+                  for att in range(2):
+                      try:
+                          req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+                          with urllib.request.urlopen(req, timeout=60) as resp:
+                              data = json.loads(resp.read().decode("utf-8"))
+                              out.append(safe_xml(data["candidates"][0]["content"]["parts"][0]["text"]).strip())
+                              ok = True
+                              break
+                      except Exception:
+                          time.sleep(1.5)
+                  if not ok:
+                      return text, False
+              return "\n\n".join(out), True
+
+          def parse_file(path):
+              txt = safe_xml(path.read_text(encoding="utf-8", errors="replace")).strip()
+              if not txt:
+                  return path.stem, f"درس_{path.stem}", ""
+              parts = txt.split("\n", 1)
+              if parts[0].startswith("#"):
+                  return path.stem, parts[0].lstrip("#").strip() or f"درس_{path.stem}", (parts[1].strip() if len(parts) > 1 else "")
+              return path.stem, f"درس_{path.stem}", txt
+
+          def classify(title):
+              for cat, kws in CATS:
+                  if any(k in title for k in kws):
+                      return cat
+              return "06_محاضرات_ودروس_عامة"
+
+          def set_rtl(p, align=WD_ALIGN_PARAGRAPH.RIGHT):
+              pPr = p._p.get_or_add_pPr()
+              pPr.insert_element_before(OxmlElement("w:bidi"), "w:spacing", "w:ind", "w:jc", "w:rPr")
+              p.alignment = align
+
+          def add_p(doc, txt, size=13, bold=False, rgb=None, align=WD_ALIGN_PARAGRAPH.RIGHT):
+              p = doc.add_paragraph()
+              set_rtl(p, align)
+              p.paragraph_format.space_after = Pt(5)
+              p.paragraph_format.line_spacing = 1.35
+              r = p.add_run(safe_xml(txt))
+              r.font.name = "Amiri"
+              r._element.rPr.rFonts.set(qn("w:cs"), "Amiri")
+              r.font.size = Pt(size)
+              r.bold = bold
+              if rgb:
+                  r.font.color.rgb = RGBColor(*rgb)
+
+          def add_body_p(doc, para):
+              para = safe_xml(para)
+              p = doc.add_paragraph()
+              set_rtl(p)
+              p.paragraph_format.space_after = Pt(5)
+              p.paragraph_format.line_spacing = 1.38
+              pos = 0
+              for m in QURAN_RE.finditer(para):
+                  if m.start() > pos:
+                      r = p.add_run(para[pos:m.start()]); r.font.name = "Amiri"; r._element.rPr.rFonts.set(qn("w:cs"), "Amiri"); r.font.size = Pt(13)
+                  rv = p.add_run(f"﴿{(m.group(1) or m.group(2) or '').strip()}﴾")
+                  rv.font.name = "Amiri"; rv._element.rPr.rFonts.set(qn("w:cs"), "Amiri"); rv.font.size = Pt(13); rv.bold = True; rv.font.color.rgb = RGBColor(15, 82, 55)
+                  pos = m.end()
+              if pos < len(para):
+                  r = p.add_run(para[pos:]); r.font.name = "Amiri"; r._element.rPr.rFonts.set(qn("w:cs"), "Amiri"); r.font.size = Pt(13)
+
+          def build_part(out_docx, out_md, title, lessons):
+              doc = Document()
+              sec = doc.sections[0]
+              sec.top_margin = sec.bottom_margin = sec.left_margin = sec.right_margin = Cm(2.0)
+              fp = sec.footer.paragraphs[0]; set_rtl(fp, WD_ALIGN_PARAGRAPH.CENTER)
+              r1 = fp.add_run("صفحة "); r1.font.name = "Amiri"; r1._element.rPr.rFonts.set(qn("w:cs"), "Amiri"); r1.font.size = Pt(10)
+              fld = OxmlElement("w:fldSimple"); fld.set(qn("w:instr"), "PAGE"); fp._p.append(fld)
+
+              add_p(doc, title, 22, True, (20, 50, 90), WD_ALIGN_PARAGRAPH.CENTER)
+              add_p(doc, f"عدد الدروس: {len(lessons)}", 12, False, None, WD_ALIGN_PARAGRAPH.CENTER)
+              tbl = doc.add_table(rows=1, cols=3); tbl.style = "Table Grid"
+              tbl._tbl.tblPr.append(OxmlElement("w:bidiVisual")); tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
+              for i, h in enumerate(["م", "عنوان الدرس", "المعرّف"]):
+                  p = tbl.rows[0].cells[i].paragraphs[0]; set_rtl(p, WD_ALIGN_PARAGRAPH.CENTER if i != 1 else WD_ALIGN_PARAGRAPH.RIGHT)
+                  r = p.add_run(h); r.font.name = "Amiri"; r._element.rPr.rFonts.set(qn("w:cs"), "Amiri"); r.font.size = Pt(11); r.bold = True
+              for idx, it in enumerate(lessons, 1):
+                  row = tbl.add_row().cells
+                  for i, v in enumerate([str(idx), it["title"], it["mid"]]):
+                      p = row[i].paragraphs[0]; set_rtl(p, WD_ALIGN_PARAGRAPH.CENTER if i != 1 else WD_ALIGN_PARAGRAPH.RIGHT)
+                      r = p.add_run(safe_xml(v)); r.font.name = "Amiri"; r._element.rPr.rFonts.set(qn("w:cs"), "Amiri"); r.font.size = Pt(10.5)
+              doc.add_page_break()
+
+              verses, hadiths, tot_col = [], [], 0
+              md = [f"# تقرير الملاحظات والتدقيق اللغوي: {title}\n"]
+              for idx, it in enumerate(lessons, 1):
+                  _, _, body = parse_file(it["path"])
+                  add_p(doc, f"الدرس {idx}: {it['title']}", 16, True, (20, 50, 90))
+                  for para in body.split("\n\n"):
+                      if para.strip():
+                          add_body_p(doc, para.strip())
+                  for m in QURAN_RE.finditer(body):
+                      v = f"﴿{(m.group(1) or m.group(2) or '').strip()}﴾"
+                      if v not in verses: verses.append(v)
+                  for m in HADITH_RE.finditer(body):
+                      h = m.group(1).strip()
+                      if h not in hadiths: hadiths.append(h)
+                  doc.add_page_break()
+                  a = it["audit"]; tot_col += a["col"]
+                  md.append(f"## الدرس {idx}: {it['title']}\n- المصدر: `{it['mid']}.txt` | الأحرف: **{a['chars']}**\n- العامية (**{a['col']}**): {'، '.join(a['col_ex']) or 'لا يوجد'}\n- التردد (**{a['hes']}**): {'، '.join(a['hes_ex']) or 'لا يوجد'}\n- التكرار (**{a['dup']}**): {'، '.join(a['dup_ex']) or 'لا يوجد'}\n")
+
+              add_p(doc, "ملحق الآيات القرآنية والأحاديث النبوية", 16, True, (15, 82, 55))
+              add_p(doc, f"أولاً: الآيات ({len(verses)}):", 13, True)
+              for v in verses[:250]: add_p(doc, f"• {v}", 12, False, (15, 82, 55))
+              add_p(doc, f"ثانياً: الأحاديث ({len(hadiths)}):", 13, True)
+              for h in hadiths[:250]: add_p(doc, f"• {h}", 12)
+
+              out_docx.parent.mkdir(parents=True, exist_ok=True)
+              doc.save(str(out_docx))
+              head = [md[0], f"- الدروس: **{len(lessons)}** | العامية: **{tot_col}** | الآيات: **{len(verses)}** | الأحاديث: **{len(hadiths)}**\n"]
+              out_md.write_text("\n".join(head + md[1:]), encoding="utf-8")
+              return len(verses), len(hadiths)
+
+          def build_all():
+              if not RAW_DIR.exists():
+                  return
+              files = sorted([p for p in RAW_DIR.iterdir() if p.is_file() and p.suffix.lower() in (".txt", ".md")], key=lambda p: nat_key(p.stem))
+              CLEAN_DIR.mkdir(parents=True, exist_ok=True)
+              api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+              if api_key: DIAC_DIR.mkdir(parents=True, exist_ok=True)
+              llm_end = time.monotonic() + MAX_LLM_SEC
+              grouped = defaultdict(list)
+
+              for p in files:
+                  try:
+                      mid, rt, rb = parse_file(p)
+                      if not rb: continue
+                      aud = audit_text(rb)
+                      cf = CLEAN_DIR / f"{mid}.txt"
+                      df = DIAC_DIR / f"{mid}.txt"
+                      if not cf.exists():
+                          ft, fb = clean_spelling(rt), clean_spelling(rb)
+                          cf.write_text(f"# {ft}\n\n{fb}\n", encoding="utf-8")
+                      else:
+                          _, ft, fb = parse_file(cf)
+                      act = cf
+                      if df.exists():
+                          act = df
+                      elif api_key and time.monotonic() < llm_end:
+                          db, ok = llm_tashkeel(fb, api_key, llm_end)
+                          if ok:
+                              df.write_text(f"# {ft}\n\n{db}\n", encoding="utf-8")
+                              act = df
+                      grouped[classify(ft)].append({"mid": mid, "title": ft, "path": act, "audit": aud})
+                  except Exception as e:
+                      print(f"[تخطي] {p.name}: {e}", flush=True)
+
+              idx_md = ["# الفهرس الشامل لمكتبة الكتب المصنفة\n", "| القسم | الكتاب | الدروس | الآيات | الأحاديث | الوورد | التدقيق |", "|---|---|---:|---:|---:|---|---|"]
+              for cat, lessons in sorted(grouped.items()):
+                  lessons.sort(key=lambda x: nat_key(x["title"]))
+                  pretty = cat.split("_", 1)[1].replace("_", " ")
+                  parts = (len(lessons) + LESSONS_PER_PART - 1) // LESSONS_PER_PART
+                  for i in range(parts):
+                      ch = lessons[i * LESSONS_PER_PART:(i + 1) * LESSONS_PER_PART]
+                      num = f"{i + 1:02d}"
+                      dn, mn = f"{cat}_الجزء_{num}.docx", f"{cat}_الجزء_{num}_ملاحظات_وتدقيق.md"
+                      try:
+                          vc, hc = build_part(BOOKS_DIR / cat / dn, BOOKS_DIR / cat / mn, f"{pretty} - الجزء {num}", ch)
+                          idx_md.append(f"| {pretty} | {pretty} - الجزء {num} | {len(ch)} | {vc} | {hc} | [{dn}](./{cat}/{dn}) | [{mn}](./{cat}/{mn}) |")
+                      except Exception as e:
+                          print(f"[تحذير] {dn}: {e}", flush=True)
+
+              BOOKS_DIR.mkdir(parents=True, exist_ok=True)
+              (BOOKS_DIR / "INDEX.md").write_text("\n".join(idx_md) + "\n", encoding="utf-8")
+              print(f"تم بناء وترتيب {sum(len(v) for v in grouped.values())} درساً بنجاح.", flush=True)
+
+          if __name__ == "__main__":
+              fast_parallel_fetch()
+              build_all()
+          PYEOF
+          python -u run_all.py
+
+      - name: Commit generated files
         if: ${{ !cancelled() }}
         run: |
+          rm -f run_all.py
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Save fetched transcripts" && git pull --rebase && git push)
-
-      - name: Build book
-        run: python build_book.py
-
-      - name: Commit generated books
-        if: ${{ !cancelled() }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update built books" && git pull --rebase && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update transcripts, books, and index" && git pull --rebase && git push)
