@@ -1,0 +1,161 @@
+# من ترك أحسن الحديث ابتلي بلهوه
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/445854/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/445854/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/445854/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 445854,
+    "segments": [
+      {
+        "content": "الله نزل احسن الحديث كتابا متشابها احسن الحديث كتاب الله عز وجل احسنوا الحديث فاذا عني الانسان باحسن الحديث وفق تقشعر منه جلود الذين يخشون ربهم ثم تلج جلودهم وقلوبهم الى ذكر الله",
+        "end_time": 19.1,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 14463923,
+        "start_time": 0.1,
+        "url": "https://faqieh.com/ar/media/445854?t=0.1"
+      },
+      {
+        "content": "ذلك هدى الله يهدي به من يشاء. الشيخ ابن سعدي رحمه الله لما ذكر هذه الاية وانا اوصي الاخوان بقراءة تفسير ابن سعدي كتاب سهل يفهمه يا اخواني شاب يفهمه كل احد",
+        "end_time": 34.25,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 14463924,
+        "start_time": 19.25,
+        "url": "https://faqieh.com/ar/media/445854?t=19.25"
+      },
+      {
+        "content": "كتاب كبير حقيقة في محتواه قال رحمه الله لا سبيل يوصل اليه الا توفيقه وتوفيقه بالاقبال على كتابه لا سبيل يوصل الى الله عز وجل الا توفيقه. الانسان لن يصل",
+        "end_time": 52.3,
+        "formatted_timestamp": "0:34",
+        "highlighted_content": null,
+        "id": 14463925,
+        "start_time": 34.35,
+        "url": "https://faqieh.com/ar/media/445854?t=34.35"
+      },
+      {
+        "content": "الى طاعة ربه الا بتوفيق من الله واعانة من الله عز وجل طيب اين هذا التوفيق؟ اين اسباب هذا التوفيق يقول وتوفيقه في الاقبال على كتاب اخذ هذا رحمه الله من قوله",
+        "end_time": 66.2,
+        "formatted_timestamp": "0:52",
+        "highlighted_content": null,
+        "id": 14463926,
+        "start_time": 52.45,
+        "url": "https://faqieh.com/ar/media/445854?t=52.45"
+      },
+      {
+        "content": "الله نزل الحديد ثم قال في اخر الاية ذلك هدى الله يهدي به من يشاء من عباده يعني ما تقدم ذكره في الاول الاية من احسن الحديث وهو القرآن هو سبيل الهداية",
+        "end_time": 81.2,
+        "formatted_timestamp": "1:06",
+        "highlighted_content": null,
+        "id": 14463927,
+        "start_time": 66.25,
+        "url": "https://faqieh.com/ar/media/445854?t=66.25"
+      },
+      {
+        "content": "والهداية هنا هداية التوفيق اذا ترك الانسان احسن الحديث فما الجزاء من الله عز وجل؟ ايش العقوبة له الحديث يبتلى بلهو الحديث وش الدليل يا اخوان؟ انا ما اريد اتكلم لحالي جزاكم الله خير",
+        "end_time": 97.2,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 14463928,
+        "start_time": 81.25,
+        "url": "https://faqieh.com/ar/media/445854?t=81.25"
+      },
+      {
+        "content": "ما الدليل يا اخوان اعطوني دليل على ان الانسان اذا ترك القرآن واليوم يا اخوان الناس يعني الانسان يتحدث عن نفسه او قصرنا كثيرا يا اخوان في قراءة كتاب الله عز وجل",
+        "end_time": 113.6,
+        "formatted_timestamp": "1:37",
+        "highlighted_content": null,
+        "id": 14463929,
+        "start_time": 97.9,
+        "url": "https://faqieh.com/ar/media/445854?t=97.9"
+      },
+      {
+        "content": "لو رأيتم الناس في الماضي وكيف كانوا يقرأون عرفتم التقصير في الماضي تجد واحد من عشرة اللي يقرا يا اخوان واحد من عشرة من يقرأ والبقية اميون وتجد من لا يقرأ يحب ان يجلس ويجالس من يقرأ ويسمع من يقرأ. والله يا اخوان جلست الى جانب شخص رحمه الله يتهجاه بالحرف",
+        "end_time": 133.95,
+        "formatted_timestamp": "1:54",
+        "highlighted_content": null,
+        "id": 14463930,
+        "start_time": 114.15,
+        "url": "https://faqieh.com/ar/media/445854?t=114.15"
+      },
+      {
+        "content": "يتهجى ويقرأ دائما بهذه الطريقة يقرأوها عليه شاب كما اخبر النبي صلى الله عليه وسلم. واليوم كل الناس يقرأون فتح القراءة فتحت القراءة على الناس حتى صاروا الناس كلهم يقرؤون رجال ونساء",
+        "end_time": 149.85,
+        "formatted_timestamp": "2:14",
+        "highlighted_content": null,
+        "id": 14463931,
+        "start_time": 134.8,
+        "url": "https://faqieh.com/ar/media/445854?t=134.8"
+      },
+      {
+        "content": "لكن ما نصيبهم يا اخواني من قراءة اول ما امر الناس بقراءته اول كلمة نزلت في كتاب الله ما هي يا اخوان اقرأ ماذا اقرأ ماذا طيب يقرأ القرآن يا اخوان",
+        "end_time": 166.7,
+        "formatted_timestamp": "2:30",
+        "highlighted_content": null,
+        "id": 14463932,
+        "start_time": 150.1,
+        "url": "https://faqieh.com/ar/media/445854?t=150.1"
+      },
+      {
+        "content": "اقرأ قال ما انا بقارئ اقرأ ما انا بقارئ. اللهم صل وسلم الى ان قال اقرأ باسم ربك الذي خلق اول امر في القرآن يا اخوان هو قراءة هذا القرآن",
+        "end_time": 178.1,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 14463933,
+        "start_time": 166.9,
+        "url": "https://faqieh.com/ar/media/445854?t=166.9"
+      },
+      {
+        "content": "اليوم كما ترون حالنا التقصير بقراءة كتاب الله عز وجل. ويوم ان تركنا يا اخوان كتاب الله ابتلينا بل هو الحديث. نعوذ بالله تجد الواحد مع جواله كم يقضي من الساعات؟ ساعات",
+        "end_time": 192.45,
+        "formatted_timestamp": "2:59",
+        "highlighted_content": null,
+        "id": 14463934,
+        "start_time": 179.85,
+        "url": "https://faqieh.com/ar/media/445854?t=179.85"
+      },
+      {
+        "content": "ومع كتاب الله يمكن يمر عليه الشهر ما قرأ منه الا القليل او ما قرأ شيئا وقد يكون كثير منهم من المنتسبين للخير والله المستعان من يعطيني الدليل يا اخوان على ان من ترك القرآن ابتلي بله الحديث",
+        "end_time": 207.9,
+        "formatted_timestamp": "3:12",
+        "highlighted_content": null,
+        "id": 14463935,
+        "start_time": 192.65,
+        "url": "https://faqieh.com/ar/media/445854?t=192.65"
+      },
+      {
+        "content": "احسنتم. نعم اول سورة لقمان قوله تعالى بسم الله الرحمن الرحيم الف لام ميم تلك ايات الكتاب الحكيم. هدى ورحمة للمحسنين الذين يقيمون الصلاة ويؤتون الزكاة وهم بالاخرة موقنون اولئك على هدى",
+        "end_time": 222.65,
+        "formatted_timestamp": "3:29",
+        "highlighted_content": null,
+        "id": 14463936,
+        "start_time": 209.6,
+        "url": "https://faqieh.com/ar/media/445854?t=209.6"
+      },
+      {
+        "content": "ربهم واولئك هم. اللهم اجعلنا منهم ثم قال ومن الناس من يشتري لهو الحديث ليضل عن سبيله يقول اهل العلم مناسبة ذكر هذه الاية لهو الحديث بعد الحديث عن القرآن ذكر له الحديث بعد احسن الحديث",
+        "end_time": 238,
+        "formatted_timestamp": "3:42",
+        "highlighted_content": null,
+        "id": 14463937,
+        "start_time": 222.65,
+        "url": "https://faqieh.com/ar/media/445854?t=222.65"
+      },
+      {
+        "content": "ان من ترك احسن الحديث ابتلي  الواقع شاهد  ابتلينا بلهو الحديث قيل وقال وكلام وكلام يدون على الانسان ويكتب عليه واما كتاب الله الذي يكتب له كله فتجد الزهد فيه والهجر فيه كثير. والله المستعان",
+        "end_time": 261.329,
+        "formatted_timestamp": "3:58",
+        "highlighted_content": null,
+        "id": 14463938,
+        "start_time": 238.3,
+        "url": "https://faqieh.com/ar/media/445854?t=238.3"
+      }
+    ],
+    "segments_count": 16,
+    "url": "https://faqieh.com/ar/media/445854"
+  }
+}

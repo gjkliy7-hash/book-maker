@@ -1,0 +1,71 @@
+# أفضل كتب السيرة النبوية
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/204158/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/204158/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/204158/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 204158,
+    "segments": [
+      {
+        "content": "الموقع الرسمي لفضيلة الشيخ وليد بن راشد السعيدان حفظه الله يقدم السلام عليكم ورحمة الله وبركاته ما هو افضل كتاب في السيرة النبوية؟ يفصل حياة النبي عليه الصلاة والسلام. الحمد لله الجواب كتب السيرة متعددة ولكن الذي ينبغي اه ان",
+        "end_time": 20.1,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 2028497,
+        "start_time": 0.25,
+        "url": "https://faqieh.com/ar/media/204158?t=0.25"
+      },
+      {
+        "content": "تنتبه للروايات المذكورة في كتب السيرة والا تبني عليها حكما شرعيا ولا تستنبط منها يعني شيئا من العقائد او او الاحكام التكليفية وجوبا او تحريما او استحبابا او ندوة او ندبا او كراهة لا تستنبط شيئا من الاحكام الشرعية بمجرد قراءة",
+        "end_time": 40.1,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 2028498,
+        "start_time": 20.1,
+        "url": "https://faqieh.com/ar/media/204158?t=20.1"
+      },
+      {
+        "content": "في خبر ورد في كتب السيرة لان اهل السيرة يتساهلون قليلا في مسألة الاسانيد فلا ينظرون يعني في صحيح الاسانيد وضعيفها كثيرا لان المقصود عندهم السرد التاريخي واما الصحة والضعف فانها من شأن المحدثين. من شأن المحدثين. فاذا ينبغي لك الا تبني شيئا من الاحكام",
+        "end_time": 60.1,
+        "formatted_timestamp": "0:40",
+        "highlighted_content": null,
+        "id": 2028499,
+        "start_time": 40.1,
+        "url": "https://faqieh.com/ar/media/204158?t=40.1"
+      },
+      {
+        "content": "الشرعية على ما تقرأه في كتب السيرة الا بعد ان تتثبت وان تتأكد من صحة اسناده. واحسن كتاب في السيرة عندي والله اعلم والذي يعني نطلع عليه بين الفينة والاخرى زاد المعاد للامام ابن القيم في الحقيقة هذا من الكتب الجميلة في السيرة التي جمعت بين استنباط الاحكام الشرعية",
+        "end_time": 80.1,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 2028500,
+        "start_time": 60.1,
+        "url": "https://faqieh.com/ar/media/204158?t=60.1"
+      },
+      {
+        "content": "واستنباط وقائع السيرة والسرد التاريخي القصصي يعني اشياء كثيرة يعني ظمنها ابن القيم رحمه الله هذا الكتاب وكذلك كتاب الرحيق المختوم ايضا المباركفوري ايضا هو يعني اه هذا هذا كتاب قيم وجيد ورائع. لا سيما انه يهتم يعني بصحيح المنقول هذا اولا. والشيء الثاني يهتم بالتواريخ",
+        "end_time": 106,
+        "formatted_timestamp": "1:20",
+        "highlighted_content": null,
+        "id": 2028501,
+        "start_time": 80.1,
+        "url": "https://faqieh.com/ar/media/204158?t=80.1"
+      },
+      {
+        "content": "بتواريخ الحادثة فهذان الكتابان طيبان هذان الكتابان طيبان والله اعلم",
+        "end_time": 112.95,
+        "formatted_timestamp": "1:46",
+        "highlighted_content": null,
+        "id": 2028502,
+        "start_time": 106,
+        "url": "https://faqieh.com/ar/media/204158?t=106.0"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/204158"
+  }
+}

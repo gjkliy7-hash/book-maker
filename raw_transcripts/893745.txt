@@ -1,0 +1,368 @@
+# شرح الموقظة في المصطلح  لفضيلة الشيخ سعد بن شايم الحضيري" بثًا مباشرًا
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/893745/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/893745/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/893745/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 893745,
+    "segments": [
+      {
+        "content": "في التحمل والأداء، مسألة يقول الذهبي إذا أفرد حديثا، ها؟ هذا ولا اللي بعده؟",
+        "end_time": 14.906,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23952243,
+        "start_time": 0.102,
+        "url": "https://faqieh.com/ar/media/893745?t=0.102"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين صلى الله وسلم على نبينا محمد وعلى اله وصحبه وسلم تسليما كثيرا أما بعد اللهم اغفر لنا ولشيخنا ولوالدينا ولجميع المسلمين قال الذهبي رحمه الله مسأله اذا افرد حديثا",
+        "end_time": 35.44,
+        "formatted_timestamp": "0:15",
+        "highlighted_content": null,
+        "id": 23952244,
+        "start_time": 15.526,
+        "url": "https://faqieh.com/ar/media/893745?t=15.526"
+      },
+      {
+        "content": "من مثل نسخه همام او نسخه ابن مسهر فان حافظ فان حافظ على العباره جاز وفاقا كما يقول مسلم فذكر احاديث منها وقال رسول الله صلى الله عليه وسلم والا فالمحققون على الترخص",
+        "end_time": 55.12,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 23952245,
+        "start_time": 35.44,
+        "url": "https://faqieh.com/ar/media/893745?t=35.44"
+      },
+      {
+        "content": "في التصرف السائغ هذه مساله تتبع مساله الاختصار اختصار الحديث كما سياتي ان شاء الله هنا كانت هناك احاديث نسخ نسخه همام بن منبه عن ابي هريره ونسخه ابن",
+        "end_time": 74.64,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 23952246,
+        "start_time": 55.12,
+        "url": "https://faqieh.com/ar/media/893745?t=55.12"
+      },
+      {
+        "content": "مسهر عبد الأعلى بن مسهر أبو مسهر عبد الأعلى بن مسهر الدمشقي وسهيل بن أبي صالح عن أبي هريرة ونسخ هذه النسخ الحديثية سمعها مثل همام سمعها من أبي هريرة",
+        "end_time": 94.16,
+        "formatted_timestamp": "1:14",
+        "highlighted_content": null,
+        "id": 23952247,
+        "start_time": 74.64,
+        "url": "https://faqieh.com/ar/media/893745?t=74.64"
+      },
+      {
+        "content": "ويقول سمعت ابا هريره يقول قال رسول الله صلى الله عليه وسلم ها نحن السابقون الاولون نحن السابقون الاولون يوم القيامه نحن الاخرون من اهل الدنيا السابقون يوم القيامه بيد انهم اوتوا الكتاب قبلنا من قبلنا واوتيناه من بعدهم",
+        "end_time": 113.914,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 23952248,
+        "start_time": 94.16,
+        "url": "https://faqieh.com/ar/media/893745?t=94.16"
+      },
+      {
+        "content": "ثم يقول: وقال رسول الله صلى الله عليه وسلم كذا، وقال رسول الله صلى الله عليه وسلم كذا، وسمعت رسول الله يقول، وسمعت كل آية في إسناد واحد.",
+        "end_time": 124.352,
+        "formatted_timestamp": "1:53",
+        "highlighted_content": null,
+        "id": 23952249,
+        "start_time": 113.958,
+        "url": "https://faqieh.com/ar/media/893745?t=113.958"
+      },
+      {
+        "content": "هذا الحديث يرويه معمر عن همام عن أبي هريرة، فإذا جاء يريد أن يأخذ حديثا من أثناء الحديث ليس من أول ماذا يصنع؟",
+        "end_time": 142.426,
+        "formatted_timestamp": "2:04",
+        "highlighted_content": null,
+        "id": 23952250,
+        "start_time": 124.352,
+        "url": "https://faqieh.com/ar/media/893745?t=124.352"
+      },
+      {
+        "content": "هل يأتيه مثل صنيع البخاري، البخاري ماذا يصنع؟ يأتي بالإسناد الأول من هذه النسخة",
+        "end_time": 151.642,
+        "formatted_timestamp": "2:23",
+        "highlighted_content": null,
+        "id": 23952251,
+        "start_time": 143.238,
+        "url": "https://faqieh.com/ar/media/893745?t=143.238"
+      },
+      {
+        "content": "ثم ينتقل إلى لفظ الحديث الذي هو في أثنائها مثلا ويروي هو من نسخة سهيل بن أبي صالح وأحيانا من الملعب",
+        "end_time": 166.714,
+        "formatted_timestamp": "2:31",
+        "highlighted_content": null,
+        "id": 23952252,
+        "start_time": 151.718,
+        "url": "https://faqieh.com/ar/media/893745?t=151.718"
+      },
+      {
+        "content": "من الأهمال، يروي نسخة سهيل، ويقول عن سهيل بن أبي صالح عن أبي هريرة أن النبي صلى الله عليه وسلم قال:",
+        "end_time": 177.84,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 23952253,
+        "start_time": 166.95,
+        "url": "https://faqieh.com/ar/media/893745?t=166.95"
+      },
+      {
+        "content": "دون ان يذكر اول لا هو يذكر الاسناد يذكر الاسناد وينتقي من الاحاديث الذي يحتاجه في الباب مسلم اذا اراد ان يخرج ماذا يقول؟ هو فيها اكثر من 100 حديث",
+        "end_time": 196.8,
+        "formatted_timestamp": "2:57",
+        "highlighted_content": null,
+        "id": 23952254,
+        "start_time": 177.84,
+        "url": "https://faqieh.com/ar/media/893745?t=177.84"
+      },
+      {
+        "content": "هذا نسخه همام فيقول عن من طريق عبد المعمر عبد الرزاق عن معمر عن همام عن ابي هريره ان النبي صلى الله عليه وسلم قال نحن السابقون الاولون ثم ذكر احاديث وقال يضطر",
+        "end_time": 216.4,
+        "formatted_timestamp": "3:16",
+        "highlighted_content": null,
+        "id": 23952255,
+        "start_time": 196.8,
+        "url": "https://faqieh.com/ar/media/893745?t=196.8"
+      },
+      {
+        "content": "إنه دائما يذكر الحديث الأول هذا الذي يقول فإن حافظ على العبارة جاز وفاقا",
+        "end_time": 228.41,
+        "formatted_timestamp": "3:36",
+        "highlighted_content": null,
+        "id": 23952256,
+        "start_time": 216.4,
+        "url": "https://faqieh.com/ar/media/893745?t=216.4"
+      },
+      {
+        "content": "أما إذا كما يقول مسلم فذكر أحاديث منها وقال رسول الله يذكر أيش أول حديث يقول فذكر أحاديث منها كذا الذي يريده",
+        "end_time": 244.976,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 23952257,
+        "start_time": 228.71,
+        "url": "https://faqieh.com/ar/media/893745?t=228.71"
+      },
+      {
+        "content": "كذلك نسخة مثل أبي مسر بن مسر كذلك عبد الأعلى وهكذا",
+        "end_time": 257.408,
+        "formatted_timestamp": "4:04",
+        "highlighted_content": null,
+        "id": 23952258,
+        "start_time": 244.976,
+        "url": "https://faqieh.com/ar/media/893745?t=244.976"
+      },
+      {
+        "content": "وهاي النسخة موجودة في مسند الإمام أحمد في قسم مسند أبي هريرة وموجودة مفردة مطبوعة مفردة رويت بالإسناد المنفرد",
+        "end_time": 276.282,
+        "formatted_timestamp": "4:17",
+        "highlighted_content": null,
+        "id": 23952259,
+        "start_time": 257.408,
+        "url": "https://faqieh.com/ar/media/893745?t=257.408"
+      },
+      {
+        "content": "فيقول جاز باليت وفاقا انه يفعل هذه الطريقه التي اقتفاها مسلم والا فالمحققون على الترخص في التصرف السائغ هذا هو المحققون من من المحدثين مثل البخاري",
+        "end_time": 296.048,
+        "formatted_timestamp": "4:36",
+        "highlighted_content": null,
+        "id": 23952260,
+        "start_time": 276.294,
+        "url": "https://faqieh.com/ar/media/893745?t=276.294"
+      },
+      {
+        "content": "مثل غيره كثير يعني لما تجد حديثا عن طريق معبر عن همام عن ابي هريره في اي كتب الحديث انظر الى النسخه هذه الموجوده في المسند تجده من ضمنها اذا هم افردوه",
+        "end_time": 315.568,
+        "formatted_timestamp": "4:56",
+        "highlighted_content": null,
+        "id": 23952261,
+        "start_time": 296.048,
+        "url": "https://faqieh.com/ar/media/893745?t=296.048"
+      },
+      {
+        "content": "بهذه الطريقة التي لا يحتاجون إلى أن يذكروا الاسناد يذكرونه لكن لا يحتاجون ان يذكر اوله اول حديث ولا يحتاجون ان يقول فذكر احاديث ومنها لا يذكر الاسناد ثم مباشره يذكر الحديث المقصود لان هي احاديث مفرده ابو هريره يقول وقال رسول الله صلى الله عليه وسلم وقال رسول الله صلى الله عليه وسلم",
+        "end_time": 340.72,
+        "formatted_timestamp": "5:15",
+        "highlighted_content": null,
+        "id": 23952262,
+        "start_time": 315.568,
+        "url": "https://faqieh.com/ar/media/893745?t=315.568"
+      },
+      {
+        "content": "لأن أبا هريرة كان يجلس رضي الله عنه ويملي سمعت رسول الله صلى الله عليه وسلم يقول كذا وكذا وسمعت رسول الله صلى الله عليه وسلم يقول كذا وكذا سمعت ولذلك لما سمعته عائشة ها و",
+        "end_time": 360.24,
+        "formatted_timestamp": "5:40",
+        "highlighted_content": null,
+        "id": 23952263,
+        "start_time": 340.72,
+        "url": "https://faqieh.com/ar/media/893745?t=340.72"
+      },
+      {
+        "content": "وهي تصلي الضحى في حجرتها، ثم خرجت في المسجد، بيتها بجوار المسجد، وأبو هريرة يحدث",
+        "end_time": 369.754,
+        "formatted_timestamp": "6:00",
+        "highlighted_content": null,
+        "id": 23952264,
+        "start_time": 360.24,
+        "url": "https://faqieh.com/ar/media/893745?t=360.24"
+      },
+      {
+        "content": "وكان قد فرغ من تحديثه وذهب فقالت أما إن رسول الله صلى الله عليه وسلم لم يكن يسرد الحديث كسردكم هذا ولكن كان هي كلمات هي فصل وكلمات لو أراد العاد أن يعده لعده",
+        "end_time": 389.392,
+        "formatted_timestamp": "6:09",
+        "highlighted_content": null,
+        "id": 23952265,
+        "start_time": 369.798,
+        "url": "https://faqieh.com/ar/media/893745?t=369.798"
+      },
+      {
+        "content": "هذا بالنسبة إلى أحاديثه، لأنه أبو هريرة سمعها منه على ممر الأيام، لكن أراد أن يبلغه",
+        "end_time": 399.008,
+        "formatted_timestamp": "6:29",
+        "highlighted_content": null,
+        "id": 23952266,
+        "start_time": 389.392,
+        "url": "https://faqieh.com/ar/media/893745?t=389.392"
+      },
+      {
+        "content": "أبو هريرة نظر إلى قول النبي صلى الله عليه وسلم بلغوا عني ولو آية وقول من سمع مني حديثا فليبلغه إلى من لم يسمعه ورب مبلغ أوعى إنسان فلذلك يجلس يحدث بما لأجل أنه حفظ حديثا كثيرا",
+        "end_time": 418.608,
+        "formatted_timestamp": "6:39",
+        "highlighted_content": null,
+        "id": 23952267,
+        "start_time": 399.008,
+        "url": "https://faqieh.com/ar/media/893745?t=399.008"
+      },
+      {
+        "content": "الذي دون عنه أكثر من خمسة آلاف حديث، فكان هذا طريقته في التحديث",
+        "end_time": 431.712,
+        "formatted_timestamp": "6:58",
+        "highlighted_content": null,
+        "id": 23952268,
+        "start_time": 418.608,
+        "url": "https://faqieh.com/ar/media/893745?t=418.608"
+      },
+      {
+        "content": "ناهيك عن الطرق الاخرى التي هي يناسب احيانا في مجلس ويناسب ان يعرض حديث او مساله فيفتي بها ويذكر يذكر حديث النبي صلى الله عليه وسلم. الشاهد هذه فالنسخ كتبت عنه بهذه الطريقه. وهكذا نسخه جابر نسخه عبد الله بن عمرو الصادقه وغير ذلك.",
+        "end_time": 451.376,
+        "formatted_timestamp": "7:11",
+        "highlighted_content": null,
+        "id": 23952269,
+        "start_time": 431.712,
+        "url": "https://faqieh.com/ar/media/893745?t=431.712"
+      },
+      {
+        "content": "ثم بعد ذلك، ومسألة يقرأ التي بعدها قال الذهبي رحمه الله مساله اختصار الحديث وتقطيعه جائز اذا لم يخل معنا ومن الترخيص تقديم متن سمعه على الاسناد وبالعكس كان يقول قال رسول الله صلى الله عليه وسلم الندم توبه اخبرنا به فلان عن",
+        "end_time": 486.992,
+        "formatted_timestamp": "7:31",
+        "highlighted_content": null,
+        "id": 23952270,
+        "start_time": 451.376,
+        "url": "https://faqieh.com/ar/media/893745?t=451.376"
+      },
+      {
+        "content": "فلان: هذا مسألة اختصار الحديث وتقطيع الحديث غير الرواية بالمعنى. هنا عندنا رواية بالمعنى ورواية اختصار الحديث ورواية تقطيع الحديث.",
+        "end_time": 503.552,
+        "formatted_timestamp": "8:06",
+        "highlighted_content": null,
+        "id": 23952271,
+        "start_time": 486.992,
+        "url": "https://faqieh.com/ar/media/893745?t=486.992"
+      },
+      {
+        "content": "الروايه بالمعنى هذه الخلاف فيها كبير وليس هذا وقت الذكر لكن اختصار الحديث، الحديث طويل انما الاعمال بالنيات وانما لكل امرئ ما نوى فمن كانت هجرته الى الله ورسوله فهجرته الى الله ورسوله ومن كانت هجرته الى الدنيا يحبها وامراه",
+        "end_time": 523.152,
+        "formatted_timestamp": "8:23",
+        "highlighted_content": null,
+        "id": 23952272,
+        "start_time": 503.552,
+        "url": "https://faqieh.com/ar/media/893745?t=503.552"
+      },
+      {
+        "content": "تزوجها في هجرته الى ما هاجر غيره هذا الحديث ياتي مره ويقول قال رسول الله صلى الله عليه وسلم انما الاعمال بالنيات ويسقي هذا موجود نفس الحديث هذا مره رواه مختصرا ومره رواه كاملا ها هذا هو وتقطيعه احيانا الحديث",
+        "end_time": 542.672,
+        "formatted_timestamp": "8:43",
+        "highlighted_content": null,
+        "id": 23952273,
+        "start_time": 523.152,
+        "url": "https://faqieh.com/ar/media/893745?t=523.152"
+      },
+      {
+        "content": "طويل وفيه عدة قضايا فيذكره البخاري بلفظ في موضع وفي لفظ آخر في موضع آخر الجزء الذي يناسب لأن الحديث طويل ولا فيه قضايا فيقول هذا جائز إذا لم يخل معنى",
+        "end_time": 562.256,
+        "formatted_timestamp": "9:02",
+        "highlighted_content": null,
+        "id": 23952274,
+        "start_time": 542.672,
+        "url": "https://faqieh.com/ar/media/893745?t=542.672"
+      },
+      {
+        "content": "إذا لم يخل المعنى جهز، لكن إذا كان يختل المعنى هذا الجزء الذي ستذكره متعلق بجزء متقدم بطرف منه إما على شرط",
+        "end_time": 576.794,
+        "formatted_timestamp": "9:22",
+        "highlighted_content": null,
+        "id": 23952275,
+        "start_time": 562.256,
+        "url": "https://faqieh.com/ar/media/893745?t=562.256"
+      },
+      {
+        "content": "فيكون إذا قطعته وانعزل مثل قوله فويل للمصلين تقول خلاص يكفي الآية هل هذه الآية كافية أم لا بد من بعدها الذين هم عن صلاتهم ساهلون",
+        "end_time": 594.048,
+        "formatted_timestamp": "9:37",
+        "highlighted_content": null,
+        "id": 23952276,
+        "start_time": 577.478,
+        "url": "https://faqieh.com/ar/media/893745?t=577.478"
+      },
+      {
+        "content": "وإلا بمفردها ما تكفي، ما أدت المعنى المقصود فلذلك هذا الحديث كذلك ولذلك اختلف في بعض الاحاديث انها ما كانت حتى عائشه ردت قالت انما رسول الله ما قال هكذا قال كذا وكذا يعني فيه لفظه تركت واحيانا يكون لفظ الحديث سبب",
+        "end_time": 618.864,
+        "formatted_timestamp": "9:54",
+        "highlighted_content": null,
+        "id": 23952277,
+        "start_time": 594.048,
+        "url": "https://faqieh.com/ar/media/893745?t=594.048"
+      },
+      {
+        "content": "سببه السؤال، فإذا ترك السؤال أو القضية وذكر متن الحديث منفردا لم يؤد المعنى أو عمم الخاص،",
+        "end_time": 635.386,
+        "formatted_timestamp": "10:18",
+        "highlighted_content": null,
+        "id": 23952278,
+        "start_time": 618.864,
+        "url": "https://faqieh.com/ar/media/893745?t=618.864"
+      },
+      {
+        "content": "أو أطلق المقيد، هو مقيد، فيصبح الحديث فيه خلل. أو بمعنى أنه تغير عن وجهه فهو يقول جاز إذا لم يخل معنى ومن الترخيص تقديم متن سمعه على الإسناد وبالعكس كان يقول قال رسول الله صلى الله عليه وسلم الندم توبة ثم يذكر الإسناد",
+        "end_time": 666.944,
+        "formatted_timestamp": "10:36",
+        "highlighted_content": null,
+        "id": 23952279,
+        "start_time": 636.326,
+        "url": "https://faqieh.com/ar/media/893745?t=636.326"
+      },
+      {
+        "content": "لأنه كان همه أن يولد المتن للاستشهاد ثم يريد اسناده اول مقصود ايش؟ ان تعرف انه الحديث صح بهذا الاسناد او ورد بهذا الاسناد هذا جائز هذا جائز تقديم متن سميعه الاسناد وبالعكس تقديم الاسناد الاصل هو تقديم الاسناد هذا هو",
+        "end_time": 691.2,
+        "formatted_timestamp": "11:06",
+        "highlighted_content": null,
+        "id": 23952280,
+        "start_time": 666.944,
+        "url": "https://faqieh.com/ar/media/893745?t=666.944"
+      },
+      {
+        "content": "وهذا الأمر الحمد لله واضحة ولله التوفيق وصلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين والسلام عليكم ورحمة الله وبركاته",
+        "end_time": 701.946,
+        "formatted_timestamp": "11:31",
+        "highlighted_content": null,
+        "id": 23952281,
+        "start_time": 691.2,
+        "url": "https://faqieh.com/ar/media/893745?t=691.2"
+      }
+    ],
+    "segments_count": 39,
+    "url": "https://faqieh.com/ar/media/893745"
+  }
+}

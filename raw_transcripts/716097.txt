@@ -1,0 +1,179 @@
+# فوائد الألباني {{328}} مسألة تقوية الحديث بمجموع الطرق
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/716097/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/716097/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/716097/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 716097,
+    "segments": [
+      {
+        "content": "ان علم الحديث علم التصحيح والتضعيف وليس بالعلم السهل الذي يمكن ان يتعلق به كل ناشئ في هذا العلم اذا ضعج هذا الحديث وتضعيفه انما هو بالنظر الى طريق واحدة",
+        "end_time": 24.25,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 17923947,
+        "start_time": 0.1,
+        "url": "https://faqieh.com/ar/media/716097?t=0.1"
+      },
+      {
+        "content": "اما اذا جمعت طرقه فيتبين للباحث حقا ان هذا الحديث لا يصح ان يضعف بسبب وروده من طريق واحدة ضعيفة ومعلوم لدى الجميع قول المحدثين ان الحديث يتقوى بكافة الطرق",
+        "end_time": 47.75,
+        "formatted_timestamp": "0:24",
+        "highlighted_content": null,
+        "id": 17923948,
+        "start_time": 24.85,
+        "url": "https://faqieh.com/ar/media/716097?t=24.85"
+      },
+      {
+        "content": "هذا امر مسلم بالجملة ولكن الشأن والخطورة هو في تحقيق هذا الامر او هذه القاعدة ولا نذهب بكم بعيدا فالحاصل ابن الصلاة رحمه الله في المقدمة له آآ لما تعرض لهذه القاعدة",
+        "end_time": 76.3,
+        "formatted_timestamp": "0:48",
+        "highlighted_content": null,
+        "id": 17923949,
+        "start_time": 48.6,
+        "url": "https://faqieh.com/ar/media/716097?t=48.6"
+      },
+      {
+        "content": "ضرب مثلا للحديث الضعيف الذي لا يثبت لكثرة الطرق ضرب مثلا على ذلك للحديث المشهور الوارد في بعض السنن الاذنان من الرأس اشار رحمه الله الى ان هذا الحديث اسناده ضعيف في السنن",
+        "end_time": 102.45,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 17923950,
+        "start_time": 76.7,
+        "url": "https://faqieh.com/ar/media/716097?t=76.7"
+      },
+      {
+        "content": "وآني بالذات سنن ابي داود واشار ايضا الى انه ليس اسناده اسنادا غريبا فورلا وانما له طرق اخرى لكن هذه الطرق لرأيه واجتهاده لا تنهض لتقوية هذا الحديث والواقع انني كنت تتبعت طرق هذا الحديث",
+        "end_time": 133.85,
+        "formatted_timestamp": "1:42",
+        "highlighted_content": null,
+        "id": 17923951,
+        "start_time": 102.75,
+        "url": "https://faqieh.com/ar/media/716097?t=102.75"
+      },
+      {
+        "content": "فيما اظن في مجرد الاول من السلسل الصحيحة فوجدت له اسنادا معجم الطبراني الكبير صحيحا فهنا نصل الى نتيجة ان كون حديث ما ضعيفا بسبب ان اسناده ضعيف او حسنا",
+        "end_time": 160.7,
+        "formatted_timestamp": "2:14",
+        "highlighted_content": null,
+        "id": 17923952,
+        "start_time": 134.35,
+        "url": "https://faqieh.com/ar/media/716097?t=134.35"
+      },
+      {
+        "content": "او صحيحا عند البعض بسبب انه تتبع طرقه هذه قضية مسكية ولذلك فلا ينبغي لطالب العلم ان يشكل عليه امر اختلاف المحدثين القدامى فضلا عن المشتغلين بالحديث اليوم انه هذا يحسن وهذا يضعف",
+        "end_time": 186.95,
+        "formatted_timestamp": "2:40",
+        "highlighted_content": null,
+        "id": 17923953,
+        "start_time": 160.8,
+        "url": "https://faqieh.com/ar/media/716097?t=160.8"
+      },
+      {
+        "content": "لان هذه قضية لها اسباب توجب الاختلاف اسفل من الاسباب التي توجد اختلاف الفقهاء في الأحكام الشرعية لان الحكم الواحد قد يكون مرجعه الى نص واحد من الكتاب او السنة",
+        "end_time": 207.2,
+        "formatted_timestamp": "3:07",
+        "highlighted_content": null,
+        "id": 17923954,
+        "start_time": 187.05,
+        "url": "https://faqieh.com/ar/media/716097?t=187.05"
+      },
+      {
+        "content": "ومع ذلك ستختلف الاراء وتختلف الاجتهادات اما الاختلاف في تصحيح حديث او كضيفه وهو اشكل بكثير من ذاك الاختلاف الفقهي لان مرجعه الى ما ذكرته انفا الى ان بعضهم وقف في نقده للحديث على الاسناد الواحد",
+        "end_time": 234.75,
+        "formatted_timestamp": "3:27",
+        "highlighted_content": null,
+        "id": 17923955,
+        "start_time": 207.25,
+        "url": "https://faqieh.com/ar/media/716097?t=207.25"
+      },
+      {
+        "content": "فضعف الحديث والاخر وقف لهذا الحديث اه على اسانيد اخرى فحكم بمجموعها على تحطيم الحديث وقد قلت لكم فيما اظن في الامس القريب ان علماء الحديث قد نصوا في المصطلح",
+        "end_time": 255.6,
+        "formatted_timestamp": "3:55",
+        "highlighted_content": null,
+        "id": 17923956,
+        "start_time": 235.15,
+        "url": "https://faqieh.com/ar/media/716097?t=235.15"
+      },
+      {
+        "content": "ان طالب العلم اذا رأى حديثا باسناد ضعيف فلا يصح له ان يقول هذا حديث ضعيف وانما يعذر عن واقعه بان يقول اسناده ضعيف وهذا من دقتهم في نقدهم وفي سلاحهم",
+        "end_time": 278.1,
+        "formatted_timestamp": "4:15",
+        "highlighted_content": null,
+        "id": 17923957,
+        "start_time": 255.9,
+        "url": "https://faqieh.com/ar/media/716097?t=255.9"
+      },
+      {
+        "content": "لان ثمة فرقا واضحا جدا بين ان يقول القائل هذا حديث ضعيف لانه يعطي حكمه حول الحديث وبين ان يقول اسناده ضعيف لانه يقتصر في حكمه على الاسناد هذا الحكم لا ينافي قول من قد يقول",
+        "end_time": 301.1,
+        "formatted_timestamp": "4:38",
+        "highlighted_content": null,
+        "id": 17923958,
+        "start_time": 278.15,
+        "url": "https://faqieh.com/ar/media/716097?t=278.15"
+      },
+      {
+        "content": "حديث اسناده حسن او اسناده صحيح. لانه لا يعني الاسناد الذي ضعفه الاول وبالاولى والاحرى اذا قال حديث حسن او حديث صحيح فلا ينافي قول من قال اسناده ضعيف لانه يعني انه حسن",
+        "end_time": 324.15,
+        "formatted_timestamp": "5:01",
+        "highlighted_content": null,
+        "id": 17923959,
+        "start_time": 301.45,
+        "url": "https://faqieh.com/ar/media/716097?t=301.45"
+      },
+      {
+        "content": "او صحيح بمجموع طرقه اذا عرف هذا التفصيل حكم ذاك يجب على طالب العلم ان يتذكر الحقيقة التالية وهي انه ليس كل من نشأ في هذا العلم يجب ان يعتمد على بحثه",
+        "end_time": 343.1,
+        "formatted_timestamp": "5:24",
+        "highlighted_content": null,
+        "id": 17923960,
+        "start_time": 324.2,
+        "url": "https://faqieh.com/ar/media/716097?t=324.2"
+      },
+      {
+        "content": "لانه يفي انه ناشئ وسائر في هذا الذنب من اوله فما ينبغي ان يتشوش افكار الطلاب لمجرد ان ظهر انسان له بحث ما في حديث ما ويقول بعض الباحثين ضعف هذا الحديث لان الامر اقل ما يقال فيه",
+        "end_time": 369.1,
+        "formatted_timestamp": "5:43",
+        "highlighted_content": null,
+        "id": 17923961,
+        "start_time": 343.35,
+        "url": "https://faqieh.com/ar/media/716097?t=343.35"
+      },
+      {
+        "content": "لماذا ضاعفه؟ الامر حينذاك يتطلب خوضا في بحث قد لا يتحمله المجال والمكان والناس الحاضرون اما اذا كان هناك جلسة علمية باحثة ناقلة فحينئذ تفرح هذه الاساليب ويقال هل هذه الاسانيد بمجموعها لا تعطي للحديث قوة",
+        "end_time": 396.1,
+        "formatted_timestamp": "6:09",
+        "highlighted_content": null,
+        "id": 17923962,
+        "start_time": 369.25,
+        "url": "https://faqieh.com/ar/media/716097?t=369.25"
+      },
+      {
+        "content": "فان قال لا تعطي الى ذلك يجري نقاش علمي دقيق قد لا يتحمله كثير من الناس اما ان يقال في جلسة اه مختصرة البحث فيها على الاجابات السريعة فلا ينبغي ان يتشكك انسان",
+        "end_time": 415.95,
+        "formatted_timestamp": "6:36",
+        "highlighted_content": null,
+        "id": 17923963,
+        "start_time": 396.65,
+        "url": "https://faqieh.com/ar/media/716097?t=396.65"
+      },
+      {
+        "content": "في حديث حسنه انسان معروف لقدم ممارسته لهذا العلم لمجرد ان بحثا ما خالفه في رأيه او في تفصيله او سطحيه. هذا ما يمكن ان يقال في هذا الصدد. خزائن الرحمن تأخذ بيدك الى الجنة",
+        "end_time": 439.6,
+        "formatted_timestamp": "6:56",
+        "highlighted_content": null,
+        "id": 17923964,
+        "start_time": 416.05,
+        "url": "https://faqieh.com/ar/media/716097?t=416.05"
+      }
+    ],
+    "segments_count": 18,
+    "url": "https://faqieh.com/ar/media/716097"
+  }
+}

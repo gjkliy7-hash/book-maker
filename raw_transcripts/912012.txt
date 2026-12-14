@@ -1,0 +1,1853 @@
+# #مباشر | ( كتاب الصلاة من صحيح مسلم ) أ.د.غالب الحامظي | الأربعاء 22-06-1448 بعد المغرب
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/912012/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/912012/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/912012/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 912012,
+    "segments": [
+      {
+        "content": "كيف حالك طيب ايش مسوي السلام عليكم ورحمة الله وبركاته الحمد لله رب العالمين ولا عدوان إلا على الظالمين",
+        "end_time": 56.314,
+        "formatted_timestamp": "0:22",
+        "highlighted_content": null,
+        "id": 22758102,
+        "start_time": 22.214,
+        "url": "https://faqieh.com/ar/media/912012?t=22.214"
+      },
+      {
+        "content": "وصلى الله وسلم وبارك على سيدنا ونبينا محمد وعلى اله واصحابه اجمعين سبحانك لا علم لنا الا ما علمتنا انك انت العليم الحكيم اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما وهدى وتقى وصلاحا وتوفيقا وسدادا",
+        "end_time": 76.378,
+        "formatted_timestamp": "0:56",
+        "highlighted_content": null,
+        "id": 22758103,
+        "start_time": 56.39,
+        "url": "https://faqieh.com/ar/media/912012?t=56.39"
+      },
+      {
+        "content": "ونعوذ بك اللهم من كل علم لا ينفع ومن كل قلب لا يخشع ومن كل نفس لا تشبع ومن كل دعوة لا يستجاب لها تفضل يا شيخ الحمد لله رب العالمين",
+        "end_time": 92.73,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 22758104,
+        "start_time": 76.838,
+        "url": "https://faqieh.com/ar/media/912012?t=76.838"
+      },
+      {
+        "content": "بسم الله الحمد لله رب العالمين وصلى الله على نبينا محمد وآله وأصحابه أجمعين اللهم اغفر لنا ولشيخنا ووالدينا ووالديه وللسامعين وجميع المسلمين قال الإمام مسلم رحمه الله فيما بوبله الإمام النووي باب نهي من أكل",
+        "end_time": 113.936,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 22758105,
+        "start_time": 94.182,
+        "url": "https://faqieh.com/ar/media/912012?t=94.182"
+      },
+      {
+        "content": "كلثومًا وبصلاً او كراثاً او نحوها مما له رائحه كريهه عن حضور المسجد حتى تذهب تلك الريح واخراجه من المسجد قال رحمه الله وحدثنا هارون بن سعيد الايلي واحمد بن",
+        "end_time": 133.456,
+        "formatted_timestamp": "1:53",
+        "highlighted_content": null,
+        "id": 22758106,
+        "start_time": 113.936,
+        "url": "https://faqieh.com/ar/media/912012?t=113.936"
+      },
+      {
+        "content": "بن عيسى كلاهما قالا حدثنا ابن وهب قال اخبرني عمرو عن بكير بن الاشج عن ابن خباب عن ابي سعيد الخدري رضي الله عنه ان رسول الله صلى الله عليه وسلم مر على زراعه مر على زراعه",
+        "end_time": 152.976,
+        "formatted_timestamp": "2:13",
+        "highlighted_content": null,
+        "id": 22758107,
+        "start_time": 133.456,
+        "url": "https://faqieh.com/ar/media/912012?t=133.456"
+      },
+      {
+        "content": "بصل هو وأصحابه فنزل ناس منهم فأكلوا منه ولم يأكل آخرون فرحنا إليه فدعا الذين لم يأكلوا البصل وأخر الآخرين حتى ذهب ريحها بسم الله الرحمن الرحيم",
+        "end_time": 170.522,
+        "formatted_timestamp": "2:32",
+        "highlighted_content": null,
+        "id": 22758108,
+        "start_time": 152.976,
+        "url": "https://faqieh.com/ar/media/912012?t=152.976"
+      },
+      {
+        "content": "كنا في اللقاء الماضي شرحنا الحديث الذي قبل هذا ووقفنا عند مسأله وهي آخر مسأله في الحديث في آخر الحديث وهي",
+        "end_time": 191.61,
+        "formatted_timestamp": "2:51",
+        "highlighted_content": null,
+        "id": 22758109,
+        "start_time": 171.686,
+        "url": "https://faqieh.com/ar/media/912012?t=171.686"
+      },
+      {
+        "content": "عندما قالوا حرمت حرمت فقال أيها الناس إنه ليس بتحريم ما أحل الله لي",
+        "end_time": 205.914,
+        "formatted_timestamp": "3:12",
+        "highlighted_content": null,
+        "id": 22758110,
+        "start_time": 192.486,
+        "url": "https://faqieh.com/ar/media/912012?t=192.486"
+      },
+      {
+        "content": "ولكنها شجرة اكره ولكنها شجرة اكره ريحها الإمام النووي رحمه الله تعالى ذكر مسألة في هذا الحديث",
+        "end_time": 226.106,
+        "formatted_timestamp": "3:26",
+        "highlighted_content": null,
+        "id": 22758111,
+        "start_time": 206.438,
+        "url": "https://faqieh.com/ar/media/912012?t=206.438"
+      },
+      {
+        "content": "وهي هل الثوم هل هو حرام على النبي صلى الله عليه واله وسلم ام لا؟ فقال الامام النووي رحمه الله تعالى فيه دليل اي الحديث على ان الثوم ليس بحرام وهو اجماع من يعتد به قال وقد اختلف اصحابنا في",
+        "end_time": 251.472,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 22758112,
+        "start_time": 228.07,
+        "url": "https://faqieh.com/ar/media/912012?t=228.07"
+      },
+      {
+        "content": "الثوم هل كان حراما على رسول الله صلى الله عليه وسلم ام كان يتركه تنزها قال وظاهر هذا الحديث انه ليس بمحرم عليه صلى الله عليه واله وسلم قال ومن قالب التحريم اي القول الاخر يقول المراد ليس لي ان احرم على المع",
+        "end_time": 274.544,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 22758113,
+        "start_time": 251.472,
+        "url": "https://faqieh.com/ar/media/912012?t=251.472"
+      },
+      {
+        "content": "أنا يعني يأوي الحديث ليس لي أن أحرم على أمتي ما أحل الله لها والذي يظهر وهو ظاهر الحديث ظاهر الحديث وهو الراجح وعدم تحريمه",
+        "end_time": 289.008,
+        "formatted_timestamp": "4:34",
+        "highlighted_content": null,
+        "id": 22758114,
+        "start_time": 274.544,
+        "url": "https://faqieh.com/ar/media/912012?t=274.544"
+      },
+      {
+        "content": "على النبي صلى الله عليه واله وسلم كما دل عليه ظاهر الحديث قال ليس بي تحريم ما احل الله لي ليس لي بتحريم ما احل الله لي فدل على انه ليس حراما على النبي صلى الله عليه واله وسلم ولكنه كان يتركه صلى الله عليه وسلم تنزها بابي هم",
+        "end_time": 308.72,
+        "formatted_timestamp": "4:49",
+        "highlighted_content": null,
+        "id": 22758115,
+        "start_time": 289.008,
+        "url": "https://faqieh.com/ar/media/912012?t=289.008"
+      },
+      {
+        "content": "صلى الله عليه واله وسلم الحديث الاخر هذا الامام مسلم رحمه الله تعالى يرويه بسنده الى ابن الى ابن خباب عن ابي سعيد الخدري رضي الله عنه ان رسول الله صلى الله عليه وسلم مر على زراعه بصل هو واصحابه",
+        "end_time": 328.24,
+        "formatted_timestamp": "5:08",
+        "highlighted_content": null,
+        "id": 22758116,
+        "start_time": 308.72,
+        "url": "https://faqieh.com/ar/media/912012?t=308.72"
+      },
+      {
+        "content": "فنزل ناس منهم فاكلوا منه ولم ياكل اخرون قال فرحنا اليه فدعا الذين لم ياكلوا البصل واخر الاخرين حتى ذهب ريحها ابن خباب هو عبد الله بن خباب هو عبد الله بن خباب يروي عن ابي سعيد",
+        "end_time": 347.76,
+        "formatted_timestamp": "5:28",
+        "highlighted_content": null,
+        "id": 22758117,
+        "start_time": 328.24,
+        "url": "https://faqieh.com/ar/media/912012?t=328.24"
+      },
+      {
+        "content": "سعد بن سيلان بن مالك وهو صحابي ابن صحابي رضي الله عنهما أن رسول الله صلى الله عليه وسلم مر على زراعة بصل على زراعة بصل",
+        "end_time": 364.944,
+        "formatted_timestamp": "5:47",
+        "highlighted_content": null,
+        "id": 22758118,
+        "start_time": 347.76,
+        "url": "https://faqieh.com/ar/media/912012?t=347.76"
+      },
+      {
+        "content": "بصل، الذراعة هي موضع الزرع...الزراعة هي موضع الزرع يعني هي الارض المزروعه لكنها مزروعه بماذا؟ ببصل ارض مزروعه ببصل مر عليها النبي صلى الله عليه وآله وسلم وأصحابه قال مر هو",
+        "end_time": 390.618,
+        "formatted_timestamp": "6:04",
+        "highlighted_content": null,
+        "id": 22758119,
+        "start_time": 364.944,
+        "url": "https://faqieh.com/ar/media/912012?t=364.944"
+      },
+      {
+        "content": "وأصحابه... أصحابه الواو حرف عطف واصحابه معطف على ماذا؟ على الضمير المتصل مره على الضمير المستتر فيه مره ولذلك اتى بضمير المنفصل حتى يعطف عليه الاسم الظاهر اتى بالضمير المنفصل وهو هو حتى",
+        "end_time": 414.352,
+        "formatted_timestamp": "6:30",
+        "highlighted_content": null,
+        "id": 22758120,
+        "start_time": 390.886,
+        "url": "https://faqieh.com/ar/media/912012?t=390.886"
+      },
+      {
+        "content": "حتى يعطف عليه الاسم الظاهر ولذلك يقول ابن مالك وإن على ضمير رفع متصل عطفت فافصل بالضمير المنفصل عطفت فافصل بالضمير المنفصل فهنا فصل بماذا؟ بهو حتى يعطي يعطف الاسم الظاهر أصحابه",
+        "end_time": 439.808,
+        "formatted_timestamp": "6:54",
+        "highlighted_content": null,
+        "id": 22758121,
+        "start_time": 414.352,
+        "url": "https://faqieh.com/ar/media/912012?t=414.352"
+      },
+      {
+        "content": "على الضمير في مرة على الضمير في مرة مرة هو وأصحابه وكان مرور النبي صلى الله عليه وآله وسلم",
+        "end_time": 452.506,
+        "formatted_timestamp": "7:19",
+        "highlighted_content": null,
+        "id": 22758122,
+        "start_time": 439.808,
+        "url": "https://faqieh.com/ar/media/912012?t=439.808"
+      },
+      {
+        "content": "وأصحابه على تلك الذراع في غزوة خيبر كان في غزوة خيبر وقد بينته رواية أبي عوان وأبي نعيم في مستخرجيهما ولفظ أبي عوان عن أبي سعيد الخدري رضي الله عنه قال غزونا مع رسول",
+        "end_time": 472.368,
+        "formatted_timestamp": "7:32",
+        "highlighted_content": null,
+        "id": 22758123,
+        "start_time": 452.614,
+        "url": "https://faqieh.com/ar/media/912012?t=452.614"
+      },
+      {
+        "content": "رسول الله صلى الله عليه وسلم خيبر فمررنا بمبقله فيها بصل يعني مزرعه بمبقله فيها بصل فاكل منها طائفه منا وطائفه وقفوا ولم ياكلوا وطائفه لم يروا المبقله",
+        "end_time": 491.888,
+        "formatted_timestamp": "7:52",
+        "highlighted_content": null,
+        "id": 22758124,
+        "start_time": 472.368,
+        "url": "https://faqieh.com/ar/media/912012?t=472.368"
+      },
+      {
+        "content": "قال: وكنا نروح إلى رسول الله صلى الله عليه وسلم فيمسح رؤوسنا ويدعو لنا",
+        "end_time": 502.17,
+        "formatted_timestamp": "8:11",
+        "highlighted_content": null,
+        "id": 22758125,
+        "start_time": 491.888,
+        "url": "https://faqieh.com/ar/media/912012?t=491.888"
+      },
+      {
+        "content": "قال فرحنا اليه فرحنا اليه فلما اقتربنا اليه وجد ريح البصل فقال من اكل الشجره فلا يقربنا وقال بعضهم حتى يذهب ريحها وقال احد الرواه فدع",
+        "end_time": 522.416,
+        "formatted_timestamp": "8:22",
+        "highlighted_content": null,
+        "id": 22758126,
+        "start_time": 502.662,
+        "url": "https://faqieh.com/ar/media/912012?t=502.662"
+      },
+      {
+        "content": "الذين لم يأكلوا يعني قربهم إلى مجلسه وإليه وأخر الآخرين حتى ذهب حتى ذهب ريحها فدل على أن هذا كان في غزوة في غزوة خيبر أن مروره هو",
+        "end_time": 539.888,
+        "formatted_timestamp": "8:42",
+        "highlighted_content": null,
+        "id": 22758127,
+        "start_time": 522.416,
+        "url": "https://faqieh.com/ar/media/912012?t=522.416"
+      },
+      {
+        "content": "وأصحابه كان في غزوة خيبر دل عليه ما عند أبي عوانة وأبي نعيم في مستخرجيهما قال فنزل ناس منه",
+        "end_time": 555.856,
+        "formatted_timestamp": "8:59",
+        "highlighted_content": null,
+        "id": 22758128,
+        "start_time": 539.888,
+        "url": "https://faqieh.com/ar/media/912012?t=539.888"
+      },
+      {
+        "content": "فنزل ناس منهم يعني من الصحابه من اصحاب النبي صلى الله عليه وسلم نزلوا اين؟ الزراعه نزلوا الى الزراعه فنزل ناس منهم فاكلوا منه اي من ذلك البصل الذي في المزرعه في الزراعه فاكلوا منه يعني من البصل",
+        "end_time": 575.648,
+        "formatted_timestamp": "9:15",
+        "highlighted_content": null,
+        "id": 22758129,
+        "start_time": 555.856,
+        "url": "https://faqieh.com/ar/media/912012?t=555.856"
+      },
+      {
+        "content": "الذي في الزراعة أو في المزرعة وهنا يرد سؤال هل يجوز لهم ان ياكلوا ان ياكلوا من هذه المزرعه ذكر الشراح ذكروا احتمالين الاحتمال الاول انهم استاذنوا ان",
+        "end_time": 600.336,
+        "formatted_timestamp": "9:35",
+        "highlighted_content": null,
+        "id": 22758130,
+        "start_time": 575.648,
+        "url": "https://faqieh.com/ar/media/912012?t=575.648"
+      },
+      {
+        "content": "أنهم استأذنوا من صاحب المزرعة فأكلوا والأمر الثاني الاحتمال الثاني أنه يجوز لهم أن يأكلوا للحاجة",
+        "end_time": 612.986,
+        "formatted_timestamp": "10:00",
+        "highlighted_content": null,
+        "id": 22758131,
+        "start_time": 600.336,
+        "url": "https://faqieh.com/ar/media/912012?t=600.336"
+      },
+      {
+        "content": "يجوز لهم أن يأكلوا من هذه المزرعة ومن هذا البستان أو هذا الحائط للحاجة لسد الجوعى... لسد الجوعى فهما احتمالان ذكرهما أهل العلم",
+        "end_time": 630.912,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 22758132,
+        "start_time": 614.182,
+        "url": "https://faqieh.com/ar/media/912012?t=614.182"
+      },
+      {
+        "content": "فقد أخرج الإمام أحمد وأصحاب السنن واللفظ للإمام أحمد من حديث عمرو بن شعيب عن أبيه عن جده",
+        "end_time": 642.842,
+        "formatted_timestamp": "10:30",
+        "highlighted_content": null,
+        "id": 22758133,
+        "start_time": 630.912,
+        "url": "https://faqieh.com/ar/media/912012?t=630.912"
+      },
+      {
+        "content": "عبد الله بن عمرو سئل رسول الله صلى الله عليه وسلم عن الرجل يدخل الحائط سئل عن رجل يدخل الحائط عن البستان قال ياكل غير غير متخذ ثبنه ياكل غير متخذ ثبنه وهذا الحديث حسن",
+        "end_time": 662.928,
+        "formatted_timestamp": "10:43",
+        "highlighted_content": null,
+        "id": 22758134,
+        "start_time": 643.174,
+        "url": "https://faqieh.com/ar/media/912012?t=643.174"
+      },
+      {
+        "content": "حسن وورد الحديث من حديث عمر عند الترمذي ابن ماجه وصاحه شيخ الالباني رحمه الله تعالى قال غير متخذ خبنه اذا هنا المعنى ان النبي صلى الله عليه وسلم",
+        "end_time": 682.448,
+        "formatted_timestamp": "11:02",
+        "highlighted_content": null,
+        "id": 22758135,
+        "start_time": 662.928,
+        "url": "https://faqieh.com/ar/media/912012?t=662.928"
+      },
+      {
+        "content": "أذن للمار بالحائط اللي هو البستان أن يأكل من ثمره ليسد",
+        "end_time": 690.426,
+        "formatted_timestamp": "11:22",
+        "highlighted_content": null,
+        "id": 22758136,
+        "start_time": 682.448,
+        "url": "https://faqieh.com/ar/media/912012?t=682.448"
+      },
+      {
+        "content": "لوعته ان ياكل من ثمره ليسد جوعته ونهاه ان يتخذ خبنه ونهاه ان يتخذ خبنه اي نهاه ان يجمع الثمر في ثوبه او في جيبه يعني لا ياخذ ويخرج به ياكل ياكل ما يسد جوعته",
+        "end_time": 710.842,
+        "formatted_timestamp": "11:30",
+        "highlighted_content": null,
+        "id": 22758137,
+        "start_time": 690.854,
+        "url": "https://faqieh.com/ar/media/912012?t=690.854"
+      },
+      {
+        "content": "ثم لا يأخذ معه لا في جيبه ولا في ثوبه شيء لا يأخذ منه شيء وانما يأكل ثم يخرج هذا معنى قوله يأكل غير متخذ خبنه اي لا يتخذ لا يأخذ من ثمر هذا البستان او هذا الحائط في ثوبه او او في جيبه",
+        "end_time": 731.12,
+        "formatted_timestamp": "11:51",
+        "highlighted_content": null,
+        "id": 22758138,
+        "start_time": 711.142,
+        "url": "https://faqieh.com/ar/media/912012?t=711.142"
+      },
+      {
+        "content": "أو في جيبه ليخرج به ويحتمله لنفسه او يبيعه لان الاباحه مقيدة بالاكل الفور دفعا للحاجه وما زاد على ذلك فهو اعتداء على مال الغير ما زاد على الحاجه فهو اعتداء على مال الغير",
+        "end_time": 753.082,
+        "formatted_timestamp": "12:11",
+        "highlighted_content": null,
+        "id": 22758139,
+        "start_time": 731.12,
+        "url": "https://faqieh.com/ar/media/912012?t=731.12"
+      },
+      {
+        "content": "قال: ولم يأكل آخرون هؤلاء لماذا لم ياكلوا؟ اما لانهم سمعوا كراهه النبي صلى الله عليه واله وسلم لهذه الشجره للبصل او انهم غير محتاجين. يعني اما انهم سمعوا الكراهه وهو ان النبي صلى الله عليه وسلم يكره ذلك فلذلك لم ياكلوا",
+        "end_time": 776.464,
+        "formatted_timestamp": "12:33",
+        "highlighted_content": null,
+        "id": 22758140,
+        "start_time": 753.542,
+        "url": "https://faqieh.com/ar/media/912012?t=753.542"
+      },
+      {
+        "content": "من هذه الشجرة وإما لعدم حاجتهم إلى... إلى أكلهم",
+        "end_time": 783.84,
+        "formatted_timestamp": "12:56",
+        "highlighted_content": null,
+        "id": 22758141,
+        "start_time": 776.464,
+        "url": "https://faqieh.com/ar/media/912012?t=776.464"
+      },
+      {
+        "content": "قال في الحديث فرحنا إليه فدعا فرحنا يعني ذهبنا إليه يعني إلى النبي صلى الله عليه وآله وسلم فدعا الذين لم يأكلوا البصل فدعا... دعا يعني طلبه",
+        "end_time": 800.768,
+        "formatted_timestamp": "13:03",
+        "highlighted_content": null,
+        "id": 22758142,
+        "start_time": 783.84,
+        "url": "https://faqieh.com/ar/media/912012?t=783.84"
+      },
+      {
+        "content": "طلبهم أن يتقربوا منه فدعا الذي لم يأكل بصل دعاهم",
+        "end_time": 809.658,
+        "formatted_timestamp": "13:20",
+        "highlighted_content": null,
+        "id": 22758143,
+        "start_time": 800.768,
+        "url": "https://faqieh.com/ar/media/912012?t=800.768"
+      },
+      {
+        "content": "طلبهم ان يتقربوا من مجلسه ان يتقربوا من مجلسه صلى الله عليه واله وسلم لعدم ارتكابهم ما يستوجب البعد عنه فيمسح رؤوسهم كما في روايه ابي عوانه وضحتها روايه ابي عوانه فيمسح رؤوسهم و",
+        "end_time": 829.872,
+        "formatted_timestamp": "13:30",
+        "highlighted_content": null,
+        "id": 22758144,
+        "start_time": 810.118,
+        "url": "https://faqieh.com/ar/media/912012?t=810.118"
+      },
+      {
+        "content": "ادعو لهم فيمسح رؤوسهم ويدعو لهم قال وأخر الآخرين أخرهم يعني أبعدهم أخرهم يعني أبعدهم عن مجلسه لارتكابهم أكل ما له رائحة كريهة أخرهم عن المجلس قرب الذين لم يأكلوا",
+        "end_time": 849.392,
+        "formatted_timestamp": "13:49",
+        "highlighted_content": null,
+        "id": 22758145,
+        "start_time": 829.872,
+        "url": "https://faqieh.com/ar/media/912012?t=829.872"
+      },
+      {
+        "content": "من مجلسه وأخر وأبعد الذين أكلوا من هذه الشجرة ذات الرائحة الكريهة قال حتى ذهب ريحها",
+        "end_time": 863.002,
+        "formatted_timestamp": "14:09",
+        "highlighted_content": null,
+        "id": 22758146,
+        "start_time": 849.392,
+        "url": "https://faqieh.com/ar/media/912012?t=849.392"
+      },
+      {
+        "content": "حتى ذهب ريحها اي ذهب ريح البصل الذي اكله ذهب ريح البصل الذي اكله نعم العجز الذي بعده احسن الله اليكم قال رحمه الله حدثنا محمد بن المثنى قال حد",
+        "end_time": 883.632,
+        "formatted_timestamp": "14:23",
+        "highlighted_content": null,
+        "id": 22758147,
+        "start_time": 863.878,
+        "url": "https://faqieh.com/ar/media/912012?t=863.878"
+      },
+      {
+        "content": "حدثنا يحيى بن سعيد. أبو، لك ما عندي باب قال حدثنا يحيى بن سعيد قال حدثنا هشام قال حدثنا قتاده عن سالم بن ابي الجعد عن معدان بن ابي طلحه ان عمر بن الخطاب رضي الله",
+        "end_time": 903.152,
+        "formatted_timestamp": "14:43",
+        "highlighted_content": null,
+        "id": 22758148,
+        "start_time": 883.632,
+        "url": "https://faqieh.com/ar/media/912012?t=883.632"
+      },
+      {
+        "content": "رضي الله عنه خطب يوم الجمعه فذكر نبي الله صلى الله عليه وسلم وذكر ابا بكر رضي الله عنه قال: اني رايت كان ديكا نقرني ثلاث نقرات واني لا اراه الا حضور اجلي وان",
+        "end_time": 922.672,
+        "formatted_timestamp": "15:03",
+        "highlighted_content": null,
+        "id": 22758149,
+        "start_time": 903.152,
+        "url": "https://faqieh.com/ar/media/912012?t=903.152"
+      },
+      {
+        "content": "إن قوما يأمرونني أن أستخلف وإن الله لم يكن ليضيع دينه ولا خلافته ولا الذي بعث به نبيه صلى الله عليه وسلم فإن عجل بي أمر فالخلافة شورى بين هؤلاء الستة الذين توفي",
+        "end_time": 942.192,
+        "formatted_timestamp": "15:22",
+        "highlighted_content": null,
+        "id": 22758150,
+        "start_time": 922.672,
+        "url": "https://faqieh.com/ar/media/912012?t=922.672"
+      },
+      {
+        "content": "رسول الله صلى الله عليه وسلم وهو عنهم راض واني قد علمت ان اقواما يطعنون في هذا الامر انا ضربتهم بيدي هذه على الاسلام فان فعلوا ذلك فاولئك اعداء الله الكفره الضلال ثم اني لا ادع بعدي شيئا اهم",
+        "end_time": 967.216,
+        "formatted_timestamp": "15:42",
+        "highlighted_content": null,
+        "id": 22758151,
+        "start_time": 942.192,
+        "url": "https://faqieh.com/ar/media/912012?t=942.192"
+      },
+      {
+        "content": "أما عندي من الكلالة ما راجعت رسول الله صلى الله عليه وسلم في شيء ما راجعته في الكلالة وما أغلظ لي في شيء ما أغلظ لي فيه",
+        "end_time": 981.952,
+        "formatted_timestamp": "16:07",
+        "highlighted_content": null,
+        "id": 22758152,
+        "start_time": 967.216,
+        "url": "https://faqieh.com/ar/media/912012?t=967.216"
+      },
+      {
+        "content": "حتى طعن بإصبعه في صدري، فقال: يا عمر، ألا تكفيك آية الصيف التي في آخر سورة النساء؟ وإني إن أعش أقض فيها بقضية،",
+        "end_time": 996.752,
+        "formatted_timestamp": "16:21",
+        "highlighted_content": null,
+        "id": 22758153,
+        "start_time": 981.952,
+        "url": "https://faqieh.com/ar/media/912012?t=981.952"
+      },
+      {
+        "content": "يقضي فيه بها من يقرأ القرآن ومن لا يقرأ القرآن ثم قال: اللهم إني أشهدك على أمراء الأنصار فإني إنما بعثتهم عليهم ليعدلوا عليهم وليعلموا الناس دينهم",
+        "end_time": 1016.576,
+        "formatted_timestamp": "16:36",
+        "highlighted_content": null,
+        "id": 22758154,
+        "start_time": 996.752,
+        "url": "https://faqieh.com/ar/media/912012?t=996.752"
+      },
+      {
+        "content": "وسنة نبيهم صلى الله عليه وسلم، ويقسموا فيهم فيئهم، ويرفعوا إلي ما أشكل عليهم من أمرهم،",
+        "end_time": 1028.16,
+        "formatted_timestamp": "16:56",
+        "highlighted_content": null,
+        "id": 22758155,
+        "start_time": 1016.576,
+        "url": "https://faqieh.com/ar/media/912012?t=1016.576"
+      },
+      {
+        "content": "ثم انكم ايها الناس تاكلون شجرتين لا اراهما الا خبيثتين هذا البصل والثوم لقد رايت رسول الله صلى الله عليه وسلم اذا وجد ريحه اذا وجد ريحهما من الرجل في المسجد",
+        "end_time": 1047.76,
+        "formatted_timestamp": "17:08",
+        "highlighted_content": null,
+        "id": 22758156,
+        "start_time": 1028.16,
+        "url": "https://faqieh.com/ar/media/912012?t=1028.16"
+      },
+      {
+        "content": "امر به فاخرج الى البقيع فمن اكلهما فليمتهما طبخا. نعم هذا الحديث يرويه الامام مسلم رحمه الله تعالى بسنده الى معدان بن ابي طلحه ان عمر بن الخطاب وبعض الروايات",
+        "end_time": 1067.28,
+        "formatted_timestamp": "17:27",
+        "highlighted_content": null,
+        "id": 22758157,
+        "start_time": 1047.76,
+        "url": "https://faqieh.com/ar/media/912012?t=1047.76"
+      },
+      {
+        "content": "ايه تدل ان معدان هذا حضر الخطبه خطبه عمر بن الخطاب رضي الله عنه وارضاه عن معدان بن ابي طلحه ان عمر بن الخطاب وعمر مشهور اا خائن الخلفاء الراشدين ومن عشر المبشرين بالجنه وفاروق هذه الامه رضي الله عنه وارضاه",
+        "end_time": 1086.8,
+        "formatted_timestamp": "17:47",
+        "highlighted_content": null,
+        "id": 22758158,
+        "start_time": 1067.28,
+        "url": "https://faqieh.com/ar/media/912012?t=1067.28"
+      },
+      {
+        "content": "أرضه، خطب يوم الجمعة وفي رواية يقول معدان بن أبي طلحة: خطبنا عمر بن الخطاب خطبنا عمر بن الخطاب فصرح بأنه حضر... حضر خطبته... حضر خطبته",
+        "end_time": 1110.224,
+        "formatted_timestamp": "18:06",
+        "highlighted_content": null,
+        "id": 22758159,
+        "start_time": 1086.8,
+        "url": "https://faqieh.com/ar/media/912012?t=1086.8"
+      },
+      {
+        "content": "وكانت خطبه عمر رضي الله عنه وارضاه هذه بعد رجوعه من الحجه التي حجها بالناس وهي اخر حجه. هذه الخطبه خطبها بعد رجوعه من الحج بعد ان حج بالناس رضي الله عنه وارضاه. وقد ذكر البخاري رحمه الله",
+        "end_time": 1129.936,
+        "formatted_timestamp": "18:30",
+        "highlighted_content": null,
+        "id": 22758160,
+        "start_time": 1110.224,
+        "url": "https://faqieh.com/ar/media/912012?t=1110.224"
+      },
+      {
+        "content": "تعالى في صحيحه سبب هذه الخطبه مطولا ولكن ساذكر لكم شيئا مما ذكره الامام البخاري في صحيحه فقد روى الامام البخاري بسنده عن عبيد الله بن عبد",
+        "end_time": 1149.456,
+        "formatted_timestamp": "18:49",
+        "highlighted_content": null,
+        "id": 22758161,
+        "start_time": 1129.936,
+        "url": "https://faqieh.com/ar/media/912012?t=1129.936"
+      },
+      {
+        "content": "عبد الله بن عتبه بن مسعود عن ابن عباس رضي الله عنهما قال: كنت اقرئ رجالا من المهاجرين منهم عبد الرحمن بن عوف فبينما انا في منزله بمنى يعني ما زالوا في منى في الحج ما زالوا في الحج",
+        "end_time": 1169.21,
+        "formatted_timestamp": "19:09",
+        "highlighted_content": null,
+        "id": 22758162,
+        "start_time": 1149.456,
+        "url": "https://faqieh.com/ar/media/912012?t=1149.456"
+      },
+      {
+        "content": "وهو عند عمر بن الخطاب في اخر حجه حجها اذ رجع الي عبد الرحمن فقال لو رايت رجلا اتى امير المؤمنين اليوم فقال يا امير المؤمنين هل لك في فلان يقول لو",
+        "end_time": 1189.04,
+        "formatted_timestamp": "19:29",
+        "highlighted_content": null,
+        "id": 22758163,
+        "start_time": 1169.286,
+        "url": "https://faqieh.com/ar/media/912012?t=1169.286"
+      },
+      {
+        "content": "قد مات عمر لقد بايعت فلانا هل لك في فلان يقول لو مات عمر لو مات عمر لقد بايعت فلانا فوالله ما كانت",
+        "end_time": 1208.89,
+        "formatted_timestamp": "19:49",
+        "highlighted_content": null,
+        "id": 22758164,
+        "start_time": 1189.04,
+        "url": "https://faqieh.com/ar/media/912012?t=1189.04"
+      },
+      {
+        "content": "بيعة أو بيعة أبي بكر إلا فلتة فتمت فو الله ما كانت بيعة أبي بكر إلا فلتة فتمت فغضب عمر ثم قال: إني إن شاء الله لقائم العشية في الناس",
+        "end_time": 1232.954,
+        "formatted_timestamp": "20:09",
+        "highlighted_content": null,
+        "id": 22758165,
+        "start_time": 1209.702,
+        "url": "https://faqieh.com/ar/media/912012?t=1209.702"
+      },
+      {
+        "content": "إني إن شاء الله لقائم العشية في الناس فمحذرهم هؤلاء الذين يريدون أن يغصبوهم أمورهم قال عبد الرحمن بن عوف فقلت يا أمير المؤمنين",
+        "end_time": 1249.85,
+        "formatted_timestamp": "20:33",
+        "highlighted_content": null,
+        "id": 22758166,
+        "start_time": 1233.478,
+        "url": "https://faqieh.com/ar/media/912012?t=1233.478"
+      },
+      {
+        "content": "لا تفعل لا تفعل فإن الموسم فإن الموسم يجمع رعاع الناس وغوغائهم يجمع رعاع الناس وغوغائهم فإنهم",
+        "end_time": 1268.09,
+        "formatted_timestamp": "20:51",
+        "highlighted_content": null,
+        "id": 22758167,
+        "start_time": 1251.174,
+        "url": "https://faqieh.com/ar/media/912012?t=1251.174"
+      },
+      {
+        "content": "هم الذين يغلبون على قربك حين تقوم في الناس وانا اخشى ان تقوم فتقول مقاله يطيرها عنك كل مطير وان لا يعوها وان لا يضعوها على مواضعها فان",
+        "end_time": 1288.112,
+        "formatted_timestamp": "21:08",
+        "highlighted_content": null,
+        "id": 22758168,
+        "start_time": 1268.358,
+        "url": "https://faqieh.com/ar/media/912012?t=1268.358"
+      },
+      {
+        "content": "أمهل حتى تقدم المدينة فإنها دار الهجرة والسنة... فإنها دار الهجرة والسنة",
+        "end_time": 1299.674,
+        "formatted_timestamp": "21:28",
+        "highlighted_content": null,
+        "id": 22758169,
+        "start_time": 1288.112,
+        "url": "https://faqieh.com/ar/media/912012?t=1288.112"
+      },
+      {
+        "content": "قال فتخلص بأهل الفقه وأشراف الناس هذا رأي عبدالرحمن يقول لا تتكلم في هذا الموضوع أمام هؤلاء الناس يعني بينهم قريب عهد بإسلام رعاع غوغاء",
+        "end_time": 1317.402,
+        "formatted_timestamp": "21:39",
+        "highlighted_content": null,
+        "id": 22758170,
+        "start_time": 1299.718,
+        "url": "https://faqieh.com/ar/media/912012?t=1299.718"
+      },
+      {
+        "content": "فلا تتكلم في هذا الموضوع لكن اذا رجعت المدينه فهي دار الهجره وهي والسنه قال فتخلص بأهل الفقه واشراف الناس فتقول ما قلت متمكنا فيعي اهل العلم مقالتك ويضعونها على مواضعها",
+        "end_time": 1337.552,
+        "formatted_timestamp": "21:57",
+        "highlighted_content": null,
+        "id": 22758171,
+        "start_time": 1317.67,
+        "url": "https://faqieh.com/ar/media/912012?t=1317.67"
+      },
+      {
+        "content": "فقال عمر: أما والله إن شاء الله لأقومن بذلك أول مقام أقومه بالمدينة قال ابن عباس رضي الله عنه فقدمنا المدينة في عقب ذي الحجة فلما كان يوم الجمعة إلى آخر حديث الإمام البخاري رحمه الله تعالى وهو حديث",
+        "end_time": 1361.114,
+        "formatted_timestamp": "22:17",
+        "highlighted_content": null,
+        "id": 22758172,
+        "start_time": 1337.552,
+        "url": "https://faqieh.com/ar/media/912012?t=1337.552"
+      },
+      {
+        "content": "وهو حديث مطول نعود الى حديثنا نعود الى حديثنا قال فذكر عمر رضي الله عنه في الحديث نبي الله صلى الله عليه وسلم معنى يعني ذكر نبي الله صلى الله عليه وسلم هو ما هو موجه صح",
+        "end_time": 1380.88,
+        "formatted_timestamp": "22:41",
+        "highlighted_content": null,
+        "id": 22758173,
+        "start_time": 1361.126,
+        "url": "https://faqieh.com/ar/media/912012?t=1361.126"
+      },
+      {
+        "content": "البخاري في هذا الحديث المطول وهو قول إن الله بعث محمدا صلى الله عليه وآله وسلم بالحق وأنزل عليه الكتاب فكان مما أنزل الله آية الرجم إلى أن قال",
+        "end_time": 1397.082,
+        "formatted_timestamp": "23:00",
+        "highlighted_content": null,
+        "id": 22758174,
+        "start_time": 1380.88,
+        "url": "https://faqieh.com/ar/media/912012?t=1380.88"
+      },
+      {
+        "content": "ثم ان رسول الله صلى الله عليه وسلم قال: لا تطروني كما اطري عيسى ابن مريم وقولوا عبد الله ورسوله. هذا ذكره في النبي صلى الله عليه وسلم قال وذكر من ابا بكر اي اثنى على ابي بكر ذكر ابا بكر يعني",
+        "end_time": 1416.88,
+        "formatted_timestamp": "23:17",
+        "highlighted_content": null,
+        "id": 22758175,
+        "start_time": 1397.094,
+        "url": "https://faqieh.com/ar/media/912012?t=1397.094"
+      },
+      {
+        "content": "ذكره بالخير وأثنى عليه رضي الله عنهم أجمعين قال عمر رضي الله عنه إني رأيت",
+        "end_time": 1426.8,
+        "formatted_timestamp": "23:36",
+        "highlighted_content": null,
+        "id": 22758176,
+        "start_time": 1416.88,
+        "url": "https://faqieh.com/ar/media/912012?t=1416.88"
+      },
+      {
+        "content": "هذه رؤيا منام يعني في المنام إني رايت يعني في المنام كأن ديكا الديك هو ذكر الدجاج الديك هو ذكر الدجاج وقال في القاموس وقد يطلق على الدجاجه قال وقد يطلق على الدجاجه ديك لكن الاصل ان",
+        "end_time": 1446.384,
+        "formatted_timestamp": "23:46",
+        "highlighted_content": null,
+        "id": 22758177,
+        "start_time": 1426.8,
+        "url": "https://faqieh.com/ar/media/912012?t=1426.8"
+      },
+      {
+        "content": "أن الديك هو الذكر هو الذكر في الدجاج وجمعه ديوك وديكه ديك ديوك وديكه يجمع على ديوك وعلى ديكه",
+        "end_time": 1459.834,
+        "formatted_timestamp": "24:06",
+        "highlighted_content": null,
+        "id": 22758178,
+        "start_time": 1446.384,
+        "url": "https://faqieh.com/ar/media/912012?t=1446.384"
+      },
+      {
+        "content": "قال: رأيت كأن ديكا نقرني... كأن ديكا نقري، طبعا يقال نقر الطائر الحب نقرا أي التقطه",
+        "end_time": 1480.058,
+        "formatted_timestamp": "24:21",
+        "highlighted_content": null,
+        "id": 22758179,
+        "start_time": 1461.51,
+        "url": "https://faqieh.com/ar/media/912012?t=1461.51"
+      },
+      {
+        "content": "والذي يقابل المنقار في الطائر هو الفم في الإنسان... هو الفم في الإنسان",
+        "end_time": 1490.554,
+        "formatted_timestamp": "24:40",
+        "highlighted_content": null,
+        "id": 22758180,
+        "start_time": 1480.806,
+        "url": "https://faqieh.com/ar/media/912012?t=1480.806"
+      },
+      {
+        "content": "والفم في الإنسان قال في المصباح ونقر السهم الهدف نقرا أي أصابه أي أصابه يعني فيقول رأيت في المنام أن ديكا نقرني ثلاث نقرات يعني أصابه يعني",
+        "end_time": 1511.664,
+        "formatted_timestamp": "24:51",
+        "highlighted_content": null,
+        "id": 22758181,
+        "start_time": 1491.91,
+        "url": "https://faqieh.com/ar/media/912012?t=1491.91"
+      },
+      {
+        "content": "أصابه وثلاث نقرات بفتح النون والقاف الراء جمع نقره نقرات ونقره جمع نقره في روايه سعيد بن ابي عروبه عن قتاد عن ابي نعيم كان ديكا نقرين نقره او نقرتين",
+        "end_time": 1534.362,
+        "formatted_timestamp": "25:11",
+        "highlighted_content": null,
+        "id": 22758182,
+        "start_time": 1511.664,
+        "url": "https://faqieh.com/ar/media/912012?t=1511.664"
+      },
+      {
+        "content": "وفي رواية شعبة عن قتادة عند أبي عوانة كان ديكا أحمر نقرين نقرة أو نقرتين وهذا الديك الذي يريه عمر رضي الله عنه",
+        "end_time": 1550.586,
+        "formatted_timestamp": "25:34",
+        "highlighted_content": null,
+        "id": 22758183,
+        "start_time": 1534.982,
+        "url": "https://faqieh.com/ar/media/912012?t=1534.982"
+      },
+      {
+        "content": "طبعا عمر رضي الله عنه اول الرؤيا اولها وعرف انه انه هو يعني اقترب اجله وانه سيقتل اولها فهذا الديك هذا الديك هو",
+        "end_time": 1571.514,
+        "formatted_timestamp": "25:51",
+        "highlighted_content": null,
+        "id": 22758184,
+        "start_time": 1551.878,
+        "url": "https://faqieh.com/ar/media/912012?t=1551.878"
+      },
+      {
+        "content": "هو العلج الذي قتله والعلج هم المماليك والعجم",
+        "end_time": 1582.714,
+        "formatted_timestamp": "26:12",
+        "highlighted_content": null,
+        "id": 22758185,
+        "start_time": 1572.102,
+        "url": "https://faqieh.com/ar/media/912012?t=1572.102"
+      },
+      {
+        "content": "وقال لهم علوج او علج قال له علج فهذا الديك هو تأويله العلج الذي قتل ابو قتل عمر رضي الله عنه وهو ابو لؤلؤه المجوسي غلام المغيره بن شعبه وكان مجوسيا وكان",
+        "end_time": 1602.672,
+        "formatted_timestamp": "26:22",
+        "highlighted_content": null,
+        "id": 22758186,
+        "start_time": 1582.918,
+        "url": "https://faqieh.com/ar/media/912012?t=1582.918"
+      },
+      {
+        "content": "جارا حدادا نقاشا يعني صاحب صنعه صاحب صنعه وكان من شأنه ما ذكره البخاري وغيره وهو انه وثب على عمر رضي الله عنه وهو في صلاه الصبح كان عمر رضي الله عنه يصلي بالصحابه صلاه صلاه الصبح بعد ان دخل",
+        "end_time": 1624.304,
+        "formatted_timestamp": "26:42",
+        "highlighted_content": null,
+        "id": 22758187,
+        "start_time": 1602.672,
+        "url": "https://faqieh.com/ar/media/912012?t=1602.672"
+      },
+      {
+        "content": "دخل عمر في الصلاة فطعنه ثلاث طعنات في الرؤيا نقره ثلاث نقرات طعنه ثلاث طعنات فصاح عمر: قتلني أو قال أكلني الكلب",
+        "end_time": 1639.546,
+        "formatted_timestamp": "27:04",
+        "highlighted_content": null,
+        "id": 22758188,
+        "start_time": 1624.304,
+        "url": "https://faqieh.com/ar/media/912012?t=1624.304"
+      },
+      {
+        "content": "قال قتلني او قال اكلني الكلب ظانا منه انه كلب عضه. انه كلب عضه ما كان في كهرباء ولا كانوا يصلون في اول طلوع الفجر. كانوا يصلون في اول طلوع الفجر وليس فيه نور ولا كهرباء ولا ولا. فظن عمر رضي الله عنه",
+        "end_time": 1659.824,
+        "formatted_timestamp": "27:20",
+        "highlighted_content": null,
+        "id": 22758189,
+        "start_time": 1640.07,
+        "url": "https://faqieh.com/ar/media/912012?t=1640.07"
+      },
+      {
+        "content": "انه انه قال او كلب اكلنا الكلب ظانا منه انه كلب عضه ماذا فاصنع عمر تناول عبد الرحمن بن عوف وقدمه للصلاه ليصلي بالناس فكمل",
+        "end_time": 1679.344,
+        "formatted_timestamp": "27:39",
+        "highlighted_content": null,
+        "id": 22758190,
+        "start_time": 1659.824,
+        "url": "https://faqieh.com/ar/media/912012?t=1659.824"
+      },
+      {
+        "content": "الصلاة بالناس ثم إن العلج هذا أبو الأولى المجوسي وثب وفي يده سكين ذات طرفين يعني ذات حدين من الطرفين لا يمر على أحد من الصحابة يمينا ولا شمال إلا طعنه حتى طعن 13 رجلا",
+        "end_time": 1704.122,
+        "formatted_timestamp": "27:59",
+        "highlighted_content": null,
+        "id": 22758191,
+        "start_time": 1679.344,
+        "url": "https://faqieh.com/ar/media/912012?t=1679.344"
+      },
+      {
+        "content": "مات منهم تسعه وقيل سبعه مات من هؤلاء تسعه وقيل سبعه فطرح عليه رجل هذا الرجل هو عبد الرحمن بن عوف رضي الله عنه فطرح عليه رجل خميصه كانت عليه فلما راى العلج انه ماخوذ نحر نفسه وحز",
+        "end_time": 1724.848,
+        "formatted_timestamp": "28:25",
+        "highlighted_content": null,
+        "id": 22758192,
+        "start_time": 1705.094,
+        "url": "https://faqieh.com/ar/media/912012?t=1705.094"
+      },
+      {
+        "content": "عبد الرحمن بن عوف راسه وهو الذي كان طرح عليه الخميصه وقصه قتل عمر رضي الله عنه ساقها الامام البخاري رحمه الله تعالى في صحيحه بطولها و",
+        "end_time": 1744.416,
+        "formatted_timestamp": "28:44",
+        "highlighted_content": null,
+        "id": 22758193,
+        "start_time": 1724.848,
+        "url": "https://faqieh.com/ar/media/912012?t=1724.848"
+      },
+      {
+        "content": "وهو من افراده اخرجه البخاري ولم يخرجه اخرجه الامام مسلم رحمه الله تعالى وانا ساسوق لكم قصه قتله لناخذ العبره وفيها فوائد حقيقه يستفيد منها الانسان فقد اخرج الامام البخاري رحمه الله تعالى بسنده",
+        "end_time": 1763.984,
+        "formatted_timestamp": "29:04",
+        "highlighted_content": null,
+        "id": 22758194,
+        "start_time": 1744.416,
+        "url": "https://faqieh.com/ar/media/912012?t=1744.416"
+      },
+      {
+        "content": "إلى عمرو بن ميمون قال رأيت عمر بن الخطاب رضي الله عنه قبل ان يصاب بايام بايام بالمدينه وقف على حذيفه بن يمان وعثمان بن حنيف قال كيف فعلتما اتخافان",
+        "end_time": 1783.504,
+        "formatted_timestamp": "29:23",
+        "highlighted_content": null,
+        "id": 22758195,
+        "start_time": 1763.984,
+        "url": "https://faqieh.com/ar/media/912012?t=1763.984"
+      },
+      {
+        "content": "أن تكون قد حملتما الأرض ما لا تطيق؟ قال حملناها أمرا هي له مطيقه. أو قال حملناها أمرا هي لها مطيقه. ما فيها كبير فضلين. قال انظرا أن تكون حملتما الأرض ما لا تطيق. قال",
+        "end_time": 1803.248,
+        "formatted_timestamp": "29:43",
+        "highlighted_content": null,
+        "id": 22758196,
+        "start_time": 1783.504,
+        "url": "https://faqieh.com/ar/media/912012?t=1783.504"
+      },
+      {
+        "content": "قال لا فقال عمر لئن سلمني الله يعني هو حاس لانه راى الرؤيا وعبر الرؤيا قال لئن سلمني الله لأدعن ارامل اهل العراق لا يحتجن الى رجل بعدي ابدا",
+        "end_time": 1822.426,
+        "formatted_timestamp": "30:03",
+        "highlighted_content": null,
+        "id": 22758197,
+        "start_time": 1803.248,
+        "url": "https://faqieh.com/ar/media/912012?t=1803.248"
+      },
+      {
+        "content": "يقول لئن سلمني الله لأدعنا شوف التفكير في في امتي وفي الفقراء والمساكين يقول لئن سلمني الله لأدعنا أرامل أهل العراق لا يحتاجن إلى رجل إلى رجل بعد أبدا قال",
+        "end_time": 1843.216,
+        "formatted_timestamp": "30:23",
+        "highlighted_content": null,
+        "id": 22758198,
+        "start_time": 1823.462,
+        "url": "https://faqieh.com/ar/media/912012?t=1823.462"
+      },
+      {
+        "content": "فما أتت عليه إلا رابعه حتى أصيب قال عمرو بن ميمون إني لقائم ما بيني وبينه إلا عبد الله بن عباس غداة أصيب وكان إذا مر بين الصفين قال استو يعني عمر رضي الله عنه",
+        "end_time": 1862.97,
+        "formatted_timestamp": "30:43",
+        "highlighted_content": null,
+        "id": 22758199,
+        "start_time": 1843.216,
+        "url": "https://faqieh.com/ar/media/912012?t=1843.216"
+      },
+      {
+        "content": "إذا دخل المسجد ومر بين الصفوف يسوي الصفوف ويقول استو يقول حتى إذا لم ير فيهن خللا تقدم فكبر... تقدم فكبر",
+        "end_time": 1877.712,
+        "formatted_timestamp": "31:03",
+        "highlighted_content": null,
+        "id": 22758200,
+        "start_time": 1863.014,
+        "url": "https://faqieh.com/ar/media/912012?t=1863.014"
+      },
+      {
+        "content": "وربما قرأ سورة يوسف أو النحل وربما قرأ سورة يوسف أو النحل أو نحو ذلك في الركعة الأولى حتى يجتمع الناس قال",
+        "end_time": 1891.546,
+        "formatted_timestamp": "31:17",
+        "highlighted_content": null,
+        "id": 22758201,
+        "start_time": 1877.712,
+        "url": "https://faqieh.com/ar/media/912012?t=1877.712"
+      },
+      {
+        "content": "فما هو إلا أن كبر أي تكبيرة الإحرام فسمعته يقول قتلني أو أكلني الكلب حين طعنه فطار العلج",
+        "end_time": 1904.666,
+        "formatted_timestamp": "31:31",
+        "highlighted_content": null,
+        "id": 22758202,
+        "start_time": 1891.622,
+        "url": "https://faqieh.com/ar/media/912012?t=1891.622"
+      },
+      {
+        "content": "بسكين ذات طرفين لا يمر على احد يمينا او شمالا الا طعنه حتى طعن 13 رجلا مات منهم سبعه فلما راى ذلك رجل من المسلمين وهو عبد الرحمن بن عوف رضي الله عنه طرح عليه بالرسن فلما ظن العلج ان",
+        "end_time": 1924.592,
+        "formatted_timestamp": "31:44",
+        "highlighted_content": null,
+        "id": 22758203,
+        "start_time": 1904.838,
+        "url": "https://faqieh.com/ar/media/912012?t=1904.838"
+      },
+      {
+        "content": "أنه مأخوذ نحر نفسه وتناول عمر يد عبد الرحمن بن عوف فقدمه اي للصلاه قال فمن يلي عمر يعني الصفوف التي تلي عمر الصف الاول والصفوف القريبه من عمر الذين رأوا المشهد",
+        "end_time": 1944.346,
+        "formatted_timestamp": "32:04",
+        "highlighted_content": null,
+        "id": 22758204,
+        "start_time": 1924.592,
+        "url": "https://faqieh.com/ar/media/912012?t=1924.592"
+      },
+      {
+        "content": "قال فمن يل عمر فقد رأى الذي أرى يعني يقول الذي رأيت أنا رآه الذي القريبين كذلك من عمر وأما نواحي المسجد الصفوف البعيدة فإنهم لا يدرون",
+        "end_time": 1965.306,
+        "formatted_timestamp": "32:25",
+        "highlighted_content": null,
+        "id": 22758205,
+        "start_time": 1945.574,
+        "url": "https://faqieh.com/ar/media/912012?t=1945.574"
+      },
+      {
+        "content": "غير أنهم قد فقدوا صوت عمر وهم يقولون سبحان الله سبحان الله فصلى بهم عبد الرحمن صلاة خفيفة فلما انصرفوا قال عمر يا ابن عباس",
+        "end_time": 1983.93,
+        "formatted_timestamp": "32:45",
+        "highlighted_content": null,
+        "id": 22758206,
+        "start_time": 1965.51,
+        "url": "https://faqieh.com/ar/media/912012?t=1965.51"
+      },
+      {
+        "content": "انظر من قتلني فجال ساعة ثم جاء فقال غلام المغيرة قال الصنع يعني الصانع قال نعم قال قتله الله",
+        "end_time": 2002.842,
+        "formatted_timestamp": "33:04",
+        "highlighted_content": null,
+        "id": 22758207,
+        "start_time": 1984.294,
+        "url": "https://faqieh.com/ar/media/912012?t=1984.294"
+      },
+      {
+        "content": "لقد امرت به معروفا الحمد لله الذي لم يجعل ميتتي بيد رجل يدعي الاسلام قد كنت قد كنت انت يخاطب ابن عباس انت وابوك تحبان ان تكسر العلوج في المدينه",
+        "end_time": 2022.832,
+        "formatted_timestamp": "33:23",
+        "highlighted_content": null,
+        "id": 22758208,
+        "start_time": 2003.078,
+        "url": "https://faqieh.com/ar/media/912012?t=2003.078"
+      },
+      {
+        "content": "وكان العباس أكثرهم رقيقا فقال: إن شئت فعلت أي إن شئت قتلنا",
+        "end_time": 2033.466,
+        "formatted_timestamp": "33:42",
+        "highlighted_content": null,
+        "id": 22758209,
+        "start_time": 2022.832,
+        "url": "https://faqieh.com/ar/media/912012?t=2022.832"
+      },
+      {
+        "content": "قال عمر: كذبت بعدما تكلموا بلسانكم وصلوا قبلتكم وصلوا قبلتكم وحجوا حجكم قال فاحتمل الى بيته فانطلقنا معه وكأن الناس لم تصبهم مصيبه قبل يومئذ",
+        "end_time": 2055.12,
+        "formatted_timestamp": "33:55",
+        "highlighted_content": null,
+        "id": 22758210,
+        "start_time": 2035.366,
+        "url": "https://faqieh.com/ar/media/912012?t=2035.366"
+      },
+      {
+        "content": "فعلا والله انها مصيبه عظيمه يقول وكان الناس لم تصبهم مصيبه قبل يومئذ فقائل يقول لا باس وقائل يقول اخاف عليك فاتي بنبيذ فشربه فخرج من جوف من جوفه ثم اتي بلب",
+        "end_time": 2074.64,
+        "formatted_timestamp": "34:15",
+        "highlighted_content": null,
+        "id": 22758211,
+        "start_time": 2055.12,
+        "url": "https://faqieh.com/ar/media/912012?t=2055.12"
+      },
+      {
+        "content": "فشربه فخرج من جرحه فعلموا انه ميت قال فدخلنا عليه وجاء الناس فجعلوا يثنون عليه وجاء رجل شاب فقال ابشر يا امير المؤمنين ابشر",
+        "end_time": 2094.16,
+        "formatted_timestamp": "34:34",
+        "highlighted_content": null,
+        "id": 22758212,
+        "start_time": 2074.64,
+        "url": "https://faqieh.com/ar/media/912012?t=2074.64"
+      },
+      {
+        "content": "يا أمير المؤمنين ببشرى الله لك من صحبة رسول الله صلى الله عليه وسلم وقدم في الإسلام ما قد علمت ثم وليت",
+        "end_time": 2108.698,
+        "formatted_timestamp": "34:54",
+        "highlighted_content": null,
+        "id": 22758213,
+        "start_time": 2094.16,
+        "url": "https://faqieh.com/ar/media/912012?t=2094.16"
+      },
+      {
+        "content": "أو وليت فعدلت ثم شهادة ثم شهادة يعني أثنى عليهم عمر رضي الله عنه هل سيقول نعم صدقت صحيح أنا وأنا وعملت وسويت انظروا ماذا قال عمر رضي الله عنه وهو عمر رضي الله عنه المشهود له بالجنة",
+        "end_time": 2128.73,
+        "formatted_timestamp": "35:08",
+        "highlighted_content": null,
+        "id": 22758214,
+        "start_time": 2108.742,
+        "url": "https://faqieh.com/ar/media/912012?t=2108.742"
+      },
+      {
+        "content": "اسمعوا ماذا قال، قال: وددت أن ذلك كفاف لا علي ولا لي، وددت أن ذلك كفاف لا علي ولا لي",
+        "end_time": 2146.906,
+        "formatted_timestamp": "35:29",
+        "highlighted_content": null,
+        "id": 22758215,
+        "start_time": 2129.414,
+        "url": "https://faqieh.com/ar/media/912012?t=2129.414"
+      },
+      {
+        "content": "عن كل هذا الذي قدمه الاسلام يعني تمنى انه لا له ولا عليه يتمنى ان يكون كفاف لا له ولا عليه قال وددت ان ذلك كفاف لا علي ولا لي فلما ادبر اي شاب اذا ازاره يمس الارض",
+        "end_time": 2167.61,
+        "formatted_timestamp": "35:47",
+        "highlighted_content": null,
+        "id": 22758216,
+        "start_time": 2147.622,
+        "url": "https://faqieh.com/ar/media/912012?t=2147.622"
+      },
+      {
+        "content": "زار هذا الشاب قال ردوا عليه الغلام الآن عمر رضي الله عنه يعني في حالة يرثى لها يعني يعني ينتظر الموت وهو في",
+        "end_time": 2185.306,
+        "formatted_timestamp": "36:08",
+        "highlighted_content": null,
+        "id": 22758217,
+        "start_time": 2168.518,
+        "url": "https://faqieh.com/ar/media/912012?t=2168.518"
+      },
+      {
+        "content": "مقدمات الموت ومع ذلك عندما رأى الشاب عندما أدبر هذا الشفرة فرأى ثوبه يمس الأرض يعني تحت الكعبين فقال يا ابن أخي يا ابن أخي ارفع ثوبك",
+        "end_time": 2202.736,
+        "formatted_timestamp": "36:25",
+        "highlighted_content": null,
+        "id": 22758218,
+        "start_time": 2185.446,
+        "url": "https://faqieh.com/ar/media/912012?t=2185.446"
+      },
+      {
+        "content": "قال: ارفع ثوبك فإنه أبقى لثوبك وأتقى لربك فإنه أبقى لثوبك وأتقى لربك ثم قال رضي الله عنه يا عبد الله بن عمر انظر ما علي من الدين أمير المؤمنين... أمير المؤمنين",
+        "end_time": 2223.77,
+        "formatted_timestamp": "36:42",
+        "highlighted_content": null,
+        "id": 22758219,
+        "start_time": 2202.736,
+        "url": "https://faqieh.com/ar/media/912012?t=2202.736"
+      },
+      {
+        "content": "يقول لابنه عبد الله بن عمر: يا عبد الله انظر ما علي من الدين، قال: فحسبوه فوجدوه ستة وثمانين ألفا أو نحوها، قال",
+        "end_time": 2240.922,
+        "formatted_timestamp": "37:04",
+        "highlighted_content": null,
+        "id": 22758220,
+        "start_time": 2224.486,
+        "url": "https://faqieh.com/ar/media/912012?t=2224.486"
+      },
+      {
+        "content": "إن وفى له مال آل عمر فأده من أموالهم وإلا فسل في بني عدي بن كعب فإن لم تفِ أموالهم فسل في قريش ولا تعدوهم أي لا تتجاوزهم إلى غيرهم فأدِ عني هذا المال",
+        "end_time": 2261.312,
+        "formatted_timestamp": "37:21",
+        "highlighted_content": null,
+        "id": 22758221,
+        "start_time": 2241.542,
+        "url": "https://faqieh.com/ar/media/912012?t=2241.542"
+      },
+      {
+        "content": "ثم قال: انطلق الى عائشه ام المؤمنين رضي الله عنها فقل يقرا عليك عمر السلام ولا تقل امير المؤمنين فقل يقرا عليك عمر السلام ولا تقل امير المؤمنين فان",
+        "end_time": 2280.848,
+        "formatted_timestamp": "37:41",
+        "highlighted_content": null,
+        "id": 22758222,
+        "start_time": 2261.312,
+        "url": "https://faqieh.com/ar/media/912012?t=2261.312"
+      },
+      {
+        "content": "إني لست اليوم للمؤمنين أميرا وقل يستأذن عمر بن الخطاب أن يدفن مع صاحبيه",
+        "end_time": 2294.682,
+        "formatted_timestamp": "38:00",
+        "highlighted_content": null,
+        "id": 22758223,
+        "start_time": 2280.848,
+        "url": "https://faqieh.com/ar/media/912012?t=2280.848"
+      },
+      {
+        "content": "فسلم أي ذهب إلى عائشة رضي الله عنها فسلم واستأذن ثم دخل عليها فوجدها قاعدة تبكي فقال يقرأ عليك عمر بن الخطاب السلام ويستأذن أن يدفن مع صاحبيه",
+        "end_time": 2314.682,
+        "formatted_timestamp": "38:14",
+        "highlighted_content": null,
+        "id": 22758224,
+        "start_time": 2294.694,
+        "url": "https://faqieh.com/ar/media/912012?t=2294.694"
+      },
+      {
+        "content": "فقالت: كنت أريده لنفسي ولأوثرن به اليوم على نفسي، فلما أقبل قيل: هذا عبد الله بن عمر قد جاء، قال ارفعوني",
+        "end_time": 2330.714,
+        "formatted_timestamp": "38:35",
+        "highlighted_content": null,
+        "id": 22758225,
+        "start_time": 2315.942,
+        "url": "https://faqieh.com/ar/media/912012?t=2315.942"
+      },
+      {
+        "content": "فأسنده رجل إليه فقال: ما لديك؟ قال الذي تحب يا أمير المؤمنين أذنت، قال: الحمد لله، ما كان من شيء",
+        "end_time": 2342.426,
+        "formatted_timestamp": "38:50",
+        "highlighted_content": null,
+        "id": 22758226,
+        "start_time": 2330.95,
+        "url": "https://faqieh.com/ar/media/912012?t=2330.95"
+      },
+      {
+        "content": "أهم إلي من ذلك فإذا أنا قضيت فاحملوني ثم سلم يعني",
+        "end_time": 2353.85,
+        "formatted_timestamp": "39:02",
+        "highlighted_content": null,
+        "id": 22758227,
+        "start_time": 2342.694,
+        "url": "https://faqieh.com/ar/media/912012?t=2342.694"
+      },
+      {
+        "content": "قد يكون مجامله في حياته عائشه رضي الله عنه اذنت له مجامله له في حياته لكن بعد موته قد تتغير فقال فان انا فاذا انا قضيت فاحملوني ثم سلم فقل يستاذن عمر بن الخطاب",
+        "end_time": 2373.776,
+        "formatted_timestamp": "39:14",
+        "highlighted_content": null,
+        "id": 22758228,
+        "start_time": 2354.022,
+        "url": "https://faqieh.com/ar/media/912012?t=2354.022"
+      },
+      {
+        "content": "فإن أذنت لي فأدخلوني وإن ردت لي ردوني إلى مقابر المسلمين وجاءت أم المؤمنين حفصة رضي الله عنها وهي ابنته والنساء تسير معها فلما رأيناها",
+        "end_time": 2393.53,
+        "formatted_timestamp": "39:33",
+        "highlighted_content": null,
+        "id": 22758229,
+        "start_time": 2373.776,
+        "url": "https://faqieh.com/ar/media/912012?t=2373.776"
+      },
+      {
+        "content": "قمنا فولجت عليه فبكت عنده ساعه واستاذنا الرجال فولجت داخلا لهم فسمعنا بكاءها من الداخل فقالوا اوصي يا امير المؤمنين استخلف قال ما اجد احدا احق بهذا الامر",
+        "end_time": 2413.552,
+        "formatted_timestamp": "39:53",
+        "highlighted_content": null,
+        "id": 22758230,
+        "start_time": 2393.798,
+        "url": "https://faqieh.com/ar/media/912012?t=2393.798"
+      },
+      {
+        "content": "من هؤلاء النفر او الرهط الذين توفي رسول الله صلى الله عليه واله وسلم وهو عنهم راض فسمى عليا وعثمان والزبير وطلحه وسعدا وعبد الرحمن وقال يشهدكم عبد الله بن عمر و",
+        "end_time": 2433.072,
+        "formatted_timestamp": "40:13",
+        "highlighted_content": null,
+        "id": 22758231,
+        "start_time": 2413.552,
+        "url": "https://faqieh.com/ar/media/912012?t=2413.552"
+      },
+      {
+        "content": "ليس له من الامر شيء كهيئه التعزيه له فان اصابت الامره سعدا فهو ذاك والا فليستعن به ايكم ما امر فاني لم اعزله يعني سعد بن ابي وقاص فاني لم اعزله",
+        "end_time": 2452.592,
+        "formatted_timestamp": "40:33",
+        "highlighted_content": null,
+        "id": 22758232,
+        "start_time": 2433.072,
+        "url": "https://faqieh.com/ar/media/912012?t=2433.072"
+      },
+      {
+        "content": "عن عجز ولا خيانه وقال اوصي الخليفه من بعدي بالمهاجرين الاولين ان يعرف لهم حقهم ويحفظ لهم حرمتهم واوصيه بالانصار خيرا والذين تبوؤوا الدار",
+        "end_time": 2472.112,
+        "formatted_timestamp": "40:52",
+        "highlighted_content": null,
+        "id": 22758233,
+        "start_time": 2452.592,
+        "url": "https://faqieh.com/ar/media/912012?t=2452.592"
+      },
+      {
+        "content": "والايمان من قبلهم ان يقبل من من محسنهم وان يعفى عن مسيئهم واوصيه باهل الامصار خيرا فانهم ردء الاسلام وجباه المال وغيظ العدو وان لا يؤخذ منهم الا",
+        "end_time": 2491.632,
+        "formatted_timestamp": "41:12",
+        "highlighted_content": null,
+        "id": 22758234,
+        "start_time": 2472.112,
+        "url": "https://faqieh.com/ar/media/912012?t=2472.112"
+      },
+      {
+        "content": "فضلهم عن رضاهم وأوصيه بالاعراب خيرا فانهم اصل العرب وماده الاسلام ان يؤخذ من حواشي اموالهم ويرد على فقرائهم وأوصيه بذمه الله وذمه رسوله صلى الله عليه وسلم ان يوفى له",
+        "end_time": 2511.152,
+        "formatted_timestamp": "41:31",
+        "highlighted_content": null,
+        "id": 22758235,
+        "start_time": 2491.632,
+        "url": "https://faqieh.com/ar/media/912012?t=2491.632"
+      },
+      {
+        "content": "بعهدهم وأن يقاتل من ورائهم ولا يكلف إلا طاقتهم فلما قبض خرجنا به",
+        "end_time": 2525.018,
+        "formatted_timestamp": "41:51",
+        "highlighted_content": null,
+        "id": 22758236,
+        "start_time": 2511.152,
+        "url": "https://faqieh.com/ar/media/912012?t=2511.152"
+      },
+      {
+        "content": "فانطلقنا نمشي فسلم عبد الله بن عمر أي على عائشة رضي الله عنها قال يستأذن عمر بن الخطاب قالت أدخلوه",
+        "end_time": 2542,
+        "formatted_timestamp": "42:05",
+        "highlighted_content": null,
+        "id": 22758237,
+        "start_time": 2525.542,
+        "url": "https://faqieh.com/ar/media/912012?t=2525.542"
+      },
+      {
+        "content": "فأُدخل فوضع هنالك مع صاحبيه فلما فرغ من دفنه اجتمع هؤلاء الرهط فقال عبد الرحمن اي ابن عوف اجعلوا امركم الى ثلاثه منكم فقال الزبير قد جعلت امري الى علي قال طلحه قد",
+        "end_time": 2561.584,
+        "formatted_timestamp": "42:22",
+        "highlighted_content": null,
+        "id": 22758238,
+        "start_time": 2542,
+        "url": "https://faqieh.com/ar/media/912012?t=2542.0"
+      },
+      {
+        "content": "جعلت امري الى عثمان وقال سعد قد جعلت امري الى عبد الرحمن بن عوف فقال عبد الرحمن ايكما تتبرأ ايكما تبرأ من هذا الامر فنجعله اليه والله عليه والاسلام لينظرن افضلهم في نفسه",
+        "end_time": 2581.338,
+        "formatted_timestamp": "42:41",
+        "highlighted_content": null,
+        "id": 22758239,
+        "start_time": 2561.584,
+        "url": "https://faqieh.com/ar/media/912012?t=2561.584"
+      },
+      {
+        "content": "فأسكت الشيخان أي سكتا فقال عبد الرحمن: أفتجعلونه إلي والله علي ألا آلوا عن أفضلكم قالا نعم",
+        "end_time": 2598.714,
+        "formatted_timestamp": "43:01",
+        "highlighted_content": null,
+        "id": 22758240,
+        "start_time": 2581.574,
+        "url": "https://faqieh.com/ar/media/912012?t=2581.574"
+      },
+      {
+        "content": "فأخذ بيد أحدهما فقال لك قرابة من رسول الله صلى الله عليه وسلم والقدم في الإسلام ما قد علمت فالله عليك لئن أمرتك لتعدلن ولئن أمرت عثمان لتسمعن",
+        "end_time": 2618.848,
+        "formatted_timestamp": "43:18",
+        "highlighted_content": null,
+        "id": 22758241,
+        "start_time": 2598.886,
+        "url": "https://faqieh.com/ar/media/912012?t=2598.886"
+      },
+      {
+        "content": "ولتطيعن ثم خلا بالآخر هذا مع علي رضي الله عنه ثم ذهب إلى عثمان فقال له مثل ذلك فلما أخذ الميثاق قال ارفع يدك يا عثمان فبايعه فبايع له علي",
+        "end_time": 2636.656,
+        "formatted_timestamp": "43:38",
+        "highlighted_content": null,
+        "id": 22758242,
+        "start_time": 2618.848,
+        "url": "https://faqieh.com/ar/media/912012?t=2618.848"
+      },
+      {
+        "content": "و وين جاء أهل الدار فبايعوه هذه قصة وفاه وقتل عمر بن الخطاب رضي الله عنه وارضاه وكيف وانه في في في في مقدمات موته في حضور اجله ومع ذلك لم ينسى ان ينكر المنكر ينكر المنكر على ذلك الشاب الذي راى ثوبه يمثل",
+        "end_time": 2662.544,
+        "formatted_timestamp": "43:56",
+        "highlighted_content": null,
+        "id": 22758243,
+        "start_time": 2636.656,
+        "url": "https://faqieh.com/ar/media/912012?t=2636.656"
+      },
+      {
+        "content": "الأرض ثم يوصي بالمسلمين خيرا بالمهاجرين والانصار ثم اوصى بأن تكون الخلافة بعده في ستة نفر يعني يختارون واحدا يختارون واحدا منهم ثم عندما ارسل إلى عائشة رضي الله عنها",
+        "end_time": 2684.368,
+        "formatted_timestamp": "44:22",
+        "highlighted_content": null,
+        "id": 22758244,
+        "start_time": 2662.544,
+        "url": "https://faqieh.com/ar/media/912012?t=2662.544"
+      },
+      {
+        "content": "ارسل ابنه عبد الله لم يقل قال له لا تقل له امير المؤمنين انا لست اميرا اليوم لست اميرا وانما اقول له عمر بن الخطاب ثم عندما جاء هذا الشاب وقال له كذا وكذا وكذا ما قال صحيح صدقت وانما قال والله",
+        "end_time": 2704.096,
+        "formatted_timestamp": "44:44",
+        "highlighted_content": null,
+        "id": 22758245,
+        "start_time": 2684.368,
+        "url": "https://faqieh.com/ar/media/912012?t=2684.368"
+      },
+      {
+        "content": "أتمنى أن أكون كفافا لا لي ولا عليك لا لي ولا... ولا عليك يعني فنستفيد يعني من هذا أيها الإخوة أن الإنسان لا يغتر بعمله",
+        "end_time": 2720.538,
+        "formatted_timestamp": "45:04",
+        "highlighted_content": null,
+        "id": 22758246,
+        "start_time": 2704.096,
+        "url": "https://faqieh.com/ar/media/912012?t=2704.096"
+      },
+      {
+        "content": "لا يغتر بعمله ابدا يعني اذا كان هذا عمر رضي الله عنه يعني وهو وهو من هو وهو من هو من هو وهو مشهداه بالجنه ومن عشر مبشرين بالجنه ومع ذلك يقول اتمنى ان اكون كفافا",
+        "end_time": 2740.848,
+        "formatted_timestamp": "45:21",
+        "highlighted_content": null,
+        "id": 22758247,
+        "start_time": 2721.094,
+        "url": "https://faqieh.com/ar/media/912012?t=2721.094"
+      },
+      {
+        "content": "لا لي ولا ولا عليه قال في الحديث حديث الباب واني لا اراه الا حضور اجلي يعني الان هو يؤول الرؤيا التي راها راى الديك نقره ثلاث نقرات ووقع تاويله كما وقع فعله هذا العلج ابو لؤلؤه",
+        "end_time": 2760.528,
+        "formatted_timestamp": "45:40",
+        "highlighted_content": null,
+        "id": 22758248,
+        "start_time": 2740.848,
+        "url": "https://faqieh.com/ar/media/912012?t=2740.848"
+      },
+      {
+        "content": "المجوسي ثلاث ثلاث طعنات ثلاث طعنات رضي الله عنه وأرضاه قال وإني لا أراه هنا لا أراه بضم الهمزة ووردت بالفتح لا أراه",
+        "end_time": 2776.506,
+        "formatted_timestamp": "46:00",
+        "highlighted_content": null,
+        "id": 22758249,
+        "start_time": 2760.528,
+        "url": "https://faqieh.com/ar/media/912012?t=2760.528"
+      },
+      {
+        "content": "والمعنى يختلف فإذا قلنا لا أراه بالضم يعني لا أظن... لا أظن... لا أراه يعني لا أظن",
+        "end_time": 2787.61,
+        "formatted_timestamp": "46:17",
+        "highlighted_content": null,
+        "id": 22758250,
+        "start_time": 2777.638,
+        "url": "https://faqieh.com/ar/media/912012?t=2777.638"
+      },
+      {
+        "content": "وإذا قلنا بالفتح لا أراه يعني أعتقد... يعني أعتقد والفرق بين أراه وأراه قال وإني لا أراه",
+        "end_time": 2799.376,
+        "formatted_timestamp": "46:27",
+        "highlighted_content": null,
+        "id": 22758251,
+        "start_time": 2787.91,
+        "url": "https://faqieh.com/ar/media/912012?t=2787.91"
+      },
+      {
+        "content": "إلا حضور أجلي يعني هذه الرؤيا إشارة إلى قرب موتي الرؤيا هذه إشارة فيها إشارة إلى قرب موتي رضي الله عنه وأرضاه ثم قال وإن أقواما يأمرونني وإن أقواما يأمرونني هنا بنونين",
+        "end_time": 2819.29,
+        "formatted_timestamp": "46:39",
+        "highlighted_content": null,
+        "id": 22758252,
+        "start_time": 2799.376,
+        "url": "https://faqieh.com/ar/media/912012?t=2799.376"
+      },
+      {
+        "content": "النون الاولى نون الرفع والنون الثانيه نون الوقايه نون الوقايه نون الرفع ونون الوقايه يأمرونني ورد في بعض الروايات يأمروني بحذف إحدى النونين للتخفيف وورد في بعض الروايات يأمرونني",
+        "end_time": 2840.634,
+        "formatted_timestamp": "47:00",
+        "highlighted_content": null,
+        "id": 22758253,
+        "start_time": 2820.646,
+        "url": "https://faqieh.com/ar/media/912012?t=2820.646"
+      },
+      {
+        "content": "بالإدغام إدغام النون في النون ومعنى الأمر يأمرونني يعني يعرضون علي يع... يأمرون يعني يعرضون علي",
+        "end_time": 2859.354,
+        "formatted_timestamp": "47:21",
+        "highlighted_content": null,
+        "id": 22758254,
+        "start_time": 2841.062,
+        "url": "https://faqieh.com/ar/media/912012?t=2841.062"
+      },
+      {
+        "content": "الأمر هنا بمعنى العرض والتحضيض بمعنى العرض والتحضيض قال ولا أراه إلا حضور أجلي وإن أقواما يأمرونني يعني يحضوني",
+        "end_time": 2873.498,
+        "formatted_timestamp": "47:39",
+        "highlighted_content": null,
+        "id": 22758255,
+        "start_time": 2859.782,
+        "url": "https://faqieh.com/ar/media/912012?t=2859.782"
+      },
+      {
+        "content": "ويعرضون علي ما الذي يعرضون عليه أن أستخلف عن مصدرية أن أستخلف أي أجعل خليفة يقوم مقامي أي أن أجعل يعني يوصي بخليفة يقوم مقامه بعد بعد موته رضي الله عنه وأرضاه يقول القرطبي رحمه الله تعالى يقول",
+        "end_time": 2900.56,
+        "formatted_timestamp": "47:54",
+        "highlighted_content": null,
+        "id": 22758256,
+        "start_time": 2874.47,
+        "url": "https://faqieh.com/ar/media/912012?t=2874.47"
+      },
+      {
+        "content": "معنى الامر هنا العرض والتحضير ثم قال او الفتيا بانه يجب عليه ان ان يستخلف يعني في كانه من اتاه وقال له يجب عليك قبل ان تموت ان توصي يجب عليك قبل ان تموت ان ان توصي ب بالخلافه",
+        "end_time": 2920.08,
+        "formatted_timestamp": "48:20",
+        "highlighted_content": null,
+        "id": 22758257,
+        "start_time": 2900.56,
+        "url": "https://faqieh.com/ar/media/912012?t=2900.56"
+      },
+      {
+        "content": "من يكون هذا الخليفه هذا الخليفه بعدك قال القرطبي او الفتيا بانه يجب عليه ان يستخلف وانه مامور بذلك من جهه الله تعالى قال وظاهر هذا الامر انه انما كان من هؤلاء الاقوام لما سمعوا من عمر رضي الله عنه تاويله",
+        "end_time": 2939.6,
+        "formatted_timestamp": "48:40",
+        "highlighted_content": null,
+        "id": 22758258,
+        "start_time": 2920.08,
+        "url": "https://faqieh.com/ar/media/912012?t=2920.08"
+      },
+      {
+        "content": "لمنامه بحضور... بحضور أجله قال عمر رضي الله عنه وإن الله لم يكن ليضيع يعني يقول أقواما يأمرونني أن أستخلف يعني أن أوصي بخليفة من بعدهم يقوم مقامه ثم قال وإن الله لم يكن ليضيع",
+        "end_time": 2966.81,
+        "formatted_timestamp": "48:59",
+        "highlighted_content": null,
+        "id": 22758259,
+        "start_time": 2939.6,
+        "url": "https://faqieh.com/ar/media/912012?t=2939.6"
+      },
+      {
+        "content": "هنا ليضيع بالتجديد... ليضيع بالتجديد من ضيع... من ضيع و ورد بالتخفيف من الإضاعة إن الله ليضيع وليضيع ليضيع من... من ضيع ضيع يضيع وبالتخفيف من الإضاعة أضاع",
+        "end_time": 2991.418,
+        "formatted_timestamp": "49:27",
+        "highlighted_content": null,
+        "id": 22758260,
+        "start_time": 2967.27,
+        "url": "https://faqieh.com/ar/media/912012?t=2967.27"
+      },
+      {
+        "content": "والتخفيف ورد بها القرآن قال الله عز وجل وما كان الله ليضيع إيمانكم وما كان الله ليضيع إيمانكم",
+        "end_time": 3005.434,
+        "formatted_timestamp": "49:53",
+        "highlighted_content": null,
+        "id": 22758261,
+        "start_time": 2993.03,
+        "url": "https://faqieh.com/ar/media/912012?t=2993.03"
+      },
+      {
+        "content": "قال وإن الله لم يكن ليضيع دينه ولا خلافته إن الله لم يكن ليضيع دينه مفعول به ولا خلافته ولا الذي بعث به نبيه صلى الله عليه وآله وسلم",
+        "end_time": 3026.192,
+        "formatted_timestamp": "50:06",
+        "highlighted_content": null,
+        "id": 22758262,
+        "start_time": 3006.438,
+        "url": "https://faqieh.com/ar/media/912012?t=3006.438"
+      },
+      {
+        "content": "قوله ولا الذي بعث به نبيه صلى الله عليه وسلم هذا من عطف المؤكد على المؤكد وإن الله",
+        "end_time": 3037.626,
+        "formatted_timestamp": "50:26",
+        "highlighted_content": null,
+        "id": 22758263,
+        "start_time": 3026.192,
+        "url": "https://faqieh.com/ar/media/912012?t=3026.192"
+      },
+      {
+        "content": "ولا الذي ولا الذي بعث به نبيه صلى الله عليه وسلم هذا من عطف المؤكد على المؤكد لان الذي بعث به النبي صلى الله عليه وسلم ما هو؟ هو هو دين دين الله هو دين الله ولذلك قال ان الله",
+        "end_time": 3058.032,
+        "formatted_timestamp": "50:38",
+        "highlighted_content": null,
+        "id": 22758264,
+        "start_time": 3038.278,
+        "url": "https://faqieh.com/ar/media/912012?t=3038.278"
+      },
+      {
+        "content": "لم يكن ليضيع دينه ولا الذي بعث به نبيه، ما الذي بعث به نبيه؟ الدين وهو من باب عطف المؤكد على المؤكد قال النووي رحمه الله تعالى معناه معنى هذا الكلام معناه يقول إن",
+        "end_time": 3083.162,
+        "formatted_timestamp": "50:58",
+        "highlighted_content": null,
+        "id": 22758265,
+        "start_time": 3058.032,
+        "url": "https://faqieh.com/ar/media/912012?t=3058.032"
+      },
+      {
+        "content": "استخلف فحسن ان استخلف فحسن وان تركت الاستخلاف فحسن فان النبي صلى الله عليه وسلم لم يستخلف لان الله عز وجل لا يضيع دينه بل يقيم له من يقوم به انتهى كلام الامام النووي رحمه الله يعني معنى كلام",
+        "end_time": 3103.408,
+        "formatted_timestamp": "51:23",
+        "highlighted_content": null,
+        "id": 22758266,
+        "start_time": 3083.654,
+        "url": "https://faqieh.com/ar/media/912012?t=3083.654"
+      },
+      {
+        "content": "معنى هذا الكلام كلام الامام النووي يقول يعني ان استخلفت فحسن وان لم وان لم استخلف فحسن فالنبي صلى الله عليه وسلم لم يستخلف والله سبحانه وتعالى لن يضيع لن يضيع دينه ولا خلافته بل يقيم له من يقوم",
+        "end_time": 3122.928,
+        "formatted_timestamp": "51:43",
+        "highlighted_content": null,
+        "id": 22758267,
+        "start_time": 3103.408,
+        "url": "https://faqieh.com/ar/media/912012?t=3103.408"
+      },
+      {
+        "content": "به ويقول القرطبي رحمه الله يقول انما قال ذلك عمر رضي الله عنه لانه علم مما قد فهمه من كتاب الله تعالى وسمعه من رسول الله صلى الله عليه وسلم ان الله تعالى يستخلف المؤمنين في الارض ويمكن لهم دينهم ويظهره على الدين كله",
+        "end_time": 3142.448,
+        "formatted_timestamp": "52:02",
+        "highlighted_content": null,
+        "id": 22758268,
+        "start_time": 3122.928,
+        "url": "https://faqieh.com/ar/media/912012?t=3122.928"
+      },
+      {
+        "content": "ثم ساق الايه وعد الله الذين امنوا منكم وعملوا الصالحات ليستخلفنهم في الارض كما استخلف الذين من قبلهم الى اخر الايه يقول فقال ذلك ثقه بوعد الله وتوكلا عليه والمراد بالخلافه هنا هي",
+        "end_time": 3161.968,
+        "formatted_timestamp": "52:22",
+        "highlighted_content": null,
+        "id": 22758269,
+        "start_time": 3142.448,
+        "url": "https://faqieh.com/ar/media/912012?t=3142.448"
+      },
+      {
+        "content": "القيام بامر امه محمد صلى الله عليه واله وسلم على ما قام به النبي صلى الله عليه وسلم وابو بكر من بعده رضي الله عنه وعمر كذلك رضي الله عنه قال فتح الحديث قال فان عجل",
+        "end_time": 3181.488,
+        "formatted_timestamp": "52:41",
+        "highlighted_content": null,
+        "id": 22758270,
+        "start_time": 3161.968,
+        "url": "https://faqieh.com/ar/media/912012?t=3161.968"
+      },
+      {
+        "content": "بأمر اي عمر يقول عمر رضي الله عنه فإن عجل يعني اسرع فإن اسرع بالامر يعني الموت الاجل حضر الموت قال فإن عجل اي اسرع وحضر بامر يعني حل بي الموت والاجل فالخلافه شورى",
+        "end_time": 3201.024,
+        "formatted_timestamp": "53:01",
+        "highlighted_content": null,
+        "id": 22758271,
+        "start_time": 3181.488,
+        "url": "https://faqieh.com/ar/media/912012?t=3181.488"
+      },
+      {
+        "content": "تشاور شورى بين هؤلاء الستة يعني انهم يتشاورون فيما بينهم ويختارون احدهم وليس معنى هذا انهم كلهم خلفاء وانما المراد يجتمعون ويتشاورون فيما بينهم ويختارون واحدا منهم. ااا",
+        "end_time": 3228.602,
+        "formatted_timestamp": "53:21",
+        "highlighted_content": null,
+        "id": 22758272,
+        "start_time": 3201.024,
+        "url": "https://faqieh.com/ar/media/912012?t=3201.024"
+      },
+      {
+        "content": "قال بين هؤلاء الستة الذين توفي رسول الله صلى الله عليه وسلم وهو عنهم راض هؤلاء الستة هم من العشر المبشرين بالجنة هؤلاء الستة هم من العشرة من العشرة المبشرين بالجنة عثمان وعلي",
+        "end_time": 3253.488,
+        "formatted_timestamp": "53:50",
+        "highlighted_content": null,
+        "id": 22758273,
+        "start_time": 3230.822,
+        "url": "https://faqieh.com/ar/media/912012?t=3230.822"
+      },
+      {
+        "content": "وطلحة عبد الرحمن بن عوف و و وعبد الرحمن وسعد بن ابي وقاص سعد بن ابي وقاص هؤلاء الستة عثمان وعلي",
+        "end_time": 3272.186,
+        "formatted_timestamp": "54:13",
+        "highlighted_content": null,
+        "id": 22758274,
+        "start_time": 3253.488,
+        "url": "https://faqieh.com/ar/media/912012?t=3253.488"
+      },
+      {
+        "content": "وعبد الرحمن بن عوف وطلحه وسعيد بن زيد سعد بن ابي وقاص والزبير بن العوام هؤلاء هم السته الذين قال توفي النبي صلى الله عليه وسلم وهو عنهم راض",
+        "end_time": 3291.354,
+        "formatted_timestamp": "54:32",
+        "highlighted_content": null,
+        "id": 22758275,
+        "start_time": 3272.71,
+        "url": "https://faqieh.com/ar/media/912012?t=3272.71"
+      },
+      {
+        "content": "قال بعض الشراح: لماذا لم يدخل سعيد بن زيد معهم وهو من عشرة؟",
+        "end_time": 3299.482,
+        "formatted_timestamp": "54:51",
+        "highlighted_content": null,
+        "id": 22758276,
+        "start_time": 3291.366,
+        "url": "https://faqieh.com/ar/media/912012?t=3291.366"
+      },
+      {
+        "content": "المبشرين بالجنه قالوا ورع لانه كان من اقاربه سعيد بن زيد هذا وهو من العشره المبشرين بالجنه كان من اقاربه ولذلك ابعده وكذلك لما ادخل ابنه عبد الله بن عمر رضي الله عنه وارضاه",
+        "end_time": 3319.226,
+        "formatted_timestamp": "54:59",
+        "highlighted_content": null,
+        "id": 22758277,
+        "start_time": 3299.59,
+        "url": "https://faqieh.com/ar/media/912012?t=3299.59"
+      },
+      {
+        "content": "قال: وإني قد علمت أن أقواما يطعنون وإني قد علمت أن قوما يطعنون يعني يقدحون ويعيبون الطعن هنا بمعنى القدح والعيب وإني قد علمت أن أقواما يطعنون في هذا الأمر يعني في هذا الذي أوصي به وهو",
+        "end_time": 3344.832,
+        "formatted_timestamp": "55:21",
+        "highlighted_content": null,
+        "id": 22758278,
+        "start_time": 3321.19,
+        "url": "https://faqieh.com/ar/media/912012?t=3321.19"
+      },
+      {
+        "content": "الخلافة في هؤلاء الستة في هذا الذي أوصي به وهي الخلافة في هؤلاء الستة في قوم سيطعنون فيه وسيظهرون الفتنة يعني قوم قال",
+        "end_time": 3359.898,
+        "formatted_timestamp": "55:44",
+        "highlighted_content": null,
+        "id": 22758279,
+        "start_time": 3344.832,
+        "url": "https://faqieh.com/ar/media/912012?t=3344.832"
+      },
+      {
+        "content": "قد علمت ان اقواما يطعنون في هذا الامر وهو موضوع هذه الوصيه التي اوصى بها وان الخلافه تكون في هؤلاء في احد هؤلاء السته ثم قال انا ضربتهم بيدي هذه على الاسلام اي حاربتهم وقاتلتهم على",
+        "end_time": 3380.282,
+        "formatted_timestamp": "56:00",
+        "highlighted_content": null,
+        "id": 22758280,
+        "start_time": 3360.294,
+        "url": "https://faqieh.com/ar/media/912012?t=3360.294"
+      },
+      {
+        "content": "ان يدخلوا في الاسلام والمراد ان هؤلاء الاقوام ليسوا من السابقين الاولين الى الاسلام ولا ممن رسخ قدمه فيه بل هم قريبو عهد باسلام وبل قال بعض",
+        "end_time": 3400.08,
+        "formatted_timestamp": "56:20",
+        "highlighted_content": null,
+        "id": 22758281,
+        "start_time": 3380.326,
+        "url": "https://faqieh.com/ar/media/912012?t=3380.326"
+      },
+      {
+        "content": "تراه لعل عمر رضي الله عنه عرف ان من المنافقين من المنافقين من سيتكلم في هذا الذين يظهرون الاسلام ويبطنون الكفر سيتكلمون وسيظهرون الفتنه وسيظهرون الفتنه",
+        "end_time": 3421.658,
+        "formatted_timestamp": "56:40",
+        "highlighted_content": null,
+        "id": 22758282,
+        "start_time": 3400.08,
+        "url": "https://faqieh.com/ar/media/912012?t=3400.08"
+      },
+      {
+        "content": "قال فإن فعلوا ذلك يعني طعنوا في هذا الأمر وقدحوا وأرادوا إثارة الفتن قال فأولئك أعداء الله الكفرة الكفرة جمع كافر الضلال جمع ضال",
+        "end_time": 3443.728,
+        "formatted_timestamp": "57:03",
+        "highlighted_content": null,
+        "id": 22758283,
+        "start_time": 3423.942,
+        "url": "https://faqieh.com/ar/media/912012?t=3423.942"
+      },
+      {
+        "content": "يقول الامام النووي رحمه الله تعالى ان حكم عليهم بماذا يا عمر؟ بالكفر والضلال. قال فان فعلوا ذلك فاولئك اعداء الله الكفره الضلال. يقول الامام النووي رحمه الله معناه يقول ان استحلوا ذلك فهم كفره ضلال وان لم يستحلوا ذلك ففعلهم كفعل الكفره اي فخذوا على",
+        "end_time": 3463.28,
+        "formatted_timestamp": "57:23",
+        "highlighted_content": null,
+        "id": 22758284,
+        "start_time": 3443.728,
+        "url": "https://faqieh.com/ar/media/912012?t=3443.728"
+      },
+      {
+        "content": "على أيديهم انتهى كلامه ويقول قرطبي رحمه الله فإن فعلوا ذلك أي أن أفشوا الطعن أظهروا الطعن وعملوا على خلاف ذلك والمشاقه ولم يرضوا بالذين اخترتهم بالذين اخترتهم هو يعني عمر اختارهم عمر",
+        "end_time": 3482.88,
+        "formatted_timestamp": "57:43",
+        "highlighted_content": null,
+        "id": 22758285,
+        "start_time": 3463.28,
+        "url": "https://faqieh.com/ar/media/912012?t=3463.28"
+      },
+      {
+        "content": "فأولئك عند الله الكفرة الضلال قال وظاهر هذا أنه حكم بكفرهم وكأنه علم أنهم منافقون وعلى هذا",
+        "end_time": 3494.426,
+        "formatted_timestamp": "58:02",
+        "highlighted_content": null,
+        "id": 22758286,
+        "start_time": 3482.88,
+        "url": "https://faqieh.com/ar/media/912012?t=3482.88"
+      },
+      {
+        "content": "يدل قوله انا ضربتهم بيدي على الاسلام يعني انهم انما دخلوا في الاسلام على تلك الحال ولم تنشرح صدورهم للاسلام وانما تستروا بالاسلام وذلك حال المنافقين ثم ان ذكر احتمال",
+        "end_time": 3514.256,
+        "formatted_timestamp": "58:14",
+        "highlighted_content": null,
+        "id": 22758287,
+        "start_time": 3494.502,
+        "url": "https://faqieh.com/ar/media/912012?t=3494.502"
+      },
+      {
+        "content": "اخر الامام القرطبي يقول ويحتمل انه لما فعلوا فعل الكفار من الخلاف وموافقه اهل الاهواء ومشاقه المسلمين اطلق عليهم ما يطلق على الكفار وعلى هذا فيكون هذا الكفر من باب كفران النعم يعني كفر دون دون كفر قال في",
+        "end_time": 3533.776,
+        "formatted_timestamp": "58:34",
+        "highlighted_content": null,
+        "id": 22758288,
+        "start_time": 3514.256,
+        "url": "https://faqieh.com/ar/media/912012?t=3514.256"
+      },
+      {
+        "content": "هذه ثم إني لا أدع بعدي شيئا أهم عندي من الكلالة ثم إني لا أدع يعني لا أترك بعدي أي بعد موته",
+        "end_time": 3545.562,
+        "formatted_timestamp": "58:53",
+        "highlighted_content": null,
+        "id": 22758289,
+        "start_time": 3533.776,
+        "url": "https://faqieh.com/ar/media/912012?t=3533.776"
+      },
+      {
+        "content": "هذا كله وهو في في الله اكبر ثم اني لا ادع بعدي شيئا اهم عندي من الكلاله يقول الحافظ ابن كثير رحمه الله تعالى يقول الكلاله مشتقه من الاكليل وهو الذي يحيط بالرب",
+        "end_time": 3565.808,
+        "formatted_timestamp": "59:06",
+        "highlighted_content": null,
+        "id": 22758290,
+        "start_time": 3546.054,
+        "url": "https://faqieh.com/ar/media/912012?t=3546.054"
+      },
+      {
+        "content": "قاسي من جوانبه والمراد هنا من يرثه من حواشيه لا من أصوله ولا من فروعه يعني",
+        "end_time": 3577.072,
+        "formatted_timestamp": "59:25",
+        "highlighted_content": null,
+        "id": 22758291,
+        "start_time": 3565.808,
+        "url": "https://faqieh.com/ar/media/912012?t=3565.808"
+      },
+      {
+        "content": "الكلاله هو الذي ليس له اصل ولا فرع له حواشي له حواشي يرثونه لكن لا والد ولا ولا ولد ولذلك هذا ما فسره به ابو بكر رضي الله عنه وكذلك عمر وكذلك الفقهاء وانا سانقل لكم",
+        "end_time": 3596.656,
+        "formatted_timestamp": "59:37",
+        "highlighted_content": null,
+        "id": 22758292,
+        "start_time": 3577.072,
+        "url": "https://faqieh.com/ar/media/912012?t=3577.072"
+      },
+      {
+        "content": "كلام ابن كثير رحمه الله تعالى يقول ابن كثير يقول روي عن ابي بكر الصديق رضي الله عنه انه سئل عن الكلاله فقال اقول فيها برايي فان يكن صوابا فمن الله وان يكن خطا فمني ومن الشيطان والله ورسوله بريئا منه",
+        "end_time": 3616.176,
+        "formatted_timestamp": "59:56",
+        "highlighted_content": null,
+        "id": 22758293,
+        "start_time": 3596.656,
+        "url": "https://faqieh.com/ar/media/912012?t=3596.656"
+      },
+      {
+        "content": "الكلالة من لا ولد له ولا والد من لا ولد له ولا والد ثم فلما قال فلما ولي عمر رضي الله عنه قال إني",
+        "end_time": 3628.608,
+        "formatted_timestamp": "1:00:16",
+        "highlighted_content": null,
+        "id": 22758294,
+        "start_time": 3616.176,
+        "url": "https://faqieh.com/ar/media/912012?t=3616.176"
+      },
+      {
+        "content": "هذا كلام ابن كثير قال اني لاستحيي ان اخالف ابا بكر في راي رعاه قال كذا رواه ابن جرير وغيره وقال ابن ابي حاتم في تفسيره بسنده عن قاووس قال سمعت ابن عباس رضي الله عنهما يقول كنت اخر الناس عهدا بعمر رضي الله عنه فسمعته يقول القول",
+        "end_time": 3648.24,
+        "formatted_timestamp": "1:00:28",
+        "highlighted_content": null,
+        "id": 22758295,
+        "start_time": 3628.608,
+        "url": "https://faqieh.com/ar/media/912012?t=3628.608"
+      },
+      {
+        "content": "ما قلت وما قلت وما قلت قال الكلاله من لا ولد له ولا والد وهكذا قال علي وابن مسعود وصح عن غير واحد عن ابن عباس وزيد بن ثابت وبه يقول الشعبي والنخعي والحسن وقتاده وجابر وبه يقول اهل المدينه",
+        "end_time": 3667.76,
+        "formatted_timestamp": "1:00:48",
+        "highlighted_content": null,
+        "id": 22758296,
+        "start_time": 3648.24,
+        "url": "https://faqieh.com/ar/media/912012?t=3648.24"
+      },
+      {
+        "content": "وأهل الكوفة والبصرة قال وهو قول فقهاء السبعة والأئمة الأربعة وجمهور السلف والخلف بل جميعهم وقد حكى الإجماع عليه غير واحد وورد فيه حديث مرفوع انتهى كلام ابن كثير رحمه الله تعالى فهو نقل كلام السلف على أن المراد",
+        "end_time": 3687.408,
+        "formatted_timestamp": "1:01:07",
+        "highlighted_content": null,
+        "id": 22758297,
+        "start_time": 3667.76,
+        "url": "https://faqieh.com/ar/media/912012?t=3667.76"
+      },
+      {
+        "content": "بالكلالة هو الذي لا ولد له ولا والد يعني يموت وليس له ولد وأبوه قد مات قبله فليس له ولد ولا وهذا يسمى كلالة فيرثونه الحواشي",
+        "end_time": 3705.242,
+        "formatted_timestamp": "1:01:27",
+        "highlighted_content": null,
+        "id": 22758298,
+        "start_time": 3687.408,
+        "url": "https://faqieh.com/ar/media/912012?t=3687.408"
+      },
+      {
+        "content": "والله عز وجل ذكر في كتابه الكلاله في موضعين وكلا الموضعين في سوره النساء وكلا الموضعين في سوره النساء في اولها وفي اخرها الموضع الاول قال الله تعالى وان كان رجل",
+        "end_time": 3725.786,
+        "formatted_timestamp": "1:01:45",
+        "highlighted_content": null,
+        "id": 22758299,
+        "start_time": 3705.798,
+        "url": "https://faqieh.com/ar/media/912012?t=3705.798"
+      },
+      {
+        "content": "يورث كلالة أو امرأة وإن كان رجل يورث كلالة أو امرأة وله أخ أو أخت وله وهنا",
+        "end_time": 3739.994,
+        "formatted_timestamp": "1:02:05",
+        "highlighted_content": null,
+        "id": 22758300,
+        "start_time": 3725.99,
+        "url": "https://faqieh.com/ar/media/912012?t=3725.99"
+      },
+      {
+        "content": "لغة يجوز أن يعود الضمير على أحدهما، لأنه عندنا رجل وامرأة يجوز فيه ثلاث لغات يجوز أن تقول له ولهما ولهم",
+        "end_time": 3753.882,
+        "formatted_timestamp": "1:02:20",
+        "highlighted_content": null,
+        "id": 22758301,
+        "start_time": 3740.39,
+        "url": "https://faqieh.com/ar/media/912012?t=3740.39"
+      },
+      {
+        "content": "ولهم ثلاث لغات قال وان كان رجل يورث دلاله او امراه وله اخ او اخت فلكل واحد منهما السدس وان كانوا اكثر من ذلك فهم شركاء في الثلث من بعد وصيه يوصى بها او دين غير مضار وصيه من الله والله عليم حكيم",
+        "end_time": 3773.872,
+        "formatted_timestamp": "1:02:34",
+        "highlighted_content": null,
+        "id": 22758302,
+        "start_time": 3754.118,
+        "url": "https://faqieh.com/ar/media/912012?t=3754.118"
+      },
+      {
+        "content": "هذا الموضع الاول والله عليم حليم هذا الموضع الاول الموضع الثاني وهو في اخر السوره قول الله تعالى يستفتونك قل الله يفتيكم في الكلاله ان امرؤ هلك ليس له ولد وله اخت فلها نصف ما ترك وهو يرثها ان لم",
+        "end_time": 3793.392,
+        "formatted_timestamp": "1:02:53",
+        "highlighted_content": null,
+        "id": 22758303,
+        "start_time": 3773.872,
+        "url": "https://faqieh.com/ar/media/912012?t=3773.872"
+      },
+      {
+        "content": "يكون لها ولد إلى آخره إلى آخر الآية والله بكل شيء عليم والملاحظ في الموضعين لم يذكر وارث غير ايش؟ الإخوة غير الإخوة في الآية الأولى وفي الآية الثانية طيب",
+        "end_time": 3812.912,
+        "formatted_timestamp": "1:03:13",
+        "highlighted_content": null,
+        "id": 22758304,
+        "start_time": 3793.392,
+        "url": "https://faqieh.com/ar/media/912012?t=3793.392"
+      },
+      {
+        "content": "نقف هنا ونكمل ان شاء الله في اللقاء القادم سبحانك اللهم وبحمدك نشهد ان لا اله الا انت نستغفرك ونتوب اليك السلام عليكم ورحمه الله تعالى وبركاته",
+        "end_time": 3826.746,
+        "formatted_timestamp": "1:03:32",
+        "highlighted_content": null,
+        "id": 22758305,
+        "start_time": 3812.912,
+        "url": "https://faqieh.com/ar/media/912012?t=3812.912"
+      }
+    ],
+    "segments_count": 204,
+    "url": "https://faqieh.com/ar/media/912012"
+  }
+}

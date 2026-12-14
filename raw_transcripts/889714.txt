@@ -1,0 +1,647 @@
+# 382-من جهود علماء الحديث لفضيلة الشيخ عبدالعزيز بن محمد السدحان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/889714/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/889714/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/889714/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 889714,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته الحمد لله الذي علم بالقلم علم الإنسان ما لم يعلم والصلاة والسلام على من أوتي جوامع الكلم",
+        "end_time": 13.21,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24163667,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/889714?t=0.0"
+      },
+      {
+        "content": "ورضي الله تعالى عن أصحابه أولي النهى والعلم والعمل وبعد ففي هذا اليوم مجلس اليوم قد يكون مختلفا عن سائر المجالس المجلس مشتركا بيني وبينكم",
+        "end_time": 31.77,
+        "formatted_timestamp": "0:13",
+        "highlighted_content": null,
+        "id": 24163668,
+        "start_time": 13.414,
+        "url": "https://faqieh.com/ar/media/889714?t=13.414"
+      },
+      {
+        "content": "وقبل ذلك أحب التنبيه على كثرة عدد الجنائز يتناقل ونتناقل كم صلينا على جنازة اليوم ولا شك أن الإنسان يغتبط ويترحم على المسلمين الأموات",
+        "end_time": 52.016,
+        "formatted_timestamp": "0:32",
+        "highlighted_content": null,
+        "id": 24163669,
+        "start_time": 32.198,
+        "url": "https://faqieh.com/ar/media/889714?t=32.198"
+      },
+      {
+        "content": "ويسأل الله قبول الأجر والثواب في صلاته لكن ينبغي أيضا أيها الأكارم أن ننظر إلى هؤلاء بعين البصيرة أعين الجنائز",
+        "end_time": 66.586,
+        "formatted_timestamp": "0:52",
+        "highlighted_content": null,
+        "id": 24163670,
+        "start_time": 52.016,
+        "url": "https://faqieh.com/ar/media/889714?t=52.016"
+      },
+      {
+        "content": "بعين البصر المجرد إدراك المرئيات من الكائنات صلينا على عشرة هذا عشرين ثلاثين هذا عين بصر أما عين البصيرة أن نجعل نصب أعيننا كل نفس ذائقة الموت",
+        "end_time": 84.506,
+        "formatted_timestamp": "1:06",
+        "highlighted_content": null,
+        "id": 24163671,
+        "start_time": 66.726,
+        "url": "https://faqieh.com/ar/media/889714?t=66.726"
+      },
+      {
+        "content": "وفي هذا المسجد وفي غيره من جوامع الجنائز كان معنا أناس يصلون على جنائز فصلينا عليهم \"وإذا حملت إلى القبور جنازة فاعلم بأنك بعدها محمول\"",
+        "end_time": 102.4,
+        "formatted_timestamp": "1:25",
+        "highlighted_content": null,
+        "id": 24163672,
+        "start_time": 85.286,
+        "url": "https://faqieh.com/ar/media/889714?t=85.286"
+      },
+      {
+        "content": "اليوم نصلي وغدا يصلى علينا واليوم ندعو وغدا يدعى لنا واليوم نحمل نحمل وغدا نحمل واليوم نشيع وغدا نشيع واليوم ندفن وغدا ندفن واليوم نعزي وغدا نعزي أسأل الله",
+        "end_time": 122.096,
+        "formatted_timestamp": "1:42",
+        "highlighted_content": null,
+        "id": 24163673,
+        "start_time": 102.4,
+        "url": "https://faqieh.com/ar/media/889714?t=102.4"
+      },
+      {
+        "content": "الله الجميع طول العمر وحسن العمل وحسن الخاتمة في هذا المجلس عودا على بدء سأتكلم عن جهود المحدثين باختصار كل فن له اهل علم التفسير له علماء التفسير الحديث الفقه له علماء الفقه النحو الاصول القراءات وما شكل ذلك",
+        "end_time": 148.304,
+        "formatted_timestamp": "2:02",
+        "highlighted_content": null,
+        "id": 24163674,
+        "start_time": 122.096,
+        "url": "https://faqieh.com/ar/media/889714?t=122.096"
+      },
+      {
+        "content": "المحدثون أهل الحديث رواية لأن الحديث أو علم الحديث ينقسم إلى قسمين علم الحديث دراية وعلم الحديث رواية",
+        "end_time": 162.4,
+        "formatted_timestamp": "2:28",
+        "highlighted_content": null,
+        "id": 24163675,
+        "start_time": 148.304,
+        "url": "https://faqieh.com/ar/media/889714?t=148.304"
+      },
+      {
+        "content": "الدرايه التفقف في المتن استنباط الحكم الاحكام الي اخره اما الروايه العلم بالاسانيد صحه الحديث من ضعف الحديث العلل الي اخره هذه الجهود جهود جباره",
+        "end_time": 180.762,
+        "formatted_timestamp": "2:42",
+        "highlighted_content": null,
+        "id": 24163676,
+        "start_time": 162.4,
+        "url": "https://faqieh.com/ar/media/889714?t=162.4"
+      },
+      {
+        "content": "علماء الاستشراق الغربيين متهولون مذهولون واعترف العقلاء منهم بان ما قام به المحدثون في خدمه السنه النبويه شيء يفوق الخيال لا تقنيه لا حواسب لا ورق متوفر لكن انا نحن نزلنا الذكر وانا له",
+        "end_time": 203.578,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 24163677,
+        "start_time": 180.87,
+        "url": "https://faqieh.com/ar/media/889714?t=180.87"
+      },
+      {
+        "content": "لحافظهم يشمل الكتاب والسنه ومن حفظ السنه درء الضعيف ودرء الاكاذيب عنها انا ساجعل هذا المجلس بيني وبينكم ساذكر قسمين من جهود المحدثين القسم الاول بيان احاديث ضعيفه",
+        "end_time": 223.472,
+        "formatted_timestamp": "3:23",
+        "highlighted_content": null,
+        "id": 24163678,
+        "start_time": 203.718,
+        "url": "https://faqieh.com/ar/media/889714?t=203.718"
+      },
+      {
+        "content": "لا تصح عن النبي صلى الله عليه وسلم والقسم الثاني وهذا اللي بيني وبينكم زيادات ضعيفه في احاديث صحيحه",
+        "end_time": 235.962,
+        "formatted_timestamp": "3:43",
+        "highlighted_content": null,
+        "id": 24163679,
+        "start_time": 223.472,
+        "url": "https://faqieh.com/ar/media/889714?t=223.472"
+      },
+      {
+        "content": "أنا سأقرأ عليكم الحديث الصحيح وفي ضمن ألفاظه لفظة دخيلة عن الحديث دوركم أنتم تخبروني عن هذه اللفظة واضح يا إخوان",
+        "end_time": 252.448,
+        "formatted_timestamp": "3:56",
+        "highlighted_content": null,
+        "id": 24163680,
+        "start_time": 236.55,
+        "url": "https://faqieh.com/ar/media/889714?t=236.55"
+      },
+      {
+        "content": "طيب اولا ساقرا عليكم بسرعه سبعه احاديث متداوله في وسائل التواصل وفي غيرها ولا تصح عن النبي عليه الصلاه والسلام ومن المعلوم ان كل حديث لا يصح فيه فضل ففي السنه الكريمه اكثر وافضل مما",
+        "end_time": 272.144,
+        "formatted_timestamp": "4:12",
+        "highlighted_content": null,
+        "id": 24163681,
+        "start_time": 252.448,
+        "url": "https://faqieh.com/ar/media/889714?t=252.448"
+      },
+      {
+        "content": "حتى قال ابن مبارك رحمه الله في صحيح الحديث ما يغني عن سقيمه وسائل التواصل المرئيه والمقروءه والمنشي والمسموعه تنشر وقد ذكرت في هذا المجلس عباره توضع في بعض رسائل الجوالات",
+        "end_time": 291.898,
+        "formatted_timestamp": "4:32",
+        "highlighted_content": null,
+        "id": 24163682,
+        "start_time": 272.144,
+        "url": "https://faqieh.com/ar/media/889714?t=272.144"
+      },
+      {
+        "content": "تذيل ب يعطيك فائده حديث وموعظه حكمه المهم يقول لك في الاخير انشر ماذا يا سلام انا اقول لك احيانا انشر تؤزر لا تنشر لا تنشر كل شيء وخاصه فيما يتعلق بمنسوب الى النبي",
+        "end_time": 312.56,
+        "formatted_timestamp": "4:52",
+        "highlighted_content": null,
+        "id": 24163683,
+        "start_time": 292.806,
+        "url": "https://faqieh.com/ar/media/889714?t=292.806"
+      },
+      {
+        "content": "النبي صلى الله عليه وسلم او فتاوى لا تعرف مفتاحها فانشر تؤجر انشر تؤجر اذا كنت متوثقا متثبتا من صحه المعلومه اما انشر تؤجر انشر تؤزر لها مسلكان تنشر شيء لا تعرف صحته",
+        "end_time": 332.08,
+        "formatted_timestamp": "5:12",
+        "highlighted_content": null,
+        "id": 24163684,
+        "start_time": 312.56,
+        "url": "https://faqieh.com/ar/media/889714?t=312.56"
+      },
+      {
+        "content": "من عدمه هذا اثم او قد يكون لا يصح لكن من باب مجاراه الناس فينبغي للمسلم ان يتحفظ فيما يقول وينسب الرسل طيب",
+        "end_time": 348.314,
+        "formatted_timestamp": "5:32",
+        "highlighted_content": null,
+        "id": 24163685,
+        "start_time": 332.08,
+        "url": "https://faqieh.com/ar/media/889714?t=332.08"
+      },
+      {
+        "content": "أنا سأذكر لكم من باب المشاركة، لأن العلم كما قال البخاري باب طرح الإمام المسألة على أصحابه",
+        "end_time": 358.618,
+        "formatted_timestamp": "5:48",
+        "highlighted_content": null,
+        "id": 24163686,
+        "start_time": 348.806,
+        "url": "https://faqieh.com/ar/media/889714?t=348.806"
+      },
+      {
+        "content": "ليختبر ما عنده من العلم، انا اقول هنا طرح الاخ المساله على اخوانه ليختبر ما عنده من العلم، انا ساذكر لكم حديثين او ثلاثه اثنان ثابته وواحد ضعيف",
+        "end_time": 377.472,
+        "formatted_timestamp": "5:58",
+        "highlighted_content": null,
+        "id": 24163687,
+        "start_time": 358.694,
+        "url": "https://faqieh.com/ar/media/889714?t=358.694"
+      },
+      {
+        "content": "المطلوب منكم تقول هذا إذا ذكرت الحديث قول لي أذكر الثلاثة ثم أخبرنا عن الضعيف",
+        "end_time": 386.064,
+        "formatted_timestamp": "6:17",
+        "highlighted_content": null,
+        "id": 24163688,
+        "start_time": 377.472,
+        "url": "https://faqieh.com/ar/media/889714?t=377.472"
+      },
+      {
+        "content": "من سمع النداء فلم يجب فلا صلاه له الا من عذر. لا صلاه لجاري المسجد الا في المسجد. خيركم من تعلم القران وعلمه. هذه ثلاثه فيها حديث لا يصح ما هو؟",
+        "end_time": 404.922,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 24163689,
+        "start_time": 386.064,
+        "url": "https://faqieh.com/ar/media/889714?t=386.064"
+      },
+      {
+        "content": "اثنين صحيحه واحد ضعيف، اعيدها مره ثانيه. من سمع النداء ولم يجب فلا صلاه له الا من عذر، هذا الاول. الثاني لا صلاه لجار المسجد الا في المسجد. الثالث خيركم من تعلم القران وعلمه يا رب.",
+        "end_time": 425.498,
+        "formatted_timestamp": "6:45",
+        "highlighted_content": null,
+        "id": 24163690,
+        "start_time": 405.51,
+        "url": "https://faqieh.com/ar/media/889714?t=405.51"
+      },
+      {
+        "content": "أين الضعيف بس؟ الضعيف الثاني لا صلاة لجار المسجد أنا ليش هذا هذا التخيير حتى ترسخ المعلومة في أذهاننا واضح؟ طيب السؤال الثاني",
+        "end_time": 442.586,
+        "formatted_timestamp": "7:05",
+        "highlighted_content": null,
+        "id": 24163691,
+        "start_time": 425.958,
+        "url": "https://faqieh.com/ar/media/889714?t=425.958"
+      },
+      {
+        "content": "الان السؤال عن صحه الحديث الاحكام الشرعيه طيب الثاني خياركم احاسنكم اخلاقا هذا الاول الثاني",
+        "end_time": 467.13,
+        "formatted_timestamp": "7:27",
+        "highlighted_content": null,
+        "id": 24163692,
+        "start_time": 447.334,
+        "url": "https://faqieh.com/ar/media/889714?t=447.334"
+      },
+      {
+        "content": "طلب العلم فريضة على كل مسلم. الثالث: أدبني ربي فأحسن تأديبي. أين الضعيف؟",
+        "end_time": 478.394,
+        "formatted_timestamp": "7:47",
+        "highlighted_content": null,
+        "id": 24163693,
+        "start_time": 467.398,
+        "url": "https://faqieh.com/ar/media/889714?t=467.398"
+      },
+      {
+        "content": "الحديث الضعيف أدبني ربي فأحسن تأديبي يوسف صلى الله عليه وسلم طيب السؤال الثالث",
+        "end_time": 496.506,
+        "formatted_timestamp": "8:02",
+        "highlighted_content": null,
+        "id": 24163694,
+        "start_time": 482.854,
+        "url": "https://faqieh.com/ar/media/889714?t=482.854"
+      },
+      {
+        "content": "إن الله لا ينظر إلى الصف الأعوج، الساكت عن الحق شيطان أخرس، اطلبوا العلم ولو بالصين، نعم، كلها ضعيفة",
+        "end_time": 512.602,
+        "formatted_timestamp": "8:16",
+        "highlighted_content": null,
+        "id": 24163695,
+        "start_time": 496.742,
+        "url": "https://faqieh.com/ar/media/889714?t=496.742"
+      },
+      {
+        "content": "هذه غلبتكم فيها كلها ضعيفة طيب بقي حديثان أجراكم على الفتيا أجراكم على النار احفظ الله يحفظك",
+        "end_time": 531.258,
+        "formatted_timestamp": "8:35",
+        "highlighted_content": null,
+        "id": 24163696,
+        "start_time": 515.11,
+        "url": "https://faqieh.com/ar/media/889714?t=515.11"
+      },
+      {
+        "content": "سلمان منا هذا البيت فيه اثنان ضعيفه وواحد صحيح ممتاز سلمان منا ما يصح",
+        "end_time": 544.73,
+        "formatted_timestamp": "8:52",
+        "highlighted_content": null,
+        "id": 24163697,
+        "start_time": 532.07,
+        "url": "https://faqieh.com/ar/media/889714?t=532.07"
+      },
+      {
+        "content": "كذلك اذا سبعه احاديث ما تصح اسمعوها. لا صلاه لجاري المسجد الا في المسجد. هذا ثبت عن علي بن ابي طالب وقدره. الثاني ادبني ربي فاحسن تاديبي. الثالث اجراكم على الفتيا اجراكم على النار. الرابع ان",
+        "end_time": 566.128,
+        "formatted_timestamp": "9:06",
+        "highlighted_content": null,
+        "id": 24163698,
+        "start_time": 546.374,
+        "url": "https://faqieh.com/ar/media/889714?t=546.374"
+      },
+      {
+        "content": "الله لا ينظر الى الصف الاعوج. الخامس الساكت عن الحق شيطان اخرس. السادس اطلب العلم من ابو الصين. السابع سلمان منا ال البيت. واضح يا اخوان؟ هذه لا تصح. طيب الان ساقرا",
+        "end_time": 585.648,
+        "formatted_timestamp": "9:26",
+        "highlighted_content": null,
+        "id": 24163699,
+        "start_time": 566.128,
+        "url": "https://faqieh.com/ar/media/889714?t=566.128"
+      },
+      {
+        "content": "عليكم حديث صحيح في لفظ ضعيفه المطلوب منكم تقول لي هذا اللفظ الضعيف طيب",
+        "end_time": 596.528,
+        "formatted_timestamp": "9:45",
+        "highlighted_content": null,
+        "id": 24163700,
+        "start_time": 585.648,
+        "url": "https://faqieh.com/ar/media/889714?t=585.648"
+      },
+      {
+        "content": "كل مولود يولد على الفطرة فأبواه يا اخوان ارجو عدم المقاطعة حتى يكون كل مولود يولد على الفطرة فأبواه يهودانه او ينصرانه",
+        "end_time": 616.506,
+        "formatted_timestamp": "9:56",
+        "highlighted_content": null,
+        "id": 24163701,
+        "start_time": 596.528,
+        "url": "https://faqieh.com/ar/media/889714?t=596.528"
+      },
+      {
+        "content": "أو يمجسانه أو يسلمانه أحسنتم لأنه مولود على الفطرة طيب الثاني إن من البيان لسحرا هذا الجملة الأولى",
+        "end_time": 637.232,
+        "formatted_timestamp": "10:17",
+        "highlighted_content": null,
+        "id": 24163702,
+        "start_time": 617.542,
+        "url": "https://faqieh.com/ar/media/889714?t=617.542"
+      },
+      {
+        "content": "ثلاث جمل: إن من البيان لسحرا، وإن من العلم جهلا، وإن من الشعر حكمة.",
+        "end_time": 644.986,
+        "formatted_timestamp": "10:37",
+        "highlighted_content": null,
+        "id": 24163703,
+        "start_time": 637.232,
+        "url": "https://faqieh.com/ar/media/889714?t=637.232"
+      },
+      {
+        "content": "في جملة ما تصح أعيد أعيد ثانية إن من الشعر لحكمة وإن من العلم جهلا وإن من البيان سحرا الوسط إن",
+        "end_time": 664.378,
+        "formatted_timestamp": "10:47",
+        "highlighted_content": null,
+        "id": 24163704,
+        "start_time": 647.27,
+        "url": "https://faqieh.com/ar/media/889714?t=647.27"
+      },
+      {
+        "content": "من علم الجهل ما تصح ليصح ان من البيان سحرا وان من الشعر حكمه واضح يا اخوان طيب الحديث الثالث",
+        "end_time": 675.706,
+        "formatted_timestamp": "11:04",
+        "highlighted_content": null,
+        "id": 24163705,
+        "start_time": 664.614,
+        "url": "https://faqieh.com/ar/media/889714?t=664.614"
+      },
+      {
+        "content": "ودقق سمعه قد يقول بعضكم هذا مشهور الشهره الشيء والصحه ثبوت شيء اخر ولا يشفع الشهره ان يكون الخبر صحيحا في كلمه في الحديث ما تصح تركتكم على المحجه",
+        "end_time": 695.6,
+        "formatted_timestamp": "11:15",
+        "highlighted_content": null,
+        "id": 24163706,
+        "start_time": 675.846,
+        "url": "https://faqieh.com/ar/media/889714?t=675.846"
+      },
+      {
+        "content": "بيضاء ليلها كنهارها لا يزيغ عنها بعدي إلا هاري، قال أهل العلم في لفظة ما تصعر الصدر. لا",
+        "end_time": 707.514,
+        "formatted_timestamp": "11:35",
+        "highlighted_content": null,
+        "id": 24163707,
+        "start_time": 695.6,
+        "url": "https://faqieh.com/ar/media/889714?t=695.6"
+      },
+      {
+        "content": "أعيد الحديث: تركتكم على المحجة البيضاء ليلها كنهارها لا يزيغ عنها بعدي إلا هالك",
+        "end_time": 725.21,
+        "formatted_timestamp": "11:49",
+        "highlighted_content": null,
+        "id": 24163708,
+        "start_time": 709.51,
+        "url": "https://faqieh.com/ar/media/889714?t=709.51"
+      },
+      {
+        "content": "فيه يا اخوان ايش رايكم؟ ذكر العلم انه جزء الرهان في طلب العلم. اللي يجاوب خطأ يعطيني جائزة. وإذا أصاب أعطي جائزة.",
+        "end_time": 745.856,
+        "formatted_timestamp": "12:09",
+        "highlighted_content": null,
+        "id": 24163709,
+        "start_time": 729.926,
+        "url": "https://faqieh.com/ar/media/889714?t=729.926"
+      },
+      {
+        "content": "يجوز عند اهل العلم ونخلي الجواب ب 50 ريال اللي يخطئ تعطيه 50 واللي يصيب اعطيه 50 طيب اعيدها مره ثانيه تركتم تركتكم على المحجه البيضاء ليلها كنهارها لا يزيغ عنها بعدي الا هالك",
+        "end_time": 763.92,
+        "formatted_timestamp": "12:25",
+        "highlighted_content": null,
+        "id": 24163710,
+        "start_time": 745.856,
+        "url": "https://faqieh.com/ar/media/889714?t=745.856"
+      },
+      {
+        "content": "المحجة الصواب الحديث تركتكم على البيضاء لا تقول لي مشهور انا اتكلم معك بلغه العلم طيب الر",
+        "end_time": 776.186,
+        "formatted_timestamp": "12:43",
+        "highlighted_content": null,
+        "id": 24163711,
+        "start_time": 763.92,
+        "url": "https://faqieh.com/ar/media/889714?t=763.92"
+      },
+      {
+        "content": "يغسل الإناء إذا ولغ فيه الكلب سبع مرات أخراهن بالتراب وإذا ولغت فيه الهرة غسل مرة الهرة القط أحسنت",
+        "end_time": 797.68,
+        "formatted_timestamp": "12:59",
+        "highlighted_content": null,
+        "id": 24163712,
+        "start_time": 779.718,
+        "url": "https://faqieh.com/ar/media/889714?t=779.718"
+      },
+      {
+        "content": "الثابت في أجلكم الله الكلب طيب السواك مطهرة للفم مرضاة للرب مجلاة للبصر",
+        "end_time": 815.45,
+        "formatted_timestamp": "13:17",
+        "highlighted_content": null,
+        "id": 24163713,
+        "start_time": 797.68,
+        "url": "https://faqieh.com/ar/media/889714?t=797.68"
+      },
+      {
+        "content": "مجلات البصر ما تصح شوف لاحظ دقه المحدثين عليه رحمه الله وهذا من حفظ الله لكلام الرسول صلى الله عليه وسلم الفاظ معناها صحيح لكن لم تاتي في السنه في السنه ما يكفي ويشفي طيب لولا ان اشق على ام مر",
+        "end_time": 837.104,
+        "formatted_timestamp": "13:37",
+        "highlighted_content": null,
+        "id": 24163714,
+        "start_time": 817.35,
+        "url": "https://faqieh.com/ar/media/889714?t=817.35"
+      },
+      {
+        "content": "على أم على أمتي لأمرتهم بالسواك والطيب عند كل صلاة والطيب ما شاء الله تبارك الله طيب دققوا في هذا الحديث من توضأ فأحسن وضوءه",
+        "end_time": 854.618,
+        "formatted_timestamp": "13:57",
+        "highlighted_content": null,
+        "id": 24163715,
+        "start_time": 837.104,
+        "url": "https://faqieh.com/ar/media/889714?t=837.104"
+      },
+      {
+        "content": "ثم رفع بصره الى السماء فقال اشهد ان لا اله الا الله وحده لا شريك له واشهد ان محمدا عبد الرسول الى اخره. احسنتم. لهذا يقول هذا الحديث الثابت في صيغه القول والضعيف صيغه الفعل.",
+        "end_time": 874.48,
+        "formatted_timestamp": "14:14",
+        "highlighted_content": null,
+        "id": 24163716,
+        "start_time": 854.726,
+        "url": "https://faqieh.com/ar/media/889714?t=854.726"
+      },
+      {
+        "content": "هذه ضبط لها، طيب، توضؤوا من لحوم الإبل وألبانها، ألبانها ما تصحِّح",
+        "end_time": 887.066,
+        "formatted_timestamp": "14:34",
+        "highlighted_content": null,
+        "id": 24163717,
+        "start_time": 874.48,
+        "url": "https://faqieh.com/ar/media/889714?t=874.48"
+      },
+      {
+        "content": "هذا في البخاري هذا الحديث في كلمة أدخلت الحديث \"من بنى لله مسجدا ولو كمفحص قطاة لبيضها بنى الله له بيت الجنة\"",
+        "end_time": 909.594,
+        "formatted_timestamp": "14:51",
+        "highlighted_content": null,
+        "id": 24163718,
+        "start_time": 891.622,
+        "url": "https://faqieh.com/ar/media/889714?t=891.622"
+      },
+      {
+        "content": "أحسنتم في بيضها. ما شاء الله تبارك الله. طيب. إذا رأيتم الجنازة فقوموا فمن تبعها فلا يجلس حتى توضع في اللحد",
+        "end_time": 928.378,
+        "formatted_timestamp": "15:09",
+        "highlighted_content": null,
+        "id": 24163719,
+        "start_time": 909.67,
+        "url": "https://faqieh.com/ar/media/889714?t=909.67"
+      },
+      {
+        "content": "في اللحد نهاية الحديث الصحيح فلا يجوز حتى توضع فقط واضح يا اخوان؟",
+        "end_time": 941.914,
+        "formatted_timestamp": "15:29",
+        "highlighted_content": null,
+        "id": 24163720,
+        "start_time": 929.19,
+        "url": "https://faqieh.com/ar/media/889714?t=929.19"
+      },
+      {
+        "content": "هذا مشهور ومكتوب في بعض الاعلانات ما نقصت صدقه من مال بل تزده حديث في مسلم بس في زياده ادخلت",
+        "end_time": 962.65,
+        "formatted_timestamp": "15:46",
+        "highlighted_content": null,
+        "id": 24163721,
+        "start_time": 946.054,
+        "url": "https://faqieh.com/ar/media/889714?t=946.054"
+      },
+      {
+        "content": "بل تزده لا تصح لا سندا ولا لغه اما السند ضعيفه ما تصح حديث في صحيح مسلم قال صلى الله عليه وسلم ما نقصت صدقه من مال وما زاد الله عبدا بعفو الا عزا ومن تواضع لله",
+        "end_time": 982.48,
+        "formatted_timestamp": "16:02",
+        "highlighted_content": null,
+        "id": 24163722,
+        "start_time": 962.726,
+        "url": "https://faqieh.com/ar/media/889714?t=962.726"
+      },
+      {
+        "content": "رفعه هنا بل تزده ما تصح سندا وفي اللغه الاصل تقول بل تزيده فما تصح طيب ان الشيطان يجري من ابن ادم مجرى الدم فضيقوا مجاريه بالجوع",
+        "end_time": 1002.33,
+        "formatted_timestamp": "16:22",
+        "highlighted_content": null,
+        "id": 24163723,
+        "start_time": 982.48,
+        "url": "https://faqieh.com/ar/media/889714?t=982.48"
+      },
+      {
+        "content": "أحسنتم ان لله تسعه وتسعين اسمه كلها في القران من احصاها دخل الجنه كلها في القران زياده ضعيفه طيب بقي اربعه احاديث وخمسه انا سيد ولد ادم وعلي سيد العرب",
+        "end_time": 1025.018,
+        "formatted_timestamp": "16:42",
+        "highlighted_content": null,
+        "id": 24163724,
+        "start_time": 1002.63,
+        "url": "https://faqieh.com/ar/media/889714?t=1002.63"
+      },
+      {
+        "content": "طيب. اهتز العرش لموت سعد بن معاذ حتى تخلعت أعواده. أحسنت. الحديث اهتز العرش",
+        "end_time": 1041.232,
+        "formatted_timestamp": "17:05",
+        "highlighted_content": null,
+        "id": 24163725,
+        "start_time": 1025.574,
+        "url": "https://faqieh.com/ar/media/889714?t=1025.574"
+      },
+      {
+        "content": "لموت سعد بن معاذ حتى تخلعت اعواده، الزياده الضعيفه حتى تخلعت اعواده. طيب ان البخيل كل البخيل ان البخيل كل البخيل من ذكرت عنده فلم يصلي علي. زياده كل البخيل.",
+        "end_time": 1060.944,
+        "formatted_timestamp": "17:21",
+        "highlighted_content": null,
+        "id": 24163726,
+        "start_time": 1041.232,
+        "url": "https://faqieh.com/ar/media/889714?t=1041.232"
+      },
+      {
+        "content": "الحديث: إن البخيل من ذكرت عنده ولم يصلي علي صلى الله عليه وسلم، طيب إذا أكل أحدكم طعاما",
+        "end_time": 1074.906,
+        "formatted_timestamp": "17:40",
+        "highlighted_content": null,
+        "id": 24163727,
+        "start_time": 1060.944,
+        "url": "https://faqieh.com/ar/media/889714?t=1060.944"
+      },
+      {
+        "content": "فليذكر اسم الله عليه فإن نسي ذكر اسم الله في أوله فليقل بسم الله أوله أو بسم الله أوله وأوسطه وآخره ما شاء الله تبارك الله نعم صحيح بسم الله أوله في أوله وآخره",
+        "end_time": 1095.642,
+        "formatted_timestamp": "17:55",
+        "highlighted_content": null,
+        "id": 24163728,
+        "start_time": 1075.654,
+        "url": "https://faqieh.com/ar/media/889714?t=1075.654"
+      },
+      {
+        "content": "طيب هذا كثير من الناس يقول في الصلاه وقد يستغرب بعضكم كان صلى الله عليه وسلم اذا رفع من الركوع قال ربنا ولك الحمد والشكر",
+        "end_time": 1114.746,
+        "formatted_timestamp": "18:15",
+        "highlighted_content": null,
+        "id": 24163729,
+        "start_time": 1095.75,
+        "url": "https://faqieh.com/ar/media/889714?t=1095.75"
+      },
+      {
+        "content": "والشكر هذه زيادة في الدعاء بعد الركوع في الثناء بعد الركوع الفاظ كثيره في الصحيحين وفي غيرها تكفي وتشفي عن شيء لم يصح. من راني في المنام فقد راني فان الشيطان لا يتمثل بي ولا بالكعبه.",
+        "end_time": 1139.568,
+        "formatted_timestamp": "18:35",
+        "highlighted_content": null,
+        "id": 24163730,
+        "start_time": 1115.622,
+        "url": "https://faqieh.com/ar/media/889714?t=1115.622"
+      },
+      {
+        "content": "ولا بالكعبة ما شاء الله بقي أربعة أحاديث معذرة طيب",
+        "end_time": 1149.274,
+        "formatted_timestamp": "18:59",
+        "highlighted_content": null,
+        "id": 24163731,
+        "start_time": 1139.568,
+        "url": "https://faqieh.com/ar/media/889714?t=1139.568"
+      },
+      {
+        "content": "من ستر أخاه المسلم في الدنيا فلم يفضحه ستره الله في الآخرة فلم يفضحه. كلام النبوة عليه وهج.",
+        "end_time": 1166.81,
+        "formatted_timestamp": "19:10",
+        "highlighted_content": null,
+        "id": 24163732,
+        "start_time": 1150.182,
+        "url": "https://faqieh.com/ar/media/889714?t=1150.182"
+      },
+      {
+        "content": "تسموا بأسماء الأنبياء وأحب الأسماء إلى الله عبدالله وعبدالرحمن وين الضعيف أوله تسموا بأسماء الأنبياء قبل الأخير",
+        "end_time": 1183.258,
+        "formatted_timestamp": "19:27",
+        "highlighted_content": null,
+        "id": 24163733,
+        "start_time": 1167.494,
+        "url": "https://faqieh.com/ar/media/889714?t=1167.494"
+      },
+      {
+        "content": "هذا مشهور جدا وفي لفظة ما تصح وعزت للصحيحين الحديث صحيح لكن في لفظة المؤمن للمؤمن كالبنيان المرصوص المرصوص",
+        "end_time": 1202.586,
+        "formatted_timestamp": "19:44",
+        "highlighted_content": null,
+        "id": 24163734,
+        "start_time": 1184.006,
+        "url": "https://faqieh.com/ar/media/889714?t=1184.006"
+      },
+      {
+        "content": "أدخلت على الحديث قد تقول معناها صحيح يقال نعم بس لا تقول قال وسلم ما قال وسلم قال المؤمن للمنكى البنيان طيب الأخير افشوا السلامه يا أيها الناس افشوا السلامه وأطعموا الطعام",
+        "end_time": 1222.97,
+        "formatted_timestamp": "20:03",
+        "highlighted_content": null,
+        "id": 24163735,
+        "start_time": 1203.014,
+        "url": "https://faqieh.com/ar/media/889714?t=1203.014"
+      },
+      {
+        "content": "وصلوا الأرحام واضربوا الهام وقوموا بالليل والناس نيام تدخل جنة بسلام واضربوا الهام بارك الله في الجميع وعلمنا الله ما ينفعنا وفقكم",
+        "end_time": 1239.644,
+        "formatted_timestamp": "20:23",
+        "highlighted_content": null,
+        "id": 24163736,
+        "start_time": 1223.494,
+        "url": "https://faqieh.com/ar/media/889714?t=1223.494"
+      }
+    ],
+    "segments_count": 70,
+    "url": "https://faqieh.com/ar/media/889714"
+  }
+}

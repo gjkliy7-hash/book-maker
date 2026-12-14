@@ -1,0 +1,377 @@
+# 01 | دورة في العقيدة الواسطية
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/897268/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/897268/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/897268/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 897268,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاة والسلام على نبينا محمد وعلى آله وصحبه أجمعين أما بعد فنبدأ بإذن الله في شرح العقيدة الواسطية أولا العقيدة مأخوذة من العقد وهي",
+        "end_time": 20.058,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23655960,
+        "start_time": 0.614,
+        "url": "https://faqieh.com/ar/media/897268?t=0.614"
+      },
+      {
+        "content": "الربط أي كأنك تعقد على قلبك ما سمعته أو قرأته أي أن تحفره في قلبك والفرق بين العقيدة والتوحيد",
+        "end_time": 37.568,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 23655961,
+        "start_time": 20.23,
+        "url": "https://faqieh.com/ar/media/897268?t=20.23"
+      },
+      {
+        "content": "أن العقيدة أوسع فيذكر فيها التوحيد ويذكر فيها مشاهد يوم القيامة ويذكر فيها القدر والإرجاع وغير ذلك",
+        "end_time": 55.514,
+        "formatted_timestamp": "0:37",
+        "highlighted_content": null,
+        "id": 23655962,
+        "start_time": 37.568,
+        "url": "https://faqieh.com/ar/media/897268?t=37.568"
+      },
+      {
+        "content": "أما التوحيد فهو مقتصر على أنواع التوحيد الثلاثة: الروبية والألوهية والأسماء والصفات، وقوله الواسطية نسبة إلى واسط.",
+        "end_time": 73.146,
+        "formatted_timestamp": "0:56",
+        "highlighted_content": null,
+        "id": 23655963,
+        "start_time": 56.134,
+        "url": "https://faqieh.com/ar/media/897268?t=56.134"
+      },
+      {
+        "content": "وهي بلده بين البصره والكوفه في العراق متوسطه بينهما فسميت واسط وسميت بواسط نسبه إلى وسميت واسط لان قاضي تلك البلده واسط",
+        "end_time": 93.178,
+        "formatted_timestamp": "1:13",
+        "highlighted_content": null,
+        "id": 23655964,
+        "start_time": 73.542,
+        "url": "https://faqieh.com/ar/media/897268?t=73.542"
+      },
+      {
+        "content": "بعد أن حج، لقي شيخ الإسلام -رحمه الله - في الشام وهو عائد من حجه، وطلب منه أن يؤلف عقيدة له ولأهل بيته.",
+        "end_time": 109.85,
+        "formatted_timestamp": "1:33",
+        "highlighted_content": null,
+        "id": 23655965,
+        "start_time": 93.286,
+        "url": "https://faqieh.com/ar/media/897268?t=93.286"
+      },
+      {
+        "content": "وهذا سبب تأليف هذه العقيدة الواسطية، فكتب الشيخ لسان رحمه الله له ولأهل بيته هذه العقيدة النافعة",
+        "end_time": 125.136,
+        "formatted_timestamp": "1:50",
+        "highlighted_content": null,
+        "id": 23655966,
+        "start_time": 110.406,
+        "url": "https://faqieh.com/ar/media/897268?t=110.406"
+      },
+      {
+        "content": "فانتفع بها هو وأهل بيته وجميع المسلمين على مر العصور.",
+        "end_time": 131.632,
+        "formatted_timestamp": "2:05",
+        "highlighted_content": null,
+        "id": 23655967,
+        "start_time": 125.136,
+        "url": "https://faqieh.com/ar/media/897268?t=125.136"
+      },
+      {
+        "content": "وكتبها شيخ الإسلام رحمه الله في جلسة بين العصر والمغرب، مما يدل على شدة استحضاره للنصوص ورسوخ علمه،",
+        "end_time": 146.56,
+        "formatted_timestamp": "2:11",
+        "highlighted_content": null,
+        "id": 23655968,
+        "start_time": 131.632,
+        "url": "https://faqieh.com/ar/media/897268?t=131.632"
+      },
+      {
+        "content": "وقد كتبه عمره 37 عاما وقال وقد حررها تحريرا بالغا لم يصنف أحد مثل هذه العقيدة قط لذا قال وكل جملة فيها رد على طائفة",
+        "end_time": 166.554,
+        "formatted_timestamp": "2:26",
+        "highlighted_content": null,
+        "id": 23655969,
+        "start_time": 146.56,
+        "url": "https://faqieh.com/ar/media/897268?t=146.56"
+      },
+      {
+        "content": "ولا حشو فيها، ولأن نفعها قد تعدى إلى أهل بيت القاضي وأهل الشام ووصل إلى مصر",
+        "end_time": 180.832,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 23655970,
+        "start_time": 166.886,
+        "url": "https://faqieh.com/ar/media/897268?t=166.886"
+      },
+      {
+        "content": "طلب رحمه الله إلى مصر لسؤاله عن هذه العقيدة وما فيها فعقد أكثر من مجلس وفيه العلماء من الأشاعرة وغيرهم",
+        "end_time": 195.888,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 23655971,
+        "start_time": 180.832,
+        "url": "https://faqieh.com/ar/media/897268?t=180.832"
+      },
+      {
+        "content": "بحضور نائب مصر وقال لهم شيخ الإسلام رحمه الله أمهلكم ثلاثة سنوات إذا أتيتم بشيء فيها يخالف الكتاب والسنة ومضى على وفاته رحمه الله أكثر من 700 سنة ولم يأت أحد",
+        "end_time": 215.738,
+        "formatted_timestamp": "3:15",
+        "highlighted_content": null,
+        "id": 23655972,
+        "start_time": 195.888,
+        "url": "https://faqieh.com/ar/media/897268?t=195.888"
+      },
+      {
+        "content": "في الرد على شيء منها. فهي عقيدة حقيقة بالاهتمام وحري بطالب العلم وغيره أن يتدارسها حينا بعد حين.",
+        "end_time": 228.666,
+        "formatted_timestamp": "3:35",
+        "highlighted_content": null,
+        "id": 23655973,
+        "start_time": 215.782,
+        "url": "https://faqieh.com/ar/media/897268?t=215.782"
+      },
+      {
+        "content": "فذكر فيها صفات الله عز وجل وذكر فيه إثبات صفات الله عز وجل وغيرها وقبل الشروع فيها نذكر قواعد أهل السنة والجماعة في الأسماء والصفات القاعدة الأولى",
+        "end_time": 248.058,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 23655974,
+        "start_time": 228.806,
+        "url": "https://faqieh.com/ar/media/897268?t=228.806"
+      },
+      {
+        "content": "تعريف الاسم هو ما يدل على الذات، إذا قيل الله انصرف إلى ذات الله سبحانه وتعالى، وأما الصفة فإنها تدل على معنى في الذات،",
+        "end_time": 268.122,
+        "formatted_timestamp": "4:08",
+        "highlighted_content": null,
+        "id": 23655975,
+        "start_time": 248.23,
+        "url": "https://faqieh.com/ar/media/897268?t=248.23"
+      },
+      {
+        "content": "فتقول: الله كبير، عظيم، عليم، وهكذا. مثال آخر، لو قلت كتاب، فهو يدل على الذات في هذا الكتاب.",
+        "end_time": 287.418,
+        "formatted_timestamp": "4:28",
+        "highlighted_content": null,
+        "id": 23655976,
+        "start_time": 268.678,
+        "url": "https://faqieh.com/ar/media/897268?t=268.678"
+      },
+      {
+        "content": "وإذا قلت: هذا كتاب أصفر، كلمة أصفر معنى يدل على شيء في الذات، القاعدة الثانية أن أسماء الله عز وجل",
+        "end_time": 303.418,
+        "formatted_timestamp": "4:47",
+        "highlighted_content": null,
+        "id": 23655977,
+        "start_time": 287.942,
+        "url": "https://faqieh.com/ar/media/897268?t=287.942"
+      },
+      {
+        "content": "كلها حسنى أي بالغة الحسن والجمال والكمال قال سبحانه في آيتين: له الأسماء الحسنى أي إلى أحسن منها، القاعدة الثالثة: أن أسماء الله توقيفية، فلا يسمى الله عز وجل",
+        "end_time": 328.608,
+        "formatted_timestamp": "5:03",
+        "highlighted_content": null,
+        "id": 23655978,
+        "start_time": 303.782,
+        "url": "https://faqieh.com/ar/media/897268?t=303.782"
+      },
+      {
+        "content": "باسم إلا ما جاء النص بتسميته به مثل العزيز الحكيم وهكذا ومما لم يرد تسمية الله عز وجل به اسم الرشيد الفرد الجواد",
+        "end_time": 346.448,
+        "formatted_timestamp": "5:28",
+        "highlighted_content": null,
+        "id": 23655979,
+        "start_time": 328.608,
+        "url": "https://faqieh.com/ar/media/897268?t=328.608"
+      },
+      {
+        "content": "فهي ليست من أسماء الله القاعدة الرابعة الفرق بين الاسم والصفة أن الاسم يدعى به الله سبحانه وتعالى ويعبد يعني يقال عبد الله عبد العزيز وهكذا",
+        "end_time": 366.064,
+        "formatted_timestamp": "5:46",
+        "highlighted_content": null,
+        "id": 23655980,
+        "start_time": 346.448,
+        "url": "https://faqieh.com/ar/media/897268?t=346.448"
+      },
+      {
+        "content": "أما الصفة فلا يدعى الله عز وجل بها ولا يعبد، فلا يقال: عبد الوجه، ولا يقال: يا عزة الله، يا رحمة الله، وهكذا.",
+        "end_time": 383.194,
+        "formatted_timestamp": "6:06",
+        "highlighted_content": null,
+        "id": 23655981,
+        "start_time": 366.064,
+        "url": "https://faqieh.com/ar/media/897268?t=366.064"
+      },
+      {
+        "content": "ويجوز الحلف بأسماء الله وصفاته، فتقول: والله لا أذهب، وتقول: ووجه الله لا أذهب. القاعدة الخامسة",
+        "end_time": 397.92,
+        "formatted_timestamp": "6:23",
+        "highlighted_content": null,
+        "id": 23655982,
+        "start_time": 383.942,
+        "url": "https://faqieh.com/ar/media/897268?t=383.942"
+      },
+      {
+        "content": "أن أسماء الله عز وجل منها ما نعرفها من النص ومنها ما لا نعرفها مما أخفاه الله عز وجل علينا",
+        "end_time": 410.336,
+        "formatted_timestamp": "6:37",
+        "highlighted_content": null,
+        "id": 23655983,
+        "start_time": 397.92,
+        "url": "https://faqieh.com/ar/media/897268?t=397.92"
+      },
+      {
+        "content": "قال النبي صلى الله عليه وسلم: اسالك بكل اسم هو لك سميت به نفسك او انزلته في كتابك او علمته احدا من خلقك او استاثرت به في العين في علم الغيب عندك يعني لم يخبرنا الله عز وجل عنها واما حديثنا لله تسعه او",
+        "end_time": 429.968,
+        "formatted_timestamp": "6:50",
+        "highlighted_content": null,
+        "id": 23655984,
+        "start_time": 410.336,
+        "url": "https://faqieh.com/ar/media/897268?t=410.336"
+      },
+      {
+        "content": "90 اسما من أحصاه دخل الجنة فمعناه أن الله عز وجل له أسماء كثيرة من أحصى منها 99 دخل الجنة مثل لو قلت من",
+        "end_time": 447.808,
+        "formatted_timestamp": "7:09",
+        "highlighted_content": null,
+        "id": 23655985,
+        "start_time": 429.968,
+        "url": "https://faqieh.com/ar/media/897268?t=429.968"
+      },
+      {
+        "content": "مالي 100 ريال أخرجها للصدقة فليس هذا معناه جميع المال وإنما من مالك ستخرج منه 100 ريال أو 20 ريال وهكذا القاعدة السادسة",
+        "end_time": 465.136,
+        "formatted_timestamp": "7:27",
+        "highlighted_content": null,
+        "id": 23655986,
+        "start_time": 447.808,
+        "url": "https://faqieh.com/ar/media/897268?t=447.808"
+      },
+      {
+        "content": "صفات الله عز وجل معلومة، وكيفيتها مجهولة. فمثلاً: الله يضحك، نعرف ما معنى يضحك، ولا نعلم كيف يضحك.",
+        "end_time": 478.266,
+        "formatted_timestamp": "7:45",
+        "highlighted_content": null,
+        "id": 23655987,
+        "start_time": 465.136,
+        "url": "https://faqieh.com/ar/media/897268?t=465.136"
+      },
+      {
+        "content": "وأيضا الله عز وجل ينزل نعلم ما هو النزول إلى السماء الدنيا ولا نعلم كيف ينزل. قال الإمام مالك رحمه الله: الاستواء معلوم يعني معناه والكيف مجهول والإيمان به واجب.",
+        "end_time": 497.242,
+        "formatted_timestamp": "7:58",
+        "highlighted_content": null,
+        "id": 23655988,
+        "start_time": 478.566,
+        "url": "https://faqieh.com/ar/media/897268?t=478.566"
+      },
+      {
+        "content": "القاعدة السابعة: أن عقيدة أهل السنة والجماعة إثبات ما أثبته الله لنفسه وما أثبته له رسوله صلى الله عليه وسلم من غير تحريف ولا تعطيل من غير تكييف ولا تمثيل",
+        "end_time": 517.562,
+        "formatted_timestamp": "8:17",
+        "highlighted_content": null,
+        "id": 23655989,
+        "start_time": 497.382,
+        "url": "https://faqieh.com/ar/media/897268?t=497.382"
+      },
+      {
+        "content": "سيأتي شرح هذه القاعدة في أول واسطية من كلام المصنف رحمه الله، القاعدة الثامنة",
+        "end_time": 527.28,
+        "formatted_timestamp": "8:38",
+        "highlighted_content": null,
+        "id": 23655990,
+        "start_time": 518.31,
+        "url": "https://faqieh.com/ar/media/897268?t=518.31"
+      },
+      {
+        "content": "إثبات الصفات عند أهل سنة الجماعة مفصل والنفي مجمل وكذا الأسماء فتقول: الله عزيز حكيم غفور رحيم قدوس السلام المؤمن المهيمن هذا تفصيل",
+        "end_time": 546.394,
+        "formatted_timestamp": "8:47",
+        "highlighted_content": null,
+        "id": 23655991,
+        "start_time": 527.28,
+        "url": "https://faqieh.com/ar/media/897268?t=527.28"
+      },
+      {
+        "content": "النفي فهو مجمل قال سبحانه \"لم يلد\" هذا مجمل \"ولم يولد\" مجمل\" يعني لم يقل لم يتخذ فلانا ولدا او فلان لم يلد الله",
+        "end_time": 566.362,
+        "formatted_timestamp": "9:06",
+        "highlighted_content": null,
+        "id": 23655992,
+        "start_time": 546.694,
+        "url": "https://faqieh.com/ar/media/897268?t=546.694"
+      },
+      {
+        "content": "قوله لم يتخذ صاحبة نفي مجمع ما قالوا لم يتخذ فلانة زوجة وهكذا لأن النفي ليس فيه وصف الكمال",
+        "end_time": 582.048,
+        "formatted_timestamp": "9:26",
+        "highlighted_content": null,
+        "id": 23655993,
+        "start_time": 566.79,
+        "url": "https://faqieh.com/ar/media/897268?t=566.79"
+      },
+      {
+        "content": "وإنما يؤتى به في النصوص لنفي ضده قول لم يلد ولم يولد لنفي الولد عن الله وإثبات الوحدانية له ولم يتخذ صاحبة لإثبات الوحدانية والكمال له سبحانه وهكذا القاعدة التاسعة",
+        "end_time": 607.674,
+        "formatted_timestamp": "9:42",
+        "highlighted_content": null,
+        "id": 23655994,
+        "start_time": 582.048,
+        "url": "https://faqieh.com/ar/media/897268?t=582.048"
+      },
+      {
+        "content": "أن من صفات الله ما هو ثبوتي، مثل إثبات الوجه والعزة والحكمة، ومنه ما يسميه علماء السلف بالسلبي، مثل:",
+        "end_time": 624.208,
+        "formatted_timestamp": "10:08",
+        "highlighted_content": null,
+        "id": 23655995,
+        "start_time": 608.07,
+        "url": "https://faqieh.com/ar/media/897268?t=608.07"
+      },
+      {
+        "content": "لا تأخذه سنة ولا نوم. من صفات الله أنه لا ينام ومن صفات الله أنه لا تأخذه سنة لإثبات الحياة والقيوم هي لله.",
+        "end_time": 638.234,
+        "formatted_timestamp": "10:24",
+        "highlighted_content": null,
+        "id": 23655996,
+        "start_time": 624.208,
+        "url": "https://faqieh.com/ar/media/897268?t=624.208"
+      },
+      {
+        "content": "القاعدة العاشرة: من صفات الله منها ما هو ذاتي لا ينفك عن الله مطلقاً مثل العلم والجمال والعلو والعزة وغير ذلك ومنها ما هو فعلي",
+        "end_time": 658.522,
+        "formatted_timestamp": "10:38",
+        "highlighted_content": null,
+        "id": 23655997,
+        "start_time": 638.726,
+        "url": "https://faqieh.com/ar/media/897268?t=638.726"
+      },
+      {
+        "content": "والضابط فيه ما كان وجودها بمشيئة الله، مثل السخط، والرضا، وغير ذلك.",
+        "end_time": 670.426,
+        "formatted_timestamp": "10:59",
+        "highlighted_content": null,
+        "id": 23655998,
+        "start_time": 659.014,
+        "url": "https://faqieh.com/ar/media/897268?t=659.014"
+      },
+      {
+        "content": "القسم الثالث ما هو ذاتي وفعلي مثل الكلام، فالله عز وجل موصوف بالكلام، وإذا شاء تكلم، الله أعلم وصلى الله وسلم وآله وصحبه أجمعين.",
+        "end_time": 686.394,
+        "formatted_timestamp": "11:10",
+        "highlighted_content": null,
+        "id": 23655999,
+        "start_time": 670.79,
+        "url": "https://faqieh.com/ar/media/897268?t=670.79"
+      }
+    ],
+    "segments_count": 40,
+    "url": "https://faqieh.com/ar/media/897268"
+  }
+}

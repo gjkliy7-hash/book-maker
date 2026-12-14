@@ -1,0 +1,98 @@
+# تعريف الحديث الصحيح عند أئمة الحديث | فضيلة الشيخ صالح آل الشيخ
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/214655/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/214655/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/214655/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 214655,
+    "segments": [
+      {
+        "content": "من المعلوم أن اسم صحيح الحديث الحديث الصحيح كان متداولا عند أهل العلم ويرجع إلى أن يكون نقل للثقة",
+        "end_time": 16.73,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25018422,
+        "start_time": 0.454,
+        "url": "https://faqieh.com/ar/media/214655?t=0.454"
+      },
+      {
+        "content": "الضابط للحديث الرجل الذي لا يتهم في دينه ولا يتهم في ضبطه",
+        "end_time": 25.562,
+        "formatted_timestamp": "0:16",
+        "highlighted_content": null,
+        "id": 25018423,
+        "start_time": 16.902,
+        "url": "https://faqieh.com/ar/media/214655?t=16.902"
+      },
+      {
+        "content": "وقد اول من بين ذلك الشافعي الامام رحمه الله تعالى في كتاب الرساله في كتابه في اصول الفقه الرساله وهذا بيان واضح قال والخبر الذي نحتج به ويكون صحيحا هو ما اشتمل على امور الاول",
+        "end_time": 45.616,
+        "formatted_timestamp": "0:25",
+        "highlighted_content": null,
+        "id": 25018424,
+        "start_time": 25.862,
+        "url": "https://faqieh.com/ar/media/214655?t=25.862"
+      },
+      {
+        "content": "ثم فصلها وشروط الحديث الصحيح المعروفه بوصف اهل العلم وبكتابتهم له لها وبتدوينهم لها في كتبهم وكتب علوم الحديث",
+        "end_time": 65.136,
+        "formatted_timestamp": "0:45",
+        "highlighted_content": null,
+        "id": 25018425,
+        "start_time": 45.616,
+        "url": "https://faqieh.com/ar/media/214655?t=45.616"
+      },
+      {
+        "content": "وكتبي المصطلح عند المتاخرين اصول الحديث او علوم الحديث او مصطلح الحديث ترجع الى ان الحديث الصحيح هو الحديث الذي اتصل الحديث",
+        "end_time": 89.52,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 25018426,
+        "start_time": 65.136,
+        "url": "https://faqieh.com/ar/media/214655?t=65.136"
+      },
+      {
+        "content": "الذي اتصل إسناده بنقل العدل الضابط عن مثله إلى منتهاه وكان سليما من الشذوذ والعلة القادحة",
+        "end_time": 105.328,
+        "formatted_timestamp": "1:29",
+        "highlighted_content": null,
+        "id": 25018427,
+        "start_time": 89.52,
+        "url": "https://faqieh.com/ar/media/214655?t=89.52"
+      },
+      {
+        "content": "الحديث الذي اتفق على تسميته حديثا صحيحا هو ما كان بهذا بهذه الاوصاف عند المتقدمين وعند المتاخرين عند ائمه الاسلام كمالك ائمه الحديث كمالك وسفيان الث",
+        "end_time": 125.072,
+        "formatted_timestamp": "1:45",
+        "highlighted_content": null,
+        "id": 25018428,
+        "start_time": 105.328,
+        "url": "https://faqieh.com/ar/media/214655?t=105.328"
+      },
+      {
+        "content": "ثوري وعبد الرحمن بن مهدي وابن المبارك وعلي بن المديني ويحيى بن معين والإمام أحمد ومن كان وسفيان و",
+        "end_time": 140.41,
+        "formatted_timestamp": "2:05",
+        "highlighted_content": null,
+        "id": 25018429,
+        "start_time": 125.072,
+        "url": "https://faqieh.com/ar/media/214655?t=125.072"
+      },
+      {
+        "content": "من كان على شاكلتهم من الأئمة الكبار في ذلك الوقت",
+        "end_time": 145.323,
+        "formatted_timestamp": "2:21",
+        "highlighted_content": null,
+        "id": 25018430,
+        "start_time": 141.03,
+        "url": "https://faqieh.com/ar/media/214655?t=141.03"
+      }
+    ],
+    "segments_count": 9,
+    "url": "https://faqieh.com/ar/media/214655"
+  }
+}

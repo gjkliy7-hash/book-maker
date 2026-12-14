@@ -1,0 +1,1979 @@
+# فقه الأخلاق ( 427 ) القلق ـ الشيخ مصطفى العدوي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/889796/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/889796/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/889796/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 889796,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته. بسم الله الرحمن الرحيم. الحمد لله رب العالمين. والصلاة والسلام على نبينا محمد الأمين.",
+        "end_time": 19.098,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 24148616,
+        "start_time": 1.19,
+        "url": "https://faqieh.com/ar/media/889796?t=1.19"
+      },
+      {
+        "content": "وعلى آله وصحبه ومن دعا بدعوته واهتدى بهديه وسنّ بسنته إلى يوم الدين وبعد فيقول الله سبحانه وتعالى في كتابه الكريم",
+        "end_time": 35.834,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 24148617,
+        "start_time": 19.718,
+        "url": "https://faqieh.com/ar/media/889796?t=19.718"
+      },
+      {
+        "content": "فاذكروني أذكركم واشكروا لي ولا تكفرون فسبحان الله والحمد لله ولا إله إلا الله والله أكبر ولا حول ولا قوة إلا بالله.",
+        "end_time": 53.754,
+        "formatted_timestamp": "0:36",
+        "highlighted_content": null,
+        "id": 24148618,
+        "start_time": 36.646,
+        "url": "https://faqieh.com/ar/media/889796?t=36.646"
+      },
+      {
+        "content": "\"وكذا فإن الله يقول: إن الله وملائكته يصلون على النبي \"يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا\"",
+        "end_time": 69.018,
+        "formatted_timestamp": "0:54",
+        "highlighted_content": null,
+        "id": 24148619,
+        "start_time": 54.854,
+        "url": "https://faqieh.com/ar/media/889796?t=54.854"
+      },
+      {
+        "content": "اللهم صل على محمد وعلى آل محمد كما صليت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد",
+        "end_time": 81.338,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 24148620,
+        "start_time": 69.254,
+        "url": "https://faqieh.com/ar/media/889796?t=69.254"
+      },
+      {
+        "content": "اللهم بارك على محمد وعلى آل محمد كما باركت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد الشكر بعد شكر الله تعالى",
+        "end_time": 98.32,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 24148621,
+        "start_time": 81.702,
+        "url": "https://faqieh.com/ar/media/889796?t=81.702"
+      },
+      {
+        "content": "موصول للإخوة والأخوات المتابعين والمتابعات وفقهم الله لكل خير وكذا فإنه موصول لإخواننا الذين يبذلون معنا جهدا لإخراج المجلس لإخوانهم سلمهم الله.",
+        "end_time": 116.826,
+        "formatted_timestamp": "1:38",
+        "highlighted_content": null,
+        "id": 24148622,
+        "start_time": 98.32,
+        "url": "https://faqieh.com/ar/media/889796?t=98.32"
+      },
+      {
+        "content": "أستعين بالله على هذا الدرس من دروس فقه الأخلاق وقد سبق البيان عن أن الأخلاق الحسان تنال بسؤال الله إياها وبتوفيق الله لها وذلك",
+        "end_time": 136.698,
+        "formatted_timestamp": "1:56",
+        "highlighted_content": null,
+        "id": 24148623,
+        "start_time": 116.998,
+        "url": "https://faqieh.com/ar/media/889796?t=116.998"
+      },
+      {
+        "content": "لأن الذي يهدي لأحسن الأخلاق والأقوال والأعمال هو الله سبحانه وتعالى، والذي يصرف عنا سيئها هو الله سبحانه وتعالى.",
+        "end_time": 151.546,
+        "formatted_timestamp": "2:17",
+        "highlighted_content": null,
+        "id": 24148624,
+        "start_time": 137.222,
+        "url": "https://faqieh.com/ar/media/889796?t=137.222"
+      },
+      {
+        "content": "ولذا كان من دعاء رسول الله صلى الله عليه وسلم اهدني لأحسن الأخلاق والأقوال والأعمال لا يهدي لأحسنها إلا أنت واصرف عني سيئها لا يصرف عني سيئها إلا أنت.",
+        "end_time": 171.706,
+        "formatted_timestamp": "2:32",
+        "highlighted_content": null,
+        "id": 24148625,
+        "start_time": 152.07,
+        "url": "https://faqieh.com/ar/media/889796?t=152.07"
+      },
+      {
+        "content": "والله يقول في الكتاب العزيز: \"ولكن الله يزكي من يشاء، فأول سبب للحصول على مكارم الأخلاق سؤال الله إياها وتوفيق الله لها، ثم \"",
+        "end_time": 192.122,
+        "formatted_timestamp": "2:52",
+        "highlighted_content": null,
+        "id": 24148626,
+        "start_time": 172.23,
+        "url": "https://faqieh.com/ar/media/889796?t=172.23"
+      },
+      {
+        "content": "النظر في كتاب الله عز وجل وفي سنة رسول الله صلى الله عليه وسلم، فهما مصدر كل خلق كريم.",
+        "end_time": 205.402,
+        "formatted_timestamp": "3:12",
+        "highlighted_content": null,
+        "id": 24148627,
+        "start_time": 192.486,
+        "url": "https://faqieh.com/ar/media/889796?t=192.486"
+      },
+      {
+        "content": "وصدق الله إذ قال إن هذا القرآن يهدي للتي أقوم",
+        "end_time": 213.05,
+        "formatted_timestamp": "3:26",
+        "highlighted_content": null,
+        "id": 24148628,
+        "start_time": 206.63,
+        "url": "https://faqieh.com/ar/media/889796?t=206.63"
+      },
+      {
+        "content": "وكذا تنال الأخلاق الحسان بمصادقة الصالحين من ذوي الأخلاق الحسان، فالجليس الصالح كحامل المسك، إما أن يحزيك وإما أن تبتاع منه وإما أن تجد منه ريحا طيبة.",
+        "end_time": 234.362,
+        "formatted_timestamp": "3:34",
+        "highlighted_content": null,
+        "id": 24148629,
+        "start_time": 214.79,
+        "url": "https://faqieh.com/ar/media/889796?t=214.79"
+      },
+      {
+        "content": "ثم تنال الأخلاق الحسان بالتدرب عليها فمن يتصبر يصبره الله ومن يستغني يغنيه الله ومن يستعف يعفه الله.",
+        "end_time": 250.074,
+        "formatted_timestamp": "3:55",
+        "highlighted_content": null,
+        "id": 24148630,
+        "start_time": 235.014,
+        "url": "https://faqieh.com/ar/media/889796?t=235.014"
+      },
+      {
+        "content": "أقول مستعنا بالله عز وجل موضوعنا في هذه الليلة إن شاء الله عن القلق، القلق هو الانزعاج والاضطراب والخوف، الخوف المفرط.",
+        "end_time": 269.146,
+        "formatted_timestamp": "4:10",
+        "highlighted_content": null,
+        "id": 24148631,
+        "start_time": 250.886,
+        "url": "https://faqieh.com/ar/media/889796?t=250.886"
+      },
+      {
+        "content": "القلق والإنزعاج والاضطراب والخوف كما يقولون من المستقبل من شيء آتي في المستقبل فهذا عن القلق وضد الطما...",
+        "end_time": 288.602,
+        "formatted_timestamp": "4:30",
+        "highlighted_content": null,
+        "id": 24148632,
+        "start_time": 270.214,
+        "url": "https://faqieh.com/ar/media/889796?t=270.214"
+      },
+      {
+        "content": "في مقابله من ناحية الخير الطمأنينة، فالقلق ينافي الطمأنينة والطمأنينة تنافي القلق، هذا القلق قد يكون مرضا عضويا بدون.",
+        "end_time": 308.186,
+        "formatted_timestamp": "4:49",
+        "highlighted_content": null,
+        "id": 24148633,
+        "start_time": 289.446,
+        "url": "https://faqieh.com/ar/media/889796?t=289.446"
+      },
+      {
+        "content": "أشياء تدعو إليه، شغف به مرض يجعله قلقا. يجعله قلقا.",
+        "end_time": 316.666,
+        "formatted_timestamp": "5:08",
+        "highlighted_content": null,
+        "id": 24148634,
+        "start_time": 308.518,
+        "url": "https://faqieh.com/ar/media/889796?t=308.518"
+      },
+      {
+        "content": "لا يستطيع أن ينام، لا يستطيع أن تستقر نفسه، هناك قلق مرضي، وهذا علاجه أن تسأل الله أن يكشف عنك هذا المرض، ثم أيضا،",
+        "end_time": 332.73,
+        "formatted_timestamp": "5:17",
+        "highlighted_content": null,
+        "id": 24148635,
+        "start_time": 317.19,
+        "url": "https://faqieh.com/ar/media/889796?t=317.19"
+      },
+      {
+        "content": "تسأل أهل الذكر في هذا الباب، لقول الله سبحانه، فاسألوا أهل الذكر إن كنتم لا تعلمون، فكان قلقا.",
+        "end_time": 350.97,
+        "formatted_timestamp": "5:33",
+        "highlighted_content": null,
+        "id": 24148636,
+        "start_time": 333.446,
+        "url": "https://faqieh.com/ar/media/889796?t=333.446"
+      },
+      {
+        "content": "مصدره مرض في الجسم يسأل عنه الأطباء مع دعاء الله بصرفه فقد قال القليل وإذا مرضت فهو يشفيني وهناك قلق مسبب له أسباب فحتى يزول هذا القلق عنا.",
+        "end_time": 370.426,
+        "formatted_timestamp": "5:51",
+        "highlighted_content": null,
+        "id": 24148637,
+        "start_time": 351.59,
+        "url": "https://faqieh.com/ar/media/889796?t=351.59"
+      },
+      {
+        "content": "علينا بإزالة أسبابه... علينا بإزالة أسبابه كي يزال القلق. ولن تزال هذه الأسباب إلا بتوفيق من الله سبحانه وتعالى ولكنها سبل نلتمسها من باب الأخذ بالأسباب... من باب الأخذ بالأسباب.",
+        "end_time": 399.226,
+        "formatted_timestamp": "6:10",
+        "highlighted_content": null,
+        "id": 24148638,
+        "start_time": 370.758,
+        "url": "https://faqieh.com/ar/media/889796?t=370.758"
+      },
+      {
+        "content": "قد يكون هناك قلق من عدو يتربص بنا قد يكون هناك قلق نتيجة اختبار نتيجة اختبار وانت تنتظر النتيجة وقلق قد يكون القلق من اجل نتيجة تحاليل انت تنتظر",
+        "end_time": 419.536,
+        "formatted_timestamp": "6:39",
+        "highlighted_content": null,
+        "id": 24148639,
+        "start_time": 399.782,
+        "url": "https://faqieh.com/ar/media/889796?t=399.782"
+      },
+      {
+        "content": "تنتظرها تحاليل أخذت منك للاختبار هل بك مرض معين أو ليس بك مرض معين فتقلق فتقلق قد يكون القلق سببه ظلم أنت اقترفته وأنت قلق وخائف",
+        "end_time": 439.056,
+        "formatted_timestamp": "6:59",
+        "highlighted_content": null,
+        "id": 24148640,
+        "start_time": 419.536,
+        "url": "https://faqieh.com/ar/media/889796?t=419.536"
+      },
+      {
+        "content": "من المظلومين أن ينتقموا منك أو خائف من الفضيحة أن تحل بك، خائف من الفضيحة أن تحل بك، فالقلق له أسباب متعددة.",
+        "end_time": 455.226,
+        "formatted_timestamp": "7:19",
+        "highlighted_content": null,
+        "id": 24148641,
+        "start_time": 439.056,
+        "url": "https://faqieh.com/ar/media/889796?t=439.056"
+      },
+      {
+        "content": "للقلق أسباب متعددة فإذا علمنا سبب القلق عن القلق المسبب وإلا فهناك قلق نشأ عن مرض وكما أسلفت فهذا يرجع فيه",
+        "end_time": 470.234,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 24148642,
+        "start_time": 455.686,
+        "url": "https://faqieh.com/ar/media/889796?t=455.686"
+      },
+      {
+        "content": "القلق ينشأ عن خوف من عدو، فهذا الخوف من عدو لمجابهة العدو أمور أولا، وأعظمها.",
+        "end_time": 489.466,
+        "formatted_timestamp": "7:50",
+        "highlighted_content": null,
+        "id": 24148643,
+        "start_time": 470.374,
+        "url": "https://faqieh.com/ar/media/889796?t=470.374"
+      },
+      {
+        "content": "حسن الاستعانة بالله والإكثار من قول حسبي الله ونعم الوكيل وأخذ الحذر فقد قال الله سبحانه \"الذين قال لهم الناس إن الناس قد جمعوا لكم فاخشوهم",
+        "end_time": 508.602,
+        "formatted_timestamp": "8:10",
+        "highlighted_content": null,
+        "id": 24148644,
+        "start_time": 490.278,
+        "url": "https://faqieh.com/ar/media/889796?t=490.278"
+      },
+      {
+        "content": "فزادهم إيمانا وقالوا حسبنا الله ونعم الوكيل فانقلبوا بنعمة من الله وفضل لم يمسسهم سوء واتبعوا رضوان الله والله ذو فضل عظيم",
+        "end_time": 525.754,
+        "formatted_timestamp": "8:28",
+        "highlighted_content": null,
+        "id": 24148645,
+        "start_time": 508.966,
+        "url": "https://faqieh.com/ar/media/889796?t=508.966"
+      },
+      {
+        "content": "فانقلبوا بنعمة من الله وفضل لم يمسسهم سوء واتبعوا رضوان الله والله ذو فضل عظيم. فقول حسبنا الله ونعم الوكيل",
+        "end_time": 542.938,
+        "formatted_timestamp": "8:46",
+        "highlighted_content": null,
+        "id": 24148646,
+        "start_time": 526.822,
+        "url": "https://faqieh.com/ar/media/889796?t=526.822"
+      },
+      {
+        "content": "والثقة في الله من أسباب إزالة الخوف من عدو يتربص بنا، وكذلك أخذ الحذر لقول الله تعالى: «يَا أَيُّهَا الَّذِينَ آمَنُوا خُذُوا حِذْرَكُمْ».",
+        "end_time": 560.73,
+        "formatted_timestamp": "9:03",
+        "highlighted_content": null,
+        "id": 24148647,
+        "start_time": 543.238,
+        "url": "https://faqieh.com/ar/media/889796?t=543.238"
+      },
+      {
+        "content": "\"يا أيها الذين آمنوا خذوا حذركم\" فهذا من أسباب إزالة القلق، إذا نزلت منزلا وأنت خائف من هذا المنزل،",
+        "end_time": 574.586,
+        "formatted_timestamp": "9:21",
+        "highlighted_content": null,
+        "id": 24148648,
+        "start_time": 561.542,
+        "url": "https://faqieh.com/ar/media/889796?t=561.542"
+      },
+      {
+        "content": "أكنت واثقا في كلام رسول الله صلى الله عليه وسلم؟ فقل: أعوذ بكلمات الله التامات من شر ما خلق، فالرسول يقول:",
+        "end_time": 590.362,
+        "formatted_timestamp": "9:34",
+        "highlighted_content": null,
+        "id": 24148649,
+        "start_time": 574.95,
+        "url": "https://faqieh.com/ar/media/889796?t=574.95"
+      },
+      {
+        "content": "من نزل منزلا فقال: أعوذ بكلمات الله التامات من شر ما خلق، لم يضره شيء حتى يرتحل من منزله ذلك، حتى يرتحل من منزله ذلك، قد يكون القلق",
+        "end_time": 609.402,
+        "formatted_timestamp": "9:50",
+        "highlighted_content": null,
+        "id": 24148650,
+        "start_time": 590.95,
+        "url": "https://faqieh.com/ar/media/889796?t=590.95"
+      },
+      {
+        "content": "لوجودك في بلدة من البلاد وخائف من حكامها أو خائف من الشرطة فيها أو خائف من غير ذلك فعلاج ذلك ترك هذه البلاد والانتقال إلى بلدة الأمن فيها أوسع وأطيب.",
+        "end_time": 628.474,
+        "formatted_timestamp": "10:09",
+        "highlighted_content": null,
+        "id": 24148651,
+        "start_time": 609.67,
+        "url": "https://faqieh.com/ar/media/889796?t=609.67"
+      },
+      {
+        "content": "وقد هاجر الرسول صلى الله عليه وسلم من مكة إلى المدينة وهاجر أصحابه إلى الحبشة وقد قال الله سبحانه وتعالى \"ومن يهاجر في سبيل الله يجد في الأرض",
+        "end_time": 648.624,
+        "formatted_timestamp": "10:28",
+        "highlighted_content": null,
+        "id": 24148652,
+        "start_time": 628.87,
+        "url": "https://faqieh.com/ar/media/889796?t=628.87"
+      },
+      {
+        "content": "\"يجد في الأرض مراغما كثيرا وسعة\" وما معنى قوله \"يجد في الأرض مراغما كثيرا وسعة\" مراغما مكانا ترغم فيه أنوف الأعداء.",
+        "end_time": 666.106,
+        "formatted_timestamp": "10:48",
+        "highlighted_content": null,
+        "id": 24148653,
+        "start_time": 648.624,
+        "url": "https://faqieh.com/ar/media/889796?t=648.624"
+      },
+      {
+        "content": "لم يستطيعوا، لا يستطيعون إلحاق الضرر بك مع حرصهم على قتلك، لكن خلاص فلت منهم، لا يستطيعون إلحاق الضرر بك فترغم.",
+        "end_time": 685.402,
+        "formatted_timestamp": "11:06",
+        "highlighted_content": null,
+        "id": 24148654,
+        "start_time": 666.502,
+        "url": "https://faqieh.com/ar/media/889796?t=666.502"
+      },
+      {
+        "content": "أنوفهم، كما قال الشاعر يصف أو يقول ناقته يخاطب فرسه: عدس ما لعبادي عليك اليوم،",
+        "end_time": 703.232,
+        "formatted_timestamp": "11:25",
+        "highlighted_content": null,
+        "id": 24148655,
+        "start_time": 685.542,
+        "url": "https://faqieh.com/ar/media/889796?t=685.542"
+      },
+      {
+        "content": "\"إمارة وأنت تحملون تحملين طليق يعني أنت خلاص خرجت من إمرة عباد وأنت اليوم في\"",
+        "end_time": 713.21,
+        "formatted_timestamp": "11:43",
+        "highlighted_content": null,
+        "id": 24148656,
+        "start_time": 703.232,
+        "url": "https://faqieh.com/ar/media/889796?t=703.232"
+      },
+      {
+        "content": "مكان خلاص كأنه أطلق سراحه ببعده عن البلدة وقوله كما أسلفت ومن يهاجر في سبيل الله يجد في الأرض مراغما كثيرا وسعة أي يجد أماكن يرغم فيها",
+        "end_time": 731.354,
+        "formatted_timestamp": "11:53",
+        "highlighted_content": null,
+        "id": 24148657,
+        "start_time": 713.222,
+        "url": "https://faqieh.com/ar/media/889796?t=713.222"
+      },
+      {
+        "content": "أعداءه الذين لم يستطيعوا ولن يستطيعوا إلحاق الضرر به، إلحاق الضرر به، هناك مزيلات عامة للقلق.",
+        "end_time": 748.666,
+        "formatted_timestamp": "12:11",
+        "highlighted_content": null,
+        "id": 24148658,
+        "start_time": 731.494,
+        "url": "https://faqieh.com/ar/media/889796?t=731.494"
+      },
+      {
+        "content": "كالإكثار من ذكر الله عز وجل، خاصة تلك الأذكار الواردة عن رسول الله في مثل ذي المواطن، أعوذ بكلمات الله التامات من شر ما خلق، اللهم اكفنهم بما شئت.",
+        "end_time": 766.96,
+        "formatted_timestamp": "12:29",
+        "highlighted_content": null,
+        "id": 24148659,
+        "start_time": 749.51,
+        "url": "https://faqieh.com/ar/media/889796?t=749.51"
+      },
+      {
+        "content": "اللهم اكفنيهم بما شئت بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم حسبنا الله ونعم الوكيل إلى غير ذلك من الأذكار الموظفة التي وردت عن رسول الله عليه الصلاة والسلام في أوقات القلق ف-",
+        "end_time": 789.68,
+        "formatted_timestamp": "12:46",
+        "highlighted_content": null,
+        "id": 24148660,
+        "start_time": 766.96,
+        "url": "https://faqieh.com/ar/media/889796?t=766.96"
+      },
+      {
+        "content": "هناك علاجات عامة للقلق ألا وهي الإكثار من ذكر الله وخاصة تلك الأذكار الموظفة التي تتعلق بالمكان الذي أنت فيه، فهذه الأذكار الموظفة إذا استعملت القلب يطمئن وقد قال تعالى",
+        "end_time": 809.52,
+        "formatted_timestamp": "13:09",
+        "highlighted_content": null,
+        "id": 24148661,
+        "start_time": 789.68,
+        "url": "https://faqieh.com/ar/media/889796?t=789.68"
+      },
+      {
+        "content": "\"الَّذِينَ آمَنُوا وَتَطْمِئِنُّ قُلُوبُهُمْ بِذِكْرِ اللَّهِ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ\"",
+        "end_time": 819.152,
+        "formatted_timestamp": "13:29",
+        "highlighted_content": null,
+        "id": 24148662,
+        "start_time": 809.52,
+        "url": "https://faqieh.com/ar/media/889796?t=809.52"
+      },
+      {
+        "content": "قد تكون خائفا من السحرة، فإذا قرأت المعوذات على نفسك مع سورة الإخلاص ورقيت نفسك أذهب الله عنك الخوف وأورثك الطمأنينة.",
+        "end_time": 834.298,
+        "formatted_timestamp": "13:39",
+        "highlighted_content": null,
+        "id": 24148663,
+        "start_time": 819.152,
+        "url": "https://faqieh.com/ar/media/889796?t=819.152"
+      },
+      {
+        "content": "على قدر ثقتك في الله سبحانه وتعالى، فهذه علاجات عامة، حسن التوكل على الله، ومن يتوكل على الله فهو حسبه أي كافيه.",
+        "end_time": 850.426,
+        "formatted_timestamp": "13:54",
+        "highlighted_content": null,
+        "id": 24148664,
+        "start_time": 834.406,
+        "url": "https://faqieh.com/ar/media/889796?t=834.406"
+      },
+      {
+        "content": "ونحوه من يتقي الله يجعل له مخرجا ويرزقه من حيث لا يحتسب تقوى الله وحسن التوكل عليه وكذلك الاكثار من ذكره الاكثار من ذكره لقوله تعالى الذين امنوا وتطمئن قلوبهم بذكر",
+        "end_time": 870.48,
+        "formatted_timestamp": "14:10",
+        "highlighted_content": null,
+        "id": 24148665,
+        "start_time": 850.726,
+        "url": "https://faqieh.com/ar/media/889796?t=850.726"
+      },
+      {
+        "content": "إِلاَّ أَلاّ بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ (1) إذا كان المحل القلق خوف من العدو، إذا رأيت رؤيا أقلقتك وأفزعتك، أرشدنا النبي عليه الصلاة والسلام إلى خمسة أمور،",
+        "end_time": 894.362,
+        "formatted_timestamp": "14:30",
+        "highlighted_content": null,
+        "id": 24148666,
+        "start_time": 870.48,
+        "url": "https://faqieh.com/ar/media/889796?t=870.48"
+      },
+      {
+        "content": "أولا تتعوذ بالله من شرها تدفل عن يسارك ثلاثا تتحول عن جنبك الذي كنت عليه إذا كانت مفزعة قل فصلي ركعتين خامسا لا تحدث بها أحدا مهما كانت مقلقة فأنت إذا فعلت ذلك ...",
+        "end_time": 921.68,
+        "formatted_timestamp": "14:57",
+        "highlighted_content": null,
+        "id": 24148667,
+        "start_time": 897.062,
+        "url": "https://faqieh.com/ar/media/889796?t=897.062"
+      },
+      {
+        "content": "داب عنك بإذن الله القلق، أتعوذ بالله من شرها، تدخل عن يسارك ثلاثا، تتحول عن جنبك الذي كنت عليه، كانت مفزعة، إذا كانت مفزعة فقم فصلي ركعتين ولا تحدث بها أحدا، قال أبو قتادة",
+        "end_time": 941.2,
+        "formatted_timestamp": "15:21",
+        "highlighted_content": null,
+        "id": 24148668,
+        "start_time": 921.68,
+        "url": "https://faqieh.com/ar/media/889796?t=921.68"
+      },
+      {
+        "content": "الحارث بن لبعير رضي الله عنه كنت أرى الرؤيا أثقل علي من الجبل فلما سمعت حديث رسول الله صلى الله عليه وسلم سري عني",
+        "end_time": 961.008,
+        "formatted_timestamp": "15:41",
+        "highlighted_content": null,
+        "id": 24148669,
+        "start_time": 941.2,
+        "url": "https://faqieh.com/ar/media/889796?t=941.2"
+      },
+      {
+        "content": "\"سري عني، فعلى حسب الواقعة تختار الأذكار المناسبة والصلاة كذلك\"",
+        "end_time": 972.144,
+        "formatted_timestamp": "16:01",
+        "highlighted_content": null,
+        "id": 24148670,
+        "start_time": 961.008,
+        "url": "https://faqieh.com/ar/media/889796?t=961.008"
+      },
+      {
+        "content": "قلق على زوجتك، قلق على أهل بيتك. قال الله تعالى: يا أيها الذين آمنوا استعينوا بالصبر والصلاة، يا أيها الذين آمنوا استعينوا بالصبر والصلاة، الله مع الصابرين.",
+        "end_time": 987.674,
+        "formatted_timestamp": "16:12",
+        "highlighted_content": null,
+        "id": 24148671,
+        "start_time": 972.144,
+        "url": "https://faqieh.com/ar/media/889796?t=972.144"
+      },
+      {
+        "content": "فالاستعانة بالصبر مع الصلاة من أسباب ذهاب القلق، وقد قال تعالى: «إن الإنسان خلق هلوعا إذا مسه الشر جزوعا وإذا مسه الخير منوعا إلا المصلين الذين هم على صلاتهم دائمون».",
+        "end_time": 1012.922,
+        "formatted_timestamp": "16:28",
+        "highlighted_content": null,
+        "id": 24148672,
+        "start_time": 988.582,
+        "url": "https://faqieh.com/ar/media/889796?t=988.582"
+      },
+      {
+        "content": "فالصلاة تجعل الشخص أكثر استقرارًا وأكثر هدوءًا، فلذلك إبراهيم الخليل -عليه السلام- لما أُدخلت سارة على الجبار، قام يدعو ربه،",
+        "end_time": 1030.842,
+        "formatted_timestamp": "16:53",
+        "highlighted_content": null,
+        "id": 24148673,
+        "start_time": 1013.382,
+        "url": "https://faqieh.com/ar/media/889796?t=1013.382"
+      },
+      {
+        "content": "قام يدعو ربه يصلي ويدعو الله عز وجل فخرجت بفضل من الله وقد أخدمت هاجر فقالت لزوجها إبراهيم أما شعرت",
+        "end_time": 1047.354,
+        "formatted_timestamp": "17:11",
+        "highlighted_content": null,
+        "id": 24148674,
+        "start_time": 1031.622,
+        "url": "https://faqieh.com/ar/media/889796?t=1031.622"
+      },
+      {
+        "content": "أن الله عز وجل كفى يد الكافر وأخدم وليدة يعني أعطاني جارية تخدمني كل هذا من أسبابه دعاء الله سبحانه وصلاة إبراهيم صلى الله عليه وسلم",
+        "end_time": 1067.584,
+        "formatted_timestamp": "17:27",
+        "highlighted_content": null,
+        "id": 24148675,
+        "start_time": 1047.846,
+        "url": "https://faqieh.com/ar/media/889796?t=1047.846"
+      },
+      {
+        "content": "ذكر الله وحسن التوكل عليه والصبر والصلاة سبب في إزالة هذا القلق. أيضا من أسباب القلق ظلم العباد، ولذلك تجد القاتل",
+        "end_time": 1086.938,
+        "formatted_timestamp": "17:47",
+        "highlighted_content": null,
+        "id": 24148676,
+        "start_time": 1067.584,
+        "url": "https://faqieh.com/ar/media/889796?t=1067.584"
+      },
+      {
+        "content": "دوما مضطرب خائف خائف من العواقب وإذا كان الكليم موسى عليه الصلاة والسلام قال لما قتل نفسا لم يؤمر بقتلها قال ربي سبحانه فخرج منها خائفا يترقب",
+        "end_time": 1111.93,
+        "formatted_timestamp": "18:07",
+        "highlighted_content": null,
+        "id": 24148677,
+        "start_time": 1087.206,
+        "url": "https://faqieh.com/ar/media/889796?t=1087.206"
+      },
+      {
+        "content": "\"خائفا يترقب فترى القاتل دوما خائف، القاتل ظلما دوما أو القاتل خائف على الدوام، خائف من عدوه، والغادر خائف من عدوه\".",
+        "end_time": 1128.154,
+        "formatted_timestamp": "18:32",
+        "highlighted_content": null,
+        "id": 24148678,
+        "start_time": 1112.454,
+        "url": "https://faqieh.com/ar/media/889796?t=1112.454"
+      },
+      {
+        "content": "الغادر خايف من عدوه فالزم الاستغفار إذا كان صدر منك أمر تخشى من عاقبة سيئة له فأكثر من الاستغفار وإن استطعت أن ترد المظلمة إلى أهلها فهذا شيء حتمي",
+        "end_time": 1148.24,
+        "formatted_timestamp": "18:48",
+        "highlighted_content": null,
+        "id": 24148679,
+        "start_time": 1128.486,
+        "url": "https://faqieh.com/ar/media/889796?t=1128.486"
+      },
+      {
+        "content": "حسن جدا أن ترد المظلمة إلى أهلها شيء حسن أن ترد المظلمة إلى أهلها فهذه نعمة من الله عليك وتجعلك دائما وأبدا",
+        "end_time": 1167.546,
+        "formatted_timestamp": "19:08",
+        "highlighted_content": null,
+        "id": 24148680,
+        "start_time": 1148.24,
+        "url": "https://faqieh.com/ar/media/889796?t=1148.24"
+      },
+      {
+        "content": "\"مطمئناً، ألزم الصدق في حديثك، فإن النبي قال: الصدق طمأنينة، والكذب ريبة، وكذلك...\"",
+        "end_time": 1182.362,
+        "formatted_timestamp": "19:28",
+        "highlighted_content": null,
+        "id": 24148681,
+        "start_time": 1168.07,
+        "url": "https://faqieh.com/ar/media/889796?t=1168.07"
+      },
+      {
+        "content": "لا تفعل الأشياء التي تجلب لك الاعتذارات بعد ذلك، فقد قال النبي عليه الصلاة والسلام وورد في الأثر: إياك وما يعتذر منه.",
+        "end_time": 1196.954,
+        "formatted_timestamp": "19:43",
+        "highlighted_content": null,
+        "id": 24148682,
+        "start_time": 1183.142,
+        "url": "https://faqieh.com/ar/media/889796?t=1183.142"
+      },
+      {
+        "content": "من الأسباب المزيلة للقلق طالب دخل في الامتحان أو مريض أرسل عينات من دمه لكي تحلل ومنتظر وقلق، قلق من النتائج.",
+        "end_time": 1215.866,
+        "formatted_timestamp": "19:57",
+        "highlighted_content": null,
+        "id": 24148683,
+        "start_time": 1197.414,
+        "url": "https://faqieh.com/ar/media/889796?t=1197.414"
+      },
+      {
+        "content": "فعليه أو شخص له شخص غائب وقلق عليه هل يصل سالما أم لا؟ علاج كل هذه الأشياء الإيمان بالقدر لن يصيبنا.",
+        "end_time": 1232.218,
+        "formatted_timestamp": "20:16",
+        "highlighted_content": null,
+        "id": 24148684,
+        "start_time": 1216.006,
+        "url": "https://faqieh.com/ar/media/889796?t=1216.006"
+      },
+      {
+        "content": "إلا ما كتب الله لنا، فأنت قلقت أو لم تقلق أمر الله نافذ، فعليك حينئذ أن تؤمن بقدر الله سبحانه وتعالى، فقد قال تعالى: \"ما أصاب من مصيبة إلا بإذن الله \"",
+        "end_time": 1252.538,
+        "formatted_timestamp": "20:32",
+        "highlighted_content": null,
+        "id": 24148685,
+        "start_time": 1232.55,
+        "url": "https://faqieh.com/ar/media/889796?t=1232.55"
+      },
+      {
+        "content": "\"ومن يؤمن بالله يهدي قلبه\". أي من يؤمن بأن الأمور قدرها الله يهدي الله سبحانه وتعالى قلبه. يهدي الله قلبه. هذه بعض الأمور التي...",
+        "end_time": 1268.954,
+        "formatted_timestamp": "20:52",
+        "highlighted_content": null,
+        "id": 24148686,
+        "start_time": 1252.646,
+        "url": "https://faqieh.com/ar/media/889796?t=1252.646"
+      },
+      {
+        "content": "تتسبب في إزالة القلق عن الشخص الإكثار من ذكر الله وخاصة الأذكار الموظفة التي تقال في مواطن معينة وكذلك الصلاة استعين بالصبر والصلاة وكذلك تقوى الله سبحانه وحسن التوكل.",
+        "end_time": 1289.296,
+        "formatted_timestamp": "21:09",
+        "highlighted_content": null,
+        "id": 24148687,
+        "start_time": 1269.542,
+        "url": "https://faqieh.com/ar/media/889796?t=1269.542"
+      },
+      {
+        "content": "عليه فمن يتق الله يجعل له مخرجا ويرزقه من حيث لا يحتسب",
+        "end_time": 1295.93,
+        "formatted_timestamp": "21:29",
+        "highlighted_content": null,
+        "id": 24148688,
+        "start_time": 1289.296,
+        "url": "https://faqieh.com/ar/media/889796?t=1289.296"
+      },
+      {
+        "content": "\"من يتوكل على الله فهو حاسبه وإن فهو كافي، والخروج من المكان الذي تخشى منه على نفسك، والاستغفار من الذنوب التي قد توقعك في الابتلاء، عياذا بالله من ذلك\"",
+        "end_time": 1312.346,
+        "formatted_timestamp": "21:36",
+        "highlighted_content": null,
+        "id": 24148689,
+        "start_time": 1296.838,
+        "url": "https://faqieh.com/ar/media/889796?t=1296.838"
+      },
+      {
+        "content": "لأن المسرفين دوما في قلق، قال تعالى: يحذر المنافقون أن تنزل عليهم سورة تنبئهم بما في قلوبهم.",
+        "end_time": 1325.082,
+        "formatted_timestamp": "21:52",
+        "highlighted_content": null,
+        "id": 24148690,
+        "start_time": 1312.902,
+        "url": "https://faqieh.com/ar/media/889796?t=1312.902"
+      },
+      {
+        "content": "الذي يرتكب الفواحش يخشى أن حتى المرأة التي زنى بها ممكن هي التي تفضحه فلذلك على المسلم أن يبتعد عن كل هذه القاذورات",
+        "end_time": 1337.722,
+        "formatted_timestamp": "22:05",
+        "highlighted_content": null,
+        "id": 24148691,
+        "start_time": 1325.862,
+        "url": "https://faqieh.com/ar/media/889796?t=1325.862"
+      },
+      {
+        "content": "التي تسبب له قلقا عظيما. وأعظم القلق قلق على الشخص في آخرته. الشخص يقلق على نفسه في الآخرة. فعليه إذا بعمل الصالحات.",
+        "end_time": 1355.546,
+        "formatted_timestamp": "22:17",
+        "highlighted_content": null,
+        "id": 24148692,
+        "start_time": 1337.798,
+        "url": "https://faqieh.com/ar/media/889796?t=1337.798"
+      },
+      {
+        "content": "حتى يطمئن في آخرته ولقد قال تعالى: اتقوا الله ولتنظر نفس ما قدمت لغد واتقوا الله.",
+        "end_time": 1365.85,
+        "formatted_timestamp": "22:36",
+        "highlighted_content": null,
+        "id": 24148693,
+        "start_time": 1356.614,
+        "url": "https://faqieh.com/ar/media/889796?t=1356.614"
+      },
+      {
+        "content": "هذا الشخص لا يستطيع دفع القلق النفسي إلا بالإكثار من ذكر الله؟ على أية حال فإذا كان قلقا على شيء مشروع قلقه يثاب عليه قال قلقه يثاب عليه لقول النبي عليه الصلاة والسلام",
+        "end_time": 1383.994,
+        "formatted_timestamp": "22:46",
+        "highlighted_content": null,
+        "id": 24148694,
+        "start_time": 1366.278,
+        "url": "https://faqieh.com/ar/media/889796?t=1366.278"
+      },
+      {
+        "content": "\"ما يصيب المؤمن من نصب ولا وصب ولا هم ولا حزن حتى الشوكة يشاكوها إلا كان له بذلك أجر، إلا كان له بذلك أجر\"",
+        "end_time": 1402.138,
+        "formatted_timestamp": "23:04",
+        "highlighted_content": null,
+        "id": 24148695,
+        "start_time": 1384.486,
+        "url": "https://faqieh.com/ar/media/889796?t=1384.486"
+      },
+      {
+        "content": "في إخوان المؤمن يكون مطمئنا ويحرص على طمأنينة إخوانه ويحرص على إزالة الكرب عن إخوانه وإزالة القلق عن إخوانه سمع صوت فزع في المدينة",
+        "end_time": 1422.17,
+        "formatted_timestamp": "23:22",
+        "highlighted_content": null,
+        "id": 24148696,
+        "start_time": 1402.534,
+        "url": "https://faqieh.com/ar/media/889796?t=1402.534"
+      },
+      {
+        "content": "فامتطى الرسول عليه الصلاة والسلام فرسا لأبي طلحة، فرس ليس عليه سراج، وانطلق صوب الصوت قبل الناس، فرجع إليهم وقال:",
+        "end_time": 1441.466,
+        "formatted_timestamp": "23:42",
+        "highlighted_content": null,
+        "id": 24148697,
+        "start_time": 1422.982,
+        "url": "https://faqieh.com/ar/media/889796?t=1422.982"
+      },
+      {
+        "content": "\"ما وجدنا شيئا وإن وجدناه لبحرا\" أي وجدنا الفرس سريع-سريعا جدا.",
+        "end_time": 1450.01,
+        "formatted_timestamp": "24:02",
+        "highlighted_content": null,
+        "id": 24148698,
+        "start_time": 1442.054,
+        "url": "https://faqieh.com/ar/media/889796?t=1442.054"
+      },
+      {
+        "content": "فهكذا قال الرسول صلى الله عليه وسلم، فالحاصل من ذلك أنك تسعى أيضا لكشف الكربات عن إخوانك، وهذا فضله عائد عليك.",
+        "end_time": 1467.866,
+        "formatted_timestamp": "24:10",
+        "highlighted_content": null,
+        "id": 24148699,
+        "start_time": 1450.502,
+        "url": "https://faqieh.com/ar/media/889796?t=1450.502"
+      },
+      {
+        "content": "فضله عائد عليك، في قول النبي صلى الله عليه وسلم",
+        "end_time": 1475.994,
+        "formatted_timestamp": "24:28",
+        "highlighted_content": null,
+        "id": 24148700,
+        "start_time": 1468.614,
+        "url": "https://faqieh.com/ar/media/889796?t=1468.614"
+      },
+      {
+        "content": "من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة نفس الله عنه كربة من كرب يوم القيامة أيها الأخوة علينا أن نستعيذ بالله من الهم والحزن فأرجو ملخصا للقول",
+        "end_time": 1496.112,
+        "formatted_timestamp": "24:36",
+        "highlighted_content": null,
+        "id": 24148701,
+        "start_time": 1476.358,
+        "url": "https://faqieh.com/ar/media/889796?t=1476.358"
+      },
+      {
+        "content": "قول القلق منه قلق مرضي وهذا يسال ربي الشفاء منه ثم يعرض صاحبه على الاطباء من باب الاخذ بالاسباب ولامر الله تعالى بقوله فاسالوا اهل الذكر ان كنتم لا تعلمون",
+        "end_time": 1515.632,
+        "formatted_timestamp": "24:56",
+        "highlighted_content": null,
+        "id": 24148702,
+        "start_time": 1496.112,
+        "url": "https://faqieh.com/ar/media/889796?t=1496.112"
+      },
+      {
+        "content": "وهناك قلق مسبب له أسباب فلنتقي هذه الأسباب ولنحاول علاج هذه الأسباب هذا بإختصار وبينا طرائق العلاج والمستعان هو الله سبحانه وتعالى.",
+        "end_time": 1533.37,
+        "formatted_timestamp": "25:15",
+        "highlighted_content": null,
+        "id": 24148703,
+        "start_time": 1515.632,
+        "url": "https://faqieh.com/ar/media/889796?t=1515.632"
+      },
+      {
+        "content": "أستعين بالله للإجابة على هذه الأسئلة وما توفيقي إلا بالله.",
+        "end_time": 1541.402,
+        "formatted_timestamp": "25:34",
+        "highlighted_content": null,
+        "id": 24148704,
+        "start_time": 1534.63,
+        "url": "https://faqieh.com/ar/media/889796?t=1534.63"
+      },
+      {
+        "content": "طلب مني شخص شراء أرض له وسعرها في السوق معروف واستطعت الحصول عليها بسعر أقل بكثير بفضل الله ثم بفضل جهدي في البحث والتفاضل يجوز لي أخذ فرق السعر مقابل تعبي وسمسرتي دون إخبار لا يلزمك أن تشتري أرض",
+        "end_time": 1562.128,
+        "formatted_timestamp": "25:42",
+        "highlighted_content": null,
+        "id": 24148705,
+        "start_time": 1542.374,
+        "url": "https://faqieh.com/ar/media/889796?t=1542.374"
+      },
+      {
+        "content": "تخبره واطلب ما شئت يلزمك ان تخبره لانك وكيل والوكيل يلزم يجب ان يكون امينا السلام عليكم عليكم السلام ورحمه الله ممكن سؤالين شيخ ربنا يبارك لك تفضل الله يحفظك",
+        "end_time": 1578.65,
+        "formatted_timestamp": "26:02",
+        "highlighted_content": null,
+        "id": 24148706,
+        "start_time": 1562.128,
+        "url": "https://faqieh.com/ar/media/889796?t=1562.128"
+      },
+      {
+        "content": "دلوقتي يا شيخ انا والدي يعني احنا مالناش ذكور احنا بنتين اثنين ووالدي عنده كذا عقار من ضمنهم عقار عالي الثمن جدا والدي كتبه لنا انا واختي باسمنا كان في فتره كان حاسس فيها ان هو قرر يموت عشان كان تعبان جدا بعدها",
+        "end_time": 1598.416,
+        "formatted_timestamp": "26:18",
+        "highlighted_content": null,
+        "id": 24148707,
+        "start_time": 1578.662,
+        "url": "https://faqieh.com/ar/media/889796?t=1578.662"
+      },
+      {
+        "content": "يا شيخ عدل فتره كبيره وبعدين بدا يندم على اللي هو عمله ويقول لنا انا كده هتعذب في قبري لان انا كده يعني كتبته بنيه ان انا احرم ابوته من الوراثه فردوا لي العقار ده تاني عشان خاطر ما اتعذبش فجيت قلت لاختي لان احنا نكون شركاء فيه قلت لها احنا نرد لبابا العقار عشان خاطر ما يتعذبش",
+        "end_time": 1617.936,
+        "formatted_timestamp": "26:38",
+        "highlighted_content": null,
+        "id": 24148708,
+        "start_time": 1598.416,
+        "url": "https://faqieh.com/ar/media/889796?t=1598.416"
+      },
+      {
+        "content": "ما عجبتش هو راجل فعلا ندم على اللي هو عمله، قالت لي لا ده ده كده هبه. طيب فسالني قلت له هل وقتها يا بابا كان مثلا كانت بتتكلم هبه؟ قال لي لا انا كان وقتها عشان خاطر انا ما اخليش اخواتي يخشوا في الورد. لو هي نفعت ان انا اخليه من دلوقتي هبه بيوصي اخليه. اسالني بقى يا شيخ",
+        "end_time": 1637.456,
+        "formatted_timestamp": "26:57",
+        "highlighted_content": null,
+        "id": 24148709,
+        "start_time": 1617.936,
+        "url": "https://faqieh.com/ar/media/889796?t=1617.936"
+      },
+      {
+        "content": "عفوا عفوا حتى لو كانت هبه فيجوز للأب أن يرجع فيما وهب لولده.",
+        "end_time": 1652.058,
+        "formatted_timestamp": "27:17",
+        "highlighted_content": null,
+        "id": 24148710,
+        "start_time": 1637.456,
+        "url": "https://faqieh.com/ar/media/889796?t=1637.456"
+      },
+      {
+        "content": "الهبة؟ يعني كل حاليا دلوقتي تبقى هبة. بقول لك اسمعي الكلام بس. ليش؟ يجوز للأب أن يرجع فيما وهب لأولاده، خاصة الوالد. فأبوك رجل",
+        "end_time": 1669.786,
+        "formatted_timestamp": "27:32",
+        "highlighted_content": null,
+        "id": 24148711,
+        "start_time": 1652.87,
+        "url": "https://faqieh.com/ar/media/889796?t=1652.87"
+      },
+      {
+        "content": "يخاف الله أختك شخصية طماعة ألا تساعده على الخير. الرجل رجل صالح ولا نزكيه على الله ويخاف الله وقسمة الله سبحانه وتعالى خير قسمة يعني هبي أن الوالد مات أنت وأختك لكما الثلثان كم كم الثلثان 16 على 24",
+        "end_time": 1696.992,
+        "formatted_timestamp": "27:49",
+        "highlighted_content": null,
+        "id": 24148712,
+        "start_time": 1669.99,
+        "url": "https://faqieh.com/ar/media/889796?t=1669.99"
+      },
+      {
+        "content": "وأمك لها الثمن يعني... هي لها الثمن... أصبحت 19 على 24، بقي 5 على 24 لسائر الورثة، فلا أنصح والدك يدخل نفسه.",
+        "end_time": 1718.714,
+        "formatted_timestamp": "28:16",
+        "highlighted_content": null,
+        "id": 24148713,
+        "start_time": 1696.992,
+        "url": "https://faqieh.com/ar/media/889796?t=1696.992"
+      },
+      {
+        "content": "في مشاكل مع في قبره بسبب الذي صنع لا يفعل ثم لا يفعل بارك الله فيك. يعني حتى تحويل النيل لولد خليل شوف بلاش طمع انت اختك كيف اختك انها طماع الله يكفيك. لا يرجعك.",
+        "end_time": 1738.512,
+        "formatted_timestamp": "28:38",
+        "highlighted_content": null,
+        "id": 24148714,
+        "start_time": 1718.758,
+        "url": "https://faqieh.com/ar/media/889796?t=1718.758"
+      },
+      {
+        "content": "وبعدين طيب إذا كان خايف من إخواته فممكن زوجك أنت يتسلط على وتقوم معارك بينك وبين أختك وبين زوجك طلاقك أيضا أنت تضمني شوفي اتقي الله أنت وأختك السلام عليكم.",
+        "end_time": 1754.938,
+        "formatted_timestamp": "28:58",
+        "highlighted_content": null,
+        "id": 24148715,
+        "start_time": 1738.512,
+        "url": "https://faqieh.com/ar/media/889796?t=1738.512"
+      },
+      {
+        "content": "السلام عليكم وعليكم السلام ورحمة الله وبركاته ازي حضرتك يا فضيلة الشيخ الحمد لله طيب الحمد لله دلوقتي فضيلة الشيخ أنا بعت جزء من ذهبي عشان أطلع ولادي كلهم عمرة",
+        "end_time": 1770.618,
+        "formatted_timestamp": "29:16",
+        "highlighted_content": null,
+        "id": 24148716,
+        "start_time": 1756.006,
+        "url": "https://faqieh.com/ar/media/889796?t=1756.006"
+      },
+      {
+        "content": "فدلوقتي اا يعني حجزت لهم في فندق وزوجي معاهم طلعت زوجي معاهم برضه عمره ففي حصل حصل في الفنادق واتغير الفندق واولادي الصبيان ما راحوش عشان خاطر ايه جيش فزوجي نزل في فندق اقل من الفندق اللي انا",
+        "end_time": 1791.248,
+        "formatted_timestamp": "29:31",
+        "highlighted_content": null,
+        "id": 24148717,
+        "start_time": 1771.494,
+        "url": "https://faqieh.com/ar/media/889796?t=1771.494"
+      },
+      {
+        "content": "انا والبنيه فدلوقتي بعد ما عمل العمره يقول لي انا عايز الفرق بين الفندق ده والفندق ده كيف حوالي عشر تلاف ده انت مطلعهم عمره علي حسابك ما ما هذا الرجل",
+        "end_time": 1806.042,
+        "formatted_timestamp": "29:51",
+        "highlighted_content": null,
+        "id": 24148718,
+        "start_time": 1791.248,
+        "url": "https://faqieh.com/ar/media/889796?t=1791.248"
+      },
+      {
+        "content": "كيف يتكلم؟ ومبسوط جدا يا فضيلة الشيخ مع انه اتجوز عليا ومع ذلك طلعته يا اختي ليس من حقه ما يصنع.",
+        "end_time": 1816.602,
+        "formatted_timestamp": "30:06",
+        "highlighted_content": null,
+        "id": 24148719,
+        "start_time": 1806.246,
+        "url": "https://faqieh.com/ar/media/889796?t=1806.246"
+      },
+      {
+        "content": "هو أنت اللي دفع الفلوس كلها من على حسابك كيف يعني يتحكم هذا؟ ليس له حق يا ندى ليس له حق ليس له حق خلصنا الدور السلام عليكم",
+        "end_time": 1834.458,
+        "formatted_timestamp": "30:16",
+        "highlighted_content": null,
+        "id": 24148720,
+        "start_time": 1816.966,
+        "url": "https://faqieh.com/ar/media/889796?t=1816.966"
+      },
+      {
+        "content": "الحمد لله. ربنا يبارك في عمرك يا رب. عندي سؤال ابني كان بيشتغل في بلد عربي وفقد شغله وكان عليه كريدت للبنك فالمبلغ كبير فابني مش معاه المبلغ كله اتكلم مع البنك وقال له ما معيش غير مبلغ معين فالبنك قال له لا مش هينفع وهنعمل.",
+        "end_time": 1858.896,
+        "formatted_timestamp": "30:35",
+        "highlighted_content": null,
+        "id": 24148721,
+        "start_time": 1835.334,
+        "url": "https://faqieh.com/ar/media/889796?t=1835.334"
+      },
+      {
+        "content": "من دخول البلد فهل كده يبقى الدين سقط لا سقط لماذا كيف سقط من توقع",
+        "end_time": 1867.024,
+        "formatted_timestamp": "30:58",
+        "highlighted_content": null,
+        "id": 24148722,
+        "start_time": 1858.896,
+        "url": "https://faqieh.com/ar/media/889796?t=1858.896"
+      },
+      {
+        "content": "أنتم الآن مرابين اقترضتم بالربا؟ لا لا مش مش بالربا ده كريديت طيب خلاص خلاص دين دين دين دين دين عليكم حتى لو البنك رفض ياخد المبلغ اللي معنا؟",
+        "end_time": 1884.058,
+        "formatted_timestamp": "31:07",
+        "highlighted_content": null,
+        "id": 24148723,
+        "start_time": 1867.024,
+        "url": "https://faqieh.com/ar/media/889796?t=1867.024"
+      },
+      {
+        "content": "مش عليكو دين انت انا صاحب الحق لي عندك 1000 جئت تعطيني 500 وتقول انا فقيرة انا قلت لا انا ماني موافق اخذ 500 وتسع في السداد",
+        "end_time": 1897.296,
+        "formatted_timestamp": "31:24",
+        "highlighted_content": null,
+        "id": 24148724,
+        "start_time": 1884.134,
+        "url": "https://faqieh.com/ar/media/889796?t=1884.134"
+      },
+      {
+        "content": "السلام عليكم وعليكم السلام ورحمة الله وبركاته نعم حالي طيب الحمد لله من فضل الله نعم لا داعي لكم يا شيخ مصطفى ان كانت سريفه بحكم ما انتمي اليه كنت اشعر",
+        "end_time": 1915.29,
+        "formatted_timestamp": "31:37",
+        "highlighted_content": null,
+        "id": 24148725,
+        "start_time": 1897.296,
+        "url": "https://faqieh.com/ar/media/889796?t=1897.296"
+      },
+      {
+        "content": "الصراط المستقيم عظيم بعد فضل الله سبحانه وتعالى كان لكم فضل عظيم في ذلك. جزاكم الله خيرا. الفضل لله وحده جزاك الله خيرا وجزاك. ما اعرفه من علم مع قلتي يا سيدنا انما هو مما تعلمت منكم وانتفعت به من علم. الله يغفر لنا ولك ويتقبل منا ومنك. فانا بعد فضل الله سبحانه حسنه من حسناتي.",
+        "end_time": 1946.544,
+        "formatted_timestamp": "31:59",
+        "highlighted_content": null,
+        "id": 24148726,
+        "start_time": 1919.878,
+        "url": "https://faqieh.com/ar/media/889796?t=1919.878"
+      },
+      {
+        "content": "الله يغفر لنا ولكم، بفضل الله وحده، تفضل. ارجو ان اكون ممن ينفعكم الله بما علمتم فجزاكم الله عني خيرا ثم جزاكم الله عني خيرا وبارك الله في علمكم وعملكم ونفع بكم وارجو ان لا تنساني من صالح دعائكم ولك بمثل ولك بمثل ولك بمثل والسامعين والسامعات وفق وفقك الله وجمعنا بك في الفردوس",
+        "end_time": 1970.784,
+        "formatted_timestamp": "32:26",
+        "highlighted_content": null,
+        "id": 24148727,
+        "start_time": 1946.544,
+        "url": "https://faqieh.com/ar/media/889796?t=1946.544"
+      },
+      {
+        "content": "شكراً السلام عليكم وعليكم السلام شيخ مصطفى تفضل شيخ عندي أسألك عن صحة حديث أو صحة تفضل",
+        "end_time": 1986.362,
+        "formatted_timestamp": "32:50",
+        "highlighted_content": null,
+        "id": 24148728,
+        "start_time": 1970.784,
+        "url": "https://faqieh.com/ar/media/889796?t=1970.784"
+      },
+      {
+        "content": "عفوا، أعد مطلع الحديث. من أراد أن يحدث بحديث فليس ثلاث سنوات فليصلي عليه آه لا يثبت يعني عند النسيان أننا نصلي على النبي سنده ضعيف جدا نعم نعم",
+        "end_time": 2018.618,
+        "formatted_timestamp": "33:08",
+        "highlighted_content": null,
+        "id": 24148729,
+        "start_time": 1988.262,
+        "url": "https://faqieh.com/ar/media/889796?t=1988.262"
+      },
+      {
+        "content": "أنا أحب أتكلم هل لو افترض أن الحديث صحيح لا لن لن أفترض لن أفترض عفوا لا لن أفترض عفوا لن أفترض أنه صحيح هو ضعيف ضعيف جدا طيب شكرا",
+        "end_time": 2034.17,
+        "formatted_timestamp": "33:38",
+        "highlighted_content": null,
+        "id": 24148730,
+        "start_time": 2018.63,
+        "url": "https://faqieh.com/ar/media/889796?t=2018.63"
+      },
+      {
+        "content": "السلام عليكم. وعليكم السلام ورحمة الله وبركاته. كيف حالك يا شيخ؟ الحمد لله. شيخنا سؤال في حد كان بيسال يعني ان هو بيحضر. أحد ليس حد. أحد عفوا أحد ليس حد. في حد حد من حدود لا جلد. في هناك شخص. لا معلش. في شيخ سالم.",
+        "end_time": 2058.618,
+        "formatted_timestamp": "33:58",
+        "highlighted_content": null,
+        "id": 24148731,
+        "start_time": 2038.63,
+        "url": "https://faqieh.com/ar/media/889796?t=2038.63"
+      },
+      {
+        "content": "سهلاً فهو دلوقتي بيحاول إن هو ينجب وكالة الاستبداد لسه في فترة العلاج وعايز يطلع حج فالشركة عايزة يدفع الفلوس في الشهر ده لو هو وزوجته ولو حصل حمل طبعاً هيبقى الغلط على زوجته والفلوس مش هترجع. فهل هو يقدر يحج؟",
+        "end_time": 2086.896,
+        "formatted_timestamp": "34:22",
+        "highlighted_content": null,
+        "id": 24148732,
+        "start_time": 2062.406,
+        "url": "https://faqieh.com/ar/media/889796?t=2062.406"
+      },
+      {
+        "content": "لبعد ما ان شاء الله يتم حج ولا يتوكل على الله ويحج عن نفسه هو",
+        "end_time": 2096.538,
+        "formatted_timestamp": "34:46",
+        "highlighted_content": null,
+        "id": 24148733,
+        "start_time": 2086.896,
+        "url": "https://faqieh.com/ar/media/889796?t=2086.896"
+      },
+      {
+        "content": "ولله على الناس حج البيت من استطاع إليه سبيلا فيحج عن نفسه وهذا عند من يقول إن الحج على الفور عند الاستطاعة يعني هناك مسألة في الفقه يثيرها العلماء في أبواب الحج.",
+        "end_time": 2114.746,
+        "formatted_timestamp": "34:57",
+        "highlighted_content": null,
+        "id": 24148734,
+        "start_time": 2097.414,
+        "url": "https://faqieh.com/ar/media/889796?t=2097.414"
+      },
+      {
+        "content": "هل الحج على الفور أم على التراخي؟ يعني إذا وجدت سبيلا للحج، استطعت سبيل الحج، من زاد أو راحلة،",
+        "end_time": 2131.632,
+        "formatted_timestamp": "35:14",
+        "highlighted_content": null,
+        "id": 24148735,
+        "start_time": 2114.95,
+        "url": "https://faqieh.com/ar/media/889796?t=2114.95"
+      },
+      {
+        "content": "وموافقات من السلطات، فمن العلماء من يقول يلزمك أن تحج حينئذ لقول الله تعالى: ولله على الناس حج البيت من استطاع إليه سبيلا، و...",
+        "end_time": 2148.736,
+        "formatted_timestamp": "35:31",
+        "highlighted_content": null,
+        "id": 24148736,
+        "start_time": 2131.632,
+        "url": "https://faqieh.com/ar/media/889796?t=2131.632"
+      },
+      {
+        "content": "الذين يقولون إن الحج على التراخي قالوا إن النبي عليه السلام لما فرض الحج",
+        "end_time": 2156.73,
+        "formatted_timestamp": "35:48",
+        "highlighted_content": null,
+        "id": 24148737,
+        "start_time": 2148.736,
+        "url": "https://faqieh.com/ar/media/889796?t=2148.736"
+      },
+      {
+        "content": "في أواخر الهجرة السنوات الجديدة أرسل علي وأبا بكر على الحج وكان هو موجودا في المدينة ما حج فعلى الفور.",
+        "end_time": 2170.298,
+        "formatted_timestamp": "35:56",
+        "highlighted_content": null,
+        "id": 24148738,
+        "start_time": 2156.902,
+        "url": "https://faqieh.com/ar/media/889796?t=2156.902"
+      },
+      {
+        "content": "فهذه حجج الفريقين، فإن كنت تؤمل أن تحج العام المقبل مع زوجتك لك وجهة ويعيدك بعض العلماء للحديث الذي ذكرت، أما الآية فأراها أصرح وأقوى.",
+        "end_time": 2187.898,
+        "formatted_timestamp": "36:11",
+        "highlighted_content": null,
+        "id": 24148739,
+        "start_time": 2171.046,
+        "url": "https://faqieh.com/ar/media/889796?t=2171.046"
+      },
+      {
+        "content": "ولعل النبي كان له عذر في التأخير والله يقول ولله على الناس حج البيت من استطاع إليه سبيلا والله أعلم.",
+        "end_time": 2199.834,
+        "formatted_timestamp": "36:27",
+        "highlighted_content": null,
+        "id": 24148740,
+        "start_time": 2187.974,
+        "url": "https://faqieh.com/ar/media/889796?t=2187.974"
+      },
+      {
+        "content": "مثلا ما عندهاش قدره للحج بس معاه مثلا سياره ممكن يبيعها او حاجه لا لا يلزم ببيعها لان هذه من مستلزمات الحياه بس السياره غاليه يعني ممكن يقلل من ثمنها من الصفر زي هيك والله على حسب الحال يعني الشقة سواء سياره او كده لا يلزم لا يلزم بالبيع",
+        "end_time": 2220.378,
+        "formatted_timestamp": "36:40",
+        "highlighted_content": null,
+        "id": 24148741,
+        "start_time": 2200.454,
+        "url": "https://faqieh.com/ar/media/889796?t=2200.454"
+      },
+      {
+        "content": "شكرا. السلام عليكم. السلام عليكم. عليكم السلام ورحمة الله وبركاته. كيف حالك يا شيخ؟ الحمد لله.",
+        "end_time": 2233.754,
+        "formatted_timestamp": "37:02",
+        "highlighted_content": null,
+        "id": 24148742,
+        "start_time": 2222.694,
+        "url": "https://faqieh.com/ar/media/889796?t=2222.694"
+      },
+      {
+        "content": "سماح كنت سألت حضرتك قبل كده إن والدتي والدي رحمه الله أوصاه قبل ما يموت إن هي تدي مبلغ أربعة آلاف جنيه لإخواته عشان يطلعوا له بيه عمرة، وكان في الوقت ده كان فيه ظروف ونزاع بينا وبينهم فوالدتي للأسف ناس.",
+        "end_time": 2253.936,
+        "formatted_timestamp": "37:14",
+        "highlighted_content": null,
+        "id": 24148743,
+        "start_time": 2234.182,
+        "url": "https://faqieh.com/ar/media/889796?t=2234.182"
+      },
+      {
+        "content": "شروا عليها متديش فلوس عشان المشاكل دي مش هيبقى فيه وفاق بيننا فقلت له حضرتك نزل ترد الفلوس بلاقي الفلوس دي نرد الاصل اللي هو كان 4000 و5000 تمام العمره وقتها ولا نرده على وقته دلوقتي في حين دلوقتي حوالي 50 الف اكتر من كده اديك توصيه بعد الوفاه او",
+        "end_time": 2273.456,
+        "formatted_timestamp": "37:33",
+        "highlighted_content": null,
+        "id": 24148744,
+        "start_time": 2253.936,
+        "url": "https://faqieh.com/ar/media/889796?t=2253.936"
+      },
+      {
+        "content": "وكان قبل الوفاة قبل الوفاة قال لها اعطي كان عيان اه كان عيان في المستشفى الا ايه لو يعني جرف الامور الامور وانا توفيت فادينا مبلغ 4000 او 5000 لمن لمن لاخواته البنات اخواته البنات اه طيب",
+        "end_time": 2292.762,
+        "formatted_timestamp": "37:53",
+        "highlighted_content": null,
+        "id": 24148745,
+        "start_time": 2273.456,
+        "url": "https://faqieh.com/ar/media/889796?t=2273.456"
+      },
+      {
+        "content": "ترد المبلغ ولو كان ولو كنتم ناس طيبين لرددتم المبلغ مع الزيادة لأنكم ظلمتموهم. ظلمت- الزيادة دي قد إيه؟",
+        "end_time": 2303.12,
+        "formatted_timestamp": "38:13",
+        "highlighted_content": null,
+        "id": 24148746,
+        "start_time": 2293.798,
+        "url": "https://faqieh.com/ar/media/889796?t=2293.798"
+      },
+      {
+        "content": "والله أنا ما أعرف يعني كم أقول لك زيادة لكنكم ظلمتم أنفسكم الردك بعد كم سنة؟ آآ حوالي دلوقتي حوالي 13 سنة آه يعني ماذا أقول لك أنت جئت تتوب في النهاية",
+        "end_time": 2321.568,
+        "formatted_timestamp": "38:23",
+        "highlighted_content": null,
+        "id": 24148747,
+        "start_time": 2303.12,
+        "url": "https://faqieh.com/ar/media/889796?t=2303.12"
+      },
+      {
+        "content": "وتاتي تعطيني ايا كان هي العجوز يعني لا لا ايا كان",
+        "end_time": 2329.616,
+        "formatted_timestamp": "38:41",
+        "highlighted_content": null,
+        "id": 24148748,
+        "start_time": 2321.568,
+        "url": "https://faqieh.com/ar/media/889796?t=2321.568"
+      },
+      {
+        "content": "ايا كان اشار عليها هي هي هي هي نعم بهذا اخطات وكنا عايزين يعني ما فيش اخطاء ظلمت ظلمت واكلت اموال الناس بالباطل ما فيش اخطاء ظلمت واكلت اموال الناس بالباطل فعليها الان ان ترد هي هم هم طلعوا عمره",
+        "end_time": 2349.232,
+        "formatted_timestamp": "38:49",
+        "highlighted_content": null,
+        "id": 24148749,
+        "start_time": 2329.616,
+        "url": "https://faqieh.com/ar/media/889796?t=2329.616"
+      },
+      {
+        "content": "يعني طول عمرها يا اخي يطلع عمره او لا يطلعهم ابوك قال لامك ادي الاخوات البنات مبالغ تطلع بها عمره امك نامت على الفلوس واكلتها لمده 13 عاما ماذا والله ما اكلتها والله ما اكلتها ولا شيء يا شيخ والله امال عملت ايه طيب فهمت",
+        "end_time": 2371.168,
+        "formatted_timestamp": "39:09",
+        "highlighted_content": null,
+        "id": 24148750,
+        "start_time": 2349.232,
+        "url": "https://faqieh.com/ar/media/889796?t=2349.232"
+      },
+      {
+        "content": "كانت كان في مشاكل بينا وبينهم وكان في نزاع بينا وكان وصل لخناقات فما كانش في ود او في كلام ان احنا انا بيني عفوا عفوا انا عارف ان ده مش صح انا عارف انا فاهم خلاص خلاصه بس عفوا عشان انا تعبت خلاصه خلاصه الامر",
+        "end_time": 2392.624,
+        "formatted_timestamp": "39:31",
+        "highlighted_content": null,
+        "id": 24148751,
+        "start_time": 2371.168,
+        "url": "https://faqieh.com/ar/media/889796?t=2371.168"
+      },
+      {
+        "content": "ردوا لهم لهن المبلغ مع زيادات تطمئن النفس بها تطمئن بها النفس انكم استبراتم لدينكم والسلام عليكم السلام عليكم وعليكم السلام ورحمه الله وبركاته الحمد لله",
+        "end_time": 2410.512,
+        "formatted_timestamp": "39:52",
+        "highlighted_content": null,
+        "id": 24148752,
+        "start_time": 2392.624,
+        "url": "https://faqieh.com/ar/media/889796?t=2392.624"
+      },
+      {
+        "content": "###تسمح لي بالتسجيل يا سيدنا؟... سجلت يا شتيت... أولاً فهمت أنا كنت عارف أسأل سؤال يعني إزاي الإنسان يعني اللي هو يستمر في طلب العلم اللي هو يعني ما يقطعش شوط كويس في طلب العلم أو مثلاً يقطع شوط مثلاً في نقطة الفقر أو البيكونية، ثم مرة أخرى ينقطع مرة أخرى. ما أنا فاهم سؤالك، اسأل سؤالك بتركيز.",
+        "end_time": 2434.128,
+        "formatted_timestamp": "40:10",
+        "highlighted_content": null,
+        "id": 24148753,
+        "start_time": 2410.512,
+        "url": "https://faqieh.com/ar/media/889796?t=2410.512"
+      },
+      {
+        "content": "اي علم الذي تريده ولماذا تتعلم ها اطلب علم الحديث تطلب علم الحديث لماذا تريد طلب علم الحديث اريد طلب علم الحديث لان",
+        "end_time": 2446.458,
+        "formatted_timestamp": "40:34",
+        "highlighted_content": null,
+        "id": 24148754,
+        "start_time": 2434.128,
+        "url": "https://faqieh.com/ar/media/889796?t=2434.128"
+      },
+      {
+        "content": "يعني انت بتطلب الحديث عشان حتي اذا مررت باسم النبي تصلي عليه طيب ما تصلي عليه يعني هو السبب واحد",
+        "end_time": 2465.434,
+        "formatted_timestamp": "40:48",
+        "highlighted_content": null,
+        "id": 24148755,
+        "start_time": 2448.486,
+        "url": "https://faqieh.com/ar/media/889796?t=2448.486"
+      },
+      {
+        "content": "يعني لان المستشفيات تبعنا ممثل لما نتكلم في الحلقه كلها بنشكر كل الناس كلمني في الهاتف الخاص يا بني حتى ننفع الناس كلمني على الهاتف الخاص شكرا يقول رجل له زوجتان الاولى في السعوديه ولها تامين طبي والثانيه زياره",
+        "end_time": 2487.642,
+        "formatted_timestamp": "41:07",
+        "highlighted_content": null,
+        "id": 24148756,
+        "start_time": 2467.75,
+        "url": "https://faqieh.com/ar/media/889796?t=2467.75"
+      },
+      {
+        "content": "وليس لها تأمين طبي عندما تمرض تدخل المستشفى باسم الزوجة الأولى وكذلك ولدها يدخل باسم أحد إخوته ما الحكم هذه غش وأكل لأموال الناس بالباطل فهو مؤمن على نفسه وزوجته الأولى كيف تدخل الثانية؟",
+        "end_time": 2507.408,
+        "formatted_timestamp": "41:27",
+        "highlighted_content": null,
+        "id": 24148757,
+        "start_time": 2487.654,
+        "url": "https://faqieh.com/ar/media/889796?t=2487.654"
+      },
+      {
+        "content": "بإسم الولادة غش وظلم للشركات التأمينية مع ما فيها من كلام",
+        "end_time": 2515.088,
+        "formatted_timestamp": "41:47",
+        "highlighted_content": null,
+        "id": 24148758,
+        "start_time": 2507.408,
+        "url": "https://faqieh.com/ar/media/889796?t=2507.408"
+      },
+      {
+        "content": "السلام عليكم. السلام عليكم. عليكم السلام ورحمة الله وبركاته. أنا كنت عايز أكلم حضرتك بخصوص إن والدي كان ناوي صادقي بفلوس، كنت عايز بس حضرتك لو حضرتك تنصح الزيادة تبقى قد إيه من وجهة نظرك يعني؟ والله ما أنا عارف يعني لأن المبلغ ازداد جدا، يعني أيامها كان مثلاً.",
+        "end_time": 2534.848,
+        "formatted_timestamp": "41:55",
+        "highlighted_content": null,
+        "id": 24148759,
+        "start_time": 2515.088,
+        "url": "https://faqieh.com/ar/media/889796?t=2515.088"
+      },
+      {
+        "content": "يعني الاربعه الاف جنيه كان لها شان يعني كان الدولار مثلا بعشرين جنيه او خمستاشر جنيه الدولار بخمسين جنيه يعني عملها ثلاث اضعاف مثلا",
+        "end_time": 2549.104,
+        "formatted_timestamp": "42:14",
+        "highlighted_content": null,
+        "id": 24148760,
+        "start_time": 2534.848,
+        "url": "https://faqieh.com/ar/media/889796?t=2534.848"
+      },
+      {
+        "content": "خمستاشر ألف عشرين ألف بارك الله فيك ان شاء الله ماشي ماشي هذا ليس بدين لو دين اقول لك كما هو لكن هو ظلم متعمد شكرا",
+        "end_time": 2562.394,
+        "formatted_timestamp": "42:29",
+        "highlighted_content": null,
+        "id": 24148761,
+        "start_time": 2549.104,
+        "url": "https://faqieh.com/ar/media/889796?t=2549.104"
+      },
+      {
+        "content": "حلفت حلف على زوجتي بالطلاق ثلاثا لتاكيد الكلام ولم اقصد وقوع الطلاق وكنت صادقا فيما اقول خلاص لا كفاره عليك ولا طلاق عليك انت حلفت لها بالطلاق ثلاثا علي الطلاق انا فعلت كذا علي الطلاق انا فعلت كذا",
+        "end_time": 2583.216,
+        "formatted_timestamp": "42:43",
+        "highlighted_content": null,
+        "id": 24148762,
+        "start_time": 2563.462,
+        "url": "https://faqieh.com/ar/media/889796?t=2563.462"
+      },
+      {
+        "content": "أنت صادق لا شيء عليك لكن لا تعد لمثل هذه الأيمان ولا كفارة ولا شيء حكم طلاق المسحور الطلاق واقع وإلا لادعى كل شخص أنه كان مسحورًا نعم",
+        "end_time": 2602.074,
+        "formatted_timestamp": "43:03",
+        "highlighted_content": null,
+        "id": 24148763,
+        "start_time": 2583.216,
+        "url": "https://faqieh.com/ar/media/889796?t=2583.216"
+      },
+      {
+        "content": "تقول أبي يبيع البيت ويسكن معي نقسم الفلوس ازاي؟ ويا اخواتي وابي لم يدفع الكهرباء تراكمت من سيدفعها؟ احمد رمضان انا ماني فاهم سؤالك ابي سيبيع البيت البيت بيته يسكن معي يسكن معي رد",
+        "end_time": 2627.13,
+        "formatted_timestamp": "43:25",
+        "highlighted_content": null,
+        "id": 24148764,
+        "start_time": 2605.414,
+        "url": "https://faqieh.com/ar/media/889796?t=2605.414"
+      },
+      {
+        "content": "تدفع الإيجار يدفع الإيجار لك؟ كيف أدخل بين الولد وأبي بهذه الطريقة؟ كلمني على الهاتف الخاص الله يغفر لك. هل يجب على المرأة سد يديها في الصلاة عند الجمهور؟ لا يجب ذلك.",
+        "end_time": 2647.354,
+        "formatted_timestamp": "43:47",
+        "highlighted_content": null,
+        "id": 24148765,
+        "start_time": 2627.59,
+        "url": "https://faqieh.com/ar/media/889796?t=2627.59"
+      },
+      {
+        "content": "يقول زوجها يعمل في الخليج وعرض عليه قرض بأربعين ألف تسدد كما هي دون فوائد، هل يجوز له أخذ هذا القرض؟ إذا كان بدون فوائد يجوز أن تأخذ هذا القرض؟ ما المانع؟ إذا بدون فوائد ربوية، نعم يا عبد الرحمن.",
+        "end_time": 2670.874,
+        "formatted_timestamp": "44:10",
+        "highlighted_content": null,
+        "id": 24148766,
+        "start_time": 2650.598,
+        "url": "https://faqieh.com/ar/media/889796?t=2650.598"
+      },
+      {
+        "content": "اختلفت مع أمي بسبب نصحي لأخي ألا يهمل بناته، فغضبت مني وقطعت، لكنيتك... لكن... نيتك... بارك الله فيك. أريد قول المذهب الحنفي في سر مر الحج بن محرم.",
+        "end_time": 2695.226,
+        "formatted_timestamp": "44:35",
+        "highlighted_content": null,
+        "id": 24148767,
+        "start_time": 2675.238,
+        "url": "https://faqieh.com/ar/media/889796?t=2675.238"
+      },
+      {
+        "content": "وأدلته الجمهور يجوزون للمرأة أن تسافر بدون محرم للحج قول الله تعالى ولله على الناس حج البيت من استطاع إليه سبيلا وبعضهم احتج بحديث ضعيف في سبيل الحج والراحلة ولأن أزواج النبي صلى الله عليه وسلم",
+        "end_time": 2720.912,
+        "formatted_timestamp": "44:55",
+        "highlighted_content": null,
+        "id": 24148768,
+        "start_time": 2695.302,
+        "url": "https://faqieh.com/ar/media/889796?t=2695.302"
+      },
+      {
+        "content": "حججنا زمن عمر حجة نافلة مع عثمان بن عفان وعبد الرحمن بن عوف، وأيضا استدلوا بقول النبي عليه الصلاة والسلام",
+        "end_time": 2737.402,
+        "formatted_timestamp": "45:20",
+        "highlighted_content": null,
+        "id": 24148769,
+        "start_time": 2720.912,
+        "url": "https://faqieh.com/ar/media/889796?t=2720.912"
+      },
+      {
+        "content": "استدل بقول النبي عليه الصلاة والسلام \"يا عدي يوشك أن ترى الظعينة ترحل من الحيرة حتى تطوف بالبيت لا تخشى أحدا إلا الله والله أعلم\"",
+        "end_time": 2753.978,
+        "formatted_timestamp": "45:38",
+        "highlighted_content": null,
+        "id": 24148770,
+        "start_time": 2738.662,
+        "url": "https://faqieh.com/ar/media/889796?t=2738.662"
+      },
+      {
+        "content": "هناك مسألة بعض إخواننا أو كثير من إخواننا يسألون عنها هي مسألة الخلع. الخلع امرأة كرهت زوجها،",
+        "end_time": 2771.514,
+        "formatted_timestamp": "45:56",
+        "highlighted_content": null,
+        "id": 24148771,
+        "start_time": 2756.23,
+        "url": "https://faqieh.com/ar/media/889796?t=2756.23"
+      },
+      {
+        "content": "وخشيت ألا تقيم معه حدود الله سبحانه وتعالى، ولم تعد تحبه، هل لها أن تختلع؟ نعم لها أن تختلع،",
+        "end_time": 2786.33,
+        "formatted_timestamp": "46:12",
+        "highlighted_content": null,
+        "id": 24148772,
+        "start_time": 2772.006,
+        "url": "https://faqieh.com/ar/media/889796?t=2772.006"
+      },
+      {
+        "content": "ولا غضاضة عليها في ذلك، ما الدليل على ذلك؟ أقول مستعينا بالله، قول الله سبحانه وتعالى: \"فإن خفتم ألا يقيم حدود الله،",
+        "end_time": 2800.538,
+        "formatted_timestamp": "46:27",
+        "highlighted_content": null,
+        "id": 24148773,
+        "start_time": 2787.142,
+        "url": "https://faqieh.com/ar/media/889796?t=2787.142"
+      },
+      {
+        "content": "فلا جناح عليهما فيما افتدت به. إن خفتم ألا يقيما حدود الله، فلا جناح عليهما فيما افتدت به. هذا الدليل الأول.",
+        "end_time": 2814.714,
+        "formatted_timestamp": "46:40",
+        "highlighted_content": null,
+        "id": 24148774,
+        "start_time": 2800.998,
+        "url": "https://faqieh.com/ar/media/889796?t=2800.998"
+      },
+      {
+        "content": "الدليل الثاني: جاءت امرأة ثابت بن قيس بن شماس إلى رسول الله صلى الله عليه وسلم، قالت: يا رسول الله، لا أنقم على ثابت خلقًا ولا دينا،",
+        "end_time": 2834.394,
+        "formatted_timestamp": "46:55",
+        "highlighted_content": null,
+        "id": 24148775,
+        "start_time": 2815.494,
+        "url": "https://faqieh.com/ar/media/889796?t=2815.494"
+      },
+      {
+        "content": "\"دينه طيب وخلقه طيب ولكني أكره الكفر في الإسلام\" قيل تخشى لدمامتي ألا تؤدي له حقه؟",
+        "end_time": 2846.298,
+        "formatted_timestamp": "47:14",
+        "highlighted_content": null,
+        "id": 24148776,
+        "start_time": 2834.63,
+        "url": "https://faqieh.com/ar/media/889796?t=2834.63"
+      },
+      {
+        "content": "قال النبي عليه الصلاة والسلام: أتردّين عليه حديقته؟ قالت: نعم، ففارقها حينئذٍ، هذا عن أدلة الـ",
+        "end_time": 2860.368,
+        "formatted_timestamp": "47:26",
+        "highlighted_content": null,
+        "id": 24148777,
+        "start_time": 2846.694,
+        "url": "https://faqieh.com/ar/media/889796?t=2846.694"
+      },
+      {
+        "content": "علماء القائلين بأن الخلع جائز لا غضاضة فيه ومع ذلك أيضا يستدل بقول الله تعالى لا ضرر ولا ضرار لا ضرر ولا ضرار هذا عن أدلة العلماء المجوزين للخلعة",
+        "end_time": 2879.962,
+        "formatted_timestamp": "47:40",
+        "highlighted_content": null,
+        "id": 24148778,
+        "start_time": 2860.368,
+        "url": "https://faqieh.com/ar/media/889796?t=2860.368"
+      },
+      {
+        "content": "أما الحديثان المانعان الضعيفان حديث أيما امرأة سألت زوجها الطلاق من غير ما بأس حرام عليها رائحة الجنة لا يصح ثم لا يصح ثم لا يصح والحديث الثاني المختلعات هن المنافقات لا يصح ثم لا يصح ثم لا يصح وهنا أقول",
+        "end_time": 2904.656,
+        "formatted_timestamp": "48:00",
+        "highlighted_content": null,
+        "id": 24148779,
+        "start_time": 2880.23,
+        "url": "https://faqieh.com/ar/media/889796?t=2880.23"
+      },
+      {
+        "content": "كله مستعينا بالله في بعض الدول العربية وكان بعضها يحكم بالشريعة في الجملة في هذا الباب لكن يخطئون فيما أراه في الأقضية خطأ عظيما",
+        "end_time": 2920.282,
+        "formatted_timestamp": "48:24",
+        "highlighted_content": null,
+        "id": 24148780,
+        "start_time": 2904.656,
+        "url": "https://faqieh.com/ar/media/889796?t=2904.656"
+      },
+      {
+        "content": "تعطل أحيانا قضية الخلع سنوات، سنوات طويلة حتى يقضون المرأة في الخلع.",
+        "end_time": 2928.096,
+        "formatted_timestamp": "48:40",
+        "highlighted_content": null,
+        "id": 24148781,
+        "start_time": 2920.358,
+        "url": "https://faqieh.com/ar/media/889796?t=2920.358"
+      },
+      {
+        "content": "المرأة مثلا الشخص من هذه الدول يأتي يتزوج وهو كبير السن يتزوج مثلا 50 وابن 50 او 60 سنة يتزوج فتاة عمرها 18 عاما والفتاة ذاهبة لدولة الخليج تظن أن",
+        "end_time": 2947.888,
+        "formatted_timestamp": "48:48",
+        "highlighted_content": null,
+        "id": 24148782,
+        "start_time": 2928.096,
+        "url": "https://faqieh.com/ar/media/889796?t=2928.096"
+      },
+      {
+        "content": "الدنيا مفتوحة أمامها وأنه سيأتي لها بها فيزا ولأخيها والدنيا مفتوحة وأنها ستستمتع بالدنيا تفاجأ بأنه رجل من البادية وليس أمامها طول اليوم إلا البادية والصحراء",
+        "end_time": 2966.554,
+        "formatted_timestamp": "49:07",
+        "highlighted_content": null,
+        "id": 24148783,
+        "start_time": 2947.888,
+        "url": "https://faqieh.com/ar/media/889796?t=2947.888"
+      },
+      {
+        "content": "ورعي الأغنام وتفقد كل معاني اللذة. قد تجده شيخا كبيرا لا يستطيع معاشرتها فتقول: خذ الأموال التي أعطيتني إياها وفكني. لا يبقيها عشر سنين أقل أو أكثر.",
+        "end_time": 2987.12,
+        "formatted_timestamp": "49:27",
+        "highlighted_content": null,
+        "id": 24148784,
+        "start_time": 2967.302,
+        "url": "https://faqieh.com/ar/media/889796?t=2967.302"
+      },
+      {
+        "content": "القضاء لا يبادر بمسألة الخلع بل قد يترك سنوات، لكن بلغني أن",
+        "end_time": 2996.048,
+        "formatted_timestamp": "49:47",
+        "highlighted_content": null,
+        "id": 24148785,
+        "start_time": 2987.12,
+        "url": "https://faqieh.com/ar/media/889796?t=2987.12"
+      },
+      {
+        "content": "بعض القضاة الفضلاء ومنهم أنهم بدأوا يتجهون إلى الحكم بالخلة فلا درر ولا ضرار مع تقيدهم ببعض",
+        "end_time": 3007.696,
+        "formatted_timestamp": "49:56",
+        "highlighted_content": null,
+        "id": 24148786,
+        "start_time": 2996.048,
+        "url": "https://faqieh.com/ar/media/889796?t=2996.048"
+      },
+      {
+        "content": "بعض الرسومات ايضا التي يضيقها على المراه في هذا الباب فاقول وبالله تعالى التوفيق لا غضضت ابدا اذا كرهت المراه الزوج وافتدت نفسها منه بالصداق الذي دفع",
+        "end_time": 3027.456,
+        "formatted_timestamp": "50:07",
+        "highlighted_content": null,
+        "id": 24148787,
+        "start_time": 3007.696,
+        "url": "https://faqieh.com/ar/media/889796?t=3007.696"
+      },
+      {
+        "content": "الصداق الذي دفع لقول النبي عليه الصلاه والسلام فلا جناح عليهما فيما افتدت به ولقول النبي اثر الدين عليه حديقته ولقول رسول الله صلى الله عليه وسلم لا ضرر ولا دراس فأريد من اخواني اهل القضاء في هذه الدول",
+        "end_time": 3047.12,
+        "formatted_timestamp": "50:27",
+        "highlighted_content": null,
+        "id": 24148788,
+        "start_time": 3027.456,
+        "url": "https://faqieh.com/ar/media/889796?t=3027.456"
+      },
+      {
+        "content": "ان يراجعوا انفسهم بناء على الادله ليس بناء على التمذهب انما بناء على الادله من كتاب الله ومن سنه رسول الله صلى الله عليه وسلم ولا يقدموا العقل على النقل ابدا نص كتاب الله فلا جناح عليهما فيما افتتت به نص حديث رسول الله",
+        "end_time": 3066.64,
+        "formatted_timestamp": "50:47",
+        "highlighted_content": null,
+        "id": 24148789,
+        "start_time": 3047.12,
+        "url": "https://faqieh.com/ar/media/889796?t=3047.12"
+      },
+      {
+        "content": "تردين عليه حديقته النص العام لا ضرر ولا ضرار وغير ذلك كثير والله أعلم أما الأحاديث المنافع ضعيفة لا تثبت عن الرسول عليه الصلاة والسلام",
+        "end_time": 3081.146,
+        "formatted_timestamp": "51:06",
+        "highlighted_content": null,
+        "id": 24148790,
+        "start_time": 3066.64,
+        "url": "https://faqieh.com/ar/media/889796?t=3066.64"
+      },
+      {
+        "content": "الشيء بالشيء يذكر أيضا سؤال آخر في هذا الصدد. امرأة تقدم إليها شخص للزواج بها ذو خلق وذو دين فهل لها أن ترده أو أن تأثم إذا ردته؟ قل لا تأثم أبدا لأن هناك كفاءات في النكاح.",
+        "end_time": 3107.568,
+        "formatted_timestamp": "51:28",
+        "highlighted_content": null,
+        "id": 24148791,
+        "start_time": 3088.07,
+        "url": "https://faqieh.com/ar/media/889796?t=3088.07"
+      },
+      {
+        "content": "ولأن حديث حديث إذا جاءكم من ترضون دينه وخلقه فزوجوه إلا تفعلوا تكن فتنة في الأرض وفساد كبير حديث ضعيف الإسناد ضعفه أكثر العلماء المتقدمين ثانيا الحديث فيه اضطراب أيضا",
+        "end_time": 3127.45,
+        "formatted_timestamp": "51:47",
+        "highlighted_content": null,
+        "id": 24148792,
+        "start_time": 3107.568,
+        "url": "https://faqieh.com/ar/media/889796?t=3107.568"
+      },
+      {
+        "content": "ثانيا ان الكفاءات في النكاح مطلوبه وقد قال النبي عليه الصلاه والسلام لما استشارته فاطمه بنت قيس قائله يا رسول الله ان معاويه وابا جهم خطباني يا رسول الله قال اما معاويه فصعلوك لا",
+        "end_time": 3147.344,
+        "formatted_timestamp": "52:07",
+        "highlighted_content": null,
+        "id": 24148793,
+        "start_time": 3127.59,
+        "url": "https://faqieh.com/ar/media/889796?t=3127.59"
+      },
+      {
+        "content": "لا مال له وأما وأما أبو جهل فرجل لا يضع عصاه على عاتقه أنكحي أسامة بن زيد فقد أحببت أن أنوي عليه لأن بعض إخواننا",
+        "end_time": 3165.85,
+        "formatted_timestamp": "52:27",
+        "highlighted_content": null,
+        "id": 24148794,
+        "start_time": 3147.344,
+        "url": "https://faqieh.com/ar/media/889796?t=3147.344"
+      },
+      {
+        "content": "بعض إخواننا وفقهم الله لكل خير يتحاملون على من يقول بالخلع",
+        "end_time": 3175.482,
+        "formatted_timestamp": "52:45",
+        "highlighted_content": null,
+        "id": 24148795,
+        "start_time": 3165.926,
+        "url": "https://faqieh.com/ar/media/889796?t=3165.926"
+      },
+      {
+        "content": "وعلى من تقول بالخلع ويشهد ويعطلون المراه سنوات حتى يضيع شبابها في المحاكم والقضايا فاتقوا الله في النساء هذه وصيه رسول الله صلى الله عليه وسلم هذه وصيه رسول الله وما عطل الرسول امراه ثابت بن قيس",
+        "end_time": 3195.28,
+        "formatted_timestamp": "52:55",
+        "highlighted_content": null,
+        "id": 24148796,
+        "start_time": 3175.526,
+        "url": "https://faqieh.com/ar/media/889796?t=3175.526"
+      },
+      {
+        "content": "ابن شماس لما جاءت وقالت لا انقم على ثابت خلقا ولا دينا قال اثار الدين عليه حديقتا هكذا قال النبي الامور حلت في الحال اما ان واحد يقول نربطها في زريبه وننظر هل تصبر على الزريبه لان الطلاق اشد كل هذا الكلام",
+        "end_time": 3214.8,
+        "formatted_timestamp": "53:15",
+        "highlighted_content": null,
+        "id": 24148797,
+        "start_time": 3195.28,
+        "url": "https://faqieh.com/ar/media/889796?t=3195.28"
+      },
+      {
+        "content": "لا يعتمد أمام النصوص من كتاب الله ومن سنة رسول الله صلى الله عليه وسلم أيها الإخوة قلت قولا وأحتاج أن أوضح وجهتي فيه",
+        "end_time": 3230.202,
+        "formatted_timestamp": "53:34",
+        "highlighted_content": null,
+        "id": 24148798,
+        "start_time": 3214.8,
+        "url": "https://faqieh.com/ar/media/889796?t=3214.8"
+      },
+      {
+        "content": "بلغني أن بعض الناس وبعض الشباب اتجه إلى تحريم أشياء على نفسه كاللبن والبيض أقول بعض الشباب بلغني عنه من أهله أنه اتجه إلى تحريم بعض الأشياء على نفسه كاللبن والبيض.",
+        "end_time": 3250.064,
+        "formatted_timestamp": "53:50",
+        "highlighted_content": null,
+        "id": 24148799,
+        "start_time": 3230.278,
+        "url": "https://faqieh.com/ar/media/889796?t=3230.278"
+      },
+      {
+        "content": "والدجاج ونحو ذلك فقلت بايجاز شديد ان الله قال قل من حرم زينه الله التي اخرج لعباده والطيبات من الرزق قل هي للذين امنوا في الحياه الدنيا خالصه يوم القيامه كذلك نفصل الايات لقوم يع",
+        "end_time": 3269.616,
+        "formatted_timestamp": "54:10",
+        "highlighted_content": null,
+        "id": 24148800,
+        "start_time": 3250.064,
+        "url": "https://faqieh.com/ar/media/889796?t=3250.064"
+      },
+      {
+        "content": "من هذا المفتري قل من حرم زينة الله التي اخرج لعباده والطيبات من الرزق قل يا للذين امنوا في الحياة الدنيا ان يشاركون فيها غيرهم خالصة يوم القيامة كذلك نفصل الايات لقوم يعلمون وقد قال ربنا",
+        "end_time": 3289.136,
+        "formatted_timestamp": "54:29",
+        "highlighted_content": null,
+        "id": 24148801,
+        "start_time": 3269.616,
+        "url": "https://faqieh.com/ar/media/889796?t=3269.616"
+      },
+      {
+        "content": "في شان اللبن من بين فرث ودم لبنا خالصا سائغا للشاربين وقال كانهن بيض مكنون وقد اكل الدجاج في زمن الرسول صلى الله عليه وسلم بل ونقل ان الرسول عليه الصلاه والسلام قدمت عليه",
+        "end_time": 3308.656,
+        "formatted_timestamp": "54:49",
+        "highlighted_content": null,
+        "id": 24148802,
+        "start_time": 3289.136,
+        "url": "https://faqieh.com/ar/media/889796?t=3289.136"
+      },
+      {
+        "content": "قرب إليه الدجاج وأبو موسى الأشعري رضي الله عنه وربنا قال ولحم طير مما يشتوون فلهذا أقول بأن هذه الأشياء حلال أحلها الله لا ينبغي أن ننازع في تحليلها أبدا",
+        "end_time": 3326.554,
+        "formatted_timestamp": "55:08",
+        "highlighted_content": null,
+        "id": 24148803,
+        "start_time": 3308.656,
+        "url": "https://faqieh.com/ar/media/889796?t=3308.656"
+      },
+      {
+        "content": "وربي قال: قل من حرم زينة الله التي أخرج لعباده والطيبات من الرزق، وقال: قل لا أجد فيما أوحي إلي محرمًا على طاعم يطعمه إلا أن يكون ميتة",
+        "end_time": 3342.554,
+        "formatted_timestamp": "55:26",
+        "highlighted_content": null,
+        "id": 24148804,
+        "start_time": 3326.726,
+        "url": "https://faqieh.com/ar/media/889796?t=3326.726"
+      },
+      {
+        "content": "او دما مسفوحا او لحم خنزير فانه ركس او فسق الا لغير اللب دخلت على ذلك اشياء بالنصوص كلحوم الحمير ككل ديناب من السباع وكل ذي مخلب من الطير مخلب من الطير والموقوظه والمتردية والنطيحه وغير ذلك راجعه الى الميت والله",
+        "end_time": 3362.448,
+        "formatted_timestamp": "55:42",
+        "highlighted_content": null,
+        "id": 24148805,
+        "start_time": 3342.694,
+        "url": "https://faqieh.com/ar/media/889796?t=3342.694"
+      },
+      {
+        "content": "سبحانه وتعالى له أعلم فلا ينبغي أبدا أن يتجه شخص إلى تحريم ما أحل الله أو كراهة ما أحل الله أو التحذير من أشياء أباحها الله",
+        "end_time": 3378.336,
+        "formatted_timestamp": "56:02",
+        "highlighted_content": null,
+        "id": 24148806,
+        "start_time": 3362.448,
+        "url": "https://faqieh.com/ar/media/889796?t=3362.448"
+      },
+      {
+        "content": "لأن الله أحل الطيبات. لكن قد يكون هناك مثلا جلالة كانت على عهد الرسول جلالة. ما معنى الجلالة؟ شاه أو ناقة تأكل القذر، تأكل الوسخ. فهذه قال علماؤنا تحبس ثلاثة أيام وتعلف علفاً طيباً حتى يذهب ما بها.",
+        "end_time": 3398.064,
+        "formatted_timestamp": "56:18",
+        "highlighted_content": null,
+        "id": 24148807,
+        "start_time": 3378.336,
+        "url": "https://faqieh.com/ar/media/889796?t=3378.336"
+      },
+      {
+        "content": "هذا باختصار شديد باختصار شديد بارك الله فيكم فلا داعي للتهور ولا داعي",
+        "end_time": 3407.472,
+        "formatted_timestamp": "56:38",
+        "highlighted_content": null,
+        "id": 24148808,
+        "start_time": 3398.064,
+        "url": "https://faqieh.com/ar/media/889796?t=3398.064"
+      },
+      {
+        "content": "للمزايدات في هذا الباب ولا داعي ما ذكرنا اشخاصا اصلا ولا في ديننا اشخاص باعيانهم انما اردت ان ابين حتى لا يتجه احد الي التزهيد فيما احل الله او تحريم ما احل الله",
+        "end_time": 3425.978,
+        "formatted_timestamp": "56:47",
+        "highlighted_content": null,
+        "id": 24148809,
+        "start_time": 3407.472,
+        "url": "https://faqieh.com/ar/media/889796?t=3407.472"
+      },
+      {
+        "content": "وربنا عاتب نبينا لما قال يا ايها النبي لما تحرم احل الله لك فسواء كان الشخص حرم او زهد في الشيء الذي احله الله سيتحمل اثم ذلك بين يدي الله سبحانه وتعالى السلام عليكم وعليكم السلام",
+        "end_time": 3445.978,
+        "formatted_timestamp": "57:06",
+        "highlighted_content": null,
+        "id": 24148810,
+        "start_time": 3426.086,
+        "url": "https://faqieh.com/ar/media/889796?t=3426.086"
+      },
+      {
+        "content": "كنت في مدينة آسفي، لم أتذكر شيئاً. الخطوه بتاعه الشقه اللي الافضل سببها للبنتين هم مقدرينها وبياخدوا منها عائد وبنت من البلد دول عندها ابن هي مسيطره عند ابوه فبتصرف على ابنها منها والاخت الثانيه لسه ما تزوجتش ومريضه بتاخد ادويه فهل هم دلوقتي يا اختي",
+        "end_time": 3469.168,
+        "formatted_timestamp": "57:26",
+        "highlighted_content": null,
+        "id": 24148811,
+        "start_time": 3446.278,
+        "url": "https://faqieh.com/ar/media/889796?t=3446.278"
+      },
+      {
+        "content": "عفوا عفوا يا أختي الكريمة. هل هذه الشقه هي كل تركه الوالد ام له املاك اخر؟ والله في شقه ثانيه بس هي يعني هو عنده كذا حاجه بس يعني في اكثرهم مبلغ وهي دي اكثر حاجه مربحه اختي الكريمه والله اذ نصيحته لوالدك",
+        "end_time": 3490.042,
+        "formatted_timestamp": "57:49",
+        "highlighted_content": null,
+        "id": 24148812,
+        "start_time": 3469.168,
+        "url": "https://faqieh.com/ar/media/889796?t=3469.168"
+      },
+      {
+        "content": "ألا يعمل شيئا هو قد يتضرر به في قبره وأنت تسعد انت وأختك بالمال إن سعد إن حلفتكما السعادة فأنا أنصح الوالد الكريم يبقى على رأيه ولا يكتب الميراث تهربا من توريث إخوته شكرا",
+        "end_time": 3509.466,
+        "formatted_timestamp": "58:10",
+        "highlighted_content": null,
+        "id": 24148813,
+        "start_time": 3490.182,
+        "url": "https://faqieh.com/ar/media/889796?t=3490.182"
+      },
+      {
+        "content": "السلام عليكم عليكم السلام ورحمه الله وبركاته. سمعت عن حديث في رجل جاء الرسول صلى الله عليه وسلم ليسال عن عز وقال رسول الله صلى الله عليه وسلم لو ان الماء الذي يكون منه الورد ارهقته على صخره لاخرج الله عز وجل منها او لخرج منها ولا ولا يخلو لا لا يصح",
+        "end_time": 3532.976,
+        "formatted_timestamp": "58:30",
+        "highlighted_content": null,
+        "id": 24148814,
+        "start_time": 3510.342,
+        "url": "https://faqieh.com/ar/media/889796?t=3510.342"
+      },
+      {
+        "content": "لا يصح بهذا اللفظ بهذا القدر اجتزئ حامدا لله شاكرا لانعمه مصليا مسلما على رسول الله صلى الله عليه وسلم اللهم لك الحمد حمدا كثيرا طيبا مباركا فيه ملء السماوات ملء الارض وملء ما بينهما ملء ما شئت من شيء بعد اهل الثناء والمال",
+        "end_time": 3557.872,
+        "formatted_timestamp": "58:52",
+        "highlighted_content": null,
+        "id": 24148815,
+        "start_time": 3532.976,
+        "url": "https://faqieh.com/ar/media/889796?t=3532.976"
+      },
+      {
+        "content": "مجد أحق ما قال العبد وكلنا لك عبد. اللهم لا مانع لما أعطيت ولا معطي لما منعت ولا ينفع ذا الجد منك الجد. اللهم لك الحمد أنت نور السماوات والأرض ومن فيهن ولك الحمد أنت قيم السماوات والأرض ومن فيهن ولك الحمد أنت ملك السماوات والأرض ومن فيهن.",
+        "end_time": 3580.88,
+        "formatted_timestamp": "59:17",
+        "highlighted_content": null,
+        "id": 24148816,
+        "start_time": 3557.872,
+        "url": "https://faqieh.com/ar/media/889796?t=3557.872"
+      },
+      {
+        "content": "لكن الحمد أنت الحق وقولك حق ولقاءك حق والجنة حق والنار حق والنبيون حق ومحمد صلى الله عليه وسلم حق والسعة حق.",
+        "end_time": 3593.216,
+        "formatted_timestamp": "59:40",
+        "highlighted_content": null,
+        "id": 24148817,
+        "start_time": 3580.88,
+        "url": "https://faqieh.com/ar/media/889796?t=3580.88"
+      },
+      {
+        "content": "اللهم بك آمنا وعليك توكلنا وإليك أنبنا وبك خاصمنا وإليك حاكمنا ولك أسلمنا فاغفر لنا ما قدمنا وما أخرنا وما أسررنا وما أعلنا وما أسرفنا",
+        "end_time": 3607.77,
+        "formatted_timestamp": "59:53",
+        "highlighted_content": null,
+        "id": 24148818,
+        "start_time": 3593.216,
+        "url": "https://faqieh.com/ar/media/889796?t=3593.216"
+      },
+      {
+        "content": "وما أنت أعلم به منا أنت المقدم وأنت المؤخر لا إله إلا أنت اللهم صل على محمد وعلى آل محمد",
+        "end_time": 3620.186,
+        "formatted_timestamp": "1:00:07",
+        "highlighted_content": null,
+        "id": 24148819,
+        "start_time": 3607.846,
+        "url": "https://faqieh.com/ar/media/889796?t=3607.846"
+      },
+      {
+        "content": "كما صليت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد اللهم بارك على محمد وعلى آل محمد كما باركت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد اللهم آتنا في الدنيا حسنة وفي الآخرة حسنة",
+        "end_time": 3639.984,
+        "formatted_timestamp": "1:00:20",
+        "highlighted_content": null,
+        "id": 24148820,
+        "start_time": 3620.23,
+        "url": "https://faqieh.com/ar/media/889796?t=3620.23"
+      },
+      {
+        "content": "وقنا عذاب النار. ربنا اغفر لنا ذنوبنا وكفر عنا سيئاتنا وتوفنا مع الابرار. ربنا اغفر لنا ذنوبنا واسرافنا في امرنا وثبت اقدامنا وانصرنا على القوم الكافرين. ربنا اغفر لنا",
+        "end_time": 3659.504,
+        "formatted_timestamp": "1:00:39",
+        "highlighted_content": null,
+        "id": 24148821,
+        "start_time": 3639.984,
+        "url": "https://faqieh.com/ar/media/889796?t=3639.984"
+      },
+      {
+        "content": "أنا ولإخواننا الذين سبقونا بالإيمان ولا تجعل في قلوبنا غلا للذين آمنوا ربنا إنك رؤوف رحيم",
+        "end_time": 3670.65,
+        "formatted_timestamp": "1:00:59",
+        "highlighted_content": null,
+        "id": 24148822,
+        "start_time": 3659.504,
+        "url": "https://faqieh.com/ar/media/889796?t=3659.504"
+      },
+      {
+        "content": "ربنا اصرف عنا عذاب جهنم إن عذابها كان غراما إنها ساءت مستقرا ومقاما ربنا هب لنا من أزواجنا وذرياتنا قرة أعين واجعلنا للمتقين إماما",
+        "end_time": 3686.746,
+        "formatted_timestamp": "1:01:10",
+        "highlighted_content": null,
+        "id": 24148823,
+        "start_time": 3670.982,
+        "url": "https://faqieh.com/ar/media/889796?t=3670.982"
+      },
+      {
+        "content": "ربنا أوزعنا أن نشكر نعمك التي أنعمت علينا وعلى والدينا وأن نعمل صالحا ترضاه وأصلح لنا في ذريتنا إنا تبنا إليك وإنا من المسلمين",
+        "end_time": 3700.634,
+        "formatted_timestamp": "1:01:27",
+        "highlighted_content": null,
+        "id": 24148824,
+        "start_time": 3687.462,
+        "url": "https://faqieh.com/ar/media/889796?t=3687.462"
+      },
+      {
+        "content": "اللهم انا نعوذ بك من طواريق الليل والنهار إلا طريقا يطرق بخير يا رحمن. اللهم انا نعوذ بك من زوال نعمتك وتحول عافيتك وفجاءة نقمتك وجميع سخطك ونعوذ بك من الحول بعد الكون يا رب.",
+        "end_time": 3721.808,
+        "formatted_timestamp": "1:01:42",
+        "highlighted_content": null,
+        "id": 24148825,
+        "start_time": 3702.054,
+        "url": "https://faqieh.com/ar/media/889796?t=3702.054"
+      },
+      {
+        "content": "يا رب العالمين اللهم خذ بأيدينا ونواصينا للبر والتقوى وتوفنا على كلمتي الإيمان والهدى وأنت راض عنا يا رب العالمين",
+        "end_time": 3736.346,
+        "formatted_timestamp": "1:02:01",
+        "highlighted_content": null,
+        "id": 24148826,
+        "start_time": 3721.808,
+        "url": "https://faqieh.com/ar/media/889796?t=3721.808"
+      },
+      {
+        "content": "اللهم إنا نعوذ بك من طوارق الليل والنهار إلا طريقا يطريق بخير يا رحمن اللهم إنا نعوذ بك من زوال نعمتك وتحول عافيتك وفجاعة نقمتك وجميع سخطك ونعوذ بك من الحول بعد الكول يا رب العالمين",
+        "end_time": 3759.642,
+        "formatted_timestamp": "1:02:20",
+        "highlighted_content": null,
+        "id": 24148827,
+        "start_time": 3740.422,
+        "url": "https://faqieh.com/ar/media/889796?t=3740.422"
+      },
+      {
+        "content": "اللهم ارزقنا يا خير الرازقين واغفر لنا يا خير الغافرين وافتح علينا يا خير الفاتحين وانصرنا يا خير الناصرين احفظنا وارحمنا يا خير حافظا يا أرحم الراحمين",
+        "end_time": 3775.994,
+        "formatted_timestamp": "1:02:40",
+        "highlighted_content": null,
+        "id": 24148828,
+        "start_time": 3760.518,
+        "url": "https://faqieh.com/ar/media/889796?t=3760.518"
+      },
+      {
+        "content": "أرفع درجاتنا في عليين يا ذا الفواضل يا ذا المعارج يا ذا الجلال والإكرام يا رب العالمين اللهم طيب أقوالنا وحسن أخلاقنا وأصلح أعمالنا",
+        "end_time": 3791.162,
+        "formatted_timestamp": "1:02:56",
+        "highlighted_content": null,
+        "id": 24148829,
+        "start_time": 3776.39,
+        "url": "https://faqieh.com/ar/media/889796?t=3776.39"
+      },
+      {
+        "content": "وأخلص نوايانا وسل سخائم قلوبنا اللهم إنا نعوذ بك من قلب لا يخشع وعلم لا ينفع ونفس لا تشبع وعين لا تدمع ودعاء لا يسمع يا رب العالمين",
+        "end_time": 3808.378,
+        "formatted_timestamp": "1:03:11",
+        "highlighted_content": null,
+        "id": 24148830,
+        "start_time": 3791.398,
+        "url": "https://faqieh.com/ar/media/889796?t=3791.398"
+      },
+      {
+        "content": "اللهم خذ بأيدينا ونواصينا للبر والتقوى، وتوفنا على كلمتي الإيمان والهدى، وأنت راض عنا.",
+        "end_time": 3819.034,
+        "formatted_timestamp": "1:03:29",
+        "highlighted_content": null,
+        "id": 24148831,
+        "start_time": 3809.734,
+        "url": "https://faqieh.com/ar/media/889796?t=3809.734"
+      },
+      {
+        "content": "اللهم انصر المجاهدين في سبيلك في كل مكان. اللهم انصرهم بنصرك وأيدهم بتأييدك يا رب العالمين. اللهم يا ربنا يا سميع الدعاء مسكنا بالعروة الوثقى حتى نلقاك.",
+        "end_time": 3838.17,
+        "formatted_timestamp": "1:03:39",
+        "highlighted_content": null,
+        "id": 24148832,
+        "start_time": 3819.558,
+        "url": "https://faqieh.com/ar/media/889796?t=3819.558"
+      },
+      {
+        "content": "اللهم فك أسار المسلمين يا رب العالمين سبحانك اللهم وبحمدك نشهد أن لا إله إلا أنت نستغفرك ونتوب إليك والسلام عليكم ورحمة الله وبركاته",
+        "end_time": 3852.602,
+        "formatted_timestamp": "1:03:58",
+        "highlighted_content": null,
+        "id": 24148833,
+        "start_time": 3838.822,
+        "url": "https://faqieh.com/ar/media/889796?t=3838.822"
+      }
+    ],
+    "segments_count": 218,
+    "url": "https://faqieh.com/ar/media/889796"
+  }
+}

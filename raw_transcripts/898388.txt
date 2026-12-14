@@ -1,0 +1,2240 @@
+# شرح إيضاح القواعد الفقهية للعلامة عبد الله اللحجي | الدرس 3
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/898388/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/898388/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/898388/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 898388,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين وأصلي وأسلم على سيد المرسلين سيدنا محمد وعلى آله وصحبه الطيبين الطاهرين أما بعد",
+        "end_time": 16.57,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23561418,
+        "start_time": 0.23,
+        "url": "https://faqieh.com/ar/media/898388?t=0.23"
+      },
+      {
+        "content": "فأسأل الله سبحانه وتعالى أن يمن علينا بالعلم النافع والعمل الصالح",
+        "end_time": 24.48,
+        "formatted_timestamp": "0:16",
+        "highlighted_content": null,
+        "id": 23561419,
+        "start_time": 16.646,
+        "url": "https://faqieh.com/ar/media/898388?t=16.646"
+      },
+      {
+        "content": "وأن يفقهنا في الدين وأن يفتح لنا فتوح العارفين وأن يرزقنا الإخلاص في الأقوال والأعمال اللهم آمين أسأله سبحانه وتعالى أن يسلك بنا مسالك العلماء العاملين الصالحين المصلحين وأن ينشئ المستضعفين من المسلمين في كل مكان",
+        "end_time": 44.41,
+        "formatted_timestamp": "0:24",
+        "highlighted_content": null,
+        "id": 23561420,
+        "start_time": 24.48,
+        "url": "https://faqieh.com/ar/media/898388?t=24.48"
+      },
+      {
+        "content": "وأن يكسر شوكة أعدائهم اللهم آمين. بسم الله. مسألة تفضل يا أستاذ مصطفى.",
+        "end_time": 55.76,
+        "formatted_timestamp": "0:44",
+        "highlighted_content": null,
+        "id": 23561421,
+        "start_time": 44.87,
+        "url": "https://faqieh.com/ar/media/898388?t=44.87"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم صلى الله عليكم شيخنا الحمد لله رب العالمين والصلاه والسلام على سيد المرسلين وعلى اله وصحبه ومن تبعهم باحسان الى يوم الدين اللهم اغفر لنا ولمشايخنا وللسامعين والمسلمين امين قال العلامه عبد الله بن سعيد اللحجي رحمه",
+        "end_time": 75.408,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 23561422,
+        "start_time": 55.76,
+        "url": "https://faqieh.com/ar/media/898388?t=55.76"
+      },
+      {
+        "content": "الله تعالى رحمه واسعه نفعنا بعلومه وعلومكم في الدارين امين مساله قال التاج سبكي في قواعده القاعده الامر الكلي الذي ينطبق عليه جزئيات كثيره تفهم احكامها منها ومنها ما لا يختص بباب كقولنا اليقين لا يزول",
+        "end_time": 94.928,
+        "formatted_timestamp": "1:15",
+        "highlighted_content": null,
+        "id": 23561423,
+        "start_time": 75.408,
+        "url": "https://faqieh.com/ar/media/898388?t=75.408"
+      },
+      {
+        "content": "بالشك ومنها ما يختص كقولنا كل كفاره سببها معصيه فهي على الفور والغالب فيما اختص بباب وقصد به نظم صور متشابهه ان يسمى ضابطا وان شئت قلت ما عم صورا فان كان المقصود من ذكره القدر المشترك",
+        "end_time": 114.448,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 23561424,
+        "start_time": 94.928,
+        "url": "https://faqieh.com/ar/media/898388?t=94.928"
+      },
+      {
+        "content": "الذي به اشتركت الصور في الحكم فهو المدرك والا فان كان القصد ضبط تلك الصور بنوع من انواع الضبط من غير نظر الى ماخذها فهو الضابط والا فهو القاعده انتهى ملخصا. نعم يقول رحمه الله تعالى:",
+        "end_time": 134.112,
+        "formatted_timestamp": "1:54",
+        "highlighted_content": null,
+        "id": 23561425,
+        "start_time": 114.448,
+        "url": "https://faqieh.com/ar/media/898388?t=114.448"
+      },
+      {
+        "content": "مسألة: قال التاج السبكي في قواعده يقصد بقوله في قواعده في الأشباه والنظائر قال القاعدة الأمر الكلي الذي ينطبق عليه جزئيات كثيرة تفهم أحكامها منها",
+        "end_time": 157.594,
+        "formatted_timestamp": "2:14",
+        "highlighted_content": null,
+        "id": 23561426,
+        "start_time": 134.112,
+        "url": "https://faqieh.com/ar/media/898388?t=134.112"
+      },
+      {
+        "content": "قال القاعدة الأمر الكلي الذي ينطبق عليه جزئيات كثيرة بمعنى الذي يندرج تحته جزئيات كثيرة تفهم أحكامها أي تفهم أحكام تلك الجزئيات منها",
+        "end_time": 177.552,
+        "formatted_timestamp": "2:37",
+        "highlighted_content": null,
+        "id": 23561427,
+        "start_time": 157.798,
+        "url": "https://faqieh.com/ar/media/898388?t=157.798"
+      },
+      {
+        "content": "أين القاعدة؟ ثم قال: ومنها ما لا يختص ببابه. بل يشمل معظم الابواب او غالب الابواب مثل قاعده الامور بمقاصدها كما سنشاهده بعد قليل فهذه تسمى قاعده كقولنا اليقين لا يزول بالشك فان هذه تدخل في العبادات",
+        "end_time": 205.104,
+        "formatted_timestamp": "2:57",
+        "highlighted_content": null,
+        "id": 23561428,
+        "start_time": 177.552,
+        "url": "https://faqieh.com/ar/media/898388?t=177.552"
+      },
+      {
+        "content": "من طهارة وصلاة وزكاة واضح وتدخل ايضا في المعاملات وفي الانكحه فلو شك انه طلق زوجته او لا الاصل عدم الطلاق قال كقولنا اليقين لا يزول بالشك ومنها ما يختص اي",
+        "end_time": 228.976,
+        "formatted_timestamp": "3:25",
+        "highlighted_content": null,
+        "id": 23561429,
+        "start_time": 205.104,
+        "url": "https://faqieh.com/ar/media/898388?t=205.104"
+      },
+      {
+        "content": "ما يختص ببابل كقولنا \"كل كفارة سببها معصية فهي على الفور\"",
+        "end_time": 238.458,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 23561430,
+        "start_time": 228.976,
+        "url": "https://faqieh.com/ar/media/898388?t=228.976"
+      },
+      {
+        "content": "كل كفارة سببها معصية فهي على الفور هنا في التعليق عندي في التعليق الخامس يقول كل كفارة أي عظمى",
+        "end_time": 253.626,
+        "formatted_timestamp": "3:58",
+        "highlighted_content": null,
+        "id": 23561431,
+        "start_time": 238.502,
+        "url": "https://faqieh.com/ar/media/898388?t=238.502"
+      },
+      {
+        "content": "مغلظة وهي أربعة أو مخففة وأنواعها ثلاثة الكفارة تنقسم إلى قسمين إما كفارة",
+        "end_time": 269.53,
+        "formatted_timestamp": "4:15",
+        "highlighted_content": null,
+        "id": 23561432,
+        "start_time": 255.206,
+        "url": "https://faqieh.com/ar/media/898388?t=255.206"
+      },
+      {
+        "content": "مغلظة عظمى تمام الكفارة إما مغلظة وهي أربع قال هنا كفارة الظهر المغلظة كفارة القتل",
+        "end_time": 282.304,
+        "formatted_timestamp": "4:29",
+        "highlighted_content": null,
+        "id": 23561433,
+        "start_time": 269.734,
+        "url": "https://faqieh.com/ar/media/898388?t=269.734"
+      },
+      {
+        "content": "كفارة الجماع نهار رمضان قال كفارة اليمين عد كفارة اليمين هنا مشكل",
+        "end_time": 292.752,
+        "formatted_timestamp": "4:42",
+        "highlighted_content": null,
+        "id": 23561434,
+        "start_time": 282.304,
+        "url": "https://faqieh.com/ar/media/898388?t=282.304"
+      },
+      {
+        "content": "لأن العلماء ضبطوا الكفارة العظمى بأنها ما وجبت بسبب محرم الكفارة العظمى ما وجبت بسبب محرم الظهار كفارته وجبت بسببه وهو محرم",
+        "end_time": 312.352,
+        "formatted_timestamp": "4:52",
+        "highlighted_content": null,
+        "id": 23561435,
+        "start_time": 292.752,
+        "url": "https://faqieh.com/ar/media/898388?t=292.752"
+      },
+      {
+        "content": "القتل كفارته وجبت بسببه وهو من حيث الصوره ولو كان قتل خطا يعني القتل اذا كان عمدا او شبه عمد محرم لكن اذا كان خطا من حيث الصوره صورته محرمه واضح وان لم يكن القاتل",
+        "end_time": 331.984,
+        "formatted_timestamp": "5:12",
+        "highlighted_content": null,
+        "id": 23561436,
+        "start_time": 312.352,
+        "url": "https://faqieh.com/ar/media/898388?t=312.352"
+      },
+      {
+        "content": "طيب جماع نهار رمضان هذا محرم الكفارة التي تجب على المجامع في نهار رمضان كفارة وجبت بسبب المحرم هذه الثلاث كفارات عظمى",
+        "end_time": 350.298,
+        "formatted_timestamp": "5:31",
+        "highlighted_content": null,
+        "id": 23561437,
+        "start_time": 331.984,
+        "url": "https://faqieh.com/ar/media/898388?t=331.984"
+      },
+      {
+        "content": "جيد لكن كفاره اليمين ما سببها؟ سببها الحلف والحنث الحلف ليس محرما الحنث ليس محرما وبالتالي عدها من الكفارات المغلظه محل اشكال",
+        "end_time": 370.784,
+        "formatted_timestamp": "5:50",
+        "highlighted_content": null,
+        "id": 23561438,
+        "start_time": 350.886,
+        "url": "https://faqieh.com/ar/media/898388?t=350.886"
+      },
+      {
+        "content": "اتضح يا اخواني هذا محل اشكال فيحتاج الى مراجعه لكن العلماء ضبطوا الكفاره العظمى بما قلت لك قالوا الكفاره ان وجبت بسبب محرم فهي عظمى او وجبت في غير محرم فهي صغرى",
+        "end_time": 390.416,
+        "formatted_timestamp": "6:10",
+        "highlighted_content": null,
+        "id": 23561439,
+        "start_time": 370.784,
+        "url": "https://faqieh.com/ar/media/898388?t=370.784"
+      },
+      {
+        "content": "فهي سورة قال: فخرجت السورة المخففة وأنواعها ثلاثة مدن ككفارة من عجز عن صيام رمضان عجزا كليا دائما",
+        "end_time": 407.312,
+        "formatted_timestamp": "6:30",
+        "highlighted_content": null,
+        "id": 23561440,
+        "start_time": 390.416,
+        "url": "https://faqieh.com/ar/media/898388?t=390.416"
+      },
+      {
+        "content": "ومدان مدان في فدية الأذى في الحج ودم أيضا في فدية الأذى في الحج في بعض السور الأخرى قال بعد ذلك كل كفارة سببها معصية فهي على الفقر فهي على",
+        "end_time": 426.928,
+        "formatted_timestamp": "6:47",
+        "highlighted_content": null,
+        "id": 23561441,
+        "start_time": 407.312,
+        "url": "https://faqieh.com/ar/media/898388?t=407.312"
+      },
+      {
+        "content": "من ذلك إفساد الحج بالجماع فإنه أو إفساد العمره بالجماع أو ارتكاب محذور من محظورات الإحرام محظور من محظورات الإحرام هذه الكفارات على الفور من جهه أنها على الفور نعم على الفور لأن سببها معصيه واضح",
+        "end_time": 452.208,
+        "formatted_timestamp": "7:06",
+        "highlighted_content": null,
+        "id": 23561442,
+        "start_time": 426.928,
+        "url": "https://faqieh.com/ar/media/898388?t=426.928"
+      },
+      {
+        "content": "قال كل كفاره سببها معصيه فهي على الفول. قال هنا في رقم 6 اي واجبه على الفول لا يجوز تاخيرها في القتل وجماع نهار رمضان وفيما لو عصى بالحنث، نعم لو عصى بالحنث هذا ليس محل اشكال. قال وفي الظ",
+        "end_time": 471.728,
+        "formatted_timestamp": "7:32",
+        "highlighted_content": null,
+        "id": 23561443,
+        "start_time": 452.208,
+        "url": "https://faqieh.com/ar/media/898388?t=452.208"
+      },
+      {
+        "content": "عند اراده الوطئ بخلاف غير ذلك كما لو كان الحنث طاعه او مباحا وكانواع الفديه فانها على التراقي هذا هذا انواع الفديه على التراقي هذا ليس دقيقا فان من انواع الفديه ما يجب",
+        "end_time": 491.248,
+        "formatted_timestamp": "7:51",
+        "highlighted_content": null,
+        "id": 23561444,
+        "start_time": 471.728,
+        "url": "https://faqieh.com/ar/media/898388?t=471.728"
+      },
+      {
+        "content": "وعلى الفور، كما ذكرت لكم الآن فيمن أفسد نسكه بجماع، فإن العلماء نصوا أن الفدية على من أفسد نسكه بجماع على الفور، واضح؟",
+        "end_time": 504.922,
+        "formatted_timestamp": "8:11",
+        "highlighted_content": null,
+        "id": 23561445,
+        "start_time": 491.248,
+        "url": "https://faqieh.com/ar/media/898388?t=491.248"
+      },
+      {
+        "content": "هذا الكلام كانواع الفدية ليس على اطلاقه قاله بعض المتاخرين قال بعد ذلك والغالب فيما اختص بباب وقصد به تمام نظم صور متشابهه ان يسمى ضابطا وهذا كثير",
+        "end_time": 524.944,
+        "formatted_timestamp": "8:25",
+        "highlighted_content": null,
+        "id": 23561446,
+        "start_time": 505.158,
+        "url": "https://faqieh.com/ar/media/898388?t=505.158"
+      },
+      {
+        "content": "يعني مر معنا ما جاز بيعه جاز رهنه مر معنا قريبا في فتح المعين ايش ما صح ثمنا صح مهرا صح مر معنا",
+        "end_time": 544.496,
+        "formatted_timestamp": "8:44",
+        "highlighted_content": null,
+        "id": 23561447,
+        "start_time": 524.944,
+        "url": "https://faqieh.com/ar/media/898388?t=524.944"
+      },
+      {
+        "content": "ايضا في الطهاره في الدباغ قلنا ايش في الدباغ كل جلد نجس بالموت فانه يطهر بالدباغ الا جلد الكلب والخنزير هذا ضابط لانه يختص بباب كل الميتات",
+        "end_time": 564.016,
+        "formatted_timestamp": "9:04",
+        "highlighted_content": null,
+        "id": 23561448,
+        "start_time": 544.496,
+        "url": "https://faqieh.com/ar/media/898388?t=544.496"
+      },
+      {
+        "content": "نجسه الا ثلاث كل الحيوانات طاهره الا الكلب والخنزير كل مائع خرج من السبيلين فانه نجس الا المني هذه ضوابط تمام قال هنا والغالب فيما اختص بباب وقص",
+        "end_time": 583.536,
+        "formatted_timestamp": "9:24",
+        "highlighted_content": null,
+        "id": 23561449,
+        "start_time": 564.016,
+        "url": "https://faqieh.com/ar/media/898388?t=564.016"
+      },
+      {
+        "content": "نظم صور متشابهه ان يسمى ضابطا وان شئت قلت ما عم صورا الضابط ما عم صورا فان كان انتبه لهذا فان كان المقصود من ذكره القدر المشترك الذي به اشتركت الصور",
+        "end_time": 603.056,
+        "formatted_timestamp": "9:43",
+        "highlighted_content": null,
+        "id": 23561450,
+        "start_time": 583.536,
+        "url": "https://faqieh.com/ar/media/898388?t=583.536"
+      },
+      {
+        "content": "يعني هنالك قدر مشترك موجود في الصوره الاولى في الصوره الثانيه في الصوره الثالثه في الصوره الرابعه في الصوره الخامسه في السادسه في السابعه هنالك قدر مشترك يجمع هذه الصور هذا القدر المشترك يسمى مدرك قال فان كان المقصود",
+        "end_time": 622.576,
+        "formatted_timestamp": "10:03",
+        "highlighted_content": null,
+        "id": 23561451,
+        "start_time": 603.056,
+        "url": "https://faqieh.com/ar/media/898388?t=603.056"
+      },
+      {
+        "content": "من ذكر القدر المشترك الذي اشتركت اشتركت الصور في الحكم الذي اشتركت به او الذي به اشتركت الصور في الحكم فهو المدرك فهو المدرك قال بضم الميم مدرك وان كان جرى على السنه الفقهاء يقولون",
+        "end_time": 642.16,
+        "formatted_timestamp": "10:22",
+        "highlighted_content": null,
+        "id": 23561452,
+        "start_time": 622.576,
+        "url": "https://faqieh.com/ar/media/898388?t=622.576"
+      },
+      {
+        "content": "بالفتح مدرك قال المراد منه ما يدرك منه الحكم من نحو دليل المدرك ماخذ الحكم ودليله والشائع على لسان الفقهاء فتحها قال في المصباح وليس لتخريجه و",
+        "end_time": 661.744,
+        "formatted_timestamp": "10:42",
+        "highlighted_content": null,
+        "id": 23561453,
+        "start_time": 642.16,
+        "url": "https://faqieh.com/ar/media/898388?t=642.16"
+      },
+      {
+        "content": "يعني الفتح وانما هو بالضم مدرك قال العلامه الكردي المدارك هي الادله تفصيليه هذا تعريفها المدارك ما هي الادله التفصيليه ولذلك لما اقول مدرك الحكم اي",
+        "end_time": 681.376,
+        "formatted_timestamp": "11:01",
+        "highlighted_content": null,
+        "id": 23561454,
+        "start_time": 661.744,
+        "url": "https://faqieh.com/ar/media/898388?t=661.744"
+      },
+      {
+        "content": "ماخذه ودليله التفصيلي ليس الاجمالي تمام مثال ذلك قوله صلى الله عليه وسلم انما الاعمال بالنيات فهذا حديث يعم سورا كثيره وكان المقصود منه القدر المشترك الذي اشتركت تلك الصور بسببه في في حكم",
+        "end_time": 701.008,
+        "formatted_timestamp": "11:21",
+        "highlighted_content": null,
+        "id": 23561455,
+        "start_time": 681.376,
+        "url": "https://faqieh.com/ar/media/898388?t=681.376"
+      },
+      {
+        "content": "هو الوجوب فالصور هنا مثلا الوضوء لابد له من نيه صح والغسل لابد له من نيه والتيمم لابد له من نيه والصلاه فرضا او نفلا لابد لها من نيه والامامه لابد لحصول الثواب",
+        "end_time": 720.528,
+        "formatted_timestamp": "11:41",
+        "highlighted_content": null,
+        "id": 23561456,
+        "start_time": 701.008,
+        "url": "https://faqieh.com/ar/media/898388?t=701.008"
+      },
+      {
+        "content": "من النية واحيانا النية لابد منها للصحة صح والاقتداء والحج والعمرة اذا هذه المذكورات اشتركت في امر ما هو انه لابد فيها من النية صح هذا القدر المشترك الموجود في الوضوء وفي الغسل في التيمم في الصلاة",
+        "end_time": 740.048,
+        "formatted_timestamp": "12:00",
+        "highlighted_content": null,
+        "id": 23561457,
+        "start_time": 720.528,
+        "url": "https://faqieh.com/ar/media/898388?t=720.528"
+      },
+      {
+        "content": "اتي بانواعها في الامامه في الاقتداء في الحج في العمره في الزكاه في الصيام هذا القدر المشترك يسمى مدرك",
+        "end_time": 749.626,
+        "formatted_timestamp": "12:20",
+        "highlighted_content": null,
+        "id": 23561458,
+        "start_time": 740.048,
+        "url": "https://faqieh.com/ar/media/898388?t=740.048"
+      },
+      {
+        "content": "واضح قال: والقدر الذي اشتركت بسببه في الحكم هو الحديث المذكور أو كونها من أعمال الجوارح",
+        "end_time": 760.666,
+        "formatted_timestamp": "12:29",
+        "highlighted_content": null,
+        "id": 23561459,
+        "start_time": 749.702,
+        "url": "https://faqieh.com/ar/media/898388?t=749.702"
+      },
+      {
+        "content": "يقول في كلامه الآنف: يقول: فإن كان المقصود من ذكره القدر المشترك الذي به اشتركت الصور في الحكم فهو المدرك",
+        "end_time": 774.778,
+        "formatted_timestamp": "12:40",
+        "highlighted_content": null,
+        "id": 23561460,
+        "start_time": 760.678,
+        "url": "https://faqieh.com/ar/media/898388?t=760.678"
+      },
+      {
+        "content": "المدرك في هذه المذكورات ما هو؟ أن جميع هذه يعني لو سألتك بعبارة أخرى لماذا اشترطت النية في كل هذه المذكورات؟ تقول لأنها تشترك في أمر ما هو؟ أنها من أعمال الجوارح. إذا هذا المدرك موجود فيها جميعا.",
+        "end_time": 794.816,
+        "formatted_timestamp": "12:54",
+        "highlighted_content": null,
+        "id": 23561461,
+        "start_time": 774.95,
+        "url": "https://faqieh.com/ar/media/898388?t=774.95"
+      },
+      {
+        "content": "قال هنا: وإلا وإلا فإن كان القصد ضبط تلك الصور بنوع من أنواع الضبط من غير نظر إلى مأخذها",
+        "end_time": 806.394,
+        "formatted_timestamp": "13:14",
+        "highlighted_content": null,
+        "id": 23561462,
+        "start_time": 794.816,
+        "url": "https://faqieh.com/ar/media/898388?t=794.816"
+      },
+      {
+        "content": "تمام فهو الضابط وإلا... إيش وإلا بأن كان يعم أبوابا أخرى قال فهو القاعدة انتهى ملخصا",
+        "end_time": 823.386,
+        "formatted_timestamp": "13:26",
+        "highlighted_content": null,
+        "id": 23561463,
+        "start_time": 806.95,
+        "url": "https://faqieh.com/ar/media/898388?t=806.95"
+      },
+      {
+        "content": "كنت يعني ساقرا التعليقات الباقيه واعلق عليها لكن اخشي انه ياخذ منا وقتا طويلا احسن نشرع في القاعده بسم الله نشرع في القاعده بسم الله تفضل اقرا بسم الله",
+        "end_time": 840.08,
+        "formatted_timestamp": "13:45",
+        "highlighted_content": null,
+        "id": 23561464,
+        "start_time": 825.286,
+        "url": "https://faqieh.com/ar/media/898388?t=825.286"
+      },
+      {
+        "content": "احسن الله اليكم قال رحمه الله تعالى الباب الاول في القواعد الخمس البهية التي ترجع اليها جميع المسائل الفقهية قال القاعدة الاولى الامور بمقاصدها اي الشؤون مرتب مرتب مرتبطة بنيتها والاصل في هذه القاعدة قوله صلى الله عليه وسلم",
+        "end_time": 859.696,
+        "formatted_timestamp": "14:00",
+        "highlighted_content": null,
+        "id": 23561465,
+        "start_time": 840.08,
+        "url": "https://faqieh.com/ar/media/898388?t=840.08"
+      },
+      {
+        "content": "انما الاعمال بالنيات وهذا حديث صحيح مشهور اخرجه الائمه سته البخاري ومسلم وابو داوود والترمذي والنسائي وابن ماجه وغيرهم من حديث عمر بن الخطاب رضي الله تعالى عنه وليعلم انه قد تواتر النقل عن الائمه في تعظيم قدر حديث النيه قال ابو عبيده ليس في",
+        "end_time": 879.216,
+        "formatted_timestamp": "14:19",
+        "highlighted_content": null,
+        "id": 23561466,
+        "start_time": 859.696,
+        "url": "https://faqieh.com/ar/media/898388?t=859.696"
+      },
+      {
+        "content": "أخبار النبي صلى الله عليه وسلم شيء أجمع وأغنى وأكثر فائدة منه واتفق الإمام الشافعي وأح والإمام أحمد بن حنبل وعبد الرحمن بن مهدي وعلي بن المديني وأبو داوود والدار القطني وغيرهم على أنه ثلث العلم ومنهم من قال ربعه ربعه",
+        "end_time": 898.736,
+        "formatted_timestamp": "14:39",
+        "highlighted_content": null,
+        "id": 23561467,
+        "start_time": 879.216,
+        "url": "https://faqieh.com/ar/media/898388?t=879.216"
+      },
+      {
+        "content": "ووجه هل وجه البيهاقي كونه ثلث العلم بان كسب العبد بان كسبه بان كسب العبد يقع بقلبه ولسانه وجوارحه فالنية احد اقسامها الثلاثه وارجعها لانها قد تكون عباده مستقله وغيرها يحتاج اليها قال",
+        "end_time": 918.256,
+        "formatted_timestamp": "14:58",
+        "highlighted_content": null,
+        "id": 23561468,
+        "start_time": 898.736,
+        "url": "https://faqieh.com/ar/media/898388?t=898.736"
+      },
+      {
+        "content": "نقرا هذا اولا قال رحمه الله تعالى قال الباب الاول هو قسم الكتاب الي كم ابواب",
+        "end_time": 931.706,
+        "formatted_timestamp": "15:18",
+        "highlighted_content": null,
+        "id": 23561469,
+        "start_time": 918.256,
+        "url": "https://faqieh.com/ar/media/898388?t=918.256"
+      },
+      {
+        "content": "ثلاثة أبواب. الباب الأول في القواعد الخمس الكبرى. الباب الثاني في 40 قاعدة كلية. الباب الثالث في 20 قاعدة يختلف الترجيح فيها باختلاف الفروع. جيد مجموع القواعد في هذا الكتاب كما قلت لكم 65",
+        "end_time": 952.304,
+        "formatted_timestamp": "15:32",
+        "highlighted_content": null,
+        "id": 23561470,
+        "start_time": 932.55,
+        "url": "https://faqieh.com/ar/media/898388?t=932.55"
+      },
+      {
+        "content": "قاعدة قال الباب الأول في القواعد الخمس البهية التي ترجع إليها جميع المسائل الفقهية هذا يأتي فيه الكلام الذي مر أن رجوع جميع المسائل الفقهية إلى هذه الخمس لا يخلو من تكلف",
+        "end_time": 972.032,
+        "formatted_timestamp": "15:52",
+        "highlighted_content": null,
+        "id": 23561471,
+        "start_time": 952.304,
+        "url": "https://faqieh.com/ar/media/898388?t=952.304"
+      },
+      {
+        "content": "وهذا قد مر معنا في بداية الكتاب يقول رحمه الله القاعدة الأولى: الأمور بمقاصدها لعله تبعا",
+        "end_time": 987.098,
+        "formatted_timestamp": "16:12",
+        "highlighted_content": null,
+        "id": 23561472,
+        "start_time": 972.032,
+        "url": "https://faqieh.com/ar/media/898388?t=972.032"
+      },
+      {
+        "content": "للسيوطي رحمه الله بدأ بهذه القاعدة لأن هذه القاعدة تتعلق بالنيات ولما كان من عادة العلماء أنهم يبدؤون مصنفاتهم بحديث إنما الأعمال بالنيات",
+        "end_time": 1005.53,
+        "formatted_timestamp": "16:27",
+        "highlighted_content": null,
+        "id": 23561473,
+        "start_time": 987.43,
+        "url": "https://faqieh.com/ar/media/898388?t=987.43"
+      },
+      {
+        "content": "حسنا أن يبدأ صاحب الأصل ومن تبعه هذا الكتاب بحديث الأمور بمقاصدها الذي ينبني على حديث إنما الأعمال بالنيات",
+        "end_time": 1022.202,
+        "formatted_timestamp": "16:46",
+        "highlighted_content": null,
+        "id": 23561474,
+        "start_time": 1006.566,
+        "url": "https://faqieh.com/ar/media/898388?t=1006.566"
+      },
+      {
+        "content": "تنبيها على شأن النية وعلى العناية بها قال القاعدة الأولى الأمور بمقاصدها الأمور جمع أمر والأمر هنا بمعنى الشأن",
+        "end_time": 1040.8,
+        "formatted_timestamp": "17:02",
+        "highlighted_content": null,
+        "id": 23561475,
+        "start_time": 1022.566,
+        "url": "https://faqieh.com/ar/media/898388?t=1022.566"
+      },
+      {
+        "content": "لان الامر قد يجمع على امور ويجمع على اوامر فان كان الامر بمعنى الشان فيجمع على امور تقول مثلا عندي امور كثيره يعني عندي شؤون كثيره واذا كان",
+        "end_time": 1060.4,
+        "formatted_timestamp": "17:20",
+        "highlighted_content": null,
+        "id": 23561476,
+        "start_time": 1040.8,
+        "url": "https://faqieh.com/ar/media/898388?t=1040.8"
+      },
+      {
+        "content": "الأمر بمعنى طلب الفعل فإنه يجمع على أوامر فتقول الشريعة تشتمل على أوامر كثيرة",
+        "end_time": 1072.634,
+        "formatted_timestamp": "17:40",
+        "highlighted_content": null,
+        "id": 23561477,
+        "start_time": 1060.4,
+        "url": "https://faqieh.com/ar/media/898388?t=1060.4"
+      },
+      {
+        "content": "جمع أمر بمعنى طلب فعل إذا هنا الأمور جمعها مفردها أمر بمعنى الشأن ولذلك فسر القاعدة بقوله أي الشؤون فكلمة الشؤون تفسير لكلمة الأمور",
+        "end_time": 1093.424,
+        "formatted_timestamp": "17:53",
+        "highlighted_content": null,
+        "id": 23561478,
+        "start_time": 1073.446,
+        "url": "https://faqieh.com/ar/media/898388?t=1073.446"
+      },
+      {
+        "content": "الأمور بمقاصدها، الشؤون بمقاصدها. قال: أي الشؤون مرتبطة بنياتها، أي الشؤون مرتبطة بنياتها، أي",
+        "end_time": 1107.898,
+        "formatted_timestamp": "18:13",
+        "highlighted_content": null,
+        "id": 23561479,
+        "start_time": 1093.424,
+        "url": "https://faqieh.com/ar/media/898388?t=1093.424"
+      },
+      {
+        "content": "فسر المقاصد بالنيات فقال الشؤون هذا تفسير للامور مرتبطه هذا تفسير للباء بنياتها هذا تفسير لقوله مقاصدها الامور بمقاصدها قال والاصل ما معنى",
+        "end_time": 1127.728,
+        "formatted_timestamp": "18:27",
+        "highlighted_content": null,
+        "id": 23561480,
+        "start_time": 1107.974,
+        "url": "https://faqieh.com/ar/media/898388?t=1107.974"
+      },
+      {
+        "content": "كلمة الأصل هنا الدليل والأصل في هذه القاعدة قوله صلى الله عليه وسلم إنما الأعمال بالنيات إنما الأعمال بالنيات",
+        "end_time": 1143.61,
+        "formatted_timestamp": "18:47",
+        "highlighted_content": null,
+        "id": 23561481,
+        "start_time": 1127.728,
+        "url": "https://faqieh.com/ar/media/898388?t=1127.728"
+      },
+      {
+        "content": "الأعمال هنا ما ماذا يراد بها؟ قال العلماء الأعمال هنا المراد بها حركة البدن أو حركات البدن فيشمل حركة الجوارح",
+        "end_time": 1161.024,
+        "formatted_timestamp": "19:03",
+        "highlighted_content": null,
+        "id": 23561482,
+        "start_time": 1143.974,
+        "url": "https://faqieh.com/ar/media/898388?t=1143.974"
+      },
+      {
+        "content": "وهي الافعال ويشمل حركه اللسان ويشمل حركه اللسان اذا قوله عليه الصلاه والسلام انما الاعمال بالنيات الاعمال تشمل الاقوال هنا اتضح",
+        "end_time": 1180.89,
+        "formatted_timestamp": "19:21",
+        "highlighted_content": null,
+        "id": 23561483,
+        "start_time": 1161.024,
+        "url": "https://faqieh.com/ar/media/898388?t=1161.024"
+      },
+      {
+        "content": "وقوله صلى الله عليه وسلم بالنيات هنا قوبل الجمع بالجمع لان الاعمال جمع والنيات جمع فكانه صلى الله عليه وسلم قال كل عمل انما يصح بنيه",
+        "end_time": 1200.858,
+        "formatted_timestamp": "19:41",
+        "highlighted_content": null,
+        "id": 23561484,
+        "start_time": 1181.03,
+        "url": "https://faqieh.com/ar/media/898388?t=1181.03"
+      },
+      {
+        "content": "فلابد لكل عمل من نية لصحته، وتقدير الحديث إنما الأعمال بالنيات أي إنما صحة الأعمال بالنيات،",
+        "end_time": 1213.69,
+        "formatted_timestamp": "20:00",
+        "highlighted_content": null,
+        "id": 23561485,
+        "start_time": 1200.902,
+        "url": "https://faqieh.com/ar/media/898388?t=1200.902"
+      },
+      {
+        "content": "قال إنما الأعمال بالنيات في رواية إنما الأعمال بالنية بإفراد النية بإفراد النية",
+        "end_time": 1225.786,
+        "formatted_timestamp": "20:14",
+        "highlighted_content": null,
+        "id": 23561486,
+        "start_time": 1214.406,
+        "url": "https://faqieh.com/ar/media/898388?t=1214.406"
+      },
+      {
+        "content": "قال العلماء: الرواية التي فيها إفراد النية جرت عن الأصل، لأن النية مصدر نوى",
+        "end_time": 1236.064,
+        "formatted_timestamp": "20:26",
+        "highlighted_content": null,
+        "id": 23561487,
+        "start_time": 1226.246,
+        "url": "https://faqieh.com/ar/media/898388?t=1226.246"
+      },
+      {
+        "content": "والأصل في المصادر أنها لا تجمع. فرواية (إنما الأعمال بالنية) جارية على الأصل في أن المصادر لا تجمع، ورواية (إنما الأعمال بالنيات)",
+        "end_time": 1251.52,
+        "formatted_timestamp": "20:36",
+        "highlighted_content": null,
+        "id": 23561488,
+        "start_time": 1236.064,
+        "url": "https://faqieh.com/ar/media/898388?t=1236.064"
+      },
+      {
+        "content": "جمعت فيها النيات بالنظر الى تنوع النية بتنوع متعلقاتها فهنالك نيه في الطهاره ونيه في الصلاه ونيه في الصوم ونيه في الزكاه ونيه في الحج ونيه في الطلاق ونيه في كذا ونيه في كذا",
+        "end_time": 1270.336,
+        "formatted_timestamp": "20:51",
+        "highlighted_content": null,
+        "id": 23561489,
+        "start_time": 1251.52,
+        "url": "https://faqieh.com/ar/media/898388?t=1251.52"
+      },
+      {
+        "content": "فلما تنوعت متعلقات النية جمعت النية قال هنا وهذا حديث صحيح مشهور هذا حديث صحيح نعم مشهور ليس المراد بالشهرة هنا الشهرة الاصطلاحية",
+        "end_time": 1288.592,
+        "formatted_timestamp": "21:10",
+        "highlighted_content": null,
+        "id": 23561490,
+        "start_time": 1270.336,
+        "url": "https://faqieh.com/ar/media/898388?t=1270.336"
+      },
+      {
+        "content": "لأن هذا الحديث يمثل به علماء الحديث الحديث الغريب فإنه لم يصح هذا الحديث عن النبي عليه الصلاة والسلام إلا من طريق سيدنا عمر رضي الله عنه ولم يصح",
+        "end_time": 1305.312,
+        "formatted_timestamp": "21:28",
+        "highlighted_content": null,
+        "id": 23561491,
+        "start_time": 1288.592,
+        "url": "https://faqieh.com/ar/media/898388?t=1288.592"
+      },
+      {
+        "content": "عن سيدنا عمر إلا من رواية علقمه واضح إذا هو حديث ماذا؟ حديث غريب إذا ما المقصود بقوله حديث صحيح مشهور؟ أي أنه مشهور شهرة عند العلماء وعند غيرهم من العوام",
+        "end_time": 1325.21,
+        "formatted_timestamp": "21:45",
+        "highlighted_content": null,
+        "id": 23561492,
+        "start_time": 1305.312,
+        "url": "https://faqieh.com/ar/media/898388?t=1305.312"
+      },
+      {
+        "content": "فالشهره هنا بمعنى الشيوع والانتشار وليس المقصود بالشهره هنا الشهره التي هي اصطلاح المحدثين وهو ما رواه ثلاثه فاكثر ولم يبلغ حد التواتر ليس هذا المقصود قال رحمه الله اخرجت",
+        "end_time": 1345.584,
+        "formatted_timestamp": "22:05",
+        "highlighted_content": null,
+        "id": 23561493,
+        "start_time": 1325.83,
+        "url": "https://faqieh.com/ar/media/898388?t=1325.83"
+      },
+      {
+        "content": "الأئمة الستة البخاري ومسلم وابو داوود والترمذي والنسائي وابو ماجه وغيرهم من حديث عمر بن الخطاب رضي الله تعالى عنه قال وعلم انه قد تواتر النقل عن الأئمة",
+        "end_time": 1365.104,
+        "formatted_timestamp": "22:25",
+        "highlighted_content": null,
+        "id": 23561494,
+        "start_time": 1345.584,
+        "url": "https://faqieh.com/ar/media/898388?t=1345.584"
+      },
+      {
+        "content": "في تعظيم قدر حديث النية قال أبو عبيدة أبو عبيدة هو معمر بن المثنى التيمي البصري أحد أئمة اللغة توفي في سنة 209 هجرية يعني",
+        "end_time": 1384.624,
+        "formatted_timestamp": "22:45",
+        "highlighted_content": null,
+        "id": 23561495,
+        "start_time": 1365.104,
+        "url": "https://faqieh.com/ar/media/898388?t=1365.104"
+      },
+      {
+        "content": "بعد موت الامام الشافعي بنحو خمس سنوات وهو غير ابو عبيد القاسم بن سلام فابو عبيد القاسم بن سلام كان فقيها ومحدثا ولغويا ايضا وكثيرا ما يختلط الامر بينهما",
+        "end_time": 1404.256,
+        "formatted_timestamp": "23:04",
+        "highlighted_content": null,
+        "id": 23561496,
+        "start_time": 1384.624,
+        "url": "https://faqieh.com/ar/media/898388?t=1384.624"
+      },
+      {
+        "content": "بين ابي عبيده معمر بن المثنى صاحبنا هذا وبين ابي عبيد القاسم بن سلام الذي من اشهر كتبه كتاب الاموال له كتاب اسمه الاموال واضح قال واعلم انه قد تواتر النقل عن",
+        "end_time": 1423.888,
+        "formatted_timestamp": "23:24",
+        "highlighted_content": null,
+        "id": 23561497,
+        "start_time": 1404.256,
+        "url": "https://faqieh.com/ar/media/898388?t=1404.256"
+      },
+      {
+        "content": "عن الأئمة في تعظيم قدر حديث النية، قال أبو عبيدة",
+        "end_time": 1429.466,
+        "formatted_timestamp": "23:43",
+        "highlighted_content": null,
+        "id": 23561498,
+        "start_time": 1423.888,
+        "url": "https://faqieh.com/ar/media/898388?t=1423.888"
+      },
+      {
+        "content": "ليس في اخبار النبي صلى الله عليه وسلم شيء اجمع واغنى واكثر فائده منه واتفق الامام الشافعي والامام احمد بن محمد وعبد الرحمن بن مهدي وعلي بن المدين وابو داوود وال",
+        "end_time": 1449.424,
+        "formatted_timestamp": "23:49",
+        "highlighted_content": null,
+        "id": 23561499,
+        "start_time": 1429.67,
+        "url": "https://faqieh.com/ar/media/898388?t=1429.67"
+      },
+      {
+        "content": "القطني وغيرهم على أنه ثلث العلم على أنه ثلث العلم أي مع حديثين آخرين حديث من أحدث في أمرنا هذا ما ليس منه فهو رد",
+        "end_time": 1466.432,
+        "formatted_timestamp": "24:09",
+        "highlighted_content": null,
+        "id": 23561500,
+        "start_time": 1449.424,
+        "url": "https://faqieh.com/ar/media/898388?t=1449.424"
+      },
+      {
+        "content": "وحديث الحلال بين والحرام بين الاول منهما حديث عائشه رضي الله عنها ام المؤمنين والثاني منهما حديث النعمان بن بشير رضي الله عنهما فصارت هذه الاحاديث كل واحد منها ثلث",
+        "end_time": 1486.064,
+        "formatted_timestamp": "24:26",
+        "highlighted_content": null,
+        "id": 23561501,
+        "start_time": 1466.432,
+        "url": "https://faqieh.com/ar/media/898388?t=1466.432"
+      },
+      {
+        "content": "العلم فقال اتفق هؤلاء الائمه على انه ثلث العلم ومنهم من قال ربعه اي ربع العلم وهذا نصب لعدد من الائمه منهم ابو داوود السبستاني ايضا ونظم بعضهم ذلك فقال عمده الدين عندنا ك",
+        "end_time": 1507.408,
+        "formatted_timestamp": "24:46",
+        "highlighted_content": null,
+        "id": 23561502,
+        "start_time": 1486.064,
+        "url": "https://faqieh.com/ar/media/898388?t=1486.064"
+      },
+      {
+        "content": "كلمات أربع من خير هدي من من هدي خير البرية: اتق الشبهات وازهد ودع ما لا يعنيك واعملا بنية.",
+        "end_time": 1520.73,
+        "formatted_timestamp": "25:07",
+        "highlighted_content": null,
+        "id": 23561503,
+        "start_time": 1507.408,
+        "url": "https://faqieh.com/ar/media/898388?t=1507.408"
+      },
+      {
+        "content": "عمدة الدين عندنا كلمات أربع من هدي خير البرية اتقي الشبهات وازهد ازهد في الدنيا يحبك الله وازهد فيما عند الناس يحبك الناس تمام اتقي الشبهات وازهد ودع ما لا يعنيك من حسن اسلام المرء تركه ما لا يعنيك واعملا بنيه هذا على هذا ال",
+        "end_time": 1547.472,
+        "formatted_timestamp": "25:21",
+        "highlighted_content": null,
+        "id": 23561504,
+        "start_time": 1521.382,
+        "url": "https://faqieh.com/ar/media/898388?t=1521.382"
+      },
+      {
+        "content": "رأي: هذا الحديث ربع العلم ومنهم من قال خمس العلم قال: ووجه البيهقي كونه ثلث العلم. وجه البيهقي ما معنى وجهه؟ بين وجه كونه",
+        "end_time": 1564.144,
+        "formatted_timestamp": "25:47",
+        "highlighted_content": null,
+        "id": 23561505,
+        "start_time": 1547.472,
+        "url": "https://faqieh.com/ar/media/898388?t=1547.472"
+      },
+      {
+        "content": "Beyan a wajahu wajahu beyan a wajahu. يعني لماذا ثلث العلم؟ ما وجه كونه ثلث العلم. واضح؟ ووجهه البيهقي رحمه الله تعالى البيهقي Imam Shahirun توفي في سنه 458 قال",
+        "end_time": 1583.824,
+        "formatted_timestamp": "26:04",
+        "highlighted_content": null,
+        "id": 23561506,
+        "start_time": 1564.144,
+        "url": "https://faqieh.com/ar/media/898388?t=1564.144"
+      },
+      {
+        "content": "وجه البيهقي كونه ثلث العلم بأن كسب العبد يقع بقلبه واحد ولسانه اثنين وجوارحه ثلاثة فالنية أحد أقسامها الثلاثة",
+        "end_time": 1602.49,
+        "formatted_timestamp": "26:23",
+        "highlighted_content": null,
+        "id": 23561507,
+        "start_time": 1583.824,
+        "url": "https://faqieh.com/ar/media/898388?t=1583.824"
+      },
+      {
+        "content": "صح وأرجحها يعني النية أرجح من اللسان أرجح من أقوال اللسان والنية أرجح من أفعال الجوارح إذن القسمة ثلاثية نية بالقلب",
+        "end_time": 1622.816,
+        "formatted_timestamp": "26:42",
+        "highlighted_content": null,
+        "id": 23561508,
+        "start_time": 1602.95,
+        "url": "https://faqieh.com/ar/media/898388?t=1602.95"
+      },
+      {
+        "content": "اقوال باللسان افعال بالجوارح ارجحها نيه القلب لماذا ارجحها؟ قال لانها شوف التعليل هذا تعليل تعليل ماذا؟ تعليل كون النية ارجح الاقسام الثلاثه قال لانها اي لان النية قد تكون عبا",
+        "end_time": 1642.448,
+        "formatted_timestamp": "27:02",
+        "highlighted_content": null,
+        "id": 23561509,
+        "start_time": 1622.816,
+        "url": "https://faqieh.com/ar/media/898388?t=1622.816"
+      },
+      {
+        "content": "الة مستقله مجرد انه ينوي عباده مستقله لكن هل يمكن ان يكون الفعل عباده مستقله بلا نيه ايوه ولذلك قال لانها قد تكون عباده مستقله وغيرها غيرها غير النيه الذي هو ايش غير النيات",
+        "end_time": 1661.968,
+        "formatted_timestamp": "27:22",
+        "highlighted_content": null,
+        "id": 23561510,
+        "start_time": 1642.448,
+        "url": "https://faqieh.com/ar/media/898388?t=1642.448"
+      },
+      {
+        "content": "الأقوال والأعمال صح وغيرها يحتاج إليها أما هي فلا تحتاج إليهما ولذا كانت النية أعظم وأرجح الأقسام الثلاثة",
+        "end_time": 1676.858,
+        "formatted_timestamp": "27:41",
+        "highlighted_content": null,
+        "id": 23561511,
+        "start_time": 1661.968,
+        "url": "https://faqieh.com/ar/media/898388?t=1661.968"
+      },
+      {
+        "content": "أرجو أن يكون واضحا لكم هذا توجيه حافظ البيهقي رحمه الله تعالى ومنهم من وجه بغير ذلك فمنهم من قال إن هذه الأحاديث الثلاثة حديث النعمان بن بشير",
+        "end_time": 1692.48,
+        "formatted_timestamp": "27:56",
+        "highlighted_content": null,
+        "id": 23561512,
+        "start_time": 1676.902,
+        "url": "https://faqieh.com/ar/media/898388?t=1676.902"
+      },
+      {
+        "content": "إن الحلال بين وإن الحرام بين، بين الحلال. والعبادات داخلة في قسم الحلال لأنها مشروعة. وهذه العبادات لا تصح إلا بشرطين اثنين: أن تكون خالصة لوجه الله تعالى وها",
+        "end_time": 1712.048,
+        "formatted_timestamp": "28:12",
+        "highlighted_content": null,
+        "id": 23561513,
+        "start_time": 1692.48,
+        "url": "https://faqieh.com/ar/media/898388?t=1692.48"
+      },
+      {
+        "content": "هذا مفاد حديث إنما الأعمال بالنيات وان تكون موافقه لسنه النبي صلى الله عليه وسلم وهذا مفاد حديث من احدث في امرنا واضح فتكون القسمه ثلاثيه فالدين يدور على هذه الاحاديث الثلاثه وهذا اي اشتراط الاخلاص",
+        "end_time": 1736.848,
+        "formatted_timestamp": "28:32",
+        "highlighted_content": null,
+        "id": 23561514,
+        "start_time": 1712.048,
+        "url": "https://faqieh.com/ar/media/898388?t=1712.048"
+      },
+      {
+        "content": "اشتراط موافقه السنه هذا في لقبول عمل هذا مر معكم في صفوه الزبد صح وسائر الاعمال لا تخلص الا مع النيه حيث تخلص او حيث تخلص ضبطان ثم قال في السنه ونية",
+        "end_time": 1756.368,
+        "formatted_timestamp": "28:56",
+        "highlighted_content": null,
+        "id": 23561515,
+        "start_time": 1736.848,
+        "url": "https://faqieh.com/ar/media/898388?t=1736.848"
+      },
+      {
+        "content": "والقول ثم العمل بغير وفق سنة لا تقبل، ثم ذكر شرطا ثالثا لقبول العمل زاده وهو الأكل الحلال.",
+        "end_time": 1769.008,
+        "formatted_timestamp": "29:16",
+        "highlighted_content": null,
+        "id": 23561516,
+        "start_time": 1756.368,
+        "url": "https://faqieh.com/ar/media/898388?t=1756.368"
+      },
+      {
+        "content": "فقال وطاعة ممن حراما ياكل مثل البناء فوق موج يجعل فصاحب صفوة الزبد جعل شروط قبول العمل ثلاثة يقول هنا بارك الله فيكم قال الإمام الشافعي تفضل اقرأ بسم الله",
+        "end_time": 1788.752,
+        "formatted_timestamp": "29:29",
+        "highlighted_content": null,
+        "id": 23561517,
+        "start_time": 1769.008,
+        "url": "https://faqieh.com/ar/media/898388?t=1769.008"
+      },
+      {
+        "content": "احسن الله اليكم قال رحمه الله تعالى قال الامام الشافعي رحمه الله تعالى حديث النية يدخل في سبعين بابا قال السيوطي وهذا ذكر ما يرجع اليه من الابواب اجمالا من ذلك ربع العبادات بكامله كالوصول والتسليم فرضا ونفلا ومسح الخوف في مساله الجرموق",
+        "end_time": 1808.272,
+        "formatted_timestamp": "29:48",
+        "highlighted_content": null,
+        "id": 23561518,
+        "start_time": 1788.752,
+        "url": "https://faqieh.com/ar/media/898388?t=1788.752"
+      },
+      {
+        "content": "والتيمم وازاله النجاسه على راي وغسل الميت على راي والاواني في مساله الضبه بقصد الزينه وغيرها والصلاه بانواعها القصي الجمع الامامه الابتداء وسجود التلاوه والشكر وخطبه الجمعه على راي والاذان على راي واداء الزكاه واستعمال",
+        "end_time": 1827.792,
+        "formatted_timestamp": "30:08",
+        "highlighted_content": null,
+        "id": 23561519,
+        "start_time": 1808.272,
+        "url": "https://faqieh.com/ar/media/898388?t=1808.272"
+      },
+      {
+        "content": "الحلي او كنزه وصدقه التطوع والصوم والاعتكاف والحج والعمره والضحايا والنذر والكفارات والجهاد والعتق والتدبير والكتابه والوصيه والنكاح والوقف وسائر القرب بمعنى توقف حصول الثواب على قصد التقرب بها الى الله تعالى",
+        "end_time": 1847.312,
+        "formatted_timestamp": "30:27",
+        "highlighted_content": null,
+        "id": 23561520,
+        "start_time": 1827.792,
+        "url": "https://faqieh.com/ar/media/898388?t=1827.792"
+      },
+      {
+        "content": "على كذا قال فان اراد الثواب الكامل فلا باس والا فهو ضعيف بناء على ما رجحه الشيخ زكريا ثم عدد جمله من الابواب كالبيوع والطلاق والظهار وغيرها ثم ثم قال فهذه سبعون بابا او اكثر دخلت دخلت فيه النية",
+        "end_time": 1866.832,
+        "formatted_timestamp": "30:47",
+        "highlighted_content": null,
+        "id": 23561521,
+        "start_time": 1847.312,
+        "url": "https://faqieh.com/ar/media/898388?t=1847.312"
+      },
+      {
+        "content": "فعلم من ذلك فساد قول من قال ان مراد الشافعي المبالغه انتهى. هذا الذي قرأه سيأخذ منا وقتا في الشرح.",
+        "end_time": 1878.874,
+        "formatted_timestamp": "31:06",
+        "highlighted_content": null,
+        "id": 23561522,
+        "start_time": 1866.832,
+        "url": "https://faqieh.com/ar/media/898388?t=1866.832"
+      },
+      {
+        "content": "يمكن نشرحه في يعني على الاقل نصف ساعة والاكثر مفتوح نشرحه ان شاء الله لكن من خلال ما قرأ",
+        "end_time": 1892.73,
+        "formatted_timestamp": "31:19",
+        "highlighted_content": null,
+        "id": 23561523,
+        "start_time": 1879.014,
+        "url": "https://faqieh.com/ar/media/898388?t=1879.014"
+      },
+      {
+        "content": "سيتضح لكثير منكم لماذا اخرت تدريس هذا الكتاب الى بعد الى بعد ان يدرس الطالب ما درس في الفقه، الان هذا الكتاب في القواعد الفقهيه شان القاعده الفقهيه ان الفروع",
+        "end_time": 1912.528,
+        "formatted_timestamp": "31:32",
+        "highlighted_content": null,
+        "id": 23561524,
+        "start_time": 1892.774,
+        "url": "https://faqieh.com/ar/media/898388?t=1892.774"
+      },
+      {
+        "content": "التي تندرج تحتها من ابواب مختلفه. ولذلك الان سنمثل لكل مساله وسنمر على هذه الابواب كلها. واضح؟ فسيكون هذا بمثابه المراجعه لما درسنا فيحتاج ان يكون الطالب قد تصور هذا",
+        "end_time": 1932.048,
+        "formatted_timestamp": "31:52",
+        "highlighted_content": null,
+        "id": 23561525,
+        "start_time": 1912.528,
+        "url": "https://faqieh.com/ar/media/898388?t=1912.528"
+      },
+      {
+        "content": "هذه الأبواب وإلا كان الدرس مرهقا للمدرس ومرهقا للطالب ومن ثم فنصيحتي لطالب العلم ان يؤخر دراسه القواعد الفقهيه حتى يتقن كتابا متوسطا في الفقه على الاقل الحد الادنى انه يتقن فتح القريب المشيب فاذا اتقن هذا",
+        "end_time": 1960.368,
+        "formatted_timestamp": "32:12",
+        "highlighted_content": null,
+        "id": 23561526,
+        "start_time": 1932.048,
+        "url": "https://faqieh.com/ar/media/898388?t=1932.048"
+      },
+      {
+        "content": "فيمكنه بعد ذلك انه يقرا مثل هذا الكتاب في القواعد الفقهيه ولو اتقن ما هو اعلى منه فهذا افضل لو انه مثلا درس افاده الساده او درس عمله السالك ثم جاء الى هذا فهذا افضل وسترون هذا من خلال هذا الدرس ومن خلال الدروس",
+        "end_time": 1979.888,
+        "formatted_timestamp": "32:40",
+        "highlighted_content": null,
+        "id": 23561527,
+        "start_time": 1960.368,
+        "url": "https://faqieh.com/ar/media/898388?t=1960.368"
+      },
+      {
+        "content": "القادمة قال الإمام الشافعي رحمه الله تعالى حديث النية يدخل في سبعين بابا هكذا قال الإمام الشافعي يدخل في سبعين بابا رضي الله عنه",
+        "end_time": 1997.056,
+        "formatted_timestamp": "32:59",
+        "highlighted_content": null,
+        "id": 23561528,
+        "start_time": 1979.888,
+        "url": "https://faqieh.com/ar/media/898388?t=1979.888"
+      },
+      {
+        "content": "بعض العلماء بين قوسين حافظ بن حجر في فتح الباري قال: كانه من باب المبالغه يعني ليس على وجه الحقيقه واضح؟ حافظ السيوطي رحمه الله اراد ان يرد كلمه الحافظ ابن حجر هذه فذهب يسرد الابواب",
+        "end_time": 2021.728,
+        "formatted_timestamp": "33:17",
+        "highlighted_content": null,
+        "id": 23561529,
+        "start_time": 1997.056,
+        "url": "https://faqieh.com/ar/media/898388?t=1997.056"
+      },
+      {
+        "content": "التي للنية فيها مدخل في الحقيقة تزيد الابواب على 70 واضح فالنية تدخل في كل باب ونحن انتبه هنا نتكلم على الابواب ولا نتكلم على جزئيات الفروع اما دخول",
+        "end_time": 2041.296,
+        "formatted_timestamp": "33:41",
+        "highlighted_content": null,
+        "id": 23561530,
+        "start_time": 2021.728,
+        "url": "https://faqieh.com/ar/media/898388?t=2021.728"
+      },
+      {
+        "content": "في الجزئيات الفروع فهذا لا يدخل تحت حصر الكلام هنا على الابواب فقط فالامام الشافعي رضي الله عنه يقول حديث النية يدخل في سبعين بابا قال السيوطي وهذا ذكر ما يرجع اليه من الابواب اجمعين",
+        "end_time": 2060.816,
+        "formatted_timestamp": "34:01",
+        "highlighted_content": null,
+        "id": 23561531,
+        "start_time": 2041.296,
+        "url": "https://faqieh.com/ar/media/898388?t=2041.296"
+      },
+      {
+        "content": "من ذلك ربع العبادات بكماله كالوضوء فالنيه لها مدخل في الوضوء اذ النية فرض من فروضه والغسل فالنيه فرض من فروض الغسل فلا يصح",
+        "end_time": 2080.336,
+        "formatted_timestamp": "34:20",
+        "highlighted_content": null,
+        "id": 23561532,
+        "start_time": 2060.816,
+        "url": "https://faqieh.com/ar/media/898388?t=2060.816"
+      },
+      {
+        "content": "الغسل فرضا كان أو نفلا إلا بنية كالوضوء لا يصح الوضوء فرضا كان أو نفلا إلا بنية",
+        "end_time": 2090.618,
+        "formatted_timestamp": "34:40",
+        "highlighted_content": null,
+        "id": 23561533,
+        "start_time": 2080.336,
+        "url": "https://faqieh.com/ar/media/898388?t=2080.336"
+      },
+      {
+        "content": "قال: كالوضوء والغصن فرضا ونفلا، ومسح الخف في مسألة الجرموق.",
+        "end_time": 2101.05,
+        "formatted_timestamp": "34:52",
+        "highlighted_content": null,
+        "id": 23561534,
+        "start_time": 2092.39,
+        "url": "https://faqieh.com/ar/media/898388?t=2092.39"
+      },
+      {
+        "content": "ومسح الخف في مساله ايش؟ جرموق وهذه مرت معكم قريبا في فتح القريب المجيب يعني اخر ما مرت والا مرت معكم في كتب اخرى وصوره المساله المقصود هنا اذا كان الخف الاسفل طبعا جرموق لبس خف على خف",
+        "end_time": 2122.042,
+        "formatted_timestamp": "35:02",
+        "highlighted_content": null,
+        "id": 23561535,
+        "start_time": 2102.054,
+        "url": "https://faqieh.com/ar/media/898388?t=2102.054"
+      },
+      {
+        "content": "لبس كفن على خف فإذا كان الخف الأسفل صالحا للمسح تنطبق عليه شروط المسح وكان الخف الأعلى ليس صالحا للمسح واضح فمسح الأعلى الذي ليس صالحا ووصل البلل للأسفل",
+        "end_time": 2143.856,
+        "formatted_timestamp": "35:22",
+        "highlighted_content": null,
+        "id": 23561536,
+        "start_time": 2122.502,
+        "url": "https://faqieh.com/ar/media/898388?t=2122.502"
+      },
+      {
+        "content": "الذي هو ايه الذي هو صالح فهل يجزئه او لا يجزئه نقول ان قصد الاسفل اجزاه ان قصدهما معا اجزاه ان اطلق اجزاه على الاصح ان قصد",
+        "end_time": 2163.376,
+        "formatted_timestamp": "35:43",
+        "highlighted_content": null,
+        "id": 23561537,
+        "start_time": 2143.856,
+        "url": "https://faqieh.com/ar/media/898388?t=2143.856"
+      },
+      {
+        "content": "أعلى فقط لا يجزئه لاحظ أقول إيش إن قصد إن قصد إن قصد إن قصد وقاعدتنا الأمور بمقاصدها إذا القصد له مدخل حتى في باب المسيح على الخفين",
+        "end_time": 2183.13,
+        "formatted_timestamp": "36:03",
+        "highlighted_content": null,
+        "id": 23561538,
+        "start_time": 2163.376,
+        "url": "https://faqieh.com/ar/media/898388?t=2163.376"
+      },
+      {
+        "content": "هل في مساله اخرى في مساله الخفين غير مساله الجرموك؟ نعم يقول العلماء يمسح على الخفين ثلاثا يمسح على الخفين ثلاثا اذا كان مسافرا صحيح؟ طيب ثم يقول",
+        "end_time": 2203.248,
+        "formatted_timestamp": "36:23",
+        "highlighted_content": null,
+        "id": 23561539,
+        "start_time": 2183.494,
+        "url": "https://faqieh.com/ar/media/898388?t=2183.494"
+      },
+      {
+        "content": "يقولون إن الهائم الذي ليس له مقصد لا يدري أين يتوجه هذا لا يترخص بالمسح على الخفين ثلاثة لماذا؟ لأنه ليس له مقصد في سفره هذا",
+        "end_time": 2221.69,
+        "formatted_timestamp": "36:43",
+        "highlighted_content": null,
+        "id": 23561540,
+        "start_time": 2203.248,
+        "url": "https://faqieh.com/ar/media/898388?t=2203.248"
+      },
+      {
+        "content": "ايضا مدخل اخر للقصد في باب المسح الخفين قال هنا كالوضوء والغسل تمام ومسح الخفين في مساله الجرمو ممكن نقول وفي غيرها والتيمم لان",
+        "end_time": 2241.456,
+        "formatted_timestamp": "37:01",
+        "highlighted_content": null,
+        "id": 23561541,
+        "start_time": 2221.702,
+        "url": "https://faqieh.com/ar/media/898388?t=2221.702"
+      },
+      {
+        "content": "التيمم ركن فرض عفوا لان النية في التيمم ركن بلا خلاف يعني في الوضوء في خلاف لكن في التيمم بلا خلاف حتى الحنفية يوافقون في التيمم لان التيمم تعبدي محض",
+        "end_time": 2261.008,
+        "formatted_timestamp": "37:21",
+        "highlighted_content": null,
+        "id": 23561542,
+        "start_time": 2241.456,
+        "url": "https://faqieh.com/ar/media/898388?t=2241.456"
+      },
+      {
+        "content": "غير معقول المعنى اتضح؟ قال: والتيمم ثم قال: وإزالة النجاسة على رأي",
+        "end_time": 2272.634,
+        "formatted_timestamp": "37:41",
+        "highlighted_content": null,
+        "id": 23561543,
+        "start_time": 2261.008,
+        "url": "https://faqieh.com/ar/media/898388?t=2261.008"
+      },
+      {
+        "content": "على راي مرجوح على راي مرجوح هل تشترط ازاله هل تشترط النية في ازاله النجاسة ام لا",
+        "end_time": 2283.856,
+        "formatted_timestamp": "37:54",
+        "highlighted_content": null,
+        "id": 23561544,
+        "start_time": 2274.31,
+        "url": "https://faqieh.com/ar/media/898388?t=2274.31"
+      },
+      {
+        "content": "المعتمد لا تشترط والمعتمد من ثلاثة أوجه ثلاثة أوجه في المسألة الوجه الأول يقول تشترط النية في إزالة النجاسة",
+        "end_time": 2297.344,
+        "formatted_timestamp": "38:03",
+        "highlighted_content": null,
+        "id": 23561545,
+        "start_time": 2283.856,
+        "url": "https://faqieh.com/ar/media/898388?t=2283.856"
+      },
+      {
+        "content": "بمعنى انك لو غسلت الثوب المتنجس ولم تنوي ازاله النجاسه عنه فان غسلك للثوب لا يصح. تغسله مره اخرى. هذا اذا اشترطنا النيه. هذا مرجوح راي اخر يقول تشترط",
+        "end_time": 2316.912,
+        "formatted_timestamp": "38:17",
+        "highlighted_content": null,
+        "id": 23561546,
+        "start_time": 2297.344,
+        "url": "https://faqieh.com/ar/media/898388?t=2297.344"
+      },
+      {
+        "content": "النية في إزالة النجاسة إذا كانت تزال عن البدن. ولا تشترط إذا كانت تزال عن الثوب ونحوه. جيد وهذا مرجوح أيضا. الرأي الثالث أن النية لا تشترط في إزالة ال..",
+        "end_time": 2336.432,
+        "formatted_timestamp": "38:36",
+        "highlighted_content": null,
+        "id": 23561547,
+        "start_time": 2316.912,
+        "url": "https://faqieh.com/ar/media/898388?t=2316.912"
+      },
+      {
+        "content": "نجاسه مطلقه سواء ازيلت عن البدن او ازيلت عن الثوب وهذا هو المعتمد اتضح اذا تقرر هذا بارك الله فيك فما سبب الخلاف سبب الخلاف هو التردد هل ازاله النجاسه من باب الافعال او",
+        "end_time": 2355.952,
+        "formatted_timestamp": "38:56",
+        "highlighted_content": null,
+        "id": 23561548,
+        "start_time": 2336.432,
+        "url": "https://faqieh.com/ar/media/898388?t=2336.432"
+      },
+      {
+        "content": "من باب التروك وعلى كل المرجح في المذهب ان ازاله النجاسه لا تشترط لها النيه. قال رحمه الله: وازاله النجاسه على راي وغسل الميت على راي وغسل الميت على راي المعتمد ان",
+        "end_time": 2378.544,
+        "formatted_timestamp": "39:15",
+        "highlighted_content": null,
+        "id": 23561549,
+        "start_time": 2355.952,
+        "url": "https://faqieh.com/ar/media/898388?t=2355.952"
+      },
+      {
+        "content": "أنه لا تشترط النية في تغسل الميت، وإن كانت النية تشترط في وضوء الميت أي في توضيئة الميت،",
+        "end_time": 2389.562,
+        "formatted_timestamp": "39:38",
+        "highlighted_content": null,
+        "id": 23561550,
+        "start_time": 2378.544,
+        "url": "https://faqieh.com/ar/media/898388?t=2378.544"
+      },
+      {
+        "content": "فالنية في توضيئته لابد منها لأن الوضوء عبادة محضة، واضح؟ بخلاف الغسل، فإن المقصود منه تنظيف الميت، وبناء على هذه المسألة",
+        "end_time": 2405.984,
+        "formatted_timestamp": "39:49",
+        "highlighted_content": null,
+        "id": 23561551,
+        "start_time": 2389.926,
+        "url": "https://faqieh.com/ar/media/898388?t=2389.926"
+      },
+      {
+        "content": "قال فقهاؤنا رحمة الله عليهم يصح للكافر أن يغسل الميت المسلم",
+        "end_time": 2414.106,
+        "formatted_timestamp": "40:05",
+        "highlighted_content": null,
+        "id": 23561552,
+        "start_time": 2405.984,
+        "url": "https://faqieh.com/ar/media/898388?t=2405.984"
+      },
+      {
+        "content": "لماذا؟ قالوا: لأن تغسيل الميت المسلم لا يفتقر إلى نية، فصح للكافر أن يغسل الميت المسلم، ولو قلنا: تشترط النية",
+        "end_time": 2429.6,
+        "formatted_timestamp": "40:15",
+        "highlighted_content": null,
+        "id": 23561553,
+        "start_time": 2415.238,
+        "url": "https://faqieh.com/ar/media/898388?t=2415.238"
+      },
+      {
+        "content": "في تغسيل الميت المسلم سنقول لا يصح للكافر ان يغسل الميت المسلم اتضح؟ قال رحمه الله: وازاله النجاسه على راي عفوا وازاله النجاسه على راي وغسل الميت على راي اي على راي مرجوح",
+        "end_time": 2449.498,
+        "formatted_timestamp": "40:29",
+        "highlighted_content": null,
+        "id": 23561554,
+        "start_time": 2429.6,
+        "url": "https://faqieh.com/ar/media/898388?t=2429.6"
+      },
+      {
+        "content": "ثم قال رحمه الله: والأواني في مسألة الضبة بقصد الزينة وغيرها. الضبة هي قطعة صغيرة تسمر في الإناء ونحوه، وهذه الضبة أحكامها مشهورة.",
+        "end_time": 2471.984,
+        "formatted_timestamp": "40:51",
+        "highlighted_content": null,
+        "id": 23561555,
+        "start_time": 2451.206,
+        "url": "https://faqieh.com/ar/media/898388?t=2451.206"
+      },
+      {
+        "content": "فإذا كانت الضبة من ذهب فإنها تحرم مطلقا صغرت أو كبرت لحاجة لزينة تحرم مطلقا وإذا كانت الضبة من فضة ففيها تفصيل صح إن كانت كبيرة للزينة",
+        "end_time": 2491.6,
+        "formatted_timestamp": "41:11",
+        "highlighted_content": null,
+        "id": 23561556,
+        "start_time": 2471.984,
+        "url": "https://faqieh.com/ar/media/898388?t=2471.984"
+      },
+      {
+        "content": "شوف إن كانت كبيرة بقصد الزينة حرمت وإذا كانت كبيرة بقصد الحاجة كرهت، وإذا كانت صغيرة بقصد الزينة كرهت، وإذا كانت صغيرة بقصد الحاجة كرهت،",
+        "end_time": 2512.154,
+        "formatted_timestamp": "41:31",
+        "highlighted_content": null,
+        "id": 23561557,
+        "start_time": 2491.6,
+        "url": "https://faqieh.com/ar/media/898388?t=2491.6"
+      },
+      {
+        "content": "جازت صح ابيحت لاحظ معي بقصد بقصد بقصد بقصد اذا القصد له مدخل في باب الانيه صح طيب اذا شككنا في كونها كبيره او صغيره ها تكره تكره تكون من قسم المكروه",
+        "end_time": 2532.08,
+        "formatted_timestamp": "41:52",
+        "highlighted_content": null,
+        "id": 23561558,
+        "start_time": 2512.326,
+        "url": "https://faqieh.com/ar/media/898388?t=2512.326"
+      },
+      {
+        "content": "شككنا في كونها كبيره او صغيره تكون من قسم المكروه عفوا شككنا في كونها للزينه او للحاجه للزينه او للحاجه تكون في قسم المكروه فقال هنا ومساله الضبه بقصد الزينه وغيرها ما المقصود بقول وغيرها غير الزينه الذي",
+        "end_time": 2551.6,
+        "formatted_timestamp": "42:12",
+        "highlighted_content": null,
+        "id": 23561559,
+        "start_time": 2532.08,
+        "url": "https://faqieh.com/ar/media/898388?t=2532.08"
+      },
+      {
+        "content": "اللي هو الحاجة أحسنت قال والصلاة والصلاة بأنواعها فرضا ونفلا صح جمعا وقصرا وتماما",
+        "end_time": 2564.144,
+        "formatted_timestamp": "42:31",
+        "highlighted_content": null,
+        "id": 23561560,
+        "start_time": 2551.6,
+        "url": "https://faqieh.com/ar/media/898388?t=2551.6"
+      },
+      {
+        "content": "كله كل الانواع تدخل فيها النية قال والصلاة بانواعها لان النية في الصلاة ركن فاذا كانت الصلاة فرضا فلا بد من امور ثلاثة واذا كانت نفرا مقيدا لا بد من امرين واذا كانت نفلا مطلقا كفى قصد فعلها",
+        "end_time": 2583.642,
+        "formatted_timestamp": "42:44",
+        "highlighted_content": null,
+        "id": 23561561,
+        "start_time": 2564.144,
+        "url": "https://faqieh.com/ar/media/898388?t=2564.144"
+      },
+      {
+        "content": "قال رحمه الله: والصلاة بانواعها القصر بدل هذا القصر بدل من الصلاة القصر او بدل من انواعها القصر تمام لابد من نية القصر متى عند التحرم",
+        "end_time": 2603.6,
+        "formatted_timestamp": "43:03",
+        "highlighted_content": null,
+        "id": 23561562,
+        "start_time": 2583.846,
+        "url": "https://faqieh.com/ar/media/898388?t=2583.846"
+      },
+      {
+        "content": "لا بد من نية القصر عند التحرر، صحيح؟ جيد، لا بد من نية القصر عند التحرر",
+        "end_time": 2614.464,
+        "formatted_timestamp": "43:23",
+        "highlighted_content": null,
+        "id": 23561563,
+        "start_time": 2603.6,
+        "url": "https://faqieh.com/ar/media/898388?t=2603.6"
+      },
+      {
+        "content": "لو أنه تحرم ولم ينوي القصر ها؟ لا ليس له أن يقصر يجب عليه الإتمام قال: والجمع",
+        "end_time": 2629.338,
+        "formatted_timestamp": "43:34",
+        "highlighted_content": null,
+        "id": 23561564,
+        "start_time": 2614.464,
+        "url": "https://faqieh.com/ar/media/898388?t=2614.464"
+      },
+      {
+        "content": "جمع التقديم جمع التقديم فلا بد من نية الجمع في الصلاة الأولى ولو في أثنائها",
+        "end_time": 2639.104,
+        "formatted_timestamp": "43:49",
+        "highlighted_content": null,
+        "id": 23561565,
+        "start_time": 2629.766,
+        "url": "https://faqieh.com/ar/media/898388?t=2629.766"
+      },
+      {
+        "content": "فلا يشترط ان تكون نيه الجمع عند التحرر صح لكن هذا في اي جمع؟ في جمع التقديم جمع التاخير جمع التاخير جمع التاخير يشترط ان ينوي في وقت الاولى ايقاع الصلاه في وقت",
+        "end_time": 2658.832,
+        "formatted_timestamp": "43:59",
+        "highlighted_content": null,
+        "id": 23561566,
+        "start_time": 2639.104,
+        "url": "https://faqieh.com/ar/media/898388?t=2639.104"
+      },
+      {
+        "content": "ثانية طيب عندما يصلي الصلاة في وقت الثانية هل ينوي جمع نية جمع التأخير يستحب يستحب إذا تدخل أيضا",
+        "end_time": 2672.41,
+        "formatted_timestamp": "44:18",
+        "highlighted_content": null,
+        "id": 23561567,
+        "start_time": 2658.832,
+        "url": "https://faqieh.com/ar/media/898388?t=2658.832"
+      },
+      {
+        "content": "واضح او لا؟ جيد طيب لو انه اراد ان يجمع جمع تقديم بين الظهر والعصر صلى الظهر ولم ينوي جمع التقديم هل له ان يصلي العصر الان جمع تقديم او لا؟ ليس له على المعتمد على المعتمد ليس له على",
+        "end_time": 2692.176,
+        "formatted_timestamp": "44:32",
+        "highlighted_content": null,
+        "id": 23561568,
+        "start_time": 2672.422,
+        "url": "https://faqieh.com/ar/media/898388?t=2672.422"
+      },
+      {
+        "content": "المعتمد ومقابل المعتمد انه له ان ينوي بعد الصلاه الاولى واختار هذا الامام النووي والبلقيني رحمهما الله تعالى",
+        "end_time": 2705.882,
+        "formatted_timestamp": "44:52",
+        "highlighted_content": null,
+        "id": 23561569,
+        "start_time": 2692.176,
+        "url": "https://faqieh.com/ar/media/898388?t=2692.176"
+      },
+      {
+        "content": "اختار جواز أن ينوي جمع التقديم بعد فراغه من الصلاة الأولى. أتضح يا إخواني؟ قال رحمه الله",
+        "end_time": 2719.098,
+        "formatted_timestamp": "45:06",
+        "highlighted_content": null,
+        "id": 23561570,
+        "start_time": 2706.406,
+        "url": "https://faqieh.com/ar/media/898388?t=2706.406"
+      },
+      {
+        "content": "القصري والجمعي والإمامة أي أن ينوي الإمام أنه إمام وهذه النية تكون واجبة أي تكون شرطا في صلاة الجمعة والمعادة",
+        "end_time": 2736.848,
+        "formatted_timestamp": "45:19",
+        "highlighted_content": null,
+        "id": 23561571,
+        "start_time": 2719.942,
+        "url": "https://faqieh.com/ar/media/898388?t=2719.942"
+      },
+      {
+        "content": "والمنذور جماعه والمجموع تقديما اربع صلوات وتكون مستحبه في غيرها صح لكن هنا لما قال نيه الامامه نقول حتى في صوره المستحب لماذا المستحب لانه لن يحصل له ثواب الجماعه الا بهذه النية",
+        "end_time": 2756.496,
+        "formatted_timestamp": "45:36",
+        "highlighted_content": null,
+        "id": 23561572,
+        "start_time": 2736.848,
+        "url": "https://faqieh.com/ar/media/898388?t=2736.848"
+      },
+      {
+        "content": "صح قال: القصر والجمع والإمامة والاقتداء فإن المأموم لابد ان ينوي الاقتداء بالامام ليربط صلاته بصلاه امامه ولذا قال في صفوه الزبد: ونيه الماموم اولا تجب وللامام غير جمعه ندب قال رحمه الله وسهو",
+        "end_time": 2788.24,
+        "formatted_timestamp": "45:56",
+        "highlighted_content": null,
+        "id": 23561573,
+        "start_time": 2756.496,
+        "url": "https://faqieh.com/ar/media/898388?t=2756.496"
+      },
+      {
+        "content": "قود الدعوة أيوا سجود التلاوي يكون في الصلاه او يكون خارج الصلاه؟ خارج الصلاه طيب في الصلاه؟ يكون في الصلاه او لا؟ يكون في الصلاه نحن عندنا السجود الذي له اسم خاص ثلاثه سجود سهو",
+        "end_time": 2811.152,
+        "formatted_timestamp": "46:28",
+        "highlighted_content": null,
+        "id": 23561574,
+        "start_time": 2788.24,
+        "url": "https://faqieh.com/ar/media/898388?t=2788.24"
+      },
+      {
+        "content": "وسقوط تلاوة وسقوط شكر سجود السهو يختص بالصلاة يكون في الصلاة فقط سجود التلاوة يكون في الصلاة وخارج الصلاة سجود الشكر لا يكون إلا خارج الصلاة فلو سجد في الصلاة سجود شكر بطلت صلاته إذا كان عالما عامدا طبعا",
+        "end_time": 2834.832,
+        "formatted_timestamp": "46:51",
+        "highlighted_content": null,
+        "id": 23561575,
+        "start_time": 2811.152,
+        "url": "https://faqieh.com/ar/media/898388?t=2811.152"
+      },
+      {
+        "content": "اتضح؟ طيب هنا يقول ايش؟ سجود التلاوه طيب في سجود التلاوه هل يحتاج الى نيه؟ نقول انتبه ان كان يسجد داخل الصلاه يعني قرا ايه فيها سجد تلاوه يسجد داخل الصلاه فعند العلامه ابن حجر له ان",
+        "end_time": 2854.48,
+        "formatted_timestamp": "47:14",
+        "highlighted_content": null,
+        "id": 23561576,
+        "start_time": 2834.832,
+        "url": "https://faqieh.com/ar/media/898388?t=2834.832"
+      },
+      {
+        "content": "إسجدا وإن لم ينم فلا تشترط النية لسجود التلاوة إذا كان داخل الصلاة عند العلامة ابن حجر رحمة الله عليه لماذا؟ قال لأن سببها سبب السجدة سبب السجود مطلوب في الصلاة وهو القراءة",
+        "end_time": 2876.976,
+        "formatted_timestamp": "47:34",
+        "highlighted_content": null,
+        "id": 23561577,
+        "start_time": 2854.48,
+        "url": "https://faqieh.com/ar/media/898388?t=2854.48"
+      },
+      {
+        "content": "واضح وقال العلامه الرمدي لابد من النية لماذا لابد من النية قياسا على سجود السهو واضح فسجود السهو عندما تسجد للسهو تنوي انك تسجد للسهو العلامه من حجر قال في فرق سجود السهو سبب",
+        "end_time": 2896.496,
+        "formatted_timestamp": "47:56",
+        "highlighted_content": null,
+        "id": 23561578,
+        "start_time": 2876.976,
+        "url": "https://faqieh.com/ar/media/898388?t=2876.976"
+      },
+      {
+        "content": "ليس مطلوبا في الصلاه واما سجود التلاوه فسببه التلاوه والقراءه وهي مطلوبه في الصلاه واضح هذه مرت معكم في شرح المقدمه الحضرميه طيب جميل طيب اذا كان سجود التلاوه خارج الصلاه",
+        "end_time": 2916.25,
+        "formatted_timestamp": "48:16",
+        "highlighted_content": null,
+        "id": 23561579,
+        "start_time": 2896.496,
+        "url": "https://faqieh.com/ar/media/898388?t=2896.496"
+      },
+      {
+        "content": "نقول النية حينئذ تكون ركنا. النية حينئذ تكون ماذا؟ ركنا، لأن أركان سجود التلاوة خارج الصلاة كم؟ ستة، النية تكبيرة الإحرام، السجود، الرفع من السجود، التسليم",
+        "end_time": 2936.752,
+        "formatted_timestamp": "48:36",
+        "highlighted_content": null,
+        "id": 23561580,
+        "start_time": 2916.998,
+        "url": "https://faqieh.com/ar/media/898388?t=2916.998"
+      },
+      {
+        "content": "نيم الترتيب صح او لا؟ طيب جميل جدا قال والشكر نفس الكلام النية لسجود الشكر ركن وسجود الشكر لا يكون الا خارج الصلاة قال وخطبة الجمعة على رأي",
+        "end_time": 2956.506,
+        "formatted_timestamp": "48:56",
+        "highlighted_content": null,
+        "id": 23561581,
+        "start_time": 2936.752,
+        "url": "https://faqieh.com/ar/media/898388?t=2936.752"
+      },
+      {
+        "content": "خطبه الجمعه هل يشترط لها النيه ام لا الاصح في المذهب انه لا يشترط لها النيه هذا المعتمد مقابل المعتمد",
+        "end_time": 2974.24,
+        "formatted_timestamp": "49:18",
+        "highlighted_content": null,
+        "id": 23561582,
+        "start_time": 2958.502,
+        "url": "https://faqieh.com/ar/media/898388?t=2958.502"
+      },
+      {
+        "content": "أنه يشترط لها النيه طيب انتبه معي على المعتمد نحن قلنا المعتمد في خطبه الجمعه أنه لا يشترط لها النيه صح لماذا؟ قالوا لأن سوره خطبه الجمعه لا تكون إلا عباده",
+        "end_time": 2994.016,
+        "formatted_timestamp": "49:34",
+        "highlighted_content": null,
+        "id": 23561583,
+        "start_time": 2974.24,
+        "url": "https://faqieh.com/ar/media/898388?t=2974.24"
+      },
+      {
+        "content": "وبالتالي لا تفتقر إلى نية، هكذا قال العز بن عبد السلام، مقابله لابد لها من نية، وهذا قاله القاضي حسين بن",
+        "end_time": 3008.858,
+        "formatted_timestamp": "49:54",
+        "highlighted_content": null,
+        "id": 23561584,
+        "start_time": 2994.016,
+        "url": "https://faqieh.com/ar/media/898388?t=2994.016"
+      },
+      {
+        "content": "قال لابد من نيه لخطبه الجمعه لماذا؟ يقول شراح المنهاج يقول هذا مفرع على الضعيف في المذهب ما هو الضعيف؟ ان خطبه الجمعه بدل عن الركعتين من الظهر فهمتم؟ بدل عن الركعتين",
+        "end_time": 3028.976,
+        "formatted_timestamp": "50:09",
+        "highlighted_content": null,
+        "id": 23561585,
+        "start_time": 3009.062,
+        "url": "https://faqieh.com/ar/media/898388?t=3009.062"
+      },
+      {
+        "content": "من الظهر اذا المعتمد ان خطبه الجمعه لا تفتقر الى لا تفتقر الى نيتين لكن انتبه يشترط لصحتها عدم الصارف هذا شيء اخر بمعنى انه لو قام و",
+        "end_time": 3048.832,
+        "formatted_timestamp": "50:28",
+        "highlighted_content": null,
+        "id": 23561586,
+        "start_time": 3028.976,
+        "url": "https://faqieh.com/ar/media/898388?t=3028.976"
+      },
+      {
+        "content": "قطب في ذلك الوقت بقصد ان يعلم الناس كيف الخطبه كيف يكون الخطيب يعني مرتجلا وكذا وكذا بقصد التعليم فهذه لا تهزئ عن خطبه الجمعه لا تهزئ لماذا؟ لانه وجد صارف لانه وجد",
+        "end_time": 3070.016,
+        "formatted_timestamp": "50:48",
+        "highlighted_content": null,
+        "id": 23561587,
+        "start_time": 3048.832,
+        "url": "https://faqieh.com/ar/media/898388?t=3048.832"
+      },
+      {
+        "content": "صارف وبالتالي نقول الشرط في خطبه الجمعه عدم الصارفين ولا تشترط النية لصحتها اتضح ثم قال وخطبه الجمعه على راي والاذان على راي ايضا الاذان نحن درسنا في الز",
+        "end_time": 3090.832,
+        "formatted_timestamp": "51:10",
+        "highlighted_content": null,
+        "id": 23561588,
+        "start_time": 3070.016,
+        "url": "https://faqieh.com/ar/media/898388?t=3070.016"
+      },
+      {
+        "content": "زبد وفي المقدمه الحضرميه وفي فتح القريب احكام الاذان ذكرنا شروط الاذان شروط المؤذن فيشترط في المؤذن ان يكون مسلما وان يكون مميزا وان يكون ذكرا وان يكون عارفا بالاوقات اذا كان ما مرتبا من قبل الامام",
+        "end_time": 3110.352,
+        "formatted_timestamp": "51:30",
+        "highlighted_content": null,
+        "id": 23561589,
+        "start_time": 3090.832,
+        "url": "https://faqieh.com/ar/media/898388?t=3090.832"
+      },
+      {
+        "content": "صحيح ويشترط في الأذان الترتيب والموالاة وأن يكون بالعربية وبعد دخول الوقت الأشياء التي تعرفونها هل ذكرنا النية من الشروق؟ لا هذا بناء على المعتمد أن الأذان لا تشترط النية لصحته",
+        "end_time": 3128.602,
+        "formatted_timestamp": "51:50",
+        "highlighted_content": null,
+        "id": 23561590,
+        "start_time": 3110.352,
+        "url": "https://faqieh.com/ar/media/898388?t=3110.352"
+      },
+      {
+        "content": "مقابل المعتمد تشترط النية بصحة الأذان لأنه عبادة قال رحمه الله: والأذان على رأي",
+        "end_time": 3139.418,
+        "formatted_timestamp": "52:08",
+        "highlighted_content": null,
+        "id": 23561591,
+        "start_time": 3128.71,
+        "url": "https://faqieh.com/ar/media/898388?t=3128.71"
+      },
+      {
+        "content": "والأذان على رأي كلها بالجر وأداء الزكاه كذلك أداء الزكاه بارك الله فيكم لا تشترط النية فيه أو تشترط تشترط لأن الزكاه عباده الزكاة عباده والعباده لا بد",
+        "end_time": 3159.184,
+        "formatted_timestamp": "52:19",
+        "highlighted_content": null,
+        "id": 23561592,
+        "start_time": 3139.43,
+        "url": "https://faqieh.com/ar/media/898388?t=3139.43"
+      },
+      {
+        "content": "لصحتها من نيه اذا تشترط النية في الزكاه متى تكون النية في الزكاه اما عند عزل المال او عند دفع الزكاه للمستحق",
+        "end_time": 3171.264,
+        "formatted_timestamp": "52:39",
+        "highlighted_content": null,
+        "id": 23561593,
+        "start_time": 3159.184,
+        "url": "https://faqieh.com/ar/media/898388?t=3159.184"
+      },
+      {
+        "content": "لكن يستثنى من اشتراط النية في الزكاة بعض الصور من تلك الصور صورة مرت معكم وهي المرتد فقلنا إن الشخص إذا ارتد عن الإسلام",
+        "end_time": 3188.378,
+        "formatted_timestamp": "52:51",
+        "highlighted_content": null,
+        "id": 23561594,
+        "start_time": 3171.264,
+        "url": "https://faqieh.com/ar/media/898388?t=3171.264"
+      },
+      {
+        "content": "فله وأخرج الزكاة في حال الردة فإن زكاته تجزئه إذا عاد إلى الإسلام بعد ذلك",
+        "end_time": 3198.202,
+        "formatted_timestamp": "53:08",
+        "highlighted_content": null,
+        "id": 23561595,
+        "start_time": 3188.614,
+        "url": "https://faqieh.com/ar/media/898388?t=3188.614"
+      },
+      {
+        "content": "يعني ارتد عن الاسلام ثلاث سنوات وفي هذه السنوات الثلاث كان يخرج الزكاه على ردته ثم عاد الى الاسلام هل يلزم باخراج الزكاه مره اخرى لا اجزأته الزكاه التي كان يخرجها في حال ردته",
+        "end_time": 3216.25,
+        "formatted_timestamp": "53:18",
+        "highlighted_content": null,
+        "id": 23561596,
+        "start_time": 3198.598,
+        "url": "https://faqieh.com/ar/media/898388?t=3198.598"
+      },
+      {
+        "content": "واضح بالضروره تجزئه النية هنا اتضح فقال رحمه الله تعالى واداء الزكاة واستعمال الحلي او كنزه اتخذ حليا يا فلان لماذا اتخذت الحلي؟ قال لتلبسه او لتلبسه",
+        "end_time": 3236.784,
+        "formatted_timestamp": "53:37",
+        "highlighted_content": null,
+        "id": 23561597,
+        "start_time": 3217.03,
+        "url": "https://faqieh.com/ar/media/898388?t=3217.03"
+      },
+      {
+        "content": "لتلبسه زوجتي لتلبسه زوجتي اه اذا هنا ايش نقول؟ ها؟ ها؟ لا زكاة عليه شوف بهذا القصد قال اتخذته لاجارته لا زكاة عليك على الاصح قال اتخذته لاعارته",
+        "end_time": 3256.304,
+        "formatted_timestamp": "53:56",
+        "highlighted_content": null,
+        "id": 23561598,
+        "start_time": 3236.784,
+        "url": "https://faqieh.com/ar/media/898388?t=3236.784"
+      },
+      {
+        "content": "لا زكاة عليك على الاصح. قال اتخذت هذا الحلي بلا قصد ما عندي قصد. ها لا زكاة عليك. طيب قال اتخذت هذا الحلي لاستعمله انا. وتجب عليك الزكاة. قال",
+        "end_time": 3275.824,
+        "formatted_timestamp": "54:16",
+        "highlighted_content": null,
+        "id": 23561599,
+        "start_time": 3256.304,
+        "url": "https://faqieh.com/ar/media/898388?t=3256.304"
+      },
+      {
+        "content": "اتخذت هذا الحلي لادخره لنوائب الدهر ومصائبه تجب عليك الزكاه كم هذه صور ست صور انا متاكد انها ست ست صور اتخذها اتخذ الحلي للبس من يحل",
+        "end_time": 3295.344,
+        "formatted_timestamp": "54:35",
+        "highlighted_content": null,
+        "id": 23561600,
+        "start_time": 3275.824,
+        "url": "https://faqieh.com/ar/media/898388?t=3275.824"
+      },
+      {
+        "content": "له لبسه من زوجه وامه وصبي ومجنون صح اتخذه للاجاره لتاجيره لاعارته بلا قصد هذه اربع صور اتخذه للبسه هو اتخذه لكنزه ست صور صح",
+        "end_time": 3314.864,
+        "formatted_timestamp": "54:55",
+        "highlighted_content": null,
+        "id": 23561601,
+        "start_time": 3295.344,
+        "url": "https://faqieh.com/ar/media/898388?t=3295.344"
+      },
+      {
+        "content": "وهذه ذكرتها لكم في فتح القريب قريبا ذكرتها طيب بارك الله فيكم قال واداء الزكاه واستعمال الحلي او كنزه وصدقه التطوع لماذا تحتاج الى نيه؟ حتى يثاب فانه لو تصدق بلا نيه لا يثاب",
+        "end_time": 3334.384,
+        "formatted_timestamp": "55:14",
+        "highlighted_content": null,
+        "id": 23561602,
+        "start_time": 3314.864,
+        "url": "https://faqieh.com/ar/media/898388?t=3314.864"
+      },
+      {
+        "content": "انفق ماله ليقال جواد ياثم صح او لا من اجل الثواب قال والصوم النية في الصوم ركن واذا كان الصوم صوم فرض فلا بد من ثلاث تاءات تاء التبييت وتاء",
+        "end_time": 3353.904,
+        "formatted_timestamp": "55:34",
+        "highlighted_content": null,
+        "id": 23561603,
+        "start_time": 3334.384,
+        "url": "https://faqieh.com/ar/media/898388?t=3334.384"
+      },
+      {
+        "content": "التعيين وتاء التجديد لابد ان يجدد النية كل يوم صحيح واذا كان الصوم صوم نفل فالنية تجزئه قبل الزوال قال والاعتكاف الاعتكاف النية فيه ركن لا يصح الاعتكاف",
+        "end_time": 3373.424,
+        "formatted_timestamp": "55:53",
+        "highlighted_content": null,
+        "id": 23561604,
+        "start_time": 3353.904,
+        "url": "https://faqieh.com/ar/media/898388?t=3353.904"
+      },
+      {
+        "content": "الا بنيه ولذلك الان من يجلس معنا هنا ولا ينوي الاعتكاف يكون محروما من الثواب ولذلك عاده يكتب في السبوره تذكير نويت سنه الاعتكاف انس مكتوب هناك عند الباب مكتوب عند الباب هذا بعضهم بيقول بدعه براحته لا يريد",
+        "end_time": 3392.944,
+        "formatted_timestamp": "56:13",
+        "highlighted_content": null,
+        "id": 23561605,
+        "start_time": 3373.424,
+        "url": "https://faqieh.com/ar/media/898388?t=3373.424"
+      },
+      {
+        "content": "لا باس ما ما نضيق عليه براحته لكن عندنا نحن انه مستحب تمام تذكير تذكير الناس بالاعتكاف هذا مستحب قال هنا والصوم والاعتكاف والحج والعمره",
+        "end_time": 3410.96,
+        "formatted_timestamp": "56:32",
+        "highlighted_content": null,
+        "id": 23561606,
+        "start_time": 3392.944,
+        "url": "https://faqieh.com/ar/media/898388?t=3392.944"
+      },
+      {
+        "content": "الحج اركانه اول ركن الاحرام ايش الاحرام؟ نيه الدخول في النسخ والعمره اول ركن الاحرام نيه الدخول في النسخ وفي اشياء اخرى يعني في في في الحج يعني احكام اخرى في الحج يدخلها النيه كثيره يعني فقط هذا مجرد",
+        "end_time": 3430.608,
+        "formatted_timestamp": "56:50",
+        "highlighted_content": null,
+        "id": 23561607,
+        "start_time": 3410.96,
+        "url": "https://faqieh.com/ar/media/898388?t=3410.96"
+      },
+      {
+        "content": "مثال قال والضحايا نعم الذبيحه اذا ذبحت في يوم عيد الاضحى لا تكون اضحيه الا بالنيه والنية اما ان تكون عند التعيين واما ان تكون عند الذبح معنا قريبا في صفوه الزبد في الافاده قال والنذر كيف النذر هذا؟",
+        "end_time": 3454.544,
+        "formatted_timestamp": "57:10",
+        "highlighted_content": null,
+        "id": 23561608,
+        "start_time": 3430.608,
+        "url": "https://faqieh.com/ar/media/898388?t=3430.608"
+      },
+      {
+        "content": "ما علاقة النية بالنذر؟ نقول النذر إذا أتى بصيغة هي كناية ها إذا أتى بصيغة هي ايش؟ كناية فهنا يحتاج إلى نية طيب لو قال مثلا لله علي صلاة",
+        "end_time": 3474.33,
+        "formatted_timestamp": "57:34",
+        "highlighted_content": null,
+        "id": 23561609,
+        "start_time": 3454.544,
+        "url": "https://faqieh.com/ar/media/898388?t=3454.544"
+      },
+      {
+        "content": "لا يحتاج بل لا يحتاج نقول لو قال لله علي صلاة ونوى مائة ركعة نوى ما تكلم",
+        "end_time": 3483.098,
+        "formatted_timestamp": "57:54",
+        "highlighted_content": null,
+        "id": 23561610,
+        "start_time": 3474.566,
+        "url": "https://faqieh.com/ar/media/898388?t=3474.566"
+      },
+      {
+        "content": "كيف يا شيخ الإسلام؟ أنا أريدك مفتي في الأردن شيخ الإسلام قال: لله علي صلاة ونوى مائة ركعة",
+        "end_time": 3494.586,
+        "formatted_timestamp": "58:03",
+        "highlighted_content": null,
+        "id": 23561611,
+        "start_time": 3483.622,
+        "url": "https://faqieh.com/ar/media/898388?t=3483.622"
+      },
+      {
+        "content": "ايش نقول؟ تجب عليك مائه ركعه، قال لا اصلي ركعتين، انتم قلتم لنا في ساده اللي فاده يعني لو قلت لله علي صلاه لكن نقول انت نويت، كلامنا في الافاده اذا اطلق لو قال لله علي صلاه ولم ينوي شيئا، هنا يكفيك ركعتان. لكن لو قال لله علي صلاه و",
+        "end_time": 3514.384,
+        "formatted_timestamp": "58:14",
+        "highlighted_content": null,
+        "id": 23561612,
+        "start_time": 3494.63,
+        "url": "https://faqieh.com/ar/media/898388?t=3494.63"
+      },
+      {
+        "content": "نوى مائة ركعة صلي مائة ركعة وإلا لا تكون قد وفيت من نذر النية تدخل هنا صحيح؟",
+        "end_time": 3526.112,
+        "formatted_timestamp": "58:34",
+        "highlighted_content": null,
+        "id": 23561613,
+        "start_time": 3514.384,
+        "url": "https://faqieh.com/ar/media/898388?t=3514.384"
+      },
+      {
+        "content": "قال: والضحايا والنذر والكفارات - ما شاء الله حتى الكفارات كيف تدخل النية في الكفارات؟ ها؟",
+        "end_time": 3539.226,
+        "formatted_timestamp": "58:46",
+        "highlighted_content": null,
+        "id": 23561614,
+        "start_time": 3526.112,
+        "url": "https://faqieh.com/ar/media/898388?t=3526.112"
+      },
+      {
+        "content": "كنايات الأيمان درس طازج قبل أسبوع قلت لكم إذا حذف حرف القسم ها قال الله لأفعلن كذا",
+        "end_time": 3551.888,
+        "formatted_timestamp": "58:59",
+        "highlighted_content": null,
+        "id": 23561615,
+        "start_time": 3539.302,
+        "url": "https://faqieh.com/ar/media/898388?t=3539.302"
+      },
+      {
+        "content": "ايش قلنا ايش حكم هذا؟ ها كنايه صح ذكرنا هذا وقلنا لو قال لعمرك او لعمر الله صح ولا لا؟ قلنا هذه من الكنايات طيب ولو قال مثلا وحق الله قلنا الاصل انه يمين عند الاطلاق الا اذا الا اذا قصد بالحق العباده",
+        "end_time": 3571.744,
+        "formatted_timestamp": "59:11",
+        "highlighted_content": null,
+        "id": 23561616,
+        "start_time": 3551.888,
+        "url": "https://faqieh.com/ar/media/898388?t=3551.888"
+      },
+      {
+        "content": "صح قلنا هذا ولا لا؟ يدخل هنا في النية شوف الان ستمر على ابواب الفقه وفي اشياء اخرى لم يذكرها ساذكرها لكم لست مستعجلا انا هنا قال هنا الضحايا والنذر والكفارات والجهاد ما علاقه النيه بالجهاد؟ ايش هو الجهاد اصلا؟ احسنت الجهاد",
+        "end_time": 3597.136,
+        "formatted_timestamp": "59:31",
+        "highlighted_content": null,
+        "id": 23561617,
+        "start_time": 3571.744,
+        "url": "https://faqieh.com/ar/media/898388?t=3571.744"
+      },
+      {
+        "content": "هو القتال لاعلاء كلمه الله اولئك من يقاتل حميه عصبيه لاجل غنيمه يسام او ياثم ياثم فالنيه هي الفارق الصوره واحده هذا يقاتل وهذا يقاتل لكن هذا",
+        "end_time": 3616.656,
+        "formatted_timestamp": "59:57",
+        "highlighted_content": null,
+        "id": 23561618,
+        "start_time": 3597.136,
+        "url": "https://faqieh.com/ar/media/898388?t=3597.136"
+      },
+      {
+        "content": "يقاتل لاعلاء كلمه الله وهذا يقاتل حميه عصبيه لاجل غنيمه لاجل كذا لاجل كذا هذا ياثم هذا يسامح الصوره واحده النية هي الفارق بين هذا وذاك ولو انه حظر القتال يا امام امام شاف",
+        "end_time": 3636.176,
+        "formatted_timestamp": "1:00:16",
+        "highlighted_content": null,
+        "id": 23561619,
+        "start_time": 3616.656,
+        "url": "https://faqieh.com/ar/media/898388?t=3616.656"
+      },
+      {
+        "content": "بعيد لو انه حضر القتال بنيه القتال لكنه لم يقاتل يستحق لماذا يستحق؟ نوى القتال تدخل النيه ولا ما تدخل؟ وهذا مره معكم يا مشايخنا الكرام صحيح جميل جدا قال هنا والضحايا والنذر وال",
+        "end_time": 3655.696,
+        "formatted_timestamp": "1:00:36",
+        "highlighted_content": null,
+        "id": 23561620,
+        "start_time": 3636.176,
+        "url": "https://faqieh.com/ar/media/898388?t=3636.176"
+      },
+      {
+        "content": "كفارات وجهات والعتق ما علاقة العتق بالنية؟ ها العتق بالنيه كما في الكنايات كنايات العتق لو قال لعبده لا سلطان لي عليك لو قال له لو قال له اعتقتك هذا صريح ما يحتاج الى نيه حررتك لا يحتاج الى نيه فككت رقبتك لا يحتاج الى نيه هذه الثلاثه في القران",
+        "end_time": 3681.402,
+        "formatted_timestamp": "1:00:55",
+        "highlighted_content": null,
+        "id": 23561621,
+        "start_time": 3655.696,
+        "url": "https://faqieh.com/ar/media/898388?t=3655.696"
+      },
+      {
+        "content": "صح العتق ليس في القران لكن التحرير والفك في القران وما ادراك ما العقبه فك الرقبه فتحرير رقبتي واضح طيب لكن لو قال له لا سلطان لي عليك لا يد لي عليك هذه كنايه كنايه عتق اذا نوى العتق عتق والا فلا صح",
+        "end_time": 3702.01,
+        "formatted_timestamp": "1:01:22",
+        "highlighted_content": null,
+        "id": 23561622,
+        "start_time": 3682.022,
+        "url": "https://faqieh.com/ar/media/898388?t=3682.022"
+      },
+      {
+        "content": "تدخل اذا في العتق ايش قال بعدها؟ والتدبير كما لو قال خليت سبيلك بعد موتي ليش خليت سبيلي بعد موتي؟ انا انا سادفن وانت تبقى عبد عند اولادي ما نويت العتق ما نويت التدبير واضح ممكن ممكن",
+        "end_time": 3721.84,
+        "formatted_timestamp": "1:01:42",
+        "highlighted_content": null,
+        "id": 23561623,
+        "start_time": 3702.086,
+        "url": "https://faqieh.com/ar/media/898388?t=3702.086"
+      },
+      {
+        "content": "يمكن يقول خليت سبيلك بعد موتي ناويا التدبير اذا النية هنا لها مدخل قال والكتابه كيف الكتابه يا مشايخ",
+        "end_time": 3735.386,
+        "formatted_timestamp": "1:02:01",
+        "highlighted_content": null,
+        "id": 23561624,
+        "start_time": 3721.84,
+        "url": "https://faqieh.com/ar/media/898388?t=3721.84"
+      },
+      {
+        "content": "انا انا افكر امس في هذا المثال الكتابه ممكن نقول في الثواب صح وحتى في العتق وفي التدبير في الثواب صحيح وممكن نقول ان الكتابه لها لفظ خاص كتبتك لكن العلماء قالوا اذا قال لعبده انت مكاتب على كذا وكذا منجما",
+        "end_time": 3755.408,
+        "formatted_timestamp": "1:02:15",
+        "highlighted_content": null,
+        "id": 23561625,
+        "start_time": 3735.654,
+        "url": "https://faqieh.com/ar/media/898388?t=3735.654"
+      },
+      {
+        "content": "ونوى بس هو قال له هكذا انت مكاتب على كذا وكذا منجما نسكا ونوى انه اذا اديته فانت حر نوى هذا نيه قالوا تصح الكتابه تصح العقد اذا نوى الشطر المعلق اذا",
+        "end_time": 3774.928,
+        "formatted_timestamp": "1:02:35",
+        "highlighted_content": null,
+        "id": 23561626,
+        "start_time": 3755.408,
+        "url": "https://faqieh.com/ar/media/898388?t=3755.408"
+      },
+      {
+        "content": "ما أديت ذلك فأنت حر هذا الذي نوى قالوا تصحيح تضح طيب جميل قال والوصيه ما شاء الله كما في كنايات الوصيه لو أتى بما هو كنايه في الوصيه فإن الوصيه تصح إذا نوى إذا لم ينوي",
+        "end_time": 3794.682,
+        "formatted_timestamp": "1:02:54",
+        "highlighted_content": null,
+        "id": 23561627,
+        "start_time": 3774.928,
+        "url": "https://faqieh.com/ar/media/898388?t=3774.928"
+      },
+      {
+        "content": "لا تصل إذا مات ولم نعرف نيته تبطل تبطل وصية يعني ما عرفنا نيته طيب جميل قال والنكاع والنكاع يحتاج إلى نية",
+        "end_time": 3808.56,
+        "formatted_timestamp": "1:03:14",
+        "highlighted_content": null,
+        "id": 23561628,
+        "start_time": 3794.918,
+        "url": "https://faqieh.com/ar/media/898388?t=3794.918"
+      },
+      {
+        "content": "نعم حتى يكون عبادة حتى يثاب عليه يقصد إعفاف نفسه يقصد تحصيل الولد الصالح يقصد الاقتداء بسنة سيدنا محمد صلى الله عليه وسلم صحيح أو لا وبالتالي إذا",
+        "end_time": 3825.152,
+        "formatted_timestamp": "1:03:28",
+        "highlighted_content": null,
+        "id": 23561629,
+        "start_time": 3808.56,
+        "url": "https://faqieh.com/ar/media/898388?t=3808.56"
+      },
+      {
+        "content": "نوى هذه النيات انتقل النكاح من كونه مباحا الى كونه عباده فقال والنكاح قال والوقف كيف الوقف لو قال مثلا تصدقت بهذه الدار على الفقراء",
+        "end_time": 3844.218,
+        "formatted_timestamp": "1:03:45",
+        "highlighted_content": null,
+        "id": 23561630,
+        "start_time": 3825.152,
+        "url": "https://faqieh.com/ar/media/898388?t=3825.152"
+      },
+      {
+        "content": "هذا ليس صريحا في الوقف بخلاف وقال تصدقت بهذه الدار صدقه مؤبده او محرمه هذا هذا صريح وقفت هذه الدار على الفقراء هذا صريح لكن قال تصدقت بهذه الدار على الفقراء ونوا الوقف",
+        "end_time": 3863.866,
+        "formatted_timestamp": "1:04:04",
+        "highlighted_content": null,
+        "id": 23561631,
+        "start_time": 3844.934,
+        "url": "https://faqieh.com/ar/media/898388?t=3844.934"
+      },
+      {
+        "content": "أيش يكون هذا؟ وقف، طيب لو أنه بنى مسجدا تذكرتم الآن تذكرتم أين درسنا هذا في فتح المعين لو أنه بني مسجدا في الموات ونوى أنه مسجد صار وقفا وإن لم يتلفظ",
+        "end_time": 3887.642,
+        "formatted_timestamp": "1:04:23",
+        "highlighted_content": null,
+        "id": 23561632,
+        "start_time": 3863.974,
+        "url": "https://faqieh.com/ar/media/898388?t=3863.974"
+      },
+      {
+        "content": "صح بنا مسجدا في الموال ونوى انه مسجد ونوى انه مسجد صار مسجدا وان لم يتلفظ بخلاف ما لو نواه ما لو بناه في العمران صح جميل ايش قال والوصيه والنكاح والوقف وسائر القرب وسائر",
+        "end_time": 3907.44,
+        "formatted_timestamp": "1:04:47",
+        "highlighted_content": null,
+        "id": 23561633,
+        "start_time": 3887.686,
+        "url": "https://faqieh.com/ar/media/898388?t=3887.686"
+      },
+      {
+        "content": "القرب بمعنى يعني النية لها مدخل في هذه الابواب كم كم عددها وصلنا الى 70 او لا ما وصلنا الى 70 جميل سنصل ان شاء الله سنصل قال وسائر القرب بمعنى توقف حصول الثواب على قصد التقرب بها الى الله",
+        "end_time": 3926.96,
+        "formatted_timestamp": "1:05:07",
+        "highlighted_content": null,
+        "id": 23561634,
+        "start_time": 3907.44,
+        "url": "https://faqieh.com/ar/media/898388?t=3907.44"
+      },
+      {
+        "content": "تعالى ايش معناه؟ يعني كانه يقول لك انتبه انك لن تثاب الا بالنيه. هذا الاطلاق محل نظر. شيخ الاسلام زكريا يقول العبادات العبادات الواجبه والمستحبه يثاب عليها سواء قصدت",
+        "end_time": 3946.48,
+        "formatted_timestamp": "1:05:26",
+        "highlighted_content": null,
+        "id": 23561635,
+        "start_time": 3926.96,
+        "url": "https://faqieh.com/ar/media/898388?t=3926.96"
+      },
+      {
+        "content": "تقرب أو لا لكن الثواب الأكمل يحصل لمن قصد التقرب يعني الان انت لما تصلي ماذا تنوي؟ تصلي الظهر فعل الصلاه فرضيه تعين صح؟ هل تنوي التقرب لله تعالى مثلا او اتقرب به الى الله تعالى ما تنوي مثلا لو انك نويت هذا اكمل",
+        "end_time": 3972.768,
+        "formatted_timestamp": "1:05:46",
+        "highlighted_content": null,
+        "id": 23561636,
+        "start_time": 3946.48,
+        "url": "https://faqieh.com/ar/media/898388?t=3946.48"
+      },
+      {
+        "content": "لكن الثواب يحصل لك سواء نويت ام لا ولذلك قال هنا بمعنى توقف حصول الثواب على قصد التقرب بها الى الله تعالى كذا قال هذه عباره تبري فان اراد الثواب الكامل فلا باس يعني صحيح والا اي والا ايش معنى",
+        "end_time": 3992.336,
+        "formatted_timestamp": "1:06:12",
+        "highlighted_content": null,
+        "id": 23561637,
+        "start_time": 3972.768,
+        "url": "https://faqieh.com/ar/media/898388?t=3972.768"
+      },
+      {
+        "content": "والا بان اراد اصل الثواب اي انه لا يثاب الا بقصد التقرب ان اراد هذا قال والا فهو ضعيف بناء على ما رجحه الشيخ زكريا كما قلت لك قررت لك ماذا رجح الشيخ زكريا ايش الذي رجح الشيخ زكريا ان",
+        "end_time": 4011.856,
+        "formatted_timestamp": "1:06:32",
+        "highlighted_content": null,
+        "id": 23561638,
+        "start_time": 3992.336,
+        "url": "https://faqieh.com/ar/media/898388?t=3992.336"
+      },
+      {
+        "content": "أن العبادات التي هي واجبة أو مستحبة يثاب عليها وإن لم يكن فيها قصد التقرب",
+        "end_time": 4022,
+        "formatted_timestamp": "1:06:51",
+        "highlighted_content": null,
+        "id": 23561639,
+        "start_time": 4011.856,
+        "url": "https://faqieh.com/ar/media/898388?t=4011.856"
+      },
+      {
+        "content": "اتضح لكن ليس كثواب من قصد التقرب ثم عدد من هذا الذي عدده السيوطي رحمه الله عليه جمله من الابواب يعني في ابواب اخرى ما ذكرها اختصارا كالبيوع والطلاق والظهار وغيرها",
+        "end_time": 4041.68,
+        "formatted_timestamp": "1:07:02",
+        "highlighted_content": null,
+        "id": 23561640,
+        "start_time": 4022,
+        "url": "https://faqieh.com/ar/media/898388?t=4022.0"
+      },
+      {
+        "content": "البيوع كيف البيوع كناية البيع كناية البيع تتوقف على النية كالطلاق لو قال لزوجته أنت طلاق هكذا بلفظ المصدر طلاق",
+        "end_time": 4057.888,
+        "formatted_timestamp": "1:07:21",
+        "highlighted_content": null,
+        "id": 23561641,
+        "start_time": 4041.68,
+        "url": "https://faqieh.com/ar/media/898388?t=4041.68"
+      },
+      {
+        "content": "هذا صريح كناية، قال مثلا لزوجته: الحقي بأهلك كنايه لا زوج لك انا مطلق منك طلق من طلق نفسه يخاف لا يستطيع ان يقول انت طالق قال انا مطلق منك هذه ايش؟ كنايه نعم قال كالبيوع وال",
+        "end_time": 4086.672,
+        "formatted_timestamp": "1:07:37",
+        "highlighted_content": null,
+        "id": 23561642,
+        "start_time": 4057.888,
+        "url": "https://faqieh.com/ar/media/898388?t=4057.888"
+      },
+      {
+        "content": "والطلاق والظهار، كيف الظهار؟ ممكن؟ نعم لو قال لزوجته انتِ كأمي. انتِ شوف لو قال انتِ كظهر أمي هذا صريح. انتِ كظهر أمي هذا صريح، لكن لو قال انتِ كأمي هذه كناية. ولذلك البعض العلماء يقول",
+        "end_time": 4106.192,
+        "formatted_timestamp": "1:08:06",
+        "highlighted_content": null,
+        "id": 23561643,
+        "start_time": 4086.672,
+        "url": "https://faqieh.com/ar/media/898388?t=4086.672"
+      },
+      {
+        "content": "العاده ان الالفاظ الصريح الالفاظ الصريحه تكون اقصر الفاظ كنايه اطول لكن هنا كنايه اقصر قال انت كأمي يعني انت كأمي في الشكل انت كأمي في الاخلاق ها او انت كأمي",
+        "end_time": 4125.712,
+        "formatted_timestamp": "1:08:26",
+        "highlighted_content": null,
+        "id": 23561644,
+        "start_time": 4106.192,
+        "url": "https://faqieh.com/ar/media/898388?t=4106.192"
+      },
+      {
+        "content": "التحريم ماذا يقصد؟ يحتمل لكن لو قال انت كظهر امي هذا صريح اذا يدخل تدخل النية حتى في ايش؟ في الظهار قال وغيرها ثم قال فهذه سبعون بابا او اكثر من هذا الذي قال؟ السيوطي",
+        "end_time": 4145.466,
+        "formatted_timestamp": "1:08:45",
+        "highlighted_content": null,
+        "id": 23561645,
+        "start_time": 4125.712,
+        "url": "https://faqieh.com/ar/media/898388?t=4125.712"
+      },
+      {
+        "content": "فهذه سبعون بابا أو أكثر دخلت فيه النية، فعلم من ذلك فساد قول من قال: إن مراد الشافعي المبالغة",
+        "end_time": 4159.072,
+        "formatted_timestamp": "1:09:05",
+        "highlighted_content": null,
+        "id": 23561646,
+        "start_time": 4145.606,
+        "url": "https://faqieh.com/ar/media/898388?t=4145.606"
+      },
+      {
+        "content": "وانتم تعرفون يشير الى من؟ يشير للحافظ رحمه الله عليهم جميعا هنالك ابواب اخرى لم يذكرها في الاقرار شخص قال لك لي عليك 1000 قلت له انا مقر هذه كنايه ليش كنايه؟",
+        "end_time": 4178.816,
+        "formatted_timestamp": "1:09:19",
+        "highlighted_content": null,
+        "id": 23561647,
+        "start_time": 4159.072,
+        "url": "https://faqieh.com/ar/media/898388?t=4159.072"
+      },
+      {
+        "content": "احتمال أنا مقر بتوحيد الله عز وجل فهمت أو أنا مقر بالألف الذي ادعيت صحيح إذن الكناية تدخل حتى في الأقارير الكناية تدخل في الأيمان كما شرحناه الكناية تدخل أيضا في الردة",
+        "end_time": 4195.962,
+        "formatted_timestamp": "1:09:38",
+        "highlighted_content": null,
+        "id": 23561648,
+        "start_time": 4178.816,
+        "url": "https://faqieh.com/ar/media/898388?t=4178.816"
+      },
+      {
+        "content": "لو قال ان فعلت كذا وكذا فانا يهودي ان كان المقصود ان يباعد نفسه عن فعل ذلك الشيء فلا يكفر وان كان مقصوده الرضا باليهوديه كفر واضح كذلك الكنايه تدخل في باب",
+        "end_time": 4216.368,
+        "formatted_timestamp": "1:09:56",
+        "highlighted_content": null,
+        "id": 23561649,
+        "start_time": 4196.614,
+        "url": "https://faqieh.com/ar/media/898388?t=4196.614"
+      },
+      {
+        "content": "أبي الرهن كيف يعني في باب الرهن ما صورته انتبه معي انا علي علي دينان للاستاذ رزق الدار واحد برهن واحد بلا رهن",
+        "end_time": 4235.194,
+        "formatted_timestamp": "1:10:16",
+        "highlighted_content": null,
+        "id": 23561650,
+        "start_time": 4216.368,
+        "url": "https://faqieh.com/ar/media/898388?t=4216.368"
+      },
+      {
+        "content": "الدين الاول 1000 الدين الثاني 1000 يعني مره اولى جئت اليه واخذت منه قرضا 1000 ولم ياخذ مني رهنا جئته بعد شهر اخذت منه 1000 اخذت منه 1000 قال اعطني رهن بعد ان اخذت ال1000 اعطيته الرهن اذا الرهن",
+        "end_time": 4255.728,
+        "formatted_timestamp": "1:10:35",
+        "highlighted_content": null,
+        "id": 23561651,
+        "start_time": 4235.942,
+        "url": "https://faqieh.com/ar/media/898388?t=4235.942"
+      },
+      {
+        "content": "بالدين الثاني ثم جئته بعد مده وأعطيته الف وقلت له أريد الرهن قال لا هذا الألف الذي سددته هو الألف الأول الذي بلا رهن قلت له لا",
+        "end_time": 4275.296,
+        "formatted_timestamp": "1:10:55",
+        "highlighted_content": null,
+        "id": 23561652,
+        "start_time": 4255.728,
+        "url": "https://faqieh.com/ar/media/898388?t=4255.728"
+      },
+      {
+        "content": "أنا قصدي الألف الثاني الذي فيه رهن، فهمتم أو لا؟ هنا النية تدخل في الرهن لأن أنا",
+        "end_time": 4286.32,
+        "formatted_timestamp": "1:11:15",
+        "highlighted_content": null,
+        "id": 23561653,
+        "start_time": 4275.296,
+        "url": "https://faqieh.com/ar/media/898388?t=4275.296"
+      },
+      {
+        "content": "صاحب النية المرجع الي انا من يعين القصد هل قصدت الالف الثاني الذي هو مشغول الذي هو بمقابل رهن او الالف الاول الذي بلا رهن اذا النية تدخل في باب الرهن النية تصير المباح طاعة",
+        "end_time": 4306.17,
+        "formatted_timestamp": "1:11:26",
+        "highlighted_content": null,
+        "id": 23561654,
+        "start_time": 4286.32,
+        "url": "https://faqieh.com/ar/media/898388?t=4286.32"
+      },
+      {
+        "content": "ولذلك مر معنا في صفوة الزبد قوله: وخص ما يباح باستواء الفعل والترك على السواء لكن إذا نوى بأكله القوى لطاعة الله له ما قد نوى",
+        "end_time": 4321.978,
+        "formatted_timestamp": "1:11:46",
+        "highlighted_content": null,
+        "id": 23561655,
+        "start_time": 4306.79,
+        "url": "https://faqieh.com/ar/media/898388?t=4306.79"
+      },
+      {
+        "content": "النية بارك الله فيكم تدخل في ابواب الجنايات صح كيف تعرف ان هذا القتل عمد وهذا شبه عمد وهذا خطأ كيف تعرف؟ قصد قصد الفعل والشخص بآله تقتله غالبا قلتم عمد",
+        "end_time": 4342.202,
+        "formatted_timestamp": "1:12:02",
+        "highlighted_content": null,
+        "id": 23561656,
+        "start_time": 4322.214,
+        "url": "https://faqieh.com/ar/media/898388?t=4322.214"
+      },
+      {
+        "content": "صح قد قصد الفعل والشخص بآله لا تقتل غالبا قلتم شبه عمد لم يقصد الفعل اصلا او قصد الفعل ولم يقصد الشخص قلتم هذا خطأ النيه تدخل في في القتل في الجنايات النيه ايضا تدخل في باب اللقطه",
+        "end_time": 4362.32,
+        "formatted_timestamp": "1:12:22",
+        "highlighted_content": null,
+        "id": 23561657,
+        "start_time": 4342.566,
+        "url": "https://faqieh.com/ar/media/898388?t=4342.566"
+      },
+      {
+        "content": "صح التقط بقصد التملك له أحكام من تلك الأحكام أن مؤونة التعريف عليه",
+        "end_time": 4373.946,
+        "formatted_timestamp": "1:12:42",
+        "highlighted_content": null,
+        "id": 23561658,
+        "start_time": 4362.32,
+        "url": "https://faqieh.com/ar/media/898388?t=4362.32"
+      },
+      {
+        "content": "التقط بقصد الحفظ لصاحب اللقطه يختلف الحكم اذا التقط بقصد التعريف والحفظ فإن مؤونه التعريف على صاحب اللقطه انظر اختلف الحكم بسبب اختلاف ماذا؟ القصد بسبب اختلاف القصد من الالتقاء",
+        "end_time": 4393.808,
+        "formatted_timestamp": "1:12:53",
+        "highlighted_content": null,
+        "id": 23561659,
+        "start_time": 4373.958,
+        "url": "https://faqieh.com/ar/media/898388?t=4373.958"
+      },
+      {
+        "content": "صح؟ شخص وطئ زوجته يظنها أجنبية يحد لا يحد، يأثم يفسق",
+        "end_time": 4410.042,
+        "formatted_timestamp": "1:13:13",
+        "highlighted_content": null,
+        "id": 23561660,
+        "start_time": 4393.808,
+        "url": "https://faqieh.com/ar/media/898388?t=4393.808"
+      },
+      {
+        "content": "قصد الزنا نعم هو لم يقع في الزنا لانها زوجته لكنه يفسق صحيح؟ طيب لماذا يقول لك لماذا تؤثمني وتفسقني وانا وطيت زوجتي في الاخير ها بالقصد لو كان وطئ زوجته لم يقصد الزنا",
+        "end_time": 4430.928,
+        "formatted_timestamp": "1:13:31",
+        "highlighted_content": null,
+        "id": 23561661,
+        "start_time": 4411.014,
+        "url": "https://faqieh.com/ar/media/898388?t=4411.014"
+      },
+      {
+        "content": "يأثم لا يأثم لكن وطئ زوجته يظنها أجنبية قاصدة الزنا بها يأثم شوف الفرق الصورة واحدة الفرق بين هذه وهذه القصد وبناء على القصد فسق هنا ولم يفسق هنا",
+        "end_time": 4447.328,
+        "formatted_timestamp": "1:13:50",
+        "highlighted_content": null,
+        "id": 23561662,
+        "start_time": 4430.928,
+        "url": "https://faqieh.com/ar/media/898388?t=4430.928"
+      },
+      {
+        "content": "إذن النية تدخل في أبواب كثيرة جدا، فقال قول الإمام الشافعي تدخل في 70 بابا ليس على سبيل المبالغة ثم قال: اعلم، خلاص نقف",
+        "end_time": 4462.618,
+        "formatted_timestamp": "1:14:07",
+        "highlighted_content": null,
+        "id": 23561663,
+        "start_time": 4447.328,
+        "url": "https://faqieh.com/ar/media/898388?t=4447.328"
+      },
+      {
+        "content": "نقف هنا والله أعلم وأصلّي وأسلم على سيدنا محمد وعلى آله وصحبه أجمعين والحمد لله رب العالمين",
+        "end_time": 4471.723,
+        "formatted_timestamp": "1:14:23",
+        "highlighted_content": null,
+        "id": 23561664,
+        "start_time": 4463.11,
+        "url": "https://faqieh.com/ar/media/898388?t=4463.11"
+      }
+    ],
+    "segments_count": 247,
+    "url": "https://faqieh.com/ar/media/898388"
+  }
+}

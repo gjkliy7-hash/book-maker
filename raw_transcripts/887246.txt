@@ -1,0 +1,485 @@
+# 115-شرح بلوغ المرام من أدلة الأحكام لفضيلة الشيخ سعد بن شايم الحضيري
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/887246/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/887246/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/887246/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 887246,
+    "segments": [
+      {
+        "content": "والصلاة والسلام على رسول الله وعلى آله وصحبه ومن والاه اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما يا كريم",
+        "end_time": 15.194,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24246766,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/887246?t=0.0"
+      },
+      {
+        "content": "ربنا لا تزغ قلوبنا بعد إذ هديتنا وهب لنا من لدنك رحمة إنك أنت الوهاب وبعد أيها الإخوة وصلنا في القراءة في كتاب بلوغ المرام للحافظ بن حجر إلى باب التيمم",
+        "end_time": 35.866,
+        "formatted_timestamp": "0:16",
+        "highlighted_content": null,
+        "id": 24246767,
+        "start_time": 16.326,
+        "url": "https://faqieh.com/ar/media/887246?t=16.326"
+      },
+      {
+        "content": "عقد المصنف رحمه الله هذا الباب في أثناء كتاب الطهارة، بعدما ذكر ما يتعلق بالوضوء والغسل،",
+        "end_time": 49.306,
+        "formatted_timestamp": "0:37",
+        "highlighted_content": null,
+        "id": 24246768,
+        "start_time": 37.446,
+        "url": "https://faqieh.com/ar/media/887246?t=37.446"
+      },
+      {
+        "content": "ثم أردفها بباب التيمم لأن التيمم عوض عند الحاجة عوض عن الغسل وعوض عن الوضوء فناسب أن يردفها في هذه الأبواب",
+        "end_time": 65.082,
+        "formatted_timestamp": "0:49",
+        "highlighted_content": null,
+        "id": 24246769,
+        "start_time": 49.382,
+        "url": "https://faqieh.com/ar/media/887246?t=49.382"
+      },
+      {
+        "content": "والله عز وجل ذكر التيمم في كتابه في موضعين في سورة النساء وفي سورة المائدة قال عز وجل: «يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَىٰ الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَىٰ",
+        "end_time": 81.786,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 24246770,
+        "start_time": 65.766,
+        "url": "https://faqieh.com/ar/media/887246?t=65.766"
+      },
+      {
+        "content": "وامسحوا برؤوسكم وارجلكم الى الكعبين وان كنتم جنبا فطهروا وان كنتم مرضى او على سفر او جاء احد منكم من الغائط او لامستم النساء فلم تجدوا ماء فتيمموا صعيدا طيبا فامسحوا بوجوهكم وايديكم منه",
+        "end_time": 101.85,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 24246771,
+        "start_time": 81.862,
+        "url": "https://faqieh.com/ar/media/887246?t=81.862"
+      },
+      {
+        "content": "وبيّن العلة في ذلك وهي أنها رفع الحرج، ثم قوله فتيمموا أي اقصدوا أصلها، أصل التيمم هو القصد،",
+        "end_time": 118.298,
+        "formatted_timestamp": "1:43",
+        "highlighted_content": null,
+        "id": 24246772,
+        "start_time": 103.014,
+        "url": "https://faqieh.com/ar/media/887246?t=103.014"
+      },
+      {
+        "content": "أصلحوا اقصدوا صعيدا طيبا وقال عز وجل: يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى حَتَّىٰ تَعْلَمُوا مَا تَقُولُونَ",
+        "end_time": 131.546,
+        "formatted_timestamp": "1:59",
+        "highlighted_content": null,
+        "id": 24246773,
+        "start_time": 119.27,
+        "url": "https://faqieh.com/ar/media/887246?t=119.27"
+      },
+      {
+        "content": "ولا جنبا إلا عابري سبيل حتى تغتسلوا فإن لم تجدوا ماء فتيمموا صعيدا طيبا. هنا أمر به",
+        "end_time": 143.642,
+        "formatted_timestamp": "2:12",
+        "highlighted_content": null,
+        "id": 24246774,
+        "start_time": 132.038,
+        "url": "https://faqieh.com/ar/media/887246?t=132.038"
+      },
+      {
+        "content": "وأمر به وبينه فهو رخصة وعزيمة رخصة بحيث أن الله خفف عنك إذا لم تجد الماء وعزيمة عزم عليك",
+        "end_time": 160.442,
+        "formatted_timestamp": "2:24",
+        "highlighted_content": null,
+        "id": 24246775,
+        "start_time": 144.486,
+        "url": "https://faqieh.com/ar/media/887246?t=144.486"
+      },
+      {
+        "content": "وأوجب عليك أن تستعمله إذا تعذر استعمال الماء ويتعذر استعمال الماء إما بفقدانه أو بفقدان ما يكفي مع الشرب مثلا والحاجة إليه وإما ب",
+        "end_time": 179.312,
+        "formatted_timestamp": "2:40",
+        "highlighted_content": null,
+        "id": 24246776,
+        "start_time": 160.71,
+        "url": "https://faqieh.com/ar/media/887246?t=160.71"
+      },
+      {
+        "content": "وجود الضرر بفعله أو بتحصيله فقد يتضرر الإنسان إذا لامس الماء جرحا فيه أو حساسية معينة أو برد شديد رخص الله لك",
+        "end_time": 198.618,
+        "formatted_timestamp": "2:59",
+        "highlighted_content": null,
+        "id": 24246777,
+        "start_time": 179.312,
+        "url": "https://faqieh.com/ar/media/887246?t=179.312"
+      },
+      {
+        "content": "رخص فيه ان تاتي بالتيمم واصل التيمم هو ايش؟ القصد فاقصدوا صعيدا طيبا صفته فامسحوا بوجوهكم وايديكم منه هذا هو صفته",
+        "end_time": 218.074,
+        "formatted_timestamp": "3:19",
+        "highlighted_content": null,
+        "id": 24246778,
+        "start_time": 199.046,
+        "url": "https://faqieh.com/ar/media/887246?t=199.046"
+      },
+      {
+        "content": "وصار لفظ التيمم مصطلحا ولقبا على هذه العبادة، كما أن لفظ الوضوء أصله في الأصل هو الغسل، الوضوء أصله هو الغسل،",
+        "end_time": 237.242,
+        "formatted_timestamp": "3:38",
+        "highlighted_content": null,
+        "id": 24246779,
+        "start_time": 218.502,
+        "url": "https://faqieh.com/ar/media/887246?t=218.502"
+      },
+      {
+        "content": "صار لقبا على غسل الأعضاء الأربعة في الطهارة وهكذا الغسل فهناك أشياء صارت صار مثل الحج",
+        "end_time": 251.514,
+        "formatted_timestamp": "3:57",
+        "highlighted_content": null,
+        "id": 24246780,
+        "start_time": 237.478,
+        "url": "https://faqieh.com/ar/media/887246?t=237.478"
+      },
+      {
+        "content": "الحج في اللغة القصد أو القصد إلى معظم أي قصد مثل التيمم قصد قصد اقصد كذلك الحج صار لقبا وخاصا على",
+        "end_time": 267.994,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 24246781,
+        "start_time": 251.75,
+        "url": "https://faqieh.com/ar/media/887246?t=251.75"
+      },
+      {
+        "content": "الحج المعروف العباده كذلك العمره اصلها في اللغه زياره صارت لقب خاص على مصطلح هذا ومثلها التيمم المهم انه التيمم مشروع رخصه لمن",
+        "end_time": 288.122,
+        "formatted_timestamp": "4:28",
+        "highlighted_content": null,
+        "id": 24246782,
+        "start_time": 268.71,
+        "url": "https://faqieh.com/ar/media/887246?t=268.71"
+      },
+      {
+        "content": "يشق عليه وعزيمة على من لا يجد الماء أو لا يستطيع استعماله، قال المصنف عن جابر بن عبد الله رضي الله عنهما",
+        "end_time": 300.314,
+        "formatted_timestamp": "4:48",
+        "highlighted_content": null,
+        "id": 24246783,
+        "start_time": 288.166,
+        "url": "https://faqieh.com/ar/media/887246?t=288.166"
+      },
+      {
+        "content": "أن النبي صلى الله عليه وسلم قال: أعطيت خمسا لم يعطهن أحد قبلي نصرت بالرعب مسيرة شهر، وجعلت لي الأرض مسجدا وطهورا،",
+        "end_time": 315.792,
+        "formatted_timestamp": "5:00",
+        "highlighted_content": null,
+        "id": 24246784,
+        "start_time": 300.486,
+        "url": "https://faqieh.com/ar/media/887246?t=300.486"
+      },
+      {
+        "content": "فأيما رجل أدركته الصلاة فليصلي وذكر الحديث تتمة الحديث هو في الصحيحين الحديث تتمة الحديث قال وأحلت لي الغنائم",
+        "end_time": 329.178,
+        "formatted_timestamp": "5:15",
+        "highlighted_content": null,
+        "id": 24246785,
+        "start_time": 315.792,
+        "url": "https://faqieh.com/ar/media/887246?t=315.792"
+      },
+      {
+        "content": "ولم تحل لأحد قبلي وأعطيت الشفاعة وكان النبي صلى الله عليه وسلم يبعث إلى قومه خاصة وبعثت إلى الناس عامة هذه الخصائص للنبي صلى الله عليه وسلم",
+        "end_time": 347.258,
+        "formatted_timestamp": "5:29",
+        "highlighted_content": null,
+        "id": 24246786,
+        "start_time": 329.254,
+        "url": "https://faqieh.com/ar/media/887246?t=329.254"
+      },
+      {
+        "content": "اما خصائص له دون غيره واما خصائص له ولامته دون غيرها من الامم. قال اعطيت طبعا النبي صلى الله عليه وسلم له خصائص كثيره ولذلك صنفت فيها كتب مجلدات في الخصائص النبويه لكن هنا اراد ان يذكر خمسا",
+        "end_time": 367.632,
+        "formatted_timestamp": "5:47",
+        "highlighted_content": null,
+        "id": 24246787,
+        "start_time": 347.814,
+        "url": "https://faqieh.com/ar/media/887246?t=347.814"
+      },
+      {
+        "content": "اللي في ذلك الحال حدث بهذه الخطيئه ولذلك جاء في بعض الروايات سته وجاء في بعضها زياده فهنا يقول لم يعطهن احد قبلي من الرسل وهذا يدل على فضيلته وكرامته",
+        "end_time": 387.216,
+        "formatted_timestamp": "6:07",
+        "highlighted_content": null,
+        "id": 24246788,
+        "start_time": 367.632,
+        "url": "https://faqieh.com/ar/media/887246?t=367.632"
+      },
+      {
+        "content": "على ربه عز وجل وكرمت وفضلت هذه الأمة بفضل الله عز وجل وكرامة لنبيها عليه الصلاة والسلام",
+        "end_time": 398.832,
+        "formatted_timestamp": "6:27",
+        "highlighted_content": null,
+        "id": 24246789,
+        "start_time": 387.216,
+        "url": "https://faqieh.com/ar/media/887246?t=387.216"
+      },
+      {
+        "content": "قال: نصرت بالرعب مسيرة شهر. مسيرة شهر بينه وبين خصمه المسيرة التي يقطعها الجيش بشهر",
+        "end_time": 410.528,
+        "formatted_timestamp": "6:38",
+        "highlighted_content": null,
+        "id": 24246790,
+        "start_time": 398.832,
+        "url": "https://faqieh.com/ar/media/887246?t=398.832"
+      },
+      {
+        "content": "إذا كان بينه وبين العدو مسيرة الشهر وليس بينه وبينهم صلح أو عهد فإنهم يبقون في رعب فإذا توجه إليهم قصر الله جند الرعب عليهم",
+        "end_time": 426.842,
+        "formatted_timestamp": "6:50",
+        "highlighted_content": null,
+        "id": 24246791,
+        "start_time": 410.528,
+        "url": "https://faqieh.com/ar/media/887246?t=410.528"
+      },
+      {
+        "content": "مسيرة شهر لا يزالون فيه منه في خوف هذه خصيصة خصيصة الثانية جعلت لي الأرض مسجدا وطهورا",
+        "end_time": 439.066,
+        "formatted_timestamp": "7:08",
+        "highlighted_content": null,
+        "id": 24246792,
+        "start_time": 428.198,
+        "url": "https://faqieh.com/ar/media/887246?t=428.198"
+      },
+      {
+        "content": "أيما رجل من أمتي أدركته الصلاة فليصلي وفي رواية فثم مسجده وطهوره الطهور أي الشيء الذي يتطهر به التربة كما أن الماء طهور",
+        "end_time": 458.458,
+        "formatted_timestamp": "7:19",
+        "highlighted_content": null,
+        "id": 24246793,
+        "start_time": 439.174,
+        "url": "https://faqieh.com/ar/media/887246?t=439.174"
+      },
+      {
+        "content": "والطهور بالظن هو فعل التطهر ففي رواية وكان من قبلنا لا لا يصلي أو لا يتوضأ إلا بالماء",
+        "end_time": 469.872,
+        "formatted_timestamp": "7:38",
+        "highlighted_content": null,
+        "id": 24246794,
+        "start_time": 458.694,
+        "url": "https://faqieh.com/ar/media/887246?t=458.694"
+      },
+      {
+        "content": "ولا يصلي الا في كنيسته او بيعته بيعته لا لا فاذا لم يكن ثم ماء انتظر حتى يجد الماء ولو خرج الوقت واذا لم يكن هناك مصلى مسجد او بيعه",
+        "end_time": 489.52,
+        "formatted_timestamp": "7:49",
+        "highlighted_content": null,
+        "id": 24246795,
+        "start_time": 469.872,
+        "url": "https://faqieh.com/ar/media/887246?t=469.872"
+      },
+      {
+        "content": "أو مصلى انتظر حتى يجد ولذلك كانوا يكثرون المساجد والكنائس في الفلوات",
+        "end_time": 502.362,
+        "formatted_timestamp": "8:09",
+        "highlighted_content": null,
+        "id": 24246796,
+        "start_time": 489.52,
+        "url": "https://faqieh.com/ar/media/887246?t=489.52"
+      },
+      {
+        "content": "ويبنون المساجد ويسمونها الصلوات مثل ما نسميها احنا المصلى ان الان المسجد ويقولون هذا مسجد وهذا مصلى اذا جعلوا لهم مكان زاويه في في اداره ولا في مدرسه ولا كذا قالوا ايش مصلى؟ اي ولذلك الله ذكره قال عز وجل ولولا",
+        "end_time": 522.416,
+        "formatted_timestamp": "8:22",
+        "highlighted_content": null,
+        "id": 24246797,
+        "start_time": 502.662,
+        "url": "https://faqieh.com/ar/media/887246?t=502.662"
+      },
+      {
+        "content": "دفع الله الناس بعضهم ببعض لهدمت صوامع وبيع وصلوات ومساجد يذكر فيها اسم الله كثيرا ذكر اربعه من المعابد التي هي معابد",
+        "end_time": 540.73,
+        "formatted_timestamp": "8:42",
+        "highlighted_content": null,
+        "id": 24246798,
+        "start_time": 522.416,
+        "url": "https://faqieh.com/ar/media/887246?t=522.416"
+      },
+      {
+        "content": "مشروعة شرعها الله للأنبياء قبلنا قال الله عز وجل لموسى وهارون: واجعلوا بيوتكم قبله اي المباني التي تبنونها اجعلوها قبله اي مصلى تسمى القبله الصباء المسجد يسمى قبله فهنا قال لهدمت صوامع الصوامع المباني",
+        "end_time": 565.488,
+        "formatted_timestamp": "9:00",
+        "highlighted_content": null,
+        "id": 24246799,
+        "start_time": 540.742,
+        "url": "https://faqieh.com/ar/media/887246?t=540.742"
+      },
+      {
+        "content": "التي يبنونها مصومعة انت ما رأيت إذا التراب وصومعته كيف يصير يصير أعلاه من فوق",
+        "end_time": 576.192,
+        "formatted_timestamp": "9:25",
+        "highlighted_content": null,
+        "id": 24246800,
+        "start_time": 565.488,
+        "url": "https://faqieh.com/ar/media/887246?t=565.488"
+      },
+      {
+        "content": "مثل مثل الشيء المخروطي يقولون ها لانها يصوم يبنون الصوامع هكذا من اعلى مثل الطربوش ومن اسفل او يعني من اسفل كذا معابد",
+        "end_time": 595.322,
+        "formatted_timestamp": "9:36",
+        "highlighted_content": null,
+        "id": 24246801,
+        "start_time": 576.192,
+        "url": "https://faqieh.com/ar/media/887246?t=576.192"
+      },
+      {
+        "content": "كانت هذه وبيع البيع هي الكنائس تسمى كنيسه وتسمى بيعه وصلوات الصلوات هذه المساجد في في عندهم وعندنا تسمى صلاه",
+        "end_time": 614.106,
+        "formatted_timestamp": "9:55",
+        "highlighted_content": null,
+        "id": 24246802,
+        "start_time": 595.334,
+        "url": "https://faqieh.com/ar/media/887246?t=595.334"
+      },
+      {
+        "content": "تسنى صلاة وتسمى مصلى سمى صلاه سمى مصلاه، الصلاه في سوره النساء الايه التي قراناها قبل قليل وان ولا تقربوا لا تقربوا الصلاه وانتم سكارى ولا جنبا الا عابري سبيل اي ولا تقربوها وانتم مجنبين الا عابري سبيل، كيف عابر السبيل؟",
+        "end_time": 638.298,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 24246803,
+        "start_time": 614.662,
+        "url": "https://faqieh.com/ar/media/887246?t=614.662"
+      },
+      {
+        "content": "عابر السبيل الذي يدخل مع الباب هذا ويخرج مع الباب هذا فسمى المسجد صلاه وسمى كما تسمى الصلاه نفسها صلاه ويسمى موضع الصلاه مسجدا قال عز وجل وان المساجد لله فلا تدعوا مع الله احدا المساجد",
+        "end_time": 658.16,
+        "formatted_timestamp": "10:38",
+        "highlighted_content": null,
+        "id": 24246804,
+        "start_time": 638.406,
+        "url": "https://faqieh.com/ar/media/887246?t=638.406"
+      },
+      {
+        "content": "مواضع السجود مواضع السجود يسمى مسجدا والنبي صلى الله عليه وسلم قال في صلاه العيد قال حتى امر النساء كذا والعت و و و العتائق او العواتق يعني",
+        "end_time": 682.32,
+        "formatted_timestamp": "10:58",
+        "highlighted_content": null,
+        "id": 24246805,
+        "start_time": 658.16,
+        "url": "https://faqieh.com/ar/media/887246?t=658.16"
+      },
+      {
+        "content": "الأبكار المخبيات قال يشهدن العيد ودعوة المسلمين ثم قال وليعتزل الحيض المصلى سماه ايش؟ الشهد هذا سماه مصلى وسمى صلاة وسمى مسجد ها؟ وهكذا",
+        "end_time": 701.05,
+        "formatted_timestamp": "11:22",
+        "highlighted_content": null,
+        "id": 24246806,
+        "start_time": 682.32,
+        "url": "https://faqieh.com/ar/media/887246?t=682.32"
+      },
+      {
+        "content": "فهنا جعلت لي الأرض مسجدا وطهورا مسجد موضع للسجود المكان الذي تصلي فيه ولو في البرية مسجد حتى لو لم يكن مبنيا ولا موقوفا ولا مسجد وطهورا موضع يتطهر به وهو التراب",
+        "end_time": 722.554,
+        "formatted_timestamp": "11:41",
+        "highlighted_content": null,
+        "id": 24246807,
+        "start_time": 701.766,
+        "url": "https://faqieh.com/ar/media/887246?t=701.766"
+      },
+      {
+        "content": "ولذلك يقول وفي حديث حذيفة عند مسلم: وجعلت تربتها لنا طهورا إذا لم نجد الماء إذا لم نجد الماء طهو فهي طهور وعن علي رضي الله عنه عند أحمد: وجعل التراب لي طهورا",
+        "end_time": 741.594,
+        "formatted_timestamp": "12:03",
+        "highlighted_content": null,
+        "id": 24246808,
+        "start_time": 723.11,
+        "url": "https://faqieh.com/ar/media/887246?t=723.11"
+      },
+      {
+        "content": "هذا يدل على أنه مطهر فأدنى فائدة أنه ايش؟ مطهر وهذا يفيد مسألة مفيدة وهي ما يذكره الفقهاء وهو هل التيمم",
+        "end_time": 757.818,
+        "formatted_timestamp": "12:21",
+        "highlighted_content": null,
+        "id": 24246809,
+        "start_time": 741.702,
+        "url": "https://faqieh.com/ar/media/887246?t=741.702"
+      },
+      {
+        "content": "رافع للحدث كالوضوء أم مبيح للصلاة فقط؟ الذي يقول مبيح للصلاه فقط انك اذا اضطررت تتيمم وتباح لك الصلاه لكن الحدث موجود عليك املت هذا الشيء فلا تمس المصحف تقرا من دون مس لان الحدث لم يرتفع",
+        "end_time": 784.784,
+        "formatted_timestamp": "12:37",
+        "highlighted_content": null,
+        "id": 24246810,
+        "start_time": 757.958,
+        "url": "https://faqieh.com/ar/media/887246?t=757.958"
+      },
+      {
+        "content": "الصواب أنه كما لأن النبي صلى الله عليه وسلم قال جعلت تربتها لي طهورا أو طهورا أي نتطهر بها",
+        "end_time": 796.346,
+        "formatted_timestamp": "13:04",
+        "highlighted_content": null,
+        "id": 24246811,
+        "start_time": 784.784,
+        "url": "https://faqieh.com/ar/media/887246?t=784.784"
+      },
+      {
+        "content": "وسماها طهور بل في حديث أبي ذر قال الصعيد الطيب صلى الله عليه وسلم قال الصعيد الطيب وضوء المسلم",
+        "end_time": 808.058,
+        "formatted_timestamp": "13:16",
+        "highlighted_content": null,
+        "id": 24246812,
+        "start_time": 796.87,
+        "url": "https://faqieh.com/ar/media/887246?t=796.87"
+      },
+      {
+        "content": "إذا لم يجد الماء ولو إلى عشر سنين كيف يعيش الإنسان عشر سنين ما يشرب ماء قد يتغذى بعضهم على",
+        "end_time": 818.01,
+        "formatted_timestamp": "13:28",
+        "highlighted_content": null,
+        "id": 24246813,
+        "start_time": 808.102,
+        "url": "https://faqieh.com/ar/media/887246?t=808.102"
+      },
+      {
+        "content": "اللبن او الطاهرات من غيرها من العصائر كان ابو ذر مكث نحو شهر في هذا الحديث مكث نحو شهر وهو في الابل يشرب اللبن فقط لبن الابل وليس معه ماء ويتيمم ويصلي",
+        "end_time": 838.08,
+        "formatted_timestamp": "13:38",
+        "highlighted_content": null,
+        "id": 24246814,
+        "start_time": 818.278,
+        "url": "https://faqieh.com/ar/media/887246?t=818.278"
+      },
+      {
+        "content": "في البادية أو أيش يتغلون عليه ب عن عوض الماء والطعام الشاهد أنه أن الإنسان يباح له أو يشرع له استعمال التراب بالتيمم",
+        "end_time": 856.346,
+        "formatted_timestamp": "13:58",
+        "highlighted_content": null,
+        "id": 24246815,
+        "start_time": 838.08,
+        "url": "https://faqieh.com/ar/media/887246?t=838.08"
+      },
+      {
+        "content": "أما صفة التيمم او متى يشرع هذا الذي ان شاء الله تعالى نكمله في الدروس المقبله ولعلنا نكمل ايضا خصائص النبي صلى الله عليه وسلم لان هذا الحديث فيها مفيد ان شاء الله تعالى في الدرس المقبل وبالله التوفيق والله اعلم وصلى الله على نبينا محمد واله وصحبه اجمعين",
+        "end_time": 878.096,
+        "formatted_timestamp": "14:16",
+        "highlighted_content": null,
+        "id": 24246816,
+        "start_time": 856.39,
+        "url": "https://faqieh.com/ar/media/887246?t=856.39"
+      },
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته",
+        "end_time": 880.043,
+        "formatted_timestamp": "14:38",
+        "highlighted_content": null,
+        "id": 24246817,
+        "start_time": 878.096,
+        "url": "https://faqieh.com/ar/media/887246?t=878.096"
+      }
+    ],
+    "segments_count": 52,
+    "url": "https://faqieh.com/ar/media/887246"
+  }
+}

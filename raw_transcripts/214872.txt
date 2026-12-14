@@ -1,0 +1,1628 @@
+# البناء العقدي / شرح الواسطية (41) الشيخ صالح سندي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/214872/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/214872/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/214872/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 214872,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاه والسلام على رسول الله وعلى اله وصحبه اجمعين. اللهم اغفر لشيخنا وانفعه وانفع به يا رب العالمين. قال شيخ الاسلام احمد بن عبد الحليم بن ابن تيميه رحمه الله تعالى في رسالته العقيده الواسطيه وقوله صلى الله عليه وسلم",
+        "end_time": 19.728,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25208157,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/214872?t=0.0"
+      },
+      {
+        "content": "لا الله أشد فرحا بتوبة عبده من أحدكم براحلته الحديث متفق عليه أن الحمد لله نحمده ونستعينه ونستغفره ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا من يهده الله فلا مضل له",
+        "end_time": 39.312,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 25208158,
+        "start_time": 19.728,
+        "url": "https://faqieh.com/ar/media/214872?t=19.728"
+      },
+      {
+        "content": "ومن يضلل فلا هادي له وأشهد أن لا إله إلا الله وحده لا شريك له وأشهد أن نبينا محمدا عبده ورسوله صلى الله عليه وعلى آله وأصحابه وسلم تسليما كثيرا أما بعد فهذا هو الحديث",
+        "end_time": 58.896,
+        "formatted_timestamp": "0:39",
+        "highlighted_content": null,
+        "id": 25208159,
+        "start_time": 39.312,
+        "url": "https://faqieh.com/ar/media/214872?t=39.312"
+      },
+      {
+        "content": "الحديث الثاني الذي اورده المؤلف رحمه الله بعد حديث النزول الذي سبق الكلام عنه وهذا الحديث حديث عظيم فيه اثبات",
+        "end_time": 78.416,
+        "formatted_timestamp": "0:58",
+        "highlighted_content": null,
+        "id": 25208160,
+        "start_time": 58.896,
+        "url": "https://faqieh.com/ar/media/214872?t=58.896"
+      },
+      {
+        "content": "صفة الفرح لله سبحانه وتعالى وهذا الدليل هو وهذا الحديث هو الدليل على ثبوت هذه الصفه فهي لم ترد في القران ولكنها وردت في السنه في هذا الحديث واهل السنه والحمد لله لا فرق عندهم بين",
+        "end_time": 104.784,
+        "formatted_timestamp": "1:18",
+        "highlighted_content": null,
+        "id": 25208161,
+        "start_time": 78.416,
+        "url": "https://faqieh.com/ar/media/214872?t=78.416"
+      },
+      {
+        "content": "أن تثبت الصفة في القرآن والسنة أو في أحدهما ولا فرق عندهم أيضا بين أن تثبت بدليل واحد أو بأدلة متعددة هذا الحديث حديث",
+        "end_time": 124.538,
+        "formatted_timestamp": "1:44",
+        "highlighted_content": null,
+        "id": 25208162,
+        "start_time": 104.784,
+        "url": "https://faqieh.com/ar/media/214872?t=104.784"
+      },
+      {
+        "content": "مستفيض مشهور مخرج في الصحيحين وغيرهما وقد خرجه الشيخان من رواية جمع من الصحابة فهو مخرج في الصحيحين من رواية أبي هريرة ومن رواية",
+        "end_time": 144.336,
+        "formatted_timestamp": "2:04",
+        "highlighted_content": null,
+        "id": 25208163,
+        "start_time": 124.582,
+        "url": "https://faqieh.com/ar/media/214872?t=124.582"
+      },
+      {
+        "content": "ابن مسعود ومن روايه النعمان بن بشير ومن روايه انس بن مالك ومن روايه البراء بن عازب رضي الله عنهم اجمعين كما انه جاء عند ابي يعلى باسناد جيد من حديث ابي موسى رضي الله عنه كما انه جاء",
+        "end_time": 163.856,
+        "formatted_timestamp": "2:24",
+        "highlighted_content": null,
+        "id": 25208164,
+        "start_time": 144.336,
+        "url": "https://faqieh.com/ar/media/214872?t=144.336"
+      },
+      {
+        "content": "عند احمد وابن ماجه باسناد فيه ضعف من حديث ابي سعيد الخدري رضي الله عنه وعن اخوانه اصحاب النبي صلى الله عليه وسلم اذا الحديث كما ترى قد روي عن جمع من اصحاب",
+        "end_time": 183.376,
+        "formatted_timestamp": "2:43",
+        "highlighted_content": null,
+        "id": 25208165,
+        "start_time": 163.856,
+        "url": "https://faqieh.com/ar/media/214872?t=163.856"
+      },
+      {
+        "content": "النبي صلى الله عليه وسلم وهو مخرج في الصحاح والسنن والمسانيد والمصنفات وغيرها من كتب السنه بروايات متعدده منها ما كان مختصرا",
+        "end_time": 202.688,
+        "formatted_timestamp": "3:03",
+        "highlighted_content": null,
+        "id": 25208166,
+        "start_time": 183.376,
+        "url": "https://faqieh.com/ar/media/214872?t=183.376"
+      },
+      {
+        "content": "ومنها ما كان مطولا، والمؤلف رحمه الله أورد الحديث مختصرا، ثم قال: الحديث يعني أكملي الحديث، والرواية",
+        "end_time": 218.874,
+        "formatted_timestamp": "3:22",
+        "highlighted_content": null,
+        "id": 25208167,
+        "start_time": 202.688,
+        "url": "https://faqieh.com/ar/media/214872?t=202.688"
+      },
+      {
+        "content": "كما جاءت في الصحيحين هي أن النبي صلى الله عليه وسلم قال لالله أشد فرحا وفي رواية لالله أفرح بتوبة عبده من أحدكم كان",
+        "end_time": 237.786,
+        "formatted_timestamp": "3:39",
+        "highlighted_content": null,
+        "id": 25208168,
+        "start_time": 219.462,
+        "url": "https://faqieh.com/ar/media/214872?t=219.462"
+      },
+      {
+        "content": "على ناقته التي عليها متاعه وطعامه وشرابه في قفر دوية مهلكة يعني في صحراء خالية قفر",
+        "end_time": 256.218,
+        "formatted_timestamp": "3:58",
+        "highlighted_content": null,
+        "id": 25208169,
+        "start_time": 238.246,
+        "url": "https://faqieh.com/ar/media/214872?t=238.246"
+      },
+      {
+        "content": "ففقدها والإنسان يا رعاكم الله إذا فقد راحلته شق ذلك عليه كثيراً، فكيف إذا كان عليها طعامه وشرابه؟ ستكون المشقة أعظم؟ فكيف إذا كان فقدها في صحراء مهلكة؟",
+        "end_time": 284.058,
+        "formatted_timestamp": "4:16",
+        "highlighted_content": null,
+        "id": 25208170,
+        "start_time": 256.838,
+        "url": "https://faqieh.com/ar/media/214872?t=256.838"
+      },
+      {
+        "content": "ليس فيها أنيس ولا جليس ولا طعام ولا شراب. لا شك أن المشقة ها هنا أبلغ وأبلغ. فطلبها حتى أيس منها ما وجدها.",
+        "end_time": 302.65,
+        "formatted_timestamp": "4:44",
+        "highlighted_content": null,
+        "id": 25208171,
+        "start_time": 284.838,
+        "url": "https://faqieh.com/ar/media/214872?t=284.838"
+      },
+      {
+        "content": "وفي رواية: علا شرفاً فلم يجدها، فعلا شرفاً ثانياً فلم يجدها، فعلا شرفاً ثالثاً فلم يجدها، طلبها حتى أيس منها، ثم قال: أرجع إلى حيث كنت فأموت،",
+        "end_time": 321.978,
+        "formatted_timestamp": "5:03",
+        "highlighted_content": null,
+        "id": 25208172,
+        "start_time": 303.206,
+        "url": "https://faqieh.com/ar/media/214872?t=303.206"
+      },
+      {
+        "content": "وفي رواية: «فأنام فأموت في نومي» فرجع إلى حيث كان فغلبته عيناه وفي رواية أنه اضطجع اضطجع على يده ينتظر الموت ثم استيقظ فإذا ناقته عليها طعامه وشرابه عند رأسه",
+        "end_time": 348.368,
+        "formatted_timestamp": "5:22",
+        "highlighted_content": null,
+        "id": 25208173,
+        "start_time": 322.47,
+        "url": "https://faqieh.com/ar/media/214872?t=322.47"
+      },
+      {
+        "content": "فقام وقد طار من الفرح وأخذ بزمامها وقال كما في رواية أنس عند مسلم: اللهم أنت عبدي وأنا ربك.",
+        "end_time": 363.92,
+        "formatted_timestamp": "5:48",
+        "highlighted_content": null,
+        "id": 25208174,
+        "start_time": 348.368,
+        "url": "https://faqieh.com/ar/media/214872?t=348.368"
+      },
+      {
+        "content": "قال صلى الله عليه وسلم اخطأ من شدة الفرح هذا اعظم فرح يعرفه الناس في دنياهم هذا فرح لا يعرفون فرحا اشد منه وجاء عند احمد انهم ذكروا الفرح",
+        "end_time": 383.632,
+        "formatted_timestamp": "6:03",
+        "highlighted_content": null,
+        "id": 25208175,
+        "start_time": 363.92,
+        "url": "https://faqieh.com/ar/media/214872?t=363.92"
+      },
+      {
+        "content": "عند رسول الله صلى الله عليه وسلم حتى ذكروا فرح الانسان براحلته اذا فقدها ثم وجدها فقال النبي صلى الله عليه وسلم لله اشد فرحا الى اخره وفي روايه ان النبي صلى الله",
+        "end_time": 403.152,
+        "formatted_timestamp": "6:23",
+        "highlighted_content": null,
+        "id": 25208176,
+        "start_time": 383.632,
+        "url": "https://faqieh.com/ar/media/214872?t=383.632"
+      },
+      {
+        "content": "صلى الله عليه وسلم سالهم فقال ماذا تظنون في فرح رجل فقد راحلته التي عليها طعامه وشرابه الى اخره قالوا شديدا يا رسول الله فقال النبي صلى الله عليه وسلم لله اشد فرحا",
+        "end_time": 422.672,
+        "formatted_timestamp": "6:43",
+        "highlighted_content": null,
+        "id": 25208177,
+        "start_time": 403.152,
+        "url": "https://faqieh.com/ar/media/214872?t=403.152"
+      },
+      {
+        "content": "إلى آخره. إذن هذا الحديث فيه فوائد، أولا فيه إثبات صفة الفرح لله سبحانه وتعالى على ما يليق به جل وعلا،",
+        "end_time": 440.154,
+        "formatted_timestamp": "7:02",
+        "highlighted_content": null,
+        "id": 25208178,
+        "start_time": 422.672,
+        "url": "https://faqieh.com/ar/media/214872?t=422.672"
+      },
+      {
+        "content": "فالله سبحانه يفرح إذا شاء، كيف شاء، فرحا لا يماثل فرح المخلوقين، ليس كمثله شيء وهو السميع البصير، وهذه الصفة لما وردت إلى المؤمنين،",
+        "end_time": 460.538,
+        "formatted_timestamp": "7:20",
+        "highlighted_content": null,
+        "id": 25208179,
+        "start_time": 440.486,
+        "url": "https://faqieh.com/ar/media/214872?t=440.486"
+      },
+      {
+        "content": "على لسان الصادق المصدوق صلى الله عليه وسلم ما كان من اهل الايمان الا انهم اعتقدوا ما جاء في هذا الحديث اهل الايمان يصدقون ولا يكذبون ويتيقنون",
+        "end_time": 480.912,
+        "formatted_timestamp": "7:41",
+        "highlighted_content": null,
+        "id": 25208180,
+        "start_time": 461.158,
+        "url": "https://faqieh.com/ar/media/214872?t=461.158"
+      },
+      {
+        "content": "ولا يرتابون ويسلمون ولا يعارضون فإذا كان نبيهم الذي هو أعلم الخلق بالله جل وعلا",
+        "end_time": 493.85,
+        "formatted_timestamp": "8:00",
+        "highlighted_content": null,
+        "id": 25208181,
+        "start_time": 480.912,
+        "url": "https://faqieh.com/ar/media/214872?t=480.912"
+      },
+      {
+        "content": "صلى الله عليه وسلم قد أخبرهم أن الله عز وجل يفرح هذا الفرح بتوبة عبده فإنه ليس للمؤمن خيرة في أن يقبل هذا أو أن يرده وإلا",
+        "end_time": 511.642,
+        "formatted_timestamp": "8:13",
+        "highlighted_content": null,
+        "id": 25208182,
+        "start_time": 493.862,
+        "url": "https://faqieh.com/ar/media/214872?t=493.862"
+      },
+      {
+        "content": "فما قيمة شهادتك ان محمدا رسول الله اليست هذه الشهاده تقتضي طاعه النبي صلى الله عليه وسلم فيما امر وتصديقه فيما اخبر واجتناب ما نهى عنه وزجر اذا اهل الايمان",
+        "end_time": 531.504,
+        "formatted_timestamp": "8:31",
+        "highlighted_content": null,
+        "id": 25208183,
+        "start_time": 511.75,
+        "url": "https://faqieh.com/ar/media/214872?t=511.75"
+      },
+      {
+        "content": "يؤمنون ويسلمون ويعتقدون ما دل عليه هذا الحديث من ان الله جل وعلا يفرح بتوبه عبده هذا الفرح الذي هو اعظم من فرح العباد باعظم مفروح به",
+        "end_time": 551.088,
+        "formatted_timestamp": "8:51",
+        "highlighted_content": null,
+        "id": 25208184,
+        "start_time": 531.504,
+        "url": "https://faqieh.com/ar/media/214872?t=531.504"
+      },
+      {
+        "content": "وقد يقول قائل كيف نثبت لله جل وعلا هذه الصفه وقد جاء في القران ما يدل على ان الفرح مذموم كما جاء في قصه قارون لا تفرح ان الله لا يحب الف..",
+        "end_time": 570.672,
+        "formatted_timestamp": "9:11",
+        "highlighted_content": null,
+        "id": 25208185,
+        "start_time": 551.088,
+        "url": "https://faqieh.com/ar/media/214872?t=551.088"
+      },
+      {
+        "content": "التاريخين، والجواب عن هذا أن يقال: إن الذي لا شك فيه ولا ريب أن القرآن",
+        "end_time": 579.962,
+        "formatted_timestamp": "9:30",
+        "highlighted_content": null,
+        "id": 25208186,
+        "start_time": 570.672,
+        "url": "https://faqieh.com/ar/media/214872?t=570.672"
+      },
+      {
+        "content": "قد جاء فيه مدح الفرح وذمه، جاء تارة مذمومًا، وجاء تارة محمودًا ممدوحًا، وبناء على ذلك الواجب",
+        "end_time": 596.384,
+        "formatted_timestamp": "9:40",
+        "highlighted_content": null,
+        "id": 25208187,
+        "start_time": 580.006,
+        "url": "https://faqieh.com/ar/media/214872?t=580.006"
+      },
+      {
+        "content": "أن يؤلف بين الأدلة، وأن يجمع بينها، وليس أن يضرب بعضها ببعض، فالضابط للفرح المحمود أنه فرح بحق،",
+        "end_time": 613.274,
+        "formatted_timestamp": "9:56",
+        "highlighted_content": null,
+        "id": 25208188,
+        "start_time": 596.384,
+        "url": "https://faqieh.com/ar/media/214872?t=596.384"
+      },
+      {
+        "content": "ولا ينشأ عنه أو يصاحبه إلا حق. أما الفرح المذموم فإنه فرح بغير حق، ويصاحبه أو ينشأ عنه ما هو باطل.",
+        "end_time": 633.952,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 25208189,
+        "start_time": 614.022,
+        "url": "https://faqieh.com/ar/media/214872?t=614.022"
+      },
+      {
+        "content": "تأمل معي يا رعاك الله، الفرح المذموم فرح بغير الحق،",
+        "end_time": 642.33,
+        "formatted_timestamp": "10:33",
+        "highlighted_content": null,
+        "id": 25208190,
+        "start_time": 633.952,
+        "url": "https://faqieh.com/ar/media/214872?t=633.952"
+      },
+      {
+        "content": "كما قال سبحانه: ذلكم بانكم كنتم تفرحون في الارض بغير الحق وبما كنتم تمرحون اذا هو فرح بباطل كما هو حال حال المنافقين فرح المخلفون بمقعدهم",
+        "end_time": 661.536,
+        "formatted_timestamp": "10:42",
+        "highlighted_content": null,
+        "id": 25208191,
+        "start_time": 642.598,
+        "url": "https://faqieh.com/ar/media/214872?t=642.598"
+      },
+      {
+        "content": "خلاف رسول الله قال الله جل وعلا عن الكفار فرحوا بما عندهم من العلم اذا لما كان فرحا بالباطل كان هذا فرحا مذموما كذلك الفرح الذي يصاحبه او يكون ناشئا عن باطل كفرح",
+        "end_time": 682.928,
+        "formatted_timestamp": "11:01",
+        "highlighted_content": null,
+        "id": 25208192,
+        "start_time": 661.536,
+        "url": "https://faqieh.com/ar/media/214872?t=661.536"
+      },
+      {
+        "content": "يصحب أو ينشأ عن بطر وخيلاء كما قال جل وعلا انه لفرح فخور اما فرح اهل الايمان الذي جاء محمودا في كتاب الله جل وعلا فانه فرح بالحق فرح لا يصحبه ولا ينشغل",
+        "end_time": 707.472,
+        "formatted_timestamp": "11:22",
+        "highlighted_content": null,
+        "id": 25208193,
+        "start_time": 682.928,
+        "url": "https://faqieh.com/ar/media/214872?t=682.928"
+      },
+      {
+        "content": "وإلا عن حق قل بفضل الله وبرحمته فبذلك فليفرحوا فرحين بما آتاهم الله من فضله",
+        "end_time": 719.034,
+        "formatted_timestamp": "11:47",
+        "highlighted_content": null,
+        "id": 25208194,
+        "start_time": 707.472,
+        "url": "https://faqieh.com/ar/media/214872?t=707.472"
+      },
+      {
+        "content": "الى غير ذلك مما جاء في هذا الباب. اذا الفرح منه ما هو محمود ومنه ما هو مذموم واي صفه كانت منقسمه ودلت الادله على اتصاف الله عز وجل بمطلق",
+        "end_time": 738.896,
+        "formatted_timestamp": "11:59",
+        "highlighted_content": null,
+        "id": 25208195,
+        "start_time": 719.142,
+        "url": "https://faqieh.com/ar/media/214872?t=719.142"
+      },
+      {
+        "content": "هذه الصفة فالواجب حمل ما اتصف الله عز وجل به على ما هو",
+        "end_time": 747.13,
+        "formatted_timestamp": "12:18",
+        "highlighted_content": null,
+        "id": 25208196,
+        "start_time": 738.896,
+        "url": "https://faqieh.com/ar/media/214872?t=738.896"
+      },
+      {
+        "content": "محمود هذا لا شك فيه ولا ريب اذا فرح الله سبحانه وتعالى لا شك انه فرح محمود ولا شك انه كمال منه سبحانه وتعالى والذي يفرح من حيث الاصل اكمل",
+        "end_time": 766.896,
+        "formatted_timestamp": "12:27",
+        "highlighted_content": null,
+        "id": 25208197,
+        "start_time": 747.142,
+        "url": "https://faqieh.com/ar/media/214872?t=747.142"
+      },
+      {
+        "content": "ممن لا يفرح فكيف اذا كان هذا الفرح كيف اذا كان فرحا ممن له كمال العلم والحكمه ومن له كمال البر والاحسان لا شك انه الفرح الكامل",
+        "end_time": 786.448,
+        "formatted_timestamp": "12:46",
+        "highlighted_content": null,
+        "id": 25208198,
+        "start_time": 766.896,
+        "url": "https://faqieh.com/ar/media/214872?t=766.896"
+      },
+      {
+        "content": "الممدوح المحمود الذي يثنى على الله سبحانه وتعالى به وهو فرح مبرء من كل نقص وعيب وما لا يليق بالله سبحانه وتعالى المساله الثانيه ان هذا الحديث فيه دليل",
+        "end_time": 806.144,
+        "formatted_timestamp": "13:06",
+        "highlighted_content": null,
+        "id": 25208199,
+        "start_time": 786.448,
+        "url": "https://faqieh.com/ar/media/214872?t=786.448"
+      },
+      {
+        "content": "على إثبات قاعدة القدر المشترك التي مرت معنا بيان ذلك أن النبي صلى الله عليه وسلم ذكر في هذا الحديث التفضيل بين فرح الله عز وجل وفرح المخلوق",
+        "end_time": 825.904,
+        "formatted_timestamp": "13:26",
+        "highlighted_content": null,
+        "id": 25208200,
+        "start_time": 806.144,
+        "url": "https://faqieh.com/ar/media/214872?t=806.144"
+      },
+      {
+        "content": "فقال: لا الله أفرح بتوبة عبده، وصيغة التفضيل تدل على حصول اشتراك في المفضل فيه بين",
+        "end_time": 838.592,
+        "formatted_timestamp": "13:45",
+        "highlighted_content": null,
+        "id": 25208201,
+        "start_time": 825.904,
+        "url": "https://faqieh.com/ar/media/214872?t=825.904"
+      },
+      {
+        "content": "الفاضل والمفضول أليس كذلك إذا قيل فلان أقوى من فلان ألا يدل هذا على اتصافهما؟",
+        "end_time": 849.082,
+        "formatted_timestamp": "13:58",
+        "highlighted_content": null,
+        "id": 25208202,
+        "start_time": 838.592,
+        "url": "https://faqieh.com/ar/media/214872?t=838.592"
+      },
+      {
+        "content": "في القوه الا يدل على اتصافهما بالقوه اذا قيل ان فلانا اذكى من فلان اذا هذا ذكي وهذا ذكي لكن احدهما اذكى من الاخر اذا لما قال النبي صلى الله عليه وسلم لله افرح بتوبه",
+        "end_time": 869.008,
+        "formatted_timestamp": "14:09",
+        "highlighted_content": null,
+        "id": 25208203,
+        "start_time": 849.254,
+        "url": "https://faqieh.com/ar/media/214872?t=849.254"
+      },
+      {
+        "content": "تعبده دل هذا على ان الله عز وجل يفرح وعلى ان المخلوق يفرح وعلى ان ثمه قدرا مشتركا بين صفه الخالق وصفه المخلوق ولكن هذا القدر لابد ان",
+        "end_time": 888.528,
+        "formatted_timestamp": "14:29",
+        "highlighted_content": null,
+        "id": 25208204,
+        "start_time": 869.008,
+        "url": "https://faqieh.com/ar/media/214872?t=869.008"
+      },
+      {
+        "content": "تمم فيقال إن القدر المشترك ثابت مع ثبوت القدر الفارق المميز فلله عز وجل من الفرح ما يليق به كما أن للمخلوق من الفرح ما يليق به ثمة قدر مشترك",
+        "end_time": 910.832,
+        "formatted_timestamp": "14:48",
+        "highlighted_content": null,
+        "id": 25208205,
+        "start_time": 888.528,
+        "url": "https://faqieh.com/ar/media/214872?t=888.528"
+      },
+      {
+        "content": "ثمة قدر فارق مميز القدر المشترك انما هو الاشتراك في اصل الصفه وهذا الامر مطلق كلي لا وجود له الا في الاذهان اما في خارج الذهن اما في الحقيقه والواقع فان",
+        "end_time": 930.586,
+        "formatted_timestamp": "15:10",
+        "highlighted_content": null,
+        "id": 25208206,
+        "start_time": 910.832,
+        "url": "https://faqieh.com/ar/media/214872?t=910.832"
+      },
+      {
+        "content": "أو اتصاف كل موصوف بصفته، لا شك أن هذا الاتصاف يختص به وهو على ما يليق به فلله جل وعلا من الفرح ما يليق به وللمخلوق من الفرح ما يليق به كما ان لله جل وعلا من الحياه ما يليق به وللمخلوق من الحياه ما يليق به كما",
+        "end_time": 957.776,
+        "formatted_timestamp": "15:30",
+        "highlighted_content": null,
+        "id": 25208207,
+        "start_time": 930.758,
+        "url": "https://faqieh.com/ar/media/214872?t=930.758"
+      },
+      {
+        "content": "ان للعبد المخلوق من العلم ما يليق به فان لله سبحانه وتعالى من العلم ما يليق به اذا الاشتراك في اصل الصفه وهو ما عبرنا عنه بالقدر المشترك ليس هو التمثيل الممنوع والقاعده",
+        "end_time": 977.296,
+        "formatted_timestamp": "15:57",
+        "highlighted_content": null,
+        "id": 25208208,
+        "start_time": 957.776,
+        "url": "https://faqieh.com/ar/media/214872?t=957.776"
+      },
+      {
+        "content": "كما قد علمنا ان نفي القدر المشترك تعطيل وان نفي القدر الفارق المميز تمثيل المساله الثالثه هي ان هذا الحديث",
+        "end_time": 996.922,
+        "formatted_timestamp": "16:17",
+        "highlighted_content": null,
+        "id": 25208209,
+        "start_time": 977.296,
+        "url": "https://faqieh.com/ar/media/214872?t=977.296"
+      },
+      {
+        "content": "يدل على قاعدة أهل السنة والجماعة وهي حمل نصوص الصفات على ظاهرها على ظاهرها اللائق بالله سبحانه وتعالى بيان ذلك",
+        "end_time": 1014.624,
+        "formatted_timestamp": "16:36",
+        "highlighted_content": null,
+        "id": 25208210,
+        "start_time": 996.998,
+        "url": "https://faqieh.com/ar/media/214872?t=996.998"
+      },
+      {
+        "content": "أن النبي صلى الله عليه وسلم حدث بهذا الحديث بمحبر من أصحابه والظاهر والله أعلم من روايات الحديث ففيها اختلاف في تفصيل الرواية وفيها اختصار",
+        "end_time": 1034.592,
+        "formatted_timestamp": "16:54",
+        "highlighted_content": null,
+        "id": 25208211,
+        "start_time": 1014.624,
+        "url": "https://faqieh.com/ar/media/214872?t=1014.624"
+      },
+      {
+        "content": "وتطويل اعني في بعضها اختصار وفي بعضها ما هو ابسط هذا يشعر باحتمال تكرر تحديث النبي صلى الله عليه وسلم بهذا الحديث ومع ذلك ما كان من النبي صلى الله عليه وسلم ان",
+        "end_time": 1054.16,
+        "formatted_timestamp": "17:14",
+        "highlighted_content": null,
+        "id": 25208212,
+        "start_time": 1034.592,
+        "url": "https://faqieh.com/ar/media/214872?t=1034.592"
+      },
+      {
+        "content": "قال لأصحابه: وهو الرحيم، الشفيق، الرؤوف، الحريص على امته الذي يحب الخير لها ما كان منه صلى الله عليه وسلم ان قال الله يفرح لكن اياكم ان تظنوا ان الله عز وجل يفرح حقيقه لم يكن هذا من النبي صلى الله عليه وسلم",
+        "end_time": 1079.92,
+        "formatted_timestamp": "17:34",
+        "highlighted_content": null,
+        "id": 25208213,
+        "start_time": 1054.16,
+        "url": "https://faqieh.com/ar/media/214872?t=1054.16"
+      },
+      {
+        "content": "كذلك أصحابه رضي الله عنهم حملوا هذا الحديث وبلغوه إلى التابعين وما كان منهم أحد يعقب على هذا الحديث بعد روايته فيقول هذا الحديث على خلاف ظاهره لأن ظاهره يفيد التشبيه",
+        "end_time": 1099.584,
+        "formatted_timestamp": "17:59",
+        "highlighted_content": null,
+        "id": 25208214,
+        "start_time": 1079.92,
+        "url": "https://faqieh.com/ar/media/214872?t=1079.92"
+      },
+      {
+        "content": "أكان هذا من أحد من أصحاب النبي صلى الله عليه وسلم؟ أكانوا جهالا بربهم وما يليق به وما لا يليق به؟ أكانوا أهل عي وحصر",
+        "end_time": 1118.426,
+        "formatted_timestamp": "18:19",
+        "highlighted_content": null,
+        "id": 25208215,
+        "start_time": 1099.584,
+        "url": "https://faqieh.com/ar/media/214872?t=1099.584"
+      },
+      {
+        "content": "وإعجام فلا يمكنهم أن يعبروا عن هذا وقد رووا الحديث أكانوا يريدون الشر بالتابعين يريدون أن يسلكوا بهم مسالك الضلالة الجواب بالتأكيد لا ومع ذلك نراهم",
+        "end_time": 1140.154,
+        "formatted_timestamp": "18:39",
+        "highlighted_content": null,
+        "id": 25208216,
+        "start_time": 1119.206,
+        "url": "https://faqieh.com/ar/media/214872?t=1119.206"
+      },
+      {
+        "content": "مَا حَذَّرُوا التَّابِعِينَ مِنْ حَمْلِ الْحَدِيثِ على ظاهره وأن الله تعالى يفرح حقيقته إذا هذا يدلك على أن الواجب حمل هذه الأدلة على ظاهرها اللائق بالله سبحانه وتعالى وأن كل ما",
+        "end_time": 1162.554,
+        "formatted_timestamp": "19:00",
+        "highlighted_content": null,
+        "id": 25208217,
+        "start_time": 1140.422,
+        "url": "https://faqieh.com/ar/media/214872?t=1140.422"
+      },
+      {
+        "content": "يقرره اهل البدع والاهواء في هذه في هذه الاحاديث التي جاء فيها ذكر صفات الله سبحانه وتعالى ان كل ذلك باطل لا اساس له من الحق وقل مثل هذا في تحديث التابعين اتباع التابعين",
+        "end_time": 1182.416,
+        "formatted_timestamp": "19:22",
+        "highlighted_content": null,
+        "id": 25208218,
+        "start_time": 1162.662,
+        "url": "https://faqieh.com/ar/media/214872?t=1162.662"
+      },
+      {
+        "content": "بهذا الحديث وأمثاله، إذن الواجب حمل هذه النصوص على ظاهرها اللائق بالله عز وجل مع تنزيهها عن ادران التشبيه وعن ادران التعطيل فنجمع بين ليس كمثله شيء وبين وهو السميع البصير",
+        "end_time": 1207.632,
+        "formatted_timestamp": "19:42",
+        "highlighted_content": null,
+        "id": 25208219,
+        "start_time": 1182.416,
+        "url": "https://faqieh.com/ar/media/214872?t=1182.416"
+      },
+      {
+        "content": "بصير نؤمن أن الله عز وجل يفرح كما أننا نؤمن أن فرحه ليس كفرح المخلوقين المسألة الرابعة في موقف أهل",
+        "end_time": 1224.304,
+        "formatted_timestamp": "20:07",
+        "highlighted_content": null,
+        "id": 25208220,
+        "start_time": 1207.632,
+        "url": "https://faqieh.com/ar/media/214872?t=1207.632"
+      },
+      {
+        "content": "من هذه الصفة. أهل البدع لست بحاجة إلى التذكير بمنهجهم العام في أحاديث وآيات الصفات حيث إنهم",
+        "end_time": 1238.074,
+        "formatted_timestamp": "20:24",
+        "highlighted_content": null,
+        "id": 25208221,
+        "start_time": 1224.304,
+        "url": "https://faqieh.com/ar/media/214872?t=1224.304"
+      },
+      {
+        "content": "حملوها على غير وجهها، وذلك لما رأوها تخالف عقائدهم التي استقوها من غير الكتاب والسنة.",
+        "end_time": 1251.386,
+        "formatted_timestamp": "20:38",
+        "highlighted_content": null,
+        "id": 25208222,
+        "start_time": 1238.182,
+        "url": "https://faqieh.com/ar/media/214872?t=1238.182"
+      },
+      {
+        "content": "فخاضوا في هذا الحديث والشأن في ذلك كالشأن في ما ذكرناه في موقفهم من آيات الصفات التي مرت بنا. لقد خاضوا في هذا الحديث بمعول التأويل.",
+        "end_time": 1270.234,
+        "formatted_timestamp": "20:51",
+        "highlighted_content": null,
+        "id": 25208223,
+        "start_time": 1251.494,
+        "url": "https://faqieh.com/ar/media/214872?t=1251.494"
+      },
+      {
+        "content": "الذي هو في حقيقته تحريف للكلم عن مواضعه، وهؤلاء المؤولة لهذه الصفة",
+        "end_time": 1282.074,
+        "formatted_timestamp": "21:10",
+        "highlighted_content": null,
+        "id": 25208224,
+        "start_time": 1270.374,
+        "url": "https://faqieh.com/ar/media/214872?t=1270.374"
+      },
+      {
+        "content": "لما كان كلامهم ليس مبنيا على علم، وليس هناك دليل لما يقولون، تجد أنهم",
+        "end_time": 1292.41,
+        "formatted_timestamp": "21:22",
+        "highlighted_content": null,
+        "id": 25208225,
+        "start_time": 1282.79,
+        "url": "https://faqieh.com/ar/media/214872?t=1282.79"
+      },
+      {
+        "content": "قد تفرقوا في هذه التأويلات لأنه لا زمام لها ولا خطاب، منهم من فسر الفرح بصفة متعدية",
+        "end_time": 1304.72,
+        "formatted_timestamp": "21:32",
+        "highlighted_content": null,
+        "id": 25208226,
+        "start_time": 1292.422,
+        "url": "https://faqieh.com/ar/media/214872?t=1292.422"
+      },
+      {
+        "content": "وليس بصفه لازمه الفرح عند اهل السنه كما دل عليه هذا الحديث وكما مضى عليه السلف الصالح صفه اختياريه لازمه بمعنى انها قائمه بذات الله سبحانه وتعالى وليس انها قد",
+        "end_time": 1324.464,
+        "formatted_timestamp": "21:44",
+        "highlighted_content": null,
+        "id": 25208227,
+        "start_time": 1304.72,
+        "url": "https://faqieh.com/ar/media/214872?t=1304.72"
+      },
+      {
+        "content": "تعلقت بالمخلوق كما هو الشأن في صفة الرزق او صفة الخلق او صفة الإحياء والإماتة وما الى ذلك انما هو فرح منه سبحانه وتعالى لكنهم جعلوا الفرح هو انه جعل المخلوق",
+        "end_time": 1344.144,
+        "formatted_timestamp": "22:04",
+        "highlighted_content": null,
+        "id": 25208228,
+        "start_time": 1324.464,
+        "url": "https://faqieh.com/ar/media/214872?t=1324.464"
+      },
+      {
+        "content": "يفرح، وهذا عبث ولاعب بالنصوص، لو جئت إلى هذا التحريف و",
+        "end_time": 1355.386,
+        "formatted_timestamp": "22:24",
+        "highlighted_content": null,
+        "id": 25208229,
+        "start_time": 1344.144,
+        "url": "https://faqieh.com/ar/media/214872?t=1344.144"
+      },
+      {
+        "content": "الحديث على هذا الوجه فإنه يضطرب عندك ماذا؟ معنى الحديث لا يمكن أن يحمل الحديث على هذا المعنى، وهذا أوضح من أن يرد عليه، وقالت طائفة أخرى",
+        "end_time": 1371.216,
+        "formatted_timestamp": "22:35",
+        "highlighted_content": null,
+        "id": 25208230,
+        "start_time": 1355.462,
+        "url": "https://faqieh.com/ar/media/214872?t=1355.462"
+      },
+      {
+        "content": "اننا نفسر هذا الحديث بما يجعل هذه الصفه صفه لازمه لكننا نقول ان الله تعالى لا يفرح حقيقه انما فرحه اما ان يفسر بالرضا او ان يفسر بالاحسان او ان يفسر",
+        "end_time": 1390.96,
+        "formatted_timestamp": "22:51",
+        "highlighted_content": null,
+        "id": 25208231,
+        "start_time": 1371.216,
+        "url": "https://faqieh.com/ar/media/214872?t=1371.216"
+      },
+      {
+        "content": "بالإقبال على عبده اذا هذا من اشهر ما قيل في تفسير فرح الله سبحانه وتعالى قالوا ان فرح الله بمعنى رضاه عن عبده فمتى ما تاب عبده فان الله عز وجل يرضى عنه ثم اذا رجعت الى تفسيرهم لل",
+        "end_time": 1414.128,
+        "formatted_timestamp": "23:10",
+        "highlighted_content": null,
+        "id": 25208232,
+        "start_time": 1390.96,
+        "url": "https://faqieh.com/ar/media/214872?t=1390.96"
+      },
+      {
+        "content": "رضا وجدت أن الرضا عندهم هو إرادة الإنعام يعني تأويل بعد تأويل الفرح هو الرضا والرضا إرادة الإنعام",
+        "end_time": 1429.722,
+        "formatted_timestamp": "23:34",
+        "highlighted_content": null,
+        "id": 25208233,
+        "start_time": 1414.128,
+        "url": "https://faqieh.com/ar/media/214872?t=1414.128"
+      },
+      {
+        "content": "الصفات التي لا يثبتونها لله سبحانه وتعالى يعيدونها إلى الصفات التي يثبتونها ومن ذلك الإرادة فقالوا إن الفرح هو الرضا ثم الرضا هو الإرادة",
+        "end_time": 1448.41,
+        "formatted_timestamp": "23:50",
+        "highlighted_content": null,
+        "id": 25208234,
+        "start_time": 1430.118,
+        "url": "https://faqieh.com/ar/media/214872?t=1430.118"
+      },
+      {
+        "content": "وهذا لا شك أنه غير صحيح بل هو باطل من القول، ذلكم أن الرضا والفرح ليسا شيئين",
+        "end_time": 1462.144,
+        "formatted_timestamp": "24:08",
+        "highlighted_content": null,
+        "id": 25208235,
+        "start_time": 1448.838,
+        "url": "https://faqieh.com/ar/media/214872?t=1448.838"
+      },
+      {
+        "content": "ليسا كلمتين مترادفتين، كل يعلم بأن الفرح لا يتلازم والرضا، فقد يرضى الراضي دون فرح.",
+        "end_time": 1478.522,
+        "formatted_timestamp": "24:22",
+        "highlighted_content": null,
+        "id": 25208236,
+        "start_time": 1462.144,
+        "url": "https://faqieh.com/ar/media/214872?t=1462.144"
+      },
+      {
+        "content": "فالفرح أبلغ من مجرد الرضا. الرضا فيه معنى الطمأنينة والسكينة، وأما الفرح فإنه درجة أعلى من ذلك، وهو ما يعبر عنه في أحوال الناس بالبهجة والسرور.",
+        "end_time": 1498.592,
+        "formatted_timestamp": "24:38",
+        "highlighted_content": null,
+        "id": 25208237,
+        "start_time": 1478.726,
+        "url": "https://faqieh.com/ar/media/214872?t=1478.726"
+      },
+      {
+        "content": "وإن كان الذي يضاف إلى الله سبحانه وتعالى إنما يوقف فيه عند حد الوارد فلا نضيف إلى الله عز وجل إلا ها الفرح ولا نضيف كلمة السرور أو البهجة لكن من باب التقريب للمعنى في أحوال",
+        "end_time": 1518.224,
+        "formatted_timestamp": "24:58",
+        "highlighted_content": null,
+        "id": 25208238,
+        "start_time": 1498.592,
+        "url": "https://faqieh.com/ar/media/214872?t=1498.592"
+      },
+      {
+        "content": "للمخلوقين فالفرح قريب من معنى البهجه والسرور وهذه درجه ارفع من مجرد ماذا؟ من مجرد الرضا ثم انه يقال ان الرضا اخص من الاراده",
+        "end_time": 1537.978,
+        "formatted_timestamp": "25:18",
+        "highlighted_content": null,
+        "id": 25208239,
+        "start_time": 1518.224,
+        "url": "https://faqieh.com/ar/media/214872?t=1518.224"
+      },
+      {
+        "content": "فكيف تجعلون كل رضا فكيف تجعلون الرضا هو مطلق الاراده او ما هو اخص منها وهو اراده الانعام فان ذلك لا تلازم فيه فقد يريد المنعم ان ينعم دون ان يكون ماذا؟",
+        "end_time": 1558.032,
+        "formatted_timestamp": "25:38",
+        "highlighted_content": null,
+        "id": 25208240,
+        "start_time": 1538.246,
+        "url": "https://faqieh.com/ar/media/214872?t=1538.246"
+      },
+      {
+        "content": "دون أن يكون راضيا بذلك، ثم إننا نقول لهم سلمنا جدلا بصحة هذا التأويل: \"كل ما قلتموه فإننا نسلم به من باب التنزل الجدلي، لكن نقول لهم إنكم يا قوم",
+        "end_time": 1582.464,
+        "formatted_timestamp": "25:58",
+        "highlighted_content": null,
+        "id": 25208241,
+        "start_time": 1558.032,
+        "url": "https://faqieh.com/ar/media/214872?t=1558.032"
+      },
+      {
+        "content": "ما صنعتم شيئا، فررتم من تشبيه فوقعتم في تشبيه. بمعنى لولا لو نظرت الى كلامهم لوجدت انهم يفرون من اثبات الفرح لله عز وجل لزعمهم ان الفرح من خصائص المخلوقين اليس هذا قولهم ثم",
+        "end_time": 1609.232,
+        "formatted_timestamp": "26:22",
+        "highlighted_content": null,
+        "id": 25208242,
+        "start_time": 1582.464,
+        "url": "https://faqieh.com/ar/media/214872?t=1582.464"
+      },
+      {
+        "content": "اننا نقول لهم وكذلك الرضا من خصائص المخلوقين اذا كان الفرح من خصائص المخلوقين فليكن الرضا من خصائص المخلوقين ولتكن الاراده من خصائص المخلوقين وليكن الاقبال على الع",
+        "end_time": 1628.752,
+        "formatted_timestamp": "26:49",
+        "highlighted_content": null,
+        "id": 25208243,
+        "start_time": 1609.232,
+        "url": "https://faqieh.com/ar/media/214872?t=1609.232"
+      },
+      {
+        "content": "العبد من خصائص المخلوقين وليكن الاحسان الى العبد من خصائص المخلوقين انتم تقولون نحن لم نرى لم نشهد",
+        "end_time": 1640.8,
+        "formatted_timestamp": "27:08",
+        "highlighted_content": null,
+        "id": 25208244,
+        "start_time": 1628.752,
+        "url": "https://faqieh.com/ar/media/214872?t=1628.752"
+      },
+      {
+        "content": "من يفرح إلا وهو مخلوق، فنقول: ونحن لم نشهد ولم نر من يرضى أو يريد إلا وهو مخلوق، إذا قالوا: الفرح طيران القلب.",
+        "end_time": 1657.85,
+        "formatted_timestamp": "27:20",
+        "highlighted_content": null,
+        "id": 25208245,
+        "start_time": 1640.8,
+        "url": "https://faqieh.com/ar/media/214872?t=1640.8"
+      },
+      {
+        "content": "قلنا: والإرادة ميل القلب، فإذا كان الأول من صفات وسمات المحدث، فليكن الثاني كذلك، لكنهم هنا يقولون:",
+        "end_time": 1672.474,
+        "formatted_timestamp": "27:37",
+        "highlighted_content": null,
+        "id": 25208246,
+        "start_time": 1657.99,
+        "url": "https://faqieh.com/ar/media/214872?t=1657.99"
+      },
+      {
+        "content": "إنَّ الْإِرَادَةَ الْمُضَافَةَ إلَى اللهِ سُبْحَانَهُ وَتَعَالَى تَلِيقُ بِهِ وهنا نقول: والفرح المضاف إلى الله عز وجل يليق به. إذا أنتم ما صنعتم شيئا سوى أنكم حرفتم الكلم عن مواضعه وانتهكتم حرمة النصوص وقلتم على الله بغير علم",
+        "end_time": 1699.808,
+        "formatted_timestamp": "27:52",
+        "highlighted_content": null,
+        "id": 25208247,
+        "start_time": 1672.742,
+        "url": "https://faqieh.com/ar/media/214872?t=1672.742"
+      },
+      {
+        "content": "وفتحتم باب الانسلاخ من الشريعه فليقل كل ما شاء في نصوص الكتاب والسنه وليخوض الزنادقه في الكتاب والسنه خوضهم لانكم فتحتم بابا ولستم",
+        "end_time": 1719.44,
+        "formatted_timestamp": "28:19",
+        "highlighted_content": null,
+        "id": 25208248,
+        "start_time": 1699.808,
+        "url": "https://faqieh.com/ar/media/214872?t=1699.808"
+      },
+      {
+        "content": "اولى فيه من غيركم اذا القاعده التي لا شك فيها القول في بعض الصفات كالقول في البعض الاخر كل ما يلزم صفه من الصفات التي يرومون تاويلها هم ملزمون",
+        "end_time": 1738.96,
+        "formatted_timestamp": "28:39",
+        "highlighted_content": null,
+        "id": 25208249,
+        "start_time": 1719.44,
+        "url": "https://faqieh.com/ar/media/214872?t=1719.44"
+      },
+      {
+        "content": "فيما أولوا إليه بنظير ما فروا منه. هذه قاعدة مطردة نطبقها على كل ما يذكره هؤلاء المؤولة المحرفة.",
+        "end_time": 1753.05,
+        "formatted_timestamp": "28:58",
+        "highlighted_content": null,
+        "id": 25208250,
+        "start_time": 1738.96,
+        "url": "https://faqieh.com/ar/media/214872?t=1738.96"
+      },
+      {
+        "content": "المسألة الخامسة: دلّ هذا الحديث على أن التوبة شيء يحبه الله سبحانه وتعالى",
+        "end_time": 1767.418,
+        "formatted_timestamp": "29:13",
+        "highlighted_content": null,
+        "id": 25208251,
+        "start_time": 1753.67,
+        "url": "https://faqieh.com/ar/media/214872?t=1753.67"
+      },
+      {
+        "content": "ويفرح به ان الله يحب التوابين ويحب المتطهرين فرح الله عز وجل بتوبه عبده فرح بر واحسان لا فرح حاجه منه سبحانه وتعالى فليس الله",
+        "end_time": 1787.696,
+        "formatted_timestamp": "29:27",
+        "highlighted_content": null,
+        "id": 25208252,
+        "start_time": 1767.942,
+        "url": "https://faqieh.com/ar/media/214872?t=1767.942"
+      },
+      {
+        "content": "جل وعلا محتاجا الى توبه عبده فليس مفتقرا الى ذلك ولا يستكثر بذلك وفي الحديث القدسي الذي تعلمون يا عبادي لو ان اولكم واخركم وانسكم وجنكم كانوا على اتقى قلب",
+        "end_time": 1807.216,
+        "formatted_timestamp": "29:47",
+        "highlighted_content": null,
+        "id": 25208253,
+        "start_time": 1787.696,
+        "url": "https://faqieh.com/ar/media/214872?t=1787.696"
+      },
+      {
+        "content": "قلب رجل واحد منكم ما زاد ذلك في ملكي شيئا. يا عبادي لو ان اولكم واخركم وانسكم وجنكم كانوا على افجر قلب رجل واحد منكم ما نقص ذلك في ملكي شيئا. اذا الله عز وجل يفرح",
+        "end_time": 1826.736,
+        "formatted_timestamp": "30:07",
+        "highlighted_content": null,
+        "id": 25208254,
+        "start_time": 1807.216,
+        "url": "https://faqieh.com/ar/media/214872?t=1807.216"
+      },
+      {
+        "content": "لأنه المحسن البر الرحيم الرؤوف التواب يريد الله ليبين لكم ويهديكم سنن الذين من قبلكم ويتوب عليكم والله عليم حكيم والله يريد ان يتوب عليكم ويريد الذين يتبعون الشهوات ان تميلوا ميلا عظيما تامل يا رعاك الله كيف ان",
+        "end_time": 1855.6,
+        "formatted_timestamp": "30:26",
+        "highlighted_content": null,
+        "id": 25208255,
+        "start_time": 1826.736,
+        "url": "https://faqieh.com/ar/media/214872?t=1826.736"
+      },
+      {
+        "content": "الله جل وعلا كرر في الآيتين إرادته للتوبه على عباده فالتوبه شيء محبوب الى الله عز وجل حتى انه من بره واحسانه يفرح هذا الفرح العظيم الذي هو فوق ما",
+        "end_time": 1875.12,
+        "formatted_timestamp": "30:55",
+        "highlighted_content": null,
+        "id": 25208256,
+        "start_time": 1855.6,
+        "url": "https://faqieh.com/ar/media/214872?t=1855.6"
+      },
+      {
+        "content": "ما يتصوره العباد من أشد شيء من فرح يعرفون ويعلمون في حياتهم فرح الله عز وجل لا شك انه شيء عظيم تقصر العباره عن بيان معناه ولو لم ياتي في الحث على التوبه الا هذا الحديث",
+        "end_time": 1900.634,
+        "formatted_timestamp": "31:15",
+        "highlighted_content": null,
+        "id": 25208257,
+        "start_time": 1875.12,
+        "url": "https://faqieh.com/ar/media/214872?t=1875.12"
+      },
+      {
+        "content": "لكفى بهذا حضاً عليها. لكفى بهذا سوقاً للقلوب المؤمنة إليها. أنت من أنت؟ أنت عبد، فقير، حقير، لا قيمة لك.",
+        "end_time": 1919.226,
+        "formatted_timestamp": "31:40",
+        "highlighted_content": null,
+        "id": 25208258,
+        "start_time": 1900.87,
+        "url": "https://faqieh.com/ar/media/214872?t=1900.87"
+      },
+      {
+        "content": "أمام ملك الله عز وجل وأمام غناه وأمام فضله والله جل وعلا ملك الملوك جبار السماوات والأرضين الذي له الملك والحمد مدبر الأمر جل وعلا الغني المستغني عن كل ما سواه",
+        "end_time": 1939.386,
+        "formatted_timestamp": "31:59",
+        "highlighted_content": null,
+        "id": 25208259,
+        "start_time": 1919.398,
+        "url": "https://faqieh.com/ar/media/214872?t=1919.398"
+      },
+      {
+        "content": "ومع ذلك فإنه يفرح هذا الفرح العظيم بسبب توبتك يا عبد الله إليه أليس في هذا ما يشحذ الهمم إلى المبادرة إلى التوبة إلى الله سبحانه وتعالى فيفوز الإنسان بفرح الله",
+        "end_time": 1959.504,
+        "formatted_timestamp": "32:19",
+        "highlighted_content": null,
+        "id": 25208260,
+        "start_time": 1939.59,
+        "url": "https://faqieh.com/ar/media/214872?t=1939.59"
+      },
+      {
+        "content": "وماذا لك يا عبد الله لو فرح الله بتوبتك فلتبشر بكل خير جاءتك كل السعاده وجاءك كل التوفيق لو فرح الله عز وجل بتوبتك بتوبتك يا عبد الله جاءتك الرحمات",
+        "end_time": 1979.344,
+        "formatted_timestamp": "32:39",
+        "highlighted_content": null,
+        "id": 25208261,
+        "start_time": 1959.504,
+        "url": "https://faqieh.com/ar/media/214872?t=1959.504"
+      },
+      {
+        "content": "وجاءك التوفيق من كل مكان. فعلى العبد أن يبادر إلى التوبة إلى الله سبحانه وتعالى، فالتوبة إلى الله فرض حتم فرض عين واجب",
+        "end_time": 1997.658,
+        "formatted_timestamp": "32:59",
+        "highlighted_content": null,
+        "id": 25208262,
+        "start_time": 1979.344,
+        "url": "https://faqieh.com/ar/media/214872?t=1979.344"
+      },
+      {
+        "content": "على كل مسلم ومسلمه في كل وقت وتوبوا الى الله جميعا ايها المؤمنون لعلكم تفلحون يا ايها الذين امنوا توبوا الى الله توبه نصوحه هذا امر من الله جل وعلا ولا صارف له اذا التوبه شيء لا",
+        "end_time": 2017.488,
+        "formatted_timestamp": "33:17",
+        "highlighted_content": null,
+        "id": 25208263,
+        "start_time": 1997.734,
+        "url": "https://faqieh.com/ar/media/214872?t=1997.734"
+      },
+      {
+        "content": "حازم بل لو تامل الانسان في حاله وفي تقصيره وفي اعراضه عن طاعه الله عز وجل وفي انكبابه على معصيته وفي غفلته عن ذكره لراى انه احوج ما",
+        "end_time": 2037.008,
+        "formatted_timestamp": "33:37",
+        "highlighted_content": null,
+        "id": 25208264,
+        "start_time": 2017.488,
+        "url": "https://faqieh.com/ar/media/214872?t=2017.488"
+      },
+      {
+        "content": "يكون الى ان يتوب الى الله سبحانه وتعالى بعدد الانفاس في كل لحظه يستشعر المؤمن الصادق انه بحاجه الى ان يتوب الى الله عز وجل لوجود ما يقتضي ذلك منه هذا ان",
+        "end_time": 2056.528,
+        "formatted_timestamp": "33:57",
+        "highlighted_content": null,
+        "id": 25208265,
+        "start_time": 2037.008,
+        "url": "https://faqieh.com/ar/media/214872?t=2037.008"
+      },
+      {
+        "content": "كان في قلبه حياة وما لجرح بميت إيلامه والله عز وجل أعلم",
+        "end_time": 2064.25,
+        "formatted_timestamp": "34:16",
+        "highlighted_content": null,
+        "id": 25208266,
+        "start_time": 2056.528,
+        "url": "https://faqieh.com/ar/media/214872?t=2056.528"
+      },
+      {
+        "content": "صلى الله عليه وسلم قال رحمه الله وقوله صلى الله عليه وسلم يضحك الله إلى رجلين يقتل أحدهما الآخر يدخلان الجنة متفق عليه",
+        "end_time": 2077.85,
+        "formatted_timestamp": "34:26",
+        "highlighted_content": null,
+        "id": 25208267,
+        "start_time": 2066.086,
+        "url": "https://faqieh.com/ar/media/214872?t=2066.086"
+      },
+      {
+        "content": "هذا حديث صحيح كسابقه اتفق على إخراجه الشيخان وفيه تتمة",
+        "end_time": 2088.122,
+        "formatted_timestamp": "34:38",
+        "highlighted_content": null,
+        "id": 25208268,
+        "start_time": 2078.15,
+        "url": "https://faqieh.com/ar/media/214872?t=2078.15"
+      },
+      {
+        "content": "حيث ان النبي صلى الله عليه وسلم قد اخبر في هذا الحديث انه يضحك الى رجلين يقتل احدهما الاخر كلاهما يدخل الجنه وهنا سال الصحابه كيف ذلك يا رسول الله؟",
+        "end_time": 2108.096,
+        "formatted_timestamp": "34:48",
+        "highlighted_content": null,
+        "id": 25208269,
+        "start_time": 2088.134,
+        "url": "https://faqieh.com/ar/media/214872?t=2088.134"
+      },
+      {
+        "content": "في بعض الروايات في الصحيحين النبي صلى الله عليه وسلم فسر ذلك دون سؤال وفي بعضها سال الصحابه كيف ذلك فاخبر النبي صلى الله عليه وسلم ان احدهما قاتل في سبيل الله فقتل ثم تاب الله على القاتل ف",
+        "end_time": 2127.824,
+        "formatted_timestamp": "35:08",
+        "highlighted_content": null,
+        "id": 25208270,
+        "start_time": 2108.096,
+        "url": "https://faqieh.com/ar/media/214872?t=2108.096"
+      },
+      {
+        "content": "هداه الى الاسلام فقاتل في سبيل الله فاستشهد اذا كلاهما يدخلان الجنه مع كون احدهما قد قتل الاخر القاتل قتل في حال كفره ثم فتح الله عز وجل على قلبه وهداه",
+        "end_time": 2147.344,
+        "formatted_timestamp": "35:27",
+        "highlighted_content": null,
+        "id": 25208271,
+        "start_time": 2127.824,
+        "url": "https://faqieh.com/ar/media/214872?t=2127.824"
+      },
+      {
+        "content": "ثم إنه جاهد في سبيل الله حتى استشهد، فكانا جميعا في الجنة، فاقتضى هذا أن يضحك الله سبحانه وتعالى إليهما.",
+        "end_time": 2161.242,
+        "formatted_timestamp": "35:47",
+        "highlighted_content": null,
+        "id": 25208272,
+        "start_time": 2147.344,
+        "url": "https://faqieh.com/ar/media/214872?t=2147.344"
+      },
+      {
+        "content": "وهذا الحديث كسابقه في الكلام عن طريقه اهل السنه والجماعه في اثبات هذه الصفه لله سبحانه وتعالى كما هو الحال في الصفه السابقه وكما هو الحال في جميع ما جاء في الكتاب والسنه الباب كله باب واحد الباب باب تسليم باب اذعان",
+        "end_time": 2187.472,
+        "formatted_timestamp": "36:01",
+        "highlighted_content": null,
+        "id": 25208273,
+        "start_time": 2161.286,
+        "url": "https://faqieh.com/ar/media/214872?t=2161.286"
+      },
+      {
+        "content": "بَابُ تَصْدِيقٍ بما اخبر الله ورسوله صلى الله عليه وسلم مع تنزيه ما ورد من ادران التشبيه ومن اوراق ومن ادران التعطيف صفه الضحك صفه اختياريه ثابته لله عز وجل فالله",
+        "end_time": 2209.328,
+        "formatted_timestamp": "36:27",
+        "highlighted_content": null,
+        "id": 25208274,
+        "start_time": 2187.472,
+        "url": "https://faqieh.com/ar/media/214872?t=2187.472"
+      },
+      {
+        "content": "سبحانه يضحك اذا شاء كيف شاء والادله على اثبات الضحك في السنه كثيره حتى نص شيخ الاسلام رحمه الله على ان احاديث الضحك متواتره عن رسول الله صلى الله عليه وسلم واذا",
+        "end_time": 2228.848,
+        "formatted_timestamp": "36:49",
+        "highlighted_content": null,
+        "id": 25208275,
+        "start_time": 2209.328,
+        "url": "https://faqieh.com/ar/media/214872?t=2209.328"
+      },
+      {
+        "content": "ضحك الله عز وجل لعبده فإن هذا يستلزم حصول الرحمه منه سبحانه وتعالى وليس ان الضحك هو الرحمه فرق بين الصفه ولازمها ولذا في حديث ابي هريره رضي الله عنه الطويل الذي فيه ما اخبر صلى الله عليه وسلم",
+        "end_time": 2253.232,
+        "formatted_timestamp": "37:08",
+        "highlighted_content": null,
+        "id": 25208276,
+        "start_time": 2228.848,
+        "url": "https://faqieh.com/ar/media/214872?t=2228.848"
+      },
+      {
+        "content": "عليه وسلم مما يكون في عرصات القيامه والى دخول اهل الجنه الجنه لما ذكر النبي صلى الله عليه وسلم اخر اهل الجنه دخولا لها وحيث انه بقي في النار اخر العصاه الذين يخرجون",
+        "end_time": 2272.752,
+        "formatted_timestamp": "37:33",
+        "highlighted_content": null,
+        "id": 25208277,
+        "start_time": 2253.232,
+        "url": "https://faqieh.com/ar/media/214872?t=2253.232"
+      },
+      {
+        "content": "يرجون من النار فيدخلون الجنه فكان يسال الله جل وعلا وفي كل مره ياخذ الله ياخذ الله سبحانه العهد عليه الا يسال سؤالا اخر فكان يسال ويسال حتى قال النبي صلى الله عليه وسلم فضحك الله",
+        "end_time": 2292.272,
+        "formatted_timestamp": "37:52",
+        "highlighted_content": null,
+        "id": 25208278,
+        "start_time": 2272.752,
+        "url": "https://faqieh.com/ar/media/214872?t=2272.752"
+      },
+      {
+        "content": "عز وجل منه فلما ضحك الله عز وجل منه قال له ادخل الجنه اذا لازم ضحك الله عز وجل حصول ماذا؟ حصول الرحمه منه سبحانه وتعالى والشان",
+        "end_time": 2311.792,
+        "formatted_timestamp": "38:12",
+        "highlighted_content": null,
+        "id": 25208279,
+        "start_time": 2292.272,
+        "url": "https://faqieh.com/ar/media/214872?t=2292.272"
+      },
+      {
+        "content": "يا رعاكم الله، في الضحك كالشأن في الفرح، كالشأن في الغضب، كالشأن في المحبة والبغض، هذه معانٍ كلية لا تحتاج في بيان معناها إلى أكثر من روايتها.",
+        "end_time": 2330.778,
+        "formatted_timestamp": "38:31",
+        "highlighted_content": null,
+        "id": 25208280,
+        "start_time": 2311.792,
+        "url": "https://faqieh.com/ar/media/214872?t=2311.792"
+      },
+      {
+        "content": "فإن هذه المعاني مدركة بالفطرة والإحساس، ولا يحتاج الأمر إلى حدها، بل ربما يتعذر حدها، فما يقوم بالقلب لا يحد بحد،",
+        "end_time": 2348.352,
+        "formatted_timestamp": "38:51",
+        "highlighted_content": null,
+        "id": 25208281,
+        "start_time": 2331.142,
+        "url": "https://faqieh.com/ar/media/214872?t=2331.142"
+      },
+      {
+        "content": "ما يقوم بالقلوب لا يحد بحد ولذا ما الذي يمكن ان تقوله في تفسير الفرح سوى ان تقول ان الفرح هو الفرح وماذا يمكن ان تقول في تعريف البغض سوى ان تقول ان البغض هو البغض وماذا تقول",
+        "end_time": 2368.048,
+        "formatted_timestamp": "39:08",
+        "highlighted_content": null,
+        "id": 25208282,
+        "start_time": 2348.352,
+        "url": "https://faqieh.com/ar/media/214872?t=2348.352"
+      },
+      {
+        "content": "بتعريف الضحك سوى ان تقول ان الضحك هو الضحك ولذا",
+        "end_time": 2374.842,
+        "formatted_timestamp": "39:28",
+        "highlighted_content": null,
+        "id": 25208283,
+        "start_time": 2368.048,
+        "url": "https://faqieh.com/ar/media/214872?t=2368.048"
+      },
+      {
+        "content": "لما سأل ابن بطه رحمه الله وقد اورد هذا في كتابه الابانه في الجزء الذي خصصه ب او في الرد على الجهميه ذكر رحمه الله انه سال الامام اللغوي محمد بن عبد الواحد",
+        "end_time": 2395.12,
+        "formatted_timestamp": "39:35",
+        "highlighted_content": null,
+        "id": 25208284,
+        "start_time": 2375.366,
+        "url": "https://faqieh.com/ar/media/214872?t=2375.366"
+      },
+      {
+        "content": "وهو الإمام اللغوي المشهور بغلام ثعلب، المشهور بغلام ثعلب، سأله عن هذا الحديث وهو",
+        "end_time": 2407.392,
+        "formatted_timestamp": "39:55",
+        "highlighted_content": null,
+        "id": 25208285,
+        "start_time": 2395.12,
+        "url": "https://faqieh.com/ar/media/214872?t=2395.12"
+      },
+      {
+        "content": "عفوا سأله عن حديث ابي رزين وفيه اثبات الضحك وسيمر معنا في الحديث الذي بعد هذا والحديث جاء من روايه ضحك ربنا من قنوط عباده وقرب غيره والمؤلف رحمه الله ذكره بلفظ عجبه",
+        "end_time": 2427.072,
+        "formatted_timestamp": "40:07",
+        "highlighted_content": null,
+        "id": 25208286,
+        "start_time": 2407.392,
+        "url": "https://faqieh.com/ar/media/214872?t=2407.392"
+      },
+      {
+        "content": "وسنتكلم عن ذلك حينما نصل الى هذا الحديث ان شاء الله. المقصود ان ابن بطه رحمه الله سال هذا الامام اللغوي عن هذا الحديث فاجاب باجابه محكمه تنبه لها. قال رحمه الله الحديث معروف",
+        "end_time": 2446.842,
+        "formatted_timestamp": "40:27",
+        "highlighted_content": null,
+        "id": 25208287,
+        "start_time": 2427.072,
+        "url": "https://faqieh.com/ar/media/214872?t=2427.072"
+      },
+      {
+        "content": "يعني مشهور، وروايته سنة، والاعتراض بالطعن عليه بدعة، وتفسير الضحك تكلف وإلحاد،",
+        "end_time": 2462.56,
+        "formatted_timestamp": "40:47",
+        "highlighted_content": null,
+        "id": 25208288,
+        "start_time": 2447.302,
+        "url": "https://faqieh.com/ar/media/214872?t=2447.302"
+      },
+      {
+        "content": "قال ماذا؟ تفسير الضحك تكلف وإلحاد اما ازلين او ازلين كما سنتكلم عن هذا ان شاء الله ف نعم عفوا قال واما غيره قال واما غيره فاجاب بانه تغييره يعني كون الله عز وجل يغير حالهم من الحال",
+        "end_time": 2487.792,
+        "formatted_timestamp": "41:02",
+        "highlighted_content": null,
+        "id": 25208289,
+        "start_time": 2462.56,
+        "url": "https://faqieh.com/ar/media/214872?t=2462.56"
+      },
+      {
+        "content": "البئيسة إلى الحال الحسنة المقصود أن تلك الكلمة لما كانت كلمة غريبة ماذا صنع رحمه الله فسرها فسر الغيرة ب التغيير لكن في الضحك ماذا قال",
+        "end_time": 2503.354,
+        "formatted_timestamp": "41:27",
+        "highlighted_content": null,
+        "id": 25208290,
+        "start_time": 2487.792,
+        "url": "https://faqieh.com/ar/media/214872?t=2487.792"
+      },
+      {
+        "content": "قال: تفسير ذلك تكلف وإلحاد. لم قال هذا؟ لأن أي تفسير لك للضحك سيدخلك إلى باب التكييف، لم؟",
+        "end_time": 2522.096,
+        "formatted_timestamp": "41:43",
+        "highlighted_content": null,
+        "id": 25208291,
+        "start_time": 2503.75,
+        "url": "https://faqieh.com/ar/media/214872?t=2503.75"
+      },
+      {
+        "content": "لَنْ تَحُدَّ الضَّحِكَ إلَّا بِمَا هُوَ مِنْ خَصَائِصِ الْمَخْلُوقِ ولا شك أن ما يضاف إلى الله سبحانه وتعالى لو فسر بما هو من خصائص المخلوقين لكان هذا التكييف الممنوع، لكن هذا المعنى واضح لا يحتاج إلى أكثر من أن يروى",
+        "end_time": 2547.418,
+        "formatted_timestamp": "42:02",
+        "highlighted_content": null,
+        "id": 25208292,
+        "start_time": 2522.096,
+        "url": "https://faqieh.com/ar/media/214872?t=2522.096"
+      },
+      {
+        "content": "وبالتالي يفهم المعنى ويعرف هذا المراد ويفرق بين الضحك، وبين البكاء، وبين الحزن، وبين الفرح، إلى غير ذلك من هذه المعاني، وإن كان لا يحتاج أو لا يمكن أن تضبط بحد جامع مانع.",
+        "end_time": 2570.656,
+        "formatted_timestamp": "42:27",
+        "highlighted_content": null,
+        "id": 25208293,
+        "start_time": 2547.43,
+        "url": "https://faqieh.com/ar/media/214872?t=2547.43"
+      },
+      {
+        "content": "فتنبه يا رعاك الله إلى هذا الأمر، ولذا لما سار القوم على غير هذه الطريق",
+        "end_time": 2582.234,
+        "formatted_timestamp": "42:50",
+        "highlighted_content": null,
+        "id": 25208294,
+        "start_time": 2570.656,
+        "url": "https://faqieh.com/ar/media/214872?t=2570.656"
+      },
+      {
+        "content": "على خلاف طريقه السلف الصالح الذين كانوا يروون الاحاديث ولا يقفون عند تفسير الكلمات الواضحه لان القوم يفهمون لغه العرب يعني مثل غلام ثعلب كان في منتصف القرن الرابع لا تجد انه يحتاج ولا يحتاج اهل عصره الى ان يعرفوا كلمات",
+        "end_time": 2602,
+        "formatted_timestamp": "43:02",
+        "highlighted_content": null,
+        "id": 25208295,
+        "start_time": 2582.246,
+        "url": "https://faqieh.com/ar/media/214872?t=2582.246"
+      },
+      {
+        "content": "الضحك لانها شيء ماذا؟ معروف وربما ادخلهم هذا التفسير الى الوقوع في ماذا؟ في التكييف، لا تجد من اهل تلك الطبقه وما قبلها كلاما في تفسير كلمه ضحك وفرح ومحبه وبغض وغضب والى غير ذلك لانها من",
+        "end_time": 2621.52,
+        "formatted_timestamp": "43:22",
+        "highlighted_content": null,
+        "id": 25208296,
+        "start_time": 2602,
+        "url": "https://faqieh.com/ar/media/214872?t=2602.0"
+      },
+      {
+        "content": "ماذا من الامور الواضحه المعلومه بالبداهه والفطره اذا القوم لما عموا عن هذا وقعوا فيما اشار اليه غلام ثعلب رحمه الله بالتكلف وصفه بالتكلف والالحاد لما",
+        "end_time": 2641.04,
+        "formatted_timestamp": "43:41",
+        "highlighted_content": null,
+        "id": 25208297,
+        "start_time": 2621.52,
+        "url": "https://faqieh.com/ar/media/214872?t=2621.52"
+      },
+      {
+        "content": "وصلوا إلى هذا الحديث خاضوا فيه بالتأويل كعادتهم فقالوا إن الضحك ها هنا مجاز لأن إضافة الضحك إلى الله عز وجل على الحقيقة شيء لا يجوز",
+        "end_time": 2659.61,
+        "formatted_timestamp": "44:01",
+        "highlighted_content": null,
+        "id": 25208298,
+        "start_time": 2641.04,
+        "url": "https://faqieh.com/ar/media/214872?t=2641.04"
+      },
+      {
+        "content": "لأن الضحك من صفات المحدثين، فالضحك انفراج الشفتين، وظهور الأسنان، وتغير السحنة.",
+        "end_time": 2671.696,
+        "formatted_timestamp": "44:20",
+        "highlighted_content": null,
+        "id": 25208299,
+        "start_time": 2660.294,
+        "url": "https://faqieh.com/ar/media/214872?t=2660.294"
+      },
+      {
+        "content": "تأمل يا رعاك الله هذا الذي وصفوه اولا اهو الضحك مطلقا او هو ضحك المخلوقين هذا الضحك الذي رأوه في المخلوقين لما يضحك الانسان يكون منه هذا الامر هذا واحد ثانيا هل هذا",
+        "end_time": 2691.376,
+        "formatted_timestamp": "44:31",
+        "highlighted_content": null,
+        "id": 25208300,
+        "start_time": 2671.696,
+        "url": "https://faqieh.com/ar/media/214872?t=2671.696"
+      },
+      {
+        "content": "هذا تفسير الضحك أو هذا ما ينشأ عن الضحك. هذا ما ينشأ عن الضحك وهو شيء ملازم للمخلوقين وبالتالي كان الإشكال عند القوم كما كررنا غير مرة أنهم وقعوا في التشبيه ثم أرادوا دفعه عن أنفسهم",
+        "end_time": 2714.49,
+        "formatted_timestamp": "44:51",
+        "highlighted_content": null,
+        "id": 25208301,
+        "start_time": 2691.376,
+        "url": "https://faqieh.com/ar/media/214872?t=2691.376"
+      },
+      {
+        "content": "ثم كانت النتيجة أنهم وقعوا في التشبيه مرة أخرى فشبهوا الله عز وجل إما بناقصات أو جامدات أو معدومات أو ممتنعات المقصود أنه لما وقر أولا في نفوسهم أن",
+        "end_time": 2733.754,
+        "formatted_timestamp": "45:14",
+        "highlighted_content": null,
+        "id": 25208302,
+        "start_time": 2714.598,
+        "url": "https://faqieh.com/ar/media/214872?t=2714.598"
+      },
+      {
+        "content": "المضافه الى الله عز وجل من جنس ما يضاف الى المخلوقين سعوا السعي الحثيث الى دفع هذا التشبيه الذي وقع في نفوسهم فعمدوا الى التاويل فقالوا ان الضحك ليس هو الصفه الحقيقيه",
+        "end_time": 2753.968,
+        "formatted_timestamp": "45:34",
+        "highlighted_content": null,
+        "id": 25208303,
+        "start_time": 2734.214,
+        "url": "https://faqieh.com/ar/media/214872?t=2734.214"
+      },
+      {
+        "content": "القائمه بالله الضحك الذي يليق به لا كما هو حال المخلوقين ولا كما هو شان المخلوقين في ضحكهم انما اول ذلك كما اولوا صفه الفرح كما اولوا صفه الفرح فقالوا هذا مجاز عن رضا الله سبحانه",
+        "end_time": 2773.488,
+        "formatted_timestamp": "45:53",
+        "highlighted_content": null,
+        "id": 25208304,
+        "start_time": 2753.968,
+        "url": "https://faqieh.com/ar/media/214872?t=2753.968"
+      },
+      {
+        "content": "سبحانه وتعالى ورضاه هو إرادته لماذا؟ إرادته للإنعام على عبده، إذن ما كان من القوم إلا أنهم",
+        "end_time": 2786.842,
+        "formatted_timestamp": "46:13",
+        "highlighted_content": null,
+        "id": 25208305,
+        "start_time": 2773.488,
+        "url": "https://faqieh.com/ar/media/214872?t=2773.488"
+      },
+      {
+        "content": "دفعوا عن انفسهم الخلل الذي وقع او كان فيها من قبل وهذا لو رايت يا رعاك الله ليس حال السابقين الاولين ولا التابعين لهم باحسان النبي صلى الله عليه وسلم حدث مرات وكرات",
+        "end_time": 2807.93,
+        "formatted_timestamp": "46:27",
+        "highlighted_content": null,
+        "id": 25208306,
+        "start_time": 2787.942,
+        "url": "https://faqieh.com/ar/media/214872?t=2787.942"
+      },
+      {
+        "content": "بما يدل على ثبوت الضحك لله عز وجل وابن بقه رحمه الله عقد بابا في اثبات الضحك لله جل وعلا اورد فيه جمله من الاحاديث وكذا عن بعض اصحاب النبي صلى الله عليه وسلم في اثبات الضحك وما وجدنا ولا روايه واحده فيها",
+        "end_time": 2827.888,
+        "formatted_timestamp": "46:48",
+        "highlighted_content": null,
+        "id": 25208307,
+        "start_time": 2808.134,
+        "url": "https://faqieh.com/ar/media/214872?t=2808.134"
+      },
+      {
+        "content": "صحابيا قال يا رسول الله اليس هذا تشبيها يا رسول الله هل يليق ان يضاف الضحك الى الله اقال هذا احد منهم بل وجدنا الاذعان والتسليم حتى ان ابا رزيق",
+        "end_time": 2847.408,
+        "formatted_timestamp": "47:07",
+        "highlighted_content": null,
+        "id": 25208308,
+        "start_time": 2827.888,
+        "url": "https://faqieh.com/ar/media/214872?t=2827.888"
+      },
+      {
+        "content": "رضي الله عنه لما سمع هذا الحديث يضحك ربنا من قنوط عباده وقرب غيره قال او يضحك ربنا قال نعم قال لا عدلنا من رب يضحك خيرا",
+        "end_time": 2863.898,
+        "formatted_timestamp": "47:27",
+        "highlighted_content": null,
+        "id": 25208309,
+        "start_time": 2847.408,
+        "url": "https://faqieh.com/ar/media/214872?t=2847.408"
+      },
+      {
+        "content": "أرأيت الفرق بين القلوب المسلمة المذعنة والقلوب التي نالها ما نالها من الشبه والشك والريب هذا الحديث",
+        "end_time": 2883.376,
+        "formatted_timestamp": "47:44",
+        "highlighted_content": null,
+        "id": 25208310,
+        "start_time": 2864.358,
+        "url": "https://faqieh.com/ar/media/214872?t=2864.358"
+      },
+      {
+        "content": "حمله اصحاب النبي صلى الله عليه وسلم على ظاهره فزادهم ايمانا ومحبه لله تبارك وتعالى فسلموا من ادران التشبيه كما سلموا من ادران التعطيل بخلاف حال هؤلاء والرد على هذا القول",
+        "end_time": 2903.152,
+        "formatted_timestamp": "48:03",
+        "highlighted_content": null,
+        "id": 25208311,
+        "start_time": 2883.376,
+        "url": "https://faqieh.com/ar/media/214872?t=2883.376"
+      },
+      {
+        "content": "كالرد على القول الذي قاله كالرد على القول الذي قالوه في صفه الفرح فالنتيجه ان القوم ما صنعوا شيئا فروا من تشبيه فوقعوا في ماذا؟ في تشبيه كل الذي قالوه راجع الى ذلك ثم اننا",
+        "end_time": 2922.912,
+        "formatted_timestamp": "48:23",
+        "highlighted_content": null,
+        "id": 25208312,
+        "start_time": 2903.152,
+        "url": "https://faqieh.com/ar/media/214872?t=2903.152"
+      },
+      {
+        "content": "نقول لهم في شأن الضحك، إن الضحك في كل ضاحك يليق به، وبالتالي لا يستلزم ذلك",
+        "end_time": 2936.954,
+        "formatted_timestamp": "48:42",
+        "highlighted_content": null,
+        "id": 25208313,
+        "start_time": 2922.912,
+        "url": "https://faqieh.com/ar/media/214872?t=2922.912"
+      },
+      {
+        "content": "حصول التشبيه والتمثيل. القوم نظروا جزئيا فحكموا كليا. وهذه قاعدة عند جميع أهل البدع. خذها وتفطن لها. أهل البدع ينظرون جزئيا.",
+        "end_time": 2956.928,
+        "formatted_timestamp": "48:57",
+        "highlighted_content": null,
+        "id": 25208314,
+        "start_time": 2937.062,
+        "url": "https://faqieh.com/ar/media/214872?t=2937.062"
+      },
+      {
+        "content": "ويحكمون كليا نظروا الى ضحك الانسان ثم عمموا الحكم على الضحك كله بانه على هذه الصفه وقل مثل هذا فيما يتعلق بالغضب قالوا انه غليان دم القلب لاراده الانتقام الواقع انهم ماذا؟ نظروا الى ما يكون من",
+        "end_time": 2979.376,
+        "formatted_timestamp": "49:16",
+        "highlighted_content": null,
+        "id": 25208315,
+        "start_time": 2956.928,
+        "url": "https://faqieh.com/ar/media/214872?t=2956.928"
+      },
+      {
+        "content": "من المخلوق من الإنسان إذا غضب وقل مثل هذا في بقية الصفات التي أولوها مع أنه يكفي في رد قولهم أن يقال ماذا أنتم صانعون في",
+        "end_time": 2993.28,
+        "formatted_timestamp": "49:39",
+        "highlighted_content": null,
+        "id": 25208316,
+        "start_time": 2979.376,
+        "url": "https://faqieh.com/ar/media/214872?t=2979.376"
+      },
+      {
+        "content": "لم ينطبق عليها هذه لم تنطبق عليها هذه التعريف التعريفات التي ذكرت لأننا نقول مثلا ما بكاء الانسان حدوا لنا البكاء على قاعدتهم ماذا سيقال؟ انه",
+        "end_time": 3012.944,
+        "formatted_timestamp": "49:53",
+        "highlighted_content": null,
+        "id": 25208317,
+        "start_time": 2993.28,
+        "url": "https://faqieh.com/ar/media/214872?t=2993.28"
+      },
+      {
+        "content": "حزن ينتج عنه أن يجهش الفم وتدمع العين أليس كذلك؟ إذا أردنا أن نسير على طريقتهم طيب فماذا أنتم قائلون في قول الله جل وعلا: فما بكت عليهم السماء والأرض أين دموع السماء التي",
+        "end_time": 3037.018,
+        "formatted_timestamp": "50:12",
+        "highlighted_content": null,
+        "id": 25208318,
+        "start_time": 3012.944,
+        "url": "https://faqieh.com/ar/media/214872?t=3012.944"
+      },
+      {
+        "content": "دمعت واين دموع الارض التي دمعت وكيف جهشت للبكاء اليست السماوات والارض مخلوقات ومع ذلك ما انطبق عليها هذا التعريف فكيف تزعمون اننا لو حملنا احاديث الصفات على ظاهرها انه",
+        "end_time": 3056.816,
+        "formatted_timestamp": "50:37",
+        "highlighted_content": null,
+        "id": 25208319,
+        "start_time": 3037.062,
+        "url": "https://faqieh.com/ar/media/214872?t=3037.062"
+      },
+      {
+        "content": "يلزم منها ان يكون المضاف الى الله عز وجل على هذا النحو تامل في قول الله جل وعلا عن جهنم عافاني الله واياكم منها وسلمني الله واياكم منها قال تكاد تميز من الغيظ",
+        "end_time": 3072.922,
+        "formatted_timestamp": "50:56",
+        "highlighted_content": null,
+        "id": 25208320,
+        "start_time": 3056.816,
+        "url": "https://faqieh.com/ar/media/214872?t=3056.816"
+      },
+      {
+        "content": "وصفها الله عز وجل بغيظ عظيم وهو أشد ما يكون من الغضب أستعرفون الغيظ أيضا بأنه امتلاء دم الوجه واحمرار الوجنتين لإرادة الانتقام فأين وجهها",
+        "end_time": 3092.944,
+        "formatted_timestamp": "51:13",
+        "highlighted_content": null,
+        "id": 25208321,
+        "start_time": 3073.19,
+        "url": "https://faqieh.com/ar/media/214872?t=3073.19"
+      },
+      {
+        "content": "وأين الدم الذي يجري في جهنم؟ إذا الغضب في كل محل بحسبه والبكاء في كل محل بحسبه والفرح في كل مكان في كل مكان بحسبه والضحك في كل مكان بحسبه وإذا عقلنا هذا",
+        "end_time": 3112.576,
+        "formatted_timestamp": "51:32",
+        "highlighted_content": null,
+        "id": 25208322,
+        "start_time": 3092.944,
+        "url": "https://faqieh.com/ar/media/214872?t=3092.944"
+      },
+      {
+        "content": "في المخلوقات فلأن يقال هذا في حق الخالق من باب أولى",
+        "end_time": 3118.656,
+        "formatted_timestamp": "51:52",
+        "highlighted_content": null,
+        "id": 25208323,
+        "start_time": 3112.576,
+        "url": "https://faqieh.com/ar/media/214872?t=3112.576"
+      },
+      {
+        "content": "فضحك الله عز وجل لائق به، وضحك كل مخلوق لائق به. قال بعض المتكلمين ها هنا، واختم بهذه الجمله. قال بعض المتكلمين وعجيب والله",
+        "end_time": 3138.352,
+        "formatted_timestamp": "51:58",
+        "highlighted_content": null,
+        "id": 25208324,
+        "start_time": 3118.656,
+        "url": "https://faqieh.com/ar/media/214872?t=3118.656"
+      },
+      {
+        "content": "ما قال قال إنه لا تجوز إضافة الضحك إلى الله عز وجل، لم؟ قال لأن الضحك قد فعله الله سبحانه وتعالى في المخلوق",
+        "end_time": 3156.474,
+        "formatted_timestamp": "52:18",
+        "highlighted_content": null,
+        "id": 25208325,
+        "start_time": 3138.352,
+        "url": "https://faqieh.com/ar/media/214872?t=3138.352"
+      },
+      {
+        "content": "ولا يجوز أن يفعل الله ما فعله بالمخلوق، فهمت هذه الحجة العجيبة؟",
+        "end_time": 3167.962,
+        "formatted_timestamp": "52:36",
+        "highlighted_content": null,
+        "id": 25208326,
+        "start_time": 3156.838,
+        "url": "https://faqieh.com/ar/media/214872?t=3156.838"
+      },
+      {
+        "content": "يقول الله عز وجل كما اخبر عن نفسه وانه هو اضحك وابكى اذا الضحك شيء فعله في المخلوق هو الذي جعل المخلوق يضحك وبنى على هذا انه اذا فعل هذا بالمخلوق",
+        "end_time": 3188.112,
+        "formatted_timestamp": "52:48",
+        "highlighted_content": null,
+        "id": 25208327,
+        "start_time": 3168.198,
+        "url": "https://faqieh.com/ar/media/214872?t=3168.198"
+      },
+      {
+        "content": "فلا يجوز ماذا؟ أن يوصف بهذه الصفة ولا أن يقوم به هذا الفعل، والعجيب أن هذا الإنسان بلغت به الجرأة إلى أن يتحكم",
+        "end_time": 3204.048,
+        "formatted_timestamp": "53:08",
+        "highlighted_content": null,
+        "id": 25208328,
+        "start_time": 3188.112,
+        "url": "https://faqieh.com/ar/media/214872?t=3188.112"
+      },
+      {
+        "content": "في صفات الله عز وجل إلى هذا القدر البغيض، ما دليلك يا عبد الله على ذلك؟ أليس الله عز وجل يعلم؟",
+        "end_time": 3217.264,
+        "formatted_timestamp": "53:24",
+        "highlighted_content": null,
+        "id": 25208329,
+        "start_time": 3204.048,
+        "url": "https://faqieh.com/ar/media/214872?t=3204.048"
+      },
+      {
+        "content": "وهو الذي علم المخلوق أجيبوا يا جماعة أليس الله سبحانه وتعالى ذو القدرة أليس الله عز وجل ذا القدرة وهو الذي أقدر المخلوق أليس الله جل وعلا هو الذي",
+        "end_time": 3236.912,
+        "formatted_timestamp": "53:37",
+        "highlighted_content": null,
+        "id": 25208330,
+        "start_time": 3217.264,
+        "url": "https://faqieh.com/ar/media/214872?t=3217.264"
+      },
+      {
+        "content": "جعل المخلوق يهدي والله يهدي وجعلناهم أئمة يهدون بأمرنا ولكن الله يهدي من يشاء اليس الله عز وجل جعل المخلوق يدعو وجعلناهم ائمه يدعون الى النار والله عز وجل يدعو والله يدعو الى دار السلام بل يكفي ان نقول",
+        "end_time": 3266.592,
+        "formatted_timestamp": "53:56",
+        "highlighted_content": null,
+        "id": 25208331,
+        "start_time": 3236.912,
+        "url": "https://faqieh.com/ar/media/214872?t=3236.912"
+      },
+      {
+        "content": "إن هذا الكلام يكفي في رده عدم التسليم به لعدم الدليل عليه ثم نقول هذه الايه التي استدللت بها وانه هو اضحك وابكى ماذا انت قائل فيما بعدها بخمس ايات في سوره النجم",
+        "end_time": 3287.984,
+        "formatted_timestamp": "54:26",
+        "highlighted_content": null,
+        "id": 25208332,
+        "start_time": 3266.592,
+        "url": "https://faqieh.com/ar/media/214872?t=3266.592"
+      },
+      {
+        "content": "وأنه هو أغنى وأقنى، أفتقولوا: إنه لما أغنى لم يكن غنيا، تعالى الله عن ذلك، وأنه هو أغنى وأقنى،",
+        "end_time": 3304.826,
+        "formatted_timestamp": "54:47",
+        "highlighted_content": null,
+        "id": 25208333,
+        "start_time": 3287.984,
+        "url": "https://faqieh.com/ar/media/214872?t=3287.984"
+      },
+      {
+        "content": "بلو كبير بل هو الغني وهو الذي أغنى كما انه سبحانه يضحك اذا شاء وهو الذي جعل المخلوق وهو الذي جعل المخلوق يضحك لعلنا نكتفي بهذا القدر واسال الله جل وعلا لي ولكم العلم النافع والعمل الصالح والسلامة من الشبهات والاهواء",
+        "end_time": 3330.64,
+        "formatted_timestamp": "55:04",
+        "highlighted_content": null,
+        "id": 25208334,
+        "start_time": 3304.934,
+        "url": "https://faqieh.com/ar/media/214872?t=3304.934"
+      },
+      {
+        "content": "والادواء ان ربنا لسميع الدعاء وصلى الله وسلم وبارك علي عبده ورسوله نبينا محمد وعلى اله واصحابه واتباعه بإحسان",
+        "end_time": 3340.608,
+        "formatted_timestamp": "55:30",
+        "highlighted_content": null,
+        "id": 25208335,
+        "start_time": 3330.64,
+        "url": "https://faqieh.com/ar/media/214872?t=3330.64"
+      }
+    ],
+    "segments_count": 179,
+    "url": "https://faqieh.com/ar/media/214872"
+  }
+}

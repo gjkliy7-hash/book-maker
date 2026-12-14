@@ -1,0 +1,503 @@
+# الدرس 10
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/903244/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/903244/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/903244/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 903244,
+    "segments": [
+      {
+        "content": "الدرس العاشر بسم الله الرحمن الرحيم الحمد لله رب العالمين حمدا كثيرا طيبا مباركا فيه صلى الله وسلم على عبده ورسوله نبينا محمد وعلى اله وصحابته",
+        "end_time": 18.074,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23404611,
+        "start_time": 0.166,
+        "url": "https://faqieh.com/ar/media/903244?t=0.166"
+      },
+      {
+        "content": "ومن سار على نهجه ودعا بدعوته ليوم الدين وبعد قال باب دليل وحدانية الله تعالى في الخلق والتدبير والعبادة يعني في هذه الأمور",
+        "end_time": 34.522,
+        "formatted_timestamp": "0:18",
+        "highlighted_content": null,
+        "id": 23404612,
+        "start_time": 18.246,
+        "url": "https://faqieh.com/ar/media/903244?t=18.246"
+      },
+      {
+        "content": "الله واحد لا شريك له الخلق لا أحد له زعم أن أحد يخلق مع الله ولكن وجد في الناس من يخل بهذه المسألة في العموم",
+        "end_time": 55.13,
+        "formatted_timestamp": "0:34",
+        "highlighted_content": null,
+        "id": 23404613,
+        "start_time": 34.822,
+        "url": "https://faqieh.com/ar/media/903244?t=34.822"
+      },
+      {
+        "content": "إما أفراد طغاة من كبار الطغاة يدعون دعوة كاذبة وإلا الحقائق ظاهرة وجلية",
+        "end_time": 73.424,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 23404614,
+        "start_time": 55.494,
+        "url": "https://faqieh.com/ar/media/903244?t=55.494"
+      },
+      {
+        "content": "أن الله هو الخالق وحده أو يكون فيه من أهل البدع الذين زعموا أن الإنسان يخلق فعله وأنه لا دخل لله جل وعلا في خلق أفعال الإنسان",
+        "end_time": 92.544,
+        "formatted_timestamp": "1:13",
+        "highlighted_content": null,
+        "id": 23404615,
+        "start_time": 73.424,
+        "url": "https://faqieh.com/ar/media/903244?t=73.424"
+      },
+      {
+        "content": "وهذا شرك في ربوبية الله جل وعلا الله هو الذي خلق الإنسان وهو الذي خلق له الإرادة والقدرة وبالإرادة والقدرة توجد الأعمال فهي مخلوقة لله جل وعلا",
+        "end_time": 112.176,
+        "formatted_timestamp": "1:32",
+        "highlighted_content": null,
+        "id": 23404616,
+        "start_time": 92.544,
+        "url": "https://faqieh.com/ar/media/903244?t=92.544"
+      },
+      {
+        "content": "أما التدبير فلا أحد يستطيع أن يقول شيئا في تدبير الله جل وعلا لأنه هو المدبر لكل شيء وهو المتصرف في الملك وحده وهو أمر ظاهر أما العبادة فالخلل فيها كثير جدا",
+        "end_time": 131.904,
+        "formatted_timestamp": "1:52",
+        "highlighted_content": null,
+        "id": 23404617,
+        "start_time": 112.176,
+        "url": "https://faqieh.com/ar/media/903244?t=112.176"
+      },
+      {
+        "content": "العبادة يجب أن تكون لله وحده ولكن قد تخفى يخفى معنى العبادة على كثير من الناس يعني مفهوم العبادة أصبح فيه التباس عند كثير من الناس كمفهوم الإله",
+        "end_time": 154.208,
+        "formatted_timestamp": "2:11",
+        "highlighted_content": null,
+        "id": 23404618,
+        "start_time": 131.904,
+        "url": "https://faqieh.com/ar/media/903244?t=131.904"
+      },
+      {
+        "content": "ولهذا دخل الخلل على المسلمين من هذه من هذه الجهة يعني من جهة عدم فهم معنى الإله ومعنى العبادة",
+        "end_time": 171.674,
+        "formatted_timestamp": "2:34",
+        "highlighted_content": null,
+        "id": 23404619,
+        "start_time": 154.208,
+        "url": "https://faqieh.com/ar/media/903244?t=154.208"
+      },
+      {
+        "content": "تصور بعض الناس أن العبادة السجود مثلا والركوع وما أشبه ذلك وأما جعل الوسائط التي تطلب منها الشفاعات أو النفع أو يدفع أو يطلب منها دفع الضر",
+        "end_time": 192.304,
+        "formatted_timestamp": "2:52",
+        "highlighted_content": null,
+        "id": 23404620,
+        "start_time": 172.55,
+        "url": "https://faqieh.com/ar/media/903244?t=172.55"
+      },
+      {
+        "content": "زعموا أن هذا ليس عبادة وإنما هذا توسل وذلك لأن اللغة فسدت أصبحوا لا يفهمون اللغة التي نزل بها القرآن فاختل الاعتقاد في ذلك",
+        "end_time": 212.058,
+        "formatted_timestamp": "3:12",
+        "highlighted_content": null,
+        "id": 23404621,
+        "start_time": 192.304,
+        "url": "https://faqieh.com/ar/media/903244?t=192.304"
+      },
+      {
+        "content": "وقد بين الرسول صلى الله عليه وسلم هذا غايه البيان كما انه بين في كتاب الله جل وعلا وفي دعوات الرسل الذين ارسلهم الله جل وعلا الى عباده بتوحيده بان يوحدوا الله في العباد",
+        "end_time": 231.888,
+        "formatted_timestamp": "3:32",
+        "highlighted_content": null,
+        "id": 23404622,
+        "start_time": 212.134,
+        "url": "https://faqieh.com/ar/media/903244?t=212.134"
+      },
+      {
+        "content": "وحده الخلق والتدبير جعل دليلا لوجوب التوحيد في العبادة ولهذا أكثر الله جل وعلا من ذكر ذلك في كتابه حتى لا يكون فيه التباس أو يشتبه الأمر على الخلق ثم ما كفى هذا",
+        "end_time": 263.258,
+        "formatted_timestamp": "3:51",
+        "highlighted_content": null,
+        "id": 23404623,
+        "start_time": 231.888,
+        "url": "https://faqieh.com/ar/media/903244?t=231.888"
+      },
+      {
+        "content": "أرسل كتبه جل وعلا وأرسل أنزل كتبه وأرسل رسله لتبين للناس ما نزل إليهم ولما خلقوا له فإنهم خلقوا لعبادة الله جل وعلا غير أن الأمر",
+        "end_time": 283.696,
+        "formatted_timestamp": "4:23",
+        "highlighted_content": null,
+        "id": 23404624,
+        "start_time": 263.942,
+        "url": "https://faqieh.com/ar/media/903244?t=263.942"
+      },
+      {
+        "content": "كثير منه جعل مبني على أمور الغيب الإيمان بالله وملائكته",
+        "end_time": 293.69,
+        "formatted_timestamp": "4:43",
+        "highlighted_content": null,
+        "id": 23404625,
+        "start_time": 283.696,
+        "url": "https://faqieh.com/ar/media/903244?t=283.696"
+      },
+      {
+        "content": "وكذلك ما يستقبلهم من الوعود التي وعدهم اياها فهي غيب ولهذا لم يؤمن بها كثير من الخلق لان اكثر الخلق لا يؤمن الا بالمشاهد المحسوس",
+        "end_time": 314.01,
+        "formatted_timestamp": "4:54",
+        "highlighted_content": null,
+        "id": 23404626,
+        "start_time": 294.022,
+        "url": "https://faqieh.com/ar/media/903244?t=294.022"
+      },
+      {
+        "content": "أما أمور خبرية فهم يصعب إيمانهم بها مع الدلائل الواضحة في ذلك قال في الخلق",
+        "end_time": 331.258,
+        "formatted_timestamp": "5:14",
+        "highlighted_content": null,
+        "id": 23404627,
+        "start_time": 314.086,
+        "url": "https://faqieh.com/ar/media/903244?t=314.086"
+      },
+      {
+        "content": "أم جعلوا لله شركاء خلقوا كخلقه يعني المعنى بل جعلوه شركاء ولكنهم ليس لهم خلق فالخلق لله وحده فلأي شيء اتخذوا الشركاء",
+        "end_time": 350.586,
+        "formatted_timestamp": "5:31",
+        "highlighted_content": null,
+        "id": 23404628,
+        "start_time": 331.366,
+        "url": "https://faqieh.com/ar/media/903244?t=331.366"
+      },
+      {
+        "content": "بلا دليل وإنما هو التقليد والمتابعة الآباء فقط. قل فتشابه الخلق عليهم يعني لو كان فيه خالق غير الله،",
+        "end_time": 367.066,
+        "formatted_timestamp": "5:50",
+        "highlighted_content": null,
+        "id": 23404629,
+        "start_time": 350.598,
+        "url": "https://faqieh.com/ar/media/903244?t=350.598"
+      },
+      {
+        "content": "له خلق يمكن أن يكون هناك متعلق ولكن لا يوجد ولو كان",
+        "end_time": 379.162,
+        "formatted_timestamp": "6:07",
+        "highlighted_content": null,
+        "id": 23404630,
+        "start_time": 367.398,
+        "url": "https://faqieh.com/ar/media/903244?t=367.398"
+      },
+      {
+        "content": "خالق المخلوقات غير واحد لا ولزم ان تتفاوت ثم لزم انهم ان كل واحد يريد المغالبة",
+        "end_time": 395.904,
+        "formatted_timestamp": "6:19",
+        "highlighted_content": null,
+        "id": 23404631,
+        "start_time": 379.59,
+        "url": "https://faqieh.com/ar/media/903244?t=379.59"
+      },
+      {
+        "content": "فاما ان يكون كل واحد لا يستطيع ان يغلب الاخر فيتبين انهم عاجزون",
+        "end_time": 409.424,
+        "formatted_timestamp": "6:35",
+        "highlighted_content": null,
+        "id": 23404632,
+        "start_time": 395.904,
+        "url": "https://faqieh.com/ar/media/903244?t=395.904"
+      },
+      {
+        "content": "او يغلب احدهما الاخر فيتبين ان المغلوب لا يصلح ان يكون اله هذا من ناحيه العقل يعني والنظر والواقع انه ليس كذلك الامور كلها تسير علي نظام دقيق",
+        "end_time": 426.144,
+        "formatted_timestamp": "6:49",
+        "highlighted_content": null,
+        "id": 23404633,
+        "start_time": 409.424,
+        "url": "https://faqieh.com/ar/media/903244?t=409.424"
+      },
+      {
+        "content": "عظيم يدل على ان المدبر والخالق واحد جل وعلا وليس له منازع تعالى وتقدس كما انه ليس له معاون ولا مظاهر فهو وحده المدبر للامور كلها كما",
+        "end_time": 445.744,
+        "formatted_timestamp": "7:06",
+        "highlighted_content": null,
+        "id": 23404634,
+        "start_time": 426.144,
+        "url": "https://faqieh.com/ar/media/903244?t=426.144"
+      },
+      {
+        "content": "أنه هو الذي أوجدها فإذا كان الأمر هكذا وجب أن يعبد وحده أن تكون العبادة له وحده ولا يجوز أن يجعل لها لأحد من الخلق شيء منها ثم العبادة التي يجب أن تكون لله وحده قد بينت ووضحت",
+        "end_time": 469.338,
+        "formatted_timestamp": "7:25",
+        "highlighted_content": null,
+        "id": 23404635,
+        "start_time": 445.744,
+        "url": "https://faqieh.com/ar/media/903244?t=445.744"
+      },
+      {
+        "content": "بينها الرسول صلى الله عليه وسلم كما بينها ربنا جل وعلا في كتابه العباده هي امتثال الامر واجتناب النهي على وجه الذل والتعظيم والرجاء والخوف",
+        "end_time": 489.626,
+        "formatted_timestamp": "7:49",
+        "highlighted_content": null,
+        "id": 23404636,
+        "start_time": 469.638,
+        "url": "https://faqieh.com/ar/media/903244?t=469.638"
+      },
+      {
+        "content": "هذا تعريف العبادة أن يمتثل الإنسان أمر ربه خائفا راجيا خاضعا دالا لله جل وعلا",
+        "end_time": 502.874,
+        "formatted_timestamp": "8:11",
+        "highlighted_content": null,
+        "id": 23404637,
+        "start_time": 491.046,
+        "url": "https://faqieh.com/ar/media/903244?t=491.046"
+      },
+      {
+        "content": "فلا يجوز ان يكون هذا هذا هذه هذا الوصف في طاعه امر احد من الخلق فالخلق طاعتهم تبع لطاعه الله جل وعلا اذا امروا بطاعه الله اطيعوا لانهم",
+        "end_time": 524.144,
+        "formatted_timestamp": "8:24",
+        "highlighted_content": null,
+        "id": 23404638,
+        "start_time": 504.39,
+        "url": "https://faqieh.com/ar/media/903244?t=504.39"
+      },
+      {
+        "content": "أمروا بطاعة الله، أما إذا خالفوا أمر الله فلا تجوز طاعتهم وإن كان الوالد والوالدة",
+        "end_time": 533.786,
+        "formatted_timestamp": "8:44",
+        "highlighted_content": null,
+        "id": 23404639,
+        "start_time": 524.144,
+        "url": "https://faqieh.com/ar/media/903244?t=524.144"
+      },
+      {
+        "content": "كما قال صلى الله عليه وسلم لا طاعة لمخلوق في معصية الله جل وعلا فالطاعة لله وحده وهي عبادة لهذا يقول أيحسب الإنسان أن يترك سدى",
+        "end_time": 554.784,
+        "formatted_timestamp": "8:56",
+        "highlighted_content": null,
+        "id": 23404640,
+        "start_time": 536.166,
+        "url": "https://faqieh.com/ar/media/903244?t=536.166"
+      },
+      {
+        "content": "قول علي بن ابي طالب رضي الله عنه يعني لا يؤمر ولا ينهى سدى لا يؤمر ولا ينهى فالله خلقه للامر والنهي التي هي عبادته جل وعلا فاذا امتثل امره واجتنب ما نهاه عنه ف",
+        "end_time": 574.416,
+        "formatted_timestamp": "9:14",
+        "highlighted_content": null,
+        "id": 23404641,
+        "start_time": 554.784,
+        "url": "https://faqieh.com/ar/media/903244?t=554.784"
+      },
+      {
+        "content": "هو عبده ويكرمه أما إذا خالف فيكون عبدا لهواه أو عبدا للشياطين شياطين الجن والإنس وسوف يتولونه ثم العبادة التي حددت في الشرع",
+        "end_time": 593.274,
+        "formatted_timestamp": "9:34",
+        "highlighted_content": null,
+        "id": 23404642,
+        "start_time": 574.416,
+        "url": "https://faqieh.com/ar/media/903244?t=574.416"
+      },
+      {
+        "content": "وجاء النص عليها وأنواعها كثيرة مثل الدعاء والسجود والركوع وكشف الرأس تعظيما لله والذبح والنذر والطواف وغير ذلك",
+        "end_time": 613.408,
+        "formatted_timestamp": "9:53",
+        "highlighted_content": null,
+        "id": 23404643,
+        "start_time": 593.446,
+        "url": "https://faqieh.com/ar/media/903244?t=593.446"
+      },
+      {
+        "content": "يجب أن تكون معلومة معلوم ورودها في الشرع قد عرف أن الله أمر بها ولا يجوز أن تكون بالرأي أو بالتقليد فإن هذه لا تكون عبادة كما سيأتي",
+        "end_time": 633.37,
+        "formatted_timestamp": "10:13",
+        "highlighted_content": null,
+        "id": 23404644,
+        "start_time": 613.408,
+        "url": "https://faqieh.com/ar/media/903244?t=613.408"
+      },
+      {
+        "content": "ولهذا قال: قل الله خالق كل شيء فلم يخرج عن هذا الشيء الله هو الخالق لكل شيء وهو الواحد القهار الذي قهر كل شيء وسخره واصبح مقهورا لا يستطيع ان يتصرف وكل مخلوق ناصيته بيد الله",
+        "end_time": 658.736,
+        "formatted_timestamp": "10:33",
+        "highlighted_content": null,
+        "id": 23404645,
+        "start_time": 633.798,
+        "url": "https://faqieh.com/ar/media/903244?t=633.798"
+      },
+      {
+        "content": "جل وعلا يتصرف فيه كيف يشاء فليس له مشارك لا في الخلق ولا في التدبير فالايه دلت على ان الله جل وعلا متوحد في الخلق كما انه متوحد في التدبير وكذلك هو الواحد الذي يجب ان يعبد",
+        "end_time": 683.024,
+        "formatted_timestamp": "10:58",
+        "highlighted_content": null,
+        "id": 23404646,
+        "start_time": 658.736,
+        "url": "https://faqieh.com/ar/media/903244?t=658.736"
+      },
+      {
+        "content": "لوحده قوله وهو الواحد القهار فهو قهر الخلق والزمهم بعبادته جل وعلا وقول الله تعالى ام خلقوا من غير شيء ام هم الخالقون هذه تخاطب العقل هذه الايه تخاطب",
+        "end_time": 704.688,
+        "formatted_timestamp": "11:23",
+        "highlighted_content": null,
+        "id": 23404647,
+        "start_time": 683.024,
+        "url": "https://faqieh.com/ar/media/903244?t=683.024"
+      },
+      {
+        "content": "العقول يقول \"الخالق الذي خلق وأوجد سخر ودبر وأنعم\" يجب أن يعبد فهو المعبود وحده",
+        "end_time": 722.362,
+        "formatted_timestamp": "11:44",
+        "highlighted_content": null,
+        "id": 23404648,
+        "start_time": 704.688,
+        "url": "https://faqieh.com/ar/media/903244?t=704.688"
+      },
+      {
+        "content": "فهم يعلمون انهم ما خلقوا انفسهم هذا شيء واضح ثم لا يمكن ان يقال انهم خلقوا من غير شيء من غير خالق فهذان امران باطلان بقي التقدير",
+        "end_time": 742.832,
+        "formatted_timestamp": "12:03",
+        "highlighted_content": null,
+        "id": 23404649,
+        "start_time": 723.078,
+        "url": "https://faqieh.com/ar/media/903244?t=723.078"
+      },
+      {
+        "content": "الثالث وهو الذي لم يذكر هنا سكت عنه لوضوحه وجلائه وهو ان له لهم خالق عظيم مدبر على كل شيء قدير وبكل شيء عليم هو الله جل وعلا جاء في ال",
+        "end_time": 762.352,
+        "formatted_timestamp": "12:22",
+        "highlighted_content": null,
+        "id": 23404650,
+        "start_time": 742.832,
+        "url": "https://faqieh.com/ar/media/903244?t=742.832"
+      },
+      {
+        "content": "السيرة ان بير بن مطع لما اتي لفداء الاسري في",
+        "end_time": 773.018,
+        "formatted_timestamp": "12:42",
+        "highlighted_content": null,
+        "id": 23404651,
+        "start_time": 762.352,
+        "url": "https://faqieh.com/ar/media/903244?t=762.352"
+      },
+      {
+        "content": "اسرى بدر جاء وهو مشرك كافر. يقول لما وصل الى مسجد الرسول صلى الله عليه وسلم هنا سمعه يقرا هذه الايه ان خلقوا من غير شيء ام هم الخالقون يقول فاحسست ان",
+        "end_time": 793.328,
+        "formatted_timestamp": "12:53",
+        "highlighted_content": null,
+        "id": 23404652,
+        "start_time": 773.574,
+        "url": "https://faqieh.com/ar/media/903244?t=773.574"
+      },
+      {
+        "content": "جاذب جذب قلبي بقوة أنه فهم هذا الشيء فدخل في قلبه الإسلام من ذلك الوقت فأسلم",
+        "end_time": 810.01,
+        "formatted_timestamp": "13:13",
+        "highlighted_content": null,
+        "id": 23404653,
+        "start_time": 793.328,
+        "url": "https://faqieh.com/ar/media/903244?t=793.328"
+      },
+      {
+        "content": "إذا أراد الله جل وعلا الإنسان خيرا أوصل إلى قلبه المعلومة التي تؤثر فيه مثل هذا وهذا أمر واضح",
+        "end_time": 824.026,
+        "formatted_timestamp": "13:30",
+        "highlighted_content": null,
+        "id": 23404654,
+        "start_time": 810.822,
+        "url": "https://faqieh.com/ar/media/903244?t=810.822"
+      },
+      {
+        "content": "والناس كل عاقل يعلم انه لا يوجد مصنوع بلا صانع لا يمكن ان نشاهد سياره مثلا نقول هذه صنعت نفسها او انها ليس لها صانع هذا لا يمكن وكذلك هذه المخلوقات",
+        "end_time": 844.496,
+        "formatted_timestamp": "13:44",
+        "highlighted_content": null,
+        "id": 23404655,
+        "start_time": 824.742,
+        "url": "https://faqieh.com/ar/media/903244?t=824.742"
+      },
+      {
+        "content": "السماوات والارض والجبال والشجر وغيرها يجب ان يفكر الانسان في ذلك فالله هو الذي خلقها وحده وخلقها حتى تكون ايه لعباده يعبدوه ويعلموا انه جل وعلا",
+        "end_time": 864.25,
+        "formatted_timestamp": "14:04",
+        "highlighted_content": null,
+        "id": 23404656,
+        "start_time": 844.496,
+        "url": "https://faqieh.com/ar/media/903244?t=844.496"
+      },
+      {
+        "content": "هو الذي سيرجعون إليه ويجزيهم بأعمالهم إن كانوا أهل طاعة أكرمهم غاية الكرامة",
+        "end_time": 877.178,
+        "formatted_timestamp": "14:24",
+        "highlighted_content": null,
+        "id": 23404657,
+        "start_time": 864.55,
+        "url": "https://faqieh.com/ar/media/903244?t=864.55"
+      },
+      {
+        "content": "وإن كانوا لم يمتثلوا أمر الله فهم مع الشياطين في جهنم - أسأل الله العافية",
+        "end_time": 887.034,
+        "formatted_timestamp": "14:37",
+        "highlighted_content": null,
+        "id": 23404658,
+        "start_time": 877.606,
+        "url": "https://faqieh.com/ar/media/903244?t=877.606"
+      },
+      {
+        "content": "ثم قال أم خلقوا السماوات والأرض هذا شيء لا يمكن خلق السماوات والأرض أن يكون إلا أن الجبار المتكبر هو الذي خلقهم فالمعنى أن هذا إلزام لهم بأن يعبدوا الله وحده",
+        "end_time": 907.184,
+        "formatted_timestamp": "14:47",
+        "highlighted_content": null,
+        "id": 23404659,
+        "start_time": 887.43,
+        "url": "https://faqieh.com/ar/media/903244?t=887.43"
+      },
+      {
+        "content": "وهو أمر ظاهر جلي ولكن قال جل وعلا: بل لا يوقنون بل لا يوقنون لا يعلمون ذلك العلم الذي يجعلهم يتحلوا بذلك ثم يمتثلوا الأمر",
+        "end_time": 933.274,
+        "formatted_timestamp": "15:07",
+        "highlighted_content": null,
+        "id": 23404660,
+        "start_time": 907.184,
+        "url": "https://faqieh.com/ar/media/903244?t=907.184"
+      },
+      {
+        "content": "إما للإعراض أو لأن هذه المشاهدات صارت كأنها أمور مألوفة عادة لا يفكر فيها الإنسان",
+        "end_time": 945.978,
+        "formatted_timestamp": "15:33",
+        "highlighted_content": null,
+        "id": 23404661,
+        "start_time": 933.702,
+        "url": "https://faqieh.com/ar/media/903244?t=933.702"
+      },
+      {
+        "content": "وقد امرنا الله جل وعلا بالنظر في السماوات وفي الارض وفي غيرها للفكر نتفكر فيها حتى ننتفع ونرجع الى ربنا جل وعلا ونمتثل امره ليكرمنا والا ربنا جل وعلا غني عن عباده",
+        "end_time": 967.312,
+        "formatted_timestamp": "15:47",
+        "highlighted_content": null,
+        "id": 23404662,
+        "start_time": 947.558,
+        "url": "https://faqieh.com/ar/media/903244?t=947.558"
+      },
+      {
+        "content": "الخلق كلهم اذا اطاعوا فلانفسهم واذا عصوا فلن يضروا الله شيئا ثم ذلك على انفسهم الايه واضحه في ان المخلوقات لله جل وعلا وانه",
+        "end_time": 986.832,
+        "formatted_timestamp": "16:07",
+        "highlighted_content": null,
+        "id": 23404663,
+        "start_time": 967.312,
+        "url": "https://faqieh.com/ar/media/903244?t=967.312"
+      },
+      {
+        "content": "جل وعلا هو الذي يدبر وهو الذي يسخر الأشياء وهو الذي يجب أن يعبد فالأمور الثلاثة في في الآيتين ظاهر",
+        "end_time": 1000.442,
+        "formatted_timestamp": "16:26",
+        "highlighted_content": null,
+        "id": 23404664,
+        "start_time": 986.832,
+        "url": "https://faqieh.com/ar/media/903244?t=986.832"
+      }
+    ],
+    "segments_count": 54,
+    "url": "https://faqieh.com/ar/media/903244"
+  }
+}

@@ -1,0 +1,2303 @@
+# كنز الراغبين (1) - 03 - الفصل العشرين - أ. د. عبد العزيز الخطيب
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/863920/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/863920/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/863920/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 863920,
+    "segments": [
+      {
+        "content": "دار الفقهاء مدى الزمن ترعى علم الأريب الفطن بسم الله الرحمن الرحيم الحمد لله رب العالمين وصلى الله وسلم وبارك على سيدنا محمد وعلى آله وصحبه كما ذكرنا سابقا",
+        "end_time": 29.306,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25271088,
+        "start_time": 0.678,
+        "url": "https://faqieh.com/ar/media/863920?t=0.678"
+      },
+      {
+        "content": "حريص الإمام النووي رحمه الله تعالى على ذكر بعض المصطلحات في المذهب، وبماذا يفتى به؟ كما ذكرنا إذا كان في المسألة قولان",
+        "end_time": 49.85,
+        "formatted_timestamp": "0:30",
+        "highlighted_content": null,
+        "id": 25271089,
+        "start_time": 30.022,
+        "url": "https://faqieh.com/ar/media/863920?t=30.022"
+      },
+      {
+        "content": "صحيح وأصح فالفتوى على الأصح وإذا كان في المسألة قولان أو أكثر من قول والصحيح كذا يقابل الصحيح قول ضعيف ويقابل المشهور قول ضعيف ويقابل مصطلح",
+        "end_time": 69.68,
+        "formatted_timestamp": "0:49",
+        "highlighted_content": null,
+        "id": 25271090,
+        "start_time": 49.926,
+        "url": "https://faqieh.com/ar/media/863920?t=49.926"
+      },
+      {
+        "content": "المذهب قول ضعيف فالفتوى دائما تكون على الصحيح وعلى المذهب وعلى القول المشهور",
+        "end_time": 80.442,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 25271091,
+        "start_time": 69.68,
+        "url": "https://faqieh.com/ar/media/863920?t=69.68"
+      },
+      {
+        "content": "وسيصرح به صرح ببعض المصطلحات التي مرت معنا وصلنا عند قول النووي رحمه الله وحيث اقول الجديد فالقديم خلافه",
+        "end_time": 94.32,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 25271092,
+        "start_time": 81.19,
+        "url": "https://faqieh.com/ar/media/863920?t=81.19"
+      },
+      {
+        "content": "فدائما ينص على الجديد وهو المذهب ولذلك قال الشافعي رضي الله عنه ورحمه لا يحل لأحد أن يفتي",
+        "end_time": 110.682,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 25271093,
+        "start_time": 94.32,
+        "url": "https://faqieh.com/ar/media/863920?t=94.32"
+      },
+      {
+        "content": "لا يحل لاحد ان يفتي بقولي القديم اذا لا لا يجعل لا يحل لاحد ان يفتي بمذهب القديم لانه رجع عن عنه وبدء ب",
+        "end_time": 127.888,
+        "formatted_timestamp": "1:51",
+        "highlighted_content": null,
+        "id": 25271094,
+        "start_time": 111.942,
+        "url": "https://faqieh.com/ar/media/863920?t=111.942"
+      },
+      {
+        "content": "كل المسائل التي تعرض اليها الا في 14 مساله او في 15 مساله او في اوصلها بعضهم الى 17 مساله فيفتى بها على المذهب على المذهب القديم خلافا للجديد",
+        "end_time": 147.6,
+        "formatted_timestamp": "2:07",
+        "highlighted_content": null,
+        "id": 25271095,
+        "start_time": 127.888,
+        "url": "https://faqieh.com/ar/media/863920?t=127.888"
+      },
+      {
+        "content": "يقول الإمام النووي رحمه الله: وحيث أقول الجديد فإذا نص على المسألة وقال النووي في الجديد معناها القديم خلافه.",
+        "end_time": 161.146,
+        "formatted_timestamp": "2:27",
+        "highlighted_content": null,
+        "id": 25271096,
+        "start_time": 147.6,
+        "url": "https://faqieh.com/ar/media/863920?t=147.6"
+      },
+      {
+        "content": "ويصرح في كثير من الأحيان ستمر معنا يصرح بقوله وفي الجديد كذا والجديد كذا.",
+        "end_time": 171.61,
+        "formatted_timestamp": "2:41",
+        "highlighted_content": null,
+        "id": 25271097,
+        "start_time": 161.414,
+        "url": "https://faqieh.com/ar/media/863920?t=161.414"
+      },
+      {
+        "content": "أو في قول قديم فالجديد خلافه إذا إن إذا قال الجديد وحيث أقول الجديد فالقديم خلافه والجديد هو الذي هو المعتمد الذي يفتى به.",
+        "end_time": 190.496,
+        "formatted_timestamp": "2:52",
+        "highlighted_content": null,
+        "id": 25271098,
+        "start_time": 172.582,
+        "url": "https://faqieh.com/ar/media/863920?t=172.582"
+      },
+      {
+        "content": "أو إذا قال النووي رحمه الله، لأن هو هو أصل الكتاب، أصل الكتاب المنهاج، إذا قال: أو في قول قديم فالجديد خلافه،",
+        "end_time": 205.616,
+        "formatted_timestamp": "3:10",
+        "highlighted_content": null,
+        "id": 25271099,
+        "start_time": 190.496,
+        "url": "https://faqieh.com/ar/media/863920?t=190.496"
+      },
+      {
+        "content": "كلمه او قول جديد ماذا ماذا ما ذكرت عند النووي دائما والجديد خلاف والجديد والجديد والجديد في لكن كلمه ربما ظن انها وردت فاورد المساله او سيذكرها ذكرها والقديم ما والقديم ما قاله",
+        "end_time": 225.296,
+        "formatted_timestamp": "3:25",
+        "highlighted_content": null,
+        "id": 25271100,
+        "start_time": 205.616,
+        "url": "https://faqieh.com/ar/media/863920?t=205.616"
+      },
+      {
+        "content": "الشافعي رضي الله عنه بالعراق والجديد ما قاله بمصر والعمل عليه الا فيما والعمل عليه الا فيما",
+        "end_time": 240.378,
+        "formatted_timestamp": "3:45",
+        "highlighted_content": null,
+        "id": 25271101,
+        "start_time": 225.296,
+        "url": "https://faqieh.com/ar/media/863920?t=225.296"
+      },
+      {
+        "content": "ينبه عليه كامتداد وقت المغرب إلى مغيب الشفق الأحمر في القديم كما سيأتي",
+        "end_time": 250.906,
+        "formatted_timestamp": "4:01",
+        "highlighted_content": null,
+        "id": 25271102,
+        "start_time": 241.574,
+        "url": "https://faqieh.com/ar/media/863920?t=241.574"
+      },
+      {
+        "content": "عندنا وقت العشاء وقت العشاء يمتد من غروب الشمس وهذا متفق عليه من غروب آخر جزء من قرص الشمس.",
+        "end_time": 263.866,
+        "formatted_timestamp": "4:10",
+        "highlighted_content": null,
+        "id": 25271103,
+        "start_time": 250.918,
+        "url": "https://faqieh.com/ar/media/863920?t=250.918"
+      },
+      {
+        "content": "آخر جزء من قرص الشمس إذا غاب دخل وقت المغرب ويمتد إلى متى يمتد هذه هناك قول قديم وهناك قول جديد",
+        "end_time": 282.874,
+        "formatted_timestamp": "4:24",
+        "highlighted_content": null,
+        "id": 25271104,
+        "start_time": 264.678,
+        "url": "https://faqieh.com/ar/media/863920?t=264.678"
+      },
+      {
+        "content": "القول الجديد القول الجديد أنه يمتد إلى زمن يمتد الى زمن يمكن للشخص ان يتطهر للصلاه يمكن للشخص ان يتطهر للصلاه ويصلي المغرب وسنته ثم يدخل وقت العشاء هذا الزمن",
+        "end_time": 311.568,
+        "formatted_timestamp": "4:43",
+        "highlighted_content": null,
+        "id": 25271105,
+        "start_time": 283.014,
+        "url": "https://faqieh.com/ar/media/863920?t=283.014"
+      },
+      {
+        "content": "مقدر بما مقدر ب مقدر ب ب بهذا الضابط مقدار التطهر ومقدار الصلاه صلاه المغرب هذا هذا هو القول الجديد لكن القول القديم اضبط",
+        "end_time": 331.546,
+        "formatted_timestamp": "5:11",
+        "highlighted_content": null,
+        "id": 25271106,
+        "start_time": 311.568,
+        "url": "https://faqieh.com/ar/media/863920?t=311.568"
+      },
+      {
+        "content": "ولذلك قال والجديد والقديم بأنه يمتد من من غياب قرص الشمس إلى مغيب الشفق الأحمر هذا هو القول القديم وهو المعتمد",
+        "end_time": 351.76,
+        "formatted_timestamp": "5:32",
+        "highlighted_content": null,
+        "id": 25271107,
+        "start_time": 332.294,
+        "url": "https://faqieh.com/ar/media/863920?t=332.294"
+      },
+      {
+        "content": "صارت واضحه المساله وهو المعتمد والمفتي به وحيث اقول وقيل كذا فهو وجه ضعيف نعم اقرا",
+        "end_time": 365.84,
+        "formatted_timestamp": "5:51",
+        "highlighted_content": null,
+        "id": 25271108,
+        "start_time": 351.76,
+        "url": "https://faqieh.com/ar/media/863920?t=351.76"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم وحيث أقول وقيل كذا فهو وجه ضعيف",
+        "end_time": 372.192,
+        "formatted_timestamp": "6:05",
+        "highlighted_content": null,
+        "id": 25271109,
+        "start_time": 365.84,
+        "url": "https://faqieh.com/ar/media/863920?t=365.84"
+      },
+      {
+        "content": "والصحيح أو الأصح خلافه، وحيث أقول: وفي قول كذا فالراجح خلافه، ويتبين قوة الخلاف وضعفه من مدركه.",
+        "end_time": 390.266,
+        "formatted_timestamp": "6:12",
+        "highlighted_content": null,
+        "id": 25271110,
+        "start_time": 372.192,
+        "url": "https://faqieh.com/ar/media/863920?t=372.192"
+      },
+      {
+        "content": "فإذا قال الصحيح وفي الصحيح قال وفي الصحيح معناه معنى ذلك انه يقابله قول ضعيف وانما نتعلمه لنعرف دليله ونستفيد من من قراءه الدليل ونستفيد من كيفيه الاستدلال بهذا الدليل ونوازن ونقارن",
+        "end_time": 414.896,
+        "formatted_timestamp": "6:30",
+        "highlighted_content": null,
+        "id": 25271111,
+        "start_time": 390.694,
+        "url": "https://faqieh.com/ar/media/863920?t=390.694"
+      },
+      {
+        "content": "بين الدليل القوي وبين الدليل الاقل وبين الدليل الاقل وكيف وكيف وازن وكيفيه الموازنه",
+        "end_time": 430.458,
+        "formatted_timestamp": "6:54",
+        "highlighted_content": null,
+        "id": 25271112,
+        "start_time": 414.896,
+        "url": "https://faqieh.com/ar/media/863920?t=414.896"
+      },
+      {
+        "content": "بين الدليلين وكيف رجحنا هذا الدليل وملنا اليه وقلنا انه الصحيح والقول الاخر قلنا انه ضعيف لا يعتمد عليه ولا يفتى به فانما ندرسه لنستفيد منه والا فكما ذكر اولا",
+        "end_time": 450.72,
+        "formatted_timestamp": "7:10",
+        "highlighted_content": null,
+        "id": 25271113,
+        "start_time": 430.95,
+        "url": "https://faqieh.com/ar/media/863920?t=430.95"
+      },
+      {
+        "content": "فالقول على الجديد والعمل على الجديد أيضا، المعتمد في القول والعمل على الجديد والمفتا به،",
+        "end_time": 465.136,
+        "formatted_timestamp": "7:30",
+        "highlighted_content": null,
+        "id": 25271114,
+        "start_time": 450.72,
+        "url": "https://faqieh.com/ar/media/863920?t=450.72"
+      },
+      {
+        "content": "ومنها مسائل نفيسة أضمها إليه أي إلى المختصر في مظانها ينبغي ألا يخلى الكتاب أي المختصر وما يضم إليه منها",
+        "end_time": 481.946,
+        "formatted_timestamp": "7:45",
+        "highlighted_content": null,
+        "id": 25271115,
+        "start_time": 465.136,
+        "url": "https://faqieh.com/ar/media/863920?t=465.136"
+      },
+      {
+        "content": "وما يضم إليه منها صرح بوصفها الشامل له ما تقدم وزاد عليه",
+        "end_time": 490.362,
+        "formatted_timestamp": "8:02",
+        "highlighted_content": null,
+        "id": 25271116,
+        "start_time": 482.598,
+        "url": "https://faqieh.com/ar/media/863920?t=482.598"
+      },
+      {
+        "content": "إظهارا للعذر في زيادتها فإنها عارية عن التنكيت بخلاف ما قبلها. طيب إذا يعني يصرح يصرح الإمام النووي رحمه الله بأن بأن بأنه عندما اختصر المحرر حافظ",
+        "end_time": 510.192,
+        "formatted_timestamp": "8:10",
+        "highlighted_content": null,
+        "id": 25271117,
+        "start_time": 490.438,
+        "url": "https://faqieh.com/ar/media/863920?t=490.438"
+      },
+      {
+        "content": "اختصر المحرر بما يفي ما ما ما حذف منه وانما حذف بعض الكلمات وزاد بعض العبارات ايضا من عنده",
+        "end_time": 522.138,
+        "formatted_timestamp": "8:30",
+        "highlighted_content": null,
+        "id": 25271118,
+        "start_time": 510.192,
+        "url": "https://faqieh.com/ar/media/863920?t=510.192"
+      },
+      {
+        "content": "لكن كيف نميز حفاظا على كامانه في العلم هذا كلام محرر ميز اضاف ميز الاضافه اضافاته التي اضافها بقوله قلت",
+        "end_time": 539.866,
+        "formatted_timestamp": "8:42",
+        "highlighted_content": null,
+        "id": 25271119,
+        "start_time": 522.47,
+        "url": "https://faqieh.com/ar/media/863920?t=522.47"
+      },
+      {
+        "content": "أو أقول كذا، وقد وصلت هذه وصلت هذه التعقيبات للإمام النووي كما ذكرنا بحدود خمسة وخمسين مسألة",
+        "end_time": 558.33,
+        "formatted_timestamp": "9:01",
+        "highlighted_content": null,
+        "id": 25271120,
+        "start_time": 541.798,
+        "url": "https://faqieh.com/ar/media/863920?t=541.798"
+      },
+      {
+        "content": "عقب فيها علي الرافعي ما بين تصحيح واضافه ولا ينبغي ان يخلو ان",
+        "end_time": 570.752,
+        "formatted_timestamp": "9:18",
+        "highlighted_content": null,
+        "id": 25271121,
+        "start_time": 558.726,
+        "url": "https://faqieh.com/ar/media/863920?t=558.726"
+      },
+      {
+        "content": "يخلى الكتاب منها ليه؟ لان لان قول الرافعي فيها بخلاف بخلاف المعتمد في المذهب فلا بد من ان يستدرك على على على الرافعي ولذلك وضع قال لا ينبغي ان يخلى منها هذه نقطه النقطه",
+        "end_time": 590.384,
+        "formatted_timestamp": "9:30",
+        "highlighted_content": null,
+        "id": 25271122,
+        "start_time": 570.752,
+        "url": "https://faqieh.com/ar/media/863920?t=570.752"
+      },
+      {
+        "content": "ثانيه هذه المسائل لم يذكرها اصلا لم يذكرها الرافعي في في المحرر اصلا فاضافها من عنده لانها لابد من اضافتها لضرورتها اضافها من عنده لضرورتها فالتعقيبات تشتمل على",
+        "end_time": 609.904,
+        "formatted_timestamp": "9:50",
+        "highlighted_content": null,
+        "id": 25271123,
+        "start_time": 590.384,
+        "url": "https://faqieh.com/ar/media/863920?t=590.384"
+      },
+      {
+        "content": "على تص على الاستدراك على الرافعي تستبد تشتمل على الاستدراك على الرافعي فيما ذكر بالتصحيح وفيما لم يذكر ايضا",
+        "end_time": 629.658,
+        "formatted_timestamp": "10:09",
+        "highlighted_content": null,
+        "id": 25271124,
+        "start_time": 609.904,
+        "url": "https://faqieh.com/ar/media/863920?t=609.904"
+      },
+      {
+        "content": "منها صرح بوصفها الشامل له ما تقدم وزاد عليه إظهارا للعذر في زيادتها هناك ألفاظ زادها",
+        "end_time": 640.666,
+        "formatted_timestamp": "10:30",
+        "highlighted_content": null,
+        "id": 25271125,
+        "start_time": 630.246,
+        "url": "https://faqieh.com/ar/media/863920?t=630.246"
+      },
+      {
+        "content": "سياتي بعض بعض الامثله عليها كل كل كلفظه كل لفظه زادها في موضعها ينبه عليها والشارح الامام جلال الدين المحلي ذكر بعض الامثله على ذلك فزاد مثلا",
+        "end_time": 661.872,
+        "formatted_timestamp": "10:42",
+        "highlighted_content": null,
+        "id": 25271126,
+        "start_time": 642.118,
+        "url": "https://faqieh.com/ar/media/863920?t=642.118"
+      },
+      {
+        "content": "مثلا زاد من زياده لفظ ونحوها كزياده كثير ماء كثير",
+        "end_time": 671.92,
+        "formatted_timestamp": "11:01",
+        "highlighted_content": null,
+        "id": 25271127,
+        "start_time": 661.872,
+        "url": "https://faqieh.com/ar/media/863920?t=661.872"
+      },
+      {
+        "content": "في عضو ظاهر ذات كلمة ظاهر ونحو ذلك ليتضح المعنى كإيضاح نعم اقرأ",
+        "end_time": 681.914,
+        "formatted_timestamp": "11:11",
+        "highlighted_content": null,
+        "id": 25271128,
+        "start_time": 671.92,
+        "url": "https://faqieh.com/ar/media/863920?t=671.92"
+      },
+      {
+        "content": "وأقول في أولها: \"قلت، وفي آخرها: والله أعلم\" لتتميز عن مسائل المحرر، وقد قال مثل ذلك في استدراك التصحيح عليه.",
+        "end_time": 697.882,
+        "formatted_timestamp": "11:22",
+        "highlighted_content": null,
+        "id": 25271129,
+        "start_time": 682.278,
+        "url": "https://faqieh.com/ar/media/863920?t=682.278"
+      },
+      {
+        "content": "وَقَدْ زَادَ عَلَيْهِ مِنْ غَيْرِ تَمْيِيزٍ كَقَوْلِهِ فِي فَصْدِ الْخَلاَءِ وَلَا يَتَكَلَّمُ",
+        "end_time": 706.746,
+        "formatted_timestamp": "11:38",
+        "highlighted_content": null,
+        "id": 25271130,
+        "start_time": 698.086,
+        "url": "https://faqieh.com/ar/media/863920?t=698.086"
+      },
+      {
+        "content": "وما وجدته أيها الناظر في هذا المختصر من زيادة لفظة ونحوها على ما في المحرر فاعتمدها فلابد منها",
+        "end_time": 720.848,
+        "formatted_timestamp": "11:46",
+        "highlighted_content": null,
+        "id": 25271131,
+        "start_time": 706.886,
+        "url": "https://faqieh.com/ar/media/863920?t=706.886"
+      },
+      {
+        "content": "كزيادة كثير وفي عضو ظاهر في قوله في التيمم إلا أن يكون بجرحه دم كثير أو الشين الفاحش في عضو ظاهر. تمام هذا هو الذي يريد يقول التعقيبات التي استدركتها على النو على الرافعي ميزتها ليتبين ليظهر كلامي من",
+        "end_time": 747.44,
+        "formatted_timestamp": "12:00",
+        "highlighted_content": null,
+        "id": 25271132,
+        "start_time": 720.848,
+        "url": "https://faqieh.com/ar/media/863920?t=720.848"
+      },
+      {
+        "content": "كلام الرافعي أمانة فما أزيد فما زدته أقول فيه قلت",
+        "end_time": 757.178,
+        "formatted_timestamp": "12:27",
+        "highlighted_content": null,
+        "id": 25271133,
+        "start_time": 747.44,
+        "url": "https://faqieh.com/ar/media/863920?t=747.44"
+      },
+      {
+        "content": "وفي اخر المساله اقول والله اعلم فتتميز تتميز هذه الاستدراكات على على الرافعي كزياده كثير في سياتي معنا كل كل في بابه وكذا ما وجدت",
+        "end_time": 776.976,
+        "formatted_timestamp": "12:37",
+        "highlighted_content": null,
+        "id": 25271134,
+        "start_time": 757.222,
+        "url": "https://faqieh.com/ar/media/863920?t=757.222"
+      },
+      {
+        "content": "من الأذكار مخالفا لما في المحرر وغيره من كتب الفقه فاعتمده فإني حققته من كتب الحديث المعتمدة",
+        "end_time": 788.666,
+        "formatted_timestamp": "12:56",
+        "highlighted_content": null,
+        "id": 25271135,
+        "start_time": 776.976,
+        "url": "https://faqieh.com/ar/media/863920?t=776.976"
+      },
+      {
+        "content": "في نقله لاعتناء اهله بلفظه بخلاف الفقهاء فانما يعتنون غالبا بمعناه. الامام النووي محدث",
+        "end_time": 807.45,
+        "formatted_timestamp": "13:08",
+        "highlighted_content": null,
+        "id": 25271136,
+        "start_time": 788.806,
+        "url": "https://faqieh.com/ar/media/863920?t=788.806"
+      },
+      {
+        "content": "كما أنه فقيه، وكل الفقهاء من أهل الحديث، لكن بعضهم يعني يبرع في في علم الحديث،",
+        "end_time": 820.176,
+        "formatted_timestamp": "13:29",
+        "highlighted_content": null,
+        "id": 25271137,
+        "start_time": 809.126,
+        "url": "https://faqieh.com/ar/media/863920?t=809.126"
+      },
+      {
+        "content": "ومن ناحية اكثر من غيره ومن ناحيه ثانيه البعض الاخر يحرص على الاتيان بلفظ النبي صلى الله عليه وسلم الوارد في الحديث وهذا هو الافضل",
+        "end_time": 836.442,
+        "formatted_timestamp": "13:40",
+        "highlighted_content": null,
+        "id": 25271138,
+        "start_time": 820.176,
+        "url": "https://faqieh.com/ar/media/863920?t=820.176"
+      },
+      {
+        "content": "بطبيعة الحال البعض الآخر قد يعني يتساهل في هذا هذا الموضوع ويأتي بالمعنى النووي يميز ذلك",
+        "end_time": 851.834,
+        "formatted_timestamp": "13:57",
+        "highlighted_content": null,
+        "id": 25271139,
+        "start_time": 837.286,
+        "url": "https://faqieh.com/ar/media/863920?t=837.286"
+      },
+      {
+        "content": "حريصه علي الزيادات ب ب ب بالتمييز قا ال الكلمه اللي فيها",
+        "end_time": 861.04,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 25271140,
+        "start_time": 852.006,
+        "url": "https://faqieh.com/ar/media/863920?t=852.006"
+      },
+      {
+        "content": "مخالفه لنص الحديث يستخرجه من مصادره من الصحيحين من السنن الاربعه من المسند الى اخره ياخذ الحديث من مصدره ويثبته ولو خالف الرافعي حرصا على على",
+        "end_time": 880.688,
+        "formatted_timestamp": "14:21",
+        "highlighted_content": null,
+        "id": 25271141,
+        "start_time": 861.04,
+        "url": "https://faqieh.com/ar/media/863920?t=861.04"
+      },
+      {
+        "content": "لفظ الحديث وللحديث عدا عن المساله الفقهيه لقول النبي صلى الله عليه وسلم نور نور يسطع عدا عن موضوع دعنا من موضوع الموضوع الفقهي",
+        "end_time": 898.752,
+        "formatted_timestamp": "14:40",
+        "highlighted_content": null,
+        "id": 25271142,
+        "start_time": 880.688,
+        "url": "https://faqieh.com/ar/media/863920?t=880.688"
+      },
+      {
+        "content": "لكن لفظ النبي صلى الله عليه وسلم له أثر. له أثر في نفس السامع.",
+        "end_time": 908.922,
+        "formatted_timestamp": "14:58",
+        "highlighted_content": null,
+        "id": 25271143,
+        "start_time": 898.752,
+        "url": "https://faqieh.com/ar/media/863920?t=898.752"
+      },
+      {
+        "content": "كلما عمر القلب بالايمان كلما انفتح قلبه لهذا الكلام لكلام النبوه فكلام النبوه نور يسطع في قلب المؤمن بخلاف المنافق واذا دخلوا",
+        "end_time": 931.056,
+        "formatted_timestamp": "15:11",
+        "highlighted_content": null,
+        "id": 25271144,
+        "start_time": 911.718,
+        "url": "https://faqieh.com/ar/media/863920?t=911.718"
+      },
+      {
+        "content": "وقد دخلوا بالكفر وهم قد خرجوا به والله اعلم بما كانوا يكتبون، المنافق لا يتاثر يراه كلاما عاديا، لكن القلب اذا عمر بالايمان يتاثر بلفظ النبوه اكثر بنفس اللفظ ومن هذا من هذا المنطلق حرص الامام",
+        "end_time": 950.8,
+        "formatted_timestamp": "15:31",
+        "highlighted_content": null,
+        "id": 25271145,
+        "start_time": 931.056,
+        "url": "https://faqieh.com/ar/media/863920?t=931.056"
+      },
+      {
+        "content": "الامام النووي رحمه الله على ان ياتي بألفاظ الحديث من مصادرها كما ذكر فجاء بها من مصادره قال وكذا ما وجدته من الاذكار مخالفا لما في المحرر",
+        "end_time": 967.322,
+        "formatted_timestamp": "15:50",
+        "highlighted_content": null,
+        "id": 25271146,
+        "start_time": 950.8,
+        "url": "https://faqieh.com/ar/media/863920?t=950.8"
+      },
+      {
+        "content": "يعني كمثال على ذلك، في الأذكار يذكر الرافعي بعد بعد متابعة المؤذن فيما يقول",
+        "end_time": 986.234,
+        "formatted_timestamp": "16:07",
+        "highlighted_content": null,
+        "id": 25271147,
+        "start_time": 967.526,
+        "url": "https://faqieh.com/ar/media/863920?t=967.526"
+      },
+      {
+        "content": "يقول المتابع للاذان بعد الانتهاء اللهم صل على محمد وعلى اله وصحبه. اللهم صل على سيدنا محمد وعلى اله وصحبه. اللهم رب هذه الدعوه التامه والصلاه القائمه آت محمد",
+        "end_time": 1006.768,
+        "formatted_timestamp": "16:27",
+        "highlighted_content": null,
+        "id": 25271148,
+        "start_time": 987.014,
+        "url": "https://faqieh.com/ar/media/863920?t=987.014"
+      },
+      {
+        "content": "مدا الوسيله والفضيله والدرجه العاليه الرفيعه ففي هذا الحديث زياده من الرافعي الامام لو تعقبه ما بزياده",
+        "end_time": 1025.648,
+        "formatted_timestamp": "16:46",
+        "highlighted_content": null,
+        "id": 25271149,
+        "start_time": 1006.768,
+        "url": "https://faqieh.com/ar/media/863920?t=1006.768"
+      },
+      {
+        "content": "وان كان الدرجه الدرجه العاليه الرفيعه معروفه للنبي صلى الله عليه وسلم ولذلك كثير من الفقهاء غير النووي قد لا يحرص على يعني لا يهتم كثيرا في الرجوع",
+        "end_time": 1043.36,
+        "formatted_timestamp": "17:05",
+        "highlighted_content": null,
+        "id": 25271150,
+        "start_time": 1025.648,
+        "url": "https://faqieh.com/ar/media/863920?t=1025.648"
+      },
+      {
+        "content": "في الرجوع في الفاظ الحديث الى مصدره وقد حدث هذا مع كثير من الفقهاء وصاروا يتناقلون يتناقلون في هذا الحديث الحديث يذكرون الحديث وينقلون كلام الرافعي مدرجا في الحديث",
+        "end_time": 1063.168,
+        "formatted_timestamp": "17:23",
+        "highlighted_content": null,
+        "id": 25271151,
+        "start_time": 1043.36,
+        "url": "https://faqieh.com/ar/media/863920?t=1043.36"
+      },
+      {
+        "content": "والدرجة العالية الرافع الرفيعة مع انها غير مذكورة في في اصل الحديث. فانه حرص على ان يرجع في كل حديث الى اصله من الصحيحين او كتب السنن او ما الى ذلك ويدقق في هذه الاحاديث التي ذكرت",
+        "end_time": 1082.8,
+        "formatted_timestamp": "17:43",
+        "highlighted_content": null,
+        "id": 25271152,
+        "start_time": 1063.168,
+        "url": "https://faqieh.com/ar/media/863920?t=1063.168"
+      },
+      {
+        "content": "ذكرها صاحب المحرر او غيره ومن هنا قال فاني حققته من كتب الحديث المعتمده فايش فاعتمده ولا تتركه",
+        "end_time": 1099.2,
+        "formatted_timestamp": "18:02",
+        "highlighted_content": null,
+        "id": 25271153,
+        "start_time": 1082.8,
+        "url": "https://faqieh.com/ar/media/863920?t=1082.8"
+      },
+      {
+        "content": "طالما انني اعتمدت من كتب الحديث فاعتمدها اذا انا نقلته من من الكتب المعتمده في الحديث كالصحيحين والسنن وغيرها فاعتمده وقد وقد خلافا لما ذهب اليه بعض الفقهاء بعض الفقهاء يتساءلون",
+        "end_time": 1118.928,
+        "formatted_timestamp": "18:19",
+        "highlighted_content": null,
+        "id": 25271154,
+        "start_time": 1099.2,
+        "url": "https://faqieh.com/ar/media/863920?t=1099.2"
+      },
+      {
+        "content": "المعني هو هو طالما المعني صحيح ويجوز روايه الحديث بالمعني اذا قد يتساهل ويتكاسل عن الرجوع الي نص الحديث",
+        "end_time": 1131.264,
+        "formatted_timestamp": "18:38",
+        "highlighted_content": null,
+        "id": 25271155,
+        "start_time": 1118.928,
+        "url": "https://faqieh.com/ar/media/863920?t=1118.928"
+      },
+      {
+        "content": "في مصدره من الصحيحين وغيرهما لكننا قال لا انا ارجع الى الحديث واتاكد منه بلفظه لتتلقى يا طالب العلم",
+        "end_time": 1145.914,
+        "formatted_timestamp": "18:51",
+        "highlighted_content": null,
+        "id": 25271156,
+        "start_time": 1131.264,
+        "url": "https://faqieh.com/ar/media/863920?t=1131.264"
+      },
+      {
+        "content": "لفظ الحديث ونور لفظ الحديث من النبي عليه الصلاه والسلام. وقد أقدم ثم ينتهي من هذا ويقول وقد أقدم بعض مسائل الفصل الفصل لمناسبة أو اختصار.",
+        "end_time": 1166.688,
+        "formatted_timestamp": "19:06",
+        "highlighted_content": null,
+        "id": 25271157,
+        "start_time": 1146.854,
+        "url": "https://faqieh.com/ar/media/863920?t=1146.854"
+      },
+      {
+        "content": "وربما قدمت فصلا للمناسبه قد يقدم بعض المسائل التي ذكرها الرافعي على بعض يقدم ويؤخر لوجود التناسب في سياق الكلام في سياق المسائل بل احيانا قد يقدم",
+        "end_time": 1186.522,
+        "formatted_timestamp": "19:26",
+        "highlighted_content": null,
+        "id": 25271158,
+        "start_time": 1166.688,
+        "url": "https://faqieh.com/ar/media/863920?t=1166.688"
+      },
+      {
+        "content": "ربما يقدم فصلا كاملا على فصل آخر ذكره. الإمام النووي الإمام الرافعي مثلا ذكر كتقديم فصل التخيير في جزاء الصيد",
+        "end_time": 1202.01,
+        "formatted_timestamp": "19:46",
+        "highlighted_content": null,
+        "id": 25271159,
+        "start_time": 1186.822,
+        "url": "https://faqieh.com/ar/media/863920?t=1186.822"
+      },
+      {
+        "content": "التخيير في جزاء الصيد المعروف فجزاء مثل ما قتل من النعم يحكم به ذوو عدل منكم الي اخره فقد قدم قدم هذا الفصل كتقديم فصل التخيير في جزاء الصيد",
+        "end_time": 1223.024,
+        "formatted_timestamp": "20:03",
+        "highlighted_content": null,
+        "id": 25271160,
+        "start_time": 1203.27,
+        "url": "https://faqieh.com/ar/media/863920?t=1203.27"
+      },
+      {
+        "content": "على فصل الفوات والإحصار الإمام النووي ماذا صنع قال فصل الفوات والإحصار بالأخير",
+        "end_time": 1238.778,
+        "formatted_timestamp": "20:23",
+        "highlighted_content": null,
+        "id": 25271161,
+        "start_time": 1223.024,
+        "url": "https://faqieh.com/ar/media/863920?t=1223.024"
+      },
+      {
+        "content": "ف بينما النووي قدم قدمت فصلا كتقديم فصل التخيير في جزاء الصيد على فصل الفوات والإحصار الفوات والإحصار بنهاية الحج",
+        "end_time": 1259.482,
+        "formatted_timestamp": "20:40",
+        "highlighted_content": null,
+        "id": 25271162,
+        "start_time": 1240.934,
+        "url": "https://faqieh.com/ar/media/863920?t=1240.934"
+      },
+      {
+        "content": "فالاصل ان فات من فات طالما انه طالما اننا نتكلم عن الحج فمساله مساله فصل الفوات والاحصاء متى تكون بعد الانتهاء من احد من فاته الحج ولهذه المناسبه",
+        "end_time": 1279.824,
+        "formatted_timestamp": "21:00",
+        "highlighted_content": null,
+        "id": 25271163,
+        "start_time": 1260.07,
+        "url": "https://faqieh.com/ar/media/863920?t=1260.07"
+      },
+      {
+        "content": "قدم الحديث عن الحديث في في جزاء الصيد قدم الفصل كاملا الفصل كاملا قدمه على المحرم وجعل المساله الفواتي والاحصار بالاخير لايجاد التناسب بين المسائل وبين",
+        "end_time": 1303.728,
+        "formatted_timestamp": "21:19",
+        "highlighted_content": null,
+        "id": 25271164,
+        "start_time": 1279.824,
+        "url": "https://faqieh.com/ar/media/863920?t=1279.824"
+      },
+      {
+        "content": "الفصول ايضا حتى نعم وارجو وارجو ان تم هذا المختصر وقد تم ولله الحمد ان يكون في معنى الشرح للمحرر فاني لا احذف اي اسقط منه شيئا من الاحكام اصلا ولا من الخلاف",
+        "end_time": 1323.408,
+        "formatted_timestamp": "21:43",
+        "highlighted_content": null,
+        "id": 25271165,
+        "start_time": 1303.728,
+        "url": "https://faqieh.com/ar/media/863920?t=1303.728"
+      },
+      {
+        "content": "او كان واهيا اي ضعيفا جدا مجازا عن الساقط مع ما مع ما اي اتي بجميع ما اشتمل عليه مصحوبا بما اشرت اليه من النفائس المتقدمه. تمام.",
+        "end_time": 1342.752,
+        "formatted_timestamp": "22:03",
+        "highlighted_content": null,
+        "id": 25271166,
+        "start_time": 1323.408,
+        "url": "https://faqieh.com/ar/media/863920?t=1323.408"
+      },
+      {
+        "content": "ارجو ان يكون ارجو ان تم هذا المختصر وقد تم ولله الحمد كما ذكر تم كما ذكر وقد تم",
+        "end_time": 1355.098,
+        "formatted_timestamp": "22:22",
+        "highlighted_content": null,
+        "id": 25271167,
+        "start_time": 1342.752,
+        "url": "https://faqieh.com/ar/media/863920?t=1342.752"
+      },
+      {
+        "content": "أرجو أن أكون أرجو أن إن تم هذا المختصر وقد تم ولله الحمد كلام المحلي تم فاكتمل هذا الاختصار هذا ال ال يعني المقصود",
+        "end_time": 1373.498,
+        "formatted_timestamp": "22:35",
+        "highlighted_content": null,
+        "id": 25271168,
+        "start_time": 1355.91,
+        "url": "https://faqieh.com/ar/media/863920?t=1355.91"
+      },
+      {
+        "content": "ارجو ان تم هذا المختصر ان يكون في معنى الشرح، الشرح لكلمات الرا مو شرح موسع ما ما ما شرح كلمات المنهاج لو عددت كلمات المنهاج وعددت كلمات المحرر قريبه من بعضها لكن ب و",
+        "end_time": 1393.712,
+        "formatted_timestamp": "22:53",
+        "highlighted_content": null,
+        "id": 25271169,
+        "start_time": 1373.958,
+        "url": "https://faqieh.com/ar/media/863920?t=1373.958"
+      },
+      {
+        "content": "ليكون بمعنى الشرح يعني شرح للكلمات كلمه يبين كلمه تبين كلمه جمله مختصره كلمات كلمتين ثلاث كلمات تبين كلمه فالمقصود بالشرح ان يكون في معنى الشرح للمحرر بمعنى الشرح للكلمات",
+        "end_time": 1413.28,
+        "formatted_timestamp": "23:13",
+        "highlighted_content": null,
+        "id": 25271170,
+        "start_time": 1393.712,
+        "url": "https://faqieh.com/ar/media/863920?t=1393.712"
+      },
+      {
+        "content": "مو بمعنى الشرح الموسع، ما شرحته. ما شرح المحرم اصلا. فاني لا احذف اي اسقط لا اسقط منه شيئا من الخلاف ولو كان واهيا.",
+        "end_time": 1433.12,
+        "formatted_timestamp": "23:33",
+        "highlighted_content": null,
+        "id": 25271171,
+        "start_time": 1413.28,
+        "url": "https://faqieh.com/ar/media/863920?t=1413.28"
+      },
+      {
+        "content": "ولذلك حتى المساله اذا كان فيها خلاف وذكرها صاحب المحرر النووي يصحح ولا ولا يسقط هذه المساله ما اسقط المسائل حتى وقيل كذا وقيل كذا جاء به على على حاله",
+        "end_time": 1453.018,
+        "formatted_timestamp": "23:53",
+        "highlighted_content": null,
+        "id": 25271172,
+        "start_time": 1433.12,
+        "url": "https://faqieh.com/ar/media/863920?t=1433.12"
+      },
+      {
+        "content": "فيقول يقول النووي بعد ان ذكر عباره الرافعي يقول قلت الصحيح كذا قلت المذهب كذا ويترك عباره الرافعي على حالها الا في بعض الكلمات التي تحتاج الى زياده كلمه مثل مثل",
+        "end_time": 1474.064,
+        "formatted_timestamp": "24:14",
+        "highlighted_content": null,
+        "id": 25271173,
+        "start_time": 1454.31,
+        "url": "https://faqieh.com/ar/media/863920?t=1454.31"
+      },
+      {
+        "content": "مثلا دم كثير كما مر معنا دم كثير او مثلا نجاسه جامده نجاسه جامده",
+        "end_time": 1485.568,
+        "formatted_timestamp": "24:34",
+        "highlighted_content": null,
+        "id": 25271174,
+        "start_time": 1474.064,
+        "url": "https://faqieh.com/ar/media/863920?t=1474.064"
+      },
+      {
+        "content": "كما مر فيضيف كلمه هذه هذه الكلمه هذه الزياده بمثابه الشرح هذه زياده هذه زياده هذه الكلمات هي بمثابه الشرح شرح كلمات وليس شرحا للمعنى والتوسع فيه",
+        "end_time": 1504.864,
+        "formatted_timestamp": "24:45",
+        "highlighted_content": null,
+        "id": 25271175,
+        "start_time": 1485.568,
+        "url": "https://faqieh.com/ar/media/863920?t=1485.568"
+      },
+      {
+        "content": "وقد شرعت مع الشروع في هذا المختصر في جمع جزء لطيف على صوره الشرح لدقائق هذا المختصر من حيث الاختصار ومقصودي به التنبيه على الحكمه في العدول عن عبادات",
+        "end_time": 1525.488,
+        "formatted_timestamp": "25:04",
+        "highlighted_content": null,
+        "id": 25271176,
+        "start_time": 1504.864,
+        "url": "https://faqieh.com/ar/media/863920?t=1504.864"
+      },
+      {
+        "content": "اداره المحرر وفي الحاق قيد او حرف في الكلام أو شرط للمسألة ونحو ذلك مما بينه طيب الآن أو شرط للمسألة أو نحو ذلك فيزيد كلمة ويشترط كذا أو يزيد حرف ما المقصود بالحرف يعني من أو إلى لا ما قد تطلق",
+        "end_time": 1550.928,
+        "formatted_timestamp": "25:25",
+        "highlighted_content": null,
+        "id": 25271177,
+        "start_time": 1525.488,
+        "url": "https://faqieh.com/ar/media/863920?t=1525.488"
+      },
+      {
+        "content": "أو كلمة الحرث على الكلمة من باب من باب إطلاق الجزء على الكل ألا يقول عز وجل جعلوا أصابعهم في آذانهم",
+        "end_time": 1568.538,
+        "formatted_timestamp": "25:50",
+        "highlighted_content": null,
+        "id": 25271178,
+        "start_time": 1550.928,
+        "url": "https://faqieh.com/ar/media/863920?t=1550.928"
+      },
+      {
+        "content": "الأصبع ما كل تدخل لما لما أعرض قوم نوح عن عن عن نبيهم وجعلوا أصابعهم في آذانهم",
+        "end_time": 1581.498,
+        "formatted_timestamp": "26:08",
+        "highlighted_content": null,
+        "id": 25271179,
+        "start_time": 1568.934,
+        "url": "https://faqieh.com/ar/media/863920?t=1568.934"
+      },
+      {
+        "content": "لئلا يسمعوا من كلام نبيهم شيئا فجعلوا أصابعهم لكن ايش النكته هنا انهم يعني",
+        "end_time": 1594.368,
+        "formatted_timestamp": "26:22",
+        "highlighted_content": null,
+        "id": 25271180,
+        "start_time": 1582.758,
+        "url": "https://faqieh.com/ar/media/863920?t=1582.758"
+      },
+      {
+        "content": "جاهدوا انفسهم في ادخال الاصابع بقدر ما يستطيعون حتى ما حتى لا يتسرب ولا كلمه واحده من كلام نوح اليهم ولذلك جاء التعبير بالاصبع بدلا عن البعض هنا عبد",
+        "end_time": 1614.096,
+        "formatted_timestamp": "26:34",
+        "highlighted_content": null,
+        "id": 25271181,
+        "start_time": 1594.368,
+        "url": "https://faqieh.com/ar/media/863920?t=1594.368"
+      },
+      {
+        "content": "عبر بالكل واريد به البعض بينما هنا لما حين يشرح قد يعبر بالكلمه بالك قد يعبر بالكلمه مثل اضافه كلمه كثير او اضافه كلمه كلمه جامد او ما الى ذلك طيب هذه",
+        "end_time": 1633.616,
+        "formatted_timestamp": "26:54",
+        "highlighted_content": null,
+        "id": 25271182,
+        "start_time": 1614.096,
+        "url": "https://faqieh.com/ar/media/863920?t=1614.096"
+      },
+      {
+        "content": "هذا هذه الكلمات ليست حروفا فالمراد بالحرف هنا يعني الحرف الذي الحروف التي التي تطلق التي تجمعها الكلمات من باب اطلاق الجزء واراده الكل",
+        "end_time": 1653.37,
+        "formatted_timestamp": "27:13",
+        "highlighted_content": null,
+        "id": 25271183,
+        "start_time": 1633.616,
+        "url": "https://faqieh.com/ar/media/863920?t=1633.616"
+      },
+      {
+        "content": "ونحو واكثر من ذلك واكثر من ذلك من الضروريات التي لا بد منها ومنه ما ليس بضروري ولكنه حسن كما قاله في زياده لفظه الطلاق في قوله في الحيض فاذا انقطع لم يحل قبل الغسل غير",
+        "end_time": 1675.568,
+        "formatted_timestamp": "27:35",
+        "highlighted_content": null,
+        "id": 25271184,
+        "start_time": 1655.814,
+        "url": "https://faqieh.com/ar/media/863920?t=1655.814"
+      },
+      {
+        "content": "الصوم والطلاق فان الطلاق لم يذكر قبل في المحرمات طيب اطلع هلا اضاف كلمه والطلاق واضاف كلمه ايش",
+        "end_time": 1689.536,
+        "formatted_timestamp": "27:55",
+        "highlighted_content": null,
+        "id": 25271185,
+        "start_time": 1675.568,
+        "url": "https://faqieh.com/ar/media/863920?t=1675.568"
+      },
+      {
+        "content": "غيد الصوم والطلاق فإذا انقطع الحيض لم ينحل فإذا انقطع الحيض هذه هذا مثال على على إضافة كلمة عبر عنها أولا بالحرف عبر عنها أولا بالحرف فقال مثلا",
+        "end_time": 1709.168,
+        "formatted_timestamp": "28:09",
+        "highlighted_content": null,
+        "id": 25271186,
+        "start_time": 1689.536,
+        "url": "https://faqieh.com/ar/media/863920?t=1689.536"
+      },
+      {
+        "content": "فاذا انقطع الحيض قبل الاغتسال لا يحل شيء بقيت بقيت محظورات الحيض بقيت محظورات الحيض بين بين الزوجه وزوجها علي حالها ماذا حل",
+        "end_time": 1725.914,
+        "formatted_timestamp": "28:29",
+        "highlighted_content": null,
+        "id": 25271187,
+        "start_time": 1709.168,
+        "url": "https://faqieh.com/ar/media/863920?t=1709.168"
+      },
+      {
+        "content": "قال: يحلُّ، يمكن أن تصوم، انقطع الحيض قبل أذان الفجر،",
+        "end_time": 1735.13,
+        "formatted_timestamp": "28:45",
+        "highlighted_content": null,
+        "id": 25271188,
+        "start_time": 1725.99,
+        "url": "https://faqieh.com/ar/media/863920?t=1725.99"
+      },
+      {
+        "content": "بخمس دقائق رات الطهره رات الطهره وبطبيعه رات الطهره فايش صار وهي في رمضان وجب عليها الصيام ما بتلحق تغتسل فتنوي الصيام ويصح صومها انقطع اذا صح صومها",
+        "end_time": 1755.536,
+        "formatted_timestamp": "28:55",
+        "highlighted_content": null,
+        "id": 25271189,
+        "start_time": 1735.782,
+        "url": "https://faqieh.com/ar/media/863920?t=1735.782"
+      },
+      {
+        "content": "قبل ان تغتسل وانعقد صومها انعقدت النيه على صيام هذا اليوم قبل ان تغتسل قال لم يحل اذا انقطع الحيض ولم تغتسل بعد لا يحل الا كل المحظورات بقيت علي حالها",
+        "end_time": 1775.056,
+        "formatted_timestamp": "29:15",
+        "highlighted_content": null,
+        "id": 25271190,
+        "start_time": 1755.536,
+        "url": "https://faqieh.com/ar/media/863920?t=1755.536"
+      },
+      {
+        "content": "إلا الصيام تنوي تنوي فينعقد الصوم ويصح ولا يلزم قضاء خلص انعقد الصوم وصح فينعقد الصوم ويصح وأيضا يصح الطلاق أضاف كلمة الطلاق عبر عن كلمة الطلاق بالحرف",
+        "end_time": 1796.24,
+        "formatted_timestamp": "29:35",
+        "highlighted_content": null,
+        "id": 25271191,
+        "start_time": 1775.056,
+        "url": "https://faqieh.com/ar/media/863920?t=1775.056"
+      },
+      {
+        "content": "لأن الحرف جزء من الكلمة فإذا انقطع أي فإذا العبارة نقرأها مع بعض الإضافات حتى تتضح فإذا انقطع الحيض لم يحل قبل لم يحل قبل الغسل",
+        "end_time": 1816.09,
+        "formatted_timestamp": "29:56",
+        "highlighted_content": null,
+        "id": 25271192,
+        "start_time": 1796.24,
+        "url": "https://faqieh.com/ar/media/863920?t=1796.24"
+      },
+      {
+        "content": "غير يعني إلا... إلا بمعنى غير غير الصوم والطلاق",
+        "end_time": 1823.258,
+        "formatted_timestamp": "30:17",
+        "highlighted_content": null,
+        "id": 25271193,
+        "start_time": 1817.606,
+        "url": "https://faqieh.com/ar/media/863920?t=1817.606"
+      },
+      {
+        "content": "فاضاف النووي كلمه الطلاق على على ما في المحرر كلمه ولذلك قلنا هو شرح كلمات وليس شرحا وليس شرحا يستوفي الادله والخلافات والاقوال وما الى ذلك وانما شرح كلمات فقط",
+        "end_time": 1843.152,
+        "formatted_timestamp": "30:23",
+        "highlighted_content": null,
+        "id": 25271194,
+        "start_time": 1823.398,
+        "url": "https://faqieh.com/ar/media/863920?t=1823.398"
+      },
+      {
+        "content": "نعم، فإن الطلاق لم يذكر قبل المحرمات، وعلى الله الكريم اعتمادي.",
+        "end_time": 1853.056,
+        "formatted_timestamp": "30:43",
+        "highlighted_content": null,
+        "id": 25271195,
+        "start_time": 1843.152,
+        "url": "https://faqieh.com/ar/media/863920?t=1843.152"
+      },
+      {
+        "content": "وعلى الله الكريم اعتمادي في تمام هذا المختصر بأن يقدرني على إتمامه كما أقدرني على ابتدائه بما تقدم على وضع الخطبة فإنه لا يرد من ساله واعتمد عليه.",
+        "end_time": 1871.104,
+        "formatted_timestamp": "30:53",
+        "highlighted_content": null,
+        "id": 25271196,
+        "start_time": 1853.056,
+        "url": "https://faqieh.com/ar/media/863920?t=1853.056"
+      },
+      {
+        "content": "وإليه تفويضي واستنادي في ذلك وغيره، فإنه لا يخيب من قصده واستند إليه، ثم قدر وقوع المطلوب برجاء الإجابة فقال: \"وأسأله النفع به\".",
+        "end_time": 1886.224,
+        "formatted_timestamp": "31:11",
+        "highlighted_content": null,
+        "id": 25271197,
+        "start_time": 1871.104,
+        "url": "https://faqieh.com/ar/media/863920?t=1871.104"
+      },
+      {
+        "content": "أي بالمختصر في الآخرة... نقف هنا، نقف هنا وعلى الله الكريم اعتمادي، دائما الأصل في الكلام أن يأتي الفعل ثم الفاعل ثم المفعول به ثم",
+        "end_time": 1908.954,
+        "formatted_timestamp": "31:26",
+        "highlighted_content": null,
+        "id": 25271198,
+        "start_time": 1886.224,
+        "url": "https://faqieh.com/ar/media/863920?t=1886.224"
+      },
+      {
+        "content": "ال ال الفضلات في الكلام ثم فضل الكلام من تمييز او حال او ما اشبه ذلك فضلة الكلام هذا الاصل في الترتيب ان ياتي المبتدا ثم بعده ياتي الخبر سواء كان مبتدا خبر او مبتدا او جمله اسميه و",
+        "end_time": 1930.32,
+        "formatted_timestamp": "31:50",
+        "highlighted_content": null,
+        "id": 25271199,
+        "start_time": 1910.566,
+        "url": "https://faqieh.com/ar/media/863920?t=1910.566"
+      },
+      {
+        "content": "جاء بعدها ان او احد اخواتها او كان او احد اخواتها لكن احيانا يتقدم الاصل هذا هو الاصل في سياق الكلام لكن انما قد يتقدم",
+        "end_time": 1949.722,
+        "formatted_timestamp": "32:10",
+        "highlighted_content": null,
+        "id": 25271200,
+        "start_time": 1930.32,
+        "url": "https://faqieh.com/ar/media/863920?t=1930.32"
+      },
+      {
+        "content": "لنكتة بلاغية أو نحوية أو ما إلى ذلك فمتى يتقدم وما يتأخر؟",
+        "end_time": 1961.21,
+        "formatted_timestamp": "32:30",
+        "highlighted_content": null,
+        "id": 25271201,
+        "start_time": 1950.214,
+        "url": "https://faqieh.com/ar/media/863920?t=1950.214"
+      },
+      {
+        "content": "الاصل المبتدا ثم الخبر هذا هو الاصل في الكلام سواء كانت الجمله الجمله الاسميه المبتدا ثم الخبر لكن احيانا يتقدم بنكته بلاغيه بمناسب لاثبات لنكته",
+        "end_time": 1981.328,
+        "formatted_timestamp": "32:41",
+        "highlighted_content": null,
+        "id": 25271202,
+        "start_time": 1961.574,
+        "url": "https://faqieh.com/ar/media/863920?t=1961.574"
+      },
+      {
+        "content": "تتن بلى قد تكون عقيده او حكما او ما الي ذلك الا ولكن ظلموا انفسهم",
+        "end_time": 1998.688,
+        "formatted_timestamp": "33:01",
+        "highlighted_content": null,
+        "id": 25271203,
+        "start_time": 1981.328,
+        "url": "https://faqieh.com/ar/media/863920?t=1981.328"
+      },
+      {
+        "content": "ولكن ظلموا أنفسهم ولكن أنفسهم كانوا يظلمون لاحظوا قدم المفعول به على على الفعل والفاعل أصلا لنكته بلاغيه",
+        "end_time": 2013.648,
+        "formatted_timestamp": "33:18",
+        "highlighted_content": null,
+        "id": 25271204,
+        "start_time": 1998.688,
+        "url": "https://faqieh.com/ar/media/863920?t=1998.688"
+      },
+      {
+        "content": "نحن احيان الاصل في القراءه اياك نعبد واياك نستعين الاصل نعبد الفعل والفاعل",
+        "end_time": 2026.586,
+        "formatted_timestamp": "33:33",
+        "highlighted_content": null,
+        "id": 25271205,
+        "start_time": 2013.648,
+        "url": "https://faqieh.com/ar/media/863920?t=2013.648"
+      },
+      {
+        "content": "نعبد لكن تقدم اياك لافاده الحصر في المعبود كاننا كان القائل يقول يا رب لا اعبد سواك من الان في الهه في الهه مزعومه لكن انا لا اعبد الا انت",
+        "end_time": 2046.17,
+        "formatted_timestamp": "33:46",
+        "highlighted_content": null,
+        "id": 25271206,
+        "start_time": 2026.95,
+        "url": "https://faqieh.com/ar/media/863920?t=2026.95"
+      },
+      {
+        "content": "تا هي قد يكون التقديم لإفادة الحصر كما ان كما ان انما تفيد الحصر كما في قوله تعالى انما الصدقات للفقراء والمساكين والعاملين عليها والمؤلفه قلوبهم وفي الرقاب والغارمين وفي سبيل الله وابن السبيل طيب هل يجوز دفع",
+        "end_time": 2072.24,
+        "formatted_timestamp": "34:06",
+        "highlighted_content": null,
+        "id": 25271207,
+        "start_time": 2046.982,
+        "url": "https://faqieh.com/ar/media/863920?t=2046.982"
+      },
+      {
+        "content": "الزكاة في إنشاء شارع؟ لا هل يجوز دفع الزكاة في بناء المساجد؟ لا",
+        "end_time": 2085.114,
+        "formatted_timestamp": "34:32",
+        "highlighted_content": null,
+        "id": 25271208,
+        "start_time": 2072.24,
+        "url": "https://faqieh.com/ar/media/863920?t=2072.24"
+      },
+      {
+        "content": "الزكاة تدفع حصرا في هذه الأصناف الثمانية من أين أين الدليل على ذا الدليل على ذلك إنما إنما تفيد الحصر",
+        "end_time": 2101.946,
+        "formatted_timestamp": "34:45",
+        "highlighted_content": null,
+        "id": 25271209,
+        "start_time": 2085.254,
+        "url": "https://faqieh.com/ar/media/863920?t=2085.254"
+      },
+      {
+        "content": "أيضا تقديم ما أصله التأخير يفيد الحصر وعلى ربهم يتوكلون",
+        "end_time": 2113.946,
+        "formatted_timestamp": "35:02",
+        "highlighted_content": null,
+        "id": 25271210,
+        "start_time": 2102.214,
+        "url": "https://faqieh.com/ar/media/863920?t=2102.214"
+      },
+      {
+        "content": "اذا لا يعني كانه لا نتوكل على غيره فقدم كما في كما هنا يقول وعلى الله يعني يمكن ان يقول واعتمادي على الله الكريم كما نلاحظ كلنا اعتمدنا على الله لكن عندما اقول اعتمادي على الله",
+        "end_time": 2134.256,
+        "formatted_timestamp": "35:14",
+        "highlighted_content": null,
+        "id": 25271211,
+        "start_time": 2114.502,
+        "url": "https://faqieh.com/ar/media/863920?t=2114.502"
+      },
+      {
+        "content": "او على الله اعتمادي اخ قدمت ما اصله التاخير لافاده الحصر فيما فيما هو معتمد",
+        "end_time": 2149.69,
+        "formatted_timestamp": "35:34",
+        "highlighted_content": null,
+        "id": 25271212,
+        "start_time": 2134.256,
+        "url": "https://faqieh.com/ar/media/863920?t=2134.256"
+      },
+      {
+        "content": "ولذا حرص النووي رحمه الله على تقديم الجار والمجرور ليحصل هذا الامر وعليه اعتمادي واليه تفويضي واستنادي ولسائر واسأله النفع",
+        "end_time": 2169.53,
+        "formatted_timestamp": "35:49",
+        "highlighted_content": null,
+        "id": 25271213,
+        "start_time": 2149.798,
+        "url": "https://faqieh.com/ar/media/863920?t=2149.798"
+      },
+      {
+        "content": "أيضا كلمة أسأله هل الفعل الماضي يدل على؟ على عمل في زمن مضى الفعل المضاء الفعل الأمر يدل على طلب عمل سيأتي الفعل المضارع يدل على على الحال والاستقبال",
+        "end_time": 2193.754,
+        "formatted_timestamp": "36:12",
+        "highlighted_content": null,
+        "id": 25271214,
+        "start_time": 2172.742,
+        "url": "https://faqieh.com/ar/media/863920?t=2172.742"
+      },
+      {
+        "content": "ماشي على الحال يدل وعلى الاستقبال فيما ياتي ولذا عبر النووي رحمه الله بقوله واساله ما قال وسالته واساله النفع به بهذا الكتاب وقد تحقق ذلك فقد انتفع الكثيرون من",
+        "end_time": 2214.704,
+        "formatted_timestamp": "36:34",
+        "highlighted_content": null,
+        "id": 25271215,
+        "start_time": 2194.95,
+        "url": "https://faqieh.com/ar/media/863920?t=2194.95"
+      },
+      {
+        "content": "من حين من عصر النووي الي يومنا هذا من اهل العلم ومن الطلبه ومن الصغار ومن الكبار ولذلك تجد عليه الشروح الكثيره جدا نهايه المحتاج تحفه المحتاج مغني المحتاج السراج الوهاج الى اخره شروح كثيره جدا منها المطبوع ومنها لا زال طابعا في",
+        "end_time": 2237.488,
+        "formatted_timestamp": "36:54",
+        "highlighted_content": null,
+        "id": 25271216,
+        "start_time": 2214.704,
+        "url": "https://faqieh.com/ar/media/863920?t=2214.704"
+      },
+      {
+        "content": "في خزائن في خزائن الكتب عليه شروح وقد تحقق الله عز وجل له ذلك كما قال ارجو",
+        "end_time": 2250.8,
+        "formatted_timestamp": "37:17",
+        "highlighted_content": null,
+        "id": 25271217,
+        "start_time": 2237.488,
+        "url": "https://faqieh.com/ar/media/863920?t=2237.488"
+      },
+      {
+        "content": "ولسائر المسلمين واساله النفع به ولسائ به النفع اي المختصر في الاخره ساله النفع في الاولى والاخره فحصل له النفع في الاولى ونرجو الله عز وجل ان يحصل له النفع في",
+        "end_time": 2270.544,
+        "formatted_timestamp": "37:30",
+        "highlighted_content": null,
+        "id": 25271218,
+        "start_time": 2250.8,
+        "url": "https://faqieh.com/ar/media/863920?t=2250.8"
+      },
+      {
+        "content": "الاخره ولنا ايضا بان يلهمهم الاعتناء به بعضهم بالاشتغال به ككتابة وقراءة وتفهم وشرح وبعضهم وبعضهم بغير ذلك كالإعانة عليه بوقف. ما هو طالب علم. ايش ماذا يستفيد من من من",
+        "end_time": 2298.896,
+        "formatted_timestamp": "37:50",
+        "highlighted_content": null,
+        "id": 25271219,
+        "start_time": 2270.544,
+        "url": "https://faqieh.com/ar/media/863920?t=2270.544"
+      },
+      {
+        "content": "ماذا ينتفع حتى الذي لا يقرأ وربما كان عاميا لا يقرأ ولا يكتب ولكن الله عز وجل من عليه بالمال ومن عليه بالهداية",
+        "end_time": 2314.064,
+        "formatted_timestamp": "38:18",
+        "highlighted_content": null,
+        "id": 25271220,
+        "start_time": 2298.896,
+        "url": "https://faqieh.com/ar/media/863920?t=2298.896"
+      },
+      {
+        "content": "ينتفع بهذا المختصر ايضا بان بان يعاد يساهم في طبع بان يساهم في طبع الكتاب وتوزيعه علي طلبه العلم او وقفه علي المكتبات وما الي ذلك او نقله الي البلاد ويستتبع نفعه ايضا",
+        "end_time": 2333.68,
+        "formatted_timestamp": "38:34",
+        "highlighted_content": null,
+        "id": 25271221,
+        "start_time": 2314.064,
+        "url": "https://faqieh.com/ar/media/863920?t=2314.064"
+      },
+      {
+        "content": "لأنه سبب فيه نعم كمل. ورضوانه عني وعن احبائي بالتشديد والهمز جمع حبيب اي من احبهم وجميع المؤمنين من عطف العام على بعض افراده تكرر به الدعاء لذلك البعض الذي منه المؤمنين.",
+        "end_time": 2357.328,
+        "formatted_timestamp": "38:53",
+        "highlighted_content": null,
+        "id": 25271222,
+        "start_time": 2333.68,
+        "url": "https://faqieh.com/ar/media/863920?t=2333.68"
+      },
+      {
+        "content": "المصنف رحمه الله تعالى أسوة لسائر المسلمين أسأله أيش؟ وأسأله النفع به",
+        "end_time": 2374.81,
+        "formatted_timestamp": "39:17",
+        "highlighted_content": null,
+        "id": 25271223,
+        "start_time": 2357.328,
+        "url": "https://faqieh.com/ar/media/863920?t=2357.328"
+      },
+      {
+        "content": "وأسأله وأسأله رضوانه عني وعن أحبائي جمع حبيب يجمع كلمة حبيب تجمع على على أحباء وعلى أحباب أيضا",
+        "end_time": 2395.226,
+        "formatted_timestamp": "39:36",
+        "highlighted_content": null,
+        "id": 25271224,
+        "start_time": 2376.422,
+        "url": "https://faqieh.com/ar/media/863920?t=2376.422"
+      },
+      {
+        "content": "يعني قد يكون للكلمه اكثر من اكثر من لفظ من الفاظ الجموع وجميع المؤمنين وجميع المؤمنين طيب الان لاحظ",
+        "end_time": 2407.898,
+        "formatted_timestamp": "39:55",
+        "highlighted_content": null,
+        "id": 25271225,
+        "start_time": 2395.654,
+        "url": "https://faqieh.com/ar/media/863920?t=2395.654"
+      },
+      {
+        "content": "ان ين ان ينفع به وبالمسلمين وثم قال بعد ذلك وجميع المؤمنين من باب عطف ايش جميع المؤمنين من باب عطف العام على جزء من هذا العموم",
+        "end_time": 2426.784,
+        "formatted_timestamp": "40:08",
+        "highlighted_content": null,
+        "id": 25271226,
+        "start_time": 2408.838,
+        "url": "https://faqieh.com/ar/media/863920?t=2408.838"
+      },
+      {
+        "content": "وجميع افراد تكرر به الدعاء لذلك البعض الذي منه المصنف رحمه الله تعالي فسال الله عز وجل ان ينفع به",
+        "end_time": 2437.984,
+        "formatted_timestamp": "40:26",
+        "highlighted_content": null,
+        "id": 25271227,
+        "start_time": 2426.784,
+        "url": "https://faqieh.com/ar/media/863920?t=2426.784"
+      },
+      {
+        "content": "به او ان ينفعه به وبمن اعتني بالكتاب وبمن قرا الكتاب وبمن وبن ثم قال وجميع المسلمين ايضا من باب عطف العام على على ما هو جزء من من من هذا العموم ننتقل الان",
+        "end_time": 2457.552,
+        "formatted_timestamp": "40:37",
+        "highlighted_content": null,
+        "id": 25271228,
+        "start_time": 2437.984,
+        "url": "https://faqieh.com/ar/media/863920?t=2437.984"
+      },
+      {
+        "content": "الآن إلى كتاب الطهارة. كتاب الطهارة. هي شاملة للوضوء والغسل وإزالة النجاسة والتيمم؛ الآتية مع ما يتعلق بها.",
+        "end_time": 2478.8,
+        "formatted_timestamp": "40:57",
+        "highlighted_content": null,
+        "id": 25271229,
+        "start_time": 2457.552,
+        "url": "https://faqieh.com/ar/media/863920?t=2457.552"
+      },
+      {
+        "content": "وبدأ ببيان الماء الذي هو الأصل في آلتها مفتتحا بآية دالة عليه كما فعلوا فقال قال الله تعالى \"وأنزلنا من السماء ماء طهورا\"",
+        "end_time": 2496.08,
+        "formatted_timestamp": "41:18",
+        "highlighted_content": null,
+        "id": 25271230,
+        "start_time": 2478.8,
+        "url": "https://faqieh.com/ar/media/863920?t=2478.8"
+      },
+      {
+        "content": "أي مطهرا ويعبر عنه بالمطلق الآن سنبدأ بمباحث بعد هذه المقدمة من الإمام النووي وشرحها المختصر من الإمام جلال الدين المحلي سنبدأ بمباحث الكتاب",
+        "end_time": 2518.458,
+        "formatted_timestamp": "41:36",
+        "highlighted_content": null,
+        "id": 25271231,
+        "start_time": 2496.08,
+        "url": "https://faqieh.com/ar/media/863920?t=2496.08"
+      },
+      {
+        "content": "فبدأ بالطهاره لانها الاصل الاصل هو الطهاره الطهاره ثم الصلاه ثم الصيام ثم الزكاه ثم الحج ثم البيوع والمعاملات هذا التقسيم الحقيقه",
+        "end_time": 2536.858,
+        "formatted_timestamp": "41:58",
+        "highlighted_content": null,
+        "id": 25271232,
+        "start_time": 2518.534,
+        "url": "https://faqieh.com/ar/media/863920?t=2518.534"
+      },
+      {
+        "content": "ان تقسيم فني والا كل كل كل ما ورد في الشرع من طاعه فهو عباده كما نبهنا تنبيها بعيدا عن عن هذه القضيه المحاضره الماضيه",
+        "end_time": 2556.538,
+        "formatted_timestamp": "42:17",
+        "highlighted_content": null,
+        "id": 25271233,
+        "start_time": 2537.51,
+        "url": "https://faqieh.com/ar/media/863920?t=2537.51"
+      },
+      {
+        "content": "الصلاة عبادة والصوم عبادة والحج عبادة والزكاة عبادة والبيع والشراء عبادة والإحسان إلى الجار عبادة وحسن الجوا الجوار عبادة والنكاح بكل ما",
+        "end_time": 2576.72,
+        "formatted_timestamp": "42:36",
+        "highlighted_content": null,
+        "id": 25271234,
+        "start_time": 2556.966,
+        "url": "https://faqieh.com/ar/media/863920?t=2556.966"
+      },
+      {
+        "content": "فيه عبادة كل عمل كل عمل يلتزم فيه المسلم بما حرم الله عز وجل وأباح كلها عبادات سطر له",
+        "end_time": 2593.146,
+        "formatted_timestamp": "42:56",
+        "highlighted_content": null,
+        "id": 25271235,
+        "start_time": 2576.72,
+        "url": "https://faqieh.com/ar/media/863920?t=2576.72"
+      },
+      {
+        "content": "فليس ليست العبادات لنحن نقسم الان ربما بدانا بالحديث عن المعاملات بعد فتره ما في عندنا المعاملات شيء والعبادات شيء اخر هذا التقسيم تقسيم فني للدراسه والبحث فقط ولذلك",
+        "end_time": 2614.256,
+        "formatted_timestamp": "43:14",
+        "highlighted_content": null,
+        "id": 25271236,
+        "start_time": 2594.502,
+        "url": "https://faqieh.com/ar/media/863920?t=2594.502"
+      },
+      {
+        "content": "كمن باع واشتري فهو يقوم بعباده لكن المسلمين عن هذا غافلون عن بيع وشراء عادي البيع والشراء فكما انه لو باع او اشتري",
+        "end_time": 2627.424,
+        "formatted_timestamp": "43:34",
+        "highlighted_content": null,
+        "id": 25271237,
+        "start_time": 2614.256,
+        "url": "https://faqieh.com/ar/media/863920?t=2614.256"
+      },
+      {
+        "content": "بشروط فاسدة يأثم ويعصي ويتملك الحرام ويملك الحرام يعني العقد الفاسد ايش ماذا العقد الفاسد يترتب عليه حدوث المعصية ويترتب عليه أنه ملك",
+        "end_time": 2651.802,
+        "formatted_timestamp": "43:47",
+        "highlighted_content": null,
+        "id": 25271238,
+        "start_time": 2627.424,
+        "url": "https://faqieh.com/ar/media/863920?t=2627.424"
+      },
+      {
+        "content": "نقوده للـ... للـ... للبائع بالحرام المال الحرام لا يملك المال الحرام لا يملك ولذلك نقول المغصوب يبقي على ملك صاحبه ولو من عشرين سنه كما هو الواقع الان",
+        "end_time": 2673.082,
+        "formatted_timestamp": "44:12",
+        "highlighted_content": null,
+        "id": 25271239,
+        "start_time": 2652.87,
+        "url": "https://faqieh.com/ar/media/863920?t=2652.87"
+      },
+      {
+        "content": "كل واحد يرجع ياخذ ملكه يا أخي أخي باع لي بيتي ابن عمي سرق لي عفش البيت",
+        "end_time": 2683.712,
+        "formatted_timestamp": "44:33",
+        "highlighted_content": null,
+        "id": 25271240,
+        "start_time": 2673.51,
+        "url": "https://faqieh.com/ar/media/863920?t=2673.51"
+      },
+      {
+        "content": "فلان فعل كذا فلان فعل المال الحرام لا يملك لمن اخذه يبقى على ملك صاحبه ولذلك لو جئت الان الى مال مغصوب عندي من منذ 20 سنه والان تمكنت منه من اخذه",
+        "end_time": 2703.674,
+        "formatted_timestamp": "44:43",
+        "highlighted_content": null,
+        "id": 25271241,
+        "start_time": 2683.712,
+        "url": "https://faqieh.com/ar/media/863920?t=2683.712"
+      },
+      {
+        "content": "يجوز لي ان اذهب الي مالي من عند فلان وقد تعاقب عليه",
+        "end_time": 2710.074,
+        "formatted_timestamp": "45:04",
+        "highlighted_content": null,
+        "id": 25271242,
+        "start_time": 2704.358,
+        "url": "https://faqieh.com/ar/media/863920?t=2704.358"
+      },
+      {
+        "content": "متملكان او ثلاثه او اربعه او خمسه ان اتي الى الى من اخذه الى من اخذه من من من المتاخرين اخر واحد اخذ ما اقول هذا مالي وانت وانت ارجع الى من اشتريت منه والمشتري يرجع الى من اشترى",
+        "end_time": 2730.192,
+        "formatted_timestamp": "45:10",
+        "highlighted_content": null,
+        "id": 25271243,
+        "start_time": 2710.438,
+        "url": "https://faqieh.com/ar/media/863920?t=2710.438"
+      },
+      {
+        "content": "وهكذا حتى يرجعوا الى الاول لانه ما خرج من ملكه اصلا فمن باع واشترى مراعيا شروط مراعيا احكام الشرع فهو يقوم بعباده ويثاب عليها ومن",
+        "end_time": 2749.168,
+        "formatted_timestamp": "45:30",
+        "highlighted_content": null,
+        "id": 25271244,
+        "start_time": 2730.192,
+        "url": "https://faqieh.com/ar/media/863920?t=2730.192"
+      },
+      {
+        "content": "حتي العبا حتي العادات التي لا ينفك الانسان عنها لو نام بالنيه ان يجلس ويستيقظ للبحث",
+        "end_time": 2759.952,
+        "formatted_timestamp": "45:49",
+        "highlighted_content": null,
+        "id": 25271245,
+        "start_time": 2749.168,
+        "url": "https://faqieh.com/ar/media/863920?t=2749.168"
+      },
+      {
+        "content": "في مسائل الفقه والتفسير وما الى ذلك هذا النوم يثاب عليه ويكتب له عباده ومن هنا قالوا العادات بالنيه الصالحه تنقلب الى عبادات العادات بالنيه الصالحه تنقلب الى عبادات",
+        "end_time": 2779.536,
+        "formatted_timestamp": "45:59",
+        "highlighted_content": null,
+        "id": 25271246,
+        "start_time": 2759.952,
+        "url": "https://faqieh.com/ar/media/863920?t=2759.952"
+      },
+      {
+        "content": "حتى نميز الان ما نقول بدانا بالعبادات وثم بعد ذلك نبدا بالعبادات والمعاملات كلها شيء واحد كلها عليها الاجر وعليه الوزر ايضا فمن لم يراعي شرط الشارع في في في",
+        "end_time": 2799.056,
+        "formatted_timestamp": "46:19",
+        "highlighted_content": null,
+        "id": 25271247,
+        "start_time": 2779.536,
+        "url": "https://faqieh.com/ar/media/863920?t=2779.536"
+      },
+      {
+        "content": "بيع عصى ربه وأكل الحرام وأطعم الحرام. كتاب الطهاره يقال الطهاره و",
+        "end_time": 2818.202,
+        "formatted_timestamp": "46:39",
+        "highlighted_content": null,
+        "id": 25271248,
+        "start_time": 2799.056,
+        "url": "https://faqieh.com/ar/media/863920?t=2799.056"
+      },
+      {
+        "content": "وَالطُّهَارَةُ وَالطِّهَارَةُ الطَّهَارَةُ فِعْلُ التَّطْهِيرِ اغْتَسَلْتَ من الجنابه هذه الافعال صب الماء ودلك الجسم وايصال الماء الى كل الا الى كل ما نقطه في الجسم هذا فعل هذا طهاره الطهاره هي ما يضاف الى الماء",
+        "end_time": 2854.458,
+        "formatted_timestamp": "46:58",
+        "highlighted_content": null,
+        "id": 25271249,
+        "start_time": 2818.758,
+        "url": "https://faqieh.com/ar/media/863920?t=2818.758"
+      },
+      {
+        "content": "من صابون ونحوه يسمى طهارة بكسر الطاء الطهارة هو الماء الذي يتطهر به",
+        "end_time": 2868.442,
+        "formatted_timestamp": "47:35",
+        "highlighted_content": null,
+        "id": 25271250,
+        "start_time": 2855.11,
+        "url": "https://faqieh.com/ar/media/863920?t=2855.11"
+      },
+      {
+        "content": "فصار معناه الطاء هنا يعني يمكن ان تحرك بالكسر ويمكن ان تحرك بالفتح ويمكن ان تحرك بالضم ان حركناها بالكسر فالمراد بها ما يضاف الى الماء",
+        "end_time": 2887.28,
+        "formatted_timestamp": "47:49",
+        "highlighted_content": null,
+        "id": 25271251,
+        "start_time": 2869.03,
+        "url": "https://faqieh.com/ar/media/863920?t=2869.03"
+      },
+      {
+        "content": "من ادويه الغسيل وما الى ذلك وان حركناها بالفتح فالمراد بها فعل الطهاره وهو المراد عندنا الان لكن فقط للاستفاده من من هذا الضبط في الكلام وان قلنا طهاره فالمراد بها الماء",
+        "end_time": 2906.96,
+        "formatted_timestamp": "48:07",
+        "highlighted_content": null,
+        "id": 25271252,
+        "start_time": 2887.28,
+        "url": "https://faqieh.com/ar/media/863920?t=2887.28"
+      },
+      {
+        "content": "ولذلك قال عليه الصلاة والسلام طهور أحدكم طهور ونقول الماء نقول الطهور",
+        "end_time": 2924.186,
+        "formatted_timestamp": "48:26",
+        "highlighted_content": null,
+        "id": 25271253,
+        "start_time": 2906.96,
+        "url": "https://faqieh.com/ar/media/863920?t=2906.96"
+      },
+      {
+        "content": "طهور طهور اناي احدكم اذا ولغى فيه الكلب ان يغسل ثمانيه مرات فاذا هذا هذا الضبط يميز بين هذه المعاني هي الطهاره هي بقاء",
+        "end_time": 2943.824,
+        "formatted_timestamp": "48:44",
+        "highlighted_content": null,
+        "id": 25271254,
+        "start_time": 2924.454,
+        "url": "https://faqieh.com/ar/media/863920?t=2924.454"
+      },
+      {
+        "content": "هي شامله للوضوء والغسل وازاله النجاسه والتيمم الاتيه ولذلك ستاتي معنا هذه الابواب الوضوء باب الغسل باب ازاله النجاسه باب التيمم ستاتي معنا ابوابا ابوابا وفصولا",
+        "end_time": 2963.44,
+        "formatted_timestamp": "49:03",
+        "highlighted_content": null,
+        "id": 25271255,
+        "start_time": 2943.824,
+        "url": "https://faqieh.com/ar/media/863920?t=2943.824"
+      },
+      {
+        "content": "وبدأ ببيان الماء الذي هو الأصل في آلتها طالما أن الطهارة مطلوب من هذا المسلم وسيلة التطهير ما هي هي الماء فقط",
+        "end_time": 2981.946,
+        "formatted_timestamp": "49:23",
+        "highlighted_content": null,
+        "id": 25271256,
+        "start_time": 2963.44,
+        "url": "https://faqieh.com/ar/media/863920?t=2963.44"
+      },
+      {
+        "content": "لا يتطهر بغير الماء وأنزلنا من السماء ماء طهورا ليطهركم به أي بالماء",
+        "end_time": 2997.85,
+        "formatted_timestamp": "49:42",
+        "highlighted_content": null,
+        "id": 25271257,
+        "start_time": 2982.086,
+        "url": "https://faqieh.com/ar/media/863920?t=2982.086"
+      },
+      {
+        "content": "فلا يتطهر بغير الماء، يعني الان هذا الثوب وقع عليه نجاس، هل يمكن ان اغسله ببنزين وطلعت روحته بعد بعد ربع ساعه البنزين يتطاير، ما بقي اثر. هل طهر المكان؟ لا.",
+        "end_time": 3017.594,
+        "formatted_timestamp": "49:58",
+        "highlighted_content": null,
+        "id": 25271258,
+        "start_time": 2998.214,
+        "url": "https://faqieh.com/ar/media/863920?t=2998.214"
+      },
+      {
+        "content": "وسيله التطهير هو وسيله التطهير هي الماء فقط عندنا عند الحنفيه يمكن ان يتطهر بماء الورد او البنزين او السوائل الموجوده الان",
+        "end_time": 3037.53,
+        "formatted_timestamp": "50:18",
+        "highlighted_content": null,
+        "id": 25271259,
+        "start_time": 3018.79,
+        "url": "https://faqieh.com/ar/media/863920?t=3018.79"
+      },
+      {
+        "content": "أو يغسلوا بيبسي وما أشبه ذلك من هذه السوائل الموجودة",
+        "end_time": 3045.082,
+        "formatted_timestamp": "50:39",
+        "highlighted_content": null,
+        "id": 25271260,
+        "start_time": 3039.622,
+        "url": "https://faqieh.com/ar/media/863920?t=3039.622"
+      },
+      {
+        "content": "عندنا لا لا يتطهر وسيله التطهير وهي عند الجمهور الفقهاء وسيله التطهير هي الماء المطلق فقط هو الماء هي الماء المطلق عن قيد عن كل قيد نعم ومن هنا",
+        "end_time": 3062.394,
+        "formatted_timestamp": "50:45",
+        "highlighted_content": null,
+        "id": 25271261,
+        "start_time": 3045.414,
+        "url": "https://faqieh.com/ar/media/863920?t=3045.414"
+      },
+      {
+        "content": "استفتح النووي رحمه الله كتابه المنهاج بالآية بقوله تعالى تبركا بالقرآن الكريم قال تعالى وأنزلنا من السماء ماء طهورا أي مطهرا ويعبر عنه بالمطلق",
+        "end_time": 3081.242,
+        "formatted_timestamp": "51:03",
+        "highlighted_content": null,
+        "id": 25271262,
+        "start_time": 3063.014,
+        "url": "https://faqieh.com/ar/media/863920?t=3063.014"
+      },
+      {
+        "content": "بالماء يعم هذا الاصل الماء المطلق عن عن اي قيد نعم يشترط لرفع الحدث والنجس الذي هو الاصل في الطهاره ماء مطلق وهو ما يقع عليه اسم ماء بلا قيد بلا قيد",
+        "end_time": 3101.626,
+        "formatted_timestamp": "51:21",
+        "highlighted_content": null,
+        "id": 25271263,
+        "start_time": 3081.926,
+        "url": "https://faqieh.com/ar/media/863920?t=3081.926"
+      },
+      {
+        "content": "يشترط لرفع الحدث ما هو الحدث؟ ما تعريف الحدث؟ الحدث انا عندما اخرج من الحمام اغتسلت وتنظفت وتليفت وحطيت صابون وحطيت كل شيء ونسيت ان اتوضا خرجت اذن اذن العصر قال اذا",
+        "end_time": 3125.424,
+        "formatted_timestamp": "51:42",
+        "highlighted_content": null,
+        "id": 25271264,
+        "start_time": 3102.022,
+        "url": "https://faqieh.com/ar/media/863920?t=3102.022"
+      },
+      {
+        "content": "الجسم نظيف فعلا نظيف لكن يجب عليه أن يتوضأ ولذلك نقول الحدث أمر اعتباري تعبدي",
+        "end_time": 3140.57,
+        "formatted_timestamp": "52:05",
+        "highlighted_content": null,
+        "id": 25271265,
+        "start_time": 3125.424,
+        "url": "https://faqieh.com/ar/media/863920?t=3125.424"
+      },
+      {
+        "content": "ومن هنا أمسح الرأس طب لو مسحت الراس ماذا ماذا ايش بده يسوي؟ ما في نظافه مسحت بايدي بليت ايدي ماء ومسحت الراس بل عندنا لو براس الاصبع لو عمل هيك ويده مبلوله من ما عمل بهكذا اجزاه عن اداء الفرض لكن السنه بالاتفا",
+        "end_time": 3165.84,
+        "formatted_timestamp": "52:23",
+        "highlighted_content": null,
+        "id": 25271266,
+        "start_time": 3143.11,
+        "url": "https://faqieh.com/ar/media/863920?t=3143.11"
+      },
+      {
+        "content": "استيعاب الراس بالمسح كما سياتي معنا فاذا المسح الراس وامسحوا برؤوسكم تامر تعبدي وليس قد لا ندرك الحكمه من ذلك ولذلك نقول الحدث امر اع",
+        "end_time": 3185.36,
+        "formatted_timestamp": "52:45",
+        "highlighted_content": null,
+        "id": 25271267,
+        "start_time": 3165.84,
+        "url": "https://faqieh.com/ar/media/863920?t=3165.84"
+      },
+      {
+        "content": "اعتباري يقوم في الجسم يمنع صحة الصلاة يمنع صحة الصلاة ونحوها امر اعتباري تعبدي يمنع من صحة الصلاة ونحو يمنع من صحة الشرط في في صحة الصلاة هو الطهارة اذا قمتم الى الصلاة فاغسلوا وجوهكم وايديكم الى المرافق وامسحوا برؤوس",
+        "end_time": 3213.008,
+        "formatted_timestamp": "53:05",
+        "highlighted_content": null,
+        "id": 25271268,
+        "start_time": 3185.36,
+        "url": "https://faqieh.com/ar/media/863920?t=3185.36"
+      },
+      {
+        "content": "فيكم وارجلكم الى الكعبه فالشرط الطائل قمتم الى الصلاه امر اعتباري يقوم في الجسد يمنع من يمنع من صحه الصلاه ونحوها مثل ايش",
+        "end_time": 3229.978,
+        "formatted_timestamp": "53:33",
+        "highlighted_content": null,
+        "id": 25271269,
+        "start_time": 3213.008,
+        "url": "https://faqieh.com/ar/media/863920?t=3213.008"
+      },
+      {
+        "content": "يمنعنا من أن نمس المصحف يمنعنا أن نقرا في المصحف ونمس الكلمات يمنعنا من من من الطواف حول الكعبه الطواف صلاه الا ان الله عز وجل اباح فيه الكلام فمن تكلم فلا يتكلم الا بخير فاذا يمن امر اعتبا",
+        "end_time": 3255.6,
+        "formatted_timestamp": "53:51",
+        "highlighted_content": null,
+        "id": 25271270,
+        "start_time": 3231.59,
+        "url": "https://faqieh.com/ar/media/863920?t=3231.59"
+      },
+      {
+        "content": "يقوم في الجسم يمنع من صحه الصلاه ونحوها هذا بالنسبه للحدث بالنسبه للنجس عين النجاسه النجاسه عينيه",
+        "end_time": 3270.01,
+        "formatted_timestamp": "54:15",
+        "highlighted_content": null,
+        "id": 25271271,
+        "start_time": 3255.6,
+        "url": "https://faqieh.com/ar/media/863920?t=3255.6"
+      },
+      {
+        "content": "النجاسة أعيان النجاسة من دم وروث وبول وقيح",
+        "end_time": 3279.472,
+        "formatted_timestamp": "54:31",
+        "highlighted_content": null,
+        "id": 25271272,
+        "start_time": 3271.814,
+        "url": "https://faqieh.com/ar/media/863920?t=3271.814"
+      },
+      {
+        "content": "وما الى ذلك من هذه النجاسات اذا صار عندنا صار عندنا قسما يشترط لرفع الحدث ولرفع النجاسه ايضا ماء مطلق فوسيله التطهير",
+        "end_time": 3296.474,
+        "formatted_timestamp": "54:39",
+        "highlighted_content": null,
+        "id": 25271273,
+        "start_time": 3279.472,
+        "url": "https://faqieh.com/ar/media/863920?t=3279.472"
+      },
+      {
+        "content": "من الحدث ومن النجس هو الماء المطلق الماء المطلق عن عن قيد ما اله قيد ماء بس بس فقط اسم ماء",
+        "end_time": 3307.45,
+        "formatted_timestamp": "54:56",
+        "highlighted_content": null,
+        "id": 25271274,
+        "start_time": 3296.742,
+        "url": "https://faqieh.com/ar/media/863920?t=3296.742"
+      },
+      {
+        "content": "اسم ماء وهو اسم ما وهو ما يقع عليه اسم ماء بلا قيد وان قيد بموافقه لكن قد تكون قد يكون القيد",
+        "end_time": 3326.81,
+        "formatted_timestamp": "55:08",
+        "highlighted_content": null,
+        "id": 25271275,
+        "start_time": 3308.518,
+        "url": "https://faqieh.com/ar/media/863920?t=3308.518"
+      },
+      {
+        "content": "غير لازم، انا عندما اتي بماء البحر شاهد هذا ماء خلص، ماء النهر هذا ماء، ماء ثلج هذا ماء، ماء مطر هذا ماء فقط، يكفيه اسم الماء. لكن ان لحقه قيد",
+        "end_time": 3345.882,
+        "formatted_timestamp": "55:27",
+        "highlighted_content": null,
+        "id": 25271276,
+        "start_time": 3327.494,
+        "url": "https://faqieh.com/ar/media/863920?t=3327.494"
+      },
+      {
+        "content": "قيد، القيد قد يكون إضافيًا، وقد يكون وقد يكون وصفًا، قد يكون وصفًا، لكن الوصف اللازم.",
+        "end_time": 3362.016,
+        "formatted_timestamp": "55:47",
+        "highlighted_content": null,
+        "id": 25271277,
+        "start_time": 3347.046,
+        "url": "https://faqieh.com/ar/media/863920?t=3347.046"
+      },
+      {
+        "content": "وليس الوصف المنفك، هلأ ماء البحر؟ ماء، لا، ماء البحر.",
+        "end_time": 3368.474,
+        "formatted_timestamp": "56:02",
+        "highlighted_content": null,
+        "id": 25271278,
+        "start_time": 3362.016,
+        "url": "https://faqieh.com/ar/media/863920?t=3362.016"
+      },
+      {
+        "content": "طيب هذا مضاف مضاف مضاف اليه لكن كلمه كلمه البحر ليست قيدا لازما لو حذف كلمه البحر هذا ما بدي واحد فيه الكاس ممتلئ بالماء خلص انتهى اما القيد اللازم هو الذي لا بد منه لباس",
+        "end_time": 3388.496,
+        "formatted_timestamp": "56:08",
+        "highlighted_content": null,
+        "id": 25271279,
+        "start_time": 3368.742,
+        "url": "https://faqieh.com/ar/media/863920?t=3368.742"
+      },
+      {
+        "content": "لابد منه لان لانه وصف حقيقي في الماء فنقول ماء الورد ماء الزهر ما زهر او ما ورد سميه",
+        "end_time": 3399.77,
+        "formatted_timestamp": "56:28",
+        "highlighted_content": null,
+        "id": 25271280,
+        "start_time": 3388.496,
+        "url": "https://faqieh.com/ar/media/863920?t=3388.496"
+      },
+      {
+        "content": "أو أصل خلق الإنسان من ماء دافق، وصفنا هذا الوصف، فبهذا يخرج ماء مطلق وهو ما يقع عليه اسم ماء بلا قيد، بلا قيد لازم.",
+        "end_time": 3418.874,
+        "formatted_timestamp": "56:42",
+        "highlighted_content": null,
+        "id": 25271281,
+        "start_time": 3402.15,
+        "url": "https://faqieh.com/ar/media/863920?t=3402.15"
+      },
+      {
+        "content": "نعم وإن قيد لموافقة الواقع كماء البحر بخلاف ما لا يذكر إلا مقيد كماء الورد فلا يرفع الحدث.",
+        "end_time": 3432.8,
+        "formatted_timestamp": "56:59",
+        "highlighted_content": null,
+        "id": 25271282,
+        "start_time": 3419.558,
+        "url": "https://faqieh.com/ar/media/863920?t=3419.558"
+      },
+      {
+        "content": "اذا حصرنا حصرنا وسيله التطهير وسيله التطهر من النجاسه ومن الحدث في الماء المطلق الغير مقيد",
+        "end_time": 3448.314,
+        "formatted_timestamp": "57:12",
+        "highlighted_content": null,
+        "id": 25271283,
+        "start_time": 3432.8,
+        "url": "https://faqieh.com/ar/media/863920?t=3432.8"
+      },
+      {
+        "content": "بقيد غير مقيد بقيد لازم هذا اللازم اما ان يكون اضافيا واما ان يكون وصفا نعم وان قيد لموافقه الواقع كماء البحر بخلاف ما لا يذكر الا مقيدا كماء الورد",
+        "end_time": 3466.144,
+        "formatted_timestamp": "57:28",
+        "highlighted_content": null,
+        "id": 25271284,
+        "start_time": 3448.774,
+        "url": "https://faqieh.com/ar/media/863920?t=3448.774"
+      },
+      {
+        "content": "فلا يرفع الحدث لقوله تعالى: فلم تجدوا ماء فتيمموا الى اخره ولا النجس لقوله صلى الله عليه وسلم حين بال الاعرابي في المسجد صبوا عليه ذنوبا من ماء متفق عليه والذنوب بفتح المعجمه.",
+        "end_time": 3485.712,
+        "formatted_timestamp": "57:46",
+        "highlighted_content": null,
+        "id": 25271285,
+        "start_time": 3466.144,
+        "url": "https://faqieh.com/ar/media/863920?t=3466.144"
+      },
+      {
+        "content": "الدلو المملوء والامر للوجوب والماء ينصرف الى المطلق لتبادره الى الاذهان هو الذي يتبادر هو الذي يتبادر عندما نقول ماء فان لم تجدوا ماء",
+        "end_time": 3503.706,
+        "formatted_timestamp": "58:05",
+        "highlighted_content": null,
+        "id": 25271286,
+        "start_time": 3485.712,
+        "url": "https://faqieh.com/ar/media/863920?t=3485.712"
+      },
+      {
+        "content": "فتيمموا فلو كان هذا موطن الاستدلال فلو كان يصح التطهر بغير الماء كما يقول",
+        "end_time": 3515.162,
+        "formatted_timestamp": "58:24",
+        "highlighted_content": null,
+        "id": 25271287,
+        "start_time": 3504.358,
+        "url": "https://faqieh.com/ar/media/863920?t=3504.358"
+      },
+      {
+        "content": "بعض الفقهاء كالحنفيه فلو كان يصح التطهر او تطهير النجاسه بغير الماء لبين عز وجل قال فلم تجدوا ماء اذا لم تجدوا ماء ماذا تصنعون فعليكم بالتراب فانه طهور احدكم ولو الى عشر سنين",
+        "end_time": 3535.418,
+        "formatted_timestamp": "58:35",
+        "highlighted_content": null,
+        "id": 25271288,
+        "start_time": 3515.43,
+        "url": "https://faqieh.com/ar/media/863920?t=3515.43"
+      },
+      {
+        "content": "يطهر من الحدث الاصغر كما يطهر من الحدث الاكبر ايضا كما سياتي معنا اما غير الماء لا يرفع فلا فلو رفع مائع غيره ما وجب غسل البول به",
+        "end_time": 3554.016,
+        "formatted_timestamp": "58:55",
+        "highlighted_content": null,
+        "id": 25271289,
+        "start_time": 3535.878,
+        "url": "https://faqieh.com/ar/media/863920?t=3535.878"
+      },
+      {
+        "content": "وَلَا التَّيَمُّمُ عِنْدَ فَقْدِهِ تمام ومن هنا ايضا جاءت السنه فايدت هذا الفهم السنه جاءت اما ان تاتي مؤكده واما ان تاتي موضحه واما ان تاتي مقرره لحكم لم يذكر في القران الكريم",
+        "end_time": 3576.24,
+        "formatted_timestamp": "59:14",
+        "highlighted_content": null,
+        "id": 25271290,
+        "start_time": 3554.016,
+        "url": "https://faqieh.com/ar/media/863920?t=3554.016"
+      },
+      {
+        "content": "كما يقول الشافعي تأتي السنة على ثلاثة أوجه إما أن تؤكد ما في القرآن",
+        "end_time": 3585.146,
+        "formatted_timestamp": "59:36",
+        "highlighted_content": null,
+        "id": 25271291,
+        "start_time": 3576.24,
+        "url": "https://faqieh.com/ar/media/863920?t=3576.24"
+      },
+      {
+        "content": "وإما أن توضح ما في القرآن وتفسر، وإما أن تذكر حكما لم يذكر في القرآن أصلا، وهو كثير جدا.",
+        "end_time": 3599.824,
+        "formatted_timestamp": "59:45",
+        "highlighted_content": null,
+        "id": 25271292,
+        "start_time": 3585.254,
+        "url": "https://faqieh.com/ar/media/863920?t=3585.254"
+      },
+      {
+        "content": "وجاء هذا جاء هذا الحديث موضحا لفهمنا موضحا لفهم الذي فهمناه بانه ليس هناك وسيله للتطهر من الحدث والنجس الا الماء الا الماء المطلق الماء المطلق هو هو الذي يتبادر للذهن",
+        "end_time": 3619.712,
+        "formatted_timestamp": "59:59",
+        "highlighted_content": null,
+        "id": 25271293,
+        "start_time": 3599.824,
+        "url": "https://faqieh.com/ar/media/863920?t=3599.824"
+      },
+      {
+        "content": "جاءت السنه مؤكده هذا الفهم فقال صلى الله عليه وسلم لما دخل اعرابي وتبول في المسجد فقام بعض الصحابه هذا مكان المسجد كيف عم نجلس في مكان وفهم بعضهم ان",
+        "end_time": 3639.408,
+        "formatted_timestamp": "1:00:19",
+        "highlighted_content": null,
+        "id": 25271294,
+        "start_time": 3619.712,
+        "url": "https://faqieh.com/ar/media/863920?t=3619.712"
+      },
+      {
+        "content": "اضرب فقال دعوه ولا تزغموه لو قاموا لو قام بده يهرب من الضرب او قام بده يتحمل الضرب بنجس حاله بنجس ثيابه بنجس وينشر النجاسه كلها في المسجد صارت مصيبه اكبر فدعوه",
+        "end_time": 3659.162,
+        "formatted_timestamp": "1:00:39",
+        "highlighted_content": null,
+        "id": 25271295,
+        "start_time": 3639.408,
+        "url": "https://faqieh.com/ar/media/863920?t=3639.408"
+      },
+      {
+        "content": "ومن هنا لو يعني ابتلي المسلمون بأمر هذا ضرر وهذا ضرر ماذا نصنع؟ نفعل اخف الضررين نفعل اخف هذا ضرر وهذا ضرر لكن نفعل اخف الضررين يعني كما يقال العور اهون من العمى بالمره فهنا قال",
+        "end_time": 3688.224,
+        "formatted_timestamp": "1:00:59",
+        "highlighted_content": null,
+        "id": 25271296,
+        "start_time": 3659.622,
+        "url": "https://faqieh.com/ar/media/863920?t=3659.622"
+      },
+      {
+        "content": "دعوه ولا تجرموه ثم صبوا عليه ذنوبا من ماء الذنوب يعني الدلو الممتلئ. الدلو الممتلئ بالماء. ذنوبا من ماء. وهو حديث صحيح. والذنوب فتح الدار المعجمة الدلو المملوء ماء. والأمر",
+        "end_time": 3713.434,
+        "formatted_timestamp": "1:01:28",
+        "highlighted_content": null,
+        "id": 25271297,
+        "start_time": 3688.224,
+        "url": "https://faqieh.com/ar/media/863920?t=3688.224"
+      },
+      {
+        "content": "هذا هو الاصل، الاصل في الامر الوجو انه يدل على الوجوب، ما لم يكن ثمة قرينة تصرف هذا الامر من الوجوب الى الندب او الاباحة، ذهب الى قضية اصولية، الى مسألة اصولية، الامر",
+        "end_time": 3733.664,
+        "formatted_timestamp": "1:01:53",
+        "highlighted_content": null,
+        "id": 25271298,
+        "start_time": 3713.862,
+        "url": "https://faqieh.com/ar/media/863920?t=3713.862"
+      },
+      {
+        "content": "هذه قاعدة في الأصول: الأمر للوجوب، ما لم توجد قرينة تصرفه من الوجوب إلى الندب أو الإباحة أو ربما الإباحة.",
+        "end_time": 3749.018,
+        "formatted_timestamp": "1:02:13",
+        "highlighted_content": null,
+        "id": 25271299,
+        "start_time": 3733.664,
+        "url": "https://faqieh.com/ar/media/863920?t=3733.664"
+      },
+      {
+        "content": "قد قد ينصرف الأمر إلى إباه وإذا حللتم فاصطادوا بمجرد ما يتحدى المحرم من من إحرامه للحج أو العمرة يأخذ ال...",
+        "end_time": 3766.672,
+        "formatted_timestamp": "1:02:29",
+        "highlighted_content": null,
+        "id": 25271300,
+        "start_time": 3749.446,
+        "url": "https://faqieh.com/ar/media/863920?t=3749.446"
+      },
+      {
+        "content": "اله الصيد ويخرج بالصيد لا ولذلك نقول هذا الامر للاباحه وليس للندب وليس للاستحباب ايضا لا لا للوجوب لا للوجوب ولا للندب ولا الاستحباب ولا لشيء وانما المراد به الاباح اذا حللتم صيدتم",
+        "end_time": 3786.384,
+        "formatted_timestamp": "1:02:46",
+        "highlighted_content": null,
+        "id": 25271301,
+        "start_time": 3766.672,
+        "url": "https://faqieh.com/ar/media/863920?t=3766.672"
+      },
+      {
+        "content": "وأصبت بما تروح ما فيش كلام فلو رفع مائع غيره ما وجب غسل البول به ولا التيمم فلو كان الماء غير غير الماء الماء المستعمل او الماء النجس بس مجرد ال",
+        "end_time": 3809.882,
+        "formatted_timestamp": "1:03:06",
+        "highlighted_content": null,
+        "id": 25271302,
+        "start_time": 3786.384,
+        "url": "https://faqieh.com/ar/media/863920?t=3786.384"
+      },
+      {
+        "content": "إزالة العين لو كان زوال العين هو القصد الأصلي من من من من التطهير كان ما أمر النبي عليه الصلاة والسلام بصب الماء",
+        "end_time": 3824.986,
+        "formatted_timestamp": "1:03:29",
+        "highlighted_content": null,
+        "id": 25271303,
+        "start_time": 3809.99,
+        "url": "https://faqieh.com/ar/media/863920?t=3809.99"
+      },
+      {
+        "content": "فلو رفع ماء مائع غيره ما وجب غسل البول به ولا التيمم عند فقده ويشترط الماء المطلق ايضا في غسل في غسل المستحاضه نعم ويشترط الماء المطلق ايضا في غسل المستحاضه والغسل",
+        "end_time": 3845.872,
+        "formatted_timestamp": "1:03:46",
+        "highlighted_content": null,
+        "id": 25271304,
+        "start_time": 3826.118,
+        "url": "https://faqieh.com/ar/media/863920?t=3826.118"
+      },
+      {
+        "content": "والغسل المسنون والوضوء المجدد ونحو ذلك مما لا يرفع الحدث ولا النجس كالغسله الثانيه والثالثه فيهما اذا الماء المطلق هو وسيله التطهير",
+        "end_time": 3861.552,
+        "formatted_timestamp": "1:04:05",
+        "highlighted_content": null,
+        "id": 25271305,
+        "start_time": 3845.872,
+        "url": "https://faqieh.com/ar/media/863920?t=3845.872"
+      },
+      {
+        "content": "فقط، لغسل واجب أو غسل مندوب او كالغسله الثانيه او تجديد الوضوء او تجديد الغسل او ما بهم لغسل واجب او تجديد واجب او مندوب او ازاله نجاسه حتى واثر النجاسه لا يستعمل في التطهير الا الماء المطلق فقط",
+        "end_time": 3889.392,
+        "formatted_timestamp": "1:04:21",
+        "highlighted_content": null,
+        "id": 25271306,
+        "start_time": 3861.552,
+        "url": "https://faqieh.com/ar/media/863920?t=3861.552"
+      },
+      {
+        "content": "نعم فالمتغير بمستغنى عنه مخالط طاهر كزعفران تغيرا يمنع اطلاق اسم الماء",
+        "end_time": 3902.432,
+        "formatted_timestamp": "1:04:49",
+        "highlighted_content": null,
+        "id": 25271307,
+        "start_time": 3889.392,
+        "url": "https://faqieh.com/ar/media/863920?t=3889.392"
+      },
+      {
+        "content": "لكثرته غير طهور كما أنه غير مطلق إذ ما صدقوا الطهور والمطلق واحد. إذ ما صدقوا الطهور.",
+        "end_time": 3918.458,
+        "formatted_timestamp": "1:05:02",
+        "highlighted_content": null,
+        "id": 25271308,
+        "start_time": 3902.432,
+        "url": "https://faqieh.com/ar/media/863920?t=3902.432"
+      },
+      {
+        "content": "ما صدقوا الطهور عباره منطقيه سيدي ما صدق ما صدقوا الطهور وال إذ ما اضبطوها إذ ما صدق إذ ما صدق الطهور والمطلق واحد ايوه",
+        "end_time": 3938.778,
+        "formatted_timestamp": "1:05:18",
+        "highlighted_content": null,
+        "id": 25271309,
+        "start_time": 3918.822,
+        "url": "https://faqieh.com/ar/media/863920?t=3918.822"
+      },
+      {
+        "content": "مَا صِدْقُ الطَّهُورِ وَالْمُطْلَقِ وَاحِدٌ، إذْ مَا صِدْقُ الطَّهُورِ وَالْمُطْلَقِ وَاحِدٌ،",
+        "end_time": 3954.106,
+        "formatted_timestamp": "1:05:38",
+        "highlighted_content": null,
+        "id": 25271310,
+        "start_time": 3938.95,
+        "url": "https://faqieh.com/ar/media/863920?t=3938.95"
+      },
+      {
+        "content": "ولا يضر إلى آخره إذن الماء المطلق كلمة الماء المطلق ماذا أخرجت معنى الماء النجس",
+        "end_time": 3970.81,
+        "formatted_timestamp": "1:05:58",
+        "highlighted_content": null,
+        "id": 25271311,
+        "start_time": 3958.214,
+        "url": "https://faqieh.com/ar/media/863920?t=3958.214"
+      },
+      {
+        "content": "اخرجت منها من من هذا الماء من هذا الذي الماء المطلق هو الذي يطهر وخرج بهذا الماء المستعمل الماء النجس الماء الطاهر المتغير",
+        "end_time": 3987.802,
+        "formatted_timestamp": "1:06:10",
+        "highlighted_content": null,
+        "id": 25271312,
+        "start_time": 3970.95,
+        "url": "https://faqieh.com/ar/media/863920?t=3970.95"
+      },
+      {
+        "content": "بشيء من الطاهرات زعفران حطيت الشاي حطينا الشاي وصار يجوز واحد يتوضا بالشاي لا يجزيء",
+        "end_time": 3998.426,
+        "formatted_timestamp": "1:06:28",
+        "highlighted_content": null,
+        "id": 25271313,
+        "start_time": 3988.006,
+        "url": "https://faqieh.com/ar/media/863920?t=3988.006"
+      },
+      {
+        "content": "يغسل النجاسة لو زاد بريق زاد زاد شاي راح طالع طالع النزهة وماخذ معه ترمس شاي تنجس ثوبه وهو يريد الصلاة",
+        "end_time": 4016.826,
+        "formatted_timestamp": "1:06:41",
+        "highlighted_content": null,
+        "id": 25271314,
+        "start_time": 4001.606,
+        "url": "https://faqieh.com/ar/media/863920?t=4001.606"
+      },
+      {
+        "content": "هل يجزئه أن يغسله بالشاي؟ لا يجزئ ذلك، لا يطه... الشاي لا يطهره. لا يطهر... لا يطهر من النجاسة لا الثوب ولا البدن ولا المكان أيضا.",
+        "end_time": 4034.586,
+        "formatted_timestamp": "1:06:57",
+        "highlighted_content": null,
+        "id": 25271315,
+        "start_time": 4017.382,
+        "url": "https://faqieh.com/ar/media/863920?t=4017.382"
+      },
+      {
+        "content": "لأنه ماء تغير بطاهر تغير بطاهر شاي أو زعفران أو أو ورد أو ما إلى ذلك فالماء المطلق فقط هو الذي يتطهر به من الحدث والنجس كما قدم أولا وقال يشترط",
+        "end_time": 4055.386,
+        "formatted_timestamp": "1:07:15",
+        "highlighted_content": null,
+        "id": 25271316,
+        "start_time": 4035.398,
+        "url": "https://faqieh.com/ar/media/863920?t=4035.398"
+      },
+      {
+        "content": "يشترط لرفع الحدث والنجس ماء مطلق فالماء النجس من باب هذا هو نجس ينشر النجاسة أكثر والماء المتغير بشيء طاهر أيضا لا",
+        "end_time": 4072.368,
+        "formatted_timestamp": "1:07:35",
+        "highlighted_content": null,
+        "id": 25271317,
+        "start_time": 4055.91,
+        "url": "https://faqieh.com/ar/media/863920?t=4055.91"
+      },
+      {
+        "content": "يثير الحدث ولا يرفع النجسة أيضا إذ ما صدق الطهور والمطلق واحد ولا يضر في الطهارة ولا يضر في الطهارة تغير لا يمنع الاسم لقلته",
+        "end_time": 4088.752,
+        "formatted_timestamp": "1:07:52",
+        "highlighted_content": null,
+        "id": 25271318,
+        "start_time": 4072.368,
+        "url": "https://faqieh.com/ar/media/863920?t=4072.368"
+      },
+      {
+        "content": "ولا متغير بمكث. أعد القراءة ولا يضر. متغير بمكث وطين وطحلب وما في مقل. أول العبارة ولا يضر في الطهارة ولا يضر في الطهارة تغير لا يمنع الاسم. لا يمنع الاسم.",
+        "end_time": 4108.656,
+        "formatted_timestamp": "1:08:08",
+        "highlighted_content": null,
+        "id": 25271319,
+        "start_time": 4088.752,
+        "url": "https://faqieh.com/ar/media/863920?t=4088.752"
+      },
+      {
+        "content": "لا يمنع الاسم همزه وصل هي لا يمنع الاسم ايوه تمام لقلته همزه وصل لقلته ولا متغير بمكث وطين وطحلب وما في مقره وممره ككبريت وزرنيخ",
+        "end_time": 4128.192,
+        "formatted_timestamp": "1:08:28",
+        "highlighted_content": null,
+        "id": 25271320,
+        "start_time": 4108.656,
+        "url": "https://faqieh.com/ar/media/863920?t=4108.656"
+      },
+      {
+        "content": "لِتَعَذُّرِ صَوْنِ الْمَاءِ عَمَّا ذُكِرَ فَلَا يَمْنَعُ التَّغَيُّرُ بِهِ إطْلَاقَ الِاسْمِ عَلَيْهِ",
+        "end_time": 4135.61,
+        "formatted_timestamp": "1:08:48",
+        "highlighted_content": null,
+        "id": 25271321,
+        "start_time": 4128.192,
+        "url": "https://faqieh.com/ar/media/863920?t=4128.192"
+      },
+      {
+        "content": "وإن أشبه التغير به في الصورة التغير الكثير بمستغنى عنه. تمام. الآن كزعفران هذا يمكن أن يستغنى عنه ولا يضر. إيش قال؟ الآن",
+        "end_time": 4154.394,
+        "formatted_timestamp": "1:08:55",
+        "highlighted_content": null,
+        "id": 25271322,
+        "start_time": 4135.654,
+        "url": "https://faqieh.com/ar/media/863920?t=4135.654"
+      },
+      {
+        "content": "قال: يشترط الماء المطلق، وكل ماء تغير تغير بطاهر مستغنى عنه كالشاي والزعفران و...",
+        "end_time": 4171.2,
+        "formatted_timestamp": "1:09:14",
+        "highlighted_content": null,
+        "id": 25271323,
+        "start_time": 4154.534,
+        "url": "https://faqieh.com/ar/media/863920?t=4154.534"
+      },
+      {
+        "content": "بكل انواعه كل انواع الزعفران التي التي تؤثر في لون الماء يبقى طاهرا لكن لا يتطهر به وانما الذي يتطهر به فقط هو الماء المطلق عن الماء المطلق عن كل عن عن",
+        "end_time": 4190.768,
+        "formatted_timestamp": "1:09:31",
+        "highlighted_content": null,
+        "id": 25271324,
+        "start_time": 4171.2,
+        "url": "https://faqieh.com/ar/media/863920?t=4171.2"
+      },
+      {
+        "content": "القيد اللازم عن القيد اللازم سواء كان هذا القيد وصفا كما ذكرنا او كان اضافه قال تعقيبا على على هذه يقول ولا يضر في الطهاره تغير لا يمنع الاثم نحن قلنا المطلوب هو الماء",
+        "end_time": 4212.336,
+        "formatted_timestamp": "1:09:50",
+        "highlighted_content": null,
+        "id": 25271325,
+        "start_time": 4190.768,
+        "url": "https://faqieh.com/ar/media/863920?t=4190.768"
+      },
+      {
+        "content": "المطلق كلمه ماء فقط ما في حاجه للاضافه تغير لا يمنع الاسم لقلته",
+        "end_time": 4222.544,
+        "formatted_timestamp": "1:10:12",
+        "highlighted_content": null,
+        "id": 25271326,
+        "start_time": 4212.336,
+        "url": "https://faqieh.com/ar/media/863920?t=4212.336"
+      },
+      {
+        "content": "لأنه قليل التغير بسيط معلقه حليب وقعت في في سطل ماء هذا لا ما بضره ما ما تغير يعني",
+        "end_time": 4238.65,
+        "formatted_timestamp": "1:10:22",
+        "highlighted_content": null,
+        "id": 25271327,
+        "start_time": 4222.544,
+        "url": "https://faqieh.com/ar/media/863920?t=4222.544"
+      },
+      {
+        "content": "ولا يضر في الطهاره تغير لا يمنع الاسما لا يمنع الاسما المطلق لانه قال يشترط ان يكون الماء مطلقا حتى يصح التطهر به من الحدث والنجس قال اما التغير القليل البسيط فلا يمنع من لا يمنع منه ب",
+        "end_time": 4259.952,
+        "formatted_timestamp": "1:10:40",
+        "highlighted_content": null,
+        "id": 25271328,
+        "start_time": 4240.198,
+        "url": "https://faqieh.com/ar/media/863920?t=4240.198"
+      },
+      {
+        "content": "اذا تغير الماء التغير ماذا؟ التغير اما ان يتغير في طعمه او لونه او ريحه التغير اما ان يكون التغير بالطعم او باللون او بالرائحه فلا يمنع التغير بالطعم او باللون او بالرائحه",
+        "end_time": 4279.472,
+        "formatted_timestamp": "1:10:59",
+        "highlighted_content": null,
+        "id": 25271329,
+        "start_time": 4259.952,
+        "url": "https://faqieh.com/ar/media/863920?t=4259.952"
+      },
+      {
+        "content": "إذا كان بسيطا لا يمنع اسم الماء عن هذا الماء",
+        "end_time": 4288.592,
+        "formatted_timestamp": "1:11:19",
+        "highlighted_content": null,
+        "id": 25271330,
+        "start_time": 4279.472,
+        "url": "https://faqieh.com/ar/media/863920?t=4279.472"
+      },
+      {
+        "content": "اسم الماء كاسم مطلق ماء طلع عليه وكذلك لا يضر ولي منه وكذلك لا يضر التغير بطول المكس برميل ماء خزان الماء",
+        "end_time": 4303.898,
+        "formatted_timestamp": "1:11:28",
+        "highlighted_content": null,
+        "id": 25271331,
+        "start_time": 4288.592,
+        "url": "https://faqieh.com/ar/media/863920?t=4288.592"
+      },
+      {
+        "content": "مضى عليه سنة كاملة والآن جاء من سفره وفتح طبعا الماء صير له طحنه ما في شيء الماء مقفل الخزان عنده مقفل ما وقع فيه لا نجاسه ولا شيء ولكن بسبب طول المقفي بسبب طول الزمن وهو لا يتجدد هلا دائما",
+        "end_time": 4330.096,
+        "formatted_timestamp": "1:11:44",
+        "highlighted_content": null,
+        "id": 25271332,
+        "start_time": 4304.55,
+        "url": "https://faqieh.com/ar/media/863920?t=4304.55"
+      },
+      {
+        "content": "نبع الابار كلما تجدد الماء كلما كان اطيب بينما هذا ما ماكث في الخزان",
+        "end_time": 4341.44,
+        "formatted_timestamp": "1:12:10",
+        "highlighted_content": null,
+        "id": 25271333,
+        "start_time": 4330.096,
+        "url": "https://faqieh.com/ar/media/863920?t=4330.096"
+      },
+      {
+        "content": "فبقي او في البركه ومغطاه البركه ومقفول عليها، ما دخلها نجاسه ولا شيء ولكن تغير طعمه وربما تغير بعض اللون حتى تغير بسبب طول المخ هذا هذا التغير لا يضر ليه؟ لان اطلاقا اسم الماء",
+        "end_time": 4361.136,
+        "formatted_timestamp": "1:12:21",
+        "highlighted_content": null,
+        "id": 25271334,
+        "start_time": 4341.44,
+        "url": "https://faqieh.com/ar/media/863920?t=4341.44"
+      },
+      {
+        "content": "عليه بقي صحيحا لا يضر التغير بمكث وطين صار عليه تراب صار بطلع داخل الماء عكر عكر كثير عكر يجوز ان يتطهر به ما ليس بحاجه الى ان يعني ينقيه بالاساليب الحديثه الموجوده الان وان كان عكرا اسمه ماء وطين وطحلب",
+        "end_time": 4388.592,
+        "formatted_timestamp": "1:12:41",
+        "highlighted_content": null,
+        "id": 25271335,
+        "start_time": 4361.136,
+        "url": "https://faqieh.com/ar/media/863920?t=4361.136"
+      },
+      {
+        "content": "والطحلب الخضره التي تظهر في في المستنقعات بلون اخضر هذا اسمه طحلب بضم الطاء وضم اللام مو طحلب او نحن لفظ اللهجه العامه نقول له طحلب",
+        "end_time": 4408.32,
+        "formatted_timestamp": "1:13:08",
+        "highlighted_content": null,
+        "id": 25271336,
+        "start_time": 4388.592,
+        "url": "https://faqieh.com/ar/media/863920?t=4388.592"
+      },
+      {
+        "content": "تحلب اصلا بنشيل الضمه من الاول ومن الوسط ونضع بدلا عنها الفتحه لا الضبط اللغوي ان يقال تحلب",
+        "end_time": 4419.578,
+        "formatted_timestamp": "1:13:28",
+        "highlighted_content": null,
+        "id": 25271337,
+        "start_time": 4408.32,
+        "url": "https://faqieh.com/ar/media/863920?t=4408.32"
+      },
+      {
+        "content": "وطحلب وما في مقره وممره ككبريت وزرنيخ لتعذر صون الماء عما ذكر.",
+        "end_time": 4429.85,
+        "formatted_timestamp": "1:13:39",
+        "highlighted_content": null,
+        "id": 25271338,
+        "start_time": 4419.654,
+        "url": "https://faqieh.com/ar/media/863920?t=4419.654"
+      },
+      {
+        "content": "فلا يمنع التغير به إطلاق اسم الماء عليه، وإن أشبه التغير به في الصورة. التغير الكثير يستغنى عنه، وكذا لا يضر متغير بمجاور.",
+        "end_time": 4446.336,
+        "formatted_timestamp": "1:13:51",
+        "highlighted_content": null,
+        "id": 25271339,
+        "start_time": 4431.238,
+        "url": "https://faqieh.com/ar/media/863920?t=4431.238"
+      },
+      {
+        "content": "نقف عند هذه المساله وصلى الله وسلم وبارك على سيدنا محمد وعلى اله وصحبه. دار الفقهاء مدى الزمن زرع علم الاري بالفقر",
+        "end_time": 4465.936,
+        "formatted_timestamp": "1:14:06",
+        "highlighted_content": null,
+        "id": 25271340,
+        "start_time": 4446.336,
+        "url": "https://faqieh.com/ar/media/863920?t=4446.336"
+      },
+      {
+        "content": "عيني",
+        "end_time": 4467.002,
+        "formatted_timestamp": "1:14:25",
+        "highlighted_content": null,
+        "id": 25271341,
+        "start_time": 4465.936,
+        "url": "https://faqieh.com/ar/media/863920?t=4465.936"
+      }
+    ],
+    "segments_count": 254,
+    "url": "https://faqieh.com/ar/media/863920"
+  }
+}

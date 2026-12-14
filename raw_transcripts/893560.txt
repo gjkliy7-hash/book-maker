@@ -1,0 +1,1349 @@
+# الدروس العلمية لفضيلة الشيخ أ.د. عبدالله بن محمد الأمين - تفسير البغوي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/893560/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/893560/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/893560/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 893560,
+    "segments": [
+      {
+        "content": "أعوذ بالله من الشيطان الرجيم ولا تتمنوا ما فضل الله به بعضكم على بعض",
+        "end_time": 21.338,
+        "formatted_timestamp": "0:07",
+        "highlighted_content": null,
+        "id": 23947572,
+        "start_time": 7.142,
+        "url": "https://faqieh.com/ar/media/893560?t=7.142"
+      },
+      {
+        "content": "للرجال نصيب مما اكتسبوا وللنساء نصيب وللنساء نصيب مما اكتسبن واسألوا الله من فضله",
+        "end_time": 46.752,
+        "formatted_timestamp": "0:21",
+        "highlighted_content": null,
+        "id": 23947573,
+        "start_time": 21.606,
+        "url": "https://faqieh.com/ar/media/893560?t=21.606"
+      },
+      {
+        "content": "إن الله كان بكل شيء عليما ولكل جعلنا موالي مما ترك الوالدان والأقربون",
+        "end_time": 65.594,
+        "formatted_timestamp": "0:46",
+        "highlighted_content": null,
+        "id": 23947574,
+        "start_time": 46.752,
+        "url": "https://faqieh.com/ar/media/893560?t=46.752"
+      },
+      {
+        "content": "والذين عقدت أيمانكم فآتوهم نصيبهم إن الله كان على كل شيء شهيدا",
+        "end_time": 84.154,
+        "formatted_timestamp": "1:06",
+        "highlighted_content": null,
+        "id": 23947575,
+        "start_time": 66.534,
+        "url": "https://faqieh.com/ar/media/893560?t=66.534"
+      },
+      {
+        "content": "الحمد لله الذي أرسل إلينا أفضل الرسل وأنزل عليه أشمل كتاب وجعلنا خير أمة أخرجت للناس فله الحمد وله الشكر على هذه النعم العظيمة والآلاء الجسيمة",
+        "end_time": 103.968,
+        "formatted_timestamp": "1:26",
+        "highlighted_content": null,
+        "id": 23947576,
+        "start_time": 86.95,
+        "url": "https://faqieh.com/ar/media/893560?t=86.95"
+      },
+      {
+        "content": "الصلاة والسلام علي خير خلق الله وعلى آله وأصحابه ومن اهتدي بهداه أما بعد فإن الله جل وعلا ينهى",
+        "end_time": 115.706,
+        "formatted_timestamp": "1:43",
+        "highlighted_content": null,
+        "id": 23947577,
+        "start_time": 103.968,
+        "url": "https://faqieh.com/ar/media/893560?t=103.968"
+      },
+      {
+        "content": "أن يتمنى أحدنا ما أعطي لغيره ولا تتمنوا ما فضل الله به بعضكم على بعض. لأن هذا التمني كأن فيه نوع من الاعتراف او",
+        "end_time": 136.026,
+        "formatted_timestamp": "1:56",
+        "highlighted_content": null,
+        "id": 23947578,
+        "start_time": 116.614,
+        "url": "https://faqieh.com/ar/media/893560?t=116.614"
+      },
+      {
+        "content": "عدم الرضا، وأمركم بباب مفتوح يسعدكم في دنياكم وأخراكم، وقال: «وَاسْأَلُوا اللَّهَ مِنْ فَضْلِهِ» هذا إعجاز، سواء قالت النساء: الرِّجَالُ يُجَاهِدْنَ، ويسَاء... الرِّجَالُ يُجَاهِدُونَ ويسَافِرُونَ،",
+        "end_time": 166.458,
+        "formatted_timestamp": "2:16",
+        "highlighted_content": null,
+        "id": 23947579,
+        "start_time": 136.39,
+        "url": "https://faqieh.com/ar/media/893560?t=136.39"
+      },
+      {
+        "content": "بمفردهم ولهم مثلي مال المرأة وبيدهم الطلاق ويعددون الزوجات والنساء حرمن من ذلك",
+        "end_time": 178.458,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 23947580,
+        "start_time": 166.694,
+        "url": "https://faqieh.com/ar/media/893560?t=166.694"
+      },
+      {
+        "content": "فقال: ولا تتمنوا ما فضل الله به بعضكم على بعض للرجال نصيب مما عملوا من جهادهم ومن نفقتهم ومما كُلفوا به وللنساء نصيب",
+        "end_time": 196.89,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 23947581,
+        "start_time": 180.006,
+        "url": "https://faqieh.com/ar/media/893560?t=180.006"
+      },
+      {
+        "content": "مما اكتسبنا من طاعة أزواجهن ومن برهن لهن ومن حفظهن أموالهن وأنفسهن لهن فكل له أجر عمله ولكن الاعتراض على الله",
+        "end_time": 215.61,
+        "formatted_timestamp": "3:17",
+        "highlighted_content": null,
+        "id": 23947582,
+        "start_time": 197.126,
+        "url": "https://faqieh.com/ar/media/893560?t=197.126"
+      },
+      {
+        "content": "ومحاولة إزالة ما قدر الله وكتبه لا تفعلوا ذلك ولكن لكم باب مفتوح وهو سؤال الله",
+        "end_time": 228.538,
+        "formatted_timestamp": "3:36",
+        "highlighted_content": null,
+        "id": 23947583,
+        "start_time": 216.358,
+        "url": "https://faqieh.com/ar/media/893560?t=216.358"
+      },
+      {
+        "content": "تسأل الله من فضله يعطيكم واسأل الله من فضله ان الله لا تخفى عليه خافيه ان الله بما الايه ان الله كان بكل شيء عليم ولم يزل كل شيء يعلمه الله",
+        "end_time": 248.144,
+        "formatted_timestamp": "3:49",
+        "highlighted_content": null,
+        "id": 23947584,
+        "start_time": 229.51,
+        "url": "https://faqieh.com/ar/media/893560?t=229.51"
+      },
+      {
+        "content": "ويعلم ما لم يكن لو كان كيف يكون قال لو خرجوا فيكم ما زادوكم خبالا وهم لم يخرجوا فالله تعالى المحيط علمه بكل شيء",
+        "end_time": 263.546,
+        "formatted_timestamp": "4:08",
+        "highlighted_content": null,
+        "id": 23947585,
+        "start_time": 248.144,
+        "url": "https://faqieh.com/ar/media/893560?t=248.144"
+      },
+      {
+        "content": "والقادر على كل شيء ولا تخفى عليه خافية وليس عند العبد إلا الاستقامة والطاعة لأنه مهما حاول أن يخفي ما يستطيع أن يخفي عن الله",
+        "end_time": 281.498,
+        "formatted_timestamp": "4:23",
+        "highlighted_content": null,
+        "id": 23947586,
+        "start_time": 263.846,
+        "url": "https://faqieh.com/ar/media/893560?t=263.846"
+      },
+      {
+        "content": "لأن الجلد يشهد عليه، والأرض تشهد عليه، والمكان الذي كان فيه، يعني يوم تشهد عليهم ألسنتهم وأيديهم وأرجلهم،",
+        "end_time": 296.474,
+        "formatted_timestamp": "4:41",
+        "highlighted_content": null,
+        "id": 23947587,
+        "start_time": 281.926,
+        "url": "https://faqieh.com/ar/media/893560?t=281.926"
+      },
+      {
+        "content": "والأرض الذي كان يعمل عليها تشهد عليه. فما فيه حل إلا الصدق. حل واقعنا الصدق والتعلم. من أراد أن ينجو فليصدق.",
+        "end_time": 316.602,
+        "formatted_timestamp": "4:57",
+        "highlighted_content": null,
+        "id": 23947588,
+        "start_time": 297.574,
+        "url": "https://faqieh.com/ar/media/893560?t=297.574"
+      },
+      {
+        "content": "فليخلص وليعلم أن العبادة لا تؤدى إلا بالطريقة التي شرعها ربنا وإهمال المسلمين لتعلم ما يجب عليهم",
+        "end_time": 335.578,
+        "formatted_timestamp": "5:16",
+        "highlighted_content": null,
+        "id": 23947589,
+        "start_time": 316.998,
+        "url": "https://faqieh.com/ar/media/893560?t=316.998"
+      },
+      {
+        "content": "سبب لهم أخطاء كبيرة وضيعهم إهمالهم ما يجب عليهم وعدم إعطائهم الوقت لتعليم الواجب وتأديته على الطريقة التي شرعها ربنا هذا أمر لا مسامحة فيه",
+        "end_time": 359.066,
+        "formatted_timestamp": "5:35",
+        "highlighted_content": null,
+        "id": 23947590,
+        "start_time": 335.654,
+        "url": "https://faqieh.com/ar/media/893560?t=335.654"
+      },
+      {
+        "content": "واسالوا الله من فضله ان الله كان بكل شيء عليم ثم قال جل وعلا ولكل جعلنا مواليه ولكل منكم او لكل من الرجال والنساء تنوين عوض",
+        "end_time": 381.082,
+        "formatted_timestamp": "6:01",
+        "highlighted_content": null,
+        "id": 23947591,
+        "start_time": 361.862,
+        "url": "https://faqieh.com/ar/media/893560?t=361.862"
+      },
+      {
+        "content": "مواليا يوالوه، وهذه الموالاة بعضها بالنسب، وبعضها بالحلف، وبالمعاهدات. ولكل جعلنا موالي مما ترك الوالدان والأقربون والذين عقدت أيمانكم والذين عقدت أيمانكم الذين سواء كان هذا الموالاة بالنسب",
+        "end_time": 412.25,
+        "formatted_timestamp": "6:21",
+        "highlighted_content": null,
+        "id": 23947592,
+        "start_time": 381.478,
+        "url": "https://faqieh.com/ar/media/893560?t=381.478"
+      },
+      {
+        "content": "او بالحلف المعاقده والمحالفه الا ان الجمهور جعلوا الحلف فيه النصره وفيه المساعده وفيه التعاون على الديات",
+        "end_time": 431.994,
+        "formatted_timestamp": "6:52",
+        "highlighted_content": null,
+        "id": 23947593,
+        "start_time": 412.326,
+        "url": "https://faqieh.com/ar/media/893560?t=412.326"
+      },
+      {
+        "content": "وفيه رد الصائم ولكن الارث لا يكون الا بالقرابات. لا الارث بالقرابه وبالمصاهره وبالولاء. هذه الثلاثه يكون بها الارث ولاء",
+        "end_time": 451.674,
+        "formatted_timestamp": "7:12",
+        "highlighted_content": null,
+        "id": 23947594,
+        "start_time": 432.038,
+        "url": "https://faqieh.com/ar/media/893560?t=432.038"
+      },
+      {
+        "content": "أو زوج وزوجة أحدهما أو قرابات هذا الذي يكون به الإرث أما الإرث بالحلف وبالمؤاخاة فهذا الذي يكون به الإرث",
+        "end_time": 465.946,
+        "formatted_timestamp": "7:32",
+        "highlighted_content": null,
+        "id": 23947595,
+        "start_time": 452.422,
+        "url": "https://faqieh.com/ar/media/893560?t=452.422"
+      },
+      {
+        "content": "هذا نسخ بعد قوله \"وأولو الأرحام بعضهم أولى ببعض في كتاب الله\" فهذه الآية نسخت التوارث بالحلف وبالمعاقدة والمعاهدة",
+        "end_time": 483.77,
+        "formatted_timestamp": "7:46",
+        "highlighted_content": null,
+        "id": 23947596,
+        "start_time": 466.054,
+        "url": "https://faqieh.com/ar/media/893560?t=466.054"
+      },
+      {
+        "content": "فَآتُهُمْ نَصِيبَهُمْ أَعْطُوهُمْ نَصِيبَهُمْ إِنْ كَانُوا أَقْرِبَاء مِنَ الْإِرْثِ وَإِنْ كَانُوا حُلَفَاءَ",
+        "end_time": 495.802,
+        "formatted_timestamp": "8:05",
+        "highlighted_content": null,
+        "id": 23947597,
+        "start_time": 485.574,
+        "url": "https://faqieh.com/ar/media/893560?t=485.574"
+      },
+      {
+        "content": "فأعطهم نصيبهم من النصرة ومن المساعدة ومن الدفع عنهم. نعم، لأن الإسلام دين قوي وحكيم ويهتم بالمصالح.",
+        "end_time": 515.642,
+        "formatted_timestamp": "8:17",
+        "highlighted_content": null,
+        "id": 23947598,
+        "start_time": 497.638,
+        "url": "https://faqieh.com/ar/media/893560?t=497.638"
+      },
+      {
+        "content": "ويخاف من الدعاية السيئة ولذلك نبي الرحمة لما جاء للمدينة قال أهل المدينة متفقون على أن من جاء خارج المدينة ليؤذي أحدا في المدينة ندفعه",
+        "end_time": 535.418,
+        "formatted_timestamp": "8:36",
+        "highlighted_content": null,
+        "id": 23947599,
+        "start_time": 516.134,
+        "url": "https://faqieh.com/ar/media/893560?t=516.134"
+      },
+      {
+        "content": "كل من في المدينه اتفقوا على انه اذا جاء شخص يريد ان يوقع باحد من سكان المدينه يدفع ولكن اليهود نقضوا العهد فلما نقضوا العهد منهم من اجلاه",
+        "end_time": 554.202,
+        "formatted_timestamp": "8:56",
+        "highlighted_content": null,
+        "id": 23947600,
+        "start_time": 536.07,
+        "url": "https://faqieh.com/ar/media/893560?t=536.07"
+      },
+      {
+        "content": "ومنهم من حكم فيه سعد بن معاذ حكم فيهم بحكم الله قال لقد حكمت فيهم بحكم الله فوق سبع سماوات ولذلك يعني أعدم",
+        "end_time": 572.208,
+        "formatted_timestamp": "9:14",
+        "highlighted_content": null,
+        "id": 23947601,
+        "start_time": 554.598,
+        "url": "https://faqieh.com/ar/media/893560?t=554.598"
+      },
+      {
+        "content": "البالغين وبقي الاطفال والنساء والمال غنم للمسلمين نعم لانهم نقضوا العهد وكذبوا وعملوا اشياء شنيعه جدا وبعدين",
+        "end_time": 587.45,
+        "formatted_timestamp": "9:32",
+        "highlighted_content": null,
+        "id": 23947602,
+        "start_time": 572.208,
+        "url": "https://faqieh.com/ar/media/893560?t=572.208"
+      },
+      {
+        "content": "من قبض العهد حل دمه وهم طلبوا تحكيم سعد فيهم فحكم بهم بهذا قالوا لقد حكمت فيهم بحكم الله",
+        "end_time": 599.898,
+        "formatted_timestamp": "9:47",
+        "highlighted_content": null,
+        "id": 23947603,
+        "start_time": 587.718,
+        "url": "https://faqieh.com/ar/media/893560?t=587.718"
+      },
+      {
+        "content": "وسبق أن قلنا إن الله تعالى لما أرسل رسله ليبينوا دينه لخلقه ووقفت شرائح من خلقه في وجه رسله ورسل رسله لتبليغ الحق",
+        "end_time": 620.218,
+        "formatted_timestamp": "10:00",
+        "highlighted_content": null,
+        "id": 23947604,
+        "start_time": 600.326,
+        "url": "https://faqieh.com/ar/media/893560?t=600.326"
+      },
+      {
+        "content": "لما مكنهم منهم خيرهم فيه بأربعة أمور. ولذلك الرق في الإسلام لا يكون إلا بالكفر. تعريف الرق عجز حكمي،",
+        "end_time": 636.256,
+        "formatted_timestamp": "10:20",
+        "highlighted_content": null,
+        "id": 23947605,
+        "start_time": 620.262,
+        "url": "https://faqieh.com/ar/media/893560?t=620.262"
+      },
+      {
+        "content": "عجز حكمي يقوم بالإنسان سببه الكفر والرق هو السجن بغير الأعمال الشاقة",
+        "end_time": 650.202,
+        "formatted_timestamp": "10:36",
+        "highlighted_content": null,
+        "id": 23947606,
+        "start_time": 636.256,
+        "url": "https://faqieh.com/ar/media/893560?t=636.256"
+      },
+      {
+        "content": "فلما أرسل الله رسله وأمرهم بتبليغ دينه وقفت هذه الشريعة في وجه رسل الله فلما مكن الله رسله منهم خيرهم بين الإعدام والمن والفداء",
+        "end_time": 669.178,
+        "formatted_timestamp": "10:51",
+        "highlighted_content": null,
+        "id": 23947607,
+        "start_time": 651.142,
+        "url": "https://faqieh.com/ar/media/893560?t=651.142"
+      },
+      {
+        "content": "والاسترقاق الذي هو السجن بغير الاعمال الشاقة بين الاربعه فان اراد ان يمن وان اراد ان يفدي وان اراد ان يسترق وان اراد ان يعدم اعدامه",
+        "end_time": 688.186,
+        "formatted_timestamp": "11:09",
+        "highlighted_content": null,
+        "id": 23947608,
+        "start_time": 669.446,
+        "url": "https://faqieh.com/ar/media/893560?t=669.446"
+      },
+      {
+        "content": "ولذلك يوم بدر منّ على بعضهم وقتل بعضهم وأخذ من بعضهم يعني الجزية جعلوهم",
+        "end_time": 702.266,
+        "formatted_timestamp": "11:28",
+        "highlighted_content": null,
+        "id": 23947609,
+        "start_time": 688.454,
+        "url": "https://faqieh.com/ar/media/893560?t=688.454"
+      },
+      {
+        "content": "يعلمون أبناء المسلمين الكتابة والقراءة، وكان ذلك جعل لفدائهم. وقتل النضر بن الحارث في وادي الصفراء لأنه كان يؤذي المسلمين وجاءت أخته أو بنته وقالت شعرها الجميل",
+        "end_time": 732.922,
+        "formatted_timestamp": "11:42",
+        "highlighted_content": null,
+        "id": 23947610,
+        "start_time": 702.534,
+        "url": "https://faqieh.com/ar/media/893560?t=702.534"
+      },
+      {
+        "content": "قال في السيرة انه قال لو جاءني لم اقتله قبل ان نقتله لم اقتله في السيرة ما هو لكن في السيرة",
+        "end_time": 743.386,
+        "formatted_timestamp": "12:13",
+        "highlighted_content": null,
+        "id": 23947611,
+        "start_time": 733.766,
+        "url": "https://faqieh.com/ar/media/893560?t=733.766"
+      },
+      {
+        "content": "يا راكبا إن الذيل مظنة من صبح سادسة وأنت موفق هل يسمع عني النضر إن ناديته أم كيف يسمع ميت لا ينطق ظلت سيوف بني أبيه تنشه",
+        "end_time": 760.608,
+        "formatted_timestamp": "12:23",
+        "highlighted_content": null,
+        "id": 23947612,
+        "start_time": 743.654,
+        "url": "https://faqieh.com/ar/media/893560?t=743.654"
+      },
+      {
+        "content": "لله أرحام هناك تشقق صبرا يقاد إلي المنية متعبا رس المقيد وهو عان موثق",
+        "end_time": 770.704,
+        "formatted_timestamp": "12:40",
+        "highlighted_content": null,
+        "id": 23947613,
+        "start_time": 760.608,
+        "url": "https://faqieh.com/ar/media/893560?t=760.608"
+      },
+      {
+        "content": "ما كان ضرك لو مننت وربما من الفتى وهو المغيظ المحنق شعر مليء بالعاطفه وبيل ولكنه كان هذا بعد ان قتله بابي وامي ف",
+        "end_time": 790.426,
+        "formatted_timestamp": "12:50",
+        "highlighted_content": null,
+        "id": 23947614,
+        "start_time": 770.704,
+        "url": "https://faqieh.com/ar/media/893560?t=770.704"
+      },
+      {
+        "content": "فالله تعالى أمر المسلمين أن تكون اليد العليا لهم وأنهم لا يرغمون أحدا على الدخول في الإسلام وأنهم لا يرغمون أحدا على الدخول في الإسلام",
+        "end_time": 810.138,
+        "formatted_timestamp": "13:11",
+        "highlighted_content": null,
+        "id": 23947615,
+        "start_time": 791.494,
+        "url": "https://faqieh.com/ar/media/893560?t=791.494"
+      },
+      {
+        "content": "كما لا يسمحون لاحد بالخروج من الاسلام لان ارغام الناس على الدخول في الاسلام هذا تعلمهم النفاق لا اكراه في الدين على القول الراجح لكنه يذعن للاسلام بدفع الجزيه",
+        "end_time": 830.394,
+        "formatted_timestamp": "13:30",
+        "highlighted_content": null,
+        "id": 23947616,
+        "start_time": 810.502,
+        "url": "https://faqieh.com/ar/media/893560?t=810.502"
+      },
+      {
+        "content": "فإذا دفع الجزية يؤمن على ماله ونفسه ولا يعمل له أي ضرر وإذا أراد أن يقوم بطقوسه أو بعباداته فليعملها في بيته",
+        "end_time": 846.202,
+        "formatted_timestamp": "13:51",
+        "highlighted_content": null,
+        "id": 23947617,
+        "start_time": 831.27,
+        "url": "https://faqieh.com/ar/media/893560?t=831.27"
+      },
+      {
+        "content": "ولا يظهر للمسلمين ما لا يقره الشرع من أراد أن يعمل فاحشة أو خمر يستتر بها لا يظهرها نعم ويبقى على عهده حتى إذا نقض العهد حل دمه",
+        "end_time": 862.906,
+        "formatted_timestamp": "14:06",
+        "highlighted_content": null,
+        "id": 23947618,
+        "start_time": 846.342,
+        "url": "https://faqieh.com/ar/media/893560?t=846.342"
+      },
+      {
+        "content": "انتقض العهد بأن يغش مسلما أو يقتله أو يسرق مال المسلمين أو يفعل ما به ينتقض العهد والجمهور قالوا إن المجوس يسم بهم سنة أهل الكتاب",
+        "end_time": 882.074,
+        "formatted_timestamp": "14:23",
+        "highlighted_content": null,
+        "id": 23947619,
+        "start_time": 863.942,
+        "url": "https://faqieh.com/ar/media/893560?t=863.942"
+      },
+      {
+        "content": "ومالك رضي الله عنا وعنهم جميعا قال إن كل الكفار",
+        "end_time": 892.282,
+        "formatted_timestamp": "14:42",
+        "highlighted_content": null,
+        "id": 23947620,
+        "start_time": 882.694,
+        "url": "https://faqieh.com/ar/media/893560?t=882.694"
+      },
+      {
+        "content": "إذا دفعوا الجزية تقبل منهم وأنه ما فيه كفر أعظم من عبادة النار المجوس يعبدون النار وقول مالك يسعفه واقع الفتح الإسلامي هل مر بكم",
+        "end_time": 911.962,
+        "formatted_timestamp": "14:52",
+        "highlighted_content": null,
+        "id": 23947621,
+        "start_time": 892.326,
+        "url": "https://faqieh.com/ar/media/893560?t=892.326"
+      },
+      {
+        "content": "ان بلدا دفع الجزيه ولم تقبله المسلمون منه فهذا يقوي الواقع التاريخي الاسلامي بانهم اما يهود ونصارى او مجوس ويلحق بالمجوس من كان كالمجوس من عبد",
+        "end_time": 931.728,
+        "formatted_timestamp": "15:11",
+        "highlighted_content": null,
+        "id": 23947622,
+        "start_time": 911.974,
+        "url": "https://faqieh.com/ar/media/893560?t=911.974"
+      },
+      {
+        "content": "ات النار او الاوثان، والاسلام ينهى عن الظلم وينهى عن الاعتداء ولكن ايضا ينهى عن الخوار وعن الانفلات،",
+        "end_time": 950.458,
+        "formatted_timestamp": "15:31",
+        "highlighted_content": null,
+        "id": 23947623,
+        "start_time": 931.728,
+        "url": "https://faqieh.com/ar/media/893560?t=931.728"
+      },
+      {
+        "content": "أمر الرسل وأتباعهم أن يبينوا للناس الدين بالحجج والبراهين القطعية المفحمة",
+        "end_time": 966.234,
+        "formatted_timestamp": "15:52",
+        "highlighted_content": null,
+        "id": 23947624,
+        "start_time": 952.39,
+        "url": "https://faqieh.com/ar/media/893560?t=952.39"
+      },
+      {
+        "content": "لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنْزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ ميزان الحق ليقوم الناس بالقسط فإن لم يرتدع بالنصوص وبالوحي قال تعالى وأنزلنا الحديد فيه بأس شديد إن لم يرتدع بالكتب يردع بالكتائب",
+        "end_time": 992.794,
+        "formatted_timestamp": "16:06",
+        "highlighted_content": null,
+        "id": 23947625,
+        "start_time": 966.918,
+        "url": "https://faqieh.com/ar/media/893560?t=966.918"
+      },
+      {
+        "content": "قال انك تاتي عدوك من المشركين فادعهم الى ثلاث خصال شهاده لا اله الا الله وان محمد رسول الله ثم ان امنوا يقال لهم شروط التحول الى بلاد المسلمين وما يجب عليهم وما يحرم عليهم",
+        "end_time": 1013.05,
+        "formatted_timestamp": "16:34",
+        "highlighted_content": null,
+        "id": 23947626,
+        "start_time": 994.822,
+        "url": "https://faqieh.com/ar/media/893560?t=994.822"
+      },
+      {
+        "content": "فإن أبوا، فيدفعوا الجزية على قدر الفقر والغنى. فإن أبوا، فالمناجزة. لابد أن يلعن أهل الأرض للإسلام.",
+        "end_time": 1031.738,
+        "formatted_timestamp": "16:53",
+        "highlighted_content": null,
+        "id": 23947627,
+        "start_time": 1013.382,
+        "url": "https://faqieh.com/ar/media/893560?t=1013.382"
+      },
+      {
+        "content": "المسلمون يجب أن تكون لهم الغلبة وإن جندنا لهم الغالبون ولذلك قال تعالى حتى يعطوا الجزية يد مواتية يعني قابلة",
+        "end_time": 1052.09,
+        "formatted_timestamp": "17:14",
+        "highlighted_content": null,
+        "id": 23947628,
+        "start_time": 1034.374,
+        "url": "https://faqieh.com/ar/media/893560?t=1034.374"
+      },
+      {
+        "content": "يعني راضية ذليلة والحال أنهم صاغرون أما أن يكون المسلمون هم الذين يدفعون الجزية فهذا قلب الحقائق",
+        "end_time": 1069.818,
+        "formatted_timestamp": "17:32",
+        "highlighted_content": null,
+        "id": 23947629,
+        "start_time": 1052.678,
+        "url": "https://faqieh.com/ar/media/893560?t=1052.678"
+      },
+      {
+        "content": "هذا قلب للحقائق لا ينبغي والسبب أننا نحن لم نقم بما طلب منا قال",
+        "end_time": 1084.026,
+        "formatted_timestamp": "17:50",
+        "highlighted_content": null,
+        "id": 23947630,
+        "start_time": 1070.342,
+        "url": "https://faqieh.com/ar/media/893560?t=1070.342"
+      },
+      {
+        "content": "تتداعى عليكم الأمم كما تتداعى الأكلة إلى قصعتها قال ومن قلة قال أنتم كثير أنتم كثير مبتدى وخبر ولكنكم غثاء كغثاس قالوا",
+        "end_time": 1102.682,
+        "formatted_timestamp": "18:04",
+        "highlighted_content": null,
+        "id": 23947631,
+        "start_time": 1084.102,
+        "url": "https://faqieh.com/ar/media/893560?t=1084.102"
+      },
+      {
+        "content": "وفي رواية أصابكم الوهن قالوا وما الوهن؟ قال حب الدنيا وكراهية الموت الوهن حب الدنيا وكراهية الموت وما فيه رفعة إلا ببذل العمر والمال أبدا",
+        "end_time": 1122.17,
+        "formatted_timestamp": "18:23",
+        "highlighted_content": null,
+        "id": 23947632,
+        "start_time": 1103.11,
+        "url": "https://faqieh.com/ar/media/893560?t=1103.11"
+      },
+      {
+        "content": "الرفعة ببذل العمر والمال، المتنبي وهو شاعر مشمول، يقول: الجود يفقر والإقدام قتال، لولا المشقة ساد الناس كلهم، الجود يفقر والإقدام قتال، ولا سؤدد إلا بالنفس والمال،",
+        "end_time": 1144.73,
+        "formatted_timestamp": "18:42",
+        "highlighted_content": null,
+        "id": 23947633,
+        "start_time": 1122.918,
+        "url": "https://faqieh.com/ar/media/893560?t=1122.918"
+      },
+      {
+        "content": "فالكفار علموا من ظاهر الحياة الدنيا أن البذل يقويهم، والوحدة تقويهم، وشراء العقول يقويهم،",
+        "end_time": 1163.738,
+        "formatted_timestamp": "19:05",
+        "highlighted_content": null,
+        "id": 23947634,
+        "start_time": 1145.99,
+        "url": "https://faqieh.com/ar/media/893560?t=1145.99"
+      },
+      {
+        "content": "وإعداد المصانع يقويهم، وحل مشاكلهم بالصلح يقويهم، فأخذوا بما يقويهم في الدنيا،",
+        "end_time": 1174.618,
+        "formatted_timestamp": "19:24",
+        "highlighted_content": null,
+        "id": 23947635,
+        "start_time": 1164.102,
+        "url": "https://faqieh.com/ar/media/893560?t=1164.102"
+      },
+      {
+        "content": "والمسلمون كل واحد يترخص ويخالف اذا كان عنده دكان يضع البضاعة الجيدة فوق والبضاعة الرديئة تحت ويقول الله غفور رحيم طيب الله ايضا شديد العقاب",
+        "end_time": 1192.73,
+        "formatted_timestamp": "19:35",
+        "highlighted_content": null,
+        "id": 23947636,
+        "start_time": 1175.27,
+        "url": "https://faqieh.com/ar/media/893560?t=1175.27"
+      },
+      {
+        "content": "وإذا وقع بينهم خلاف ما يتنازلون قلنا دائما ان سوره الحجرات بتفسير القرطبي كفيله بحل مشاكل المسلمين وكل شيء يقع على وجه الارض محلول في ديننا لان الله قال تبيانا لكل شيء وقال جل وعلا ومن اصدق من الله",
+        "end_time": 1221.882,
+        "formatted_timestamp": "19:53",
+        "highlighted_content": null,
+        "id": 23947637,
+        "start_time": 1193.19,
+        "url": "https://faqieh.com/ar/media/893560?t=1193.19"
+      },
+      {
+        "content": "حديثا قوله الحق فأكبر مشكلة يعيشها المسلمون أن أعداءهم يتكالبون عليهم وهم",
+        "end_time": 1237.946,
+        "formatted_timestamp": "20:21",
+        "highlighted_content": null,
+        "id": 23947638,
+        "start_time": 1221.958,
+        "url": "https://faqieh.com/ar/media/893560?t=1221.958"
+      },
+      {
+        "content": "في كثير من الاحيان لا ينتبهون لما يريد بهم اعدائهم الله قال ولن ترضى عنك اليهود ولا النصارى حتى تتبع لن",
+        "end_time": 1253.53,
+        "formatted_timestamp": "20:39",
+        "highlighted_content": null,
+        "id": 23947639,
+        "start_time": 1239.046,
+        "url": "https://faqieh.com/ar/media/893560?t=1239.046"
+      },
+      {
+        "content": "سمخشري وقال لا تتخذوا اليهود والنصارى أولياء بعضهم أولياء بعض وقال جل وعلا: والذين كفروا بعضهم أولياء بعض إلا تفعلوه",
+        "end_time": 1271.802,
+        "formatted_timestamp": "20:54",
+        "highlighted_content": null,
+        "id": 23947640,
+        "start_time": 1254.054,
+        "url": "https://faqieh.com/ar/media/893560?t=1254.054"
+      },
+      {
+        "content": "أي لا تعملوا بمقتضى أن الكفار يد عليكم يكون ما هو واقع الآن فتنة في الأرض؟",
+        "end_time": 1282.586,
+        "formatted_timestamp": "21:11",
+        "highlighted_content": null,
+        "id": 23947641,
+        "start_time": 1271.942,
+        "url": "https://faqieh.com/ar/media/893560?t=1271.942"
+      },
+      {
+        "content": "كل شيء نحتاجه مبين في ديننا ولكننا نحن مع الأسف نريد الثمن والمذمون وهذا أمر لا يكون الله يقول فاستبشروا ببيعكم",
+        "end_time": 1297.562,
+        "formatted_timestamp": "21:22",
+        "highlighted_content": null,
+        "id": 23947642,
+        "start_time": 1282.694,
+        "url": "https://faqieh.com/ar/media/893560?t=1282.694"
+      },
+      {
+        "content": "ويقول أوفوا بعهدي أوفي بعهدكم ويقول جل وعلا إن الله اشترى فنحن ندفع ما طلب منا والله تعالى يعزنا ويرحمنا أما لا ندفع ما طلب منا",
+        "end_time": 1316.378,
+        "formatted_timestamp": "21:39",
+        "highlighted_content": null,
+        "id": 23947643,
+        "start_time": 1299.27,
+        "url": "https://faqieh.com/ar/media/893560?t=1299.27"
+      },
+      {
+        "content": "إذا قال تعالى: قل هو من عند أنفسكم فينبغي لنا أن نتنبه للوسائل التي تأتينا بالعزة والرفعة والقوة والمناعة، ونسلكها، ونبتعد عن السبل التي تبين لنا الضعف،",
+        "end_time": 1336.922,
+        "formatted_timestamp": "21:56",
+        "highlighted_content": null,
+        "id": 23947644,
+        "start_time": 1316.742,
+        "url": "https://faqieh.com/ar/media/893560?t=1316.742"
+      },
+      {
+        "content": "والخذلان وتسلط الاعداء ونتجنبها الله تعالى اعطانا موارد العلم واعطانا العقل وقال جل وعلا الم نجعل له عينين ولسانا وشفتين وهديناه النجدين وقال جل وعلا",
+        "end_time": 1355.354,
+        "formatted_timestamp": "22:17",
+        "highlighted_content": null,
+        "id": 23947645,
+        "start_time": 1337.062,
+        "url": "https://faqieh.com/ar/media/893560?t=1337.062"
+      },
+      {
+        "content": "وجعل لكم السمع والأبصار والأفئدة لعلكم تشكرون وقال وقل اعملوا فسيرى الله عملكم وقال وأعدوا لهم ما استطعتم",
+        "end_time": 1368.864,
+        "formatted_timestamp": "22:35",
+        "highlighted_content": null,
+        "id": 23947646,
+        "start_time": 1355.462,
+        "url": "https://faqieh.com/ar/media/893560?t=1355.462"
+      },
+      {
+        "content": "وقال ولا تنازعوا فتفشلوا وقال جل وعلا إذا لقيتم فئة فاثبتوا واذكروا الله كثيرا لعلكم تفلحون فبين لنا طرق النصر وطرق العزة فينبغي لنا أن نتعاون على سلوكها",
+        "end_time": 1386.544,
+        "formatted_timestamp": "22:48",
+        "highlighted_content": null,
+        "id": 23947647,
+        "start_time": 1368.864,
+        "url": "https://faqieh.com/ar/media/893560?t=1368.864"
+      },
+      {
+        "content": "وأن نعلم أن الرفعة والعزة في اتباع الدين وأننا ما لم نستقم على الدين لن ننتصر إن الله جل وعلا لا يغير ما بقومه وإنما",
+        "end_time": 1403.802,
+        "formatted_timestamp": "23:06",
+        "highlighted_content": null,
+        "id": 23947648,
+        "start_time": 1386.544,
+        "url": "https://faqieh.com/ar/media/893560?t=1386.544"
+      },
+      {
+        "content": "فلا بد أن نعلم هذا وأن نعمل به وأن نتعاون عليه فإننا إن فعلنا ذلك الله يدفع عنا أعداؤنا",
+        "end_time": 1416.122,
+        "formatted_timestamp": "23:23",
+        "highlighted_content": null,
+        "id": 23947649,
+        "start_time": 1403.846,
+        "url": "https://faqieh.com/ar/media/893560?t=1403.846"
+      },
+      {
+        "content": "الله جل وعلا يدفع عنا اعداءنا وينصرنا عليهم لانه هو الناصر وهو القوي وهو العزيز نعم. إن الله كان على كل شيء شهيدا إن الله على كان على كل شيء شهيدا ولم يسلم.",
+        "end_time": 1439.504,
+        "formatted_timestamp": "23:39",
+        "highlighted_content": null,
+        "id": 23947650,
+        "start_time": 1419.942,
+        "url": "https://faqieh.com/ar/media/893560?t=1419.942"
+      },
+      {
+        "content": "كل شيء يعلمه الله ويشهد عليه كما قال هناك ما يبلغ من قول الا لديه رقيب عتيد ما يكون من نجواه الاتي الله ورابعهم وما تسقط من ورقه الا يعلمها اذا اراد شيئا ان يقول له كن فيكون سواء منكم من",
+        "end_time": 1459.152,
+        "formatted_timestamp": "23:59",
+        "highlighted_content": null,
+        "id": 23947651,
+        "start_time": 1439.504,
+        "url": "https://faqieh.com/ar/media/893560?t=1439.504"
+      },
+      {
+        "content": "أسر القول ومن جهر به ومن هو مستخف بالليل وسارب بالنهار ما فيه نجاة إلا بالصدق من أراد أن ينجيه الله فليصدق",
+        "end_time": 1473.37,
+        "formatted_timestamp": "24:19",
+        "highlighted_content": null,
+        "id": 23947652,
+        "start_time": 1459.152,
+        "url": "https://faqieh.com/ar/media/893560?t=1459.152"
+      },
+      {
+        "content": "فليصدق الصدق الصدق هي المنجاه اقرا يا شيخ لا لا ايش اللي بعدها الايه اللي بعدها ايوا والرجال قوة منافق",
+        "end_time": 1487.546,
+        "formatted_timestamp": "24:34",
+        "highlighted_content": null,
+        "id": 23947653,
+        "start_time": 1474.214,
+        "url": "https://faqieh.com/ar/media/893560?t=1474.214"
+      },
+      {
+        "content": "بعدين يقول جل وعلا الرجال قوامون على النساء الرجال قوامون على النساء سبق ان قلنا ان الكفار في اربعه امور عند المسلمين",
+        "end_time": 1505.146,
+        "formatted_timestamp": "24:47",
+        "highlighted_content": null,
+        "id": 23947654,
+        "start_time": 1487.622,
+        "url": "https://faqieh.com/ar/media/893560?t=1487.622"
+      },
+      {
+        "content": "كثير منهم تحول بينه وبين الدخول في الاسلام. هذه الامور الاربعه قضايا النساء.",
+        "end_time": 1513.818,
+        "formatted_timestamp": "25:05",
+        "highlighted_content": null,
+        "id": 23947655,
+        "start_time": 1505.286,
+        "url": "https://faqieh.com/ar/media/893560?t=1505.286"
+      },
+      {
+        "content": "وقضايا الرق وعقوبة الزاني المحصن وعقوبة السارق. هذه الأمور الأربعة كثير من الكفار يتحير وينتقد الإسلام فيها.",
+        "end_time": 1529.594,
+        "formatted_timestamp": "25:14",
+        "highlighted_content": null,
+        "id": 23947656,
+        "start_time": 1514.406,
+        "url": "https://faqieh.com/ar/media/893560?t=1514.406"
+      },
+      {
+        "content": "وسبق أن أشرنا إلى أن الوالد رحمة الله علينا وعليه وعلى علماء المسلمين قد بين في سورة الإسراء في سورة بني إسرائيل عند قوله تعالى إن هذا القرآن يهديني التي هي أقوم",
+        "end_time": 1549.882,
+        "formatted_timestamp": "25:30",
+        "highlighted_content": null,
+        "id": 23947657,
+        "start_time": 1530.534,
+        "url": "https://faqieh.com/ar/media/893560?t=1530.534"
+      },
+      {
+        "content": "ان هذه الامور الاربعه من اكثر ما ينتقد فيها الكفار الاسلام كيف المراه",
+        "end_time": 1560.922,
+        "formatted_timestamp": "25:50",
+        "highlighted_content": null,
+        "id": 23947658,
+        "start_time": 1550.31,
+        "url": "https://faqieh.com/ar/media/893560?t=1550.31"
+      },
+      {
+        "content": "الضعيفة يكون ميراث الرجل أكثر منها كيف الإنسان تقطع يده ويُشل كيف من عمل فاحشة يُقتل ويُرجم بالحجارة كيف إنسان يكون رقاً ويُعبد",
+        "end_time": 1579.514,
+        "formatted_timestamp": "26:01",
+        "highlighted_content": null,
+        "id": 23947659,
+        "start_time": 1561.51,
+        "url": "https://faqieh.com/ar/media/893560?t=1561.51"
+      },
+      {
+        "content": "كيف هذه الاربعه الرق وقضايا المراه وعقوبه الزاني المحصن وعقوبه السارق وقد رد رحمه الله عنا وعليه ردودا ليست شرعيه عقليه",
+        "end_time": 1599.61,
+        "formatted_timestamp": "26:20",
+        "highlighted_content": null,
+        "id": 23947660,
+        "start_time": 1580.23,
+        "url": "https://faqieh.com/ar/media/893560?t=1580.23"
+      },
+      {
+        "content": "فقال إن المرأة تنتظر الزيادة، والرجل ينتظر النقص، فإذا كثرنا من ينتظر النقص على من ينتظر الزيادة، أينع؟",
+        "end_time": 1613.85,
+        "formatted_timestamp": "26:41",
+        "highlighted_content": null,
+        "id": 23947661,
+        "start_time": 1601.606,
+        "url": "https://faqieh.com/ar/media/893560?t=1601.606"
+      },
+      {
+        "content": "عين العدل وقال ان كل بلد في السجن المؤبد وان هؤلاء الذين وقفوا في دعوة ربهم الله تعالى",
+        "end_time": 1625.594,
+        "formatted_timestamp": "26:54",
+        "highlighted_content": null,
+        "id": 23947662,
+        "start_time": 1614.214,
+        "url": "https://faqieh.com/ar/media/893560?t=1614.214"
+      },
+      {
+        "content": "لما مكن رسله منهم خيرهم بين أمور من إحداها السجن المؤبد ولا في بلد إلا فيه السجن المؤبد",
+        "end_time": 1635.674,
+        "formatted_timestamp": "27:05",
+        "highlighted_content": null,
+        "id": 23947663,
+        "start_time": 1625.67,
+        "url": "https://faqieh.com/ar/media/893560?t=1625.67"
+      },
+      {
+        "content": "وأنهم إخوانكم خولكم تطعمونهم مما تطعمون وتسقونهم مما تكسون وتسكنونهم مما تسكنون ولا تحملوهم ما لا يطيقون واستشرف",
+        "end_time": 1652.576,
+        "formatted_timestamp": "27:15",
+        "highlighted_content": null,
+        "id": 23947664,
+        "start_time": 1635.878,
+        "url": "https://faqieh.com/ar/media/893560?t=1635.878"
+      },
+      {
+        "content": "للعتق وقال: فكاتبوهم إن علمتم فيهم خيرا، وجعل من عمل معصية يعتق رقبه",
+        "end_time": 1662.01,
+        "formatted_timestamp": "27:32",
+        "highlighted_content": null,
+        "id": 23947665,
+        "start_time": 1652.576,
+        "url": "https://faqieh.com/ar/media/893560?t=1652.576"
+      },
+      {
+        "content": "وتشوف لذلك أما يد السارق فالله تعالى هو الذي خلق الخلق وهو الذي يعلم ما ما يعالج الخلق",
+        "end_time": 1677.114,
+        "formatted_timestamp": "27:43",
+        "highlighted_content": null,
+        "id": 23947666,
+        "start_time": 1663.526,
+        "url": "https://faqieh.com/ar/media/893560?t=1663.526"
+      },
+      {
+        "content": "والسارق مهما عمل له لا يرتدع الا بقطع اليد وهو يجعل مئات الايدي كانها مقطوعه لانه ياتي لاموال الناس ويسرقها فيبقى كانه مقطوع اليدين لا يتصرف فرحمه به",
+        "end_time": 1694.586,
+        "formatted_timestamp": "27:57",
+        "highlighted_content": null,
+        "id": 23947667,
+        "start_time": 1677.126,
+        "url": "https://faqieh.com/ar/media/893560?t=1677.126"
+      },
+      {
+        "content": "وتطهيرا له ورحمة بالاخرين امر بقطع يده ليطهر جسمه وليرتدعه ولتكفر ذنوبه وليرتدع الاخرون ولذلك لا يردع عن السرقة الا القطع",
+        "end_time": 1714.298,
+        "formatted_timestamp": "28:15",
+        "highlighted_content": null,
+        "id": 23947668,
+        "start_time": 1695.046,
+        "url": "https://faqieh.com/ar/media/893560?t=1695.046"
+      },
+      {
+        "content": "مهما عمل السارق لا يترك السرقه الا بالقطع فاذا قطع وراوه الناس ارتدعوا وخافوا ولذلك قال فاقطعوا ايديهما جزاء بما كسبان نكالا من الله اما الذي احصن فقد عرف هذا الامر",
+        "end_time": 1737.85,
+        "formatted_timestamp": "28:37",
+        "highlighted_content": null,
+        "id": 23947669,
+        "start_time": 1717.862,
+        "url": "https://faqieh.com/ar/media/893560?t=1717.862"
+      },
+      {
+        "content": "وكأنه قتل الناس من لا أب له كأنه ميت فعاقبه الله بأبشع عقوبة وهي أن يحفر له ويقتل بالضرب بالحجارة ولكنه",
+        "end_time": 1756.122,
+        "formatted_timestamp": "28:58",
+        "highlighted_content": null,
+        "id": 23947670,
+        "start_time": 1738.47,
+        "url": "https://faqieh.com/ar/media/893560?t=1738.47"
+      },
+      {
+        "content": "لا يثبت إلا بأربعة شهود يعاينون ولم يثبت الزنا إلا بالإقرار لصعوبة رؤية العضو في العضو وشهادة أربعة",
+        "end_time": 1774.202,
+        "formatted_timestamp": "29:16",
+        "highlighted_content": null,
+        "id": 23947671,
+        "start_time": 1756.23,
+        "url": "https://faqieh.com/ar/media/893560?t=1756.23"
+      },
+      {
+        "content": "نادر يثبت الا ب بالاقرار واحد ياتي خشيه ويقول عملت طهرني ماعز الغامديه كلهم اقر علي نفسه",
+        "end_time": 1785.306,
+        "formatted_timestamp": "29:34",
+        "highlighted_content": null,
+        "id": 23947672,
+        "start_time": 1774.246,
+        "url": "https://faqieh.com/ar/media/893560?t=1774.246"
+      },
+      {
+        "content": "و ولذلك هذه الامور يرجع فيها الي هذا الكتاب فديننا حل كل شيء وحل المعضلات",
+        "end_time": 1796.026,
+        "formatted_timestamp": "29:45",
+        "highlighted_content": null,
+        "id": 23947673,
+        "start_time": 1785.35,
+        "url": "https://faqieh.com/ar/media/893560?t=1785.35"
+      },
+      {
+        "content": "وبين كيف تسعد البشريه وكيف تنقذ انفسها من النار اذا الله يقول الرجال قوامون على النساء هذا كلام من؟ هذا كلام خالق السموات والارض المراه",
+        "end_time": 1816.122,
+        "formatted_timestamp": "29:56",
+        "highlighted_content": null,
+        "id": 23947674,
+        "start_time": 1796.134,
+        "url": "https://faqieh.com/ar/media/893560?t=1796.134"
+      },
+      {
+        "content": "لا تسافر الا مع ذي محرم المراه يصيبها الرجل وهي كاره فتحمل ويقولون ممن حملن به وهن عواقد حبك النطاق فصب غير مهبل",
+        "end_time": 1835.802,
+        "formatted_timestamp": "30:16",
+        "highlighted_content": null,
+        "id": 23947675,
+        "start_time": 1816.71,
+        "url": "https://faqieh.com/ar/media/893560?t=1816.71"
+      },
+      {
+        "content": "يقول العرب في الجاهليه ان المراه اذا جاءها الرجل وهي كارهه وقدرها الله بينهما ولد يكون الولد قوي لانه نتج من عراك والرجل لا يمكن ان تنال منه النساء شيء الا برضاه",
+        "end_time": 1856.218,
+        "formatted_timestamp": "30:36",
+        "highlighted_content": null,
+        "id": 23947676,
+        "start_time": 1836.23,
+        "url": "https://faqieh.com/ar/media/893560?t=1836.23"
+      },
+      {
+        "content": "إذا وليس الذكر كالأنثى. نعم فالله تعالى هيأ المرأة لما يصلح لها وجعل لها قوامة بيتها وإدارته وأمر زوجها بالإحسان إليها",
+        "end_time": 1874.394,
+        "formatted_timestamp": "30:56",
+        "highlighted_content": null,
+        "id": 23947677,
+        "start_time": 1856.294,
+        "url": "https://faqieh.com/ar/media/893560?t=1856.294"
+      },
+      {
+        "content": "وأمرها بأن تكون من الصالحات القانتات الحافظات، وكلف الزوجة الجهاد والنفقة والمهر والسكنى، وجعل كل الأمور عليه،",
+        "end_time": 1891.066,
+        "formatted_timestamp": "31:14",
+        "highlighted_content": null,
+        "id": 23947678,
+        "start_time": 1874.822,
+        "url": "https://faqieh.com/ar/media/893560?t=1874.822"
+      },
+      {
+        "content": "فأخذ منها قليل وعوضها عنه كثير، فإذا أراد الزوج أن يظلمها أو الولي، وقفت الشريعة في وجه ذلك الظلم",
+        "end_time": 1905.658,
+        "formatted_timestamp": "31:31",
+        "highlighted_content": null,
+        "id": 23947679,
+        "start_time": 1891.942,
+        "url": "https://faqieh.com/ar/media/893560?t=1891.942"
+      },
+      {
+        "content": "فقال: فلا تعضلوهن أن ينكحن أزواجهن، إذا امتنع الزوج من تزويج موليته لمهرها أو لأنفته أو لتكبره،",
+        "end_time": 1925.53,
+        "formatted_timestamp": "31:47",
+        "highlighted_content": null,
+        "id": 23947680,
+        "start_time": 1907.494,
+        "url": "https://faqieh.com/ar/media/893560?t=1907.494"
+      },
+      {
+        "content": "أو لغير ذلك، البنت تذهب للقاضي سرا، وتقول: يا قاضي، أبي عضلني، فأرجوك",
+        "end_time": 1939.674,
+        "formatted_timestamp": "32:05",
+        "highlighted_content": null,
+        "id": 23947681,
+        "start_time": 1925.862,
+        "url": "https://faqieh.com/ar/media/893560?t=1925.862"
+      },
+      {
+        "content": "ونبقي بدون زوج وبدون اولاد فارجوك طبق في الشرع فيدعوه القاضي ويقول يثبت ان هذا ويعني كفؤ",
+        "end_time": 1955.162,
+        "formatted_timestamp": "32:20",
+        "highlighted_content": null,
+        "id": 23947682,
+        "start_time": 1940.134,
+        "url": "https://faqieh.com/ar/media/893560?t=1940.134"
+      },
+      {
+        "content": "فاذا كان كفؤا يقول له زوج فان لم يمتنع يقول للاخ زوج فان امتنع يزوجها نفس القاضي ويحميها منهم يقول اي واحد منكم يتطرق لها انا خصمه والزوج",
+        "end_time": 1973.466,
+        "formatted_timestamp": "32:36",
+        "highlighted_content": null,
+        "id": 23947683,
+        "start_time": 1956.006,
+        "url": "https://faqieh.com/ar/media/893560?t=1956.006"
+      },
+      {
+        "content": "إذا ألا زوجته، وكان الضرر منه، لابد أن يرد المظلمة.",
+        "end_time": 1985.658,
+        "formatted_timestamp": "32:53",
+        "highlighted_content": null,
+        "id": 23947684,
+        "start_time": 1973.702,
+        "url": "https://faqieh.com/ar/media/893560?t=1973.702"
+      },
+      {
+        "content": "والمرأة التي قالت إني لا أنقم على فلان من خلق ولا دين ولكني أكره الكفر في الإيمان لا أحبه قال أتردين عليه حديقته قالت نعم",
+        "end_time": 1998.8,
+        "formatted_timestamp": "33:05",
+        "highlighted_content": null,
+        "id": 23947685,
+        "start_time": 1985.894,
+        "url": "https://faqieh.com/ar/media/893560?t=1985.894"
+      },
+      {
+        "content": "قال له: خذ الحديقة وطلقها تطليقا. فإذا ثبتت عدالة المرأة، وبينت أن هذا الرجل لا تريده خوفا على دينها، القاضي يطلقها.",
+        "end_time": 2013.68,
+        "formatted_timestamp": "33:18",
+        "highlighted_content": null,
+        "id": 23947686,
+        "start_time": 1998.8,
+        "url": "https://faqieh.com/ar/media/893560?t=1998.8"
+      },
+      {
+        "content": "كما انه هو اذا كرهها يطلقها هي اذا كرهته ترد له ماله ويطلقها ما ايوا ولذلك قال ان قام بما اعطاه الشرع الوعظ",
+        "end_time": 2031.066,
+        "formatted_timestamp": "33:33",
+        "highlighted_content": null,
+        "id": 23947687,
+        "start_time": 2013.68,
+        "url": "https://faqieh.com/ar/media/893560?t=2013.68"
+      },
+      {
+        "content": "والهجران في الم في المضجع والضرب الغير مبرح الضرب بالمسواك قالوا الضرب بالمسواك ضرب خفيف ما فيه أذية إذا لم ينفع قال فابعثوا حكما من أهله",
+        "end_time": 2047.93,
+        "formatted_timestamp": "33:51",
+        "highlighted_content": null,
+        "id": 23947688,
+        "start_time": 2031.238,
+        "url": "https://faqieh.com/ar/media/893560?t=2031.238"
+      },
+      {
+        "content": "وحكما من اهلها انتزعت منه القوامه لان القضيه ما هي منها القضيه من الجميع او منه قال فابعثوا حكما من اهله وحكما من اهلها ولم يقل مصلحا قال الجمهور حكما فيرسل حكم عدل",
+        "end_time": 2067.546,
+        "formatted_timestamp": "34:08",
+        "highlighted_content": null,
+        "id": 23947689,
+        "start_time": 2048.006,
+        "url": "https://faqieh.com/ar/media/893560?t=2048.006"
+      },
+      {
+        "content": "صاحب عقل ودين من اهل الزوجه ورجلا عاقلا متعلما من اهل الزوج ويجتمعا ويناقشا القضيه فان ارادا الطلاق طلقاه وان ارادا",
+        "end_time": 2084.762,
+        "formatted_timestamp": "34:27",
+        "highlighted_content": null,
+        "id": 23947690,
+        "start_time": 2067.686,
+        "url": "https://faqieh.com/ar/media/893560?t=2067.686"
+      },
+      {
+        "content": "الاصلاح اصلح قال الله تعالى ان يريدا اصلاحا الحكمان يوفق الله بين الزوجين ان يريدا اصلاحا يوفق الله بين الزوجين في ذلك اذا الرجال قوامون على النساء",
+        "end_time": 2103.354,
+        "formatted_timestamp": "34:45",
+        "highlighted_content": null,
+        "id": 23947691,
+        "start_time": 2085.19,
+        "url": "https://faqieh.com/ar/media/893560?t=2085.19"
+      },
+      {
+        "content": "بما فضل الله بعضهم على بعض ايوه فضل الله الرجال في الجمله على النساء وفضل من النساء بعض على الرجال كمل من الرجال كثير ولم يكمل من النساء الا آسيه بنت زاحم ومريم ابنت عمران و",
+        "end_time": 2123.386,
+        "formatted_timestamp": "35:03",
+        "highlighted_content": null,
+        "id": 23947692,
+        "start_time": 2103.398,
+        "url": "https://faqieh.com/ar/media/893560?t=2103.398"
+      },
+      {
+        "content": "وخديجة وفضل عائشة على النساء كفضل الثليل وفاطمة زهراء في بعض الروايات لكن ما أدري في هذا وفضل عائشة على النساء كفضل على سائر الطعام",
+        "end_time": 2139.418,
+        "formatted_timestamp": "35:24",
+        "highlighted_content": null,
+        "id": 23947693,
+        "start_time": 2124.358,
+        "url": "https://faqieh.com/ar/media/893560?t=2124.358"
+      },
+      {
+        "content": "ولم يكبل من النساء إلا قليل فالله تعالى جعل المرأة هي",
+        "end_time": 2149.754,
+        "formatted_timestamp": "35:39",
+        "highlighted_content": null,
+        "id": 23947694,
+        "start_time": 2139.814,
+        "url": "https://faqieh.com/ar/media/893560?t=2139.814"
+      },
+      {
+        "content": "تقوم باعظم شيء للامه هي حقل الانتاج ما في شيء اعظم من من ياتيك برجل وبنت هذا الرجل ما يمكن ياتي بهذا الحاله هذا امر عظيم",
+        "end_time": 2167.322,
+        "formatted_timestamp": "35:50",
+        "highlighted_content": null,
+        "id": 23947695,
+        "start_time": 2150.982,
+        "url": "https://faqieh.com/ar/media/893560?t=2150.982"
+      },
+      {
+        "content": "وعمل جميل وهي تدير بيتها وتقوم به والرجل يكدح ويأتي بالمال فيصلح البيت ويكون سعيدا فإذا خرجت المرأه وخرج الرجل نأتي بعامل طيب هذا العامل سيبقى محصورا",
+        "end_time": 2187.418,
+        "formatted_timestamp": "36:08",
+        "highlighted_content": null,
+        "id": 23947696,
+        "start_time": 2168.07,
+        "url": "https://faqieh.com/ar/media/893560?t=2168.07"
+      },
+      {
+        "content": "هذا عامل من المجتمع يبقى محصور واحسن من يحصر ام البيت ولذلك الوظيفه للنساء ضروره تقدر بقدرها الوظيفه للنساء ضروره لان اقل ما في الوظيفه انها تبعد",
+        "end_time": 2207.76,
+        "formatted_timestamp": "36:28",
+        "highlighted_content": null,
+        "id": 23947697,
+        "start_time": 2188.006,
+        "url": "https://faqieh.com/ar/media/893560?t=2188.006"
+      },
+      {
+        "content": "في القوامة فتقل الألفة بين الزوجين قال بما انفقوا من اموالهم فاذا كانت المرأة لها دخل وتنفق على نفسها قلت القوامه فاذا قلت القوامه قلت الأنس وقلت ال الوفاق",
+        "end_time": 2229.114,
+        "formatted_timestamp": "36:47",
+        "highlighted_content": null,
+        "id": 23947698,
+        "start_time": 2207.76,
+        "url": "https://faqieh.com/ar/media/893560?t=2207.76"
+      },
+      {
+        "content": "وأصبحت المرأة تنظر لنفسها نظره غير نظره الزوج لها. هي عندها مال وتنفق وانت عندك مال وتنفق. اذا الامر يختلف. ولذلك لا تتوظف المراه الا للضروره والضروره تقدر بقدرها.",
+        "end_time": 2251.898,
+        "formatted_timestamp": "37:10",
+        "highlighted_content": null,
+        "id": 23947699,
+        "start_time": 2230.086,
+        "url": "https://faqieh.com/ar/media/893560?t=2230.086"
+      },
+      {
+        "content": "نعم وفي بعض البلاد الآن يعني أنها المرأة يقال لها أجلسي في البيت ونعطيك راتب وربي أولادك",
+        "end_time": 2264.25,
+        "formatted_timestamp": "37:32",
+        "highlighted_content": null,
+        "id": 23947700,
+        "start_time": 2252.102,
+        "url": "https://faqieh.com/ar/media/893560?t=2252.102"
+      },
+      {
+        "content": "في بعض في بعض الدول الاسكندنافيه اخبرني من يسكن هناك يقول المراه عندها خمسه اولاد سته اولاد يعطى لها خادم ويعطى لها راتب كبير لانهم هم مهددون بالانقراض",
+        "end_time": 2282.906,
+        "formatted_timestamp": "37:45",
+        "highlighted_content": null,
+        "id": 23947701,
+        "start_time": 2265.254,
+        "url": "https://faqieh.com/ar/media/893560?t=2265.254"
+      },
+      {
+        "content": "لأن الزواج له تبعات، والفاحشة غير محرمة عندهم. فكل واحد يستغني بالفاحشه فيبقي ما فيه اولاد بعدين البلد بعد سبعين سنه ثمانين سنه يبقي كله كهوله فيبقي مهدد بالانقراض بعض الدول الان يعني يمكن سبعين في المئه فوق السبعين والثمانين",
+        "end_time": 2311.13,
+        "formatted_timestamp": "38:04",
+        "highlighted_content": null,
+        "id": 23947702,
+        "start_time": 2284.294,
+        "url": "https://faqieh.com/ar/media/893560?t=2284.294"
+      },
+      {
+        "content": "بعض الدول مهددة بالانقراض ولذلك الاسلام امر بالولود الودود فاني مكهر بكم الامم",
+        "end_time": 2323.962,
+        "formatted_timestamp": "38:31",
+        "highlighted_content": null,
+        "id": 23947703,
+        "start_time": 2311.462,
+        "url": "https://faqieh.com/ar/media/893560?t=2311.462"
+      },
+      {
+        "content": "هذه الأمة يعني أمة مباركة فينبغي لنا أن نتمثل ديننا وأن نعلم أن الحل في الإسلام الحل في الإسلام بعدين قال فالصالحات قانتات",
+        "end_time": 2342.72,
+        "formatted_timestamp": "38:44",
+        "highlighted_content": null,
+        "id": 23947704,
+        "start_time": 2324.006,
+        "url": "https://faqieh.com/ar/media/893560?t=2324.006"
+      },
+      {
+        "content": "حافظات للغيب بما حفظ الله بعدين هذه الشريحه من النساء هي خير متاع الدنيا كما يروى عنه خير متاع الدنيا المراه الصالحه ان نظرت اليها",
+        "end_time": 2360.826,
+        "formatted_timestamp": "39:02",
+        "highlighted_content": null,
+        "id": 23947705,
+        "start_time": 2342.72,
+        "url": "https://faqieh.com/ar/media/893560?t=2342.72"
+      },
+      {
+        "content": "أسرَّتْ وإن أمرتها أطاعتْ وإن غبت عنها حفظتك في مالك وفي نفسها والله تعالى",
+        "end_time": 2376.954,
+        "formatted_timestamp": "39:21",
+        "highlighted_content": null,
+        "id": 23947706,
+        "start_time": 2361.606,
+        "url": "https://faqieh.com/ar/media/893560?t=2361.606"
+      },
+      {
+        "content": "مدح الصالحات وجعلهن من النساء قليلات وقال إني رأيتكن أكثر أهل النار فقالت واحدة ولم قال لأنكن تكثرن الشكاية وتكفرن العشير",
+        "end_time": 2394.458,
+        "formatted_timestamp": "39:37",
+        "highlighted_content": null,
+        "id": 23947707,
+        "start_time": 2377.094,
+        "url": "https://faqieh.com/ar/media/893560?t=2377.094"
+      },
+      {
+        "content": "العشير، وبين، ولكن أمر الرجال بإكرامهن، وبالإحسان إليهن، وبالتغاضي عنهن، وأمر الرجال بإكرامهن،",
+        "end_time": 2409.722,
+        "formatted_timestamp": "39:56",
+        "highlighted_content": null,
+        "id": 23947708,
+        "start_time": 2396.006,
+        "url": "https://faqieh.com/ar/media/893560?t=2396.006"
+      },
+      {
+        "content": "وأخبر أنهن خلقن من ضلع وإن أعوج الضلع أعلاه وأنك إن أردت أن تقيمها كسرتها وكسرها طلاقها وإن استمتعت بها فاستمتعت بها وبها عوج.",
+        "end_time": 2427.226,
+        "formatted_timestamp": "40:09",
+        "highlighted_content": null,
+        "id": 23947709,
+        "start_time": 2409.926,
+        "url": "https://faqieh.com/ar/media/893560?t=2409.926"
+      },
+      {
+        "content": "ويقال إن أحد الأنصار ذهب إلى عمر ليشكي عليه زوجه فوجد عمر تستطيل عليه زوجه فرجع ولم يكلمه",
+        "end_time": 2444.794,
+        "formatted_timestamp": "40:27",
+        "highlighted_content": null,
+        "id": 23947710,
+        "start_time": 2427.878,
+        "url": "https://faqieh.com/ar/media/893560?t=2427.878"
+      },
+      {
+        "content": "فقال له ماذا كنت تريد؟ قال لا شيء قال لازم تقول لي قال انا كنت اريد ان اشتكي زوجي عليك فوجدت زوجك تقول لك ما لا تستطيع زوجي ان تقول له فقال له ما لا افعل يربون لنا اولادنا",
+        "end_time": 2465.84,
+        "formatted_timestamp": "40:45",
+        "highlighted_content": null,
+        "id": 23947711,
+        "start_time": 2445.19,
+        "url": "https://faqieh.com/ar/media/893560?t=2445.19"
+      },
+      {
+        "content": "ويعفوننا وأمرنا بإكرامهم أمرنا الله بإكرامهن قال وعاشروهن بالمعروف لا يكرمهن الا كريم ولا يهينهن الا لئيم خياركم خياركم لاهلي وانا خيركم لاهلي كان النبي صلى الله عليه وسلم يقوم بخدمه اهله فاذا قام النداء",
+        "end_time": 2496.416,
+        "formatted_timestamp": "41:05",
+        "highlighted_content": null,
+        "id": 23947712,
+        "start_time": 2465.84,
+        "url": "https://faqieh.com/ar/media/893560?t=2465.84"
+      },
+      {
+        "content": "ذهب للصلاة فبعض الناس يؤذي أزواجه وأولاده المسلم يكون لينا بما عنده إذا دخل البيت ينشرح البيت ويفرح",
+        "end_time": 2511.322,
+        "formatted_timestamp": "41:36",
+        "highlighted_content": null,
+        "id": 23947713,
+        "start_time": 2496.416,
+        "url": "https://faqieh.com/ar/media/893560?t=2496.416"
+      },
+      {
+        "content": "أبو نادى الحمد لله يشعرون بالطمأنينة وبالأمن ما يقول ويلكم جاكم كأن دخلت حية أو أسد في البيت ما يصلح هذا",
+        "end_time": 2526.586,
+        "formatted_timestamp": "41:51",
+        "highlighted_content": null,
+        "id": 23947714,
+        "start_time": 2511.462,
+        "url": "https://faqieh.com/ar/media/893560?t=2511.462"
+      },
+      {
+        "content": "بالرفق ما كان الرفق في شيء لا زال نبي الرحمه ما ضرب الا في سبيل الله لو كان الضرب جيدا لكان اكثر الناس ضربا نبي الرحمه انس عشر سنين يخدمه ما ضربه يوم قال له يا أنيس",
+        "end_time": 2545.658,
+        "formatted_timestamp": "42:06",
+        "highlighted_content": null,
+        "id": 23947715,
+        "start_time": 2526.822,
+        "url": "https://faqieh.com/ar/media/893560?t=2526.822"
+      },
+      {
+        "content": "ومسك بأذنه وهو يتبسم: ليش تأخرت عني؟ قال: ما ضربني؟",
+        "end_time": 2552.538,
+        "formatted_timestamp": "42:25",
+        "highlighted_content": null,
+        "id": 23947716,
+        "start_time": 2545.67,
+        "url": "https://faqieh.com/ar/media/893560?t=2545.67"
+      },
+      {
+        "content": "وقال لقد كان لكم في رسول الله بعض الناس يضرب ضرب غرائب الإبل وإذا كان في المسجد طيب يصلي وإذا راح للبيت يسب ويشتم ويلعن عيب",
+        "end_time": 2567.418,
+        "formatted_timestamp": "42:32",
+        "highlighted_content": null,
+        "id": 23947717,
+        "start_time": 2552.902,
+        "url": "https://faqieh.com/ar/media/893560?t=2552.902"
+      },
+      {
+        "content": "الإنسان في المسجد يكون كالإنسان في الشارع والإنسان في بيته. الإنسان هو الإنسان. ما يكيل بمكيارين.",
+        "end_time": 2576.826,
+        "formatted_timestamp": "42:47",
+        "highlighted_content": null,
+        "id": 23947718,
+        "start_time": 2567.558,
+        "url": "https://faqieh.com/ar/media/893560?t=2567.558"
+      },
+      {
+        "content": "هذا لا يليق وثقوا تماما اننا لو استقمنا لرفعنا الله واعطانا سؤلنا وحمانا مما نخاف منه وادخلنا الجنه ونجانا من النار وهذا موضح في النصوص ونكتفي بهذا",
+        "end_time": 2595.354,
+        "formatted_timestamp": "42:57",
+        "highlighted_content": null,
+        "id": 23947719,
+        "start_time": 2577.03,
+        "url": "https://faqieh.com/ar/media/893560?t=2577.03"
+      }
+    ],
+    "segments_count": 148,
+    "url": "https://faqieh.com/ar/media/893560"
+  }
+}

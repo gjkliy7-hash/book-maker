@@ -1,0 +1,647 @@
+# 20-شرح كتاب الموقظة للذهبي - ألفاظ الأداء - لفضيلة الشيخ سعد بن شايم الحضيري
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/351119/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/351119/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/351119/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 351119,
+    "segments": [
+      {
+        "content": "وعلى رسول الله وعلى آله وصحبه ومن والاه وصلنا في كتاب الموقظه للذهبي رحمه الله الى الفاظ الاداء والمراد به ما يؤدي به",
+        "end_time": 19.034,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25472067,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/351119?t=0.0"
+      },
+      {
+        "content": "المحدث الحديث لمن يستمعون منه إذا روى الحديث إذا روى الحديث كيف يقول ولهم في ذلك صيغ",
+        "end_time": 30.416,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 25472068,
+        "start_time": 19.174,
+        "url": "https://faqieh.com/ar/media/351119?t=19.174"
+      },
+      {
+        "content": "صيغ الاداء سمى الفاظ الاداء مثل ما يقول حدثنا او يقول اخبرنا او يقول سمعت او يقول عن ها اي الان سيذكرها سم وابن حجر رحمه الله في النخبه وشرحها قد احسن في ترتيبها من حيث",
+        "end_time": 50.224,
+        "formatted_timestamp": "0:30",
+        "highlighted_content": null,
+        "id": 25472069,
+        "start_time": 30.416,
+        "url": "https://faqieh.com/ar/media/351119?t=30.416"
+      },
+      {
+        "content": "القوة وهكذا غيره وأعلاها لأن منها ما لا يحتمل الانقطاع أو التدريس كحدثنا وسمعت",
+        "end_time": 67.898,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 25472070,
+        "start_time": 50.224,
+        "url": "https://faqieh.com/ar/media/351119?t=50.224"
+      },
+      {
+        "content": "ومنها ما دون ذلك اصطلح على أنه في الإجازات كأنبأنا",
+        "end_time": 77.05,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 25472071,
+        "start_time": 69.99,
+        "url": "https://faqieh.com/ar/media/351119?t=69.99"
+      },
+      {
+        "content": "ومنها ما هو دون حدثنا كأخبرنا ومنهم من سوى بينهما ومنها ما هو دون ذلك كا عن العنعنه لأنها تحتمل احتمالا",
+        "end_time": 97.498,
+        "formatted_timestamp": "1:17",
+        "highlighted_content": null,
+        "id": 25472072,
+        "start_time": 77.702,
+        "url": "https://faqieh.com/ar/media/351119?t=77.702"
+      },
+      {
+        "content": "ضعيفا في حال وقويا في حال تحتمل الانقطاع مع المدلسين تحتمل الانقطاع ومع غير المدلسين لا الأصل أنها في الاتصال لكن ليست كقوة حدثنا",
+        "end_time": 118.106,
+        "formatted_timestamp": "1:37",
+        "highlighted_content": null,
+        "id": 25472073,
+        "start_time": 97.894,
+        "url": "https://faqieh.com/ar/media/351119?t=97.894"
+      },
+      {
+        "content": "لأن حدثنا وسمعت صريحة بأنه سمع من الشيخ وقريب منها أخبارنا وبينهما فروق عند بعض العلماء",
+        "end_time": 135.61,
+        "formatted_timestamp": "1:58",
+        "highlighted_content": null,
+        "id": 25472074,
+        "start_time": 118.438,
+        "url": "https://faqieh.com/ar/media/351119?t=118.438"
+      },
+      {
+        "content": "وسياتي الكلام عليها ان شاء الله تعالى. اسم بسم الله الرحمن الرحيم، الحمد لله رب العالمين، الصلاه والسلام على اشرف الانبياء والمرسلين نبينا محمد وعلى اله وصحبه اجمعين، اللهم اغفر لنا ولشيخنا وللحاضرين والسامعين. امين. قال المصنف رحمه الله تعالى",
+        "end_time": 155.76,
+        "formatted_timestamp": "2:16",
+        "highlighted_content": null,
+        "id": 25472075,
+        "start_time": 136.006,
+        "url": "https://faqieh.com/ar/media/351119?t=136.006"
+      },
+      {
+        "content": "بعض الاداء فحدثنا وسمعتم لما سمع من لفظ الشيخ واصطلح فحدثنا وسمعتم لما سمع الفاء فحدثنا نعم بالفاء اي اظهرها فحدثنا وسمعت لما سمع من لفظ الشيخ واصطلح على",
+        "end_time": 175.28,
+        "formatted_timestamp": "2:35",
+        "highlighted_content": null,
+        "id": 25472076,
+        "start_time": 155.76,
+        "url": "https://faqieh.com/ar/media/351119?t=155.76"
+      },
+      {
+        "content": "أن حدثني بما سمعت منه وحدك وحدثنا بما سمعته مع غيرك وبعضهم سوغ حدثنا فيما يقرأه هو على الشيخ ويقول الآن الشيخ ألفاظ الأداء ألفاظ الأداء التي تؤديها في تأدية الحديث حدث",
+        "end_time": 194.8,
+        "formatted_timestamp": "2:55",
+        "highlighted_content": null,
+        "id": 25472077,
+        "start_time": 175.28,
+        "url": "https://faqieh.com/ar/media/351119?t=175.28"
+      },
+      {
+        "content": "أنا سمعت أخبرنا أنبأنا عن أو قال لي إلى آخره",
+        "end_time": 204.922,
+        "formatted_timestamp": "3:14",
+        "highlighted_content": null,
+        "id": 25472078,
+        "start_time": 194.8,
+        "url": "https://faqieh.com/ar/media/351119?t=194.8"
+      },
+      {
+        "content": "يقول: فحدثنا وسمعت لما سمع من لفظ الشيخ اصطلحوا على أنه إذا قال سمعت سمعه من لفظ الشيخ",
+        "end_time": 218.416,
+        "formatted_timestamp": "3:25",
+        "highlighted_content": null,
+        "id": 25472079,
+        "start_time": 205.062,
+        "url": "https://faqieh.com/ar/media/351119?t=205.062"
+      },
+      {
+        "content": "المتكلم فيه هو الشيخ لأن عندنا أن يقرأ هو على الشيخ والشيخ يقرُّه يعرض الكتاب على الشيخ ويقرُّه عرضا",
+        "end_time": 231.61,
+        "formatted_timestamp": "3:38",
+        "highlighted_content": null,
+        "id": 25472080,
+        "start_time": 218.416,
+        "url": "https://faqieh.com/ar/media/351119?t=218.416"
+      },
+      {
+        "content": "فهذه هل يصح أن تقول سمعت وأنت لم تسمع لفظه؟ هل يصح أن تقول حدثنا وهو لم يتكلم أو تقول أخبرنا؟ هذا بحث وفيه الخلاف",
+        "end_time": 250.458,
+        "formatted_timestamp": "3:51",
+        "highlighted_content": null,
+        "id": 25472081,
+        "start_time": 231.782,
+        "url": "https://faqieh.com/ar/media/351119?t=231.782"
+      },
+      {
+        "content": "فلذلك يقول: فحدثنا وسمعت لما سمع من لفظ الشيخ ثم قال واصطلح على ان حدثني بالافراد يعني لما سمعت منه وحدك تذكرها بصيغه المفرد حدثني وحدثنا",
+        "end_time": 275.152,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 25472082,
+        "start_time": 251.238,
+        "url": "https://faqieh.com/ar/media/351119?t=251.238"
+      },
+      {
+        "content": "لما سمعته مع غيرك وبعضهم سوَّغ حدثنا فيما يقرأه على الشيخ يعني هو يقرأ على الشيخ هذا يسمى العرف",
+        "end_time": 290.128,
+        "formatted_timestamp": "4:35",
+        "highlighted_content": null,
+        "id": 25472083,
+        "start_time": 275.152,
+        "url": "https://faqieh.com/ar/media/351119?t=275.152"
+      },
+      {
+        "content": "سمى العرض، هذا كالبخاري وقبله الإمام مالك وغيرهم كثير لا يفرقون سواء عرض على الشيخ",
+        "end_time": 305.242,
+        "formatted_timestamp": "4:50",
+        "highlighted_content": null,
+        "id": 25472084,
+        "start_time": 290.128,
+        "url": "https://faqieh.com/ar/media/351119?t=290.128"
+      },
+      {
+        "content": "قراءة أو سمع من الشيخ بقراءة الشيخ أو تحديثه فكلها يقول حدثنا وهذا صنيع البخاري وصنيع مالك",
+        "end_time": 318.8,
+        "formatted_timestamp": "5:06",
+        "highlighted_content": null,
+        "id": 25472085,
+        "start_time": 306.15,
+        "url": "https://faqieh.com/ar/media/351119?t=306.15"
+      },
+      {
+        "content": "ولا يفرق مالك بينهم كما سيذكره المصنف ومنهم من لا يؤمن بل يفرق، لذلك يقول أيش بعدها؟",
+        "end_time": 331.034,
+        "formatted_timestamp": "5:18",
+        "highlighted_content": null,
+        "id": 25472086,
+        "start_time": 318.8,
+        "url": "https://faqieh.com/ar/media/351119?t=318.8"
+      },
+      {
+        "content": "واما اخبرنا فصادقه على ما سمع من لفظ الشيخ او قراه هو او قراه اخر على الشيخ وهو يسمع فلفظ الاخبار اعم من التحديث واخبرني للمنفرد طيب لفظ اخبارنا تصدق على ما سمع من",
+        "end_time": 351.216,
+        "formatted_timestamp": "5:31",
+        "highlighted_content": null,
+        "id": 25472087,
+        "start_time": 331.462,
+        "url": "https://faqieh.com/ar/media/351119?t=331.462"
+      },
+      {
+        "content": "الشيخ إذا أخبرك حدثك تقول أخبرني يصح وإذا قرأت أنت عليه تقول أخبرنا وإذا قرئ على الشيخ وأنت تسمع تقول أخبرنا",
+        "end_time": 369.658,
+        "formatted_timestamp": "5:51",
+        "highlighted_content": null,
+        "id": 25472088,
+        "start_time": 351.216,
+        "url": "https://faqieh.com/ar/media/351119?t=351.216"
+      },
+      {
+        "content": "وهذا غالب ما يقولون بحدثنا وأخبرنا أنه يكون بما قرئ على الشيخ وهو يسمع لأن في العادة يكون الشيخ له قارئ ثابت",
+        "end_time": 388.57,
+        "formatted_timestamp": "6:10",
+        "highlighted_content": null,
+        "id": 25472089,
+        "start_time": 370.822,
+        "url": "https://faqieh.com/ar/media/351119?t=370.822"
+      },
+      {
+        "content": "وحضر حضور كبير فيقرؤون والبقية يسمع هذا هو الغالب فليس بالضروره انه اذا قال حدثني ان يكون هو القارئ او هو الشيخ القارئ وهو يسمع لا لكن يقول فلفظ",
+        "end_time": 409.52,
+        "formatted_timestamp": "6:29",
+        "highlighted_content": null,
+        "id": 25472090,
+        "start_time": 389.766,
+        "url": "https://faqieh.com/ar/media/351119?t=389.766"
+      },
+      {
+        "content": "الاخبار اعم من التحديث. اعم يعني معناته انه اذا قال حدثنا فالذي تحدث هو الشيخ. وهذا نوع اخص من لفظ اخبرنا لان اخبرنا يصلح على ان الشيخ تحدث ايضا ويصلح على انهم هم",
+        "end_time": 429.04,
+        "formatted_timestamp": "6:49",
+        "highlighted_content": null,
+        "id": 25472091,
+        "start_time": 409.52,
+        "url": "https://faqieh.com/ar/media/351119?t=409.52"
+      },
+      {
+        "content": "هم قرأوا على الشيخ وأقرهم أنه سمعه واضح فيقولون أخبركم أو حدثكم",
+        "end_time": 441.21,
+        "formatted_timestamp": "7:09",
+        "highlighted_content": null,
+        "id": 25472092,
+        "start_time": 429.04,
+        "url": "https://faqieh.com/ar/media/351119?t=429.04"
+      },
+      {
+        "content": "فلان عن فلان عن فلان يبدأون في أول القراءة ها ثم يستمرون بالقراءة في كتابه إلى أن ينتهون من المجلس وهو يقرون فإذا أخطأوا نبه",
+        "end_time": 459.418,
+        "formatted_timestamp": "7:21",
+        "highlighted_content": null,
+        "id": 25472093,
+        "start_time": 441.606,
+        "url": "https://faqieh.com/ar/media/351119?t=441.606"
+      },
+      {
+        "content": "فإذا أخطأوا نبه فإذا كان يقرأ من كتاب يقرأ يعرضون عليه كمثلا قراءة الموطأ الموطأ كان يحضر ويوعد لهم موعد ويقول احضروا مثلا كتاب الديات او كتاب العقول فيأتون ويحملونها",
+        "end_time": 482.352,
+        "formatted_timestamp": "7:40",
+        "highlighted_content": null,
+        "id": 25472094,
+        "start_time": 460.774,
+        "url": "https://faqieh.com/ar/media/351119?t=460.774"
+      },
+      {
+        "content": "كتاب العقول جزء من الموطأ اجزاه يعني كان الموطأ كتب صحائف كبيره فيحملونها ثم يتواعدون على الموعد فياتون ومعهم نسخهم التي استنسخوها ثم يعرضونها والمالك ما يحدث يقرأ عليه",
+        "end_time": 502.064,
+        "formatted_timestamp": "8:02",
+        "highlighted_content": null,
+        "id": 25472095,
+        "start_time": 482.352,
+        "url": "https://faqieh.com/ar/media/351119?t=482.352"
+      },
+      {
+        "content": "ما يحدث بلسانه أو يقرأ هو لا يقرأ عليه فيقولون له: نقول حدثنا فيقول نعم ولا يفرق بين أخبارنا وحدثنا",
+        "end_time": 515.066,
+        "formatted_timestamp": "8:22",
+        "highlighted_content": null,
+        "id": 25472096,
+        "start_time": 502.064,
+        "url": "https://faqieh.com/ar/media/351119?t=502.064"
+      },
+      {
+        "content": "عنده أن سواء قرأت على الشيخ أو حدثك الشيخ كلاهما واحد بل إن مالكا يقول فيما عرض على شيخه أو سمعه من شيخه يقول عن عن عن",
+        "end_time": 532.314,
+        "formatted_timestamp": "8:36",
+        "highlighted_content": null,
+        "id": 25472097,
+        "start_time": 516.774,
+        "url": "https://faqieh.com/ar/media/351119?t=516.774"
+      },
+      {
+        "content": "وهذا الموطأ بليغ عن نافع عن فلان عن فلان يسميها عن الزهري ويقول أحيانا سمعت الزهري يقول كذا إلى",
+        "end_time": 543.898,
+        "formatted_timestamp": "8:53",
+        "highlighted_content": null,
+        "id": 25472098,
+        "start_time": 533.158,
+        "url": "https://faqieh.com/ar/media/351119?t=533.158"
+      },
+      {
+        "content": "فالمهم ان اخبرنا تصلح للتحديث ما سمعت من الشيخ او لما قراته على الشيخ او قراه غيرك على الشيخ ها اي فهو يقول فلفظ الاخبار اعم من التحديث اما العكس لا تحديث اخص ما يصلح الا",
+        "end_time": 563.664,
+        "formatted_timestamp": "9:03",
+        "highlighted_content": null,
+        "id": 25472099,
+        "start_time": 543.91,
+        "url": "https://faqieh.com/ar/media/351119?t=543.91"
+      },
+      {
+        "content": "على أو ما يطلقونه إلا على ما سمعته من الشيخ ثم يقول: وأخبرني للمنفرد مثل: وحدثني للمنفرد. نعم",
+        "end_time": 577.136,
+        "formatted_timestamp": "9:23",
+        "highlighted_content": null,
+        "id": 25472100,
+        "start_time": 563.664,
+        "url": "https://faqieh.com/ar/media/351119?t=563.664"
+      },
+      {
+        "content": "وسوى المحققون كمالك والبخاري بينا حدثنا واخبرنا والامر في ذلك واسع صحيح الامر في ذلك واسع من حيث انه كله يدل على الاتصال وانه ليس فيه شوب الانقطاع",
+        "end_time": 596.816,
+        "formatted_timestamp": "9:37",
+        "highlighted_content": null,
+        "id": 25472101,
+        "start_time": 577.136,
+        "url": "https://faqieh.com/ar/media/351119?t=577.136"
+      },
+      {
+        "content": "ليس مثل عن الذي تحتمل لا كله يدل على اتصال لكن حدثنا منهم من يقوي أخبرنا ومنهم من يقوي حدثنا يجعلها أقوى",
+        "end_time": 612.25,
+        "formatted_timestamp": "9:56",
+        "highlighted_content": null,
+        "id": 25472102,
+        "start_time": 596.816,
+        "url": "https://faqieh.com/ar/media/351119?t=596.816"
+      },
+      {
+        "content": "والذي يقوي حدثنا يقول الطالب سمع اللفظ من الشيخ فيعرف كيف قرأها الشيخ كيف قرأ اللفظه واضح لأن الكتاب قد يكون فيه تصحيف فإذا سمعه من الشيخ نطقه كما سمعه",
+        "end_time": 632.41,
+        "formatted_timestamp": "10:12",
+        "highlighted_content": null,
+        "id": 25472103,
+        "start_time": 612.422,
+        "url": "https://faqieh.com/ar/media/351119?t=612.422"
+      },
+      {
+        "content": "واضح ومنهم من يقول لا العكس اخبرنا اقوى لماذا؟ لانك تقرا كتاب الشيخ عليه فاذا صحفت او وهمت في اللفظ قومه لك يقوم لك كيف تقرا اللفظ الذي رواه ها ومنهم من سوى بينهما كمالك والبخاري",
+        "end_time": 656.176,
+        "formatted_timestamp": "10:33",
+        "highlighted_content": null,
+        "id": 25472104,
+        "start_time": 633.254,
+        "url": "https://faqieh.com/ar/media/351119?t=633.254"
+      },
+      {
+        "content": "وتلاحظنا كتاب مسلم رحمه الله أنه يقول حدثنا إسحاق بن راهويه ويحيى بن يحيى قال الأول حدثنا وقال الآخر الآخر أخبرنا",
+        "end_time": 673.818,
+        "formatted_timestamp": "10:56",
+        "highlighted_content": null,
+        "id": 25472105,
+        "start_time": 656.176,
+        "url": "https://faqieh.com/ar/media/351119?t=656.176"
+      },
+      {
+        "content": "لماذا؟ إذا روى عن ابن وهب يقول: قال أخبرنا قال ابن - حدثنا ابن وهب قال أخبرنا مالك أو أخبرنا فلان أو ابن أبي ذئب مثلا أو سفيان وإذا عن غير ابن وهب يقول حدثنا ها",
+        "end_time": 699.258,
+        "formatted_timestamp": "11:15",
+        "highlighted_content": null,
+        "id": 25472106,
+        "start_time": 675.398,
+        "url": "https://faqieh.com/ar/media/351119?t=675.398"
+      },
+      {
+        "content": "يقول حدثنا الجحدري قال حدثنا فلان فمسلم دقيق كما حدثوه ولماذا يقولون اخبرنا بن وهب لان بن وهب يرى الفرق بين حدثنا واخبرنا لانهم قراءتهم على مالك قراءه",
+        "end_time": 720.112,
+        "formatted_timestamp": "11:40",
+        "highlighted_content": null,
+        "id": 25472107,
+        "start_time": 700.358,
+        "url": "https://faqieh.com/ar/media/351119?t=700.358"
+      },
+      {
+        "content": "قراءة عرض يقرؤون الموطأ على مالك عرضا فهم لم يسمعوه من لفظه انما قرؤوا عليه فيعبر بأخبرنا اسحاق بن راهويه كذلك وهكذا",
+        "end_time": 737.082,
+        "formatted_timestamp": "12:00",
+        "highlighted_content": null,
+        "id": 25472108,
+        "start_time": 720.112,
+        "url": "https://faqieh.com/ar/media/351119?t=720.112"
+      },
+      {
+        "content": "إذا جئت إلى الموطأ إلى البخاري ما تجد فيه الفرق بين حدثنا واخبرنا بل انه في كتاب العلم ترجم ترجمه ها قال حدثنا واخبرنا باب من قال حدثنا واخبرنا وسوى بينهما وقال مالك انهم يقرؤون الصكوك ويقولون",
+        "end_time": 764.048,
+        "formatted_timestamp": "12:17",
+        "highlighted_content": null,
+        "id": 25472109,
+        "start_time": 737.958,
+        "url": "https://faqieh.com/ar/media/351119?t=737.958"
+      },
+      {
+        "content": "سمعت فلان يعني السلف كيف يشهدون على الصكوك اذا كان صك فيه شهاده وفيه كذا يقراه القارئ والشهود حضور ثم يقولون سمعنا فلانا يقول كذا مضمون الصك وليس القارئ القارئ مجرد شخص",
+        "end_time": 783.568,
+        "formatted_timestamp": "12:44",
+        "highlighted_content": null,
+        "id": 25472110,
+        "start_time": 764.048,
+        "url": "https://faqieh.com/ar/media/351119?t=764.048"
+      },
+      {
+        "content": "كذلك ويشهدون على السماع وهم لم يسمعوه من لفظ المقر انما مما كتب والمقر ساكت ثم قال والعرض القرآن كيف يعرضون القرآن",
+        "end_time": 797.658,
+        "formatted_timestamp": "13:03",
+        "highlighted_content": null,
+        "id": 25472111,
+        "start_time": 783.568,
+        "url": "https://faqieh.com/ar/media/351119?t=783.568"
+      },
+      {
+        "content": "كان يعرضون القرآن على القارئ عرضا يأتي فيقرهم القارئ ويصوب لهم القراءة",
+        "end_time": 805.594,
+        "formatted_timestamp": "13:18",
+        "highlighted_content": null,
+        "id": 25472112,
+        "start_time": 798.63,
+        "url": "https://faqieh.com/ar/media/351119?t=798.63"
+      },
+      {
+        "content": "ولا يكفي ولذلك حتى في مسألة القرآن عندهم أنه تلقي القرآن إنما هو بالعرض على الشيخ ولا يكفي أن تسمعه من الشيخ",
+        "end_time": 824.026,
+        "formatted_timestamp": "13:26",
+        "highlighted_content": null,
+        "id": 25472113,
+        "start_time": 806.278,
+        "url": "https://faqieh.com/ar/media/351119?t=806.278"
+      },
+      {
+        "content": "وجمهورهم ما يكفي تاتي والشيخ يقرا وانت تستمع ثم تقوم وتقول اقراني فلان لا لانك ما نطقت كما سمعك واقرك والقران لابد من تلقيه فاذا عرض على الشيخ ها و",
+        "end_time": 844.176,
+        "formatted_timestamp": "13:44",
+        "highlighted_content": null,
+        "id": 25472114,
+        "start_time": 824.422,
+        "url": "https://faqieh.com/ar/media/351119?t=824.422"
+      },
+      {
+        "content": "وأقره الشيخ دل على أنه عرض سماع فهو يقول ايش كعرض القرآن وعنده أقوى فلذلك يقول الشيخ المصنف هنا والأمر في هذا واسع الأمر واسع سواء قلت",
+        "end_time": 863.696,
+        "formatted_timestamp": "14:04",
+        "highlighted_content": null,
+        "id": 25472115,
+        "start_time": 844.176,
+        "url": "https://faqieh.com/ar/media/351119?t=844.176"
+      },
+      {
+        "content": "حدثنا أو أخبرنا على كل الامر مثل ما قال الشيخ فاما انباءنا فاما انباءنا فكذلك لكنها غلبت في عرف المتاخرين على الاجازات يعني كلمه انباءنا هل هي مثل اخبرنا يقول كذلك في عرف المتقدمين في عرف المتقدمين متاخرين",
+        "end_time": 889.68,
+        "formatted_timestamp": "14:23",
+        "highlighted_content": null,
+        "id": 25472116,
+        "start_time": 863.696,
+        "url": "https://faqieh.com/ar/media/351119?t=863.696"
+      },
+      {
+        "content": "من جاء بعد ال 400 صاروا مثل الخطيب البغدادي وابن نعيم وها صاروا اذا قالوا انبانا صاروا على الاجازه صار لهم اصطلاح والاجازه لم يسمعوه ولم يقرا انما",
+        "end_time": 909.376,
+        "formatted_timestamp": "14:49",
+        "highlighted_content": null,
+        "id": 25472117,
+        "start_time": 889.68,
+        "url": "https://faqieh.com/ar/media/351119?t=889.68"
+      },
+      {
+        "content": "يجيزه يقول اجزت لك بمروياتي او بكتابي كذا او بما ارويه من كذا فياخذه بالاجازه ويشترط عليه ان يصحح نسخته كن ضابطا لا يروي الا من نسخه صحيحه فاذا حدث منها يقول انبانا فننظر",
+        "end_time": 929.072,
+        "formatted_timestamp": "15:09",
+        "highlighted_content": null,
+        "id": 25472118,
+        "start_time": 909.376,
+        "url": "https://faqieh.com/ar/media/351119?t=909.376"
+      },
+      {
+        "content": "انظر في عرف المتقدمين والمتأخرين... ها؟ ااا فما قبل 400 اذا قال انبانا فهي مثل ايش؟ حدثنا واخبرنا ها؟ اي واذا قال من من المتأخرين انبانا فهي في الاجازه ولذلك",
+        "end_time": 954.832,
+        "formatted_timestamp": "15:29",
+        "highlighted_content": null,
+        "id": 25472119,
+        "start_time": 929.072,
+        "url": "https://faqieh.com/ar/media/351119?t=929.072"
+      },
+      {
+        "content": "بعضهم يقول: أنبأنا إجازة، وبعضهم يقول: أخبرنا إجازة، وتوسع بعضهم فقال: حدثنا إجازة، نعم",
+        "end_time": 969.978,
+        "formatted_timestamp": "15:54",
+        "highlighted_content": null,
+        "id": 25472120,
+        "start_time": 954.832,
+        "url": "https://faqieh.com/ar/media/351119?t=954.832"
+      },
+      {
+        "content": "وقوله تعالى قالت من انباك هذا قال نباني العليم الخبير دال على التساوي فالحديث والخبر والنبأ مترادفات. اي نعم استدل بالايه لانه انباء من الله العليم الخبير فدل انه اخبار من انباك اي من اخبرك فيقول",
+        "end_time": 990.032,
+        "formatted_timestamp": "16:10",
+        "highlighted_content": null,
+        "id": 25472121,
+        "start_time": 970.278,
+        "url": "https://faqieh.com/ar/media/351119?t=970.278"
+      },
+      {
+        "content": "وإذا قال أنبأنا فهو كأخبرنا هذا يدل من اصله في اصل اللغه في اصل اللغه انه متساويان. نعم. واما المغاربه فيطلقون اخبرنا على ما هو اجازه حتى ان بعضهم يطلق في الاجازه حدثنا وهذا تدليس. اي نعم اذا اذا لم يقل حدثنا اجازه",
+        "end_time": 1014.416,
+        "formatted_timestamp": "16:30",
+        "highlighted_content": null,
+        "id": 25472122,
+        "start_time": 990.032,
+        "url": "https://faqieh.com/ar/media/351119?t=990.032"
+      },
+      {
+        "content": "تدليس لأنه يوهم السماع وهذا تعرف المغاربه لهم اصطلاح ويقصدون بالمغاربه يعني ما الاندلس وما نحوها من القيروان وهناك هذه مغاربه وما وراءها",
+        "end_time": 1033.936,
+        "formatted_timestamp": "16:54",
+        "highlighted_content": null,
+        "id": 25472123,
+        "start_time": 1014.416,
+        "url": "https://faqieh.com/ar/media/351119?t=1014.416"
+      },
+      {
+        "content": "يقول عليها اهل المغرب يقول يطلقون اخبارنا على ما هو اجازه هذا اصطلاح عندهم هذا تعرف نعم ومن الناس من عد قال لنا اجازه ومناوله من الناس بعضهم ها قال لنا انها",
+        "end_time": 1053.456,
+        "formatted_timestamp": "17:13",
+        "highlighted_content": null,
+        "id": 25472124,
+        "start_time": 1033.936,
+        "url": "https://faqieh.com/ar/media/351119?t=1033.936"
+      },
+      {
+        "content": "من باب الإجازة والمناولة. ااا فتجدها في البخاري يقولون معلقات يقولون قال فلان أو قال لنا فلان هل هي من باب الإجازة؟ ها؟ الـ أو هي من العرض والمذاكرة؟ ها؟ اي.",
+        "end_time": 1073.136,
+        "formatted_timestamp": "17:33",
+        "highlighted_content": null,
+        "id": 25472125,
+        "start_time": 1053.456,
+        "url": "https://faqieh.com/ar/media/351119?t=1053.456"
+      },
+      {
+        "content": "ولذلك بعضهم يقول ان البخاري اذا قال قال لنا فلان فهو اجازه اذن له ان يحدث والاجازه هو ان ياذن له او ان يعطيه كتابه مناوله يناوله او يراسله به",
+        "end_time": 1090.384,
+        "formatted_timestamp": "17:53",
+        "highlighted_content": null,
+        "id": 25472126,
+        "start_time": 1073.136,
+        "url": "https://faqieh.com/ar/media/351119?t=1073.136"
+      },
+      {
+        "content": "ويأذن له بالتحديث فعند ذلك منهم من يقول حدثنا إجازة ومنهم من يقول أجاز لنا ها موجود كتب إلي فلان موجود تجدها يقول ابن أبي حاتم مثلا كتب إلي صالح بن عبد بن أحمد كذا أنه سمع أباه يقول كذا موجود هذا",
+        "end_time": 1113.136,
+        "formatted_timestamp": "18:10",
+        "highlighted_content": null,
+        "id": 25472127,
+        "start_time": 1090.384,
+        "url": "https://faqieh.com/ar/media/351119?t=1090.384"
+      },
+      {
+        "content": "لكن البخاري صار ايش إذا كان في المذاكرة والمذاكرة هو أن لا يحدثه بالحديث",
+        "end_time": 1128.122,
+        "formatted_timestamp": "18:33",
+        "highlighted_content": null,
+        "id": 25472128,
+        "start_time": 1113.136,
+        "url": "https://faqieh.com/ar/media/351119?t=1113.136"
+      },
+      {
+        "content": "انما يتذاكرون يقول حديث مثلا حديث التيمم حديث صفوان بن عسال يقول نعم ارويه من طريق فلان عن فلان عن فلان يعطيك بس انه يروي فهذه مذاكره فاذا اراد ان يرويه من طريق هذا الشيخ الذي تذاكر معه",
+        "end_time": 1148.112,
+        "formatted_timestamp": "18:48",
+        "highlighted_content": null,
+        "id": 25472129,
+        "start_time": 1128.358,
+        "url": "https://faqieh.com/ar/media/351119?t=1128.358"
+      },
+      {
+        "content": "ها فيقول قال لنا فلان قال فلان فيذكره لأنه لم يحدثه بالحديث من كتابه أو أملاه كاملا",
+        "end_time": 1161.85,
+        "formatted_timestamp": "19:08",
+        "highlighted_content": null,
+        "id": 25472130,
+        "start_time": 1148.112,
+        "url": "https://faqieh.com/ar/media/351119?t=1148.112"
+      },
+      {
+        "content": "تأملت هذا الشيء وهو يعرفه في كتبه وليس قضيه انه يحمله لفظا لا هو يعرف انه هذا من مرويات بهذا اللفظ في كتبه لكنه لم يتحمله عنه تحديثا انما ذكره به وكتابه موجود",
+        "end_time": 1181.776,
+        "formatted_timestamp": "19:22",
+        "highlighted_content": null,
+        "id": 25472131,
+        "start_time": 1162.278,
+        "url": "https://faqieh.com/ar/media/351119?t=1162.278"
+      },
+      {
+        "content": "فإذا نقله من كتابه او حفظه من كتابه يقول ها قال لنا فلان هذا اصطلاح عنده ومنهم من يقول من يقول هنا من عد قال لنا اجازه ومناوله اذا ناوله وقال حدث به عني اجاز",
+        "end_time": 1201.36,
+        "formatted_timestamp": "19:41",
+        "highlighted_content": null,
+        "id": 25472132,
+        "start_time": 1181.776,
+        "url": "https://faqieh.com/ar/media/351119?t=1181.776"
+      },
+      {
+        "content": "وهكذا لذلك البخاري علق جازما باحاديث من هذا القبيل وقيل انها بالمذاكره وقيل انها بالاجازه والمناوله نعم ومن التدليس ان يقول المحدث عن الشيخ الذي سمعه في اماكن لم يسمعها قرئ على فلان اخبرك فلان",
+        "end_time": 1227.888,
+        "formatted_timestamp": "20:01",
+        "highlighted_content": null,
+        "id": 25472133,
+        "start_time": 1201.36,
+        "url": "https://faqieh.com/ar/media/351119?t=1201.36"
+      },
+      {
+        "content": "فربما فعل ذلك الدار قطني يقول قري على ابي القاسم البغوي اخبرك فلان لحظه لحظه هذا متعلق بما بعده نجعل له في الدرس المقبل لان بعده اشياء تتعلق به",
+        "end_time": 1246.656,
+        "formatted_timestamp": "20:27",
+        "highlighted_content": null,
+        "id": 25472134,
+        "start_time": 1227.888,
+        "url": "https://faqieh.com/ar/media/351119?t=1227.888"
+      },
+      {
+        "content": "ولله التوفيق والله أعلم وصلى الله على نبينا محمد وعلى آله وصحبه أجمعين والسلام عليكم ورحمة الله وبركاته. وعليكم السلام شيخنا سمع. نعم.",
+        "end_time": 1263.002,
+        "formatted_timestamp": "20:46",
+        "highlighted_content": null,
+        "id": 25472135,
+        "start_time": 1246.656,
+        "url": "https://faqieh.com/ar/media/351119?t=1246.656"
+      },
+      {
+        "content": "نعم هل في بدايه الحديث",
+        "end_time": 1271.162,
+        "formatted_timestamp": "21:03",
+        "highlighted_content": null,
+        "id": 25472136,
+        "start_time": 1263.558,
+        "url": "https://faqieh.com/ar/media/351119?t=1263.558"
+      }
+    ],
+    "segments_count": 70,
+    "url": "https://faqieh.com/ar/media/351119"
+  }
+}

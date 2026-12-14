@@ -1,0 +1,2150 @@
+# عمدة الأحكام للمقدسي - الدرس (1)-فضيلة الشيخ . عبدالرحمن بن فهد الودعان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/909565/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/909565/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/909565/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 909565,
+    "segments": [
+      {
+        "content": "اما بعد حياكم الله ايها الاحبه واسال الله جل وعلا ان يرزقنا واياكم علما نافعا وعملا صالحا متقبلا هذا الدرس افتتاح لدرس شهري ان شاء الله تعالى",
+        "end_time": 19.802,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 22861454,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/909565?t=0.0"
+      },
+      {
+        "content": "أول خميس من كل شهر هجري بشرح جملة من الأحاديث وهي أحاديث الأحكام",
+        "end_time": 35.802,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 22861455,
+        "start_time": 19.878,
+        "url": "https://faqieh.com/ar/media/909565?t=19.878"
+      },
+      {
+        "content": "التي تضمنها كتاب عمدة الاحكام للامام المقدسي رحمه الله تعالى وقد اخترنا الحقيقه جمله من احاديث هذا الكتاب",
+        "end_time": 57.05,
+        "formatted_timestamp": "0:37",
+        "highlighted_content": null,
+        "id": 22861456,
+        "start_time": 37.734,
+        "url": "https://faqieh.com/ar/media/909565?t=37.734"
+      },
+      {
+        "content": "بما أن الدرس شهري ولا يتسع المقام لشرح جميع هذه الأحاديث فانتقينا منها تقريبا مائة حديث وهي مختصر كتاب العمدة",
+        "end_time": 74.266,
+        "formatted_timestamp": "0:57",
+        "highlighted_content": null,
+        "id": 22861457,
+        "start_time": 57.766,
+        "url": "https://faqieh.com/ar/media/909565?t=57.766"
+      },
+      {
+        "content": "سنحاول إن شاء الله تعالى أن نشرح في كل يوم حديثين",
+        "end_time": 82.032,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 22861458,
+        "start_time": 76.038,
+        "url": "https://faqieh.com/ar/media/909565?t=76.038"
+      },
+      {
+        "content": "نحرص على هذا سيكون اللقاء لمده ساعه ان شاء الله تعالى ونفتح بعدها عشر دقائق للاسئله وهناك اسئله بينيه لمن اراد فليكتب سؤاله يعني بعد كل ربع ساعه ممكن نجعل وقفه للاجابه",
+        "end_time": 101.712,
+        "formatted_timestamp": "1:22",
+        "highlighted_content": null,
+        "id": 22861459,
+        "start_time": 82.032,
+        "url": "https://faqieh.com/ar/media/909565?t=82.032"
+      },
+      {
+        "content": "اجابه على بعض الاسئله لكن ستكون الاسئله كتابيه فالذي عنده سؤال في الدرس او في موضوع الدرس يكتبه والاسئله العامه اللي خارج الدرس تكون في العشر دقائق الاخيره ان شاء الله تعالى نبدا على بركه الله قبل ان",
+        "end_time": 121.232,
+        "formatted_timestamp": "1:41",
+        "highlighted_content": null,
+        "id": 22861460,
+        "start_time": 101.712,
+        "url": "https://faqieh.com/ar/media/909565?t=101.712"
+      },
+      {
+        "content": "نبدأ بالقراءة هذا الكتاب مزيته أن أحاديثه كلها صحيحة بل كلها من أصح الصحيح",
+        "end_time": 135.29,
+        "formatted_timestamp": "2:01",
+        "highlighted_content": null,
+        "id": 22861461,
+        "start_time": 121.232,
+        "url": "https://faqieh.com/ar/media/909565?t=121.232"
+      },
+      {
+        "content": "لماذا؟ لأن هذه الأحاديث كلها أحاديث متفق على صحتها والعلماء إذا قالوا هذا حديث متفق عليه يريدون اتفق على إخراجه البخاري ومسلم من حديث صحابي واحد",
+        "end_time": 155.792,
+        "formatted_timestamp": "2:15",
+        "highlighted_content": null,
+        "id": 22861462,
+        "start_time": 135.942,
+        "url": "https://faqieh.com/ar/media/909565?t=135.942"
+      },
+      {
+        "content": "فلو قلنا ما معنى الحديث المتفق عليه الحديث المتفق عليه والله في واحد قال لي بيقرأ اسمه وليد العنزي موجود ها",
+        "end_time": 173.37,
+        "formatted_timestamp": "2:35",
+        "highlighted_content": null,
+        "id": 22861463,
+        "start_time": 155.792,
+        "url": "https://faqieh.com/ar/media/909565?t=155.792"
+      },
+      {
+        "content": "وأحمد بن ثامر العنزي هم اللي مختلفين في القراءة إذا ما جاءوا تفضل يا شيخ أبو حسن قد أعذرنا إليهم جزاك الله خير",
+        "end_time": 190.042,
+        "formatted_timestamp": "2:53",
+        "highlighted_content": null,
+        "id": 22861464,
+        "start_time": 173.574,
+        "url": "https://faqieh.com/ar/media/909565?t=173.574"
+      },
+      {
+        "content": "قبل ان نبدا نعيد الكلام في معنى الحديث المتفق عليه اذا قيل متفق عليه ما معنى المتفق عليه هو الحديث اللي جمع ثلاث صفات اضبطوها اكتبوها سجلوها عندكم",
+        "end_time": 214.65,
+        "formatted_timestamp": "3:17",
+        "highlighted_content": null,
+        "id": 22861465,
+        "start_time": 197.062,
+        "url": "https://faqieh.com/ar/media/909565?t=197.062"
+      },
+      {
+        "content": "اولا الصفه الاولى ان يرويه البخاري ومسلم في صحيحيهما وليس ان يرويه البخاري ومسلم مطلقا بل في الصحيحين لان لكل واحد لكل واحد من هذين الامام من هذين العالمين له كتب اخرى غير الصحيحين",
+        "end_time": 234.864,
+        "formatted_timestamp": "3:35",
+        "highlighted_content": null,
+        "id": 22861466,
+        "start_time": 215.11,
+        "url": "https://faqieh.com/ar/media/909565?t=215.11"
+      },
+      {
+        "content": "إذن الوصف الأول أن يرويه البخاري ومسلم في صحيحيهما مسندا يعني بالإسناد فلا يدخل في هذا الأحاديث المعلقة الثاني",
+        "end_time": 253.37,
+        "formatted_timestamp": "3:54",
+        "highlighted_content": null,
+        "id": 22861467,
+        "start_time": 234.864,
+        "url": "https://faqieh.com/ar/media/909565?t=234.864"
+      },
+      {
+        "content": "أن تكون روايتهما للحديث عن صحابي واحد وليس عن أكثر من صحابي فيكون كلاهما يروي الحديث عن عمر بن الخطاب أو عن أبي هريرة أو عن جابر أو عن غيره من أصحاب النبي عليه الصلاة والسلام",
+        "end_time": 276.762,
+        "formatted_timestamp": "4:13",
+        "highlighted_content": null,
+        "id": 22861468,
+        "start_time": 253.67,
+        "url": "https://faqieh.com/ar/media/909565?t=253.67"
+      },
+      {
+        "content": "الوصف الثالث او الضابط الثالث ان يخرج الحديث باللفظ او بالمعنى باللفظ او بالمعنى هذا الحديث المتفق عليه ولذلك ستجدون ان المؤلف لا يقول بعد الحديث رواه رواه رواه لماذا؟ لان",
+        "end_time": 297.744,
+        "formatted_timestamp": "4:37",
+        "highlighted_content": null,
+        "id": 22861469,
+        "start_time": 277.99,
+        "url": "https://faqieh.com/ar/media/909565?t=277.99"
+      },
+      {
+        "content": "كل الأحاديث متفق على صحتها بل هي أصح الصحيح لأن الصحيح عند العلماء له سبع مراتب",
+        "end_time": 309.312,
+        "formatted_timestamp": "4:57",
+        "highlighted_content": null,
+        "id": 22861470,
+        "start_time": 297.744,
+        "url": "https://faqieh.com/ar/media/909565?t=297.744"
+      },
+      {
+        "content": "ساذكرها باختصار وعلى عجل. المرتبه الاولى وبعضهم يقول ثمان مراتب خلينا نجعلها على المر المراتب الثمان. المرتبه الاولى ان يرويه المرتبه الاولى الحديث المتواتر الحديث المتواتر والمرتبه الثانيه الحديث",
+        "end_time": 328.912,
+        "formatted_timestamp": "5:09",
+        "highlighted_content": null,
+        "id": 22861471,
+        "start_time": 309.312,
+        "url": "https://faqieh.com/ar/media/909565?t=309.312"
+      },
+      {
+        "content": "الحديث الذي خرجه البخاري ومسلم والحديث والمرتبه الثانيه الحديث الذي تفرد به هذه المرتبه الثالثه الحديث الذي تفرد به البخاري والرابعه الحديث الذي تفرد به مسلم في الصحيح والمرتبه الخامسه",
+        "end_time": 348.464,
+        "formatted_timestamp": "5:28",
+        "highlighted_content": null,
+        "id": 22861472,
+        "start_time": 328.912,
+        "url": "https://faqieh.com/ar/media/909565?t=328.912"
+      },
+      {
+        "content": "ما رواه غيرهما بإسناد على شرطهما على شرطهما والمرتبه السادسه ما رواه غيرهما بإسناد على شرط البخاري والسابعه ما رواه غيرهما بإسناد على شرط مسلم والأخيره",
+        "end_time": 368.016,
+        "formatted_timestamp": "5:48",
+        "highlighted_content": null,
+        "id": 22861473,
+        "start_time": 348.464,
+        "url": "https://faqieh.com/ar/media/909565?t=348.464"
+      },
+      {
+        "content": "ما خرجه غيرهما بالاسناد الصحيح وليس على شرطهما ولا على شرط واحد منهما هذه ثمان مراتب للحديث الصحيح فالمرتبه الاخيره مثل نقول رواه ابو داوود باسناد صحيح رواه",
+        "end_time": 387.536,
+        "formatted_timestamp": "6:08",
+        "highlighted_content": null,
+        "id": 22861474,
+        "start_time": 368.016,
+        "url": "https://faqieh.com/ar/media/909565?t=368.016"
+      },
+      {
+        "content": "الترمذي باسناد صحيح وهكذا انتبهتم علماء الحديث يعني لهم اجتهادات وكل علماء الاسلام لهم اجتهادات وترتيبات ومعارف كثير من الناس يتقحم في هذه العلوم ولا يعرفها ويظن انه ابن مجدته",
+        "end_time": 407.056,
+        "formatted_timestamp": "6:27",
+        "highlighted_content": null,
+        "id": 22861475,
+        "start_time": 387.536,
+        "url": "https://faqieh.com/ar/media/909565?t=387.536"
+      },
+      {
+        "content": "كما يقال. طيب نبدا على بركه الله نقرا الحديث الاول. الحمد لله رب العالمين والصلاه والسلام على اشرف الانبياء والمرسلين نبينا محمد وعلى اله وصحبه اجمعين. اللهم اغفر لنا ولشيخنا ولوالديه ولوالدينا وللح",
+        "end_time": 426.576,
+        "formatted_timestamp": "6:47",
+        "highlighted_content": null,
+        "id": 22861476,
+        "start_time": 407.056,
+        "url": "https://faqieh.com/ar/media/909565?t=407.056"
+      },
+      {
+        "content": "الحاضرين والمستمعين ولجميع المسلمين قال المؤلف عفى الله عنا وعنه وغفر لنا وله كتاب الطهاره باب شروط الوضوء عن عمر بن الخطاب رضي الله عنه قال قال رسول الله صلى الله عليه وسلم انما الاعمال بالنيه وفي روايه بالنيات",
+        "end_time": 446.096,
+        "formatted_timestamp": "7:06",
+        "highlighted_content": null,
+        "id": 22861477,
+        "start_time": 426.576,
+        "url": "https://faqieh.com/ar/media/909565?t=426.576"
+      },
+      {
+        "content": "وإنما لكل امرئ ما نوى فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله ومن كانت هجرته لدنيا يصيبها أو امرأة يتزوجها فهجرته إلى ما هاجر إليه.",
+        "end_time": 463.248,
+        "formatted_timestamp": "7:26",
+        "highlighted_content": null,
+        "id": 22861478,
+        "start_time": 446.096,
+        "url": "https://faqieh.com/ar/media/909565?t=446.096"
+      },
+      {
+        "content": "يقول المؤلف رضي الله عنا وعنه باب شروط الصلاه ايش باب شروط الوضوء الشروط جمع شرط والشرط في تعريف علماء الاصول هو ما يلزم من عدمه العدم ولا يلزم من وجود",
+        "end_time": 486.352,
+        "formatted_timestamp": "7:43",
+        "highlighted_content": null,
+        "id": 22861479,
+        "start_time": 463.248,
+        "url": "https://faqieh.com/ar/media/909565?t=463.248"
+      },
+      {
+        "content": "وجوده وجود ولا عدم لذاته واما الشرط عند الفقهاء فهو ما يلزم للعباده قبلها ويستمر في اثنائها فالوضوء شرط للصلاه لانه",
+        "end_time": 505.872,
+        "formatted_timestamp": "8:06",
+        "highlighted_content": null,
+        "id": 22861480,
+        "start_time": 486.352,
+        "url": "https://faqieh.com/ar/media/909565?t=486.352"
+      },
+      {
+        "content": "يلزم قبلها ويستمر في أثنائها بخلاف فروض الوضوء ففروض الوضوء تكون في أثناء العمل فهي أجزاء العمل الأساسية ويأتي إن شاء الله الكلام عليها",
+        "end_time": 522.864,
+        "formatted_timestamp": "8:25",
+        "highlighted_content": null,
+        "id": 22861481,
+        "start_time": 505.872,
+        "url": "https://faqieh.com/ar/media/909565?t=505.872"
+      },
+      {
+        "content": "أهم شروط الوضوء النية فلا يصح الوضوء إلا بنية ومعنى النيه العزم على فعل الشيء هذا معناها في اللغه او الاراده لعمل شيء ما يقال نوى كذا يعني قصد كذا واراد كذا ومنه قول العرب نواك الله بخير يعني قصدك الله بخير",
+        "end_time": 551.962,
+        "formatted_timestamp": "8:42",
+        "highlighted_content": null,
+        "id": 22861482,
+        "start_time": 522.864,
+        "url": "https://faqieh.com/ar/media/909565?t=522.864"
+      },
+      {
+        "content": "وأما النية في اصطلاح العلماء فهو قصد العبادة وإرادتها قبل الشروع فيها",
+        "end_time": 567.418,
+        "formatted_timestamp": "9:12",
+        "highlighted_content": null,
+        "id": 22861483,
+        "start_time": 552.07,
+        "url": "https://faqieh.com/ar/media/909565?t=552.07"
+      },
+      {
+        "content": "فلا بد ان تكون النيه قبل العمل. ذكر المؤلف حديث عمر بن الخطاب رضي الله تعالى عنه وهو من اش بل هو اشهر حديث في النيه واصح حديث في النيه. قال انما الاعمال بالنيات انما حر",
+        "end_time": 588.688,
+        "formatted_timestamp": "9:28",
+        "highlighted_content": null,
+        "id": 22861484,
+        "start_time": 568.934,
+        "url": "https://faqieh.com/ar/media/909565?t=568.934"
+      },
+      {
+        "content": "يراد به الحصر. يعني لا عمل الا بنيه والمراد العمل الشرعي او العمل الذي يتقرب به الى الله جل وعلا او العمل الذي يراد ثوابه فمعنى الحديث لا عمل صحيح في الشرع الا",
+        "end_time": 608.208,
+        "formatted_timestamp": "9:48",
+        "highlighted_content": null,
+        "id": 22861485,
+        "start_time": 588.688,
+        "url": "https://faqieh.com/ar/media/909565?t=588.688"
+      },
+      {
+        "content": "بنيه ومعنى الحديث لا عمل مقبول في الشرع الا بنيه ومعنى الحديث لا عمل عليه ثواب في الشرع الا بنيه",
+        "end_time": 620.25,
+        "formatted_timestamp": "10:08",
+        "highlighted_content": null,
+        "id": 22861486,
+        "start_time": 608.208,
+        "url": "https://faqieh.com/ar/media/909565?t=608.208"
+      },
+      {
+        "content": "ومعنى هذا أن المرء لو عمل عملا بغير نية فعمله لا يصح شرعا ولا تبرأ به الذمة ولا يثاب عليه",
+        "end_time": 636.954,
+        "formatted_timestamp": "10:20",
+        "highlighted_content": null,
+        "id": 22861487,
+        "start_time": 620.486,
+        "url": "https://faqieh.com/ar/media/909565?t=620.486"
+      },
+      {
+        "content": "إذن النية أمرها عظيم في كل العبادات ولهذا العلماء عظموا هذا الحديث",
+        "end_time": 644.89,
+        "formatted_timestamp": "10:37",
+        "highlighted_content": null,
+        "id": 22861488,
+        "start_time": 637.606,
+        "url": "https://faqieh.com/ar/media/909565?t=637.606"
+      },
+      {
+        "content": "فقال بعض اهل العلم رحمنا الله واياهم هذا الحديث ثلث الاسلام وقال بعض العلماء هذا الحديث ربع الاسلام وقال الامام الشافعي هذا الحديث يدخل في سبعين بابا من العلم",
+        "end_time": 665.978,
+        "formatted_timestamp": "10:45",
+        "highlighted_content": null,
+        "id": 22861489,
+        "start_time": 645.99,
+        "url": "https://faqieh.com/ar/media/909565?t=645.99"
+      },
+      {
+        "content": "وكلماتهم في تعظيم هذا الحديث كثيره جدا من اراد الرجوع اليها فليقرا في اول كتاب جامع العلوم والحكم للحافظ بن رجب رحمه الله تعالى في شرح الاربعين النوويه نقل نقولات كثيره للعلماء في هذا الباب",
+        "end_time": 689.178,
+        "formatted_timestamp": "11:08",
+        "highlighted_content": null,
+        "id": 22861490,
+        "start_time": 668.038,
+        "url": "https://faqieh.com/ar/media/909565?t=668.038"
+      },
+      {
+        "content": "ما سبب ورود هذا الحديث يعني لماذا قال النبي عليه الصلاة والسلام هذا الحديث؟",
+        "end_time": 700.368,
+        "formatted_timestamp": "11:32",
+        "highlighted_content": null,
+        "id": 22861491,
+        "start_time": 692.55,
+        "url": "https://faqieh.com/ar/media/909565?t=692.55"
+      },
+      {
+        "content": "اكثر الشراح او نقول كثير من الشراح لهذا الحديث قالوا ان سبب ورود هذا الحديث سبب ورود هذا الحديث يعني السبب الذي لاجله قال النبي عليه الصلاه والسلام هذا الحديث وهو علم عند علماء",
+        "end_time": 720.08,
+        "formatted_timestamp": "11:40",
+        "highlighted_content": null,
+        "id": 22861492,
+        "start_time": 700.368,
+        "url": "https://faqieh.com/ar/media/909565?t=700.368"
+      },
+      {
+        "content": "حديث له مؤلفات خاصه اشهرها كتاب النووي عفوا كتاب السيوطي رحمه الله قالوا انه قد روى عبد الله بن مسعود رضي الله عنه ان رجلا من اهل مكه",
+        "end_time": 739.834,
+        "formatted_timestamp": "12:00",
+        "highlighted_content": null,
+        "id": 22861493,
+        "start_time": 720.08,
+        "url": "https://faqieh.com/ar/media/909565?t=720.08"
+      },
+      {
+        "content": "أراد الزواج من امرأة من المسلمين وهو مسلم فأبت عليه حتى يهاجر فهاجر لأجلها",
+        "end_time": 756.282,
+        "formatted_timestamp": "12:21",
+        "highlighted_content": null,
+        "id": 22861494,
+        "start_time": 741.35,
+        "url": "https://faqieh.com/ar/media/909565?t=741.35"
+      },
+      {
+        "content": "قال: فكنا نسميه مهاجر أم قيس المرأة يقال لها أم قيس وهي مذكورة في الصحابيات",
+        "end_time": 765.242,
+        "formatted_timestamp": "12:37",
+        "highlighted_content": null,
+        "id": 22861495,
+        "start_time": 757.286,
+        "url": "https://faqieh.com/ar/media/909565?t=757.286"
+      },
+      {
+        "content": "وهذا الحديث رواه سعيد بن منصور في سننه وعنه رواه الطبراني في الكبير بإسناد صحيح كما قال كثير من العلماء إسناده صحيح يرحمك الله",
+        "end_time": 782.65,
+        "formatted_timestamp": "12:46",
+        "highlighted_content": null,
+        "id": 22861496,
+        "start_time": 766.534,
+        "url": "https://faqieh.com/ar/media/909565?t=766.534"
+      },
+      {
+        "content": "ولكن قال الحافظ بن حجر وغيره من العلماء ليس في هذا الحديث تصريح بأنه سبب ورود حديث إنما الأعمال بالنيات",
+        "end_time": 795.322,
+        "formatted_timestamp": "13:02",
+        "highlighted_content": null,
+        "id": 22861497,
+        "start_time": 782.918,
+        "url": "https://faqieh.com/ar/media/909565?t=782.918"
+      },
+      {
+        "content": "يعني هذه القصه وجدت وهي صحيحه لكن لم يذكر في هذه القصه ان النبي عليه الصلاه والسلام قال هذا الحديث بسببها لكن اشتهرت عند العلماء هكذا لكن ذكر النووي في كتابه اسباب ورود الحديث ان الزبير بن بكار",
+        "end_time": 815.184,
+        "formatted_timestamp": "13:15",
+        "highlighted_content": null,
+        "id": 22861498,
+        "start_time": 795.366,
+        "url": "https://faqieh.com/ar/media/909565?t=795.366"
+      },
+      {
+        "content": "روى في كتاب تاريخ المدينة وذكر إسناده أن رجلا هاجر من أجل امرأة فقال النبي صلى الله عليه وسلم كذا ولكن هذا الحديث ضعيف بل ضعيف جدا ففي إسناده ضعف مع إرساله فهو ليس بثابت لكن يستأنس به في مثل هذا",
+        "end_time": 846.96,
+        "formatted_timestamp": "13:35",
+        "highlighted_content": null,
+        "id": 22861499,
+        "start_time": 815.184,
+        "url": "https://faqieh.com/ar/media/909565?t=815.184"
+      },
+      {
+        "content": "والأمر سهل، طيب ندخل الآن في أهم فوائد الحديث، الحديث فيه فوائد كثيرة جدا",
+        "end_time": 857.744,
+        "formatted_timestamp": "14:06",
+        "highlighted_content": null,
+        "id": 22861500,
+        "start_time": 846.96,
+        "url": "https://faqieh.com/ar/media/909565?t=846.96"
+      },
+      {
+        "content": "ولذلك العلماء كتبوا في هذا الحديث وفي أحكامه مؤلفات أكبر مؤلف وقفت عليه فيما يتعلق بالنية كتاب أسمه أحكام النية",
+        "end_time": 872.666,
+        "formatted_timestamp": "14:17",
+        "highlighted_content": null,
+        "id": 22861501,
+        "start_time": 857.744,
+        "url": "https://faqieh.com/ar/media/909565?t=857.744"
+      },
+      {
+        "content": "للدكتور صالح السدلان رحمه الله تعالى في اكثر من 800 صفحه مطبوع في مجلدين فمن اراد من طلاب العلم ان يستفيد التوسع في احكام النيه فعليه بهذا الكتاب او بكتاب مقاصد المكلف",
+        "end_time": 894.416,
+        "formatted_timestamp": "14:34",
+        "highlighted_content": null,
+        "id": 22861502,
+        "start_time": 874.662,
+        "url": "https://faqieh.com/ar/media/909565?t=874.662"
+      },
+      {
+        "content": "الدكتور الاشقر او بغيرها من الكتب وهي كثيره التي الفت في هذا الباب ناخذ الفوائد الاساسيه في هذا الحديث الفائده الاولى",
+        "end_time": 912.186,
+        "formatted_timestamp": "14:54",
+        "highlighted_content": null,
+        "id": 22861503,
+        "start_time": 894.416,
+        "url": "https://faqieh.com/ar/media/909565?t=894.416"
+      },
+      {
+        "content": "عظمة أو عظم أمر النية في الشريعة الإسلامية النية يا إخوة أمرها عظيم وذلك لأنه لا يصح العمل إلا بالنية",
+        "end_time": 928.858,
+        "formatted_timestamp": "15:12",
+        "highlighted_content": null,
+        "id": 22861504,
+        "start_time": 912.678,
+        "url": "https://faqieh.com/ar/media/909565?t=912.678"
+      },
+      {
+        "content": "ولا ثواب على العمل الا بالنية. والنية فيها اخلاص العمل لله جل وعلا. فمن لم يخلص النية ايضا ليس له عند الله شيء.",
+        "end_time": 946.234,
+        "formatted_timestamp": "15:29",
+        "highlighted_content": null,
+        "id": 22861505,
+        "start_time": 929.094,
+        "url": "https://faqieh.com/ar/media/909565?t=929.094"
+      },
+      {
+        "content": "فلذلك لابد من الاجتهاد في تصحيح النيات ولهذا الحقيقه كما يقول الامام ابن المبارك رحمه الله وهذه كلمه كما يقولون تكتب بماء الذهب روي البيهقي في كتابه العظيم شعب الايمان كلمه جميله عن ابن المبارك ابن المبارك احد اكابر العلماء من المحدثين الفقهاء العباد",
+        "end_time": 975.066,
+        "formatted_timestamp": "15:47",
+        "highlighted_content": null,
+        "id": 22861506,
+        "start_time": 947.078,
+        "url": "https://faqieh.com/ar/media/909565?t=947.078"
+      },
+      {
+        "content": "قال خصلتان حرمهما الناس الحسبة في الكسب والحسبة في النفقة ما معنى هذا الكلام؟ معنى هذا الكلام ان اكثر الناس وقد يكون انا منهم او انت فلذلك اجتهد الا تقع في هاتين الخصلتين",
+        "end_time": 1005.338,
+        "formatted_timestamp": "16:16",
+        "highlighted_content": null,
+        "id": 22861507,
+        "start_time": 976.71,
+        "url": "https://faqieh.com/ar/media/909565?t=976.71"
+      },
+      {
+        "content": "قال: خصلتان حرمهما الناس الحسبة في الكسب في أحد عاقل ما يكتسب؟",
+        "end_time": 1016.218,
+        "formatted_timestamp": "16:45",
+        "highlighted_content": null,
+        "id": 22861508,
+        "start_time": 1005.51,
+        "url": "https://faqieh.com/ar/media/909565?t=1005.51"
+      },
+      {
+        "content": "في هذه الدنيا مسلم او كافر في احد عاقل ما يتكسب اللي ما يتكسب هذا بطال رجل بطال اي نوع من انواع الكسب لابد من كسب والا تبقى شحاذ عند الناس والشح ذا",
+        "end_time": 1036.272,
+        "formatted_timestamp": "16:56",
+        "highlighted_content": null,
+        "id": 22861509,
+        "start_time": 1016.518,
+        "url": "https://faqieh.com/ar/media/909565?t=1016.518"
+      },
+      {
+        "content": "أيضا بعض الناس يعتبرها طريقة للكسب طيب لكن من الذي يؤجر على كسبه",
+        "end_time": 1046.464,
+        "formatted_timestamp": "17:16",
+        "highlighted_content": null,
+        "id": 22861510,
+        "start_time": 1036.272,
+        "url": "https://faqieh.com/ar/media/909565?t=1036.272"
+      },
+      {
+        "content": "هذا السؤال هل انت تؤجر على كسبك انت الان موظف في الحكومه في شركه في مؤسسه انت تاجر باي نوع من انواع التجاره كم ياخذ هذا من وقتك الكثير في ناس ياخذ منه ثمان ساعات في ناس عشر سا",
+        "end_time": 1066.128,
+        "formatted_timestamp": "17:26",
+        "highlighted_content": null,
+        "id": 22861511,
+        "start_time": 1046.464,
+        "url": "https://faqieh.com/ar/media/909565?t=1046.464"
+      },
+      {
+        "content": "ساعات في ناس ثمانية عشر ساعة هل يؤجرون على هذه الثمانية عشرة ساعة الثمانية عشرة ساعة او لا يؤجرون هذا السؤال اساله الان لنفسك انت الان موظف في وزارة في دائرة معينة في مؤسسة في شركة هل تؤجر على الثمان",
+        "end_time": 1085.648,
+        "formatted_timestamp": "17:46",
+        "highlighted_content": null,
+        "id": 22861512,
+        "start_time": 1066.128,
+        "url": "https://faqieh.com/ar/media/909565?t=1066.128"
+      },
+      {
+        "content": "ساعات ضايعه عليك تذهب عليك هباء منثوره لا قيمه لها في ميزان الله جل وعلا انتبه لا تضيع عليك طيب تقول لي ماذا انوي يكفي ان تنوي الكسب الحلال وان تحسن في عملك وان تنوي",
+        "end_time": 1105.402,
+        "formatted_timestamp": "18:05",
+        "highlighted_content": null,
+        "id": 22861513,
+        "start_time": 1085.648,
+        "url": "https://faqieh.com/ar/media/909565?t=1085.648"
+      },
+      {
+        "content": "أن تجعل نفقة نفقتك ونفقة أولادك طيبة لأن الله طيب لا يقبل إلا طيبا إذا لابد أن تصحح النيه حتى تؤجر على عملك في المقابل في أحد ما ينفق في شخص لا ينفق حتى أبخل البخلاء لابد",
+        "end_time": 1126.16,
+        "formatted_timestamp": "18:26",
+        "highlighted_content": null,
+        "id": 22861514,
+        "start_time": 1106.406,
+        "url": "https://faqieh.com/ar/media/909565?t=1106.406"
+      },
+      {
+        "content": "انفق لابد من انفاق على اكلك على شربك على زواجك على زوجتك على اولادك على والديك على اخوانك على اخواتك على على الى اخره كل الناس كما في الحديث يغدو فبائع نفسه فمعتقها او موبقها",
+        "end_time": 1145.76,
+        "formatted_timestamp": "18:46",
+        "highlighted_content": null,
+        "id": 22861515,
+        "start_time": 1126.16,
+        "url": "https://faqieh.com/ar/media/909565?t=1126.16"
+      },
+      {
+        "content": "الآن كل الناس يغدو في الإنفاق كما يغدو في الكسب لكن من الذي يؤجر على الإنفاق؟ هذا هو السؤال",
+        "end_time": 1159.29,
+        "formatted_timestamp": "19:05",
+        "highlighted_content": null,
+        "id": 22861516,
+        "start_time": 1145.76,
+        "url": "https://faqieh.com/ar/media/909565?t=1145.76"
+      },
+      {
+        "content": "يهمنا انفسنا قبل غيرنا قوا انفسكم واهليكم هل انا وانت نؤجر على انفاقنا او لا نؤجر؟ هذا اساله نفسك وجاوب وصحح النيه ترى كل هذا مداره على النيه قل هذا مداره على النيه",
+        "end_time": 1179.056,
+        "formatted_timestamp": "19:19",
+        "highlighted_content": null,
+        "id": 22861517,
+        "start_time": 1159.302,
+        "url": "https://faqieh.com/ar/media/909565?t=1159.302"
+      },
+      {
+        "content": "فإذا أحسنت النية فالنفقة أحيانا واجبة وأحيانا مستحبة قال الله جل وعلا: لينفق اللام للأمر لينفق ها ذو سعة من سعته ومن قدر عليه رزقه فلينفق مما آتاه الله أنت الآن",
+        "end_time": 1198.576,
+        "formatted_timestamp": "19:39",
+        "highlighted_content": null,
+        "id": 22861518,
+        "start_time": 1179.056,
+        "url": "https://faqieh.com/ar/media/909565?t=1179.056"
+      },
+      {
+        "content": "انفق على زوجتك واولادك يوميا يوميا لكن هل هي حسنات ولا لا شيء هذا السؤال مهم",
+        "end_time": 1208.8,
+        "formatted_timestamp": "19:58",
+        "highlighted_content": null,
+        "id": 22861519,
+        "start_time": 1198.576,
+        "url": "https://faqieh.com/ar/media/909565?t=1198.576"
+      },
+      {
+        "content": "طيب هل تؤجر هكذا؟ لا لابد من الاحتساب قال عليه الصلاه والسلام فانك لن تنفق نفقه تبتغي بها وجه الله الا اجرت عليها حتى ما تضع فيث امراتك متفق عليه من حديث سعد رضي الله عنه",
+        "end_time": 1228.368,
+        "formatted_timestamp": "20:08",
+        "highlighted_content": null,
+        "id": 22861520,
+        "start_time": 1208.8,
+        "url": "https://faqieh.com/ar/media/909565?t=1208.8"
+      },
+      {
+        "content": "ونحو حديث ابو حديث ابي مسعود الانصاري انك لن تنفق نفقه تحتسبها الا اجرت عليها وهو ايضا في الصحيحين اذا لابد ان نعلم انفسنا وندرب انفسنا على الاحتساب في النفقه وكذلك في الك",
+        "end_time": 1247.888,
+        "formatted_timestamp": "20:28",
+        "highlighted_content": null,
+        "id": 22861521,
+        "start_time": 1228.368,
+        "url": "https://faqieh.com/ar/media/909565?t=1228.368"
+      },
+      {
+        "content": "من فوائد هذا الحديث أيضا أن العبادات من شرط صحتها النية وعندنا الآن الوضوء فمن غسل وجهه ويديه",
+        "end_time": 1267.546,
+        "formatted_timestamp": "20:47",
+        "highlighted_content": null,
+        "id": 22861522,
+        "start_time": 1247.888,
+        "url": "https://faqieh.com/ar/media/909565?t=1247.888"
+      },
+      {
+        "content": "ثم مسح راسه وقدميه وهو لا يريد الطهاره يريد النظافه هل يعتبر قد توضا الوضوء الشرعي الجواب لا لان النبي عليه الصلاه والسلام يقول انما الاعمال بالنيات احيانا تريد ان تغسل",
+        "end_time": 1287.312,
+        "formatted_timestamp": "21:07",
+        "highlighted_content": null,
+        "id": 22861523,
+        "start_time": 1267.558,
+        "url": "https://faqieh.com/ar/media/909565?t=1267.558"
+      },
+      {
+        "content": "يديك بسبب وجود شيء معين في يديك فتغسل يديك ثم ما تشعر إلا وقد غسلت قدميك بحكم ايش؟ الاعتياد العادة",
+        "end_time": 1301.274,
+        "formatted_timestamp": "21:27",
+        "highlighted_content": null,
+        "id": 22861524,
+        "start_time": 1287.312,
+        "url": "https://faqieh.com/ar/media/909565?t=1287.312"
+      },
+      {
+        "content": "لكن هل هذا وضوء شرعي ولا مو بوضوء شرعي؟ لا ليس هذا وضوء شرعي هذا تنظف",
+        "end_time": 1311.546,
+        "formatted_timestamp": "21:42",
+        "highlighted_content": null,
+        "id": 22861525,
+        "start_time": 1302.47,
+        "url": "https://faqieh.com/ar/media/909565?t=1302.47"
+      },
+      {
+        "content": "إذا أردت الاغتسال وأنت لا تدرك أن عليك جنابه أو أدركت لكن نسيت لكن أردت الاغتسال من باب النظافة من باب النظافة ثم بعد أن انتهيت من الاغتسال",
+        "end_time": 1332.026,
+        "formatted_timestamp": "21:52",
+        "highlighted_content": null,
+        "id": 22861526,
+        "start_time": 1312.038,
+        "url": "https://faqieh.com/ar/media/909565?t=1312.038"
+      },
+      {
+        "content": "قلت أنا جنوب ثم قلت خلاص أنا اغتسلت الآن هل يجزي هذا الاغتسال عن غسل الجنابه؟ ها يا شباب ما يجزي لماذا؟ لأن ما في نيه أنا معي مائه ريال في جيبي جاءني فقير",
+        "end_time": 1351.834,
+        "formatted_timestamp": "22:12",
+        "highlighted_content": null,
+        "id": 22861527,
+        "start_time": 1332.518,
+        "url": "https://faqieh.com/ar/media/909565?t=1332.518"
+      },
+      {
+        "content": "فقال: تصدق علي، أحسن علي أو أحسن إلي، أخرجت المائة ودفعتها للرجل، تفضل",
+        "end_time": 1365.402,
+        "formatted_timestamp": "22:32",
+        "highlighted_content": null,
+        "id": 22861528,
+        "start_time": 1352.198,
+        "url": "https://faqieh.com/ar/media/909565?t=1352.198"
+      },
+      {
+        "content": "خذها الرجل قبضها، ذكرت ذكرت أن علي زكاة باقي من زكاتي مائة ريال أو ثلاثمائة أو عشر أو ألف، فقلت خلاص أحتسبها من الزكاة",
+        "end_time": 1381.978,
+        "formatted_timestamp": "22:45",
+        "highlighted_content": null,
+        "id": 22861529,
+        "start_time": 1365.478,
+        "url": "https://faqieh.com/ar/media/909565?t=1365.478"
+      },
+      {
+        "content": "احتسبوها من الزكاة ما رأيكم هل تصح هذه الزكاة؟ ما تصح زكاة ما تصح زكاة راحت نفق راحت صدقة عامة صدقة نافلة وعلى هذا قس",
+        "end_time": 1399.258,
+        "formatted_timestamp": "23:02",
+        "highlighted_content": null,
+        "id": 22861530,
+        "start_time": 1382.374,
+        "url": "https://faqieh.com/ar/media/909565?t=1382.374"
+      },
+      {
+        "content": "ما لا يحصى من الأحكام في عامة أبواب العلم من فوائد الحديث أيضا أن النية لها في الشرع فوائد",
+        "end_time": 1418.138,
+        "formatted_timestamp": "23:19",
+        "highlighted_content": null,
+        "id": 22861531,
+        "start_time": 1399.654,
+        "url": "https://faqieh.com/ar/media/909565?t=1399.654"
+      },
+      {
+        "content": "يمكن أن تصل إلى اثني عشر فائدة أو ثلاثة ثلاثة ثلاثة عشر فائدة لكن نذكر أهمها ما فوائد النيه؟ الفائدة الأولى أنه بحسب النيه",
+        "end_time": 1437.856,
+        "formatted_timestamp": "23:39",
+        "highlighted_content": null,
+        "id": 22861532,
+        "start_time": 1419.334,
+        "url": "https://faqieh.com/ar/media/909565?t=1419.334"
+      },
+      {
+        "content": "تكون صحة الأعمال من عدم صحتها وذكرنا قبل قليل بعض الأمثلة على هذا الفائدة الثانية من فوائد النيه أنه لا ثواب إلا بنية لا ثواب إلا بنية",
+        "end_time": 1453.952,
+        "formatted_timestamp": "23:57",
+        "highlighted_content": null,
+        "id": 22861533,
+        "start_time": 1437.856,
+        "url": "https://faqieh.com/ar/media/909565?t=1437.856"
+      },
+      {
+        "content": "الفائده الثالثه من فوائد النيه تمييز العادات عن العبادات اذا كان هناك تشابه في العادات والعبادات كيف نميزها بالنيه مثل الاغتسال للتبرد والاغتسال للجنابه صوره واحده",
+        "end_time": 1473.552,
+        "formatted_timestamp": "24:13",
+        "highlighted_content": null,
+        "id": 22861534,
+        "start_time": 1453.952,
+        "url": "https://faqieh.com/ar/media/909565?t=1453.952"
+      },
+      {
+        "content": "كيف يتميز هذا عن هذا؟ بالنية الفائدة الرابعة تمييز مراتب العبادة تمييز مراتب العبادة يعني عندنا فرض وعندنا نفل كيف وهما متماثلان في الهيئة والصورة كيف نميز بين هذا وهذا بالنية وش مثاله صلاة الفجر",
+        "end_time": 1500.72,
+        "formatted_timestamp": "24:33",
+        "highlighted_content": null,
+        "id": 22861535,
+        "start_time": 1473.552,
+        "url": "https://faqieh.com/ar/media/909565?t=1473.552"
+      },
+      {
+        "content": "كل يوم يتكرر معنا صلاه الفجر ركعتان وسنه الفجر كم؟ ركعتان كيف تميز هذه عن هذه؟ بالنيه بالنيه ولك بعض الناس اللي ما يعرف هذه المساله ذي اذا فاتته الصلاه مع الجماعه ما عاد يعرف الفرق بين الفرق",
+        "end_time": 1520.4,
+        "formatted_timestamp": "25:00",
+        "highlighted_content": null,
+        "id": 22861536,
+        "start_time": 1500.72,
+        "url": "https://faqieh.com/ar/media/909565?t=1500.72"
+      },
+      {
+        "content": "الفريضة والنافلة فيقول ما أصلي النافلة أصلا يصلي الفريضة لأنه ما يعرف أنه يفرق بالنية هذا نوع من الجهل يترك النافلة يقول ما ما يظن أن التمييز هو بكون هذه مع الجماعة وهذه منفر على الانفراد لا الفرق هو بالنية",
+        "end_time": 1540.08,
+        "formatted_timestamp": "25:20",
+        "highlighted_content": null,
+        "id": 22861537,
+        "start_time": 1520.4,
+        "url": "https://faqieh.com/ar/media/909565?t=1520.4"
+      },
+      {
+        "content": "بالنية ما لها علاقة الجماعة الفائدة الخامسة تمييز العبادات المتشابهة",
+        "end_time": 1561.338,
+        "formatted_timestamp": "25:40",
+        "highlighted_content": null,
+        "id": 22861538,
+        "start_time": 1540.08,
+        "url": "https://faqieh.com/ar/media/909565?t=1540.08"
+      },
+      {
+        "content": "وان كانت في الرتبه متقاربه مثل عندك نوافل عده نوافل تريد ان تصلي كيف تميز بينها؟ كلها ركعتان بالنيه انت الان تدخل المسجد في وقت الضحى مثل يوم الجمعه دخلت في وقت الضحى",
+        "end_time": 1582.256,
+        "formatted_timestamp": "26:02",
+        "highlighted_content": null,
+        "id": 22861539,
+        "start_time": 1562.502,
+        "url": "https://faqieh.com/ar/media/909565?t=1562.502"
+      },
+      {
+        "content": "ما صليت الضحى في البيت فنويت تحية المسجد هل تجزئك عن ركعتي الضحى او لا تجزئ؟ هي في وقت الضحى لكن انت نويت تحيت المسجد تجزئ عن صلاه الضحى ولا ما تجزئ؟ ما تجزئ ما الذي نستفيده من هذا؟ انك تريد ان تصلي الضحى تصلي ركعتين اخريين لكن لو نويت منذ",
+        "end_time": 1609.584,
+        "formatted_timestamp": "26:22",
+        "highlighted_content": null,
+        "id": 22861540,
+        "start_time": 1582.256,
+        "url": "https://faqieh.com/ar/media/909565?t=1582.256"
+      },
+      {
+        "content": "البدايه انت دخلت المسجد وهذه هي الفائده السادسه يمكن نقول وهي تكثير النوايا في العمل الصالح انت عندك ركعتان ممكن ان تنويها ركعتي الضحى وركعتي",
+        "end_time": 1629.104,
+        "formatted_timestamp": "26:49",
+        "highlighted_content": null,
+        "id": 22861541,
+        "start_time": 1609.584,
+        "url": "https://faqieh.com/ar/media/909565?t=1609.584"
+      },
+      {
+        "content": "الوضوء وركعتين تحيه المسجد فيحصل لك ثواب ثلاث عبادات في ركعتين بدل ما تكرر ركعتين للضحى وركعتين تحيه المسجد وركعتين للوضوء في ركعتين تنوب عن كل هذه الثلاثه لكن شرط هذا ان لا يكون",
+        "end_time": 1648.624,
+        "formatted_timestamp": "27:09",
+        "highlighted_content": null,
+        "id": 22861542,
+        "start_time": 1629.104,
+        "url": "https://faqieh.com/ar/media/909565?t=1629.104"
+      },
+      {
+        "content": "كل شيء من هذه العبادات مقصود لذاته مقصود لذاته مثل أن يكون الفرض",
+        "end_time": 1657.626,
+        "formatted_timestamp": "27:28",
+        "highlighted_content": null,
+        "id": 22861543,
+        "start_time": 1648.624,
+        "url": "https://faqieh.com/ar/media/909565?t=1648.624"
+      },
+      {
+        "content": "أو السنة الراتبة لا بأس لكن السنة الراتبة لا تتداخل مع سنة راتبة أخرى لكن ممكن أن يدخل معها الشيء غير المقصود لذاته كتحية المسجد لكن بعض الناس يقول بدل ما أصلي أربع ركعات",
+        "end_time": 1678.416,
+        "formatted_timestamp": "27:38",
+        "highlighted_content": null,
+        "id": 22861544,
+        "start_time": 1658.63,
+        "url": "https://faqieh.com/ar/media/909565?t=1658.63"
+      },
+      {
+        "content": "قبل الظهر هل يجوز أصلي ركعتين وينوي الركعتين الأوليين والأخريين مع بعض؟ ما شاء الله هذا اختصار بس غير مفيد ما يصلح هذا هذا لا يصلح من فوائد النيه أيضا وهي فائده مهمه جدا",
+        "end_time": 1698.202,
+        "formatted_timestamp": "27:58",
+        "highlighted_content": null,
+        "id": 22861545,
+        "start_time": 1678.416,
+        "url": "https://faqieh.com/ar/media/909565?t=1678.416"
+      },
+      {
+        "content": "وهي السابعة على العدد في أحد منكم كتب الفوائد التي ذكرتها للنية كلها يرفع يده شوف واحد",
+        "end_time": 1711.04,
+        "formatted_timestamp": "28:18",
+        "highlighted_content": null,
+        "id": 22861546,
+        "start_time": 1698.31,
+        "url": "https://faqieh.com/ar/media/909565?t=1698.31"
+      },
+      {
+        "content": "اثنين ثلاثه أربعة خمسة ستة ما شاء الله جميل سبعة جيد طالب العلم لازم يكتب هالمعلومات تأخذها الآن وتنساها غدا وهذه الفوائد لن تجدها في كتاب هي أنا استقرأتها استقراء وعندي فيها",
+        "end_time": 1730.768,
+        "formatted_timestamp": "28:31",
+        "highlighted_content": null,
+        "id": 22861547,
+        "start_time": 1711.04,
+        "url": "https://faqieh.com/ar/media/909565?t=1711.04"
+      },
+      {
+        "content": "كتاب مستقل مسودة فاكتبوا لكي تبقى المعلومة وهذه فائدة حضورك لمجالس العلم الفائدة السابعة تحويل",
+        "end_time": 1746.16,
+        "formatted_timestamp": "28:50",
+        "highlighted_content": null,
+        "id": 22861548,
+        "start_time": 1730.768,
+        "url": "https://faqieh.com/ar/media/909565?t=1730.768"
+      },
+      {
+        "content": "العادات إلى عبادات تثاب عليها وهذا باب واسع جدا وباب عظيم جدا أين الناس عنه ومثاله اللي ذكرناه قبل قليل من الذي ذكرنا كلامه وقد قلنا رواه البيهقي في شعب الإيمان عن فلان أنه",
+        "end_time": 1765.808,
+        "formatted_timestamp": "29:06",
+        "highlighted_content": null,
+        "id": 22861549,
+        "start_time": 1746.16,
+        "url": "https://faqieh.com/ar/media/909565?t=1746.16"
+      },
+      {
+        "content": "أنه قال من يذكر لنا هذا الخبر أو الأثر ها القائل والمقولة",
+        "end_time": 1773.53,
+        "formatted_timestamp": "29:25",
+        "highlighted_content": null,
+        "id": 22861550,
+        "start_time": 1765.808,
+        "url": "https://faqieh.com/ar/media/909565?t=1765.808"
+      },
+      {
+        "content": "أنا ما جبت اليوم معي هدايا ولا جابوا الإخوان هدايا شكله الهدايا للدورات فقط لكن معي هدية هذا الكتاب اللي هو نشرحه الحين تقريبا مطبوع ها والله عاد حرنابكم من من من تفضل عطنا أنت",
+        "end_time": 1794.298,
+        "formatted_timestamp": "29:34",
+        "highlighted_content": null,
+        "id": 22861551,
+        "start_time": 1774.31,
+        "url": "https://faqieh.com/ar/media/909565?t=1774.31"
+      },
+      {
+        "content": "أي ما هي مقولة ابن المبارك؟ نريد القائل والمقولة",
+        "end_time": 1803.738,
+        "formatted_timestamp": "29:54",
+        "highlighted_content": null,
+        "id": 22861552,
+        "start_time": 1794.726,
+        "url": "https://faqieh.com/ar/media/909565?t=1794.726"
+      },
+      {
+        "content": "ها في واحد جزاك الله خير لعله ان شاء الله في ها ها في واحد تفضل لا لا تقرا من حفظك اي بس ما هي",
+        "end_time": 1820.986,
+        "formatted_timestamp": "30:06",
+        "highlighted_content": null,
+        "id": 22861553,
+        "start_time": 1806.15,
+        "url": "https://faqieh.com/ar/media/909565?t=1806.15"
+      },
+      {
+        "content": "جميل جميل لحظة بس ايش هو اللي وراك تفضل ها ايه ايش احسنتما",
+        "end_time": 1837.616,
+        "formatted_timestamp": "30:24",
+        "highlighted_content": null,
+        "id": 22861554,
+        "start_time": 1824.934,
+        "url": "https://faqieh.com/ar/media/909565?t=1824.934"
+      },
+      {
+        "content": "لكن انت اتيت باللفظ وانت اتيت بالمعنى واهل الحديث جوزوا الروايه بالمعنى عندك نسخه ثانيه ما في الا نسختين اعطها الشباب لعلنا في الدروس القادمه تستاهلون نجيب مزيد من الجوائز والهدايا",
+        "end_time": 1857.424,
+        "formatted_timestamp": "30:37",
+        "highlighted_content": null,
+        "id": 22861555,
+        "start_time": 1837.616,
+        "url": "https://faqieh.com/ar/media/909565?t=1837.616"
+      },
+      {
+        "content": "احب الناس الينا طلاب العلم احب الناس هذول اللي تركوا الدنيا وجلسوا في بيت الله يتعلمون شريعه الله ايش اعظم من هذه الفضيله يا اخوان والله فضيله تسوى الدنيا ترى كلها قال عليه الصلاه والسلام من سلك",
+        "end_time": 1877.104,
+        "formatted_timestamp": "30:57",
+        "highlighted_content": null,
+        "id": 22861556,
+        "start_time": 1857.424,
+        "url": "https://faqieh.com/ar/media/909565?t=1857.424"
+      },
+      {
+        "content": "كطريقا يلتمس فيه علما سهل الله له به طريقا إلى الجنة طيب من فوائد الحديث أيضا",
+        "end_time": 1886.49,
+        "formatted_timestamp": "31:17",
+        "highlighted_content": null,
+        "id": 22861557,
+        "start_time": 1877.104,
+        "url": "https://faqieh.com/ar/media/909565?t=1877.104"
+      },
+      {
+        "content": "أن الإنسان قد يعمل العمل في ظاهره صالح لكنه في باطنه غير صالح والفرق بينهما أيش؟ النية ومن فوائد الحديث",
+        "end_time": 1907.194,
+        "formatted_timestamp": "31:30",
+        "highlighted_content": null,
+        "id": 22861558,
+        "start_time": 1890.086,
+        "url": "https://faqieh.com/ar/media/909565?t=1890.086"
+      },
+      {
+        "content": "أن العمل - الله يجزاك خير إن شاء الله هذا شكله باخذه جائزه لي انا هذا، بسال نفسي وبخذه كتاب طيب ما شاء الله، ايش كنا نقول؟ بالفائده نعم نعم",
+        "end_time": 1943.962,
+        "formatted_timestamp": "31:53",
+        "highlighted_content": null,
+        "id": 22861559,
+        "start_time": 1913.766,
+        "url": "https://faqieh.com/ar/media/909565?t=1913.766"
+      },
+      {
+        "content": "هذا انتهينا منها من فوائد الحديث ان العمل لا يكون مقبولا عند الله عز وجل الا بنيه صحيحه وهذا الحديث مع حديث اخر مع حديث اخر لن اذكره لكم ولعلي احط عليه ذا الجائزه",
+        "end_time": 1965.2,
+        "formatted_timestamp": "32:25",
+        "highlighted_content": null,
+        "id": 22861560,
+        "start_time": 1945.446,
+        "url": "https://faqieh.com/ar/media/909565?t=1945.446"
+      },
+      {
+        "content": "يبين شروط قبول العمل وهما شرطان من يذكر هذين الشرطين ويذكر الحديثين حديثنا هذا يذكره ويذكر الحديث الثاني على الشرط الثاني وله الجائزة بشرط أنه يجيب السؤال الجواب كامل كامل",
+        "end_time": 1989.712,
+        "formatted_timestamp": "32:45",
+        "highlighted_content": null,
+        "id": 22861561,
+        "start_time": 1965.2,
+        "url": "https://faqieh.com/ar/media/909565?t=1965.2"
+      },
+      {
+        "content": "ما يجيبه منقوص ولا مبتور اعذرونا يعني احيانا تكثر الايدي فما ندري وش ها انت اللي في الاخير لا لا انت انت رافع ايدك بالنيابه لا بأس ولدك الله يحفظه ويخليه لك يا ربي سم",
+        "end_time": 2009.562,
+        "formatted_timestamp": "33:09",
+        "highlighted_content": null,
+        "id": 22861562,
+        "start_time": 1989.712,
+        "url": "https://faqieh.com/ar/media/909565?t=1989.712"
+      },
+      {
+        "content": "أحسنت حديث الإخلاص جميل ما شاء الله لله درك لا وعارف الراوي بعد حديث عائشه من روى حديث عائشه من خرجه؟ ما شاء الله انت شيخ انت يا اخوي انتبه شويه انت ما شاء الله تبارك الله تفضل تستاهل اما انت تستاهل بجداره يا ابني الله يخليك",
+        "end_time": 2039.696,
+        "formatted_timestamp": "33:30",
+        "highlighted_content": null,
+        "id": 22861563,
+        "start_time": 2010.214,
+        "url": "https://faqieh.com/ar/media/909565?t=2010.214"
+      },
+      {
+        "content": "خليك لبيك ها؟ عاد تنازلت شو اسوي؟ غلبني. اي سم يا حبيبي. واصل طريق العلم. انت ان شاء الله لك مستقبل طيب في العلم. شكرا يا ابني الله يحفظك. الله يحفظك. ما شاء الله تبارك الله.",
+        "end_time": 2059.45,
+        "formatted_timestamp": "33:59",
+        "highlighted_content": null,
+        "id": 22861564,
+        "start_time": 2039.696,
+        "url": "https://faqieh.com/ar/media/909565?t=2039.696"
+      },
+      {
+        "content": "طيب طبعا الحديث فيه فوائد كثيره جدا لكن انا حددت نص ساعه وانتهي منه لان النص الثاني للحديث الاخر لكن اختم ب يعني فوائد مختصره اهمها اهميه الهجره في سبيل الله جل وعلا والهجره باقيه الى يوم القيامه ما لم",
+        "end_time": 2080.56,
+        "formatted_timestamp": "34:20",
+        "highlighted_content": null,
+        "id": 22861565,
+        "start_time": 2060.806,
+        "url": "https://faqieh.com/ar/media/909565?t=2060.806"
+      },
+      {
+        "content": "تنقطع التوبه فالهجره ايضا لا تنقطع كما جاء في حديث معاويه رضي الله عنه وذلك بالهجره من بلد الكفار الى بلد المسلمين فينبغي لمن اسلم في بلاد الكفار اذا استطاع ان يهاجر الى بلاد المسلمين ان يهاجر اليها ليتعلم الدين ويعلم بش يتعلم الشريعه ويكون مع المسلمين.",
+        "end_time": 2100.08,
+        "formatted_timestamp": "34:40",
+        "highlighted_content": null,
+        "id": 22861566,
+        "start_time": 2080.56,
+        "url": "https://faqieh.com/ar/media/909565?t=2080.56"
+      },
+      {
+        "content": "ومن فوائد الحديث تحريم الرياء وان الرياء لا يجوز والرياء عمل اذا والرياء عمل شركي اذا خالط العمل افسده فلذلك يجب على المؤمن ان يخلص النيه لله جل وعلا",
+        "end_time": 2119.664,
+        "formatted_timestamp": "35:00",
+        "highlighted_content": null,
+        "id": 22861567,
+        "start_time": 2100.08,
+        "url": "https://faqieh.com/ar/media/909565?t=2100.08"
+      },
+      {
+        "content": "ومن اجمل المقولات المنقوله في هذا الباب الكلمه التي رواها ابن ابي الدنيا في كتاب الاخلاص للفضيل ابن عياض رحمه الله تعالى انه قال في قوله تعالى",
+        "end_time": 2139.482,
+        "formatted_timestamp": "35:19",
+        "highlighted_content": null,
+        "id": 22861568,
+        "start_time": 2119.664,
+        "url": "https://faqieh.com/ar/media/909565?t=2119.664"
+      },
+      {
+        "content": "الذي خلق الموت والحياة ليبلوكم ايكم احسن عملا قال احسن العمل اخلصه واصوبه قالوا وما اخلصه واصوبه قال اخلصه ما كان لله واصوبه ما كان موافقا",
+        "end_time": 2160.752,
+        "formatted_timestamp": "35:40",
+        "highlighted_content": null,
+        "id": 22861569,
+        "start_time": 2140.998,
+        "url": "https://faqieh.com/ar/media/909565?t=2140.998"
+      },
+      {
+        "content": "لسنه رسول الله صلى الله عليه وسلم. طيب نكتفي من شرح الحديث بهذا اللي عنده سؤال يجيبه الان عندنا اجابه على الاسئله يقول كيف نجمع بين الهجره الى يوم القيامه وبين حديث لا هجره بعد الفتح سؤال طيب قوله صلى الله عليه",
+        "end_time": 2180.272,
+        "formatted_timestamp": "36:00",
+        "highlighted_content": null,
+        "id": 22861570,
+        "start_time": 2160.752,
+        "url": "https://faqieh.com/ar/media/909565?t=2160.752"
+      },
+      {
+        "content": "صلى الله عليه وسلم في الحديث المتفق عليه عن عائشه رضي الله عنها وعن عبد الله بن عباس رضي الله عنهما انه عليه الصلاه والسلام قال لا هجره بعد الفتح ولكن جهاد ونيه هذا يراد به الهجره من مكه لان مكه",
+        "end_time": 2199.904,
+        "formatted_timestamp": "36:20",
+        "highlighted_content": null,
+        "id": 22861571,
+        "start_time": 2180.272,
+        "url": "https://faqieh.com/ar/media/909565?t=2180.272"
+      },
+      {
+        "content": "كانت بلد كفر ثم اصبحت بلد اسلام بالفتح فما عاد ينفع انك تهاجر منها الى المدينه لانها اصبحت بلد اسلام واما دول الكفر فلا زالت الهجره منها الى بلاد الاسلام مفتوحه الى يوم القيامه طيب",
+        "end_time": 2219.77,
+        "formatted_timestamp": "36:39",
+        "highlighted_content": null,
+        "id": 22861572,
+        "start_time": 2199.904,
+        "url": "https://faqieh.com/ar/media/909565?t=2199.904"
+      },
+      {
+        "content": "سم في شيخ سميت حديث انها اذا سرق منك ماء انك تستطيع انك تنويه كصدقه او شيء زي كذا صحيح يا شيخ اذا سرق",
+        "end_time": 2232.89,
+        "formatted_timestamp": "36:59",
+        "highlighted_content": null,
+        "id": 22861573,
+        "start_time": 2219.974,
+        "url": "https://faqieh.com/ar/media/909565?t=2219.974"
+      },
+      {
+        "content": "ما اعرف هذا ما اعرف هذا انما اذا سرق منك شيء قال تعالى فمن عفا واصلح فاجره على الله فاذا عفوت اجرت وعوضك الله خيرا منه نعم طيب سم الله اقرا الحديث الثاني نفضل دائما الاسئله الكتابيه اسهل وايسر واسرع",
+        "end_time": 2254.944,
+        "formatted_timestamp": "37:15",
+        "highlighted_content": null,
+        "id": 22861574,
+        "start_time": 2235.142,
+        "url": "https://faqieh.com/ar/media/909565?t=2235.142"
+      },
+      {
+        "content": "أسرع، عندك سؤال؟ تفضل هذا حديث لا باس به، قال انا بريء من مسلم يقيم بين ظهراني المشركين، لكن المقصود به الاقامه الدائمه ليست الاقامه العارضه. نعم. تفضل. ها؟ درسنا اول لفظ",
+        "end_time": 2284.154,
+        "formatted_timestamp": "37:34",
+        "highlighted_content": null,
+        "id": 22861575,
+        "start_time": 2254.944,
+        "url": "https://faqieh.com/ar/media/909565?t=2254.944"
+      },
+      {
+        "content": "نعم الحديث له روايات متعدده البخاري اظن رواه في 18 موضعا وكل موضع يذكر فيه روايه مختلفه لان الحديث قد يروى بالمعنى احيانا وقد يروى فنكح وتزوج معناهما واحد فيروى بعده روايات بل الروايه",
+        "end_time": 2305.904,
+        "formatted_timestamp": "38:06",
+        "highlighted_content": null,
+        "id": 22861576,
+        "start_time": 2286.15,
+        "url": "https://faqieh.com/ar/media/909565?t=2286.15"
+      },
+      {
+        "content": "المشهورة الرواية المشهورة في الكتب والتي شهرها النووي في الاربعين ليست لا في البخاري ولا في مسلم انما هي لفظ ابي داوود الله اعلم نعم ماشي اقرا يا شيخ احسن الله اليكم قال رحمه الله تعالى باب صفه الوضوء وفروضه",
+        "end_time": 2325.424,
+        "formatted_timestamp": "38:25",
+        "highlighted_content": null,
+        "id": 22861577,
+        "start_time": 2305.904,
+        "url": "https://faqieh.com/ar/media/909565?t=2305.904"
+      },
+      {
+        "content": "عن حمران مولى عثمان بن عفان رضي الله عنه انه راى عثمان رضي الله عنه دعا بوضوء فافرغ على يديه من انائه فغسلهما ثلاث مرات ثم ادخل يمينه في الوضوء ثم تمضمض واستنشق واستنثر ثم غسل وجهه ثلاثا ويديه الى الماء",
+        "end_time": 2344.944,
+        "formatted_timestamp": "38:45",
+        "highlighted_content": null,
+        "id": 22861578,
+        "start_time": 2325.424,
+        "url": "https://faqieh.com/ar/media/909565?t=2325.424"
+      },
+      {
+        "content": "مرفقين ثلاثا ثم مسح براسه ثم غسل كل رجل ثلاثا ثم قال رايت النبي صلى الله عليه وسلم يتوضا نحو وضوء هذا وقال من توضا نحو وضوء هذا ثم صلى ركعتين لا يحدث فيهما نفسه غفر",
+        "end_time": 2364.464,
+        "formatted_timestamp": "39:04",
+        "highlighted_content": null,
+        "id": 22861579,
+        "start_time": 2344.944,
+        "url": "https://faqieh.com/ar/media/909565?t=2344.944"
+      },
+      {
+        "content": "الله له ما تقدم من ذنبه - جزاك الله خير",
+        "end_time": 2372.986,
+        "formatted_timestamp": "39:24",
+        "highlighted_content": null,
+        "id": 22861580,
+        "start_time": 2364.464,
+        "url": "https://faqieh.com/ar/media/909565?t=2364.464"
+      },
+      {
+        "content": "قال باب صفة الوضوء وفروضه هذا الحديث حديث حمران وهو حمران... حمران ابن أبان مولى عثمان بن عفان رضي الله عنه",
+        "end_time": 2388.058,
+        "formatted_timestamp": "39:33",
+        "highlighted_content": null,
+        "id": 22861581,
+        "start_time": 2373.35,
+        "url": "https://faqieh.com/ar/media/909565?t=2373.35"
+      },
+      {
+        "content": "يعتبر عند العلماء كما يقول الامام الزهري فيما رواه عنه الامام مسلم كتابه الصحيح قال هذا الحديث عند العلماء فيه اسبغ الوضوء او كما قال رحمه الله تعالى فهذا الحديث من اشهر ال",
+        "end_time": 2408.112,
+        "formatted_timestamp": "39:48",
+        "highlighted_content": null,
+        "id": 22861582,
+        "start_time": 2388.358,
+        "url": "https://faqieh.com/ar/media/909565?t=2388.358"
+      },
+      {
+        "content": "احاديث واصحها في صفه وضوء النبي صلى الله عليه وسلم واذا اضفت معه الله يجزاك خير شكرا شكرا الله يحفظكم جميعا يا ربي اذا اضفت معه حديث عبد الله بن زيد الانصاري ففهمت هذا وهذا تقريبا فهمت",
+        "end_time": 2427.632,
+        "formatted_timestamp": "40:08",
+        "highlighted_content": null,
+        "id": 22861583,
+        "start_time": 2408.112,
+        "url": "https://faqieh.com/ar/media/909565?t=2408.112"
+      },
+      {
+        "content": "اكثر ما يتعلق باحكام الوضوء او صفه الوضوء واهم احكامه وكلاهما احاديث صحيحه في المتفق عليه هذا الحديث ايضا يتضمن فوائد كثيره جدا",
+        "end_time": 2446.576,
+        "formatted_timestamp": "40:27",
+        "highlighted_content": null,
+        "id": 22861584,
+        "start_time": 2427.632,
+        "url": "https://faqieh.com/ar/media/909565?t=2427.632"
+      },
+      {
+        "content": "تربو على 50 60 فائده لكن سناخذ اهم فوائد الحديث وهو يرتبط بالعمل اليومي لنا وهو الوضوء ولذلك ينبغي ان نحرص على ان نفهم الحديث ونعمل به وللفائده",
+        "end_time": 2466.432,
+        "formatted_timestamp": "40:46",
+        "highlighted_content": null,
+        "id": 22861585,
+        "start_time": 2446.576,
+        "url": "https://faqieh.com/ar/media/909565?t=2446.576"
+      },
+      {
+        "content": "للعبد الفقير مقطع أظنه عشر دقائق في صفة الوضوء أظن أظن أنه إن شاء الله مفيد للجميع حتى قال لي مرة أحد طلبة العلم قال جاءني المقطع هذا وقلت وش أبي أجيب؟ وش بيزيد علي من الفوائد؟ حال الوضوء عارفينه من سنين وما شفته يقول",
+        "end_time": 2494.464,
+        "formatted_timestamp": "41:06",
+        "highlighted_content": null,
+        "id": 22861586,
+        "start_time": 2466.432,
+        "url": "https://faqieh.com/ar/media/909565?t=2466.432"
+      },
+      {
+        "content": "يا اخي يقول بعدين جاءني مره ثانيه فرأيته يقول والله تعجبت لقيت فيه فوائد كثيره ما كنت اعرفها من قبل ولذلك يعني يحسن ان ان ان تستفيد من هذا لانه تطبيق عملي للوضوء مع الشرح وبيان بعض اهم",
+        "end_time": 2514.128,
+        "formatted_timestamp": "41:34",
+        "highlighted_content": null,
+        "id": 22861587,
+        "start_time": 2494.464,
+        "url": "https://faqieh.com/ar/media/909565?t=2494.464"
+      },
+      {
+        "content": "من الأحكام ولذلك من الناحية العملية أحيلكم على هذا المقطع لو كتبت في جوجل صفة الوضوء عبد الرحمن الودعان يجيك إن شاء الله تعالى",
+        "end_time": 2531.642,
+        "formatted_timestamp": "41:54",
+        "highlighted_content": null,
+        "id": 22861588,
+        "start_time": 2514.128,
+        "url": "https://faqieh.com/ar/media/909565?t=2514.128"
+      },
+      {
+        "content": "قال عثمان رضي الله عنه دعا بوضوء وعثمان كرر هذا مرارا من حرصه رضي الله عنه على تعليم صفه وضوء النبي صلى الله عليه وسلم فلذلك عده احاديث تروى عن عثمان وعن علي بن ابي طالب وعن عبد بن عباس جمله من الاحاديث تدل على ان كانوا",
+        "end_time": 2551.984,
+        "formatted_timestamp": "42:12",
+        "highlighted_content": null,
+        "id": 22861589,
+        "start_time": 2532.23,
+        "url": "https://faqieh.com/ar/media/909565?t=2532.23"
+      },
+      {
+        "content": "يكررون هذا الفعل لكي يعلموا الناس والوضوء بالفتح هو الماء الذي يتوضأ به واما الوضوء بالضم فهو عملية الوضوء هو الوضوء نفسه قال فأفرغ على يديه من إنائه فغسلهما ثلاث مرات فأفرغ في فائده ان الانسان",
+        "end_time": 2577.274,
+        "formatted_timestamp": "42:31",
+        "highlighted_content": null,
+        "id": 22861590,
+        "start_time": 2551.984,
+        "url": "https://faqieh.com/ar/media/909565?t=2551.984"
+      },
+      {
+        "content": "يصب على نفسه في الوضوء وكونك تصب الوضوء أو الوضوء أولى من فتح الحنفية التي يفعله الناس اليوم ويسرفون فيه إسرافا لا منتهى له. بل بعضهم من يوم يدخل أجلكم الله الحمام وهو فاتح الحنفية ثم يبدأ يفسر ذرعانه ويفسخ شرابه ويمكن يفسخ ثوبه والحنفية",
+        "end_time": 2604.944,
+        "formatted_timestamp": "42:57",
+        "highlighted_content": null,
+        "id": 22861591,
+        "start_time": 2577.382,
+        "url": "https://faqieh.com/ar/media/909565?t=2577.382"
+      },
+      {
+        "content": "هي مفتوحه ولا يبالي مع ان هذا الفعل حرام ليه لماذا حرام؟ حاشراف قال تعالى ولا تسرفوا انه ايش؟ لا يحب المسرفين اترضى ان لا يحبك الله؟ ابدا ما نرضى ان لا يحبنا الله ولذلك عو",
+        "end_time": 2624.464,
+        "formatted_timestamp": "43:24",
+        "highlighted_content": null,
+        "id": 22861592,
+        "start_time": 2604.944,
+        "url": "https://faqieh.com/ar/media/909565?t=2604.944"
+      },
+      {
+        "content": "عود نفسك الاقتصاد دائما والاقتصاد في ماء الوضوء حتى في قارورتك هذه اللي تشرب نصفها ثم تتركها في المسجد فيها سيئتان السيئه الاولى انك اسرفت فرميت نصفها لانها سترمى في الزب",
+        "end_time": 2643.984,
+        "formatted_timestamp": "43:44",
+        "highlighted_content": null,
+        "id": 22861593,
+        "start_time": 2624.464,
+        "url": "https://faqieh.com/ar/media/909565?t=2624.464"
+      },
+      {
+        "content": "لا له الان فانت اثم وبخاصه هذا الماء اكثره صدقات واوقاف الثاني انك تركت شيء يعتبره الناس نوع من الوسخ وين تركته؟ في المسجد هذا مثل اللي شرب ورمى رمى القاروره في المسجد",
+        "end_time": 2663.504,
+        "formatted_timestamp": "44:03",
+        "highlighted_content": null,
+        "id": 22861594,
+        "start_time": 2643.984,
+        "url": "https://faqieh.com/ar/media/909565?t=2643.984"
+      },
+      {
+        "content": "يعتبر وسخ المسجد ولا نظف المسجد افرض لو كل واحد منا شرب رمى في المسجد وش بيصير المسجد؟ بيصير مجمع نفايات ومثله اللي يحضرون الاجتماعات يحضر الاجتماع وكل واحد يشرب من القاروره نصفها ربعها ويروحون يخلونها ثم",
+        "end_time": 2683.024,
+        "formatted_timestamp": "44:23",
+        "highlighted_content": null,
+        "id": 22861595,
+        "start_time": 2663.504,
+        "url": "https://faqieh.com/ar/media/909565?t=2663.504"
+      },
+      {
+        "content": "تروى في الزباله ترى هذا ما يجوز وان كان الناس كلهم يسوونه اليوم لكنه ما يجوز هذا اسراف هذا تضييع لهذه النعمه وجعلنا من الماء كل شيء حي فرب نفسك ورب اولادك على ترك الاسراف",
+        "end_time": 2702.544,
+        "formatted_timestamp": "44:43",
+        "highlighted_content": null,
+        "id": 22861596,
+        "start_time": 2683.024,
+        "url": "https://faqieh.com/ar/media/909565?t=2683.024"
+      },
+      {
+        "content": "وهذا اللي ذكرته الصور دعا اليها الكلام والا صور الاسراف للاسف كثيره في الماء وغير الماء ليت الواحد في الدروس وفي الصلاه يصمت الجوال حتى لا يزعج الحضور ولا يزعج حتى الملقي كل ما يرن تشوش الذهن فجيد",
+        "end_time": 2722.064,
+        "formatted_timestamp": "45:02",
+        "highlighted_content": null,
+        "id": 22861597,
+        "start_time": 2702.544,
+        "url": "https://faqieh.com/ar/media/909565?t=2702.544"
+      },
+      {
+        "content": "أنك تصمت وتحتسب هذا عند الله جل وعلا احتسب وتؤجر ولا ما تؤجر تبع الدرس هذا ترى كل يوم اذا دخلت المسجد كل فريضة تحتسب أنك تغلق الجوال تؤجر على هذا",
+        "end_time": 2737.626,
+        "formatted_timestamp": "45:22",
+        "highlighted_content": null,
+        "id": 22861598,
+        "start_time": 2722.064,
+        "url": "https://faqieh.com/ar/media/909565?t=2722.064"
+      },
+      {
+        "content": "طيب فاجتهد انك تقتصد في الماء قال فغسلهما ثلاث مرات الغسل معناه صب الماء على العضو حتى يجري عليه او كما يعرف بعض العلماء هو سيلان الماء على العضو بخلاف المسح المسح ما يسيل الماء يصير",
+        "end_time": 2757.616,
+        "formatted_timestamp": "45:37",
+        "highlighted_content": null,
+        "id": 22861599,
+        "start_time": 2737.862,
+        "url": "https://faqieh.com/ar/media/909565?t=2737.862"
+      },
+      {
+        "content": "خفيف جدا الماء هذا مسح المسح لا يجزي في هذا الموضع وقوله ثلاث مرات يعني مره تلو اخرى حتى غسلها ثلاثا لكن ليس معنى المره ما يفهمه اكثر الناس اليوم يفهمون ان",
+        "end_time": 2777.136,
+        "formatted_timestamp": "45:57",
+        "highlighted_content": null,
+        "id": 22861600,
+        "start_time": 2757.616,
+        "url": "https://faqieh.com/ar/media/909565?t=2757.616"
+      },
+      {
+        "content": "المره هي الغسله لا ليست المره هي الغسله ما معنى الغسل مره واحده او مره كامله هو تعميم العضو بالماء وان كان بغرفتين او ثلاث غرفات يعني لو الان اخذت غرفه",
+        "end_time": 2796.656,
+        "formatted_timestamp": "46:17",
+        "highlighted_content": null,
+        "id": 22861601,
+        "start_time": 2777.136,
+        "url": "https://faqieh.com/ar/media/909565?t=2777.136"
+      },
+      {
+        "content": "ومسحت اللي فوق هل هذه غسلته مره ولا نصف مره؟ نصف ثم اخذت الثاني وغسلت اللي تحت لين كملت الى المرفقين هذه الان صارت ايش؟ غسله واحده فانت بعض الناس ياخذ ويغسل اللي فوق هذه واحده ثم الثانيه ثم الثالثه يخليها على",
+        "end_time": 2816.176,
+        "formatted_timestamp": "46:36",
+        "highlighted_content": null,
+        "id": 22861602,
+        "start_time": 2796.656,
+        "url": "https://faqieh.com/ar/media/909565?t=2796.656"
+      },
+      {
+        "content": "لا هذا كلها مره واحده كلها غسله واحده فيحتاج تغسل ثانيه وثالثه على سبيل الافضليه والاستحباب الواجب في الوضوء غسله واحده كامله ثم المستحب الثانيه والثالثه ثم يكره",
+        "end_time": 2835.696,
+        "formatted_timestamp": "46:56",
+        "highlighted_content": null,
+        "id": 22861603,
+        "start_time": 2816.176,
+        "url": "https://faqieh.com/ar/media/909565?t=2816.176"
+      },
+      {
+        "content": "اهلك ان تزيد الرابعه والخامسه وربما صار حراما اذا اكثرت الماء لانه في داخل في بابين باب الاسراف وباب الابتداع في الدين ويدخل في باب الوسوسه ايضا للاسف فكثير من الناس يصابون بالوسوسه في",
+        "end_time": 2855.216,
+        "formatted_timestamp": "47:15",
+        "highlighted_content": null,
+        "id": 22861604,
+        "start_time": 2835.696,
+        "url": "https://faqieh.com/ar/media/909565?t=2835.696"
+      },
+      {
+        "content": "طهارة قال فغسلهما ثلاث مرات يعني غسل كفيه كما جاء مصرحا به في الاحاديث في الروايات الاخرى فمن السنه المتفق عليها بين العلماء غسل الكفين اول الوضوء ثلاث مرات وظاهر هذا الحديث",
+        "end_time": 2878.128,
+        "formatted_timestamp": "47:35",
+        "highlighted_content": null,
+        "id": 22861605,
+        "start_time": 2855.216,
+        "url": "https://faqieh.com/ar/media/909565?t=2855.216"
+      },
+      {
+        "content": "انك تغسل الكفين مع بعض هكذا تغسلهما معا يعني لا تبدا باليمين ثم اليسار تغسلهما معا هذا هو السنه في اول الوضوء فتغسل الكف الى الرسغ او الى المفصل",
+        "end_time": 2896.89,
+        "formatted_timestamp": "47:58",
+        "highlighted_content": null,
+        "id": 22861606,
+        "start_time": 2878.128,
+        "url": "https://faqieh.com/ar/media/909565?t=2878.128"
+      },
+      {
+        "content": "قال ثم تمضمض واستنشق واستنثر ثم تفيد الترتيب فمن فروض الوضوء الترتيب فلا بد أن ترتب في أعضاء الوضوء",
+        "end_time": 2913.53,
+        "formatted_timestamp": "48:18",
+        "highlighted_content": null,
+        "id": 22861607,
+        "start_time": 2898.566,
+        "url": "https://faqieh.com/ar/media/909565?t=2898.566"
+      },
+      {
+        "content": "المضمضة هي إدخال الماء في الفم وتحريكه في الفم ثم مجه اخراجه كم خطوه هذه ثلاث خطوات هذه المضمضه وكمال المضمضه كمال المضمضه ان تستوعب الفم كاملا تستوعب الفم كاملا",
+        "end_time": 2939.792,
+        "formatted_timestamp": "48:33",
+        "highlighted_content": null,
+        "id": 22861608,
+        "start_time": 2913.99,
+        "url": "https://faqieh.com/ar/media/909565?t=2913.99"
+      },
+      {
+        "content": "لن بمعني انك تنظف جميع الفم تمضمض من فوق وتحت ويمين ويسار هذا الكمال لكن الواجب هو ادني تحريك للماء في الفم هذا علي القول بوجوب المضمضه",
+        "end_time": 2954.864,
+        "formatted_timestamp": "48:59",
+        "highlighted_content": null,
+        "id": 22861609,
+        "start_time": 2939.792,
+        "url": "https://faqieh.com/ar/media/909565?t=2939.792"
+      },
+      {
+        "content": "والجمهور يرون ان المضمضه سنه مؤكده والمشهور في مذهب الحنابله انها واجبه وقد يسمونها فرضا قال واستنشق الاستنشاق هو ادخال الماء الى",
+        "end_time": 2974.448,
+        "formatted_timestamp": "49:14",
+        "highlighted_content": null,
+        "id": 22861610,
+        "start_time": 2954.864,
+        "url": "https://faqieh.com/ar/media/909565?t=2954.864"
+      },
+      {
+        "content": "الأنف بالنفس بالنفس هذا اسمها ايش؟ الاستنشاء الاستنشاق وهذا قل من يفعله اليوم أكثر الناس ما يستنشقون على الحقيقة يحطون الماء هكذا ثم يتركونه يسقط وهذا مضمون استنشاق ولا هذا زيارة للأنف؟",
+        "end_time": 2994.176,
+        "formatted_timestamp": "49:34",
+        "highlighted_content": null,
+        "id": 22861611,
+        "start_time": 2974.448,
+        "url": "https://faqieh.com/ar/media/909565?t=2974.448"
+      },
+      {
+        "content": "هذا ما هو باستنشاق انظر الى وضوءك اللي بتتوضا بعد شوي هل تستنشق ولا لا؟ وتذكر كلامي سوف تجد انك غالبا لا تستنشق وهذا غلط هذا غلط باتفاق الفقهاء فالذي ينبغي انك تضع ماء وتاخذ ما هو لازم تصل الى",
+        "end_time": 3013.904,
+        "formatted_timestamp": "49:54",
+        "highlighted_content": null,
+        "id": 22861612,
+        "start_time": 2994.176,
+        "url": "https://faqieh.com/ar/media/909565?t=2994.176"
+      },
+      {
+        "content": "خياشيم لكن اذا وصل هذا افضل فالاستنشاق على مرتبتين المرتبه الاولى ادنى استنشاق بحيث يصل الى داخل الانف المرتبه الثانيه زياده الاستنشاق حتى يصل الى الخياشيم قال عليه الصلاه والسلام وبالغ في الاستنشاق الا ان تكون صائمه فالاستنشاق سنه",
+        "end_time": 3033.424,
+        "formatted_timestamp": "50:13",
+        "highlighted_content": null,
+        "id": 22861613,
+        "start_time": 3013.904,
+        "url": "https://faqieh.com/ar/media/909565?t=3013.904"
+      },
+      {
+        "content": "المؤكده الا للصائم فيكره له ان يبالغ في الاستنشاق ولكن انبه تنبيه الاستنشاق لا يكون بماء كثير هذا يضرك والشريعه لا تاتي بالضرر انما الاستنشاق بماء قليل ولذلك",
+        "end_time": 3052.944,
+        "formatted_timestamp": "50:33",
+        "highlighted_content": null,
+        "id": 22861614,
+        "start_time": 3033.424,
+        "url": "https://faqieh.com/ar/media/909565?t=3033.424"
+      },
+      {
+        "content": "أنت تستنشق غالبا ببقية الماء الذي تمضمضت بأكثره أنت تتمضمض ثم تستنشق بالبقية فيكون بقية قليلة تجعلها للاستنشاق",
+        "end_time": 3067.962,
+        "formatted_timestamp": "50:52",
+        "highlighted_content": null,
+        "id": 22861615,
+        "start_time": 3052.944,
+        "url": "https://faqieh.com/ar/media/909565?t=3052.944"
+      },
+      {
+        "content": "قال واستنثر الاستنثار هو اخراج الماء الذي ادخلته بالاستنشاق بالنفس مع استعمال اليد اليسرى وكره العلماء رحمنا الله واياهم الاستنثار من غير",
+        "end_time": 3087.92,
+        "formatted_timestamp": "51:08",
+        "highlighted_content": null,
+        "id": 22861616,
+        "start_time": 3068.166,
+        "url": "https://faqieh.com/ar/media/909565?t=3068.166"
+      },
+      {
+        "content": "استعمال اليد لوجهين الوجه الأول أنه خلاف السنة والوجه الثاني عندكم ما هو الوجه الثاني تفضل",
+        "end_time": 3101.37,
+        "formatted_timestamp": "51:27",
+        "highlighted_content": null,
+        "id": 22861617,
+        "start_time": 3087.92,
+        "url": "https://faqieh.com/ar/media/909565?t=3087.92"
+      },
+      {
+        "content": "والله هذا وجه ثالث من عندك ولطيف. ما شاء الله عليك، والله جيد. ها؟ تعال تستاهل، خذ كتاب ابشر. تستاهل. والله جاب شيء انا ما كنت اعرفه، انا استفدت منك هذه الفائده. الودعاني اكتبها وارسلها لي ها؟",
+        "end_time": 3123.834,
+        "formatted_timestamp": "51:43",
+        "highlighted_content": null,
+        "id": 22861618,
+        "start_time": 3103.846,
+        "url": "https://faqieh.com/ar/media/909565?t=3103.846"
+      },
+      {
+        "content": "يقول إن الناس يستقذرون منك لو أنك تسوي كذا يطلع يتنثر يمكن ما بيستقذرون لا يجيهم رشق يعني هذا كلام حلو يعني",
+        "end_time": 3138.592,
+        "formatted_timestamp": "52:04",
+        "highlighted_content": null,
+        "id": 22861619,
+        "start_time": 3124.55,
+        "url": "https://faqieh.com/ar/media/909565?t=3124.55"
+      },
+      {
+        "content": "هذه فائده جميله اكتبها الله لا يعينك وارسلها لي لكي لا انا اعرف فائدتين اكتب الثلاث اكتب الثلاث لان حتى الاولى لم تكن عندي الان وردت على خاطري ما كان عندي الا وحده والان ما شاء الله فائده مجلس العلم صار ثلاث",
+        "end_time": 3158.554,
+        "formatted_timestamp": "52:18",
+        "highlighted_content": null,
+        "id": 22861620,
+        "start_time": 3138.592,
+        "url": "https://faqieh.com/ar/media/909565?t=3138.592"
+      },
+      {
+        "content": "من هو؟ من هو الاخ العتيبي؟ نفس الاخ اللي اجاب؟ جزاه الله خير لا بأس طيب بس انا كلفت الودعاني لاني اعرفه الاخ هذا شفته قبل هالمره يمكن حضرت اغلى وطن ها؟ حضرت عندنا دروس اغلى",
+        "end_time": 3178.448,
+        "formatted_timestamp": "52:38",
+        "highlighted_content": null,
+        "id": 22861621,
+        "start_time": 3158.694,
+        "url": "https://faqieh.com/ar/media/909565?t=3158.694"
+      },
+      {
+        "content": "وطن اي الله يحفظك لكني ما اعرف الاسم الله يحفظكم يا ربي جميعا الفائده الثالثه ها اللي اللي بيعرفها بس مو مره حد يجيب لي فائده جديده الحين ابي اللي في ذهني ياخذ الكتاب هذا",
+        "end_time": 3197.968,
+        "formatted_timestamp": "52:58",
+        "highlighted_content": null,
+        "id": 22861622,
+        "start_time": 3178.448,
+        "url": "https://faqieh.com/ar/media/909565?t=3178.448"
+      },
+      {
+        "content": "ما عندنا الا هو كتاب طيب عظيم مبارك الله اكبر. لا غيرك غيرك عاد انت ما شاء الله عليك مجانا اذا هذا بس افتح مجال لغيرك ها فيه فيه الودعاني ها قلتها انا قلت انه خلاف السنه وقال العتيبي",
+        "end_time": 3217.488,
+        "formatted_timestamp": "53:17",
+        "highlighted_content": null,
+        "id": 22861623,
+        "start_time": 3197.968,
+        "url": "https://faqieh.com/ar/media/909565?t=3197.968"
+      },
+      {
+        "content": "أنه يستقذر يعني باقي ثالثة ها ها انه اسرع والله هذه صحيحه هذه رابعه ما شاء الله عليكم والله انكم جيدين طلاب علم جميل جدا بس ترى خلاص اعطيناك جائزه في اليوم الواحد ما نكرر ها تفضل",
+        "end_time": 3242.362,
+        "formatted_timestamp": "53:37",
+        "highlighted_content": null,
+        "id": 22861624,
+        "start_time": 3217.488,
+        "url": "https://faqieh.com/ar/media/909565?t=3217.488"
+      },
+      {
+        "content": "اسرع وادق، هل هما شيء واحد او شيئان؟ والله يمكن اكتب ترى ببلشك انا بالكتابه، والله جيد لا لا تقريبا صارت خمس ما شاء الله تبارك الله، بس ما هي باللي في خاطري، اما جابوها كلهم لك الكتاب هذا.",
+        "end_time": 3263.45,
+        "formatted_timestamp": "54:03",
+        "highlighted_content": null,
+        "id": 22861625,
+        "start_time": 3243.462,
+        "url": "https://faqieh.com/ar/media/909565?t=3243.462"
+      },
+      {
+        "content": "لك انت انت في في احد غيره قال فائدة ولا ما هو مكرر طيب اذا لك ها آخر واحد آخر واحد عشان الوقت انت ابو النظارة اي صوت صوت",
+        "end_time": 3281.6,
+        "formatted_timestamp": "54:23",
+        "highlighted_content": null,
+        "id": 22861626,
+        "start_time": 3263.942,
+        "url": "https://faqieh.com/ar/media/909565?t=3263.942"
+      },
+      {
+        "content": "لا هذه فوائد سم والله ذي فائده سادسه ما شاء الله ما شاء الله تبارك الله تجيبون الفوائد والله شوف السنه ذي عجيبه انا ما من اول ما معي الا فائده واحده ومجلس العلم هذا بركه خلاص نعدك ان شاء الله بجائزه ان الله كتب اللقاء",
+        "end_time": 3307.76,
+        "formatted_timestamp": "54:41",
+        "highlighted_content": null,
+        "id": 22861627,
+        "start_time": 3281.6,
+        "url": "https://faqieh.com/ar/media/909565?t=3281.6"
+      },
+      {
+        "content": "القادم أو إن جابوا الإخوان شيء ما عندي الا هذه أنا خلاص الفائدة التي في ذهني وهي التي ذكرها الفقهاء قالوا لئلا يتشبه بأيش بالبهيمة",
+        "end_time": 3321.136,
+        "formatted_timestamp": "55:07",
+        "highlighted_content": null,
+        "id": 22861628,
+        "start_time": 3307.76,
+        "url": "https://faqieh.com/ar/media/909565?t=3307.76"
+      },
+      {
+        "content": "اما تشوف العنز والبقرة وشو تسوي اذا جت ها ما ترفع يدها هي بطبيعة الحال فيقولون من باب عدم التشبه بالبهائم فهذه ست فوائد ترى اني قصته يا الودعاني عن فائده يا ويلك ها ست",
+        "end_time": 3338.234,
+        "formatted_timestamp": "55:21",
+        "highlighted_content": null,
+        "id": 22861629,
+        "start_time": 3321.136,
+        "url": "https://faqieh.com/ar/media/909565?t=3321.136"
+      },
+      {
+        "content": "جزاك الله خير، ولا مطالب انك تراجع التسجيل وتعيد تكتبها ها؟ سم. لا التكريم اليمين هذا باب اخر لانك يا تكون باليسار يا باليمين، السنه ان تكون باليسار فهذا باب اخر يعني. طيب، نـ نـ سم.",
+        "end_time": 3358.458,
+        "formatted_timestamp": "55:38",
+        "highlighted_content": null,
+        "id": 22861630,
+        "start_time": 3338.47,
+        "url": "https://faqieh.com/ar/media/909565?t=3338.47"
+      },
+      {
+        "content": "ارفع الصوت ولا قم واقف ها ليش باليسار؟ لان عندنا قاعده دينيه شرعيه ان كل شيء مستقذر كل شيء مستقذر خذها فائده ترى بعض الناس ما ينتبه لهذه ولا يربي اولاده على على هذا فيمشون على خطا كل شيء مستقذر افعله باليسار وكل",
+        "end_time": 3384.528,
+        "formatted_timestamp": "55:59",
+        "highlighted_content": null,
+        "id": 22861631,
+        "start_time": 3359.142,
+        "url": "https://faqieh.com/ar/media/909565?t=3359.142"
+      },
+      {
+        "content": "كل شيء مكرم افعله باليمين يعني لما تجي تسلم باليمين ولا باليسار تصافح ها باليمين لما تجي تاكل لما تجي تنظف انفك باليسار لما تجي تستنجي بعد قضاء الحاجه باليسار",
+        "end_time": 3404.048,
+        "formatted_timestamp": "56:24",
+        "highlighted_content": null,
+        "id": 22861632,
+        "start_time": 3384.528,
+        "url": "https://faqieh.com/ar/media/909565?t=3384.528"
+      },
+      {
+        "content": "سار باليسار كم يضيع على الناس من الحسنات في مسألة سنة التيامن والتياسر والله تضيع عليك يوميا آلاف الحسنات",
+        "end_time": 3416.314,
+        "formatted_timestamp": "56:44",
+        "highlighted_content": null,
+        "id": 22861633,
+        "start_time": 3404.048,
+        "url": "https://faqieh.com/ar/media/909565?t=3404.048"
+      },
+      {
+        "content": "وسنه التيامن والتياسر اكتبوا في جوجل انا اتوقع ان لي كلمه قد القيتها في هذا الموضوع سنه التيامن والتياسر واما القيتها يذكرون الاخوان انا اسجل فيها تسجيل كم يضيع على الناس من الاف الحسنات يوميا بعدم العمل بسنه",
+        "end_time": 3436.528,
+        "formatted_timestamp": "56:56",
+        "highlighted_content": null,
+        "id": 22861634,
+        "start_time": 3416.774,
+        "url": "https://faqieh.com/ar/media/909565?t=3416.774"
+      },
+      {
+        "content": "التيامن والتياسر ولولا ضيق الوقت لذكرتها لكن ان شاء الله سنذكرها في شرح حديث عائشه الدرس القادم ان شاء الله تعالى او الذي بعده بحسب ورود الحديث. طيب بس نكمل لما باقي معنا خمس دقائق قال ثم غسل وجهه ثلاثا اولا ظاهر حديث",
+        "end_time": 3456.048,
+        "formatted_timestamp": "57:16",
+        "highlighted_content": null,
+        "id": 22861635,
+        "start_time": 3436.528,
+        "url": "https://faqieh.com/ar/media/909565?t=3436.528"
+      },
+      {
+        "content": "عثمان أن النبي صلى الله عليه وسلم فصل بين المضمضة والاستنشاق ولم يفعلهما",
+        "end_time": 3469.024,
+        "formatted_timestamp": "57:36",
+        "highlighted_content": null,
+        "id": 22861636,
+        "start_time": 3456.048,
+        "url": "https://faqieh.com/ar/media/909565?t=3456.048"
+      },
+      {
+        "content": "غرفه واحده وهذا صحيح فمن السنه ان تفصل بين المضمضه والاستنشاق احيانا ومن السنه ان تصل بين المضمضه والاستنشاق احيانا اخرى على ما في حديث عبد الله بن زيد وهذه الفائده يعني قل من ذكرها في هذا الحديث بل لم ارى من",
+        "end_time": 3488.656,
+        "formatted_timestamp": "57:49",
+        "highlighted_content": null,
+        "id": 22861637,
+        "start_time": 3469.024,
+        "url": "https://faqieh.com/ar/media/909565?t=3469.024"
+      },
+      {
+        "content": "من ذكرها لكن خذوها فائده وقد كتبتها انا في شرح الحديث وذكرت الروايات الداله عليها",
+        "end_time": 3498.298,
+        "formatted_timestamp": "58:08",
+        "highlighted_content": null,
+        "id": 22861638,
+        "start_time": 3488.656,
+        "url": "https://faqieh.com/ar/media/909565?t=3488.656"
+      },
+      {
+        "content": "قال ثم غسل وجهه ثلاثا غسل الوجه ثلاثا فرض من فروض الوضوء فيجب ان تغسل الوجه من منابت الشعر الى ما انحدر من اللحيين طولا يعني من عظم عظمي اللحيين ومن كان له لحيه فانه يغسلها لكن لو كان",
+        "end_time": 3520.272,
+        "formatted_timestamp": "58:20",
+        "highlighted_content": null,
+        "id": 22861639,
+        "start_time": 3500.518,
+        "url": "https://faqieh.com/ar/media/909565?t=3500.518"
+      },
+      {
+        "content": "له لحيه كثيره فلو غسلها كامله فهذا افضل لكن لو غسل ما واجه الوجه منها مثل هكذا لكفى على الراجح من اقوال العلماء والله اعلم واما التخليل فيسن احيانا فيسن احيانا",
+        "end_time": 3539.792,
+        "formatted_timestamp": "58:40",
+        "highlighted_content": null,
+        "id": 22861640,
+        "start_time": 3520.272,
+        "url": "https://faqieh.com/ar/media/909565?t=3520.272"
+      },
+      {
+        "content": "ويترك احيانا واما اذا كانت اللحيه خفيفه جدا فلا بد من وصول الماء الى ما تحتها والغالب انه لا يحتاج الى تخليل ومعنى التخليل انك تحرك تحرك يديك حتى يصل الماء الى الداخل",
+        "end_time": 3559.312,
+        "formatted_timestamp": "58:59",
+        "highlighted_content": null,
+        "id": 22861641,
+        "start_time": 3539.792,
+        "url": "https://faqieh.com/ar/media/909565?t=3539.792"
+      },
+      {
+        "content": "تدعك عارضيك وتدخل أصابعك في أسفل اللحية قال ويديه الى المرفقين ثلاثا يجب ان تغسل في هذا الموضع يديك من اطراف الاصابع وليس من الرسغ من اطراف الاصابع الى المرفقين والمرفق داخل في الغسل فلا بد ان تغسل المرفق والسنه احيانا ان تشرع في العظم",
+        "end_time": 3587.472,
+        "formatted_timestamp": "59:19",
+        "highlighted_content": null,
+        "id": 22861642,
+        "start_time": 3559.312,
+        "url": "https://faqieh.com/ar/media/909565?t=3559.312"
+      },
+      {
+        "content": "ضد كما ثبت في صحيح مسلم من حديث ابي هريره، لكن ليس من السنه المجاوزه كثيرا وهي التي يسمونها العلماء اطاله الغره والتحجيل، هذا صحيح انه ليس بسنه لعدم ثبوته عن رسول الله صلى الله عليه وسلم، ففرق بين ان تشرع في العضد وتشرع في",
+        "end_time": 3606.992,
+        "formatted_timestamp": "59:47",
+        "highlighted_content": null,
+        "id": 22861643,
+        "start_time": 3587.472,
+        "url": "https://faqieh.com/ar/media/909565?t=3587.472"
+      },
+      {
+        "content": "ساق وبين ان تطيل الغره والتعجيل والسنه غسل اليدين ثلاث مرات اليمنى اولا ثلاثا ثم اليسرى ثلاثا وهل التخليل سنه نقول سنه احيانا وقد يجب اذا كان هناك مانع من وصول الماء مثل عندك تراب غبار عندك دهن شديد قد تحتاج الى الدلك قد تحتاج",
+        "end_time": 3632.016,
+        "formatted_timestamp": "1:00:06",
+        "highlighted_content": null,
+        "id": 22861644,
+        "start_time": 3606.992,
+        "url": "https://faqieh.com/ar/media/909565?t=3606.992"
+      },
+      {
+        "content": "الى التخليل فيكون واجبا قال ثم مسح براسه يعني تمسح راسك من اوله الى اخره والسنه ان تنوع ان تنوع فمرات تمسح من مقدم الراس الى اخره فقط ولا ترجع",
+        "end_time": 3651.584,
+        "formatted_timestamp": "1:00:32",
+        "highlighted_content": null,
+        "id": 22861645,
+        "start_time": 3632.016,
+        "url": "https://faqieh.com/ar/media/909565?t=3632.016"
+      },
+      {
+        "content": "والدليل حديث عثمان هذا وحديث ابن عباس وحديث علي رضي الله عنه عنهم جميعا وأحيانا تمسح إلى القفا ثم تعود",
+        "end_time": 3664.186,
+        "formatted_timestamp": "1:00:51",
+        "highlighted_content": null,
+        "id": 22861646,
+        "start_time": 3651.584,
+        "url": "https://faqieh.com/ar/media/909565?t=3651.584"
+      },
+      {
+        "content": "إلى المقدم وهذا ثابت في حديث عبد الله بن زيد في الصحيحين هذه الصفة صحيحة وهذه الصفة صحيحة وقل من ينبه إلى أن السنة التنويع فخذها فائدة مجانا",
+        "end_time": 3680.378,
+        "formatted_timestamp": "1:01:04",
+        "highlighted_content": null,
+        "id": 22861647,
+        "start_time": 3664.262,
+        "url": "https://faqieh.com/ar/media/909565?t=3664.262"
+      },
+      {
+        "content": "وقد نبه عليها شيخ الاسلام ابن تيميه في شرح العمده وابن قدامه في كتاب المغني وانا استفدتها منهما اجمالا قد لا يكون هذا هو لفظهما لكنهما ذكراها اجمالا وذكرهما ذكرها غيرهما لم يذكر في حديث عثمان هذا",
+        "end_time": 3702.032,
+        "formatted_timestamp": "1:01:22",
+        "highlighted_content": null,
+        "id": 22861648,
+        "start_time": 3682.278,
+        "url": "https://faqieh.com/ar/media/909565?t=3682.278"
+      },
+      {
+        "content": "من روايات حمران مسح الاذنين وليس في طريق من طرق حديث حمران فيما وقفت عليه لكن رواه ابو داوود من طريق اخر من طريق اخر من غير حديث حمران عن عثمان وهذا يدل على ان عثمان كان يمسحهما احيانا ويتركهما",
+        "end_time": 3721.664,
+        "formatted_timestamp": "1:01:42",
+        "highlighted_content": null,
+        "id": 22861649,
+        "start_time": 3702.032,
+        "url": "https://faqieh.com/ar/media/909565?t=3702.032"
+      },
+      {
+        "content": "أحيانا وهذا دليل لمذهب الجمهور أن مسح الأذنين سنة مؤكدة وليست فريضة",
+        "end_time": 3730.138,
+        "formatted_timestamp": "1:02:01",
+        "highlighted_content": null,
+        "id": 22861650,
+        "start_time": 3721.664,
+        "url": "https://faqieh.com/ar/media/909565?t=3721.664"
+      },
+      {
+        "content": "ثم غسل كل رجل ثلاثا والرجل تغسل غسلا في قول جميع اهل السنه خلافا للرافضه ويجب غسلها مع الكعبين والسنه ان تغسل ثلاثا والواجب ان تغسل مره واحده ثم دعا بالدعاء",
+        "end_time": 3750.016,
+        "formatted_timestamp": "1:02:10",
+        "highlighted_content": null,
+        "id": 22861651,
+        "start_time": 3730.15,
+        "url": "https://faqieh.com/ar/media/909565?t=3730.15"
+      },
+      {
+        "content": "الذي عفوا ثم قال من توضا نحو وضوء هذا ثم صلى ركعتين هذا يدل على استحباب ركعتين بعد الوضوء استحباب ركعتين بعد الوضوء وهما سنه ثابته في غير ما حديث هذه اهم الفوائد",
+        "end_time": 3769.648,
+        "formatted_timestamp": "1:02:30",
+        "highlighted_content": null,
+        "id": 22861652,
+        "start_time": 3750.016,
+        "url": "https://faqieh.com/ar/media/909565?t=3750.016"
+      },
+      {
+        "content": "وائد في حديث عثمان وفيه فوائد اخرى كثيره لكن كما وعدتكم ان ما نزيد عن ساعه وقد اتممنا ساعه الان من منذ بدانا افتح مجال للاسئله انا حتى لا يعني يقول",
+        "end_time": 3789.168,
+        "formatted_timestamp": "1:02:49",
+        "highlighted_content": null,
+        "id": 22861653,
+        "start_time": 3769.648,
+        "url": "https://faqieh.com/ar/media/909565?t=3769.648"
+      },
+      {
+        "content": "زدت علينا اختم الدرس وساجلس عشر الى ربع ساعه وافضل الاسئله المكتوبه ولا باس بالاسئله الشفهيه بس ابدا بالمكتوب نقول الله والله اعلم وصلى الله وسلم على نبينا محمد واله وصحبه اجمعين بحيث اللي عنده شغل",
+        "end_time": 3808.688,
+        "formatted_timestamp": "1:03:09",
+        "highlighted_content": null,
+        "id": 22861654,
+        "start_time": 3789.168,
+        "url": "https://faqieh.com/ar/media/909565?t=3789.168"
+      },
+      {
+        "content": "اللي مستعجل يستطيع انه ينصرف واللي يحب يجلس يسمع الاسئله فلا باس تعليق تفضل تفضل لميا ايش",
+        "end_time": 3823.514,
+        "formatted_timestamp": "1:03:28",
+        "highlighted_content": null,
+        "id": 22861655,
+        "start_time": 3808.688,
+        "url": "https://faqieh.com/ar/media/909565?t=3808.688"
+      },
+      {
+        "content": "إذا ذكرت أنه لم يذكر الأذنية في حديث حمران نعم ذكرت هذا ذكرنا انه يمسح الاذنين وهذا جاء في حديث روايه عند ابي داوود ذكر مسح الاذنين في حديث حمران ذكرت هذا لا لا ما هو بالضروره مو بالضروره لو كانت لو كان فعلها لذكرها هم ما يتركون شيء وعثمان لو",
+        "end_time": 3858.256,
+        "formatted_timestamp": "1:03:44",
+        "highlighted_content": null,
+        "id": 22861656,
+        "start_time": 3824.678,
+        "url": "https://faqieh.com/ar/media/909565?t=3824.678"
+      },
+      {
+        "content": "وكان يعني احيانا لعله راى النبي صلى الله عليه وسلم فعل هذا واحيانا ما راى يفعل هذا ففعل هكذا احيانا وهكذا احيانا هذا الذي يظهر من السنه نبدا بالمكتوب ما الفرق بين متفق عليه واخرجه الشيخان او رواه البخاري ومسلم",
+        "end_time": 3877.776,
+        "formatted_timestamp": "1:04:18",
+        "highlighted_content": null,
+        "id": 22861657,
+        "start_time": 3858.256,
+        "url": "https://faqieh.com/ar/media/909565?t=3858.256"
+      },
+      {
+        "content": "الفرق ان متفق عليه يعني بالشروط الثلاثه السابقه التي ذكرناها في اول الدرس واما اذا قلنا رواه البخاري ومسلم فالمعنى ليت الاخوان يوفرون اوراق لان الاخوان تكلفوا تشقيق الاوراق من الدفاتر",
+        "end_time": 3897.296,
+        "formatted_timestamp": "1:04:37",
+        "highlighted_content": null,
+        "id": 22861658,
+        "start_time": 3877.776,
+        "url": "https://faqieh.com/ar/media/909565?t=3877.776"
+      },
+      {
+        "content": "فلعله ان شاء الله في الدروس القادمه يصير عندنا اوراق موزعه او تكون موجوده هنا على الطاوله اللي بياخذ اما رواه البخاري ومسلم فيمكن ان يكون عن صحابيين ويمكن ان يكون عن صحابي واحد ليس بالضروره ان يكون عن صحابي واحد قال وما الفرق بين رواه واخ",
+        "end_time": 3916.816,
+        "formatted_timestamp": "1:04:57",
+        "highlighted_content": null,
+        "id": 22861659,
+        "start_time": 3897.296,
+        "url": "https://faqieh.com/ar/media/909565?t=3897.296"
+      },
+      {
+        "content": "أخرجه لا فرق لا فرق لكن أخرجه تتمحض للراوي الأدنى",
+        "end_time": 3924.602,
+        "formatted_timestamp": "1:05:16",
+        "highlighted_content": null,
+        "id": 22861660,
+        "start_time": 3916.816,
+        "url": "https://faqieh.com/ar/media/909565?t=3916.816"
+      },
+      {
+        "content": "ورواه تحتمل الراوي الادنى والراوي الاعلى يعني قد يكون نقول رواه ابو هريره اللي هو الراوي الاعلى الصحابي او رواه البخاري اللي هو الراوي الادنى اللي هو صاحب الكتاب اما لما نقول اخرجه فلا تحتمل الا",
+        "end_time": 3945.088,
+        "formatted_timestamp": "1:05:25",
+        "highlighted_content": null,
+        "id": 22861661,
+        "start_time": 3925.126,
+        "url": "https://faqieh.com/ar/media/909565?t=3925.126"
+      },
+      {
+        "content": "الراوي الادنى اللي هو صاحب الكتاب اللي هو البخاري مسلم ابو داوود ولذلك لما كنا نعمل في المناهج المناهج الدراسيه اقترح الاخوان وطلاب العلم انه لاجل وجود الاختلاط هذا عند الطلبه ما عاد يفرقون بين رواه ابو هريره ورواه البخاري",
+        "end_time": 3964.816,
+        "formatted_timestamp": "1:05:45",
+        "highlighted_content": null,
+        "id": 22861662,
+        "start_time": 3945.088,
+        "url": "https://faqieh.com/ar/media/909565?t=3945.088"
+      },
+      {
+        "content": "فصرنا نكتب تحت اخرجه كل الكتب المدرسيه التي كنا نشرف عليها لا ادري انا تركت هذا قبل 11 سنه كلها عدلناها الى اخرجه اخرجه اخ حتى لا يصير اللبس هذا عند الطلبه. السؤال الثاني يقول",
+        "end_time": 3984.432,
+        "formatted_timestamp": "1:06:04",
+        "highlighted_content": null,
+        "id": 22861663,
+        "start_time": 3964.816,
+        "url": "https://faqieh.com/ar/media/909565?t=3964.816"
+      },
+      {
+        "content": "ثم صلى ركعتين يحدث فيهما نفسه لا نسلم من حديث لا نسلم من حديث النفس او الوساوس في الصلاه الا من رحم ربي ما نصيحتكم نصيحتي ان هذا يحتاج الى مجاهده يحتاج الى مجاهده وقد يعفى عن الشيء اليسير العارض الذي لا يملكه الانسان كما لعل",
+        "end_time": 4004.048,
+        "formatted_timestamp": "1:06:24",
+        "highlighted_content": null,
+        "id": 22861664,
+        "start_time": 3984.432,
+        "url": "https://faqieh.com/ar/media/909565?t=3984.432"
+      },
+      {
+        "content": "بعض العلماء كابن حجر وغيره نبهوا الى هذا. المقصود انه لا يسترسل مع حديث النفس. فلعل هذا هو المراد لعله لكن يستطيع الانسان احيانا انه لا يحدث نفسه بس بشيء من المجاهده بشيء ايش؟ من المجاهده الشديده ويحتاج الى تعويد النفس على هذا",
+        "end_time": 4023.568,
+        "formatted_timestamp": "1:06:44",
+        "highlighted_content": null,
+        "id": 22861665,
+        "start_time": 4004.048,
+        "url": "https://faqieh.com/ar/media/909565?t=4004.048"
+      },
+      {
+        "content": "واقرأوا الكتب التي تكلمت عن مسأله الخشوع في الصلاه اي نعم لعلك تجيب هذه بس عشان ما تداس جزاك الله نعم تفضل ايه طلعتها",
+        "end_time": 4043.194,
+        "formatted_timestamp": "1:07:03",
+        "highlighted_content": null,
+        "id": 22861666,
+        "start_time": 4023.568,
+        "url": "https://faqieh.com/ar/media/909565?t=4023.568"
+      },
+      {
+        "content": "الله يجزاك الجنة شكرا لماذا بدأ بغسل الكفين ثلاثا قبل الاغتراف لأمرين الأمر الأول لقول النبي صلى الله عليه وسلم",
+        "end_time": 4062.496,
+        "formatted_timestamp": "1:07:23",
+        "highlighted_content": null,
+        "id": 22861667,
+        "start_time": 4043.27,
+        "url": "https://faqieh.com/ar/media/909565?t=4043.27"
+      },
+      {
+        "content": "اذا استيقظ احدكم من نومه فلا يغمس يده في الاناء حتى يغسلها ثلاثا فان احدكم لا يدري اين باتت يده والامر الثاني لتنظيف اليدين لتنظيف اليدين لان اليد قد يكون فيها قدر قد يكون فيها وسخ قد يكون فيها شيء فتاخذها وتحطها في فمك",
+        "end_time": 4082.096,
+        "formatted_timestamp": "1:07:42",
+        "highlighted_content": null,
+        "id": 22861668,
+        "start_time": 4062.496,
+        "url": "https://faqieh.com/ar/media/909565?t=4062.496"
+      },
+      {
+        "content": "على طول فهذا من حكمه التشريع هذا من حكمه التشريع وفيه فائده ثالثه انه حتى لا يتنجس الماء حتى لا يتنجس الماء لانه قد يكون في يدك شيء من الوساخه او النجاسه فيتقذر او يتنجس ففيها عده فوائد ذكرنا الان ثلاث فوائد والله اعلم",
+        "end_time": 4101.616,
+        "formatted_timestamp": "1:08:02",
+        "highlighted_content": null,
+        "id": 22861669,
+        "start_time": 4082.096,
+        "url": "https://faqieh.com/ar/media/909565?t=4082.096"
+      },
+      {
+        "content": "يقول السلام عليكم وعليكم السلام ورحمه الله وبركاته ذكر لي احد الاخوه ان من السنه بعد انتهائه من الوضوء ان تاخذ بيدك من الماء وترفع لحيتك وتبلل الماء اسفل الدقن طبعا ما في شيء اسمه الدقن انما هو الذقن الذقن هكذا يا طالب العلم بالذال مع فتحها",
+        "end_time": 4121.136,
+        "formatted_timestamp": "1:08:21",
+        "highlighted_content": null,
+        "id": 22861670,
+        "start_time": 4101.616,
+        "url": "https://faqieh.com/ar/media/909565?t=4101.616"
+      },
+      {
+        "content": "لا هذا ما له اصل هذا ليس له اصل وليس من السنه يقول احسن الله اليكم هل من السنه تتبع الغضاريف في مسح الاذن خصوصا لمن هو موسوس لا المسوس لا يفعل شيء وتتبع الغضاريف يعني",
+        "end_time": 4140.784,
+        "formatted_timestamp": "1:08:41",
+        "highlighted_content": null,
+        "id": 22861671,
+        "start_time": 4121.136,
+        "url": "https://faqieh.com/ar/media/909565?t=4121.136"
+      },
+      {
+        "content": "لا حاجة لها الانسان يعني يمسح المسح الطبيعي بدون تتبع دقيق والله اعلم. طيب اذا كان في اسئله شفويه معنا ثلاث دقائق ناخذ من اليمين وننتهي تفضل. اللهم صل وسلم على نبينا محمد وآل محمد.",
+        "end_time": 4159.098,
+        "formatted_timestamp": "1:09:00",
+        "highlighted_content": null,
+        "id": 22861672,
+        "start_time": 4140.784,
+        "url": "https://faqieh.com/ar/media/909565?t=4140.784"
+      },
+      {
+        "content": "في رزق نعم نعم ورد هذا الحديث حديث رب اغفر لي ويسر وبارك لي في رزقي ويسر لي امري وبارك لي في رزقي هذا ورد الحديث من حديث ابي موسى الاشعري رضي الله عنه وصححه جماعه لكن الحافظ بن حجر في كتاب النكت على كتاب عفوا تخريج الاثر",
+        "end_time": 4189.328,
+        "formatted_timestamp": "1:09:26",
+        "highlighted_content": null,
+        "id": 22861673,
+        "start_time": 4166.214,
+        "url": "https://faqieh.com/ar/media/909565?t=4166.214"
+      },
+      {
+        "content": "نتائج الافكار في تخريج نتائج الاب نتائج الافكار في تخريج الاذكار ونقله ايضا ابن علان في الفتوحات المكيه قال انه منقطع فان لا فان ابا مجلز لاحق بن حميد لم يس",
+        "end_time": 4208.848,
+        "formatted_timestamp": "1:09:49",
+        "highlighted_content": null,
+        "id": 22861674,
+        "start_time": 4189.328,
+        "url": "https://faqieh.com/ar/media/909565?t=4189.328"
+      },
+      {
+        "content": "اسمع من ابي موسى فاسناده ضعيف منقطع والله وهو صحيح هذا الكلام صحيح والله اعلم يقول ناخذ من هنا في احد في احد في احد عندنا سؤال عندنا سؤال بس خلي مجال لغيره من شويه",
+        "end_time": 4225.626,
+        "formatted_timestamp": "1:10:08",
+        "highlighted_content": null,
+        "id": 22861675,
+        "start_time": 4208.848,
+        "url": "https://faqieh.com/ar/media/909565?t=4208.848"
+      },
+      {
+        "content": "ماشي ماشي خاص خلي بعد اللقاء ما في مشكلة نم تفضل",
+        "end_time": 4232.506,
+        "formatted_timestamp": "1:10:25",
+        "highlighted_content": null,
+        "id": 22861676,
+        "start_time": 4225.638,
+        "url": "https://faqieh.com/ar/media/909565?t=4225.638"
+      },
+      {
+        "content": "لا يدقق لا يدقق لا يدقق اللي يقول يقول اللي عنده انحراف في الانف قد لا يشعر بدخول الماء من عدمه هل يدقق؟ لا لا يدقق ما في تدقيق الشريعه ما تستجب التدقيق هذا لازم الواحد يرفع صوته يا اخوان والافضل يقوم واقف عشان اسمعه تفضل",
+        "end_time": 4256.176,
+        "formatted_timestamp": "1:10:36",
+        "highlighted_content": null,
+        "id": 22861677,
+        "start_time": 4236.23,
+        "url": "https://faqieh.com/ar/media/909565?t=4236.23"
+      },
+      {
+        "content": "وإليك الخشوع في الصلاة في قول عامة الفقهاء سنة مؤكدة. وذهب قلة من الفقهاء إلى أنه واجب، بل زعم بعضهم أنه ركن وهذا القول باطل غير صحيح. والصواب مذهب جمهور العلماء أنه سنة مؤكدة، تفضل.",
+        "end_time": 4279.184,
+        "formatted_timestamp": "1:10:56",
+        "highlighted_content": null,
+        "id": 22861678,
+        "start_time": 4256.176,
+        "url": "https://faqieh.com/ar/media/909565?t=4256.176"
+      },
+      {
+        "content": "وبعضهم يقسم يقول خشوع القلب وخشوع الجوارح ويدخل في خشوع الجوارح مسألة الطمأنينة فيفصل في هذا لكن الخشوع إذا أطلق فالمقصود بخشوع القلب نعم",
+        "end_time": 4293.274,
+        "formatted_timestamp": "1:11:19",
+        "highlighted_content": null,
+        "id": 22861679,
+        "start_time": 4279.184,
+        "url": "https://faqieh.com/ar/media/909565?t=4279.184"
+      },
+      {
+        "content": "مثل ماذا؟ مثل ماذا؟ مثل ماذا؟ ما ينطق ماذا؟ خلاص عشان يكون لان الفاظ الصلاه مختلفه شخص ما استطاع ان يؤمن مع الامام ماذا عليه ما عليه حرج لابد ان ياتي بالتشهد التشهد ركن وهو في الاول واجب والثاني ركن ما قدر ليش لازم نعرف",
+        "end_time": 4326.608,
+        "formatted_timestamp": "1:11:36",
+        "highlighted_content": null,
+        "id": 22861680,
+        "start_time": 4296.614,
+        "url": "https://faqieh.com/ar/media/909565?t=4296.614"
+      },
+      {
+        "content": "السبب مريض عنده وسواس في النطق النطق يقراه بينه وبين نفسه يحرك بس لسانه بدون صوت مو لازم او يتاخر عن الامام حتى ينتهي منه لا باس لو سلم الامام ياتي به بعد سلام الامام قدر استطاعته قدر استطاعته تفضل ارفع يدك اليمنى مره اخرى ان شاء الله ايه",
+        "end_time": 4355.066,
+        "formatted_timestamp": "1:12:06",
+        "highlighted_content": null,
+        "id": 22861681,
+        "start_time": 4326.608,
+        "url": "https://faqieh.com/ar/media/909565?t=4326.608"
+      },
+      {
+        "content": "لا هذا كلامك خطأ خطأ استرح خطأ لا تفتي يا ابني بغير علم",
+        "end_time": 4370.832,
+        "formatted_timestamp": "1:12:45",
+        "highlighted_content": null,
+        "id": 22861682,
+        "start_time": 4365.702,
+        "url": "https://faqieh.com/ar/media/909565?t=4365.702"
+      },
+      {
+        "content": "غلط غلط ما يجوز تقول هالكلام تعديناكم الحين شلون نرجع مره ثانيه اذا انتهينا اذا انتهينا ليش انا ابدا من اليمين حتى ما احتاج نرجع ناخذكم بالترتيب واحد واحد ها ها شوف ما احد يقول طمرني تفضل",
+        "end_time": 4389.53,
+        "formatted_timestamp": "1:12:50",
+        "highlighted_content": null,
+        "id": 22861683,
+        "start_time": 4370.832,
+        "url": "https://faqieh.com/ar/media/909565?t=4370.832"
+      },
+      {
+        "content": "وإليك ما حكمه؟ ما حكم تخليل اصابع القدمين؟ سنة احيانا سنة احيانا ويجب اذا كان في القدمين شيء عارض يمنع وصول الماء الى ما بين الاصابع مثل تراب غبار دهن ثزيل والله اعلم نعم نعم",
+        "end_time": 4413.2,
+        "formatted_timestamp": "1:13:09",
+        "highlighted_content": null,
+        "id": 22861684,
+        "start_time": 4389.702,
+        "url": "https://faqieh.com/ar/media/909565?t=4389.702"
+      },
+      {
+        "content": "نعم نعم بعد شوي نرجع لك تفضل من اللي عندك تفضل",
+        "end_time": 4425.594,
+        "formatted_timestamp": "1:13:33",
+        "highlighted_content": null,
+        "id": 22861685,
+        "start_time": 4413.2,
+        "url": "https://faqieh.com/ar/media/909565?t=4413.2"
+      },
+      {
+        "content": "نعم بالنسبه للشخص المريض بالبواسير او نحوها قد يجد اثر في ملابسه نقول اذا وجده قبل الصلاه فكان غائط مثلا او دم كثير يغسله اما دم يسير ما يضره الدم اليسير لا يضر اما اذا كان كثير فيغسله او يغير الملابس اما اذا وجد",
+        "end_time": 4454.832,
+        "formatted_timestamp": "1:13:55",
+        "highlighted_content": null,
+        "id": 22861686,
+        "start_time": 4435.078,
+        "url": "https://faqieh.com/ar/media/909565?t=4435.078"
+      },
+      {
+        "content": "وجده بعد الصلاه فصلاته صحيحه لكن ينظف في الصلاه القادمه يقول السلام عليكم ورحمه الله وبركاته هناك احد الزملاء اقابله بالصدفه في المسجد لا نسلم على بعض كلانا معرض هل نحن اثمون بماذا تنصحنا غفر الله لنا ولك انصحك انت اما هو ما ادري",
+        "end_time": 4474.352,
+        "formatted_timestamp": "1:14:14",
+        "highlighted_content": null,
+        "id": 22861687,
+        "start_time": 4454.832,
+        "url": "https://faqieh.com/ar/media/909565?t=4454.832"
+      },
+      {
+        "content": "انصحك انت انك تبادر بالسلام عليه فان رد عليك صفت الاجواء وزالت الشحناء ان ما رد عليك زال اثمك وبقي اثمه وعاد عليك شيء انت والله اعلم وكسبت الخيريه قال عليه الصلاه والسلام وخيرهما الذي يبدا بالسلام نكتفي بها",
+        "end_time": 4493.872,
+        "formatted_timestamp": "1:14:34",
+        "highlighted_content": null,
+        "id": 22861688,
+        "start_time": 4474.352,
+        "url": "https://faqieh.com/ar/media/909565?t=4474.352"
+      },
+      {
+        "content": "هذا القدر اللي عنده السؤال يجيني هنا يسأل ما في عندي بأس الله أعلم نعم في سؤال في البث يلا يستاهلون آخر سؤال وياك",
+        "end_time": 4506.138,
+        "formatted_timestamp": "1:14:53",
+        "highlighted_content": null,
+        "id": 22861689,
+        "start_time": 4493.872,
+        "url": "https://faqieh.com/ar/media/909565?t=4493.872"
+      },
+      {
+        "content": "من دخل في الصلاه الرباعيه في الركعتين الاخيرتين ثم قام يقضي الركعتين الفائتتين هل يقرا بعد الفاتحه لا ما يقرا بعد الفاتحه شيء يقرا الفاتحه فقط والله اعلم صلى الله عليه وسلم",
+        "end_time": 4526.714,
+        "formatted_timestamp": "1:15:11",
+        "highlighted_content": null,
+        "id": 22861690,
+        "start_time": 4511.174,
+        "url": "https://faqieh.com/ar/media/909565?t=4511.174"
+      }
+    ],
+    "segments_count": 237,
+    "url": "https://faqieh.com/ar/media/909565"
+  }
+}

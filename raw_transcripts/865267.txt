@@ -1,0 +1,1817 @@
+# شرح الحصكفي إفاضة الأنوار على المنار 2 - 12 - الفصل التاسع عشر - د. محمد قيلش
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/865267/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/865267/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/865267/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 865267,
+    "segments": [
+      {
+        "content": "دار الفقهاء مدى الزمن ترعى علم الأريب الفطن بسم الله الرحمن الرحيم الحمد لله والصلاة والسلام على سيدنا محمد رسول الله وعلى آله وصحبه ومن والاه",
+        "end_time": 22.106,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 25454534,
+        "start_time": 1.158,
+        "url": "https://faqieh.com/ar/media/865267?t=1.158"
+      },
+      {
+        "content": "سبحانك لا علم لنا الا ما علمتنا انك انت العليم الحكيم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا من فضلك علما وعملا وفقها في الدين. نور قلوبنا يا رب بنور الفهم واخرجنا من ظلمات الجهل والوهم وافتح علينا بمعرفه العلم",
+        "end_time": 42.16,
+        "formatted_timestamp": "0:22",
+        "highlighted_content": null,
+        "id": 25454535,
+        "start_time": 22.406,
+        "url": "https://faqieh.com/ar/media/865267?t=22.406"
+      },
+      {
+        "content": "علمي وسهل أخلاقنا بالحلم وصل اللهم وسلم وبارك على سيدنا ومولانا محمد وعلى آله وصحبه أجمعين أما بعد وصلنا في شرح الإمام الحسكفي على المنار",
+        "end_time": 60.762,
+        "formatted_timestamp": "0:42",
+        "highlighted_content": null,
+        "id": 25454536,
+        "start_time": 42.16,
+        "url": "https://faqieh.com/ar/media/865267?t=42.16"
+      },
+      {
+        "content": "إلى المعارضة والترجيح، التعارض بين الأدلة، ما هو التعارض؟ كيف يكون؟ يرد دليلان،",
+        "end_time": 75.898,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 25454537,
+        "start_time": 60.934,
+        "url": "https://faqieh.com/ar/media/865267?t=60.934"
+      },
+      {
+        "content": "يقتضي أحدهما عدم ما يقتضيه الآخر في محل واحد في زمان واحد فإذا دل دليل على ثبوت شيء",
+        "end_time": 92.378,
+        "formatted_timestamp": "1:17",
+        "highlighted_content": null,
+        "id": 25454538,
+        "start_time": 77.35,
+        "url": "https://faqieh.com/ar/media/865267?t=77.35"
+      },
+      {
+        "content": "ودل دليل آخر على انتفاء هذا الشيء، فما هو الحكم؟ إما أن يتساوي الدليلان في القوة أو لا",
+        "end_time": 106.682,
+        "formatted_timestamp": "1:32",
+        "highlighted_content": null,
+        "id": 25454539,
+        "start_time": 92.582,
+        "url": "https://faqieh.com/ar/media/865267?t=92.582"
+      },
+      {
+        "content": "إذا لم يتساويا في القوة، إما أن تكون زيادة أحدهما بما هو بمنزلة التابع أو لا. طيب إذا تساويا في القوة، صار عندنا معارضة.",
+        "end_time": 127.386,
+        "formatted_timestamp": "1:48",
+        "highlighted_content": null,
+        "id": 25454540,
+        "start_time": 108.902,
+        "url": "https://faqieh.com/ar/media/865267?t=108.902"
+      },
+      {
+        "content": "ولا ترجيح لأحد الدليلين على الآخر. إذا تساويا في القوة وزيادة أحدهما بمنزلة التابع فهذا يكون معارضة مع ترجيح. طيب.",
+        "end_time": 147.322,
+        "formatted_timestamp": "2:08",
+        "highlighted_content": null,
+        "id": 25454541,
+        "start_time": 128.678,
+        "url": "https://faqieh.com/ar/media/865267?t=128.678"
+      },
+      {
+        "content": "تساويَا لم يتساويَا في القوة، وزيادة أحدهما ليست بمنزلة التابع، فهنا لا يوجد",
+        "end_time": 165.242,
+        "formatted_timestamp": "2:28",
+        "highlighted_content": null,
+        "id": 25454542,
+        "start_time": 148.55,
+        "url": "https://faqieh.com/ar/media/865267?t=148.55"
+      },
+      {
+        "content": "تعارض هما لا لم يتساويا في القوه اصلا فاين لا يوجد تعارض حقيقي يعني فلا ترجيح التعارض الحقيقي هو المبني على التماثل",
+        "end_time": 188.858,
+        "formatted_timestamp": "2:49",
+        "highlighted_content": null,
+        "id": 25454543,
+        "start_time": 169.094,
+        "url": "https://faqieh.com/ar/media/865267?t=169.094"
+      },
+      {
+        "content": "طيب، فإذا لم يتساويا في القوة سواء كان أحدهما بمنزلة التابع أو لم يكن، يُعمل بالأقوى ويترك الأضعف. أما إذا تساويا في القوة",
+        "end_time": 208.794,
+        "formatted_timestamp": "3:09",
+        "highlighted_content": null,
+        "id": 25454544,
+        "start_time": 189.574,
+        "url": "https://faqieh.com/ar/media/865267?t=189.574"
+      },
+      {
+        "content": "التساوي في القوة هنا ينبغي أن ننتبه إلى مسألة أن العدد يعني أن يرد آيتان",
+        "end_time": 226.17,
+        "formatted_timestamp": "3:32",
+        "highlighted_content": null,
+        "id": 25454545,
+        "start_time": 212.198,
+        "url": "https://faqieh.com/ar/media/865267?t=212.198"
+      },
+      {
+        "content": "تفيدان حكما واحدا وآية وآية تفيد حكما آخر في فهمنا طبعا. تعارض بين آية وآيتين أو سنة وسنتين أو قياس وقياسين هذا كله تساوي.",
+        "end_time": 246.81,
+        "formatted_timestamp": "3:47",
+        "highlighted_content": null,
+        "id": 25454546,
+        "start_time": 227.686,
+        "url": "https://faqieh.com/ar/media/865267?t=227.686"
+      },
+      {
+        "content": "لا ترجيح بكثره العدد سياتي معنا ان شاء الله تعالى لا قوه بكثره الادله فالدليل الواحد لا يترك بالدليلين ان الدليل الواحد كيان قائم بذاته",
+        "end_time": 263.322,
+        "formatted_timestamp": "4:07",
+        "highlighted_content": null,
+        "id": 25454547,
+        "start_time": 247.27,
+        "url": "https://faqieh.com/ar/media/865267?t=247.27"
+      },
+      {
+        "content": "فلا يترك الدليل الواحد بالدليلين، طيب ما الحكم إذا إذا تعارض آيتان وجب المصير إلى السنة؟",
+        "end_time": 281.146,
+        "formatted_timestamp": "4:24",
+        "highlighted_content": null,
+        "id": 25454548,
+        "start_time": 264.262,
+        "url": "https://faqieh.com/ar/media/865267?t=264.262"
+      },
+      {
+        "content": "طيب إذا تعارضت السنتان وجب المصير إلى أقوال الصحابة تعارضت أقوال الصحابة وجب المصير إلى القياس تعارض القياسان",
+        "end_time": 298.288,
+        "formatted_timestamp": "4:41",
+        "highlighted_content": null,
+        "id": 25454549,
+        "start_time": 281.766,
+        "url": "https://faqieh.com/ar/media/865267?t=281.766"
+      },
+      {
+        "content": "هل يتعارض قياسات نعم يعني بمعني تعارض سوري اصلا كل كلامنا في التعارض السوري لانه في الحقيقه لا تعارض طيب",
+        "end_time": 315.642,
+        "formatted_timestamp": "4:58",
+        "highlighted_content": null,
+        "id": 25454550,
+        "start_time": 298.288,
+        "url": "https://faqieh.com/ar/media/865267?t=298.288"
+      },
+      {
+        "content": "إذا تعارض قياسان ننتقل إلى تقرير الأصول. إذن هي هذه هي الخطوات التي ينبغي أن نمشي عليها عند التعارض الظاهري.",
+        "end_time": 335.61,
+        "formatted_timestamp": "5:16",
+        "highlighted_content": null,
+        "id": 25454551,
+        "start_time": 316.294,
+        "url": "https://faqieh.com/ar/media/865267?t=316.294"
+      },
+      {
+        "content": "عندنا هذا عندنا. الأصول السادة الشافعية تختلف في بعض التفاصيل. طيب ما المثال على ذلك؟ نحن إلى الآن لم ندخل في قراءة البحث، لكن نأخذ فكرة عامة.",
+        "end_time": 357.338,
+        "formatted_timestamp": "5:37",
+        "highlighted_content": null,
+        "id": 25454552,
+        "start_time": 337.798,
+        "url": "https://faqieh.com/ar/media/865267?t=337.798"
+      },
+      {
+        "content": "مثال على ذلك قول الله سبحانه وتعالى: «فَاقْرَءُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ» يعارضه بحسب فهمنا القاصر",
+        "end_time": 374.426,
+        "formatted_timestamp": "5:58",
+        "highlighted_content": null,
+        "id": 25454553,
+        "start_time": 358.502,
+        "url": "https://faqieh.com/ar/media/865267?t=358.502"
+      },
+      {
+        "content": "قول الله سبحانه وتعالى وإذا قرئ القرآن فاستمعوا له وأنصتوا طيب فاقرأوا ما تيسر من القرآن يعني في الصلاة هذه سورة المزمل",
+        "end_time": 394.106,
+        "formatted_timestamp": "6:15",
+        "highlighted_content": null,
+        "id": 25454554,
+        "start_time": 375.686,
+        "url": "https://faqieh.com/ar/media/865267?t=375.686"
+      },
+      {
+        "content": "يعني في الصلاة، طيب اقرأ ما تيسر من القرآن أمر، فالقراءة عندنا ركن من أركان الصلاة، لكن",
+        "end_time": 409.36,
+        "formatted_timestamp": "6:34",
+        "highlighted_content": null,
+        "id": 25454555,
+        "start_time": 394.534,
+        "url": "https://faqieh.com/ar/media/865267?t=394.534"
+      },
+      {
+        "content": "عندنا آية أخرى إذا كان الإنسان مقتديا في صلاته بإمام وقرأ الإمام القرآن فقد",
+        "end_time": 420.986,
+        "formatted_timestamp": "6:49",
+        "highlighted_content": null,
+        "id": 25454556,
+        "start_time": 409.36,
+        "url": "https://faqieh.com/ar/media/865267?t=409.36"
+      },
+      {
+        "content": "تناولتها الآية الأخرى وإذا قرئ القرآن فاستمعوا له وأنصتوا تعارضا في هذه الجزئية فصرنا إلى قول النبي صلى الله عليه وسلم من كان له إمام فقراءة الإمام له قراءة",
+        "end_time": 440.986,
+        "formatted_timestamp": "7:00",
+        "highlighted_content": null,
+        "id": 25454557,
+        "start_time": 420.998,
+        "url": "https://faqieh.com/ar/media/865267?t=420.998"
+      },
+      {
+        "content": "هذا مثال في تعارض الآيتين، في تعارض السنتين ورد في الحديث عن النعمان بن بشير أن النبي صلى الله عليه وسلم صلى صلاة الكسوف كما تصلون ركعة وسجدتين",
+        "end_time": 463.76,
+        "formatted_timestamp": "7:20",
+        "highlighted_content": null,
+        "id": 25454558,
+        "start_time": 440.998,
+        "url": "https://faqieh.com/ar/media/865267?t=440.998"
+      },
+      {
+        "content": "هذا حديث النعمان ابن بشير ركعه وسجدتين، يعني صلاه الكسوف مثلها مثل غيرها. السيده عائشه رضي الله تعالى عنها ورد عنها في الحديث انه صلى الله عليه وسلم صلاها ركعتين باربع ركعات واربع سجدات.",
+        "end_time": 483.376,
+        "formatted_timestamp": "7:43",
+        "highlighted_content": null,
+        "id": 25454559,
+        "start_time": 463.76,
+        "url": "https://faqieh.com/ar/media/865267?t=463.76"
+      },
+      {
+        "content": "أربع ركعات وأربع سجدات، فتعارض الحديثان، وإذا تعارضا تساقطا، فوجب المصير إلى القياس. صرنا إلى القياس، فقسنا على سائر الصلوات.",
+        "end_time": 506.714,
+        "formatted_timestamp": "8:03",
+        "highlighted_content": null,
+        "id": 25454560,
+        "start_time": 483.376,
+        "url": "https://faqieh.com/ar/media/865267?t=483.376"
+      },
+      {
+        "content": "من هنا يظهر عندنا الاختلاف في الأحكام بين الحنفية والشافعية في صلاة الكسوف طيب نقرأ",
+        "end_time": 527.226,
+        "formatted_timestamp": "8:27",
+        "highlighted_content": null,
+        "id": 25454561,
+        "start_time": 507.654,
+        "url": "https://faqieh.com/ar/media/865267?t=507.654"
+      },
+      {
+        "content": "قال: قد يقع التعارض بين الحجج فيما بيننا لا في نفسها. قد يقع التعارض بين الحجج فيما بيننا.",
+        "end_time": 544.378,
+        "formatted_timestamp": "8:49",
+        "highlighted_content": null,
+        "id": 25454562,
+        "start_time": 529.606,
+        "url": "https://faqieh.com/ar/media/865267?t=529.606"
+      },
+      {
+        "content": "لا في نفسها، يعني يقع التعارض في فهمنا القاصر لا في نفس الحجج لأنها من عند الحكيم الخبير سبحانه وتعالى فيستحيل التناقض بين أدلة الشرع ولو كان من عند غير الله لوجدوا فيه اختلافا كثيرا.",
+        "end_time": 564.634,
+        "formatted_timestamp": "9:04",
+        "highlighted_content": null,
+        "id": 25454563,
+        "start_time": 544.646,
+        "url": "https://faqieh.com/ar/media/865267?t=544.646"
+      },
+      {
+        "content": "وإنما لماذا يقع التعارض في فهمنا القاصر؟ لجهلنا بالتاريخ، فإنه يتعذر بجهلنا بالتاريخ التمييز بين الناسخ والمنسوخ مثلا.",
+        "end_time": 583.472,
+        "formatted_timestamp": "9:24",
+        "highlighted_content": null,
+        "id": 25454564,
+        "start_time": 564.678,
+        "url": "https://faqieh.com/ar/media/865267?t=564.678"
+      },
+      {
+        "content": "قال: لجهلنا بالناسخ والمنسوخ فلا بد من بيانه، أي التعارض، فركن المعارضة تقابل الحجتين على السواء،",
+        "end_time": 598.17,
+        "formatted_timestamp": "9:43",
+        "highlighted_content": null,
+        "id": 25454565,
+        "start_time": 583.472,
+        "url": "https://faqieh.com/ar/media/865267?t=583.472"
+      },
+      {
+        "content": "لا مزيه لاحدهما في حكمين متضادين طيب ركن المعارضه تقابل الحجتين على السواء ايش هي المعارضه المعارضه في التعريف هي الممانعه على سبيل المقابله",
+        "end_time": 617.466,
+        "formatted_timestamp": "9:59",
+        "highlighted_content": null,
+        "id": 25454566,
+        "start_time": 599.174,
+        "url": "https://faqieh.com/ar/media/865267?t=599.174"
+      },
+      {
+        "content": "المعارضة هي الممانعة على سبيل المقابلة يقال عرض لي كذا يعني استقبلني فمنعني مما قصدته ومنه سميت الموانع مع عوارض",
+        "end_time": 638.746,
+        "formatted_timestamp": "10:18",
+        "highlighted_content": null,
+        "id": 25454567,
+        "start_time": 618.982,
+        "url": "https://faqieh.com/ar/media/865267?t=618.982"
+      },
+      {
+        "content": "فكيف يعني سميت الموانع عوارض؟ يعني يقول انسان والله لولا العوارض لاتممت العمل. ايش هي العوارض؟ يعني الموانع. فاذا تقابلت الحجتان على سبيل الممانعه والمدافعه",
+        "end_time": 658.714,
+        "formatted_timestamp": "10:39",
+        "highlighted_content": null,
+        "id": 25454568,
+        "start_time": 639.59,
+        "url": "https://faqieh.com/ar/media/865267?t=639.59"
+      },
+      {
+        "content": "سميت معارضة التعارض عند الفقهاء والاصوليين هو تقابل الحجتين المتساويتين في القوة على وجه يوجب كل منهما ضد ما توجبه الاخري في محل واحد في وقت واحد",
+        "end_time": 678.33,
+        "formatted_timestamp": "10:59",
+        "highlighted_content": null,
+        "id": 25454569,
+        "start_time": 659.174,
+        "url": "https://faqieh.com/ar/media/865267?t=659.174"
+      },
+      {
+        "content": "طيب هل هذه هي المعارضه عند اهل الجدل يعني المعارضه في التناظر في المناظرات لا المعارضه في المناظرات هي تسليم المعترض",
+        "end_time": 694.97,
+        "formatted_timestamp": "11:18",
+        "highlighted_content": null,
+        "id": 25454570,
+        "start_time": 678.662,
+        "url": "https://faqieh.com/ar/media/865267?t=678.662"
+      },
+      {
+        "content": "دلالة ما يذكره المستدل من الوصف على مطلوبه، وإنشاء دليل آخر يدل على خلاف المطلوب.",
+        "end_time": 707.61,
+        "formatted_timestamp": "11:35",
+        "highlighted_content": null,
+        "id": 25454571,
+        "start_time": 695.206,
+        "url": "https://faqieh.com/ar/media/865267?t=695.206"
+      },
+      {
+        "content": "فهنا اختلاف الاصطلاح بين الاصوليين واهل الجدل ينبغي ان ننتبه اليه وان كان الاصوليون يستعملون المعارضه باصطلاح اهل الجدل في مواضع",
+        "end_time": 729.082,
+        "formatted_timestamp": "11:49",
+        "highlighted_content": null,
+        "id": 25454572,
+        "start_time": 709.094,
+        "url": "https://faqieh.com/ar/media/865267?t=709.094"
+      },
+      {
+        "content": "يعني يسلمون وينشئون دليلا آخر يستعملون هذه المعارضه لكن ليس هنا، هنا المقصود بالمعارضه ما قلناه وهو تقابل الحجتين المتساويتين في القوه على وجه يوجب كل واحد منهما ضد ما يوجبه الدليل الاخر في محل واحد وفي وقت واحد.",
+        "end_time": 755.29,
+        "formatted_timestamp": "12:09",
+        "highlighted_content": null,
+        "id": 25454573,
+        "start_time": 729.67,
+        "url": "https://faqieh.com/ar/media/865267?t=729.67"
+      },
+      {
+        "content": "معارضة القرآن نعم في حديث سيدنا جبريل كان النبي صلى الله عليه وسلم في رمضان ينزل عليه جبريل فيعارضه القرآن ايش معنى هنا يعارضه القرآن يعني",
+        "end_time": 779.834,
+        "formatted_timestamp": "12:41",
+        "highlighted_content": null,
+        "id": 25454574,
+        "start_time": 761.734,
+        "url": "https://faqieh.com/ar/media/865267?t=761.734"
+      },
+      {
+        "content": "يستمع كل واحد منهما للآخر هي المعارضة وشرطها قبل ذلك فلا بد من فركن المعارضة",
+        "end_time": 799.194,
+        "formatted_timestamp": "13:00",
+        "highlighted_content": null,
+        "id": 25454575,
+        "start_time": 780.102,
+        "url": "https://faqieh.com/ar/media/865267?t=780.102"
+      },
+      {
+        "content": "تقابل الحجتين على السواء لا مزية لأحدهما أصلا في حكمين متضادين إذ لو اتفقا لتأيدا.",
+        "end_time": 814.106,
+        "formatted_timestamp": "13:19",
+        "highlighted_content": null,
+        "id": 25454576,
+        "start_time": 799.302,
+        "url": "https://faqieh.com/ar/media/865267?t=799.302"
+      },
+      {
+        "content": "قال: وشرطها اتحاد المحل والوقت مع تضاد وإن كان ذكره في الركن. عجيب، شلون زبطت هاي؟",
+        "end_time": 827.738,
+        "formatted_timestamp": "13:34",
+        "highlighted_content": null,
+        "id": 25454577,
+        "start_time": 814.534,
+        "url": "https://faqieh.com/ar/media/865267?t=814.534"
+      },
+      {
+        "content": "وشرطها اتحاد المحل لان المحل لو اختلف جاز اجتماع المحلين جاز اجتماع ضدين ما في مشكله اذا اختلف المحلان مثل النكاح مثلا النكاح مجرد الع",
+        "end_time": 850.16,
+        "formatted_timestamp": "13:50",
+        "highlighted_content": null,
+        "id": 25454578,
+        "start_time": 830.406,
+        "url": "https://faqieh.com/ar/media/865267?t=830.406"
+      },
+      {
+        "content": "عقد على البنات يحرم الأمهات فالنكاح يوجب الحل في الزوجة ويحرم أمهات فهذا",
+        "end_time": 866.714,
+        "formatted_timestamp": "14:10",
+        "highlighted_content": null,
+        "id": 25454579,
+        "start_time": 850.16,
+        "url": "https://faqieh.com/ar/media/865267?t=850.16"
+      },
+      {
+        "content": "يعني اختلاف المحل والوقت يجوز اجتماعهما في محل واحد لكن في وقتين مختلفين",
+        "end_time": 881.946,
+        "formatted_timestamp": "14:27",
+        "highlighted_content": null,
+        "id": 25454580,
+        "start_time": 867.654,
+        "url": "https://faqieh.com/ar/media/865267?t=867.654"
+      },
+      {
+        "content": "لا منقول وطء المرأة حال الحيض هذا أسهل الجمع بين المرأة وعمتها والمرأة وخالتها يعني يجوز لكن ليس في أوقات ليس في أوقات إذا ترك الأولى جاز له الثانية",
+        "end_time": 910.874,
+        "formatted_timestamp": "14:48",
+        "highlighted_content": null,
+        "id": 25454581,
+        "start_time": 888.55,
+        "url": "https://faqieh.com/ar/media/865267?t=888.55"
+      },
+      {
+        "content": "اما نحن ما نقوله لا الحكمين موجودين لكن في وقتين مختلفين الحكم واحد لكن في وقتين مختلفين فمثلا حرمه الخمر بعد حلها كانت الخمره حلالا ثم صارت حراما",
+        "end_time": 929.632,
+        "formatted_timestamp": "15:11",
+        "highlighted_content": null,
+        "id": 25454582,
+        "start_time": 911.462,
+        "url": "https://faqieh.com/ar/media/865267?t=911.462"
+      },
+      {
+        "content": "طيب، وإن كان ذكره في الركن، يعني وإن كان ذكر التضاد في الركن بقوله في حكمين متضادين، مقال قبل قليل في حكمين متضادين. إشلون كيف يكون ذلك؟ يعني هل يمكن أن يجتمع الركن؟",
+        "end_time": 949.424,
+        "formatted_timestamp": "15:29",
+        "highlighted_content": null,
+        "id": 25454583,
+        "start_time": 929.632,
+        "url": "https://faqieh.com/ar/media/865267?t=929.632"
+      },
+      {
+        "content": "والشرط؟ لا باختلاف الاعتبار قال باعتبار ظرفيته للتقابل هذا جواب سؤال مقدر حاصله تضاد الحكم",
+        "end_time": 968.602,
+        "formatted_timestamp": "15:49",
+        "highlighted_content": null,
+        "id": 25454584,
+        "start_time": 949.424,
+        "url": "https://faqieh.com/ar/media/865267?t=949.424"
+      },
+      {
+        "content": "يعني يصير فيه أولا داخلا في الركن ثم يجعله من الشرط، ويوجد تنافي بين الشرط والركن من جزئية؛ ذلك أن الركن هو جزء الماهية.",
+        "end_time": 992.256,
+        "formatted_timestamp": "16:12",
+        "highlighted_content": null,
+        "id": 25454585,
+        "start_time": 972.134,
+        "url": "https://faqieh.com/ar/media/865267?t=972.134"
+      },
+      {
+        "content": "ايش تعريف الركن؟ هو جزء الماهيه يعني هو الجزء الاساسي والداخلي الذي تتكون منه حقيقه الشيء ولا يتحقق الشيء بدون ركنه بحيث يلزم من وجوده الوجود ومن عدمه",
+        "end_time": 1011.984,
+        "formatted_timestamp": "16:32",
+        "highlighted_content": null,
+        "id": 25454586,
+        "start_time": 992.256,
+        "url": "https://faqieh.com/ar/media/865267?t=992.256"
+      },
+      {
+        "content": "العدم مثل ذلك مثال ذلك اركان الصلاه قيام قراءه ركوع سجود قعود الاخير بمقدار التشهد فاذا فقد ركن من هذه الاركان ما في صلاه لكن هذه القيام والقراءه والركوع والسجود والقعود الاخير بمقدار التشهد هذه داخله في ماهيه الصلاه",
+        "end_time": 1032.848,
+        "formatted_timestamp": "16:51",
+        "highlighted_content": null,
+        "id": 25454587,
+        "start_time": 1011.984,
+        "url": "https://faqieh.com/ar/media/865267?t=1011.984"
+      },
+      {
+        "content": "وليست خارجة عنها أما الشرط فيكون خارجا عن حقيقة العمل",
+        "end_time": 1040.256,
+        "formatted_timestamp": "17:12",
+        "highlighted_content": null,
+        "id": 25454588,
+        "start_time": 1032.848,
+        "url": "https://faqieh.com/ar/media/865267?t=1032.848"
+      },
+      {
+        "content": "وتتوقف صحه العمل عليه قبله والشرط ما يلزم من عدمه العدم ولا يلزم من وجوده وجود ولا عدم لذاته مثال ذلك الطهاره مثلا طهاره المكان طهاره اللباس",
+        "end_time": 1059.888,
+        "formatted_timestamp": "17:20",
+        "highlighted_content": null,
+        "id": 25454589,
+        "start_time": 1040.256,
+        "url": "https://faqieh.com/ar/media/865267?t=1040.256"
+      },
+      {
+        "content": "الوضوء هما شرطان لصحة الصلاة ولكنهما ليسا جزءا من أفعال الصلاة نفسها هنا الشيخ ماذا فعل قال هنا قد جعل تضاد الحكم أولا",
+        "end_time": 1076.25,
+        "formatted_timestamp": "17:39",
+        "highlighted_content": null,
+        "id": 25454590,
+        "start_time": 1059.888,
+        "url": "https://faqieh.com/ar/media/865267?t=1059.888"
+      },
+      {
+        "content": "جعله داخلا في الركن ثم جعله من الشرط ويوجد تنافي بين الركن والشرط من حيث كون الركن جزء الماهيه وكون الشرط امر خارج ايش الجواب قال التضاد بين الحكمين هو من شروط",
+        "end_time": 1100.368,
+        "formatted_timestamp": "18:00",
+        "highlighted_content": null,
+        "id": 25454591,
+        "start_time": 1080.614,
+        "url": "https://faqieh.com/ar/media/865267?t=1080.614"
+      },
+      {
+        "content": "التعارض في الحقيقة هكذا يقول التضاد بين الحكمين هو من شروط التعارض في الحقيقة اي فعلا لانه اذا يعني اردنا ان ننظر الى المسالة باعتبار منطقي التضاد هو امر خارج عن ال",
+        "end_time": 1119.936,
+        "formatted_timestamp": "18:20",
+        "highlighted_content": null,
+        "id": 25454592,
+        "start_time": 1100.368,
+        "url": "https://faqieh.com/ar/media/865267?t=1100.368"
+      },
+      {
+        "content": "ماهية الحكمين أمر خارج عنه فهو شرط لكن ذكره الإمام النسفي في الركن باعتبار ظرفيته",
+        "end_time": 1132.512,
+        "formatted_timestamp": "18:39",
+        "highlighted_content": null,
+        "id": 25454593,
+        "start_time": 1119.936,
+        "url": "https://faqieh.com/ar/media/865267?t=1119.936"
+      },
+      {
+        "content": "باعتبار كونه ظرفا للتقابل يعني ايش معنى التقابل على معنى ان التقابل يكون بين في حكمين فصار التضاد نوعا من المحل لانه وصف للمحل هكذا",
+        "end_time": 1150.362,
+        "formatted_timestamp": "18:52",
+        "highlighted_content": null,
+        "id": 25454594,
+        "start_time": 1132.512,
+        "url": "https://faqieh.com/ar/media/865267?t=1132.512"
+      },
+      {
+        "content": "طيب نعم قال باعتبار ظرفيته للتقابل يعني ان التقابل يكون في حكمين فصار ذلك نوعا من المحل لان الحكم محل التقابل والمحال شروط طيب اذا",
+        "end_time": 1176.826,
+        "formatted_timestamp": "19:11",
+        "highlighted_content": null,
+        "id": 25454595,
+        "start_time": 1151.846,
+        "url": "https://faqieh.com/ar/media/865267?t=1151.846"
+      },
+      {
+        "content": "انتهى إلى هون انتهى الكلام وشرطها اتحاد المحل نعيد من المتن وشرطها اتحاد المحل والوقت مع تضاد الحكم نفيا وإثباتا وحكمها",
+        "end_time": 1195.45,
+        "formatted_timestamp": "19:37",
+        "highlighted_content": null,
+        "id": 25454596,
+        "start_time": 1177.03,
+        "url": "https://faqieh.com/ar/media/865267?t=1177.03"
+      },
+      {
+        "content": "بين الآيتين المصير إلى السنة إن وجدت فإن لم توجد يعني هنا لما أشار قال فإن إن وجدت يعني فإن لم توجد فيصار إلى أقوال الصحابة أو القياس. وبين السنتين المصير إلى أقوال الصحابة أو القياس. طيب هنا أول التخيير",
+        "end_time": 1222.256,
+        "formatted_timestamp": "19:57",
+        "highlighted_content": null,
+        "id": 25454597,
+        "start_time": 1197.062,
+        "url": "https://faqieh.com/ar/media/865267?t=1197.062"
+      },
+      {
+        "content": "سيأتي معنا أنها ليست للتخيير هنا وإنما هي للتوزيع قال: وبين السنتين المصير إلى أقوال الصحابة",
+        "end_time": 1238.458,
+        "formatted_timestamp": "20:22",
+        "highlighted_content": null,
+        "id": 25454598,
+        "start_time": 1222.256,
+        "url": "https://faqieh.com/ar/media/865267?t=1222.256"
+      },
+      {
+        "content": "أو القياس لأنهما تساقطا قولا الصحابة يعني أو القياسين عمليا القياسين لا يتساقطان فيصار إلى ما بعدهما من الحجة وهي على هذا الترتيب",
+        "end_time": 1258.842,
+        "formatted_timestamp": "20:38",
+        "highlighted_content": null,
+        "id": 25454599,
+        "start_time": 1238.822,
+        "url": "https://faqieh.com/ar/media/865267?t=1238.822"
+      },
+      {
+        "content": "يعني وهي على هذا الترتيب يعني يصار اولا الى اقوال الصحابه ان وجدت ثم الى القياس ان لم توجد او وجدت وتعارض قولان لهما هون في عندنا جزئيه ينبغي ان ننتبه اليها اقوال الصحابه معلوم انه مذهب الامام ابي حنيفه رحمه الله تعالى انه ياخذ",
+        "end_time": 1279.92,
+        "formatted_timestamp": "21:00",
+        "highlighted_content": null,
+        "id": 25454600,
+        "start_time": 1260.166,
+        "url": "https://faqieh.com/ar/media/865267?t=1260.166"
+      },
+      {
+        "content": "بكتاب الله فإن لم يجد في كتاب الله فبسنة رسول الله صلى الله عليه وسلم فإن لم يجد بسنة رسول الله صلى الله عليه وسلم فيأخذ بأقوال الصحابة طيب هل الأخذ وجوب الأخذ بأقوال الصحابة",
+        "end_time": 1297.968,
+        "formatted_timestamp": "21:19",
+        "highlighted_content": null,
+        "id": 25454601,
+        "start_time": 1279.92,
+        "url": "https://faqieh.com/ar/media/865267?t=1279.92"
+      },
+      {
+        "content": "على هذا الترتيب فان لم يوجد في اقوال الصحابه فياخذ بالقياس هل الوجوب الاخذ باقوال الصحابه هذا مطلق طيب ليس مطلقا جميل",
+        "end_time": 1315.002,
+        "formatted_timestamp": "21:37",
+        "highlighted_content": null,
+        "id": 25454602,
+        "start_time": 1297.968,
+        "url": "https://faqieh.com/ar/media/865267?t=1297.968"
+      },
+      {
+        "content": "أيش هو التفصيل في ذلك؟ في أقوال الصحابة فيما لا يحتمل التوحيد",
+        "end_time": 1326.426,
+        "formatted_timestamp": "21:56",
+        "highlighted_content": null,
+        "id": 25454603,
+        "start_time": 1316.07,
+        "url": "https://faqieh.com/ar/media/865267?t=1316.07"
+      },
+      {
+        "content": "يكون بالقياس فيما لا يدرك بالقياس هل هذا الكلام متفق عليه عند الحنفية لا بل إن الإمام",
+        "end_time": 1341.498,
+        "formatted_timestamp": "22:07",
+        "highlighted_content": null,
+        "id": 25454604,
+        "start_time": 1327.462,
+        "url": "https://faqieh.com/ar/media/865267?t=1327.462"
+      },
+      {
+        "content": "النسفي في شرحه في كشف الاسرار على المنار رجح الاخذ باقوال الصحابه مطلقا. نعم وهي المساله خلاف بين الامام البردعي والامام الكرخي.",
+        "end_time": 1361.338,
+        "formatted_timestamp": "22:21",
+        "highlighted_content": null,
+        "id": 25454605,
+        "start_time": 1341.958,
+        "url": "https://faqieh.com/ar/media/865267?t=1341.958"
+      },
+      {
+        "content": "الإمام البردعي أوجب الأخذ بأقوال الصحابة مطلقا. الإمام الكرخي قال قول الصحابي إذا كان يدرك في القياس فهو بمنزلة قياس آخر. فيمكن مخالفته ما في مشكلة. لكن ال ال ال إمام",
+        "end_time": 1381.424,
+        "formatted_timestamp": "22:41",
+        "highlighted_content": null,
+        "id": 25454606,
+        "start_time": 1361.67,
+        "url": "https://faqieh.com/ar/media/865267?t=1361.67"
+      },
+      {
+        "content": "النسفي في كشف الاسرار رجح الاخذ بقول الصحابي مطلقا وهو الاقرب الى مذهب الامام لانه نص الامام اذا تعا اذا لم يجد في السنه ياخذ باقوال الصحابه يتخيل",
+        "end_time": 1400.944,
+        "formatted_timestamp": "23:01",
+        "highlighted_content": null,
+        "id": 25454607,
+        "start_time": 1381.424,
+        "url": "https://faqieh.com/ar/media/865267?t=1381.424"
+      },
+      {
+        "content": "من بين اقوال الصحابي ولا يخرج عنها فهذا هو سناتي ان شاء الله تعالى سنتكلم على ذلك طيب",
+        "end_time": 1413.914,
+        "formatted_timestamp": "23:20",
+        "highlighted_content": null,
+        "id": 25454608,
+        "start_time": 1400.944,
+        "url": "https://faqieh.com/ar/media/865267?t=1400.944"
+      },
+      {
+        "content": "وهي على هذا الترتيب فاول التوزيع لا للتخيير هذه مساله جدا مهمه",
+        "end_time": 1432.09,
+        "formatted_timestamp": "23:34",
+        "highlighted_content": null,
+        "id": 25454609,
+        "start_time": 1414.598,
+        "url": "https://faqieh.com/ar/media/865267?t=1414.598"
+      },
+      {
+        "content": "\"يعني من يجهل مذهب الحنفية يتهمهم بأنهم مدرسة الأخذ بالرأي\".",
+        "end_time": 1440.57,
+        "formatted_timestamp": "23:52",
+        "highlighted_content": null,
+        "id": 25454610,
+        "start_time": 1432.326,
+        "url": "https://faqieh.com/ar/media/865267?t=1432.326"
+      },
+      {
+        "content": "بينما الحنفية والإمام بالذات الإمام أبو حنيفة رحمه الله تعالى أشد تمسكا بالسنة من غيره.",
+        "end_time": 1456.704,
+        "formatted_timestamp": "24:01",
+        "highlighted_content": null,
+        "id": 25454611,
+        "start_time": 1441.446,
+        "url": "https://faqieh.com/ar/media/865267?t=1441.446"
+      },
+      {
+        "content": "ويدل على ذلك ما ذكرته مساله الاخذ بقول الصحابي ويدل على ذلك ايضا مساله انه الامام ابو حنيفه ياخذ بالحديث المرسل يقدم الحديث المرسل على القياس",
+        "end_time": 1476.634,
+        "formatted_timestamp": "24:16",
+        "highlighted_content": null,
+        "id": 25454612,
+        "start_time": 1456.704,
+        "url": "https://faqieh.com/ar/media/865267?t=1456.704"
+      },
+      {
+        "content": "وإن كان مرسلا فهذا يدل على شدة تمسكه بالسنة",
+        "end_time": 1486.33,
+        "formatted_timestamp": "24:37",
+        "highlighted_content": null,
+        "id": 25454613,
+        "start_time": 1477.35,
+        "url": "https://faqieh.com/ar/media/865267?t=1477.35"
+      },
+      {
+        "content": "اما مساله قياس الاصول لا هذه اختلف الامر قياس الاصول ايش هو؟ ايش معناه؟ قياس الاصول الاصول العامه التي عليها مبنى الشرع ما بصير انه يخالف الاصول العامه والله تعالى اعلم الا ب",
+        "end_time": 1506.704,
+        "formatted_timestamp": "24:46",
+        "highlighted_content": null,
+        "id": 25454614,
+        "start_time": 1486.95,
+        "url": "https://faqieh.com/ar/media/865267?t=1486.95"
+      },
+      {
+        "content": "شيء مثله، طيب قال: وعند العجز فأولى التوزيع لا للتخيير وعند العجز كتعارض القياسين يجب تقرير الأصول أي بقاء كل على ما كان في الأصل.",
+        "end_time": 1528.314,
+        "formatted_timestamp": "25:06",
+        "highlighted_content": null,
+        "id": 25454615,
+        "start_time": 1506.704,
+        "url": "https://faqieh.com/ar/media/865267?t=1506.704"
+      },
+      {
+        "content": "كما في سؤر الحمار لما تعارضت الدلائل أي السنة في حله وحرمته المستلزمتين طهارته ونجاسته وجب تقرير الأصول.",
+        "end_time": 1546.88,
+        "formatted_timestamp": "25:29",
+        "highlighted_content": null,
+        "id": 25454616,
+        "start_time": 1529.254,
+        "url": "https://faqieh.com/ar/media/865267?t=1529.254"
+      },
+      {
+        "content": "وهو ابقاء حدث المتوضئ وطهاره بدنه هذا هو الاصل هذا تقرير الاصول هكذا عندنا تعارضت الادله في السنه بين حل سؤر الحمار وحل",
+        "end_time": 1566.48,
+        "formatted_timestamp": "25:46",
+        "highlighted_content": null,
+        "id": 25454617,
+        "start_time": 1546.88,
+        "url": "https://faqieh.com/ar/media/865267?t=1546.88"
+      },
+      {
+        "content": "حرمته في النهي عن كيف يعني تعارضت الادله لانه ورد في الحديث عن النبي صلى الله عليه وسلم الاذن باكل",
+        "end_time": 1580.57,
+        "formatted_timestamp": "26:06",
+        "highlighted_content": null,
+        "id": 25454618,
+        "start_time": 1566.48,
+        "url": "https://faqieh.com/ar/media/865267?t=1566.48"
+      },
+      {
+        "content": "الحمر الأهلية، وورد عنه النهي عن أكل الحمر الأهلية، فتعارضت الأدلة في ذلك.",
+        "end_time": 1593.306,
+        "formatted_timestamp": "26:21",
+        "highlighted_content": null,
+        "id": 25454619,
+        "start_time": 1581.414,
+        "url": "https://faqieh.com/ar/media/865267?t=1581.414"
+      },
+      {
+        "content": "طيب إيش دخل اللحم بالسؤر؟ السؤر متولد من اللحم تعارض السنه دلائل السنه في حله وحرمته يستلزم الحل يستلزم الطهاره والحرمه تستلزم النجاسه قال اي السنه في حله وحرمته مستلزمتين طهاره ونجاسه وجب وجب تقرير الاصول",
+        "end_time": 1624.432,
+        "formatted_timestamp": "26:33",
+        "highlighted_content": null,
+        "id": 25454620,
+        "start_time": 1593.83,
+        "url": "https://faqieh.com/ar/media/865267?t=1593.83"
+      },
+      {
+        "content": "ما هي الأصول؟ إذا المتوضئ أحدث فهذا يسمى محدثا هذا الأصل طيب إذا المتوضئ كان طاهرا لم يحدث فـ",
+        "end_time": 1642.362,
+        "formatted_timestamp": "27:04",
+        "highlighted_content": null,
+        "id": 25454621,
+        "start_time": 1624.432,
+        "url": "https://faqieh.com/ar/media/865267?t=1624.432"
+      },
+      {
+        "content": "وجب طهارة البدن فلا يطهر ما كان نجسا ولا ينجس ما كان طاهرا. كيف تقررت الأصول؟ فقيل: إن الماء عرف طاهرا في الأصل فلا يتنجس بالتعارض، بل يكون سؤره طاهرا كعرقه.",
+        "end_time": 1663.354,
+        "formatted_timestamp": "27:22",
+        "highlighted_content": null,
+        "id": 25454622,
+        "start_time": 1642.534,
+        "url": "https://faqieh.com/ar/media/865267?t=1642.534"
+      },
+      {
+        "content": "يكون سؤر الحمار طاهرا كعرقه قياسا على العرق. انه معلوم انه الانسان اذا ركب الحمار واصابه شيء من عرق الحمار لا يجب عليه الطهاره من ذلك. طيب فقيل ان الماء عرفا عرف",
+        "end_time": 1684.24,
+        "formatted_timestamp": "27:44",
+        "highlighted_content": null,
+        "id": 25454623,
+        "start_time": 1664.486,
+        "url": "https://faqieh.com/ar/media/865267?t=1664.486"
+      },
+      {
+        "content": "فطاهرا في الاصل فلا يتنجس بالتعارض بل يكون سؤله طاهرا كعرقه ولم يزل به الحدث للتعارض بل يبقى كما كان ووجب ضم التيمم اليه لتحصل الطهاره قطعا.",
+        "end_time": 1704.09,
+        "formatted_timestamp": "28:04",
+        "highlighted_content": null,
+        "id": 25454624,
+        "start_time": 1684.24,
+        "url": "https://faqieh.com/ar/media/865267?t=1684.24"
+      },
+      {
+        "content": "وسمي سؤر الحمار مشكلا لهذا التعارض لا أن يعني به الجهل لحكمه لأنه معلوم الحكم هو استعمال هذا السؤر مع التيمم",
+        "end_time": 1721.754,
+        "formatted_timestamp": "28:24",
+        "highlighted_content": null,
+        "id": 25454625,
+        "start_time": 1704.166,
+        "url": "https://faqieh.com/ar/media/865267?t=1704.166"
+      },
+      {
+        "content": "وعدم نجاسة السؤر، والله تعالى أعلم. طيب، هذا مثال يعني التعارض السنة.",
+        "end_time": 1736.314,
+        "formatted_timestamp": "28:41",
+        "highlighted_content": null,
+        "id": 25454626,
+        "start_time": 1721.99,
+        "url": "https://faqieh.com/ar/media/865267?t=1721.99"
+      },
+      {
+        "content": "لو أتي بمثال أبسط لعله كان أولى، لكن يعني ننتبه إلى مسألة أنه كلما ارتقى العلم زادت الأمثلة تعقيدا",
+        "end_time": 1754.778,
+        "formatted_timestamp": "28:57",
+        "highlighted_content": null,
+        "id": 25454627,
+        "start_time": 1737.766,
+        "url": "https://faqieh.com/ar/media/865267?t=1737.766"
+      },
+      {
+        "content": "هذه مسألة مهمة لأنه طالب العلم المبتدئ ليس مثل طالب العلم المتقدم، فإذا قرأنا مثلا في متون بسيطة",
+        "end_time": 1770.928,
+        "formatted_timestamp": "29:16",
+        "highlighted_content": null,
+        "id": 25454628,
+        "start_time": 1756.006,
+        "url": "https://faqieh.com/ar/media/865267?t=1756.006"
+      },
+      {
+        "content": "يجب ان ناتي بامثله بسيطه كلما ارتقت المتون والشروح كلما ارتقينا بالامثله قال واذا وقع التعارض بين القياسين لم يسقطا بالتعارض طبعا يعني لانه ما في عندنا اصلا",
+        "end_time": 1788.89,
+        "formatted_timestamp": "29:30",
+        "highlighted_content": null,
+        "id": 25454629,
+        "start_time": 1770.928,
+        "url": "https://faqieh.com/ar/media/865267?t=1770.928"
+      },
+      {
+        "content": "تعارض حقيقي وانما هو تعارض صوري اذ ليس بعد القياس دليل يرجع اليه ليجب العمل بالحال اي باستصحابه لانه ليس بدليل استصحاب الحال عندنا ليس بدليل",
+        "end_time": 1809.178,
+        "formatted_timestamp": "29:49",
+        "highlighted_content": null,
+        "id": 25454630,
+        "start_time": 1789.19,
+        "url": "https://faqieh.com/ar/media/865267?t=1789.19"
+      },
+      {
+        "content": "وإنما يصلح لبقاء ما كان على ما كان، بل يعمل المجتهد بأيهما بأي القياسين شاء يعني،",
+        "end_time": 1826.16,
+        "formatted_timestamp": "30:11",
+        "highlighted_content": null,
+        "id": 25454631,
+        "start_time": 1811.974,
+        "url": "https://faqieh.com/ar/media/865267?t=1811.974"
+      },
+      {
+        "content": "بشهادة قلبه لأن أحدهما حجة يقينا عند الله تعالى فيتحري. طيب كيف يتحري؟ ينظر",
+        "end_time": 1838.49,
+        "formatted_timestamp": "30:26",
+        "highlighted_content": null,
+        "id": 25454632,
+        "start_time": 1826.16,
+        "url": "https://faqieh.com/ar/media/865267?t=1826.16"
+      },
+      {
+        "content": "شهادة القلب، طبعا شهادة القلب هذه ايش حكمها؟ الآن أنا والله أرتاح لقول الإمام الفلاني في المسألة الفلانية بكذا، وأرتاح لقول الإمام الفلاني في المسألة الفلانية كذا. من أنا؟ حتى أرتاح أو لا أرتاح؟",
+        "end_time": 1858.608,
+        "formatted_timestamp": "30:38",
+        "highlighted_content": null,
+        "id": 25454633,
+        "start_time": 1838.854,
+        "url": "https://faqieh.com/ar/media/865267?t=1838.854"
+      },
+      {
+        "content": "لا عبرة للعوام وانما يعمل المجتهد بايهما شاء بشهاده قلبه المجتهد وليس غيره لان احدهما حجه يقينا عند الله تعالى فيتحرى لماذا قال لان لقلبه نورا يدرك به الباطن لحديث",
+        "end_time": 1881.808,
+        "formatted_timestamp": "30:58",
+        "highlighted_content": null,
+        "id": 25454634,
+        "start_time": 1858.608,
+        "url": "https://faqieh.com/ar/media/865267?t=1858.608"
+      },
+      {
+        "content": "اتقوا فراسة المؤمن فانه ينظر بنور الله ثم انتقل الى كيفيه التخلص عن المعارضه",
+        "end_time": 1896.218,
+        "formatted_timestamp": "31:21",
+        "highlighted_content": null,
+        "id": 25454635,
+        "start_time": 1881.808,
+        "url": "https://faqieh.com/ar/media/865267?t=1881.808"
+      },
+      {
+        "content": "قال: والتخلص عن المعارضة على أربعة أوجه بالاستقراء، إما أن يكون من قبيل الحجة بألا يعتدلا،",
+        "end_time": 1910.138,
+        "formatted_timestamp": "31:36",
+        "highlighted_content": null,
+        "id": 25454636,
+        "start_time": 1896.678,
+        "url": "https://faqieh.com/ar/media/865267?t=1896.678"
+      },
+      {
+        "content": "أي لا يستويا كالكتاب أو الخبر المشهور يعارض خبر الواحد.",
+        "end_time": 1920.378,
+        "formatted_timestamp": "31:53",
+        "highlighted_content": null,
+        "id": 25454637,
+        "start_time": 1913.606,
+        "url": "https://faqieh.com/ar/media/865267?t=1913.606"
+      },
+      {
+        "content": "وكالمحكم يعارضه المجمل وهذا راجع الى انتفاء الركن فاذا انتفى الركن طبعا في عندنا شيء اسمه تعارض او من قبيل الحكم بان يكون احدهما حكم الدنيا والاخره والاخر حكم العقبى",
+        "end_time": 1940.288,
+        "formatted_timestamp": "32:00",
+        "highlighted_content": null,
+        "id": 25454638,
+        "start_time": 1920.422,
+        "url": "https://faqieh.com/ar/media/865267?t=1920.422"
+      },
+      {
+        "content": "فلم يتحد الحكم، وهذا راجع إلى انتفاء الشرط في الحقيقة؛ لأن الاختلاف في الحكم يوجب الاختلاف في المحل.",
+        "end_time": 1952.576,
+        "formatted_timestamp": "32:20",
+        "highlighted_content": null,
+        "id": 25454639,
+        "start_time": 1940.288,
+        "url": "https://faqieh.com/ar/media/865267?t=1940.288"
+      },
+      {
+        "content": "ايش قال؟ كآيتي اليمين في سوره البقره لا يؤاخذكم الله بالله في ايمانكم ولكن يؤاخذكم بما كسبت قلوبكم. في ايه اخرى في المائده قال وفي المائده بما عقدتم ولكن يؤاخذكم بما عقدتم الايمان.",
+        "end_time": 1972.474,
+        "formatted_timestamp": "32:32",
+        "highlighted_content": null,
+        "id": 25454640,
+        "start_time": 1952.576,
+        "url": "https://faqieh.com/ar/media/865267?t=1952.576"
+      },
+      {
+        "content": "فالأولى توجب يعني الآية الأولى ولكن يؤاخذكم بما كسبت قلوبكم توجب المؤاخذة في الغموس والثانية تنفيها فتعارضا ظاهرا",
+        "end_time": 1991.632,
+        "formatted_timestamp": "32:52",
+        "highlighted_content": null,
+        "id": 25454641,
+        "start_time": 1972.934,
+        "url": "https://faqieh.com/ar/media/865267?t=1972.934"
+      },
+      {
+        "content": "والخلاص هاد سهل لأنه عمليا ما في تعارض باختلاف الحكم، فإن المؤاخذة في البقرة مطلقة فتنصرف إلى الكامل، وهي في الآخرة، وفي المائدة مقيدة بالكفارة وهي في الدنيا.",
+        "end_time": 2014.362,
+        "formatted_timestamp": "33:11",
+        "highlighted_content": null,
+        "id": 25454642,
+        "start_time": 1991.632,
+        "url": "https://faqieh.com/ar/media/865267?t=1991.632"
+      },
+      {
+        "content": "فبتصير هذه الايه بما عقدتم الايمان يمين المنعقده وليس اليمين الغموس، يمين الغموس ما له حل والعياذ بالله تعالى. وهنا ينبغي ان ننتبه الى خطوره الحلف بالله سبحانه وتعالى وخاصه في الشهادات.",
+        "end_time": 2034.49,
+        "formatted_timestamp": "33:34",
+        "highlighted_content": null,
+        "id": 25454643,
+        "start_time": 2014.502,
+        "url": "https://faqieh.com/ar/media/865267?t=2014.502"
+      },
+      {
+        "content": "يعني هاي المسألة والعياذ بالله تعالى مسألة من الكبائر عظيمة جدا لا ينبغي حتى رأينا كثير من سلفنا الصالح كان لا يحلف",
+        "end_time": 2052.634,
+        "formatted_timestamp": "33:55",
+        "highlighted_content": null,
+        "id": 25454644,
+        "start_time": 2035.718,
+        "url": "https://faqieh.com/ar/media/865267?t=2035.718"
+      },
+      {
+        "content": "يجتنب الحلف حتى في الشهادة يقول: بشهد على نفسي ولا أحلف",
+        "end_time": 2060.858,
+        "formatted_timestamp": "34:12",
+        "highlighted_content": null,
+        "id": 25454645,
+        "start_time": 2052.998,
+        "url": "https://faqieh.com/ar/media/865267?t=2052.998"
+      },
+      {
+        "content": "حتى لو كان الحق معه بعضهم يتنازل عن حقه لألا يحلف لأنه يستعظم الحلف بالله سبحانه وتعالى",
+        "end_time": 2073.658,
+        "formatted_timestamp": "34:21",
+        "highlighted_content": null,
+        "id": 25454646,
+        "start_time": 2061.414,
+        "url": "https://faqieh.com/ar/media/865267?t=2061.414"
+      },
+      {
+        "content": "طيب قال او من قبيل الحال بان يحمل احدهما علي حاله والاخر علي حاله وهذا راجح راجع الي اختلاف الشرط والمراد من الحال المحل كما عبر به في التوضيح",
+        "end_time": 2090.544,
+        "formatted_timestamp": "34:36",
+        "highlighted_content": null,
+        "id": 25454647,
+        "start_time": 2076.006,
+        "url": "https://faqieh.com/ar/media/865267?t=2076.006"
+      },
+      {
+        "content": "قال بأن يحمل على تغاير محلي كما في قوله تعالى: حتى يطهرن بالتخفيف والتشديد يعني حتى يطهرن",
+        "end_time": 2103.226,
+        "formatted_timestamp": "34:50",
+        "highlighted_content": null,
+        "id": 25454648,
+        "start_time": 2090.544,
+        "url": "https://faqieh.com/ar/media/865267?t=2090.544"
+      },
+      {
+        "content": "وحتى يطهرنا، يطهرنا هي قراءتنا، يوجد قراءة حتى يطهرنا. طيب كيف نجمع بين القراءتين؟ الإمام أبو حنيفة جمع بين القراءتين. قال فالتخفيف يقتضي حل القربان بالانقطاع والتشديد يقتضي عدم",
+        "end_time": 2123.024,
+        "formatted_timestamp": "35:03",
+        "highlighted_content": null,
+        "id": 25454649,
+        "start_time": 2103.27,
+        "url": "https://faqieh.com/ar/media/865267?t=2103.27"
+      },
+      {
+        "content": "قبل حال قبل الاغتسال فتعارضا فحمل المخفف على الانقطاع للأكثر والمشدد على ما دونه ايش الأكثر عشرة أيام يعني",
+        "end_time": 2140.954,
+        "formatted_timestamp": "35:23",
+        "highlighted_content": null,
+        "id": 25454650,
+        "start_time": 2123.024,
+        "url": "https://faqieh.com/ar/media/865267?t=2123.024"
+      },
+      {
+        "content": "فحمل المخفف على الانقطاع للأكثر، فإذا مر على الحائط عشرة أيام ومر عليها وقت صلاة بعد ذلك جاز قربانها.",
+        "end_time": 2156.864,
+        "formatted_timestamp": "35:43",
+        "highlighted_content": null,
+        "id": 25454651,
+        "start_time": 2143.014,
+        "url": "https://faqieh.com/ar/media/865267?t=2143.014"
+      },
+      {
+        "content": "ولو لم تغتسل، والمشدد على ما دونه لاحتمال عوده، فلابد من الاغتسال، فيؤكد بالاغتسال، وهذا من قبيل تعارض القراءتين لقراءة آية واحدة،",
+        "end_time": 2174.656,
+        "formatted_timestamp": "35:56",
+        "highlighted_content": null,
+        "id": 25454652,
+        "start_time": 2156.864,
+        "url": "https://faqieh.com/ar/media/865267?t=2156.864"
+      },
+      {
+        "content": "ومنه قراءتا الجر والنصب في وأرجلكم فامسحوا بوجوهكم فاغسلوا وجوهكم وأيديكم إلى المرافق وامسحوا برؤوسكم وأرجلكم في قراءة وأرجلكم فعندنا",
+        "end_time": 2194.256,
+        "formatted_timestamp": "36:14",
+        "highlighted_content": null,
+        "id": 25454653,
+        "start_time": 2174.656,
+        "url": "https://faqieh.com/ar/media/865267?t=2174.656"
+      },
+      {
+        "content": "قراءة الجر والنصب طيب قراءة وأرجلكم فامسحوا وامسحوا برؤوسكم وارجلكم ظاهر الايه تقتضي مسحر الارجل طيب وارجلكم قراءه وارجلكم تقتضي العطف على ما سبق فتقتضي الغسل في",
+        "end_time": 2221.184,
+        "formatted_timestamp": "36:34",
+        "highlighted_content": null,
+        "id": 25454654,
+        "start_time": 2194.256,
+        "url": "https://faqieh.com/ar/media/865267?t=2194.256"
+      },
+      {
+        "content": "برؤوسكم وأرجلكم اي نعم ال ال ال نعم فاغسلوا وجوهكم وايديكم الى المرافق وامسحوا برؤوسكم وارجلكم قراءه الفتح تقتضي الغسل وقراءه الجر تقتضي المسح طيب الحل لهذا الامر",
+        "end_time": 2243.744,
+        "formatted_timestamp": "37:01",
+        "highlighted_content": null,
+        "id": 25454655,
+        "start_time": 2221.184,
+        "url": "https://faqieh.com/ar/media/865267?t=2221.184"
+      },
+      {
+        "content": "قال فيتخلص بانه تجوز بالمسح عن الغسل والعطف فيه ما علا برؤوسكم لتواتر الغسل عنه عليه الصلاه والسلام عن كل من حكى وضوءه ويقربون يقربون من ثلاثين هذا",
+        "end_time": 2263.408,
+        "formatted_timestamp": "37:23",
+        "highlighted_content": null,
+        "id": 25454656,
+        "start_time": 2243.744,
+        "url": "https://faqieh.com/ar/media/865267?t=2243.744"
+      },
+      {
+        "content": "في بعض عند كثير من علماء ال... الذين تكلموا في حد المتواتر قالوا حد الثلاثين من حدود المتواتر قال وتوارثه الصحابه وما قيل في الغسل وما قيل في الغسل مسح",
+        "end_time": 2286.656,
+        "formatted_timestamp": "37:43",
+        "highlighted_content": null,
+        "id": 25454657,
+        "start_time": 2263.408,
+        "url": "https://faqieh.com/ar/media/865267?t=2263.408"
+      },
+      {
+        "content": "إذ لا إسالة بلا إصابة غلط بأدنى تأمل هذا يعني أنه المسح الغسل هو مسح وزيادة يعني هذا فيه كلام فيه تكلف أي نعم",
+        "end_time": 2305.85,
+        "formatted_timestamp": "38:06",
+        "highlighted_content": null,
+        "id": 25454658,
+        "start_time": 2286.656,
+        "url": "https://faqieh.com/ar/media/865267?t=2286.656"
+      },
+      {
+        "content": "قَالَ وَلَوْ جُعِلَ فِيهِمَا عَلَى الْوُجُوهِ وَالْجَرُّ لِلْجِوَارِ عرض بانه فيه ما على الرؤوس والنصب على المحل هذه ويترجح انه قياس لا الجوار كذا في التحرير ايش هذا الكلام يعني قالوا دخلت في هي على لغتي دخلت جحر ضب خريب",
+        "end_time": 2332.186,
+        "formatted_timestamp": "38:26",
+        "highlighted_content": null,
+        "id": 25454659,
+        "start_time": 2306.886,
+        "url": "https://faqieh.com/ar/media/865267?t=2306.886"
+      },
+      {
+        "content": "هكذا الجر على الجوار الجر على المجاورة والعطف إنما يكون هنا فاغسلوا وجوهكم وأيديكم إلى المرافق وامسحوا برؤوسكم وأرجلكم يعني وأرجلكم وأرجلكم",
+        "end_time": 2353.882,
+        "formatted_timestamp": "38:54",
+        "highlighted_content": null,
+        "id": 25454660,
+        "start_time": 2334.694,
+        "url": "https://faqieh.com/ar/media/865267?t=2334.694"
+      },
+      {
+        "content": "قال: لا هنا الجر على المجاورة والعطف على الوجوه. جعل فيهما على الوجوه والجر للجوار. عُرض.",
+        "end_time": 2366.202,
+        "formatted_timestamp": "39:14",
+        "highlighted_content": null,
+        "id": 25454661,
+        "start_time": 2354.054,
+        "url": "https://faqieh.com/ar/media/865267?t=2354.054"
+      },
+      {
+        "content": "ايش يعارض هذا الكلام؟ لأنه فيه ما على الرؤوس والنصب على المحل كمان كذلك الأمر يعني هذه حجة مقابل حجة ويترجح أنه قياس للجوار لمسألة",
+        "end_time": 2384.506,
+        "formatted_timestamp": "39:26",
+        "highlighted_content": null,
+        "id": 25454662,
+        "start_time": 2366.246,
+        "url": "https://faqieh.com/ar/media/865267?t=2366.246"
+      },
+      {
+        "content": "الجوار غير معتبرة كذا في التحرير يعني للكمال ابن الهمام قال: أو من قبيل اختلاف الزمان صريحا فيكون الثاني ناسخا للأول",
+        "end_time": 2398.496,
+        "formatted_timestamp": "39:44",
+        "highlighted_content": null,
+        "id": 25454663,
+        "start_time": 2384.806,
+        "url": "https://faqieh.com/ar/media/865267?t=2384.806"
+      },
+      {
+        "content": "وهذا راجع الى انتفاء الشرط ايضا هذه واضحه واضحه وضوح الشمس الثاني عرفنا الزمان فيكون الثاني ناسخا للاول اما اذا لم يعلم الزمان كما يعني ورد في هذه هذا المثال قال كقوله تعالى",
+        "end_time": 2418.224,
+        "formatted_timestamp": "39:58",
+        "highlighted_content": null,
+        "id": 25454664,
+        "start_time": 2398.496,
+        "url": "https://faqieh.com/ar/media/865267?t=2398.496"
+      },
+      {
+        "content": "وَوُلَاتُ الْأَحْمَالِ أَجَلُهُنَّ أَنْ يَضَعْنَ حَمْلَهُنَّ فإنها نزلت بعد التي في سورة البقرة: «والذين يتوفون منكم ويذرون أزواجا» يعني يتربصن بأنفسهن أربعة أشهر وعشر",
+        "end_time": 2438.944,
+        "formatted_timestamp": "40:18",
+        "highlighted_content": null,
+        "id": 25454665,
+        "start_time": 2418.224,
+        "url": "https://faqieh.com/ar/media/865267?t=2418.224"
+      },
+      {
+        "content": "لقول ابن مسعود من شاء باهلته ان سورة النساء القصرى وولاة الاحمال شلون هي سورة النساء وولاة الاحمال يعني طلاق كيف قالوا النساء ما في مشكلة",
+        "end_time": 2455.898,
+        "formatted_timestamp": "40:38",
+        "highlighted_content": null,
+        "id": 25454666,
+        "start_time": 2438.944,
+        "url": "https://faqieh.com/ar/media/865267?t=2438.944"
+      },
+      {
+        "content": "يعني هناك أسماء متعددة للسور كانوا يقولون السورة التي ذكر فيها الفيل، السورة التي ذكرت فيها البقرة، السورة التي ذكر فيها الطلاق، السورة التي ذكرت فيها النساء. فسورة البقرة ذكر فيها آيات الطلاق.",
+        "end_time": 2479.706,
+        "formatted_timestamp": "40:55",
+        "highlighted_content": null,
+        "id": 25454667,
+        "start_time": 2455.974,
+        "url": "https://faqieh.com/ar/media/865267?t=2455.974"
+      },
+      {
+        "content": "وسورة الطلاق ذكر فيها النساء فهنا ابن مسعود قال من شاء باهلت أن سورة النساء القصرى وولاة الأحمال يعني قوله وولاة الأحمال نزلت بعد الذي في سورة البقرة",
+        "end_time": 2497.722,
+        "formatted_timestamp": "41:19",
+        "highlighted_content": null,
+        "id": 25454668,
+        "start_time": 2479.91,
+        "url": "https://faqieh.com/ar/media/865267?t=2479.91"
+      },
+      {
+        "content": "فسقط التعارض في الحامل المتوفى عنها زوجها فتعتد بالوضع اذ التاخير دليل النسخ. طبعا نحن اذكر اننا ذكرنا هذا المثال وفصلناه تفصيلا طويلا يعني قول الله سبحانه وتعالى: ولاة الاحمال",
+        "end_time": 2517.584,
+        "formatted_timestamp": "41:37",
+        "highlighted_content": null,
+        "id": 25454669,
+        "start_time": 2497.83,
+        "url": "https://faqieh.com/ar/media/865267?t=2497.83"
+      },
+      {
+        "content": "أجلهن أن يضعن حملهن هذا عام وخاص عام من جهه خاص من جهه أخرى عام في المتوفى عنها زوجها وفي",
+        "end_time": 2535.034,
+        "formatted_timestamp": "41:57",
+        "highlighted_content": null,
+        "id": 25454670,
+        "start_time": 2517.584,
+        "url": "https://faqieh.com/ar/media/865267?t=2517.584"
+      },
+      {
+        "content": "الحامل المتوفى عنها زوجها وفي المطلقه. الحامل المتوفى سواء كان متوفى عنها زوجها او كانت مطلقه هذا عام وهو خاص في الحامل.",
+        "end_time": 2554.81,
+        "formatted_timestamp": "42:15",
+        "highlighted_content": null,
+        "id": 25454671,
+        "start_time": 2535.654,
+        "url": "https://faqieh.com/ar/media/865267?t=2535.654"
+      },
+      {
+        "content": "طيب وقوله سبحانه وتعالى والَّذِينَ يَتَوَفَّوْنَ مِنْكُمْ وَيَذَرُونَ أَزْوَاجًا هو عام سواء كانت حاملا أو حائلا",
+        "end_time": 2565.488,
+        "formatted_timestamp": "42:35",
+        "highlighted_content": null,
+        "id": 25454672,
+        "start_time": 2555.11,
+        "url": "https://faqieh.com/ar/media/865267?t=2555.11"
+      },
+      {
+        "content": "لكنه خاص في المتوفى عنها زوجها فتخرج المطلقه. مطلقه لها حكم اخر. لانه قال الله سبحانه وتعالى يتربصن بانفسهن اربعه اشهر وعشره بينما عده الطلاق ثلاثه قروء والمطلقات يتربصن بانفسهن ثلاثه قروء. اذا",
+        "end_time": 2585.136,
+        "formatted_timestamp": "42:45",
+        "highlighted_content": null,
+        "id": 25454673,
+        "start_time": 2565.488,
+        "url": "https://faqieh.com/ar/media/865267?t=2565.488"
+      },
+      {
+        "content": "اذا هنا صار في عندنا تعارض في جزئيه الحامل المتوفي عنها زوجها هل تعتد",
+        "end_time": 2595.706,
+        "formatted_timestamp": "43:05",
+        "highlighted_content": null,
+        "id": 25454674,
+        "start_time": 2585.136,
+        "url": "https://faqieh.com/ar/media/865267?t=2585.136"
+      },
+      {
+        "content": "بوضع الحمل ولا تعتد بأربعة أشهر وعشرة؟ سيدنا علي رضي الله تعالى عنه جهل التاريخ ما بيعرف التاريخ",
+        "end_time": 2609.978,
+        "formatted_timestamp": "43:16",
+        "highlighted_content": null,
+        "id": 25454675,
+        "start_time": 2596.07,
+        "url": "https://faqieh.com/ar/media/865267?t=2596.07"
+      },
+      {
+        "content": "فقال: تعتد بأبعد الأجلين، لكن ابن مسعود عرف التاريخ، ومن علم حجة على من لم يعلم،",
+        "end_time": 2627.648,
+        "formatted_timestamp": "43:31",
+        "highlighted_content": null,
+        "id": 25454676,
+        "start_time": 2611.974,
+        "url": "https://faqieh.com/ar/media/865267?t=2611.974"
+      },
+      {
+        "content": "فقال ابن مسعود: من شاء باهلته، طيب لماذا يقول من شاء باهلته؟",
+        "end_time": 2634.714,
+        "formatted_timestamp": "43:47",
+        "highlighted_content": null,
+        "id": 25454677,
+        "start_time": 2627.648,
+        "url": "https://faqieh.com/ar/media/865267?t=2627.648"
+      },
+      {
+        "content": "ايوه هذا هذا دليل انه طبعا ابن مسعود ليس في رتبه الامام علي. على جلالته يعني على جلاله الامام ابن مسعود. لكن علي هو علي الله يرضى عنه، كرم الله وجهه. فكيف للتلميذ",
+        "end_time": 2655.034,
+        "formatted_timestamp": "43:55",
+        "highlighted_content": null,
+        "id": 25454678,
+        "start_time": 2635.046,
+        "url": "https://faqieh.com/ar/media/865267?t=2635.046"
+      },
+      {
+        "content": "أن يؤكد في حضرة الأستاذ فقال: من شاء باهلته، والمباهلة آية المباهلة معلومة",
+        "end_time": 2668.528,
+        "formatted_timestamp": "44:15",
+        "highlighted_content": null,
+        "id": 25454679,
+        "start_time": 2655.046,
+        "url": "https://faqieh.com/ar/media/865267?t=2655.046"
+      },
+      {
+        "content": "وهي أن يجتهد الخصمان في الدعاء أن يجعل الله لعنته على الكاذب هذه المباهلة",
+        "end_time": 2679.29,
+        "formatted_timestamp": "44:28",
+        "highlighted_content": null,
+        "id": 25454680,
+        "start_time": 2668.528,
+        "url": "https://faqieh.com/ar/media/865267?t=2668.528"
+      },
+      {
+        "content": "فقل تعالوا ندعوا أبناءنا وأبناءكم ونساءكم وأنفسنا وأنفسكم ثم نبتهل فنجعل لعنة الله على الكاذبين",
+        "end_time": 2692.224,
+        "formatted_timestamp": "44:39",
+        "highlighted_content": null,
+        "id": 25454681,
+        "start_time": 2679.622,
+        "url": "https://faqieh.com/ar/media/865267?t=2679.622"
+      },
+      {
+        "content": "فهنا ابن مسعود اراد ان يؤكد انه متاكد بالمئه مئه ان سوره النساء القصرى يعني الطلاق نزلت بعد سوره البقره فسقط التعارض في الحامل المتوفى عنها زوجها فتعتد بالوضع اذ التاخير",
+        "end_time": 2711.952,
+        "formatted_timestamp": "44:52",
+        "highlighted_content": null,
+        "id": 25454682,
+        "start_time": 2692.224,
+        "url": "https://faqieh.com/ar/media/865267?t=2692.224"
+      },
+      {
+        "content": "دليل النسخ قال او دلالة ليس هذا قسما اخر كما توهم لانه نوع نوع من اختلاف الزمان لماذا يقول يعني او من قبيل الاختلاف الزمان صريحا او دلالة سواء كان اختلاف الزمان صريح",
+        "end_time": 2731.504,
+        "formatted_timestamp": "45:11",
+        "highlighted_content": null,
+        "id": 25454683,
+        "start_time": 2711.952,
+        "url": "https://faqieh.com/ar/media/865267?t=2711.952"
+      },
+      {
+        "content": "أو دلالة كالحاضر والمبيح إذا اجتمعا يحظر يجعل الحاضر آخرا ناسخا للمبيح احتياطا إذا اجتمع الحاضر والمبيح قدم الحاضر",
+        "end_time": 2751.418,
+        "formatted_timestamp": "45:31",
+        "highlighted_content": null,
+        "id": 25454684,
+        "start_time": 2731.504,
+        "url": "https://faqieh.com/ar/media/865267?t=2731.504"
+      },
+      {
+        "content": "هل هذا الكلام مطلق؟ لا، الكلام هذا ليس مطلقا فيه تفصيل قال لقوله ما اجتمع الحلال والحرام الا غلب الحرام الحلال وتقليلا للنسخ لان قبل البعثه كان الاصل في الاشياء الاباحه الاباحه عفوا كما بسطه ابن ملك",
+        "end_time": 2776.112,
+        "formatted_timestamp": "45:51",
+        "highlighted_content": null,
+        "id": 25454685,
+        "start_time": 2751.462,
+        "url": "https://faqieh.com/ar/media/865267?t=2751.462"
+      },
+      {
+        "content": "قال المصنف في شرحه: هذا قول بعض مشايخنا وأقوى الطريقين أن الأصل فيها التوقف كما ذكر في الميزان ميزان السمرقندي يعني.",
+        "end_time": 2788.592,
+        "formatted_timestamp": "46:16",
+        "highlighted_content": null,
+        "id": 25454686,
+        "start_time": 2776.112,
+        "url": "https://faqieh.com/ar/media/865267?t=2776.112"
+      },
+      {
+        "content": "ثم انتقل إلى وجوه الترجيح بعد هذا الكلام انتقل الشيخ إلى وجوه الترجيح قال: والدليل المثبت لأمر عارض أولى من النافي.",
+        "end_time": 2802.49,
+        "formatted_timestamp": "46:28",
+        "highlighted_content": null,
+        "id": 25454687,
+        "start_time": 2788.592,
+        "url": "https://faqieh.com/ar/media/865267?t=2788.592"
+      },
+      {
+        "content": "ولأن المشبت مؤسس والنافي مؤكد والتأسيس خير من التأكيد عند الكرخي. هذه قاعدة. التأسيس خير من التأكيد.",
+        "end_time": 2825.21,
+        "formatted_timestamp": "46:45",
+        "highlighted_content": null,
+        "id": 25454688,
+        "start_time": 2805.35,
+        "url": "https://faqieh.com/ar/media/865267?t=2805.35"
+      },
+      {
+        "content": "فالمثبت مؤسس، والنافي مؤكد، والدليل المثبت لأمر عارض أولى من النافي.",
+        "end_time": 2837.306,
+        "formatted_timestamp": "47:06",
+        "highlighted_content": null,
+        "id": 25454689,
+        "start_time": 2826.79,
+        "url": "https://faqieh.com/ar/media/865267?t=2826.79"
+      },
+      {
+        "content": "قال والتاسيس خير من التاكيد عند الكرخي ولد سنه 60 و200 ومات سنه 40 و300 وعند عيسى بن ابان كان محدثا وتفقه على الامام محمد معلوم الامام عيسى بن ابان مات سنه 21 و200 يتعارضان عند عيسى بن ابان",
+        "end_time": 2858.576,
+        "formatted_timestamp": "47:18",
+        "highlighted_content": null,
+        "id": 25454690,
+        "start_time": 2838.822,
+        "url": "https://faqieh.com/ar/media/865267?t=2838.822"
+      },
+      {
+        "content": "اثنين يتعارضون ولما اختلف عمل ائمتنا الكرخي من ائمتنا وعيسى ابن ابان من ائمتنا طيب ماذا نفعل؟ اختلف عمل الائمه احتيج الى الاصل والاصل فيه اي في ترجيح المثبت او النافي ان النفي اي المنفي ان كان من جنس ما يعرف بدليله",
+        "end_time": 2881.424,
+        "formatted_timestamp": "47:38",
+        "highlighted_content": null,
+        "id": 25454691,
+        "start_time": 2858.576,
+        "url": "https://faqieh.com/ar/media/865267?t=2858.576"
+      },
+      {
+        "content": "بان كان مبنيا على دليل بان كان امرا مشتبها يجوز ان يعرف بدليله ويجوز ان يعتمد المخبر ظاهر الحال طيب الاصل فيه ان النفي ان كان من جنس ما يعرف بدليل او كان مما يشتبه حاله",
+        "end_time": 2900.736,
+        "formatted_timestamp": "48:01",
+        "highlighted_content": null,
+        "id": 25454692,
+        "start_time": 2881.424,
+        "url": "https://faqieh.com/ar/media/865267?t=2881.424"
+      },
+      {
+        "content": "هل بني على دليل أو لا؟ لكن عرف أن الراوي النافي اعتمد دليل المعرفة.",
+        "end_time": 2908.096,
+        "formatted_timestamp": "48:20",
+        "highlighted_content": null,
+        "id": 25454693,
+        "start_time": 2900.736,
+        "url": "https://faqieh.com/ar/media/865267?t=2900.736"
+      },
+      {
+        "content": "ولم يبني يعني ايش معناه اعتمد دليل المعرفه يعني لم يبني خبره على ظاهر الحال مثل القاعده عند المحدثين",
+        "end_time": 2923.552,
+        "formatted_timestamp": "48:28",
+        "highlighted_content": null,
+        "id": 25454694,
+        "start_time": 2908.096,
+        "url": "https://faqieh.com/ar/media/865267?t=2908.096"
+      },
+      {
+        "content": "في الجرح والتعديل الجرح مقدم على التعديل هذا مطلقان لا ليس مطلقان",
+        "end_time": 2935.002,
+        "formatted_timestamp": "48:43",
+        "highlighted_content": null,
+        "id": 25454695,
+        "start_time": 2923.552,
+        "url": "https://faqieh.com/ar/media/865267?t=2923.552"
+      },
+      {
+        "content": "معلل تمام فإذا كان الجرح مفسرا يقدم أما الأصل الأصل في الحال العدالة هذا هو موجب حسن ظننا بالمؤمنين جميعا",
+        "end_time": 2954.554,
+        "formatted_timestamp": "48:55",
+        "highlighted_content": null,
+        "id": 25454696,
+        "start_time": 2935.878,
+        "url": "https://faqieh.com/ar/media/865267?t=2935.878"
+      },
+      {
+        "content": "قال لكن عرف ان الراوي النافي اعتمد دليل المعرفه اي ولم يبني خبره على ظاهر الحال كان النفي في هاتين الصورتين مثل الاثبات في القوه فيتعارضان لتساويهما قوه ويطلب الترجيح من وجه اخر كما قال ابن ابان وان لم",
+        "end_time": 2975.216,
+        "formatted_timestamp": "49:15",
+        "highlighted_content": null,
+        "id": 25454697,
+        "start_time": 2955.462,
+        "url": "https://faqieh.com/ar/media/865267?t=2955.462"
+      },
+      {
+        "content": "\"يعارضه شيء عمل به كالإثبات\"، وإلا فلا. وإلا يكن مما يعرف بدليل بل باستصحاب الحال، ولا مما عرف أن الراوي اعتمد دليل المعرفة، فلا يعني فلا يكون النفي في هاتين الصورتين كالإثبات، فلا يعارضه، الآن سيأتي على المثال، قال فالنفي",
+        "end_time": 3003.472,
+        "formatted_timestamp": "49:35",
+        "highlighted_content": null,
+        "id": 25454698,
+        "start_time": 2975.216,
+        "url": "https://faqieh.com/ar/media/865267?t=2975.216"
+      },
+      {
+        "content": "في حديث بريرة الله يرضى عن السيدة بريرة وهو ما روي أنها أعتقت وزوجها عبد",
+        "end_time": 3014.234,
+        "formatted_timestamp": "50:03",
+        "highlighted_content": null,
+        "id": 25454699,
+        "start_time": 3003.472,
+        "url": "https://faqieh.com/ar/media/865267?t=3003.472"
+      },
+      {
+        "content": "فخيرها الرسول صلى الله عليه وسلم. فالنفي يعني النفي في حديث بريره مما لا يعرف الا بظاهر الحال اي من النفي الذي لا يعرف الا بظاهر الحال وهو ان العبوديه كانت ثابته قبل العتق. شباك اكيد",
+        "end_time": 3034.064,
+        "formatted_timestamp": "50:14",
+        "highlighted_content": null,
+        "id": 25454700,
+        "start_time": 3014.31,
+        "url": "https://faqieh.com/ar/media/865267?t=3014.31"
+      },
+      {
+        "content": "فهو ظاهر الحال لأن معناه أن رقبته لم تتغير بعد وهذا نفي لا يدرك عيانا بل بقي على ما كان فلم يعارض",
+        "end_time": 3051.984,
+        "formatted_timestamp": "50:34",
+        "highlighted_content": null,
+        "id": 25454701,
+        "start_time": 3034.064,
+        "url": "https://faqieh.com/ar/media/865267?t=3034.064"
+      },
+      {
+        "content": "نفي الحرية الإثبات وهو ما روي أنها أُعتقت وزوجها حر.",
+        "end_time": 3059.898,
+        "formatted_timestamp": "50:51",
+        "highlighted_content": null,
+        "id": 25454702,
+        "start_time": 3051.984,
+        "url": "https://faqieh.com/ar/media/865267?t=3051.984"
+      },
+      {
+        "content": "فخيرها الرسول صلى الله عليه وسلم هنا قال فاخذ ائمتنا بالمثبت فتخير اذا اعتقت وزوجها حر. هذه المساله فيها خلاف بين العلماء انه متى تخير الاما اذا اعتقت؟ هل تخير اذا",
+        "end_time": 3080.88,
+        "formatted_timestamp": "51:01",
+        "highlighted_content": null,
+        "id": 25454703,
+        "start_time": 3061.126,
+        "url": "https://faqieh.com/ar/media/865267?t=3061.126"
+      },
+      {
+        "content": "كان زوجها عبدا ولا تخير سواء كان زوجها عبدا او حرا نحن عندنا اخذ ائمتنا بالمثبت فتخير اذا اعتقت وزوجها حر فقدموا المثبت على النافي",
+        "end_time": 3098.17,
+        "formatted_timestamp": "51:20",
+        "highlighted_content": null,
+        "id": 25454704,
+        "start_time": 3080.88,
+        "url": "https://faqieh.com/ar/media/865267?t=3080.88"
+      },
+      {
+        "content": "والنفي مثال اخر في حديث ميمونه وهو ما روى ابن عباس انه عليه الصلاه والسلام تزوجها وهو محرم وهذا ناف يعني ناف للحل الاصل هو الحل اذ الاحرام كان ثابتا قبل التزوج",
+        "end_time": 3119.824,
+        "formatted_timestamp": "51:40",
+        "highlighted_content": null,
+        "id": 25454705,
+        "start_time": 3100.006,
+        "url": "https://faqieh.com/ar/media/865267?t=3100.006"
+      },
+      {
+        "content": "مما أي من النفي الذي يعرف بدليله وهو هيئة المحرم فعارض النفي الإثبات وهو الحل وهو ما روى يزيد أنه صلى الله عليه وسلم تزوجها وهو حلال، هنا تعارضت الروايتان",
+        "end_time": 3140.122,
+        "formatted_timestamp": "51:59",
+        "highlighted_content": null,
+        "id": 25454706,
+        "start_time": 3119.824,
+        "url": "https://faqieh.com/ar/media/865267?t=3119.824"
+      },
+      {
+        "content": "رواية يزيد بن الأصم ورواية ابن عباس، طيب كيف سنزيل هذا التعارض؟",
+        "end_time": 3153.658,
+        "formatted_timestamp": "52:20",
+        "highlighted_content": null,
+        "id": 25454707,
+        "start_time": 3140.358,
+        "url": "https://faqieh.com/ar/media/865267?t=3140.358"
+      },
+      {
+        "content": "ابن عباس يقول: وهو محرم، تزوجها النبي عليه الصلاة والسلام سيدة ميمونة وهو محرم. يزيد بن الأصم يقول: تزوجها رسول الله صلى الله عليه وسلم وهو حلال. قال: وجُعل رواية",
+        "end_time": 3172.602,
+        "formatted_timestamp": "52:36",
+        "highlighted_content": null,
+        "id": 25454708,
+        "start_time": 3156.134,
+        "url": "https://faqieh.com/ar/media/865267?t=3156.134"
+      },
+      {
+        "content": "فلما تعارضا صير إلى الترجيح وجعل رواية ابن عباس أولى من رواية يزيد بن الأصم لأنه أي يزيد لا يعدله يعني لا يعدل ابن عباس في الضبط والإتقان فأخذ أئمتنا بالنافي.",
+        "end_time": 3191.482,
+        "formatted_timestamp": "52:53",
+        "highlighted_content": null,
+        "id": 25454709,
+        "start_time": 3173.03,
+        "url": "https://faqieh.com/ar/media/865267?t=3173.03"
+      },
+      {
+        "content": "وجوزوا نكاح المحرم. جوزوا نكاح المحرم، نعم، يعني العقد وليس الدخول، الدخول ما يجوز.",
+        "end_time": 3203.162,
+        "formatted_timestamp": "53:11",
+        "highlighted_content": null,
+        "id": 25454710,
+        "start_time": 3191.782,
+        "url": "https://faqieh.com/ar/media/865267?t=3191.782"
+      },
+      {
+        "content": "وطهاره الماء وحل الطعام من جنس ما يعرف بدليله هذا مثال ايضا كالنجاسه والحرمه هذا مثال على ما يعرف بدليله فان المخبر بهما يعتمد الدليل فوقع التعارض بين الخبرين فيما اذا اخبر مخبر بنجاسه الماء او حرمته او",
+        "end_time": 3223.312,
+        "formatted_timestamp": "53:23",
+        "highlighted_content": null,
+        "id": 25454711,
+        "start_time": 3203.558,
+        "url": "https://faqieh.com/ar/media/865267?t=3203.558"
+      },
+      {
+        "content": "حرمه الطعام واخر بطهارته او حله فالمخبر بالطهاره والحل ناف للعارض والنفي هنا يحتمل يحتمل ان يبنى على دليل او على ظاهر الحال",
+        "end_time": 3242.65,
+        "formatted_timestamp": "53:43",
+        "highlighted_content": null,
+        "id": 25454712,
+        "start_time": 3223.312,
+        "url": "https://faqieh.com/ar/media/865267?t=3223.312"
+      },
+      {
+        "content": "ممكن انه يكون في دليل، فإن عرف على انه اخبر على ظاهر الحال لم يعارض المشكت النفي",
+        "end_time": 3259.77,
+        "formatted_timestamp": "54:04",
+        "highlighted_content": null,
+        "id": 25454713,
+        "start_time": 3244.806,
+        "url": "https://faqieh.com/ar/media/865267?t=3244.806"
+      },
+      {
+        "content": "وإن علم أنه أخبر بدليل عارض المثبت فوجب العمل بالأصل وهو الطهارة والحل. نرجع إلى تقرير الأصول.",
+        "end_time": 3276.752,
+        "formatted_timestamp": "54:20",
+        "highlighted_content": null,
+        "id": 25454714,
+        "start_time": 3260.582,
+        "url": "https://faqieh.com/ar/media/865267?t=3260.582"
+      },
+      {
+        "content": "لماذا؟ لأن الاستصحاب وإن لم يصلح حجتان لكنه يصلح دافعا أو مرجحا فترجح النافي به يصلح مرجحا طيب",
+        "end_time": 3294.874,
+        "formatted_timestamp": "54:36",
+        "highlighted_content": null,
+        "id": 25454715,
+        "start_time": 3276.752,
+        "url": "https://faqieh.com/ar/media/865267?t=3276.752"
+      },
+      {
+        "content": "الآن هذا الترجيح بالنسبة لإيش؟ الدليل المثبت المثبت على النافي ترجيح بالإثبات على النفي الآن ترجيح آخر",
+        "end_time": 3315.642,
+        "formatted_timestamp": "54:57",
+        "highlighted_content": null,
+        "id": 25454716,
+        "start_time": 3297.254,
+        "url": "https://faqieh.com/ar/media/865267?t=3297.254"
+      },
+      {
+        "content": "الترجيح عند أبي حنيفة وأبي يوسف رحمهما الله لا يقع بفضل عدد الرواة يعني بكثرتهم ما لم يصل إلى حد التواتر يعني حديث رواه خمسة وحديث رواه سبعة",
+        "end_time": 3333.786,
+        "formatted_timestamp": "55:18",
+        "highlighted_content": null,
+        "id": 25454717,
+        "start_time": 3318.342,
+        "url": "https://faqieh.com/ar/media/865267?t=3318.342"
+      },
+      {
+        "content": "ما لم يصل حد التواتر في ناس يقولون انه ثلاثه حد التواتر ثلاثه لا النظر انه عندما نتكلم على الرواه ليس المقصود في كل طبقات السماء",
+        "end_time": 3355.088,
+        "formatted_timestamp": "55:36",
+        "highlighted_content": null,
+        "id": 25454718,
+        "start_time": 3336.102,
+        "url": "https://faqieh.com/ar/media/865267?t=3336.102"
+      },
+      {
+        "content": "يعني ممكن انه يكون ثلاثة رواة رووه من بعد الصحابي مثلا. فالترجيح عند ابي حنيفة وابي يوسف رحمهما الله لا يقع بفضل عدد الرواة اي بكثرتهم",
+        "end_time": 3371.066,
+        "formatted_timestamp": "55:55",
+        "highlighted_content": null,
+        "id": 25454719,
+        "start_time": 3355.088,
+        "url": "https://faqieh.com/ar/media/865267?t=3355.088"
+      },
+      {
+        "content": "ممكن لكن الصحابة انفسهم بدو يصير في عندنا مشكلة بعدد التواتر",
+        "end_time": 3380.762,
+        "formatted_timestamp": "56:11",
+        "highlighted_content": null,
+        "id": 25454720,
+        "start_time": 3371.782,
+        "url": "https://faqieh.com/ar/media/865267?t=3371.782"
+      },
+      {
+        "content": "قال لا يقع بفضل عدد الرواه اي بكثرتهم ما لم يصل الى حد التواتر وبالذكوره والحريه، يعني الترجيح لا يقع لا بالعدد ولا بالذكوره ولا بالحريه، فلو كانت الراويه امراه مثل السيده عائشه رضي الله تعالى عنها يكون خبرها",
+        "end_time": 3402.576,
+        "formatted_timestamp": "56:22",
+        "highlighted_content": null,
+        "id": 25454721,
+        "start_time": 3382.822,
+        "url": "https://faqieh.com/ar/media/865267?t=3382.822"
+      },
+      {
+        "content": "علي العين والرأس ولا يقدم خبر غيرها علي خبرها من اعتبار الذكورة والأنوثة؟ أو كان الراوي مثلا من نافع عن ابن عمر مثلا أو أحد عبيد ابن عمر",
+        "end_time": 3426.906,
+        "formatted_timestamp": "56:42",
+        "highlighted_content": null,
+        "id": 25454722,
+        "start_time": 3402.576,
+        "url": "https://faqieh.com/ar/media/865267?t=3402.576"
+      },
+      {
+        "content": "هل يرجح خبر الحر عليه؟ لا لا لا ترجيح بالذكوره ولا بالحريه ولا بفضل العدد قال: وإذا كان في أحد الخبرين زيادة على الآخر أيوا",
+        "end_time": 3445.754,
+        "formatted_timestamp": "57:07",
+        "highlighted_content": null,
+        "id": 25454723,
+        "start_time": 3427.27,
+        "url": "https://faqieh.com/ar/media/865267?t=3427.27"
+      },
+      {
+        "content": "فرض رسول الله صلى الله عليه وسلم صدقة الفطر على الحر والعبد والكبير والصغير",
+        "end_time": 3463.354,
+        "formatted_timestamp": "57:26",
+        "highlighted_content": null,
+        "id": 25454724,
+        "start_time": 3446.982,
+        "url": "https://faqieh.com/ar/media/865267?t=3446.982"
+      },
+      {
+        "content": "والذكر والأنثى في رواية زيادة من المسلمين بنأخذ برواية من المسلمين هل",
+        "end_time": 3478.49,
+        "formatted_timestamp": "57:44",
+        "highlighted_content": null,
+        "id": 25454725,
+        "start_time": 3464.038,
+        "url": "https://faqieh.com/ar/media/865267?t=3464.038"
+      },
+      {
+        "content": "هذا فيه تعارض أصلا حتى نقدم رواية على رواية، أصلا ما فيه تعارض رواية من المسلمين فعلناها طيب وإجت رواية مطلقة نفعل الرواية المطلقة والسلام عليكم ما بقى في عندنا مشكلة.",
+        "end_time": 3496.058,
+        "formatted_timestamp": "57:59",
+        "highlighted_content": null,
+        "id": 25454726,
+        "start_time": 3479.27,
+        "url": "https://faqieh.com/ar/media/865267?t=3479.27"
+      },
+      {
+        "content": "لكن في مسألة قائمة في شيء آخر، فإذا كان هو وهو ما ذكره هنا، فإن كان الراوي واحدا يؤخذ بالمثبت للزيادة ويحال حذفها إلى غفلة الراوي.",
+        "end_time": 3514.554,
+        "formatted_timestamp": "58:16",
+        "highlighted_content": null,
+        "id": 25454727,
+        "start_time": 3496.518,
+        "url": "https://faqieh.com/ar/media/865267?t=3496.518"
+      },
+      {
+        "content": "كما في الخبر المروي في التحالف وهو ما روى ابن مسعود عنه عليه الصلاه والسلام اذا اختلف المتبايعان والسلعه قائمه تحالفا وترادا في روايه عنه",
+        "end_time": 3534.362,
+        "formatted_timestamp": "58:34",
+        "highlighted_content": null,
+        "id": 25454728,
+        "start_time": 3514.822,
+        "url": "https://faqieh.com/ar/media/865267?t=3514.822"
+      },
+      {
+        "content": "يعني ابن مسعود لم يذكر والسلعه قائمه. طيب سواء اختلف المتبايعان والسلعه قائمه ولا غير قائمه لا اخذنا بالمثبت وقلنا لا يتحالفان لا يلجا الى المحالفه الا عند قيام السلعه.",
+        "end_time": 3554.138,
+        "formatted_timestamp": "58:54",
+        "highlighted_content": null,
+        "id": 25454729,
+        "start_time": 3534.47,
+        "url": "https://faqieh.com/ar/media/865267?t=3534.47"
+      },
+      {
+        "content": "قال: وأما إذا اختلف الراوي فيجعل كالخبرين ويعمل بهما ما أمكن كما هو في مذهبنا.",
+        "end_time": 3564.56,
+        "formatted_timestamp": "59:16",
+        "highlighted_content": null,
+        "id": 25454730,
+        "start_time": 3556.006,
+        "url": "https://faqieh.com/ar/media/865267?t=3556.006"
+      },
+      {
+        "content": "كما هو مذهبنا في أن المطلق لا يحمل على المقيد في حكمين كما ذكرنا قبل قليل كروايتي النهي عن بيع الطعام قبل القبض وعن بيع ما لم يقبض فعملنا بهما حتى لا يجوز",
+        "end_time": 3582.074,
+        "formatted_timestamp": "59:24",
+        "highlighted_content": null,
+        "id": 25454731,
+        "start_time": 3564.56,
+        "url": "https://faqieh.com/ar/media/865267?t=3564.56"
+      },
+      {
+        "content": "بيع سائر العروض قبل الطعام كالطعام نكتفي بهذا القدس والحمد لله رب العالمين",
+        "end_time": 3600.57,
+        "formatted_timestamp": "59:43",
+        "highlighted_content": null,
+        "id": 25454732,
+        "start_time": 3583.302,
+        "url": "https://faqieh.com/ar/media/865267?t=3583.302"
+      },
+      {
+        "content": "دار الفقهاء مدى الزمن ترعى علم الأريب الفطن",
+        "end_time": 3611.834,
+        "formatted_timestamp": "1:00:00",
+        "highlighted_content": null,
+        "id": 25454733,
+        "start_time": 3600.774,
+        "url": "https://faqieh.com/ar/media/865267?t=3600.774"
+      }
+    ],
+    "segments_count": 200,
+    "url": "https://faqieh.com/ar/media/865267"
+  }
+}

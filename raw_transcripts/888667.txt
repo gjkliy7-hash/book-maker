@@ -1,0 +1,755 @@
+# 126 شرح البابين باب ماجاء في ذمة الله وذمة نبيه وباب ماجاء في الاقسام على الله
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/888667/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/888667/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/888667/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 888667,
+    "segments": [
+      {
+        "content": "الحمد لله رب العالمين وصلوات السلام على اشرف المرسلين محمد صلى الله عليه وسلم هذا شرح الباب الثالث والستين من ابواب كتاب التوحيد الذي وحق الله على العبيد لامام الدعوه في بلاد نجد ومن حولها",
+        "end_time": 17.53,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24201986,
+        "start_time": 0.102,
+        "url": "https://faqieh.com/ar/media/888667?t=0.102"
+      },
+      {
+        "content": "الشيخ الامام المجدد محمد بن عبد الوهاب قال باب ما جاء في ذمه الله وذمه نبيه وقول الله تعالى واوفوا بعهد الله اذا عاهدتم ولا تنقضوا الايمان بعد توكيدها",
+        "end_time": 31.674,
+        "formatted_timestamp": "0:17",
+        "highlighted_content": null,
+        "id": 24201987,
+        "start_time": 17.574,
+        "url": "https://faqieh.com/ar/media/888667?t=17.574"
+      },
+      {
+        "content": "وعن برئية قال كان رسول الله إذا أمر أميرا على جيش أو سرية أوصاه في خاصته بتقوى الله تعالى ومن معه من المسلمين خيرا فقالوا اغزوا بسم الله في سبيل الله قاتلوا من كره الله اغزوا ولا تغلوا ولا تغدروا ولا تمثلوا ولا تقتلوا ولينا",
+        "end_time": 49.786,
+        "formatted_timestamp": "0:31",
+        "highlighted_content": null,
+        "id": 24201988,
+        "start_time": 31.75,
+        "url": "https://faqieh.com/ar/media/888667?t=31.75"
+      },
+      {
+        "content": "وإذا وإذا لقيت عدوك من المشركين فادعهم إلى ثلاث خصال أو خلال فأيتهن ما أجابوك فاقبل منه وكف عنه ثم ادعهم إلى الإسلام فإنهم أجابوك فاقبل منه ثم ادعهم التحول من دارهم إلى دار المهاجرين وأخبرهم أنهم إن فعلوا ذلك فلهم مال المهاجرين وعليهم",
+        "end_time": 70.192,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 24201989,
+        "start_time": 50.438,
+        "url": "https://faqieh.com/ar/media/888667?t=50.438"
+      },
+      {
+        "content": "مع المهاجرين فانهم يتحولوا منها فاخبرهم انهم يكونون كاعراب مسلمين يكونون كاعراب مسلمين يجري عليهم حكم الله تعالى الذي يجري على المؤمنين ويكون لهم",
+        "end_time": 85.104,
+        "formatted_timestamp": "1:10",
+        "highlighted_content": null,
+        "id": 24201990,
+        "start_time": 70.192,
+        "url": "https://faqieh.com/ar/media/888667?t=70.192"
+      },
+      {
+        "content": "ولا يكون لهم في الغنيمه والفيء شيء الا ان يجاهدهم على المسلمين فانهم ابوا فاسالهم الجزيه فانهم اجابوك فاقبل منهم وكف عنهم فانهم ابوا فاستعن بالله وقاتلهم اذا حصرت اهل حصن فارادوك ان تجعل لهم ذمه الله وذمه نبيه فلا تجعلن لهم ذمه الله",
+        "end_time": 104.784,
+        "formatted_timestamp": "1:25",
+        "highlighted_content": null,
+        "id": 24201991,
+        "start_time": 85.104,
+        "url": "https://faqieh.com/ar/media/888667?t=85.104"
+      },
+      {
+        "content": "ولا ذمة نبيه ولكن اجعل لهم ذمتك وذمة اصحابك فانكم ان تخفروا ذممكم وذمة اصحابكم اهون عليكم من ان تخفروا ذمة الله وذمة نبيه واذا حاصرت اهل حصن فارادوك ان تنزلهم من حكم الله فلا تنزلهم من حكم الله ولكن انزلهم على حكم",
+        "end_time": 124.368,
+        "formatted_timestamp": "1:44",
+        "highlighted_content": null,
+        "id": 24201992,
+        "start_time": 104.784,
+        "url": "https://faqieh.com/ar/media/888667?t=104.784"
+      },
+      {
+        "content": "فانك لا تدري اتصيب في حكم الله ام لا قال المصنف رحمه الله في مسائل",
+        "end_time": 132.282,
+        "formatted_timestamp": "2:04",
+        "highlighted_content": null,
+        "id": 24201993,
+        "start_time": 124.368,
+        "url": "https://faqieh.com/ar/media/888667?t=124.368"
+      },
+      {
+        "content": "الفرق بين ذمة الله وذمة المسلمين الثاني الإرشاد إلى أقل الأمرين خطر الثالثة قوله اغزو بسم الله في سبيل الله الرابعة قوله قاتلوا من كفر بالله",
+        "end_time": 150.554,
+        "formatted_timestamp": "2:12",
+        "highlighted_content": null,
+        "id": 24201994,
+        "start_time": 132.454,
+        "url": "https://faqieh.com/ar/media/888667?t=132.454"
+      },
+      {
+        "content": "قوله: قاتلوا من كفر بالله خامسة قوله استعن بالله وقاتلهم. السادسة فرق بين حكم الله وحكم العلماء. السابعة في كون الصحابي يحكم عند الحاكم لا يدري أيوافق حكم الله أم لا. المصنف رحمه الله في هذا الباب أراد",
+        "end_time": 176.528,
+        "formatted_timestamp": "2:31",
+        "highlighted_content": null,
+        "id": 24201995,
+        "start_time": 151.558,
+        "url": "https://faqieh.com/ar/media/888667?t=151.558"
+      },
+      {
+        "content": "أو أورد ما جاء في الكتاب والسنة من بيان أجر من حفظ ذمة الله وذمة نبيه وعظيم إثم من نقض أو خفر ذمة الله وذمة نبيه صلى الله عليه وسلم",
+        "end_time": 193.818,
+        "formatted_timestamp": "2:56",
+        "highlighted_content": null,
+        "id": 24201996,
+        "start_time": 176.528,
+        "url": "https://faqieh.com/ar/media/888667?t=176.528"
+      },
+      {
+        "content": "وهذا الباب من أبواب توحيد الأسماء والصفات وفيه أنه يجب على المسلم حفظ ذمة الله وذمة نبيه والوفاء بهما وعدم نقضهما والغدر فيهما والتحذير من نقضهما لأن ذلك عدم تعظيم الله الذمة هي العهد",
+        "end_time": 223.802,
+        "formatted_timestamp": "3:15",
+        "highlighted_content": null,
+        "id": 24201997,
+        "start_time": 195.078,
+        "url": "https://faqieh.com/ar/media/888667?t=195.078"
+      },
+      {
+        "content": "الذمة هي العهد سميت بذلك لأن الإنسان يلتزم بها المراد بذمة الله ضمانه وعهده",
+        "end_time": 238.938,
+        "formatted_timestamp": "3:44",
+        "highlighted_content": null,
+        "id": 24201998,
+        "start_time": 224.198,
+        "url": "https://faqieh.com/ar/media/888667?t=224.198"
+      },
+      {
+        "content": "ضمانه وعهده، وهو توكيد العهد في المواثيق. أورد المصنف قول الله جل وعلا: \"وأوفوا بعهد الله إذا عهدتم ولا تنقضوا الأيمان بعد توكيدها\". هذا هو الدين الأول، وهذا أمر من الله جل وعلا يقتضي الوجوب.",
+        "end_time": 266.586,
+        "formatted_timestamp": "4:00",
+        "highlighted_content": null,
+        "id": 24201999,
+        "start_time": 240.582,
+        "url": "https://faqieh.com/ar/media/888667?t=240.582"
+      },
+      {
+        "content": "بالوفاء بالعهود والعقود سواء كانت بين المسلمين بعضهم بعضا أو كانت بين المسلمين والكافرين.",
+        "end_time": 282.234,
+        "formatted_timestamp": "4:28",
+        "highlighted_content": null,
+        "id": 24202000,
+        "start_time": 268.966,
+        "url": "https://faqieh.com/ar/media/888667?t=268.966"
+      },
+      {
+        "content": "كانت بين المسلمين والكافرين فإن الإنسان إذا أعطى العهد واليمين",
+        "end_time": 296.314,
+        "formatted_timestamp": "4:46",
+        "highlighted_content": null,
+        "id": 24202001,
+        "start_time": 286.63,
+        "url": "https://faqieh.com/ar/media/888667?t=286.63"
+      },
+      {
+        "content": "لابد أن يوفي بها قوله ولا تنقضوا الأيمان بعد توكيدها أي بعدما أكدتموها بعدما أكدتموها وهذه الآية",
+        "end_time": 313.818,
+        "formatted_timestamp": "4:57",
+        "highlighted_content": null,
+        "id": 24202002,
+        "start_time": 297.126,
+        "url": "https://faqieh.com/ar/media/888667?t=297.126"
+      },
+      {
+        "content": "فيها دلالة على مقصود المصنف من الترجمة وهي قول الله جل وعلا وأوفوا بعهد الله إذا عهدتم ثم أورد المصنف حديث بريدة",
+        "end_time": 330.33,
+        "formatted_timestamp": "5:14",
+        "highlighted_content": null,
+        "id": 24202003,
+        "start_time": 314.31,
+        "url": "https://faqieh.com/ar/media/888667?t=314.31"
+      },
+      {
+        "content": "حديث هريرة رضي الله عنه وأرضاه هذا الحديث حديث عظيم الحديث حديث عظيم",
+        "end_time": 347.642,
+        "formatted_timestamp": "5:30",
+        "highlighted_content": null,
+        "id": 24202004,
+        "start_time": 330.598,
+        "url": "https://faqieh.com/ar/media/888667?t=330.598"
+      },
+      {
+        "content": "كان رسول الله صلى الله عليه وسلم إذا أمر أميراً هذه سنته في التأمير كان يأمر الجماعة إذا سافروا أن يأمروا عليهم أميراً ولا يؤمرونه على وجه المزح والضحك",
+        "end_time": 367.962,
+        "formatted_timestamp": "5:48",
+        "highlighted_content": null,
+        "id": 24202005,
+        "start_time": 348.39,
+        "url": "https://faqieh.com/ar/media/888667?t=348.39"
+      },
+      {
+        "content": "كما يقع من كثير من الشباب انت اميرنا ثم يخالفونه ثم ولا يطيعونه على جيش الجيش يطلق على العدد الكبير جيش",
+        "end_time": 386.522,
+        "formatted_timestamp": "6:08",
+        "highlighted_content": null,
+        "id": 24202006,
+        "start_time": 368.614,
+        "url": "https://faqieh.com/ar/media/888667?t=368.614"
+      },
+      {
+        "content": "أطلقوا على العدد الكبير، إذا أمر أميرا على جيش، هذا الجيش، السرية، سميت سرية لأنها تسير بالليل.",
+        "end_time": 405.338,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 24202007,
+        "start_time": 386.63,
+        "url": "https://faqieh.com/ar/media/888667?t=386.63"
+      },
+      {
+        "content": "تسيره بالليل أوصاه بتقوى الله وهذه وصية مهمة ومن معه من المسلمين. أوصاه بالمسلمين خيرا أن يراعي مصالحهم أكثر مراعاته ثم قال اغزو بسم الله الغزو هو طلب الكفار في بلادهم أما قتالهم",
+        "end_time": 435.386,
+        "formatted_timestamp": "6:46",
+        "highlighted_content": null,
+        "id": 24202008,
+        "start_time": 406.95,
+        "url": "https://faqieh.com/ar/media/888667?t=406.95"
+      },
+      {
+        "content": "هذا يسمى مدافعة، قتاله يسمى مدافعة. قتال هنا يسمى... والجهاد ينقسم إلى قسمين، جهاد الدفع",
+        "end_time": 454.33,
+        "formatted_timestamp": "7:15",
+        "highlighted_content": null,
+        "id": 24202009,
+        "start_time": 435.814,
+        "url": "https://faqieh.com/ar/media/888667?t=435.814"
+      },
+      {
+        "content": "وجهات الطلب وجهات دفع وجهات طلب وهنا مسألة ذكرها شيخنا الشيخ الغنيمان وهي ثبوت الرسالة لشيخ الإسلام ابن تيمية مسألة الجهاد التي فيها النهي",
+        "end_time": 500.762,
+        "formatted_timestamp": "7:34",
+        "highlighted_content": null,
+        "id": 24202010,
+        "start_time": 454.726,
+        "url": "https://faqieh.com/ar/media/888667?t=454.726"
+      },
+      {
+        "content": "عن قتال الكفار لكفرهم وأن علة القتال ليس الكفر قال وهذا النص الجلي الواضح لمشروعية قتال كفار فإنهم يقاتلونهم لكفرهم وليس كما يقول من يريد أن يعايش الكافرين ويكون مسلما لهم القتال لأجل المدافعة",
+        "end_time": 528.122,
+        "formatted_timestamp": "8:22",
+        "highlighted_content": null,
+        "id": 24202011,
+        "start_time": 502.886,
+        "url": "https://faqieh.com/ar/media/888667?t=502.886"
+      },
+      {
+        "content": "للمدافع الا اذا اعتدوا قال وقد صدرت رساله منسوبه الى شيخ الاسلام ابن تيميه وهي مكتوبه عليه وقد اساء الذي حققها حيث حرف كلام شيخ الاسلام",
+        "end_time": 547.898,
+        "formatted_timestamp": "8:51",
+        "highlighted_content": null,
+        "id": 24202012,
+        "start_time": 531.654,
+        "url": "https://faqieh.com/ar/media/888667?t=531.654"
+      },
+      {
+        "content": "الشيخ سليمان بن الزحمان له رد على هذه الرسالة لم يطبع كذلك الشيخ سليمان بن حمدان المقصود من الجهاد مر بمراحل المرحلة الأولى المنع",
+        "end_time": 572.73,
+        "formatted_timestamp": "9:13",
+        "highlighted_content": null,
+        "id": 24202013,
+        "start_time": 553.03,
+        "url": "https://faqieh.com/ar/media/888667?t=553.03"
+      },
+      {
+        "content": "وكانت هذه المرحلة في الصبر المصابرة اصبروا وما صبرك إلا بالله الثانية الإذن أذن الذين يقاتلون الثالثة الثالثة",
+        "end_time": 589.936,
+        "formatted_timestamp": "9:34",
+        "highlighted_content": null,
+        "id": 24202014,
+        "start_time": 574.63,
+        "url": "https://faqieh.com/ar/media/888667?t=574.63"
+      },
+      {
+        "content": "قتال المعتدي ولا تعتدوا الرابعه القتال العام. الرابعه القتال العام. النبي قال اغزوا بسم الله قاتلوا من كفر بالله ما قال الذي يقاتلونكم او اعتدوا عليكم.",
+        "end_time": 609.338,
+        "formatted_timestamp": "9:49",
+        "highlighted_content": null,
+        "id": 24202015,
+        "start_time": 589.936,
+        "url": "https://faqieh.com/ar/media/888667?t=589.936"
+      },
+      {
+        "content": "اعتدوا عليكم. نعم المسلمون كما قال شيخنا اذا كان عندهم ضعف فانهم يصبرون حتى يتمكنوا القوة",
+        "end_time": 627.13,
+        "formatted_timestamp": "10:10",
+        "highlighted_content": null,
+        "id": 24202016,
+        "start_time": 610.15,
+        "url": "https://faqieh.com/ar/media/888667?t=610.15"
+      },
+      {
+        "content": "حتى يتمكنوا من... من القوة لكن يقول الشيخ الأمة الآن وقعت في الإثم والمخالفة وآثمون ومخالفون لأمر الله لأن الكفار صاروا أقوى منهم وصاروا يطلبون سلاحهم من الكفار.",
+        "end_time": 649.21,
+        "formatted_timestamp": "10:28",
+        "highlighted_content": null,
+        "id": 24202017,
+        "start_time": 628.166,
+        "url": "https://faqieh.com/ar/media/888667?t=628.166"
+      },
+      {
+        "content": "وقوله كما ذكر الشيخ \"اغزوا هذا أمر قاتلوا من كفر بالله\" هذا دل على أن علة القتال الكفر",
+        "end_time": 670.042,
+        "formatted_timestamp": "10:55",
+        "highlighted_content": null,
+        "id": 24202018,
+        "start_time": 655.238,
+        "url": "https://faqieh.com/ar/media/888667?t=655.238"
+      },
+      {
+        "content": "لكن لا كما قال بعض المعاصرين العلة الاعتداء بعض الناس أشاع أنه يمكن الاصطلاح مع الكفار ومسالمتهم",
+        "end_time": 687.322,
+        "formatted_timestamp": "11:12",
+        "highlighted_content": null,
+        "id": 24202019,
+        "start_time": 672.102,
+        "url": "https://faqieh.com/ar/media/888667?t=672.102"
+      },
+      {
+        "content": "اغزوا ولا تغلوا الغلول أخذ شيء من المغنم قبل القسمة وهذا من أكبر الكبائر ولا تغدروا الغدر نقض العهد",
+        "end_time": 704.698,
+        "formatted_timestamp": "11:28",
+        "highlighted_content": null,
+        "id": 24202020,
+        "start_time": 688.038,
+        "url": "https://faqieh.com/ar/media/888667?t=688.038"
+      },
+      {
+        "content": "ولا تمثلوا التمثيل هو التشويه ولا تقتلوا وليدا لا يجوز قتل الطفل الصغير في حديث آخر ولا امرأة ولا شيخ فاني ولا راهب في صومعته",
+        "end_time": 726.042,
+        "formatted_timestamp": "11:46",
+        "highlighted_content": null,
+        "id": 24202021,
+        "start_time": 706.662,
+        "url": "https://faqieh.com/ar/media/888667?t=706.662"
+      },
+      {
+        "content": "أخرجه أبو داوود وقد أخرج البخاري أن رسول الله صلى الله عليه وسلم قد رأى مرة في أحد منازله امرأة مقتولة فأنكر ذلك",
+        "end_time": 739.226,
+        "formatted_timestamp": "12:06",
+        "highlighted_content": null,
+        "id": 24202022,
+        "start_time": 726.758,
+        "url": "https://faqieh.com/ar/media/888667?t=726.758"
+      },
+      {
+        "content": "وهذا بنص عند الاخوان مسلم من حج ابن عمر وجدت امرأة مقتولة في بعض مغازي رسول الله فنهى رسول الله عن قتل النساء والصبيان. قتل النساء والصبيان.",
+        "end_time": 756.954,
+        "formatted_timestamp": "12:19",
+        "highlighted_content": null,
+        "id": 24202023,
+        "start_time": 739.75,
+        "url": "https://faqieh.com/ar/media/888667?t=739.75"
+      },
+      {
+        "content": "وإذا لقيت عدوك فادعُ إلى ثلاث خصال، يعني إلى واحدة من الخصال الثلاث، إن أجبوك الواحدة كفّ عنه.",
+        "end_time": 776.826,
+        "formatted_timestamp": "12:39",
+        "highlighted_content": null,
+        "id": 24202024,
+        "start_time": 759.526,
+        "url": "https://faqieh.com/ar/media/888667?t=759.526"
+      },
+      {
+        "content": "إذن هذا فيه دعوة للإسلام وهذا واجب متعين قبل القتال فإن كانت الدعوة قد بلغتهم فأبوا فإنهم يقاتلوا",
+        "end_time": 792.73,
+        "formatted_timestamp": "12:57",
+        "highlighted_content": null,
+        "id": 24202025,
+        "start_time": 777.446,
+        "url": "https://faqieh.com/ar/media/888667?t=777.446"
+      },
+      {
+        "content": "واما ان تدفعوا الجزيه عن يد الام صاغر الاسلام ودفع الجزيه واما القتال بيننا وبينكم",
+        "end_time": 804.154,
+        "formatted_timestamp": "13:15",
+        "highlighted_content": null,
+        "id": 24202026,
+        "start_time": 795.814,
+        "url": "https://faqieh.com/ar/media/888667?t=795.814"
+      },
+      {
+        "content": "أي القتال بين ادعوهم إلى الإسلام فإنهم أجابوك فاقبل منه اتركه ثم ادعوهم إلى التحول من دار من الدرجات كان قبل فتح مكة كان قبل فتح مكة",
+        "end_time": 822.874,
+        "formatted_timestamp": "13:24",
+        "highlighted_content": null,
+        "id": 24202027,
+        "start_time": 804.326,
+        "url": "https://faqieh.com/ar/media/888667?t=804.326"
+      },
+      {
+        "content": "وأخبرهم أنهم إن فعلوا ذلك فلهم مال المهاجرين وعليهم مع المهاجرين أي من الأحكام سواء في الغنيمة أو الفيل إن أبوا وعاشوا في البادية فليس لهم أاا",
+        "end_time": 842.586,
+        "formatted_timestamp": "13:43",
+        "highlighted_content": null,
+        "id": 24202028,
+        "start_time": 823.174,
+        "url": "https://faqieh.com/ar/media/888667?t=823.174"
+      },
+      {
+        "content": "ذلك فإن أبوا فاسألهم الجزية هذا دليل على أن الجزية تؤخذ من عموم الكفار سواء كانوا عربا أو غير عرب",
+        "end_time": 859.514,
+        "formatted_timestamp": "14:04",
+        "highlighted_content": null,
+        "id": 24202029,
+        "start_time": 844.87,
+        "url": "https://faqieh.com/ar/media/888667?t=844.87"
+      },
+      {
+        "content": "عند الإمام أحمد الشافعي أنها تؤخذ من أهل الكتاب ومن الموجود فقط أما الوثنيون العرب فلابد من قتالهم",
+        "end_time": 874.81,
+        "formatted_timestamp": "14:19",
+        "highlighted_content": null,
+        "id": 24202030,
+        "start_time": 859.878,
+        "url": "https://faqieh.com/ar/media/888667?t=859.878"
+      },
+      {
+        "content": "ذلك ان الرسول صلى الله عليه وسلم لم ياخذ من العاب جزيه بعض العلماء يرى انها تؤخذ من الكفار مطلقا وهو ظاهر النص ان ابوا ذلك استعن بالله فقاتلهم",
+        "end_time": 899.226,
+        "formatted_timestamp": "14:39",
+        "highlighted_content": null,
+        "id": 24202031,
+        "start_time": 879.718,
+        "url": "https://faqieh.com/ar/media/888667?t=879.718"
+      },
+      {
+        "content": "إن أبوا ذلك فاستعن بالله وقاتلهم. هذا الشاهد إذا حصرت آل حصن فلا تنزلهم لا تجعل لهم ذمة العلة خشية أن تنقض",
+        "end_time": 919.898,
+        "formatted_timestamp": "15:00",
+        "highlighted_content": null,
+        "id": 24202032,
+        "start_time": 900.006,
+        "url": "https://faqieh.com/ar/media/888667?t=900.006"
+      },
+      {
+        "content": "ذمة الله وذمة رسوله صلى الله عليه وسلم وكذلك في الحكم لا تنزلهم إلا على حكمك، لا تنزلهم إلا على حكمك",
+        "end_time": 936.826,
+        "formatted_timestamp": "15:20",
+        "highlighted_content": null,
+        "id": 24202033,
+        "start_time": 920.454,
+        "url": "https://faqieh.com/ar/media/888667?t=920.454"
+      },
+      {
+        "content": "وهذا موضع الشاهد من الحديث قال المصنف فيه مسائل فرق بين ذمة الله وذمة نبيه وذمة المسلمين",
+        "end_time": 950.074,
+        "formatted_timestamp": "15:38",
+        "highlighted_content": null,
+        "id": 24202034,
+        "start_time": 938.182,
+        "url": "https://faqieh.com/ar/media/888667?t=938.182"
+      },
+      {
+        "content": "أنه جعل ذمة الله وذمة نبيه للمحاصرين محرمة، وجعل ذمة المحاصرين بكسر الصاد ذمة جائزة.",
+        "end_time": 962.49,
+        "formatted_timestamp": "15:50",
+        "highlighted_content": null,
+        "id": 24202035,
+        "start_time": 950.438,
+        "url": "https://faqieh.com/ar/media/888667?t=950.438"
+      },
+      {
+        "content": "الثانية الإرشاد إلى الأقل الأمرين خطرا وإنزاله على ذمته لأن إخفار ذمة الشخص",
+        "end_time": 976.624,
+        "formatted_timestamp": "16:03",
+        "highlighted_content": null,
+        "id": 24202036,
+        "start_time": 963.078,
+        "url": "https://faqieh.com/ar/media/888667?t=963.078"
+      },
+      {
+        "content": "أقل من إخفار ذمة الله وذمة نبيه، ثالثة قال: أغزو بسم الله وفي سبيل الله، أي مستعين بالله، وهذا يستفاد",
+        "end_time": 991.728,
+        "formatted_timestamp": "16:16",
+        "highlighted_content": null,
+        "id": 24202037,
+        "start_time": 976.624,
+        "url": "https://faqieh.com/ar/media/888667?t=976.624"
+      },
+      {
+        "content": "في وجوب الغزو وجهات الطلب عند القدرة الرابعة قوله قاتلوا منتظر بالله أي من امتن-من امتنع عن الإيمان بالله جل وعلا",
+        "end_time": 1007.13,
+        "formatted_timestamp": "16:31",
+        "highlighted_content": null,
+        "id": 24202038,
+        "start_time": 991.728,
+        "url": "https://faqieh.com/ar/media/888667?t=991.728"
+      },
+      {
+        "content": "وقولوا هذا يستفاد كما قررنا أن علة قتال الكفار هي الكفر الكفر سبب القتال الكفر",
+        "end_time": 1024.224,
+        "formatted_timestamp": "16:51",
+        "highlighted_content": null,
+        "id": 24202039,
+        "start_time": 1011.654,
+        "url": "https://faqieh.com/ar/media/888667?t=1011.654"
+      },
+      {
+        "content": "والقتال له اسباب اخرى متعدده غير الكفر. الخامس استعين بالله وقاتلهم. هذا وجوب الاستعانه بالله جل وعلا. السادس الفرق بين حكم الله وحكم الرسولين. في فرقين. حكم الله مصيب بلا شك وحكم العلماء قد يصيب وقد لا يصيب.",
+        "end_time": 1043.952,
+        "formatted_timestamp": "17:04",
+        "highlighted_content": null,
+        "id": 24202040,
+        "start_time": 1024.224,
+        "url": "https://faqieh.com/ar/media/888667?t=1024.224"
+      },
+      {
+        "content": "الثاني تنزيل أهل الحصن على حكم الله والنوع أما حكم العلماء ونحوه جائز سابعة",
+        "end_time": 1056.24,
+        "formatted_timestamp": "17:23",
+        "highlighted_content": null,
+        "id": 24202041,
+        "start_time": 1043.952,
+        "url": "https://faqieh.com/ar/media/888667?t=1043.952"
+      },
+      {
+        "content": "كون الصحابي يحكم عند الحاجة بحكم يجتهد يعني إن أصاب فله أجران... إن أصاب فله أجران...",
+        "end_time": 1070.202,
+        "formatted_timestamp": "17:36",
+        "highlighted_content": null,
+        "id": 24202042,
+        "start_time": 1056.24,
+        "url": "https://faqieh.com/ar/media/888667?t=1056.24"
+      },
+      {
+        "content": "قال المصنف رحمه الله: باب ما جاء في الإقسام على الله، باب ما جاء في الإقسام على الله. قال وعن جندب بن عبد الله يعني البجلي:",
+        "end_time": 1090.33,
+        "formatted_timestamp": "17:50",
+        "highlighted_content": null,
+        "id": 24202043,
+        "start_time": 1070.598,
+        "url": "https://faqieh.com/ar/media/888667?t=1070.598"
+      },
+      {
+        "content": "قال رسول الله صلى الله عليه وسلم: قال رجل والله لا يغفر الله لفلان، فقال الله عز وجل: من ذا الذي يتألى عليّ؟",
+        "end_time": 1106.65,
+        "formatted_timestamp": "18:13",
+        "highlighted_content": null,
+        "id": 24202044,
+        "start_time": 1093.958,
+        "url": "https://faqieh.com/ar/media/888667?t=1093.958"
+      },
+      {
+        "content": "\"أَلَّا أَغْفِرْ لِفُلَانَ إِنِّي قَدْ غَفَرْتُ لَهُ وَأَحْبَطْتُ عَمَلَكَ\"؛ رواه مسلم.",
+        "end_time": 1115.29,
+        "formatted_timestamp": "18:26",
+        "highlighted_content": null,
+        "id": 24202045,
+        "start_time": 1106.758,
+        "url": "https://faqieh.com/ar/media/888667?t=1106.758"
+      },
+      {
+        "content": "وفي حديث أبي هريرة أن القائل رجل عامد قال أبو هريرة: تكلم بكلمة أوبقت دنياه آخرته",
+        "end_time": 1127.546,
+        "formatted_timestamp": "18:35",
+        "highlighted_content": null,
+        "id": 24202046,
+        "start_time": 1115.558,
+        "url": "https://faqieh.com/ar/media/888667?t=1115.558"
+      },
+      {
+        "content": "قال فيه مسائل تحذير التاله على الله، ثانية كون النار أقرب إلى أحدنا من شراك نعله، الثالثة بيان أن الجنة مثل ذلك.",
+        "end_time": 1144.922,
+        "formatted_timestamp": "18:48",
+        "highlighted_content": null,
+        "id": 24202047,
+        "start_time": 1128.55,
+        "url": "https://faqieh.com/ar/media/888667?t=1128.55"
+      },
+      {
+        "content": "الرابعة فيه شاهد لقوله إن الرجل لا يتكلم بكلمة. خامسة: إن الرجل قد يغفر له بسبب هو من أكره الأمور إليه. الإقسام على الله",
+        "end_time": 1162.842,
+        "formatted_timestamp": "19:05",
+        "highlighted_content": null,
+        "id": 24202048,
+        "start_time": 1145.638,
+        "url": "https://faqieh.com/ar/media/888667?t=1145.638"
+      },
+      {
+        "content": "صنف أراد أن يبين تحاليل الحلف على الله على جهة الحجر على جهة التألي المتألي والذي يحكم حكمًا ليقول فلان في الجنة وفلان في النار",
+        "end_time": 1181.978,
+        "formatted_timestamp": "19:23",
+        "highlighted_content": null,
+        "id": 24202049,
+        "start_time": 1163.238,
+        "url": "https://faqieh.com/ar/media/888667?t=1163.238"
+      },
+      {
+        "content": "الإقسام على الله جل وعلا أن يحلف على الله ألا يفعل كذا أو ليفعلن كذا",
+        "end_time": 1195.258,
+        "formatted_timestamp": "19:42",
+        "highlighted_content": null,
+        "id": 24202050,
+        "start_time": 1182.118,
+        "url": "https://faqieh.com/ar/media/888667?t=1182.118"
+      },
+      {
+        "content": "فعلنا كذا، الإقسام على الله العلماء ذكروا أنه على قسمين، صورة محرمة، وأن يكون على وجه التحجيز،",
+        "end_time": 1215.834,
+        "formatted_timestamp": "20:00",
+        "highlighted_content": null,
+        "id": 24202051,
+        "start_time": 1200.454,
+        "url": "https://faqieh.com/ar/media/888667?t=1200.454"
+      },
+      {
+        "content": "مثل إدخال الجنة، إخراج النار، هذا منافق كمال التوحيد، أما الإقسام على الله على جهة حكم الظن فهذا جائز، دليله أن من عباد الله من لو أقسم على الله لأبره،",
+        "end_time": 1234.01,
+        "formatted_timestamp": "20:16",
+        "highlighted_content": null,
+        "id": 24202052,
+        "start_time": 1216.198,
+        "url": "https://faqieh.com/ar/media/888667?t=1216.198"
+      },
+      {
+        "content": "من أقسم على الله لأبره، إذا من تألى على الله فقد أساء الأدب، وقد أساء الأدب، وللمصنف أورد حديث",
+        "end_time": 1252.666,
+        "formatted_timestamp": "20:35",
+        "highlighted_content": null,
+        "id": 24202053,
+        "start_time": 1235.942,
+        "url": "https://faqieh.com/ar/media/888667?t=1235.942"
+      },
+      {
+        "content": "جندب بن عبد الله الذي اخرجه الامام مسلم وقال وفي حديث ابي هريره ان الرجل رجل عابد هذا الحديث هذا الحديث",
+        "end_time": 1272.73,
+        "formatted_timestamp": "20:52",
+        "highlighted_content": null,
+        "id": 24202054,
+        "start_time": 1252.934,
+        "url": "https://faqieh.com/ar/media/888667?t=1252.934"
+      },
+      {
+        "content": "جاء تفصيله في حديث أبي هريرة، كان رجلان من بني إسرائيل متواخيين، فكان أحدهما يذنب",
+        "end_time": 1286.874,
+        "formatted_timestamp": "21:13",
+        "highlighted_content": null,
+        "id": 24202055,
+        "start_time": 1273.318,
+        "url": "https://faqieh.com/ar/media/888667?t=1273.318"
+      },
+      {
+        "content": "والآخر مجتهد في العبادة، فكان لا يزال مجتهد يرى الآخر على الذنب فيقول: أقصر! فوجدوا يوماً على ذنب استعظمه، فقالوا: أقصر!",
+        "end_time": 1304.57,
+        "formatted_timestamp": "21:27",
+        "highlighted_content": null,
+        "id": 24202056,
+        "start_time": 1287.718,
+        "url": "https://faqieh.com/ar/media/888667?t=1287.718"
+      },
+      {
+        "content": "خلني وربي أوعثت عليّ رقيبا، فقال: والله لا يغفر الله لك، أو لا يدخلك الجنة.",
+        "end_time": 1318.106,
+        "formatted_timestamp": "21:45",
+        "highlighted_content": null,
+        "id": 24202057,
+        "start_time": 1305.222,
+        "url": "https://faqieh.com/ar/media/888667?t=1305.222"
+      },
+      {
+        "content": "فقبض الله أرواحهما فاجتمع عند رب العالمين فقال المجتهد أكنت بي عالما أو كنت على ما في يدي قادرا فقال المذنب أجتهد",
+        "end_time": 1339.962,
+        "formatted_timestamp": "22:03",
+        "highlighted_content": null,
+        "id": 24202058,
+        "start_time": 1323.398,
+        "url": "https://faqieh.com/ar/media/888667?t=1323.398"
+      },
+      {
+        "content": "اذهب فادخل الجنة برحمتي. وقال الآخر: إذهبوا به إلى النار. قال أبو هريرة: والذي نفسي بيدي، لقد تكلم بكلمة أوبق الدنيا وآخرته.",
+        "end_time": 1356.346,
+        "formatted_timestamp": "22:20",
+        "highlighted_content": null,
+        "id": 24202059,
+        "start_time": 1340.006,
+        "url": "https://faqieh.com/ar/media/888667?t=1340.006"
+      },
+      {
+        "content": "والله لا يغفر الله لفلان هذا حكم الله ومرتكب إجراما والله جل وعلا افترى على الله يقول ولا تقولوا لما تصفوا ألسنتكم الكذب قال الله من ذا الذي يتألى علي",
+        "end_time": 1376.666,
+        "formatted_timestamp": "22:36",
+        "highlighted_content": null,
+        "id": 24202060,
+        "start_time": 1356.87,
+        "url": "https://faqieh.com/ar/media/888667?t=1356.87"
+      },
+      {
+        "content": "يعني من ذا الذي يحجر علي في انني لا اغفر لفلان فهذا دل على ان الحكم لله بين عباده لا يجوز لاحد ان يشهد لاحد ولا لنفسه بجنه ونار ولذلك كان اهل السنه",
+        "end_time": 1396.464,
+        "formatted_timestamp": "22:56",
+        "highlighted_content": null,
+        "id": 24202061,
+        "start_time": 1376.71,
+        "url": "https://faqieh.com/ar/media/888667?t=1376.71"
+      },
+      {
+        "content": "في باب العقائد ينصون على هذا يقولون لا نشهد بأحد لا بجنه ولا بنار لا بجنه ولا بنار",
+        "end_time": 1415.898,
+        "formatted_timestamp": "23:16",
+        "highlighted_content": null,
+        "id": 24202062,
+        "start_time": 1396.464,
+        "url": "https://faqieh.com/ar/media/888667?t=1396.464"
+      },
+      {
+        "content": "إذن الإنسان لا يتجرأ في هذا الباب ويشهد على هؤلاء وهؤلاء، يشهد على هؤلاء وهؤلاء، لا ينذر كما قال الطحاوي،",
+        "end_time": 1437.786,
+        "formatted_timestamp": "23:39",
+        "highlighted_content": null,
+        "id": 24202063,
+        "start_time": 1419.366,
+        "url": "https://faqieh.com/ar/media/888667?t=1419.366"
+      },
+      {
+        "content": "أحد الجنة أو النار قال المصنف في مسائل تحذير من التالي على الله اي الحلف الاقسام عليه وشاهده من ذا الذي يتالى علي الا اغفر لفلان قال المصنف كون النار اقرب الى احدنا من شراك",
+        "end_time": 1460.976,
+        "formatted_timestamp": "23:58",
+        "highlighted_content": null,
+        "id": 24202064,
+        "start_time": 1438.182,
+        "url": "https://faqieh.com/ar/media/888667?t=1438.182"
+      },
+      {
+        "content": "نعلم. هذا الرجل ذهب الى النار بكلمه. الثالثه ان الجنه ليس كذلك. لان المذنب دخل الجنه برحمه الله. قال الرابعه في شاهد ان رجلا يتكلم هذا حديث.",
+        "end_time": 1480.858,
+        "formatted_timestamp": "24:20",
+        "highlighted_content": null,
+        "id": 24202065,
+        "start_time": 1460.976,
+        "url": "https://faqieh.com/ar/media/888667?t=1460.976"
+      },
+      {
+        "content": "والكلمة من غضب الله لا يلقي لها بالا تهوي به في جهنم سبعين خليفة. خامس أن الرجل قد يغفر له بسبب ومن أكره الأمور إليه.",
+        "end_time": 1494.688,
+        "formatted_timestamp": "24:41",
+        "highlighted_content": null,
+        "id": 24202066,
+        "start_time": 1481.094,
+        "url": "https://faqieh.com/ar/media/888667?t=1481.094"
+      },
+      {
+        "content": "هذا رجل كان مسرف لما سمع التانيب والتطاول غفر الله له قال قد غفرت له قد غفرت له هذا والله تعالى اعلم وعلم صلى الله وسلم على نبينا محمد وعلى اله وصحبه اجمعين",
+        "end_time": 1513.818,
+        "formatted_timestamp": "24:54",
+        "highlighted_content": null,
+        "id": 24202067,
+        "start_time": 1494.688,
+        "url": "https://faqieh.com/ar/media/888667?t=1494.688"
+      }
+    ],
+    "segments_count": 82,
+    "url": "https://faqieh.com/ar/media/888667"
+  }
+}

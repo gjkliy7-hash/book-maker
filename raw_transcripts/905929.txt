@@ -1,0 +1,2096 @@
+# 60 - التعليق على روضة الناظر لفضيلة الشيخ سعد بن شايم الحضيري
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/905929/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/905929/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/905929/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 905929,
+    "segments": [
+      {
+        "content": "إيه ومن وعداه اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما يا كريم",
+        "end_time": 10.266,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 22798433,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/905929?t=0.0"
+      },
+      {
+        "content": "اللهم لا حول لنا ولا قوة إلا بك فاعنا وسيدنا وألهمنا وشدنا وأغفر لنا ذنوبنا وأن توفنا مسلمين وأهلنا بالصالحين وبعد فقد وصلنا في",
+        "end_time": 27.13,
+        "formatted_timestamp": "0:10",
+        "highlighted_content": null,
+        "id": 22798434,
+        "start_time": 10.598,
+        "url": "https://faqieh.com/ar/media/905929?t=10.598"
+      },
+      {
+        "content": "أواخر ما يتعلق بمباحث السنة من كتاب روضة الناظر، ما يتعلق بخبر الآحاد،",
+        "end_time": 40.058,
+        "formatted_timestamp": "0:27",
+        "highlighted_content": null,
+        "id": 22798435,
+        "start_time": 27.846,
+        "url": "https://faqieh.com/ar/media/905929?t=27.846"
+      },
+      {
+        "content": "هو الفصل الذي عقده في قضية قبول العمل بخبر الآحاد إذا خالف القياس. نعم سلم.",
+        "end_time": 54.17,
+        "formatted_timestamp": "0:40",
+        "highlighted_content": null,
+        "id": 22798436,
+        "start_time": 40.454,
+        "url": "https://faqieh.com/ar/media/905929?t=40.454"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاة والسلام على أشرف الأنبياء والمرسلين اللهم اغفر لنا ولشيخنا ولوالدينا ولجميع المسلمين قال المصنف رحمه الله فصل",
+        "end_time": 73.626,
+        "formatted_timestamp": "0:56",
+        "highlighted_content": null,
+        "id": 22798437,
+        "start_time": 56.518,
+        "url": "https://faqieh.com/ar/media/905929?t=56.518"
+      },
+      {
+        "content": "ويقبل نعم فقد ويقبل ويقبل ويقبل خبر الواحد في الحدود نعم قبله مما يخالف القياس لا اللي قبله الفصل اللي قبله انتهينا منه قبله فصل ويقبل خبر الواحد في الحدود وما يسقط بالشبهات",
+        "end_time": 95.184,
+        "formatted_timestamp": "1:15",
+        "highlighted_content": null,
+        "id": 22798438,
+        "start_time": 75.43,
+        "url": "https://faqieh.com/ar/media/905929?t=75.43"
+      },
+      {
+        "content": "قال رحمه الله: فصل ويقبل خبر الواحد فيما يخالف القياس، وحكي عن مالك أن القياس يقدم عليه.",
+        "end_time": 112.352,
+        "formatted_timestamp": "1:35",
+        "highlighted_content": null,
+        "id": 22798439,
+        "start_time": 95.184,
+        "url": "https://faqieh.com/ar/media/905929?t=95.184"
+      },
+      {
+        "content": "وقال أبو حنيفة: إذا خالف الأصول أو معنى الأصول لم يحتج به. هذه المسألة مسألة مخالفة القياس، القياس مصطلح يطلق على إلحاق النظير بنظيره.",
+        "end_time": 128.954,
+        "formatted_timestamp": "1:52",
+        "highlighted_content": null,
+        "id": 22798440,
+        "start_time": 112.352,
+        "url": "https://faqieh.com/ar/media/905929?t=112.352"
+      },
+      {
+        "content": "ويطلق على القياس بمعنى أعم؛ لأن القياس المبحث المعروف من أصول الفقه، وقياس العلة، أو قياس الدلالة، أو قياس الشبه، أو قياس الأولى، إلحاق النظير بنظيره في وجود العلة الجامعة،",
+        "end_time": 157.018,
+        "formatted_timestamp": "2:09",
+        "highlighted_content": null,
+        "id": 22798441,
+        "start_time": 129.99,
+        "url": "https://faqieh.com/ar/media/905929?t=129.99"
+      },
+      {
+        "content": "بين الحكم جامعة الحكم العلة المنوط الحكم بها فينقل من المنصوص عليه إلى غير المنصوص عليه هذا نوع من أنواع القياس وهو المعروف والمشهور النوع الثاني القياس الذي هو الأصل العام في الشريعة القاعدة الشرعية العامة",
+        "end_time": 179.674,
+        "formatted_timestamp": "2:37",
+        "highlighted_content": null,
+        "id": 22798442,
+        "start_time": 157.83,
+        "url": "https://faqieh.com/ar/media/905929?t=157.83"
+      },
+      {
+        "content": "القاعدة الشرعية العامة هذه يقول القياس كذا القياس كذا مثل قاعدة مثلا الخراج بالضمان",
+        "end_time": 199.642,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 22798443,
+        "start_time": 180.998,
+        "url": "https://faqieh.com/ar/media/905929?t=180.998"
+      },
+      {
+        "content": "والغرم بالغنم، فلما جاء حديث المسرعة أنه يرجعها من اشترى شاة",
+        "end_time": 213.402,
+        "formatted_timestamp": "3:20",
+        "highlighted_content": null,
+        "id": 22798444,
+        "start_time": 200.486,
+        "url": "https://faqieh.com/ar/media/905929?t=200.486"
+      },
+      {
+        "content": "فليحلبها ثلاثة وإلا ردها وصاعا من تمر إذا لم يجدها المصرة تعرف بعد ثلاثة أيام أنها كانت الحليب الذي فيها عند البيع هل هو",
+        "end_time": 233.658,
+        "formatted_timestamp": "3:34",
+        "highlighted_content": null,
+        "id": 22798445,
+        "start_time": 214.118,
+        "url": "https://faqieh.com/ar/media/905929?t=214.118"
+      },
+      {
+        "content": "محفلة مصرّة بمعنى أنها صرّة ضرعها فلم يحلب حتى يغتر بها المشتري إذا نقلها عنده ثلاثة أيام يستطيع أن يحلبها ثلاثة أيام فيعرف أنها هذه عادتها أو أنها مصرفة",
+        "end_time": 253.978,
+        "formatted_timestamp": "3:53",
+        "highlighted_content": null,
+        "id": 22798446,
+        "start_time": 233.862,
+        "url": "https://faqieh.com/ar/media/905929?t=233.862"
+      },
+      {
+        "content": "إذا ردها بالعيب، يقول الفقهاء: الأصل أنه يردها وليس معها شيء، لأنه لو ماتت عنده، ماتت من ضمانه هو،",
+        "end_time": 271.77,
+        "formatted_timestamp": "4:14",
+        "highlighted_content": null,
+        "id": 22798447,
+        "start_time": 254.406,
+        "url": "https://faqieh.com/ar/media/905929?t=254.406"
+      },
+      {
+        "content": "فالغرم بالغرم الغنم هو اللبن الذي شربه اللبن الذي شربه في هذه المدة ها منوط بالغرم بمعنى انه لو ماتت غرمها هو نفسه المشتري",
+        "end_time": 292.634,
+        "formatted_timestamp": "4:33",
+        "highlighted_content": null,
+        "id": 22798448,
+        "start_time": 273.03,
+        "url": "https://faqieh.com/ar/media/905929?t=273.03"
+      },
+      {
+        "content": "فيكون بما أننا نحمله غرمه، لا أقول نضمنه، يحمله غرمها بمعنى خسارتها عليه لا يطالب بها البائع فكذلك ما شربه من اللبن في هذه المدة فهو له ولا يحتاج ان يرد النبي امر بردها وصاعا من تمر مقا الصاع من مقابل ايش؟",
+        "end_time": 321.2,
+        "formatted_timestamp": "4:52",
+        "highlighted_content": null,
+        "id": 22798449,
+        "start_time": 292.774,
+        "url": "https://faqieh.com/ar/media/905929?t=292.774"
+      },
+      {
+        "content": "اللبن الذي شربه في ثلاثة الأيام. فقالوا هذا خلاف الأصل خلاف القياس. قياس الأصل وهي القاعدة العامة. تأملت هذا الشيء؟ وهي أن الغرم بالغنم أو الغنم بالغرم.",
+        "end_time": 340.026,
+        "formatted_timestamp": "5:21",
+        "highlighted_content": null,
+        "id": 22798450,
+        "start_time": 321.2,
+        "url": "https://faqieh.com/ar/media/905929?t=321.2"
+      },
+      {
+        "content": "فهنا إذا جاء خبر واحد خبر آحاد ويخالف هذا القياس سواء قياس الإلحاق أو قياس القاعدة العامة في الشريعة فيقول لك هذا يخالف القياس",
+        "end_time": 360.512,
+        "formatted_timestamp": "5:42",
+        "highlighted_content": null,
+        "id": 22798451,
+        "start_time": 342.534,
+        "url": "https://faqieh.com/ar/media/905929?t=342.534"
+      },
+      {
+        "content": "وكل الأشياء التي ينصون عليها ما يقولون ما يخالف القياس كذا يخالف القياس كذا يخالف القياس وذكرنا في المجلس السابق كلام شيخ الإسلام ابن تيمية في رسالة مفردة في إبطال هذه الدعوة بأنها تخالف القياس وابن القيم في إعلام الموقعين",
+        "end_time": 384.826,
+        "formatted_timestamp": "6:00",
+        "highlighted_content": null,
+        "id": 22798452,
+        "start_time": 360.512,
+        "url": "https://faqieh.com/ar/media/905929?t=360.512"
+      },
+      {
+        "content": "ولعل إن يسر الله عز وجل وكان في وقت فسحه نقرا اصلا من هذا لكن ان شاء الله تعالى لعله بعد ما ننتهي من هذا لان كثير من المباحث التي مرت تعلق بها المهم هذه التي يقولون تخالف القياس قدموا الخبر على",
+        "end_time": 410.384,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 22798453,
+        "start_time": 386.278,
+        "url": "https://faqieh.com/ar/media/905929?t=386.278"
+      },
+      {
+        "content": "أيها سواء الخبر متواتر أو الكثير منهم أحد يعني الجعاله مثلا قالوا انها تخالف القياس. على قول قالوا بغض النظر عن صحه القول وقالوا لان الاصل ان الجعاله هي نوع من الاجاره والاجاره لابد من اتفاق بين الطرفين ورضا منهما وكذا وكذا معروف.",
+        "end_time": 438.288,
+        "formatted_timestamp": "6:50",
+        "highlighted_content": null,
+        "id": 22798454,
+        "start_time": 410.384,
+        "url": "https://faqieh.com/ar/media/905929?t=410.384"
+      },
+      {
+        "content": "المدة والعمل ما هو العمل وما هي المدة..إلخ. فقالوا إذا هي تخالف القياس. قياس أصل الجعالة نوع من الإجارة. طبعا أجاب عنها شيخ الإسلام وبينها وغير ذلك. لكنها منصوصة لو جاءت في أدلة وقوله لمن جاء به حمل بعير. هذا في القرآن الجعالة.",
+        "end_time": 465.978,
+        "formatted_timestamp": "7:18",
+        "highlighted_content": null,
+        "id": 22798455,
+        "start_time": 438.288,
+        "url": "https://faqieh.com/ar/media/905929?t=438.288"
+      },
+      {
+        "content": "هذا المبحث ما يتعلق بالقياس الإلحاقي أو القياس الذي هو الأصل العام إذا جاء خبر الواحد أحد ها يخالف هذا القياس ها",
+        "end_time": 484.832,
+        "formatted_timestamp": "7:47",
+        "highlighted_content": null,
+        "id": 22798456,
+        "start_time": 467.11,
+        "url": "https://faqieh.com/ar/media/905929?t=467.11"
+      },
+      {
+        "content": "ما الحكم؟ الجمهور يقولون يقبل خبر واحد فيما يخالف القياس إذا روى الصحابي الواحد حديثا يخالف القياس ها؟ قبلناه قبلناه",
+        "end_time": 501.024,
+        "formatted_timestamp": "8:04",
+        "highlighted_content": null,
+        "id": 22798457,
+        "start_time": 484.832,
+        "url": "https://faqieh.com/ar/media/905929?t=484.832"
+      },
+      {
+        "content": "إذا كان ثقة ضابطا يعني لو كان من التابعين ثقة ضابط خبر سواء من الصحابة أو من التابعين أو من تبع التابعين المهم أنه خبر أحد خبر صحيح قبلنا صحته",
+        "end_time": 516.986,
+        "formatted_timestamp": "8:21",
+        "highlighted_content": null,
+        "id": 22798458,
+        "start_time": 501.024,
+        "url": "https://faqieh.com/ar/media/905929?t=501.024"
+      },
+      {
+        "content": "هذا هو، فجمهور العلماء من الشافعية والحنابلة والحقيقه حتى كثير من الحنفيه ومن المالكيه وجماهير الاصوليين كلهم يقولون خبر واحد يقبل ولو فيما يخالف القياس هذا بالنسبه للقول الاول القول",
+        "end_time": 547.024,
+        "formatted_timestamp": "8:38",
+        "highlighted_content": null,
+        "id": 22798459,
+        "start_time": 518.054,
+        "url": "https://faqieh.com/ar/media/905929?t=518.054"
+      },
+      {
+        "content": "الثاني الذي يقول وحكاه المصنف عن إمامين عن مالك وأبي حنيفة وفي هذا تفصيل ونظر",
+        "end_time": 561.616,
+        "formatted_timestamp": "9:07",
+        "highlighted_content": null,
+        "id": 22798460,
+        "start_time": 547.024,
+        "url": "https://faqieh.com/ar/media/905929?t=547.024"
+      },
+      {
+        "content": "يقول وحكي... لاحظ التعبير بحكي... هذه صيغة تمريض يعني لم يجزم بها... لم يجزم بها... إنما هو قول محكي عن الإمام مالك بشهرة",
+        "end_time": 577.754,
+        "formatted_timestamp": "9:21",
+        "highlighted_content": null,
+        "id": 22798461,
+        "start_time": 561.616,
+        "url": "https://faqieh.com/ar/media/905929?t=561.616"
+      },
+      {
+        "content": "حتى إن بعض أصحابه نسبه إليه، بعض المالكية يعني نسبه إليه، هذا وبعضهم شكك في ذلك، واضح حكي عن مالك أن القياس يقدم عليه",
+        "end_time": 595.962,
+        "formatted_timestamp": "9:37",
+        "highlighted_content": null,
+        "id": 22798462,
+        "start_time": 577.958,
+        "url": "https://faqieh.com/ar/media/905929?t=577.958"
+      },
+      {
+        "content": "أن القياس يقدم عليه وينبغي أن يعرف ما الذي يعنيه بالقياس هل يعني به القياس قياس النظير بنظيره أو يعني به القياس عموم الأدلة أو القاعدة العامة",
+        "end_time": 614.362,
+        "formatted_timestamp": "9:56",
+        "highlighted_content": null,
+        "id": 22798463,
+        "start_time": 596.166,
+        "url": "https://faqieh.com/ar/media/905929?t=596.166"
+      },
+      {
+        "content": "الظاهر، وقال أبو حنيفة هذا إذا خالف الأصول أو معنى الأصول لم يحتج به، إذا خالف خبر واحد",
+        "end_time": 631.866,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 22798464,
+        "start_time": 614.822,
+        "url": "https://faqieh.com/ar/media/905929?t=614.822"
+      },
+      {
+        "content": "الأصول ما هي الأصول ما المراد بالأصول المراد بالأصول التي يستنبط منها الأحكام الكتاب والسنة والإجماع أو معنى الأصول أي ما يلحق بها من القياس فذكر",
+        "end_time": 649.504,
+        "formatted_timestamp": "10:32",
+        "highlighted_content": null,
+        "id": 22798465,
+        "start_time": 632.102,
+        "url": "https://faqieh.com/ar/media/905929?t=632.102"
+      },
+      {
+        "content": "القياس في قوله معنى الأصول. معنى الأصول هو القياس الالحاق بها. لم يحتج به. لأنه قد يكون خبر واحد يخالف ظاهر القرآن.",
+        "end_time": 663.066,
+        "formatted_timestamp": "10:49",
+        "highlighted_content": null,
+        "id": 22798466,
+        "start_time": 649.504,
+        "url": "https://faqieh.com/ar/media/905929?t=649.504"
+      },
+      {
+        "content": "مثل أيه؟ مثل حديث... حديث لما حدث فاطمة بنت قيس لما طلقها زوجها ثلاثا بتها بالثالثة حدثت به المطلقة ثلاثا هل لها نفقة هل لها سكنة أم داخلة تحت عموم عز وجل",
+        "end_time": 690.928,
+        "formatted_timestamp": "11:04",
+        "highlighted_content": null,
+        "id": 22798467,
+        "start_time": 664.358,
+        "url": "https://faqieh.com/ar/media/905929?t=664.358"
+      },
+      {
+        "content": "\"أسكنوهن من حيث سكنتم\" عموم السكنة، هذا الحديث هذا الحديث لما حدثت به في زمن عمر، لأن الله يقول \"لا تخرجوهن من بيوتهن ولا يخرجن إلا أن يأتين إلا أن يأتين",
+        "end_time": 717.85,
+        "formatted_timestamp": "11:30",
+        "highlighted_content": null,
+        "id": 22798468,
+        "start_time": 690.928,
+        "url": "https://faqieh.com/ar/media/905929?t=690.928"
+      },
+      {
+        "content": "بفاحشة مبينات على السكنى... على السكنى... ونهى عن ذلك وإذا لزمت السكن لزمت النفقة، فلما حدثت به في زمن عمر المفتوته، قال عمر: لا ندري لا ندع كتاب ربنا،",
+        "end_time": 748.976,
+        "formatted_timestamp": "11:57",
+        "highlighted_content": null,
+        "id": 22798469,
+        "start_time": 717.99,
+        "url": "https://faqieh.com/ar/media/905929?t=717.99"
+      },
+      {
+        "content": "سنة نبينا في قول امرأة لا ندري أحفظت أم نسيت والله تعالى يقول لا تخرجوهن من بيوتهن ولا يخرجن إلا أن يأتين بفاحشة",
+        "end_time": 764.858,
+        "formatted_timestamp": "12:28",
+        "highlighted_content": null,
+        "id": 22798470,
+        "start_time": 748.976,
+        "url": "https://faqieh.com/ar/media/905929?t=748.976"
+      },
+      {
+        "content": "وأخذ بهذا أبو حنيفة والحنفيون وأهل الكوفة بن مسعود وأصحابه ومن بعده قالوا إن المبتوتة لها النفقة",
+        "end_time": 783.13,
+        "formatted_timestamp": "12:45",
+        "highlighted_content": null,
+        "id": 22798471,
+        "start_time": 765.894,
+        "url": "https://faqieh.com/ar/media/905929?t=765.894"
+      },
+      {
+        "content": "الآية، لأن الآية يقول عز وجل: \"يا أيها النبي إذا طلقتم النساء فطلقوهن لعدتهن وأحصُل عدة واتقوا الله\". ثم أمر بإيش؟",
+        "end_time": 799.034,
+        "formatted_timestamp": "13:03",
+        "highlighted_content": null,
+        "id": 22798472,
+        "start_time": 783.398,
+        "url": "https://faqieh.com/ar/media/905929?t=783.398"
+      },
+      {
+        "content": "بأن تبقى لا تخرجوهن من بيوتهن وأضاف البيت إليها هذا عموم هذا في كل مطلقه منها المكدود حديث فاطمه بنت قيس أن ابنها لم أنها لما طلقها زوجها وأرسل إليها نفقه قليله",
+        "end_time": 818.864,
+        "formatted_timestamp": "13:19",
+        "highlighted_content": null,
+        "id": 22798473,
+        "start_time": 799.11,
+        "url": "https://faqieh.com/ar/media/905929?t=799.11"
+      },
+      {
+        "content": "فشكت إلى النبي صلى الله عليه وسلم فقال: لا نفقة لك ولا سكنى. هذا حديث أحد حدثت به امرأة واحد. فعمر هنا تعارض عنده الأصل وهو ظاهر القرآن.",
+        "end_time": 837.306,
+        "formatted_timestamp": "13:38",
+        "highlighted_content": null,
+        "id": 22798474,
+        "start_time": 818.864,
+        "url": "https://faqieh.com/ar/media/905929?t=818.864"
+      },
+      {
+        "content": "وقول امرأة يقول لا ندري أنسيت أم حفظت. هنا فيه تعديل لحديث الآحاد لكن بأي وجه عنا له بمعارضة ظاهر القرآن",
+        "end_time": 854.17,
+        "formatted_timestamp": "13:57",
+        "highlighted_content": null,
+        "id": 22798475,
+        "start_time": 837.414,
+        "url": "https://faqieh.com/ar/media/905929?t=837.414"
+      },
+      {
+        "content": "عموم القرآن ما فيه تفصيل واضح؟ لكن الذين قبلوا هذا الحديث قالوا: هذا بيان سنة بينت بأنه",
+        "end_time": 867.546,
+        "formatted_timestamp": "14:14",
+        "highlighted_content": null,
+        "id": 22798476,
+        "start_time": 854.502,
+        "url": "https://faqieh.com/ar/media/905929?t=854.502"
+      },
+      {
+        "content": "في المطلقه مبتوته بته بالثلاث ها ليست كالمطلقه الرجعيه والايه وان كانت عامه الا انها بينت السنه انها في المبتوته في الرجعيه",
+        "end_time": 887.61,
+        "formatted_timestamp": "14:28",
+        "highlighted_content": null,
+        "id": 22798477,
+        "start_time": 868.774,
+        "url": "https://faqieh.com/ar/media/905929?t=868.774"
+      },
+      {
+        "content": "لأن المبتوتة جاء فيها بيان المسلم ولهذا نظاهر السنة بالاتفاق مبينة للقرآن فنقول ناسخة مبينة هنا مبينة للعموم في قوله إذا طلقتم النساء المطلق في هذا إذا طلقتم النساء طيب",
+        "end_time": 913.85,
+        "formatted_timestamp": "14:48",
+        "highlighted_content": null,
+        "id": 22798478,
+        "start_time": 888.422,
+        "url": "https://faqieh.com/ar/media/905929?t=888.422"
+      },
+      {
+        "content": "مثل إيش؟ في السنة مثلاً عموم أن المطلقات قول عز وجل وأولات الأحمال أجلهن أن يضعن حملهن طيب",
+        "end_time": 928.506,
+        "formatted_timestamp": "15:13",
+        "highlighted_content": null,
+        "id": 22798479,
+        "start_time": 913.926,
+        "url": "https://faqieh.com/ar/media/905929?t=913.926"
+      },
+      {
+        "content": "والمتوفى عنها عمومها أنها يتربصن بأنفسهن أربعة أشهر وعشرة ولما وضعت",
+        "end_time": 941.85,
+        "formatted_timestamp": "15:29",
+        "highlighted_content": null,
+        "id": 22798480,
+        "start_time": 929.03,
+        "url": "https://faqieh.com/ar/media/905929?t=929.03"
+      },
+      {
+        "content": "الوضع المرأة التي مات زوجها ووضعت، وجاء أوسعنا بإبن بعكة وخطبها وأرادها فوجدت تجملت ووضعت بعد موته بأيام.",
+        "end_time": 957.946,
+        "formatted_timestamp": "15:42",
+        "highlighted_content": null,
+        "id": 22798481,
+        "start_time": 942.278,
+        "url": "https://faqieh.com/ar/media/905929?t=942.278"
+      },
+      {
+        "content": "فقال لك أبعد الأجلين أربعة أشهر وعشر فسألت النبي صلى الله عليه وسلم فقال كذب أبو السنابل إن شئت فانكحي بين أنها أجلهن أيضعن حملهن السنة بينت",
+        "end_time": 976.794,
+        "formatted_timestamp": "15:58",
+        "highlighted_content": null,
+        "id": 22798482,
+        "start_time": 958.79,
+        "url": "https://faqieh.com/ar/media/905929?t=958.79"
+      },
+      {
+        "content": "مع ان ابن عباس وعلي بن ابي طالب وابو السنابل قبلهم العباس فيما بعد وعلي فيما بعد قالوا نجمع بين الايتين ونجعل العبره بعموم عفوا بأبعد الاجلين فان كانت",
+        "end_time": 997.082,
+        "formatted_timestamp": "16:17",
+        "highlighted_content": null,
+        "id": 22798483,
+        "start_time": 977.99,
+        "url": "https://faqieh.com/ar/media/905929?t=977.99"
+      },
+      {
+        "content": "مدة الحمل أكثر من 14 أشهر وعشر والعبرة به بالوضع",
+        "end_time": 1005.952,
+        "formatted_timestamp": "16:38",
+        "highlighted_content": null,
+        "id": 22798484,
+        "start_time": 998.246,
+        "url": "https://faqieh.com/ar/media/905929?t=998.246"
+      },
+      {
+        "content": "ولو الى تسعه اشهر وان كان الوضع قبل الاربعه اشهر العبره به بالاربعه اشهر يعني لو وضعت على شهر يقول اكملي الى اربعه اشهر وعشر اخذا بج",
+        "end_time": 1025.616,
+        "formatted_timestamp": "16:45",
+        "highlighted_content": null,
+        "id": 22798485,
+        "start_time": 1005.952,
+        "url": "https://faqieh.com/ar/media/905929?t=1005.952"
+      },
+      {
+        "content": "جمع بين النصين لكن النبي صلى الله عليه وسلم بين أنه أن الحامل أجلها أن تضعها له، أجلها أن تضعها له.",
+        "end_time": 1038.554,
+        "formatted_timestamp": "17:05",
+        "highlighted_content": null,
+        "id": 22798486,
+        "start_time": 1025.616,
+        "url": "https://faqieh.com/ar/media/905929?t=1025.616"
+      },
+      {
+        "content": "وأن أولئك التي أربعة أشهر وعشر في الحائل وليست في الحائل",
+        "end_time": 1047.162,
+        "formatted_timestamp": "17:19",
+        "highlighted_content": null,
+        "id": 22798487,
+        "start_time": 1039.174,
+        "url": "https://faqieh.com/ar/media/905929?t=1039.174"
+      },
+      {
+        "content": "السنة بينت كذلك قوله لا تحل له من بعد حتى تنكح زوجا غيره هذا يشمل نكاح العقد ونكاح المال",
+        "end_time": 1064.698,
+        "formatted_timestamp": "17:28",
+        "highlighted_content": null,
+        "id": 22798488,
+        "start_time": 1048.646,
+        "url": "https://faqieh.com/ar/media/905929?t=1048.646"
+      },
+      {
+        "content": "عقد ووطئ، ولذلك ظن سعيد بن المسيب أن الآية تشمل النكاح العقد، مجرد ما يعقد عليها،",
+        "end_time": 1080.026,
+        "formatted_timestamp": "17:45",
+        "highlighted_content": null,
+        "id": 22798489,
+        "start_time": 1065.19,
+        "url": "https://faqieh.com/ar/media/905929?t=1065.19"
+      },
+      {
+        "content": "ويطلقها او يفارقها او يموت عنها قبل الوطئ انها تحل لزوجها الاول لكن السنه بينت انه لابد من الوطئ قال حتى تذوقي عسيلته ويذوق عسيلته بينت هذا فهنا",
+        "end_time": 1100.272,
+        "formatted_timestamp": "18:00",
+        "highlighted_content": null,
+        "id": 22798490,
+        "start_time": 1080.518,
+        "url": "https://faqieh.com/ar/media/905929?t=1080.518"
+      },
+      {
+        "content": "حديث فاطمة بن قيس ليس من باب المعارضة للقرآن وإنما هو من باب البيان وأن عموم قوله لا تخرجوهن من بيوتهن",
+        "end_time": 1117.402,
+        "formatted_timestamp": "18:20",
+        "highlighted_content": null,
+        "id": 22798491,
+        "start_time": 1100.272,
+        "url": "https://faqieh.com/ar/media/905929?t=1100.272"
+      },
+      {
+        "content": "قوله إذا طلقتم النساء فطلقوهن لعدتهم المراد به تطليق الرجعيات لأنها هي التي يمكن إرجاعها",
+        "end_time": 1135.664,
+        "formatted_timestamp": "18:37",
+        "highlighted_content": null,
+        "id": 22798492,
+        "start_time": 1117.414,
+        "url": "https://faqieh.com/ar/media/905929?t=1117.414"
+      },
+      {
+        "content": "على كلٍ، ولذلك لما ولي عثمان رضي الله عنه أرسل إلى فاطمة بنت قيس واستثبت منها فقضى به فقضى به وأنها المطلقة الـ",
+        "end_time": 1152.506,
+        "formatted_timestamp": "18:55",
+        "highlighted_content": null,
+        "id": 22798493,
+        "start_time": 1135.664,
+        "url": "https://faqieh.com/ar/media/905929?t=1135.664"
+      },
+      {
+        "content": "المطلقة المبتوتة ليس لها نفقة ولا سكن ليس لها نفقة يعني لا يلزم أن ينفق عليها على كل هو المراد بيان أنه",
+        "end_time": 1168.154,
+        "formatted_timestamp": "19:12",
+        "highlighted_content": null,
+        "id": 22798494,
+        "start_time": 1152.518,
+        "url": "https://faqieh.com/ar/media/905929?t=1152.518"
+      },
+      {
+        "content": "أن الأخذ بهذا لما رأى عمر أنها خالفت وهو شك",
+        "end_time": 1173.632,
+        "formatted_timestamp": "19:28",
+        "highlighted_content": null,
+        "id": 22798495,
+        "start_time": 1168.166,
+        "url": "https://faqieh.com/ar/media/905929?t=1168.166"
+      },
+      {
+        "content": "في حفظها لكن لو ثبت عنده انها ضبطت تنتبهوا الى هذه المساله وهي ليس من باب انه رد السنه لا نقول هو شك فيها ووصفها بوصفين انها امراه ولا ندري انسيت ام حفظت والمراه",
+        "end_time": 1193.328,
+        "formatted_timestamp": "19:33",
+        "highlighted_content": null,
+        "id": 22798496,
+        "start_time": 1173.632,
+        "url": "https://faqieh.com/ar/media/905929?t=1173.632"
+      },
+      {
+        "content": "قهر جاء في الحديث في قوله عز وجل ان تضل احداهما وتذكر احداهما الاخرى بباب الشهادات ها وهذا الباب شبيه بباب الشهادات وهو ايش تثبيت الروايه تثبيت الروايه والخبر فمن هنا ضعف",
+        "end_time": 1213.872,
+        "formatted_timestamp": "19:53",
+        "highlighted_content": null,
+        "id": 22798497,
+        "start_time": 1193.328,
+        "url": "https://faqieh.com/ar/media/905929?t=1193.328"
+      },
+      {
+        "content": "عنده الثقة بصحة الخبر ووجه ذلك إلى جهة النسيان والحفظ وليس طعنا فيها هي لا",
+        "end_time": 1226.714,
+        "formatted_timestamp": "20:13",
+        "highlighted_content": null,
+        "id": 22798498,
+        "start_time": 1213.872,
+        "url": "https://faqieh.com/ar/media/905929?t=1213.872"
+      },
+      {
+        "content": "ليس طعنا فيها. ومن هذا ما أخذ من قالوا: إن خبر الآحاد يخشى عليه النسيان، إذا خالف الأصل والقياس يخشى عليه النسيان. يبقى قضية",
+        "end_time": 1245.52,
+        "formatted_timestamp": "20:27",
+        "highlighted_content": null,
+        "id": 22798499,
+        "start_time": 1227.558,
+        "url": "https://faqieh.com/ar/media/905929?t=1227.558"
+      },
+      {
+        "content": "صحة نسبة هذا القول لمالك ونسبة هذا القول لأبي حنيفة تعرفون المصنف هنا قال إيش؟ حكي عن مالك أشار إلى هذا بأنه حكي عنه والمصنف تابع أبي يعلى",
+        "end_time": 1263.962,
+        "formatted_timestamp": "20:45",
+        "highlighted_content": null,
+        "id": 22798500,
+        "start_time": 1245.52,
+        "url": "https://faqieh.com/ar/media/905929?t=1245.52"
+      },
+      {
+        "content": "في كتاب العدة، فإنه قال: حكي عن مالك، أو ذكر عن مالك، وكذلك أبو الخطاب في التمهيد،",
+        "end_time": 1275.066,
+        "formatted_timestamp": "21:04",
+        "highlighted_content": null,
+        "id": 22798501,
+        "start_time": 1264.998,
+        "url": "https://faqieh.com/ar/media/905929?t=1264.998"
+      },
+      {
+        "content": "وهو رحمه الله كثيرا ما يرجع أو يعتمد في كثير من المسائل على هذين الكتابين مع غيرهما المهم وجزم بنسبة هذا القول لمالك القرافي في شرحه لتنقيح الأصول",
+        "end_time": 1291.898,
+        "formatted_timestamp": "21:15",
+        "highlighted_content": null,
+        "id": 22798502,
+        "start_time": 1275.43,
+        "url": "https://faqieh.com/ar/media/905929?t=1275.43"
+      },
+      {
+        "content": "المتن تنقيح الأصول شرحه بالشرح، وقال وهو يعني القياس مقدم على خبر الواحد عند مالك رحمه الله تزم به، مع أن كثيرا من المالكية",
+        "end_time": 1310.458,
+        "formatted_timestamp": "21:33",
+        "highlighted_content": null,
+        "id": 22798503,
+        "start_time": 1293.03,
+        "url": "https://faqieh.com/ar/media/905929?t=1293.03"
+      },
+      {
+        "content": "ينازعون فيها، فمثلا ابن رشد صاحب المقدمات الجد ذكر عن مالك فيه قولين",
+        "end_time": 1322.138,
+        "formatted_timestamp": "21:51",
+        "highlighted_content": null,
+        "id": 22798504,
+        "start_time": 1311.078,
+        "url": "https://faqieh.com/ar/media/905929?t=1311.078"
+      },
+      {
+        "content": "وكذلك القاضي عياض تابعه في التنبيهات وحكى عنه على قوله وبعض العلماء ينسبه لبعض المالكية",
+        "end_time": 1340.154,
+        "formatted_timestamp": "22:03",
+        "highlighted_content": null,
+        "id": 22798505,
+        "start_time": 1323.75,
+        "url": "https://faqieh.com/ar/media/905929?t=1323.75"
+      },
+      {
+        "content": "لا ينسب إلى مالك، إلى بعض المالكيين. فإبن أبو الخطاب في التمهيد قال وقال بعض المالكيين:",
+        "end_time": 1352.698,
+        "formatted_timestamp": "22:21",
+        "highlighted_content": null,
+        "id": 22798506,
+        "start_time": 1341.222,
+        "url": "https://faqieh.com/ar/media/905929?t=1341.222"
+      },
+      {
+        "content": "والشيرازي في شرح الأمة، فما جزموا بنسبته إلى مالك للشك فيه، ولأن منهج الإمام مالك يبين أنه يقدم خبر واحد على القياس",
+        "end_time": 1372.154,
+        "formatted_timestamp": "22:33",
+        "highlighted_content": null,
+        "id": 22798507,
+        "start_time": 1353.382,
+        "url": "https://faqieh.com/ar/media/905929?t=1353.382"
+      },
+      {
+        "content": "سواءً على القياس الذي هو قياس إلحاق النظير بنظيره أو قياس... أو قياس... أو القاعدة العامة.",
+        "end_time": 1382.042,
+        "formatted_timestamp": "22:53",
+        "highlighted_content": null,
+        "id": 22798508,
+        "start_time": 1373.51,
+        "url": "https://faqieh.com/ar/media/905929?t=1373.51"
+      },
+      {
+        "content": "فمثل حديث المصرة حديث المصرة أخذ به وقطع به وأنه إذا اشترى المصرة فإنه ثلاثة أيام وفإن وجد فيها عيبا هو اشتراها لأجل اللبن وجد أنها",
+        "end_time": 1402.608,
+        "formatted_timestamp": "23:02",
+        "highlighted_content": null,
+        "id": 22798509,
+        "start_time": 1382.63,
+        "url": "https://faqieh.com/ar/media/905929?t=1382.63"
+      },
+      {
+        "content": "ليس فيها لبن فيردها وصاعا من تمر الحنفية خالفوا في هذا وقالوا لا هذا خلاف القياس حديث المصره فعملوا بالقاعده العامه",
+        "end_time": 1418.394,
+        "formatted_timestamp": "23:22",
+        "highlighted_content": null,
+        "id": 22798510,
+        "start_time": 1402.608,
+        "url": "https://faqieh.com/ar/media/905929?t=1402.608"
+      },
+      {
+        "content": "لكنه هنا قياس القاعدة العامة، وكذلك لما روى في الموطأ حديث ربيعة بن أبي عبد الرحمن في باب حدية",
+        "end_time": 1433.722,
+        "formatted_timestamp": "23:38",
+        "highlighted_content": null,
+        "id": 22798511,
+        "start_time": 1418.534,
+        "url": "https://faqieh.com/ar/media/905929?t=1418.534"
+      },
+      {
+        "content": "عقل الأصابع العاقلة، فقال سعيد سألت، قال ربيعة: لأن مالك شيخه ربيعة بن أبي عبد الرحمن، وقال عن ربيعة، قال: سألت سعيد بن المسيب كم في إصبع المرأة يعني إذا قطعت؟ قال: عشر من الإبل. قلت: وفي إصبعين؟ قال: عشرون من الإبل.",
+        "end_time": 1465.882,
+        "formatted_timestamp": "23:53",
+        "highlighted_content": null,
+        "id": 22798512,
+        "start_time": 1433.958,
+        "url": "https://faqieh.com/ar/media/905929?t=1433.958"
+      },
+      {
+        "content": "قلت وفي ثلاث؟ قال ثلاثون من الإبل. قلت وفي أربع؟ قال عشر من الإبل عفوا 20 من الإبل. 20 قال لما حين عظم",
+        "end_time": 1485.082,
+        "formatted_timestamp": "24:26",
+        "highlighted_content": null,
+        "id": 22798513,
+        "start_time": 1466.31,
+        "url": "https://faqieh.com/ar/media/905929?t=1466.31"
+      },
+      {
+        "content": "جرحها، واشتدت مصيبتها، نقص عقلها، عقل عيديتها، فقال سعيد: أعراقي أنت؟ يعني تقدم القياس على كوفي كان فيهم من يفعل، أعراقي أنت؟ فقلت: بل عالم متثبت؟",
+        "end_time": 1510.97,
+        "formatted_timestamp": "24:45",
+        "highlighted_content": null,
+        "id": 22798514,
+        "start_time": 1485.126,
+        "url": "https://faqieh.com/ar/media/905929?t=1485.126"
+      },
+      {
+        "content": "أو جاهل متعلم يعني اعتبرني أحد الأمرين من باب البحث فقال هي السنة يا ابن أخي هي السنة على العبارة هذه هي السنة الأصل السنة وأقوال الصحابة وهذه هي السنة",
+        "end_time": 1530.714,
+        "formatted_timestamp": "25:11",
+        "highlighted_content": null,
+        "id": 22798515,
+        "start_time": 1511.43,
+        "url": "https://faqieh.com/ar/media/905929?t=1511.43"
+      },
+      {
+        "content": "ولذلك أخذ بها مالك مع أنها خلاف هذا النظر الذي ذكره شيخه، ولذلك... لكن هذه السنة",
+        "end_time": 1547.066,
+        "formatted_timestamp": "25:31",
+        "highlighted_content": null,
+        "id": 22798516,
+        "start_time": 1531.846,
+        "url": "https://faqieh.com/ar/media/905929?t=1531.846"
+      },
+      {
+        "content": "الحقيقة قضية أنها آحاد فيها نظر قضية أنها آحاد لأنها فيها قضاء الصحابة وكالمتواتر وهي إن كانت من باب القياس ها",
+        "end_time": 1565.37,
+        "formatted_timestamp": "25:47",
+        "highlighted_content": null,
+        "id": 22798517,
+        "start_time": 1547.846,
+        "url": "https://faqieh.com/ar/media/905929?t=1547.846"
+      },
+      {
+        "content": "فهو قياس يقابل قياس إن كان لكن سعيدا قال هي السنه والاصل في السنه اذا اطلقت ما رفع الى النبي صلى الله عليه وسلم لعموم هو يعني ما جاء قضيه الثلث انه اذا بلغ ثلث ثلث لا يجاوز الثلث لان",
+        "end_time": 1588.474,
+        "formatted_timestamp": "26:05",
+        "highlighted_content": null,
+        "id": 22798518,
+        "start_time": 1565.606,
+        "url": "https://faqieh.com/ar/media/905929?t=1565.606"
+      },
+      {
+        "content": "لأنها لو أعطيت خمس ... كل إصبع خمساً صارت خمسين من الإبل! كم ديتها هي المرأة كلها؟",
+        "end_time": 1602.8,
+        "formatted_timestamp": "26:28",
+        "highlighted_content": null,
+        "id": 22798519,
+        "start_time": 1588.582,
+        "url": "https://faqieh.com/ar/media/905929?t=1588.582"
+      },
+      {
+        "content": "50 من الابل اصلا المراه نصف الرجل الرجل كم؟ 100 من الابل والمراه نصف الرجل تاملت هذا الشيء فاذا اعطيت في كل اصبع عشره من اليد اليمنى كم المجموع؟",
+        "end_time": 1621.786,
+        "formatted_timestamp": "26:42",
+        "highlighted_content": null,
+        "id": 22798520,
+        "start_time": 1602.8,
+        "url": "https://faqieh.com/ar/media/905929?t=1602.8"
+      },
+      {
+        "content": "وأعطيت في كل إصبع من اليد اليسرى 50 كم المجموع؟ 100 صارت تعادل تعادل خلاف السنة السنة أنها 50 من اليد المرأة نصف الرجل فلذلك هذا هو",
+        "end_time": 1641.882,
+        "formatted_timestamp": "27:01",
+        "highlighted_content": null,
+        "id": 22798521,
+        "start_time": 1621.894,
+        "url": "https://faqieh.com/ar/media/905929?t=1621.894"
+      },
+      {
+        "content": "هذه هي السنة، صارت هذا النظر الذي تقولون فيه ها؟ يخالف السنة، فلذلك قال: إن بلغت الأربع ففيها عشرون، لماذا عشرون؟ طيب إذا بلغت خمسا، إذا بلغت ستا،",
+        "end_time": 1659.418,
+        "formatted_timestamp": "27:22",
+        "highlighted_content": null,
+        "id": 22798522,
+        "start_time": 1642.502,
+        "url": "https://faqieh.com/ar/media/905929?t=1642.502"
+      },
+      {
+        "content": "لا تزيد، لأن هذا كله يرجع إلى الثلث. ثلثها. طيب، ثلثيّتي أنا،",
+        "end_time": 1673.754,
+        "formatted_timestamp": "27:41",
+        "highlighted_content": null,
+        "id": 22798523,
+        "start_time": 1661.734,
+        "url": "https://faqieh.com/ar/media/905929?t=1661.734"
+      },
+      {
+        "content": "هذا من الأدلة على أنه ترك القياس وتمسك ب السنة تمسك بالسنة كذلك القسامة حديث القسامة حديث القسامة هو حديث",
+        "end_time": 1694.432,
+        "formatted_timestamp": "27:54",
+        "highlighted_content": null,
+        "id": 22798524,
+        "start_time": 1674.918,
+        "url": "https://faqieh.com/ar/media/905929?t=1674.918"
+      },
+      {
+        "content": "سهل بن أبي حثمة، وعن حديث رافع بن خديجة سهل بن أبي حثمة، في الصحيح، أن عبد الله بن سهل، وعن عبد الله بن سهل،",
+        "end_time": 1710.778,
+        "formatted_timestamp": "28:14",
+        "highlighted_content": null,
+        "id": 22798525,
+        "start_time": 1694.432,
+        "url": "https://faqieh.com/ar/media/905929?t=1694.432"
+      },
+      {
+        "content": "\" محيصة وحويصة ذهبوا في خيبر فوجدوا عبد الله مقتولا وليس فيها الا اليهود فجاؤوا الى النبي صلى الله عليه وسلم وهذا في قصه فتح خيبر وقالوا انهم وجدوه مقتولا وليس بيننا الا اليهود العداوه الذي بيننا وبينهم فقال وجاء معهم اخوه عبد الرحمن بن سهل",
+        "end_time": 1738.17,
+        "formatted_timestamp": "28:31",
+        "highlighted_content": null,
+        "id": 22798526,
+        "start_time": 1711.526,
+        "url": "https://faqieh.com/ar/media/905929?t=1711.526"
+      },
+      {
+        "content": "فقال النبي صلى الله عليه وسلم: تحلفون خمسين يمينا وتأخذون",
+        "end_time": 1749.53,
+        "formatted_timestamp": "28:59",
+        "highlighted_content": null,
+        "id": 22798527,
+        "start_time": 1739.334,
+        "url": "https://faqieh.com/ar/media/905929?t=1739.334"
+      },
+      {
+        "content": "صاحبكم او قاتل صاحبكم. 50 فقالوا كيف نحلف على شيء لم نشهده؟ قال اذا تبرئكم اليهود بخمسين يمينا فقالوا كيف نقبل يمين قوم كفار؟ فودعه النبي صلى الله عليه وسلم",
+        "end_time": 1770.4,
+        "formatted_timestamp": "29:10",
+        "highlighted_content": null,
+        "id": 22798528,
+        "start_time": 1750.502,
+        "url": "https://faqieh.com/ar/media/905929?t=1750.502"
+      },
+      {
+        "content": "من بيت... من بيت المال الشاهد هنا حديث القسامة فيه",
+        "end_time": 1779.162,
+        "formatted_timestamp": "29:30",
+        "highlighted_content": null,
+        "id": 22798529,
+        "start_time": 1770.4,
+        "url": "https://faqieh.com/ar/media/905929?t=1770.4"
+      },
+      {
+        "content": "ما يخالف باب الشهادات من جهة أنه الأصل أن البينة على المدعي واليمين على من؟ من أنكر هذا اليمين صارت مع المدعي بدأوا بالدعوة تدعون تبدأون باليمين 50 يمين",
+        "end_time": 1797.568,
+        "formatted_timestamp": "29:39",
+        "highlighted_content": null,
+        "id": 22798530,
+        "start_time": 1779.494,
+        "url": "https://faqieh.com/ar/media/905929?t=1779.494"
+      },
+      {
+        "content": "الثاني أن الدعوة بالبينات ما يكفي ما يكفي فيه مجرد التهمة طبعا لها شرط وهو اللوث العداوة المعروفة والتوحد",
+        "end_time": 1814.202,
+        "formatted_timestamp": "29:57",
+        "highlighted_content": null,
+        "id": 22798531,
+        "start_time": 1797.568,
+        "url": "https://faqieh.com/ar/media/905929?t=1797.568"
+      },
+      {
+        "content": "بينهما هذا شرط لكن المقصود أنها اخذوا به وهو خلاف فيما يقولون خلاف القياس لان القياس ان البينه على المدعي واليمين على ان عندك بينه يحلف يمين ويحلف يمين لا تحتاج الى 50 يمينا الى 50 يمينا لكن كباب",
+        "end_time": 1837.562,
+        "formatted_timestamp": "30:14",
+        "highlighted_content": null,
+        "id": 22798532,
+        "start_time": 1814.278,
+        "url": "https://faqieh.com/ar/media/905929?t=1814.278"
+      },
+      {
+        "content": "شهادات والثاني أنه تكون دعوة على على شخص معين هذا دعوة على جهة وجهة يبرئون أنفسهم",
+        "end_time": 1849.562,
+        "formatted_timestamp": "30:37",
+        "highlighted_content": null,
+        "id": 22798533,
+        "start_time": 1837.766,
+        "url": "https://faqieh.com/ar/media/905929?t=1837.766"
+      },
+      {
+        "content": "فإذا تركوا، مع أن القسامة ليست في القرآن منصوصة، لكنهم تركوه",
+        "end_time": 1858.938,
+        "formatted_timestamp": "30:50",
+        "highlighted_content": null,
+        "id": 22798534,
+        "start_time": 1850.534,
+        "url": "https://faqieh.com/ar/media/905929?t=1850.534"
+      },
+      {
+        "content": "القياس وأخذوا بالسنة بالسنة وهو حديث آحاد وإن كان يرويه رافع بن خديجة وسهل بن أبي حثمة لكنه لا يصل حد التواتر",
+        "end_time": 1876.858,
+        "formatted_timestamp": "30:59",
+        "highlighted_content": null,
+        "id": 22798535,
+        "start_time": 1859.174,
+        "url": "https://faqieh.com/ar/media/905929?t=1859.174"
+      },
+      {
+        "content": "على كلٍ، هذه الوقائع ولها نظائر قالوا يدل على أن مالكا يقدم السنة الأحادية على القياس",
+        "end_time": 1895.194,
+        "formatted_timestamp": "31:17",
+        "highlighted_content": null,
+        "id": 22798536,
+        "start_time": 1877.094,
+        "url": "https://faqieh.com/ar/media/905929?t=1877.094"
+      },
+      {
+        "content": "ولذلك يقول ابن السمعاني رحمه الله في قواطع الأدلة يقول: حكي عن مالك أن خبر الواحد إذا خالف القياس لا يقبل، وهذا القول بإطلاقه سمج مستقبح عظيم،",
+        "end_time": 1913.178,
+        "formatted_timestamp": "31:36",
+        "highlighted_content": null,
+        "id": 22798537,
+        "start_time": 1896.038,
+        "url": "https://faqieh.com/ar/media/905929?t=1896.038"
+      },
+      {
+        "content": "وأنا أُجِلُّ منزلة مالك عن مثل هذا القول، وليس يدرى ثبوت هذا منه.",
+        "end_time": 1921.818,
+        "formatted_timestamp": "31:53",
+        "highlighted_content": null,
+        "id": 22798538,
+        "start_time": 1913.67,
+        "url": "https://faqieh.com/ar/media/905929?t=1913.67"
+      },
+      {
+        "content": "شكك فيه قال حكي ثم قال لا يدرى ثبوتها عنه انما اخذ من بعض بعض الوقائع ويقابلها وقائع اخرى ثم قال هذا القول بإطلاقه",
+        "end_time": 1941.53,
+        "formatted_timestamp": "32:02",
+        "highlighted_content": null,
+        "id": 22798539,
+        "start_time": 1922.534,
+        "url": "https://faqieh.com/ar/media/905929?t=1922.534"
+      },
+      {
+        "content": "يطلق ويقال مالك يقول يقدم له قيد في أشياء مثلا الأصول العامة التي هي أصول الشريعة فيأتي حديث يخالفها ممكن لأنه كان منهم في بعض الوقائع",
+        "end_time": 1959.002,
+        "formatted_timestamp": "32:21",
+        "highlighted_content": null,
+        "id": 22798540,
+        "start_time": 1941.638,
+        "url": "https://faqieh.com/ar/media/905929?t=1941.638"
+      },
+      {
+        "content": "ولذلك ابن القيم لما تكلم عن هذه المسائل تقديم القياس على كذا وأن هذا يخالف القياس يقول إن مالكاً رحمه الله كان يقدم الحديث المرسل والمنقطع والبلاغات وقول الصحابي على القياس.",
+        "end_time": 1978.24,
+        "formatted_timestamp": "32:41",
+        "highlighted_content": null,
+        "id": 22798541,
+        "start_time": 1961.414,
+        "url": "https://faqieh.com/ar/media/905929?t=1961.414"
+      },
+      {
+        "content": "وهذا المراد بالقياس هنا قياس النظير للحاق قياس الإلحاق يعني إذا بلغه خبر وغلب على ظنه صدقه قدمه",
+        "end_time": 1996.858,
+        "formatted_timestamp": "32:58",
+        "highlighted_content": null,
+        "id": 22798542,
+        "start_time": 1978.24,
+        "url": "https://faqieh.com/ar/media/905929?t=1978.24"
+      },
+      {
+        "content": "على القياس. وهذا كثير في موطأ أحاديث بلاغات ويقدمها على القياس.",
+        "end_time": 2005.946,
+        "formatted_timestamp": "33:17",
+        "highlighted_content": null,
+        "id": 22798543,
+        "start_time": 1997.19,
+        "url": "https://faqieh.com/ar/media/905929?t=1997.19"
+      },
+      {
+        "content": "ااا على هذا يكون ما ينقل عن مالك رحمه الله انه يقدم القياس لا يراد به قياس المصطلح عليه الذي هو الالحاقي وانما المراد القاعدة",
+        "end_time": 2027.962,
+        "formatted_timestamp": "33:27",
+        "highlighted_content": null,
+        "id": 22798544,
+        "start_time": 2007.974,
+        "url": "https://faqieh.com/ar/media/905929?t=2007.974"
+      },
+      {
+        "content": "الشرعية التي هي أصل سواء حديث أو أصلها آية قواعد مثل ما ذكرنا قاعدة مثلا الغرم والغنم إلى آخره هذه أشياء إذا رأى أن الحديث هذا يخالفها فأحيانا يقدم",
+        "end_time": 2050.138,
+        "formatted_timestamp": "33:48",
+        "highlighted_content": null,
+        "id": 22798545,
+        "start_time": 2028.102,
+        "url": "https://faqieh.com/ar/media/905929?t=2028.102"
+      },
+      {
+        "content": "وليس دائما على قاعدة وتيرة واحدة فيكون لشيء يعرض له لكن لا يقدم أو لا يرد خبر الآحاد بأي قياس لأن أصل القياس للحاق هو قياس ظني",
+        "end_time": 2069.562,
+        "formatted_timestamp": "34:10",
+        "highlighted_content": null,
+        "id": 22798546,
+        "start_time": 2050.79,
+        "url": "https://faqieh.com/ar/media/905929?t=2050.79"
+      },
+      {
+        "content": "هو حقيقي أيضاً، فكيف تقدم الظن ظنا الرأي على ظن النقل والخبر؟ الأصل العكس، الأصل هو العكس، ولذلك",
+        "end_time": 2087.45,
+        "formatted_timestamp": "34:30",
+        "highlighted_content": null,
+        "id": 22798547,
+        "start_time": 2070.374,
+        "url": "https://faqieh.com/ar/media/905929?t=2070.374"
+      },
+      {
+        "content": "ذكر الشاطبي أن الإمام مالك قد اعتمد هذه القاعدة في مواضع كثيرة، يعني إذا كان القطعي يقدم على الظني أو الظني الخبري يقدم على الظني النظري",
+        "end_time": 2106.48,
+        "formatted_timestamp": "34:48",
+        "highlighted_content": null,
+        "id": 22798548,
+        "start_time": 2088.806,
+        "url": "https://faqieh.com/ar/media/905929?t=2088.806"
+      },
+      {
+        "content": "هذا بالنسبة إلى ما ينسب إلى الإمام مالك وكذلك ما نسبه إلى أبي حنيفة",
+        "end_time": 2115.802,
+        "formatted_timestamp": "35:06",
+        "highlighted_content": null,
+        "id": 22798549,
+        "start_time": 2106.48,
+        "url": "https://faqieh.com/ar/media/905929?t=2106.48"
+      },
+      {
+        "content": "وقال أبو حنيفة إذا خالف الأصول أو معنى الأصول لم يحتج به، وهذا ينسب إلى أبي حديث وفيه نظر أيضا إذا خالف الأصول يعني خالف الدليل عموم الآية مثل ما ذكرنا لكم قضية إيش؟",
+        "end_time": 2135.824,
+        "formatted_timestamp": "35:16",
+        "highlighted_content": null,
+        "id": 22798550,
+        "start_time": 2116.07,
+        "url": "https://faqieh.com/ar/media/905929?t=2116.07"
+      },
+      {
+        "content": "المطلقة المبتوتة ظاهر خبرها أنه يخالف عموم الآية ها لا تخرجوهن من بيوتهم إذن لها السكنى والنفقة",
+        "end_time": 2151.898,
+        "formatted_timestamp": "35:35",
+        "highlighted_content": null,
+        "id": 22798551,
+        "start_time": 2135.824,
+        "url": "https://faqieh.com/ar/media/905929?t=2135.824"
+      },
+      {
+        "content": "هذا عنده يخالف الأصول أو يخالف ما الأصول ما هو أصح منه في الأحاديث القاعدة العامة المتفق عليها والأصل الجاري عليها أو ما معنى الأصول اللي هو القياس الإلحاق اللي هو القياس الإلحاق",
+        "end_time": 2172.474,
+        "formatted_timestamp": "35:53",
+        "highlighted_content": null,
+        "id": 22798552,
+        "start_time": 2153.67,
+        "url": "https://faqieh.com/ar/media/905929?t=2153.67"
+      },
+      {
+        "content": "على كلٍ هذه إطلاق النسبة إليه بهذه الصورة فيها نظر ولذلك بعض الأصوليين من الحنفية أنكرها",
+        "end_time": 2183.482,
+        "formatted_timestamp": "36:12",
+        "highlighted_content": null,
+        "id": 22798553,
+        "start_time": 2172.966,
+        "url": "https://faqieh.com/ar/media/905929?t=2172.966"
+      },
+      {
+        "content": "قال عبد العزيز البخاري في كشف الأسرار ولم ينقل هذا التفصيل يعني لأن بعضهم يقول إيش؟ إن كان الراوي فقيها كان راوي الآحاد حديث الآحاد فقيها كابن عباس ها؟ يفصلون بعض الحنفية",
+        "end_time": 2204.448,
+        "formatted_timestamp": "36:25",
+        "highlighted_content": null,
+        "id": 22798554,
+        "start_time": 2185.254,
+        "url": "https://faqieh.com/ar/media/905929?t=2185.254"
+      },
+      {
+        "content": "إن كان الراوي حديث الآحاد فقيها وجاء بخبر يخالف القياس قبل خبره يعني عملا من حيث العمل لماذا؟ لأنه لا يخفى عليه أنه يخالف القياس",
+        "end_time": 2223.738,
+        "formatted_timestamp": "36:44",
+        "highlighted_content": null,
+        "id": 22798555,
+        "start_time": 2204.448,
+        "url": "https://faqieh.com/ar/media/905929?t=2204.448"
+      },
+      {
+        "content": "هو فقيه يعرف النظر ويعرف القياس، وإن كان ليس فقيها ويمثلون مثلا بأبي هريرة ونحوه من من كذا، وهذا فيه غلط، حتى هذا التمثيل غلط.",
+        "end_time": 2243.002,
+        "formatted_timestamp": "37:04",
+        "highlighted_content": null,
+        "id": 22798556,
+        "start_time": 2224.422,
+        "url": "https://faqieh.com/ar/media/905929?t=2224.422"
+      },
+      {
+        "content": "لكنه يمثل، يقولون: هذا لم يروي حديثا يخالف القياس، ما نقبله لأنه",
+        "end_time": 2254.842,
+        "formatted_timestamp": "37:23",
+        "highlighted_content": null,
+        "id": 22798557,
+        "start_time": 2243.878,
+        "url": "https://faqieh.com/ar/media/905929?t=2243.878"
+      },
+      {
+        "content": "ما يعرف لم يبلغ درجة الاجتهاد يقصدون بالفقيه طبعا المجتهد لم يبلغ درجة الاجتهاد الذي يعرف أن هذا يخالف القياس هذا غلط حقيقة",
+        "end_time": 2271.066,
+        "formatted_timestamp": "37:35",
+        "highlighted_content": null,
+        "id": 22798558,
+        "start_time": 2255.27,
+        "url": "https://faqieh.com/ar/media/905929?t=2255.27"
+      },
+      {
+        "content": "على من ظنوه في التمثيل بأبي هريرة، فإن أبا هريرة كان يعرف مشهورا بالفتيا في المدينة حتى إن كبار النظار",
+        "end_time": 2286.874,
+        "formatted_timestamp": "37:53",
+        "highlighted_content": null,
+        "id": 22798559,
+        "start_time": 2273.126,
+        "url": "https://faqieh.com/ar/media/905929?t=2273.126"
+      },
+      {
+        "content": "أقصد انتظار الصحابة الفقهاء الذين عرفوا بالاجتهاد والاستنباط يستفتون هذا ابن عباس لما قال له الطبيب لا تسجد على عينيه لما عمل له دواء قال لا تسجد",
+        "end_time": 2303.258,
+        "formatted_timestamp": "38:07",
+        "highlighted_content": null,
+        "id": 22798560,
+        "start_time": 2287.014,
+        "url": "https://faqieh.com/ar/media/905929?t=2287.014"
+      },
+      {
+        "content": "ذهب بعث إلى أبي هريرة، بعث إلى أبي هريرة يسأله، فقال له أبو هريرة: إني أخشى أن تموت",
+        "end_time": 2316.89,
+        "formatted_timestamp": "38:23",
+        "highlighted_content": null,
+        "id": 22798561,
+        "start_time": 2303.846,
+        "url": "https://faqieh.com/ar/media/905929?t=2303.846"
+      },
+      {
+        "content": "ولم تكن تسجد فكان أمره بأن يسجد فسجد فأصبح يسجد وليس من باب الجهل بالحكم مطلقا وإنما من باب محل اجتهاد أراد أن يستظهر باجتهاد غيره",
+        "end_time": 2337.242,
+        "formatted_timestamp": "38:38",
+        "highlighted_content": null,
+        "id": 22798562,
+        "start_time": 2318.406,
+        "url": "https://faqieh.com/ar/media/905929?t=2318.406"
+      },
+      {
+        "content": "ولها مظاهر ولها مظاهر عبد الله بن عمرو بن العاص سأل المسألة فقال اذهب إلى عائشة فإني تركت عندها أبا هريرة وابن عباس وابن عمر فسألهم وأتني",
+        "end_time": 2356.858,
+        "formatted_timestamp": "38:57",
+        "highlighted_content": null,
+        "id": 22798563,
+        "start_time": 2337.414,
+        "url": "https://faqieh.com/ar/media/905929?t=2337.414"
+      },
+      {
+        "content": "وكان أبو هريرة إذا رأى حديثا يخالف أصلا لا يحدث به،",
+        "end_time": 2368.954,
+        "formatted_timestamp": "39:19",
+        "highlighted_content": null,
+        "id": 22798564,
+        "start_time": 2359.622,
+        "url": "https://faqieh.com/ar/media/905929?t=2359.622"
+      },
+      {
+        "content": "كما في صحيح مسلم عن حديث أبي سلمة بن عبد الرحمن أنه قال: حدثني أبو هريرة فقال حديث طيرة لا طيرة، قال: لا عدوى ولا طيرة.",
+        "end_time": 2383.674,
+        "formatted_timestamp": "39:29",
+        "highlighted_content": null,
+        "id": 22798565,
+        "start_time": 2369.542,
+        "url": "https://faqieh.com/ar/media/905929?t=2369.542"
+      },
+      {
+        "content": "ولا يورد ممرض على نصح، روى هذا وهذا، ثم يقول: صار أبو هريرة يحدث ويقول: لا طيرة،",
+        "end_time": 2393.786,
+        "formatted_timestamp": "39:45",
+        "highlighted_content": null,
+        "id": 22798566,
+        "start_time": 2385.414,
+        "url": "https://faqieh.com/ar/media/905929?t=2385.414"
+      },
+      {
+        "content": "ولا يمرض فيقول لا أدري أنسي أبو هريرة أم تركه عنتد وفي رواية راجعناه مرارا فأبى فهو نظر أن حديث لا عدوى في ظاهره يعارض حديث",
+        "end_time": 2412.506,
+        "formatted_timestamp": "39:54",
+        "highlighted_content": null,
+        "id": 22798567,
+        "start_time": 2394.246,
+        "url": "https://faqieh.com/ar/media/905929?t=2394.246"
+      },
+      {
+        "content": "لا يورد ممرض على مصحّ ظن أنه منسوخ، أن لا عدوى منسوخ.",
+        "end_time": 2422.138,
+        "formatted_timestamp": "40:12",
+        "highlighted_content": null,
+        "id": 22798568,
+        "start_time": 2412.998,
+        "url": "https://faqieh.com/ar/media/905929?t=2412.998"
+      },
+      {
+        "content": "فأصبح لا يحدث به بعد ذلك. له نظر، له... المقصود يعني بيان هذا التمثيل به غير صحيح.",
+        "end_time": 2434.554,
+        "formatted_timestamp": "40:22",
+        "highlighted_content": null,
+        "id": 22798569,
+        "start_time": 2422.854,
+        "url": "https://faqieh.com/ar/media/905929?t=2422.854"
+      },
+      {
+        "content": "ولا شك أن الفقهاء يختلفون منهم من هو أكثر فقها وأدق نظرا قال الله عز وجل ففهمناها سليمان وكلنا آتينا حكما وعلما داود قال",
+        "end_time": 2452.026,
+        "formatted_timestamp": "40:34",
+        "highlighted_content": null,
+        "id": 22798570,
+        "start_time": 2434.822,
+        "url": "https://faqieh.com/ar/media/905929?t=2434.822"
+      },
+      {
+        "content": "إن لما قضى بالقضية وإن هذا أخي له 99 ناجح فقال أكبرني وعزني في الخطى إلى آخره قال الله ففهمناه في قضية أخرى أيضا",
+        "end_time": 2471.952,
+        "formatted_timestamp": "40:52",
+        "highlighted_content": null,
+        "id": 22798571,
+        "start_time": 2452.614,
+        "url": "https://faqieh.com/ar/media/905929?t=2452.614"
+      },
+      {
+        "content": "في الحرث الذي نفشت فيه غنم القوم. كنا لحكمهما شاهدين. ففهم سليمان القضاء فيها.",
+        "end_time": 2485.05,
+        "formatted_timestamp": "41:11",
+        "highlighted_content": null,
+        "id": 22798572,
+        "start_time": 2471.952,
+        "url": "https://faqieh.com/ar/media/905929?t=2471.952"
+      },
+      {
+        "content": "ما يعني هذا أن داوود عليه السلام ليس فقيها وليس عالما لكن درجات الناس",
+        "end_time": 2492.602,
+        "formatted_timestamp": "41:25",
+        "highlighted_content": null,
+        "id": 22798573,
+        "start_time": 2485.158,
+        "url": "https://faqieh.com/ar/media/905929?t=2485.158"
+      },
+      {
+        "content": "وهكذا الفقهاء والمجتهدون درجة على كل هذا القول نرجع إلى كلام البخاري عبد العزيز البخاري",
+        "end_time": 2505.978,
+        "formatted_timestamp": "41:32",
+        "highlighted_content": null,
+        "id": 22798574,
+        "start_time": 2492.774,
+        "url": "https://faqieh.com/ar/media/905929?t=2492.774"
+      },
+      {
+        "content": "في كشف الأسرار يقول ولم ينقل هذا التفصيل يعني التفريق بين الفقيه وغيره ها الذي فرق قل لم ينقل عن أصحابنا هو لعله الله أعلم يقصد به",
+        "end_time": 2524.41,
+        "formatted_timestamp": "41:46",
+        "highlighted_content": null,
+        "id": 22798575,
+        "start_time": 2506.374,
+        "url": "https://faqieh.com/ar/media/905929?t=2506.374"
+      },
+      {
+        "content": "للأصحاب أبي حنيفة وكبار أصحابه، لأن المتأخرين فصلوا وقالوا إذا كان الراوي للخبر فقيها كابن عباس وابن عمر ومعاذ",
+        "end_time": 2541.946,
+        "formatted_timestamp": "42:04",
+        "highlighted_content": null,
+        "id": 22798576,
+        "start_time": 2524.678,
+        "url": "https://faqieh.com/ar/media/905929?t=2524.678"
+      },
+      {
+        "content": "عائشة، فإنه يقدم على القياس، وإن كان الراوي لا يعرف بفقه، يمثل بأبي هريرة وأنس، فإنه إذا عارض القياس يقدم القياس.",
+        "end_time": 2556.218,
+        "formatted_timestamp": "42:21",
+        "highlighted_content": null,
+        "id": 22798577,
+        "start_time": 2541.958,
+        "url": "https://faqieh.com/ar/media/905929?t=2541.958"
+      },
+      {
+        "content": "وهذا قاله ابن الجصاص أبو بكر والدبوسي والسرخسي والبزدوي وغيرهم والنسفي",
+        "end_time": 2568.122,
+        "formatted_timestamp": "42:36",
+        "highlighted_content": null,
+        "id": 22798578,
+        "start_time": 2556.678,
+        "url": "https://faqieh.com/ar/media/905929?t=2556.678"
+      },
+      {
+        "content": "و... وغيرهم فلما جاء البخاري عبد العزيز ذكر هذا القول",
+        "end_time": 2577.392,
+        "formatted_timestamp": "42:48",
+        "highlighted_content": null,
+        "id": 22798579,
+        "start_time": 2568.678,
+        "url": "https://faqieh.com/ar/media/905929?t=2568.678"
+      },
+      {
+        "content": "في كتابه كشف الأسرار قال هذا لا يعرف عن أصحابنا يعني المتقدمين يعني أبا حنيفة وأبا يوسف ومحمد بن الحسن ما يعرف عنهم ها قال",
+        "end_time": 2594.042,
+        "formatted_timestamp": "42:57",
+        "highlighted_content": null,
+        "id": 22798580,
+        "start_time": 2577.392,
+        "url": "https://faqieh.com/ar/media/905929?t=2577.392"
+      },
+      {
+        "content": "بل المنقول عنهم أن خبر الواحد مقدم على القياس ولم ينقل التفصيل",
+        "end_time": 2606.33,
+        "formatted_timestamp": "43:14",
+        "highlighted_content": null,
+        "id": 22798581,
+        "start_time": 2594.246,
+        "url": "https://faqieh.com/ar/media/905929?t=2594.246"
+      },
+      {
+        "content": "هذا الذي ذكر لأن الذين ذكروا هذا التفصيل بكتبهم الأصولية صار لها انتشار كتاب السراخسي أصول وغيرهم فصار الناس ينسبون هذا إليهم فبين البخاري عبد العزيز هذا أنه الخطأ وقال ألا ترى أنه",
+        "end_time": 2626.096,
+        "formatted_timestamp": "43:26",
+        "highlighted_content": null,
+        "id": 22798582,
+        "start_time": 2606.662,
+        "url": "https://faqieh.com/ar/media/905929?t=2606.662"
+      },
+      {
+        "content": "عملوا بخبر أبي هريرة رضي الله عنه الصائم إذا أكل أو شرب ناسيا وإن كان مخالفا للقياس",
+        "end_time": 2635.61,
+        "formatted_timestamp": "43:46",
+        "highlighted_content": null,
+        "id": 22798583,
+        "start_time": 2626.096,
+        "url": "https://faqieh.com/ar/media/905929?t=2626.096"
+      },
+      {
+        "content": "حتى قال أبو حنيفة لو للرواية لقلت بالقياس ولم ينقل عن أحد من السلف اشتراط الفقه الراوي فثبت أن هذا القول مستحدث هذا كلام ايش عبد العزيز البخاري يقول هذا قول مستحدث أبو حنيفة يقول لأن الأصل أن الإنسان إذا",
+        "end_time": 2656.144,
+        "formatted_timestamp": "43:56",
+        "highlighted_content": null,
+        "id": 22798584,
+        "start_time": 2636.39,
+        "url": "https://faqieh.com/ar/media/905929?t=2636.39"
+      },
+      {
+        "content": "أكل أو شرب أفطر ناسيا أو عامدا فلما جاء الحديث عن أبي هريرة من نسي أكل أو شرب وهو صائم أن يتم صومه فإنما أطعمه الله وسقاه قال أبو حنيفة نأخذ بها",
+        "end_time": 2676.794,
+        "formatted_timestamp": "44:16",
+        "highlighted_content": null,
+        "id": 22798585,
+        "start_time": 2656.144,
+        "url": "https://faqieh.com/ar/media/905929?t=2656.144"
+      },
+      {
+        "content": "يقول: لولا الخبر أو الرواية لقلت بالقياس. القياس أن كل أكل يفضل، كل شرب يفضل بغض النظر عن النسيان وغيره. وهذا",
+        "end_time": 2694.714,
+        "formatted_timestamp": "44:36",
+        "highlighted_content": null,
+        "id": 22798586,
+        "start_time": 2676.902,
+        "url": "https://faqieh.com/ar/media/905929?t=2676.902"
+      },
+      {
+        "content": "الذي يعتمد، ونص عليه أيضا، في تيسير التحرير، وصاحب مسلم الثبوت شيخ ابن عبد الشكور والأنصاري في شرحه عليه وأن القول بتقديم خبر واحد إذا عارض القياس أنه قول أكثر الحلال",
+        "end_time": 2725.338,
+        "formatted_timestamp": "44:55",
+        "highlighted_content": null,
+        "id": 22798587,
+        "start_time": 2695.174,
+        "url": "https://faqieh.com/ar/media/905929?t=2695.174"
+      },
+      {
+        "content": "القياس يقدم خبر واحد. فلهذا يعني نسبته إلى أبي حنيفة والحنفية مطلقا فيه نظر، لكن",
+        "end_time": 2741.786,
+        "formatted_timestamp": "45:27",
+        "highlighted_content": null,
+        "id": 22798588,
+        "start_time": 2727.078,
+        "url": "https://faqieh.com/ar/media/905929?t=2727.078"
+      },
+      {
+        "content": "بعض الاحنفيه نعم، وبعضهم قال بالتفصيل اللي ذكرناه قبل قليل. واضح هذا يا اخوان؟ طيب اذا خلاصة الامر يعني نقول ان قول الجمهور",
+        "end_time": 2761.466,
+        "formatted_timestamp": "45:42",
+        "highlighted_content": null,
+        "id": 22798589,
+        "start_time": 2742.086,
+        "url": "https://faqieh.com/ar/media/905929?t=2742.086"
+      },
+      {
+        "content": "والأشهر عن الحنفية وكذلك مالك، أنه يقدم خبر الأحد، إلا بقواعد معينة،",
+        "end_time": 2780.634,
+        "formatted_timestamp": "46:02",
+        "highlighted_content": null,
+        "id": 22798590,
+        "start_time": 2762.278,
+        "url": "https://faqieh.com/ar/media/905929?t=2762.278"
+      },
+      {
+        "content": "فلا تجعل قاعدة لكنها يقال انه الا في احد ثم طبعا هناك من قال هناك من قال",
+        "end_time": 2790.874,
+        "formatted_timestamp": "46:21",
+        "highlighted_content": null,
+        "id": 22798591,
+        "start_time": 2781.67,
+        "url": "https://faqieh.com/ar/media/905929?t=2781.67"
+      },
+      {
+        "content": "هناك من قال بانه يقدم القياس لكنه بعض الحنفيه وبعض المالكيه ما يطلق ثم قال المصنف وهو فاسد نعم اقرا وجه كلام الطيب قال قال رحمه الله",
+        "end_time": 2810.928,
+        "formatted_timestamp": "46:31",
+        "highlighted_content": null,
+        "id": 22798592,
+        "start_time": 2791.174,
+        "url": "https://faqieh.com/ar/media/905929?t=2791.174"
+      },
+      {
+        "content": "وهو فاسد فإن معاذا قدم الكتاب والسنة على الاجتهاد فصوبه النبي صلى الله عليه وسلم. هذا الدليل الأول يقول هذا القول بالتفريق أو بالقول برد خبر الآحاد إذا كان يخالف القياس قول فاسد باطل.",
+        "end_time": 2828.762,
+        "formatted_timestamp": "46:50",
+        "highlighted_content": null,
+        "id": 22798593,
+        "start_time": 2810.928,
+        "url": "https://faqieh.com/ar/media/905929?t=2810.928"
+      },
+      {
+        "content": "لماذا؟ أورد الأدلة المبطلة لقولهم أحدها أن معاذ بن جبل لما بعثه النبي صلى الله عليه وسلم إلى اليمن كما في سنن أبي داوود والترمذي",
+        "end_time": 2848.314,
+        "formatted_timestamp": "47:09",
+        "highlighted_content": null,
+        "id": 22798594,
+        "start_time": 2829.446,
+        "url": "https://faqieh.com/ar/media/905929?t=2829.446"
+      },
+      {
+        "content": "وغيرهم عن رجال من اهل حمص او اناس من اهل حمص من اصحاب معاذ بعض الناس يضاعف هذا الحديث يقول هم مجهولون يقول هم جماعه من التابعين من اصحاب معاذ وصح الاسناد اليهم ها هذا الراوي لم",
+        "end_time": 2868.24,
+        "formatted_timestamp": "47:28",
+        "highlighted_content": null,
+        "id": 22798595,
+        "start_time": 2848.486,
+        "url": "https://faqieh.com/ar/media/905929?t=2848.486"
+      },
+      {
+        "content": "مقالة عن أناس من أصحاب معاذ. أصحاب معاذ في الحقيقة هم كبار التابعين، لأن معاذ مات مات مبكرا في طاعون عمواس وهذا كان في زمن عمر.",
+        "end_time": 2886.32,
+        "formatted_timestamp": "47:48",
+        "highlighted_content": null,
+        "id": 22798596,
+        "start_time": 2868.24,
+        "url": "https://faqieh.com/ar/media/905929?t=2868.24"
+      },
+      {
+        "content": "في أوائل خلافة عمر، فكيف أصحابه من كبار التابعين، وكثير منهم من صغار الصحابة،",
+        "end_time": 2896.122,
+        "formatted_timestamp": "48:06",
+        "highlighted_content": null,
+        "id": 22798597,
+        "start_time": 2886.32,
+        "url": "https://faqieh.com/ar/media/905929?t=2886.32"
+      },
+      {
+        "content": "فإذا هو يقول لما بعثه الى اليمن قال له كيف تقضي إذا عرض لك قضاء؟ فقال أقضي بكتاب الله هذا الأصل الأول قال فإن لم تجد في كتاب الله قال فبسنة رسول الله هذا الأصل الثاني",
+        "end_time": 2917.392,
+        "formatted_timestamp": "48:17",
+        "highlighted_content": null,
+        "id": 22798598,
+        "start_time": 2897.478,
+        "url": "https://faqieh.com/ar/media/905929?t=2897.478"
+      },
+      {
+        "content": "القضية قضية الترتيب، حتى لا يكون معك بعض الناس علل الحديث هذا وقال هذا الحديث فيه علة، كيف لابد أن يرتب هذا؟ نقول لا، مراده إن لم يجد، إذا وجده في كتاب الله",
+        "end_time": 2933.946,
+        "formatted_timestamp": "48:37",
+        "highlighted_content": null,
+        "id": 22798599,
+        "start_time": 2917.392,
+        "url": "https://faqieh.com/ar/media/905929?t=2917.392"
+      },
+      {
+        "content": "ما يحتاج إلى أن يبحث في السنن وغيرها واضح؟ فإن لم يجده في كتاب الله بحث في السنة ولذلك لما جاءت المرأة نكمل الحديث أولا حتى لا نقطع قال فإن لم تجد في سنة رسول الله صلى الله عليه وسلم قال أجتهد رأيي ولا ألوم",
+        "end_time": 2956.816,
+        "formatted_timestamp": "48:53",
+        "highlighted_content": null,
+        "id": 22798600,
+        "start_time": 2933.99,
+        "url": "https://faqieh.com/ar/media/905929?t=2933.99"
+      },
+      {
+        "content": "فضرب رسول الله صلى الله عليه وسلم في صدره وقال الحمد لله",
+        "end_time": 2961.584,
+        "formatted_timestamp": "49:16",
+        "highlighted_content": null,
+        "id": 22798601,
+        "start_time": 2956.816,
+        "url": "https://faqieh.com/ar/media/905929?t=2956.816"
+      },
+      {
+        "content": "الذي وفق رسول رسول الله الى ما يرضي الله او ما يرضي رسول الله سبق الحديث ينبغي ان ان يحكم بصحته كما فعل كثير من الادباء والقدح الذي وجه له فيه نظر منهم من قال",
+        "end_time": 2981.168,
+        "formatted_timestamp": "49:21",
+        "highlighted_content": null,
+        "id": 22798602,
+        "start_time": 2961.584,
+        "url": "https://faqieh.com/ar/media/905929?t=2961.584"
+      },
+      {
+        "content": "يعني كيف يرتب نقول النبي صلى الله عليه وسلم الصحابة كانوا أول ما يبدأون النظر في الكتاب ها كما جاءت المرأة إلى",
+        "end_time": 2991.328,
+        "formatted_timestamp": "49:41",
+        "highlighted_content": null,
+        "id": 22798603,
+        "start_time": 2981.168,
+        "url": "https://faqieh.com/ar/media/905929?t=2981.168"
+      },
+      {
+        "content": "الجده الى ابي بكر سالته فقال اني لا اعلم لك في كتاب الله شيئا واني لم اسمع من رسول الله صلى الله عليه وسلم عنك في سنه رسول الله شيئا واني سائل الناس عشيه ثم خطب الناس وقال هل سمع منكم من النبي صلى الله عليه وسلم",
+        "end_time": 3011.056,
+        "formatted_timestamp": "49:51",
+        "highlighted_content": null,
+        "id": 22798604,
+        "start_time": 2991.328,
+        "url": "https://faqieh.com/ar/media/905929?t=2991.328"
+      },
+      {
+        "content": "سلم شيئا فقام المغيرة وقال أنا قال هل معك غيرك فقام محمد بن مسلمة وبينوا أن النبي صلى الله عليه وسلم أعطاها السدس فقضى لها لتعبئة السدس ها",
+        "end_time": 3029.424,
+        "formatted_timestamp": "50:11",
+        "highlighted_content": null,
+        "id": 22798605,
+        "start_time": 3011.056,
+        "url": "https://faqieh.com/ar/media/905929?t=3011.056"
+      },
+      {
+        "content": "المقصود أنه أول ما قال الكتاب وهكذا فهنا الشاهد من هذا الحديث أن النبي صلى الله عليه وسلم أقره على أن يؤخر الاجتهاد ويقدم السنة لم يجد في الكتاب والسنة اجتهد والاجتهاد هو اجتهاد القياس",
+        "end_time": 3054.128,
+        "formatted_timestamp": "50:29",
+        "highlighted_content": null,
+        "id": 22798606,
+        "start_time": 3029.424,
+        "url": "https://faqieh.com/ar/media/905929?t=3029.424"
+      },
+      {
+        "content": "إما أن يلحقها تحت قاعدة عامة في الشريعة مثل يحل لهم الطيبات ويحرم عليهم الخبائث هذه قاعدة في القرآن وكل طيب مباح ما لم يأتي نص على تحريم",
+        "end_time": 3070.234,
+        "formatted_timestamp": "50:54",
+        "highlighted_content": null,
+        "id": 22798607,
+        "start_time": 3054.128,
+        "url": "https://faqieh.com/ar/media/905929?t=3054.128"
+      },
+      {
+        "content": "وكل خبيث محرم ما لم يأتي نص على قد ننظر فيه أنه خبيث يأتي النص بأنه مباح لا حرج",
+        "end_time": 3080.474,
+        "formatted_timestamp": "51:10",
+        "highlighted_content": null,
+        "id": 22798608,
+        "start_time": 3070.31,
+        "url": "https://faqieh.com/ar/media/905929?t=3070.31"
+      },
+      {
+        "content": "بعض الناس ينظر إلى أكل الضبع بأنه مستخبى جاء النص عن النبي صلى الله عليه وسلم أنه صيد مباح، واضح؟",
+        "end_time": 3091.194,
+        "formatted_timestamp": "51:20",
+        "highlighted_content": null,
+        "id": 22798609,
+        "start_time": 3080.678,
+        "url": "https://faqieh.com/ar/media/905929?t=3080.678"
+      },
+      {
+        "content": "قاعدة شرعية، فإذا جاء الخبر الآحاد، أرأيت هذا الحديث، حديث الضبع، آحاد، رواية جابر، وعملوا به،",
+        "end_time": 3111.312,
+        "formatted_timestamp": "51:32",
+        "highlighted_content": null,
+        "id": 22798610,
+        "start_time": 3092.39,
+        "url": "https://faqieh.com/ar/media/905929?t=3092.39"
+      },
+      {
+        "content": "مع أنه لو أجريت القاعدة لقالوا في النظر أنه من أيش؟ استخبث",
+        "end_time": 3119.866,
+        "formatted_timestamp": "51:51",
+        "highlighted_content": null,
+        "id": 22798611,
+        "start_time": 3111.312,
+        "url": "https://faqieh.com/ar/media/905929?t=3111.312"
+      },
+      {
+        "content": "القاعدة الثانية: كل ذي ناب من السباع وهو سبع وذو ناب. ها؟ هو مستخبث لأنه يأكل الجيف ينبش القبور ويأكل جيف الموت. ها؟",
+        "end_time": 3135.098,
+        "formatted_timestamp": "52:00",
+        "highlighted_content": null,
+        "id": 22798612,
+        "start_time": 3120.486,
+        "url": "https://faqieh.com/ar/media/905929?t=3120.486"
+      },
+      {
+        "content": "فهل نقول هذا الحديث أحاد يخلو الجمهور؟ وإن كان أحادا فإنه",
+        "end_time": 3145.488,
+        "formatted_timestamp": "52:15",
+        "highlighted_content": null,
+        "id": 22798613,
+        "start_time": 3135.782,
+        "url": "https://faqieh.com/ar/media/905929?t=3135.782"
+      },
+      {
+        "content": "قول النبي صلى الله عليه وسلم إنه قول النبي صلى الله عليه وسلم ثبت على كل هذا وجه الوجه الأول الاستدلال بالحديث بعد",
+        "end_time": 3158.81,
+        "formatted_timestamp": "52:25",
+        "highlighted_content": null,
+        "id": 22798614,
+        "start_time": 3145.488,
+        "url": "https://faqieh.com/ar/media/905929?t=3145.488"
+      },
+      {
+        "content": "قال رحمه الله: وقد عرفنا من الصحابه رضي الله عنهم في مجاري اجتهاد اجتهاداتهم انهم كانوا يعدلون الى القياس عند عدم النص. نعم متى يعدلون؟ هذا الدليل الثاني انهم لا لا يعدلون",
+        "end_time": 3179.002,
+        "formatted_timestamp": "52:39",
+        "highlighted_content": null,
+        "id": 22798615,
+        "start_time": 3159.718,
+        "url": "https://faqieh.com/ar/media/905929?t=3159.718"
+      },
+      {
+        "content": "إلى القياس إلا عند عدم النص إذا لم يكن فيها نص وهذا كثير",
+        "end_time": 3186.906,
+        "formatted_timestamp": "52:59",
+        "highlighted_content": null,
+        "id": 22798616,
+        "start_time": 3179.814,
+        "url": "https://faqieh.com/ar/media/905929?t=3179.814"
+      },
+      {
+        "content": "هذا دليل وهذا معروف عن الصحابه كثير في وقائع كثيره سيذكرها المسلم ولذلك ولذلك قدم عمر رضي الله عنه حديث حمل حمل ابن مالك في غره الجنين نعم",
+        "end_time": 3206.234,
+        "formatted_timestamp": "53:07",
+        "highlighted_content": null,
+        "id": 22798617,
+        "start_time": 3187.206,
+        "url": "https://faqieh.com/ar/media/905929?t=3187.206"
+      },
+      {
+        "content": "الأصل أن كل نفس إنسانية الذكر فيه 100 من الإبل والأنثى فيها 50 من الإبل، وهذا المولود إذا استحل ولده وسقط حياً ثم مات ففيه",
+        "end_time": 3225.274,
+        "formatted_timestamp": "53:26",
+        "highlighted_content": null,
+        "id": 22798618,
+        "start_time": 3206.534,
+        "url": "https://faqieh.com/ar/media/905929?t=3206.534"
+      },
+      {
+        "content": "في الحديث غرة. غرة عبد أو أمة. والمقصود بالغرة العبد أو أمة. يعني ديته أمة.",
+        "end_time": 3236.762,
+        "formatted_timestamp": "53:46",
+        "highlighted_content": null,
+        "id": 22798619,
+        "start_time": 3226.374,
+        "url": "https://faqieh.com/ar/media/905929?t=3226.374"
+      },
+      {
+        "content": "والأمة إذا أراد الشخص أن يشتري أمة فإنه يشتريها بناقة أو بناقتين حسب أسعارها لا يعادل دية نفس كاملة",
+        "end_time": 3253.402,
+        "formatted_timestamp": "53:56",
+        "highlighted_content": null,
+        "id": 22798620,
+        "start_time": 3236.998,
+        "url": "https://faqieh.com/ar/media/905929?t=3236.998"
+      },
+      {
+        "content": "عمر رضي الله عنه لما كما في سنن أبي داوود وغيره أنه أراد أن يقضي به كما قال الله أكبر لو لم أسمع بهذا لقضينا بغير هذا على الأصل وهو أنه نفس",
+        "end_time": 3277.754,
+        "formatted_timestamp": "54:16",
+        "highlighted_content": null,
+        "id": 22798621,
+        "start_time": 3256.582,
+        "url": "https://faqieh.com/ar/media/905929?t=3256.582"
+      },
+      {
+        "content": "لكن لما سأل الناس قام النابغة حمَل بن مالك الهُذَرِي قال: كنت بين امرأتين",
+        "end_time": 3289.946,
+        "formatted_timestamp": "54:38",
+        "highlighted_content": null,
+        "id": 22798622,
+        "start_time": 3278.246,
+        "url": "https://faqieh.com/ar/media/905929?t=3278.246"
+      },
+      {
+        "content": "فضربت إحداهما الأخرى بمسطح فقتلتها وجنينها فقضى رسول الله صلى الله عليه وسلم في جنينها بغرة عبد أو أمه وأن تقتل يعني المرأة تقتل لأنها ضربتها عمدا بمسطح قاتل",
+        "end_time": 3308.794,
+        "formatted_timestamp": "54:50",
+        "highlighted_content": null,
+        "id": 22798623,
+        "start_time": 3290.278,
+        "url": "https://faqieh.com/ar/media/905929?t=3290.278"
+      },
+      {
+        "content": "فيقاتل لكن الجنين بغره عبد اوام فقال عمر الله اكبر لو لم اسمع بهذا لقضينا بغير هذا فترك القياس لخبر الوحي صحابي وحي قد يكون يخطئ ها",
+        "end_time": 3327.898,
+        "formatted_timestamp": "55:08",
+        "highlighted_content": null,
+        "id": 22798624,
+        "start_time": 3308.902,
+        "url": "https://faqieh.com/ar/media/905929?t=3308.902"
+      },
+      {
+        "content": "لكنه بما انه متأكد صاحب القضية قضى به عمر والصحابة يسمعونه ويعرفون القضية وما خالفوه فكان إجماعا ما خالفوه وقالوا أخطأت يا عمر نعم بعد",
+        "end_time": 3345.024,
+        "formatted_timestamp": "55:27",
+        "highlighted_content": null,
+        "id": 22798625,
+        "start_time": 3327.974,
+        "url": "https://faqieh.com/ar/media/905929?t=3327.974"
+      },
+      {
+        "content": "وكان يفاضل بين ديات الاصابع ويقسمها على قدر منافعها فلما روي عن النبي صلى الله عليه وسلم انه قال: وفي كل اصبع عشر من الابل رجع عنه الى الخبر وكان بمحضر من الصحابه. هذه قضيه ثانيه.",
+        "end_time": 3364.922,
+        "formatted_timestamp": "55:45",
+        "highlighted_content": null,
+        "id": 22798626,
+        "start_time": 3345.024,
+        "url": "https://faqieh.com/ar/media/905929?t=3345.024"
+      },
+      {
+        "content": "ذكر محضر من الصحابه في القضيتين في الاولى والثانيه دل على ايش انهم وافقوه هذا قضيه انه يفاضل بين الاصابع رواها الشافعي في كتاب الرساله عن سعيد بن المسيب ان عمر رضي الله عنه قضى بالابهام بخمسه بخمسه عشر",
+        "end_time": 3385.008,
+        "formatted_timestamp": "56:05",
+        "highlighted_content": null,
+        "id": 22798627,
+        "start_time": 3365.254,
+        "url": "https://faqieh.com/ar/media/905929?t=3365.254"
+      },
+      {
+        "content": "من الإبل وفي التي تليها بعشر سبابه وفي الوسطى بعشر وفي التي تلي الخنصر بتسع وفي الخنصر بست ضعيفه أداءها او منافعها قليله فقسم بينها ذلك ها؟ اي",
+        "end_time": 3404.762,
+        "formatted_timestamp": "56:25",
+        "highlighted_content": null,
+        "id": 22798628,
+        "start_time": 3385.008,
+        "url": "https://faqieh.com/ar/media/905929?t=3385.008"
+      },
+      {
+        "content": "فلما أخبر أن كل أصبع فيه عشر من الإبل ترك القياس لأنه هنا قياسه قياس نظر من حيث المنافع وقضى به ولذلك يقال الشافعي بعدها أن عمر لما غيره من الصحابة مما حضروا قد رجعوا عن ذلك",
+        "end_time": 3424.624,
+        "formatted_timestamp": "56:44",
+        "highlighted_content": null,
+        "id": 22798629,
+        "start_time": 3404.87,
+        "url": "https://faqieh.com/ar/media/905929?t=3404.87"
+      },
+      {
+        "content": "فقال فلما وجدنا كتاب عمر بن حزم ان ده يحيى كتاب عمر بن حزم ان رسول الله صلى الله عليه وسلم قال في كل اصبع مما هنالك عشر من الابل ها صاروا اليه وتركوا رايهم تركوا رايهم",
+        "end_time": 3444.378,
+        "formatted_timestamp": "57:04",
+        "highlighted_content": null,
+        "id": 22798630,
+        "start_time": 3424.624,
+        "url": "https://faqieh.com/ar/media/905929?t=3424.624"
+      },
+      {
+        "content": "تركوا رأيهم هذا هو المقصود وكذلك لما حديث سعيد بن سعيد الآخر أن عمر كان يقول الديه للعاقله",
+        "end_time": 3456.896,
+        "formatted_timestamp": "57:24",
+        "highlighted_content": null,
+        "id": 22798631,
+        "start_time": 3444.742,
+        "url": "https://faqieh.com/ar/media/905929?t=3444.742"
+      },
+      {
+        "content": "ولا ترث المرأة من دية زوجها شيئا، فأخبره الضحاك بن سفيان",
+        "end_time": 3467.994,
+        "formatted_timestamp": "57:36",
+        "highlighted_content": null,
+        "id": 22798632,
+        "start_time": 3456.896,
+        "url": "https://faqieh.com/ar/media/905929?t=3456.896"
+      },
+      {
+        "content": "أن النبي صلى الله عليه وسلم كتب إليه أن أرث امرأة أشيم الضباب من دية زوجها فسمع لما سمع عمر بذلك رجع إليه وهو خبر أحد",
+        "end_time": 3481.178,
+        "formatted_timestamp": "57:48",
+        "highlighted_content": null,
+        "id": 22798633,
+        "start_time": 3468.166,
+        "url": "https://faqieh.com/ar/media/905929?t=3468.166"
+      },
+      {
+        "content": "ولأن قول النبي صلى الله عليه وسلم كلام المعصوم وقوله",
+        "end_time": 3490.042,
+        "formatted_timestamp": "58:04",
+        "highlighted_content": null,
+        "id": 22798634,
+        "start_time": 3484.23,
+        "url": "https://faqieh.com/ar/media/905929?t=3484.23"
+      },
+      {
+        "content": "والقياس استنباط الراوي وكلام المعصوم أبلغ في وأبلغ في إثارة غلبة الظن. هذه قضية الخبر الوارد عن النبي صلى الله عليه وسلم وإن كان أحادا فإنه يكون ظن غالب والقياس اجتهاد رأي",
+        "end_time": 3510.362,
+        "formatted_timestamp": "58:10",
+        "highlighted_content": null,
+        "id": 22798635,
+        "start_time": 3490.374,
+        "url": "https://faqieh.com/ar/media/905929?t=3490.374"
+      },
+      {
+        "content": "وهو ظن، فأيهما أبلغ في الأثر في النفس؟ الخبر أم الرأي في تصديق الخبر؟ لأن الرأي يخطئ.",
+        "end_time": 3525.754,
+        "formatted_timestamp": "58:30",
+        "highlighted_content": null,
+        "id": 22798636,
+        "start_time": 3510.566,
+        "url": "https://faqieh.com/ar/media/905929?t=3510.566"
+      },
+      {
+        "content": "والخبر وان كان يظن فيه الخطا لكنه ابلغ نعم ثم اصحاب ابي حنيفه قد اوجبوا الوضوء بالنبيذ في السفر دون الحضر يعني قدم قدموا ايش الوضوء بالنبيذ مع انه",
+        "end_time": 3545.616,
+        "formatted_timestamp": "58:45",
+        "highlighted_content": null,
+        "id": 22798637,
+        "start_time": 3525.862,
+        "url": "https://faqieh.com/ar/media/905929?t=3525.862"
+      },
+      {
+        "content": "حديثه ضعيف الإسناد وجعلوه في حال الضرورة إن كان مسافر وليس عنده إلا النبيذ والنبيذ ماء ينبذ فيه تمر أو عسل أو زبيب فيحلو يشبه العصير لكنه أخف",
+        "end_time": 3562.842,
+        "formatted_timestamp": "59:05",
+        "highlighted_content": null,
+        "id": 22798638,
+        "start_time": 3545.616,
+        "url": "https://faqieh.com/ar/media/905929?t=3545.616"
+      },
+      {
+        "content": "مجرد حلوى وهذا لا يصح النبيذ لأنه تحول من طهور إلى طاهر لا يصح وجوده قالوا يصح لحديث ضعيف حديث في إسناده ضعف ومع ذلك حديث ابن مسعود",
+        "end_time": 3578.746,
+        "formatted_timestamp": "59:23",
+        "highlighted_content": null,
+        "id": 22798639,
+        "start_time": 3563.558,
+        "url": "https://faqieh.com/ar/media/905929?t=3563.558"
+      },
+      {
+        "content": "ومع ذلك قدموه على القياس، القياس انه لا فرق بين السفر والحظر. عندكم اذن قال ياذن اكمل بقيه الفطر. بسم الله الرحمن الرحيم. الشيخ رحمه الله ابن قدامه لما انتهى من الادله التي",
+        "end_time": 3598.8,
+        "formatted_timestamp": "59:39",
+        "highlighted_content": null,
+        "id": 22798640,
+        "start_time": 3579.046,
+        "url": "https://faqieh.com/ar/media/905929?t=3579.046"
+      },
+      {
+        "content": "في أوردها لتقوية مذهب الجمهور وتصحيحه، رد على أو اعترض على استدلال الحنفية",
+        "end_time": 3608.826,
+        "formatted_timestamp": "59:58",
+        "highlighted_content": null,
+        "id": 22798641,
+        "start_time": 3598.8,
+        "url": "https://faqieh.com/ar/media/905929?t=3598.8"
+      },
+      {
+        "content": "أول: بعض الحنفية الذين يفرقون بين حديث الآحاد وتقديم القياس عليه بتناقضهم ومخالفتهم له",
+        "end_time": 3620.922,
+        "formatted_timestamp": "1:00:09",
+        "highlighted_content": null,
+        "id": 22798642,
+        "start_time": 3609.414,
+        "url": "https://faqieh.com/ar/media/905929?t=3609.414"
+      },
+      {
+        "content": "فقال: ثم أصحاب أبي حنيفة قد أوجبوا الوضوء بالنبيذ في السفر دون الحظر، يقول هذا لماذا؟ بنوه على حديث ابن مسعود",
+        "end_time": 3632.528,
+        "formatted_timestamp": "1:00:20",
+        "highlighted_content": null,
+        "id": 22798643,
+        "start_time": 3620.998,
+        "url": "https://faqieh.com/ar/media/905929?t=3620.998"
+      },
+      {
+        "content": "انه كان مع النبي صلى الله عليه وسلم في سفر فاراد الوضوء فقال ما به ماذا في اذاوتك فقلت نبيذ فقالت تمره طيبه وماء طهور ها فتوضا هذا الحديث ضعيف لذلك الترمذي لما ذكره رواه قال روي هذا الحديث عن ابي زيد عن",
+        "end_time": 3652.24,
+        "formatted_timestamp": "1:00:32",
+        "highlighted_content": null,
+        "id": 22798644,
+        "start_time": 3632.528,
+        "url": "https://faqieh.com/ar/media/905929?t=3632.528"
+      },
+      {
+        "content": "لعبد الله يعني بن مسعود وابو زيد رجل مجهول عند اهل الحديث لا نعرف له روايه روايه غير هذا الحديث فاذا الحديث اقل من انه يكون احاد صحيح بل هو ضعيف ومع ذلك عملوا به في حال السفر قالوا لان الحديث ورد في السفر",
+        "end_time": 3671.994,
+        "formatted_timestamp": "1:00:52",
+        "highlighted_content": null,
+        "id": 22798645,
+        "start_time": 3652.24,
+        "url": "https://faqieh.com/ar/media/905929?t=3652.24"
+      },
+      {
+        "content": "يقال قياس أنه لا فرق بين السفر والحضر، إذا أجزتم الوضوء بالنبيذ،",
+        "end_time": 3682.832,
+        "formatted_timestamp": "1:01:12",
+        "highlighted_content": null,
+        "id": 22798646,
+        "start_time": 3672.326,
+        "url": "https://faqieh.com/ar/media/905929?t=3672.326"
+      },
+      {
+        "content": "وهو مثل ما ذكرنا ماء ينبذ فيه عسل أو تحلية له أو بعض التمر أو بعض الزبيب لأجل أن تذهب ملوحته ويبقى فيه حلاوة وليس وليس أن يكون عصيرا محضا له يكون فيه",
+        "end_time": 3701.808,
+        "formatted_timestamp": "1:01:22",
+        "highlighted_content": null,
+        "id": 22798647,
+        "start_time": 3682.832,
+        "url": "https://faqieh.com/ar/media/905929?t=3682.832"
+      },
+      {
+        "content": "المهم يكون تغير طعمه او لونه او ريحه بساقط فيه من طاهر فهو طاهر غير طهور جمهور العلماء هؤلاء فرقوا قالوا في السفر يجوز ويقال ما الفرق القياس انهم يستوون اما ان يجعلوه",
+        "end_time": 3721.52,
+        "formatted_timestamp": "1:01:41",
+        "highlighted_content": null,
+        "id": 22798648,
+        "start_time": 3701.808,
+        "url": "https://faqieh.com/ar/media/905929?t=3701.808"
+      },
+      {
+        "content": "جميعهم ناقضا عفوا تجعلونه صحيحا في كل حال أو يعني الوضوء به أو تجعلونه تردونه بالقياس هذا هو بعده",
+        "end_time": 3738.544,
+        "formatted_timestamp": "1:02:01",
+        "highlighted_content": null,
+        "id": 22798649,
+        "start_time": 3721.52,
+        "url": "https://faqieh.com/ar/media/905929?t=3721.52"
+      },
+      {
+        "content": "وأبطل الوضوء بالقهقهات داخل الصلاة دون خارجها هذه قضية فيها حديث حديث أبي موسى أن في إسناد ضعف رواه الدارقطني وغيره ضعيف أن النبي صلى الله عليه وسلم يصلي بأصحابه فدخل رجل أعمى فتردى في حفرة سقط فضحكوا",
+        "end_time": 3758.458,
+        "formatted_timestamp": "1:02:18",
+        "highlighted_content": null,
+        "id": 22798650,
+        "start_time": 3738.544,
+        "url": "https://faqieh.com/ar/media/905929?t=3738.544"
+      },
+      {
+        "content": "فضحكوا في صلاتهم فلما فرغ من الصلاة قال النبي صلى الله عليه وسلم لمن ضحك يعيد الوضوء والصلاة فقالوا إذا هذا ينقض الوضوء لأنه أمره بإعادة الوضوء أولا يقال هذا حديث ضعيف ثانيا قدمتموه على القياس",
+        "end_time": 3777.914,
+        "formatted_timestamp": "1:02:39",
+        "highlighted_content": null,
+        "id": 22798651,
+        "start_time": 3759.27,
+        "url": "https://faqieh.com/ar/media/905929?t=3759.27"
+      },
+      {
+        "content": "القياس أن الوضوء ليس آفا، أن الضحك ليس ناقضا للوضوء. إيش الفرق بين أن الإنسان يضحك خارج الصلاة فلا يبطل الوضوء، وإذا ضحك داخل الصلاة يبطل الوضوء، ما في فرق. القياس أنكم لا تفرقوا، ومع ذلك جعلوا جعلوا",
+        "end_time": 3797.712,
+        "formatted_timestamp": "1:02:57",
+        "highlighted_content": null,
+        "id": 22798652,
+        "start_time": 3777.958,
+        "url": "https://faqieh.com/ar/media/905929?t=3777.958"
+      },
+      {
+        "content": "عملوا بهذا الحديث الذي هو آحاد ضعيف عملوا به وجعلوه أصلا للإبطال بهذه",
+        "end_time": 3806.56,
+        "formatted_timestamp": "1:03:17",
+        "highlighted_content": null,
+        "id": 22798653,
+        "start_time": 3797.712,
+        "url": "https://faqieh.com/ar/media/905929?t=3797.712"
+      },
+      {
+        "content": "يقال هذا غلط. أنتم تركتم القاعدة وهي ايش؟ تقديم القياس على الآحاد. هنا قدمتم الآحاد على القياس. القياس لا فرق بينهما. ثالثا",
+        "end_time": 3822.48,
+        "formatted_timestamp": "1:03:26",
+        "highlighted_content": null,
+        "id": 22798654,
+        "start_time": 3806.56,
+        "url": "https://faqieh.com/ar/media/905929?t=3806.56"
+      },
+      {
+        "content": "وحكموا في القسامة بخلاف القياس وهو وهو مخالف للاصول هذه حديث القسامة مر معنا لاحظ انه يقول مخالف للاصول هذا كثير من العلماء يقول انه يخالف الاصول وهو الصواب انه لا يخالف الاصول ولعلنا نقرا كلام ابن القيم فيه ان شاء الله تعالى انما نسينا",
+        "end_time": 3842.128,
+        "formatted_timestamp": "1:03:42",
+        "highlighted_content": null,
+        "id": 22798655,
+        "start_time": 3822.48,
+        "url": "https://faqieh.com/ar/media/905929?t=3822.48"
+      },
+      {
+        "content": "هذا مثال مر معنى القسامة، القسامة أن يحلف خمسون من أصحاب الدم أو تكرر الخمسون",
+        "end_time": 3852.954,
+        "formatted_timestamp": "1:04:02",
+        "highlighted_content": null,
+        "id": 22798656,
+        "start_time": 3842.128,
+        "url": "https://faqieh.com/ar/media/905929?t=3842.128"
+      },
+      {
+        "content": "في جماعة يحلفون على أن فلانا قتل فلانا بسبب لوث بينهم، مثلا، فهي ثم يحلف وإلا يحلف أولئك بالبراءة.",
+        "end_time": 3867.962,
+        "formatted_timestamp": "1:04:13",
+        "highlighted_content": null,
+        "id": 22798657,
+        "start_time": 3853.03,
+        "url": "https://faqieh.com/ar/media/905929?t=3853.03"
+      },
+      {
+        "content": "كيف خالف القياس؟ هم أخذوا به ذكرنا قبل قليل مخالفة القياس فيه أن القياس أن الدعوة اليمين على المدعي البينة على المدعي واليمين على من من أنكر هنا حديث القسامة لا",
+        "end_time": 3885.274,
+        "formatted_timestamp": "1:04:28",
+        "highlighted_content": null,
+        "id": 22798658,
+        "start_time": 3868.486,
+        "url": "https://faqieh.com/ar/media/905929?t=3868.486"
+      },
+      {
+        "content": "المدعي يحلف ولا يكفى يقول ما عندك دليل إذا ما في بينة بينة الدليل المقصود ببينة الذي ليست له بينة ليس لا يحلف ولكن يحلف المتهم",
+        "end_time": 3903.44,
+        "formatted_timestamp": "1:04:45",
+        "highlighted_content": null,
+        "id": 22798659,
+        "start_time": 3885.606,
+        "url": "https://faqieh.com/ar/media/905929?t=3885.606"
+      },
+      {
+        "content": "البينة واليمين على من أنكر ومع ذلك في حديث القسامة العدد خمسون يحلفون",
+        "end_time": 3914.714,
+        "formatted_timestamp": "1:05:03",
+        "highlighted_content": null,
+        "id": 22798660,
+        "start_time": 3903.44,
+        "url": "https://faqieh.com/ar/media/905929?t=3903.44"
+      },
+      {
+        "content": "وغير ذلك مع ذلك حديث آحاد وقبلوه وقدموه على على القياس فنقول انتم ناقضتم اصلكم في الحقيقه أبو حنيفه وأصحابه الأولون ها",
+        "end_time": 3934.266,
+        "formatted_timestamp": "1:05:15",
+        "highlighted_content": null,
+        "id": 22798661,
+        "start_time": 3915.078,
+        "url": "https://faqieh.com/ar/media/905929?t=3915.078"
+      },
+      {
+        "content": "لم يخالفوا أصلا. انما الذين خالف اصلهم بعض الحنفيه الذي شهروا هذا القول وجعلوه اصلا ونقول لهم يعني قضيه انه يخالف القياس فنقول هذا قول غير صحيح والاصل انه اذا ثبت الحديث عن النبي صلى الله عليه وسلم فانه يعمل",
+        "end_time": 3956.016,
+        "formatted_timestamp": "1:05:34",
+        "highlighted_content": null,
+        "id": 22798662,
+        "start_time": 3934.278,
+        "url": "https://faqieh.com/ar/media/905929?t=3934.278"
+      },
+      {
+        "content": "به ما لم يكن منسوخاً فيه علة من علل الشذوذ أو علل النسخ أو غيرها من من العلل الأخرى",
+        "end_time": 3965.739,
+        "formatted_timestamp": "1:05:56",
+        "highlighted_content": null,
+        "id": 22798663,
+        "start_time": 3956.016,
+        "url": "https://faqieh.com/ar/media/905929?t=3956.016"
+      }
+    ],
+    "segments_count": 231,
+    "url": "https://faqieh.com/ar/media/905929"
+  }
+}

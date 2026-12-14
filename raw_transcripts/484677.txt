@@ -1,0 +1,71 @@
+# 5702 -  كتب ينصح بحفظها وقراءتها  - نور على الدرب
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/484677/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/484677/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/484677/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 484677,
+    "segments": [
+      {
+        "content": "قل هذه السائلة هل هناك شرح موجز ومبسط لكتاب عمدة الاحكام؟ وما هي الكتب الفقهية التي تنصحوننا بقراءتها الله خيرا حديثها شروح من دقيق العيد ولا غيره من العلماء الشيخ عبد العزيز بن فيصل رحمه الله الشيخ عبد الله بن بسام",
+        "end_time": 25.2,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 17760280,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/484677?t=0.0"
+      },
+      {
+        "content": "لها شروح طيبة مفيدة وهي احاديث واظحة بحمد الله فالذي يحفظها يعلم معانيها بسهولة. احاديث واضحة عربية واضحة ولها شروح بحمد الله مفيدة ونفس الاحاديث مشروحة في مسلم وفي البخاري من احاديث الصحيحين",
+        "end_time": 44.4,
+        "formatted_timestamp": "0:25",
+        "highlighted_content": null,
+        "id": 17760281,
+        "start_time": 25.3,
+        "url": "https://faqieh.com/ar/media/484677?t=25.3"
+      },
+      {
+        "content": "فانا اوصي بحفظ الحديث كتاب جيد للسي عبد الغني بن عبد الواحد المقدسي حفظ هذا الكتاب مهم جدا ومفيد هكذا بلوغ المرام الحافظ ابن حجر هكذا الاربعون النووية وتكملها لابن رجب",
+        "end_time": 59.5,
+        "formatted_timestamp": "0:45",
+        "highlighted_content": null,
+        "id": 17760282,
+        "start_time": 45.25,
+        "url": "https://faqieh.com/ar/media/484677?t=45.25"
+      },
+      {
+        "content": "كلها خمسون حديثا مفيدة من جوامع الكلم اوصي بحفظها كذلك عمدة الفقه الموفق المختصرة وكذلك زاد مستغنى عن الشيخ موسى الحجاوي كتاب مفيد للفقه مختصر ومن الكتب التي ينبغي ان يهتم بها في العقيدة كتاب التوحيد",
+        "end_time": 82.75,
+        "formatted_timestamp": "0:59",
+        "highlighted_content": null,
+        "id": 17760283,
+        "start_time": 59.55,
+        "url": "https://faqieh.com/ar/media/484677?t=59.55"
+      },
+      {
+        "content": "الشبهات وثلاثة الاصول والقواعد الاربع كلها للشيخ محمد بن عبد الوهاب رحمه الله مفيدة في العقيدة كذلك العقيدة الواصلية لشيخ الاسلام ابن تيمية في العقيدة كتاب مهم نوصي بحفظ هذه الكتب",
+        "end_time": 97.65,
+        "formatted_timestamp": "1:23",
+        "highlighted_content": null,
+        "id": 17760284,
+        "start_time": 83.35,
+        "url": "https://faqieh.com/ar/media/484677?t=83.35"
+      },
+      {
+        "content": "والعناية بها والمذاكرة فيها مع الرجال والنساء لانها مفيدة واضحة ليس فيها تعقيد جزاكم الله خيرا سماحة",
+        "end_time": 110.887,
+        "formatted_timestamp": "1:37",
+        "highlighted_content": null,
+        "id": 17760285,
+        "start_time": 97.9,
+        "url": "https://faqieh.com/ar/media/484677?t=97.9"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/484677"
+  }
+}

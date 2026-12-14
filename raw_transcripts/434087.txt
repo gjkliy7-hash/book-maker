@@ -1,0 +1,2978 @@
+# 91 - مدخل إلى علم العلل - الشيخ سعد بن شايم الحضيري
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/434087/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/434087/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/434087/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 434087,
+    "segments": [
+      {
+        "content": "أهلا بكم في هذا البرنامج في مداخل العلوم لأنه موضوع مهم جدا",
+        "end_time": 17.05,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25447892,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/434087?t=0.0"
+      },
+      {
+        "content": "أن يكون هناك برنامج علمي حول العلوم الإسلامية كمداخل وتعريفات فيها خاصة العلوم التخصصية وهذا العلم علم العلل من أدق العلوم والمحسنون له",
+        "end_time": 37.978,
+        "formatted_timestamp": "0:18",
+        "highlighted_content": null,
+        "id": 25447893,
+        "start_time": 18.022,
+        "url": "https://faqieh.com/ar/media/434087?t=18.022"
+      },
+      {
+        "content": "قليلون جدا لعلهم انقرضوا إنما المعرفة هنا هي المعرفة التي يعني يمكن الكلام من خلالها هي معرفة مما دون في كتب الحديث علوم الحديث",
+        "end_time": 55.706,
+        "formatted_timestamp": "0:38",
+        "highlighted_content": null,
+        "id": 25447894,
+        "start_time": 38.342,
+        "url": "https://faqieh.com/ar/media/434087?t=38.342"
+      },
+      {
+        "content": "من حيث ما ذكره العلماء في أهميته وطريقته وأهله، وإلا كتطبيق عملي فالمتخصصون به قليل،",
+        "end_time": 73.434,
+        "formatted_timestamp": "0:56",
+        "highlighted_content": null,
+        "id": 25447895,
+        "start_time": 56.742,
+        "url": "https://faqieh.com/ar/media/434087?t=56.742"
+      },
+      {
+        "content": "وسيأتي في كلام العلماء بيان هذا هذه الندرة وهذه الدقة قال الحافظ أبو عمرو بن الصلاح رحمه الله في مقدمته",
+        "end_time": 94.522,
+        "formatted_timestamp": "1:14",
+        "highlighted_content": null,
+        "id": 25447896,
+        "start_time": 74.982,
+        "url": "https://faqieh.com/ar/media/434087?t=74.982"
+      },
+      {
+        "content": "معروفة بعلوم الحديث قال: معرفة علل الحديث من أجل علوم الحديث وأدقها وأشرفها",
+        "end_time": 105.338,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 25447897,
+        "start_time": 94.534,
+        "url": "https://faqieh.com/ar/media/434087?t=94.534"
+      },
+      {
+        "content": "وإنما يطلع يطلع بذلك أهل الحفظ والخبرة والفهم الثاقب، والمراد بالحفظ الحفظ الكبير جدا يعني بمئات الآلاف من الحديث",
+        "end_time": 127.514,
+        "formatted_timestamp": "1:47",
+        "highlighted_content": null,
+        "id": 25447898,
+        "start_time": 107.558,
+        "url": "https://faqieh.com/ar/media/434087?t=107.558"
+      },
+      {
+        "content": "قال ابن حجر في نكته على ابن الصلاح: هذا الفن أغمض أنواع الحديث وأدقها مسلكا",
+        "end_time": 137.466,
+        "formatted_timestamp": "2:07",
+        "highlighted_content": null,
+        "id": 25447899,
+        "start_time": 127.718,
+        "url": "https://faqieh.com/ar/media/434087?t=127.718"
+      },
+      {
+        "content": "لا يقوم به إلا من منحه الله تعالى فهما غائصا واطلاعا حاويا وإدراكا لمراتب الرواة ومعرفة تامة.",
+        "end_time": 151.194,
+        "formatted_timestamp": "2:18",
+        "highlighted_content": null,
+        "id": 25447900,
+        "start_time": 138.054,
+        "url": "https://faqieh.com/ar/media/434087?t=138.054"
+      },
+      {
+        "content": "ولهذا لم يتكلم فيه إلا أفراد أئمة هذا الشأن وحذاقهم وإليهم المرجع في ذلك لما جعل الله فيهم من معرفة ذلك والاطلاع على غوامضه دون غيرهم ممن لم يمارس ذلك.",
+        "end_time": 172.25,
+        "formatted_timestamp": "2:32",
+        "highlighted_content": null,
+        "id": 25447901,
+        "start_time": 152.998,
+        "url": "https://faqieh.com/ar/media/434087?t=152.998"
+      },
+      {
+        "content": "وقد تقصر عبارة المُعلِّ منهم فلا يفصح بما استقر في نفسه من ترجيح إحدى الروايتين على الأخرى كما في نقد الصيرفي سواء فمتى وجدنا حديثا قد حكم إمام من الأئمة المرجوع إليهم بتعليله",
+        "end_time": 192.624,
+        "formatted_timestamp": "2:52",
+        "highlighted_content": null,
+        "id": 25447902,
+        "start_time": 172.87,
+        "url": "https://faqieh.com/ar/media/434087?t=172.87"
+      },
+      {
+        "content": "فالأولى اتباعه في ذلك، كما نتبعه في تصحيح الحديث إذا صححه، هذا كلام ابن حجر في نكت على علوم",
+        "end_time": 204.858,
+        "formatted_timestamp": "3:12",
+        "highlighted_content": null,
+        "id": 25447903,
+        "start_time": 192.624,
+        "url": "https://faqieh.com/ar/media/434087?t=192.624"
+      },
+      {
+        "content": "هو علم دقيق جدا، إنما حظ المتأخرين منه هو معرفته، والنظر في كتب العلل، والترجيح، أو في قواعده،",
+        "end_time": 222.362,
+        "formatted_timestamp": "3:25",
+        "highlighted_content": null,
+        "id": 25447904,
+        "start_time": 205.478,
+        "url": "https://faqieh.com/ar/media/434087?t=205.478"
+      },
+      {
+        "content": "من حيث القواعد، لأن له قواعد ذكروها، وكذلك قواعده في الرجال نفسهم، وقواعده في المصطلح",
+        "end_time": 234.874,
+        "formatted_timestamp": "3:42",
+        "highlighted_content": null,
+        "id": 25447905,
+        "start_time": 222.758,
+        "url": "https://faqieh.com/ar/media/434087?t=222.758"
+      },
+      {
+        "content": "وهو غير العلل المعروفه العلل المشهوره كالانقطاع والضعف والجهاله والتدليس ونحوها لا هو علم مستقل ولذلك يذكرونه من ضمن انواع علوم الحديث من ضمن انواع علوم الحديث",
+        "end_time": 255.61,
+        "formatted_timestamp": "3:55",
+        "highlighted_content": null,
+        "id": 25447906,
+        "start_time": 235.974,
+        "url": "https://faqieh.com/ar/media/434087?t=235.974"
+      },
+      {
+        "content": "وسيأتي كلام العلماء فيه وما ذكروه لكن هذه المحاضرة إن شاء الله تعالى يعني سنتكلم فيها في",
+        "end_time": 269.242,
+        "formatted_timestamp": "4:16",
+        "highlighted_content": null,
+        "id": 25447907,
+        "start_time": 256.774,
+        "url": "https://faqieh.com/ar/media/434087?t=256.774"
+      },
+      {
+        "content": "سبعه مباحث وخاتمه نسال الله تعالى السداد والتوفيق والاخلاص والقبول ولا حول ولا قوه الا بالله فاما تعريفه تعريف هذا العلل فهي جمع عله والعله في اصل اللغه تطلق على",
+        "end_time": 289.296,
+        "formatted_timestamp": "4:29",
+        "highlighted_content": null,
+        "id": 25447908,
+        "start_time": 269.542,
+        "url": "https://faqieh.com/ar/media/434087?t=269.542"
+      },
+      {
+        "content": "المرض وغيرها من المعاني لكن المقصود هنا ما يناسب المراد وهي عله المرض فإن الحديث الذي فيه قدح فيه نوع من العله",
+        "end_time": 306.298,
+        "formatted_timestamp": "4:49",
+        "highlighted_content": null,
+        "id": 25447909,
+        "start_time": 289.296,
+        "url": "https://faqieh.com/ar/media/434087?t=289.296"
+      },
+      {
+        "content": "التي توهنه لأن المرض يوهن، وفيقال: هذا حديث معل، أو معلول، أو معلل، على كل هو المعلول",
+        "end_time": 321.306,
+        "formatted_timestamp": "5:06",
+        "highlighted_content": null,
+        "id": 25447910,
+        "start_time": 306.566,
+        "url": "https://faqieh.com/ar/media/434087?t=306.566"
+      },
+      {
+        "content": "انتشر أو اشتهر كلام إطلاق العلماء عليه كالبخاري والترمذي والدارقطني والحاكم فيقولون معلول وفي الاصطلاح ذكرها العلماء قال ابن الصلاح رحمه",
+        "end_time": 338.586,
+        "formatted_timestamp": "5:21",
+        "highlighted_content": null,
+        "id": 25447911,
+        "start_time": 321.446,
+        "url": "https://faqieh.com/ar/media/434087?t=321.446"
+      },
+      {
+        "content": "العلة وهي عبارة عن أسباب خفية غامضة قادحة فالحديث المعلل هو الحديث الذي اطلع فيه على عله تقدح في صحته مع ان ظاهره السلامه منها مع ان ظاهره السلامه منها ويتطرق ذلك الى الاسناد الذي رجاله ثقات الجامع شروط الص",
+        "end_time": 367.856,
+        "formatted_timestamp": "5:38",
+        "highlighted_content": null,
+        "id": 25447912,
+        "start_time": 338.95,
+        "url": "https://faqieh.com/ar/media/434087?t=338.95"
+      },
+      {
+        "content": "من حيث الظاهر، يعني العلة سبب خفي، هناك من يتوسع من العلماء فيسمي العلة لكل قدح سواء كانت علة خفية أو علة",
+        "end_time": 382.49,
+        "formatted_timestamp": "6:07",
+        "highlighted_content": null,
+        "id": 25447913,
+        "start_time": 367.856,
+        "url": "https://faqieh.com/ar/media/434087?t=367.856"
+      },
+      {
+        "content": "لكن مرادهم في هذا النوع خاصة هو العلل الخفية، حتى إن الإمام الحاكم لما ذكر الـ",
+        "end_time": 396.128,
+        "formatted_timestamp": "6:23",
+        "highlighted_content": null,
+        "id": 25447914,
+        "start_time": 383.27,
+        "url": "https://faqieh.com/ar/media/434087?t=383.27"
+      },
+      {
+        "content": "العلل أو معرفة المعلول ذكر بعده في كتابه معرفة علوم الحديث الشاذ وفرق بينهما وقال هو نوع غير المعلول",
+        "end_time": 411.13,
+        "formatted_timestamp": "6:36",
+        "highlighted_content": null,
+        "id": 25447915,
+        "start_time": 396.128,
+        "url": "https://faqieh.com/ar/media/434087?t=396.128"
+      },
+      {
+        "content": "صدق رحمه الله، لأن الشاذ علته ظاهرة معروفة مخالفة الثقة لمن هو أوثق منه، أو مخالفة القليل للكثير.",
+        "end_time": 426.464,
+        "formatted_timestamp": "6:51",
+        "highlighted_content": null,
+        "id": 25447916,
+        "start_time": 411.366,
+        "url": "https://faqieh.com/ar/media/434087?t=411.366"
+      },
+      {
+        "content": "او بعباره اوضح كما ذكر ابن حجر في النخبه او في شرحها هو مخالفه المقبول او المقبول لمن هو ارجح منه لمن هو ارجح منه سواء ارجح بالقله بالثقه او ارجح بالعدد المهم هو",
+        "end_time": 446.192,
+        "formatted_timestamp": "7:06",
+        "highlighted_content": null,
+        "id": 25447917,
+        "start_time": 426.464,
+        "url": "https://faqieh.com/ar/media/434087?t=426.464"
+      },
+      {
+        "content": "شيء ظاهر ولذلك يكثر معرفته أما العلل الغامضة فهذه أمور دقيقة لا يحسنها كل أحد",
+        "end_time": 454.938,
+        "formatted_timestamp": "7:26",
+        "highlighted_content": null,
+        "id": 25447918,
+        "start_time": 446.192,
+        "url": "https://faqieh.com/ar/media/434087?t=446.192"
+      },
+      {
+        "content": "قال علي بن المديني رحمه الله وهو من هو من الأفراد القليلين الذين عرفوا بمعرفة العلل، قال: ربما أدركت علة حديث بعد أربعين سنة",
+        "end_time": 468.73,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 25447919,
+        "start_time": 455.462,
+        "url": "https://faqieh.com/ar/media/434087?t=455.462"
+      },
+      {
+        "content": "بعد 40 سنه يعني كان في كل هذه المده مع اتقانه لهذا العلم لم يدركها بعد 40 سنه ادركها وهذا رواه الخطيب البغدادي في كتابه الجامع ابن حجر في نكته على ابن الصلاح لما قال",
+        "end_time": 488.624,
+        "formatted_timestamp": "7:48",
+        "highlighted_content": null,
+        "id": 25447920,
+        "start_time": 468.87,
+        "url": "https://faqieh.com/ar/media/434087?t=468.87"
+      },
+      {
+        "content": "ما ذكر ابن الصلاح ان قال ان الحديث المعلل هو الحديث الذي اطلع فيه على عله تقدح في صحته مع ان ظاهره السلامه منه قال ابن حجر وهذا تحرير لكلام الحادث عفوا لكلام الحاكم في علوم الحديث",
+        "end_time": 508.378,
+        "formatted_timestamp": "8:08",
+        "highlighted_content": null,
+        "id": 25447921,
+        "start_time": 488.624,
+        "url": "https://faqieh.com/ar/media/434087?t=488.624"
+      },
+      {
+        "content": "فإنه قال يعني الحاكمة: وإنما يعلل الحديث من حيث أو عفوا يعلل الحديث من أوجه ليس للجرح فيها مدخل،",
+        "end_time": 521.978,
+        "formatted_timestamp": "8:28",
+        "highlighted_content": null,
+        "id": 25447922,
+        "start_time": 508.422,
+        "url": "https://faqieh.com/ar/media/434087?t=508.422"
+      },
+      {
+        "content": "فإن حديث المجروح ساقط واهي وعلة الحديث تكثر في أحاديث الثقات أن يحدثوا بحديث له عله فتخفى عليهم علته والحجة فيه عندنا العلم والفهم والمعرفة العلم يعني الحفظ",
+        "end_time": 542.778,
+        "formatted_timestamp": "8:42",
+        "highlighted_content": null,
+        "id": 25447923,
+        "start_time": 522.79,
+        "url": "https://faqieh.com/ar/media/434087?t=522.79"
+      },
+      {
+        "content": "والفهم لابد هذا منه انما كل الناس قد يكونون من حافظ ليس بذاك الفاهم بمعنى دقيق الفهم لان هذا فقه في العلل كما ان الفقهاء عندهم فقه في الاحكام والاستنباط والعلل الفقهيه والاصوليه فالمحدثون عندهم فقه",
+        "end_time": 563.216,
+        "formatted_timestamp": "9:03",
+        "highlighted_content": null,
+        "id": 25447924,
+        "start_time": 543.462,
+        "url": "https://faqieh.com/ar/media/434087?t=543.462"
+      },
+      {
+        "content": "دقيق في علم في علل المرويات المرويات يقول رحمه الله فعلى هذا لا يسمى الحديث المنقطع مثلا معلولا ولا الحديث الذي راويه مجهول معلولا او ضعيف وانما يسمى معلولا اذا آل امره الى شيء من ذلك مع كونه ظاهر السلام مع كونه ظاهر",
+        "end_time": 591.12,
+        "formatted_timestamp": "9:23",
+        "highlighted_content": null,
+        "id": 25447925,
+        "start_time": 563.216,
+        "url": "https://faqieh.com/ar/media/434087?t=563.216"
+      },
+      {
+        "content": "السلامة من ذلك. يقول ابن حجر وفي هذا رد على من زعم ان المعلول يشمل كل مردود. ولذلك مثلا ابن الجوزي لما صنف العلل المتناهيه في الاحاديث الواهيه اورد فيه كل عله. و وهو",
+        "end_time": 610.64,
+        "formatted_timestamp": "9:51",
+        "highlighted_content": null,
+        "id": 25447926,
+        "start_time": 591.12,
+        "url": "https://faqieh.com/ar/media/434087?t=591.12"
+      },
+      {
+        "content": "وليس من اهل هذا الشأن العلم الدقيق العلل لأنه لم يبلغ مرتبة لكن ادخل كل عله وصار مصطلح كثير من الذين ينقدون الحديث يقول وفيه ثلاثه علل يقولون هكذا اذا فيقول مثلا فيه فلان مدلس وفيه فلان ضعيف وفيه فلان وفيه انقطاع",
+        "end_time": 630.16,
+        "formatted_timestamp": "10:10",
+        "highlighted_content": null,
+        "id": 25447927,
+        "start_time": 610.64,
+        "url": "https://faqieh.com/ar/media/434087?t=610.64"
+      },
+      {
+        "content": "يذكرون كل عله على كل هي نوع من الاصطلاح لكن العله المسمى الخاص هو لعلم خاص او يعني مصطلح خاص وهو العله الخفيه القادحه هذا من جهه يعني",
+        "end_time": 648.8,
+        "formatted_timestamp": "10:30",
+        "highlighted_content": null,
+        "id": 25447928,
+        "start_time": 630.16,
+        "url": "https://faqieh.com/ar/media/434087?t=630.16"
+      },
+      {
+        "content": "تعريفه، وأما المبحث الثاني نتكلم فيه عن أهمية هذا العلم، هذا العلم في علم الحديث من أجل أنواع الحديث وأدقها وأشرفها",
+        "end_time": 667.834,
+        "formatted_timestamp": "10:48",
+        "highlighted_content": null,
+        "id": 25447929,
+        "start_time": 648.8,
+        "url": "https://faqieh.com/ar/media/434087?t=648.8"
+      },
+      {
+        "content": "لأن هناك ما هو أجل منه وهو الرواية نفسها رواية الحديث كونها يحصل منها جمع الحديث وتتبعه كذلك نقده فهذا علم تخصصي ولذلك ذكر الخطيب وغيره قالوا انه انما يضطلع به",
+        "end_time": 688.698,
+        "formatted_timestamp": "11:08",
+        "highlighted_content": null,
+        "id": 25447930,
+        "start_time": 668.71,
+        "url": "https://faqieh.com/ar/media/434087?t=668.71"
+      },
+      {
+        "content": "أهل الحفظ والخبرة والفهم الثاقب له حفظ كثير لابد من الحفظ الكثير الحفظ القليل لا يكفي يعني مئات الآلاف مئات الآلاف حتى يدرك",
+        "end_time": 706.778,
+        "formatted_timestamp": "11:29",
+        "highlighted_content": null,
+        "id": 25447931,
+        "start_time": 689.126,
+        "url": "https://faqieh.com/ar/media/434087?t=689.126"
+      },
+      {
+        "content": "حتى يدرك ويصبح عنده يعني فقه نفس، فقه نفس ذو معرفة",
+        "end_time": 714.906,
+        "formatted_timestamp": "11:47",
+        "highlighted_content": null,
+        "id": 25447932,
+        "start_time": 707.494,
+        "url": "https://faqieh.com/ar/media/434087?t=707.494"
+      },
+      {
+        "content": "مر معنا قول علي بن المديني ربما ادركت عله حديث بعد 40 سنه مع مع انه يحفظ مئات الالاف حتى يقول البخاري ما تصاغرت نفسي الا عند علي بن المديني عرف قيمه وهو لقي احمد وابن معين وابا خيثمه ولقي الناس الكبار براهويه والحف",
+        "end_time": 735.12,
+        "formatted_timestamp": "11:55",
+        "highlighted_content": null,
+        "id": 25447933,
+        "start_time": 715.366,
+        "url": "https://faqieh.com/ar/media/434087?t=715.366"
+      },
+      {
+        "content": "وترجع أهمية هذا العلم لأنه علم دقيق الذي يطلع من خلاله على الخلل الخفي الواقع في الأحاديث من حيث الثبوت وعدمه",
+        "end_time": 753.658,
+        "formatted_timestamp": "12:15",
+        "highlighted_content": null,
+        "id": 25447934,
+        "start_time": 735.12,
+        "url": "https://faqieh.com/ar/media/434087?t=735.12"
+      },
+      {
+        "content": "مما قد يخفى على كثير من الحفاظ كثير من الناس حتى إن بعض الناس يتوهم صحته ويرويه، ولذلك هنا فرق بين",
+        "end_time": 769.722,
+        "formatted_timestamp": "12:33",
+        "highlighted_content": null,
+        "id": 25447935,
+        "start_time": 753.702,
+        "url": "https://faqieh.com/ar/media/434087?t=753.702"
+      },
+      {
+        "content": "علماء في إذا تكلم العلماء في الأصول الأصوليون يذكرون مسائل من المصطلح كثيرة كثيرة جدا علة مسألة العلل يتساهلون فيها لأنهم لا يحسنونها ويرون أن صحة الإسناد كافية",
+        "end_time": 790.074,
+        "formatted_timestamp": "12:50",
+        "highlighted_content": null,
+        "id": 25447936,
+        "start_time": 770.086,
+        "url": "https://faqieh.com/ar/media/434087?t=770.086"
+      },
+      {
+        "content": "وعلى هذه جرى كثير. حتى ابن حزم مع أنه حافظ لكن لم يبلغ مبلغ معرفة العلة، ولذلك ينقدونه من هذا الجانب. فهذا الحافظ من الفقهاء من الحفاظ",
+        "end_time": 807.386,
+        "formatted_timestamp": "13:10",
+        "highlighted_content": null,
+        "id": 25447937,
+        "start_time": 790.182,
+        "url": "https://faqieh.com/ar/media/434087?t=790.182"
+      },
+      {
+        "content": "مهما بلغ من العلم والحفظ لا يسلم من الخطأ، لكن الحفاظ الـ",
+        "end_time": 816.666,
+        "formatted_timestamp": "13:27",
+        "highlighted_content": null,
+        "id": 25447938,
+        "start_time": 807.43,
+        "url": "https://faqieh.com/ar/media/434087?t=807.43"
+      },
+      {
+        "content": "المتخصصون في علم العلل يدركون ذلك ويقولون هذا أخطأ فيه فقط حتى والاسم رجل يعني انظر إلى أول حديث في علل الترمذي الكبير علل الكبير أوردها حديثا وقال أخطأ فيه مالك",
+        "end_time": 834.17,
+        "formatted_timestamp": "13:37",
+        "highlighted_content": null,
+        "id": 25447939,
+        "start_time": 817.318,
+        "url": "https://faqieh.com/ar/media/434087?t=817.318"
+      },
+      {
+        "content": "وقال عبد الله الصنابحي وهو ابو عبد الله الصنابحي مالك قال عبد الله وهو ابو عبد الله فانظر الى ادركوا هذه ان وهم في اسم رجل وقالوا مالك وهم فيه وهذا امثله كثيره",
+        "end_time": 852.57,
+        "formatted_timestamp": "13:54",
+        "highlighted_content": null,
+        "id": 25447940,
+        "start_time": 834.278,
+        "url": "https://faqieh.com/ar/media/434087?t=834.278"
+      },
+      {
+        "content": "قال ابن رجب رحمه الله: اعلم أن معرفة صحة الحديث وسقمه تحصل من وجهين،",
+        "end_time": 864.752,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 25447941,
+        "start_time": 852.966,
+        "url": "https://faqieh.com/ar/media/434087?t=852.966"
+      },
+      {
+        "content": "احدهما معرفه رجاله وثقتهم وضعفهم ومعرفه هذا هذا هين يقول هذا معرفه هينه معرفه ايش؟ الثقه والرجال ها؟ لان الثقات والضعفاء قد دونوا في كثير من التصانيف وقد اشتهرت بشرح احوال",
+        "end_time": 884.368,
+        "formatted_timestamp": "14:24",
+        "highlighted_content": null,
+        "id": 25447942,
+        "start_time": 864.752,
+        "url": "https://faqieh.com/ar/media/434087?t=864.752"
+      },
+      {
+        "content": "التواليف كثير كتب الرجال فلان ثقه فلان ضعيف فلان لم يدرك فلانا فلان مدلس هذا امر سهل اصبح الناس الان يتساوي ان ادنى واحد يستطيع يخرج ويقول لكن المقصود يعني ان يعرف العله لكن ان يصل الى هذه لا ما يستطيع ما يستطيع انه يحكم بصحه",
+        "end_time": 903.888,
+        "formatted_timestamp": "14:44",
+        "highlighted_content": null,
+        "id": 25447943,
+        "start_time": 884.368,
+        "url": "https://faqieh.com/ar/media/434087?t=884.368"
+      },
+      {
+        "content": "او كذا لا كعلة يقول الوجه الثاني معرفة مراتب الثقات وترجيح بعضهم على بعض عند الاختلاف اما في الاسناد واما في الوصل والارسال واما في الوقف والرفع ونحو ذلك وهذا هو الذي",
+        "end_time": 923.408,
+        "formatted_timestamp": "15:03",
+        "highlighted_content": null,
+        "id": 25447944,
+        "start_time": 903.888,
+        "url": "https://faqieh.com/ar/media/434087?t=903.888"
+      },
+      {
+        "content": "الذي يحصل من معرفته وإتقانه وكثرة ممارسته الوقوف على دقائق علم الحديث",
+        "end_time": 933.008,
+        "formatted_timestamp": "15:23",
+        "highlighted_content": null,
+        "id": 25447945,
+        "start_time": 923.408,
+        "url": "https://faqieh.com/ar/media/434087?t=923.408"
+      },
+      {
+        "content": "يعني درجة الراوي بعضهم اوثق من بعض وهذا وصله وهذا ارسله فهذه عله وانظر الى النسائي في العلل في السنن الكبرى وفي الصغرى احيانا يقول الاختلاف على الاعمش الاختلاف على فلان فيذكر يقول كذا والموصول",
+        "end_time": 952.656,
+        "formatted_timestamp": "15:33",
+        "highlighted_content": null,
+        "id": 25447946,
+        "start_time": 933.008,
+        "url": "https://faqieh.com/ar/media/434087?t=933.008"
+      },
+      {
+        "content": "أصح أو عفوا الموقوف أصح فيجعل يورد الأسانيد ويجعل بعضها علة لبعض فيرجح",
+        "end_time": 963.472,
+        "formatted_timestamp": "15:52",
+        "highlighted_content": null,
+        "id": 25447947,
+        "start_time": 952.656,
+        "url": "https://faqieh.com/ar/media/434087?t=952.656"
+      },
+      {
+        "content": "واتقن ما هنالك الذي يقف على العله ويرجح لانه يصحح بعضها دون بعض لان منهم من هو يقف على العله ويحتار يقول هنا مشكله فلان وصله وفلان وقفه او قطعه او ارسله فلان وقفه وفلان",
+        "end_time": 983.152,
+        "formatted_timestamp": "16:03",
+        "highlighted_content": null,
+        "id": 25447948,
+        "start_time": 963.472,
+        "url": "https://faqieh.com/ar/media/434087?t=963.472"
+      },
+      {
+        "content": "أسنده رفعه إلى النبي صلى الله عليه وسلم وكلهم حفاظ فيحتار لكن الذي يجزم بأن هذا أصح من هذا والحكم لهذا هذه هذه طبقة أدق من طبقة أولئك",
+        "end_time": 1000.922,
+        "formatted_timestamp": "16:23",
+        "highlighted_content": null,
+        "id": 25447949,
+        "start_time": 983.152,
+        "url": "https://faqieh.com/ar/media/434087?t=983.152"
+      },
+      {
+        "content": "فهذا العلم مهم جدا وترجع اهميته كما اسباب لكن ابرزها ها الامران ضرورته في معرفه صحه الحديث وخفايا العلل فيه ها او وكذلك ترجع اهميته لقله المتقنين",
+        "end_time": 1021.904,
+        "formatted_timestamp": "16:42",
+        "highlighted_content": null,
+        "id": 25447950,
+        "start_time": 1002.15,
+        "url": "https://faqieh.com/ar/media/434087?t=1002.15"
+      },
+      {
+        "content": "له جدا فإن هذا أمر شديد الخفاء وأهله قلة روى الخطيب البغدادي في الجامع لأخلاق الراوي والسامع عن علي بن المديني قال: الباب إذا لم تجمع طرقه لم يتبين خطأه",
+        "end_time": 1042.906,
+        "formatted_timestamp": "17:01",
+        "highlighted_content": null,
+        "id": 25447951,
+        "start_time": 1021.904,
+        "url": "https://faqieh.com/ar/media/434087?t=1021.904"
+      },
+      {
+        "content": "إذا لم تجمع الباب يعني الباب الحديث الواحد أو ما يكون معناه واحد هو إذا لم تجمع الطرق كلها قد تصل إلى مئات الطرق حتى يعرف تتضح لك الأصح أو أنه معلول سنضرب أمثلة لهذا إن شاء الله وقال يحيى بن معين",
+        "end_time": 1063.056,
+        "formatted_timestamp": "17:23",
+        "highlighted_content": null,
+        "id": 25447952,
+        "start_time": 1043.238,
+        "url": "https://faqieh.com/ar/media/434087?t=1043.238"
+      },
+      {
+        "content": "اكتب الحديث خمسين مرة فإن له آفات كثيرة اكتب ليس معناها اكتب نسخا لا اكتب من الشيخ هذا ومن الشيخ هذا ومن الشيخ هذا بالاسناد الاول وبالاسناد الثاني قد يصل 50 اسنادا فان له افات كثيره ستتبين لك بكثره الجمع ها فمعرفته تحتاج الى دقه فهم وجوده",
+        "end_time": 1088.112,
+        "formatted_timestamp": "17:43",
+        "highlighted_content": null,
+        "id": 25447953,
+        "start_time": 1063.056,
+        "url": "https://faqieh.com/ar/media/434087?t=1063.056"
+      },
+      {
+        "content": "فكر وحده نظر فكذلك لا بد منها وأهل الحديث في الحقيقه رواة الحديث طبقات ابن ابي حاتم في أوائل الجرح والتق التق التعديل كتابه",
+        "end_time": 1107.866,
+        "formatted_timestamp": "18:08",
+        "highlighted_content": null,
+        "id": 25447954,
+        "start_time": 1088.112,
+        "url": "https://faqieh.com/ar/media/434087?t=1088.112"
+      },
+      {
+        "content": "في الجرح والتعديل في المقدمه لما ذكرها ذكر طبقاتهم وانهم قسمهم اربعه طبقات طبعا في التقريب قسمهم طبقات اخرى بن حجر لكن المقصود هنا الطبقات الاجماليه فذكر يقول منهم العدل",
+        "end_time": 1127.76,
+        "formatted_timestamp": "18:28",
+        "highlighted_content": null,
+        "id": 25447955,
+        "start_time": 1108.006,
+        "url": "https://faqieh.com/ar/media/434087?t=1108.006"
+      },
+      {
+        "content": "العدل في نفسه الثبت في روايته الصدوق في نقله الورع في دينه الحافظ لحديثه المتقن فيه شبه الصفات هذه فذلك العدل الذي يحتج بحديثه ويوثق في نفسه او يوثق في نفسه ومنهم الثانيه",
+        "end_time": 1147.472,
+        "formatted_timestamp": "18:47",
+        "highlighted_content": null,
+        "id": 25447956,
+        "start_time": 1127.76,
+        "url": "https://faqieh.com/ar/media/434087?t=1127.76"
+      },
+      {
+        "content": "الصدوق، الورع، الثبت الذي يهم أحيانا له أوهام لاحظ انهم كلهم يتصفوا بصفه الورع والتثبت قال وقد قبله الجهابذه النقاد فهذا يحتج بحديثه طبعا ما لم يخالف الذي قبله ومنهم الصدوق الورع المغفل الغالب عليه ال",
+        "end_time": 1174.8,
+        "formatted_timestamp": "19:07",
+        "highlighted_content": null,
+        "id": 25447957,
+        "start_time": 1147.472,
+        "url": "https://faqieh.com/ar/media/434087?t=1147.472"
+      },
+      {
+        "content": "الوهم والخطأ والغلط والسهو طبعا المغفل ليس مغفل بمعنى الغبي لا مصطلح اهل الحديث اذا قالوا مغفل يعني كثير النسيان هذا ما هو غبي لا يعني فيه غفله ترجع الى الغفله وهي نوع من يعني النسيان",
+        "end_time": 1194.544,
+        "formatted_timestamp": "19:34",
+        "highlighted_content": null,
+        "id": 25447958,
+        "start_time": 1174.8,
+        "url": "https://faqieh.com/ar/media/434087?t=1174.8"
+      },
+      {
+        "content": "فهذا يقول يكتب من حديثه الترغيب والترهيب والزهد والاداب ولا يحتج بحديثه في الحلال والحرام طبقات الرجال وخامس قد الصق نفسه بهم ودلسها بينهم وممن ليس من اهل الصدق والامانه وما",
+        "end_time": 1214.288,
+        "formatted_timestamp": "19:54",
+        "highlighted_content": null,
+        "id": 25447959,
+        "start_time": 1194.544,
+        "url": "https://faqieh.com/ar/media/434087?t=1194.544"
+      },
+      {
+        "content": "أن قد ظهر للنقاد العلماء بالرجال وللمعرفة منهم أنهم فيه كذب يكذب.",
+        "end_time": 1224.224,
+        "formatted_timestamp": "20:14",
+        "highlighted_content": null,
+        "id": 25447960,
+        "start_time": 1214.288,
+        "url": "https://faqieh.com/ar/media/434087?t=1214.288"
+      },
+      {
+        "content": "قال فهذا يترك حديثه الى اخر كلامه رحمه الله، المقصود ايش؟ انهم طبقات وتحتاج الى اتقان معرفه خاصه الطبقه الاولى العدل الورع الاول اللي قال منهم الثابت الورع المتقن الجهمد الناقد للحديث ثم العدل ثم الثاني متشابهين",
+        "end_time": 1243.888,
+        "formatted_timestamp": "20:24",
+        "highlighted_content": null,
+        "id": 25447961,
+        "start_time": 1224.224,
+        "url": "https://faqieh.com/ar/media/434087?t=1224.224"
+      },
+      {
+        "content": "على كل هم أهل هذا الفن قلة جدا حتى ان من ابي حاتم ذكر عن ابيه ابي حاتم رحمه الله وهو من الندره المتقنين لهذا يقول يقول سمعت ابي يقول الذي كان يحسن صحيح الحديث من سقيمه وعنده تمييز ذلك ويحسن علل الحديث",
+        "end_time": 1268.192,
+        "formatted_timestamp": "20:43",
+        "highlighted_content": null,
+        "id": 25447962,
+        "start_time": 1243.888,
+        "url": "https://faqieh.com/ar/media/434087?t=1243.888"
+      },
+      {
+        "content": "أحمد بن حنبل ويحيى بن معين وعلي بن المديني عد من؟ ثلاثة",
+        "end_time": 1275.034,
+        "formatted_timestamp": "21:08",
+        "highlighted_content": null,
+        "id": 25447963,
+        "start_time": 1268.192,
+        "url": "https://faqieh.com/ar/media/434087?t=1268.192"
+      },
+      {
+        "content": "مع أنه أدرك الناس الكثير من الحفاظ الطبقات الكثيرة، لكن عد منهم هؤلاء قالوا: وبعدهم أبو زرعة كان يحسن ذلك. أبو زرعة قرينه وابن خالته",
+        "end_time": 1294.458,
+        "formatted_timestamp": "21:16",
+        "highlighted_content": null,
+        "id": 25447964,
+        "start_time": 1276.934,
+        "url": "https://faqieh.com/ar/media/434087?t=1276.934"
+      },
+      {
+        "content": "يقول: وبعدهم أبو زرعة كان يحسن ذلك. قيل لأبي: فغير هؤلاء تعرف اليوم أحد؟ قال: لا.",
+        "end_time": 1306.17,
+        "formatted_timestamp": "21:35",
+        "highlighted_content": null,
+        "id": 25447965,
+        "start_time": 1295.526,
+        "url": "https://faqieh.com/ar/media/434087?t=1295.526"
+      },
+      {
+        "content": "احمد كان يحفظ كما قال ابو جرعه يحفظ 1000 الف حديث ابو جرعه يحفظ اكثر من 700 حديث البخاري يحفظ اكثر من 700 الف 700 الف وابو جرعه كذا ابو حاتم كذا نحوه يحفظون مئات الالاف فلذلك يستطيعون يعني انظر انت",
+        "end_time": 1326.672,
+        "formatted_timestamp": "21:46",
+        "highlighted_content": null,
+        "id": 25447966,
+        "start_time": 1306.918,
+        "url": "https://faqieh.com/ar/media/434087?t=1306.918"
+      },
+      {
+        "content": "الى هذه الان الاجهزه الكمبيوتر وما شابه لما تدخل به مئات الالاف من المعلومات ها مجرد ما تدخل معلومه تطلبها اسم شخص ياتيك به ولا لا؟ لماذا؟ لانه ادخلت فيه هذه المعلومات كانوا اولئك هكذا",
+        "end_time": 1346.304,
+        "formatted_timestamp": "22:06",
+        "highlighted_content": null,
+        "id": 25447967,
+        "start_time": 1326.672,
+        "url": "https://faqieh.com/ar/media/434087?t=1326.672"
+      },
+      {
+        "content": "محفوظهم في رؤوسه مجرد ما يطلب منه ذلك يحسن وانظر مثلا الى كتاب العلل لابن ابي عفوا للدار قطني وهذا من عجائب الامور يعني الدار قطني رحمه الله صنف كتاب العلل وهذا عجيب جدا جدا جدا مدهش هناك كتب كثيره لكن كتاب الدار قطني هذا اصلا هو الدار القطني ما صنف بيده",
+        "end_time": 1371.584,
+        "formatted_timestamp": "22:26",
+        "highlighted_content": null,
+        "id": 25447968,
+        "start_time": 1346.304,
+        "url": "https://faqieh.com/ar/media/434087?t=1346.304"
+      },
+      {
+        "content": "دارقطني له صاحب صديق ابو منصور بن الكرخي رحمه الله ومحدث ومقرئ لان الدارقطني كان اول في صباه كان اتجاهه للقراءات ثم تحول الى الحديث رحمه الله وكان حافظ الدنيا لعله والله اعلم ختمت به حفاظ اهل العلل صاحبه",
+        "end_time": 1391.28,
+        "formatted_timestamp": "22:51",
+        "highlighted_content": null,
+        "id": 25447969,
+        "start_time": 1371.584,
+        "url": "https://faqieh.com/ar/media/434087?t=1371.584"
+      },
+      {
+        "content": "وهذا الكرخي أراد عزم على أن يصنف كتابا مسندا في العلل فكان يستعين ويستشير الدار قطني ويقول له علم لي على ما تعرف أن فيه عله فكان الدار قطني يأتي إليك ما ذكر هذه الخطيب البغدادي في تاريخه في ترجمة الدار قطني وترجمة الكرخي",
+        "end_time": 1414.496,
+        "formatted_timestamp": "23:11",
+        "highlighted_content": null,
+        "id": 25447970,
+        "start_time": 1391.28,
+        "url": "https://faqieh.com/ar/media/434087?t=1391.28"
+      },
+      {
+        "content": "فكان يأتي اليه ويعلم له يقرأ في حديث الكرخي بمنصور واسمه ابراهيم فيأتي ويعلم له هذا حديث فيه عله وهذا حديث فيه عله فيجمعها وماذا يصنع كان عنده الراقون كثير",
+        "end_time": 1434.224,
+        "formatted_timestamp": "23:34",
+        "highlighted_content": null,
+        "id": 25447971,
+        "start_time": 1414.496,
+        "url": "https://faqieh.com/ar/media/434087?t=1414.496"
+      },
+      {
+        "content": "فيأمر الوراقين أن يكتبوا كل حديث في ورقة حتى يصنفها ويذكر العلل فمات لكن هذه اللي علم عليها الدرقطني ها كثيرة كثيرة",
+        "end_time": 1452.154,
+        "formatted_timestamp": "23:54",
+        "highlighted_content": null,
+        "id": 25447972,
+        "start_time": 1434.224,
+        "url": "https://faqieh.com/ar/media/434087?t=1434.224"
+      },
+      {
+        "content": "فكان... فمات فوجدها البرقاني البرقاني كان وراقا وهو من الحفاظ البرقاني من الحفاظ الكبار ومن ممن سبحان الله حبب اليه علم الحديث حتى يقول اني كنت ادعو الله ان ينزع من قلبي هذا الشيء يقول اشغلني عن كل شيء وهو طبعا فقيه لكن كثره حبه",
+        "end_time": 1477.232,
+        "formatted_timestamp": "24:13",
+        "highlighted_content": null,
+        "id": 25447973,
+        "start_time": 1453.222,
+        "url": "https://faqieh.com/ar/media/434087?t=1453.222"
+      },
+      {
+        "content": "هذا هو محفوظه وعنايته بالكتاب فلما مات وجد هذه الأوراق التي فيها الأحاديث فكان يعرضها على الدارقطني يعرضها على الدارقطني",
+        "end_time": 1493.626,
+        "formatted_timestamp": "24:37",
+        "highlighted_content": null,
+        "id": 25447974,
+        "start_time": 1477.232,
+        "url": "https://faqieh.com/ar/media/434087?t=1477.232"
+      },
+      {
+        "content": "فكان يجلس الدرقطني في مجلس الحديث فيقول له البرقاني: حديث كذا وكذا، ماذا فيه يعني من العلل؟",
+        "end_time": 1505.28,
+        "formatted_timestamp": "24:53",
+        "highlighted_content": null,
+        "id": 25447975,
+        "start_time": 1493.638,
+        "url": "https://faqieh.com/ar/media/434087?t=1493.638"
+      },
+      {
+        "content": "فيقول الدار القطني هذا الحديث رواه فلان وفلان وفلان كذا وكذا يعني مسندا مثلا ورواه فلان وفلان وفلان وأرسلوه وفيذكر الارسال واحيانا يرجح",
+        "end_time": 1523.482,
+        "formatted_timestamp": "25:05",
+        "highlighted_content": null,
+        "id": 25447976,
+        "start_time": 1505.28,
+        "url": "https://faqieh.com/ar/media/434087?t=1505.28"
+      },
+      {
+        "content": "وأحيانا يرجح. فكتاب الدرقُطني فيه علل محكوم بها أنها قادحة ومرجح بعضها بعض، وفيه علل أحيانا لا يذكر فيها الاضطرابات فقط أنها فيه علة دون الترجيح.",
+        "end_time": 1537.882,
+        "formatted_timestamp": "25:23",
+        "highlighted_content": null,
+        "id": 25447977,
+        "start_time": 1523.75,
+        "url": "https://faqieh.com/ar/media/434087?t=1523.75"
+      },
+      {
+        "content": "فهنا در قطني رحمه الله طبع عفوا املى هذا الكتاب من حفظه فكان فيه هذه الحديث الكثير طبع في نحو 15 مجلدا كبير كتاب حتى انه ساله صاحبه",
+        "end_time": 1558,
+        "formatted_timestamp": "25:38",
+        "highlighted_content": null,
+        "id": 25447978,
+        "start_time": 1538.95,
+        "url": "https://faqieh.com/ar/media/434087?t=1538.95"
+      },
+      {
+        "content": "صاحب البرقاني، يقول سألت الدارقطني يقول لأن الخطيب البغدادي تلميذه يقول سألت البرقاني فقلت له هل كان أبو الحسن الدارقطني يملي عليك العلل من حفظه طبعا الخطيب البغدادي خاتمة الحفاظ بعد زمانه فيتعجب من علل من حفظ الدارقطني",
+        "end_time": 1581.264,
+        "formatted_timestamp": "25:58",
+        "highlighted_content": null,
+        "id": 25447979,
+        "start_time": 1558,
+        "url": "https://faqieh.com/ar/media/434087?t=1558.0"
+      },
+      {
+        "content": "فقال: نعم، من حفظه. قال: سألته: هل أنت يعني تراجع هذا كتبك؟ قال: لا.",
+        "end_time": 1595.514,
+        "formatted_timestamp": "26:21",
+        "highlighted_content": null,
+        "id": 25447980,
+        "start_time": 1581.264,
+        "url": "https://faqieh.com/ar/media/434087?t=1581.264"
+      },
+      {
+        "content": "إنما أعرضها على نظري هو الذي نسميه نحن ايش التحضير الذهني",
+        "end_time": 1601.786,
+        "formatted_timestamp": "26:35",
+        "highlighted_content": null,
+        "id": 25447981,
+        "start_time": 1595.622,
+        "url": "https://faqieh.com/ar/media/434087?t=1595.622"
+      },
+      {
+        "content": "فلما يعني يعطيه الاحاديث التي يمليها في المجلس فينظر فيها واذا حديث فلان فيتامل من محفوظه وهذه عجيبه من العجائب تشبه الناس الكبار احمد والمديني ابن المديني ينظر في ذهنه فاذا يربط بعضها مع بعض فيملي لا يراجع ايش",
+        "end_time": 1622.272,
+        "formatted_timestamp": "26:42",
+        "highlighted_content": null,
+        "id": 25447982,
+        "start_time": 1602.31,
+        "url": "https://faqieh.com/ar/media/434087?t=1602.31"
+      },
+      {
+        "content": "الكتب، وهذا من العجائب جدا، هذا المقصود أن هذا العلم نادر جدا، ولكن",
+        "end_time": 1637.818,
+        "formatted_timestamp": "27:02",
+        "highlighted_content": null,
+        "id": 25447983,
+        "start_time": 1622.272,
+        "url": "https://faqieh.com/ar/media/434087?t=1622.272"
+      },
+      {
+        "content": "فهو علم دقيق ليس يعرفه إلا الحفاظ الكبار الذين يحفظون مئات الآلاف مع الفهم ودقة النظر بذكاء، ومعرفة الرجال أيضا وأماكن الرجال وتلاميذهم.",
+        "end_time": 1658.01,
+        "formatted_timestamp": "27:19",
+        "highlighted_content": null,
+        "id": 25447984,
+        "start_time": 1639.206,
+        "url": "https://faqieh.com/ar/media/434087?t=1639.206"
+      },
+      {
+        "content": "ومن كان يخالطه ايضا هذه امر مدهش جدا انظر الى باب الشاذ في معرفه علوم الحديث للحاكم لما ذكر قصه عجيبه وحديثا عجيبا كان يتعجب منه احمد وابن المديني وكذا هو حديث معاذ في الجمع في السفر ثم تبين للبخاري",
+        "end_time": 1680.56,
+        "formatted_timestamp": "27:38",
+        "highlighted_content": null,
+        "id": 25447985,
+        "start_time": 1658.054,
+        "url": "https://faqieh.com/ar/media/434087?t=1658.054"
+      },
+      {
+        "content": "البخاري لما سأل عنه وجد أنه كان في رفقة قتيبة بن سعيد لما كتب الحديث هذا رجل كان يدخل على المشايخ",
+        "end_time": 1690.16,
+        "formatted_timestamp": "28:00",
+        "highlighted_content": null,
+        "id": 25447986,
+        "start_time": 1680.56,
+        "url": "https://faqieh.com/ar/media/434087?t=1680.56"
+      },
+      {
+        "content": "يدخل على المشايخ يمتحنهم، فأدخل على الشيخ هذا الحديث فسها وأملاه عليه، أقره.",
+        "end_time": 1700.634,
+        "formatted_timestamp": "28:10",
+        "highlighted_content": null,
+        "id": 25447987,
+        "start_time": 1690.16,
+        "url": "https://faqieh.com/ar/media/434087?t=1690.16"
+      },
+      {
+        "content": "فكتبه قتيبة وظنه صحيحا الإسناد صحيح نظيف مشكلة إسناده 100% ونظيف لكن فيه علة قال البخاري فلما قال لي قتيبة يقول سألت قتيبة من معك لما رحلت إلى الليث",
+        "end_time": 1716.794,
+        "formatted_timestamp": "28:20",
+        "highlighted_content": null,
+        "id": 25447988,
+        "start_time": 1700.934,
+        "url": "https://faqieh.com/ar/media/434087?t=1700.934"
+      },
+      {
+        "content": "يزداد عن فيه الليث بن سعد كبار كبير مثل مالك ومثل الناس هؤلاء قال كان معي في الرحله فلان قال عرفت العله ان فلانا كان يدخل على الشيوخ فيفوت اثناء مجموعه الاحاديث فعرف العله لكن الحاكم يقول هذا من باب الش",
+        "end_time": 1736.848,
+        "formatted_timestamp": "28:37",
+        "highlighted_content": null,
+        "id": 25447989,
+        "start_time": 1717.094,
+        "url": "https://faqieh.com/ar/media/434087?t=1717.094"
+      },
+      {
+        "content": "وليس من باب العلة الخفية، الحقيقة أنه فيه علة خفية جدا، لكن عرفوه بأنه شذ فيه قتيبة عن غيره، على كل هو",
+        "end_time": 1752.704,
+        "formatted_timestamp": "28:56",
+        "highlighted_content": null,
+        "id": 25447990,
+        "start_time": 1736.848,
+        "url": "https://faqieh.com/ar/media/434087?t=1736.848"
+      },
+      {
+        "content": "تراجع من أراد أن يراجعها في باب الشاذ من علوم الحديث قصة طريفة وجميلة قال سليمان بن حرب",
+        "end_time": 1765.338,
+        "formatted_timestamp": "29:12",
+        "highlighted_content": null,
+        "id": 25447991,
+        "start_time": 1752.704,
+        "url": "https://faqieh.com/ar/media/434087?t=1752.704"
+      },
+      {
+        "content": "كان يحيى بن معين يقول في الحديث: هذا خطأ. فأقول: كيف صوابه؟ فلا يدري. من أين قلت أنه خطأ؟ قال: فأنظر في الأصل فأجده كما قال.",
+        "end_time": 1782.394,
+        "formatted_timestamp": "29:26",
+        "highlighted_content": null,
+        "id": 25447992,
+        "start_time": 1766.31,
+        "url": "https://faqieh.com/ar/media/434087?t=1766.31"
+      },
+      {
+        "content": "دون ان يكون عرف انه خطا بمعنى هناك كثير منهم يعني البخاري وغيره يكون يحفظ هذا الحديث حفظا متقنا فاذا حدث الشيخ اخطا يقول له خطا هو عن فلان هذا معروف هذا موجود لانه يحفظه لكن الذي لا يحفظه ويعرف انه فيه خطا",
+        "end_time": 1803.152,
+        "formatted_timestamp": "29:43",
+        "highlighted_content": null,
+        "id": 25447993,
+        "start_time": 1783.398,
+        "url": "https://faqieh.com/ar/media/434087?t=1783.398"
+      },
+      {
+        "content": "هذا هذا هو الامر المهم قال الخطيب البغدادي معرفه العلل اجل انواع علم الحديث وقال ايضا من الاحاديث ما تخفى علته فلا يوقف عليها الا بعد النظر الشديد ومضي الزمن البعيد مثل ما قال ايش؟ علي بن المديني بعد 40 سنه",
+        "end_time": 1828.352,
+        "formatted_timestamp": "30:03",
+        "highlighted_content": null,
+        "id": 25447994,
+        "start_time": 1803.152,
+        "url": "https://faqieh.com/ar/media/434087?t=1803.152"
+      },
+      {
+        "content": "قال الحاكم: هذا النوع من من من علوم الحديث معرفه علل الحديث هو علم براسه غير الصحيح والسقيم والجرح والتعديل فان معرفه علل الحديث من اجل هذه العلوم روى ابن ابي حاتم في",
+        "end_time": 1847.408,
+        "formatted_timestamp": "30:28",
+        "highlighted_content": null,
+        "id": 25447995,
+        "start_time": 1828.352,
+        "url": "https://faqieh.com/ar/media/434087?t=1828.352"
+      },
+      {
+        "content": "رحمه الله في كتابه في في في العلل عن عن ابي قدامه السرخسي قال: سمعت عبد الرحمن بن مهدي يقول لئن اعرف عله حديث هو عندي احب الي من ان اكتب حديثا ليس عندي.",
+        "end_time": 1868.912,
+        "formatted_timestamp": "30:47",
+        "highlighted_content": null,
+        "id": 25447996,
+        "start_time": 1847.408,
+        "url": "https://faqieh.com/ar/media/434087?t=1847.408"
+      },
+      {
+        "content": "وفي رواية عند الحاكم في علوم الحديث أنه قال: أحب إلي من أن أكتب 20 حديثا ليس عندي.",
+        "end_time": 1876.314,
+        "formatted_timestamp": "31:08",
+        "highlighted_content": null,
+        "id": 25447997,
+        "start_time": 1868.912,
+        "url": "https://faqieh.com/ar/media/434087?t=1868.912"
+      },
+      {
+        "content": "وكان ابن مهدي يقول هذا العلم الهام، معرفه الحديث الهام. وليس الهاما لانه ينزل فيه وحي، لا لانه هو انصبغ فيه. مثل الفقيه الذي يعرف احيانا الاحكام من دون ان يورد الدليل المباشر. انما فقه الشريعه.",
+        "end_time": 1896.208,
+        "formatted_timestamp": "31:16",
+        "highlighted_content": null,
+        "id": 25447998,
+        "start_time": 1876.454,
+        "url": "https://faqieh.com/ar/media/434087?t=1876.454"
+      },
+      {
+        "content": "فقها عاما بأصولها ومواردها ومخارجها والعلل العلمية الفقهية فيعرف فإذا طلب منه الدليل يحتاج إلى أن يأتي بمحاضرة كاملة حتى يثبت لك الحكم بمقدمات وأصول وهكذا ولهذا يقولون كان",
+        "end_time": 1920.016,
+        "formatted_timestamp": "31:36",
+        "highlighted_content": null,
+        "id": 25447999,
+        "start_time": 1896.208,
+        "url": "https://faqieh.com/ar/media/434087?t=1896.208"
+      },
+      {
+        "content": "كما يقول ابن مهدي إنكارنا لبعض الحديث عند الجهال كهانة يقول أنتم تتكهنون وذكر ابن أبي حاتم أو القصة",
+        "end_time": 1937.402,
+        "formatted_timestamp": "32:00",
+        "highlighted_content": null,
+        "id": 25448000,
+        "start_time": 1920.016,
+        "url": "https://faqieh.com/ar/media/434087?t=1920.016"
+      },
+      {
+        "content": "ذكرها ابن أبي حاتم، وذكرها الحاكم في علوم الحديث، يقول الحاكم من طريق محمد بن صالح الكيليني: قال: سمعت أبا زرعة الرازي",
+        "end_time": 1952.538,
+        "formatted_timestamp": "32:17",
+        "highlighted_content": null,
+        "id": 25448001,
+        "start_time": 1937.542,
+        "url": "https://faqieh.com/ar/media/434087?t=1937.542"
+      },
+      {
+        "content": "قال له رجل ما الحجه في تعليلكم الحديث؟ قال الحجه ان تسالني عن حديث له عله فاذكر علته ثم تقصد بن واره بن واره حفاظ الري في ذلك الزمن الكبار محمد بن مسلم بن واره وابو زرعه عبيد الله بن عبد الكريم عبد ال",
+        "end_time": 1972.528,
+        "formatted_timestamp": "32:32",
+        "highlighted_content": null,
+        "id": 25448002,
+        "start_time": 1952.774,
+        "url": "https://faqieh.com/ar/media/434087?t=1952.774"
+      },
+      {
+        "content": "عبيد عبد الكريم عبيد الله بن عبد الكريم الرازي وابو حاتم محمد بن ادريس الرازي كان في زمانهم كبار لكن هؤلاء كانوا متميزين يقول تذهب الى ابن واره ها وتساله عنه ولا تخبره بانك قد سالتني عنه",
+        "end_time": 1992.282,
+        "formatted_timestamp": "32:52",
+        "highlighted_content": null,
+        "id": 25448003,
+        "start_time": 1972.528,
+        "url": "https://faqieh.com/ar/media/434087?t=1972.528"
+      },
+      {
+        "content": "ثم تقصد ابا حاتم يقول سيذكر لك علته كما ذكرت ثم تقصد ابا حاتم فيعلله لك ثم تميز كلام كل منا على ذلك الحديث فان وجدت بيننا خلافا في علته فاعلم ان كلا منا",
+        "end_time": 2012.688,
+        "formatted_timestamp": "33:12",
+        "highlighted_content": null,
+        "id": 25448004,
+        "start_time": 1992.934,
+        "url": "https://faqieh.com/ar/media/434087?t=1992.934"
+      },
+      {
+        "content": "كلم على مراده وان وجدت الكلمه متفقه فاعلم حقيقه هذا العلم انه علم حقيقه ما هو كهانه كما يظن بعض الناس وانها تخرص وانها تعنت من من الحفاظ وهنا قصه ذكرها ابن ابي حاتم في كتاب الجرح والتعبير",
+        "end_time": 2032.208,
+        "formatted_timestamp": "33:32",
+        "highlighted_content": null,
+        "id": 25448005,
+        "start_time": 2012.688,
+        "url": "https://faqieh.com/ar/media/434087?t=2012.688"
+      },
+      {
+        "content": "تعديل عن ابيه قال سمعت ابي يقول جرى بيني وبين ابي زرعه يوما تمييز الحديث ومعرفته تذاكرون فجعل يذكر احاديث ويذكر عللها وكذلك كنت اذكر احاديث خطا وعللها وخطا الشيوخ فقال لي يا ابا حاتم قل من يفهم هذا",
+        "end_time": 2051.962,
+        "formatted_timestamp": "33:52",
+        "highlighted_content": null,
+        "id": 25448006,
+        "start_time": 2032.208,
+        "url": "https://faqieh.com/ar/media/434087?t=2032.208"
+      },
+      {
+        "content": "ما أعز هذا اذا رفعت اذا رفعت من هذا من واحد واثنين او اذا عرفت هذا من واحد واثنين فما اقل من تجد من يحسن هذا وربما اشك في شيء او يتخالجني شيء في حديث فالى ان التقي معه اجد من يشفي من يشفيني فيه",
+        "end_time": 2074.266,
+        "formatted_timestamp": "34:12",
+        "highlighted_content": null,
+        "id": 25448007,
+        "start_time": 2052.166,
+        "url": "https://faqieh.com/ar/media/434087?t=2052.166"
+      },
+      {
+        "content": "يشك في حديث هل هو فيه قدح او لا وهو ظاهر السلامه هو الكلام ظاهر السلامه",
+        "end_time": 2081.872,
+        "formatted_timestamp": "34:35",
+        "highlighted_content": null,
+        "id": 25448008,
+        "start_time": 2075.718,
+        "url": "https://faqieh.com/ar/media/434087?t=2075.718"
+      },
+      {
+        "content": "صحة الاسناد لكن يذهب الى هذا فلا يجد قال ابن ابي حاتم سمعت ابي يقول جاءني رجل من جله اصحاب الراي من اهل الفهم منهم اصحاب الفقه الفقهاء الحنفيه ومعه دفتر يعني احاديث فعرضه علي فقلت في بعضها هذا خطا هذا حديث خطا",
+        "end_time": 2101.552,
+        "formatted_timestamp": "34:41",
+        "highlighted_content": null,
+        "id": 25448009,
+        "start_time": 2081.872,
+        "url": "https://faqieh.com/ar/media/434087?t=2081.872"
+      },
+      {
+        "content": "قد دخل لصاحبه حديث في حديث وقلت في بعض هذا حديث باطل وقلت في بعض هذا حديث منكر وقلت في بعض هذا حديث كذب وسائر ذلك احاديث صحاح يعني حديث كثير الباقي صحيح لكن علم على احاديث قدح بها.",
+        "end_time": 2121.248,
+        "formatted_timestamp": "35:01",
+        "highlighted_content": null,
+        "id": 25448010,
+        "start_time": 2101.552,
+        "url": "https://faqieh.com/ar/media/434087?t=2101.552"
+      },
+      {
+        "content": "فقال لي من اين علمت ان هذا خطا وان هذا باطل وان هذا كذب؟ اخبرك راوي هذا الكتاب باني غلطت واني كذبت في حديث كذا يعني الراوي قال لك اني كذبت كذبت غلطت. فقلت لا ادري لا فقلت لا ما ادري هذا الجزء من راويه من هو؟",
+        "end_time": 2140.944,
+        "formatted_timestamp": "35:21",
+        "highlighted_content": null,
+        "id": 25448011,
+        "start_time": 2121.248,
+        "url": "https://faqieh.com/ar/media/434087?t=2121.248"
+      },
+      {
+        "content": "انت ما معك دفتر ما اطلعت عليه ها غير اني اعلم ان هذا خطا وان هذا الحديث باطل وان هذا الحديث كذب فقال تدعي الغيب قلت هذا ليس ادعاء الغيب",
+        "end_time": 2157.05,
+        "formatted_timestamp": "35:40",
+        "highlighted_content": null,
+        "id": 25448012,
+        "start_time": 2140.944,
+        "url": "https://faqieh.com/ar/media/434087?t=2140.944"
+      },
+      {
+        "content": "قال فما الدليل على ما تقول؟ قلت سل عما قلت عما قلت من يحسن الذي يحسن مثل ما احسن فان اتفقنا علمت انا لم نجازف ولم نقله الا بفهم قال من هو الذي يحسن مثل ما تحسن؟ قلت ابو زرع",
+        "end_time": 2176.314,
+        "formatted_timestamp": "35:57",
+        "highlighted_content": null,
+        "id": 25448013,
+        "start_time": 2157.222,
+        "url": "https://faqieh.com/ar/media/434087?t=2157.222"
+      },
+      {
+        "content": "قال: ويقول أبو زرعة مثل ما قلت؟ قلت: نعم. قال: هذا عجب. يعني كأنهم اتفقتم قبل لا آتيكم ما يعلمون الغيب، ها؟ فأخذ فكتب في كاغد ألفاظي في تلك الأحاديث.",
+        "end_time": 2193.12,
+        "formatted_timestamp": "36:16",
+        "highlighted_content": null,
+        "id": 25448014,
+        "start_time": 2176.39,
+        "url": "https://faqieh.com/ar/media/434087?t=2176.39"
+      },
+      {
+        "content": "كل حديث كذب باطل إلى ثم رحل... ثم رحل... نعم ثم رحل",
+        "end_time": 2203.066,
+        "formatted_timestamp": "36:33",
+        "highlighted_content": null,
+        "id": 25448015,
+        "start_time": 2193.12,
+        "url": "https://faqieh.com/ar/media/434087?t=2193.12"
+      },
+      {
+        "content": "نعم ارسل رجل وقد كتب الفاظ ما تكلم به ابو زرعه في تلك الاحاديث فما قلت انه باطل قال ابو زرعه كذب وما قلت انه كذب قال ابو زرعه مثلا باطل والكذب والباطل واحد وما قلت انه كذب قال ابو زرعه هو باطل",
+        "end_time": 2224.4,
+        "formatted_timestamp": "36:44",
+        "highlighted_content": null,
+        "id": 25448016,
+        "start_time": 2204.646,
+        "url": "https://faqieh.com/ar/media/434087?t=2204.646"
+      },
+      {
+        "content": "ما قلت انه منكر قال ابو زرعه هو منكر كما قلت لان بينه اختلاف بين المنكر والكذب اما الكذب والباطل متقارب وما قلت انها صحاح قال ابو زرعه هو صحاح فقال الرجل ما اعجب هذا تتفقان من غير مواطاه فيما بينكما فقلت",
+        "end_time": 2243.92,
+        "formatted_timestamp": "37:04",
+        "highlighted_content": null,
+        "id": 25448017,
+        "start_time": 2224.4,
+        "url": "https://faqieh.com/ar/media/434087?t=2224.4"
+      },
+      {
+        "content": "عند ذلك انا لم نجازف وانما قلناه بعلم ومعرفه والدليل على صحه ما نقوله ثم ذكر ايش الصيرفي كيف يعرف الدينار الصحيح من الذهب من الدينار الزيف الى اخر ما ذلك",
+        "end_time": 2262.97,
+        "formatted_timestamp": "37:23",
+        "highlighted_content": null,
+        "id": 25448018,
+        "start_time": 2243.92,
+        "url": "https://faqieh.com/ar/media/434087?t=2243.92"
+      },
+      {
+        "content": "فهذا العلم من حيث الدقة فيه وفي أهميته بقي مبحث يتعلق بخصوصية أهله من هو علم خاص لا يحسنه كل أحد، ولذلك هذا العلم -مثل ما ذكرت لكم- الفقهاء والأصوليون لا يعرفونه عندهم ينظرون إلى صحة الإسناد",
+        "end_time": 2287.61,
+        "formatted_timestamp": "37:43",
+        "highlighted_content": null,
+        "id": 25448019,
+        "start_time": 2263.654,
+        "url": "https://faqieh.com/ar/media/434087?t=2263.654"
+      },
+      {
+        "content": "قال الامام مسلم في كتاب التمييز كتاب التمييز هو في علم العلل الحقيقه قال اعلم رحمك الله ان صناعه الحديث ومعرفه اسبابه من الصحيح والسقيم انما هي -جزاك الله خيرا- انما هي لاهل الحديث خاصه لانهم الحفاظ لروايات الناس العارفين بها دون غيرهم",
+        "end_time": 2312.57,
+        "formatted_timestamp": "38:10",
+        "highlighted_content": null,
+        "id": 25448020,
+        "start_time": 2290.694,
+        "url": "https://faqieh.com/ar/media/434087?t=2290.694"
+      },
+      {
+        "content": "قال ابن القيم في كتابه تهذيب السنن: بانه تعلق على سنن مختصر سنن ابي داوود بعلم وهذا الكتاب من المهمه من الكتب المهمه لانه فيه دقه في علل الحديث ومن حيث الصحه والضعف والعلل وفي دقه من حيث مسائل الاحكام فهو من احسن الكتب والغريب انه كتبه على حاشيه حاشيه",
+        "end_time": 2338.96,
+        "formatted_timestamp": "38:34",
+        "highlighted_content": null,
+        "id": 25448021,
+        "start_time": 2314.726,
+        "url": "https://faqieh.com/ar/media/434087?t=2314.726"
+      },
+      {
+        "content": "على نسخة كتابه ثم جردت بعد موته ونفع الله بها تناقلها الناس. يقول ابن القيم طريق الاصوليين واكثر الفقهاء انهم لا يلتفتون الى عله للحديث اذا سلمت طريق من الطرق منها فاذا وصله ثقه",
+        "end_time": 2358.512,
+        "formatted_timestamp": "38:58",
+        "highlighted_content": null,
+        "id": 25448022,
+        "start_time": 2338.96,
+        "url": "https://faqieh.com/ar/media/434087?t=2338.96"
+      },
+      {
+        "content": "او رفعه لا يبالون بخلاف من خالفه ولو كثروا والصواب في ذلك طريقه ائمه هذا الشان العالمين به وبعلله وهو النظر والتمهر في العلل والنظر في الواقفين والرافعين والمرسلين والواصلين ايهم اكثر واو",
+        "end_time": 2378.064,
+        "formatted_timestamp": "39:18",
+        "highlighted_content": null,
+        "id": 25448023,
+        "start_time": 2358.512,
+        "url": "https://faqieh.com/ar/media/434087?t=2358.512"
+      },
+      {
+        "content": "وأخص بالشيخ وأعرف بحديثه إلى غيره، قد يكون يعني اختلف رجلان في في رواية عن شيخ، لكن أحدهما ألصق به فهو أدرى بحديث، واضح؟ أولى من غيره كيونس بن أبي",
+        "end_time": 2399.552,
+        "formatted_timestamp": "39:38",
+        "highlighted_content": null,
+        "id": 25448024,
+        "start_time": 2378.064,
+        "url": "https://faqieh.com/ar/media/434087?t=2378.064"
+      },
+      {
+        "content": "ابن ابي اسحاق اولى بجده من غيره حتى لو خالفه مثلا اسحاق السبيعي احيانا يختلف يونس مع شعبه او مع الثوري يذكرون احاديث فيها من هذا القبيل فيقولون ان ان يونس الصق بجده",
+        "end_time": 2418.522,
+        "formatted_timestamp": "39:59",
+        "highlighted_content": null,
+        "id": 25448025,
+        "start_time": 2399.552,
+        "url": "https://faqieh.com/ar/media/434087?t=2399.552"
+      },
+      {
+        "content": "وهو منذ نشأ وهو معه فهو يعرف حديثا إنما رحل له أبو زرعة عفوا شعبة والثوري رحلة فهنالك",
+        "end_time": 2431.866,
+        "formatted_timestamp": "40:18",
+        "highlighted_content": null,
+        "id": 25448026,
+        "start_time": 2418.822,
+        "url": "https://faqieh.com/ar/media/434087?t=2418.822"
+      },
+      {
+        "content": "يعني ينظرون إلى الأولى يقول: ومن هو أخص بالشيخ وأعرف بحديثه إلى غير ذلك من الأمور التي يجزمون معها بالعلة المؤثرة في موضع وبانتفائها في موضع لا يرتضون طريق هؤلاء ولا طريق هؤلاء.",
+        "end_time": 2449.114,
+        "formatted_timestamp": "40:32",
+        "highlighted_content": null,
+        "id": 25448027,
+        "start_time": 2432.39,
+        "url": "https://faqieh.com/ar/media/434087?t=2432.39"
+      },
+      {
+        "content": "واضح، ليست على طريقة أصحاب الأصول والفقهاء الذين المهم عندهم صحة الإسناد، يقول ابن الصلاح",
+        "end_time": 2461.114,
+        "formatted_timestamp": "40:49",
+        "highlighted_content": null,
+        "id": 25448028,
+        "start_time": 2449.286,
+        "url": "https://faqieh.com/ar/media/434087?t=2449.286"
+      },
+      {
+        "content": "معرفه علل الحديث من اجل علوم الحديث وادقها واشرفها وانما الى اخرها ذكرناه سبق. العلائي نقل عنه الحافظ بن حجر كلاما جميلا. يقول هذا الفن اغمض انواع الحديث وادقها مسلكا ولا يقوم به الا من منحه الله فهما غائصا واطلاعا هاويا وادراكا لمراتب الروح ومعرفه الرواه",
+        "end_time": 2481.072,
+        "formatted_timestamp": "41:01",
+        "highlighted_content": null,
+        "id": 25448029,
+        "start_time": 2461.318,
+        "url": "https://faqieh.com/ar/media/434087?t=2461.318"
+      },
+      {
+        "content": "معرفه ثاقبه ولهذا لم يتكلم فيه الا افراد وائمه هذا الشان وحذاقهم كبن المدين والبخاري وبجرعه بحث وامثالهم. يقول ابن القيم في كتاب الفروسيه يقول ومعرفه هذا الشان وعلله ذوق ونور يقذفه الله في قلب في القلب يقطع به من ذاقه",
+        "end_time": 2500.688,
+        "formatted_timestamp": "41:21",
+        "highlighted_content": null,
+        "id": 25448030,
+        "start_time": 2481.072,
+        "url": "https://faqieh.com/ar/media/434087?t=2481.072"
+      },
+      {
+        "content": "ولا يشك فيه ومن ليس له هذا الذوق لا شعور به وهذا كنقد الدراهم لاربابه فيه ذوق ومعرفه ليست لكبار العلماء قال محمد بن عبد الله بن نمير قال عبد الرحمن بن مهدي ان معرفه الحديث الهام قال ابن نمير صدق لو قلت له من اين قلت هذا لم يكن له جواب",
+        "end_time": 2520.538,
+        "formatted_timestamp": "41:40",
+        "highlighted_content": null,
+        "id": 25448031,
+        "start_time": 2500.688,
+        "url": "https://faqieh.com/ar/media/434087?t=2500.688"
+      },
+      {
+        "content": "وابن رجب في شرح العلل الترمذيه ان ابن رجب شرح سنن الترمذي والعلل هذه الصغيره الصغير في اخره اتم الكتاب سبحان الله ما بقي الا هذا الكتاب العلل من الاخير يقول وقد ذكرنا في كتاب العلم انه علم جليل قل من",
+        "end_time": 2540.56,
+        "formatted_timestamp": "42:00",
+        "highlighted_content": null,
+        "id": 25448032,
+        "start_time": 2520.806,
+        "url": "https://faqieh.com/ar/media/434087?t=2520.806"
+      },
+      {
+        "content": "من كتاب العلم من سنن الترمذي شرحها لكن مفقود قل من يعرفه من من يعرفه من أهل هذا الشأن وأن بساطه قد طوي منذ أزمان",
+        "end_time": 2553.05,
+        "formatted_timestamp": "42:20",
+        "highlighted_content": null,
+        "id": 25448033,
+        "start_time": 2540.56,
+        "url": "https://faqieh.com/ar/media/434087?t=2540.56"
+      },
+      {
+        "content": "العارفون به قليل وقال في شرح الاربعين النوويه اللي هو جامع علوم الحكم يقول الجهابذه النقاد العارفون بعلل الحديث افراد قليل من اهل من اهل الحديث جدا يقول جدا قليل",
+        "end_time": 2570.49,
+        "formatted_timestamp": "42:33",
+        "highlighted_content": null,
+        "id": 25448034,
+        "start_time": 2553.062,
+        "url": "https://faqieh.com/ar/media/434087?t=2553.062"
+      },
+      {
+        "content": "ثم ذكر كلاما، فلذلك كيف نقول مثلا انقرض اهله ويشترط فيه ان يكون حافظا كبيرا من الحفاظ الكبار يحفظون مئات الالاف اذا هذا العلم انقرض نقول العلم بقي بقي اثارهم هذا العلم لم ينقرض نفسه انقرض الذين يؤخذ منهم",
+        "end_time": 2595.744,
+        "formatted_timestamp": "42:50",
+        "highlighted_content": null,
+        "id": 25448035,
+        "start_time": 2570.758,
+        "url": "https://faqieh.com/ar/media/434087?t=2570.758"
+      },
+      {
+        "content": "لكن بقيت اثارهم فهو وان انقرضت رجاله فقد دونت اقوالهم في كتب العلل سواء علل الاحاديث مثل علل الدرقطني العلل لابن ابي حاتم وغيرها ها او علل الرجال مثل علل الامام احمد علل الامام احمد فيه علل في الرجال وعلل",
+        "end_time": 2615.408,
+        "formatted_timestamp": "43:15",
+        "highlighted_content": null,
+        "id": 25448036,
+        "start_time": 2595.744,
+        "url": "https://faqieh.com/ar/media/434087?t=2595.744"
+      },
+      {
+        "content": "في الحديث غير قدح الرجال تاريخ البخاري فيه علل العقيلي ضعفاء فيه علل علل الرجال وعلل الاحاديث التاريخ عفوا ابن عدي ابو احمد بن عدي علل",
+        "end_time": 2634.928,
+        "formatted_timestamp": "43:35",
+        "highlighted_content": null,
+        "id": 25448037,
+        "start_time": 2615.408,
+        "url": "https://faqieh.com/ar/media/434087?t=2615.408"
+      },
+      {
+        "content": "بل ان قدحه في الرجال مبني على المرويات والعلل فتوجد هذه ليست مفقوده فحفظت اقوالهم وما نقدوه من الحديث وما اصلوه من القواعد التي للعلل كلها الحمد لله موجوده ومن هنا كان الحفاظ المتاخرون",
+        "end_time": 2654.592,
+        "formatted_timestamp": "43:54",
+        "highlighted_content": null,
+        "id": 25448038,
+        "start_time": 2634.928,
+        "url": "https://faqieh.com/ar/media/434087?t=2634.928"
+      },
+      {
+        "content": "يبنون علي ما بنوا عليه قواعدهم مثل مسائل الاجتهاد الفقهي في النوازل والترجيح الاختيار بين",
+        "end_time": 2664.768,
+        "formatted_timestamp": "44:14",
+        "highlighted_content": null,
+        "id": 25448039,
+        "start_time": 2654.592,
+        "url": "https://faqieh.com/ar/media/434087?t=2654.592"
+      },
+      {
+        "content": "المسائل الفقهيه الاختلاف هو وان كان ذاك اشترطوا فيه شروط في المجتهد الا انه في النوازل التي تنزل يخرجونه علي اصول من تقدم في هذا العلم واضح فلذلك الحمد لله",
+        "end_time": 2681.21,
+        "formatted_timestamp": "44:24",
+        "highlighted_content": null,
+        "id": 25448040,
+        "start_time": 2664.768,
+        "url": "https://faqieh.com/ar/media/434087?t=2664.768"
+      },
+      {
+        "content": "هنا... حديث أو مثال لهذا العلم ودقته ذكره الحاكم في المعرفه كتاب المعرفه في علوم ذكر الدرا عفوا البيهقي في المدخل الحاكم له معرفه علوم الحديث وله المدخل الى الصحيح الذي يتكلم فيه على علوم الحديث ولو ان احدا يعني هذب",
+        "end_time": 2706.384,
+        "formatted_timestamp": "44:42",
+        "highlighted_content": null,
+        "id": 25448041,
+        "start_time": 2682.214,
+        "url": "https://faqieh.com/ar/media/434087?t=2682.214"
+      },
+      {
+        "content": "مجموع كتب الحاكم واستخرج منها كتابا واحدا في في علوم الحديث. البيهقي له المدخل وله مسائل في السنن والسنن وغيرها لكن المدخل هو انه ايضا جعلها مدخل الى السنن كمقدمه في علوم الحديث. يقول الحاكم في كتاب المعرفه",
+        "end_time": 2725.904,
+        "formatted_timestamp": "45:06",
+        "highlighted_content": null,
+        "id": 25448042,
+        "start_time": 2706.384,
+        "url": "https://faqieh.com/ar/media/434087?t=2706.384"
+      },
+      {
+        "content": "لما ذكر قال مثاله ضرب مثال للمعلل قال حدثنا أبو العباس محمد بن يعقوب",
+        "end_time": 2735.344,
+        "formatted_timestamp": "45:25",
+        "highlighted_content": null,
+        "id": 25448043,
+        "start_time": 2725.904,
+        "url": "https://faqieh.com/ar/media/434087?t=2725.904"
+      },
+      {
+        "content": "قال حدثنا محمد بن اسحاق الصغاني قال حدثنا الحجاج بن محمد قال قال ابن جريج عن موسى بن عقبه عن سهيل بن ابي صالح عن ابيه عن ابي هريره عن النبي صلى الله عليه وسلم قال من جلس مجلسا فكثر فيه لغطه فق",
+        "end_time": 2755.056,
+        "formatted_timestamp": "45:35",
+        "highlighted_content": null,
+        "id": 25448044,
+        "start_time": 2735.344,
+        "url": "https://faqieh.com/ar/media/434087?t=2735.344"
+      },
+      {
+        "content": "قال قبل أن يقوم: سبحانك اللهم وبحمدك لا إله إلا أنت أستغفرك وأتوب إليك إلا غفر له ما كان في مجلسه ذلك. هذا حديث مشهور معروف صحيح ها معمول عليه العمل.",
+        "end_time": 2770.368,
+        "formatted_timestamp": "45:55",
+        "highlighted_content": null,
+        "id": 25448045,
+        "start_time": 2755.056,
+        "url": "https://faqieh.com/ar/media/434087?t=2755.056"
+      },
+      {
+        "content": "لكن هنا في عله وعلله هذه لابد لابد تنتبهوا إلى أن العله أحيانا لا يكون العله في إسقاط المتن كليا لا أحيانا يكون عله في بعض الأسانيد",
+        "end_time": 2783.744,
+        "formatted_timestamp": "46:10",
+        "highlighted_content": null,
+        "id": 25448046,
+        "start_time": 2770.368,
+        "url": "https://faqieh.com/ar/media/434087?t=2770.368"
+      },
+      {
+        "content": "فيها لفظه ارادوا ان يبين ان هذه اللفظه معلوله او عله فقط اسناد ولا المتن يكون صح باسناد اخر. هذا المراد حتى ينتبه. قال ابو عبد الله الحاكم هذا حديث من تامله لم يشك انه من شرط الصحيح. ولذلك العجيب ان هذا الاسناد اورده الحاكم في الصف",
+        "end_time": 2803.344,
+        "formatted_timestamp": "46:23",
+        "highlighted_content": null,
+        "id": 25448047,
+        "start_time": 2783.744,
+        "url": "https://faqieh.com/ar/media/434087?t=2783.744"
+      },
+      {
+        "content": "في المستدرك، ولماذا؟ لأنه الظاهر على شرط الصحيح. ابن حجر تعجب منه في النكت، قال: كيف يذكره وهو يقول: هنا له فيه علة؟ قال: وله علة",
+        "end_time": 2817.882,
+        "formatted_timestamp": "46:43",
+        "highlighted_content": null,
+        "id": 25448048,
+        "start_time": 2803.344,
+        "url": "https://faqieh.com/ar/media/434087?t=2803.344"
+      },
+      {
+        "content": "حدثني ابو نصر احمد بن محمد الوراق قال سمعت ابا حامد احمد بن حمدون القصار يقول سمعت مسلم مسلم بن الحجاج تعرفه المسلم صاحب الصحيح وجاء الى محمد بن اسماعيل البخاري فقبل بين عينيه وقال دعني حتى اقبل رجليك يا استاذ الاستاذين",
+        "end_time": 2838.672,
+        "formatted_timestamp": "46:58",
+        "highlighted_content": null,
+        "id": 25448049,
+        "start_time": 2818.918,
+        "url": "https://faqieh.com/ar/media/434087?t=2818.918"
+      },
+      {
+        "content": "وسيد المحدثين وطبيب الحديث في علله حدثك محمد بن سلم قال حدثنا مخلد بن يزيد الحراني قال اخبرنا ابن جريج عن موسى بن عقبه عن سهيل عن ابيه عن ابي هريره عن النبي صلى الله عليه وسلم في كفاره المجلس ما علته؟",
+        "end_time": 2858.32,
+        "formatted_timestamp": "47:18",
+        "highlighted_content": null,
+        "id": 25448050,
+        "start_time": 2838.672,
+        "url": "https://faqieh.com/ar/media/434087?t=2838.672"
+      },
+      {
+        "content": "لأن البخاري أن مسلم سمع أن البخاري عل بهذا الحديث يعلّ قال محمد بن إسماعيل هذا حديث مليح مليح تعرفون ها ولا أعلم في الدنيا في هذا الباب غير هذا الحديث كلمة في الباب انتبهوا لها هذه استدركوها على الح",
+        "end_time": 2877.968,
+        "formatted_timestamp": "47:38",
+        "highlighted_content": null,
+        "id": 25448051,
+        "start_time": 2858.32,
+        "url": "https://faqieh.com/ar/media/434087?t=2858.32"
+      },
+      {
+        "content": "ولا أعلم في الدنيا في هذا الباب غير هذا الحديث إلا أنه معلول الرواية الصحيحة ولا أعلم بهذا الإسناد",
+        "end_time": 2890.394,
+        "formatted_timestamp": "47:57",
+        "highlighted_content": null,
+        "id": 25448052,
+        "start_time": 2877.968,
+        "url": "https://faqieh.com/ar/media/434087?t=2877.968"
+      },
+      {
+        "content": "هذا فرق بين لان الحديث له روايات كثيره يعرفها من دون البخاري. ثم قال حدثنا به موسى بن اسماعيل قال حدثنا وهيب قال حدثنا سهيل عن عون بن عبد الله قوله. يعني هذا موقوف على عون بن عبد الله ليس من حديث ابي هريره ولا من حديث موسى بن عقبه عن",
+        "end_time": 2910.8,
+        "formatted_timestamp": "48:11",
+        "highlighted_content": null,
+        "id": 25448053,
+        "start_time": 2891.046,
+        "url": "https://faqieh.com/ar/media/434087?t=2891.046"
+      },
+      {
+        "content": "سهيل عن أبيه عن أبي هريرة لا هو من حديث سهيل عن عون بن عبد الله موقوفا",
+        "end_time": 2920.768,
+        "formatted_timestamp": "48:30",
+        "highlighted_content": null,
+        "id": 25448054,
+        "start_time": 2910.8,
+        "url": "https://faqieh.com/ar/media/434087?t=2910.8"
+      },
+      {
+        "content": "قال محمد بن إسماعيل: هذا أولى. طيب ما العلة؟ التحكم؟ قال: فإنه لا يذكر لموسى بن عقبة سماعا من سهيل",
+        "end_time": 2933.536,
+        "formatted_timestamp": "48:40",
+        "highlighted_content": null,
+        "id": 25448055,
+        "start_time": 2920.768,
+        "url": "https://faqieh.com/ar/media/434087?t=2920.768"
+      },
+      {
+        "content": "اسناد صحيح ويقول حدثنا موسى يقول حدثنا سهيل لو لاحظت الاسناد يقول عن سهيل بن ابي صالح موسى بن عقبه عن سهيل بن ابي صالح عن ابيه وهو البخاري يحفظ ويعرف انه ان موسى بن عقبه المدني ليس له سماع من سهيل",
+        "end_time": 2953.264,
+        "formatted_timestamp": "48:53",
+        "highlighted_content": null,
+        "id": 25448056,
+        "start_time": 2933.536,
+        "url": "https://faqieh.com/ar/media/434087?t=2933.536"
+      },
+      {
+        "content": "فإذن هذا الإسناد لا يصح وهناك إسناد آخر لسهيل عن عبد الله بن عن عون بن عبد الله فهنا حصل فيه الخطأ هذا مراده",
+        "end_time": 2970.784,
+        "formatted_timestamp": "49:13",
+        "highlighted_content": null,
+        "id": 25448057,
+        "start_time": 2953.264,
+        "url": "https://faqieh.com/ar/media/434087?t=2953.264"
+      },
+      {
+        "content": "على كل الحافظ العراقي شك في الروايه هذه قال لان كيف البخاري يقول لا اعلم في الدنيا الا هذا الحديث في هذا الباب لكن تلميذه ابن حجر في النكت قال الحكايه صحيحه والصواب ثم ذكر الطرق عن الحاكم وعن البيهقي ان الروايه ان البخاري قال لا",
+        "end_time": 2990.384,
+        "formatted_timestamp": "49:30",
+        "highlighted_content": null,
+        "id": 25448058,
+        "start_time": 2970.784,
+        "url": "https://faqieh.com/ar/media/434087?t=2970.784"
+      },
+      {
+        "content": "اعلم فيها بهذا الاسناد اذا البخاري قيد وقال لا اعلم بهذا الاسناد في الدنيا غير هذا الاسناد بهذا الحديث في هذا الاسناد الا انه معلول ثم ذكر ذلك الشاهد من هذا ان مسلما قام وقبله في الروايه الاخرى",
+        "end_time": 3009.904,
+        "formatted_timestamp": "49:50",
+        "highlighted_content": null,
+        "id": 25448059,
+        "start_time": 2990.384,
+        "url": "https://faqieh.com/ar/media/434087?t=2990.384"
+      },
+      {
+        "content": "اخرى انه قام وقبله بل جاء في روايه اخرى انه لما قال له مسلم هذا الحديث قال له هل تعلم فقال مسلم هل في الدنيا احسن من هذا الحديث؟ الاسناد كبير نظيف موسى بن عقبه عن سهيل بن ابي صالح عن ابيه ابي هريره",
+        "end_time": 3029.456,
+        "formatted_timestamp": "50:09",
+        "highlighted_content": null,
+        "id": 25448060,
+        "start_time": 3009.904,
+        "url": "https://faqieh.com/ar/media/434087?t=3009.904"
+      },
+      {
+        "content": "الحاكم، إيش؟ شرط الصحيح، فقال البخاري: لا، لا أعلم، هل تعلم أحسن منه؟ قال: لا، إلا أنه معلول، فيه علة.",
+        "end_time": 3041.242,
+        "formatted_timestamp": "50:29",
+        "highlighted_content": null,
+        "id": 25448061,
+        "start_time": 3029.456,
+        "url": "https://faqieh.com/ar/media/434087?t=3029.456"
+      },
+      {
+        "content": "فقال مسلم لا اله الا الله وارتعد اخبرني فقال استر ما ستر الله فالح عليه وقبل راسه وكاد ان يبكي هذه الروايه الاخرى يقول كاد ان يبكي فقال اكتب ان كان ولا بد",
+        "end_time": 3060.506,
+        "formatted_timestamp": "50:41",
+        "highlighted_content": null,
+        "id": 25448062,
+        "start_time": 3041.446,
+        "url": "https://faqieh.com/ar/media/434087?t=3041.446"
+      },
+      {
+        "content": "حدثنا موسى قال حدثنا وهيب قال حدثنا موسى بن عقبة عن عون بن عبد الله ايضا له طريق اخرى صار عن موسى عن عون قبل قليل عند سهيب ها",
+        "end_time": 3076.944,
+        "formatted_timestamp": "51:00",
+        "highlighted_content": null,
+        "id": 25448063,
+        "start_time": 3060.742,
+        "url": "https://faqieh.com/ar/media/434087?t=3060.742"
+      },
+      {
+        "content": "فقال له مسلم: لا يبغضك إلا حاسد، وأشهد أن ليس في الدنيا مثلك،",
+        "end_time": 3083.712,
+        "formatted_timestamp": "51:16",
+        "highlighted_content": null,
+        "id": 25448064,
+        "start_time": 3076.944,
+        "url": "https://faqieh.com/ar/media/434087?t=3076.944"
+      },
+      {
+        "content": "ليس في الدنيا مثله، وهذه أيضا رواها الحاكم، عفوا الخطيب البغدادي، طيب، أقسام العلل، العلل، ها يعني وما المراد؟",
+        "end_time": 3100.378,
+        "formatted_timestamp": "51:23",
+        "highlighted_content": null,
+        "id": 25448065,
+        "start_time": 3083.712,
+        "url": "https://faqieh.com/ar/media/434087?t=3083.712"
+      },
+      {
+        "content": "العلة تنقسم من حيث الأثر في الحديث، تنقسم إلى قسمين، أما العلة",
+        "end_time": 3115.77,
+        "formatted_timestamp": "51:40",
+        "highlighted_content": null,
+        "id": 25448066,
+        "start_time": 3100.966,
+        "url": "https://faqieh.com/ar/media/434087?t=3100.966"
+      },
+      {
+        "content": "حيث أثرها في الحديث تنقسم إلى قسمين، علل ظاهرة وعلل خفية، علل ظاهرة،",
+        "end_time": 3128.698,
+        "formatted_timestamp": "51:56",
+        "highlighted_content": null,
+        "id": 25448067,
+        "start_time": 3116.902,
+        "url": "https://faqieh.com/ar/media/434087?t=3116.902"
+      },
+      {
+        "content": "وعلى الخفية، العلل الظاهرة هي التي اصطلح الناس على يعني نقد الأحاديث بها ظاهرة، انقطاع بالإسناد، لكن هذا في الجملة يعني",
+        "end_time": 3146.464,
+        "formatted_timestamp": "52:09",
+        "highlighted_content": null,
+        "id": 25448068,
+        "start_time": 3129.606,
+        "url": "https://faqieh.com/ar/media/434087?t=3129.606"
+      },
+      {
+        "content": "أو سيء الحفظ ونحو ذلك وهذه ليست مرادها عندنا في الكلام هذا إنما المراد هنا العله الخفيه الذي في هذا الدرس وهي عرفوها كما تقدم سبب خفي غامض مؤثر في الحديث الذي ظاهره السلامة",
+        "end_time": 3166.128,
+        "formatted_timestamp": "52:26",
+        "highlighted_content": null,
+        "id": 25448069,
+        "start_time": 3146.464,
+        "url": "https://faqieh.com/ar/media/434087?t=3146.464"
+      },
+      {
+        "content": "حديث في الظاهر أنه سالم نظيف مثل الذي مر معنا قصة البخاري إسناد ها نظيف عقبة عن سهير بن أبي صالح عن أبيه عن أبي هريرة لكن المشكلة أيش فيه خطأ تبين أنه فيه خطأ",
+        "end_time": 3183.162,
+        "formatted_timestamp": "52:46",
+        "highlighted_content": null,
+        "id": 25448070,
+        "start_time": 3166.128,
+        "url": "https://faqieh.com/ar/media/434087?t=3166.128"
+      },
+      {
+        "content": "هذه هي القضية والعلة التي أوردها البخاري من أندر، فإذا العلة الخفية لابد أن تقوم على أصلين أو ركنين، الأول الخفاء لا يعرفها",
+        "end_time": 3199.066,
+        "formatted_timestamp": "53:03",
+        "highlighted_content": null,
+        "id": 25448071,
+        "start_time": 3183.814,
+        "url": "https://faqieh.com/ar/media/434087?t=3183.814"
+      },
+      {
+        "content": "لأن الإسناد يكون ظاهره السلامة وهذه العلة خفية، والثاني أن تكون قادحة قادحة إلا غير القادحة يشار إليها ولا تؤثر",
+        "end_time": 3214.362,
+        "formatted_timestamp": "53:20",
+        "highlighted_content": null,
+        "id": 25448072,
+        "start_time": 3200.198,
+        "url": "https://faqieh.com/ar/media/434087?t=3200.198"
+      },
+      {
+        "content": "سواء قادحه في المتن او قادحه في الاسناد مثل الذي قبل قليل قادحه في الاسناد والا الاصل الحديث له طرق اخرى قال العراقي في في نظم العلوم الحديث قال وهي عباره عن اسباب طرت فيها غموض وخفاء",
+        "end_time": 3234.32,
+        "formatted_timestamp": "53:34",
+        "highlighted_content": null,
+        "id": 25448073,
+        "start_time": 3214.566,
+        "url": "https://faqieh.com/ar/media/434087?t=3214.566"
+      },
+      {
+        "content": "أثرت أسباب تطرأ على الحديث مثل ما ذكر صاحب الأصل علوم الحديث في أسباب تطرأ على الحديث الذي ظاهره الصحة وفيها غموض وتؤثر",
+        "end_time": 3249.978,
+        "formatted_timestamp": "53:54",
+        "highlighted_content": null,
+        "id": 25448074,
+        "start_time": 3234.32,
+        "url": "https://faqieh.com/ar/media/434087?t=3234.32"
+      },
+      {
+        "content": "ومر معنا كلام الحاكم وهكذا بقي ان نتكلم عن الكتب الحديث عفوا كتب العلل كتب العلل واقسامها العلماء صنفوا في العلل كتبا كثيره وكثيره جدا وكثير",
+        "end_time": 3269.776,
+        "formatted_timestamp": "54:10",
+        "highlighted_content": null,
+        "id": 25448075,
+        "start_time": 3250.022,
+        "url": "https://faqieh.com/ar/media/434087?t=3250.022"
+      },
+      {
+        "content": "أكثرها بقي ولله الحمد سواء كتب قواعد أو كتب أحاديث أو كتب رجال مثل العلل ومعرفة الرجال للإمام أحمد فهي تنقسم إلى قسمين كتب الحديث عفوا العلل الأول",
+        "end_time": 3289.53,
+        "formatted_timestamp": "54:29",
+        "highlighted_content": null,
+        "id": 25448076,
+        "start_time": 3269.776,
+        "url": "https://faqieh.com/ar/media/434087?t=3269.776"
+      },
+      {
+        "content": "الكتب المصنفة في قواعد العلل... قواعد العلل سواء في يعني المعرفة أو في الرياء",
+        "end_time": 3302.688,
+        "formatted_timestamp": "54:49",
+        "highlighted_content": null,
+        "id": 25448077,
+        "start_time": 3289.574,
+        "url": "https://faqieh.com/ar/media/434087?t=3289.574"
+      },
+      {
+        "content": "الأوفي التوضيح مثل ايش؟ مثل علل الحديث لابن المدين انا المطبوع يعني هناك كتب كثير لكن المطبوع منها علل الحديث لابن المدين صغير غير الكتاب الكبير الذي في علل الحديث تفصيلا لا وذكر في اولها ان حديث يدور على سته",
+        "end_time": 3322.48,
+        "formatted_timestamp": "55:02",
+        "highlighted_content": null,
+        "id": 25448078,
+        "start_time": 3302.688,
+        "url": "https://faqieh.com/ar/media/434087?t=3302.688"
+      },
+      {
+        "content": "ثم على انه الى 12 ثم رجع الى سته يراجع موجود مطبوع الحمد لله التمييز لابن ابي للامام مسلم هذا كتاب في العلل لكنه ليس كاملا وجد بعضه وجد بعضه مطبوع وان كانت الطبعه القديمه",
+        "end_time": 3342.192,
+        "formatted_timestamp": "55:22",
+        "highlighted_content": null,
+        "id": 25448079,
+        "start_time": 3322.48,
+        "url": "https://faqieh.com/ar/media/434087?t=3322.48"
+      },
+      {
+        "content": "طبعها الأعظم يعني سقيمه لكن هو هذا الموجود الجود من الماجود طبعها بعض لكنها مفيده جدا تراجع فيها نماذج كثيره للعلل حتى في مقدمه صحيحه اشار الى هذه",
+        "end_time": 3359.136,
+        "formatted_timestamp": "55:42",
+        "highlighted_content": null,
+        "id": 25448080,
+        "start_time": 3342.192,
+        "url": "https://faqieh.com/ar/media/434087?t=3342.192"
+      },
+      {
+        "content": "مسلم العلل الصغير للدارقوط عفوا للترمذي الترمذي له كتابان العلل الصغير هو ذيل ذيل به سننه موجود في اخر السنن وذكر فيه قواعده في العلل وقواعده في التصحيح والتضعيف راح",
+        "end_time": 3378.704,
+        "formatted_timestamp": "55:59",
+        "highlighted_content": null,
+        "id": 25448081,
+        "start_time": 3359.136,
+        "url": "https://faqieh.com/ar/media/434087?t=3359.136"
+      },
+      {
+        "content": "رحمه الله وفي يعني في نقله لاقوال الفقهاء والرجال ذكر انه اعتمد في كتب الرجال على كتاب البخاري في التاريخ وفي المرويات في الفقه عن احمد عن الكوسج وعن ابن ابن راهويه وهكذا وعن ابن المبارك عن كذا وعن كذا وفي",
+        "end_time": 3398.224,
+        "formatted_timestamp": "56:18",
+        "highlighted_content": null,
+        "id": 25448082,
+        "start_time": 3378.704,
+        "url": "https://faqieh.com/ar/media/434087?t=3378.704"
+      },
+      {
+        "content": "ذكر قواعده في العلل رحمه الله وأكثرها يقول مما عن البخاري وعن الدارمي",
+        "end_time": 3407.834,
+        "formatted_timestamp": "56:38",
+        "highlighted_content": null,
+        "id": 25448083,
+        "start_time": 3398.224,
+        "url": "https://faqieh.com/ar/media/434087?t=3398.224"
+      },
+      {
+        "content": "واكثرها عن البخاري. المهم انه كان يدارس وليس معنى النقل له هو نفسه مجتهد لكنه يذكر شيوخه. العلل الكبير للدار قطن عفوا لا زلنا الدار قطني على دار قطني مدهش يعني يجعلك تندهش منه.",
+        "end_time": 3428.144,
+        "formatted_timestamp": "56:48",
+        "highlighted_content": null,
+        "id": 25448084,
+        "start_time": 3408.39,
+        "url": "https://faqieh.com/ar/media/434087?t=3408.39"
+      },
+      {
+        "content": "الترمذي له العلل الكبير مجلدان طبع كان غير مرتب ليس دقيق الترتيب فرتبه ابو طالب وهو في العلل الحديثيه اظن في السنن يذكر العلل يذكر العلل احيانا يشير اليها حديث غريب لا نعرفه",
+        "end_time": 3447.664,
+        "formatted_timestamp": "57:08",
+        "highlighted_content": null,
+        "id": 25448085,
+        "start_time": 3428.144,
+        "url": "https://faqieh.com/ar/media/434087?t=3428.144"
+      },
+      {
+        "content": "ولا من طريق فلان، ويشير إلى أشياء. البخاري أيضا كتابه",
+        "end_time": 3457.658,
+        "formatted_timestamp": "57:27",
+        "highlighted_content": null,
+        "id": 25448086,
+        "start_time": 3447.664,
+        "url": "https://faqieh.com/ar/media/434087?t=3447.664"
+      },
+      {
+        "content": "وغالب الأحاديث التي يريدها البخاري، وهذه يعني تنبغي أن تدرس دراسة جيدة، هي ما يشير إلى علل، سواء كانت علل قادحة أو علل يعني مشككة.",
+        "end_time": 3472.602,
+        "formatted_timestamp": "57:38",
+        "highlighted_content": null,
+        "id": 25448087,
+        "start_time": 3458.31,
+        "url": "https://faqieh.com/ar/media/434087?t=3458.31"
+      },
+      {
+        "content": "في التاريخ ما هو في صحيحه. في صحيحه أحيانا يذكر علل، أحيانا يذكر يقول: خالفه فلان. أحيانا يشير، لكن الكلام هنا في تاريخه، فيذكر المترجم",
+        "end_time": 3489.658,
+        "formatted_timestamp": "57:53",
+        "highlighted_content": null,
+        "id": 25448088,
+        "start_time": 3473.062,
+        "url": "https://faqieh.com/ar/media/434087?t=3473.062"
+      },
+      {
+        "content": "وقد لا يذكر فيه جرحا ولا تعديلا فيقول سكت لكنه يورد حديثا اذا نظرت فيه واذا به قد خالف غيره فيشير الى عله واحيانا يذكر يصرح التعامل مع تاريخ البخاري لابد يكون ايش بالذات الكبير والاوصى",
+        "end_time": 3509.552,
+        "formatted_timestamp": "58:09",
+        "highlighted_content": null,
+        "id": 25448089,
+        "start_time": 3489.798,
+        "url": "https://faqieh.com/ar/media/434087?t=3489.798"
+      },
+      {
+        "content": "ليس ببعيد عنه لكن الكبير كان هذا امه وادهش الناس لذلك لما صنفه البخاري رحمه الله اخذه اسحاق بن راهويه التاريخ هذا فذهب الى امير خراسان وقال الا اريك شيئا هو كالسحر فنظر اليه وقال انا لا اعرف ماذا كتاب التاريخ رجال فلان",
+        "end_time": 3529.072,
+        "formatted_timestamp": "58:29",
+        "highlighted_content": null,
+        "id": 25448090,
+        "start_time": 3509.552,
+        "url": "https://faqieh.com/ar/media/434087?t=3509.552"
+      },
+      {
+        "content": "فلان. إسحاق بن راهويه يعرف قيمة التاريخ هذا. والعجيب أن البخاري صنف هذا التاريخ وعمره 18 سنة. يعني ما هو بعد ما هو مثل الصحيح متأخر. لا. هذا التاريخ ويقول كتبته عند في مسجد النبي صلى الله عليه وسلم عند قبر النبي صلى الله عليه وسلم على",
+        "end_time": 3548.592,
+        "formatted_timestamp": "58:49",
+        "highlighted_content": null,
+        "id": 25448091,
+        "start_time": 3529.072,
+        "url": "https://faqieh.com/ar/media/434087?t=3529.072"
+      },
+      {
+        "content": "ضوء القمر وعندي لكل رجل قصه الا اني تركتها اختصارا هذا الكتاب الكبير ها وغير الصغير التاريخ الصغير والتاريخ الاوسط وتاريخ الضعفاء الى اخره",
+        "end_time": 3567.76,
+        "formatted_timestamp": "59:08",
+        "highlighted_content": null,
+        "id": 25448092,
+        "start_time": 3548.592,
+        "url": "https://faqieh.com/ar/media/434087?t=3548.592"
+      },
+      {
+        "content": "كذلك هذا الشر علل الصغير للترمذي شرحها ابن رجب شرحا عظيما جدا ينبغي مراجعته القسم الثاني من كتب العلل الكتب التي صنفت في الاحاديث المعلة سواء كانت العله فيها",
+        "end_time": 3591.194,
+        "formatted_timestamp": "59:27",
+        "highlighted_content": null,
+        "id": 25448093,
+        "start_time": 3567.76,
+        "url": "https://faqieh.com/ar/media/434087?t=3567.76"
+      },
+      {
+        "content": "مضعفه قادحه قدحه ضعيف او قادحه في بعض الوجوه يعني قادحه في ان من وصله ينبغي ان يكون هذا منقطع او رفعه بل هذا موقوف فهي قادحه وهكذا المهم انه هناك او مثل الذي مر معنا",
+        "end_time": 3612.154,
+        "formatted_timestamp": "59:52",
+        "highlighted_content": null,
+        "id": 25448094,
+        "start_time": 3592.166,
+        "url": "https://faqieh.com/ar/media/434087?t=3592.166"
+      },
+      {
+        "content": "أنه ليس من حديث سهيل بل من حديث فلان إلى آخره في ذاك الخصوص يعني.",
+        "end_time": 3621.978,
+        "formatted_timestamp": "1:00:12",
+        "highlighted_content": null,
+        "id": 25448095,
+        "start_time": 3612.518,
+        "url": "https://faqieh.com/ar/media/434087?t=3612.518"
+      },
+      {
+        "content": "من هذه الكتب الكبيرة كتاب الترمذي اللي ذكرناه لكم العلل سنن الترمذي مليئة من هذا ها سنن النسائي الكبرى والصغرى فيها لكن الكبرى اكثر فيها العلل لابن ابي حاتم في مجلدين اكثره مما",
+        "end_time": 3642.16,
+        "formatted_timestamp": "1:00:22",
+        "highlighted_content": null,
+        "id": 25448096,
+        "start_time": 3622.406,
+        "url": "https://faqieh.com/ar/media/434087?t=3622.406"
+      },
+      {
+        "content": "مما سأل عنه أباه وخاله، أبوه وأبو حاتم وخاله أبو زرعه كثير يقول سألت وأبي سألت وأبا زرعه سألت وهكذا ففيها يذكرون العلل فيقول لك هذا يرويه فلان والصواب موقوف أو الصواب مرسل أو كذا أحيانا يقول لا الصواب صحيح الصواب كذا العلل للدار قطني",
+        "end_time": 3665.888,
+        "formatted_timestamp": "1:00:42",
+        "highlighted_content": null,
+        "id": 25448097,
+        "start_time": 3642.16,
+        "url": "https://faqieh.com/ar/media/434087?t=3642.16"
+      },
+      {
+        "content": "هذا اللي ذكرناه قبل قليل، هذا كتاب كبير وهو كبير لكن ينبغي بالمناسبه من نظر في كتب العلل انه لا يهجم مباشره ويضعف بناء على ان هذا الكتاب قدحه ابو زرعه او كذا، لا قد يكون قدحه لهذا",
+        "end_time": 3685.616,
+        "formatted_timestamp": "1:01:05",
+        "highlighted_content": null,
+        "id": 25448098,
+        "start_time": 3665.888,
+        "url": "https://faqieh.com/ar/media/434087?t=3665.888"
+      },
+      {
+        "content": "الإسناد، قد يكون قدحه في هذا الإسناد مع أن له إسنادا آخر صحيح",
+        "end_time": 3695.648,
+        "formatted_timestamp": "1:01:25",
+        "highlighted_content": null,
+        "id": 25448099,
+        "start_time": 3685.616,
+        "url": "https://faqieh.com/ar/media/434087?t=3685.616"
+      },
+      {
+        "content": "وهذا له نماذج كثيره لكن لا نريد ان نشير اليها لانها تطول نحن نريد نختصرها كتاب العلل المتناهيه لابن الجوزي مطبوع في مجلدين لكنه يعني ليس بمثل هذه العلل الكتب لكنه اشار يقول ابن رجب في شرح العلل للترمذي",
+        "end_time": 3715.36,
+        "formatted_timestamp": "1:01:35",
+        "highlighted_content": null,
+        "id": 25448100,
+        "start_time": 3695.648,
+        "url": "https://faqieh.com/ar/media/434087?t=3695.648"
+      },
+      {
+        "content": "قد ذكرنا في كتاب العلم فضل علم علل الحديث وشرفه وعزته وقله اهل المتحققين به بين الحفاظ والمحدثين وقد صنفت فيه كتب كثيره مفرده بعضها غير مرتبه كالعلل المنقوله عن يحيى القطان وعلي بن المديني واحمد ويحيى وغيرهم هناك علل",
+        "end_time": 3734.992,
+        "formatted_timestamp": "1:01:55",
+        "highlighted_content": null,
+        "id": 25448101,
+        "start_time": 3715.36,
+        "url": "https://faqieh.com/ar/media/434087?t=3715.36"
+      },
+      {
+        "content": "غير مرتب وبعضها مرتبة ثم منها ما رتب على المسانيد كعلل الدرقطني وكذلك مسند علي بن المديني ومسند يعقوب بن شيبه وهما في الحقيقه موضوعان لعلل الحديث. مسند علي بن المديني ليس جمعا. هذا بالمناسبه سنن الدرقطني غير العلل سنن الدرقطني هو في الحقيقه للعلل.",
+        "end_time": 3758.714,
+        "formatted_timestamp": "1:02:14",
+        "highlighted_content": null,
+        "id": 25448102,
+        "start_time": 3734.992,
+        "url": "https://faqieh.com/ar/media/434087?t=3734.992"
+      },
+      {
+        "content": "لكن صنف على السنن ها ولذلك اشار شيخ الاسلام ابن تيميه ان ان الدرقطني يورد في الباب الاحاديث التي كان فيها قدح فهو ليس مقصودا به احاديث الاحكام انما مقصوده الاشاره يذكر يذكر حديث الباب الصحيح ثم يذكر احاديث معلوله",
+        "end_time": 3778.81,
+        "formatted_timestamp": "1:02:38",
+        "highlighted_content": null,
+        "id": 25448103,
+        "start_time": 3758.822,
+        "url": "https://faqieh.com/ar/media/434087?t=3758.822"
+      },
+      {
+        "content": "رحمه الله قال ومنها ما هو مرتب على ابواب كعلل لابن ابي حاتم والعلل لابي بكر الخلال وكتاب العلل للترمذي اوله مرتب واخره غير مرتب يعني العلل الكبير لكن رتبه ابو طالب فاحسن من الكتب العلل المشهوره المطبوعه انا غير المطبوعه كثيره جدا",
+        "end_time": 3802.352,
+        "formatted_timestamp": "1:02:59",
+        "highlighted_content": null,
+        "id": 25448104,
+        "start_time": 3779.046,
+        "url": "https://faqieh.com/ar/media/434087?t=3779.046"
+      },
+      {
+        "content": "منها العلل لابن المديني صغير في الأصول في القواعد يعني قواعد العلل الإسنادية وحتى ذكر العجيب أنه حتى الفقه تناقل الفقه ومفيد في مدارس الفقه كتاب العلل الدرقوي لابن المديني ها",
+        "end_time": 3821.904,
+        "formatted_timestamp": "1:03:22",
+        "highlighted_content": null,
+        "id": 25448105,
+        "start_time": 3802.352,
+        "url": "https://faqieh.com/ar/media/434087?t=3802.352"
+      },
+      {
+        "content": "مفيد في اوله ذكر مدار الحديث على سته كذا ثم 12 ثم رجعت الى سته ثم ذكر الفقه والقضاء من الصحابه ومن نقل عنهم فتجد ان تعرف فقه اهل الكوفه يرجع الى ابن مسعود وعمر فقه اهل المدينه يرجع الى ابن عمر وزيد",
+        "end_time": 3841.424,
+        "formatted_timestamp": "1:03:41",
+        "highlighted_content": null,
+        "id": 25448106,
+        "start_time": 3821.904,
+        "url": "https://faqieh.com/ar/media/434087?t=3821.904"
+      },
+      {
+        "content": "والى اخره وفقه كذا وهو جميل جدا في معرفه تاريخ الفقه كذلك من العلل العلل للامام احمد هو الموجود روايه ابن عبد الله وانتخبه ابن قدامه وهو يغلب عليه الجرح والتعديل علل الرجاليه وفيه البخاري مثل",
+        "end_time": 3860.944,
+        "formatted_timestamp": "1:04:01",
+        "highlighted_content": null,
+        "id": 25448107,
+        "start_time": 3841.424,
+        "url": "https://faqieh.com/ar/media/434087?t=3841.424"
+      },
+      {
+        "content": "ما ذكرنا له كتاب في العلل القديم وله الان ايش كتابه التاريخ الكبير التمييز الامام مسلم واظنه ايضا يعرف بالتفسير كتاب في العلل طبع موجود بروايه مكي بن عبدان كذلك الخطيب البغدادي",
+        "end_time": 3880.464,
+        "formatted_timestamp": "1:04:20",
+        "highlighted_content": null,
+        "id": 25448108,
+        "start_time": 3860.944,
+        "url": "https://faqieh.com/ar/media/434087?t=3860.944"
+      },
+      {
+        "content": "ذكر في كتاب الجامع ان كتاب كتاب المسلم هذا من الكتب العلل كتاب يعقوب بن شيبه المسند المعلق وجد منه قطع صغيره من اسند عمر بن الخطاب العله",
+        "end_time": 3895.322,
+        "formatted_timestamp": "1:04:40",
+        "highlighted_content": null,
+        "id": 25448109,
+        "start_time": 3880.464,
+        "url": "https://faqieh.com/ar/media/434087?t=3880.464"
+      },
+      {
+        "content": "ذكرنا العلل لابي زرعه الرازي هو مثل كتاب احمد في علل الرجال روايه البردعي مطبوع الترمذي والعلل الصغير ذكرنا هذا البزار كتاب البزار المسند هذا معلل في الحقيقه هو مسند معلل",
+        "end_time": 3915.216,
+        "formatted_timestamp": "1:04:55",
+        "highlighted_content": null,
+        "id": 25448110,
+        "start_time": 3895.462,
+        "url": "https://faqieh.com/ar/media/434087?t=3895.462"
+      },
+      {
+        "content": "لأنه يذكر ايش؟ يقول لك معروف بالبحر الزخار طبع اكثره الموجود منه فيذكر العله فيقول هذا فيه فلان او احيانا يعني يحكم عليه فهو فيه علل التتبع ان الدرقطني له كتاب العلل معروف لكن التتبع",
+        "end_time": 3934.928,
+        "formatted_timestamp": "1:05:15",
+        "highlighted_content": null,
+        "id": 25448111,
+        "start_time": 3915.216,
+        "url": "https://faqieh.com/ar/media/434087?t=3915.216"
+      },
+      {
+        "content": "له كتابان طبعا معا وحتى الناس يظنون انهما كتاب واحد الإلزامات والتتبع هما لأنهما متقاربان بالمعنى او الجهة التوجه",
+        "end_time": 3949.018,
+        "formatted_timestamp": "1:05:34",
+        "highlighted_content": null,
+        "id": 25448112,
+        "start_time": 3934.928,
+        "url": "https://faqieh.com/ar/media/434087?t=3934.928"
+      },
+      {
+        "content": "إلا أنه التتبع لا الإلزامات والتتبع على البخاري ومسلم فيما يلزمهم بالأسانيد التي صحت والمتون التي صحت ولم يخرجوها فكأنه يقول لماذا لم يخرجوا قصروا لكن العلماء يقولون لا لا يلزم لأنهم ما أرادوا استيعاب",
+        "end_time": 3968.784,
+        "formatted_timestamp": "1:05:49",
+        "highlighted_content": null,
+        "id": 25448113,
+        "start_time": 3949.03,
+        "url": "https://faqieh.com/ar/media/434087?t=3949.03"
+      },
+      {
+        "content": "صحيح وصرحوا بهذا صرح به البخاري صرح بمسلم التتبع لا هو أخذ يتتبع بعض الأحاديث وأخذ ينقد فيها بعض العلل وإن كان الراجح مع الشيخين رحمهما الله",
+        "end_time": 3985.856,
+        "formatted_timestamp": "1:06:08",
+        "highlighted_content": null,
+        "id": 25448114,
+        "start_time": 3968.784,
+        "url": "https://faqieh.com/ar/media/434087?t=3968.784"
+      },
+      {
+        "content": "أبو مسعود الدمشقي أجاب عن تتبعات الدار بطن على ما في مسلم من الأحاديث يعني العلل التي أعل بها أجاب عنها وبين رجحانية مسلم",
+        "end_time": 4001.088,
+        "formatted_timestamp": "1:06:25",
+        "highlighted_content": null,
+        "id": 25448115,
+        "start_time": 3985.856,
+        "url": "https://faqieh.com/ar/media/434087?t=3985.856"
+      },
+      {
+        "content": "العلل قد قسمناها قبل قليل الآن هنا قسمة أخرى وهي ايش انقسام العلل من حيث موقعها",
+        "end_time": 4015.482,
+        "formatted_timestamp": "1:06:41",
+        "highlighted_content": null,
+        "id": 25448116,
+        "start_time": 4001.088,
+        "url": "https://faqieh.com/ar/media/434087?t=4001.088"
+      },
+      {
+        "content": "وكذلك من حيث ظهورها وخفاؤها تقدم انها تنقسم الى خفيه وظاهره لكن احيانا موقع العله قد تكون العله في المتن قد تكون العله في الاسناد مر معنا الحديث الذي هو عله في المتن ها قال ابن حجر",
+        "end_time": 4035.898,
+        "formatted_timestamp": "1:06:55",
+        "highlighted_content": null,
+        "id": 25448117,
+        "start_time": 4015.91,
+        "url": "https://faqieh.com/ar/media/434087?t=4015.91"
+      },
+      {
+        "content": "في النكت يقول: إذا وقعت العلة في الإسناد قد تقدح وقد لا تقدح.",
+        "end_time": 4045.872,
+        "formatted_timestamp": "1:07:16",
+        "highlighted_content": null,
+        "id": 25448118,
+        "start_time": 4036.486,
+        "url": "https://faqieh.com/ar/media/434087?t=4036.486"
+      },
+      {
+        "content": "وإذا قدحت فقد تخصه وقد تستلزم القدح في المتن. قد تخصه ونقول المتن صحيح والإسناد فيه يعني فيه خطأ ها؟ لكنه خطأ لا يضر سنضرب له مثالا من كلام ابن الصلاح وكذا القول في الـ",
+        "end_time": 4065.552,
+        "formatted_timestamp": "1:07:25",
+        "highlighted_content": null,
+        "id": 25448119,
+        "start_time": 4045.872,
+        "url": "https://faqieh.com/ar/media/434087?t=4045.872"
+      },
+      {
+        "content": "المتن، قد تكون العلة التي فيه تقدح، وقد لا تقدح، طيب،",
+        "end_time": 4072.864,
+        "formatted_timestamp": "1:07:45",
+        "highlighted_content": null,
+        "id": 25448120,
+        "start_time": 4065.552,
+        "url": "https://faqieh.com/ar/media/434087?t=4065.552"
+      },
+      {
+        "content": "يقول ابن الصلاح: قد تقع العله في إسناد الحديث في إسناد الحديث وهو الأكثر وقد تقع في متنه ثم ما يقع في الإسناد قد يقدح في صحة الإسناد والمتن جميعا يكون عله قادحه",
+        "end_time": 4092.826,
+        "formatted_timestamp": "1:07:52",
+        "highlighted_content": null,
+        "id": 25448121,
+        "start_time": 4072.864,
+        "url": "https://faqieh.com/ar/media/434087?t=4072.864"
+      },
+      {
+        "content": "كما في التعليل بالارسال والوقف وهو ليس القضيه قضيه انها ظاهره الارسال وقف اذا نظرت في الحديث تجده مرسلا او موقوفا تقول لكن المشكله اذا اختلف الحفاظ هناك من اسند هذا المرسل اسناده ظاهره الصحه لكن هناك حديث مرسل",
+        "end_time": 4112.784,
+        "formatted_timestamp": "1:08:13",
+        "highlighted_content": null,
+        "id": 25448122,
+        "start_time": 4093.03,
+        "url": "https://faqieh.com/ar/media/434087?t=4093.03"
+      },
+      {
+        "content": "مما يضعف لك الثقه بهذا المسند المرفوع الموصول واحيانا ترى الحديث موصولا مرفوعا الى النبي صلى الله عليه وسلم ثم تقف على لفظ موقوف فيشكل عليك ايهما الاصح مثل حديث",
+        "end_time": 4132.304,
+        "formatted_timestamp": "1:08:32",
+        "highlighted_content": null,
+        "id": 25448123,
+        "start_time": 4112.784,
+        "url": "https://faqieh.com/ar/media/434087?t=4112.784"
+      },
+      {
+        "content": "حلت لنا ميتتان... ها؟ حلت لنا ميتتان الاسانيد الصحيحه عن ابن عمر موقوف كلام ابن عمر. الجراد والحوت ها ودمان الكبد والطحال. الاسانيد الصحيحه موقوفه على ابن عمر. والاسناد الضعيف ابناء",
+        "end_time": 4157.2,
+        "formatted_timestamp": "1:08:52",
+        "highlighted_content": null,
+        "id": 25448124,
+        "start_time": 4132.304,
+        "url": "https://faqieh.com/ar/media/434087?t=4132.304"
+      },
+      {
+        "content": "ثلاثه من ابناء زيد بن اسلم اسامه وعبد الرحمن وعبد الله يروون عن ابيهم عن ابن عمر عن النبي صلى الله عليه وسلم لكن كلهم ضعفاء المشكله هؤلاء فهنا اختلف الموقوف والمرفوع فلمن الحكم يقولون حفاظ الحكم للموقوف",
+        "end_time": 4176.72,
+        "formatted_timestamp": "1:09:17",
+        "highlighted_content": null,
+        "id": 25448125,
+        "start_time": 4157.2,
+        "url": "https://faqieh.com/ar/media/434087?t=4157.2"
+      },
+      {
+        "content": "للوقف لماذا؟ لأنهم أثبتوا، فهنا فصلنا وانتهينا، لأن المخالف ضعيف",
+        "end_time": 4188.048,
+        "formatted_timestamp": "1:09:36",
+        "highlighted_content": null,
+        "id": 25448126,
+        "start_time": 4176.72,
+        "url": "https://faqieh.com/ar/media/434087?t=4176.72"
+      },
+      {
+        "content": "المخالف ضعيف، وإن كانوا أكثر يعني لا يقاومون الصحة، المهم يقول قد تقدح في الإسناد ها قد تقع في متنه ثم ما يقع في الإسناد قد يقدح في صحة الإسناد والمتن جميعا كما في التعليل بالإرسال والوقف وقد يقدح في صحة الإسناد خاصة من غير قلب",
+        "end_time": 4207.792,
+        "formatted_timestamp": "1:09:48",
+        "highlighted_content": null,
+        "id": 25448127,
+        "start_time": 4188.048,
+        "url": "https://faqieh.com/ar/media/434087?t=4188.048"
+      },
+      {
+        "content": "مدح في صحة المتن. الاسناد فيه كلام والمتن صحيح. مثلا ضربنا لكم مثال قبل قليل وقال وهم مالك ها فقال ابو عبد الله الصنابحي عبد الله الصنابي وابو عبد الله انظر ماذا يقول ابن حجر العراق ابن الصلاح يقول فمن امثله ما وقعت العله في اسناده من غير",
+        "end_time": 4227.312,
+        "formatted_timestamp": "1:10:07",
+        "highlighted_content": null,
+        "id": 25448128,
+        "start_time": 4207.792,
+        "url": "https://faqieh.com/ar/media/434087?t=4207.792"
+      },
+      {
+        "content": "قدح في المتن العلة في الإسناد ما رواه الثقة يعلى بن عبيد ها ثقة لكنه أخطأ هذا الثقة سيأتيك أنه أخطأ ما رواه الثقة يعلى بن عبيد عن سفيان الثوري",
+        "end_time": 4244.288,
+        "formatted_timestamp": "1:10:27",
+        "highlighted_content": null,
+        "id": 25448129,
+        "start_time": 4227.312,
+        "url": "https://faqieh.com/ar/media/434087?t=4227.312"
+      },
+      {
+        "content": "عن عمرو بن دينار عمرو لاحظ كلمه عمرو بن دينار هنا الخطأ. عن ابن عمر عن النبي صلى الله عليه وسلم قال البيعان بالخيار ما لم يتفرق هذا الحديث معروف صحيح ها وفي الصحيح وغيرهما من حديث ابن عمر قال فهذا الحديث متصل ب",
+        "end_time": 4264.016,
+        "formatted_timestamp": "1:10:44",
+        "highlighted_content": null,
+        "id": 25448130,
+        "start_time": 4244.288,
+        "url": "https://faqieh.com/ar/media/434087?t=4244.288"
+      },
+      {
+        "content": "نقل العدل عن العدل وهو معلل غير صحيح إسناده في علة",
+        "end_time": 4271.29,
+        "formatted_timestamp": "1:11:04",
+        "highlighted_content": null,
+        "id": 25448131,
+        "start_time": 4264.016,
+        "url": "https://faqieh.com/ar/media/434087?t=4264.016"
+      },
+      {
+        "content": "هذا الكلام والمتن على كل حال صحيح والعله في قوله عن عمرو بن دينار انما هو عن عبد الله بن دينار الحديث المعروف عن عبد الله بن دينار اخي عمرو بن دينار لكن عمرا اشهر واكثر روايه عن",
+        "end_time": 4291.152,
+        "formatted_timestamp": "1:11:11",
+        "highlighted_content": null,
+        "id": 25448132,
+        "start_time": 4271.398,
+        "url": "https://faqieh.com/ar/media/434087?t=4271.398"
+      },
+      {
+        "content": "لعبد الله بن عمر فلذلك من لا يضبط جيدا او يكون هذا يحصل له يذهب الى الشيء المشهور يقول فوهم يعلى بن عبيد ما قلنا انه ثقه وعدل عن عبد الله بن دينار الى عبد بن الى عمرو بن دينار وكلاهما ثقه",
+        "end_time": 4313.722,
+        "formatted_timestamp": "1:11:31",
+        "highlighted_content": null,
+        "id": 25448133,
+        "start_time": 4291.152,
+        "url": "https://faqieh.com/ar/media/434087?t=4291.152"
+      },
+      {
+        "content": "وعند هذا يظهر أن المعلل ليس من قبيل نوع الشاذ المقدم ذكره، فإن الشاذ يحكم برده بمجرد الشذوذ.",
+        "end_time": 4327.194,
+        "formatted_timestamp": "1:11:54",
+        "highlighted_content": null,
+        "id": 25448134,
+        "start_time": 4314.758,
+        "url": "https://faqieh.com/ar/media/434087?t=4314.758"
+      },
+      {
+        "content": "من غير توقف على بيان وجه الصواب لكن هنا لما عرفنا ان الاسناد يدور اما عبد الله او كذا عرفنا انه اخطا في تسميه عبد الله عمرو وترك عبد الله لكن الحديث معروف من اسانيده ها يعني وضعت هذا ام هذا فكلاهما ثقه لكن لو كان عبد",
+        "end_time": 4347.024,
+        "formatted_timestamp": "1:12:07",
+        "highlighted_content": null,
+        "id": 25448135,
+        "start_time": 4327.27,
+        "url": "https://faqieh.com/ar/media/434087?t=4327.27"
+      },
+      {
+        "content": "الله ضعيفا لو كان عبد الله ضعيفا وابدلته بعمر صححت الضعيف صححت الحديث الذي كان خطا هذا هو العلم لكن هنا ما ما في مشكله هذا مقصوده قال والعله التي هي جهه الخطا والمعلل يبين",
+        "end_time": 4366.544,
+        "formatted_timestamp": "1:12:27",
+        "highlighted_content": null,
+        "id": 25448136,
+        "start_time": 4347.024,
+        "url": "https://faqieh.com/ar/media/434087?t=4347.024"
+      },
+      {
+        "content": "ين فيه العله التي هي جهه الخطا ويوضح فيه وجه الصواب في الحديث كما في المثال الذي ذكرناه. وهذا انتبه اليها الدارقطني عجيب، يعني مثال الدارقطني نقلها عن الزركشي في النكت على ابن الصلاح. دارقطني هذا مثال من الامثله. قال هذا الحديث",
+        "end_time": 4386.064,
+        "formatted_timestamp": "1:12:46",
+        "highlighted_content": null,
+        "id": 25448137,
+        "start_time": 4366.544,
+        "url": "https://faqieh.com/ar/media/434087?t=4366.544"
+      },
+      {
+        "content": "يرويه الثوري وشعبة واختلف عنهما فروى ابن أبي عبد الرحمن المقرع عن أبيه عن شعبة عن عمرو بن دينار",
+        "end_time": 4397.018,
+        "formatted_timestamp": "1:13:06",
+        "highlighted_content": null,
+        "id": 25448138,
+        "start_time": 4386.064,
+        "url": "https://faqieh.com/ar/media/434087?t=4386.064"
+      },
+      {
+        "content": "عن ابن عمر وكذلك رواه يعلى بن عبيد عن عمرو بن دينار وكلاهما وهم حتى لا أخطأ اثنان يقولون والصحيح عن الثوري وعن شعبة عن عبد الله بن دينار عن ابن عمر",
+        "end_time": 4412.858,
+        "formatted_timestamp": "1:13:17",
+        "highlighted_content": null,
+        "id": 25448139,
+        "start_time": 4397.222,
+        "url": "https://faqieh.com/ar/media/434087?t=4397.222"
+      },
+      {
+        "content": "لاحظت كيف الإتقان؟ طبعا ستأتيك مثل هذه الأمثلة لكن العلماء ما نظروا إليها أن بعضها يقول لك كلاهما صحيح سمع من هذا وسمع من هذا تجد هذا البخاري قاله مثلا في حديث في الصيام حديث",
+        "end_time": 4435.514,
+        "formatted_timestamp": "1:13:33",
+        "highlighted_content": null,
+        "id": 25448140,
+        "start_time": 4413.926,
+        "url": "https://faqieh.com/ar/media/434087?t=4413.926"
+      },
+      {
+        "content": "أي نعم، أفطر الحاج والمحجوب قال هذا صحيح وهذا صحيح مع انه روي بهذا بهذا قال كلامه صحيح طيب ثم قال الحافظ ابن الصلاح ومثال العله في المتن ما انفرد مسلم باخراجه يعني ليس في روايه البخاري في حديث انس من اللفظ المصرح بنفي قراءه بسم الله الرحمن الرحيم الذي فيه ان",
+        "end_time": 4457.744,
+        "formatted_timestamp": "1:13:55",
+        "highlighted_content": null,
+        "id": 25448141,
+        "start_time": 4435.75,
+        "url": "https://faqieh.com/ar/media/434087?t=4435.75"
+      },
+      {
+        "content": "النبي صلى الله عليه وسلم كان يستفتح بحمد الله أربعين ولا يقول بسم الله الرحمن الرحيم في النفي، واضح؟ فعلل قوم منهم الدارقطني",
+        "end_time": 4469.274,
+        "formatted_timestamp": "1:14:17",
+        "highlighted_content": null,
+        "id": 25448142,
+        "start_time": 4457.744,
+        "url": "https://faqieh.com/ar/media/434087?t=4457.744"
+      },
+      {
+        "content": "رواية اللفظ المذكور لما راوا راوا الاكثرين انما قالوا فيه فكانوا يستفتحون القراءة بالحمد لله رب العالمين من غير تعرض لذكر البسمله وهو الذي اتفق البخاري ومسلم على اخراجه في الصحيح يعني في روايه عند مسلم ان انه كان ابو بكر ان",
+        "end_time": 4489.104,
+        "formatted_timestamp": "1:14:29",
+        "highlighted_content": null,
+        "id": 25448143,
+        "start_time": 4469.35,
+        "url": "https://faqieh.com/ar/media/434087?t=4469.35"
+      },
+      {
+        "content": "صلى الله عليه وسلم وابو بكر وعمر يستفتحون القراءه بالحمد لله رب العالمين الحمد هذا ترى على الحكايه ها؟ طيب في روايه عند مسلم لا يذكرون بسم الله الرحمن الرحيم فاخذ بها من يتمسك بانه لا يجهر",
+        "end_time": 4508.624,
+        "formatted_timestamp": "1:14:49",
+        "highlighted_content": null,
+        "id": 25448144,
+        "start_time": 4489.104,
+        "url": "https://faqieh.com/ar/media/434087?t=4489.104"
+      },
+      {
+        "content": "بالبسملة أو لا تقرأ البسملة على أقوال يقول لهن خطأ",
+        "end_time": 4517.274,
+        "formatted_timestamp": "1:15:08",
+        "highlighted_content": null,
+        "id": 25448145,
+        "start_time": 4508.624,
+        "url": "https://faqieh.com/ar/media/434087?t=4508.624"
+      },
+      {
+        "content": "هنا حصل خطا، قال ورأوا أن من رواه باللفظ المذكور يعني الذي لا لا يذكرون بسم الله الرحمن الرحيم ها رواه بالمعنى الذي وقع له ففهم من قوله كانوا يستفتحون بالحمد لله أنهم كانوا لا يبسملون فرواه على ما فهم وأخطأ لأن معناه",
+        "end_time": 4537.136,
+        "formatted_timestamp": "1:15:17",
+        "highlighted_content": null,
+        "id": 25448146,
+        "start_time": 4517.382,
+        "url": "https://faqieh.com/ar/media/434087?t=4517.382"
+      },
+      {
+        "content": "أن السورة التي كانوا يفتتحون بها من من السور هي الفاتحة وليس فيه تعرض لذكر التسمية وانضم إلى ذلك أمور منها أنها ثبت عن أنس أنه سئل عن الافتتاح بالتسمية فذكر أنه لا يحفظ فيه شيئا عن رسول الله صلى الله عليه وسلم إلى آخره",
+        "end_time": 4556.89,
+        "formatted_timestamp": "1:15:37",
+        "highlighted_content": null,
+        "id": 25448147,
+        "start_time": 4537.136,
+        "url": "https://faqieh.com/ar/media/434087?t=4537.136"
+      },
+      {
+        "content": "إي فيقول ابن الصلاح: إن هذا الحديث معلل. طبعا غيره يصححه منهم مسلم يصححه ويصحح أن المراد بنفي الجهر بالبسملة وليس نفي القراءة. ماشي القسم الثاني",
+        "end_time": 4578.458,
+        "formatted_timestamp": "1:15:57",
+        "highlighted_content": null,
+        "id": 25448148,
+        "start_time": 4557.35,
+        "url": "https://faqieh.com/ar/media/434087?t=4557.35"
+      },
+      {
+        "content": "طيب، هذا نذكر ما يتعلق بال... بالعلل الخفية ذكرنا، يعني العلل الخفيه منها ما هو قادح في صحه الحديث ومنها ما ليس بقادح ليش؟ لان قد يكون عله لكن سببها مخالفه ضعيف لثقه هي يذكرونها عله وهذا يذكر في الاضطراب حقيقه في الدار القطني عفوا العلل للدار القطني",
+        "end_time": 4610.992,
+        "formatted_timestamp": "1:16:18",
+        "highlighted_content": null,
+        "id": 25448149,
+        "start_time": 4578.662,
+        "url": "https://faqieh.com/ar/media/434087?t=4578.662"
+      },
+      {
+        "content": "يذكر فيه انه يذكر علل وترجع يقول لك هذا اضطرب ترجع فيه ان الذي اضطرب ضعيف فهذه الصدقه يقدم على الضعيف لذلك يوازنون العلماء حتى ولو وردها دار قطني في العلل هو من مجرد انه اورد هذا الحديث الذي اختلفت فيه الروايات وانه نوع اضطراب فيتبينون ان هذا",
+        "end_time": 4630.512,
+        "formatted_timestamp": "1:16:50",
+        "highlighted_content": null,
+        "id": 25448150,
+        "start_time": 4610.992,
+        "url": "https://faqieh.com/ar/media/434087?t=4610.992"
+      },
+      {
+        "content": "الاضطراب من قبل ذاك كان اخف ضبطا ولذلك ابن القيم قد أحسن في في تهذيب السنن لما تكلم على حديث أن النبي صلى الله عليه وسلم حديث ابن عباس قضى بيمين وشاهد هو حديث رواه أصلا مسلم وأبو داوود في السنن تكلم عليه ابن القيم",
+        "end_time": 4655.376,
+        "formatted_timestamp": "1:17:10",
+        "highlighted_content": null,
+        "id": 25448151,
+        "start_time": 4630.512,
+        "url": "https://faqieh.com/ar/media/434087?t=4630.512"
+      },
+      {
+        "content": "لأن الحنفية يضاعفون هذا الحديث ويقولون ايش؟ أخطأ فيه يعني روي مرسلا روي مرسلا فأعلوه بالإرسال ها؟ أطال ابن القيم في الجواب عنه لكن نذكر يعني كلاما يعني ذكر أقوال الذين صححوه",
+        "end_time": 4674.912,
+        "formatted_timestamp": "1:17:35",
+        "highlighted_content": null,
+        "id": 25448152,
+        "start_time": 4655.376,
+        "url": "https://faqieh.com/ar/media/434087?t=4655.376"
+      },
+      {
+        "content": "من الأئمة كالشافعي، ورواية مسلم له، وتصحيح ابن ابي حاتم روايته عن ابيه وعن ابي زرعه انهم قالوا كلها صحيحه قالوا كلاهما صحيح يعني يقول مثلا هذا جميل على تعدد الروايات قال ابن ابي حاتم في كتاب العلل سالت ابي وابا زرعه عن حديث رواه ربيعه عن سهيل بن",
+        "end_time": 4701.552,
+        "formatted_timestamp": "1:17:54",
+        "highlighted_content": null,
+        "id": 25448153,
+        "start_time": 4674.912,
+        "url": "https://faqieh.com/ar/media/434087?t=4674.912"
+      },
+      {
+        "content": "ابي صالح عن ابيه عن ابي هريره ان النبي صلى الله عليه وسلم قضى بشاهد ويمين فقال هو صحيح قلت فان بعضهم يقول عن سهيل عن ابيه عن زيد بن ثابت فقال وهذا صحيح ايضا هما حديثان صحيحان جميعا",
+        "end_time": 4721.232,
+        "formatted_timestamp": "1:18:21",
+        "highlighted_content": null,
+        "id": 25448154,
+        "start_time": 4701.552,
+        "url": "https://faqieh.com/ar/media/434087?t=4701.552"
+      },
+      {
+        "content": "يعني لا لا تعارض هؤلاء الكبار اهل العلل لابي حاتم وابو حاتم وابو زرعه حكموا بانه هذا الحديث ذكر رواه ابو هريره ورواه زيد بن ثابت ثم ذكر يعني وجود",
+        "end_time": 4740.912,
+        "formatted_timestamp": "1:18:41",
+        "highlighted_content": null,
+        "id": 25448155,
+        "start_time": 4721.232,
+        "url": "https://faqieh.com/ar/media/434087?t=4721.232"
+      },
+      {
+        "content": "مثل حديث حديث ابن عباس ايضا ها وانه صحيح وتصحيح الائمه له وهذا قال النسائي اسناده جيد مع النسائي من اصحاب العلل وقال الشافعي وهو حديث ثابت عن رسول الله صلى الله عليه وسلم لا يرد احد من اهل العلم مثله لو لم",
+        "end_time": 4760.432,
+        "formatted_timestamp": "1:19:00",
+        "highlighted_content": null,
+        "id": 25448156,
+        "start_time": 4740.912,
+        "url": "https://faqieh.com/ar/media/434087?t=4740.912"
+      },
+      {
+        "content": "يكن معه غيره مع أن معه غيره مما يشده يعني في أسانيد أخرى حديث زيد وحديث ابن عباس وحديث مرسلات أخرى ها فهذا",
+        "end_time": 4773.728,
+        "formatted_timestamp": "1:19:20",
+        "highlighted_content": null,
+        "id": 25448157,
+        "start_time": 4760.432,
+        "url": "https://faqieh.com/ar/media/434087?t=4760.432"
+      },
+      {
+        "content": "يعني يقول ابن ابن القيم وهذا الذي اريد ان اصل اليه وقد اعله طائفه بالارسال بان عمرو بن دينار رواه عن محمد بن علي عن النبي صلى الله عليه وسلم مرسلا محمد بن علي زين العابدين محمد الباقر بن علي زين العابدين ابن الحسين",
+        "end_time": 4793.36,
+        "formatted_timestamp": "1:19:33",
+        "highlighted_content": null,
+        "id": 25448158,
+        "start_time": 4773.728,
+        "url": "https://faqieh.com/ar/media/434087?t=4773.728"
+      },
+      {
+        "content": "فهو رواه محمد عن النبي صلى الله عليه وسلم مرسل فقالوا هذا اعلان يقولون هذا ايضا تعليل فقال ابن القيم وهذا تعليل فاسد لا يؤثر في الحديث لان راويه عن عمر مرسلا انسان ضعيف لا يعترض بروايته على الثقات",
+        "end_time": 4812.88,
+        "formatted_timestamp": "1:19:53",
+        "highlighted_content": null,
+        "id": 25448159,
+        "start_time": 4793.36,
+        "url": "https://faqieh.com/ar/media/434087?t=4793.36"
+      },
+      {
+        "content": "هذا الذي قلناه لكم أنه قد يكون العلة التي أوردت عليلة هي نفسها ما تقوم هي عليلة العليل يعلل الصحيح لا",
+        "end_time": 4826.17,
+        "formatted_timestamp": "1:20:12",
+        "highlighted_content": null,
+        "id": 25448160,
+        "start_time": 4812.88,
+        "url": "https://faqieh.com/ar/media/434087?t=4812.88"
+      },
+      {
+        "content": "قال النسائي: ورواه إنسان ضعيف، فقال عن عمرو بن دينار عن محمد بن علي مرسل. شفت للنسائي يبين. وقال: هو متروك الحديث ولا يحكم بالضعفاء على الثقات.",
+        "end_time": 4839.162,
+        "formatted_timestamp": "1:20:26",
+        "highlighted_content": null,
+        "id": 25448161,
+        "start_time": 4826.246,
+        "url": "https://faqieh.com/ar/media/434087?t=4826.246"
+      },
+      {
+        "content": "يقول ابن القيم بعد ما نقل كلام النسائي: وهذه العلل وأمثالها عنت لا يترك لها الأحاديث الثابتة",
+        "end_time": 4850.608,
+        "formatted_timestamp": "1:20:39",
+        "highlighted_content": null,
+        "id": 25448162,
+        "start_time": 4839.718,
+        "url": "https://faqieh.com/ar/media/434087?t=4839.718"
+      },
+      {
+        "content": "ولو تركت السنن بمثلها لوجد السبيل الى ترك عامه الاحاديث الصحيحه بمثل هذه الخيالات وهذه الطريق في مقابلها طريقه طريق الاصوليين واكثر الفقهاء انهم لا يلتفتون الى عله للحديث اذا سلمت طريق من الطرق منها فان وصل فاذا وصله ثقه",
+        "end_time": 4870.192,
+        "formatted_timestamp": "1:20:50",
+        "highlighted_content": null,
+        "id": 25448163,
+        "start_time": 4850.608,
+        "url": "https://faqieh.com/ar/media/434087?t=4850.608"
+      },
+      {
+        "content": "او رفعه لا يبالون بخلافه او بخلاف من خالفه ولو كثروا والصواب في ذلك طريقه ائمه هذا الشان العالمين به وبعلله وهو النظر والتمهر في العلل والنظر في الواقفين والرافعين والمرسلين والواصلين ايهم اكثر واوثق واخص",
+        "end_time": 4889.712,
+        "formatted_timestamp": "1:21:10",
+        "highlighted_content": null,
+        "id": 25448164,
+        "start_time": 4870.192,
+        "url": "https://faqieh.com/ar/media/434087?t=4870.192"
+      },
+      {
+        "content": "بالشيخ واعرف بحديثه الى غير ذلك من الامور التي يجزمون معها بالعله المؤثره في موضع وبانتفائها في موضع لا يرتضون طريق هؤلاء المتشددين ولا طريق هؤلاء المتساهلين انتهى كلام ابن القيم باختصار كيف",
+        "end_time": 4909.232,
+        "formatted_timestamp": "1:21:29",
+        "highlighted_content": null,
+        "id": 25448165,
+        "start_time": 4889.712,
+        "url": "https://faqieh.com/ar/media/434087?t=4889.712"
+      },
+      {
+        "content": "بنعرف العلل هذه مسأله معرفه الحقيقه هذه مبحث هذا السابع هو فيما يتعلق في معرفه الطرق التي نعرف بها العلل هذا من اصعب ما يكون وله رجاله لكن نذكره الذي ذكروه يقول ابن تيميه رحمه الله عن اهل الحديث",
+        "end_time": 4928.752,
+        "formatted_timestamp": "1:21:49",
+        "highlighted_content": null,
+        "id": 25448166,
+        "start_time": 4909.232,
+        "url": "https://faqieh.com/ar/media/434087?t=4909.232"
+      },
+      {
+        "content": "انهم يضعفون من حديث الثقه الصدوق الضابط اشياء تبين لهم او تبين لهم انه غلط فيها بامور يستدلون بها ويسمون هذا علم علل الحديث وهو من اشرف علومهم بحيث يكون",
+        "end_time": 4947.024,
+        "formatted_timestamp": "1:22:08",
+        "highlighted_content": null,
+        "id": 25448167,
+        "start_time": 4928.752,
+        "url": "https://faqieh.com/ar/media/434087?t=4928.752"
+      },
+      {
+        "content": "قد رواه ثقة ضابط وغلط فيه الماء الطريق التي يعرف بها نبه عليها الحفاظ منهم ال ال الخطيب البغدادي ونقله عنه صاحب ال علوم الحديث ابن الصلاح يقول الخطيب رحمه الله في كتاب الجامع لاخلاق الراوي والسامع يقول والسبيل الى معرفه علم",
+        "end_time": 4972.784,
+        "formatted_timestamp": "1:22:27",
+        "highlighted_content": null,
+        "id": 25448168,
+        "start_time": 4947.024,
+        "url": "https://faqieh.com/ar/media/434087?t=4947.024"
+      },
+      {
+        "content": "الة الحديث ان تجمع بين طرقه وتعتبر بمكانهم من الحفظ ومنزلتهم من الاتقان والضبط يعني انها ترجع الى ايش؟ الى جمع الطرق اولا كل هذا الحديث تجمع طرق",
+        "end_time": 4992.384,
+        "formatted_timestamp": "1:22:52",
+        "highlighted_content": null,
+        "id": 25448169,
+        "start_time": 4972.784,
+        "url": "https://faqieh.com/ar/media/434087?t=4972.784"
+      },
+      {
+        "content": "ثم تنظر في رواته إذا اختلفوا إذا اختلفوا فعند ذلك يتبين لك لكن ليس هذا فقط لا بد من معرفة قواعد العلل هذه مهمة جدا",
+        "end_time": 5010.202,
+        "formatted_timestamp": "1:23:12",
+        "highlighted_content": null,
+        "id": 25448170,
+        "start_time": 4992.384,
+        "url": "https://faqieh.com/ar/media/434087?t=4992.384"
+      },
+      {
+        "content": "قال ابن المبارك اذا اردت ان يصح لك الحديث فاضرب بعضه ببعض ها قال الامام احمد الحديث اذا لم تجمع طرقه لم تفهمه والحديث يفسر بعضه بعضا سواء في الفقه او في الروايه الصحه قال ابو زرعه",
+        "end_time": 5032.432,
+        "formatted_timestamp": "1:23:31",
+        "highlighted_content": null,
+        "id": 25448171,
+        "start_time": 5011.142,
+        "url": "https://faqieh.com/ar/media/434087?t=5011.142"
+      },
+      {
+        "content": "نظرت في نحو نحو من 80,000 حديث من حديث ابن وهب بمصر وفي غير مصر ما اعلم اني رايت له حديثا لا اصل له يعني جمع طبعا تقولون عنده لذلك جاء عن الامام احمد يعني ابن وهب ما عنده كل هذا الاحاديث من الصواب المراد",
+        "end_time": 5053.872,
+        "formatted_timestamp": "1:23:52",
+        "highlighted_content": null,
+        "id": 25448172,
+        "start_time": 5032.432,
+        "url": "https://faqieh.com/ar/media/434087?t=5032.432"
+      },
+      {
+        "content": "المراد بذلك مجموع مرويات ابن وهب من الموقوفات والمرفوعات والمسندات والى اخره ها مجموعها يقول نحو 80 تبين لي انه لم يخطئ كلها لها اصول وان كان فيها خطا فمن غيره",
+        "end_time": 5073.552,
+        "formatted_timestamp": "1:24:13",
+        "highlighted_content": null,
+        "id": 25448173,
+        "start_time": 5053.872,
+        "url": "https://faqieh.com/ar/media/434087?t=5053.872"
+      },
+      {
+        "content": "يقول الميموني: تعجب إلي أبو عبد الله يعني احمد بن حنبل ممن يكتب الاسناد ويدع المنقطع يعني يكتب الحديث المسند ويدع الحديث المنقطع ثم قال ربما كان المنقطع اقوى اسنادا واكبر قلت بينه لي كيف؟ قال تكتب الاسناد متصلا وهو ظاهر",
+        "end_time": 5096.432,
+        "formatted_timestamp": "1:24:33",
+        "highlighted_content": null,
+        "id": 25448174,
+        "start_time": 5073.552,
+        "url": "https://faqieh.com/ar/media/434087?t=5073.552"
+      },
+      {
+        "content": "ضعيف ويكون المنقطع اسو اقوى اسنادا منه وهو يرفعه ثم يسنده وقد كتبه هو على انه متصل وهو يزعم انه لا يكتب الا ما جاء عن النبي صلى الله عليه وسلم معناه لو كتب الاسنادين جميعا عرف المتصل من المنقطع يعني",
+        "end_time": 5115.952,
+        "formatted_timestamp": "1:24:56",
+        "highlighted_content": null,
+        "id": 25448175,
+        "start_time": 5096.432,
+        "url": "https://faqieh.com/ar/media/434087?t=5096.432"
+      },
+      {
+        "content": "يعرف ضعف ذا وقوة ذا الإمام أحمد يقول لو كتب الإسنادين من خلالهما نعرف أيهما صح فقد يكون الإسناد الضعيف الموصول أخطأ فيه راو ضعيف فوصله أو رفعه",
+        "end_time": 5132.88,
+        "formatted_timestamp": "1:25:15",
+        "highlighted_content": null,
+        "id": 25448176,
+        "start_time": 5115.952,
+        "url": "https://faqieh.com/ar/media/434087?t=5115.952"
+      },
+      {
+        "content": "والراوي الثقة هو الذي رواه لنا على الصواب مقطوعا أو منقطعا أو مرسلا",
+        "end_time": 5140.218,
+        "formatted_timestamp": "1:25:32",
+        "highlighted_content": null,
+        "id": 25448177,
+        "start_time": 5132.88,
+        "url": "https://faqieh.com/ar/media/434087?t=5132.88"
+      },
+      {
+        "content": "تصورت هذا الشيء ومن هنا يجاب عن مساله يقال عنها اذا كان هذا الحديث يعرفون انه ضعيف لماذا يروونه في كتب السنن يعرفه الترمذي وكذا ويقول ضعيف ويرويه ليش هو هذا المساله انه لاجل انه يعتبر بغيره يميز بينه",
+        "end_time": 5160.57,
+        "formatted_timestamp": "1:25:40",
+        "highlighted_content": null,
+        "id": 25448178,
+        "start_time": 5140.582,
+        "url": "https://faqieh.com/ar/media/434087?t=5140.582"
+      },
+      {
+        "content": "فالعلماء رووا هذه الاحاديث الموضوعات الباطله ما يشغلون انفسهم بها لانها معروف انها مكذوبه لكن يشتغلون انفسهم بما ينجبر ويعتبر به ويمكن ان يعتبر به من حيث يعني الرفع والوقف قال ابن المديني الباب اذا لم تجمع طرقه",
+        "end_time": 5180.464,
+        "formatted_timestamp": "1:26:00",
+        "highlighted_content": null,
+        "id": 25448179,
+        "start_time": 5160.71,
+        "url": "https://faqieh.com/ar/media/434087?t=5160.71"
+      },
+      {
+        "content": "لم يتبين خطئه إلى آخر كلامهم يقول المهم خلاصة الأمر أن أن كيف نعرف الحديث ما ذكروه كاره العله أنهم يجمع طرق الحديث المختلفه بتوسع كلها عند الحاجه إلى ذلك ثم نحدد مدار الخلاف",
+        "end_time": 5203.424,
+        "formatted_timestamp": "1:26:20",
+        "highlighted_content": null,
+        "id": 25448180,
+        "start_time": 5180.464,
+        "url": "https://faqieh.com/ar/media/434087?t=5180.464"
+      },
+      {
+        "content": "بين رواته من وصله او ارسله من جعله من حديث فلان او من حديث فلان ثم النظر في كل راوي ايش بمفرده اولا فان تبين انه ضعيف انتهينا منه ما يشكلنا الكلام في الثقات فان تبين ايضا ثقاتهم نظرنا الى",
+        "end_time": 5225.53,
+        "formatted_timestamp": "1:26:43",
+        "highlighted_content": null,
+        "id": 25448181,
+        "start_time": 5203.424,
+        "url": "https://faqieh.com/ar/media/434087?t=5203.424"
+      },
+      {
+        "content": "صحبته للشيخ ثم عندهم قضية إذا اختلفوا عند الترجيح هنا استوت الجميع كل من يروونه مسندا حفاظ ومن يروونه موقوفا أو حفاظ ماذا يصنعون",
+        "end_time": 5243.738,
+        "formatted_timestamp": "1:27:05",
+        "highlighted_content": null,
+        "id": 25448182,
+        "start_time": 5225.83,
+        "url": "https://faqieh.com/ar/media/434087?t=5225.83"
+      },
+      {
+        "content": "يرجحون منهم من يصحح لكن الاكثرين من المتقدمين يحكمون للاقل فيقولون",
+        "end_time": 5255.994,
+        "formatted_timestamp": "1:27:24",
+        "highlighted_content": null,
+        "id": 25448183,
+        "start_time": 5244.87,
+        "url": "https://faqieh.com/ar/media/434087?t=5244.87"
+      },
+      {
+        "content": "للاقل ولذلك تجد كثيرا يقول لك المرسل اصح يعني سواء الترمذي ولا النسائي ولا غيره او الموقوف اصح من هذه الحيثيه يقول ابن رجب ان حذاق النقاد من الحفاظ لكثره ممارستهم للحديث ومعرفتهم بالرجال",
+        "end_time": 5277.616,
+        "formatted_timestamp": "1:27:37",
+        "highlighted_content": null,
+        "id": 25448184,
+        "start_time": 5257.862,
+        "url": "https://faqieh.com/ar/media/434087?t=5257.862"
+      },
+      {
+        "content": "وأحاديث كل واحد منهم لهم فهم خاص يفهمون به أن هذا الحديث يشبه حديث فلان ولا يشبه حديث فلان فيعللون الأحاديث بذلك وهذا مما لا يعبر عنه أو لا يعبر عنه بعبارة تحصره",
+        "end_time": 5297.184,
+        "formatted_timestamp": "1:27:57",
+        "highlighted_content": null,
+        "id": 25448185,
+        "start_time": 5277.616,
+        "url": "https://faqieh.com/ar/media/434087?t=5277.616"
+      },
+      {
+        "content": "كقاعده لكل حديث حكم وانما يرجع يرجع فيه الى اهله او يرجع فيه يرجع فيه اهله الى مجرد الفهم والمعرفه التي اختصوا بها عن سائر اهل العلم مثل ما مر معنى البخاري لما قال هذا اسناد مليح لكن لما لحق",
+        "end_time": 5316.752,
+        "formatted_timestamp": "1:28:17",
+        "highlighted_content": null,
+        "id": 25448186,
+        "start_time": 5297.184,
+        "url": "https://faqieh.com/ar/media/434087?t=5297.184"
+      },
+      {
+        "content": "معلول ثم بين قال ان موسى لم يسمع من موسى بن عقبه من سهيل بن ابي صالح خلاص تاتيني باسناد تقول هذا حدثني به سهيل لا هذا خطا الراوي اخطا واضح؟ اي يقول ابن حجر السبيل الى ما",
+        "end_time": 5336.272,
+        "formatted_timestamp": "1:28:36",
+        "highlighted_content": null,
+        "id": 25448187,
+        "start_time": 5316.752,
+        "url": "https://faqieh.com/ar/media/434087?t=5316.752"
+      },
+      {
+        "content": "معرفة سلامة الحديث من العلة كما نقله المصنف يعني ابن الصلاح عن الخطيب ان يجمع طرقه فان اتفقت رواته واستووا ظهرت سلامته وان اختلفوا امكن ظهور العله فمدار التعليل في الحقيقه على بيان الاختلاف هذا هو",
+        "end_time": 5355.856,
+        "formatted_timestamp": "1:28:56",
+        "highlighted_content": null,
+        "id": 25448188,
+        "start_time": 5336.272,
+        "url": "https://faqieh.com/ar/media/434087?t=5336.272"
+      },
+      {
+        "content": "يعني نجمع الرواة فنعرف عرفنا كلهم اتفقوا على هذا فإن رأينا بهم اختلاف وجدنا هنا عله ننظر في الترجيح من هو أتقن وأضبط وأحسن على كل",
+        "end_time": 5370.106,
+        "formatted_timestamp": "1:29:15",
+        "highlighted_content": null,
+        "id": 25448189,
+        "start_time": 5355.856,
+        "url": "https://faqieh.com/ar/media/434087?t=5355.856"
+      },
+      {
+        "content": "كل هذا إذا لم يوجد مخالف منهم أما إذا وجد المخالف فهنا أمر يعني",
+        "end_time": 5381.914,
+        "formatted_timestamp": "1:29:32",
+        "highlighted_content": null,
+        "id": 25448190,
+        "start_time": 5372.454,
+        "url": "https://faqieh.com/ar/media/434087?t=5372.454"
+      },
+      {
+        "content": "يعني ينظر فيه يقول الحافظ العلائي فيما نقل عنه ابن حجر يقول اما اذا كان رجال الاسنادين متكافئين في الحفظ او العدد او كان من اسنده او رفعه دون من ارسله او وقفه في شيء من ذلك ان كلهم ثقات محتج",
+        "end_time": 5402,
+        "formatted_timestamp": "1:29:42",
+        "highlighted_content": null,
+        "id": 25448191,
+        "start_time": 5382.246,
+        "url": "https://faqieh.com/ar/media/434087?t=5382.246"
+      },
+      {
+        "content": "بهم فها هنا مجال النظر واختلاف ائمه الحديث والفقهاء فالذي يسلكه كثير من اهل الحديث بل غالبهم جعل ذلك عله مانعه من الحكم بصحه الحديث مطلقا فيرجعون الى الترجيح لاحدى الروايتين على الاخرى",
+        "end_time": 5420.826,
+        "formatted_timestamp": "1:30:02",
+        "highlighted_content": null,
+        "id": 25448192,
+        "start_time": 5402,
+        "url": "https://faqieh.com/ar/media/434087?t=5402.0"
+      },
+      {
+        "content": "فمتى اعتضدت احدى الطريقين بشيء من وجوه الترجيح حكموا لها والا توقفوا عن الحديث وعلموا بذلك قالوا فيها افصل فيها يقول لك لا فان وجد ما يفصل به فصل",
+        "end_time": 5440.032,
+        "formatted_timestamp": "1:30:22",
+        "highlighted_content": null,
+        "id": 25448193,
+        "start_time": 5422.758,
+        "url": "https://faqieh.com/ar/media/434087?t=5422.758"
+      },
+      {
+        "content": "قال ووجوه نعم ووجوه الترجيح كثيره لا تنحصر ولا ضابط لها بالنسبه الى جميع الحديث بل كل حديث يقوم به ترجيح خاص وانما ينهض بذلك الممارس الفطن الذي اكثر من الطرق والروايات ولهذا لم يك يحكم المتقدمون في هذا المقام",
+        "end_time": 5459.664,
+        "formatted_timestamp": "1:30:40",
+        "highlighted_content": null,
+        "id": 25448194,
+        "start_time": 5440.032,
+        "url": "https://faqieh.com/ar/media/434087?t=5440.032"
+      },
+      {
+        "content": "بحكم كلي يشمل القاعده بل يختلف نظرهم بحسب ما يقوم عندهم في كل حديث بمفرده ان شاء الله مشينا والله نسينا على كل ما دام ان الوقت ما نريد ان نختم بخاتمه يعني ضروريه ذكرت",
+        "end_time": 5479.184,
+        "formatted_timestamp": "1:30:59",
+        "highlighted_content": null,
+        "id": 25448195,
+        "start_time": 5459.664,
+        "url": "https://faqieh.com/ar/media/434087?t=5459.664"
+      },
+      {
+        "content": "بن رجب رحمه الله وهي قضيه ان هذا العلم لا يحسنه كل احد ولا يتطرق اليه كل احد لكن يقول ابن رجب يعني لانه قد يستغله لو اطلع عليه من في قلبه دغل يستغله يقول هذا حديث معلول وهذا معلول وانتم ولذلك وجد من يتكلم في البخاري يقول هذا الحديث اللي هو البخاري",
+        "end_time": 5498.704,
+        "formatted_timestamp": "1:31:19",
+        "highlighted_content": null,
+        "id": 25448196,
+        "start_time": 5479.184,
+        "url": "https://faqieh.com/ar/media/434087?t=5479.184"
+      },
+      {
+        "content": "فلان قال فيه كذا لأن ما يعرف ان كلام اولئك من باب المدارسه وما جاء به البخاري هو الخلاصه هذا هذه مشكله فيجد الذي في قلبه دغلغ والعامي لو اطلع على هذه الامور يعني تصور شخص احمق بعد ما درس في الحديث وكذا",
+        "end_time": 5518.304,
+        "formatted_timestamp": "1:31:38",
+        "highlighted_content": null,
+        "id": 25448197,
+        "start_time": 5498.704,
+        "url": "https://faqieh.com/ar/media/434087?t=5498.704"
+      },
+      {
+        "content": "واحتار تاه لانه كما قيل من كان شيخه كتابه كان خطاه اكثر من صوابه ها يقول 95% من حديث البخاري ضعيف عجيب هل الامه متفقه على ضلاله 95% من اين جاء هذا؟ لان كل حديث يبحثه يجد انهم تكلم فيه فلان فيه كذا",
+        "end_time": 5537.904,
+        "formatted_timestamp": "1:31:58",
+        "highlighted_content": null,
+        "id": 25448198,
+        "start_time": 5518.304,
+        "url": "https://faqieh.com/ar/media/434087?t=5518.304"
+      },
+      {
+        "content": "هذه أسانيد، لأن الأحاديث كل أحاديث البخاري ولا مسلم كلها رويت في الكتب الأخرى",
+        "end_time": 5546.656,
+        "formatted_timestamp": "1:32:17",
+        "highlighted_content": null,
+        "id": 25448199,
+        "start_time": 5537.904,
+        "url": "https://faqieh.com/ar/media/434087?t=5537.904"
+      },
+      {
+        "content": "ورواها الناس ورواها الثقه والضعيف فالثقه يهم فيقدحون به يقولون كذا والضعيف يضبط عفوا فالضعيف يهم والثقه يضبط فناخذ حديث الثقه اما كونه رواه ضعيف واخطا فيه نجعله عله على الصحيح",
+        "end_time": 5566.288,
+        "formatted_timestamp": "1:32:26",
+        "highlighted_content": null,
+        "id": 25448200,
+        "start_time": 5546.656,
+        "url": "https://faqieh.com/ar/media/434087?t=5546.656"
+      },
+      {
+        "content": "هذا ما هو بصحيح ولا يمكن لا يقول هذا الا جاهل او في قلبه دخل يقول ابن رجب في شرح العلل الى اهل مكه انه ضرر على العامه ان يكشف لهم كل ما كان من هذا الباب فيما مضى من عيوب الحديث",
+        "end_time": 5585.216,
+        "formatted_timestamp": "1:32:46",
+        "highlighted_content": null,
+        "id": 25448201,
+        "start_time": 5566.288,
+        "url": "https://faqieh.com/ar/media/434087?t=5566.288"
+      },
+      {
+        "content": "لأن علم العامة يقصر عن مثل هذا مثل الذي جاء إلى أبي زرعة فقيه يقول جاء فقيه من الفقهاء أهل الرأي وأحاديث في دفتر وفيه كذا فقلت كيف تضعفها كيفك ها لأنه ما يعرف لو كان فقيها هو في الحديث عامي مثل النحوي الذي يتقن النحو ولا",
+        "end_time": 5604.816,
+        "formatted_timestamp": "1:33:05",
+        "highlighted_content": null,
+        "id": 25448202,
+        "start_time": 5585.216,
+        "url": "https://faqieh.com/ar/media/434087?t=5585.216"
+      },
+      {
+        "content": "الفقه عامي وهكذا يقول ابو داوود ابن رجب وهذا كما قال ابو داوود فان العامه تقصر افهامهم عن مثل ذلك وربما ساء ظنهم بالحديث جمله اذا سمعوا ذلك وقد تسلط كثير ممن يطعن في اهل الحديث عليهم بذي",
+        "end_time": 5624.336,
+        "formatted_timestamp": "1:33:24",
+        "highlighted_content": null,
+        "id": 25448203,
+        "start_time": 5604.816,
+        "url": "https://faqieh.com/ar/media/434087?t=5604.816"
+      },
+      {
+        "content": "في كل شيء من هذه العلل تسلط عليهم وكان مقصوده بذلك الطعن في وكان مقصوده بذلك الطعن في اهل الحديث جمله والتشكيك فيه او الطعن في غير غير حديث اهل الحجاز كما فعله حسين الكرابيسي في كتابه الذي سماه بكتاب",
+        "end_time": 5643.856,
+        "formatted_timestamp": "1:33:44",
+        "highlighted_content": null,
+        "id": 25448204,
+        "start_time": 5624.336,
+        "url": "https://faqieh.com/ar/media/434087?t=5624.336"
+      },
+      {
+        "content": "بالمدلسين وقد ذكر ذكر كتابه هذا للامام احمد فذمه ذما شديدا وكذلك انكره عليه ابو ثور وغيره من العلماء قال المروذي مضيت الى الكرابيسي وهو اذ ذاك مستور يذب مستور الحال يعني مستور الحال يعرفون انه",
+        "end_time": 5663.376,
+        "formatted_timestamp": "1:34:03",
+        "highlighted_content": null,
+        "id": 25448205,
+        "start_time": 5643.856,
+        "url": "https://faqieh.com/ar/media/434087?t=5643.856"
+      },
+      {
+        "content": "ظاهر انه صاحب سنه يذب عن السنه ويظهر نصره ابي عبد الله يعني يوافق ابا عبد الله في السنه في العقيده يذب عن السنه في العقيده فقلت له ان كتاب المدلسين يريدون ان يعرضوها على ابي عبد الله احمد بن حنبل فاظهر فاظهر ان",
+        "end_time": 5682.896,
+        "formatted_timestamp": "1:34:23",
+        "highlighted_content": null,
+        "id": 25448206,
+        "start_time": 5663.376,
+        "url": "https://faqieh.com/ar/media/434087?t=5663.376"
+      },
+      {
+        "content": "نعم فاظهر انك ندمت حتى اخبر ابا عبد الله انك ندمت عن تجميع الاحاديث المعلوله وكذا تبين اصبحت تسلط اهل الجهميه وكذا على اهل السنه بمثل ما تجمع لهم تجمع لهم النخاله وتجمع لهم كل الباطل فقال لي ان ابا عبد الله رجل صالح مثله يوفق",
+        "end_time": 5702.416,
+        "formatted_timestamp": "1:34:42",
+        "highlighted_content": null,
+        "id": 25448207,
+        "start_time": 5682.896,
+        "url": "https://faqieh.com/ar/media/434087?t=5682.896"
+      },
+      {
+        "content": "لإصابة الحق وقد رضيت أن يعرض كتابي عليه وقال قد سالني ابو ثور وابن عقيل وحبيش ان اضرب على هذا الكتاب فابيت عليهم ناس كبار ثور ومن معه وقلت بل ازيد فيه ولج في ذلك وابى ان يرجع عنه سبحان الله صابه مشكله هوى ولذلك سقط هذا الرجل قال فجيء بالكتاب الى ابي عبد الله وهو لا يدري",
+        "end_time": 5728.08,
+        "formatted_timestamp": "1:35:02",
+        "highlighted_content": null,
+        "id": 25448208,
+        "start_time": 5702.416,
+        "url": "https://faqieh.com/ar/media/434087?t=5702.416"
+      },
+      {
+        "content": "من وضع الكتاب أتلو دفتر من دون من دون اسم ها وكان في الكتاب الطعن على الأعمش الأعمش من الستة اللي يدور عليهم الحديث",
+        "end_time": 5741.946,
+        "formatted_timestamp": "1:35:28",
+        "highlighted_content": null,
+        "id": 25448209,
+        "start_time": 5728.08,
+        "url": "https://faqieh.com/ar/media/434087?t=5728.08"
+      },
+      {
+        "content": "في زمنه، فكيف تنطن عليه؟ والنصره للحسن بن صالح، الحسن بن صالح متهم في مذهب الخوارج. وكان في الكتاب ان قلتم ان الحسن بن صالح كان يرى راي الخوارج فهذا بن الزبير قد خرج. طبعا كذب هذه. فلما قرئ لابي عبد الله قال هذا",
+        "end_time": 5761.808,
+        "formatted_timestamp": "1:35:42",
+        "highlighted_content": null,
+        "id": 25448210,
+        "start_time": 5742.054,
+        "url": "https://faqieh.com/ar/media/434087?t=5742.054"
+      },
+      {
+        "content": "جمع للمخالفين ما لم يحسنوا ان يحتجوا به حذروا عن هذا ونهى عنه وقد تسلط بهذا الكتاب طوائف من اهل البدع من المعتزله وغيرهم في الطعن على اهل الحديث كابن عباد الصاحب ونحوه وكذلك بعض اهل الحديث ينقل منه دسائس يعني وهو",
+        "end_time": 5781.328,
+        "formatted_timestamp": "1:36:01",
+        "highlighted_content": null,
+        "id": 25448211,
+        "start_time": 5761.808,
+        "url": "https://faqieh.com/ar/media/434087?t=5761.808"
+      },
+      {
+        "content": "جاهل قال اما انه يخفى عليه امرها او لا يخفى عليه في الطعن في الاعمش ونحوه كيعقوب الفسوي وغيرهم وغيره واما اهل العلم والمعرفه والسنه والجماعه فانما يذكرون علل الحديث نصيحه للدين وحفظا لسنه النبي صلى الله عليه وسلم وصيانه لها",
+        "end_time": 5800.848,
+        "formatted_timestamp": "1:36:21",
+        "highlighted_content": null,
+        "id": 25448212,
+        "start_time": 5781.328,
+        "url": "https://faqieh.com/ar/media/434087?t=5781.328"
+      },
+      {
+        "content": "وتمييزا مما يدخل على رواتها من الغلط والسهو والوهم ولا يوجب ذلك عندهم طعنا في غير الاحاديث المعلنه او المعلله لعلها هكذا بل تقوى بذلك الاحاديث السليمه عندهم لبراءتها من العلل وسلامتها",
+        "end_time": 5820.368,
+        "formatted_timestamp": "1:36:40",
+        "highlighted_content": null,
+        "id": 25448213,
+        "start_time": 5800.848,
+        "url": "https://faqieh.com/ar/media/434087?t=5800.848"
+      },
+      {
+        "content": "من الافات يعني ايش؟ اذا عرفنا الحديث المعلول قوي عندنا الحديث الصحيح قال فهؤلاء هم العارفون بسنه رسول الله صلى الله عليه وسلم حقا وهم النقاد الجهابذه الذين ينتقدون انتقاد الصيرفي الحاذق للنقد البهرج",
+        "end_time": 5839.888,
+        "formatted_timestamp": "1:37:00",
+        "highlighted_content": null,
+        "id": 25448214,
+        "start_time": 5820.368,
+        "url": "https://faqieh.com/ar/media/434087?t=5820.368"
+      },
+      {
+        "content": "من الخالص وانتقاد الجوهري الحاذق للجوهر مما دلس به هذا اخر كلام ابن رجب في شرح العلل في المجلد الثاني ذكرته كخاتمه لانها انه هكذا ينبغي ان نتعامل مع علم الحلل العلل انه لمعرفه الوصول الى الى نهايه المتن ليس",
+        "end_time": 5859.408,
+        "formatted_timestamp": "1:37:19",
+        "highlighted_content": null,
+        "id": 25448215,
+        "start_time": 5839.888,
+        "url": "https://faqieh.com/ar/media/434087?t=5839.888"
+      },
+      {
+        "content": "القضيه انه مجرد القدح في كذا وكذا لا هو لابد هو علم العلل في الحقيقه هو كالمطبخ او كالمعمل صح التعبير الذي يعمل فيه العقاقير حتى يستخرج منها الصالح فيكون فيه اشياء سميات يكون فيها اشياء من",
+        "end_time": 5878.928,
+        "formatted_timestamp": "1:37:39",
+        "highlighted_content": null,
+        "id": 25448216,
+        "start_time": 5859.408,
+        "url": "https://faqieh.com/ar/media/434087?t=5859.408"
+      },
+      {
+        "content": "ضارة ثم يخلط مع فتخرج كذلك علم العلل يكون فيه الحديث ضعيف والحديث كذا ثم يخلص ينخل نخلا نخلا صحيح انظر الكتب الموضوعات والضعاف الكثير لماذا صنفوها العلماء نخلوا الحديث جيء باحد",
+        "end_time": 5898.448,
+        "formatted_timestamp": "1:37:58",
+        "highlighted_content": null,
+        "id": 25448217,
+        "start_time": 5878.928,
+        "url": "https://faqieh.com/ar/media/434087?t=5878.928"
+      },
+      {
+        "content": "الزنادقه وشهد عليه بالزندقه ف يضرب عنقه فقال لهارون الرشيد كيف وقد وضعت الف حديث بثيتها في الامه قال يعيش لها ابن المبارك وفلان وفلان اضربوا عنقه فمثل ما قال ابن المبارك كان فعاشوا لها وبينوها وانها",
+        "end_time": 5917.968,
+        "formatted_timestamp": "1:38:18",
+        "highlighted_content": null,
+        "id": 25448218,
+        "start_time": 5898.448,
+        "url": "https://faqieh.com/ar/media/434087?t=5898.448"
+      },
+      {
+        "content": "فلان فيها ضعيف نسال الله العافيه والسلامه ونساله تعالى ان يجعلنا من اهل العلم والايمان وان يوفقنا لطاعته ومرضاته وفي ختام هذه المحاضره اشكر اخواني في الجمعيه في حائل على هذه التنظيم والترتيب ولكم انتم حضوركم وبالله التوفيق والله اعلم",
+        "end_time": 5937.488,
+        "formatted_timestamp": "1:38:37",
+        "highlighted_content": null,
+        "id": 25448219,
+        "start_time": 5917.968,
+        "url": "https://faqieh.com/ar/media/434087?t=5917.968"
+      },
+      {
+        "content": "صلى الله وسلم وبارك على نبينا محمد واله وصحبه اجمعين والسلام عليكم ورحمه الله وبركاته",
+        "end_time": 5947.002,
+        "formatted_timestamp": "1:38:57",
+        "highlighted_content": null,
+        "id": 25448220,
+        "start_time": 5937.488,
+        "url": "https://faqieh.com/ar/media/434087?t=5937.488"
+      }
+    ],
+    "segments_count": 329,
+    "url": "https://faqieh.com/ar/media/434087"
+  }
+}

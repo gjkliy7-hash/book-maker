@@ -1,0 +1,1592 @@
+# 1 مفهوم العقيدة والتوحيد
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/363220/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/363220/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/363220/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 363220,
+    "segments": [
+      {
+        "content": "بسم الله شيخ. الحمد لله رب العالمين، الصلاه والسلام على ائمه المرسلين. محمد صلى الله عليه وسلم وعلى اله وصحبه اجمعين. هذا هو الدرس الاول من هذه الماده او مسماه ااا",
+        "end_time": 20.602,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 25407232,
+        "start_time": 1.222,
+        "url": "https://faqieh.com/ar/media/363220?t=1.222"
+      },
+      {
+        "content": "بفقه السيرة النبوية ودراسة فقه السيرة النبوية يختلف تختلف هذه الدراسة عن دراسة السيرة أو سرد أحداث السيرة النبوية",
+        "end_time": 38.554,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 25407233,
+        "start_time": 20.774,
+        "url": "https://faqieh.com/ar/media/363220?t=20.774"
+      },
+      {
+        "content": "أحداث السيرة النبوية أو سردها هذا محله الكتب المعتمدة في ذلك سواء كانت كتب قديمة أو كتب معاصرة ومن أقدم ما وصل إلينا في ذلك سيرة ابن إسحاق ثم توالت الكتابات",
+        "end_time": 60.314,
+        "formatted_timestamp": "0:40",
+        "highlighted_content": null,
+        "id": 25407234,
+        "start_time": 40.326,
+        "url": "https://faqieh.com/ar/media/363220?t=40.326"
+      },
+      {
+        "content": "في الكتب التي تعتني بسرد سيرة النبي صلى الله عليه وسلم أعني السرد دون تعليق",
+        "end_time": 75.962,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 25407235,
+        "start_time": 60.518,
+        "url": "https://faqieh.com/ar/media/363220?t=60.518"
+      },
+      {
+        "content": "أو دون استخلاص الدروس والعبر ما بين كتب قديمة وكتب معاصرة وهي كثيرة ليس هذا مجال ذكرها",
+        "end_time": 91.002,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 25407236,
+        "start_time": 76.07,
+        "url": "https://faqieh.com/ar/media/363220?t=76.07"
+      },
+      {
+        "content": "من أول من تنبه إلى فقه السيرة النبوية واستخلص الدروس والعبر هو ابن القيم رحمه الله في كتابه زاد المعاد في هدي خير العباد",
+        "end_time": 110.074,
+        "formatted_timestamp": "1:32",
+        "highlighted_content": null,
+        "id": 25407237,
+        "start_time": 92.102,
+        "url": "https://faqieh.com/ar/media/363220?t=92.102"
+      },
+      {
+        "content": "فقد خصص في هذا الكتاب العظيم، وهو كتاب لا يستغني عنه مسلم، جزءا كبيرا في استخلاص الدروس والعبر",
+        "end_time": 125.818,
+        "formatted_timestamp": "1:50",
+        "highlighted_content": null,
+        "id": 25407238,
+        "start_time": 110.374,
+        "url": "https://faqieh.com/ar/media/363220?t=110.374"
+      },
+      {
+        "content": "من سيرة النبي صلى الله عليه وسلم هناك مؤلفات كثيرة أُلفت معاصرة يعني نحت نفس منحى ما أراده وقصده العلامة ابن القيم رحمه الله في زاد المعاد",
+        "end_time": 148.986,
+        "formatted_timestamp": "2:05",
+        "highlighted_content": null,
+        "id": 25407239,
+        "start_time": 125.958,
+        "url": "https://faqieh.com/ar/media/363220?t=125.958"
+      },
+      {
+        "content": "من أول من كتب في فقه السيرة الشيخ محمد الغزالي كتابه فقه السيرة لكن هذا الكتاب",
+        "end_time": 166.074,
+        "formatted_timestamp": "2:30",
+        "highlighted_content": null,
+        "id": 25407240,
+        "start_time": 150.534,
+        "url": "https://faqieh.com/ar/media/363220?t=150.534"
+      },
+      {
+        "content": "جنح فيه الغذاء الغزالي رحمه الله تعالى، وهو ينتسب إلى حد ما إلى المدرسة العقلية. قل إلى حد ما.",
+        "end_time": 178.586,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 25407241,
+        "start_time": 166.15,
+        "url": "https://faqieh.com/ar/media/363220?t=166.15"
+      },
+      {
+        "content": "فجنح فيه بعض الجنوح العقلي في تحليل أحداث السيرة النبوية ثم كتب محمد سعيد البوطي كتابه فقه السيرة النبوية",
+        "end_time": 198.362,
+        "formatted_timestamp": "2:59",
+        "highlighted_content": null,
+        "id": 25407242,
+        "start_time": 179.782,
+        "url": "https://faqieh.com/ar/media/363220?t=179.782"
+      },
+      {
+        "content": "وهذا الكتاب أيضا فيه نزعة صوفية ونزعة أشعرية، ولا نرتضي دراسته، لما نعرف من مواقف الرجل الأخيرة مع النظام النصيري.",
+        "end_time": 213.818,
+        "formatted_timestamp": "3:18",
+        "highlighted_content": null,
+        "id": 25407243,
+        "start_time": 198.438,
+        "url": "https://faqieh.com/ar/media/363220?t=198.438"
+      },
+      {
+        "content": "لكن كتبت أو كتبت كتب جيدة في هذا المجال آآآ",
+        "end_time": 228.602,
+        "formatted_timestamp": "3:35",
+        "highlighted_content": null,
+        "id": 25407244,
+        "start_time": 215.654,
+        "url": "https://faqieh.com/ar/media/363220?t=215.654"
+      },
+      {
+        "content": "اخترنا من هذه الكتب كتاباً نعتمده وهو كتاب فقه السيرة للشيخ الدكتور أستاذ الدكتور زيد بن عبد الكريم الزيد",
+        "end_time": 242.224,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 25407245,
+        "start_time": 228.966,
+        "url": "https://faqieh.com/ar/media/363220?t=228.966"
+      },
+      {
+        "content": "وهكذا هذا كتاب أكاديمي يعني يدرس في الجامعات الأكاديمية من هذه الكتب الجيدة أيضا التي تدرس في الجامعات الأكاديمية ولعلي أرسل هذه الكتب إن شاء الله تعالى على يعني حتى يستفيد منها على القناة كتاب فقه السيرة النبوية تأليف الشيخ محمد منير الغضبان",
+        "end_time": 269.562,
+        "formatted_timestamp": "4:02",
+        "highlighted_content": null,
+        "id": 25407246,
+        "start_time": 242.224,
+        "url": "https://faqieh.com/ar/media/363220?t=242.224"
+      },
+      {
+        "content": "وهذا كتاب طبع أو طبعته وزارة التعليم العالي ومعهد البحوث العلميه بجامعه القرى والرجل اعني الشيخ محمد منير له باع كبير بالاهتمام بالسيره النبويه وله كتب منها كتابه الذي اصدره اسماه المنهج الحركي للسيره النبويه وان كان عليه بعض الملاحظات",
+        "end_time": 295.472,
+        "formatted_timestamp": "4:30",
+        "highlighted_content": null,
+        "id": 25407247,
+        "start_time": 270.118,
+        "url": "https://faqieh.com/ar/media/363220?t=270.118"
+      },
+      {
+        "content": "ثم لما هاجر الي المملكه العربيه السعوديه راس قسم السيره بجامعه ابن قري فاصدر اصدارات جيده منها كتابنا هذا فقه السيره النبويه ضمن الدراسات المهمه في هذا الباب وهي دراسات منهجيه ايضا ما كتبه استاذ",
+        "end_time": 314.992,
+        "formatted_timestamp": "4:55",
+        "highlighted_content": null,
+        "id": 25407248,
+        "start_time": 295.472,
+        "url": "https://faqieh.com/ar/media/363220?t=295.472"
+      },
+      {
+        "content": "الدكتور مهدي رزق الله احمد بعنوان السيره النبويه في ضوء المصادر الاصليه دراسه توثيقيه تحليليه في فقه",
+        "end_time": 326.688,
+        "formatted_timestamp": "5:14",
+        "highlighted_content": null,
+        "id": 25407249,
+        "start_time": 314.992,
+        "url": "https://faqieh.com/ar/media/363220?t=314.992"
+      },
+      {
+        "content": "السيرة النبوية طبعته مكتبة الرشد وهو إحدى المقررات الجامعية على كلية التربية بجامعة الملك سعود أهداف دراسة هذه المادة",
+        "end_time": 342.234,
+        "formatted_timestamp": "5:26",
+        "highlighted_content": null,
+        "id": 25407250,
+        "start_time": 326.688,
+        "url": "https://faqieh.com/ar/media/363220?t=326.688"
+      },
+      {
+        "content": "ما هي الأهداف التي نتغير كل مادة لها أهداف في دراستها؟",
+        "end_time": 353.274,
+        "formatted_timestamp": "5:44",
+        "highlighted_content": null,
+        "id": 25407251,
+        "start_time": 344.134,
+        "url": "https://faqieh.com/ar/media/363220?t=344.134"
+      },
+      {
+        "content": "فما أهداف دراستنا؟ نريد أن نحدد الأهداف حتى في نهاية دراستنا لهذا المنهج نعرف هل تحققت أهدافنا أم لا. لا شك أن السيرة النبوية هي التطبيق العملي لحياة الرسول صلى الله عليه وسلم",
+        "end_time": 373.594,
+        "formatted_timestamp": "5:53",
+        "highlighted_content": null,
+        "id": 25407252,
+        "start_time": 353.606,
+        "url": "https://faqieh.com/ar/media/363220?t=353.606"
+      },
+      {
+        "content": "ومن أهداف دراسة السيرة وفقهها الاقتداء بالمواقف العملية في حياة الرسول صلى الله عليه وسلم وهذا الاقتداء ااا",
+        "end_time": 392.25,
+        "formatted_timestamp": "6:13",
+        "highlighted_content": null,
+        "id": 25407253,
+        "start_time": 373.734,
+        "url": "https://faqieh.com/ar/media/363220?t=373.734"
+      },
+      {
+        "content": "ذكره الله جل وعلا وافترضه في قوله وما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا",
+        "end_time": 403.61,
+        "formatted_timestamp": "6:33",
+        "highlighted_content": null,
+        "id": 25407254,
+        "start_time": 393.894,
+        "url": "https://faqieh.com/ar/media/363220?t=393.894"
+      },
+      {
+        "content": "وفي قوله تعالى: \"لقد كان لكم في رسول الله أسوة حسنة لمن كان يرجو الله واليوم الآخر\"",
+        "end_time": 417.018,
+        "formatted_timestamp": "6:44",
+        "highlighted_content": null,
+        "id": 25407255,
+        "start_time": 404.806,
+        "url": "https://faqieh.com/ar/media/363220?t=404.806"
+      },
+      {
+        "content": "أيضاً الدارس لفقه السيرة النبوية يستنبط من أحداث السيرة ما يعينه على فقه الدعوة",
+        "end_time": 429.402,
+        "formatted_timestamp": "6:57",
+        "highlighted_content": null,
+        "id": 25407256,
+        "start_time": 417.542,
+        "url": "https://faqieh.com/ar/media/363220?t=417.542"
+      },
+      {
+        "content": "من اطلع على أحوال النبي صلى الله عليه وسلم ومعالجته للأمور فإن هذا السيرة هي منهج دعوي منهج دعوي",
+        "end_time": 443.706,
+        "formatted_timestamp": "7:09",
+        "highlighted_content": null,
+        "id": 25407257,
+        "start_time": 429.478,
+        "url": "https://faqieh.com/ar/media/363220?t=429.478"
+      },
+      {
+        "content": "لذلك يعتني العلماء بدراسة السيرة النبوية عناية تامة، فهي الترجمة العملية لحياة النبي صلى الله عليه وسلم منذ",
+        "end_time": 459.45,
+        "formatted_timestamp": "7:24",
+        "highlighted_content": null,
+        "id": 25407258,
+        "start_time": 444.87,
+        "url": "https://faqieh.com/ar/media/363220?t=444.87"
+      },
+      {
+        "content": "ولادته إلى وفاته بجميع المراحل سواء كانت المرحلة المكية أو المرحلة المدنية في بعوثه في سراياه في غزواته",
+        "end_time": 477.69,
+        "formatted_timestamp": "7:39",
+        "highlighted_content": null,
+        "id": 25407259,
+        "start_time": 459.654,
+        "url": "https://faqieh.com/ar/media/363220?t=459.654"
+      },
+      {
+        "content": "في تعاملاته، في جهاده، في هده، في تأسيس دولته، في هجرته.",
+        "end_time": 488.218,
+        "formatted_timestamp": "7:58",
+        "highlighted_content": null,
+        "id": 25407260,
+        "start_time": 478.406,
+        "url": "https://faqieh.com/ar/media/363220?t=478.406"
+      },
+      {
+        "content": "كما ذكرت اعتنى العلماء بهذا الفن وهذا الباب وقد ذكرنا أن العلماء القدامى عدا ابن القيم رحمه الله",
+        "end_time": 500.496,
+        "formatted_timestamp": "8:08",
+        "highlighted_content": null,
+        "id": 25407261,
+        "start_time": 488.358,
+        "url": "https://faqieh.com/ar/media/363220?t=488.358"
+      },
+      {
+        "content": "نقلوا لنا السيرة نقلا وكان منهج العلماء القدامى التساهل في أمر المغازي في مروياتها ما لم يترتب على هذه المرويات أحكام",
+        "end_time": 517.946,
+        "formatted_timestamp": "8:20",
+        "highlighted_content": null,
+        "id": 25407262,
+        "start_time": 500.496,
+        "url": "https://faqieh.com/ar/media/363220?t=500.496"
+      },
+      {
+        "content": "يعني بمعنى أنهم أهل الحديث لهم منهج في نقد الروايات أهل الحديث لهم منهج في نقد الروايات أما أهل المغازي فلم يعني يستعملوا",
+        "end_time": 539.194,
+        "formatted_timestamp": "8:39",
+        "highlighted_content": null,
+        "id": 25407263,
+        "start_time": 519.27,
+        "url": "https://faqieh.com/ar/media/363220?t=519.27"
+      },
+      {
+        "content": "مقاييس المحدثين في نقد الروايات، تساهلوا في أمر المغازي، كما ذكر كثير من أهل العلم لكن برزت مدرسة معاصرة على رأسها الدكتور أكرم ضياء العمري شيخ محمد أبو شهبة في يعني",
+        "end_time": 566.81,
+        "formatted_timestamp": "9:00",
+        "highlighted_content": null,
+        "id": 25407264,
+        "start_time": 540.55,
+        "url": "https://faqieh.com/ar/media/363220?t=540.55"
+      },
+      {
+        "content": "تحكيم أحداث السيرة إلى قواعد المحدثين فالف الشيخ الدكتور اكرم ضائع العمري كتابه المعروف السيره النبويه الصحيحه ولا شك ان هذا عمل طيب يعني غربله السيره مما لحق بها يعني من قصص لا تعلق لها بسيره",
+        "end_time": 595.024,
+        "formatted_timestamp": "9:28",
+        "highlighted_content": null,
+        "id": 25407265,
+        "start_time": 568.358,
+        "url": "https://faqieh.com/ar/media/363220?t=568.358"
+      },
+      {
+        "content": "النبي صلى الله عليه وسلم هذا عمل طيب نبدا في درسنا الاول وقد درس كتاب السيره بكتبهم ان يكتبوا عن احوال الجزيره العربيه وقبل بعثه النبي صلى الله عليه وسلم الاحوال الدينيه والاحوال الاجتماعيه والاحوال",
+        "end_time": 614.544,
+        "formatted_timestamp": "9:55",
+        "highlighted_content": null,
+        "id": 25407266,
+        "start_time": 595.024,
+        "url": "https://faqieh.com/ar/media/363220?t=595.024"
+      },
+      {
+        "content": "والاقتصاديه وما تعانيه او ما كانت تعانيه الجزيره العربيه لكن نحن نبدا كما بدا صاحب الكتاب المبحث الاول ونسب النبي صلى الله عليه وسلم",
+        "end_time": 633.658,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 25407267,
+        "start_time": 614.544,
+        "url": "https://faqieh.com/ar/media/363220?t=614.544"
+      },
+      {
+        "content": "نبينا صلى الله عليه وسلم هو محمد بن عبد الله نسبه معروف بن عبد المطلب بن هاشم بن عبد مناف بن قصي بن كلاب بن مره بن لؤي بن غالب بن فهر بن مالك بن نضر بن كنان بن خزيم بن مدركه بن الياس بن مضر بن",
+        "end_time": 655.152,
+        "formatted_timestamp": "10:33",
+        "highlighted_content": null,
+        "id": 25407268,
+        "start_time": 633.798,
+        "url": "https://faqieh.com/ar/media/363220?t=633.798"
+      },
+      {
+        "content": "نظار بن معن بن معد بن عدنان. وهذا النسب متفق عليه، متفق عليه.",
+        "end_time": 672.794,
+        "formatted_timestamp": "10:55",
+        "highlighted_content": null,
+        "id": 25407269,
+        "start_time": 655.152,
+        "url": "https://faqieh.com/ar/media/363220?t=655.152"
+      },
+      {
+        "content": "وما بعد ونسب الرسول صلى الله عليه وسلم بعد ذلك الى ابراهيم مختلف فيه بين اهل السياق اي من ابراهيم الى ادم عليه السلام ما ما بعد ذلك الى ابراهيم مختلف عليه اما من ذكر شيئا من ابراهيم الى ادم عليه",
+        "end_time": 696.048,
+        "formatted_timestamp": "11:16",
+        "highlighted_content": null,
+        "id": 25407270,
+        "start_time": 676.294,
+        "url": "https://faqieh.com/ar/media/363220?t=676.294"
+      },
+      {
+        "content": "السلام فلا دليل معه يمكن ان يعتمد عليه في هذا النسب بل ان فيه نسبا غير صحيح نص على ذلك بكثير رحمه الله في البدايه والنهايه",
+        "end_time": 709.402,
+        "formatted_timestamp": "11:36",
+        "highlighted_content": null,
+        "id": 25407271,
+        "start_time": 696.048,
+        "url": "https://faqieh.com/ar/media/363220?t=696.048"
+      },
+      {
+        "content": "هذا القدر الذي ذكرناه إلى معد بن عدنان هذا القدر أخرجه الإمام البخاري رحمه الله في الصحيح كما ذكرنا أنه مجمع عليه النبي صلى الله عليه وسلم أخوالهم بني زهرة هذا أمر معروف لأن أمه آمنة بنت وهب كانت منهم",
+        "end_time": 737.36,
+        "formatted_timestamp": "11:50",
+        "highlighted_content": null,
+        "id": 25407272,
+        "start_time": 710.854,
+        "url": "https://faqieh.com/ar/media/363220?t=710.854"
+      },
+      {
+        "content": "ويلتقي نسبه بنسبها في كلاب بن مره هذا ايضا امر متفق عليه هذا امر متفق عليه قد عقد الحافظ بن عساكر بابا خاصا عنوانه معرفه امه وجداته من جهه الام والاب",
+        "end_time": 756.976,
+        "formatted_timestamp": "12:17",
+        "highlighted_content": null,
+        "id": 25407273,
+        "start_time": 737.36,
+        "url": "https://faqieh.com/ar/media/363220?t=737.36"
+      },
+      {
+        "content": "وَعُمُومِهِ وَعَمَّاتِهِ أجداد الرسول صلى الله عليه وسلم قصي وقصي هذا كان من عظماء العرب هو الذي استعاد سلطة قريش على الحرم كانت له مكانة عظيمة جدا في قريش حتى كانوا يقولون",
+        "end_time": 782.864,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 25407274,
+        "start_time": 756.976,
+        "url": "https://faqieh.com/ar/media/363220?t=756.976"
+      },
+      {
+        "content": "كما جاء في ابن كثير في الدائرة والنهاية لما تحدوا النبي صلى الله عليه وسلم قالوا له ابعث لنا قصيًا",
+        "end_time": 791.322,
+        "formatted_timestamp": "13:02",
+        "highlighted_content": null,
+        "id": 25407275,
+        "start_time": 782.864,
+        "url": "https://faqieh.com/ar/media/363220?t=782.864"
+      },
+      {
+        "content": "فإنه كان شيخ صدق فإن شهد لك بالرسالة اتبعناه اتبعناك وقصي لما هلك كان أولاده أربعة",
+        "end_time": 805.68,
+        "formatted_timestamp": "13:11",
+        "highlighted_content": null,
+        "id": 25407276,
+        "start_time": 791.846,
+        "url": "https://faqieh.com/ar/media/363220?t=791.846"
+      },
+      {
+        "content": "أولاده أربعة كان أشرفهم عبد مناف عبد مناف هو من جمع له بين السقاية والرفادة",
+        "end_time": 819.322,
+        "formatted_timestamp": "13:25",
+        "highlighted_content": null,
+        "id": 25407277,
+        "start_time": 805.68,
+        "url": "https://faqieh.com/ar/media/363220?t=805.68"
+      },
+      {
+        "content": "وبعد عبد مناف خلفه ابن هشام، وهو أول من سن رحلة الشتاء والصيف، ويسمى هاشمًا، وهو جد النبي صلى الله عليه وسلم، وهاشم هذا سبب تسميته أنه كان يهشم الثريد للحجاج.",
+        "end_time": 839.706,
+        "formatted_timestamp": "13:39",
+        "highlighted_content": null,
+        "id": 25407278,
+        "start_time": 819.718,
+        "url": "https://faqieh.com/ar/media/363220?t=819.718"
+      },
+      {
+        "content": "الثريد هو طعام من لحم وخبز أو نحو ذلك، واسمه عمرو، اسمه عمرو، ثم بعد هاشم بن عبد المطلب،",
+        "end_time": 855.61,
+        "formatted_timestamp": "13:59",
+        "highlighted_content": null,
+        "id": 25407279,
+        "start_time": 839.878,
+        "url": "https://faqieh.com/ar/media/363220?t=839.878"
+      },
+      {
+        "content": "جاء بعد هاشم بن عبد مناف جاء عبد المطلب جد النبي المباشر وهو الذي حفر زمزم وهو الذي أقسم إن رزقه الله جل وعلا عشرة من الولد أن يذبح أحدهم",
+        "end_time": 881.792,
+        "formatted_timestamp": "14:15",
+        "highlighted_content": null,
+        "id": 25407280,
+        "start_time": 855.686,
+        "url": "https://faqieh.com/ar/media/363220?t=855.686"
+      },
+      {
+        "content": "ونسبي ونسب النبي صلى الله عليه وسلم من اعلى الانساب نسب النبي صلى الله عليه وسلم من اعلى الانساب وقد جاء في الحديث ان الله اصطفى كنانه من ولد اسماعيل واصطفى قريش من كنانه واصطفاني",
+        "end_time": 901.488,
+        "formatted_timestamp": "14:41",
+        "highlighted_content": null,
+        "id": 25407281,
+        "start_time": 881.792,
+        "url": "https://faqieh.com/ar/media/363220?t=881.792"
+      },
+      {
+        "content": "من قريش واصطفى من قريش بني هاشم واصطفان من بني هاشم. وهذا حديث صحيح اخرجه الامام مسلم وقوله صلى الله عليه وسلم ان الله يوم خلق الخلق جعلني في خيرهم.",
+        "end_time": 921.242,
+        "formatted_timestamp": "15:01",
+        "highlighted_content": null,
+        "id": 25407282,
+        "start_time": 901.488,
+        "url": "https://faqieh.com/ar/media/363220?t=901.488"
+      },
+      {
+        "content": "ثم حين فرقهم جعلني جعلني في خير فريقين ثم حين جعل القبائل جعلني في خير قبيلة",
+        "end_time": 931.834,
+        "formatted_timestamp": "15:21",
+        "highlighted_content": null,
+        "id": 25407283,
+        "start_time": 921.414,
+        "url": "https://faqieh.com/ar/media/363220?t=921.414"
+      },
+      {
+        "content": "ثم حين جعل البيوت جعلني في خير بيوتهم فأنا خيرهم نسبًا وخيرهم بيتًا، وهذا حديث صحيح أخرجه الإمام الترمذي في سننه",
+        "end_time": 948.986,
+        "formatted_timestamp": "15:32",
+        "highlighted_content": null,
+        "id": 25407284,
+        "start_time": 932.006,
+        "url": "https://faqieh.com/ar/media/363220?t=932.006"
+      },
+      {
+        "content": "وَقَالَ حَادِيثٌ حَسَنٌ صَحِيحٌ وَهُوَ كَمَا قَالَ فنسب النبي صلى الله عليه وسلم نسب معروف، حتى أننا لم نجد أحدا من أعدائه يطعن في نسبه، يستطيع أن يطعن في نسبه.",
+        "end_time": 973.242,
+        "formatted_timestamp": "15:49",
+        "highlighted_content": null,
+        "id": 25407285,
+        "start_time": 949.126,
+        "url": "https://faqieh.com/ar/media/363220?t=949.126"
+      },
+      {
+        "content": "كما جاء في حديث هرقل الطويل في صحيح البخاري... في حديثه مع أبي سفيان وسؤاله له وقوله له أذو نسب فيكم هراقل ملك الروم فأبو سفيان مع عداوته مع عداوته للنبي صلى الله عليه وسلم",
+        "end_time": 1000.89,
+        "formatted_timestamp": "16:13",
+        "highlighted_content": null,
+        "id": 25407286,
+        "start_time": 973.702,
+        "url": "https://faqieh.com/ar/media/363220?t=973.702"
+      },
+      {
+        "content": "لم يستطع ان ينكر نسب النبي قال هو فينا ذو نسب قال هو فينا ذو نسب فلم يستطع ان يعني",
+        "end_time": 1020.144,
+        "formatted_timestamp": "16:41",
+        "highlighted_content": null,
+        "id": 25407287,
+        "start_time": 1001.126,
+        "url": "https://faqieh.com/ar/media/363220?t=1001.126"
+      },
+      {
+        "content": "ينكر نسب النبي صلى الله عليه وسلم، والسر في ذلك أو الحكمة في ذلك",
+        "end_time": 1037.818,
+        "formatted_timestamp": "17:00",
+        "highlighted_content": null,
+        "id": 25407288,
+        "start_time": 1020.144,
+        "url": "https://faqieh.com/ar/media/363220?t=1020.144"
+      },
+      {
+        "content": "الحكمة في ذلك أن يكون النبي صلى الله عليه وسلم أعلى القوم نسبا ألا يجد أحدا مطعنا في دعوته من جهات نسبه هذا النسب الرفيع العظيم",
+        "end_time": 1059.472,
+        "formatted_timestamp": "17:20",
+        "highlighted_content": null,
+        "id": 25407289,
+        "start_time": 1040.614,
+        "url": "https://faqieh.com/ar/media/363220?t=1040.614"
+      },
+      {
+        "content": "لا يجد أحد من أعدائي مطعنا يطعن فيه وإذا كان مع هذا النسب الرفيع إن كفار قريش قالوا لولا أن نزل هذا القرآن على رجل من القريتين عظيم",
+        "end_time": 1078.746,
+        "formatted_timestamp": "17:39",
+        "highlighted_content": null,
+        "id": 25407290,
+        "start_time": 1059.472,
+        "url": "https://faqieh.com/ar/media/363220?t=1059.472"
+      },
+      {
+        "content": "ومن حكمه أيضا أن الجزيرة العربية والعرب لم يكونوا في هذا الوقت يدينون بالقيادة والولاء",
+        "end_time": 1095.706,
+        "formatted_timestamp": "17:58",
+        "highlighted_content": null,
+        "id": 25407291,
+        "start_time": 1078.854,
+        "url": "https://faqieh.com/ar/media/363220?t=1078.854"
+      },
+      {
+        "content": "إلا لرجل معروف النسب عالي النسب عالي النسب، كانت تنتشر فيهم العصبيه القبليه، تنتشر فيهم العصبيه القبليه، فلو تصورنا مثلا انهم جاء لهم رجل بالرساله وهو من الع",
+        "end_time": 1124.656,
+        "formatted_timestamp": "18:18",
+        "highlighted_content": null,
+        "id": 25407292,
+        "start_time": 1098.214,
+        "url": "https://faqieh.com/ar/media/363220?t=1098.214"
+      },
+      {
+        "content": "حبيب او من الموالي ماذا سيكون رد الفعل القبائل كما ذكرت لكم ومع هذا مع هذا النسب الرفيع",
+        "end_time": 1142.714,
+        "formatted_timestamp": "18:44",
+        "highlighted_content": null,
+        "id": 25407293,
+        "start_time": 1124.656,
+        "url": "https://faqieh.com/ar/media/363220?t=1124.656"
+      },
+      {
+        "content": "وقالوا لولا نزل هذا القرآن على رجل من القريتين عظيم. ومن الحكم التي يتلمسها دارسون للسيرة آآآ",
+        "end_time": 1157.754,
+        "formatted_timestamp": "19:03",
+        "highlighted_content": null,
+        "id": 25407294,
+        "start_time": 1143.238,
+        "url": "https://faqieh.com/ar/media/363220?t=1143.238"
+      },
+      {
+        "content": "أن كون النبي صلى الله عليه وسلم من قبيلة ذات مكانة... أأأ...",
+        "end_time": 1166.01,
+        "formatted_timestamp": "19:18",
+        "highlighted_content": null,
+        "id": 25407295,
+        "start_time": 1158.182,
+        "url": "https://faqieh.com/ar/media/363220?t=1158.182"
+      },
+      {
+        "content": "فان هذه القبيله ذات المكانه تعهدت له بالحمايه والنصره ووقفت ضد كفار قريش مؤمنها وكافرها كما سياتي لما حاول كفار قريش مقاطعه بني هاشم",
+        "end_time": 1184.538,
+        "formatted_timestamp": "19:26",
+        "highlighted_content": null,
+        "id": 25407296,
+        "start_time": 1166.822,
+        "url": "https://faqieh.com/ar/media/363220?t=1166.822"
+      },
+      {
+        "content": "دخل بنو هاشم في الشعب منهم كافرهم اذا كانت هذه القبيله سد حمايه",
+        "end_time": 1204.378,
+        "formatted_timestamp": "19:45",
+        "highlighted_content": null,
+        "id": 25407297,
+        "start_time": 1185.446,
+        "url": "https://faqieh.com/ar/media/363220?t=1185.446"
+      },
+      {
+        "content": "سد حماية في وجه هؤلاء وحماية للدعوة النبي صلى الله عليه وسلم",
+        "end_time": 1220.538,
+        "formatted_timestamp": "20:04",
+        "highlighted_content": null,
+        "id": 25407298,
+        "start_time": 1204.774,
+        "url": "https://faqieh.com/ar/media/363220?t=1204.774"
+      },
+      {
+        "content": "النبي صلى الله عليه وسلم ولد عام الفيل ولد عام الفيل على الصحيح من أقوال أهل العلم وقد اختلف العلماء في",
+        "end_time": 1240.192,
+        "formatted_timestamp": "20:22",
+        "highlighted_content": null,
+        "id": 25407299,
+        "start_time": 1222.79,
+        "url": "https://faqieh.com/ar/media/363220?t=1222.79"
+      },
+      {
+        "content": "رحمهم الله، في تحديد يوم ولادته على أقوال كثيرة، ليس هذا يعني مجال سرد هذه الأقوال،",
+        "end_time": 1254.65,
+        "formatted_timestamp": "20:40",
+        "highlighted_content": null,
+        "id": 25407300,
+        "start_time": 1240.192,
+        "url": "https://faqieh.com/ar/media/363220?t=1240.192"
+      },
+      {
+        "content": "لكن نقف وقفات مع هذه الحادثه التي خلدها القران الكريم في سوره الفيل في قول الله جل وعلا ألم تر كيف فعل ربك بأصحاب الفيل ألم يجعل كيدهم في تضليل",
+        "end_time": 1275.12,
+        "formatted_timestamp": "20:55",
+        "highlighted_content": null,
+        "id": 25407301,
+        "start_time": 1255.174,
+        "url": "https://faqieh.com/ar/media/363220?t=1255.174"
+      },
+      {
+        "content": "الى اخر السوره هذه الحادثه التي تزامنت مع العام الذي ولد فيه النبي صلى الله عليه وسلم. والخصها والتفصيل في كتب السيره موجود ابره الحبشي وكان النائب ااا",
+        "end_time": 1295.066,
+        "formatted_timestamp": "21:15",
+        "highlighted_content": null,
+        "id": 25407302,
+        "start_time": 1275.12,
+        "url": "https://faqieh.com/ar/media/363220?t=1275.12"
+      },
+      {
+        "content": "ملك الحبشة على اليمن وعامله رأى العرب يتوافدون على مكة ويحجون البيت كل عام فغاظه ذلك",
+        "end_time": 1307.616,
+        "formatted_timestamp": "21:35",
+        "highlighted_content": null,
+        "id": 25407303,
+        "start_time": 1295.11,
+        "url": "https://faqieh.com/ar/media/363220?t=1295.11"
+      },
+      {
+        "content": "فبنى بيتاً أو كعبةً أو كنيسةً بصنعاء أسماها القليس وأراد أن يصرف وجوه العرب آآآ إلى هذه الكنيسة بدلاً عن البيت الحرام.",
+        "end_time": 1324.448,
+        "formatted_timestamp": "21:47",
+        "highlighted_content": null,
+        "id": 25407304,
+        "start_time": 1307.616,
+        "url": "https://faqieh.com/ar/media/363220?t=1307.616"
+      },
+      {
+        "content": "فسمع رجل عربي من بني كنانه بذلك فسار الى صنعاء ودخلها ودخلها ليلا ولطخ جدرانها بالعذره اعزكم الله فلما علم ابرهه بذلك غضب غضبا شديدا وقرر ان يهدم الكعبه",
+        "end_time": 1344.048,
+        "formatted_timestamp": "22:04",
+        "highlighted_content": null,
+        "id": 25407305,
+        "start_time": 1324.448,
+        "url": "https://faqieh.com/ar/media/363220?t=1324.448"
+      },
+      {
+        "content": "وقاد جيشا عدده 60 الفا وفيه في جيشه عدد من الفيله ومضى يشق طريقه حتى وصل الى المغمس، المغمس هذه منطقه معروفه لمن يعني زار مكه المكرمه",
+        "end_time": 1363.6,
+        "formatted_timestamp": "22:24",
+        "highlighted_content": null,
+        "id": 25407306,
+        "start_time": 1344.048,
+        "url": "https://faqieh.com/ar/media/363220?t=1344.048"
+      },
+      {
+        "content": "للمنطقه شرقي مكه وعلي بعد عشرين كيلو من مكه المكرمه وهي قبل عرفه عرفه تقع في نهايه المغمس من الجنوب وهذه المنطقه توجد في طريق السيل في طريق",
+        "end_time": 1383.12,
+        "formatted_timestamp": "22:43",
+        "highlighted_content": null,
+        "id": 25407307,
+        "start_time": 1363.6,
+        "url": "https://faqieh.com/ar/media/363220?t=1363.6"
+      },
+      {
+        "content": "ريقنا الى السير الى طريق الطائف لما وصل المغمس اخذ ابلا واموالا لعبد المطلب و 100 بعير وعبد المطلب كان شيخا جليلا ذهب اليه فلما راه اجله واكرمه وقال له ما حاجتك",
+        "end_time": 1402.874,
+        "formatted_timestamp": "23:03",
+        "highlighted_content": null,
+        "id": 25407308,
+        "start_time": 1383.12,
+        "url": "https://faqieh.com/ar/media/363220?t=1383.12"
+      },
+      {
+        "content": "قال: أبرهة، قد كنت أعجبتني حين رأيتك، ثم زهدت فيك حين تكلمتني.",
+        "end_time": 1417.946,
+        "formatted_timestamp": "23:23",
+        "highlighted_content": null,
+        "id": 25407309,
+        "start_time": 1403.27,
+        "url": "https://faqieh.com/ar/media/363220?t=1403.27"
+      },
+      {
+        "content": "أتكلمني في مائة بعير وتترك بيتاً هو دينك ودين آبائك؟ فقال الكلمة العظيمة التي أوردها ابن هشام في السيرة \"أنا رب الإبل وإن للبيت رباً يحميه أو سيمنعه\"",
+        "end_time": 1436.826,
+        "formatted_timestamp": "23:38",
+        "highlighted_content": null,
+        "id": 25407310,
+        "start_time": 1418.182,
+        "url": "https://faqieh.com/ar/media/363220?t=1418.182"
+      },
+      {
+        "content": "الشاهد ان تهيأ هذا ابرهه ووجه الفيل الى مكه المكرمه وكان اسمه محمود فبرك فارسل الله جل وعلا عليهم ما ذكره الله جل وعلا في قوله تعالى الم ترى كيف فعل بكى",
+        "end_time": 1457.136,
+        "formatted_timestamp": "23:57",
+        "highlighted_content": null,
+        "id": 25407311,
+        "start_time": 1437.382,
+        "url": "https://faqieh.com/ar/media/363220?t=1437.382"
+      },
+      {
+        "content": "أصحاب الفيل ألم يجعل كيدهم في تضليل وأرسل عليهم طيرا أبابيل ترميهم بحجارة من سجيل فجعلهم كعاصم مأكول هذه الحادثة على ما قال العلامة الهندي المنصور فوري واعتمدته المبارك فوري في كتاب الرحيق المختوم",
+        "end_time": 1476.832,
+        "formatted_timestamp": "24:17",
+        "highlighted_content": null,
+        "id": 25407312,
+        "start_time": 1457.136,
+        "url": "https://faqieh.com/ar/media/363220?t=1457.136"
+      },
+      {
+        "content": "وقعت في شهر المحرم الموافق لاواخر فبراير او او اوائل مارس عام خمسمائه واحد وسبعين من الميلاد",
+        "end_time": 1492.352,
+        "formatted_timestamp": "24:36",
+        "highlighted_content": null,
+        "id": 25407313,
+        "start_time": 1476.832,
+        "url": "https://faqieh.com/ar/media/363220?t=1476.832"
+      },
+      {
+        "content": "اي قبل ميلاد النبي صلى الله عليه وسلم بحوالي شهر ونصف تقريبا يعني بحوالي وذاك يقول المؤرخون ولد النبي صلى الله عليه وسلم في عام الفيل هذه الحادثه العظيمه حادثه الفيل",
+        "end_time": 1511.002,
+        "formatted_timestamp": "24:52",
+        "highlighted_content": null,
+        "id": 25407314,
+        "start_time": 1492.352,
+        "url": "https://faqieh.com/ar/media/363220?t=1492.352"
+      },
+      {
+        "content": "العظيمة كرست مكانة هذه القبيلة قبيلة قريش فإن هذه القبيلة قبيلة قريش كانت بمثابة الرأس كانت",
+        "end_time": 1534.17,
+        "formatted_timestamp": "25:11",
+        "highlighted_content": null,
+        "id": 25407315,
+        "start_time": 1511.622,
+        "url": "https://faqieh.com/ar/media/363220?t=1511.622"
+      },
+      {
+        "content": "بمثابة الرأس يتبعه بقية القبائل يتبعه ولذلك النبي صلى الله عليه وسلم بعث في قريش بعث في قريش",
+        "end_time": 1552.688,
+        "formatted_timestamp": "25:34",
+        "highlighted_content": null,
+        "id": 25407316,
+        "start_time": 1534.182,
+        "url": "https://faqieh.com/ar/media/363220?t=1534.182"
+      },
+      {
+        "content": "ولما كانت الحرب بين نبينا صلى الله عليه وسلم وبين قومه كفار قريش قبائل العرب كانوا على الحياد",
+        "end_time": 1565.114,
+        "formatted_timestamp": "25:52",
+        "highlighted_content": null,
+        "id": 25407317,
+        "start_time": 1552.688,
+        "url": "https://faqieh.com/ar/media/363220?t=1552.688"
+      },
+      {
+        "content": "كانوا ينتظرون يقولون ان هذا امر محمد صلى الله عليه وسلم قريشا دخلنا في دين محمد وان بقيت الزعامه في قريش كنا مع قريش فلما انتهى الامر وفتح النبي صلى الله عليه وسلم",
+        "end_time": 1585.68,
+        "formatted_timestamp": "26:05",
+        "highlighted_content": null,
+        "id": 25407318,
+        "start_time": 1565.926,
+        "url": "https://faqieh.com/ar/media/363220?t=1565.926"
+      },
+      {
+        "content": "سلم مكة في عام الوفود المعروف انهالت القبائل العربية بعد فتح مكة التي نزل قول الله جل وعلا إذا جاء نصر الله الفتح ورأيت الناس يدخلون في دين الله أفواجا",
+        "end_time": 1604.25,
+        "formatted_timestamp": "26:25",
+        "highlighted_content": null,
+        "id": 25407319,
+        "start_time": 1585.68,
+        "url": "https://faqieh.com/ar/media/363220?t=1585.68"
+      },
+      {
+        "content": "وفي هذا المعنى يقول صاحب التحرير والتنوير شيخ محمد طاهر عاشور يقول",
+        "end_time": 1623.6,
+        "formatted_timestamp": "26:44",
+        "highlighted_content": null,
+        "id": 25407320,
+        "start_time": 1604.486,
+        "url": "https://faqieh.com/ar/media/363220?t=1604.486"
+      },
+      {
+        "content": "هذا تذكير خاص لأهل مكة إنما خصوم بين المشركين من العرب لأن أهل مكة قدوة بين القبائل ألا ترى أن أكثر قبائل العرب",
+        "end_time": 1639.61,
+        "formatted_timestamp": "27:03",
+        "highlighted_content": null,
+        "id": 25407321,
+        "start_time": 1623.6,
+        "url": "https://faqieh.com/ar/media/363220?t=1623.6"
+      },
+      {
+        "content": "كانوا ينتظرون ما يكون بين أهل مكة و... بين النبي صلى الله عليه وسلم فلما أسلم أهل مكة أقبلت وفود العرب معلنة إسلامها.",
+        "end_time": 1660.474,
+        "formatted_timestamp": "27:20",
+        "highlighted_content": null,
+        "id": 25407322,
+        "start_time": 1640.326,
+        "url": "https://faqieh.com/ar/media/363220?t=1640.326"
+      },
+      {
+        "content": "هذا الحادث القى الضوء على هذه القبيله القرشيه ايضا للدروس المستفاده في هذا في هذه الحادثه البذل",
+        "end_time": 1678.906,
+        "formatted_timestamp": "27:40",
+        "highlighted_content": null,
+        "id": 25407323,
+        "start_time": 1660.55,
+        "url": "https://faqieh.com/ar/media/363220?t=1660.55"
+      },
+      {
+        "content": "في سبيل المعتقد ولو كان باطلا. البذل في سبيل المعتقد ولو كان باطلا.",
+        "end_time": 1691.216,
+        "formatted_timestamp": "27:59",
+        "highlighted_content": null,
+        "id": 25407324,
+        "start_time": 1679.782,
+        "url": "https://faqieh.com/ar/media/363220?t=1679.782"
+      },
+      {
+        "content": "لعل الطلاب يشاركنا من أين نستنبط هذا المعنى؟ تضحية من أجل المعتقد البذل من أجل المبدأ",
+        "end_time": 1704.25,
+        "formatted_timestamp": "28:11",
+        "highlighted_content": null,
+        "id": 25407325,
+        "start_time": 1691.216,
+        "url": "https://faqieh.com/ar/media/363220?t=1691.216"
+      },
+      {
+        "content": "التضحيه هذا المعنى من اي جزء في الحادثه نستفيده تحيا الشيخ المشاركه الصوتيه او الكتابيه لاخواننا حقيقه التدريس يعني يحتاج الى نوع من المشاركه والتنشيط نعم قلت من دروس هذه الحادثه وجوب البث",
+        "end_time": 1724.368,
+        "formatted_timestamp": "28:24",
+        "highlighted_content": null,
+        "id": 25407326,
+        "start_time": 1704.614,
+        "url": "https://faqieh.com/ar/media/363220?t=1704.614"
+      },
+      {
+        "content": "في سبيل العقيده من اين نستفيد هذا الدرس من هذه الحادثه؟ نعم هل من مجيب يا اخوان الشيخ معنا الشيخ رشيد يفتح او افتح انا؟",
+        "end_time": 1742.81,
+        "formatted_timestamp": "28:44",
+        "highlighted_content": null,
+        "id": 25407327,
+        "start_time": 1724.368,
+        "url": "https://faqieh.com/ar/media/363220?t=1724.368"
+      },
+      {
+        "content": "هل من مجيب السلام عليكم ورحمه الله تعالى وبركاته وعليكم السلام ورحمه الله مرحبا شيخ ابراهيم معي نعم حياك الله وبياك شيخنا",
+        "end_time": 1758.08,
+        "formatted_timestamp": "29:03",
+        "highlighted_content": null,
+        "id": 25407328,
+        "start_time": 1743.334,
+        "url": "https://faqieh.com/ar/media/363220?t=1743.334"
+      },
+      {
+        "content": "أهلا بشيخ إبراهيم حياك الله طالت غيبتك عن دروسنا كنا مرضى والله يا شيخ يا سلامات سلامات تفضل نستفاد من حادثة ال مال",
+        "end_time": 1774.944,
+        "formatted_timestamp": "29:18",
+        "highlighted_content": null,
+        "id": 25407329,
+        "start_time": 1758.08,
+        "url": "https://faqieh.com/ar/media/363220?t=1758.08"
+      },
+      {
+        "content": "الفيل سورة الفيل بأنه كان يؤمن بأنه لله للبيت رب انا اقول يا شيخ ابراهيم هناك فائده مهمه من هذه الحادثه",
+        "end_time": 1792.25,
+        "formatted_timestamp": "29:34",
+        "highlighted_content": null,
+        "id": 25407330,
+        "start_time": 1774.944,
+        "url": "https://faqieh.com/ar/media/363220?t=1774.944"
+      },
+      {
+        "content": "وهي التضحيه والبذل في سبيل المعتقد ايا كان حقا او باطلا يعني من اين نستفيد هذا؟ السلام عليكم ورحمه الله تعالى وبركاته وعليكم السلام مرحبا يا اخي اهلا وسهلا نستفيد",
+        "end_time": 1812.176,
+        "formatted_timestamp": "29:52",
+        "highlighted_content": null,
+        "id": 25407331,
+        "start_time": 1792.422,
+        "url": "https://faqieh.com/ar/media/363220?t=1792.422"
+      },
+      {
+        "content": "منه بمفهومه اذا كان اذا كان اذا كان اهل الباطل يحرصون على نشر باطلهم بكل ما اوتوا من قوه يعني فكريه وماديه او اقتصاديه او غير ذلك ف ف فالمسلم هو هو اولى بذلك يعني هو اولى",
+        "end_time": 1831.696,
+        "formatted_timestamp": "30:12",
+        "highlighted_content": null,
+        "id": 25407332,
+        "start_time": 1812.176,
+        "url": "https://faqieh.com/ar/media/363220?t=1812.176"
+      },
+      {
+        "content": "يعني ان يحرص علي مبادئه وان يحرص علي دينه وان ينشره قدر المستطاع والله تعالى اعلم",
+        "end_time": 1841.264,
+        "formatted_timestamp": "30:31",
+        "highlighted_content": null,
+        "id": 25407333,
+        "start_time": 1831.696,
+        "url": "https://faqieh.com/ar/media/363220?t=1831.696"
+      },
+      {
+        "content": "طيب جيد لكن أنا أقول يا إخوان نحن ذكرنا مقطعا نستفيد من الدرس هذا الرجل الكناني الذي خرج من بلاده وموقع كنانة",
+        "end_time": 1857.658,
+        "formatted_timestamp": "30:41",
+        "highlighted_content": null,
+        "id": 25407334,
+        "start_time": 1841.264,
+        "url": "https://faqieh.com/ar/media/363220?t=1841.264"
+      },
+      {
+        "content": "تبعد عن اليمن مسيره ايام غيره على الكعبه قالت له على الشرك قطع مسافات طويله انتصار لمعتقده وانتقاما لحربه البيت سار بنفسه وضحى وبذل في سبيل مبدئه",
+        "end_time": 1878.138,
+        "formatted_timestamp": "30:58",
+        "highlighted_content": null,
+        "id": 25407335,
+        "start_time": 1858.15,
+        "url": "https://faqieh.com/ar/media/363220?t=1858.15"
+      },
+      {
+        "content": "هذا الموقف يذكرنا نحن بحق ديننا عليه ان نسير وان نبذل وان نضحي من اجل الدعوه الى الله العديد منا يا اخوان الان",
+        "end_time": 1891.904,
+        "formatted_timestamp": "31:18",
+        "highlighted_content": null,
+        "id": 25407336,
+        "start_time": 1878.47,
+        "url": "https://faqieh.com/ar/media/363220?t=1878.47"
+      },
+      {
+        "content": "يشعر بالتكاسل للقيام بامر هذا الدين وهذا رجل كناني كان على الشرك لما سمع ان رجلا بنى كنيسه ليصرف الناس عن حج بيت الله سار مسافات",
+        "end_time": 1911.632,
+        "formatted_timestamp": "31:31",
+        "highlighted_content": null,
+        "id": 25407337,
+        "start_time": 1891.904,
+        "url": "https://faqieh.com/ar/media/363220?t=1891.904"
+      },
+      {
+        "content": "لأن ينتصر لبيت الله همة وتضحية وهذه الهمة وتلك التضحية الهمة وتلك التضحية لابد أن تكون عندنا نحن",
+        "end_time": 1929.69,
+        "formatted_timestamp": "31:51",
+        "highlighted_content": null,
+        "id": 25407338,
+        "start_time": 1911.632,
+        "url": "https://faqieh.com/ar/media/363220?t=1911.632"
+      },
+      {
+        "content": "اننا نعاني من ضعف الهمم اننا نعاني من تكاسل الدعاء ان اننا نعاني الان من ضعف البذل اننا نعاني من الخور",
+        "end_time": 1945.69,
+        "formatted_timestamp": "32:09",
+        "highlighted_content": null,
+        "id": 25407339,
+        "start_time": 1929.99,
+        "url": "https://faqieh.com/ar/media/363220?t=1929.99"
+      },
+      {
+        "content": "في نصرة عقيدتنا وديننا هذا هو الدرس المستفاد من هذه الجزئيه نعم السلام عليكم مرحبا يا اخي تفضل والله يا شيخ عندي عندي يعني لطيفه",
+        "end_time": 1964.192,
+        "formatted_timestamp": "32:26",
+        "highlighted_content": null,
+        "id": 25407340,
+        "start_time": 1946.534,
+        "url": "https://faqieh.com/ar/media/363220?t=1946.534"
+      },
+      {
+        "content": "سمعتها يعني من الشيخ عطية محمد سالم رحمه الله يقول عن الحرم \"ومن يرد فيه بظلم\"",
+        "end_time": 1977.658,
+        "formatted_timestamp": "32:44",
+        "highlighted_content": null,
+        "id": 25407341,
+        "start_time": 1964.192,
+        "url": "https://faqieh.com/ar/media/363220?t=1964.192"
+      },
+      {
+        "content": "ومن يرد فيه بالحاد بظلم يذقه من عذاب اليم يقول روايه من تفسير ابن مشعود لو ان رجلا بعدن اراد بهذا البيت سوءا اهلكه الله لو ان رجلا اراد بهذا البيت سوءا اهلكه الله ولو كان في عدن قال",
+        "end_time": 1997.52,
+        "formatted_timestamp": "32:57",
+        "highlighted_content": null,
+        "id": 25407342,
+        "start_time": 1977.766,
+        "url": "https://faqieh.com/ar/media/363220?t=1977.766"
+      },
+      {
+        "content": "الشيخ عطية وقال شيخنا الشنقيطي ما يعذب الله أحدا على نيته إلا في هذه الآية",
+        "end_time": 2006.208,
+        "formatted_timestamp": "33:17",
+        "highlighted_content": null,
+        "id": 25407343,
+        "start_time": 1997.52,
+        "url": "https://faqieh.com/ar/media/363220?t=1997.52"
+      },
+      {
+        "content": "سبحان الله يعني على نيه على نيه اراده البيت بسوء يعذبه الله فكيف بمن يعني يعني يعتدون على حرمات الله ويعكرون صفو البيت وكذا. صلى الله عليه وسلم جزاك الله خير احمد مولانا ايضا من الدروس المستفادة",
+        "end_time": 2025.872,
+        "formatted_timestamp": "33:26",
+        "highlighted_content": null,
+        "id": 25407344,
+        "start_time": 2006.208,
+        "url": "https://faqieh.com/ar/media/363220?t=2006.208"
+      },
+      {
+        "content": "هنا. دروس المستفادة هنا. أيضا. أن العرب وقت حاز الفيل كانوا قبائل. كانوا قبائل. أشتات. لا تجمعهم راية.",
+        "end_time": 2045.338,
+        "formatted_timestamp": "33:45",
+        "highlighted_content": null,
+        "id": 25407345,
+        "start_time": 2025.872,
+        "url": "https://faqieh.com/ar/media/363220?t=2025.872"
+      },
+      {
+        "content": "كما هو معلوم أهل العراق يخضعون لكسرى وأهل الشام يخضعون للروم والاحباش او بعضهم بعض القبائل العربية تخضع للغساسنة لما جاءهم هذا الغزو الخارجي ماذا صنع بهم؟",
+        "end_time": 2072.922,
+        "formatted_timestamp": "34:06",
+        "highlighted_content": null,
+        "id": 25407346,
+        "start_time": 2046.47,
+        "url": "https://faqieh.com/ar/media/363220?t=2046.47"
+      },
+      {
+        "content": "هذا الغزو الخارجي كان مقياسا لحقيقه العرب وقوتهم المجرده من الاسلام حينما تتعرض لغزو خارجي ما دافع احد من العرب ولذلك هذا نقد لمذهب جديد يعني برز في حقبه الستينيات و",
+        "end_time": 2099.248,
+        "formatted_timestamp": "34:33",
+        "highlighted_content": null,
+        "id": 25407347,
+        "start_time": 2073.03,
+        "url": "https://faqieh.com/ar/media/363220?t=2073.03"
+      },
+      {
+        "content": "لمع وهو القومية العربية القوميه العربيه هذه لمعت علي يد الهالك جمال عبد الناصر حيث انه دعا الي اجتماع العرب كلهم ااا تحت رايه العروبه",
+        "end_time": 2122.554,
+        "formatted_timestamp": "34:59",
+        "highlighted_content": null,
+        "id": 25407348,
+        "start_time": 2099.248,
+        "url": "https://faqieh.com/ar/media/363220?t=2099.248"
+      },
+      {
+        "content": "تحت... وأراد من هذه الدعوة الخبيثة... هذه الدعوة الخبيثة إقصاء الدين",
+        "end_time": 2133.306,
+        "formatted_timestamp": "35:24",
+        "highlighted_content": null,
+        "id": 25407349,
+        "start_time": 2124.102,
+        "url": "https://faqieh.com/ar/media/363220?t=2124.102"
+      },
+      {
+        "content": "وذاك ألف سماحة الشيخ عبد العليم بازر رحمه الله كتاباً اسمه نقد القومية العربية نقد القومية العربية كان مما قاله فيه",
+        "end_time": 2150.394,
+        "formatted_timestamp": "35:34",
+        "highlighted_content": null,
+        "id": 25407350,
+        "start_time": 2134.502,
+        "url": "https://faqieh.com/ar/media/363220?t=2134.502"
+      },
+      {
+        "content": "إن الدعوة إلى القومية العربية كما أنها إساءة إلى الإسلام ومحاربة له في بلاده فهي أيضا إساءة للعرب أنفسهم وجناية عليهم عظيمة",
+        "end_time": 2163.898,
+        "formatted_timestamp": "35:50",
+        "highlighted_content": null,
+        "id": 25407351,
+        "start_time": 2150.694,
+        "url": "https://faqieh.com/ar/media/363220?t=2150.694"
+      },
+      {
+        "content": "لكونها تفصله عن الإسلام الذي هو مجدهم الأكبر وشرفهم الأعظم ومصدر عزهم وسيادتهم على العالم فكيف يرضي عربي عاقل",
+        "end_time": 2180.784,
+        "formatted_timestamp": "36:04",
+        "highlighted_content": null,
+        "id": 25407352,
+        "start_time": 2164.646,
+        "url": "https://faqieh.com/ar/media/363220?t=2164.646"
+      },
+      {
+        "content": "بدعوة هذا هذه شأنها وهذه غايتها القرآن الكريم دين عالمي",
+        "end_time": 2188.954,
+        "formatted_timestamp": "36:20",
+        "highlighted_content": null,
+        "id": 25407353,
+        "start_time": 2180.784,
+        "url": "https://faqieh.com/ar/media/363220?t=2180.784"
+      },
+      {
+        "content": "ليس في القران الكريم يا ايها العرب ليس في القران الكريم يا عرب انما القران يخاطب العالم يا ايها الناس يا بني ادم يا ايها الذين امنوا قل يا ايها الكافرون الاسلام دين عالمي",
+        "end_time": 2206.106,
+        "formatted_timestamp": "36:29",
+        "highlighted_content": null,
+        "id": 25407354,
+        "start_time": 2189.67,
+        "url": "https://faqieh.com/ar/media/363220?t=2189.67"
+      },
+      {
+        "content": "وما أرسلناك إلا رحمة للعالمين لو وقف الإسلام عند حدود بلاد العرب لضاع ولكن أتت فتوحات بل إن",
+        "end_time": 2221.53,
+        "formatted_timestamp": "36:46",
+        "highlighted_content": null,
+        "id": 25407355,
+        "start_time": 2206.598,
+        "url": "https://faqieh.com/ar/media/363220?t=2206.598"
+      },
+      {
+        "content": "جمله من الفاتحين وجمله من العلماء ممن حملوا لواء العلم والجهاد كانوا من الاعاجم كانوا من الاعاجم ولما راى العجم ان هذا الدين العظيم ساوى",
+        "end_time": 2240.346,
+        "formatted_timestamp": "37:01",
+        "highlighted_content": null,
+        "id": 25407356,
+        "start_time": 2221.702,
+        "url": "https://faqieh.com/ar/media/363220?t=2221.702"
+      },
+      {
+        "content": "بينهم وبين إخوانهم العرب في الحقوق والواجبات على قدم وساق دخلوه افواجا لما راوا عدل الاسلام الذي فيه المساواه فهذه الدعوات الباطله التي تخبو حينا",
+        "end_time": 2263.706,
+        "formatted_timestamp": "37:20",
+        "highlighted_content": null,
+        "id": 25407357,
+        "start_time": 2240.55,
+        "url": "https://faqieh.com/ar/media/363220?t=2240.55"
+      },
+      {
+        "content": "وتشتعل حينا ومنها دعوات الوطنيه دعوات الوطنيه الضيقه وهذه اوثان هذه الدعوات الوطنيه والقبليه والقوميه هي",
+        "end_time": 2282.682,
+        "formatted_timestamp": "37:44",
+        "highlighted_content": null,
+        "id": 25407358,
+        "start_time": 2264.454,
+        "url": "https://faqieh.com/ar/media/363220?t=2264.454"
+      },
+      {
+        "content": "دعاوى باطلة وهي من نواقض الاسلام المعاصره، وقد قال الشيخ عبد الرحمن الدوسري في خاتمه كشف الشبهات كلاما بديعا. يقول على الشيخ لقد حارب الشيخ محمد بن عبد الوهاب رحمه الله شرك الوثنيه المتمثل في عباده القبور.",
+        "end_time": 2305.936,
+        "formatted_timestamp": "38:02",
+        "highlighted_content": null,
+        "id": 25407359,
+        "start_time": 2282.982,
+        "url": "https://faqieh.com/ar/media/363220?t=2282.982"
+      },
+      {
+        "content": "وقد نشأ في زمننا لون من الشرك الجديد الوطنية والقومية والقبيلة عليها الناس والون وعليها يعادون",
+        "end_time": 2322.298,
+        "formatted_timestamp": "38:25",
+        "highlighted_content": null,
+        "id": 25407360,
+        "start_time": 2305.936,
+        "url": "https://faqieh.com/ar/media/363220?t=2305.936"
+      },
+      {
+        "content": "رسمت الحدود اصبح المسلم لا يستطيع ان يدخل بلاد الاسلام واصبح المسلم يعامل في بلاد الاسلام ماذا على مفهوم المواطنه مفهوم المواطنه الذي يترتب عليه الحقوق والواجبات انت مصري لك حقوق المصريين ليس بمصري",
+        "end_time": 2342.352,
+        "formatted_timestamp": "38:42",
+        "highlighted_content": null,
+        "id": 25407361,
+        "start_time": 2322.598,
+        "url": "https://faqieh.com/ar/media/363220?t=2322.598"
+      },
+      {
+        "content": "حتى لو كنت مسلم ليس لك حقوق انت من الدوله الفلانيه لا تستطيع ان تدخل الدوله الفلانيه هذا مفهوم المواطن المعاصر الذي رسمته حدود سيكس بيكو وقنن واصبح نظام شائع يحجب بمقتضاه المسلمون عن دخو",
+        "end_time": 2361.872,
+        "formatted_timestamp": "39:02",
+        "highlighted_content": null,
+        "id": 25407362,
+        "start_time": 2342.352,
+        "url": "https://faqieh.com/ar/media/363220?t=2342.352"
+      },
+      {
+        "content": "قلوب بلاد المسلمين واعطائهم الحقوق والانسياح في بلاد الله وبينما نري الكفار انفسهم الان يكسرون هذه الحدود",
+        "end_time": 2376.336,
+        "formatted_timestamp": "39:21",
+        "highlighted_content": null,
+        "id": 25407363,
+        "start_time": 2361.872,
+        "url": "https://faqieh.com/ar/media/363220?t=2361.872"
+      },
+      {
+        "content": "يعني من سافر إلى بلاد أوروبا دول الاتحاد الأوروبي تستطيع أن تمر فيها بسيارتك أن كنت مواطنا من دول الاتحاد الأوروبي ولا كنت مقيم ااا",
+        "end_time": 2390.842,
+        "formatted_timestamp": "39:36",
+        "highlighted_content": null,
+        "id": 25407364,
+        "start_time": 2376.336,
+        "url": "https://faqieh.com/ar/media/363220?t=2376.336"
+      },
+      {
+        "content": "تمر ما يعترضك احد بينما نحن المسلمين في بلادنا تصطنع الحواجز الوهميه ويعامل المسلم في بلاد المسلمين ان كانت ليست موطنه مواطنه من الدرجه الرابعه ولا الخامسه",
+        "end_time": 2411.216,
+        "formatted_timestamp": "39:51",
+        "highlighted_content": null,
+        "id": 25407365,
+        "start_time": 2391.302,
+        "url": "https://faqieh.com/ar/media/363220?t=2391.302"
+      },
+      {
+        "content": "وقد بلغ الأمر مبلغه أن الكفار يعاملون المسلمين في بلادهم معاملة أفضل",
+        "end_time": 2422.368,
+        "formatted_timestamp": "40:11",
+        "highlighted_content": null,
+        "id": 25407366,
+        "start_time": 2411.216,
+        "url": "https://faqieh.com/ar/media/363220?t=2411.216"
+      },
+      {
+        "content": "واكرم من معامله المسلمين للمسلمين في بلادي صارت فتنه في بعض المسلمين ارتدوا عن دين الله",
+        "end_time": 2432.608,
+        "formatted_timestamp": "40:22",
+        "highlighted_content": null,
+        "id": 25407367,
+        "start_time": 2422.368,
+        "url": "https://faqieh.com/ar/media/363220?t=2422.368"
+      },
+      {
+        "content": "فهذه الأفكار أفكار الوطنية والقومية والدعوة إليها وهي اتجاهات وفدت إلى بلاد المسلمين مع مطلع القرن التاسع عشر قسمت المسلمين إلى دويلات وإلى حدود",
+        "end_time": 2451.792,
+        "formatted_timestamp": "40:32",
+        "highlighted_content": null,
+        "id": 25407368,
+        "start_time": 2432.608,
+        "url": "https://faqieh.com/ar/media/363220?t=2432.608"
+      },
+      {
+        "content": "هذه كلها يعني مذاهب باطله مذاهب باطله الاعتماد على الله درس من الدروس الاعتماد على الله درس من الدروس هذا عبد المطلب مشرك",
+        "end_time": 2471.77,
+        "formatted_timestamp": "40:51",
+        "highlighted_content": null,
+        "id": 25407369,
+        "start_time": 2451.792,
+        "url": "https://faqieh.com/ar/media/363220?t=2451.792"
+      },
+      {
+        "content": "وهذا فيه فائدة أيضا يعني نذكرها لكنه يقول البيت رب يحميه عنده ثقه هذا مشرك فماذا يقول المسلم الان الذي يغفل وهو داعية الى الله جل وعلا عن الاعتماد على الله المسلمين والدعاء الى الله",
+        "end_time": 2494.842,
+        "formatted_timestamp": "41:12",
+        "highlighted_content": null,
+        "id": 25407370,
+        "start_time": 2472.966,
+        "url": "https://faqieh.com/ar/media/363220?t=2472.966"
+      },
+      {
+        "content": "هم بحاجه الي تقويه الاعتماد علي الله جل وعلا عن الاستشعار بمعيه الله جل وعلا",
+        "end_time": 2506.336,
+        "formatted_timestamp": "41:34",
+        "highlighted_content": null,
+        "id": 25407371,
+        "start_time": 2494.982,
+        "url": "https://faqieh.com/ar/media/363220?t=2494.982"
+      },
+      {
+        "content": "وهو سبحانه القائل إن تنصروا الله ينصركم ويثبت أقدامكم وهو القائل ألم يجعل كيدهم في تضليل",
+        "end_time": 2519.002,
+        "formatted_timestamp": "41:46",
+        "highlighted_content": null,
+        "id": 25407372,
+        "start_time": 2506.336,
+        "url": "https://faqieh.com/ar/media/363220?t=2506.336"
+      },
+      {
+        "content": "عبد المطلب عندما قال هذه الكلمه العظيمه للبيت رب يحميه كان يؤمن بربوبيه الله جل وعلا فر قريش كانوا يؤمنون بربوبيه الله جل وعلا",
+        "end_time": 2541.434,
+        "formatted_timestamp": "42:02",
+        "highlighted_content": null,
+        "id": 25407373,
+        "start_time": 2522.886,
+        "url": "https://faqieh.com/ar/media/363220?t=2522.886"
+      },
+      {
+        "content": "لم يقلها من باب التخلي عن تحمل المسؤوليه العرب معروفين بالانفه والعزه والشجاعه",
+        "end_time": 2553.408,
+        "formatted_timestamp": "42:22",
+        "highlighted_content": null,
+        "id": 25407374,
+        "start_time": 2542.854,
+        "url": "https://faqieh.com/ar/media/363220?t=2542.854"
+      },
+      {
+        "content": "لكن كما ذكر الشيخ أبو زهرة وغيره أراد أن يبين له وينبهه إلى أنه لا يحارب أحدا",
+        "end_time": 2570.49,
+        "formatted_timestamp": "42:33",
+        "highlighted_content": null,
+        "id": 25407375,
+        "start_time": 2553.408,
+        "url": "https://faqieh.com/ar/media/363220?t=2553.408"
+      },
+      {
+        "content": "أنه لا يحارب أحد من أهل مكة إنما يحارب الله جل وعلا ويهدم بيتا بناه خليل الرحمن",
+        "end_time": 2580.282,
+        "formatted_timestamp": "42:51",
+        "highlighted_content": null,
+        "id": 25407376,
+        "start_time": 2571.046,
+        "url": "https://faqieh.com/ar/media/363220?t=2571.046"
+      },
+      {
+        "content": "كما ذكر اخونا هذه الحادثه فيها درس لكل من تسول له نفسه الالحاد في الحرم الاعتداء على حرمات الله جل وعلا الاحداث في هذا البيت",
+        "end_time": 2601.12,
+        "formatted_timestamp": "43:01",
+        "highlighted_content": null,
+        "id": 25407377,
+        "start_time": 2581.862,
+        "url": "https://faqieh.com/ar/media/363220?t=2581.862"
+      },
+      {
+        "content": "نشر المنكرات في هذه البقعه تغاضي عن حرمات الله جل وعلا في هذه البقعه عدم اقامه حدود الله جل وعلا في هذه البقعه",
+        "end_time": 2619.386,
+        "formatted_timestamp": "43:21",
+        "highlighted_content": null,
+        "id": 25407378,
+        "start_time": 2601.12,
+        "url": "https://faqieh.com/ar/media/363220?t=2601.12"
+      },
+      {
+        "content": "هذا درس الله جل وعلا يقول \"وَمَنْ يُورِدْ فِيهِ بِإِلْحَادٍ وَظُلْمٍ نُذِقْهُ مِنْ عَذَابٍ أَلِيمٍ\" هذه مكة المكرمة بلد عظيم",
+        "end_time": 2635.088,
+        "formatted_timestamp": "43:39",
+        "highlighted_content": null,
+        "id": 25407379,
+        "start_time": 2619.814,
+        "url": "https://faqieh.com/ar/media/363220?t=2619.814"
+      },
+      {
+        "content": "ذكر شيخ الاسلام التميمي رحمه الله واما الكعبه فان الله شرفها وعظمها وجعلها محرمه فلم يمكن الله احدا من اهانتها لا قبل الاسلام ولا بعده بل لما قصدها اهل الفيل عاقبهم الله",
+        "end_time": 2654.736,
+        "formatted_timestamp": "43:55",
+        "highlighted_content": null,
+        "id": 25407380,
+        "start_time": 2635.088,
+        "url": "https://faqieh.com/ar/media/363220?t=2635.088"
+      },
+      {
+        "content": "الله جل وعلا العقوبة المشهورة فهذا البلد الذي سماه الله جل وعلا مباركا وهذا البلد الذي سموه البلد الأمين واجب الحماية والصيانة",
+        "end_time": 2673.242,
+        "formatted_timestamp": "44:14",
+        "highlighted_content": null,
+        "id": 25407381,
+        "start_time": 2654.736,
+        "url": "https://faqieh.com/ar/media/363220?t=2654.736"
+      },
+      {
+        "content": "هذه البقعة من أرض الله جل وعلا التي قال الله فيها: «وإذ جعلنا البيت مثابة للناس وأمنا»، وقال الله جل وعلا: «أولم يروا أنا جعلنا حرما آمنا ويتخطف الناس من حولهم».",
+        "end_time": 2691.61,
+        "formatted_timestamp": "44:33",
+        "highlighted_content": null,
+        "id": 25407382,
+        "start_time": 2673.606,
+        "url": "https://faqieh.com/ar/media/363220?t=2673.606"
+      },
+      {
+        "content": "هذه الوقعة واجب على من عاش فيها أو حكمها أن يتأدب بالأدب الشرعي أن لا يحدث فيها حدثا ولا يؤذي فيها مسلما ولا يهين فيها داعية ولا تبرز في هذه البلد المنكرات يقيم حدود الله جل وعلا يأمر بالمعروف وينهى عن المنكر",
+        "end_time": 2719.802,
+        "formatted_timestamp": "44:52",
+        "highlighted_content": null,
+        "id": 25407383,
+        "start_time": 2692.774,
+        "url": "https://faqieh.com/ar/media/363220?t=2692.774"
+      },
+      {
+        "content": "هذا الحادث هو حماية هذا البيت إرهاص من إرهاصات نبوة النبي صلى الله عليه وسلم",
+        "end_time": 2739.77,
+        "formatted_timestamp": "45:24",
+        "highlighted_content": null,
+        "id": 25407384,
+        "start_time": 2724.774,
+        "url": "https://faqieh.com/ar/media/363220?t=2724.774"
+      },
+      {
+        "content": "ظهور النبي وتقدمه مقدمات ظهور النبي كما ذكر ابن القيم رحمه الله قال ابن القيم في زاد المعاد وكان امر الفيل تقدمه قدمها الله لنبيه وبيته والا",
+        "end_time": 2760.192,
+        "formatted_timestamp": "45:40",
+        "highlighted_content": null,
+        "id": 25407385,
+        "start_time": 2740.326,
+        "url": "https://faqieh.com/ar/media/363220?t=2740.326"
+      },
+      {
+        "content": "فأصحاب الفيل كانوا النصارى أهل كتاب، وكان دينهم خير من دين أهل مكة إذ ذاك.",
+        "end_time": 2768.218,
+        "formatted_timestamp": "46:00",
+        "highlighted_content": null,
+        "id": 25407386,
+        "start_time": 2760.192,
+        "url": "https://faqieh.com/ar/media/363220?t=2760.192"
+      },
+      {
+        "content": "لماذا؟ أن مكة كانوا عباد أوثان ونصرهم الله على أهل الكتاب نصرا لا صنع للبشر فيه وإرهاصا",
+        "end_time": 2782.464,
+        "formatted_timestamp": "46:08",
+        "highlighted_content": null,
+        "id": 25407387,
+        "start_time": 2768.358,
+        "url": "https://faqieh.com/ar/media/363220?t=2768.358"
+      },
+      {
+        "content": "وتقدمة لنبينا صلى الله عليه وسلم من بديع ما كتبه الشيخ ابن حثيمين رحمه الله في تفسير هذه الآية تفسير جزء عام يقول إنما حمى الله عز وجل الكعبة من هذا الفيل مع أنه في آخر الزمان سوف يسلط عليه رجل من الحبشة ما اسمه",
+        "end_time": 2811.514,
+        "formatted_timestamp": "46:22",
+        "highlighted_content": null,
+        "id": 25407388,
+        "start_time": 2782.464,
+        "url": "https://faqieh.com/ar/media/363220?t=2782.464"
+      },
+      {
+        "content": "ما اسم المسلط يا اخوان من يعرفه؟ ها ورد في حديث صحيح السويقتين نعم السويقتين نعم السويقتين يهدم حجرا حجرا حتى تتساوى بالارض وحديث عند البخاري البخاري اخرج هذا الحديث",
+        "end_time": 2831.44,
+        "formatted_timestamp": "46:51",
+        "highlighted_content": null,
+        "id": 25407389,
+        "start_time": 2811.686,
+        "url": "https://faqieh.com/ar/media/363220?t=2811.686"
+      },
+      {
+        "content": "ذو السويقتين كما اخرجه في كتاب الحج في باب هدم الكعبه حماها الله جل وعلا لان قصه الفيل او قصه اصحاب الفيل كانت مقدمه لبعثه رسول رسول صلى الله عليه وسلم التي",
+        "end_time": 2850.96,
+        "formatted_timestamp": "47:11",
+        "highlighted_content": null,
+        "id": 25407390,
+        "start_time": 2831.44,
+        "url": "https://faqieh.com/ar/media/363220?t=2831.44"
+      },
+      {
+        "content": "يكون فيها تعظيم هذا البيت، أما في آخر الزمان، فإن، هذا كلام ابن عثيمين، أهل هذا البيت إذا أهانوه،",
+        "end_time": 2865.53,
+        "formatted_timestamp": "47:30",
+        "highlighted_content": null,
+        "id": 25407391,
+        "start_time": 2850.96,
+        "url": "https://faqieh.com/ar/media/363220?t=2850.96"
+      },
+      {
+        "content": "وأرادوا فيه بالحاد بظلم ولم يعرفوا قدره حينئذ يسلط الله عليهم من يهدمه حتى لا يبقى على وجه الارض قال الشيخ ابن تيميه رحمه الله",
+        "end_time": 2886.426,
+        "formatted_timestamp": "47:47",
+        "highlighted_content": null,
+        "id": 25407392,
+        "start_time": 2867.366,
+        "url": "https://faqieh.com/ar/media/363220?t=2867.366"
+      },
+      {
+        "content": "ولهذا يجب على أهل مكة خاصة أن يحترزوا من المعاصي والذنوب والكبائر لئلا يهينوا الكعبة فيذلهم الله عز وجل",
+        "end_time": 2903.898,
+        "formatted_timestamp": "48:06",
+        "highlighted_content": null,
+        "id": 25407393,
+        "start_time": 2886.918,
+        "url": "https://faqieh.com/ar/media/363220?t=2886.918"
+      },
+      {
+        "content": "مكة بلد عظيم بلد عظيم بلد تضاعف في الصلاة بما يعادل ثلاثة وثمانين سنة",
+        "end_time": 2923.856,
+        "formatted_timestamp": "48:24",
+        "highlighted_content": null,
+        "id": 25407394,
+        "start_time": 2904.966,
+        "url": "https://faqieh.com/ar/media/363220?t=2904.966"
+      },
+      {
+        "content": "بلد الحسنة فيها تضاعف والسيئة فيها تعظم بلد عظيمة من رزقه الله جل وعلا الإقامة فيها أو حكمها عليه أن يتقي الله جل وعلا",
+        "end_time": 2944.666,
+        "formatted_timestamp": "48:43",
+        "highlighted_content": null,
+        "id": 25407395,
+        "start_time": 2923.856,
+        "url": "https://faqieh.com/ar/media/363220?t=2923.856"
+      },
+      {
+        "content": "أن يعرف أنه في بيت بلد هي بلد الله جل وعلا ويسكن بيتا هو بيت الله جل وعلا يحترم حمى هذا الملك ولا يجترئ على محارمه",
+        "end_time": 2962.138,
+        "formatted_timestamp": "49:04",
+        "highlighted_content": null,
+        "id": 25407396,
+        "start_time": 2944.71,
+        "url": "https://faqieh.com/ar/media/363220?t=2944.71"
+      },
+      {
+        "content": "ليجترئ على محارمه بلد وطئته أقدام النبي وأقدام أصحابه بلد خرجت منه الدعوة إلى الله جل وعلا هذا الدين يا أيها الإخوان الذي أتانا في بلادنا نتعلمه أتى بتضحية أهل هذه البلد في رمالها عذبوا",
+        "end_time": 2996.122,
+        "formatted_timestamp": "49:23",
+        "highlighted_content": null,
+        "id": 25407397,
+        "start_time": 2963.11,
+        "url": "https://faqieh.com/ar/media/363220?t=2963.11"
+      },
+      {
+        "content": "وفي بطحائها سرسلوا وعلى صدورهم الحجاره في حر مكه وظهيرتها وضعت ونبينا صلى الله عليه وسلم اوذي فيها وصبر هذه بلد عظيمه وللاسف فان كثيرا من اهل هذه البلد لم يراع حرمتها",
+        "end_time": 3022.016,
+        "formatted_timestamp": "49:56",
+        "highlighted_content": null,
+        "id": 25407398,
+        "start_time": 2996.294,
+        "url": "https://faqieh.com/ar/media/363220?t=2996.294"
+      },
+      {
+        "content": "وانتشر فيها ما انتشر من المنكرات - نعوذ بالله من ذلك",
+        "end_time": 3029.626,
+        "formatted_timestamp": "50:22",
+        "highlighted_content": null,
+        "id": 25407399,
+        "start_time": 3022.016,
+        "url": "https://faqieh.com/ar/media/363220?t=3022.016"
+      },
+      {
+        "content": "ولذلك جاء في حديث مسلم حديث زينب بنت جحش رضي الله عنها قالت: استيقظ النبي صلى الله عليه وسلم يوما فزعا",
+        "end_time": 3042.106,
+        "formatted_timestamp": "50:30",
+        "highlighted_content": null,
+        "id": 25407400,
+        "start_time": 3030.054,
+        "url": "https://faqieh.com/ar/media/363220?t=3030.054"
+      },
+      {
+        "content": "وقال: فتح اليوم من ردم يأجوج ومأجوج هكذا، وأشار بإصبعيه، قلت يا رسول الله أنهلك وفينا الصالحون، قال: نعم،",
+        "end_time": 3062.234,
+        "formatted_timestamp": "50:44",
+        "highlighted_content": null,
+        "id": 25407401,
+        "start_time": 3044.646,
+        "url": "https://faqieh.com/ar/media/363220?t=3044.646"
+      },
+      {
+        "content": "إذا كثر الخبث أنا أهلك وفينا الصالحون قال: نعم إذا كثر الخبث إذا كثر الخبث وقصر الدعاة قصر المصلحون قصر الآمرون بالمعروف قصر الناهون عن المنكر",
+        "end_time": 3085.088,
+        "formatted_timestamp": "51:02",
+        "highlighted_content": null,
+        "id": 25407402,
+        "start_time": 3062.502,
+        "url": "https://faqieh.com/ar/media/363220?t=3062.502"
+      },
+      {
+        "content": "فاشت المنكرات فإن الله جل وعلا يعذب العامة والخاصة يعذب الصالح والطالح قال الله جل وعلا واتقوا فتنة لا تصيبن الذين ظلموا منكم خاصة",
+        "end_time": 3103.61,
+        "formatted_timestamp": "51:25",
+        "highlighted_content": null,
+        "id": 25407403,
+        "start_time": 3085.088,
+        "url": "https://faqieh.com/ar/media/363220?t=3085.088"
+      },
+      {
+        "content": "قال الله جل وعلا: \"واتقوا فتنة لا تصيبن الذين ظلموا منكم خاصة\". نسأل الله جل وعلا أن يتقبل منا ومنكم وأن يرزقنا حسن الأدب مع بلده الحرام وأن يرزقنا الإخلاص في القول والعمل هذا والله تعالى أعلى وأعلم.",
+        "end_time": 3123.76,
+        "formatted_timestamp": "51:44",
+        "highlighted_content": null,
+        "id": 25407404,
+        "start_time": 3104.006,
+        "url": "https://faqieh.com/ar/media/363220?t=3104.006"
+      },
+      {
+        "content": "صلى الله وسلم على نبينا محمد وعلى آله وصحبه أجمعين واجبنا في هذا الدرس أذكر الدروس المستنبطة من حادثة الفيل سردناها",
+        "end_time": 3137.786,
+        "formatted_timestamp": "52:03",
+        "highlighted_content": null,
+        "id": 25407405,
+        "start_time": 3123.76,
+        "url": "https://faqieh.com/ar/media/363220?t=3123.76"
+      },
+      {
+        "content": "واجبنا في هذا الدرس اذكر الدروس المستنبطه من حادثه الفيل هذا والله تعالى اعلم واعلم وصلى الله وسلم على نبينا محمد وعلى اله وصحبه اجمعين والحمد لله رب العالمين في احد له شيء يريد ان يضيف فائدته",
+        "end_time": 3157.867,
+        "formatted_timestamp": "52:18",
+        "highlighted_content": null,
+        "id": 25407406,
+        "start_time": 3138.118,
+        "url": "https://faqieh.com/ar/media/363220?t=3138.118"
+      }
+    ],
+    "segments_count": 175,
+    "url": "https://faqieh.com/ar/media/363220"
+  }
+}

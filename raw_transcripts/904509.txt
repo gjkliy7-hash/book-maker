@@ -1,0 +1,2015 @@
+# 016 - التعليق علی التنبيهات السنية علی عقيدة الواسطية الشيخ عبد الرزاق البدر
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/904509/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/904509/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/904509/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 904509,
+    "segments": [
+      {
+        "content": "الحمد لله رب العالمين صلى الله وسلم وبارك على عبده ورسوله",
+        "end_time": 12.442,
+        "formatted_timestamp": "0:05",
+        "highlighted_content": null,
+        "id": 23115020,
+        "start_time": 5.894,
+        "url": "https://faqieh.com/ar/media/904509?t=5.894"
+      },
+      {
+        "content": "نبينا محمد وعلى اله وصحبه اجمعين. اللهم اغفر لنا ولشيخنا وللمسلمين والمسلمات. اما بعد فيقول شيخ الاسلام رحمه الله وما وصف به نفسه في اعظم ايه في كتاب الله حيث يقول الله لا اله الا هو",
+        "end_time": 32.656,
+        "formatted_timestamp": "0:12",
+        "highlighted_content": null,
+        "id": 23115021,
+        "start_time": 12.902,
+        "url": "https://faqieh.com/ar/media/904509?t=12.902"
+      },
+      {
+        "content": "لا اله الا هو الحي القيوم لا تاخذه سنه ولا نوم له ما في السماوات وما في الارض من ذا الذي يشفع عنده الا باذنه يعلم ما بين ايديهم وما خلفهم ولا يحيطون بشيء من علمه الا بما شاء وسع كرسيه",
+        "end_time": 52.176,
+        "formatted_timestamp": "0:32",
+        "highlighted_content": null,
+        "id": 23115022,
+        "start_time": 32.656,
+        "url": "https://faqieh.com/ar/media/904509?t=32.656"
+      },
+      {
+        "content": "السماوات والارض ولا يئوده حفظهما وهو العلي العظيم ولهذا كان من قرا هذه الايه هذه الايه في ليله لم يزل عليه حافظ ولم يقربه شيطان حتى يصبح قال الشارح رحمه الله الشيخ عبد العزيز الرشيد",
+        "end_time": 71.888,
+        "formatted_timestamp": "0:52",
+        "highlighted_content": null,
+        "id": 23115023,
+        "start_time": 52.176,
+        "url": "https://faqieh.com/ar/media/904509?t=52.176"
+      },
+      {
+        "content": "قوله وما وصف به نفسه في اعظم ايه في كتاب الله وهي ايه الكرسي وذلك لما اشتملت عليه من العلوم والمعارف كما في الصحيح ان النبي صلى الله عليه وسلم قال لابي بن كعب رضي الله عنه يا ابا المنذر اتدري",
+        "end_time": 91.6,
+        "formatted_timestamp": "1:11",
+        "highlighted_content": null,
+        "id": 23115024,
+        "start_time": 71.888,
+        "url": "https://faqieh.com/ar/media/904509?t=71.888"
+      },
+      {
+        "content": "اي ايه في كتاب الله اعظم؟ فقال الله ورسوله اعلم فرددها مرارا ثم قال ثم قال ابي رضي الله عنه هي ايه الكرسي الله لا اله الا هو الحي القيوم فقال ليهنك العلم يا ابا المنذر",
+        "end_time": 111.578,
+        "formatted_timestamp": "1:31",
+        "highlighted_content": null,
+        "id": 23115025,
+        "start_time": 91.6,
+        "url": "https://faqieh.com/ar/media/904509?t=91.6"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين واشهد ان لا اله الا الله وحده لا شريك له واشهد ان محمدا عبده ورسوله صلى الله وسلم عليه وعلى اله وصحبه اجمعين",
+        "end_time": 132.272,
+        "formatted_timestamp": "1:52",
+        "highlighted_content": null,
+        "id": 23115026,
+        "start_time": 112.518,
+        "url": "https://faqieh.com/ar/media/904509?t=112.518"
+      },
+      {
+        "content": "اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما وأصلح لنا إلهنا شأننا كله",
+        "end_time": 143.738,
+        "formatted_timestamp": "2:12",
+        "highlighted_content": null,
+        "id": 23115027,
+        "start_time": 132.272,
+        "url": "https://faqieh.com/ar/media/904509?t=132.272"
+      },
+      {
+        "content": "ولا تكلنا إلى أنفسنا طرفة عين أما بعد فقد عرفنا أن شيخ الإسلام ابن تيمية رحمه الله تعالى شرع في سوق الأدلة",
+        "end_time": 160.41,
+        "formatted_timestamp": "2:23",
+        "highlighted_content": null,
+        "id": 23115028,
+        "start_time": 143.974,
+        "url": "https://faqieh.com/ar/media/904509?t=143.974"
+      },
+      {
+        "content": "أولا من القرآن ثم سيأتي ثانيا من السنة الأدلة المتعلقة بالأسماء والصفات التي فيها إثبات الأسماء الحسنى والصفات العلى",
+        "end_time": 179.194,
+        "formatted_timestamp": "2:41",
+        "highlighted_content": null,
+        "id": 23115029,
+        "start_time": 161.03,
+        "url": "https://faqieh.com/ar/media/904509?t=161.03"
+      },
+      {
+        "content": "وعرفنا ايضا انه بدأ بسوره الاخلاص وسر البدء بها انها سوره اخلصت لصفه الرب وجاء في فضلها انها تعدل ثلث القران لعظم",
+        "end_time": 200.048,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 23115030,
+        "start_time": 180.294,
+        "url": "https://faqieh.com/ar/media/904509?t=180.294"
+      },
+      {
+        "content": "المعاني التي اشتملت عليها هذه السورة حيث إنها أخلصت لبيان صفة الرب والتعريف به سبحانه وتعالى قل هو الله أحد",
+        "end_time": 214.608,
+        "formatted_timestamp": "3:20",
+        "highlighted_content": null,
+        "id": 23115031,
+        "start_time": 200.048,
+        "url": "https://faqieh.com/ar/media/904509?t=200.048"
+      },
+      {
+        "content": "الله الصمد لم يلد ولم يولد ولم يكن له كفوا أحد ثم ثنى بآية الكرسي ثنى بآية الكرسي التي هي أعظم آية في كتاب الله عز وجل",
+        "end_time": 233.562,
+        "formatted_timestamp": "3:34",
+        "highlighted_content": null,
+        "id": 23115032,
+        "start_time": 214.608,
+        "url": "https://faqieh.com/ar/media/904509?t=214.608"
+      },
+      {
+        "content": "وهذه الآية في هذا الباب باب الأسماء والصفات حوت من أسماء الله",
+        "end_time": 242.554,
+        "formatted_timestamp": "3:53",
+        "highlighted_content": null,
+        "id": 23115033,
+        "start_time": 233.99,
+        "url": "https://faqieh.com/ar/media/904509?t=233.99"
+      },
+      {
+        "content": "الحسنى خمسه اسماء ومن الصفات ما يزيد على العشرين صفه ومن الصفات ما يزيد على العشرين صفه وهذا الذي حوته السوره هذه الايه",
+        "end_time": 262.33,
+        "formatted_timestamp": "4:02",
+        "highlighted_content": null,
+        "id": 23115034,
+        "start_time": 242.726,
+        "url": "https://faqieh.com/ar/media/904509?t=242.726"
+      },
+      {
+        "content": "من أسماء الرب وصفاته وبراهين توحيده لأنها أيضا اشتملت من براهين التوحيد ما يزيد على العشرة براهين",
+        "end_time": 278.458,
+        "formatted_timestamp": "4:22",
+        "highlighted_content": null,
+        "id": 23115035,
+        "start_time": 262.95,
+        "url": "https://faqieh.com/ar/media/904509?t=262.95"
+      },
+      {
+        "content": "هذا الذي حوته هذه الآية لم تحويه آية أخرى في كتاب الله وإنما الذي جاء مجتمعا في هذه الآية جاء مفرقا في آيات فهي أعظم آية في كتاب الله",
+        "end_time": 297.402,
+        "formatted_timestamp": "4:39",
+        "highlighted_content": null,
+        "id": 23115036,
+        "start_time": 279.59,
+        "url": "https://faqieh.com/ar/media/904509?t=279.59"
+      },
+      {
+        "content": "ولهذا قال شيخ الاسلام ذاكرا الدليل الثاني من القرآن قال وما وصف به نفسه في اعظم آية في كتاب الله في اعظم آية في كتاب الله قال وهي قال الشارح وهي آية الكرسي",
+        "end_time": 317.52,
+        "formatted_timestamp": "4:57",
+        "highlighted_content": null,
+        "id": 23115037,
+        "start_time": 297.766,
+        "url": "https://faqieh.com/ar/media/904509?t=297.766"
+      },
+      {
+        "content": "وتسمى هذه الآية بآية الكرسي لأن... لأنه ذكر فيها كرسي الرحمن سبحانه وتعالى ذلك المخلوق العظيم",
+        "end_time": 335.994,
+        "formatted_timestamp": "5:17",
+        "highlighted_content": null,
+        "id": 23115038,
+        "start_time": 317.52,
+        "url": "https://faqieh.com/ar/media/904509?t=317.52"
+      },
+      {
+        "content": "الذي وصفه الله في هذه الآية بأنه وسع السماوات والأرض لعظم لعظمه وكبره وسعته قال وسع السماوات والأرض فسميت",
+        "end_time": 351.232,
+        "formatted_timestamp": "5:36",
+        "highlighted_content": null,
+        "id": 23115039,
+        "start_time": 336.518,
+        "url": "https://faqieh.com/ar/media/904509?t=336.518"
+      },
+      {
+        "content": "بهذا الاسم لذكر هذا المخلوق العظيم فيها وذكر هذا المخلوق العظيم في هذه الآية هو تمهيد ل",
+        "end_time": 369.68,
+        "formatted_timestamp": "5:51",
+        "highlighted_content": null,
+        "id": 23115040,
+        "start_time": 351.232,
+        "url": "https://faqieh.com/ar/media/904509?t=351.232"
+      },
+      {
+        "content": "بيان عظمة الرب الذي ختمت به الآية قال وهو العلي العظيم",
+        "end_time": 377.146,
+        "formatted_timestamp": "6:09",
+        "highlighted_content": null,
+        "id": 23115041,
+        "start_time": 369.68,
+        "url": "https://faqieh.com/ar/media/904509?t=369.68"
+      },
+      {
+        "content": "فإذا كان هذا المخلوق من مخلوقات الله وسع السماوات والأرض عظما وكبرا وسعة",
+        "end_time": 390.17,
+        "formatted_timestamp": "6:18",
+        "highlighted_content": null,
+        "id": 23115042,
+        "start_time": 378.694,
+        "url": "https://faqieh.com/ar/media/904509?t=378.694"
+      },
+      {
+        "content": "فكيف الشأن بالرب العظيم سبحانه وتعالى فهذا مثل التوطئة بين يدي ذكر عظمة الخالق وبه ختمت الآية قال وهو العلي العظيم",
+        "end_time": 408.666,
+        "formatted_timestamp": "6:31",
+        "highlighted_content": null,
+        "id": 23115043,
+        "start_time": 391.334,
+        "url": "https://faqieh.com/ar/media/904509?t=391.334"
+      },
+      {
+        "content": "قال وذلك هذا تعليل لكونها أعظم آية في القرآن وذلك",
+        "end_time": 421.594,
+        "formatted_timestamp": "6:50",
+        "highlighted_content": null,
+        "id": 23115044,
+        "start_time": 410.726,
+        "url": "https://faqieh.com/ar/media/904509?t=410.726"
+      },
+      {
+        "content": "لما اشتملت عليه من العلوم والمعارف العلوم والمعارف كلها خاصه بالتوحيد كلها خاصه بالتوحيد والتعريب بالرب وبيان عظمته وانه المستحق للعباده وحده",
+        "end_time": 442.16,
+        "formatted_timestamp": "7:02",
+        "highlighted_content": null,
+        "id": 23115045,
+        "start_time": 422.406,
+        "url": "https://faqieh.com/ar/media/904509?t=422.406"
+      },
+      {
+        "content": "وحده وأن يفرد بالعبادة وحده لا شريك له قال كما في الصحيح أن النبي صلى الله عليه وسلم قال لأبي بن كعب أبي بن كعب رضي الله عنه من قراء الصحابة ويوصف بسيد القراء",
+        "end_time": 468.314,
+        "formatted_timestamp": "7:22",
+        "highlighted_content": null,
+        "id": 23115046,
+        "start_time": 442.16,
+        "url": "https://faqieh.com/ar/media/904509?t=442.16"
+      },
+      {
+        "content": "ومن مناقبه كما جاء في الصحيح أن النبي صلى الله عليه وسلم قال له يا أبي إن الله أمرني أن أقرأ عليك سورة لم يكن",
+        "end_time": 487.802,
+        "formatted_timestamp": "7:50",
+        "highlighted_content": null,
+        "id": 23115047,
+        "start_time": 470.182,
+        "url": "https://faqieh.com/ar/media/904509?t=470.182"
+      },
+      {
+        "content": "قال وسماني باسمي يعني اقرأ على أبي بن كعب سماني باسمي قال سماك باسمك فبكى رضي الله عنه وهذه من مناقبه و",
+        "end_time": 503.93,
+        "formatted_timestamp": "8:08",
+        "highlighted_content": null,
+        "id": 23115048,
+        "start_time": 488.742,
+        "url": "https://faqieh.com/ar/media/904509?t=488.742"
+      },
+      {
+        "content": "لنستذكر بين يدي هذا الحديث انه من قراء الصحابه يعني في صدره ماذا؟ القرآن كاملا وآيات القرآن تزيد على 6000 آيه على 6000 آيه وانظر السؤال الاتي انظر السؤال الاتي",
+        "end_time": 524.112,
+        "formatted_timestamp": "8:24",
+        "highlighted_content": null,
+        "id": 23115049,
+        "start_time": 504.358,
+        "url": "https://faqieh.com/ar/media/904509?t=504.358"
+      },
+      {
+        "content": "T. قال لأبي بن كعب بن كعب يا ابا المنذر اتدري اي آية معك ما ادري عندكم او لا هي ثابته في الصحيح اي آية معك في كتاب الله اعظم",
+        "end_time": 545.104,
+        "formatted_timestamp": "8:44",
+        "highlighted_content": null,
+        "id": 23115050,
+        "start_time": 524.112,
+        "url": "https://faqieh.com/ar/media/904509?t=524.112"
+      },
+      {
+        "content": "اي ايه معك في كتاب الله اعظم ما الذي معه من القران اي القران اي القران كلها ومن قراء الصحابه اي ايه معك",
+        "end_time": 564.282,
+        "formatted_timestamp": "9:05",
+        "highlighted_content": null,
+        "id": 23115051,
+        "start_time": 545.104,
+        "url": "https://faqieh.com/ar/media/904509?t=545.104"
+      },
+      {
+        "content": "في كتاب الله أعظم يعني أي آية أعظم في كتاب الله من الآيات التي ستزيد على ستة آلاف آية تزيد على ستة آلاف آية فقال رضي الله عنه",
+        "end_time": 583.194,
+        "formatted_timestamp": "9:24",
+        "highlighted_content": null,
+        "id": 23115052,
+        "start_time": 564.294,
+        "url": "https://faqieh.com/ar/media/904509?t=564.294"
+      },
+      {
+        "content": "قلت الله ورسوله أعلم فرددها قال يا أوبي أي آية معك من كتاب الله أعظم الآن لما عاد عليه",
+        "end_time": 594.074,
+        "formatted_timestamp": "9:43",
+        "highlighted_content": null,
+        "id": 23115053,
+        "start_time": 583.59,
+        "url": "https://faqieh.com/ar/media/904509?t=583.59"
+      },
+      {
+        "content": "فهم أبي رضي الله عنه أن هذا إذن من النبي عليه الصلاة والسلام أن يجتهد بين يديه في ماذا في ذكر هذه الآية",
+        "end_time": 609.434,
+        "formatted_timestamp": "9:54",
+        "highlighted_content": null,
+        "id": 23115054,
+        "start_time": 594.822,
+        "url": "https://faqieh.com/ar/media/904509?t=594.822"
+      },
+      {
+        "content": "وانتبه هنا حتى تدرك كمال فقه هذا الصحابي رضي الله عنه",
+        "end_time": 617.722,
+        "formatted_timestamp": "10:10",
+        "highlighted_content": null,
+        "id": 23115055,
+        "start_time": 610.406,
+        "url": "https://faqieh.com/ar/media/904509?t=610.406"
+      },
+      {
+        "content": "أن النبي عليه الصلاة والسلام طلب منه آية هي أعظم آية في كتاب الله من بين أكثر من ستة آلاف آية يعني مثلا لم يقل له أي آية في سورة البقرة أعظم",
+        "end_time": 633.914,
+        "formatted_timestamp": "10:18",
+        "highlighted_content": null,
+        "id": 23115056,
+        "start_time": 618.246,
+        "url": "https://faqieh.com/ar/media/904509?t=618.246"
+      },
+      {
+        "content": "أو في الجزء الثالث أو أو مع أن التقسيم هذا جاء بعد يعني أي آية معك في كتاب الله أعظم ما قال مثلا في سورة البقرة في سورة البقرة",
+        "end_time": 651.962,
+        "formatted_timestamp": "10:35",
+        "highlighted_content": null,
+        "id": 23115057,
+        "start_time": 635.334,
+        "url": "https://faqieh.com/ar/media/904509?t=635.334"
+      },
+      {
+        "content": "الأمر الثاني ما قال له تأمل وأجب بعد أسبوع أو بعد شهر يتأمل في الآيات المطلوب إجابة ماذا فورية مباشرة وآية من بين ستة أكثر من ستة آلاف آية",
+        "end_time": 672.154,
+        "formatted_timestamp": "10:52",
+        "highlighted_content": null,
+        "id": 23115058,
+        "start_time": 652.87,
+        "url": "https://faqieh.com/ar/media/904509?t=652.87"
+      },
+      {
+        "content": "فأجاب رضي الله عنه مباشرة قال: آية الكرسي الله لا إله إلا هو الحي القيوم",
+        "end_time": 685.658,
+        "formatted_timestamp": "11:15",
+        "highlighted_content": null,
+        "id": 23115059,
+        "start_time": 675.622,
+        "url": "https://faqieh.com/ar/media/904509?t=675.622"
+      },
+      {
+        "content": "وقوله آية الكرسي هذا في أنه من ذاك الوقت وهي تسمى بهذا الاسم آية الكرسي قال آية الكرسي الله لا إله إلا هو الحي القيوم",
+        "end_time": 700.474,
+        "formatted_timestamp": "11:26",
+        "highlighted_content": null,
+        "id": 23115060,
+        "start_time": 686.214,
+        "url": "https://faqieh.com/ar/media/904509?t=686.214"
+      },
+      {
+        "content": "قال رضي الله عنه: فضرب بيده على صدر عليه الصلاة والسلام وقال: ليهنك العلم يا أبا المنذر",
+        "end_time": 711.994,
+        "formatted_timestamp": "11:41",
+        "highlighted_content": null,
+        "id": 23115061,
+        "start_time": 701.158,
+        "url": "https://faqieh.com/ar/media/904509?t=701.158"
+      },
+      {
+        "content": "وضربه على الصدر لأن الصدر هو الذي يحوي بل هو آيات بينات في صدور الذين أوتوا العلم فضرب على صدره لأنه هو مكان هذه الآيات في صدور الذين أوتوا العلم",
+        "end_time": 731.45,
+        "formatted_timestamp": "11:52",
+        "highlighted_content": null,
+        "id": 23115062,
+        "start_time": 712.838,
+        "url": "https://faqieh.com/ar/media/904509?t=712.838"
+      },
+      {
+        "content": "وقال ليهنئك العلم أبا المنذر يعني هنيئا لك هذا العلم الذي حباك الله به ما هو العلم علم فهم القرآن وفهم معانيه",
+        "end_time": 749.466,
+        "formatted_timestamp": "12:12",
+        "highlighted_content": null,
+        "id": 23115063,
+        "start_time": 732.07,
+        "url": "https://faqieh.com/ar/media/904509?t=732.07"
+      },
+      {
+        "content": "لما سأله عن أي آية في كتاب الله أعظم، ما ذهب ذهنه في الجواب إلى آية تتعلق بالأحكام",
+        "end_time": 762.138,
+        "formatted_timestamp": "12:30",
+        "highlighted_content": null,
+        "id": 23115064,
+        "start_time": 750.342,
+        "url": "https://faqieh.com/ar/media/904509?t=750.342"
+      },
+      {
+        "content": "او بقصص من سبق او بعقوبات الله مثلا للظالمين او مثلا بالاداب والاخلاق او نحو ذلك اتجه ذهنه مباشره الى اعظم شيء في الدين وهو ماذا؟ التوحيد",
+        "end_time": 782.522,
+        "formatted_timestamp": "12:43",
+        "highlighted_content": null,
+        "id": 23115065,
+        "start_time": 763.078,
+        "url": "https://faqieh.com/ar/media/904509?t=763.078"
+      },
+      {
+        "content": "اتجه ذهنه مباشرة إلى أعظم شيء في الدين وهو التوحيد ثم اختار من آيات التوحيد أجمع آية أجمع آية في التوحيد بيانا تعريفا بالرب",
+        "end_time": 799.994,
+        "formatted_timestamp": "13:02",
+        "highlighted_content": null,
+        "id": 23115066,
+        "start_time": 782.822,
+        "url": "https://faqieh.com/ar/media/904509?t=782.822"
+      },
+      {
+        "content": "بيانا لعظمته ذكرا لبراهين توحيده فاختار هذه الايه التي اجمع ايه في القران في بيان التوحيد هذه الايه اجمع ايه في القران في بيان التوحيد وتقريره وذكر براهينه براهينه ودلائله",
+        "end_time": 819.792,
+        "formatted_timestamp": "13:20",
+        "highlighted_content": null,
+        "id": 23115067,
+        "start_time": 800.038,
+        "url": "https://faqieh.com/ar/media/904509?t=800.038"
+      },
+      {
+        "content": "اختار هذه الآية فقال له عليه الصلاة والسلام: ليهلك العلم أي هنيئا لك هذا العلم وهذا الفقه الذي أكرمك الله به وحباك به",
+        "end_time": 835.578,
+        "formatted_timestamp": "13:39",
+        "highlighted_content": null,
+        "id": 23115068,
+        "start_time": 819.792,
+        "url": "https://faqieh.com/ar/media/904509?t=819.792"
+      },
+      {
+        "content": "قال رحمه الله قوله آية هي لغه هي لغه العلامه واصطلاحا طائفه من كلمات القران متميزه بفصل سميت هذه الايه ايه الكرسي لذكر الكرسي فيها وفيها دليل على فضل هذه الايه وانها اعظم ايه في كتاب الله وفيه دليل",
+        "end_time": 863.6,
+        "formatted_timestamp": "14:00",
+        "highlighted_content": null,
+        "id": 23115069,
+        "start_time": 840.902,
+        "url": "https://faqieh.com/ar/media/904509?t=840.902"
+      },
+      {
+        "content": "كما تقدم على فضل علم التوحيد وان القران يتفاضل بل ايات الصفات تتفاضل عندك وفيها دليل او وفيه وفيه دليل نعم لان الضمير يعود على الحديث وفيه يعني الحديث دليل على فضل هذه الايه",
+        "end_time": 883.12,
+        "formatted_timestamp": "14:23",
+        "highlighted_content": null,
+        "id": 23115070,
+        "start_time": 863.6,
+        "url": "https://faqieh.com/ar/media/904509?t=863.6"
+      },
+      {
+        "content": "فضل هذه الآية وأنها أعظم آية في كتاب الله فهذه الآية فضلت على آية القرآن كلها بأنها أفضل آية القرآن",
+        "end_time": 898.458,
+        "formatted_timestamp": "14:43",
+        "highlighted_content": null,
+        "id": 23115071,
+        "start_time": 883.12,
+        "url": "https://faqieh.com/ar/media/904509?t=883.12"
+      },
+      {
+        "content": "و وذلك لما حوته من بيان التوحيد بيان التوحيد وعرفنا كما تقدم ان فيها من اسماء الله الحسنى خمسه خمسه اسماء وفيه من",
+        "end_time": 918.112,
+        "formatted_timestamp": "14:59",
+        "highlighted_content": null,
+        "id": 23115072,
+        "start_time": 899.302,
+        "url": "https://faqieh.com/ar/media/904509?t=899.302"
+      },
+      {
+        "content": "الصفات ما يزيد على العشرين صفه وفيه من براهين التوحيد ما يزيد على العشره براهين على العشره براهين وفهي افضل ايه في كتاب الله عز وجل قال وفيه دليل كما تقدم",
+        "end_time": 937.84,
+        "formatted_timestamp": "15:18",
+        "highlighted_content": null,
+        "id": 23115073,
+        "start_time": 918.112,
+        "url": "https://faqieh.com/ar/media/904509?t=918.112"
+      },
+      {
+        "content": "على فضل علم التوحيد على فضل علم التوحيد وهذا واضح من جواب ابي رضي الله عنه لانه لما ساله النبي صلى الله عليه وسلم اي ايه اعظم انتقى الايه الجامعه في التوحيد الايه",
+        "end_time": 957.472,
+        "formatted_timestamp": "15:37",
+        "highlighted_content": null,
+        "id": 23115074,
+        "start_time": 937.84,
+        "url": "https://faqieh.com/ar/media/904509?t=937.84"
+      },
+      {
+        "content": "الجامعة في التوحيد فهذا فيه فضل علم التوحيد وأن القرآن يتفاضل",
+        "end_time": 965.114,
+        "formatted_timestamp": "15:57",
+        "highlighted_content": null,
+        "id": 23115075,
+        "start_time": 957.472,
+        "url": "https://faqieh.com/ar/media/904509?t=957.472"
+      },
+      {
+        "content": "وان القران يتفاضل ما معنى يتفاضل يعني بعض اياته افضل من بعض وبعض سوره افضل من بعض تقدم معنا ان قل هو الله احد تعدل ثلث القران وايه الكرسي افضل ايه في القران فالقران يتفاضل",
+        "end_time": 985.434,
+        "formatted_timestamp": "16:05",
+        "highlighted_content": null,
+        "id": 23115076,
+        "start_time": 965.446,
+        "url": "https://faqieh.com/ar/media/904509?t=965.446"
+      },
+      {
+        "content": "يتفاضل لا باعتبار نسبته للمتكلم به وإنما باعتبار المعاني والألفاظ التي دلت على تلك المعاني فالآيات التي فيها التوحيد أعظم من غيرها",
+        "end_time": 1006.224,
+        "formatted_timestamp": "16:26",
+        "highlighted_content": null,
+        "id": 23115077,
+        "start_time": 986.31,
+        "url": "https://faqieh.com/ar/media/904509?t=986.31"
+      },
+      {
+        "content": "الآيات التي فيها التوحيد والآيات التي فيها صفات الرب سبحانه وتعالى أعظم من غيرها وأفضل",
+        "end_time": 1017.626,
+        "formatted_timestamp": "16:46",
+        "highlighted_content": null,
+        "id": 23115078,
+        "start_time": 1006.224,
+        "url": "https://faqieh.com/ar/media/904509?t=1006.224"
+      },
+      {
+        "content": "قال رحمه الله قوله الله لا إله إلا هو أي لا معبود بحق إلا هو قوله الحي أي الدائم الباقي الذي لا سبيل للفناء عليه",
+        "end_time": 1038.33,
+        "formatted_timestamp": "17:03",
+        "highlighted_content": null,
+        "id": 23115079,
+        "start_time": 1023.142,
+        "url": "https://faqieh.com/ar/media/904509?t=1023.142"
+      },
+      {
+        "content": "قوله القيوم أي القائم بنفسه المقيم لما سواه فهذان الاسمان عليهما مدار الاسماء الحسنى واليهما ترجع معانيها جميعا فان الحياه مستلزمه لصفات الكمال والقيوم واليهما ترجع عندنا واليهما ترجع معانيها واليهما ترجع",
+        "end_time": 1063.408,
+        "formatted_timestamp": "17:18",
+        "highlighted_content": null,
+        "id": 23115080,
+        "start_time": 1038.534,
+        "url": "https://faqieh.com/ar/media/904509?t=1038.534"
+      },
+      {
+        "content": "أيوه وإليهما ترجع معانيها جميعا هكذا عندي معانيها جميعها نعم صلى الله عليكم",
+        "end_time": 1078.81,
+        "formatted_timestamp": "17:43",
+        "highlighted_content": null,
+        "id": 23115081,
+        "start_time": 1063.408,
+        "url": "https://faqieh.com/ar/media/904509?t=1063.408"
+      },
+      {
+        "content": "فإن الحياة مستلزمة لصفات الكمال، والقيوم متضمن لكمال غناه وكمال قدرته. فإنه القائم بنفسه لا يحتاج إلى من يقيمه بوجه من الوجوه، وهذا من كمال غناه بنفسه عما سواه.",
+        "end_time": 1096.384,
+        "formatted_timestamp": "17:59",
+        "highlighted_content": null,
+        "id": 23115082,
+        "start_time": 1079.43,
+        "url": "https://faqieh.com/ar/media/904509?t=1079.43"
+      },
+      {
+        "content": "وهو المقيم لغيره فلا قيام لغيره الا باقامته وهذا من كمال قدرته وعزته انتهى من كلام ابن القيم رحمه الله بتصرف قوله سبحانه وتعالى الله لا اله الا هو صدرت الايه ب",
+        "end_time": 1116.16,
+        "formatted_timestamp": "18:16",
+        "highlighted_content": null,
+        "id": 23115083,
+        "start_time": 1096.384,
+        "url": "https://faqieh.com/ar/media/904509?t=1096.384"
+      },
+      {
+        "content": "كلمة التوحيد صدرت الآية بكلمة التوحيد لا إله إلا الله الله لا إله إلا هو أي لا معبود بحق سواه",
+        "end_time": 1129.946,
+        "formatted_timestamp": "18:36",
+        "highlighted_content": null,
+        "id": 23115084,
+        "start_time": 1116.16,
+        "url": "https://faqieh.com/ar/media/904509?t=1116.16"
+      },
+      {
+        "content": "وهذا هو التوحيد الذي خلق الله الخلق لاجله واوجدهم لتحقيقه والتوحيد وهذه كلمته نفي واثبات نفي عام واثبات خاص نفي عام واثبات خاص اولها نفي عام",
+        "end_time": 1150.33,
+        "formatted_timestamp": "18:50",
+        "highlighted_content": null,
+        "id": 23115085,
+        "start_time": 1130.342,
+        "url": "https://faqieh.com/ar/media/904509?t=1130.342"
+      },
+      {
+        "content": "لكل معاني العبودية عن كل من سوى الله واثبات خاص للعبودية بكل معانيها لله وحده الا الله وهذا هو التوحيد نفي واثبات لا توحيد الا بهما",
+        "end_time": 1166.298,
+        "formatted_timestamp": "19:11",
+        "highlighted_content": null,
+        "id": 23115086,
+        "start_time": 1151.59,
+        "url": "https://faqieh.com/ar/media/904509?t=1151.59"
+      },
+      {
+        "content": "النفي والإثبات ولهذا التوحيد له ركنان عليهما يقوم النفي والإثبات نفي العبودية عن كل من سوى الله وإثبات العبودية بكل معانيها لله وحده لا شريك له",
+        "end_time": 1184.89,
+        "formatted_timestamp": "19:26",
+        "highlighted_content": null,
+        "id": 23115087,
+        "start_time": 1166.758,
+        "url": "https://faqieh.com/ar/media/904509?t=1166.758"
+      },
+      {
+        "content": "قال قوله الله لا إله إلا هو أي لا معبود بحق إلا هو لا معبود بحق إلا هو قوله",
+        "end_time": 1198.554,
+        "formatted_timestamp": "19:45",
+        "highlighted_content": null,
+        "id": 23115088,
+        "start_time": 1185.51,
+        "url": "https://faqieh.com/ar/media/904509?t=1185.51"
+      },
+      {
+        "content": "الحي من هنا بدا ذكر البراهين صدرت بالتوحيد ثم اتبعت بالبراهين براهين التوحيد واول برهان من براهين التوحيد اسمه الحي اي الذي له الحياه الكامله التي لا نقص فيها بوجه من الوجوه حياه لم يسبق",
+        "end_time": 1218.448,
+        "formatted_timestamp": "19:58",
+        "highlighted_content": null,
+        "id": 23115089,
+        "start_time": 1198.694,
+        "url": "https://faqieh.com/ar/media/904509?t=1198.694"
+      },
+      {
+        "content": "عدم ولا يلحقها فناء ولا يعتريها نقص قال الحي أي الدائم الباقي الذي لا سبيل للفناء عليه",
+        "end_time": 1230.81,
+        "formatted_timestamp": "20:18",
+        "highlighted_content": null,
+        "id": 23115090,
+        "start_time": 1218.448,
+        "url": "https://faqieh.com/ar/media/904509?t=1218.448"
+      },
+      {
+        "content": "القيوم القائم بنفسه المقيم لما سواه هذا الاسم يدل على امرين يدل على امرين الاول كمال الغنى والثاني كمال القدره",
+        "end_time": 1251.578,
+        "formatted_timestamp": "20:32",
+        "highlighted_content": null,
+        "id": 23115091,
+        "start_time": 1232.262,
+        "url": "https://faqieh.com/ar/media/904509?t=1232.262"
+      },
+      {
+        "content": "على امرين الاول كمال الغنى فالله عز وجل قائم بنفسه غني عن خلقه غني عن خلقه قائم بنفسه سبحانه وتعالى وهذا فيه غناه يا ايها الناس انتم الفقراء الى الله والله هو الغني الحميد",
+        "end_time": 1272.922,
+        "formatted_timestamp": "20:53",
+        "highlighted_content": null,
+        "id": 23115092,
+        "start_time": 1253.446,
+        "url": "https://faqieh.com/ar/media/904509?t=1253.446"
+      },
+      {
+        "content": "القيوم أي القائم بنفسه فهذا فيه غناه سبحانه وتعالى عن عن خلقه والثاني المقيم لما سواه",
+        "end_time": 1285.818,
+        "formatted_timestamp": "21:14",
+        "highlighted_content": null,
+        "id": 23115093,
+        "start_time": 1274.47,
+        "url": "https://faqieh.com/ar/media/904509?t=1274.47"
+      },
+      {
+        "content": "وهذا في كمال قدرته في تدبير المخلوقات وأنه القائم بأمرها كلها القائم بأمر المخلوقات كلها قال المقيم لما سواه",
+        "end_time": 1302.906,
+        "formatted_timestamp": "21:26",
+        "highlighted_content": null,
+        "id": 23115094,
+        "start_time": 1286.246,
+        "url": "https://faqieh.com/ar/media/904509?t=1286.246"
+      },
+      {
+        "content": "قال فهذان الاسمان أي الحي القيوم عليهما مدار الأسماء الحسنى وإليهما ترجع",
+        "end_time": 1318.682,
+        "formatted_timestamp": "21:46",
+        "highlighted_content": null,
+        "id": 23115095,
+        "start_time": 1306.406,
+        "url": "https://faqieh.com/ar/media/904509?t=1306.406"
+      },
+      {
+        "content": "لأن الأسماء الحسنى فيما دلت عليه من الصفات على نوعين ذاتية وفعلية",
+        "end_time": 1327.482,
+        "formatted_timestamp": "21:59",
+        "highlighted_content": null,
+        "id": 23115096,
+        "start_time": 1319.558,
+        "url": "https://faqieh.com/ar/media/904509?t=1319.558"
+      },
+      {
+        "content": "والذاتية ترجع إلى اسمه الحي والفعلية ترجع إلى اسمه القيوم فكلها ترجع إلى معاني هذين الاسمين قال فإن الحياة",
+        "end_time": 1342.938,
+        "formatted_timestamp": "22:08",
+        "highlighted_content": null,
+        "id": 23115097,
+        "start_time": 1328.518,
+        "url": "https://faqieh.com/ar/media/904509?t=1328.518"
+      },
+      {
+        "content": "مستلزمه لصفات الكمال. والقيوم متضمن لكمال غناه وكمال قدرته. لكمال غناه وكمال قدرته. لاحظ القيوم يدل على ماذا؟ على امرين: كمال الغنى وكمال القدره.",
+        "end_time": 1362.944,
+        "formatted_timestamp": "22:23",
+        "highlighted_content": null,
+        "id": 23115098,
+        "start_time": 1343.174,
+        "url": "https://faqieh.com/ar/media/904509?t=1343.174"
+      },
+      {
+        "content": "كمال القنا قائم بنفسه وكمال القدره مقيم لخلقه مقيم لخلقه فانه القائم بنفسه لا يحتاج الى من يقيمه بوجه من الوجوه تعال وتقدس وهذا من كمال غناه بنفسه عما سوى وهو المقيم لغيره",
+        "end_time": 1382.714,
+        "formatted_timestamp": "22:42",
+        "highlighted_content": null,
+        "id": 23115099,
+        "start_time": 1362.944,
+        "url": "https://faqieh.com/ar/media/904509?t=1362.944"
+      },
+      {
+        "content": "فلا قيام لغيره إلا بإقامته مثل ما قال الله تعالى ومن آياته أن تقوم السماء والأرض بأمره وقال جل وعلا أفمن هو قائم على كل نفس بما كسبت",
+        "end_time": 1399.77,
+        "formatted_timestamp": "23:02",
+        "highlighted_content": null,
+        "id": 23115100,
+        "start_time": 1382.726,
+        "url": "https://faqieh.com/ar/media/904509?t=1382.726"
+      },
+      {
+        "content": "قال: وهذا من كمال قدرته وعزته، انتهى من كلام ابن القيم رحمه الله، نعم",
+        "end_time": 1409.882,
+        "formatted_timestamp": "23:21",
+        "highlighted_content": null,
+        "id": 23115101,
+        "start_time": 1401.798,
+        "url": "https://faqieh.com/ar/media/904509?t=1401.798"
+      },
+      {
+        "content": "قال رحمه الله قوله لا تاخذه سنه ولا نوم السنه النعاس وهو النوم الخفيف والنوم ثقل في الراس والسنه في العين والنوم في القلب وهو تاكيد للقيوم اي انه سبحانه لا يعتريه نقص ولا غفله ولا ذهول ولا يغيب",
+        "end_time": 1431.152,
+        "formatted_timestamp": "23:31",
+        "highlighted_content": null,
+        "id": 23115102,
+        "start_time": 1411.398,
+        "url": "https://faqieh.com/ar/media/904509?t=1411.398"
+      },
+      {
+        "content": "وعنه شيء ولا تخفى عليه خافيه كما في الصحيح من حديث ابي موسى رضي الله عنه قال قام فينا رسول الله صلى الله عليه وسلم باربع كلمات فقال ان الله لا ينام ولا ينبغي له ان ينام يخفض القسط ويرفعه",
+        "end_time": 1450.784,
+        "formatted_timestamp": "23:51",
+        "highlighted_content": null,
+        "id": 23115103,
+        "start_time": 1431.152,
+        "url": "https://faqieh.com/ar/media/904509?t=1431.152"
+      },
+      {
+        "content": "يرفع إليه عمل الليل قبل عمل النهار وعمل النهار قبل عمل الليل حجابه النور أو قال حجابه النار أو قال النور لو كشفه لأحرقت سبحات وجهه ما انتهى إليه بصره من خلقه.",
+        "end_time": 1469.12,
+        "formatted_timestamp": "24:10",
+        "highlighted_content": null,
+        "id": 23115104,
+        "start_time": 1450.784,
+        "url": "https://faqieh.com/ar/media/904509?t=1450.784"
+      },
+      {
+        "content": "له ما في السماوات وما في الارض ملكا وخلقا وعبيدا نعم بالنسبه لبدء هذه البراهين بالحي الله لا اله الا هو الحي الحي",
+        "end_time": 1486.874,
+        "formatted_timestamp": "24:29",
+        "highlighted_content": null,
+        "id": 23115105,
+        "start_time": 1469.12,
+        "url": "https://faqieh.com/ar/media/904509?t=1469.12"
+      },
+      {
+        "content": "مثلها قوله وتوكل على الحي الذي لا يموت من يقصد ويلجا اليه ويصرفون له العباده من من المخلوقات",
+        "end_time": 1506.49,
+        "formatted_timestamp": "24:47",
+        "highlighted_content": null,
+        "id": 23115106,
+        "start_time": 1487.142,
+        "url": "https://faqieh.com/ar/media/904509?t=1487.142"
+      },
+      {
+        "content": "لا يخرج في هذا الباب عن واحدة من ثلاث اما حي سيموت أو حي قد مات أو جماد لا حياة له",
+        "end_time": 1521.242,
+        "formatted_timestamp": "25:06",
+        "highlighted_content": null,
+        "id": 23115107,
+        "start_time": 1506.95,
+        "url": "https://faqieh.com/ar/media/904509?t=1506.95"
+      },
+      {
+        "content": "والذي يتوكل عليه ويعبد الحي الذي لا يموت... الحي الذي لا يموت",
+        "end_time": 1528.634,
+        "formatted_timestamp": "25:21",
+        "highlighted_content": null,
+        "id": 23115108,
+        "start_time": 1521.83,
+        "url": "https://faqieh.com/ar/media/904509?t=1521.83"
+      },
+      {
+        "content": "انظر هذا البرهان في قوته لما مات النبي عليه الصلاه والسلام وافضل العباد وخيرهم وسيدهم ماذا قال ابو بكر؟ قال من كان يعبد محمدا فان محمدا قد مات ومن كان يعبد الله فان الله حي لا يموت",
+        "end_time": 1548.592,
+        "formatted_timestamp": "25:28",
+        "highlighted_content": null,
+        "id": 23115109,
+        "start_time": 1528.838,
+        "url": "https://faqieh.com/ar/media/904509?t=1528.838"
+      },
+      {
+        "content": "العباده للحي الذي لا يموت المخلوق مهما كان فضله ومهما كانت مكانته ومهما علت منزلته لا يستحق من العباده شيء العباده انما هي لله وحده الحي الذي لا يموت صدرت الايه بهذا البرهان العظيم",
+        "end_time": 1568.112,
+        "formatted_timestamp": "25:48",
+        "highlighted_content": null,
+        "id": 23115110,
+        "start_time": 1548.592,
+        "url": "https://faqieh.com/ar/media/904509?t=1548.592"
+      },
+      {
+        "content": "قال الله لا اله الا هو الحي القيوم مثلها اول مثلها اول ال عمران ا ب الله لا اله الا هو الحي القيوم الحي القيوم",
+        "end_time": 1587.162,
+        "formatted_timestamp": "26:08",
+        "highlighted_content": null,
+        "id": 23115111,
+        "start_time": 1568.112,
+        "url": "https://faqieh.com/ar/media/904509?t=1568.112"
+      },
+      {
+        "content": "قوله لا تأخذه سنة ولا نوم، لا تأخذه سنة ولا نوم، قال السنة النعاس وهو مقدمات النوم وبداياته",
+        "end_time": 1604.506,
+        "formatted_timestamp": "26:29",
+        "highlighted_content": null,
+        "id": 23115112,
+        "start_time": 1589.446,
+        "url": "https://faqieh.com/ar/media/904509?t=1589.446"
+      },
+      {
+        "content": "والنوم ثقل الرأس، السنة في العين والنوم في القلب، قال: وهو تأكيد للقيومية،",
+        "end_time": 1615.642,
+        "formatted_timestamp": "26:45",
+        "highlighted_content": null,
+        "id": 23115113,
+        "start_time": 1605.414,
+        "url": "https://faqieh.com/ar/media/904509?t=1605.414"
+      },
+      {
+        "content": "لا تأخذه سنة ولا نوم لكمال حياته وكمال قيوميته لكمال حياته وكمال قيوميته وعرفنا قاعدة فيما سبق أن النفي لا يكون ماذا؟ صرفا",
+        "end_time": 1634.688,
+        "formatted_timestamp": "26:56",
+        "highlighted_content": null,
+        "id": 23115114,
+        "start_time": 1616.358,
+        "url": "https://faqieh.com/ar/media/904509?t=1616.358"
+      },
+      {
+        "content": "وإنما هو نفي متضمن ثبوت كمال ضد المنفي، فهنا نفي السنة والنوم في ثبوت كمال الحياة وكمال القيومية.",
+        "end_time": 1646.458,
+        "formatted_timestamp": "27:14",
+        "highlighted_content": null,
+        "id": 23115115,
+        "start_time": 1634.688,
+        "url": "https://faqieh.com/ar/media/904509?t=1634.688"
+      },
+      {
+        "content": "أي أنه سبحانه لا يعتريه نقص ولا غفلة ولا ذهول ولا يغيب عنه شيء ولا تخفى عليه خافية كما في الصحيح من حديث أبي موسى الأشعري",
+        "end_time": 1661.626,
+        "formatted_timestamp": "27:27",
+        "highlighted_content": null,
+        "id": 23115116,
+        "start_time": 1647.078,
+        "url": "https://faqieh.com/ar/media/904509?t=1647.078"
+      },
+      {
+        "content": "رضي الله عنه قال قام فينا رسول الله صلى الله عليه وسلم بأربع كلمات وفي رواية بخمس كلمات فقال إن الله لا ينام ولا ينبغي له أن ينام",
+        "end_time": 1679.834,
+        "formatted_timestamp": "27:42",
+        "highlighted_content": null,
+        "id": 23115117,
+        "start_time": 1662.246,
+        "url": "https://faqieh.com/ar/media/904509?t=1662.246"
+      },
+      {
+        "content": "هذه اما ان تكون كلمه او كلمتين على روايه الخمس والاربعه يخفض القسط ويرفعه يرفع اليه عمل الليل قبل عمل النهار وعمل النهار قبل عمل الليل حجابه النور او النار او النور لو كشفه لاحرق",
+        "end_time": 1700.144,
+        "formatted_timestamp": "28:00",
+        "highlighted_content": null,
+        "id": 23115118,
+        "start_time": 1680.39,
+        "url": "https://faqieh.com/ar/media/904509?t=1680.39"
+      },
+      {
+        "content": "قد سبحات وجهه ما انتهى إليه بصره من خلقه ما انتهى إليه بصره من خلقه هذا الحديث أخلص في بيان ماذا",
+        "end_time": 1712.832,
+        "formatted_timestamp": "28:20",
+        "highlighted_content": null,
+        "id": 23115119,
+        "start_time": 1700.144,
+        "url": "https://faqieh.com/ar/media/904509?t=1700.144"
+      },
+      {
+        "content": "في التعريب بالرب... في التعريب بالرب ولاحظ قول... قول أبي موسى قام فينا",
+        "end_time": 1720.89,
+        "formatted_timestamp": "28:32",
+        "highlighted_content": null,
+        "id": 23115120,
+        "start_time": 1712.832,
+        "url": "https://faqieh.com/ar/media/904509?t=1712.832"
+      },
+      {
+        "content": "رسول الله صلى الله عليه وسلم قام فيهم قياما معلما مبينا لم يزد فيما بين على أمر التوحيد",
+        "end_time": 1735.168,
+        "formatted_timestamp": "28:41",
+        "highlighted_content": null,
+        "id": 23115121,
+        "start_time": 1721.286,
+        "url": "https://faqieh.com/ar/media/904509?t=1721.286"
+      },
+      {
+        "content": "وهذا يستفاد منه... هذا يستفاد منه أن التوحيد ينبغي ان تفرد له مجالس خاصه وان يقام في بيانه في خطب ودروس ويفرد في بالتصنيف هذا يستفاد من هذا الحديث قال قام فينا رسول الله صلى الله عليه وسلم باربع كلمات وفي روايه خمس كلمات",
+        "end_time": 1763.418,
+        "formatted_timestamp": "28:55",
+        "highlighted_content": null,
+        "id": 23115122,
+        "start_time": 1735.168,
+        "url": "https://faqieh.com/ar/media/904509?t=1735.168"
+      },
+      {
+        "content": "وهذه الكلمات كلها ماذا؟ في التعريب بالرب، إذن هذا المقام مقام عظيم يحتاج الناس إلى أن يقام فيهم هذا القيام",
+        "end_time": 1775.034,
+        "formatted_timestamp": "29:23",
+        "highlighted_content": null,
+        "id": 23115123,
+        "start_time": 1763.558,
+        "url": "https://faqieh.com/ar/media/904509?t=1763.558"
+      },
+      {
+        "content": "بأن مثلا تفرد خطب في التعريف بالرب او مجالس مجالس علم في التعريف بالرب سبحانه وتعالى وان يفرد هذا في مصنفات في التعريف بالرب هذا كله يدل عليه هذا القيام",
+        "end_time": 1795.152,
+        "formatted_timestamp": "29:35",
+        "highlighted_content": null,
+        "id": 23115124,
+        "start_time": 1775.238,
+        "url": "https://faqieh.com/ar/media/904509?t=1775.238"
+      },
+      {
+        "content": "العظيم الذي قامه النبي صلى الله عليه وسلم في بيان هذه الكلمات لما تتأمل في المعاني",
+        "end_time": 1807.45,
+        "formatted_timestamp": "29:55",
+        "highlighted_content": null,
+        "id": 23115125,
+        "start_time": 1795.152,
+        "url": "https://faqieh.com/ar/media/904509?t=1795.152"
+      },
+      {
+        "content": "المعاني المذكورة في الحديث هي على نحو أو قريبا من المذكور في آية الكرسي آية الكرسي",
+        "end_time": 1824.218,
+        "formatted_timestamp": "30:09",
+        "highlighted_content": null,
+        "id": 23115126,
+        "start_time": 1809.03,
+        "url": "https://faqieh.com/ar/media/904509?t=1809.03"
+      },
+      {
+        "content": "مثل ما تقدم في اخلصت في التوحيد والتعريب بالرب سبحانه وتعالى وهذا الحديث كذلك ولهذا قال بعض الشراح في بيان عظم شان هذا الحديث قال هذا الحديث هذا الحديث معناه",
+        "end_time": 1844.944,
+        "formatted_timestamp": "30:25",
+        "highlighted_content": null,
+        "id": 23115127,
+        "start_time": 1825.03,
+        "url": "https://faqieh.com/ar/media/904509?t=1825.03"
+      },
+      {
+        "content": "مسبوك معناه مسبوك من معنى آية الكرسي معناه من مسبوك من معنى آية الكرسي فهو سيد الأحاديث فهو سيد الأحاديث كما أنها سيدة الآيات",
+        "end_time": 1863.994,
+        "formatted_timestamp": "30:44",
+        "highlighted_content": null,
+        "id": 23115128,
+        "start_time": 1844.944,
+        "url": "https://faqieh.com/ar/media/904509?t=1844.944"
+      },
+      {
+        "content": "يعني آية الكرسي وسيد الاحاديث كما انها سيدة الايات الحاصل ان هذا حديث عظيم جدا وحوي مضامين مضامين مهمه",
+        "end_time": 1880.41,
+        "formatted_timestamp": "31:04",
+        "highlighted_content": null,
+        "id": 23115129,
+        "start_time": 1864.198,
+        "url": "https://faqieh.com/ar/media/904509?t=1864.198"
+      },
+      {
+        "content": "وسبق أن ألقيت محاضرة من أرادها يجدها في شرح هذا الحديث وبيان ما اشتمل عليه من من المضامين العظيمة قال رحمه الله",
+        "end_time": 1898.074,
+        "formatted_timestamp": "31:20",
+        "highlighted_content": null,
+        "id": 23115130,
+        "start_time": 1880.774,
+        "url": "https://faqieh.com/ar/media/904509?t=1880.774"
+      },
+      {
+        "content": "آآآ له ما في السماوات وما في الأرض، وهذه يحسن أن تجعل على طريقته يقال قوله وتقوس",
+        "end_time": 1911.258,
+        "formatted_timestamp": "31:38",
+        "highlighted_content": null,
+        "id": 23115131,
+        "start_time": 1898.694,
+        "url": "https://faqieh.com/ar/media/904509?t=1898.694"
+      },
+      {
+        "content": "لانها على نسق ما سبق. عندكم هكذا؟ ها؟ فيحسن ان ان يقال قوله وتقوس له ما في السماوات وما في الارض. له ما في السماوات وما في الارض اي ملكا وخلقا وعبيدا. له",
+        "end_time": 1931.52,
+        "formatted_timestamp": "31:51",
+        "highlighted_content": null,
+        "id": 23115132,
+        "start_time": 1911.718,
+        "url": "https://faqieh.com/ar/media/904509?t=1911.718"
+      },
+      {
+        "content": "ما في السماوات أي جميع ما في السماوات ملك لله وكلهم خلق لله وكلهم عبيد لله أي طوع تدبيره وتسخيره سبحانه وتعالى",
+        "end_time": 1947.514,
+        "formatted_timestamp": "32:11",
+        "highlighted_content": null,
+        "id": 23115133,
+        "start_time": 1931.52,
+        "url": "https://faqieh.com/ar/media/904509?t=1931.52"
+      },
+      {
+        "content": "مشيئته فيهم نافذة وقدرته عليهم شاملة، نعم قال رحمه الله قوله من ذا الذي يشفع عنده إلا بإذنه أي ليس لأحد أن يشفع عنده لعظمته وكبريائه إلا بإذنه أي بأمره نعم يعني الشفاعة",
+        "end_time": 1970.81,
+        "formatted_timestamp": "32:28",
+        "highlighted_content": null,
+        "id": 23115134,
+        "start_time": 1948.23,
+        "url": "https://faqieh.com/ar/media/904509?t=1948.23"
+      },
+      {
+        "content": "الشفاعة لا تكون إلا بإذن من الله يعني لا يمكن أن يشفع أحد لأحد إلا إذا أذن الله سبحانه وتعالى للشافع",
+        "end_time": 1986.874,
+        "formatted_timestamp": "32:51",
+        "highlighted_content": null,
+        "id": 23115135,
+        "start_time": 1971.558,
+        "url": "https://faqieh.com/ar/media/904509?t=1971.558"
+      },
+      {
+        "content": "وأيضا شرط آخر ورضي عن المشفوع له ورضي عن المشفوع له وكم من ملك في السماوات لا تغني شفاعتهم شيئا إلا من بعد أن يأذن الله لمن يشاء ويرضى",
+        "end_time": 2007.386,
+        "formatted_timestamp": "33:07",
+        "highlighted_content": null,
+        "id": 23115136,
+        "start_time": 1987.59,
+        "url": "https://faqieh.com/ar/media/904509?t=1987.59"
+      },
+      {
+        "content": "يأذن للشافع ويرضى عن المشفوع له شرطان لا تكون الشفاعة إلا بهما وهذه التي",
+        "end_time": 2016.506,
+        "formatted_timestamp": "33:27",
+        "highlighted_content": null,
+        "id": 23115137,
+        "start_time": 2007.398,
+        "url": "https://faqieh.com/ar/media/904509?t=2007.398"
+      },
+      {
+        "content": "وهذه الشفاعة التي تسمى الشفاعة المثبتة يعني المثبتة في القرآن لها شرطان إذن الله للشافع ورضاه عن المشفوع له",
+        "end_time": 2028.954,
+        "formatted_timestamp": "33:36",
+        "highlighted_content": null,
+        "id": 23115138,
+        "start_time": 2016.614,
+        "url": "https://faqieh.com/ar/media/904509?t=2016.614"
+      },
+      {
+        "content": "من ذا الذي يشفع عنده الا باذنه اي اي ليس لاحد هذا الاستفهام في معنى النفي اي ليس لاحد ان يشفع عنده لعظمته وكبريائه الا باذنه اي بامره سبحانه وتعالى ولهذا نبينا",
+        "end_time": 2049.136,
+        "formatted_timestamp": "33:49",
+        "highlighted_content": null,
+        "id": 23115139,
+        "start_time": 2029.382,
+        "url": "https://faqieh.com/ar/media/904509?t=2029.382"
+      },
+      {
+        "content": "عليه الصلاة والسلام يوم القيامة لا يشفع إلا إذا أذن الله له إلا إذا قال الله يا محمد ارفع رأسك وسل تعطى هذا هو الإذن وسل تعطى هذا هو الإذن له عليه الصلاة والسلام بالشفاعة",
+        "end_time": 2066.768,
+        "formatted_timestamp": "34:09",
+        "highlighted_content": null,
+        "id": 23115140,
+        "start_time": 2049.136,
+        "url": "https://faqieh.com/ar/media/904509?t=2049.136"
+      },
+      {
+        "content": "وفي قوله من ذا الذي يشفع عنده إلا بإذنه فيه إبطال عقيدة المشركين في",
+        "end_time": 2080.41,
+        "formatted_timestamp": "34:26",
+        "highlighted_content": null,
+        "id": 23115141,
+        "start_time": 2066.768,
+        "url": "https://faqieh.com/ar/media/904509?t=2066.768"
+      },
+      {
+        "content": "من يعظمونه أنه يملك شفاعة ابتدائية عند الله يملك شفاعة ابتدائية عند الله يعني بدون إذن يشفعون لمن ساؤوا يشفعون لمن ساؤوا هذا باطل وهذا بوابة الشرك مثل ما قال الله عز وجل عن المشركين ويعبدون من دون الله ما لا يضرهم ولا ينفعهم ويقولون",
+        "end_time": 2107.856,
+        "formatted_timestamp": "34:40",
+        "highlighted_content": null,
+        "id": 23115142,
+        "start_time": 2080.678,
+        "url": "https://faqieh.com/ar/media/904509?t=2080.678"
+      },
+      {
+        "content": "هؤلاء شفعاؤنا ويقولون هؤلاء شفعاؤنا عند الله نعم قال رحمه الله قوله ولا يحيطون بشيء من علمه الا بما شاء",
+        "end_time": 2126.688,
+        "formatted_timestamp": "35:07",
+        "highlighted_content": null,
+        "id": 23115143,
+        "start_time": 2107.856,
+        "url": "https://faqieh.com/ar/media/904509?t=2107.856"
+      },
+      {
+        "content": "اي لا يحيط الخلق بشيء من علمه الا بما شاء ان يعلمهم اياه ويطلعهم عليه كما قال سبحانه عن الملائكه سبحانك لا علم لنا الا ما علمتنا. نعم قوله ولا يحيطون بشيء من علمه الا بما شاء",
+        "end_time": 2146.352,
+        "formatted_timestamp": "35:26",
+        "highlighted_content": null,
+        "id": 23115144,
+        "start_time": 2126.688,
+        "url": "https://faqieh.com/ar/media/904509?t=2126.688"
+      },
+      {
+        "content": "اي لا احد من الخلق يحيط علما بالله سبحانه وتعالى لا يحيط احد من الخلق علما بالله بل لا يعلمون الا ما علمهم الا ما علمهم وعلمك ما لم",
+        "end_time": 2165.36,
+        "formatted_timestamp": "35:46",
+        "highlighted_content": null,
+        "id": 23115145,
+        "start_time": 2146.352,
+        "url": "https://faqieh.com/ar/media/904509?t=2146.352"
+      },
+      {
+        "content": "تكن تعلم وكان فضل الله عليك عظيما فـ ... وما أوتيتم من العلم إلا قليلا",
+        "end_time": 2173.946,
+        "formatted_timestamp": "36:05",
+        "highlighted_content": null,
+        "id": 23115146,
+        "start_time": 2165.36,
+        "url": "https://faqieh.com/ar/media/904509?t=2165.36"
+      },
+      {
+        "content": "وما أوتيتم من العلم إلا قليلا فهم لا يحيطون بشيء من علمه سبحانه وتعالى إلا بما شاء أن أن يعلمهم إياه إلا بما شاء أي ما شاء أن يعلمهم إياه ويطلعهم عليه سبحانه نعم",
+        "end_time": 2191.61,
+        "formatted_timestamp": "36:14",
+        "highlighted_content": null,
+        "id": 23115147,
+        "start_time": 2174.054,
+        "url": "https://faqieh.com/ar/media/904509?t=2174.054"
+      },
+      {
+        "content": "قال رحمه الله قوله وسع كرسيه السماوات والأرض أي ملأ وأحاط",
+        "end_time": 2198.842,
+        "formatted_timestamp": "36:32",
+        "highlighted_content": null,
+        "id": 23115148,
+        "start_time": 2192.07,
+        "url": "https://faqieh.com/ar/media/904509?t=2192.07"
+      },
+      {
+        "content": "والكرسي مخلوق عظيم وهو موضع القدمين لله سبحانه وتعالي كما يروي عن ابن عباس رضي الله عنهما وغيره وغيره وقد قيل انه العرش والصحيح انه غيره",
+        "end_time": 2212.976,
+        "formatted_timestamp": "36:38",
+        "highlighted_content": null,
+        "id": 23115149,
+        "start_time": 2198.95,
+        "url": "https://faqieh.com/ar/media/904509?t=2198.95"
+      },
+      {
+        "content": "كما روى ابن ابي شيبه والحاكم وقال انه على شرط الشيخين عن ابن عباس رضي الله عنهما في قوله تعالى وسع كرسيه السماوات والارض انه قال الكرسي موضع القدمين والعرش لا يقدر قدره الا الله وقد روي مرفوعا والصواب",
+        "end_time": 2232.592,
+        "formatted_timestamp": "36:52",
+        "highlighted_content": null,
+        "id": 23115150,
+        "start_time": 2212.976,
+        "url": "https://faqieh.com/ar/media/904509?t=2212.976"
+      },
+      {
+        "content": "انه موقوف على ابن عباس رضي الله عنهما وذكر ابن جرير رحمه الله عن ابي ذر رضي الله عنه قال سمعت رسول الله صلى الله عليه وسلم يقول ما الكرسي في العرش الا كحلقه من حديد القيت بين ظهري فلاة من الارض و",
+        "end_time": 2252.112,
+        "formatted_timestamp": "37:12",
+        "highlighted_content": null,
+        "id": 23115151,
+        "start_time": 2232.592,
+        "url": "https://faqieh.com/ar/media/904509?t=2232.592"
+      },
+      {
+        "content": "أما ما زعمه بعضهم أن بعضهم أن معنى كرسيه علمه ونسبه إلى ابن عباس رضي الله عنهما فليس بصحيح.",
+        "end_time": 2266.266,
+        "formatted_timestamp": "37:32",
+        "highlighted_content": null,
+        "id": 23115152,
+        "start_time": 2252.112,
+        "url": "https://faqieh.com/ar/media/904509?t=2252.112"
+      },
+      {
+        "content": "نعم. أن معنى كرسيه علمه. نعم. وأما ما زعمه بعضهم أن معنى كرسيه علمه ونسبه علمه. أن معنى كرسيه علمه. نعم. أحسن الله إليكم. ونسبه إلى ابن عباس رضي الله عنهما فليس بصحيح بل هو من ك",
+        "end_time": 2286.288,
+        "formatted_timestamp": "37:46",
+        "highlighted_content": null,
+        "id": 23115153,
+        "start_time": 2266.534,
+        "url": "https://faqieh.com/ar/media/904509?t=2266.534"
+      },
+      {
+        "content": "كلام أهل البدع المذموم، وإنما هو كما قال غير واحد من السلف: الكرسي بين العرش كالمرقاة إليه.",
+        "end_time": 2294.97,
+        "formatted_timestamp": "38:06",
+        "highlighted_content": null,
+        "id": 23115154,
+        "start_time": 2286.288,
+        "url": "https://faqieh.com/ar/media/904509?t=2286.288"
+      },
+      {
+        "content": "نعم قوله سبحانه وسع كرسيه السماوات والأرض هذا في سعة هذا المخلوق العظيم الكرسي وقوله وسع السماوات والأرض",
+        "end_time": 2313.338,
+        "formatted_timestamp": "38:15",
+        "highlighted_content": null,
+        "id": 23115155,
+        "start_time": 2295.558,
+        "url": "https://faqieh.com/ar/media/904509?t=2295.558"
+      },
+      {
+        "content": "هذا فيه أنه يفوقها بعظما وكبرا وسعة يفوق السماوات والارض ويوضح ذلك من قوله عليه الصلاه والسلام في الحديث ما الكرسي في العرش الا كحلقه من حديد القيت بين ظهري فلاة من الارض الان لو ان حلقه من حديد",
+        "end_time": 2339.898,
+        "formatted_timestamp": "38:33",
+        "highlighted_content": null,
+        "id": 23115156,
+        "start_time": 2313.766,
+        "url": "https://faqieh.com/ar/media/904509?t=2313.766"
+      },
+      {
+        "content": "رُمِيَتْ فِي صَحْرَاءٍ وقيل ما نسبة هذه الحلقه الى الصحراء. هذا الشأن في نسبة السماوات والارض الى الكرسي كحلقه من حديد القيت في صحراء. قال وفضل العرش على الكرسي مثل ذلك وفضل العرش على",
+        "end_time": 2363.312,
+        "formatted_timestamp": "39:00",
+        "highlighted_content": null,
+        "id": 23115157,
+        "start_time": 2340.294,
+        "url": "https://faqieh.com/ar/media/904509?t=2340.294"
+      },
+      {
+        "content": "كرسي مثل ذلك وهذا كله يدل على عظمه خالق هذه المخلوقات على عظمه خالق هذه المخلوقات سبحانه وتعالى قال والكرسي مخلوق الكرسي مخلوق قال وسع كرسيه السماوات والارض",
+        "end_time": 2385.296,
+        "formatted_timestamp": "39:23",
+        "highlighted_content": null,
+        "id": 23115158,
+        "start_time": 2363.312,
+        "url": "https://faqieh.com/ar/media/904509?t=2363.312"
+      },
+      {
+        "content": "هذا واضح حتى سياق الآية على أنه مخلوق من المخلوقات وأن هذا المخلوق وسع السماوات والأرض",
+        "end_time": 2395.194,
+        "formatted_timestamp": "39:45",
+        "highlighted_content": null,
+        "id": 23115159,
+        "start_time": 2385.296,
+        "url": "https://faqieh.com/ar/media/904509?t=2385.296"
+      },
+      {
+        "content": "فهو مخلوق من مخلوقات الله ولا يصح بل هذا باطل ان يقال الكرسي العلم وسع كرسيه السماوات ماذا وسع علمه السماوات وسع علمه السماوات هذا المعنى و",
+        "end_time": 2414.816,
+        "formatted_timestamp": "39:55",
+        "highlighted_content": null,
+        "id": 23115160,
+        "start_time": 2395.718,
+        "url": "https://faqieh.com/ar/media/904509?t=2395.718"
+      },
+      {
+        "content": "العلم ذكر في الآية: يعلم ما بين أيديهم وسعة العلم ذكر في الآية هذا شيء آخر غير العلم شيء آخر غير العلم مخلوق عظيم من مخلوقات الله وسع السماوات والأرض أي يفوقها كبرا وسعة قال",
+        "end_time": 2437.466,
+        "formatted_timestamp": "40:14",
+        "highlighted_content": null,
+        "id": 23115161,
+        "start_time": 2414.816,
+        "url": "https://faqieh.com/ar/media/904509?t=2414.816"
+      },
+      {
+        "content": "وهو موضع القدمين وهذا ثبت عن ابن عباس رضي الله عنهما وهو موضع القدمين وهذا له حكم الرفع لانه ليس مما يقال بالراي قال لا وهو موضع القدمين لله كما يروى عن ابن عباس رضي الله عنهما وغيره وقد قيل",
+        "end_time": 2459.76,
+        "formatted_timestamp": "40:37",
+        "highlighted_content": null,
+        "id": 23115162,
+        "start_time": 2437.638,
+        "url": "https://faqieh.com/ar/media/904509?t=2437.638"
+      },
+      {
+        "content": "قيل إنه العرش والصحيح أنه غيره قيل إن الكرسي هو العرش ولا يصح هذا لأنه جاء في بعض الأحاديث وبعض الآثار ذكرهما على أنهما شيئان وأن",
+        "end_time": 2478.24,
+        "formatted_timestamp": "40:59",
+        "highlighted_content": null,
+        "id": 23115163,
+        "start_time": 2459.76,
+        "url": "https://faqieh.com/ar/media/904509?t=2459.76"
+      },
+      {
+        "content": "أن فضل العرش على الكرسي كفضل الكرسي على السماوات والأرض",
+        "end_time": 2485.69,
+        "formatted_timestamp": "41:18",
+        "highlighted_content": null,
+        "id": 23115164,
+        "start_time": 2478.24,
+        "url": "https://faqieh.com/ar/media/904509?t=2478.24"
+      },
+      {
+        "content": "قال كما روى ابن أبي شيبة والحاكم وقال إنه على شرط الشيخين عن ابن عباس في قوله يعني في تفسير هذه الآية وسع كرسيه السماوات والأرض أنه قال الكرسي موضع القدمين والعرش لا يقدر قدره إلا الله",
+        "end_time": 2502.906,
+        "formatted_timestamp": "41:25",
+        "highlighted_content": null,
+        "id": 23115165,
+        "start_time": 2485.862,
+        "url": "https://faqieh.com/ar/media/904509?t=2485.862"
+      },
+      {
+        "content": "لا يقدر قدره إلا الله فالكرسي شيء والعرش شيء آخر والعرش أعظم وأكبر وأوسع",
+        "end_time": 2515.77,
+        "formatted_timestamp": "41:43",
+        "highlighted_content": null,
+        "id": 23115166,
+        "start_time": 2503.526,
+        "url": "https://faqieh.com/ar/media/904509?t=2503.526"
+      },
+      {
+        "content": "قال: وقد روي مرفوعا، والصواب أنه موقوف على ابن عباس رضي الله عنهما",
+        "end_time": 2525.242,
+        "formatted_timestamp": "41:57",
+        "highlighted_content": null,
+        "id": 23115167,
+        "start_time": 2517.606,
+        "url": "https://faqieh.com/ar/media/904509?t=2517.606"
+      },
+      {
+        "content": "لكن له حكم الرفع وذكر ابن جرير عن ابي ذر قال سمعت رسول الله صلى الله عليه وسلم يقول ما الكرسي في العرش الا كحلقه من حديد القيت بين ظهري فلاة من الارض وتتمته وفضل العرش على الكرسي",
+        "end_time": 2545.52,
+        "formatted_timestamp": "42:05",
+        "highlighted_content": null,
+        "id": 23115168,
+        "start_time": 2525.766,
+        "url": "https://faqieh.com/ar/media/904509?t=2525.766"
+      },
+      {
+        "content": "مثل ذلك قال: وأما ما زعمه بعضهم أن معنى كرسيه علمه",
+        "end_time": 2557.21,
+        "formatted_timestamp": "42:25",
+        "highlighted_content": null,
+        "id": 23115169,
+        "start_time": 2545.52,
+        "url": "https://faqieh.com/ar/media/904509?t=2545.52"
+      },
+      {
+        "content": "إن معنى كرسي علمه ونسبه إلى ابن عباس فليس بصحيح يعني يروى عن ابن عباس لكن لا يصح لا يصح قال بل هو من كلام أهل البدع المذموم",
+        "end_time": 2571.728,
+        "formatted_timestamp": "42:37",
+        "highlighted_content": null,
+        "id": 23115170,
+        "start_time": 2557.446,
+        "url": "https://faqieh.com/ar/media/904509?t=2557.446"
+      },
+      {
+        "content": "بل هو من كلام اهل البدع المذموم وانما هو اي الكرسي كما قال غير واحد من السلف الكرسي بين العرش اي بين يدي العرش كالمرقاه اليه نعم",
+        "end_time": 2586.522,
+        "formatted_timestamp": "42:51",
+        "highlighted_content": null,
+        "id": 23115171,
+        "start_time": 2571.728,
+        "url": "https://faqieh.com/ar/media/904509?t=2571.728"
+      },
+      {
+        "content": "قال رحمه الله: قوله: \"ولا يؤوده حفظهما\" أي لا يكرثه ولا يثقله ولا يعجزه حفظهما، أي حفظ السماوات والأرض وما بينهما، بل ذلك عليه سهل يسير.",
+        "end_time": 2606.416,
+        "formatted_timestamp": "43:07",
+        "highlighted_content": null,
+        "id": 23115172,
+        "start_time": 2587.782,
+        "url": "https://faqieh.com/ar/media/904509?t=2587.782"
+      },
+      {
+        "content": "وهذا النفي في قوله ولا يئوده حفظهما لثبوت كمال ضده وكذلك كل نفي ياتي في صفات الله وقد تقدمت الاشاره الى ذلك. نعم يعني قوله سبحانه ولا يئوده اي لا يثقله سبحانه حفظ حفظهما اي السماوات والارض.",
+        "end_time": 2626.224,
+        "formatted_timestamp": "43:26",
+        "highlighted_content": null,
+        "id": 23115173,
+        "start_time": 2606.416,
+        "url": "https://faqieh.com/ar/media/904509?t=2606.416"
+      },
+      {
+        "content": "لا يثقله ولا يعجزه جل وعلا حفظ السماوات والأرض مثل ما في",
+        "end_time": 2638.138,
+        "formatted_timestamp": "43:46",
+        "highlighted_content": null,
+        "id": 23115174,
+        "start_time": 2626.224,
+        "url": "https://faqieh.com/ar/media/904509?t=2626.224"
+      },
+      {
+        "content": "آية أخرى قال الله سبحانه وتعالى: وَمَا كَانَ اللَّهُ لِيُعْجِزَهُ مِنْ شَيْءٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ إِنَّهُ كَانَ عَلِيمًا قَدِيرًا",
+        "end_time": 2647.984,
+        "formatted_timestamp": "43:58",
+        "highlighted_content": null,
+        "id": 23115175,
+        "start_time": 2638.246,
+        "url": "https://faqieh.com/ar/media/904509?t=2638.246"
+      },
+      {
+        "content": "انه كان عليما قديرا والنفي هنا على القاعده المعروفه يتضمن ثبوت كمال الضد فهذا فيه كمال القدره وكمال القوه كمال قدره الله وكمال كمال قوه الله وكمال قدرته",
+        "end_time": 2667.696,
+        "formatted_timestamp": "44:07",
+        "highlighted_content": null,
+        "id": 23115176,
+        "start_time": 2647.984,
+        "url": "https://faqieh.com/ar/media/904509?t=2647.984"
+      },
+      {
+        "content": "سبحانه وتعالى قال رحمه الله قوله وهو العلي العظيم الالف واللام في قوله وهو العلي للشمول للشمول والاستغراق فله سبحانه العلو الكامل من جميع الوجوه علو القدر وعلو القهر وعلو الذات كما تواترت بذلك الادله",
+        "end_time": 2694.32,
+        "formatted_timestamp": "44:27",
+        "highlighted_content": null,
+        "id": 23115177,
+        "start_time": 2667.696,
+        "url": "https://faqieh.com/ar/media/904509?t=2667.696"
+      },
+      {
+        "content": "طابق علي ذلك دليل العقل فدليل العلو عقلي ونقلي وهو من الصفات الذاتيه كصفه الفوقيه فوصفه سبحانه بالعلو يجمع معاني العلو جميعها علو القهر",
+        "end_time": 2708.96,
+        "formatted_timestamp": "44:54",
+        "highlighted_content": null,
+        "id": 23115178,
+        "start_time": 2694.32,
+        "url": "https://faqieh.com/ar/media/904509?t=2694.32"
+      },
+      {
+        "content": "أي أنه سبحانه على كل شيء يجمع فوصفه سبحانه بالعلو يجمع معاني العلو جميعها علو القهر أي أنه سبحانه على كل شيء بمعنى أنه قاهر لكل شيء أنه قاهر له قادر عليه متصرف فيه",
+        "end_time": 2728.56,
+        "formatted_timestamp": "45:08",
+        "highlighted_content": null,
+        "id": 23115179,
+        "start_time": 2708.96,
+        "url": "https://faqieh.com/ar/media/904509?t=2708.96"
+      },
+      {
+        "content": "كما قال سبحانه اذا لذهب كل اله بما خلق ولعل بعضهم على بعض وعلو القدر اي انه عال على كل عيب ونقص فهو عال",
+        "end_time": 2740.41,
+        "formatted_timestamp": "45:28",
+        "highlighted_content": null,
+        "id": 23115180,
+        "start_time": 2728.56,
+        "url": "https://faqieh.com/ar/media/904509?t=2728.56"
+      },
+      {
+        "content": "نعم وعلو القدر أي أنه عال عن كل عيب ونقص عال عن أي متنزه علو من مع هذا من معانيه نعم أسأل الله العافية علو القدر أسأل الله",
+        "end_time": 2757.53,
+        "formatted_timestamp": "45:41",
+        "highlighted_content": null,
+        "id": 23115181,
+        "start_time": 2741.222,
+        "url": "https://faqieh.com/ar/media/904509?t=2741.222"
+      },
+      {
+        "content": "فهو عال عن ذلك منزه عنه كما قال سبحانه ما اتخذ الله من ولد وما كان معه من اله الايه وفي دعاء الاستفتاح وتعالى جدك وعلو الذات اي انه سبحانه عال على الجميع فوق عرشه فتبين ان انواع العلو",
+        "end_time": 2777.584,
+        "formatted_timestamp": "45:57",
+        "highlighted_content": null,
+        "id": 23115182,
+        "start_time": 2757.83,
+        "url": "https://faqieh.com/ar/media/904509?t=2757.83"
+      },
+      {
+        "content": "ثلاثة وان وان اسمه العلي يتضمن اتصافه بصفه يتضمن اتصافه بجميع صفات الكمال والتنزيه له سبحانه عما ينافيها من صفات النقص انتهى من كلام شيخ الاسلام ابن تيميه رحمه الله نعم يعني قولها",
+        "end_time": 2797.104,
+        "formatted_timestamp": "46:17",
+        "highlighted_content": null,
+        "id": 23115183,
+        "start_time": 2777.584,
+        "url": "https://faqieh.com/ar/media/904509?t=2777.584"
+      },
+      {
+        "content": "في تمام ال في تمام الآية وهو العلي العظيم ختمت بهذين الاسمين العظيمين الأول العلي",
+        "end_time": 2808.442,
+        "formatted_timestamp": "46:37",
+        "highlighted_content": null,
+        "id": 23115184,
+        "start_time": 2797.104,
+        "url": "https://faqieh.com/ar/media/904509?t=2797.104"
+      },
+      {
+        "content": "هذا من أسماء الله الحسنى وكذلك من أسمائه الأعلى سبح اسم ربك الأعلى وكذلك المتعال",
+        "end_time": 2819.77,
+        "formatted_timestamp": "46:48",
+        "highlighted_content": null,
+        "id": 23115185,
+        "start_time": 2808.966,
+        "url": "https://faqieh.com/ar/media/904509?t=2808.966"
+      },
+      {
+        "content": "وهو الكبير المتعال فهذه الأسماء الثلاثة كلها تدل على ثبوت العلو لله قدرا وقهرا وذاتا",
+        "end_time": 2833.242,
+        "formatted_timestamp": "47:00",
+        "highlighted_content": null,
+        "id": 23115186,
+        "start_time": 2820.134,
+        "url": "https://faqieh.com/ar/media/904509?t=2820.134"
+      },
+      {
+        "content": "قدرا وقهرا وذاتا مثل ما قال العلي ال هنا للشمول والاستغراق يعني تشمل كل معاني العلو فله سبحانه العلو الكامل من جميع الوجوه علو القدر وعلو القهر وعلو الذات",
+        "end_time": 2853.242,
+        "formatted_timestamp": "47:13",
+        "highlighted_content": null,
+        "id": 23115187,
+        "start_time": 2833.638,
+        "url": "https://faqieh.com/ar/media/904509?t=2833.638"
+      },
+      {
+        "content": "هذه المعاني الثلاثة كلها ثابتة لله وأهل البدع يا... يا... يا يحصرون المعنى في القدر فرارا من إثبات ماذا؟",
+        "end_time": 2868.656,
+        "formatted_timestamp": "47:33",
+        "highlighted_content": null,
+        "id": 23115188,
+        "start_time": 2853.414,
+        "url": "https://faqieh.com/ar/media/904509?t=2853.414"
+      },
+      {
+        "content": "علو الذات الذي يدل عليه اسم العلي الذي يدل عليه اسمه تبارك وتعالى العلي قال قال كما تواترت بذلك الادله وطابق على ذلك دليل العقل لان العلو علو الله سبحانه وتعالى",
+        "end_time": 2888.336,
+        "formatted_timestamp": "47:48",
+        "highlighted_content": null,
+        "id": 23115189,
+        "start_time": 2868.656,
+        "url": "https://faqieh.com/ar/media/904509?t=2868.656"
+      },
+      {
+        "content": "قدرا وقهرا وذاتا كما انه تدل عليه الادله النقليه الكثيره ايضا يدل عليه العقل يدل عليه العقل و و و وهناك بعض الصفات",
+        "end_time": 2907.034,
+        "formatted_timestamp": "48:08",
+        "highlighted_content": null,
+        "id": 23115190,
+        "start_time": 2888.336,
+        "url": "https://faqieh.com/ar/media/904509?t=2888.336"
+      },
+      {
+        "content": "تسمى خبرية يعني لا تعرف إلا من الخبر لا تعرف ولا ولا تعرف الا من الخبر يعني مثل الاستوى الاستوى صفه خبريه لكن العلو العلو صفه عقليه يعني يدل عليها العاقل المقصود عقليه يدل عليها العقل كما يدل عليها ماذا؟ الخبر لكن هناك",
+        "end_time": 2932.752,
+        "formatted_timestamp": "48:27",
+        "highlighted_content": null,
+        "id": 23115191,
+        "start_time": 2907.43,
+        "url": "https://faqieh.com/ar/media/904509?t=2907.43"
+      },
+      {
+        "content": "صفات خبريه ما تعرف الا بالخبر ما تعرف الا بدلاله الخبر عليها قال ف ف فدليل العلو عقلي ونقلي فدليل العلو عقلي يعني دل عليه العقل ونقلي اي دلت عليه دل عليه النقل",
+        "end_time": 2952.272,
+        "formatted_timestamp": "48:52",
+        "highlighted_content": null,
+        "id": 23115192,
+        "start_time": 2932.752,
+        "url": "https://faqieh.com/ar/media/904509?t=2932.752"
+      },
+      {
+        "content": "ودلالة النقل علي العلوم جاء في مواطن كثيرة والذي يقول ابن القيم في النونية",
+        "end_time": 2963.162,
+        "formatted_timestamp": "49:12",
+        "highlighted_content": null,
+        "id": 23115193,
+        "start_time": 2952.272,
+        "url": "https://faqieh.com/ar/media/904509?t=2952.272"
+      },
+      {
+        "content": "والله يا قومنا والله ان لقولنا الفا تدل عليه بل الفاني يعني الادله التي تدل على علو الله سبحانه وتعالى هي بالالاف في الكتاب والسنه وهو من الصفات الذاتيه كصفه الفوقيه",
+        "end_time": 2983.04,
+        "formatted_timestamp": "49:23",
+        "highlighted_content": null,
+        "id": 23115194,
+        "start_time": 2963.174,
+        "url": "https://faqieh.com/ar/media/904509?t=2963.174"
+      },
+      {
+        "content": "ومن الصفات الذاتية كصفة الفوقية أي أنه سبحانه وتعالى فوق... فوق عرشي بذاته سبحانه",
+        "end_time": 2993.946,
+        "formatted_timestamp": "49:43",
+        "highlighted_content": null,
+        "id": 23115195,
+        "start_time": 2983.04,
+        "url": "https://faqieh.com/ar/media/904509?t=2983.04"
+      },
+      {
+        "content": "بذاته وهذه اللفظة بذاته ينص عليها كثيرا في كتب المعتقد لأنه... لأنه",
+        "end_time": 3005.584,
+        "formatted_timestamp": "49:54",
+        "highlighted_content": null,
+        "id": 23115196,
+        "start_time": 2994.406,
+        "url": "https://faqieh.com/ar/media/904509?t=2994.406"
+      },
+      {
+        "content": "بعد وجود بدعه الجهميه ومن اعتقد عقيدتهم اصبح ما يتمحص معتقد الانسان الا بهذه الكلمه ولهذا يسالونه يسالون يقولون",
+        "end_time": 3023.152,
+        "formatted_timestamp": "50:05",
+        "highlighted_content": null,
+        "id": 23115197,
+        "start_time": 3005.584,
+        "url": "https://faqieh.com/ar/media/904509?t=3005.584"
+      },
+      {
+        "content": "تؤمن بان الله على عرشه بذاته اذا قال ما ادري ما بذاتي يعرفون انها على مسلك القوم بذاته هذه التي تمحص العقيده تمحص العقيده وتميز صاحب الحق عن غيره",
+        "end_time": 3043.098,
+        "formatted_timestamp": "50:23",
+        "highlighted_content": null,
+        "id": 23115198,
+        "start_time": 3023.152,
+        "url": "https://faqieh.com/ar/media/904509?t=3023.152"
+      },
+      {
+        "content": "بذاته أي حقيقة علوًا للرب سبحانه وتعالى فوق عرشه المجيد علوًا يليق بجلاله وكماله سبحانه",
+        "end_time": 3057.018,
+        "formatted_timestamp": "50:43",
+        "highlighted_content": null,
+        "id": 23115199,
+        "start_time": 3043.782,
+        "url": "https://faqieh.com/ar/media/904509?t=3043.782"
+      },
+      {
+        "content": "قال فوصفه سبحانه بالعلو يجمع معاني العلو جميعها علو القهر وهو القاهر فوق عباده أي أنه سبحانه على كل شيء بمعنى أنه قاهر له",
+        "end_time": 3075.898,
+        "formatted_timestamp": "50:57",
+        "highlighted_content": null,
+        "id": 23115200,
+        "start_time": 3057.734,
+        "url": "https://faqieh.com/ar/media/904509?t=3057.734"
+      },
+      {
+        "content": "قادر عليه متصرف فيه هذا معنى كما كما قال سبحانه اذا لذهب كل اله بما خلق ولعل بعضهم على بعض معنى على بعضهم يعني قهر بعضهم بعضا",
+        "end_time": 3093.722,
+        "formatted_timestamp": "51:15",
+        "highlighted_content": null,
+        "id": 23115201,
+        "start_time": 3075.974,
+        "url": "https://faqieh.com/ar/media/904509?t=3075.974"
+      },
+      {
+        "content": "أي أنه على وعلو القدر هذا المعنى الثاني علو القدر الذي يدل عليه اسمه العلي علو القدر أي أنه عال عن كل عيب ما معنى عال يعني منزه عال عن كل عيب",
+        "end_time": 3112.186,
+        "formatted_timestamp": "51:34",
+        "highlighted_content": null,
+        "id": 23115202,
+        "start_time": 3094.278,
+        "url": "https://faqieh.com/ar/media/904509?t=3094.278"
+      },
+      {
+        "content": "عن كل عيب ونقص فهو عال عن ذلك ولهذا يقال في التنزيه تعالى الله عن ذلك. ولهذا يقال في التنزيه تعالى الله عن ذلك مثل قولك تنزه الله عن ذلك. فعلو القدر اي انه عال عن كل عيب ونقص فهو عال عن ذلك منزه عنه.",
+        "end_time": 3136.448,
+        "formatted_timestamp": "51:52",
+        "highlighted_content": null,
+        "id": 23115203,
+        "start_time": 3112.934,
+        "url": "https://faqieh.com/ar/media/904509?t=3112.934"
+      },
+      {
+        "content": "كما قال سبحانه: مَا اتَّخَذَ اللَّهُ مِنْ وَلَدٍ وَمَا كَانَ مَعَهُ مِنْ إِلَـهٍ",
+        "end_time": 3143.386,
+        "formatted_timestamp": "52:16",
+        "highlighted_content": null,
+        "id": 23115204,
+        "start_time": 3136.448,
+        "url": "https://faqieh.com/ar/media/904509?t=3136.448"
+      },
+      {
+        "content": "وفي دعاء الاستفتاح وفي دعاء الاستفتاح وتعالى جدك تعالى جدك فهذا فيه نفس المعنى علو القدر علو القدر",
+        "end_time": 3163.962,
+        "formatted_timestamp": "52:26",
+        "highlighted_content": null,
+        "id": 23115205,
+        "start_time": 3146.598,
+        "url": "https://faqieh.com/ar/media/904509?t=3146.598"
+      },
+      {
+        "content": "قال وعلو الذات أي أنه سبحانه عال على جميع على الجميع فوق عرسه عال على الجميع فوق عرسه أي بذاته فوق عرسه فتبين أن أنواع العلو ثلاثة",
+        "end_time": 3180.218,
+        "formatted_timestamp": "52:44",
+        "highlighted_content": null,
+        "id": 23115206,
+        "start_time": 3164.198,
+        "url": "https://faqieh.com/ar/media/904509?t=3164.198"
+      },
+      {
+        "content": "علو القهر وعلو القدر وعلو الذات وأن اسمه العلي يتضمن اتصافه بجميع صفات الكمال والتنزيه له سبحانه عما ينافيها من صفات النقص عما ينافيها من صفات النقص",
+        "end_time": 3201.946,
+        "formatted_timestamp": "53:00",
+        "highlighted_content": null,
+        "id": 23115207,
+        "start_time": 3180.454,
+        "url": "https://faqieh.com/ar/media/904509?t=3180.454"
+      },
+      {
+        "content": "قال رحمه الله: قوله العظيم أي الذي لا أعظم منه ولا أجل لا في ذاته ولا في أسمائه وصفاته وأفعاله. قولها العظيم",
+        "end_time": 3219.77,
+        "formatted_timestamp": "53:24",
+        "highlighted_content": null,
+        "id": 23115208,
+        "start_time": 3204.614,
+        "url": "https://faqieh.com/ar/media/904509?t=3204.614"
+      },
+      {
+        "content": "قولها العظيم اي الذي لا اعظم منه ولا اجل وهذا الاسم من",
+        "end_time": 3231.664,
+        "formatted_timestamp": "53:41",
+        "highlighted_content": null,
+        "id": 23115209,
+        "start_time": 3221.734,
+        "url": "https://faqieh.com/ar/media/904509?t=3221.734"
+      },
+      {
+        "content": "الاسماء الداله على معان عديده لا على معنى مفرد لان هذا الاسم العظيم يدل على العظمه عظمه الله عز وجل في ذاته وعظمه الله سبحانه وتعالى في اسمائه وعظمه الله جل وعلا في في صفاته",
+        "end_time": 3251.408,
+        "formatted_timestamp": "53:51",
+        "highlighted_content": null,
+        "id": 23115210,
+        "start_time": 3231.664,
+        "url": "https://faqieh.com/ar/media/904509?t=3231.664"
+      },
+      {
+        "content": "ذاته وعظمة الله جل وعلا في أفعاله... وعظمة الله جل وعلا في أفعاله",
+        "end_time": 3259.354,
+        "formatted_timestamp": "54:11",
+        "highlighted_content": null,
+        "id": 23115211,
+        "start_time": 3251.408,
+        "url": "https://faqieh.com/ar/media/904509?t=3251.408"
+      },
+      {
+        "content": "نعم يعني الان انتهى من من من هذا التفسير المختصر لهذه الايه ثم شرع في ذكر الفوائد التي اشتملت عليها هذه الايه العظيمه اشتملت عليها هذه الايه العظيمه",
+        "end_time": 3280.816,
+        "formatted_timestamp": "54:21",
+        "highlighted_content": null,
+        "id": 23115212,
+        "start_time": 3261.062,
+        "url": "https://faqieh.com/ar/media/904509?t=3261.062"
+      },
+      {
+        "content": "نعم قال رحمه الله فهذه الايه اشتملت علي فوائد عظيمه الاولي اثبات الوهيته سبحانه وانفراده بذلك نعم يعني هو التعليق علي",
+        "end_time": 3294.608,
+        "formatted_timestamp": "54:40",
+        "highlighted_content": null,
+        "id": 23115213,
+        "start_time": 3280.816,
+        "url": "https://faqieh.com/ar/media/904509?t=3280.816"
+      },
+      {
+        "content": "هذه الفوائد سنؤجل الى لقاء الغد لكن اقرا علينا سردا بعض هذه الفوائد قال رحمه الله فهذه الايه اشتملت على فوائد عظيمه الاولى اثبات الوهيته سبحانه وانفراده بذلك وبطلان الوهيه كل من سواه الث",
+        "end_time": 3314.256,
+        "formatted_timestamp": "54:54",
+        "highlighted_content": null,
+        "id": 23115214,
+        "start_time": 3294.608,
+        "url": "https://faqieh.com/ar/media/904509?t=3294.608"
+      },
+      {
+        "content": "ثانية اثبات صفة الحياة له سبحانه وتعالى الحياة التامة الدائمة التي لا يلحقها فناء ولا اضمحلال فهي صفة ذاتية تواطأ على اثباتها النقل والعقل الثالثة اثبات صفة القيوم اي قيامه بنفسه وقيامه بتدبير امور خلقه",
+        "end_time": 3333.776,
+        "formatted_timestamp": "55:14",
+        "highlighted_content": null,
+        "id": 23115215,
+        "start_time": 3314.256,
+        "url": "https://faqieh.com/ar/media/904509?t=3314.256"
+      },
+      {
+        "content": "كما قال سبحانه افمن هو قائم على كل نفس بما كسبت وهذان الاسمان اعني الحي القيوم ذكرا معا في ثلاثه مواضع من القران وهما من اعظم اسماء الله وصفاته وورد انهما الاسم الاعظم فانهما متضمنان",
+        "end_time": 3353.296,
+        "formatted_timestamp": "55:33",
+        "highlighted_content": null,
+        "id": 23115216,
+        "start_time": 3333.776,
+        "url": "https://faqieh.com/ar/media/904509?t=3333.776"
+      },
+      {
+        "content": "لصفات الكمال اعظم تضمن فالصفات الذاتيه كلها ترجع الى اسم الحي والصفات الفعليه ترجع الى اسم القيوم ويدل القيوم على معنى الازليه والابديه وعلى قيامه بذاته وعلى قيام كل شيء بيده على كل شيء به وعلى انه",
+        "end_time": 3372.816,
+        "formatted_timestamp": "55:53",
+        "highlighted_content": null,
+        "id": 23115217,
+        "start_time": 3353.296,
+        "url": "https://faqieh.com/ar/media/904509?t=3353.296"
+      },
+      {
+        "content": "موجود بنفسه وهذا معنى كونه واجب الوجود الرابعه تنزيهه سبحانه عن صفات النقص كالسنه والنوم والعجز والفقر ونحو ذلك وهو تاكيد للقيوم لان من جاز عليه السنه والنوم استحال ان يكون قيوما الخامسه سعه ملكه",
+        "end_time": 3392.336,
+        "formatted_timestamp": "56:12",
+        "highlighted_content": null,
+        "id": 23115218,
+        "start_time": 3372.816,
+        "url": "https://faqieh.com/ar/media/904509?t=3372.816"
+      },
+      {
+        "content": "سبحانه وتعالى له ما في السماوات والأرض ملكا وعبيدا ملكا وعبيدا تحت قهره وسلطانه",
+        "end_time": 3403.898,
+        "formatted_timestamp": "56:32",
+        "highlighted_content": null,
+        "id": 23115219,
+        "start_time": 3392.336,
+        "url": "https://faqieh.com/ar/media/904509?t=3392.336"
+      },
+      {
+        "content": "السادسة فيه دليل على عظمته وسلطانه وأن أحدا لا يشفع عنده إلا بعد إذنه سبحانه ورضاه عن المشفوع له. السابعة فيه إثبات الشفاعة بقيودها وهو إذن الله للشافع أن يشفع ورضاه عن المشفوع له.",
+        "end_time": 3422.49,
+        "formatted_timestamp": "56:44",
+        "highlighted_content": null,
+        "id": 23115220,
+        "start_time": 3404.486,
+        "url": "https://faqieh.com/ar/media/904509?t=3404.486"
+      },
+      {
+        "content": "الثامنة فيه الرد على المشركين الذين يزعمون أن أصنامهم تشفع لهم، فظهر أن الشفاعة تنقسم إلى قسمين شفاعة منفية وشفاعة مثبتة. التاسعة فيه إثبات صفة الكلام لله سبحانه وأنه يتكلم متى شاء إذا شاء وأنه",
+        "end_time": 3442.96,
+        "formatted_timestamp": "57:03",
+        "highlighted_content": null,
+        "id": 23115221,
+        "start_time": 3423.206,
+        "url": "https://faqieh.com/ar/media/904509?t=3423.206"
+      },
+      {
+        "content": "يتكلم سبحانه بحرف وصوت يليقان بجلاله وعظمته، وأن كلامه سبحانه يسمع لقوله إلا بإذنه.",
+        "end_time": 3452.826,
+        "formatted_timestamp": "57:22",
+        "highlighted_content": null,
+        "id": 23115222,
+        "start_time": 3442.96,
+        "url": "https://faqieh.com/ar/media/904509?t=3442.96"
+      },
+      {
+        "content": "العاشر فيها إثبات صفة العلم لله سبحانه وإحاطته بكل معلوم وأنه يعلم ما كان وما يكون وما لم يكن لو كان كيف يكون. نعم.",
+        "end_time": 3465.178,
+        "formatted_timestamp": "57:32",
+        "highlighted_content": null,
+        "id": 23115223,
+        "start_time": 3452.838,
+        "url": "https://faqieh.com/ar/media/904509?t=3452.838"
+      },
+      {
+        "content": "نرجع إلى ما يتعلق بالعلو في قوله وعلو القدر قال وعلو القدر أي أنه عال عن كل عيب ونقص",
+        "end_time": 3484.25,
+        "formatted_timestamp": "57:45",
+        "highlighted_content": null,
+        "id": 23115224,
+        "start_time": 3465.638,
+        "url": "https://faqieh.com/ar/media/904509?t=3465.638"
+      },
+      {
+        "content": "فهو عال عن ذلك منزه عنه كما قال سبحانه ما اتخذ الله من ولد وما كان معه من اله وما كان معه من قال الايه يعني هو المعنى المقصود يتضح في تمامها قال ما اتخذ الله من ولد وما كان معه من اله",
+        "end_time": 3507.664,
+        "formatted_timestamp": "58:04",
+        "highlighted_content": null,
+        "id": 23115225,
+        "start_time": 3484.742,
+        "url": "https://faqieh.com/ar/media/904509?t=3484.742"
+      },
+      {
+        "content": "إذا لذهب كل إله بما خلق ولعل بعضهم على بعض سبحان سبحان الله عما يصفون عالم الغيب والشهادة تعالى عما يشركون تعالى",
+        "end_time": 3523.456,
+        "formatted_timestamp": "58:27",
+        "highlighted_content": null,
+        "id": 23115226,
+        "start_time": 3507.664,
+        "url": "https://faqieh.com/ar/media/904509?t=3507.664"
+      },
+      {
+        "content": "تعالى أي قدره وتنزه سبحانه وتعالى تعالى اي تعالى قدره ولهذا قال بعده وفي دعاء الاستفتاح وتعالى جدك. وتعالى جدك. فعلو القدر يتضح في في في هذا في التتمه في في قول وتعالى عما تعالى عما يشركون.",
+        "end_time": 3548.474,
+        "formatted_timestamp": "58:43",
+        "highlighted_content": null,
+        "id": 23115227,
+        "start_time": 3523.456,
+        "url": "https://faqieh.com/ar/media/904509?t=3523.456"
+      },
+      {
+        "content": "ثم قال بعده في دعاء الاستفتاح وتعالى جدك اي هذا هذا فيه معنى من معاني العلو وهو علو القدر علو القدر وعرفنا ان معنى علو القدر يعني علو قدر الله سبحانه عن كل",
+        "end_time": 3566.304,
+        "formatted_timestamp": "59:08",
+        "highlighted_content": null,
+        "id": 23115228,
+        "start_time": 3548.55,
+        "url": "https://faqieh.com/ar/media/904509?t=3548.55"
+      },
+      {
+        "content": "نقص وعيب ولهذا تستعمل تعالى في التنزيه كما تستعمل سبحان الله وتقدس الله",
+        "end_time": 3577.85,
+        "formatted_timestamp": "59:26",
+        "highlighted_content": null,
+        "id": 23115229,
+        "start_time": 3566.304,
+        "url": "https://faqieh.com/ar/media/904509?t=3566.304"
+      },
+      {
+        "content": "نفعنا الله اجمعين بما علمنا وزادنا علما وتوفيقا واصلح لنا شاننا كله وهدانا اليه صراطا مستقيما اللهم ات نفوسنا تقواها زكها انت خير من زكاها انت وليها ومولاها اللهم انا",
+        "end_time": 3598.736,
+        "formatted_timestamp": "59:38",
+        "highlighted_content": null,
+        "id": 23115230,
+        "start_time": 3578.982,
+        "url": "https://faqieh.com/ar/media/904509?t=3578.982"
+      },
+      {
+        "content": "نسالك الهدى والتقى والعفه والغنى. اللهم اصلح لنا ديننا الذي هو عصمه امرنا. واصلح لنا دنيانا التي فيها معاشنا. واصلح لنا اخرتنا التي فيها معادنا. واجعل الحياه زياده لنا في كل خير.",
+        "end_time": 3618.256,
+        "formatted_timestamp": "59:58",
+        "highlighted_content": null,
+        "id": 23115231,
+        "start_time": 3598.736,
+        "url": "https://faqieh.com/ar/media/904509?t=3598.736"
+      },
+      {
+        "content": "متراحة لنا من كل شر. اللهم اغفر لنا ولوالدينا ووالديهم وذرياتهم ولمشايخنا ولولاة امرنا وللمسلمين والمسلمات. اللهم امنا في اوطاننا واصلح ائمتنا وولاة امورنا واجعل ولايتنا فيمن",
+        "end_time": 3637.776,
+        "formatted_timestamp": "1:00:18",
+        "highlighted_content": null,
+        "id": 23115232,
+        "start_time": 3618.256,
+        "url": "https://faqieh.com/ar/media/904509?t=3618.256"
+      },
+      {
+        "content": "من خافك واتقاك واتبع رضاك يا رب العالمين. اللهم وفق ولي امرنا لهداك واجعل عمله في رضاك وسدده في اقواله واعماله. اللهم وفقه وولي عهده لما فيه صلاح البلاد والعباد ولما فيه عز الاسلام وصلاح المسلمين.",
+        "end_time": 3657.296,
+        "formatted_timestamp": "1:00:37",
+        "highlighted_content": null,
+        "id": 23115233,
+        "start_time": 3637.776,
+        "url": "https://faqieh.com/ar/media/904509?t=3637.776"
+      },
+      {
+        "content": "المسلمين. اللهم وفق جميع ولاة امر المسلمين للعمل بكتابك وتحكيم شرعك واتباع سنه نبيك محمد صلى الله عليه وسلم واجعلهم رحمه ورافه على عبادك المؤمنين. اللهم ول على المسلمين اين",
+        "end_time": 3676.816,
+        "formatted_timestamp": "1:00:57",
+        "highlighted_content": null,
+        "id": 23115234,
+        "start_time": 3657.296,
+        "url": "https://faqieh.com/ar/media/904509?t=3657.296"
+      },
+      {
+        "content": "الذين ما كانوا خيارهم واصرف عنهم شرارهم يا رب العالمين. اللهم فرج هم المهمومين من المسلمين ونفس كرب المكروبين واقض الدين عن المدينين واشف مرضانا ومرضى المسلمين وارحم موتانا",
+        "end_time": 3696.336,
+        "formatted_timestamp": "1:01:16",
+        "highlighted_content": null,
+        "id": 23115235,
+        "start_time": 3676.816,
+        "url": "https://faqieh.com/ar/media/904509?t=3676.816"
+      },
+      {
+        "content": "وموتى المسلمين. اللهم اصلح ذات بيننا والف بين قلوبنا واهدنا سبل السلام. واخرجنا من الظلمات الى النور واعذنا والمسلمين من الفتن ما ظهر منها وما بطن. اللهم انج المستضعفين من المسلمين واحقن دماء",
+        "end_time": 3715.856,
+        "formatted_timestamp": "1:01:36",
+        "highlighted_content": null,
+        "id": 23115236,
+        "start_time": 3696.336,
+        "url": "https://faqieh.com/ar/media/904509?t=3696.336"
+      },
+      {
+        "content": "دماءهم يا رب العالمين واحفظهم بما تحفظ به عبادك الصالحين اللهم عليك باعداء الدين فانهم لا يعجزونك اللهم انا نجعلك في نحورهم ونعوذ بك اللهم من شرورهم ربنا اتنا في الدنيا حسنه وفي الاخره حسنه",
+        "end_time": 3735.376,
+        "formatted_timestamp": "1:01:55",
+        "highlighted_content": null,
+        "id": 23115237,
+        "start_time": 3715.856,
+        "url": "https://faqieh.com/ar/media/904509?t=3715.856"
+      },
+      {
+        "content": "سنة وقنا عذاب النار اللهم يا مقلب القلوب ثبت قلوبنا على دينك اللهم انا نسالك لذه النظر الى وجهك والشوق الى لقائك في غير ضراء مضره ولا فتنه مضله اللهم زينا بزينه الايمان واجعلنا هداه مهتدين",
+        "end_time": 3754.896,
+        "formatted_timestamp": "1:02:15",
+        "highlighted_content": null,
+        "id": 23115238,
+        "start_time": 3735.376,
+        "url": "https://faqieh.com/ar/media/904509?t=3735.376"
+      },
+      {
+        "content": "دين اللهم اقسم لنا من خشيتك ما يحول بيننا وبين معاصيك ومن طاعتك ما تبلغنا به جنتك ومن اليقين ما تهون به علينا مصائب الدنيا اللهم متعنا باسماعنا وابصارنا وقوتنا ما احييتنا واجعله الوارث منا واجعله",
+        "end_time": 3774.416,
+        "formatted_timestamp": "1:02:34",
+        "highlighted_content": null,
+        "id": 23115239,
+        "start_time": 3754.896,
+        "url": "https://faqieh.com/ar/media/904509?t=3754.896"
+      },
+      {
+        "content": "ثارنا على من ظلمنا وانصرنا على من عادانا ولا تجعل مصيبتنا في ديننا ولا تجعل الدنيا اكبر همنا ولا مبلغ علمنا ولا تسلط علينا من لا يرحمنا اللهم اصلح لنا اجمعين النيه والذريه والعمل سبحانك اللهم",
+        "end_time": 3793.936,
+        "formatted_timestamp": "1:02:54",
+        "highlighted_content": null,
+        "id": 23115240,
+        "start_time": 3774.416,
+        "url": "https://faqieh.com/ar/media/904509?t=3774.416"
+      },
+      {
+        "content": "اللهم وبحمدك أشهد أن لا إله إلا أنت أستغفرك وأتوب إليك اللهم صل وسلم على عبدك ورسولك نبينا محمد وآله وصحبه أجمعين جزاكم الله خيرا",
+        "end_time": 3808.73,
+        "formatted_timestamp": "1:03:13",
+        "highlighted_content": null,
+        "id": 23115241,
+        "start_time": 3793.936,
+        "url": "https://faqieh.com/ar/media/904509?t=3793.936"
+      }
+    ],
+    "segments_count": 222,
+    "url": "https://faqieh.com/ar/media/904509"
+  }
+}

@@ -1,0 +1,2546 @@
+# 40- شرح كتاب (لب الأصول) اختصار جمع الجوامع | الكتاب الثاني: السنة
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/888000/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/888000/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/888000/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 888000,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين صلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين أما بعد",
+        "end_time": 13.04,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24315106,
+        "start_time": 0.006,
+        "url": "https://faqieh.com/ar/media/888000?t=0.006"
+      },
+      {
+        "content": "حياكم الله ايها الافاضل ونسال الله سبحانه وتعالى في مستهل هذا المجلس ان يمن علينا جميعا بالعلم النافع وان يرزقنا واياكم العمل الصالح الذي يرضيه عنا. اللهم اجعل عملنا كله صالحا واجعله لوجهك خالصا ولا تجعل فيه لاحد غيرك شيئا اللهم اننا",
+        "end_time": 32.72,
+        "formatted_timestamp": "0:13",
+        "highlighted_content": null,
+        "id": 24315107,
+        "start_time": 13.04,
+        "url": "https://faqieh.com/ar/media/888000?t=13.04"
+      },
+      {
+        "content": "أعوذ بك أن نشرك بك شيئا نعلمه ونستغفرك لما لا نعلمه، يقول النبي صلى الله عليه وسلم: \"إنما الأعمال بالنيات وإنما لكل امرئ ما نوى\".",
+        "end_time": 44.794,
+        "formatted_timestamp": "0:32",
+        "highlighted_content": null,
+        "id": 24315108,
+        "start_time": 32.72,
+        "url": "https://faqieh.com/ar/media/888000?t=32.72"
+      },
+      {
+        "content": "فمن كانت هجرته الى الله ورسوله فهجرته الى الله ورسوله. ومن كانت هجرته لدنيا يصيبها او امراه ينكحها فهجرته الى ما هاجر اليه. وبعد بارك الله فيكم ما زلنا في مبحث السنه الكتاب الثاني من لب الاصول. و",
+        "end_time": 64.752,
+        "formatted_timestamp": "0:44",
+        "highlighted_content": null,
+        "id": 24315109,
+        "start_time": 44.998,
+        "url": "https://faqieh.com/ar/media/888000?t=44.998"
+      },
+      {
+        "content": "مسألة وهي الكلام عن حكم زيادة الثقة فالكلام هنا بارك الله فيكم في شروط قبول الخبر وحكم الزيادة فيه وحكم الحذف منه.",
+        "end_time": 83.728,
+        "formatted_timestamp": "1:04",
+        "highlighted_content": null,
+        "id": 24315110,
+        "start_time": 64.752,
+        "url": "https://faqieh.com/ar/media/888000?t=64.752"
+      },
+      {
+        "content": "فقال رحمه الله تعالى: وزيادة العدل مقبولة إن لم يعلم اتحاد المجلس، وإلا فالمختار المنع إن كان غيره لا يغفل مثلهم عن مثلها عادة، أو كانت الدواعي تتوفر على نقلها.",
+        "end_time": 102.97,
+        "formatted_timestamp": "1:23",
+        "highlighted_content": null,
+        "id": 24315111,
+        "start_time": 83.728,
+        "url": "https://faqieh.com/ar/media/888000?t=83.728"
+      },
+      {
+        "content": "فإن كان الساكت أضبط أو صرح بنفيها على وجه يقبل تعارضا والأصح أنه لو رواها مرة وترك أخرى أو انفرد واحد عن واحد قبلت وأنه إن غيرت إعراب الباقي تعارضا",
+        "end_time": 123.162,
+        "formatted_timestamp": "1:43",
+        "highlighted_content": null,
+        "id": 24315112,
+        "start_time": 103.686,
+        "url": "https://faqieh.com/ar/media/888000?t=103.686"
+      },
+      {
+        "content": "وأن حذف بعض الخبر جائز إلا أن يتعلق به الباقي ولو أسند وأرسلوا أو رفع ووقفوا فكالزيادة.",
+        "end_time": 133.562,
+        "formatted_timestamp": "2:03",
+        "highlighted_content": null,
+        "id": 24315113,
+        "start_time": 123.462,
+        "url": "https://faqieh.com/ar/media/888000?t=123.462"
+      },
+      {
+        "content": "هنا يتكلم المؤلف رحمه الله عن زيادة الثقة، كنا تعرضنا لجزء من هذه المسألة في الدرس الماضي لو تذكرون. نراجع عما قلناه آآ في الدرس الماضي سريعا، ثم نكمل إن شاء الله تعالى هذه المسألة.",
+        "end_time": 154.816,
+        "formatted_timestamp": "2:14",
+        "highlighted_content": null,
+        "id": 24315114,
+        "start_time": 134.918,
+        "url": "https://faqieh.com/ar/media/888000?t=134.918"
+      },
+      {
+        "content": "فهنا المؤلف رحمه الله يتكلم عن أي مسألة يتكلم عن زيادة الثقة، فهنا تقييد، تقييد هذه الزيادة بأنها إيش؟ بأنها زيادة من ثقة، بأنها زيادة من ثقة.",
+        "end_time": 173.946,
+        "formatted_timestamp": "2:34",
+        "highlighted_content": null,
+        "id": 24315115,
+        "start_time": 154.816,
+        "url": "https://faqieh.com/ar/media/888000?t=154.816"
+      },
+      {
+        "content": "ليخرج بذلك غير ثقة ماذا تفهم من هذا الكلام؟ بارك الله فيك. تفهم من هذا الكلام أن غير الثقة إذا زاد ما لم يذكره الثقات فإننا نحكم على هذه الزيادة بالضعف وعدم",
+        "end_time": 195.418,
+        "formatted_timestamp": "2:54",
+        "highlighted_content": null,
+        "id": 24315116,
+        "start_time": 174.246,
+        "url": "https://faqieh.com/ar/media/888000?t=174.246"
+      },
+      {
+        "content": "وبالمثال يتضح المقال: عندي الآن أربعة من الرواة في هذا المجلس: إقبال وأيمن وذكوان، ومعهم راوي زائد وهو زيد، زيد هذا ضعيف غير ثقة.",
+        "end_time": 214.01,
+        "formatted_timestamp": "3:16",
+        "highlighted_content": null,
+        "id": 24315117,
+        "start_time": 196.39,
+        "url": "https://faqieh.com/ar/media/888000?t=196.39"
+      },
+      {
+        "content": "فجاء إقبال وحكيم وذكوان ونقلوا لي خبرًا. ونقل لي مثل هذا الخبر زيد الراوي الضعيف هذا، لكن زاد عليه بزيادة لم يذكرها لا إقبال ولا حكيم ولا ذكوان.",
+        "end_time": 233.978,
+        "formatted_timestamp": "3:34",
+        "highlighted_content": null,
+        "id": 24315118,
+        "start_time": 214.95,
+        "url": "https://faqieh.com/ar/media/888000?t=214.95"
+      },
+      {
+        "content": "ثلاثتهم لما نقلوا الخبر نقلوه من غير هذه الزيادة. زيد الضعيف هذا غير الثقة نقل هذا الخبر مع زيادة. فما حكم زيادة زيد غير الثقة هذا على ما رواه الثقات الآخرون؟",
+        "end_time": 253.344,
+        "formatted_timestamp": "3:54",
+        "highlighted_content": null,
+        "id": 24315119,
+        "start_time": 234.406,
+        "url": "https://faqieh.com/ar/media/888000?t=234.406"
+      },
+      {
+        "content": "فنقول: الزيادة التي يرويها غير الثقة غير مقبولة. هي زيادة ضعيفة.",
+        "end_time": 261.946,
+        "formatted_timestamp": "4:13",
+        "highlighted_content": null,
+        "id": 24315120,
+        "start_time": 253.344,
+        "url": "https://faqieh.com/ar/media/888000?t=253.344"
+      },
+      {
+        "content": "وهل المؤلف رحمه الله يتكلم عن هذه الصورة أو يتكلم عن هذه المسألة؟ الجواب لا، لا يتكلم عنها، إنما يتكلم عما زاده الثقة عن بقية الثقات.",
+        "end_time": 279.52,
+        "formatted_timestamp": "4:23",
+        "highlighted_content": null,
+        "id": 24315121,
+        "start_time": 263.014,
+        "url": "https://faqieh.com/ar/media/888000?t=263.014"
+      },
+      {
+        "content": "يتكلم عما زاده الثقة عن بقية الثقات، فعندي الآن إقبال وحكيم وذكوان كلهم ثقات يروون خبرًا، فزاد مثلا منتصر وهو راوي ثقة",
+        "end_time": 296,
+        "formatted_timestamp": "4:39",
+        "highlighted_content": null,
+        "id": 24315122,
+        "start_time": 279.52,
+        "url": "https://faqieh.com/ar/media/888000?t=279.52"
+      },
+      {
+        "content": "زيادة لم يذكرها الرواة الآخرون من الثقات، ما حكم هذه الزيادة التي رواها منتصر والتي لم يذكرها غيره من الثقات؟ هنا محل الكلام في هذه المسألة.",
+        "end_time": 313.178,
+        "formatted_timestamp": "4:56",
+        "highlighted_content": null,
+        "id": 24315123,
+        "start_time": 296,
+        "url": "https://faqieh.com/ar/media/888000?t=296.0"
+      },
+      {
+        "content": "تصورتم الآن يا مشايخ؟ تصورتم؟ إذن كلامنا هنا في هذه المسألة عن زيادة الثقة، لأن زيادة الضعيف أصالة غير مقبولة.",
+        "end_time": 325.776,
+        "formatted_timestamp": "5:13",
+        "highlighted_content": null,
+        "id": 24315124,
+        "start_time": 313.766,
+        "url": "https://faqieh.com/ar/media/888000?t=313.766"
+      },
+      {
+        "content": "فلما يأتي الثقات ويخبرون بالخبر أو يروون الخبر ويزيد راوي ضعيف شيئا لم يذكره هؤلاء فنقول هذه ضعيفة لأنه هذا الراوي ضعيف وهذه الزيادة التي أتى بها دلالة على أنه لم يضبط ما رواه.",
+        "end_time": 344.666,
+        "formatted_timestamp": "5:25",
+        "highlighted_content": null,
+        "id": 24315125,
+        "start_time": 325.776,
+        "url": "https://faqieh.com/ar/media/888000?t=325.776"
+      },
+      {
+        "content": "فهمتم الآن؟ لكن ماذا لو كانت هذه الزيادة من طريق الثقات؟ أو من طريق الثقة؟ هنا يفصل العلماء القول في هذه الصورة.",
+        "end_time": 357.722,
+        "formatted_timestamp": "5:45",
+        "highlighted_content": null,
+        "id": 24315126,
+        "start_time": 345.158,
+        "url": "https://faqieh.com/ar/media/888000?t=345.158"
+      },
+      {
+        "content": "إذن، الكلام هنا فيما لو زاد الثقة شيئاً لم يذكره غيره من الثقات.",
+        "end_time": 368.378,
+        "formatted_timestamp": "5:58",
+        "highlighted_content": null,
+        "id": 24315127,
+        "start_time": 358.982,
+        "url": "https://faqieh.com/ar/media/888000?t=358.982"
+      },
+      {
+        "content": "طيب، فبنقول يا مشاري بارك الله فيكم، هذه الزيادة، زيادة هذا الثقة، زيادة هذا الثقة تنقسم إلى قسمين، القسم الأول أن تكون هذه الزيادة في السند.",
+        "end_time": 386.97,
+        "formatted_timestamp": "6:08",
+        "highlighted_content": null,
+        "id": 24315128,
+        "start_time": 368.55,
+        "url": "https://faqieh.com/ar/media/888000?t=368.55"
+      },
+      {
+        "content": "القسم الثاني أن تكون هذه الزيادة في المتن. تعرفون الفرق بين السند والمتن؟ تعرفونه؟ طيب ما المقصود بالسند؟ ما هو السند؟",
+        "end_time": 402.362,
+        "formatted_timestamp": "6:27",
+        "highlighted_content": null,
+        "id": 24315129,
+        "start_time": 387.878,
+        "url": "https://faqieh.com/ar/media/888000?t=387.878"
+      },
+      {
+        "content": "رواية الراوي عن الراوي. هذه هذا تعريف بشكل مختصر. بشكل مختصر يمكن أن نقول: السند هو الطريق الموصل إلى المتن. السند هو إيش؟ الطريق الموصل إلى المتن.",
+        "end_time": 426.97,
+        "formatted_timestamp": "6:47",
+        "highlighted_content": null,
+        "id": 24315130,
+        "start_time": 407.654,
+        "url": "https://faqieh.com/ar/media/888000?t=407.654"
+      },
+      {
+        "content": "كما نقول مثلا خبر يرويه الشافعي عن مالك عن نافع عن ابن عمر (سلسلة من سلاسل الذهب كما قال المحدثون) تمام",
+        "end_time": 446.202,
+        "formatted_timestamp": "7:08",
+        "highlighted_content": null,
+        "id": 24315131,
+        "start_time": 428.646,
+        "url": "https://faqieh.com/ar/media/888000?t=428.646"
+      },
+      {
+        "content": "طيب هذا يسمى ايش؟ هذا يسمى سندا. الشافعي عن مالك عن نافع عن ابن عمر هذا يسمى سندا، لماذا؟ لانه طريق يوصل الى المتن. طيب وبالتالي ما هو المتن؟ ما هو المتن يا مشايخ؟ من يعرف؟",
+        "end_time": 466.362,
+        "formatted_timestamp": "7:26",
+        "highlighted_content": null,
+        "id": 24315132,
+        "start_time": 446.63,
+        "url": "https://faqieh.com/ar/media/888000?t=446.63"
+      },
+      {
+        "content": "نص الكلام. أيوه، هذا هو. نقول: المتن هو ما انتهى إليه السند من الكلام. المتن ما انتهى إليه السند من الكلام.",
+        "end_time": 485.488,
+        "formatted_timestamp": "7:50",
+        "highlighted_content": null,
+        "id": 24315133,
+        "start_time": 470.79,
+        "url": "https://faqieh.com/ar/media/888000?t=470.79"
+      },
+      {
+        "content": "قال النبي صلى الله عليه وسلم: \"إنما الأعمال بالنيات وإنما لكل امرئ ما نوى\". هذا هو المتن. هذا هو المتن. إذن الزيادة من الثقة تنقسم إلى قسمين، إما أن تكون في السند، وإما أن تكون في المتن.",
+        "end_time": 503.962,
+        "formatted_timestamp": "8:05",
+        "highlighted_content": null,
+        "id": 24315134,
+        "start_time": 485.488,
+        "url": "https://faqieh.com/ar/media/888000?t=485.488"
+      },
+      {
+        "content": "أن تكون في السند كأن يروي الثقات إقبال وحكيم وذكوان يروي الثقات الحديث أو الخبر مرسلاً.",
+        "end_time": 517.306,
+        "formatted_timestamp": "8:24",
+        "highlighted_content": null,
+        "id": 24315135,
+        "start_time": 504.518,
+        "url": "https://faqieh.com/ar/media/888000?t=504.518"
+      },
+      {
+        "content": "مرسلا كيف يعني مرسل؟ يعني المرسل هو ما أضافه التابعي إلى النبي صلى الله عليه وسلم يأتي التابعي",
+        "end_time": 529.978,
+        "formatted_timestamp": "8:38",
+        "highlighted_content": null,
+        "id": 24315136,
+        "start_time": 518.214,
+        "url": "https://faqieh.com/ar/media/888000?t=518.214"
+      },
+      {
+        "content": "ياتي التابعيه ويقول ايش؟ قال رسول الله صلى الله عليه وسلم. تمام؟ فيرويه اقبال وحكيم وذكوان وكلهم من الائمه الثقات ما شاء الله هكذا مرسلا. ليس مسندا الى قائله. ثم ياتي ثقه من الثقات ويروي نفسها",
+        "end_time": 551.76,
+        "formatted_timestamp": "8:52",
+        "highlighted_content": null,
+        "id": 24315137,
+        "start_time": 532.006,
+        "url": "https://faqieh.com/ar/media/888000?t=532.006"
+      },
+      {
+        "content": "هذا الخبر مسندا إلى رسول الله صلى الله عليه وسلم تمام فيذكر الواسطة التي بين هذا التابعي وبين رسول الله عليه الصلاة والسلام فهذه زيادة من الثقة في السند",
+        "end_time": 570.592,
+        "formatted_timestamp": "9:11",
+        "highlighted_content": null,
+        "id": 24315138,
+        "start_time": 551.76,
+        "url": "https://faqieh.com/ar/media/888000?t=551.76"
+      },
+      {
+        "content": "الآن؟ طيب، صورة أخرى، صورة أخرى، وهو أن يرويه جماعة من الثقات موقوفا إقبال وحكيم وزكوان يروون الخبر موقوفا، سؤال يا مشايخ طلاب العلم.",
+        "end_time": 590.522,
+        "formatted_timestamp": "9:30",
+        "highlighted_content": null,
+        "id": 24315139,
+        "start_time": 570.592,
+        "url": "https://faqieh.com/ar/media/888000?t=570.592"
+      },
+      {
+        "content": "ما المقصود بالخبر الموقوف؟ ايوه ما انتهى سنده الى الصحابي وما",
+        "end_time": 608.624,
+        "formatted_timestamp": "9:50",
+        "highlighted_content": null,
+        "id": 24315140,
+        "start_time": 590.534,
+        "url": "https://faqieh.com/ar/media/888000?t=590.534"
+      },
+      {
+        "content": "رواه الصحابي فهو موقوف، تمام؟ ممتاز، فيرويه الثقات، أي يروي الثقات هذا الخبر موقوفًا، ثم يرويه أحد الثقات بزيادة، وهو أن يكون الخبر مرفوعًا.",
+        "end_time": 627.066,
+        "formatted_timestamp": "10:08",
+        "highlighted_content": null,
+        "id": 24315141,
+        "start_time": 608.624,
+        "url": "https://faqieh.com/ar/media/888000?t=608.624"
+      },
+      {
+        "content": "فوجدنا أن إقبال وحكيم وذكوان يروون الخبر من كلام الصحابي",
+        "end_time": 633.53,
+        "formatted_timestamp": "10:27",
+        "highlighted_content": null,
+        "id": 24315142,
+        "start_time": 627.654,
+        "url": "https://faqieh.com/ar/media/888000?t=627.654"
+      },
+      {
+        "content": "فأتى ثقة من الثقات يروي نفس الخبر من كلام من؟ من كلام النبي صلى الله عليه وسلم أي يرفعه إلى رسول الله عليه الصلاة والسلام فهذه زيادة أيضا وقعت في الإسناد. فهمنا كيف؟ نعم.",
+        "end_time": 650.394,
+        "formatted_timestamp": "10:33",
+        "highlighted_content": null,
+        "id": 24315143,
+        "start_time": 633.702,
+        "url": "https://faqieh.com/ar/media/888000?t=633.702"
+      },
+      {
+        "content": "القسم الثاني من زيادة الثقة: أن تكون هذه الزيادة في المتن.",
+        "end_time": 660.442,
+        "formatted_timestamp": "10:52",
+        "highlighted_content": null,
+        "id": 24315144,
+        "start_time": 652.39,
+        "url": "https://faqieh.com/ar/media/888000?t=652.39"
+      },
+      {
+        "content": "القسم الثاني من زيادة الثقة أن تكون هذه الزيادة في المتن ما سورة ذلك؟ سورة ذلك -بارك الله فيكم- هو أن يزيد الثقة لفظة أو كلمة أو جملة.",
+        "end_time": 677.594,
+        "formatted_timestamp": "11:00",
+        "highlighted_content": null,
+        "id": 24315145,
+        "start_time": 660.486,
+        "url": "https://faqieh.com/ar/media/888000?t=660.486"
+      },
+      {
+        "content": "لم يذكرها غيره من الثقات، فخبر هذا رواه إقبال وحكيم وذكوان، قالوا مثلا: قال شيخ: موعدنا يوم الخميس.",
+        "end_time": 694.938,
+        "formatted_timestamp": "11:18",
+        "highlighted_content": null,
+        "id": 24315146,
+        "start_time": 678.726,
+        "url": "https://faqieh.com/ar/media/888000?t=678.726"
+      },
+      {
+        "content": "موعد الدرس يوم الخميس. جاء منتصر فروى نفس الخبر عني وقال: قال الشيخ: موعدنا يوم الخميس عصرا. فهمتم الآن؟ فزاد إيش؟ فزاد لفظة لم يذكرها",
+        "end_time": 713.658,
+        "formatted_timestamp": "11:36",
+        "highlighted_content": null,
+        "id": 24315147,
+        "start_time": 696.71,
+        "url": "https://faqieh.com/ar/media/888000?t=696.71"
+      },
+      {
+        "content": "من الثقات، ما حكم قبول هذه الزيادة؟ ما حكم قبول هذه الزيادة؟ هذا الذي يتكلم عنه العلماء. فهمت يا مشايخ؟ واضح الآن؟ طيب، ولهذا نقول",
+        "end_time": 731.002,
+        "formatted_timestamp": "11:53",
+        "highlighted_content": null,
+        "id": 24315148,
+        "start_time": 713.926,
+        "url": "https://faqieh.com/ar/media/888000?t=713.926"
+      },
+      {
+        "content": "الأصل بارك الله فيكم أن زيادة الثقة عما رواه بقية الثقات أنها مقبولة، الأصل أنها إيش؟ أنها مقبولة، لكن",
+        "end_time": 748.602,
+        "formatted_timestamp": "12:11",
+        "highlighted_content": null,
+        "id": 24315149,
+        "start_time": 731.878,
+        "url": "https://faqieh.com/ar/media/888000?t=731.878"
+      },
+      {
+        "content": "بشرط، وهو إذا لم نعلم اتحاد المجلس، يعني كانت المجالس متفرقة.",
+        "end_time": 767.264,
+        "formatted_timestamp": "12:30",
+        "highlighted_content": null,
+        "id": 24315150,
+        "start_time": 750.598,
+        "url": "https://faqieh.com/ar/media/888000?t=750.598"
+      },
+      {
+        "content": "كانت المجالس متفرقة، فإقبال وحكيم وذكوان سمعوا مني هذا الخبر: موعدنا الخميس، تمام؟ في مجلس آخر.",
+        "end_time": 781.754,
+        "formatted_timestamp": "12:47",
+        "highlighted_content": null,
+        "id": 24315151,
+        "start_time": 767.264,
+        "url": "https://faqieh.com/ar/media/888000?t=767.264"
+      },
+      {
+        "content": "في مجلس آخر، سمع مني منتصر: \"موعدنا الخميس عصرا\". فهنا العلماء يقولون: \"زيادة الثقة مقبولة\".",
+        "end_time": 793.69,
+        "formatted_timestamp": "13:01",
+        "highlighted_content": null,
+        "id": 24315152,
+        "start_time": 781.958,
+        "url": "https://faqieh.com/ar/media/888000?t=781.958"
+      },
+      {
+        "content": "لأن المجالس متعددة، فأنا ذكرت لكم في مرة أن الدرس الخميس، وذكرت في مرة أخرى أن ال- أن الدرس الخميس عصراً.",
+        "end_time": 806.016,
+        "formatted_timestamp": "13:13",
+        "highlighted_content": null,
+        "id": 24315153,
+        "start_time": 793.766,
+        "url": "https://faqieh.com/ar/media/888000?t=793.766"
+      },
+      {
+        "content": "يبقى هنا ما في اشكال يبقى هنا الثقات حكيم واقبال وذكوان رووا الخبر على حسب ما سمعوه ان الدرس هو يوم الخميس ومنتصر كذلك ايش؟ روى عني الخبر على حسب ما سمع انه الخميس عصرا فهنا",
+        "end_time": 825.744,
+        "formatted_timestamp": "13:26",
+        "highlighted_content": null,
+        "id": 24315154,
+        "start_time": 806.016,
+        "url": "https://faqieh.com/ar/media/888000?t=806.016"
+      },
+      {
+        "content": "هنا تعددت المجالس فزياده الثقه مقبوله تمام كده هنا لا اشكال طيب عندنا حاله اخري وهي اذا اتحد المجلس",
+        "end_time": 841.466,
+        "formatted_timestamp": "13:45",
+        "highlighted_content": null,
+        "id": 24315155,
+        "start_time": 825.744,
+        "url": "https://faqieh.com/ar/media/888000?t=825.744"
+      },
+      {
+        "content": "حالة حالة الثانية فيما لو اتحد المجلس فما حكم زيادة الثقة مع اتحاد المجلس؟ يعني أنا لم أخبر بهذا الخبر إلا مرة واحدة في مجلس أنتم جميعا كنتم فيه.",
+        "end_time": 859.226,
+        "formatted_timestamp": "14:02",
+        "highlighted_content": null,
+        "id": 24315156,
+        "start_time": 842.598,
+        "url": "https://faqieh.com/ar/media/888000?t=842.598"
+      },
+      {
+        "content": "اقبال وحكيم وذكوان ومنتصر كلكم كنتم في هذا المجلس فقلت لكم ايش؟ موعدنا الخميس تمام اقبال",
+        "end_time": 873.178,
+        "formatted_timestamp": "14:19",
+        "highlighted_content": null,
+        "id": 24315157,
+        "start_time": 859.302,
+        "url": "https://faqieh.com/ar/media/888000?t=859.302"
+      },
+      {
+        "content": "وحكيم وذكوان قالوا قال الشيخ موعدنا الخميس منتصر كان معكم في نفس المجلس وقال قال الشيخ موعدنا الخميس عصرا",
+        "end_time": 885.242,
+        "formatted_timestamp": "14:33",
+        "highlighted_content": null,
+        "id": 24315158,
+        "start_time": 873.734,
+        "url": "https://faqieh.com/ar/media/888000?t=873.734"
+      },
+      {
+        "content": "فهنا زيادة الثقة موجودة، لكن المجلس واحد لم يتعدد. فهمتم الآن؟ المجلس واحد لم يتعدد. قلنا في حالة تعدد المجلس زيادة الثقة مقبولة، قطعًا بلا خلاف، لا إشكالية في ذلك. طيب الآن اتحد المجلس، أو لم يعلم.",
+        "end_time": 913.946,
+        "formatted_timestamp": "14:46",
+        "highlighted_content": null,
+        "id": 24315159,
+        "start_time": 886.79,
+        "url": "https://faqieh.com/ar/media/888000?t=886.79"
+      },
+      {
+        "content": "تعدد المجلس، لا ندري هل كان هذا الكلام قيل في مجلس واحد ولا في مجالس متعددة؟ في حالة اتحاد المجلس، أو في حالة عدم العلم بتعدد المجلس، فهي أيضاً مقبولة.",
+        "end_time": 933.434,
+        "formatted_timestamp": "15:14",
+        "highlighted_content": null,
+        "id": 24315160,
+        "start_time": 914.854,
+        "url": "https://faqieh.com/ar/media/888000?t=914.854"
+      },
+      {
+        "content": "فهي أيضا مقبولة. يبقى إذن في حالة إذا اتحد المجلس فزيادة الثقة مقبولة قطعا. إيش معنى قطعا؟ يعني بلا خلاف. طيب في حالة",
+        "end_time": 952.762,
+        "formatted_timestamp": "15:34",
+        "highlighted_content": null,
+        "id": 24315161,
+        "start_time": 934.406,
+        "url": "https://faqieh.com/ar/media/888000?t=934.406"
+      },
+      {
+        "content": "هذا في حالة تعدد المجلس. طيب، في حالة إذا اتحد المجلس أو لم نعلم، تعدد المجلس أو لا، أيضاً زيادة الثقة تكون مقبولة. إذا في هاتين الحالتين زيادة الثقة مقبولة.",
+        "end_time": 972.768,
+        "formatted_timestamp": "15:53",
+        "highlighted_content": null,
+        "id": 24315162,
+        "start_time": 953.446,
+        "url": "https://faqieh.com/ar/media/888000?t=953.446"
+      },
+      {
+        "content": "الاحتمال... الاحتمال أن المخبر ذكر الحديث أو ذكر الخبر مرة بزيادة ومرة أخرى بغير زيادة.",
+        "end_time": 988.57,
+        "formatted_timestamp": "16:12",
+        "highlighted_content": null,
+        "id": 24315163,
+        "start_time": 972.768,
+        "url": "https://faqieh.com/ar/media/888000?t=972.768"
+      },
+      {
+        "content": "لأننا لا نعلم هل تعدد المجلس أو لا، إذن عندي احتمال إن المجلس قد تعدد فذكرها مرة بزيادة وذكرها مرة من غير زيادة، ولهذا قلنا هي مقبولة. تمام؟ طيب.",
+        "end_time": 1004.442,
+        "formatted_timestamp": "16:29",
+        "highlighted_content": null,
+        "id": 24315164,
+        "start_time": 989.958,
+        "url": "https://faqieh.com/ar/media/888000?t=989.958"
+      },
+      {
+        "content": "ماذا لو كان المجلس متحدًا والكل يروي الخبر إلا ثقة يرويه بزيادة؟ تمام؟ فما حكم هذه الزيادة؟ فهنا",
+        "end_time": 1024.762,
+        "formatted_timestamp": "16:46",
+        "highlighted_content": null,
+        "id": 24315165,
+        "start_time": 1006.15,
+        "url": "https://faqieh.com/ar/media/888000?t=1006.15"
+      },
+      {
+        "content": "المسألة فيها تفصيل: في حالة إذا اتحد المجلس وروى الخبر جماعة من الثقات، وروى ثقة هذا الخبر بزيادة،",
+        "end_time": 1044.634,
+        "formatted_timestamp": "17:05",
+        "highlighted_content": null,
+        "id": 24315166,
+        "start_time": 1025.67,
+        "url": "https://faqieh.com/ar/media/888000?t=1025.67"
+      },
+      {
+        "content": "فهنا المسألة فيها تفصيل: الحالة الأولى أن هذه الزيادة يحكم عليها بعدم القبول. الحالة الثانية أن هذه الزيادة يحكم عليها بالتعارض.",
+        "end_time": 1064.058,
+        "formatted_timestamp": "17:24",
+        "highlighted_content": null,
+        "id": 24315167,
+        "start_time": 1044.806,
+        "url": "https://faqieh.com/ar/media/888000?t=1044.806"
+      },
+      {
+        "content": "مع من لم يزد، الحالة الثالثة... الحالة الثالثة هو التوقف، طيب نبدأ أولًا بالكلام عن الحالة الأولى.",
+        "end_time": 1084.736,
+        "formatted_timestamp": "17:44",
+        "highlighted_content": null,
+        "id": 24315168,
+        "start_time": 1064.87,
+        "url": "https://faqieh.com/ar/media/888000?t=1064.87"
+      },
+      {
+        "content": "إذا كان... إذا كانت هذه الزيادة من الثقة غير مقبولة، متى نحكم عليها بأنها غير مقبولة؟ متى نحكم عليها بأنها غير مقبولة؟",
+        "end_time": 1104.314,
+        "formatted_timestamp": "18:04",
+        "highlighted_content": null,
+        "id": 24315169,
+        "start_time": 1084.736,
+        "url": "https://faqieh.com/ar/media/888000?t=1084.736"
+      },
+      {
+        "content": "هنا يقول رحمه الله وزيادة العدل مقبولة إن لم يعلم اتحاد المجلس، وإلا في المختار المنع إن كان غيره لا يغفر مثلهم عن مثلها عادة أو كانت الدواعي تتوفر على نقلها، فهنا لا تقبل زيادة الثقة إذا اتحد المجلس في حال",
+        "end_time": 1127.824,
+        "formatted_timestamp": "18:25",
+        "highlighted_content": null,
+        "id": 24315170,
+        "start_time": 1105.126,
+        "url": "https://faqieh.com/ar/media/888000?t=1105.126"
+      },
+      {
+        "content": "إذا كان إيش؟ في حالة إذا كانت هذه الزيادة لا يمكن أن يغفل عنها الثقات.",
+        "end_time": 1144.986,
+        "formatted_timestamp": "18:47",
+        "highlighted_content": null,
+        "id": 24315171,
+        "start_time": 1127.824,
+        "url": "https://faqieh.com/ar/media/888000?t=1127.824"
+      },
+      {
+        "content": "تتوفر الدواعي على نقلها، ومع ذلك لم ينقلوها. فإذا جاء واحد من الثقات ونقلها، فهنا نقول: هذه الزيادة غير مقبولة. هذه الزيادة غير مقبولة، يعني الآن.",
+        "end_time": 1168.57,
+        "formatted_timestamp": "19:08",
+        "highlighted_content": null,
+        "id": 24315172,
+        "start_time": 1148.806,
+        "url": "https://faqieh.com/ar/media/888000?t=1148.806"
+      },
+      {
+        "content": "في المثال الذي ضربته لكم إقبال وحكيم وذكوان كلهم يقولون الدرس الخميس قال الشيخ الدرس يوم الخميس طيب أيمن أو نقول مثلا منتصر يقول الدرس الخميس عصرا.",
+        "end_time": 1187.514,
+        "formatted_timestamp": "19:28",
+        "highlighted_content": null,
+        "id": 24315173,
+        "start_time": 1168.806,
+        "url": "https://faqieh.com/ar/media/888000?t=1168.806"
+      },
+      {
+        "content": "وهو الذي تفرد بهذه الزيادة. تمام؟ طيب هذه الزيادة لو أنا كنت ذكرتها، هل يمكن لإقبال وحكيم وذكوان أن يغفلوا عنها؟ ولا ينقلوها؟ لا يمكن أن يغفلوا عنها.",
+        "end_time": 1207.45,
+        "formatted_timestamp": "19:47",
+        "highlighted_content": null,
+        "id": 24315174,
+        "start_time": 1187.75,
+        "url": "https://faqieh.com/ar/media/888000?t=1187.75"
+      },
+      {
+        "content": "لأن هذا فيه تحديد للموعد بدقة، صح ولا لأ؟ يعني لو أنا قلت لكم: الدرس الخميس، هذا الخبر محير جدًا.",
+        "end_time": 1219.29,
+        "formatted_timestamp": "20:07",
+        "highlighted_content": null,
+        "id": 24315175,
+        "start_time": 1207.91,
+        "url": "https://faqieh.com/ar/media/888000?t=1207.91"
+      },
+      {
+        "content": "طيب الخميس متى؟ الظهر ولا العصر ولا المغرب؟ ولا العشاء ولا الفجر؟ ولا الساعة الخامسة ولا الساعة العاشرة؟",
+        "end_time": 1229.312,
+        "formatted_timestamp": "20:19",
+        "highlighted_content": null,
+        "id": 24315176,
+        "start_time": 1219.462,
+        "url": "https://faqieh.com/ar/media/888000?t=1219.462"
+      },
+      {
+        "content": "فهمتم كيف؟ فلو ذكرت لكم أنا الموعد بدقة، تتوفر الدواعي عندكم على نقل هذا الخبر. لا يمكن أن تغفلوا جميعاً عنه. صح ولا لأ؟ صحيح؟ فلما يأتي واحد فقط ويقول الدرس الخميس عصراً مثلاً،",
+        "end_time": 1249.12,
+        "formatted_timestamp": "20:29",
+        "highlighted_content": null,
+        "id": 24315177,
+        "start_time": 1229.312,
+        "url": "https://faqieh.com/ar/media/888000?t=1229.312"
+      },
+      {
+        "content": "دون بقية الحضور، فهذا يجعلنا لا نقبل هذه الزيادة. هذا يجعلنا لا نقبل هذه الزيادة، ليش؟ ليش؟ لأن هذه الزيادة لو كانت ثابتة لنقلها الكل، لأن الهمم",
+        "end_time": 1267.482,
+        "formatted_timestamp": "20:49",
+        "highlighted_content": null,
+        "id": 24315178,
+        "start_time": 1249.12,
+        "url": "https://faqieh.com/ar/media/888000?t=1249.12"
+      },
+      {
+        "content": "تتوفر لنقلها ولذكرها، لأن الكل منكم... لأن الكل منكم يبحث عن الموعد بالتحديد، صح ولا لأ؟ فلما لا يذكر الجميع.",
+        "end_time": 1285.85,
+        "formatted_timestamp": "21:08",
+        "highlighted_content": null,
+        "id": 24315179,
+        "start_time": 1268.262,
+        "url": "https://faqieh.com/ar/media/888000?t=1268.262"
+      },
+      {
+        "content": "هذه الزيادة، ويذكرها واحد فقط، نقول: لا، هذه الزيادة في النفس منها شيء لا نقبلها. إذ لو كانت ثابتة لنقل لها الكل من الثقات.",
+        "end_time": 1299.29,
+        "formatted_timestamp": "21:25",
+        "highlighted_content": null,
+        "id": 24315180,
+        "start_time": 1285.99,
+        "url": "https://faqieh.com/ar/media/888000?t=1285.99"
+      },
+      {
+        "content": "خصوصا أننا نتكلم عن إيش؟ نتكلم عن ثقات، نتكلم عن طلاب مجتهدين، نتكلم عن طلاب متيقظين، مثل هذا لا يمكن أن يغفل عنه الطالب المجتهد.",
+        "end_time": 1317.626,
+        "formatted_timestamp": "21:39",
+        "highlighted_content": null,
+        "id": 24315181,
+        "start_time": 1299.782,
+        "url": "https://faqieh.com/ar/media/888000?t=1299.782"
+      },
+      {
+        "content": "صح ولا لا؟ فهمتم؟ فلما ياتي نجد ان الطلاب المجتهدين جميعا اغفلوا ذكر هذه الزياده ويذكرها واحد منهم فقط في نفس المجلس وهو المجلس واحد لا يتعدد انما هو مجلس واحد اه فهنا نقول هذه الزياده غير مقبوله نحتاج لايش؟ اه",
+        "end_time": 1337.904,
+        "formatted_timestamp": "21:58",
+        "highlighted_content": null,
+        "id": 24315182,
+        "start_time": 1318.15,
+        "url": "https://faqieh.com/ar/media/888000?t=1318.15"
+      },
+      {
+        "content": "نحتاج إلى أن نتأكد من الشيخ. كيف هذه الزياده لم يسمعها لا ذكوان ولا حكيم ولا اقبال ويسمعه منتصر فقط دوننا ونحن جميعا متيقظين في المجلس ونكتب وراء الشيخ كل صغيره وكبيره صح ولا لا فهمتم الان الصوره فهمتم فلهذا قالوا لو كان",
+        "end_time": 1361.36,
+        "formatted_timestamp": "22:17",
+        "highlighted_content": null,
+        "id": 24315183,
+        "start_time": 1337.904,
+        "url": "https://faqieh.com/ar/media/888000?t=1337.904"
+      },
+      {
+        "content": "لو كانت هذه الزيادة مما تتوفر الدواعي على نقلها ولا يمكن للثقات أن يغفلوا عنها، ومع ذلك تفرد بها هذا الثقة فهي غير مقبولة.",
+        "end_time": 1379.162,
+        "formatted_timestamp": "22:41",
+        "highlighted_content": null,
+        "id": 24315184,
+        "start_time": 1361.36,
+        "url": "https://faqieh.com/ar/media/888000?t=1361.36"
+      },
+      {
+        "content": "فهي غير مقبولة، فهمتم الآن؟ طيب، فقال رحمه الله قال وزيادة العدل مقبولة إن لم يعلم اتحاد المجلس.",
+        "end_time": 1399.632,
+        "formatted_timestamp": "22:59",
+        "highlighted_content": null,
+        "id": 24315185,
+        "start_time": 1379.846,
+        "url": "https://faqieh.com/ar/media/888000?t=1379.846"
+      },
+      {
+        "content": "وإلا فالمختار المنع إن كان غيره لا يغفر مثلهم عن مثلها عادة، أو كانت الدواعي تتوفر على نقلها. طيب، يمكن أن نضرب مثلا على ذلك بحديث مسلم.",
+        "end_time": 1418.906,
+        "formatted_timestamp": "23:19",
+        "highlighted_content": null,
+        "id": 24315186,
+        "start_time": 1399.632,
+        "url": "https://faqieh.com/ar/media/888000?t=1399.632"
+      },
+      {
+        "content": "قال صلى الله عليه وسلم \"جعلت لنا الأرض مسجدا وتربتها طهورا فزيادة وتربتها تفرد بها أبو مالك الأشجعي وهو ثقة\"",
+        "end_time": 1437.498,
+        "formatted_timestamp": "23:39",
+        "highlighted_content": null,
+        "id": 24315187,
+        "start_time": 1419.462,
+        "url": "https://faqieh.com/ar/media/888000?t=1419.462"
+      },
+      {
+        "content": "عن ربعي عن حذيفة طيب هذه زيادة قال وجعلت لي الأرض مسجدا وطهورا وفي زيادة وجعلت لنا الأرض كلها مسجدا وجعلت تربتها لنا طهورا",
+        "end_time": 1455.29,
+        "formatted_timestamp": "23:57",
+        "highlighted_content": null,
+        "id": 24315188,
+        "start_time": 1437.67,
+        "url": "https://faqieh.com/ar/media/888000?t=1437.67"
+      },
+      {
+        "content": "هل هذه الزيادة مقبولة ولا غير مقبولة؟ قال والله هذه الزيادة أتت بحكم جديد.",
+        "end_time": 1463.248,
+        "formatted_timestamp": "24:15",
+        "highlighted_content": null,
+        "id": 24315189,
+        "start_time": 1455.526,
+        "url": "https://faqieh.com/ar/media/888000?t=1455.526"
+      },
+      {
+        "content": "أتت بحكم جديد من يقول إن التيمم لا يكون إلا بتراب، يستدل بهذه الزيادة، لأن هناك من الفقهاء من يقول إن التيمم بكل ما صعد على وجه الأرض.",
+        "end_time": 1480.858,
+        "formatted_timestamp": "24:23",
+        "highlighted_content": null,
+        "id": 24315190,
+        "start_time": 1463.248,
+        "url": "https://faqieh.com/ar/media/888000?t=1463.248"
+      },
+      {
+        "content": "بكل ما صعد على وجه الارض ويستدل على ذلك بقول النبي عليه الصلاه والسلام ودعيت لنا الارض فكل اجزاء الارض طهور طيب الشافعيه ماذا قالوا؟ الشافعيه قالوا لا الذي يصح به التيمم هو التراب دون غيره",
+        "end_time": 1502.234,
+        "formatted_timestamp": "24:42",
+        "highlighted_content": null,
+        "id": 24315191,
+        "start_time": 1482.278,
+        "url": "https://faqieh.com/ar/media/888000?t=1482.278"
+      },
+      {
+        "content": "طيب الشافعية يستدلون على ذلك بإيش؟ الشافعية يستدلون على ذلك بهذه الزيادة بزيادة الثقة والتي فيها قال: وتربتها طهورة تمام فأبو مالك",
+        "end_time": 1521.882,
+        "formatted_timestamp": "25:03",
+        "highlighted_content": null,
+        "id": 24315192,
+        "start_time": 1503.27,
+        "url": "https://faqieh.com/ar/media/888000?t=1503.27"
+      },
+      {
+        "content": "أبو مالك الأشجعي روى هذه الزيادة عن ربعي عن حذيفة، فهنا المجلس واحد، المجلس واحد، وأتت هذه الزيادة.",
+        "end_time": 1540.832,
+        "formatted_timestamp": "25:23",
+        "highlighted_content": null,
+        "id": 24315193,
+        "start_time": 1523.558,
+        "url": "https://faqieh.com/ar/media/888000?t=1523.558"
+      },
+      {
+        "content": "من جهة ثقة من جملة الثقات الذين رووا هذا الخبر؛ فهنا اختار التاج السكي رحمه الله تعالى وفاقًا للسمعاني.",
+        "end_time": 1555.066,
+        "formatted_timestamp": "25:40",
+        "highlighted_content": null,
+        "id": 24315194,
+        "start_time": 1540.832,
+        "url": "https://faqieh.com/ar/media/888000?t=1540.832"
+      },
+      {
+        "content": "قالوا إن زيادة الثقة مقبولة، لا إشكال في ذلك، إلا ... إلا لو كانت هذه الزيادة لا يمكن أن يغفل عنها بقية الثقات، أو تتوفر الدواعي على نقلها... أو تتوفر الدواعي على نقلها، طيب.",
+        "end_time": 1575.322,
+        "formatted_timestamp": "25:55",
+        "highlighted_content": null,
+        "id": 24315195,
+        "start_time": 1555.974,
+        "url": "https://faqieh.com/ar/media/888000?t=1555.974"
+      },
+      {
+        "content": "قال بعدها: فإن كان الساكت أضبط، أو صرح بنفيها على وجه يقبل تعارضا. الآن هنالك من زاد،",
+        "end_time": 1591.866,
+        "formatted_timestamp": "26:15",
+        "highlighted_content": null,
+        "id": 24315196,
+        "start_time": 1575.59,
+        "url": "https://faqieh.com/ar/media/888000?t=1575.59"
+      },
+      {
+        "content": "وهنالك من سكت. انتبهوا بارك الله فيكم لصورة هذه المسألة. ايش معنى فإن كان الساكت أضبط أو صرح بنفيها على وجه يقبل تعارضه. يريد أن يقول هنالك من الرواة",
+        "end_time": 1609.434,
+        "formatted_timestamp": "26:32",
+        "highlighted_content": null,
+        "id": 24315197,
+        "start_time": 1592.582,
+        "url": "https://faqieh.com/ar/media/888000?t=1592.582"
+      },
+      {
+        "content": "هنالك من الثقات من زاد، وهناك من الثقات من سكت، ولم يأتِ بهذه الزيادة. والذي لم يذكر تلك الزيادة، أي الساكت، عن هذه الزيادة، أكثر ضبطًا ممن زادها.",
+        "end_time": 1627.77,
+        "formatted_timestamp": "26:49",
+        "highlighted_content": null,
+        "id": 24315198,
+        "start_time": 1609.542,
+        "url": "https://faqieh.com/ar/media/888000?t=1609.542"
+      },
+      {
+        "content": "تمام، الذي لم يذكر هذه الزيادة أكثر ضبطًا ممن ذكرها. يبقى عندي إقبال وحكيم وذكوان أكثر ضبطًا ممن زادها من الرواة. سكتوا ولم يذكروها وهم أكثر ضبطًا للرواية.",
+        "end_time": 1648.57,
+        "formatted_timestamp": "27:09",
+        "highlighted_content": null,
+        "id": 24315199,
+        "start_time": 1629.798,
+        "url": "https://faqieh.com/ar/media/888000?t=1629.798"
+      },
+      {
+        "content": "فهنا يقول إذن عندنا تعارض، هنا عندي تعارض، طيب عندي صورة أخرى، وهو التصريح بنفي الزيادة على وجه يقبل.",
+        "end_time": 1668.122,
+        "formatted_timestamp": "27:29",
+        "highlighted_content": null,
+        "id": 24315200,
+        "start_time": 1649.222,
+        "url": "https://faqieh.com/ar/media/888000?t=1649.222"
+      },
+      {
+        "content": "كيف على وجه يقبل؟ يعني كأن يقول لم أسمع هذا اللفظ من الشيخ... لم أسمع هذا اللفظ من الشيخ. لاحظوا الآن، عندي الثقات.",
+        "end_time": 1682.682,
+        "formatted_timestamp": "27:48",
+        "highlighted_content": null,
+        "id": 24315201,
+        "start_time": 1668.39,
+        "url": "https://faqieh.com/ar/media/888000?t=1668.39"
+      },
+      {
+        "content": "إقبال وحكيم وذكوان لم يسكتوا فقط بل صرحوا بنفي... صرحوا بنفي سماع هذه اللفظة أصلًا... فهمتم الآن؟ فهمتم؟",
+        "end_time": 1698.906,
+        "formatted_timestamp": "28:02",
+        "highlighted_content": null,
+        "id": 24315202,
+        "start_time": 1682.694,
+        "url": "https://faqieh.com/ar/media/888000?t=1682.694"
+      },
+      {
+        "content": "فلو صرحوا بنفي السماع فهذا أيضا تعارض فهذا أيضا تعارض ولهذا قال تعارضا ولهذا قال تعارضا ثم قال",
+        "end_time": 1720.346,
+        "formatted_timestamp": "28:21",
+        "highlighted_content": null,
+        "id": 24315203,
+        "start_time": 1701.67,
+        "url": "https://faqieh.com/ar/media/888000?t=1701.67"
+      },
+      {
+        "content": "والأصح أنه لو رواها مرة وترك أخرى أو انفرد واحد عن واحد قبلت وأنه إن غيرت إعراب الباقي تعارض. طيب ما معنى هذا الكلام؟",
+        "end_time": 1740.218,
+        "formatted_timestamp": "28:40",
+        "highlighted_content": null,
+        "id": 24315204,
+        "start_time": 1720.838,
+        "url": "https://faqieh.com/ar/media/888000?t=1720.838"
+      },
+      {
+        "content": "يقول هنا: كذلك لو غيرت تلك الزيادة اللفظة التي زادها غيرت إعراب باقي الحديث.",
+        "end_time": 1752.752,
+        "formatted_timestamp": "29:00",
+        "highlighted_content": null,
+        "id": 24315205,
+        "start_time": 1740.838,
+        "url": "https://faqieh.com/ar/media/888000?t=1740.838"
+      },
+      {
+        "content": "هذه صورة أخرى، لو كانت هذه الزيادة غيرت إعراب باقي الحديث، أيضاً هنا يحدث عندي إيش؟ تعارض. لو غيرت هذه اللفظة إعراب باقي الحديث، هذا يحدث عندي أيضاً تعارض.",
+        "end_time": 1770.938,
+        "formatted_timestamp": "29:12",
+        "highlighted_content": null,
+        "id": 24315206,
+        "start_time": 1752.752,
+        "url": "https://faqieh.com/ar/media/888000?t=1752.752"
+      },
+      {
+        "content": "مثال ذلك: ما جاء في الصحيحين: فرض رسول الله صلى الله عليه وسلم زكاة الفطر صاعا من تمر، وقال آخر: نصف صاع.",
+        "end_time": 1787.258,
+        "formatted_timestamp": "29:33",
+        "highlighted_content": null,
+        "id": 24315207,
+        "start_time": 1773.926,
+        "url": "https://faqieh.com/ar/media/888000?t=1773.926"
+      },
+      {
+        "content": "تمام، فرد رسول الله صلى الله عليه وسلم صاعا من تمر، ما إعراب صاع؟ هذا مفعول به منصوب، تمام، طيب فرد رسول الله صلى الله عليه وسلم نصف صاع،",
+        "end_time": 1802.65,
+        "formatted_timestamp": "29:48",
+        "highlighted_content": null,
+        "id": 24315208,
+        "start_time": 1788.614,
+        "url": "https://faqieh.com/ar/media/888000?t=1788.614"
+      },
+      {
+        "content": "نصف صاع. إيه إعراب كلمة صاع هنا؟ مضاف إليه مجرور. تغير الإعراب ولا لم يتغير؟ تغير. طيب أين الزيادة؟ الزيادة هي كلمة نصف. هذه الزيادة كلمة نصف غيرت الإعراب.",
+        "end_time": 1820.954,
+        "formatted_timestamp": "30:02",
+        "highlighted_content": null,
+        "id": 24315209,
+        "start_time": 1802.662,
+        "url": "https://faqieh.com/ar/media/888000?t=1802.662"
+      },
+      {
+        "content": "هذه الزيادة التي أتى بها الثقة غيرت الإعراب. ففي هذه الحالة أيضًا نقول: هذا تعارض، عندنا تعارض. يبقى إذن أحوال ثلاثة ذكرها لنا المصنف رحمه الله فيها تعارض. أحدثت زيادة الثقة تعارض.",
+        "end_time": 1841.082,
+        "formatted_timestamp": "30:21",
+        "highlighted_content": null,
+        "id": 24315210,
+        "start_time": 1821.094,
+        "url": "https://faqieh.com/ar/media/888000?t=1821.094"
+      },
+      {
+        "content": "تمام، الحالة الأولى، فيما لو كانت هذه الزيادة في مقابل سكوت من هو أضبط، الحالة الثانية، فيما لو كانت هذه الزيادة مع تصريح من هو أضبط.",
+        "end_time": 1861.274,
+        "formatted_timestamp": "30:41",
+        "highlighted_content": null,
+        "id": 24315211,
+        "start_time": 1841.606,
+        "url": "https://faqieh.com/ar/media/888000?t=1841.606"
+      },
+      {
+        "content": "الثقات بنفي السماع. الحالة الثالثة: فيما لو كانت هذه الزيادة قد غيرت ... ها إعراب باقي الحديث أو باقي الخبر.",
+        "end_time": 1877.402,
+        "formatted_timestamp": "31:01",
+        "highlighted_content": null,
+        "id": 24315212,
+        "start_time": 1861.446,
+        "url": "https://faqieh.com/ar/media/888000?t=1861.446"
+      },
+      {
+        "content": "فهنا في هذه الأحوال الثلاثة عندي تعارض، فتتعارض رواية الزيادة وعدم الزيادة، تمام؟ طيب.",
+        "end_time": 1893.178,
+        "formatted_timestamp": "31:17",
+        "highlighted_content": null,
+        "id": 24315213,
+        "start_time": 1877.862,
+        "url": "https://faqieh.com/ar/media/888000?t=1877.862"
+      },
+      {
+        "content": "قبلها ماذا قال؟ والأصح أنه لو رواها مرة وترك أخرى أو انفرد واحد عن واحد قبلت. هذا واضح الآن، بيقول لو انفرد واحد بالزيادة عن واحد.",
+        "end_time": 1913.434,
+        "formatted_timestamp": "31:38",
+        "highlighted_content": null,
+        "id": 24315214,
+        "start_time": 1898.214,
+        "url": "https://faqieh.com/ar/media/888000?t=1898.214"
+      },
+      {
+        "content": "يعني إيش عن واحد؟ يعني عن شيخ واحد، يعني انفرد، يعني واحد انفرد بزيادة لم يرويها الآخر. يبقى عندي راويان يرويان عن شيخ واحد، تمام؟ عندي إقبال وحكيم كلاهما.",
+        "end_time": 1932.922,
+        "formatted_timestamp": "31:54",
+        "highlighted_content": null,
+        "id": 24315215,
+        "start_time": 1914.502,
+        "url": "https://faqieh.com/ar/media/888000?t=1914.502"
+      },
+      {
+        "content": "ينقلان الخبر عني، هما ثقات، تمام؟ انفرد إقبال بزيادة لم يذكرها حكيم، فما الحكم؟ الحكم أن هذه الزيادة مقبولة.",
+        "end_time": 1950.906,
+        "formatted_timestamp": "32:13",
+        "highlighted_content": null,
+        "id": 24315216,
+        "start_time": 1933.734,
+        "url": "https://faqieh.com/ar/media/888000?t=1933.734"
+      },
+      {
+        "content": "فالزياده التي يأتي بها راوي منفرد ولم يذكرها الراوي الاخر عن شيخ واحد هذه الزياده مقبوله. قال رحمه الله تعالى:",
+        "end_time": 1971.45,
+        "formatted_timestamp": "32:32",
+        "highlighted_content": null,
+        "id": 24315217,
+        "start_time": 1952.23,
+        "url": "https://faqieh.com/ar/media/888000?t=1952.23"
+      },
+      {
+        "content": "وأن حذف بعض الخبر جائز إلا أن يتعلق به الباقي، نتكلم عن هذه المسألة بعد قليل، لكن نريد ما بعدها، ماذا قال بعد ذلك؟ قال: ولو أسند وأرسلوا أو رفع ووقفوا فكالزيادة. إيش معنى هذا الكلام؟ بيقول:",
+        "end_time": 1993.402,
+        "formatted_timestamp": "32:53",
+        "highlighted_content": null,
+        "id": 24315218,
+        "start_time": 1973.83,
+        "url": "https://faqieh.com/ar/media/888000?t=1973.83"
+      },
+      {
+        "content": "لو أسند الآن، سيكون الكلام عن الزيادة من الثقة في المتن ولا في السند؟ لاحظ، الآن يتكلم عن الزيادة في السند.",
+        "end_time": 2006.752,
+        "formatted_timestamp": "33:13",
+        "highlighted_content": null,
+        "id": 24315219,
+        "start_time": 1993.542,
+        "url": "https://faqieh.com/ar/media/888000?t=1993.542"
+      },
+      {
+        "content": "لأنه يتكلم عن الزيادة في السند، تمام؟ فيقول الآن: إنّ.",
+        "end_time": 2013.69,
+        "formatted_timestamp": "33:26",
+        "highlighted_content": null,
+        "id": 24315220,
+        "start_time": 2006.752,
+        "url": "https://faqieh.com/ar/media/888000?t=2006.752"
+      },
+      {
+        "content": "لأن كل ما سبق كان عن الزيادة في المتن. الآن يتكلم عن الزيادة في السند. فيذكر لنا الآن رحمه الله إنه لو أسند واحد يعني أسند الخبر أو الحديث إلى النبي صلى الله عليه وسلم. طيب باقي الرواة الثقات.",
+        "end_time": 2034.074,
+        "formatted_timestamp": "33:34",
+        "highlighted_content": null,
+        "id": 24315221,
+        "start_time": 2014.086,
+        "url": "https://faqieh.com/ar/media/888000?t=2014.086"
+      },
+      {
+        "content": "ماذا فعلوا؟ رووا هذا الخبر مرسلا يعني أضافوا الخبر من التابعي إلى رسول الله صلى الله عليه وسلم لم يذكر التابعي من فوقه",
+        "end_time": 2052.89,
+        "formatted_timestamp": "33:55",
+        "highlighted_content": null,
+        "id": 24315222,
+        "start_time": 2035.27,
+        "url": "https://faqieh.com/ar/media/888000?t=2035.27"
+      },
+      {
+        "content": "الخبر رواه الثقات مرسلا، وزاد أحد الثقات فروى هذا الخبر مسندا إلى الرسول الله صلى الله عليه وسلم.",
+        "end_time": 2065.92,
+        "formatted_timestamp": "34:13",
+        "highlighted_content": null,
+        "id": 24315223,
+        "start_time": 2053.35,
+        "url": "https://faqieh.com/ar/media/888000?t=2053.35"
+      },
+      {
+        "content": "هذه صورة فيها زيادة إيش؟ فيها زيادة ثقة في السند. طيب، صورة أخرى. يبقى الصورة الأولى يا مشايخ للزيادة في السند أن يروي الثقات الخبر مرسلا، ويرويه واحد من الثقات مسندا. تمام؟",
+        "end_time": 2085.626,
+        "formatted_timestamp": "34:25",
+        "highlighted_content": null,
+        "id": 24315224,
+        "start_time": 2065.92,
+        "url": "https://faqieh.com/ar/media/888000?t=2065.92"
+      },
+      {
+        "content": "الصورة الثانية: أو يرويه الثقات موقوفًا، ويزيد أحد الثقات فيرويه مرفوعًا إلى رسول الله صلى الله عليه وسلم",
+        "end_time": 2103.514,
+        "formatted_timestamp": "34:46",
+        "highlighted_content": null,
+        "id": 24315225,
+        "start_time": 2086.854,
+        "url": "https://faqieh.com/ar/media/888000?t=2086.854"
+      },
+      {
+        "content": "فهمتم يا مشايخ؟ فهنا يقول: ولو أسند أي الثقة، وأرسلوا أي بقية الثقات، أو رفع أي الثقة،",
+        "end_time": 2123.066,
+        "formatted_timestamp": "35:05",
+        "highlighted_content": null,
+        "id": 24315226,
+        "start_time": 2105.35,
+        "url": "https://faqieh.com/ar/media/888000?t=2105.35"
+      },
+      {
+        "content": "ووقفوا أي بقية الثقات. قال فكالزيادة. يعني إيه فكالزيادة؟ يعني حكمها حكم الزيادة في المتن، فيأتي فيها التفصيل السابق.",
+        "end_time": 2141.05,
+        "formatted_timestamp": "35:23",
+        "highlighted_content": null,
+        "id": 24315227,
+        "start_time": 2123.526,
+        "url": "https://faqieh.com/ar/media/888000?t=2123.526"
+      },
+      {
+        "content": "فالأصل أنها مقبولة إلا لو تتوفر الدواعي على نقلها، أو لم يغفل الثقات على نقلها، تمام؟ وفيه بقية المسائل التي ذكرناها. طيب.",
+        "end_time": 2157.728,
+        "formatted_timestamp": "35:41",
+        "highlighted_content": null,
+        "id": 24315228,
+        "start_time": 2141.19,
+        "url": "https://faqieh.com/ar/media/888000?t=2141.19"
+      },
+      {
+        "content": "يبقى لنا نتكلم عن مساله ايش؟ المساله التي قبلها قال وان حذف بعض الخبر جائز الا ان يتعلق به الباقي. الان يتكلم عن مساله اخرى مختلفه تماما ولهذا غيرنا في الترتيب وهي مساله ايش؟ هذه المساله تسمى عند المحدثين",
+        "end_time": 2177.552,
+        "formatted_timestamp": "35:57",
+        "highlighted_content": null,
+        "id": 24315229,
+        "start_time": 2157.728,
+        "url": "https://faqieh.com/ar/media/888000?t=2157.728"
+      },
+      {
+        "content": "تقطيع الخبر، هذه المسألة تسمى عند المحدثين إيش؟ تقطيع الخبر، إيش معنى تقطيع الخبر يا مشايخ؟ يعني أن يأخذ قطعة من الحديث فيرويها",
+        "end_time": 2193.85,
+        "formatted_timestamp": "36:17",
+        "highlighted_content": null,
+        "id": 24315230,
+        "start_time": 2177.552,
+        "url": "https://faqieh.com/ar/media/888000?t=2177.552"
+      },
+      {
+        "content": "يعني أن يأخذ قطعة من الحديث فيرويها، وهذا محل خلاف بين المحدثين، هل يصح رواية بعض الخبر وحذف البعض الآخر، ولا لابد أن يروي الخبر كاملا؟",
+        "end_time": 2211.898,
+        "formatted_timestamp": "36:35",
+        "highlighted_content": null,
+        "id": 24315231,
+        "start_time": 2195.526,
+        "url": "https://faqieh.com/ar/media/888000?t=2195.526"
+      },
+      {
+        "content": "الآن أيمن حكيم كان من سادات الرواة، تمام؟ من سادات الرواة.",
+        "end_time": 2222.426,
+        "formatted_timestamp": "36:52",
+        "highlighted_content": null,
+        "id": 24315232,
+        "start_time": 2212.134,
+        "url": "https://faqieh.com/ar/media/888000?t=2212.134"
+      },
+      {
+        "content": "طبعا الشيخ ايمن بيضحك فرحان حق له ان يفرح تمام فهل يجوز للشيخ ايمن انه هو يروي جزء من الخبر",
+        "end_time": 2233.76,
+        "formatted_timestamp": "37:02",
+        "highlighted_content": null,
+        "id": 24315233,
+        "start_time": 2222.694,
+        "url": "https://faqieh.com/ar/media/888000?t=2222.694"
+      },
+      {
+        "content": "فقط، ولّا لابد أن يروي الخبر بتمامه؟ فهذه المسألة فيها خلاف، الذي عليه جمهور المحدثين قالوا: يجوز تقطيع الخبر.",
+        "end_time": 2245.306,
+        "formatted_timestamp": "37:13",
+        "highlighted_content": null,
+        "id": 24315234,
+        "start_time": 2233.76,
+        "url": "https://faqieh.com/ar/media/888000?t=2233.76"
+      },
+      {
+        "content": "يجوز تقطيع الحديث، تمام، لكن بالشرط الذي ذكره رحمه الله، ما هو هذا الشرط إذا كان المحذوف لا يتعلق بالمذكور؟",
+        "end_time": 2261.05,
+        "formatted_timestamp": "37:26",
+        "highlighted_content": null,
+        "id": 24315235,
+        "start_time": 2246.342,
+        "url": "https://faqieh.com/ar/media/888000?t=2246.342"
+      },
+      {
+        "content": "إذا كان إيش؟ إذا كان المحذوف لا يتعلق بالمذكور. ومن أشهر من كان يصنع هذا من العلماء والرواة ليس طبعا أيمن حكيم إنما هو الإمام البخاري.",
+        "end_time": 2281.152,
+        "formatted_timestamp": "37:42",
+        "highlighted_content": null,
+        "id": 24315236,
+        "start_time": 2262.886,
+        "url": "https://faqieh.com/ar/media/888000?t=2262.886"
+      },
+      {
+        "content": "الإمام البخاري رحمه الله. الإمام البخاري أشهر من كان يصنع هذا، وكان يصنع هذا كثيرا في الصحيح، قطع كثيرا من الأحاديث في صحيحه فيذكر جزءا منه ويترك ذكر الباقي.",
+        "end_time": 2297.466,
+        "formatted_timestamp": "38:01",
+        "highlighted_content": null,
+        "id": 24315237,
+        "start_time": 2281.152,
+        "url": "https://faqieh.com/ar/media/888000?t=2281.152"
+      },
+      {
+        "content": "ممكن يذكر الباقي في باب آخر، فيذكر الحديث بتمامه، تمام؟ فهنا نقول: بارك الله فيكم، إن حذف بعض الخبر حكمه إيش؟ قال، وأن حذف بعض الخبر جائز.",
+        "end_time": 2315.994,
+        "formatted_timestamp": "38:18",
+        "highlighted_content": null,
+        "id": 24315238,
+        "start_time": 2298.31,
+        "url": "https://faqieh.com/ar/media/888000?t=2298.31"
+      },
+      {
+        "content": "وهذا قال به الجمهور، لكن بشرط ما هو؟ قال: إلا أن يتعلق به الباقي. يعني إلا إذا تعلق به المحذوف، فهنا لا يجوز الحذف.",
+        "end_time": 2333.69,
+        "formatted_timestamp": "38:37",
+        "highlighted_content": null,
+        "id": 24315239,
+        "start_time": 2317.254,
+        "url": "https://faqieh.com/ar/media/888000?t=2317.254"
+      },
+      {
+        "content": "طيب بالمثال يتضح المقال نريد مثالا على ذلك مثال ذلك ما رواه ابو داوود وغيره ما رواه ابو داوود وغيره ان النبي صلى الله عليه وسلم قال في البحر \"والطهور ماؤه",
+        "end_time": 2354.522,
+        "formatted_timestamp": "38:54",
+        "highlighted_content": null,
+        "id": 24315240,
+        "start_time": 2334.95,
+        "url": "https://faqieh.com/ar/media/888000?t=2334.95"
+      },
+      {
+        "content": "والطهور ماؤه الحل ميتته، فبعض العلماء أو الإمام أبو الإمام أبو داود رحمه الله حذف صدر الحديث حذف صدر الحديث",
+        "end_time": 2374.682,
+        "formatted_timestamp": "39:16",
+        "highlighted_content": null,
+        "id": 24315241,
+        "start_time": 2356.134,
+        "url": "https://faqieh.com/ar/media/888000?t=2356.134"
+      },
+      {
+        "content": "وهو القصة في سبب الحديث وأبقى هذا الجزء فقط الطهور ماءه الحل ميتته طيب أصل الحديث إيه يا مشايخ من يعرف؟ تعرفون أصل هذا الحديث؟",
+        "end_time": 2393.242,
+        "formatted_timestamp": "39:34",
+        "highlighted_content": null,
+        "id": 24315242,
+        "start_time": 2374.758,
+        "url": "https://faqieh.com/ar/media/888000?t=2374.758"
+      },
+      {
+        "content": "سادة الفقهاء المحدثين أحد يعرف منكم أصل هذا الحديث؟ أصل هذا الحديث يا مشايخ أن الصحابة رضي الله عنهم سألوا النبي صلى الله عليه وسلم ماذا قالوا قالوا يا رسول الله إنا نركب البحر ونحمل القليل من الماء",
+        "end_time": 2429.498,
+        "formatted_timestamp": "39:54",
+        "highlighted_content": null,
+        "id": 24315243,
+        "start_time": 2394.438,
+        "url": "https://faqieh.com/ar/media/888000?t=2394.438"
+      },
+      {
+        "content": "نركب البحر يعني إيش؟ نركب السفن في البحر، تمام؟ ونحمل القليل من الماء، فإذا توضأنا منه عطشنا.",
+        "end_time": 2443.45,
+        "formatted_timestamp": "40:30",
+        "highlighted_content": null,
+        "id": 24315244,
+        "start_time": 2430.758,
+        "url": "https://faqieh.com/ar/media/888000?t=2430.758"
+      },
+      {
+        "content": "يعني لو استعملنا هذا الماء القليل الذي معنا في الوضوء، سنعطش. فهمتم الآن؟ فقالوا.",
+        "end_time": 2453.402,
+        "formatted_timestamp": "40:43",
+        "highlighted_content": null,
+        "id": 24315245,
+        "start_time": 2443.91,
+        "url": "https://faqieh.com/ar/media/888000?t=2443.91"
+      },
+      {
+        "content": "أفنتوضأ من ماء البحر؟ هذا هو سبب إيراد الحديث، وهذا لم يذكر.",
+        "end_time": 2464.858,
+        "formatted_timestamp": "40:53",
+        "highlighted_content": null,
+        "id": 24315246,
+        "start_time": 2453.638,
+        "url": "https://faqieh.com/ar/media/888000?t=2453.638"
+      },
+      {
+        "content": "حتى إن بعض الناس عندما يحفظ هذا الحديث يقول أيش؟ يقول هو الطهور ماؤه الحل ميتته ولا يعرف أن هذا الحديث له سبب وإنما يحفظ الحديث مباشرة",
+        "end_time": 2483.296,
+        "formatted_timestamp": "41:05",
+        "highlighted_content": null,
+        "id": 24315247,
+        "start_time": 2465.734,
+        "url": "https://faqieh.com/ar/media/888000?t=2465.734"
+      },
+      {
+        "content": "تمام طيب لو حذف سبب الحديث هل هناك مشكلة؟ ما رأيكم إذا حذفنا كما فعل أبو داوود رحمه الله وحذف سبب الحديث هل هناك مشكلة؟",
+        "end_time": 2500.762,
+        "formatted_timestamp": "41:23",
+        "highlighted_content": null,
+        "id": 24315248,
+        "start_time": 2483.296,
+        "url": "https://faqieh.com/ar/media/888000?t=2483.296"
+      },
+      {
+        "content": "ما في مشكلة ما في مشكلة ليش؟ لأن هذا الذي حُذف لا يتعلق بباقي الحديث يعني لا يؤثر في شيء فلو إذا قلنا مباشرة قال رسول الله صلى الله عليه وسلم هو الطهور في ماء البحر هو الطهور ماء الحل ميتته لا مشكلة",
+        "end_time": 2521.248,
+        "formatted_timestamp": "41:41",
+        "highlighted_content": null,
+        "id": 24315249,
+        "start_time": 2501.446,
+        "url": "https://faqieh.com/ar/media/888000?t=2501.446"
+      },
+      {
+        "content": "لأن ما حدثناه لا يتعلق بالباقي فهمتم الآن؟ لا يتعلق يعني لا يؤثر فيه، لا يؤثر فيه، تمام؟",
+        "end_time": 2535.13,
+        "formatted_timestamp": "42:01",
+        "highlighted_content": null,
+        "id": 24315250,
+        "start_time": 2521.248,
+        "url": "https://faqieh.com/ar/media/888000?t=2521.248"
+      },
+      {
+        "content": "لكن لو تعلق المحذوف بالباقي فهنا لا يجوز الحذف لو تعلق المحذوف بالباقي فلا يجوز الحذف. طيب ما مثال ذلك؟ قالوا: كما لو كان مثلا... كما لو كان غاية، الغاية يعني النهاية.",
+        "end_time": 2565.424,
+        "formatted_timestamp": "42:22",
+        "highlighted_content": null,
+        "id": 24315251,
+        "start_time": 2542.598,
+        "url": "https://faqieh.com/ar/media/888000?t=2542.598"
+      },
+      {
+        "content": "ما مثاله في حديث الصحيحين انتبه الآن لهذا المثال في الصحيحين نهى رسول الله صلى الله عليه وسلم عن بيع الثمرة حتى تزهي",
+        "end_time": 2583.002,
+        "formatted_timestamp": "42:45",
+        "highlighted_content": null,
+        "id": 24315252,
+        "start_time": 2565.424,
+        "url": "https://faqieh.com/ar/media/888000?t=2565.424"
+      },
+      {
+        "content": "نهى رسول الله صلى الله عليه وسلم عن بيع الثمرة حتى تزهي ما معنى تزهي؟ يعني حتى يظهر صلاحها حتى يظهر صلاحها تعرفون",
+        "end_time": 2604.378,
+        "formatted_timestamp": "43:05",
+        "highlighted_content": null,
+        "id": 24315253,
+        "start_time": 2585.606,
+        "url": "https://faqieh.com/ar/media/888000?t=2585.606"
+      },
+      {
+        "content": "مررت بهذه المسألة في البيوع والمعاملات مررت بهذه المسألة الأصل عندي بارك الله فيكم لو إن مثلا إقبال ما شاء الله عنده بستان.",
+        "end_time": 2620.09,
+        "formatted_timestamp": "43:24",
+        "highlighted_content": null,
+        "id": 24315254,
+        "start_time": 2604.422,
+        "url": "https://faqieh.com/ar/media/888000?t=2604.422"
+      },
+      {
+        "content": "يزرع فيه الفاكهة، ويزرع فيه الثمار، تمام؟ وليكن مثلا هذا البستان، يزرع فيه ايش؟ يزرع فيه مثلا العنب،",
+        "end_time": 2635.386,
+        "formatted_timestamp": "43:40",
+        "highlighted_content": null,
+        "id": 24315255,
+        "start_time": 2620.454,
+        "url": "https://faqieh.com/ar/media/888000?t=2620.454"
+      },
+      {
+        "content": "هل يجوز لي أن أشتري من إقبال العنب ولا لا يجوز؟ الحديث ماذا يقول؟ نهى رسول الله صلى الله عليه وسلم عن بيع الثمرة حتى تزهي. فالجواب نعم يجوز لي أن أشتري.",
+        "end_time": 2653.722,
+        "formatted_timestamp": "43:56",
+        "highlighted_content": null,
+        "id": 24315256,
+        "start_time": 2636.774,
+        "url": "https://faqieh.com/ar/media/888000?t=2636.774"
+      },
+      {
+        "content": "ثمرة العنب من إقبال، لكن بشرط وهو ايش؟ أن يبدو صلاحا. لو كان هذا العنب نضج، تمام؟ ووصل إلى ... إلى الصورة التي يطلبها الناس غالبا.",
+        "end_time": 2673.466,
+        "formatted_timestamp": "44:13",
+        "highlighted_content": null,
+        "id": 24315257,
+        "start_time": 2653.99,
+        "url": "https://faqieh.com/ar/media/888000?t=2653.99"
+      },
+      {
+        "content": "فهنا يجوز لإقبال أن يبيع لي هذا العنب. طيب العنب ما زال حُصرمًا، لسه ما زال لم ينضج، ما زال أخضر جاف شديد الخضار.",
+        "end_time": 2690.33,
+        "formatted_timestamp": "44:34",
+        "highlighted_content": null,
+        "id": 24315258,
+        "start_time": 2674.374,
+        "url": "https://faqieh.com/ar/media/888000?t=2674.374"
+      },
+      {
+        "content": "هل يجوز لإقبال أن يبيع لي العنب في هذه الصورة؟ لا يجوز تمام لا يجوز إلا طبعا بشرط القطع كما فصله الفقهاء طيب لو جاء أيمن حكيم وهو طالب علم تمام هو وذكوان",
+        "end_time": 2711.066,
+        "formatted_timestamp": "44:51",
+        "highlighted_content": null,
+        "id": 24315259,
+        "start_time": 2691.206,
+        "url": "https://faqieh.com/ar/media/888000?t=2691.206"
+      },
+      {
+        "content": "وسألتهم ما الدليل على ذلك؟ فقالوا لأن النبي صلى الله عليه وسلم نهى عن بيع الثمرة وسكتوا هل يصح هذا ولا لا يصح؟",
+        "end_time": 2730.938,
+        "formatted_timestamp": "45:12",
+        "highlighted_content": null,
+        "id": 24315260,
+        "start_time": 2712.262,
+        "url": "https://faqieh.com/ar/media/888000?t=2712.262"
+      },
+      {
+        "content": "هنا لا يصح... لا يصح قطع الحديث بهذه الصورة ليش؟ لأن هذا متعلق بالباقي.",
+        "end_time": 2742.202,
+        "formatted_timestamp": "45:31",
+        "highlighted_content": null,
+        "id": 24315261,
+        "start_time": 2731.878,
+        "url": "https://faqieh.com/ar/media/888000?t=2731.878"
+      },
+      {
+        "content": "المحذوف الذي حذفته اللي هو حتى تزهي متعلق بما ذكرته وهنا ولهذا حصل ايش حصل عندي خلل هل النبي نهي عن بيع الثمره مطلقا",
+        "end_time": 2756.73,
+        "formatted_timestamp": "45:43",
+        "highlighted_content": null,
+        "id": 24315262,
+        "start_time": 2743.206,
+        "url": "https://faqieh.com/ar/media/888000?t=2743.206"
+      },
+      {
+        "content": "لا انما نهى عن بيع الثمره حتى يعني الى ان تنضج فاذا نضجت يجوز بيعها تمام وبالتالي لا يجوز ان تذكر الحديث هكذا نهى رسول الله صلى الله عليه وسلم عن بيع الثمره",
+        "end_time": 2776.192,
+        "formatted_timestamp": "45:56",
+        "highlighted_content": null,
+        "id": 24315263,
+        "start_time": 2756.934,
+        "url": "https://faqieh.com/ar/media/888000?t=2756.934"
+      },
+      {
+        "content": "لا يجوز، لابد أن تذكر الغاية؛ لأن المعنى لا يستقيم إلا بذكرها.",
+        "end_time": 2784.026,
+        "formatted_timestamp": "46:16",
+        "highlighted_content": null,
+        "id": 24315264,
+        "start_time": 2776.192,
+        "url": "https://faqieh.com/ar/media/888000?t=2776.192"
+      },
+      {
+        "content": "فإذن حذف الحديث يجوز ولا لا يجوز؟ يجوز في حالة إيش؟ في حالة إذا لم يتعلق المحذوف بالباقي أما إذا كان المحذوف يتعلق بالباقي فلا يجوز الحذف.",
+        "end_time": 2801.754,
+        "formatted_timestamp": "46:25",
+        "highlighted_content": null,
+        "id": 24315265,
+        "start_time": 2785.03,
+        "url": "https://faqieh.com/ar/media/888000?t=2785.03"
+      },
+      {
+        "content": "فهمتم يا مشايخ؟ فهمتم؟ طيب هذه صورة صورة أخرى أو مثال آخر",
+        "end_time": 2810.49,
+        "formatted_timestamp": "46:42",
+        "highlighted_content": null,
+        "id": 24315266,
+        "start_time": 2802.854,
+        "url": "https://faqieh.com/ar/media/888000?t=2802.854"
+      },
+      {
+        "content": "فيه تعلق المحذوف بالباقي بصورة الاستثناء. قال النبي صلى الله عليه وسلم: \"لا تبيعوا الذهب بالذهب، ولا الورق بالورق، إلا وزنا بوزن\". خلي بالك.",
+        "end_time": 2828.208,
+        "formatted_timestamp": "46:51",
+        "highlighted_content": null,
+        "id": 24315267,
+        "start_time": 2811.014,
+        "url": "https://faqieh.com/ar/media/888000?t=2811.014"
+      },
+      {
+        "content": "أنت لو معك معك أنت لو معك ذهب يا ذكوان أنت معك ذهب وأنا معي ذهب هل يجوز لي ولك أن أبيع الذهب بالذهب ولا لا يجوز؟ تمام يجوز ولا لا يجوز؟ يجوز بشروط صح",
+        "end_time": 2847.738,
+        "formatted_timestamp": "47:08",
+        "highlighted_content": null,
+        "id": 24315268,
+        "start_time": 2828.208,
+        "url": "https://faqieh.com/ar/media/888000?t=2828.208"
+      },
+      {
+        "content": "نعم، يجوز بشروط، من هذه الشروط التساوي والتماثل في الوزن، تمام؟ طيب لو قلت لك يا إقبال ما الدليل؟",
+        "end_time": 2863.994,
+        "formatted_timestamp": "47:28",
+        "highlighted_content": null,
+        "id": 24315269,
+        "start_time": 2848.454,
+        "url": "https://faqieh.com/ar/media/888000?t=2848.454"
+      },
+      {
+        "content": "ستذكر لي الدليل. تقول: لأن النبي صلى الله عليه وسلم قال: \"لا تبيعوا الذهب بالذهب\" وسكت.",
+        "end_time": 2872.154,
+        "formatted_timestamp": "47:44",
+        "highlighted_content": null,
+        "id": 24315270,
+        "start_time": 2864.262,
+        "url": "https://faqieh.com/ar/media/888000?t=2864.262"
+      },
+      {
+        "content": "هل يصح له السكوت هنا وحذف باقي الحديث؟ \"لا تبيعوا الذهب بالذهب ويحذف باقي الحديث\" لا يجوز له ذلك إنما لابد أن يذكر الحديث بتمامه فيقول \"لا تبيعوا الذهب بالذهب إلا وزنا بوزن\".",
+        "end_time": 2893.178,
+        "formatted_timestamp": "47:53",
+        "highlighted_content": null,
+        "id": 24315271,
+        "start_time": 2873.798,
+        "url": "https://faqieh.com/ar/media/888000?t=2873.798"
+      },
+      {
+        "content": "هنا يستقيم المعنى، لكن لو قال لا تبيعوا الذهب بالذهب، يبقى هذا منع مطلق.",
+        "end_time": 2901.178,
+        "formatted_timestamp": "48:13",
+        "highlighted_content": null,
+        "id": 24315272,
+        "start_time": 2893.606,
+        "url": "https://faqieh.com/ar/media/888000?t=2893.606"
+      },
+      {
+        "content": "والنبي صلى الله عليه وسلم لم يرد هذا أصلا، فهمت يا مشايخ؟ طيب نرجع لكلام المؤلف رحمه الله ماذا قال لنا؟ قال: وإذا حمل صحابي",
+        "end_time": 2917.626,
+        "formatted_timestamp": "48:21",
+        "highlighted_content": null,
+        "id": 24315273,
+        "start_time": 2901.478,
+        "url": "https://faqieh.com/ar/media/888000?t=2901.478"
+      },
+      {
+        "content": "قال: وإذا حمل صحابي مرويه على أحد محمليه حُمل عليه إن تنافيا، وإلا فكالمشترك في حمله على معنييه؛ فإن حمله",
+        "end_time": 2943.648,
+        "formatted_timestamp": "48:44",
+        "highlighted_content": null,
+        "id": 24315274,
+        "start_time": 2924.582,
+        "url": "https://faqieh.com/ar/media/888000?t=2924.582"
+      },
+      {
+        "content": "على غير ظاهره حُمل على ظاهره في الأصح طيب ما معنى هذا الكلام؟",
+        "end_time": 2952.73,
+        "formatted_timestamp": "49:03",
+        "highlighted_content": null,
+        "id": 24315275,
+        "start_time": 2943.648,
+        "url": "https://faqieh.com/ar/media/888000?t=2943.648"
+      },
+      {
+        "content": "هذه مسألة أخرى يتكلم عنها المؤلف وهي مسألة مهمة ما عنوان هذه المسألة؟ ما عنوان هذه المسألة؟ عنوان هذه المسألة هل العبرة بتفسير الصحابي",
+        "end_time": 2969.914,
+        "formatted_timestamp": "49:12",
+        "highlighted_content": null,
+        "id": 24315276,
+        "start_time": 2952.838,
+        "url": "https://faqieh.com/ar/media/888000?t=2952.838"
+      },
+      {
+        "content": "هل العبرة بتفسير الصحابي أم بما رواه؟ طيب، نريد. معنى هذا الكلام ما هو ما المقصود بهذا ماذا تقصد بهذه المسألة يعني الصحابي إذا روى حديثا وفسره بتفسير",
+        "end_time": 3004.416,
+        "formatted_timestamp": "49:30",
+        "highlighted_content": null,
+        "id": 24315277,
+        "start_time": 2970.598,
+        "url": "https://faqieh.com/ar/media/888000?t=2970.598"
+      },
+      {
+        "content": "الصحابي إذا روى حديثا وفسره بتفسير يحصل هذا أحيانا ولا لأ؟",
+        "end_time": 3011.952,
+        "formatted_timestamp": "50:04",
+        "highlighted_content": null,
+        "id": 24315278,
+        "start_time": 3004.416,
+        "url": "https://faqieh.com/ar/media/888000?t=3004.416"
+      },
+      {
+        "content": "يحصل هذا أحيانا بعض الصحابة يمكن أن يروي حديثا وبعدين يفسر لنا هذا الحديث، فإذا روى الصحابي حديثا وفسره بتفسير هل يلزمنا الأخذ",
+        "end_time": 3027.056,
+        "formatted_timestamp": "50:11",
+        "highlighted_content": null,
+        "id": 24315279,
+        "start_time": 3011.952,
+        "url": "https://faqieh.com/ar/media/888000?t=3011.952"
+      },
+      {
+        "content": "بتفسير الحديث أم نأخذ ظاهر الحديث وندع تفسير الصحابي؟ فهمتم يا مشايخ؟ فهمتم الآن؟ وهذا الذي يعبر عنه بعض العلماء فيقولون هل العبرة بما روى",
+        "end_time": 3046.906,
+        "formatted_timestamp": "50:27",
+        "highlighted_content": null,
+        "id": 24315280,
+        "start_time": 3027.056,
+        "url": "https://faqieh.com/ar/media/888000?t=3027.056"
+      },
+      {
+        "content": "أم بما رأى؟ هل العبرة بما روى أم بما رأى؟ تمام؟ فهل يلزمنا الأخذ برأي الصحابي في معنى الحديث ولا",
+        "end_time": 3064.698,
+        "formatted_timestamp": "50:47",
+        "highlighted_content": null,
+        "id": 24315281,
+        "start_time": 3047.174,
+        "url": "https://faqieh.com/ar/media/888000?t=3047.174"
+      },
+      {
+        "content": "ناخذ ظاهر الحديث ونترك ما قاله الصحابي في معناه. فهمتم الان؟ فهمتم؟ طيب فهنا يقول ان حمل الصحابي مرويه",
+        "end_time": 3083.93,
+        "formatted_timestamp": "51:04",
+        "highlighted_content": null,
+        "id": 24315282,
+        "start_time": 3064.774,
+        "url": "https://faqieh.com/ar/media/888000?t=3064.774"
+      },
+      {
+        "content": "يعني الحديث الذي رواه على أحد المحملين، يعني الحديث له أكثر من محمل له أكثر من معنى،",
+        "end_time": 3097.85,
+        "formatted_timestamp": "51:24",
+        "highlighted_content": null,
+        "id": 24315283,
+        "start_time": 3084.038,
+        "url": "https://faqieh.com/ar/media/888000?t=3084.038"
+      },
+      {
+        "content": "حديث له أكثر من معنى يمكن أن يحمل على هذا المعنى ويمكن أن يحمل على معنى آخر، تمام؟ فجاء الصحابي",
+        "end_time": 3113.69,
+        "formatted_timestamp": "51:38",
+        "highlighted_content": null,
+        "id": 24315284,
+        "start_time": 3098.886,
+        "url": "https://faqieh.com/ar/media/888000?t=3098.886"
+      },
+      {
+        "content": "وحمل الحديث على معنى من هذين المعنيين قال قال المراد بقول النبي صلى الله عليه وسلم كذا هو كذا وكذا فحمله على ايش؟ على معنى من المعني فهمتم من الان السوره؟",
+        "end_time": 3134.266,
+        "formatted_timestamp": "51:56",
+        "highlighted_content": null,
+        "id": 24315285,
+        "start_time": 3116.07,
+        "url": "https://faqieh.com/ar/media/888000?t=3116.07"
+      },
+      {
+        "content": "فهنا يقول العلماء: عندنا حالتان. العلماء يقول لو فعل الصحابي ذلك، فعندنا حالتان. الحالة الأولى: أن يكون المعنيان متنافيين.",
+        "end_time": 3149.978,
+        "formatted_timestamp": "52:14",
+        "highlighted_content": null,
+        "id": 24315286,
+        "start_time": 3134.374,
+        "url": "https://faqieh.com/ar/media/888000?t=3134.374"
+      },
+      {
+        "content": "أن يكون إيش؟ ها؟ أن يكون المعنيان متنافيين، تمام؟ يعني إيش متنافيين؟ يعني إما أن يكون المراد هو هذا المعنى.",
+        "end_time": 3168.026,
+        "formatted_timestamp": "52:31",
+        "highlighted_content": null,
+        "id": 24315287,
+        "start_time": 3151.43,
+        "url": "https://faqieh.com/ar/media/888000?t=3151.43"
+      },
+      {
+        "content": "أو أن يكون المراد المعنى الآخر، ولا يمكن حمل الحديث على المعنيين معا، لا يمكن؛ لأن المعنيين متنافيان، تمام؟ مثل إيش؟ مثل إيش؟",
+        "end_time": 3187.578,
+        "formatted_timestamp": "52:48",
+        "highlighted_content": null,
+        "id": 24315288,
+        "start_time": 3168.614,
+        "url": "https://faqieh.com/ar/media/888000?t=3168.614"
+      },
+      {
+        "content": "كأن يأتي حديث فيه كلمة القرء، يأتي حديث فيه كلمة القرء، فإما أن نفسر القرء بالحيض، وإما أن يفسر القرء بالطهر، هل يمكن أن يفسر القرء بالمعنيين؟",
+        "end_time": 3207.61,
+        "formatted_timestamp": "53:07",
+        "highlighted_content": null,
+        "id": 24315289,
+        "start_time": 3187.718,
+        "url": "https://faqieh.com/ar/media/888000?t=3187.718"
+      },
+      {
+        "content": "لا يمكن، طيب، فيأتي هذا الصحابي الذي روى هذا الحديث فيقول: إن المقصود بالقرء هو الطهر، تمام، فهنا ماذا فعل الصحابي؟",
+        "end_time": 3224.122,
+        "formatted_timestamp": "53:27",
+        "highlighted_content": null,
+        "id": 24315290,
+        "start_time": 3207.718,
+        "url": "https://faqieh.com/ar/media/888000?t=3207.718"
+      },
+      {
+        "content": "حمل الحديث على أحد إيش؟ على أحد المعنيين، فهل يلزمنا الأخذ بتفسير الصحابي ولا لا يلزمنا؟",
+        "end_time": 3234.01,
+        "formatted_timestamp": "53:44",
+        "highlighted_content": null,
+        "id": 24315291,
+        "start_time": 3224.55,
+        "url": "https://faqieh.com/ar/media/888000?t=3224.55"
+      },
+      {
+        "content": "يبقى لاحظ الآن الحديث له معنيان والمعنيان إيش؟ متنافيان فجاء الصحابي فحمل الحديث على أحد هذين المعنيين فهذه الحالة الأولى طيب ما الحكم؟",
+        "end_time": 3252.602,
+        "formatted_timestamp": "53:54",
+        "highlighted_content": null,
+        "id": 24315292,
+        "start_time": 3234.95,
+        "url": "https://faqieh.com/ar/media/888000?t=3234.95"
+      },
+      {
+        "content": "ما الحكم في هذه الحالة؟ قال العلماء: قال: \"وإذا حمل صحابي مرويه على أحد محمليه قال: حُمل عليه إن تنافيا\" يبقى الحكم إيش؟ أننا نتبع حكم الصحابي.",
+        "end_time": 3272.762,
+        "formatted_timestamp": "54:13",
+        "highlighted_content": null,
+        "id": 24315293,
+        "start_time": 3253.478,
+        "url": "https://faqieh.com/ar/media/888000?t=3253.478"
+      },
+      {
+        "content": "نتبع ما قاله الصحابي، نتبع تفسير الصحابي، تمام يا مشايخ؟ فهمنا؟ طيب، هذا",
+        "end_time": 3285.05,
+        "formatted_timestamp": "54:33",
+        "highlighted_content": null,
+        "id": 24315294,
+        "start_time": 3273.478,
+        "url": "https://faqieh.com/ar/media/888000?t=3273.478"
+      },
+      {
+        "content": "ما قاله شيخ الإسلام رحمه الله وتبعه على ذلك جماعة وهناك رأي آخر وهو قول أبي إسحاق الشيرازي رحمه الله في اللمعة قال: بالوقف",
+        "end_time": 3301.786,
+        "formatted_timestamp": "54:45",
+        "highlighted_content": null,
+        "id": 24315295,
+        "start_time": 3285.446,
+        "url": "https://faqieh.com/ar/media/888000?t=3285.446"
+      },
+      {
+        "content": "لاحتمال أن يكون هذا تفسير من الصحابي من جهة الاجتهاد.",
+        "end_time": 3309.274,
+        "formatted_timestamp": "55:02",
+        "highlighted_content": null,
+        "id": 24315296,
+        "start_time": 3302.534,
+        "url": "https://faqieh.com/ar/media/888000?t=3302.534"
+      },
+      {
+        "content": "الاحتمال ان يكون هذا ايش؟ التفسير من جهه الاجتهاد، يعني الصحابي اجتهد فرأى ذلك. اذا هذه الحاله الاولى يا مشايخ. طيب الحاله الثانيه ايش؟ الحاله الثانيه ايش؟ لا يكون بين المعنيين تنافي.",
+        "end_time": 3329.434,
+        "formatted_timestamp": "55:09",
+        "highlighted_content": null,
+        "id": 24315297,
+        "start_time": 3309.958,
+        "url": "https://faqieh.com/ar/media/888000?t=3309.958"
+      },
+      {
+        "content": "يبقى الحديث له معنيان، تمام؟ ولا يوجد بين المعنيين ايش؟ تنافي. لا ينافي المعنى الأول المعنى الثاني، فهنا كما يقول العلماء.",
+        "end_time": 3349.05,
+        "formatted_timestamp": "55:30",
+        "highlighted_content": null,
+        "id": 24315298,
+        "start_time": 3330.886,
+        "url": "https://faqieh.com/ar/media/888000?t=3330.886"
+      },
+      {
+        "content": "إما أن يكون المعنى الأول والثاني على درجة سواءً... وهذا يسمى بالمشترك.",
+        "end_time": 3363.546,
+        "formatted_timestamp": "55:49",
+        "highlighted_content": null,
+        "id": 24315299,
+        "start_time": 3349.19,
+        "url": "https://faqieh.com/ar/media/888000?t=3349.19"
+      },
+      {
+        "content": "هذا يسمى بإيش؟ بالمشترك، اللفظ يدل على معنيين فأكثر على السواء، هذا يسمى المشترك، وهذا درسناه، تمام.",
+        "end_time": 3378.106,
+        "formatted_timestamp": "56:04",
+        "highlighted_content": null,
+        "id": 24315300,
+        "start_time": 3364.678,
+        "url": "https://faqieh.com/ar/media/888000?t=3364.678"
+      },
+      {
+        "content": "فإذا كان اللفظ مشتركا، فهنا يُحمل على المعنيين، فلو كان اللفظ مشتركا يُحمل على المعنيين، ولا يُحمل على المعنى الذي عينه الصحابي.",
+        "end_time": 3395.162,
+        "formatted_timestamp": "56:18",
+        "highlighted_content": null,
+        "id": 24315301,
+        "start_time": 3378.662,
+        "url": "https://faqieh.com/ar/media/888000?t=3378.662"
+      },
+      {
+        "content": "ولا يحمل على المعنى الذي عينه الصحابي، يبقى هنا الآن عندي حديث له معنيان، والمعنيان ايه؟",
+        "end_time": 3409.338,
+        "formatted_timestamp": "56:36",
+        "highlighted_content": null,
+        "id": 24315302,
+        "start_time": 3396.39,
+        "url": "https://faqieh.com/ar/media/888000?t=3396.39"
+      },
+      {
+        "content": "على حد سواء ليس بينهما تنافي فوجدنا أن الصحابي ماذا فعل؟ حمل الحديث على معنى من هذين المعنيين فهنا نقول نحمل الحديث على المعنيين جميعا",
+        "end_time": 3426.17,
+        "formatted_timestamp": "56:49",
+        "highlighted_content": null,
+        "id": 24315303,
+        "start_time": 3409.574,
+        "url": "https://faqieh.com/ar/media/888000?t=3409.574"
+      },
+      {
+        "content": "وليس فقط على المعنى الذي حمله عليه الصحابي تمام؟ وهذا بناء على ايه؟ هذا بناء على ما ذكرناه في الدروس الماضية وهو أنه يجوز حمل المشترك على معنيين.",
+        "end_time": 3445.946,
+        "formatted_timestamp": "57:06",
+        "highlighted_content": null,
+        "id": 24315304,
+        "start_time": 3426.566,
+        "url": "https://faqieh.com/ar/media/888000?t=3426.566"
+      },
+      {
+        "content": "يجوز حمل المشترك على معنيين، طيب جميل، ولهذا قال رحمه الله: \"وإلا فكالمشترك في حمله على معنيين\".",
+        "end_time": 3462.234,
+        "formatted_timestamp": "57:27",
+        "highlighted_content": null,
+        "id": 24315305,
+        "start_time": 3447.11,
+        "url": "https://faqieh.com/ar/media/888000?t=3447.11"
+      },
+      {
+        "content": "يعني هنا إذا لم يكن بين المعنيين تنافي، سنحمل الحديث على المعنيين جميعًا، ولا نتبع الصحابي في حمل الحديث على معنى منهما.",
+        "end_time": 3478.394,
+        "formatted_timestamp": "57:43",
+        "highlighted_content": null,
+        "id": 24315306,
+        "start_time": 3463.846,
+        "url": "https://faqieh.com/ar/media/888000?t=3463.846"
+      },
+      {
+        "content": "قال: فإن حمله على غير ظاهره حمل على ظاهره في الأصح، وهذه الحالة الثالثة، يعني إيه ما معنى هذا الكلام؟ يعني لو وجدنا أن الصحابي حمل الحديث على",
+        "end_time": 3506.682,
+        "formatted_timestamp": "58:08",
+        "highlighted_content": null,
+        "id": 24315307,
+        "start_time": 3488.518,
+        "url": "https://faqieh.com/ar/media/888000?t=3488.518"
+      },
+      {
+        "content": "غير ظاهره، لو وجدنا أن الصحابي حمل الحديث على غير ظاهره.",
+        "end_time": 3517.882,
+        "formatted_timestamp": "58:27",
+        "highlighted_content": null,
+        "id": 24315308,
+        "start_time": 3507.142,
+        "url": "https://faqieh.com/ar/media/888000?t=3507.142"
+      },
+      {
+        "content": "فماذا نفعل في هذه الحالة؟ قال: في هذه الحالة لا نتبع الصحابي، وإنما نحمل الحديث على ظاهره، وهذا هو مذهب الأكثر من العلماء.",
+        "end_time": 3538.906,
+        "formatted_timestamp": "58:42",
+        "highlighted_content": null,
+        "id": 24315309,
+        "start_time": 3522.758,
+        "url": "https://faqieh.com/ar/media/888000?t=3522.758"
+      },
+      {
+        "content": "وهذا هو المذهب الأكثر من العلماء، يعني لو كان عندي حديث له معنيان، وكان أحد المعنيين أرجح من الآخر.",
+        "end_time": 3555.354,
+        "formatted_timestamp": "59:00",
+        "highlighted_content": null,
+        "id": 24315310,
+        "start_time": 3540.038,
+        "url": "https://faqieh.com/ar/media/888000?t=3540.038"
+      },
+      {
+        "content": "الراجح يسمى ايش؟ ظاهرا، صحيح؟ ومع ذلك وجدنا الصحابي حمل هذا الحديث على المعنى الآخر المرجوح.",
+        "end_time": 3567.952,
+        "formatted_timestamp": "59:16",
+        "highlighted_content": null,
+        "id": 24315311,
+        "start_time": 3556.07,
+        "url": "https://faqieh.com/ar/media/888000?t=3556.07"
+      },
+      {
+        "content": "وليس على المعنى الراجح وجدنا الصحابي حمل الحديث على المعنى الايش؟ على المعنى المرجوح فهل نتبع الصحابي ولا نأخذ بالمعنى الراجح فنأخذ بالظاهر؟ وهنا يقول",
+        "end_time": 3586.714,
+        "formatted_timestamp": "59:27",
+        "highlighted_content": null,
+        "id": 24315312,
+        "start_time": 3567.952,
+        "url": "https://faqieh.com/ar/media/888000?t=3567.952"
+      },
+      {
+        "content": "فإن حمله أي الصحابي على غير ظاهره أي على المعنى المرجوح قال حمل على ظاهره أي حمل على الراجح في الأصح ولا نتبع الصحابي فيما قال ولنتبع الصحابي فيما قال",
+        "end_time": 3605.434,
+        "formatted_timestamp": "59:46",
+        "highlighted_content": null,
+        "id": 24315313,
+        "start_time": 3586.79,
+        "url": "https://faqieh.com/ar/media/888000?t=3586.79"
+      },
+      {
+        "content": "مفهوم هذه المسألة يا مشايخ؟ فهمنا هذه المسألة؟ طيب جميل قال بعد ذلك مسألة، قال بعد ذلك مسألة في هذه المسألة",
+        "end_time": 3619.904,
+        "formatted_timestamp": "1:00:05",
+        "highlighted_content": null,
+        "id": 24315314,
+        "start_time": 3605.766,
+        "url": "https://faqieh.com/ar/media/888000?t=3605.766"
+      },
+      {
+        "content": "سيتكلم فيها عن ايش؟ قال: لا يقبل مختل قال: لا يقبل مختل وكافر وكذا صبي في الأصح، هنا كما هو واضح يتكلم عن شروط قبول الخبر",
+        "end_time": 3638.17,
+        "formatted_timestamp": "1:00:19",
+        "highlighted_content": null,
+        "id": 24315315,
+        "start_time": 3619.904,
+        "url": "https://faqieh.com/ar/media/888000?t=3619.904"
+      },
+      {
+        "content": "شروط قبول الخبر، فيقول رحمه الله: لا يقبل مختل وكافر وكذا صبي في الأصح",
+        "end_time": 3654.72,
+        "formatted_timestamp": "1:00:39",
+        "highlighted_content": null,
+        "id": 24315316,
+        "start_time": 3639.398,
+        "url": "https://faqieh.com/ar/media/888000?t=3639.398"
+      },
+      {
+        "content": "والأصح أنه يقبل صبي تحمل فبلغ فأدى، تحمل فبلغ فأدى، طيب الآن",
+        "end_time": 3669.914,
+        "formatted_timestamp": "1:00:54",
+        "highlighted_content": null,
+        "id": 24315317,
+        "start_time": 3654.72,
+        "url": "https://faqieh.com/ar/media/888000?t=3654.72"
+      },
+      {
+        "content": "المؤلف رحمه الله تعالى يقول: لا يُقبل مختل. إيش معنى لا يُقبل مختل؟ يعني لا يُقبل خبر مختل.",
+        "end_time": 3683.738,
+        "formatted_timestamp": "1:01:10",
+        "highlighted_content": null,
+        "id": 24315318,
+        "start_time": 3670.342,
+        "url": "https://faqieh.com/ar/media/888000?t=3670.342"
+      },
+      {
+        "content": "قال: وكافر وكذا صبي في الأصح. هذا شروع في شروط من تقبل روايته. فيذكر رحمه الله إنه لا يقبل في الرواية المختل في عقله كالمجنون، لا تقبل روايته بالإجماع.",
+        "end_time": 3701.082,
+        "formatted_timestamp": "1:01:24",
+        "highlighted_content": null,
+        "id": 24315319,
+        "start_time": 3684.006,
+        "url": "https://faqieh.com/ar/media/888000?t=3684.006"
+      },
+      {
+        "content": "سواء استمر جنونه أو تقطع جنونه. سواء استمر جنونه أو تقطع جنونه؛ إذا كان في زمن إفاقته يؤثر جنونه على زمن الإفاقة؛ يعني لو تبقى أثر من آثار الجنون حتى في وقت الإفاقة؛ فهذا لا يُقبل خبره.",
+        "end_time": 3725.786,
+        "formatted_timestamp": "1:01:42",
+        "highlighted_content": null,
+        "id": 24315320,
+        "start_time": 3702.15,
+        "url": "https://faqieh.com/ar/media/888000?t=3702.15"
+      },
+      {
+        "content": "فهذا لا يقبل خبره، ليش لا يقبل خبر مختل وكذلك مجنون؛ لأنه لا يمكن اجتنابه للخطأ.",
+        "end_time": 3743.29,
+        "formatted_timestamp": "1:02:06",
+        "highlighted_content": null,
+        "id": 24315321,
+        "start_time": 3726.886,
+        "url": "https://faqieh.com/ar/media/888000?t=3726.886"
+      },
+      {
+        "content": "لا يمكن للمجنون أو المختل أن يجتنب الخطأ. ولهذا كانت روايته، أي المختل وكذلك المجنون، غير مقبولة. قال وكافر، قال وكافر أي لا تقبل كذلك رواية من الكافر.",
+        "end_time": 3764.25,
+        "formatted_timestamp": "1:02:24",
+        "highlighted_content": null,
+        "id": 24315322,
+        "start_time": 3744.422,
+        "url": "https://faqieh.com/ar/media/888000?t=3744.422"
+      },
+      {
+        "content": "لا تقبل الرواية من الكافر. لماذا؟ لأن الكافر لا يجتنب الكذب، لا يتحرز عن الكذب.",
+        "end_time": 3776.288,
+        "formatted_timestamp": "1:02:44",
+        "highlighted_content": null,
+        "id": 24315323,
+        "start_time": 3764.582,
+        "url": "https://faqieh.com/ar/media/888000?t=3764.582"
+      },
+      {
+        "content": "ما الذي يمنع الكافر من أن يكذب؟ لا شيء لا شيء فيمكن أن يكذب بلا إشكال حتى لو علمنا حتى لو علمنا أنه يتدين بعدم الكذب",
+        "end_time": 3793.914,
+        "formatted_timestamp": "1:02:56",
+        "highlighted_content": null,
+        "id": 24315324,
+        "start_time": 3776.288,
+        "url": "https://faqieh.com/ar/media/888000?t=3776.288"
+      },
+      {
+        "content": "وذلك لقول الله سبحانه وتعالى: (إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَأٍ فَتَبَيَّنُوا)",
+        "end_time": 3803.77,
+        "formatted_timestamp": "1:03:15",
+        "highlighted_content": null,
+        "id": 24315325,
+        "start_time": 3795.622,
+        "url": "https://faqieh.com/ar/media/888000?t=3795.622"
+      },
+      {
+        "content": "إن جاءكم فاسق بنبأ فتبينوا. فمن باب أولى: إذا كان كافرا، لابد أن نتبين ولا نقبل ما أخبر به. طيب، قال:",
+        "end_time": 3817.978,
+        "formatted_timestamp": "1:03:23",
+        "highlighted_content": null,
+        "id": 24315326,
+        "start_time": 3803.91,
+        "url": "https://faqieh.com/ar/media/888000?t=3803.91"
+      },
+      {
+        "content": "رحمه الله وكذا صبي، يعني لا تقبل رواية الصبي على الأصح، وهذا الخلاف.",
+        "end_time": 3828.528,
+        "formatted_timestamp": "1:03:38",
+        "highlighted_content": null,
+        "id": 24315327,
+        "start_time": 3818.95,
+        "url": "https://faqieh.com/ar/media/888000?t=3818.95"
+      },
+      {
+        "content": "أعني في قوله الأصح إشارة إلى وجود خلاف بين العلماء في شأن الصبي المميز. أما الصبي غير المميز فإننا لا نقبل روايته بالإجماع.",
+        "end_time": 3841.754,
+        "formatted_timestamp": "1:03:48",
+        "highlighted_content": null,
+        "id": 24315328,
+        "start_time": 3828.528,
+        "url": "https://faqieh.com/ar/media/888000?t=3828.528"
+      },
+      {
+        "content": "لا نقبل روايته بالإجماع، يبقى الخلاف في الصبي المميز الأصح أن خبر الصبي المميز أيضًا غير مقبول. غير مقبول. قال رحمه الله: والأصح أنه يقبل صبي تحمل فبلغ فأدى.",
+        "end_time": 3860.858,
+        "formatted_timestamp": "1:04:02",
+        "highlighted_content": null,
+        "id": 24315329,
+        "start_time": 3842.694,
+        "url": "https://faqieh.com/ar/media/888000?t=3842.694"
+      },
+      {
+        "content": "يعني تقرر معنا أن رواية الصبي المميز غير مقبولة، صحيح؟ طيب لو أنه تحمل وهو مميز، وأدى بعد البلوغ... تقبل؟ أه نعم، تقبل.",
+        "end_time": 3876.026,
+        "formatted_timestamp": "1:04:21",
+        "highlighted_content": null,
+        "id": 24315330,
+        "start_time": 3861.254,
+        "url": "https://faqieh.com/ar/media/888000?t=3861.254"
+      },
+      {
+        "content": "يعني عندك مثلا ولدك... ولدك مثلا عمره سبع سنوات، تمام؟ تذكّر منك شيئا كنت تفعله",
+        "end_time": 3891.386,
+        "formatted_timestamp": "1:04:36",
+        "highlighted_content": null,
+        "id": 24315331,
+        "start_time": 3876.454,
+        "url": "https://faqieh.com/ar/media/888000?t=3876.454"
+      },
+      {
+        "content": "كنت تفعله وهو في هذا السن فلما بلغ قال: كان أبي يأخذني إلى المسجد وأنا صغير",
+        "end_time": 3903.674,
+        "formatted_timestamp": "1:04:51",
+        "highlighted_content": null,
+        "id": 24315332,
+        "start_time": 3891.718,
+        "url": "https://faqieh.com/ar/media/888000?t=3891.718"
+      },
+      {
+        "content": "الخبر هذا مقبول ولا غير مقبول؟ أه، هذا خبر مقبول ليش؟ لأنه تحمل وهو صبي لكن أخبر به بعد البلوغ فيقبل منه هذا الخبر.",
+        "end_time": 3919.386,
+        "formatted_timestamp": "1:05:04",
+        "highlighted_content": null,
+        "id": 24315333,
+        "start_time": 3904.806,
+        "url": "https://faqieh.com/ar/media/888000?t=3904.806"
+      },
+      {
+        "content": "يقبل منه هذا الخبر تمام فهو تحمل وهو صبي وأدى بعد البلوغ قال رحمه الله قال ومبتدع يحرم الكذب وليس بداعية",
+        "end_time": 3939.13,
+        "formatted_timestamp": "1:05:19",
+        "highlighted_content": null,
+        "id": 24315334,
+        "start_time": 3919.43,
+        "url": "https://faqieh.com/ar/media/888000?t=3919.43"
+      },
+      {
+        "content": "وَلَا يُكَفَّرُ ببدعته وهنا يتكلم عن ايش؟ عن حكم روايه المبتدع فيسال سائل ويقول ما حكم روايه المبتدع؟ احنا فهمنا الان ان الراوي لابد ان يكون مسلما فلا تقبل روايه الكافر ولابد ان يكون بالغا فلا تقبل",
+        "end_time": 3960.56,
+        "formatted_timestamp": "1:05:39",
+        "highlighted_content": null,
+        "id": 24315335,
+        "start_time": 3939.302,
+        "url": "https://faqieh.com/ar/media/888000?t=3939.302"
+      },
+      {
+        "content": "بل رواية الصبي ولو كان مميزا ولابد ان يكون عاقلا فلا تقبل رواية المجنون او مختل طيب ما حكم رواية المبتدع؟",
+        "end_time": 3976.698,
+        "formatted_timestamp": "1:06:00",
+        "highlighted_content": null,
+        "id": 24315336,
+        "start_time": 3960.56,
+        "url": "https://faqieh.com/ar/media/888000?t=3960.56"
+      },
+      {
+        "content": "هنا لما يقول رحمه الله ومبتدع، تفهم من هذا إنه يشترط في الراوي أن يكون إيش؟ أن يكون عدلا، أن يكون عدلا.",
+        "end_time": 3992.09,
+        "formatted_timestamp": "1:06:18",
+        "highlighted_content": null,
+        "id": 24315337,
+        "start_time": 3978.47,
+        "url": "https://faqieh.com/ar/media/888000?t=3978.47"
+      },
+      {
+        "content": "أو أن يكون غير مبتدع، قل: يشترط في الراوي أن يكون غير مبتدع، فرواية المبتدع فيها تفصيل، المبتدع إذا كان يكفر ببدعته،",
+        "end_time": 4010.618,
+        "formatted_timestamp": "1:06:33",
+        "highlighted_content": null,
+        "id": 24315338,
+        "start_time": 3993.062,
+        "url": "https://faqieh.com/ar/media/888000?t=3993.062"
+      },
+      {
+        "content": "لا تقبل روايته. المبتدع إذا كان يكفر ببدعته لا تقبل روايته. تمام؟ هذا القسم الأول، القسم الثاني المبتدع.",
+        "end_time": 4030.426,
+        "formatted_timestamp": "1:06:51",
+        "highlighted_content": null,
+        "id": 24315339,
+        "start_time": 4011.078,
+        "url": "https://faqieh.com/ar/media/888000?t=4011.078"
+      },
+      {
+        "content": "الذي يرى جواز الكذب في الرواية. المبتدع إذا كان يرى جواز الكذب في الرواية، فهذا أيضا لا تقبل روايته.",
+        "end_time": 4045.626,
+        "formatted_timestamp": "1:07:10",
+        "highlighted_content": null,
+        "id": 24315340,
+        "start_time": 4030.694,
+        "url": "https://faqieh.com/ar/media/888000?t=4030.694"
+      },
+      {
+        "content": "يبقى القسم الأول إيش؟ مبتدع يكفر ببدعته لا تقبل. القسم الثاني مبتدع يرى جواز الكذب في الرواية، أيضاً هذا إيش؟ لا تقبل روايته. طيب القسم الثالث ليس من الأول ولا من الثاني.",
+        "end_time": 4066.714,
+        "formatted_timestamp": "1:07:26",
+        "highlighted_content": null,
+        "id": 24315341,
+        "start_time": 4046.886,
+        "url": "https://faqieh.com/ar/media/888000?t=4046.886"
+      },
+      {
+        "content": "القسم الثالث مبتدع ليس من الأول وليس إيش؟ من الثاني يعني إيش؟ يعني لا يكفر ببدعته ولا يرى جواز الكذب في الرواية فهذا فيه خلاف على أقوال أشهرها ثلاثة",
+        "end_time": 4084.442,
+        "formatted_timestamp": "1:07:47",
+        "highlighted_content": null,
+        "id": 24315342,
+        "start_time": 4067.046,
+        "url": "https://faqieh.com/ar/media/888000?t=4067.046"
+      },
+      {
+        "content": "أشهرها إيش؟ ثلاثة: الرأي الأول يقول: المبتدع الذي لا يكفر ببدعته، ولا يرى جواز الكذب في الرواية لا تقبل روايته مطلقا.",
+        "end_time": 4103.194,
+        "formatted_timestamp": "1:08:05",
+        "highlighted_content": null,
+        "id": 24315343,
+        "start_time": 4085.382,
+        "url": "https://faqieh.com/ar/media/888000?t=4085.382"
+      },
+      {
+        "content": "لا تقبل روايته مطلقاً، لماذا لا تقبل روايته مطلقاً؟ قالوا لأنه فاسق. قالوا لأنه فاسق اختل فيه شرط العدالة، لكن هذا فسق يسمى بفسق التأويل، فسق الشبهة.",
+        "end_time": 4124.368,
+        "formatted_timestamp": "1:08:24",
+        "highlighted_content": null,
+        "id": 24315344,
+        "start_time": 4104.966,
+        "url": "https://faqieh.com/ar/media/888000?t=4104.966"
+      },
+      {
+        "content": "فسق هذا فسق ايش؟ شبهة وتأويل، تمام، لكن هذا القول بعيد جدا، هذا القول بعيد جدا،",
+        "end_time": 4141.274,
+        "formatted_timestamp": "1:08:44",
+        "highlighted_content": null,
+        "id": 24315345,
+        "start_time": 4124.368,
+        "url": "https://faqieh.com/ar/media/888000?t=4124.368"
+      },
+      {
+        "content": "لماذا وصفنا هذا القول بالبعد؟ لأننا قلنا إن هذا وإن كان فاسقًا إلا أن فسقه عن تأويل وعن شبهة، هذا أولاً، الأمر الثاني",
+        "end_time": 4160.762,
+        "formatted_timestamp": "1:09:02",
+        "highlighted_content": null,
+        "id": 24315346,
+        "start_time": 4142.246,
+        "url": "https://faqieh.com/ar/media/888000?t=4142.246"
+      },
+      {
+        "content": "ولأننا وجدنا في كتب الحديث الرواية عن بعض المبتدعة. وجدنا في كتب الحديث الرواية عن بعض المبتدعة فيها رواية عن بعض الخوارج فيها رواية عن بعض المرجئة فيها رواية عن بعض القدرية هذا موجود في الصحيحين وفي السنن الأربعة وفي المسانيد",
+        "end_time": 4191.194,
+        "formatted_timestamp": "1:09:21",
+        "highlighted_content": null,
+        "id": 24315347,
+        "start_time": 4161.126,
+        "url": "https://faqieh.com/ar/media/888000?t=4161.126"
+      },
+      {
+        "content": "حتى إن البخاري رحمه الله كان يروي عن عمران بن حطان وهو رأس من رؤوس الخوارج.",
+        "end_time": 4198.778,
+        "formatted_timestamp": "1:09:51",
+        "highlighted_content": null,
+        "id": 24315348,
+        "start_time": 4191.91,
+        "url": "https://faqieh.com/ar/media/888000?t=4191.91"
+      },
+      {
+        "content": "فإذن هذا القول بعيد جداً، هجران رواية المبتدع مطلقاً هذا فيه بعد، والحافظ ابن حجر رحمه الله وصفه بالبعد آآآ أيضاً كما هو في نزهة",
+        "end_time": 4217.562,
+        "formatted_timestamp": "1:10:00",
+        "highlighted_content": null,
+        "id": 24315349,
+        "start_time": 4200.326,
+        "url": "https://faqieh.com/ar/media/888000?t=4200.326"
+      },
+      {
+        "content": "طيب الرأي الثاني أو القول الثاني قالوا: تُقبل روايته مطلقًا، يبقى هذا القول في مقابل إيش؟ القول الأول.",
+        "end_time": 4234.042,
+        "formatted_timestamp": "1:10:18",
+        "highlighted_content": null,
+        "id": 24315350,
+        "start_time": 4218.342,
+        "url": "https://faqieh.com/ar/media/888000?t=4218.342"
+      },
+      {
+        "content": "القول الثالث التفصيل، ما هو التفصيل؟ قالوا: نفرق بين الداعية إلى بدعته وغير الداعية إلى بدعته",
+        "end_time": 4251.482,
+        "formatted_timestamp": "1:10:35",
+        "highlighted_content": null,
+        "id": 24315351,
+        "start_time": 4235.174,
+        "url": "https://faqieh.com/ar/media/888000?t=4235.174"
+      },
+      {
+        "content": "الداعية إلى بدعته لا تقبل روايته، وغير الداعية إلى بدعته تقبل روايته، إذا لم يروي ما يؤيد بدعته.",
+        "end_time": 4269.146,
+        "formatted_timestamp": "1:10:53",
+        "highlighted_content": null,
+        "id": 24315352,
+        "start_time": 4253.478,
+        "url": "https://faqieh.com/ar/media/888000?t=4253.478"
+      },
+      {
+        "content": "مرة تانية يا مشايخ، نبعدها تاني، نقول: الداعية إلى بدعته لا تقبل روايته، طيب غير الداعية إلى بدعته",
+        "end_time": 4287.482,
+        "formatted_timestamp": "1:11:12",
+        "highlighted_content": null,
+        "id": 24315353,
+        "start_time": 4272.486,
+        "url": "https://faqieh.com/ar/media/888000?t=4272.486"
+      },
+      {
+        "content": "كأن يقول مثلا كان يكون مثلا قدريا لكن لا يدعو الناس إلى بدعة القدر تمام فما حكم روايته نقول تقبل روايته بلا إشكال إلا لو روى ما يؤيد بدعته",
+        "end_time": 4305.69,
+        "formatted_timestamp": "1:11:27",
+        "highlighted_content": null,
+        "id": 24315354,
+        "start_time": 4287.782,
+        "url": "https://faqieh.com/ar/media/888000?t=4287.782"
+      },
+      {
+        "content": "يعني لو روى حديثا أو خبرا يقوي بدعته لا يقبل منه هذا الخبر في غير ذلك يقبل فهمنا يا مشايخ؟ واضح الآن؟",
+        "end_time": 4320.826,
+        "formatted_timestamp": "1:11:46",
+        "highlighted_content": null,
+        "id": 24315355,
+        "start_time": 4306.246,
+        "url": "https://faqieh.com/ar/media/888000?t=4306.246"
+      },
+      {
+        "content": "ولهذا قال رحمه الله ومبتدع يحرم الكذب وليس بداعية ولا يكفر ببدعته ثم قال بعد ذلك ومن ليس فقيها",
+        "end_time": 4344.762,
+        "formatted_timestamp": "1:12:05",
+        "highlighted_content": null,
+        "id": 24315356,
+        "start_time": 4325.318,
+        "url": "https://faqieh.com/ar/media/888000?t=4325.318"
+      },
+      {
+        "content": "وإن خالف القياس، قال ومن ليس فقيها، إيش معنى ومن ليس فقيها؟ يعني تقبل رواية من ليس فقيها حتى وإن خالف القياس.",
+        "end_time": 4364.506,
+        "formatted_timestamp": "1:12:25",
+        "highlighted_content": null,
+        "id": 24315357,
+        "start_time": 4345.19,
+        "url": "https://faqieh.com/ar/media/888000?t=4345.19"
+      },
+      {
+        "content": "حتى وإن خالف القياس، فالراوي إذا كان ليس بفقيه تُقبل روايته، وإن كان",
+        "end_time": 4379.61,
+        "formatted_timestamp": "1:12:45",
+        "highlighted_content": null,
+        "id": 24315358,
+        "start_time": 4365.094,
+        "url": "https://faqieh.com/ar/media/888000?t=4365.094"
+      },
+      {
+        "content": "تقبل روايته، فليس من شروط قبول الرواية الفقه. ليس من شروط قبول الرواية الفقه. حتى ولو لو روى ما خالف القياس، فإن روايته مقبولة على الأصح.",
+        "end_time": 4399.354,
+        "formatted_timestamp": "1:13:00",
+        "highlighted_content": null,
+        "id": 24315359,
+        "start_time": 4380.102,
+        "url": "https://faqieh.com/ar/media/888000?t=4380.102"
+      },
+      {
+        "content": "ومن العلماء من فصّل، قال: لا تقبل رواية الفقيه إن خالفت القياس.",
+        "end_time": 4414.65,
+        "formatted_timestamp": "1:13:20",
+        "highlighted_content": null,
+        "id": 24315360,
+        "start_time": 4400.39,
+        "url": "https://faqieh.com/ar/media/888000?t=4400.39"
+      },
+      {
+        "content": "وتقبل روايته إذا لم تخالف القياس، هذا قول الحنفية. هذا قول الحنفية، أما أصول مذهبنا -مذهب الشافعية- تقبل رواية من ليس فقيه",
+        "end_time": 4435.104,
+        "formatted_timestamp": "1:13:35",
+        "highlighted_content": null,
+        "id": 24315361,
+        "start_time": 4415.558,
+        "url": "https://faqieh.com/ar/media/888000?t=4415.558"
+      },
+      {
+        "content": "مطلقاً خالفت روايته القياس أم وافقت روايته القياس؟ طيب إيش معنى القياس؟ إيش معنى القياس؟ يعني الأصول.",
+        "end_time": 4448.986,
+        "formatted_timestamp": "1:13:55",
+        "highlighted_content": null,
+        "id": 24315362,
+        "start_time": 4435.104,
+        "url": "https://faqieh.com/ar/media/888000?t=4435.104"
+      },
+      {
+        "content": "يعني الأصول الشرعية يعني الأصول الشرعية ولهذا قال قال علماؤنا الحديث أصل بذاته الحديث أصل بذاته فنقبله حتى ولو خالف الأصول",
+        "end_time": 4468.538,
+        "formatted_timestamp": "1:14:09",
+        "highlighted_content": null,
+        "id": 24315363,
+        "start_time": 4449.222,
+        "url": "https://faqieh.com/ar/media/888000?t=4449.222"
+      },
+      {
+        "content": "طيب، ثم قال بعد ذلك: ومتساهل في غير الحديث. قال: ومتساهل في غير الحديث، يعني",
+        "end_time": 4482.448,
+        "formatted_timestamp": "1:14:28",
+        "highlighted_content": null,
+        "id": 24315364,
+        "start_time": 4468.71,
+        "url": "https://faqieh.com/ar/media/888000?t=4468.71"
+      },
+      {
+        "content": "الأصح يقبل متساهل في غير الحديث يعني إذا كان يتساهل في حديث الناس يتساهل في أخبار الناس لكن في حديث رسول الله يتشدد",
+        "end_time": 4500.442,
+        "formatted_timestamp": "1:14:42",
+        "highlighted_content": null,
+        "id": 24315365,
+        "start_time": 4482.448,
+        "url": "https://faqieh.com/ar/media/888000?t=4482.448"
+      },
+      {
+        "content": "فهذا نقبل خبره، وفي مقابل ذلك من العلماء من قال: من يتساهل في حديث الناس لا تقبل روايته.",
+        "end_time": 4516.474,
+        "formatted_timestamp": "1:15:00",
+        "highlighted_content": null,
+        "id": 24315366,
+        "start_time": 4500.614,
+        "url": "https://faqieh.com/ar/media/888000?t=4500.614"
+      },
+      {
+        "content": "لأن هذا التساهل يجره إلى التساهل في حديث رسول الله صلى الله عليه وسلم. لكن الأصح هو الأول، إذا كان يتساهل",
+        "end_time": 4532.058,
+        "formatted_timestamp": "1:15:16",
+        "highlighted_content": null,
+        "id": 24315367,
+        "start_time": 4516.742,
+        "url": "https://faqieh.com/ar/media/888000?t=4516.742"
+      },
+      {
+        "content": "في حديث الناس ويتشدد في حديث رسول الله فهذا يقبل خبره فهذا يقبل خبره ثم قال ويقبل مكثر",
+        "end_time": 4548.762,
+        "formatted_timestamp": "1:15:32",
+        "highlighted_content": null,
+        "id": 24315368,
+        "start_time": 4532.454,
+        "url": "https://faqieh.com/ar/media/888000?t=4532.454"
+      },
+      {
+        "content": "وَإِنْ نَدَرَتْ مُخَالَطَتُهُ لِلْمُحَدِّثِينَ إن أمكن تحصيل ذلك القدر في ذلك الزمن. يعني يُقبل في الرواية المكثر من الرواية وإن كانت مخالطته لأهل الحديث قليلة أو نادرة.",
+        "end_time": 4570.65,
+        "formatted_timestamp": "1:15:49",
+        "highlighted_content": null,
+        "id": 24315369,
+        "start_time": 4549.51,
+        "url": "https://faqieh.com/ar/media/888000?t=4549.51"
+      },
+      {
+        "content": "بشرط أنه يمكن تحصيل ذلك القدر الذي رواه لنا في ذلك الزمن، ما معنى هذا الكلام؟ يعني عندنا راوي روى أحاديث كثيرة عن المحدثين.",
+        "end_time": 4589.146,
+        "formatted_timestamp": "1:16:13",
+        "highlighted_content": null,
+        "id": 24315370,
+        "start_time": 4573.19,
+        "url": "https://faqieh.com/ar/media/888000?t=4573.19"
+      },
+      {
+        "content": "راوي روى أحاديث كثيرة عن المحدثين. نظرنا فوجدنا أنه يخالط المحدثين على وجه الندرة، تمام؟ لكن هذه المدة.",
+        "end_time": 4607.674,
+        "formatted_timestamp": "1:16:29",
+        "highlighted_content": null,
+        "id": 24315371,
+        "start_time": 4589.606,
+        "url": "https://faqieh.com/ar/media/888000?t=4589.606"
+      },
+      {
+        "content": "يمكن أن يكون قد حصّل فيها ما روى. هذه المدة يمكن أن يكون قد حصّل فيها ما روى.",
+        "end_time": 4623.034,
+        "formatted_timestamp": "1:16:48",
+        "highlighted_content": null,
+        "id": 24315372,
+        "start_time": 4608.582,
+        "url": "https://faqieh.com/ar/media/888000?t=4608.582"
+      },
+      {
+        "content": "هذا الكلام بارك الله فيكم يمكن ان ينطبق على سيدنا ابي هريره رضي الله عنه وارضاه اكثر من روى عن رسول الله صلى الله عليه وسلم الاحاديث كما لا يخفى عليكم صح ولا لا؟",
+        "end_time": 4642.394,
+        "formatted_timestamp": "1:17:03",
+        "highlighted_content": null,
+        "id": 24315373,
+        "start_time": 4623.43,
+        "url": "https://faqieh.com/ar/media/888000?t=4623.43"
+      },
+      {
+        "content": "وأبو هريرة رضي الله عنه متأخر الإسلام، ومع ذلك روى عن رسول الله صلى الله عليه وسلم أكثر مما رواه أبو بكر وعمر",
+        "end_time": 4656.282,
+        "formatted_timestamp": "1:17:23",
+        "highlighted_content": null,
+        "id": 24315374,
+        "start_time": 4643.942,
+        "url": "https://faqieh.com/ar/media/888000?t=4643.942"
+      },
+      {
+        "content": "الإسلام من أصحاب رسول الله صلى الله عليه وسلم، فهل يقبل خبر الراوي إذا روى هذا؟",
+        "end_time": 4672.688,
+        "formatted_timestamp": "1:17:37",
+        "highlighted_content": null,
+        "id": 24315375,
+        "start_time": 4657.926,
+        "url": "https://faqieh.com/ar/media/888000?t=4657.926"
+      },
+      {
+        "content": "الكم من الاحاديث مع كونه قد خالط من روى عنه اقل من غيره قالوا نعم اذا كانت هذه المده تسمح بروايه او بتحصيل بتحصيل هذا القدر اذا كانت المده تسمح بتحصيل هذا القدر فلا مانع",
+        "end_time": 4692.336,
+        "formatted_timestamp": "1:17:52",
+        "highlighted_content": null,
+        "id": 24315376,
+        "start_time": 4672.688,
+        "url": "https://faqieh.com/ar/media/888000?t=4672.688"
+      },
+      {
+        "content": "من قبول هذه الروايه ولهذا سيدنا ابو هريره خالط النبي صلى الله عليه وسلم وروى عنه كم سنه؟ خالط النبي صلى الله عليه وسلم ثلاث سنين",
+        "end_time": 4711.418,
+        "formatted_timestamp": "1:18:12",
+        "highlighted_content": null,
+        "id": 24315377,
+        "start_time": 4692.336,
+        "url": "https://faqieh.com/ar/media/888000?t=4692.336"
+      },
+      {
+        "content": "ثلاث سنين كافية لتحصيل هذا القدر من الأحاديث؟ نعم، لأن أبا هريرة رضي الله عنه وأرضاه كان له شأن خاص.",
+        "end_time": 4724.154,
+        "formatted_timestamp": "1:18:31",
+        "highlighted_content": null,
+        "id": 24315378,
+        "start_time": 4711.782,
+        "url": "https://faqieh.com/ar/media/888000?t=4711.782"
+      },
+      {
+        "content": "وهو أن أبا هريرة رضي الله عنه وأرضاه كان يلزم النبي صلى الله عليه وسلم في كل أحواله.",
+        "end_time": 4734.234,
+        "formatted_timestamp": "1:18:45",
+        "highlighted_content": null,
+        "id": 24315379,
+        "start_time": 4725.542,
+        "url": "https://faqieh.com/ar/media/888000?t=4725.542"
+      },
+      {
+        "content": "كان يلزم النبي صلى الله عليه وسلم في كل احواله، فكان رضي الله عنه من اهل الصفه، فقراء الصحابه فيتبع النبي صلى الله عليه وسلم في كل احواله ما عنده تجاره ينشغل بها عن رسول الله وما عنده ارض يزرعها ينشغل بها عن رسول الله",
+        "end_time": 4754.832,
+        "formatted_timestamp": "1:18:55",
+        "highlighted_content": null,
+        "id": 24315380,
+        "start_time": 4735.078,
+        "url": "https://faqieh.com/ar/media/888000?t=4735.078"
+      },
+      {
+        "content": "ولا عنده شيء، فكان شديد الملازمة، ودعا له النبي صلى الله عليه وسلم، فكان لا يحفظ شيئا إلا وثبت، لا يمكن أن ينساه",
+        "end_time": 4770.106,
+        "formatted_timestamp": "1:19:14",
+        "highlighted_content": null,
+        "id": 24315381,
+        "start_time": 4754.832,
+        "url": "https://faqieh.com/ar/media/888000?t=4754.832"
+      },
+      {
+        "content": "ولهذا حصّل في هذه المدة اليسيرة ما لم يحصّله غيره.",
+        "end_time": 4778.714,
+        "formatted_timestamp": "1:19:32",
+        "highlighted_content": null,
+        "id": 24315382,
+        "start_time": 4772.07,
+        "url": "https://faqieh.com/ar/media/888000?t=4772.07"
+      },
+      {
+        "content": "فهنا يقول رحمه الله: ويقبل مكثر وان ندرت مخالطته للمحدثين ان امكن تحصيل ذلك القدر في ذلك الزمان. وهذا يشير به الى ان هناك من العلماء من خالف في هذا كالحنفيه كالحنفيه.",
+        "end_time": 4798.704,
+        "formatted_timestamp": "1:19:38",
+        "highlighted_content": null,
+        "id": 24315383,
+        "start_time": 4778.95,
+        "url": "https://faqieh.com/ar/media/888000?t=4778.95"
+      },
+      {
+        "content": "غيرهم على تفصيل في هذه المساله ثم قال بعد ذلك وشرط الراوي العداله هذا هنتكلم عنه ان شاء الله في الدرس القادم ونكتفي بذلك ونسال الله عز وجل ان يعلمنا واياكم",
+        "end_time": 4816.41,
+        "formatted_timestamp": "1:19:58",
+        "highlighted_content": null,
+        "id": 24315384,
+        "start_time": 4798.704,
+        "url": "https://faqieh.com/ar/media/888000?t=4798.704"
+      },
+      {
+        "content": "مَا يَنْفَعُنَا وَأَنْ يَنْفَعَنَا بِمَا عَلَّمَنَا وَأَنْ يَزِيدَنَا عِلْمًا وَأَنْ يَجْعَلَ مَا قُلْنَاهُ وَمَا سَمِعْنَاهُ",
+        "end_time": 4825.21,
+        "formatted_timestamp": "1:20:16",
+        "highlighted_content": null,
+        "id": 24315385,
+        "start_time": 4816.486,
+        "url": "https://faqieh.com/ar/media/888000?t=4816.486"
+      },
+      {
+        "content": "زادًا إلى حسن المصير إليه، وعتادًا إلى يمن القدوم عليه. إنه بكل جميل كفيل، وهو حسبنا ونعم الوكيل. وصل اللهم وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين.",
+        "end_time": 4838.853,
+        "formatted_timestamp": "1:20:25",
+        "highlighted_content": null,
+        "id": 24315386,
+        "start_time": 4825.446,
+        "url": "https://faqieh.com/ar/media/888000?t=4825.446"
+      }
+    ],
+    "segments_count": 281,
+    "url": "https://faqieh.com/ar/media/888000"
+  }
+}

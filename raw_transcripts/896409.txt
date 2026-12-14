@@ -1,0 +1,1538 @@
+# اللقاء الشهري لفضيلة الشيخ أ.د. غالب بن محمد الحامضي - كتاب صحيح مسلم ( البر والصلة والآداب)
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/896409/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/896409/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/896409/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 896409,
+    "segments": [
+      {
+        "content": "عليكم ورحمة الله وبركاته. الحمد لله نحمده ونستعينه ونستغفره ونعوذ بالله من شرور أنفسنا وسيئات أعمالنا",
+        "end_time": 64.528,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 23679902,
+        "start_time": 50.854,
+        "url": "https://faqieh.com/ar/media/896409?t=50.854"
+      },
+      {
+        "content": "من يهده الله فلا مضل له من يهده الله فلا مضل له ومن يضلل فلا هادي له واشهد ان لا اله الا الله وحده لا شريك له واشهد ان سيدنا ونبينا محمدا عبده ورسوله وصفيه وخليله وخ-",
+        "end_time": 84.24,
+        "formatted_timestamp": "1:04",
+        "highlighted_content": null,
+        "id": 23679903,
+        "start_time": 64.528,
+        "url": "https://faqieh.com/ar/media/896409?t=64.528"
+      },
+      {
+        "content": "غيرته من خلقه بلغ الرساله وادى الامانه ونصح الامه وكشف الله به الغمه وجاهد في الله حق جهاده حتى اتاه اليقين صلوات ربي وسلامه عليه وعلى اله واصحابه اجمعين سبحانك لا",
+        "end_time": 103.76,
+        "formatted_timestamp": "1:24",
+        "highlighted_content": null,
+        "id": 23679904,
+        "start_time": 84.24,
+        "url": "https://faqieh.com/ar/media/896409?t=84.24"
+      },
+      {
+        "content": "علم لنا الا ما علمتنا انك انت العليم الحكيم. اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما وهدى وتقى وصلاحا وتوفيقا وسدادا. ونعوذ بك اللهم من كل علم لا ينفع ومن كل قلب",
+        "end_time": 123.28,
+        "formatted_timestamp": "1:43",
+        "highlighted_content": null,
+        "id": 23679905,
+        "start_time": 103.76,
+        "url": "https://faqieh.com/ar/media/896409?t=103.76"
+      },
+      {
+        "content": "لا يخشع ومن كل نفس لا تشبع ومن كل دعوه لا يستجاب لها. اللهم احفظنا بحفظك واحفظ لبلادنا الامن والامان والسلامه والاسلام. اللهم من اراد بلادنا وبلاد المسلمين ب",
+        "end_time": 142.8,
+        "formatted_timestamp": "2:03",
+        "highlighted_content": null,
+        "id": 23679906,
+        "start_time": 123.28,
+        "url": "https://faqieh.com/ar/media/896409?t=123.28"
+      },
+      {
+        "content": "بسوء فاشغله بنفسه ورد كيده في نحره واجعل تدبيره تدميره يا قوي يا عزيز اللهم رد عن بلادنا اللهم رد عن بلادنا اعتداء المعتدين وكيد الكائدين وحقد الحاقدين",
+        "end_time": 162.554,
+        "formatted_timestamp": "2:22",
+        "highlighted_content": null,
+        "id": 23679907,
+        "start_time": 142.8,
+        "url": "https://faqieh.com/ar/media/896409?t=142.8"
+      },
+      {
+        "content": "وَحَسَدَ الْحَاسِدِينَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ - تفضل يا شيخ",
+        "end_time": 169.882,
+        "formatted_timestamp": "2:42",
+        "highlighted_content": null,
+        "id": 23679908,
+        "start_time": 162.63,
+        "url": "https://faqieh.com/ar/media/896409?t=162.63"
+      },
+      {
+        "content": "الحمد لله رب العالمين. الصلاة والسلام على نبينا محمد وعلى اله وصحبه اجمعين. اللهم اغفر لشيخنا ولوالديه ووالدينا وللسامعين ولجميع المسلمين. اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما.",
+        "end_time": 190.426,
+        "formatted_timestamp": "2:51",
+        "highlighted_content": null,
+        "id": 23679909,
+        "start_time": 171.398,
+        "url": "https://faqieh.com/ar/media/896409?t=171.398"
+      },
+      {
+        "content": "قال الإمام مسلم رحمه الله فيما بوب له الإمام النووي: باب رغم أنف من أدرك أبويه، باب رغم أنف من أدرك أبويه أو أحدهما عند الكبر فلم يدخل الجنة أو أحدهما",
+        "end_time": 209.242,
+        "formatted_timestamp": "3:11",
+        "highlighted_content": null,
+        "id": 23679910,
+        "start_time": 191.75,
+        "url": "https://faqieh.com/ar/media/896409?t=191.75"
+      },
+      {
+        "content": "من أدرك أبويه أو أحدهما. أحسن الله اليكم. قال باب رغم أنف من أدرك أبويه أو أحدهما عند الكبر أو أحدهما أو أحدهما عند الكبر فلم يدخل الجنة. قال حدثناه أبو بكر بن أبي شيبة.",
+        "end_time": 229.088,
+        "formatted_timestamp": "3:29",
+        "highlighted_content": null,
+        "id": 23679911,
+        "start_time": 209.286,
+        "url": "https://faqieh.com/ar/media/896409?t=209.286"
+      },
+      {
+        "content": "قال: حدثنا خالد بن مخلد عن سليمان بن بلال. قال: حدثني سهيل عن أبيه عن أبي هريرة رضي الله عنه أنه قال:",
+        "end_time": 240,
+        "formatted_timestamp": "3:49",
+        "highlighted_content": null,
+        "id": 23679912,
+        "start_time": 229.088,
+        "url": "https://faqieh.com/ar/media/896409?t=229.088"
+      },
+      {
+        "content": "قال رسول الله صلى الله عليه وسلم رغم انف ثلاث ثم ذكر مثله نعم بسم الله الرحمن الرحيم. ااا كنا في اللقاء الماضي في الشهر الماضي قد بدانا في الحديث الذي قبل هذا",
+        "end_time": 259.6,
+        "formatted_timestamp": "4:00",
+        "highlighted_content": null,
+        "id": 23679913,
+        "start_time": 240,
+        "url": "https://faqieh.com/ar/media/896409?t=240.0"
+      },
+      {
+        "content": "وهو حديث أبي هريرة رضي الله عنه أن النبي صلى الله عليه وآله وسلم قال رغم أنف",
+        "end_time": 269.178,
+        "formatted_timestamp": "4:19",
+        "highlighted_content": null,
+        "id": 23679914,
+        "start_time": 259.6,
+        "url": "https://faqieh.com/ar/media/896409?t=259.6"
+      },
+      {
+        "content": "ثم رغم انف ثم رغم انف قيل من يا رسول الله قال رغم قال من ادرك ابويه عند الكبر احدهما او كليهما فلم يدخل الجنه وبدأنا بشرح هذا الحديث لكن",
+        "end_time": 289.2,
+        "formatted_timestamp": "4:29",
+        "highlighted_content": null,
+        "id": 23679915,
+        "start_time": 269.254,
+        "url": "https://faqieh.com/ar/media/896409?t=269.254"
+      },
+      {
+        "content": "نعيده باختصار رغم أنفه رغم أنفه الرغام هو التراب المختلط بالرمل",
+        "end_time": 305.466,
+        "formatted_timestamp": "4:49",
+        "highlighted_content": null,
+        "id": 23679916,
+        "start_time": 289.2,
+        "url": "https://faqieh.com/ar/media/896409?t=289.2"
+      },
+      {
+        "content": "ومعنى رغم يعني لصق لاصق أنفه بالتراب لصق أنفه بالتراب بمعنى أنه خسر وخاب من أدرك",
+        "end_time": 324.89,
+        "formatted_timestamp": "5:06",
+        "highlighted_content": null,
+        "id": 23679917,
+        "start_time": 306.086,
+        "url": "https://faqieh.com/ar/media/896409?t=306.086"
+      },
+      {
+        "content": "والديه أو أحدهما وقال قيل من يا رسول الله قال من أدرك أبويه عند الكبر عند الكبر",
+        "end_time": 343.194,
+        "formatted_timestamp": "5:25",
+        "highlighted_content": null,
+        "id": 23679918,
+        "start_time": 325.67,
+        "url": "https://faqieh.com/ar/media/896409?t=325.67"
+      },
+      {
+        "content": "طبعا بر الوالدين ليس خاصا بالكبر فقط ليس خاصا بالكبر فقط وإنما هنا خصّ الكبر لحاجتهم الشديدة إلى الإبن",
+        "end_time": 361.082,
+        "formatted_timestamp": "5:43",
+        "highlighted_content": null,
+        "id": 23679919,
+        "start_time": 343.75,
+        "url": "https://faqieh.com/ar/media/896409?t=343.75"
+      },
+      {
+        "content": "إلى الولد الإنسان عندما يكبر به السن يكون بحاجة إلى من يبره ويقوم على شؤونه وإلا فإن بر الوالدين يجب على الأولاد حتى لو كان",
+        "end_time": 380.026,
+        "formatted_timestamp": "6:01",
+        "highlighted_content": null,
+        "id": 23679920,
+        "start_time": 361.51,
+        "url": "https://faqieh.com/ar/media/896409?t=361.51"
+      },
+      {
+        "content": "الأب أو كانت الأم آآ ما زالوا في شبابهم وفي قوتهم لكن هنا قال عند الكبر للحاجه لشدة الحاجه لشدة حاجة الأب",
+        "end_time": 399.738,
+        "formatted_timestamp": "6:20",
+        "highlighted_content": null,
+        "id": 23679921,
+        "start_time": 380.102,
+        "url": "https://faqieh.com/ar/media/896409?t=380.102"
+      },
+      {
+        "content": "أو الأم إلى إلى أولادهم قال فلم يدخلوا الجنة وهذا يدل أيها الإخوة على أهمية بر الوالدين وعلى تحريم عقوقهما",
+        "end_time": 417.76,
+        "formatted_timestamp": "6:39",
+        "highlighted_content": null,
+        "id": 23679922,
+        "start_time": 399.75,
+        "url": "https://faqieh.com/ar/media/896409?t=399.75"
+      },
+      {
+        "content": "كنا في اللقاء الماضي وصلنا إلى الفوائد من هذا الحديث",
+        "end_time": 425.04,
+        "formatted_timestamp": "6:57",
+        "highlighted_content": null,
+        "id": 23679923,
+        "start_time": 417.76,
+        "url": "https://faqieh.com/ar/media/896409?t=417.76"
+      },
+      {
+        "content": "ولعل ناخذ شيئا من ذلك ثم ننتقل الى الاحاديث التي بعده من فوائد هذا الحديث الحديث فيه تاكيد حقوق الوالدين الحديث يؤكد حقوق الوالدين ولا سيما",
+        "end_time": 444.72,
+        "formatted_timestamp": "7:05",
+        "highlighted_content": null,
+        "id": 23679924,
+        "start_time": 425.04,
+        "url": "https://faqieh.com/ar/media/896409?t=425.04"
+      },
+      {
+        "content": "بعد كبرهما والله عز وجل قرن برهما والإحسان إليهما",
+        "end_time": 455.194,
+        "formatted_timestamp": "7:24",
+        "highlighted_content": null,
+        "id": 23679925,
+        "start_time": 444.72,
+        "url": "https://faqieh.com/ar/media/896409?t=444.72"
+      },
+      {
+        "content": "بعبادته سبحانه وتعالى قال الله تعالى وقضى ربك ألا تعبدوا إلا إياه وبالوالدين إحسانا ألا تعبدوا إلا إياه ثم قال وبالوالدين إحسانا",
+        "end_time": 474.464,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 23679926,
+        "start_time": 455.718,
+        "url": "https://faqieh.com/ar/media/896409?t=455.718"
+      },
+      {
+        "content": "فقرن الله عز وجل برهما والإحسان إليهما بالأمر بعبادته سبحانه وتعالى وهذا يدل على تأكيد وتأكد",
+        "end_time": 491.066,
+        "formatted_timestamp": "7:54",
+        "highlighted_content": null,
+        "id": 23679927,
+        "start_time": 474.464,
+        "url": "https://faqieh.com/ar/media/896409?t=474.464"
+      },
+      {
+        "content": "حقوق الوالدين والبر بهما كذلك يستفاد من الحديث تحريم حقوقهما",
+        "end_time": 501.434,
+        "formatted_timestamp": "8:11",
+        "highlighted_content": null,
+        "id": 23679928,
+        "start_time": 491.11,
+        "url": "https://faqieh.com/ar/media/896409?t=491.11"
+      },
+      {
+        "content": "وأنه من كبائر الذنوب عقوق الوالدين من كبائر الذنوب كذلك من الفوائد شدة اهتمام النبي صلى الله عليه وآله وسلم بتعليم أمته",
+        "end_time": 520.282,
+        "formatted_timestamp": "8:22",
+        "highlighted_content": null,
+        "id": 23679929,
+        "start_time": 502.054,
+        "url": "https://faqieh.com/ar/media/896409?t=502.054"
+      },
+      {
+        "content": "فكان يبدأهم ببيان الأحكام وإن لم يسألوه ولذلك في الحديث لم يسألوه وإنما قال صلى الله عليه وسلم رغم أنف رغم أنف امرئ",
+        "end_time": 534.746,
+        "formatted_timestamp": "8:41",
+        "highlighted_content": null,
+        "id": 23679930,
+        "start_time": 521.158,
+        "url": "https://faqieh.com/ar/media/896409?t=521.158"
+      },
+      {
+        "content": "فبدأ صلى الله عليه وآله وسلم ببيان الحكم من غير أن يسألوه من غير أن يسألوه كذلك من الفوائد أن من لم يقم",
+        "end_time": 552.378,
+        "formatted_timestamp": "8:55",
+        "highlighted_content": null,
+        "id": 23679931,
+        "start_time": 535.142,
+        "url": "https://faqieh.com/ar/media/896409?t=535.142"
+      },
+      {
+        "content": "بحقوق والديه يحرم من دخول الجنة وكنا في اللقاء الماضي تكلمنا عن هذه المسألة وهي حرمة دخوله الجنة",
+        "end_time": 569.69,
+        "formatted_timestamp": "9:12",
+        "highlighted_content": null,
+        "id": 23679932,
+        "start_time": 552.806,
+        "url": "https://faqieh.com/ar/media/896409?t=552.806"
+      },
+      {
+        "content": "لأن عقوق الوالدين من كبائر الذنوب لا شك انها من كبائر الذنوب ولكنها لا تصل الى الشرك بالله ولا الى الكفر فالذي يموت كافرا او مشركا فلا شك ان الله عز وجل وجل",
+        "end_time": 589.968,
+        "formatted_timestamp": "9:30",
+        "highlighted_content": null,
+        "id": 23679933,
+        "start_time": 570.214,
+        "url": "https://faqieh.com/ar/media/896409?t=570.214"
+      },
+      {
+        "content": "جل قد حرم الله عليه الجنة وأما أهل الكبائر ومن أهل الكبائر العاق لوالديه",
+        "end_time": 601.114,
+        "formatted_timestamp": "9:49",
+        "highlighted_content": null,
+        "id": 23679934,
+        "start_time": 589.968,
+        "url": "https://faqieh.com/ar/media/896409?t=589.968"
+      },
+      {
+        "content": "فمذهب أهل السنة والجماعة في هذه المسألة هو تحت مشيئة الله سبحانه وتعالى هو تحت مشيئة الله سبحانه وتعالى إن شاء عفا عنه",
+        "end_time": 617.824,
+        "formatted_timestamp": "10:01",
+        "highlighted_content": null,
+        "id": 23679935,
+        "start_time": 601.35,
+        "url": "https://faqieh.com/ar/media/896409?t=601.35"
+      },
+      {
+        "content": "ابتداء بفضله وكرمه ورحمته وأدخله الجنة وإن شاء سبحانه وتعالى عذبه بقدر كبيرته ثم يكون مصيره الجنة",
+        "end_time": 636.346,
+        "formatted_timestamp": "10:17",
+        "highlighted_content": null,
+        "id": 23679936,
+        "start_time": 617.824,
+        "url": "https://faqieh.com/ar/media/896409?t=617.824"
+      },
+      {
+        "content": "لانه مات موحدا الموحد الذي يموت على التوحيد وان كان من الكبائر فان مصيره الى الجنه وان عذب فان مصيره الجنه وان عذب طيب لماذا هنا قالوا يحرم عليه الجنه يعني يحرم عليه دخولها",
+        "end_time": 657.136,
+        "formatted_timestamp": "10:37",
+        "highlighted_content": null,
+        "id": 23679937,
+        "start_time": 637.382,
+        "url": "https://faqieh.com/ar/media/896409?t=637.382"
+      },
+      {
+        "content": "ابتداء دخولها ابتداء إن عذبه الله عز وجل إن لم يعفو عنه الله يعني يحرم عليه الجنة يعني يحرم عليه",
+        "end_time": 670.064,
+        "formatted_timestamp": "10:57",
+        "highlighted_content": null,
+        "id": 23679938,
+        "start_time": 657.136,
+        "url": "https://faqieh.com/ar/media/896409?t=657.136"
+      },
+      {
+        "content": "دخولها ابتداء إن لم يعفو الله سبحانه وتعالى عنه",
+        "end_time": 677.53,
+        "formatted_timestamp": "11:10",
+        "highlighted_content": null,
+        "id": 23679939,
+        "start_time": 670.064,
+        "url": "https://faqieh.com/ar/media/896409?t=670.064"
+      },
+      {
+        "content": "بمعنى انه اذا عذبه فانه سيدخله النار سيدخله النار ثم بعد ذلك يخرج من النار ويدخل الجنه لانه من اهل التوحيد فاهل التوحيد لا يخلدون لا يخلدون في النار و وانما هذا هو",
+        "end_time": 697.52,
+        "formatted_timestamp": "11:17",
+        "highlighted_content": null,
+        "id": 23679940,
+        "start_time": 677.766,
+        "url": "https://faqieh.com/ar/media/896409?t=677.766"
+      },
+      {
+        "content": "مذهب الخوارج مذهب الخوارج الذين يكفرون بالكبيره في الدنيا ويقول في النار هو خالد مخلد في النار صاحب الكبيره عند الخوارج كافر في الدنيا وخالد مخلد في الاخره في النار",
+        "end_time": 717.04,
+        "formatted_timestamp": "11:37",
+        "highlighted_content": null,
+        "id": 23679941,
+        "start_time": 697.52,
+        "url": "https://faqieh.com/ar/media/896409?t=697.52"
+      },
+      {
+        "content": "نار اما اهل السنه والجماعه ف صاحب الكبيره ان لم يتب منها قبل وفاته فهو تحت مشيئه الله سبحانه وتعالى ويكون مصيره الى الى الجنه لانه من اهل التوحيد نعم",
+        "end_time": 735.898,
+        "formatted_timestamp": "11:57",
+        "highlighted_content": null,
+        "id": 23679942,
+        "start_time": 717.04,
+        "url": "https://faqieh.com/ar/media/896409?t=717.04"
+      },
+      {
+        "content": "الحديث الذي بعده احسن الله اليكم قال الامام مسلم رحمه الله فيما بوب له الامام النووي باب فضل صله اصدقاء الاب والام ونحوهما قال حدثني ابو الطاهر احمد بن عمرو بن سرح قال اخبرنا عبد الله بن وهب",
+        "end_time": 757.632,
+        "formatted_timestamp": "12:17",
+        "highlighted_content": null,
+        "id": 23679943,
+        "start_time": 737.638,
+        "url": "https://faqieh.com/ar/media/896409?t=737.638"
+      },
+      {
+        "content": "قال: أخبرني سعيد بن أبي أيوب عن الوليد بن أبي الوليد عن عبد الله بن دينار عن عبد الله بن عمر رضي الله عنهما أن رجلا من الأعراب لقيه بطريق مكة",
+        "end_time": 772.826,
+        "formatted_timestamp": "12:37",
+        "highlighted_content": null,
+        "id": 23679944,
+        "start_time": 757.632,
+        "url": "https://faqieh.com/ar/media/896409?t=757.632"
+      },
+      {
+        "content": "فسلم عليه عبد الله وحمله على حمار كان يركبه وأعطاه عمامة كانت على رأسه فقال ابن دينار فقلنا له أصلحك الله إنهم الأعراب إنهم يرضون باليسير فقال عبد الله إن أبا هذا كان ودا لعمر بن الخطاب",
+        "end_time": 796.304,
+        "formatted_timestamp": "12:53",
+        "highlighted_content": null,
+        "id": 23679945,
+        "start_time": 773.286,
+        "url": "https://faqieh.com/ar/media/896409?t=773.286"
+      },
+      {
+        "content": "وإني سمعت رسول الله صلى الله عليه وسلم يقول: إنا بر البر صلة إنا بر البر صلة الولد أهل ود أبيه. نعم. هذا الحديث",
+        "end_time": 813.712,
+        "formatted_timestamp": "13:16",
+        "highlighted_content": null,
+        "id": 23679946,
+        "start_time": 796.304,
+        "url": "https://faqieh.com/ar/media/896409?t=796.304"
+      },
+      {
+        "content": "يعتبر من سداسيات المصنف ومعنى سداسيات المصنف يعني ان بين الامام مسلم رحمه الله تعالى وبين النبي صلى الله عليه واله وسلم سته من الرواه واعلى ما عند الامام مسلم من الاسانيد الرباعيات بخلاف الامام البخاري فان",
+        "end_time": 833.424,
+        "formatted_timestamp": "13:33",
+        "highlighted_content": null,
+        "id": 23679947,
+        "start_time": 813.712,
+        "url": "https://faqieh.com/ar/media/896409?t=813.712"
+      },
+      {
+        "content": "انا اعلم ما عنده الثلاثيات فهذا من سداسيات الامام مسلم رحمه الله تعالى كذلك في هذا الاسناد روايه تابع عن التابع فان الوليد بن ابي الوليد يروي عن عبد الله بن دينار وكلاهما تابعي",
+        "end_time": 852.944,
+        "formatted_timestamp": "13:53",
+        "highlighted_content": null,
+        "id": 23679948,
+        "start_time": 833.424,
+        "url": "https://faqieh.com/ar/media/896409?t=833.424"
+      },
+      {
+        "content": "بل أقران بل أقران فكلاهما من الطبقة الرابعة فالوليد بن أبي وليد يروي عن عبد الله بن دينار وكلاهما تابعيان وهما من الأقران هما من الطبقة الرابعة قال في الحديث عن عبد الله بن عمر رضي الله عنهما أن رجلا",
+        "end_time": 877.088,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 23679949,
+        "start_time": 852.944,
+        "url": "https://faqieh.com/ar/media/896409?t=852.944"
+      },
+      {
+        "content": "هذا الرجل غير معروف كما قال صاحب التنبيه تنبيه المعلن لسبق بن العجمي قال لا يعرف بوه ولا أبوه الواد لعمر",
+        "end_time": 890.778,
+        "formatted_timestamp": "14:37",
+        "highlighted_content": null,
+        "id": 23679950,
+        "start_time": 877.088,
+        "url": "https://faqieh.com/ar/media/896409?t=877.088"
+      },
+      {
+        "content": "هذا الرجل قال أن رجلا هذا الرجل كما يقول سبط بن عجمي في كتابه تنبيه المعلم يقول لا يعرفه ولا أبوه الواد يعني المحب لعمر بن الخطاب رضي الله عنه",
+        "end_time": 908.826,
+        "formatted_timestamp": "14:51",
+        "highlighted_content": null,
+        "id": 23679951,
+        "start_time": 891.526,
+        "url": "https://faqieh.com/ar/media/896409?t=891.526"
+      },
+      {
+        "content": "أن رجلا من الأعراب الأعراب هم أهل البدو من العرب الأعراب هم أهل البدو من العرب والأعراب جمع والمفرد منه عربي",
+        "end_time": 928.57,
+        "formatted_timestamp": "15:09",
+        "highlighted_content": null,
+        "id": 23679952,
+        "start_time": 909.35,
+        "url": "https://faqieh.com/ar/media/896409?t=909.35"
+      },
+      {
+        "content": "المفرد منه أو أعرابي أعراب أعرابي وهو الذي هذا الأعرابي هو الذي يكون صاحب نجعة وارتياد للكلى يعني غالبا الأعراب تجدهم لا يستوطنون المدن وإنما تجدهم أصحاب نجعة وارتياد للكلى",
+        "end_time": 955.93,
+        "formatted_timestamp": "15:28",
+        "highlighted_content": null,
+        "id": 23679953,
+        "start_time": 928.774,
+        "url": "https://faqieh.com/ar/media/896409?t=928.774"
+      },
+      {
+        "content": "يذهبون من مكان إلى آخر بحثا عن الكلا وهو المرعى لاغنامهم ولدوابهم ويبحثون كذلك عن الماء هؤلاء هم الاعراب الازهري رحمه الله تعالى قسمهم الى قسمين هؤلاء الاعراب قسمهم الى قسمين قال الاعراب العاربه",
+        "end_time": 981.466,
+        "formatted_timestamp": "15:56",
+        "highlighted_content": null,
+        "id": 23679954,
+        "start_time": 956.422,
+        "url": "https://faqieh.com/ar/media/896409?t=956.422"
+      },
+      {
+        "content": "والعرب المستعربة فقال العرب العاربة هم الذين تكلموا بلسان يعرب بن قحطان العرب",
+        "end_time": 995.098,
+        "formatted_timestamp": "16:22",
+        "highlighted_content": null,
+        "id": 23679955,
+        "start_time": 982.278,
+        "url": "https://faqieh.com/ar/media/896409?t=982.278"
+      },
+      {
+        "content": "العاربة هم الذين تكلموا بلسان يعرب بن قحطان والعرب",
+        "end_time": 1004.154,
+        "formatted_timestamp": "16:35",
+        "highlighted_content": null,
+        "id": 23679956,
+        "start_time": 995.558,
+        "url": "https://faqieh.com/ar/media/896409?t=995.558"
+      },
+      {
+        "content": "المستعربة قال هم الذين تكلموا بلسان إسماعيل بن إبراهيم عليهما الصلاة والسلام قال إن رجلا من الأعراب",
+        "end_time": 1021.242,
+        "formatted_timestamp": "16:44",
+        "highlighted_content": null,
+        "id": 23679957,
+        "start_time": 1004.358,
+        "url": "https://faqieh.com/ar/media/896409?t=1004.358"
+      },
+      {
+        "content": "أن رجلا من الأعراب لقيه وهنا الضمير يعود على من؟ على ابن عمر قال لقيه قال لقيه عبد الله",
+        "end_time": 1033.466,
+        "formatted_timestamp": "17:01",
+        "highlighted_content": null,
+        "id": 23679958,
+        "start_time": 1021.35,
+        "url": "https://faqieh.com/ar/media/896409?t=1021.35"
+      },
+      {
+        "content": "لقيه الضمير يعود على الرجل لان عبد الله فاعل لقيه عبد الله فعبد الله فاعل يعني عبد الله لقي عبد الله ابن عمر رجلا",
+        "end_time": 1053.978,
+        "formatted_timestamp": "17:15",
+        "highlighted_content": null,
+        "id": 23679959,
+        "start_time": 1035.11,
+        "url": "https://faqieh.com/ar/media/896409?t=1035.11"
+      },
+      {
+        "content": "من العرب لقي هذا تقدير الجمل لقي عبد الله بن عمر رجلا من العرب قال أن رجلا من الأعراب لقيه أي لقي",
+        "end_time": 1069.338,
+        "formatted_timestamp": "17:34",
+        "highlighted_content": null,
+        "id": 23679960,
+        "start_time": 1054.086,
+        "url": "https://faqieh.com/ar/media/896409?t=1054.086"
+      },
+      {
+        "content": "ابن عمر بطريق مكة لقي ابن عمر بطريق مكة فسلم عليه",
+        "end_time": 1085.082,
+        "formatted_timestamp": "17:49",
+        "highlighted_content": null,
+        "id": 23679961,
+        "start_time": 1069.926,
+        "url": "https://faqieh.com/ar/media/896409?t=1069.926"
+      },
+      {
+        "content": "فسلم عليه ابن عمر أي فسلم على الرجل ابن عمر فيكون ابن عمر كذلك هنا هنا فاعل ابن عمر فاعل يعني عبد الله بن عمر سلم على",
+        "end_time": 1101.904,
+        "formatted_timestamp": "18:06",
+        "highlighted_content": null,
+        "id": 23679962,
+        "start_time": 1086.022,
+        "url": "https://faqieh.com/ar/media/896409?t=1086.022"
+      },
+      {
+        "content": "الرجل سلم عبد الله بن عمر على الرجل فيكون عبد الله مرفوع الفاعليه قال في الحديث وحمله على حمار كان يركبه ابن عمر رضي الله عنهما كما في الروايه التي بعد هذه كان رضي الله عنهما اذا سافر كان",
+        "end_time": 1121.52,
+        "formatted_timestamp": "18:21",
+        "highlighted_content": null,
+        "id": 23679963,
+        "start_time": 1101.904,
+        "url": "https://faqieh.com/ar/media/896409?t=1101.904"
+      },
+      {
+        "content": "أنا تكون معه الراحله الراحله اذا قيل الراحله فتطلق على الناقه وعلى البعير التي تركب يقال لها راحله وكان عبد الله بن عمر رضي الله عنهما اذا سافر فتكون معه راحله ومعه حمار راحله يركبها وحده",
+        "end_time": 1142.992,
+        "formatted_timestamp": "18:41",
+        "highlighted_content": null,
+        "id": 23679964,
+        "start_time": 1121.52,
+        "url": "https://faqieh.com/ar/media/896409?t=1121.52"
+      },
+      {
+        "content": "يتروح عليها بمعنى أنه إذا تعب وسئم من ركوب الراحلة ركب الحمار إذا تعب وسئم من ركوب الراحلة وهي الناقة أو البعير فإنه يركب الحمار",
+        "end_time": 1161.6,
+        "formatted_timestamp": "19:02",
+        "highlighted_content": null,
+        "id": 23679965,
+        "start_time": 1142.992,
+        "url": "https://faqieh.com/ar/media/896409?t=1142.992"
+      },
+      {
+        "content": "قال: وحمله على حمار كان يركبه في الروايه التي بعد هذه كان اذا خرج الى مكه كان له حمار يتروح عليه اذا مل ركوب الراحله يتروح عليه اذا مل ركوب الراحله قال هنا في الحديث وأعطاه عمامه",
+        "end_time": 1186.426,
+        "formatted_timestamp": "19:21",
+        "highlighted_content": null,
+        "id": 23679966,
+        "start_time": 1161.6,
+        "url": "https://faqieh.com/ar/media/896409?t=1161.6"
+      },
+      {
+        "content": "والعمامة هي التي يشد بها الرأس التي يلف ويشد بها الرأس تسمى عمامة يعني أركبه حماره ها وألبسه عمامته",
+        "end_time": 1201.594,
+        "formatted_timestamp": "19:46",
+        "highlighted_content": null,
+        "id": 23679967,
+        "start_time": 1186.886,
+        "url": "https://faqieh.com/ar/media/896409?t=1186.886"
+      },
+      {
+        "content": "اركبه الحمار والبسه العمامه قال واعطاه عمامه كانت على راسه فقال ابن دون دينار عبد الله بن دينار وهو مولى لابن عمر وهو الراوي عن ابن عمر رضي الله عنهما فقال ابن دون ابن دينار",
+        "end_time": 1222,
+        "formatted_timestamp": "20:02",
+        "highlighted_content": null,
+        "id": 23679968,
+        "start_time": 1202.246,
+        "url": "https://faqieh.com/ar/media/896409?t=1202.246"
+      },
+      {
+        "content": "فقلنا له أصلحك الله وفي الرواية التي بعد هذه فقال له بعض أصحابه غفر الله لك قال هنا عبد الله بن دينار يقول لابن عمر أصلحك الله إنهم الأعراب",
+        "end_time": 1238.938,
+        "formatted_timestamp": "20:22",
+        "highlighted_content": null,
+        "id": 23679969,
+        "start_time": 1222,
+        "url": "https://faqieh.com/ar/media/896409?t=1222.0"
+      },
+      {
+        "content": "انهم الاعراب وانهم يرضون باليسير يعني هؤلاء الاعراب اذا اعطيته درهم او درهمين رضي به هؤلاء الاعراب اذا اعطيته درهما او درهمين فانه يرضى به فكيف تعطيه حمارك الذي تتروح",
+        "end_time": 1259.536,
+        "formatted_timestamp": "20:39",
+        "highlighted_content": null,
+        "id": 23679970,
+        "start_time": 1239.782,
+        "url": "https://faqieh.com/ar/media/896409?t=1239.782"
+      },
+      {
+        "content": "عليه إذا سئمت من ركوب الراحلة ثم تخلع عمامتك وتعطيه إياها ليلبسها",
+        "end_time": 1268.112,
+        "formatted_timestamp": "20:59",
+        "highlighted_content": null,
+        "id": 23679971,
+        "start_time": 1259.536,
+        "url": "https://faqieh.com/ar/media/896409?t=1259.536"
+      },
+      {
+        "content": "فقالوا اصلحك الله في الروايه التي بعد هذه غفر الله لك لان الاعراب يرضون باليسير ولذلك هنا قال قال وانهم يرضون باليسير بالقليل يرضون باليسير يعني بالقليل في الروايه التا",
+        "end_time": 1287.792,
+        "formatted_timestamp": "21:08",
+        "highlighted_content": null,
+        "id": 23679972,
+        "start_time": 1268.112,
+        "url": "https://faqieh.com/ar/media/896409?t=1268.112"
+      },
+      {
+        "content": "التاليه التي بعد هذه اعطيت هذا الاعرابي حمارا كنت تروح عليه وعمامه تشد بها راسك فقال عبد الله بن عمر رضي الله عنهما ان ابا هذا الان هذه العله",
+        "end_time": 1305.178,
+        "formatted_timestamp": "21:27",
+        "highlighted_content": null,
+        "id": 23679973,
+        "start_time": 1287.792,
+        "url": "https://faqieh.com/ar/media/896409?t=1287.792"
+      },
+      {
+        "content": "يذكر ابن عمر رضي الله عنهما العلة والسبب الذي من أجله أركب هذا الأعرابي حماره وأعطاه عمامته ما هو السبب ما هي العلة قال إن أبا هذا",
+        "end_time": 1322.202,
+        "formatted_timestamp": "21:45",
+        "highlighted_content": null,
+        "id": 23679974,
+        "start_time": 1305.702,
+        "url": "https://faqieh.com/ar/media/896409?t=1305.702"
+      },
+      {
+        "content": "أي إنما فعلت هذا لأن أبا هذا الأعرابي... لأن أبا هذا الأعرابي كان وُدّا لعمر بن الخطاب... كان وُدّا لعمر",
+        "end_time": 1338.618,
+        "formatted_timestamp": "22:02",
+        "highlighted_content": null,
+        "id": 23679975,
+        "start_time": 1322.31,
+        "url": "https://faqieh.com/ar/media/896409?t=1322.31"
+      },
+      {
+        "content": "ابن الخطاب ومعنى ودا اي صديقا من اهل مودته والموده هي المحبه يعني كان بينه كان بين عمر رضي الله عنه وبين ابي هذا الاعرابي صداقه ومحبه وموده هذا هو السبب الذي",
+        "end_time": 1358.736,
+        "formatted_timestamp": "22:18",
+        "highlighted_content": null,
+        "id": 23679976,
+        "start_time": 1338.982,
+        "url": "https://faqieh.com/ar/media/896409?t=1338.982"
+      },
+      {
+        "content": "من أجله أعطاه حماره وعمامته قال إن أبا هذا كان ودا لعمر بن الخطاب",
+        "end_time": 1367.898,
+        "formatted_timestamp": "22:38",
+        "highlighted_content": null,
+        "id": 23679977,
+        "start_time": 1358.736,
+        "url": "https://faqieh.com/ar/media/896409?t=1358.736"
+      },
+      {
+        "content": "اي كان صديقا له وكان بينهما موده ومحبه ثم ساق الحديث ولذلك من صنف باسباب ورود الحديث يذكر هذا الحديث لان هذا الحديث له سبب هذا الحديث له",
+        "end_time": 1388.08,
+        "formatted_timestamp": "22:48",
+        "highlighted_content": null,
+        "id": 23679978,
+        "start_time": 1368.294,
+        "url": "https://faqieh.com/ar/media/896409?t=1368.294"
+      },
+      {
+        "content": "سبب، وهذا هو السبب الذي الآن ذكرناه هذا هذا السبب الذي ذكرناه هو سبب الحديث هو سبب الحديث ما هو الحديث قال وإني",
+        "end_time": 1400.442,
+        "formatted_timestamp": "23:08",
+        "highlighted_content": null,
+        "id": 23679979,
+        "start_time": 1388.08,
+        "url": "https://faqieh.com/ar/media/896409?t=1388.08"
+      },
+      {
+        "content": "سمعت رسول الله صلى الله عليه وآله وسلم يقول إن أبر البر إن أبر البر في الرواية التي بعد هذه إن من أبر البر",
+        "end_time": 1418.48,
+        "formatted_timestamp": "23:20",
+        "highlighted_content": null,
+        "id": 23679980,
+        "start_time": 1400.806,
+        "url": "https://faqieh.com/ar/media/896409?t=1400.806"
+      },
+      {
+        "content": "إن من أبر البر وهنا يكون التقدير على هذا كما في الرواية الثانية بسبب التقدير إن أبر البر يعني إن من أبر أو من أبر البر قال إن أبر البر صلة الولد أهل ود أبيه",
+        "end_time": 1438.362,
+        "formatted_timestamp": "23:38",
+        "highlighted_content": null,
+        "id": 23679981,
+        "start_time": 1418.48,
+        "url": "https://faqieh.com/ar/media/896409?t=1418.48"
+      },
+      {
+        "content": "ومعنى أبر البر يعني أحسنه وأفضله أحسن البر وأفضل البر وأكمل البر هو صلة الولد أهل ود أبيه",
+        "end_time": 1454.97,
+        "formatted_timestamp": "23:59",
+        "highlighted_content": null,
+        "id": 23679982,
+        "start_time": 1439.334,
+        "url": "https://faqieh.com/ar/media/896409?t=1439.334"
+      },
+      {
+        "content": "وهنا إن أبر... أبر اسم منا أين خبرها؟ صلة ها؟ صلة إن أبر البر صلة صلة",
+        "end_time": 1467.354,
+        "formatted_timestamp": "24:15",
+        "highlighted_content": null,
+        "id": 23679983,
+        "start_time": 1455.75,
+        "url": "https://faqieh.com/ar/media/896409?t=1455.75"
+      },
+      {
+        "content": "هي الخبر... هي خبر إنا... إنا أبر البر صلة... صلة وصلة هنا مصدر من تقول",
+        "end_time": 1485.664,
+        "formatted_timestamp": "24:29",
+        "highlighted_content": null,
+        "id": 23679984,
+        "start_time": 1469.862,
+        "url": "https://faqieh.com/ar/media/896409?t=1469.862"
+      },
+      {
+        "content": "وصلته وصلا وصلة وصلته وصلا وصلة ويقابله الهجر يقابل الصلة الهجر فتكون هنا صلة خبر إن ثم قال",
+        "end_time": 1503.706,
+        "formatted_timestamp": "24:45",
+        "highlighted_content": null,
+        "id": 23679985,
+        "start_time": 1485.664,
+        "url": "https://faqieh.com/ar/media/896409?t=1485.664"
+      },
+      {
+        "content": "صلة الولد وهو مضاف للولد مضاف إليه أهل منصوبة على ايش مفعولية ها مفعولية مفعول به ليش",
+        "end_time": 1514.48,
+        "formatted_timestamp": "25:04",
+        "highlighted_content": null,
+        "id": 23679986,
+        "start_time": 1504.262,
+        "url": "https://faqieh.com/ar/media/896409?t=1504.262"
+      },
+      {
+        "content": "للمصدر للمصدر احسنت لماذا؟ لان المصدر يعمل عمل الفعل الفعل احسنت المصدر وهو صله يعمل عمل فعله ولذلك هنا اهل مفعول به ل لصلة",
+        "end_time": 1533.754,
+        "formatted_timestamp": "25:14",
+        "highlighted_content": null,
+        "id": 23679987,
+        "start_time": 1514.48,
+        "url": "https://faqieh.com/ar/media/896409?t=1514.48"
+      },
+      {
+        "content": "مفعول به لصلة أهل ود أبيه والود كما قلنا بضم الواو هو هو الحب الود الحب أهل حب أبيه إن من أبر البر",
+        "end_time": 1549.946,
+        "formatted_timestamp": "25:34",
+        "highlighted_content": null,
+        "id": 23679988,
+        "start_time": 1534.054,
+        "url": "https://faqieh.com/ar/media/896409?t=1534.054"
+      },
+      {
+        "content": "إن أبر البر... على التقدير إن من أبر البر صلة الولد... صلة الولد أهل ود أبيه",
+        "end_time": 1564.986,
+        "formatted_timestamp": "25:50",
+        "highlighted_content": null,
+        "id": 23679989,
+        "start_time": 1550.502,
+        "url": "https://faqieh.com/ar/media/896409?t=1550.502"
+      },
+      {
+        "content": "نأتي إلى فوائد الحديث الحديث في الحديث فضل صلة أصدقاء الأب يعني الآن الأب مات رحمه الله تعالى و",
+        "end_time": 1579.194,
+        "formatted_timestamp": "26:06",
+        "highlighted_content": null,
+        "id": 23679990,
+        "start_time": 1566.598,
+        "url": "https://faqieh.com/ar/media/896409?t=1566.598"
+      },
+      {
+        "content": "احيانا يعني قد يجامل الانسان في بر ابيه اذا كانوا احياء في بر ابيه وامه قد يجامل لوجود لكونهم احياء وكذا لكن اذا تولوا كما سياتي في الحديث الذي بعد هذا اذا ولوا اذا ماتوا اذا ماتوا هنا يظهر",
+        "end_time": 1598.608,
+        "formatted_timestamp": "26:20",
+        "highlighted_content": null,
+        "id": 23679991,
+        "start_time": 1580.07,
+        "url": "https://faqieh.com/ar/media/896409?t=1580.07"
+      },
+      {
+        "content": "صدق البر هنا يظهر صدق البر بعد وفاتهم بعد موتهم بعد موتهم يظهر صدق بر الأولاد بآبائهم وأمهاتهم ولذلك في الحديث فضل صلة أصدقاء الأب لأن",
+        "end_time": 1619.034,
+        "formatted_timestamp": "26:38",
+        "highlighted_content": null,
+        "id": 23679992,
+        "start_time": 1598.608,
+        "url": "https://faqieh.com/ar/media/896409?t=1598.608"
+      },
+      {
+        "content": "بصلة أصدقاء أبيك هو بر بأبيك كونك تصل كونك تصل وتبر أصدقاء أبيك هو بر هو بر بأبيك",
+        "end_time": 1638.202,
+        "formatted_timestamp": "26:59",
+        "highlighted_content": null,
+        "id": 23679993,
+        "start_time": 1619.622,
+        "url": "https://faqieh.com/ar/media/896409?t=1619.622"
+      },
+      {
+        "content": "فالحديث فيه فضل صلة أصدقاء الأب والإحسان إليهم وإكرامهم وفي الوقت نفسه متضمن لبر الأب وإكرامه",
+        "end_time": 1653.082,
+        "formatted_timestamp": "27:18",
+        "highlighted_content": null,
+        "id": 23679994,
+        "start_time": 1638.246,
+        "url": "https://faqieh.com/ar/media/896409?t=1638.246"
+      },
+      {
+        "content": "قال النووي رحمه الله تعالى قال ويلتحق به يعني يلتحق بهذا يعني بالاب بالاب قال ويلتحق به اصدقاء الام كذلك اصدقاء الام يعني انت يعني تصل صديقات امك وووصلتك بهن هو بر",
+        "end_time": 1680.624,
+        "formatted_timestamp": "27:34",
+        "highlighted_content": null,
+        "id": 23679995,
+        "start_time": 1654.662,
+        "url": "https://faqieh.com/ar/media/896409?t=1654.662"
+      },
+      {
+        "content": "ب بامك قال يلحق بهذا اصدقاء الام والأجداد والمشايخ والزوج والزوجه قال وكان النبي صلى الله عليه واله وسلم يكرم صويحبات خديجه خديجه رضي الله عنها ولذلك في الحديث قال صلى الله عليه وسلم إنا",
+        "end_time": 1704.752,
+        "formatted_timestamp": "28:00",
+        "highlighted_content": null,
+        "id": 23679996,
+        "start_time": 1680.624,
+        "url": "https://faqieh.com/ar/media/896409?t=1680.624"
+      },
+      {
+        "content": "حسنى العهد من ايش؟ من الايمان. قال ان حسن العهد من الايمان. كذلك من الفوائد ما قاله الحافظ العراقي رحمه الله تعالى يقول حافظ العراقي يقول ان ما جعله ابر البر او من ابره يعني",
+        "end_time": 1724.496,
+        "formatted_timestamp": "28:24",
+        "highlighted_content": null,
+        "id": 23679997,
+        "start_time": 1704.752,
+        "url": "https://faqieh.com/ar/media/896409?t=1704.752"
+      },
+      {
+        "content": "لماذا يعني جعله أبر يعني أفضل البر وأحسن البر أو جعله من أفضل البر ومن أحسن البر لماذا قال لأن الوفاء بحقوق الوالدين",
+        "end_time": 1738.394,
+        "formatted_timestamp": "28:44",
+        "highlighted_content": null,
+        "id": 23679998,
+        "start_time": 1724.496,
+        "url": "https://faqieh.com/ar/media/896409?t=1724.496"
+      },
+      {
+        "content": "والأصحاب بعد موتهم أبلغ لماذا قال لأن الحي يجامل والميت لا يستحيا منه ولا يجامل",
+        "end_time": 1751.13,
+        "formatted_timestamp": "28:58",
+        "highlighted_content": null,
+        "id": 23679999,
+        "start_time": 1738.406,
+        "url": "https://faqieh.com/ar/media/896409?t=1738.406"
+      },
+      {
+        "content": "الا بعش الا بحسن العهد يعني الحي الان ابوك عندما يكون حيا قد تبره مجامله قد تبره مجامله لكن بعد موته ليس مجامله لانه غير موجود هو اصلا ولا",
+        "end_time": 1771.984,
+        "formatted_timestamp": "29:12",
+        "highlighted_content": null,
+        "id": 23680000,
+        "start_time": 1752.23,
+        "url": "https://faqieh.com/ar/media/896409?t=1752.23"
+      },
+      {
+        "content": "انتظر منه شيء لا تنتظر منه مدحا ولا ولا ثناء ولا مدحا ولا ثناء ولذلك هنا قال لماذا قال جعله من ابر البر جعله ابر البر او من ابر البر قال لان الوفاء بحقوق الوالدين والاصحاب يعني اصحاب الوالدين بعد موت",
+        "end_time": 1791.504,
+        "formatted_timestamp": "29:31",
+        "highlighted_content": null,
+        "id": 23680001,
+        "start_time": 1771.984,
+        "url": "https://faqieh.com/ar/media/896409?t=1771.984"
+      },
+      {
+        "content": "موتهم ابلغ لان الحي يجامل والميت لا يستحي منه ولا يجامل الا بحسن العهد ثم قال",
+        "end_time": 1802.554,
+        "formatted_timestamp": "29:51",
+        "highlighted_content": null,
+        "id": 23680002,
+        "start_time": 1791.504,
+        "url": "https://faqieh.com/ar/media/896409?t=1791.504"
+      },
+      {
+        "content": "ذكر احتمال آخر الإمام العراقي رحمه الله ذكر احتمال آخر قال ويحتمل أن أصدقاء الأب كانوا مكفيين في حياته بإحسانه وانقطع بموته",
+        "end_time": 1818.202,
+        "formatted_timestamp": "30:02",
+        "highlighted_content": null,
+        "id": 23680003,
+        "start_time": 1802.694,
+        "url": "https://faqieh.com/ar/media/896409?t=1802.694"
+      },
+      {
+        "content": "يعني يقول يحتمل كذلك أن أصدقاء الأب كانوا مكفيين يعني كان الأب يحسن إلى أصدقائه",
+        "end_time": 1832.602,
+        "formatted_timestamp": "30:18",
+        "highlighted_content": null,
+        "id": 23680004,
+        "start_time": 1818.342,
+        "url": "https://faqieh.com/ar/media/896409?t=1818.342"
+      },
+      {
+        "content": "فهذا الإحسان انقطع بمجرد موته انقطع بمجرد موته فقال يحتمل أن أصدقاء الأب كانوا مكفيين",
+        "end_time": 1845.946,
+        "formatted_timestamp": "30:33",
+        "highlighted_content": null,
+        "id": 23680005,
+        "start_time": 1833.51,
+        "url": "https://faqieh.com/ar/media/896409?t=1833.51"
+      },
+      {
+        "content": "في حياته بإحسان يعني في حياه الأب بإحسانه إليهم كان يحسن إليهم ويتصدق عليهم ويكرمهم ويكفيهم فكانوا مكفيين ثم قال وانقطع بموته وانقطع بموته",
+        "end_time": 1866.336,
+        "formatted_timestamp": "30:46",
+        "highlighted_content": null,
+        "id": 23680006,
+        "start_time": 1846.758,
+        "url": "https://faqieh.com/ar/media/896409?t=1846.758"
+      },
+      {
+        "content": "كونك أيها الابن كونك أيها الابن تحسن إلى أصدقاء أبيك هذا من برك بأبيك وكأن عمل أبيك لم ينقطع",
+        "end_time": 1885.306,
+        "formatted_timestamp": "31:06",
+        "highlighted_content": null,
+        "id": 23680007,
+        "start_time": 1866.336,
+        "url": "https://faqieh.com/ar/media/896409?t=1866.336"
+      },
+      {
+        "content": "وكأن عمل أبيك لم ينقطع بإحسانك أنت أيها الإبل لأصدقاء أبيك الذين كان يكرمهم ويحسن إليهم",
+        "end_time": 1899.834,
+        "formatted_timestamp": "31:25",
+        "highlighted_content": null,
+        "id": 23680008,
+        "start_time": 1885.83,
+        "url": "https://faqieh.com/ar/media/896409?t=1885.83"
+      },
+      {
+        "content": "قال ويحتمل أن أصدقاء الأب كانوا مكفين في حياتي بإحسانه وانقطع بموته فأمر بنيه أن يقوموا مقامه فيه قال وإنما كان هذا",
+        "end_time": 1915.834,
+        "formatted_timestamp": "31:40",
+        "highlighted_content": null,
+        "id": 23680009,
+        "start_time": 1900.198,
+        "url": "https://faqieh.com/ar/media/896409?t=1900.198"
+      },
+      {
+        "content": "أبر... أبر البر وإنما كان هذا أبر البر لاقتضائه الترحم والثناء على أبيه",
+        "end_time": 1925.306,
+        "formatted_timestamp": "31:56",
+        "highlighted_content": null,
+        "id": 23680010,
+        "start_time": 1916.998,
+        "url": "https://faqieh.com/ar/media/896409?t=1916.998"
+      },
+      {
+        "content": "يعني غالبا هؤلاء الاصدقاء اذا احسنت اليهم سيتذكرون من الاب سيتذكرون الاب فسيترحمون عليه يقولون رحم الله من خلفك اليس كذلك سيقول",
+        "end_time": 1945.136,
+        "formatted_timestamp": "32:05",
+        "highlighted_content": null,
+        "id": 23680011,
+        "start_time": 1925.382,
+        "url": "https://faqieh.com/ar/media/896409?t=1925.382"
+      },
+      {
+        "content": "رحم الله من خلفك فسيدعون لابيه ويترحمون ويترحمون عليه ولذلك قال فامر بنيه ان يقوموا مقامه فيه وانما كان هذا بر البر لاقتضائه الترحم والثناء على ابيه",
+        "end_time": 1962.432,
+        "formatted_timestamp": "32:25",
+        "highlighted_content": null,
+        "id": 23680012,
+        "start_time": 1945.136,
+        "url": "https://faqieh.com/ar/media/896409?t=1945.136"
+      },
+      {
+        "content": "فيصل لروحه راحة بعد زوال المشاهدة المستوجب للحياة وذلك أشد من بره له في حياته وكذا بعد غيبته",
+        "end_time": 1977.082,
+        "formatted_timestamp": "32:42",
+        "highlighted_content": null,
+        "id": 23680013,
+        "start_time": 1962.432,
+        "url": "https://faqieh.com/ar/media/896409?t=1962.432"
+      },
+      {
+        "content": "قال: فإنه إذا لم يظهر له شيء يوجب ترك المودة فكأنه حاضر فيبقى وده كما كان فيبقى وده كما كان",
+        "end_time": 1993.018,
+        "formatted_timestamp": "32:59",
+        "highlighted_content": null,
+        "id": 23680014,
+        "start_time": 1979.43,
+        "url": "https://faqieh.com/ar/media/896409?t=1979.43"
+      },
+      {
+        "content": "إلى أن قال الإمام العراقي إلى أن قال وفي معنى الأصول طبعا عندما نقول أصول الأب وإن على",
+        "end_time": 2002.202,
+        "formatted_timestamp": "33:13",
+        "highlighted_content": null,
+        "id": 23680015,
+        "start_time": 1993.222,
+        "url": "https://faqieh.com/ar/media/896409?t=1993.222"
+      },
+      {
+        "content": "اصول هؤلاء الاب الاباء والاجداد قال وفي مع الاصول الزوجه الزوجه ثم قال فقد كان النبي صلى الله عليه واله وسلم يصل صويحبات خديجه رضي الله عنها كان صلى الله عليه وسلم يكرم ويصل صويحبات",
+        "end_time": 2022.4,
+        "formatted_timestamp": "33:22",
+        "highlighted_content": null,
+        "id": 23680016,
+        "start_time": 2002.566,
+        "url": "https://faqieh.com/ar/media/896409?t=2002.566"
+      },
+      {
+        "content": "خديجة رضي الله عنها مما جعل عائشه ام المؤمنين رضي الله عنها تغار تغار من ذلك رضي الله عنها وارضاها وكان صلى الله عليه واله وسلم يصل صويحبات خديجه بعد موتها قائلا صلى الله عليه واله وسلم",
+        "end_time": 2043.264,
+        "formatted_timestamp": "33:42",
+        "highlighted_content": null,
+        "id": 23680017,
+        "start_time": 2022.4,
+        "url": "https://faqieh.com/ar/media/896409?t=2022.4"
+      },
+      {
+        "content": "إن حسن العهد من الإيمان كذلك من الفوائد الحديث فيه بيان أن بر أن بر أن بر الوالدين لا ينقطع بموتهما",
+        "end_time": 2061.242,
+        "formatted_timestamp": "34:03",
+        "highlighted_content": null,
+        "id": 23680018,
+        "start_time": 2043.264,
+        "url": "https://faqieh.com/ar/media/896409?t=2043.264"
+      },
+      {
+        "content": "الحديث فيه بيان أن بر الوالدين لا ينقطع بموتهما وإنما حتى بعد موتهما وبعد وفاتهما الأبناء الأولاد من بنين وبنات يبرون آباءهم وأمهاتهم كذلك من الفوائد",
+        "end_time": 2086.48,
+        "formatted_timestamp": "34:22",
+        "highlighted_content": null,
+        "id": 23680019,
+        "start_time": 2062.598,
+        "url": "https://faqieh.com/ar/media/896409?t=2062.598"
+      },
+      {
+        "content": "الحديث في فضل عبد الله بن عمر رضي الله عنهما حيث كان مراعيا لهذه السنه بعد موت ابيه رضي الله عنه ومعروف ان عبد الله بن عمر كان يتبع وكان شديد الحرص على اتباع",
+        "end_time": 2104.992,
+        "formatted_timestamp": "34:46",
+        "highlighted_content": null,
+        "id": 23680020,
+        "start_time": 2086.48,
+        "url": "https://faqieh.com/ar/media/896409?t=2086.48"
+      },
+      {
+        "content": "سنة النبي صلى الله عليه وآله وسلم نعم أحسن الله إليكم",
+        "end_time": 2113.21,
+        "formatted_timestamp": "35:04",
+        "highlighted_content": null,
+        "id": 23680021,
+        "start_time": 2104.992,
+        "url": "https://faqieh.com/ar/media/896409?t=2104.992"
+      },
+      {
+        "content": "قال حدثني ابو الطاهر قال اخبرنا عبد الله بن وهب قال اخبرني حيوه بن شريح عن ابن الهادي عن عبد الله بن دينار عن عبد الله بن عمر رضي الله عنهما ان النبي صلى الله عليه وسلم قال ابر البر ان يصل الرجل",
+        "end_time": 2133.008,
+        "formatted_timestamp": "35:13",
+        "highlighted_content": null,
+        "id": 23680022,
+        "start_time": 2113.254,
+        "url": "https://faqieh.com/ar/media/896409?t=2113.254"
+      },
+      {
+        "content": "بالدأب يعني كما سبق. قال: وحدثنا حسن بن علي الحلواني، قال حدثنا يعقوب بن ابراهيم بن سعد، قال حدثنا ابي والليث بن سعد جميعا عن يزيد بن عبد الله بن اسامه بن الهادب عن عبد الله بن دينار.",
+        "end_time": 2154.16,
+        "formatted_timestamp": "35:33",
+        "highlighted_content": null,
+        "id": 23680023,
+        "start_time": 2133.008,
+        "url": "https://faqieh.com/ar/media/896409?t=2133.008"
+      },
+      {
+        "content": "عن ابن عمر رضي الله عنهما أنه كان إذا خرج إلى مكة",
+        "end_time": 2160.688,
+        "formatted_timestamp": "35:54",
+        "highlighted_content": null,
+        "id": 23680024,
+        "start_time": 2154.16,
+        "url": "https://faqieh.com/ar/media/896409?t=2154.16"
+      },
+      {
+        "content": "كان له حمار يتروح عليه إذا مل ركوب الراحلة، وعمامة يشد بها رأسه، فبينا هو يوما على ذلك الحمار، إذ مر به أعرابي فقال:",
+        "end_time": 2175.168,
+        "formatted_timestamp": "36:00",
+        "highlighted_content": null,
+        "id": 23680025,
+        "start_time": 2160.688,
+        "url": "https://faqieh.com/ar/media/896409?t=2160.688"
+      },
+      {
+        "content": "ألست ابن فلان بن فلان؟ قال: بلى، فأعطاه الحمار وقال: اركب هذا والعمامة، قال: اشدد بها رأسك، فقال له بعض أصحابه:",
+        "end_time": 2188.602,
+        "formatted_timestamp": "36:15",
+        "highlighted_content": null,
+        "id": 23680026,
+        "start_time": 2175.168,
+        "url": "https://faqieh.com/ar/media/896409?t=2175.168"
+      },
+      {
+        "content": "غفر الله لك اعطيت هذا الاعرابي حمارا كنت تروح عليه وعمامه كنت تشد بها راسك فقال اني سمعت رسول الله صلى الله عليه وسلم يقول ان من ابر البر صله الرجل اهل ود ابي",
+        "end_time": 2208.752,
+        "formatted_timestamp": "36:28",
+        "highlighted_content": null,
+        "id": 23680027,
+        "start_time": 2188.998,
+        "url": "https://faqieh.com/ar/media/896409?t=2188.998"
+      },
+      {
+        "content": "أبيه بعد أن يولي وإن أباه كان صديقا لعمر. نعم",
+        "end_time": 2215.162,
+        "formatted_timestamp": "36:48",
+        "highlighted_content": null,
+        "id": 23680028,
+        "start_time": 2208.752,
+        "url": "https://faqieh.com/ar/media/896409?t=2208.752"
+      },
+      {
+        "content": "عن عبد الله بن عمر رضي الله عنهما انه كان اذا خرج الى مكه كان له حمار يتروح عليه اذا مل من ركوب الراحله كما ذكرنا سابقا كان اذا سافر يكون معه راحله ومعه حمار فيركب الراحله فاذا تعب من ركوب الراحله ركب",
+        "end_time": 2235.45,
+        "formatted_timestamp": "36:55",
+        "highlighted_content": null,
+        "id": 23680029,
+        "start_time": 2215.462,
+        "url": "https://faqieh.com/ar/media/896409?t=2215.462"
+      },
+      {
+        "content": "الحمار، ركب الحمار يتروح قال يتروح عليه يعني يرتاح ويأخذ راحته في ركوب على الحمار فمعنى هذا انه كان يستصحب حمارا ليستريح عليه اذا مل وضجر من ركوب البعير ثم قال وعمامه",
+        "end_time": 2259.93,
+        "formatted_timestamp": "37:15",
+        "highlighted_content": null,
+        "id": 23680030,
+        "start_time": 2235.494,
+        "url": "https://faqieh.com/ar/media/896409?t=2235.494"
+      },
+      {
+        "content": "وكما قلنا سابقا الأصل في العمامة ما يلف به على الرأس ما يلف به على الرأس يسمى عمامة والجمع عمائم عمامة يشد بها رأسه فبينا",
+        "end_time": 2274.682,
+        "formatted_timestamp": "37:40",
+        "highlighted_content": null,
+        "id": 23680031,
+        "start_time": 2260.102,
+        "url": "https://faqieh.com/ar/media/896409?t=2260.102"
+      },
+      {
+        "content": "بين فبين اصلها بين لكن لما كانت مفتوح النون واشبعت الفتحه جاء بعدها الالف فصار فبين وبين هي ظرف يقال بين وبينما",
+        "end_time": 2295.344,
+        "formatted_timestamp": "37:55",
+        "highlighted_content": null,
+        "id": 23680032,
+        "start_time": 2275.59,
+        "url": "https://faqieh.com/ar/media/896409?t=2275.59"
+      },
+      {
+        "content": "بين وبين ما وكلاهما بين وبين ما ظرف",
+        "end_time": 2303.546,
+        "formatted_timestamp": "38:15",
+        "highlighted_content": null,
+        "id": 23680033,
+        "start_time": 2295.344,
+        "url": "https://faqieh.com/ar/media/896409?t=2295.344"
+      },
+      {
+        "content": "وغالبا هذا الظرف يكون مضاف الى جملة يكون مضافا الى جملة وهذه الجملة اما ان تكون جملة فعلية واما ان تكون جملة اسميه ويكون لها جواب ويكون لها",
+        "end_time": 2323.376,
+        "formatted_timestamp": "38:23",
+        "highlighted_content": null,
+        "id": 23680034,
+        "start_time": 2303.622,
+        "url": "https://faqieh.com/ar/media/896409?t=2303.622"
+      },
+      {
+        "content": "جواب، هنا مثلا قال في الحديث: بين... بين هو إذا هي أضيفت الإين إلى ماذا؟ إلى هو إلى الضمير جملة اسميه بينما... بين هو وهو مبتدأ وخبره",
+        "end_time": 2349.37,
+        "formatted_timestamp": "38:43",
+        "highlighted_content": null,
+        "id": 23680035,
+        "start_time": 2323.376,
+        "url": "https://faqieh.com/ar/media/896409?t=2323.376"
+      },
+      {
+        "content": "الجار والمجرور على ذلك على ذلك جار والمجرور فبين هنا وظيفة الجملة الاسمية فبينما هو يوما على ذلك الحمار إذ مر هذا جوابها مر جواب بين",
+        "end_time": 2368.058,
+        "formatted_timestamp": "39:10",
+        "highlighted_content": null,
+        "id": 23680036,
+        "start_time": 2350.022,
+        "url": "https://faqieh.com/ar/media/896409?t=2350.022"
+      },
+      {
+        "content": "وجوابها الأفصح أن... أن لا... أن لا يقترن لا بإذ ولا بإيذاء",
+        "end_time": 2376.474,
+        "formatted_timestamp": "39:28",
+        "highlighted_content": null,
+        "id": 23680037,
+        "start_time": 2368.742,
+        "url": "https://faqieh.com/ar/media/896409?t=2368.742"
+      },
+      {
+        "content": "هذا افصح ولكنه يجوز يجوز جوابها ان يقترن بإذ وباذا كما هنا في الحديث قال فبينما هو يوما على ذلك الحمار اذ مر اذ مر والافصح ان يكون فبينا هو يوما على ذلك الحمار مر به مر به اعرابي",
+        "end_time": 2396.784,
+        "formatted_timestamp": "39:37",
+        "highlighted_content": null,
+        "id": 23680038,
+        "start_time": 2377.03,
+        "url": "https://faqieh.com/ar/media/896409?t=2377.03"
+      },
+      {
+        "content": "قال هنا... وهنا قال فبين يوما يوما كذلك منصوب على الظرفية",
+        "end_time": 2410.586,
+        "formatted_timestamp": "39:56",
+        "highlighted_content": null,
+        "id": 23680039,
+        "start_time": 2396.784,
+        "url": "https://faqieh.com/ar/media/896409?t=2396.784"
+      },
+      {
+        "content": "على ذلك الحمار اي راكب راكب على ذلك الحمار اذ مر به اعرابي قال الشراح لم يعرف هو ولا ابوه ولا جده هذا الاعرابي قالوا لم يعرف لا هو ولا ابوه ولا ولا جده فقال اي ابن عمر رضي الله عنهما الست",
+        "end_time": 2430.928,
+        "formatted_timestamp": "40:11",
+        "highlighted_content": null,
+        "id": 23680040,
+        "start_time": 2411.174,
+        "url": "https://faqieh.com/ar/media/896409?t=2411.174"
+      },
+      {
+        "content": "ابن فلان بن فلان قال أعرابي بلى وبلى هنا حرف إيجاب قال الأعرابي بلى أي أنا ابنه أنا ابنه فأعطاه الحمار",
+        "end_time": 2449.306,
+        "formatted_timestamp": "40:30",
+        "highlighted_content": null,
+        "id": 23680041,
+        "start_time": 2430.928,
+        "url": "https://faqieh.com/ar/media/896409?t=2430.928"
+      },
+      {
+        "content": "فأعطاه الإحماق يعني أعطى ابن عمر رضي الله عنهما الأعرابية ذلك",
+        "end_time": 2458.458,
+        "formatted_timestamp": "40:50",
+        "highlighted_content": null,
+        "id": 23680042,
+        "start_time": 2450.342,
+        "url": "https://faqieh.com/ar/media/896409?t=2450.342"
+      },
+      {
+        "content": "الحمار الذي كان يتروح عليه اذا مل ركوب الراحله وقال له ماذا قال اركب هذا و والعمامه يعني وكذلك واعطاه العمامه التي كان يشد بها راسه قال ابن عمر الاعرابي اشدد بها راس",
+        "end_time": 2478.448,
+        "formatted_timestamp": "40:58",
+        "highlighted_content": null,
+        "id": 23680043,
+        "start_time": 2458.694,
+        "url": "https://faqieh.com/ar/media/896409?t=2458.694"
+      },
+      {
+        "content": "راسك فقاله بعض اصحابه في الحديث الاول في الروايه الاولى من الذي قال له؟ عبد الله بن دينار عبد الله بن دينار قال له اشدد قال له غفر الله قال له غفر الله لك قال له اصلحك الله في الروايه السابقه قال عبد الله بن دينار",
+        "end_time": 2498.064,
+        "formatted_timestamp": "41:18",
+        "highlighted_content": null,
+        "id": 23680044,
+        "start_time": 2478.448,
+        "url": "https://faqieh.com/ar/media/896409?t=2478.448"
+      },
+      {
+        "content": "أصلحك الله هنا وقال له بعض أصحابه بعض الشروح قال لم يعرف من هو بعض أصحابه لكن الرواية الأولى بينت الرواية الأولى بينت أن القائل من هو؟ عبد الله عبد الله بن دينار أن القائل له عبد الله بن دينار",
+        "end_time": 2517.712,
+        "formatted_timestamp": "41:38",
+        "highlighted_content": null,
+        "id": 23680045,
+        "start_time": 2498.064,
+        "url": "https://faqieh.com/ar/media/896409?t=2498.064"
+      },
+      {
+        "content": "قال: فقاله بعض أصحابه: غفر الله لك أعطيت هذا الأعرابي حمار كنت تروح عليه وعمامة كنت تشد بها رأسك، وهنا قاله من باب اللوم يلومه على ذلك",
+        "end_time": 2535.354,
+        "formatted_timestamp": "41:57",
+        "highlighted_content": null,
+        "id": 23680046,
+        "start_time": 2517.712,
+        "url": "https://faqieh.com/ar/media/896409?t=2517.712"
+      },
+      {
+        "content": "هذا القائل لعبد الله بن عمر يقول له كيف تعطيه حمارك التي تتروح عليها وتعطيه عمامتك التي تشد بها على راسك من باب ماذا؟ اللوم يلومه على ذلك لانه يعلم ان الاعرابي يسده القليل يكفيه القليل اليسير كما في الروايه الماضيه التي قبل هذه",
+        "end_time": 2559.248,
+        "formatted_timestamp": "42:16",
+        "highlighted_content": null,
+        "id": 23680047,
+        "start_time": 2536.262,
+        "url": "https://faqieh.com/ar/media/896409?t=2536.262"
+      },
+      {
+        "content": "يرضي باليسير بالقليل فكيف تعطيه حمارك وعمامتك وكانه فكانه يعني اا يلومه علي اكثاره العطاء فان الاعراب يكفيهم قليل من العطاء",
+        "end_time": 2575.024,
+        "formatted_timestamp": "42:39",
+        "highlighted_content": null,
+        "id": 23680048,
+        "start_time": 2559.248,
+        "url": "https://faqieh.com/ar/media/896409?t=2559.248"
+      },
+      {
+        "content": "فقال ابن عمر رضي الله عنهما ردا على هذا الذي يلومه... قال ابن عمر رضي الله عنهما إني",
+        "end_time": 2586.65,
+        "formatted_timestamp": "42:55",
+        "highlighted_content": null,
+        "id": 23680049,
+        "start_time": 2575.024,
+        "url": "https://faqieh.com/ar/media/896409?t=2575.024"
+      },
+      {
+        "content": "إني سمعت رسول الله صلى الله عليه وآله وسلم وهنا إني الهمزة مكسورة صح؟ نعم لماذا كسرت؟ إنها في جواب القول لأنها في أول الكلام أحسنت",
+        "end_time": 2602.554,
+        "formatted_timestamp": "43:07",
+        "highlighted_content": null,
+        "id": 23680050,
+        "start_time": 2587.014,
+        "url": "https://faqieh.com/ar/media/896409?t=2587.014"
+      },
+      {
+        "content": "إذا جاءت الهمزة في ابتداء الكلام فإنها تكسر فقال إني سمعت رسول الله صلى الله عليه وسلم يقول إن من أبر البر إن من أبر",
+        "end_time": 2620.634,
+        "formatted_timestamp": "43:22",
+        "highlighted_content": null,
+        "id": 23680051,
+        "start_time": 2602.854,
+        "url": "https://faqieh.com/ar/media/896409?t=2602.854"
+      },
+      {
+        "content": "البر يعني من أفضله وأحسنه إن من أبر البر صلة الرجل أهل ود أبيه فيكون هنا أين اسم إن",
+        "end_time": 2639.482,
+        "formatted_timestamp": "43:41",
+        "highlighted_content": null,
+        "id": 23680052,
+        "start_time": 2621.03,
+        "url": "https://faqieh.com/ar/media/896409?t=2621.03"
+      },
+      {
+        "content": "صلة ها إن من أبر البر صلة صلة وخبرها من لا الجار والمجرور إن من أبر",
+        "end_time": 2658.49,
+        "formatted_timestamp": "44:00",
+        "highlighted_content": null,
+        "id": 23680053,
+        "start_time": 2640.326,
+        "url": "https://faqieh.com/ar/media/896409?t=2640.326"
+      },
+      {
+        "content": "الجار والمجرور خبر إن مقدم أليس كذلك بلى إن من أبر",
+        "end_time": 2667.808,
+        "formatted_timestamp": "44:19",
+        "highlighted_content": null,
+        "id": 23680054,
+        "start_time": 2659.046,
+        "url": "https://faqieh.com/ar/media/896409?t=2659.046"
+      },
+      {
+        "content": "البر صلة فيكون الجار والمجرور خبر إن مقدم واسمها صلة مؤخر اسمها مؤخر قال إن من أبر البر صلة الرجل",
+        "end_time": 2684.826,
+        "formatted_timestamp": "44:27",
+        "highlighted_content": null,
+        "id": 23680055,
+        "start_time": 2667.808,
+        "url": "https://faqieh.com/ar/media/896409?t=2667.808"
+      },
+      {
+        "content": "أهل وهنا كذلك أهل يصير مفعول به مفعول به للمصدر صله لأن الصله مصدر والمصدر يعمل عمل الفعل المصدر يعمل عمل فعله فلذلك هنا أهل مفعول به لصله قال",
+        "end_time": 2705.2,
+        "formatted_timestamp": "44:45",
+        "highlighted_content": null,
+        "id": 23680056,
+        "start_time": 2685.446,
+        "url": "https://faqieh.com/ar/media/896409?t=2685.446"
+      },
+      {
+        "content": "إن من أبر البر صلة الرجل أهل ود أبيه يعني أهل ود أبيه يعني أصحابه أصحاب يعني أصحاب مودته وأحبابه وأصدقائه يعني",
+        "end_time": 2723.968,
+        "formatted_timestamp": "45:05",
+        "highlighted_content": null,
+        "id": 23680057,
+        "start_time": 2705.2,
+        "url": "https://faqieh.com/ar/media/896409?t=2705.2"
+      },
+      {
+        "content": "هذا يعتبر من أفضل البر ومن أحسن البر من أحسن البر لأبيك أن تبر أصدقائه من أفضل البر لأبيك وأمك أن تبر أصدقائهما",
+        "end_time": 2741.946,
+        "formatted_timestamp": "45:23",
+        "highlighted_content": null,
+        "id": 23680058,
+        "start_time": 2723.968,
+        "url": "https://faqieh.com/ar/media/896409?t=2723.968"
+      },
+      {
+        "content": "قال: إن من أبر البر أي من أفضله ومن أحسنه ومن أكمله أن تحسن إلى أهل ود أبيك وكذلك أهل ود أمك",
+        "end_time": 2757.178,
+        "formatted_timestamp": "45:42",
+        "highlighted_content": null,
+        "id": 23680059,
+        "start_time": 2742.054,
+        "url": "https://faqieh.com/ar/media/896409?t=2742.054"
+      },
+      {
+        "content": "فتنظر إلى أصدقاء أبيك من هم أصدقائه الذين بينه بينه وبينهم مودة ومحبة فتصلهم لأن صلتك بهم هو بر",
+        "end_time": 2775.098,
+        "formatted_timestamp": "45:57",
+        "highlighted_content": null,
+        "id": 23680060,
+        "start_time": 2757.574,
+        "url": "https://faqieh.com/ar/media/896409?t=2757.574"
+      },
+      {
+        "content": "بوالد... بوالدك وبأبيك بعد وفاته بعد وفاته ولذلك في الحديث ماذا قال؟ قال بعد أن يولي بعد أن يولي ومعنى يولي أي بعد أن يموت",
+        "end_time": 2791.034,
+        "formatted_timestamp": "46:15",
+        "highlighted_content": null,
+        "id": 23680061,
+        "start_time": 2775.238,
+        "url": "https://faqieh.com/ar/media/896409?t=2775.238"
+      },
+      {
+        "content": "بعد أن يموت يعني بعد موته بعد أن يولي أي بعد بعد موته فلذلك الحديث فيه فضل صلة أصدقاء الأب والإحسان إليهم وإكرامهم بعد موته",
+        "end_time": 2811.546,
+        "formatted_timestamp": "46:32",
+        "highlighted_content": null,
+        "id": 23680062,
+        "start_time": 2792.038,
+        "url": "https://faqieh.com/ar/media/896409?t=2792.038"
+      },
+      {
+        "content": "يقول الإمام المناوي رحمه الله تعالى يقول أهل ود أبيه بضم الواو",
+        "end_time": 2820.736,
+        "formatted_timestamp": "46:52",
+        "highlighted_content": null,
+        "id": 23680063,
+        "start_time": 2812.87,
+        "url": "https://faqieh.com/ar/media/896409?t=2812.87"
+      },
+      {
+        "content": "يعني الواو ود بضم الواو قال اهل ود ابي بضم الواو بمعنى الموده والموده هي ايش؟ المحبه قال وقوله بعد ان يولي الاب قال ان يدبر بموته او سفره يعني سواء كان",
+        "end_time": 2840.432,
+        "formatted_timestamp": "47:00",
+        "highlighted_content": null,
+        "id": 23680064,
+        "start_time": 2820.736,
+        "url": "https://faqieh.com/ar/media/896409?t=2820.736"
+      },
+      {
+        "content": "غاب بالموت ولى يعني بموته أو كان... أو كان مسافرا",
+        "end_time": 2846.49,
+        "formatted_timestamp": "47:20",
+        "highlighted_content": null,
+        "id": 23680065,
+        "start_time": 2840.432,
+        "url": "https://faqieh.com/ar/media/896409?t=2840.432"
+      },
+      {
+        "content": "يعني سواء كان ميتا أو كان غائبا بسفر فكونك تصل أصدقاء أبيك سواء كان بعد موته أو في غيبته في سفره فهو بر به قال",
+        "end_time": 2864.186,
+        "formatted_timestamp": "47:26",
+        "highlighted_content": null,
+        "id": 23680066,
+        "start_time": 2846.918,
+        "url": "https://faqieh.com/ar/media/896409?t=2846.918"
+      },
+      {
+        "content": "في الحديث وإن أباه الان يبين ابن عمر رضي الله عنهما السبب الذي من اجله اعطى ذلك الاعرابي الحمار والعمامه قال وان اباه اي ابا هذا الاعرابي كان صديقا لعمر بن الخطاب رضي الله عنه قال ان اباه كان",
+        "end_time": 2887.536,
+        "formatted_timestamp": "47:44",
+        "highlighted_content": null,
+        "id": 23680067,
+        "start_time": 2864.582,
+        "url": "https://faqieh.com/ar/media/896409?t=2864.582"
+      },
+      {
+        "content": "كان صديقا لعمر كيف احببت وصله بما اعطيته عملا بهذا الحديث ولذلك ما قلنا عمر عبد الله بن عمر رضي الله عنهما كان من احرص الصحابه واشدهم اتباعا لسنه النبي صلى الله عليه واله وسلم",
+        "end_time": 2907.056,
+        "formatted_timestamp": "48:07",
+        "highlighted_content": null,
+        "id": 23680068,
+        "start_time": 2887.536,
+        "url": "https://faqieh.com/ar/media/896409?t=2887.536"
+      },
+      {
+        "content": "لم وهذا الحديث يدل على يدل على ذلك نعم الذي بعده نعم خلاص",
+        "end_time": 2916.864,
+        "formatted_timestamp": "48:27",
+        "highlighted_content": null,
+        "id": 23680069,
+        "start_time": 2907.056,
+        "url": "https://faqieh.com/ar/media/896409?t=2907.056"
+      },
+      {
+        "content": "طيب نكتفي بهذا القدر ونكمل غدا ان شاء الله عز وجل سبحانك اللهم وبحمدك نشهد ان لا اله الا انت نستغفرك ونتوب اليك والسلام عليكم ورحمه الله تعالى وبركاته",
+        "end_time": 2932.053,
+        "formatted_timestamp": "48:36",
+        "highlighted_content": null,
+        "id": 23680070,
+        "start_time": 2916.864,
+        "url": "https://faqieh.com/ar/media/896409?t=2916.864"
+      }
+    ],
+    "segments_count": 169,
+    "url": "https://faqieh.com/ar/media/896409"
+  }
+}

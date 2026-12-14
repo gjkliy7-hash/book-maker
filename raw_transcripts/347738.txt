@@ -1,0 +1,80 @@
+# هل يجوز إرجاع الدين بأقل من قيمته؟ للشيخ مشهور بن حسن آل سلمان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/347738/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/347738/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/347738/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 347738,
+    "segments": [
+      {
+        "content": "رجل يريد مني دين مقداره خمسة الاف دينار واريد ان افاوضه على ذلك الدين ان يعطيه باقل من القيمة   هل يجوز هذا؟ النبي صلى الله عليه وسلم لما اختلف اثنان من اصحابه كان له دين فقال النبي صلى الله عليه وسلم لصاحب الدين ضع شطره",
+        "end_time": 23.55,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 11046911,
+        "start_time": 1.3,
+        "url": "https://faqieh.com/ar/media/347738?t=1.3"
+      },
+      {
+        "content": "ضع شطره ارحم اخاه والمفلس ان اعلن عن افلاسه في شرعنا يقسم ما له بين الدائنين بالمحاصصة. بالمحاصصة. يعني انسان عليه دين الف دينار لمجموعة من الدائنين وترك مية دينار. كيف نوزع المية دينار؟ بالمحاصر. بالحصص",
+        "end_time": 56.15,
+        "formatted_timestamp": "0:24",
+        "highlighted_content": null,
+        "id": 11046912,
+        "start_time": 24.05,
+        "url": "https://faqieh.com/ar/media/347738?t=24.05"
+      },
+      {
+        "content": "بالحصص كل نعطيه من المئة بمقدار حصة الاله ميتين بنعطيه عشرين بنعطيه عشرة يعني النسبة بين ما تركوا وبين الدين العشر. مئة والف وكل واحد نعطيه عشر عشر قيمتي وهذا من",
+        "end_time": 83.6,
+        "formatted_timestamp": "0:57",
+        "highlighted_content": null,
+        "id": 11046913,
+        "start_time": 57.05,
+        "url": "https://faqieh.com/ar/media/347738?t=57.05"
+      },
+      {
+        "content": "هذا مما يدخل تحت عموم قول النبي صلى الله عليه وسلم في صحيح مسلم  من انظر معسرا اي امهله  اظله الله تعالى في ظله يوم لا ظل الا ظله  لك دين على معسر امهله. ضع عنه",
+        "end_time": 107.9,
+        "formatted_timestamp": "1:24",
+        "highlighted_content": null,
+        "id": 11046914,
+        "start_time": 84.1,
+        "url": "https://faqieh.com/ar/media/347738?t=84.1"
+      },
+      {
+        "content": "تساهل معه وان تكون يوم القيامة في ظل الله. من السبعة الذين يظلهم الله تعالى في ظله السبعة من رحمة الله بنا النبي جعلهم سبعين. والامام السيوطي جمعهم في تمهيد الفرش وجعلهم اثنين وسبعين خصلة",
+        "end_time": 127.7,
+        "formatted_timestamp": "1:48",
+        "highlighted_content": null,
+        "id": 11046915,
+        "start_time": 108.55,
+        "url": "https://faqieh.com/ar/media/347738?t=108.55"
+      },
+      {
+        "content": "ومن بين هذا الحديث   من امهل من انظر معسرا اظله الله تعالى في ظله يوم لا ظل الا ظله. والحديث في صحيح مسلم والحديث له قصة جميلة ابو اليسر كان رجل ابو اليسر صحابي بدري. كان له رجل عليه دين وكان يختبئ منه. كل ما جاء يطلب الدين اختبأ. حتى رآه",
+        "end_time": 154.2,
+        "formatted_timestamp": "2:07",
+        "highlighted_content": null,
+        "id": 11046916,
+        "start_time": 127.7,
+        "url": "https://faqieh.com/ar/media/347738?t=127.7"
+      },
+      {
+        "content": "او فجأة فاخبره بهذا الحديث اخبره بهذا الحديث",
+        "end_time": 162.563,
+        "formatted_timestamp": "2:34",
+        "highlighted_content": null,
+        "id": 11046917,
+        "start_time": 154.2,
+        "url": "https://faqieh.com/ar/media/347738?t=154.2"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/347738"
+  }
+}

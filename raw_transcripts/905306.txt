@@ -1,0 +1,98 @@
+# ليس كل كلام جميل حديثًا صحيحًا #دقائق_علم_الحديث #الحويني
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/905306/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/905306/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/905306/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 905306,
+    "segments": [
+      {
+        "content": "علومنا كلها علوم سمعية علوم سمعية جاءتنا عن طريق السماع سواء كان القرآن أو كان سنة النبي صلى الله عليه وسلم العلماء لما يتكلموا عن الدليل السمعي المقصود به القرآن والسنة",
+        "end_time": 19.578,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23105534,
+        "start_time": 0.774,
+        "url": "https://faqieh.com/ar/media/905306?t=0.774"
+      },
+      {
+        "content": "كل شيء نُقل إليها، العقيدة تحتاج إلى علم الحديث الفقه احتاج الى علم الحديث، التفسير احتاج الى علم الحديث، العربيه تحتاج الى علم الحديث، اي علم كان ينقل عن السلف الاولين انما يحتاج الى علم الحديث لان كل العلوم نقلت بحدثنا واخبرنا.",
+        "end_time": 47.92,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 23105535,
+        "start_time": 20.518,
+        "url": "https://faqieh.com/ar/media/905306?t=20.518"
+      },
+      {
+        "content": "لا يوجد علم إلا نقل بهذا، فإذا لم يكن المرء عالما بقوانين الرواية، قبل ما حقه الرد ورد ما حقه القبول.",
+        "end_time": 63.072,
+        "formatted_timestamp": "0:47",
+        "highlighted_content": null,
+        "id": 23105536,
+        "start_time": 47.92,
+        "url": "https://faqieh.com/ar/media/905306?t=47.92"
+      },
+      {
+        "content": "وكما أقول دائما في مثل هذه المجالس، ليس كل كلام حسن يصلح أن يكون حديثا، قبول الكلام شيء وثبوته شيء آخر.",
+        "end_time": 81.056,
+        "formatted_timestamp": "1:03",
+        "highlighted_content": null,
+        "id": 23105537,
+        "start_time": 63.072,
+        "url": "https://faqieh.com/ar/media/905306?t=63.072"
+      },
+      {
+        "content": "الجهله الذين يتعدون على السنه الان ولا رقيب على السنه ولا محاسب لهؤلاء الجهله يكتب الواحد منهم ما يريد لا ينظرون الى علم الحديث ابدا ولا الى الاسناد الذي وضع علم الحديث من اجل",
+        "end_time": 100.784,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 23105538,
+        "start_time": 81.056,
+        "url": "https://faqieh.com/ar/media/905306?t=81.056"
+      },
+      {
+        "content": "اجله انما ينظرون الى الكلام فان كان مقبولا عندهم فهو صحيح وان كان مردودا عندهم فهو باطل حتى وان نكل باصح الاسانيد لو نحن مشينا على هذا ضاعت الدنيا كلها",
+        "end_time": 119.546,
+        "formatted_timestamp": "1:40",
+        "highlighted_content": null,
+        "id": 23105539,
+        "start_time": 100.784,
+        "url": "https://faqieh.com/ar/media/905306?t=100.784"
+      },
+      {
+        "content": "فيه كلام كثير حسن لكنه باطل من جهه ثبوته عن النبي عليه الصلاه والسلام والنبي صلى الله عليه وسلم يقول ان كذبا علي ليس ككذب على احد من تبوى من كذب علي متعمدا فليتبوء مقعده من النار",
+        "end_time": 141.312,
+        "formatted_timestamp": "2:01",
+        "highlighted_content": null,
+        "id": 23105540,
+        "start_time": 121.35,
+        "url": "https://faqieh.com/ar/media/905306?t=121.35"
+      },
+      {
+        "content": "إن كذبا علي ليس ككذب على أحد، نعم، لأن الحجة بكلامه قائمة",
+        "end_time": 149.168,
+        "formatted_timestamp": "2:21",
+        "highlighted_content": null,
+        "id": 23105541,
+        "start_time": 141.312,
+        "url": "https://faqieh.com/ar/media/905306?t=141.312"
+      },
+      {
+        "content": "ولازمة ولا يجوز لأحد أن يرد حرفا مما قاله النبي صلى الله عليه وسلم في الوقت الذي يردون فيه أقوالا لأبي بكر وعمر وعثمان وعلي وسائر الصحابة لمخالفتها كلام النبي عليه الصلاة والسلام",
+        "end_time": 166.426,
+        "formatted_timestamp": "2:29",
+        "highlighted_content": null,
+        "id": 23105542,
+        "start_time": 149.168,
+        "url": "https://faqieh.com/ar/media/905306?t=149.168"
+      }
+    ],
+    "segments_count": 9,
+    "url": "https://faqieh.com/ar/media/905306"
+  }
+}

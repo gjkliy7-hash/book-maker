@@ -1,0 +1,1286 @@
+# 110 - شرح نونية ابن القيم لفضيلة الشيخ سعد بن شايم الحضيري
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/901653/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/901653/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/901653/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 901653,
+    "segments": [
+      {
+        "content": "السلام على رسول الله وعلى آله وصحبه ومن والاه اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما يا كريم",
+        "end_time": 15.802,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23440543,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/901653?t=0.0"
+      },
+      {
+        "content": "اللهم لا حول لنا ولا قوة إلا بك أعنا وأنهنا رشدنا واغفر لنا ذنوبنا وتوفنا المسلمين وألحقنا بالصالحين وبعد في نونية ابن القيم رحمه الله",
+        "end_time": 35.61,
+        "formatted_timestamp": "0:17",
+        "highlighted_content": null,
+        "id": 23440544,
+        "start_time": 17.926,
+        "url": "https://faqieh.com/ar/media/901653?t=17.926"
+      },
+      {
+        "content": "لا زلنا نقرأ في الدليل السادس عشر الخامس عشر وهو الإجماع على إجماع الرسل على فوقية الله عز وجل ومع أنهم جاءوا به في الكتب الإلهية",
+        "end_time": 70.33,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 23440545,
+        "start_time": 35.782,
+        "url": "https://faqieh.com/ar/media/901653?t=35.782"
+      },
+      {
+        "content": "وأن هذا الجماع حكاه الشيخ عبد القادر الجيلاني وأبو الوليد بن رشد الحفيد وشيخ الإسلام ابن تيمية",
+        "end_time": 87.84,
+        "formatted_timestamp": "1:11",
+        "highlighted_content": null,
+        "id": 23440546,
+        "start_time": 71.91,
+        "url": "https://faqieh.com/ar/media/901653?t=71.91"
+      },
+      {
+        "content": "وهكذا نقله المصنف يقول نقطع بنحن وهذا ونقطع نحن ايضا انه اجماعهم قطعا على البرهان وكذلك نقطع انهم جاؤوا باثبات الصفات لخالق الاكوان الى اخر ما ذكر رحمه الله",
+        "end_time": 107.504,
+        "formatted_timestamp": "1:27",
+        "highlighted_content": null,
+        "id": 23440547,
+        "start_time": 87.84,
+        "url": "https://faqieh.com/ar/media/901653?t=87.84"
+      },
+      {
+        "content": "وأن الرسل متفقين على في الاعتقاد وشرائع الإيمان وأصول الإيمان الستة وشرائع الأركان الخمسة نعم وصلنا عند كلامهم على قوله وكذا نقطع أنهم أيضا دعوا للخمس وهي قواعد الإيمان الأركان الخمسة",
+        "end_time": 138.266,
+        "formatted_timestamp": "1:47",
+        "highlighted_content": null,
+        "id": 23440548,
+        "start_time": 107.504,
+        "url": "https://faqieh.com/ar/media/901653?t=107.504"
+      },
+      {
+        "content": "أو الستة لأنه ذكرها فصلها بعد ما ذكر الإيمان بالقدر ذكر بعدها اركان الاركان الايمان الخمسه التتمه والمجموع سته قال ايماننا بالله ثم برسله وبكتبه وقيامه الابدان وبجنده وهم الملائكه الغلا وهم رسله لنصره",
+        "end_time": 170.384,
+        "formatted_timestamp": "2:18",
+        "highlighted_content": null,
+        "id": 23440549,
+        "start_time": 138.438,
+        "url": "https://faqieh.com/ar/media/901653?t=138.438"
+      },
+      {
+        "content": "صالح الأكوان هذا وقفنا عندما ليس بسم الله الرحمن الرحيم والحمد لله رب العالمين والصلاه والسلام على نبينا محمد وعلى اله وصحبه اجمعين اللهم اغفر لنا ولشيخنا ولوالدينا وللحاضرين والمستمعين وجميع المسلمين امين قال المصنف رحمه الله وغفر له",
+        "end_time": 194.128,
+        "formatted_timestamp": "2:50",
+        "highlighted_content": null,
+        "id": 23440550,
+        "start_time": 170.384,
+        "url": "https://faqieh.com/ar/media/901653?t=170.384"
+      },
+      {
+        "content": "هذِهِ أُصُولُ الدِّينِ حَقًّا لا أُصُولُ الخَمْسِ للقاضي هو الهمداني تلك الأُصُولُ لِلاعتِزالِ وَهُمْ لَهَا كَفَرْ وَكَمْ لَهَا",
+        "end_time": 207.002,
+        "formatted_timestamp": "3:14",
+        "highlighted_content": null,
+        "id": 23440551,
+        "start_time": 194.128,
+        "url": "https://faqieh.com/ar/media/901653?t=194.128"
+      },
+      {
+        "content": "تلك الاصول للاعتزال وكم لها فرع فمنه الخلق للقران وجحود اوصاف الاله ونفيهم لعلوه والفوق للرحمن وكذاك وكذاك نفي يقول هذه هذه اصول الدين حقا يعني الاركان",
+        "end_time": 226.896,
+        "formatted_timestamp": "3:27",
+        "highlighted_content": null,
+        "id": 23440552,
+        "start_time": 207.142,
+        "url": "https://faqieh.com/ar/media/901653?t=207.142"
+      },
+      {
+        "content": "6 كان الإيمان كما جاء في حديث جبريل أن تؤمن بالله وملائكته وكتبه ورسله وباليوم الآخر وبالقدر خيره وشره وذكرها الله في القرآن",
+        "end_time": 243.674,
+        "formatted_timestamp": "3:46",
+        "highlighted_content": null,
+        "id": 23440553,
+        "start_time": 226.896,
+        "url": "https://faqieh.com/ar/media/901653?t=226.896"
+      },
+      {
+        "content": "ليس البر أن تولوا وجوهكم قبال المشرق والمغرب ولكن البر من آمن بالله والملائكة والكتاب والنبيين وتاب ما بعد آخره إلى آخره وقال آمن الرسول بما أنزل إليه من ربهم والمؤمنون كلنا آمن بالله وملائكته وكتبه ورسله لا نفرق بين أحد ورسله وقليل.",
+        "end_time": 264.704,
+        "formatted_timestamp": "4:04",
+        "highlighted_content": null,
+        "id": 23440554,
+        "start_time": 244.902,
+        "url": "https://faqieh.com/ar/media/901653?t=244.902"
+      },
+      {
+        "content": "يا أيها الذين آمنوا آمنوا بالله ورسوله والكتاب الذي نزل على رسوله والكتاب الذي أنزل من قبل ومن يكفر بالله وملائكته وكتبه ورسله واليوم الآخر فقد ضل ضلالا بعيدا",
+        "end_time": 281.626,
+        "formatted_timestamp": "4:24",
+        "highlighted_content": null,
+        "id": 23440555,
+        "start_time": 264.704,
+        "url": "https://faqieh.com/ar/media/901653?t=264.704"
+      },
+      {
+        "content": "وقال في القدر إنا كل شيء خلقناه بقدر. ويقول هذه أصول الدين حقا لا الأصول الخمس للقاضي هو الهمداني.",
+        "end_time": 298.688,
+        "formatted_timestamp": "4:42",
+        "highlighted_content": null,
+        "id": 23440556,
+        "start_time": 282.022,
+        "url": "https://faqieh.com/ar/media/901653?t=282.022"
+      },
+      {
+        "content": "كتاب يعني كتاب القاضي عبد الجبار الهمداني المعتزلي تكلم جهمي له كتاب الاصول شرح الاصول الخمس وهي اصول المعتزله لان اصول المعتزله ذكروا ان",
+        "end_time": 318.288,
+        "formatted_timestamp": "4:58",
+        "highlighted_content": null,
+        "id": 23440557,
+        "start_time": 298.688,
+        "url": "https://faqieh.com/ar/media/901653?t=298.688"
+      },
+      {
+        "content": "أصول الاعتقاد خمسة وهي يسمونها العدل والتوحيد وإنفاذ الوعيد والمنزلة بين المنزلتين والأمر بالمعروف والنهي عن المنكر هذه أسماءها وحقيقتها خلاف الذي جاء",
+        "end_time": 343.664,
+        "formatted_timestamp": "5:18",
+        "highlighted_content": null,
+        "id": 23440558,
+        "start_time": 318.288,
+        "url": "https://faqieh.com/ar/media/901653?t=318.288"
+      },
+      {
+        "content": "به النبي صلى الله عليه وسلم لأن العدل عندهم هو نفي القدر والتوحيد عندهم هو نفي الصفات تعطيل يسموه توحيد",
+        "end_time": 359.098,
+        "formatted_timestamp": "5:43",
+        "highlighted_content": null,
+        "id": 23440559,
+        "start_time": 343.664,
+        "url": "https://faqieh.com/ar/media/901653?t=343.664"
+      },
+      {
+        "content": "وإنفاذ الوعيد هو تخليد العصاة من المسلمين بالنار. المنزلة بين المنزلتين هو إخراج العاصي من الإسلام، وعدم الجزم بدخول الكفر في أحكام الدنيا.",
+        "end_time": 386.672,
+        "formatted_timestamp": "5:59",
+        "highlighted_content": null,
+        "id": 23440560,
+        "start_time": 359.846,
+        "url": "https://faqieh.com/ar/media/901653?t=359.846"
+      },
+      {
+        "content": "وهو في الآخرة مخلد في النار إذا لم يتب الخامس هو ايش الأمر بالمعروف والنهي عن المنكر هو عندهم السيف في الخروج على المخالفين وعلى",
+        "end_time": 402.682,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 23440561,
+        "start_time": 386.672,
+        "url": "https://faqieh.com/ar/media/901653?t=386.672"
+      },
+      {
+        "content": "الولاة والسلاطين إذا عصوا يسمونها أمر المعروف إلى المنكر فهذه أسماء شريفة ومضامين قبيحة باطلة لأنها تسمية بغير اسمها الصحيح.",
+        "end_time": 423.68,
+        "formatted_timestamp": "6:42",
+        "highlighted_content": null,
+        "id": 23440562,
+        "start_time": 402.726,
+        "url": "https://faqieh.com/ar/media/901653?t=402.726"
+      },
+      {
+        "content": "قد تلك الأصول للاعتزال وكم لها فرع فمنه الخلق القرآني، تلك أصول الاعتزال ويتفرع عليها فروع، لأن التوحيد عندهم إنكار الصفات،",
+        "end_time": 441.504,
+        "formatted_timestamp": "7:03",
+        "highlighted_content": null,
+        "id": 23440563,
+        "start_time": 423.68,
+        "url": "https://faqieh.com/ar/media/901653?t=423.68"
+      },
+      {
+        "content": "فالقرآن إذا أثبتنا أنه كلام الله كما نص الله في كتابه فأجره حتى يسمع كلام الله إذا أثبتنا أنه كلام الله معناه أثبتنا أن الله يتكلم وهذه صفة وهم ينفون الصفة يقولون هذا خلاف التوحيد",
+        "end_time": 459.962,
+        "formatted_timestamp": "7:21",
+        "highlighted_content": null,
+        "id": 23440564,
+        "start_time": 441.504,
+        "url": "https://faqieh.com/ar/media/901653?t=441.504"
+      },
+      {
+        "content": "فرع عنها وجحود أوصاف الإله أيضا عموما ونفيهم لعلوه والفوق الى الرحمن هذه كلها فرع على هذه الاصول الخبيثه نفي العلوم ونفي الفوقيه للرحمن وجحود الصفات ونفي كلام الله",
+        "end_time": 488.208,
+        "formatted_timestamp": "7:40",
+        "highlighted_content": null,
+        "id": 23440565,
+        "start_time": 460.326,
+        "url": "https://faqieh.com/ar/media/901653?t=460.326"
+      },
+      {
+        "content": "ها؟ هذا منها وكذا كان فيهم لرؤيتنا له الرؤيا يقولون لنا الرؤيا يلزم منها أن يكون المرئي ذات له صفة وأن يكون في جهة ولذلك أنكروا الصفة",
+        "end_time": 505.936,
+        "formatted_timestamp": "8:08",
+        "highlighted_content": null,
+        "id": 23440566,
+        "start_time": 488.208,
+        "url": "https://faqieh.com/ar/media/901653?t=488.208"
+      },
+      {
+        "content": "يوم اللقاء كما يرى القمران حديث ترونه كما ترون القمر ترونه كما ترون الشمس",
+        "end_time": 513.85,
+        "formatted_timestamp": "8:25",
+        "highlighted_content": null,
+        "id": 23440567,
+        "start_time": 505.936,
+        "url": "https://faqieh.com/ar/media/901653?t=505.936"
+      },
+      {
+        "content": "نعم. وكذلك نفيهم لرؤيتنا له يوم اللقاء كما يرى القمران ونفوا قضاء الرب والقدر الذي سبق الكتاب به هما حتمان. نفوا القدر قالوا لان نفوا قضاء الرب والقدر.",
+        "end_time": 533.616,
+        "formatted_timestamp": "8:33",
+        "highlighted_content": null,
+        "id": 23440568,
+        "start_time": 513.862,
+        "url": "https://faqieh.com/ar/media/901653?t=513.862"
+      },
+      {
+        "content": "والقدر طبعا العلماء اختلفوا في هل بينهما بين لفظ القضاء ولفظ القدر فرق ام هما مترادفان والصواب التفصيل اذا ذكرا سويا في سياق واحد فبينهما فرق",
+        "end_time": 553.37,
+        "formatted_timestamp": "8:53",
+        "highlighted_content": null,
+        "id": 23440569,
+        "start_time": 533.616,
+        "url": "https://faqieh.com/ar/media/901653?t=533.616"
+      },
+      {
+        "content": "إذا قلت هذا القضاء، قضاء وقدر، باب القضاء والقدر بينهما فرق",
+        "end_time": 561.712,
+        "formatted_timestamp": "9:14",
+        "highlighted_content": null,
+        "id": 23440570,
+        "start_time": 554.438,
+        "url": "https://faqieh.com/ar/media/901653?t=554.438"
+      },
+      {
+        "content": "ومنهم من قال لا فرق، وإذا ذكرت كل واحد بمفرده قلت هذا قدر الله، هذا قضاء الله بمفرده، هما شيء واحد.",
+        "end_time": 575.61,
+        "formatted_timestamp": "9:21",
+        "highlighted_content": null,
+        "id": 23440571,
+        "start_time": 561.712,
+        "url": "https://faqieh.com/ar/media/901653?t=561.712"
+      },
+      {
+        "content": "طيب ما الفرق بينهما لو اجتمعا منهم من قال إن القضاء ما أمر الله به قال كن قضاء قضى به والقدر ما قدر وكتب ما قدر وكتب",
+        "end_time": 594.842,
+        "formatted_timestamp": "9:35",
+        "highlighted_content": null,
+        "id": 23440572,
+        "start_time": 575.91,
+        "url": "https://faqieh.com/ar/media/901653?t=575.91"
+      },
+      {
+        "content": "كما قال عز وجل وكان أمر الله قدرا مقدورا محددا في في الصفة وفي الكم وفي الوقت والقضاء إنما أمره إذا أراد شيئا أن يقول له كن فيكون",
+        "end_time": 615.738,
+        "formatted_timestamp": "9:55",
+        "highlighted_content": null,
+        "id": 23440573,
+        "start_time": 595.782,
+        "url": "https://faqieh.com/ar/media/901653?t=595.782"
+      },
+      {
+        "content": "والأمر ليس وفي القضية في الحقيقة يرجعان إلى شيء واحد هو ما قدره وأمر به، لأن ما قدره هو الذي يأمر به عز وجل لأنه قدره ليكون.",
+        "end_time": 636.09,
+        "formatted_timestamp": "10:15",
+        "highlighted_content": null,
+        "id": 23440574,
+        "start_time": 615.878,
+        "url": "https://faqieh.com/ar/media/901653?t=615.878"
+      },
+      {
+        "content": "يقول وقضوا ونفوا قضاء الرب والقدر الذي سبق الكتاب به هما حتمان حتم ما قضى الله عز وجل لكن هم يقول هم يقولون ان ان الله لم يكتب لم يقدر",
+        "end_time": 656.058,
+        "formatted_timestamp": "10:36",
+        "highlighted_content": null,
+        "id": 23440575,
+        "start_time": 636.902,
+        "url": "https://faqieh.com/ar/media/901653?t=636.902"
+      },
+      {
+        "content": "لم يقدر كل شيء لم يقدر كل شيء ويقولون أن أفعال العباد ليست مخلوقة لله بل العباد هم الخالقون لها لماذا قالوا إذا قلنا أن الله خلقها ثم يعذبهم عليها",
+        "end_time": 682.202,
+        "formatted_timestamp": "10:57",
+        "highlighted_content": null,
+        "id": 23440576,
+        "start_time": 657.126,
+        "url": "https://faqieh.com/ar/media/901653?t=657.126"
+      },
+      {
+        "content": "إذا قلنا مثلا شخص يشرك وقلنا إن الله قدرها عليه وهو الذي قال كن فكان",
+        "end_time": 691.888,
+        "formatted_timestamp": "11:22",
+        "highlighted_content": null,
+        "id": 23440577,
+        "start_time": 682.822,
+        "url": "https://faqieh.com/ar/media/901653?t=682.822"
+      },
+      {
+        "content": "او قتل قال كن فيكان كان الفاعل هو الله فكيف يعذبه عليها هذا هذه فلسفته هذه فلسفته لذلك ماذا قالوا قالوا لا الله لم يقدرها ولم",
+        "end_time": 711.472,
+        "formatted_timestamp": "11:31",
+        "highlighted_content": null,
+        "id": 23440578,
+        "start_time": 691.888,
+        "url": "https://faqieh.com/ar/media/901653?t=691.888"
+      },
+      {
+        "content": "يقول كن ما قال المشرك كن تكون منه الشرك ويكون منه القتل بل إنه قال أمره وقال أطع به",
+        "end_time": 726.608,
+        "formatted_timestamp": "11:51",
+        "highlighted_content": null,
+        "id": 23440579,
+        "start_time": 711.472,
+        "url": "https://faqieh.com/ar/media/901653?t=711.472"
+      },
+      {
+        "content": "لكن هو عصى وفعل المعصيه بقدرته لا بقدره الله تعالى الله عما يقولون والله عز وجل يقول لمن شاء منكم ان يستقيم وما تشاءون الا ان يشاء الله رب العالمين وقال",
+        "end_time": 746.352,
+        "formatted_timestamp": "12:06",
+        "highlighted_content": null,
+        "id": 23440580,
+        "start_time": 726.608,
+        "url": "https://faqieh.com/ar/media/901653?t=726.608"
+      },
+      {
+        "content": "إلا إن كنتم تشاءون إلا إن يشاء الله، إن الله كان عليم حكيم، عالم بعباده وما يفعلون، وقدره عليم، وحكيم في تقدير.",
+        "end_time": 757.76,
+        "formatted_timestamp": "12:26",
+        "highlighted_content": null,
+        "id": 23440581,
+        "start_time": 746.352,
+        "url": "https://faqieh.com/ar/media/901653?t=746.352"
+      },
+      {
+        "content": "وهم ينكرون هذا والله عز وجل يقول انا كل شيء خلقناه في قطر وما امرنا الا واحده كلامح بالبصر كن فيكون ولقد اهلكنا اشياعكم فهل مدكر وكل شيء فعلوه في",
+        "end_time": 777.488,
+        "formatted_timestamp": "12:37",
+        "highlighted_content": null,
+        "id": 23440582,
+        "start_time": 757.76,
+        "url": "https://faqieh.com/ar/media/901653?t=757.76"
+      },
+      {
+        "content": "في الكتب وكل كبير وصغير مستطر قدر مكتوب، الصغير والكبير سواء من الطاعات أو المعاصي أو غيرها.",
+        "end_time": 790.714,
+        "formatted_timestamp": "12:57",
+        "highlighted_content": null,
+        "id": 23440583,
+        "start_time": 777.488,
+        "url": "https://faqieh.com/ar/media/901653?t=777.488"
+      },
+      {
+        "content": "وقال عز وجل: «والله خلقكم وما تعملون»، خلقكم وخلق أعمالكم وما تعملون، وهكذا. نعم.",
+        "end_time": 807.13,
+        "formatted_timestamp": "13:10",
+        "highlighted_content": null,
+        "id": 23440584,
+        "start_time": 790.95,
+        "url": "https://faqieh.com/ar/media/901653?t=790.95"
+      },
+      {
+        "content": "من أجل هاتيك الأصول وخلدوا أهل الكبائر في لظى النيران. أي من أجل هاتيك الأصول الخمسة قضوا بنفي الصفات ونفي القضاء والقدر تباعا لهذه الأصول الخمسة وخلدوا",
+        "end_time": 828.666,
+        "formatted_timestamp": "13:28",
+        "highlighted_content": null,
+        "id": 23440585,
+        "start_time": 808.678,
+        "url": "https://faqieh.com/ar/media/901653?t=808.678"
+      },
+      {
+        "content": "هذه قضية إنفاذ الوعيد وقالوا إنه مخلد في النار وخلدوا أهل الكبائر في لضر النيران اللضا النار",
+        "end_time": 843.674,
+        "formatted_timestamp": "13:49",
+        "highlighted_content": null,
+        "id": 23440586,
+        "start_time": 829.062,
+        "url": "https://faqieh.com/ar/media/901653?t=829.062"
+      },
+      {
+        "content": "نعم. إنها لظى نزاعة للشوق. نعم. ولأجلها نفوا الشفاعة فيهم ورموا رواة حديثها بطعان. بطعان. بطعان. شوفنا لأن كما يقول قاضيهم",
+        "end_time": 860.826,
+        "formatted_timestamp": "14:03",
+        "highlighted_content": null,
+        "id": 23440587,
+        "start_time": 843.75,
+        "url": "https://faqieh.com/ar/media/901653?t=843.75"
+      },
+      {
+        "content": "إن الشفاعة الثابتة للمؤمنين دون الفساق المشتاق عندهم أصحاب المعاصي وينكرون أحاديث الشفاعة المتواترة ولأجلها نفوا الشفاعة فيهم أي في العصاة ورموا رواة أحاديثها بطعان طعنوا بأحاديث الشفاعة المتواترة المتواترة",
+        "end_time": 887.856,
+        "formatted_timestamp": "14:20",
+        "highlighted_content": null,
+        "id": 23440588,
+        "start_time": 860.838,
+        "url": "https://faqieh.com/ar/media/901653?t=860.838"
+      },
+      {
+        "content": "والنبي صلى الله عليه وسلم يقول شفاعتي لأهل الكبائر من أمتي",
+        "end_time": 892.986,
+        "formatted_timestamp": "14:47",
+        "highlighted_content": null,
+        "id": 23440589,
+        "start_time": 887.856,
+        "url": "https://faqieh.com/ar/media/901653?t=887.856"
+      },
+      {
+        "content": "نعم. ولاجلها قالوا بان الله لم يقدر على اصلاح ذي العصيان. هذه لاجل هذه القواعد السيئه عندهم قالوا ان الله لا يقدر على اصلاح العاصي لان العاصي ايش؟ إرادته وقدرته.",
+        "end_time": 912.336,
+        "formatted_timestamp": "14:53",
+        "highlighted_content": null,
+        "id": 23440590,
+        "start_time": 893.478,
+        "url": "https://faqieh.com/ar/media/901653?t=893.478"
+      },
+      {
+        "content": "غالبه علي اراده الله وقدرته تعالى الله عما يقولون لا حول ولا قوه نعم ولاجلها قالوا بان الله لم يقدر علي ايمان ذي الكفران نعم نعم",
+        "end_time": 925.936,
+        "formatted_timestamp": "15:12",
+        "highlighted_content": null,
+        "id": 23440591,
+        "start_time": 912.336,
+        "url": "https://faqieh.com/ar/media/901653?t=912.336"
+      },
+      {
+        "content": "«وَلأَجْلِهَا حَكَمُوا عَلَى الرَّحْمَنِ بِالشَّرْعِ الْمُحَالِ شَرِيعَةَ الْبُهْتَانِ» (الرَّحْمَنِ الْحَقِّ) وَلأَجْلِهَا هُمْ يُوجِبُونَ رِعَايَةً لِإِصْلَاحِ الْمَوْجُودِ فِي الْإِمْكَانِ )",
+        "end_time": 942.874,
+        "formatted_timestamp": "15:25",
+        "highlighted_content": null,
+        "id": 23440592,
+        "start_time": 925.936,
+        "url": "https://faqieh.com/ar/media/901653?t=925.936"
+      },
+      {
+        "content": "تابعي حقا على رب الورى بعقولهم سبحانك اللهم ذا السبحان يقول لاجل هذه الاصول حكموا على الرحمن بالشرع المحالي شريعه البهتان يقول كل ما لاولي اجل ولاجلها هم يوجبون رعايه",
+        "end_time": 962.832,
+        "formatted_timestamp": "15:43",
+        "highlighted_content": null,
+        "id": 23440593,
+        "start_time": 943.078,
+        "url": "https://faqieh.com/ar/media/901653?t=943.078"
+      },
+      {
+        "content": "للأصلح الموجود في الإمكان يقولون يسمى فعل الأصلح وهي التحسين والتقبيح العقليين يقولون يجب على الله يجب على الله أن",
+        "end_time": 981.84,
+        "formatted_timestamp": "16:02",
+        "highlighted_content": null,
+        "id": 23440594,
+        "start_time": 962.832,
+        "url": "https://faqieh.com/ar/media/901653?t=962.832"
+      },
+      {
+        "content": "الأول يقول: لأجلها حكموا على الرحمن بالشرع المحال شريعة البهتان. يقول: الله لا يستطيع أن يهدي ضالا ولا أن يضل مهتديا.",
+        "end_time": 997.114,
+        "formatted_timestamp": "16:21",
+        "highlighted_content": null,
+        "id": 23440595,
+        "start_time": 981.84,
+        "url": "https://faqieh.com/ar/media/901653?t=981.84"
+      },
+      {
+        "content": "لا يستطيع أن يهدي ضالاً هذا قوله... أعوذ بالله... والله يقول من يهد الله فهو المهتدي ومن يضلل فلن تجد له ولياً مرشداً... نص صريح لكنهم هم يخالفونه",
+        "end_time": 1012.25,
+        "formatted_timestamp": "16:37",
+        "highlighted_content": null,
+        "id": 23440596,
+        "start_time": 997.254,
+        "url": "https://faqieh.com/ar/media/901653?t=997.254"
+      },
+      {
+        "content": "وقالوا يجب على الله أن يفعل الأصلح وأن يقضي بالأصلح، هذا هو، وأن يشرع الأصلح.",
+        "end_time": 1022.586,
+        "formatted_timestamp": "16:52",
+        "highlighted_content": null,
+        "id": 23440597,
+        "start_time": 1012.934,
+        "url": "https://faqieh.com/ar/media/901653?t=1012.934"
+      },
+      {
+        "content": "هذا يسمونه التحسين والتقبيح العقلي كل ما دل العقل على انه حسن وجب على الله ان يشرعه وكل ما دل العقل على انه قبيح وجب على الله ان يمنعه هذا كلامهم هم وهذا من اعظم البهتان على الله سبحانه",
+        "end_time": 1042.832,
+        "formatted_timestamp": "17:03",
+        "highlighted_content": null,
+        "id": 23440598,
+        "start_time": 1023.078,
+        "url": "https://faqieh.com/ar/media/901653?t=1023.078"
+      },
+      {
+        "content": "سبحانه وتعالى، بعد الشرح من أول قال الشارح رحمه الله وغفر له: هذا وخامس عشره الاجماع من رسل الاله الواحد المنان فالمرسلون جميعهم مع كتبهم قد صرحوا بالفوق للرحمن وحكى لنا اجماعهم شيخ الورى والدين عبد القادر الجيلاني.",
+        "end_time": 1070.416,
+        "formatted_timestamp": "17:22",
+        "highlighted_content": null,
+        "id": 23440599,
+        "start_time": 1042.832,
+        "url": "https://faqieh.com/ar/media/901653?t=1042.832"
+      },
+      {
+        "content": "هذا هو الدليل الخامس عشر في اثبات علو الله وهو اجماع الرسل على اثباته قوله وخامس عشرها يجوز في مثل هذا التركيب ثلاثه اوجه الوجه الاول اعراب الطرفين فنقول هذا وخامس عشرها وهذا هو مذهب الكوفه",
+        "end_time": 1089.936,
+        "formatted_timestamp": "17:50",
+        "highlighted_content": null,
+        "id": 23440600,
+        "start_time": 1070.416,
+        "url": "https://faqieh.com/ar/media/901653?t=1070.416"
+      },
+      {
+        "content": "فيين الوجه الثاني اعراب الثاني وبناء الاول فنقول هذا وخامس عشرها وخامس مضاف وعشر مضاف اليه الوجه الثالث البناء على الفتح في الجزئين فتقول هذا وخامس عشرها اذا يجوز",
+        "end_time": 1109.456,
+        "formatted_timestamp": "18:09",
+        "highlighted_content": null,
+        "id": 23440601,
+        "start_time": 1089.936,
+        "url": "https://faqieh.com/ar/media/901653?t=1089.936"
+      },
+      {
+        "content": "وان تقول خامس عشرها او خامس عشرها او خامس عشرها قوله عبد القادر الجيلاني عبد القادر الجيلاني امام مشهور معروف زاهد ناسك من اصحاب الامام احمد بن حنبل رحمه الله تعالى فقد حكي ان",
+        "end_time": 1128.976,
+        "formatted_timestamp": "18:29",
+        "highlighted_content": null,
+        "id": 23440602,
+        "start_time": 1109.456,
+        "url": "https://faqieh.com/ar/media/901653?t=1109.456"
+      },
+      {
+        "content": "فقد حكي ان استواء الله على العرش مذكور في كل كتاب انزله الله على كل نبي ولا شك ان علو الله موجود في الشرائع السابقه فهذا فرعون يقول لها مال عبارته في كتاب الغنيه ذكرناها في الدرس الماضي ونقلها عنه",
+        "end_time": 1148.496,
+        "formatted_timestamp": "18:48",
+        "highlighted_content": null,
+        "id": 23440603,
+        "start_time": 1128.976,
+        "url": "https://faqieh.com/ar/media/901653?t=1128.976"
+      },
+      {
+        "content": "المصنف في اجتماع الجيوش الاسلاميه وغيرهم الذهبي في العلوم ابن تيميه الفتاوي وغيره هو مكتوب موجود في كتابه يسمى غنيه الطالبين يقول يقول وكونه على العرش مذكور في كل",
+        "end_time": 1168.016,
+        "formatted_timestamp": "19:08",
+        "highlighted_content": null,
+        "id": 23440604,
+        "start_time": 1148.496,
+        "url": "https://faqieh.com/ar/media/901653?t=1148.496"
+      },
+      {
+        "content": "بكتاب انزل على كل نبي ارسل بلا كيف اي لا نكيف نعم ولا شك ان علو الله موجود في الشرائع السابقه فهذا فرعون يقول لهامان ابن ليس طرحا لعلي ابلغ الاسباب اسباب السماوات فاطلع الى اله موسى",
+        "end_time": 1187.616,
+        "formatted_timestamp": "19:28",
+        "highlighted_content": null,
+        "id": 23440605,
+        "start_time": 1168.016,
+        "url": "https://faqieh.com/ar/media/901653?t=1168.016"
+      },
+      {
+        "content": "وهذا يدل على ان موسى قال له ان الله في السماء وابو الوليد المالكي ايضا حكى اجماعهم اعني ابن رشد الثاني ابن رشد الثاني رحمه الله مالك مالكي المذهب وهو رجل مذهبه مذهب سلفي اما ابن رشد الاول",
+        "end_time": 1207.216,
+        "formatted_timestamp": "19:47",
+        "highlighted_content": null,
+        "id": 23440606,
+        "start_time": 1187.616,
+        "url": "https://faqieh.com/ar/media/901653?t=1187.616"
+      },
+      {
+        "content": "فقد دخل عليه شيء من مذاهب الفلاسفة ما في حاشيه ولا شيء عن ابو وليد؟ اي على كلمه الاول والثاني بس عندي انا حاشا انا وابو الوليد المالكي طيب اقراها ابو الوليد المالكي هو محمد بن احمد من اهل قرطبه ولد سنه خمسمئه",
+        "end_time": 1232.752,
+        "formatted_timestamp": "20:07",
+        "highlighted_content": null,
+        "id": 23440607,
+        "start_time": 1207.216,
+        "url": "https://faqieh.com/ar/media/901653?t=1207.216"
+      },
+      {
+        "content": "120 هـــــــــرة، كان المنصور المأموني المأموني يُجِلَّه، كان ايش؟ كان المنصور المؤمن المؤمني يُجِلَّه المؤمني",
+        "end_time": 1247.546,
+        "formatted_timestamp": "20:32",
+        "highlighted_content": null,
+        "id": 23440608,
+        "start_time": 1232.752,
+        "url": "https://faqieh.com/ar/media/901653?t=1232.752"
+      },
+      {
+        "content": "المؤمن المؤمن في بعد النون يا مشدد على كل هو الوالي، الوالي المنصور، اسمه المنصور",
+        "end_time": 1277.568,
+        "formatted_timestamp": "20:47",
+        "highlighted_content": null,
+        "id": 23440609,
+        "start_time": 1247.782,
+        "url": "https://faqieh.com/ar/media/901653?t=1247.782"
+      },
+      {
+        "content": "كان يعظمه لأن هذا كان من قضاة بلده. على كل حتى نكون بالصورة، هنا يقول الثاني بن رشد الثاني الحفيد.",
+        "end_time": 1289.504,
+        "formatted_timestamp": "21:17",
+        "highlighted_content": null,
+        "id": 23440610,
+        "start_time": 1277.568,
+        "url": "https://faqieh.com/ar/media/901653?t=1277.568"
+      },
+      {
+        "content": "الحفيد وبن رشد الحفيد هو الذي كلهم الأب عفوا الجد والحفيد اسمه محمد بن أحمد وكنته أبو الوليد",
+        "end_time": 1304.698,
+        "formatted_timestamp": "21:29",
+        "highlighted_content": null,
+        "id": 23440611,
+        "start_time": 1289.504,
+        "url": "https://faqieh.com/ar/media/901653?t=1289.504"
+      },
+      {
+        "content": "وشيء هناك انك انا ممكن تعيد الشيخ كلام الشيخ كان قال تتكلم الشيخ ابن رشد الثاني رحمه الله مالكي المذهب وهو رجل مذهبه مذهب سلفي اما ابن رشد الاول فقد دخل عليه شيء من مذاهب الفلاسفه لا هو",
+        "end_time": 1324.528,
+        "formatted_timestamp": "21:44",
+        "highlighted_content": null,
+        "id": 23440612,
+        "start_time": 1304.774,
+        "url": "https://faqieh.com/ar/media/901653?t=1304.774"
+      },
+      {
+        "content": "الصواب العكسي أن الجد الأول هو السلفي الثاني هو الذي صار طبيب وفيلسوف وصار له وهذا الذي نقلها نقلها الثاني",
+        "end_time": 1345.018,
+        "formatted_timestamp": "22:04",
+        "highlighted_content": null,
+        "id": 23440613,
+        "start_time": 1324.528,
+        "url": "https://faqieh.com/ar/media/901653?t=1324.528"
+      },
+      {
+        "content": "يحكي كلام الواقع، لأنه يقول القول في الجهة نقله عنه ابن تيمية والمصنف،",
+        "end_time": 1356.016,
+        "formatted_timestamp": "22:25",
+        "highlighted_content": null,
+        "id": 23440614,
+        "start_time": 1345.03,
+        "url": "https://faqieh.com/ar/media/901653?t=1345.03"
+      },
+      {
+        "content": "إغاثة الله فهم، وهو موجود في كتابه منهج الأدلة، يقول: القول في الجهة، وأما هذه الصفة فلم يزل أهل الشريعة في الأحر يعبر بأهل الشريعة لأنه يقابلهم بالفلاسفة.",
+        "end_time": 1374.202,
+        "formatted_timestamp": "22:36",
+        "highlighted_content": null,
+        "id": 23440615,
+        "start_time": 1356.016,
+        "url": "https://faqieh.com/ar/media/901653?t=1356.016"
+      },
+      {
+        "content": "فلم يزل أهل الشريعة من أول الأمر يثبتونها لله سبحانه وقالوا الشرائع كلها مبنية على أن الله في السماء",
+        "end_time": 1386.368,
+        "formatted_timestamp": "22:54",
+        "highlighted_content": null,
+        "id": 23440616,
+        "start_time": 1374.47,
+        "url": "https://faqieh.com/ar/media/901653?t=1374.47"
+      },
+      {
+        "content": "وأن منه تنزل الملائكة بالوحي إلى النبيين وأن من السماوات نزلت الكتب وإليها كان الإسراء بالنبي صلى الله عليه وسلم حتى قرب من سدرة المنتهى وجميع الحكماء أيضا نقل ايش؟ كلام الفلاسفة بعد ما ذكر الشعر",
+        "end_time": 1406.064,
+        "formatted_timestamp": "23:06",
+        "highlighted_content": null,
+        "id": 23440617,
+        "start_time": 1386.368,
+        "url": "https://faqieh.com/ar/media/901653?t=1386.368"
+      },
+      {
+        "content": "أهل الشرائع ذهب ينقح في قول الفلاسفة قال وجميع الحكماء قد اتفقوا على أن الله والملائكة في السماء كما اتفقت جميع الشرائع على ذلك واضح",
+        "end_time": 1425.434,
+        "formatted_timestamp": "23:26",
+        "highlighted_content": null,
+        "id": 23440618,
+        "start_time": 1406.064,
+        "url": "https://faqieh.com/ar/media/901653?t=1406.064"
+      },
+      {
+        "content": "هذا هو أبو الوليد الحفيد صاحب بداية المجتهد ونهاية المقتصد في الفقه وفي الإسلام",
+        "end_time": 1439.706,
+        "formatted_timestamp": "23:45",
+        "highlighted_content": null,
+        "id": 23440619,
+        "start_time": 1425.67,
+        "url": "https://faqieh.com/ar/media/901653?t=1425.67"
+      },
+      {
+        "content": "وأما كتبه في الفلسفة كثيرة، ماشي وكذا أبو العباس أيضا قد حكى الحاشية ما أكملتها أنت",
+        "end_time": 1452.512,
+        "formatted_timestamp": "23:59",
+        "highlighted_content": null,
+        "id": 23440620,
+        "start_time": 1439.942,
+        "url": "https://faqieh.com/ar/media/901653?t=1439.942"
+      },
+      {
+        "content": "كان ابو المنصور كان المنصور يجله ايوه فرماه خصومه عند عنده بالزندقه فنفاه الى مراكش ثم رضى عنه واذن له بالعوده الى وطنه فعاجلته الوفاه بمراكش سنه 595 من الهجره ونقلت جثته الى قرطبه",
+        "end_time": 1472.176,
+        "formatted_timestamp": "24:12",
+        "highlighted_content": null,
+        "id": 23440621,
+        "start_time": 1452.512,
+        "url": "https://faqieh.com/ar/media/901653?t=1452.512"
+      },
+      {
+        "content": "انظر إلى ترجمة سيرة أنور باعثة. 500 و 95 اي هذا شفت رموه بالزندقة لأنه فيلسوف هذا الحفيد وليس هو الجد نعم",
+        "end_time": 1490.618,
+        "formatted_timestamp": "24:32",
+        "highlighted_content": null,
+        "id": 23440622,
+        "start_time": 1472.176,
+        "url": "https://faqieh.com/ar/media/901653?t=1472.176"
+      },
+      {
+        "content": "وكذا أبو العباس أيضا قد حكى: إجماعهم علم الهدى الحراني",
+        "end_time": 1498.704,
+        "formatted_timestamp": "24:51",
+        "highlighted_content": null,
+        "id": 23440623,
+        "start_time": 1491.494,
+        "url": "https://faqieh.com/ar/media/901653?t=1491.494"
+      },
+      {
+        "content": "قوله ابو العباس هو شيخ الاسلام ابن تيميه رحمه الله يكن ابا العباس وهل يكن بذلك لانه اكبر اولاده الجواب لا لانه لم يتزوج لكن المزورون زوجوه فاذا ذهبت الى المسجد الاموي قالوا اترغب ان تزور شيخ الاسلام ابن تيميه",
+        "end_time": 1518.448,
+        "formatted_timestamp": "24:58",
+        "highlighted_content": null,
+        "id": 23440624,
+        "start_time": 1498.704,
+        "url": "https://faqieh.com/ar/media/901653?t=1498.704"
+      },
+      {
+        "content": "وابنه فاذا قلت ارغب ان اسلم عليه وادعو له قالوا هذا قبره وهذا قبر ابن ابنه ولم يعلموا ان الرجل لم يتزوج اطلاقا ولكن هذا ليس بغريب علي المزورين الذين جعلوا الحسين رضي الله عنه في العراق",
+        "end_time": 1537.968,
+        "formatted_timestamp": "25:18",
+        "highlighted_content": null,
+        "id": 23440625,
+        "start_time": 1518.448,
+        "url": "https://faqieh.com/ar/media/901653?t=1518.448"
+      },
+      {
+        "content": "وجعلوه في الشام وجعلوه في مصر يعني يكذبون نعم نعم",
+        "end_time": 1548.8,
+        "formatted_timestamp": "25:37",
+        "highlighted_content": null,
+        "id": 23440626,
+        "start_time": 1537.968,
+        "url": "https://faqieh.com/ar/media/901653?t=1537.968"
+      },
+      {
+        "content": "وله اطلاع لم يكن من قبله لسواه من متكلم بلسان قوله له اي لشيخ الاسلام ابن تيميه رحمه الله فله اطلاع لم يكن من قبله من قبله لسواه من متكلم بلسان وصدق ابن القيم رحمه الله فان",
+        "end_time": 1568.368,
+        "formatted_timestamp": "25:48",
+        "highlighted_content": null,
+        "id": 23440627,
+        "start_time": 1548.8,
+        "url": "https://faqieh.com/ar/media/901653?t=1548.8"
+      },
+      {
+        "content": "من راجع كتب شيخ الاسلام ابن تيميه ياخذه العجب العجاب في كثره ما ينقل عن عنه من الكتب وهذا من هبه الله سبحانه وتعالى له ان وهبه حفظا راسخا وكانه والله اعلم لا ينسي لان الانسان لو اراد ان يعد",
+        "end_time": 1587.888,
+        "formatted_timestamp": "26:08",
+        "highlighted_content": null,
+        "id": 23440628,
+        "start_time": 1568.368,
+        "url": "https://faqieh.com/ar/media/901653?t=1568.368"
+      },
+      {
+        "content": "هذا الكتاب التي ينقل منها لنسيها فضلا عن انه هو ينقل عباراتها لكن فضل الله يؤتيه من يشاء نسال الله الذي اعطاه من فضله ان لا يحرمنا امين يا رب",
+        "end_time": 1602.864,
+        "formatted_timestamp": "26:27",
+        "highlighted_content": null,
+        "id": 23440629,
+        "start_time": 1587.888,
+        "url": "https://faqieh.com/ar/media/901653?t=1587.888"
+      },
+      {
+        "content": "يقولون والله أعلم أنه كان قليل الكتب لكن الصواب أنه لا أن الشيخ رحمه الله عنده كتب",
+        "end_time": 1615.392,
+        "formatted_timestamp": "26:42",
+        "highlighted_content": null,
+        "id": 23440630,
+        "start_time": 1602.864,
+        "url": "https://faqieh.com/ar/media/901653?t=1602.864"
+      },
+      {
+        "content": "لأنه ورث عن أبيه وعن جده عن جده، حتى إنهم ذكروا لما انتقل جده عبدالبركات من حران أيام غزو التتار،",
+        "end_time": 1626.842,
+        "formatted_timestamp": "26:55",
+        "highlighted_content": null,
+        "id": 23440631,
+        "start_time": 1615.392,
+        "url": "https://faqieh.com/ar/media/901653?t=1615.392"
+      },
+      {
+        "content": "إلى دمشق كان له عجلتان العجلة قديما عربات يسموها عجلة لأنها عجل تسرع ويسحبها بغال الخيل هذه كدركديش بغل يسمى براذيل و",
+        "end_time": 1646.784,
+        "formatted_timestamp": "27:06",
+        "highlighted_content": null,
+        "id": 23440632,
+        "start_time": 1626.982,
+        "url": "https://faqieh.com/ar/media/901653?t=1626.982"
+      },
+      {
+        "content": "عجله فيها اهله ومتاعهم وعجله للكتب كتبه وابنه الشيخ ابو البركات عبد السلام ابن تيميه وابنه الشيخ عبد الحليم",
+        "end_time": 1665.978,
+        "formatted_timestamp": "27:26",
+        "highlighted_content": null,
+        "id": 23440633,
+        "start_time": 1646.784,
+        "url": "https://faqieh.com/ar/media/901653?t=1646.784"
+      },
+      {
+        "content": "شهاب الدين أبو شيخ الإسلام ومعهم الأحفاد فهذه مكتبة كبيرة نقلوها من حران إلى إلى دمشق الشام سكنوا هناك كانت عندهم كتب",
+        "end_time": 1681.888,
+        "formatted_timestamp": "27:46",
+        "highlighted_content": null,
+        "id": 23440634,
+        "start_time": 1666.854,
+        "url": "https://faqieh.com/ar/media/901653?t=1666.854"
+      },
+      {
+        "content": "كانت عندهم كتب لكن الشيخ رحمه الله كان حافظا يحفظ",
+        "end_time": 1688.282,
+        "formatted_timestamp": "28:01",
+        "highlighted_content": null,
+        "id": 23440635,
+        "start_time": 1681.888,
+        "url": "https://faqieh.com/ar/media/901653?t=1681.888"
+      },
+      {
+        "content": "ولما كان في مصر ملزما بها كان كتب اراد ان كتب الى اهله ان يرسلوا له من نسخه كذا من كتاب القاضي ابي يعلى موجود",
+        "end_time": 1708.656,
+        "formatted_timestamp": "28:08",
+        "highlighted_content": null,
+        "id": 23440636,
+        "start_time": 1688.902,
+        "url": "https://faqieh.com/ar/media/901653?t=1688.902"
+      },
+      {
+        "content": "يحدد لهم لأنه احتاجها هذا يدل على أنه عندهم مكتبة وفيها الكتب الفلاني والفلاني لما احتاجها في مصر طلبها أن ترسل له",
+        "end_time": 1725.146,
+        "formatted_timestamp": "28:28",
+        "highlighted_content": null,
+        "id": 23440637,
+        "start_time": 1708.656,
+        "url": "https://faqieh.com/ar/media/901653?t=1708.656"
+      },
+      {
+        "content": "لانه الزم بالاقامه الجبريه هناك ويحدد لهم كذا وهو احيانا ينقل في شرح العمده يقول من كتاب بخط القاضي ابي يعلم يذكر انواع الخطوط ولكنه كان كثير الحفظ",
+        "end_time": 1745.232,
+        "formatted_timestamp": "28:45",
+        "highlighted_content": null,
+        "id": 23440638,
+        "start_time": 1725.478,
+        "url": "https://faqieh.com/ar/media/901653?t=1725.478"
+      },
+      {
+        "content": "جداً حتى إن شيخ شيخ البزار تلميذه لما ترجم له في...",
+        "end_time": 1757.082,
+        "formatted_timestamp": "29:05",
+        "highlighted_content": null,
+        "id": 23440639,
+        "start_time": 1745.232,
+        "url": "https://faqieh.com/ar/media/901653?t=1745.232"
+      },
+      {
+        "content": "علية في مناقب ابن تيمية مطبوع الكتاب البزار يقول كان لا يكتب من حفظه حتى انه لما سماه واقعه عساف عساف هذا واحد نصراني تكلم في النبي صلى الله عليه وسلم",
+        "end_time": 1778.096,
+        "formatted_timestamp": "29:18",
+        "highlighted_content": null,
+        "id": 23440640,
+        "start_time": 1758.214,
+        "url": "https://faqieh.com/ar/media/901653?t=1758.214"
+      },
+      {
+        "content": "ولم ينكر عليه تاجر له، فضربه شيخ الإسلام لأنه سب النبي عليه الصلاة والسلام، فرفع أمره إلى السلطان وحبس الشيخ",
+        "end_time": 1789.504,
+        "formatted_timestamp": "29:38",
+        "highlighted_content": null,
+        "id": 23440641,
+        "start_time": 1778.096,
+        "url": "https://faqieh.com/ar/media/901653?t=1778.096"
+      },
+      {
+        "content": "وليس عنده كتب فألف كتاب الصارم المسلول على شاتم الرسول من حفظه وينقل نقولات عجيبه جدا حتى انه ينقل من حفظه ويكتب يكتب من نقولات",
+        "end_time": 1809.2,
+        "formatted_timestamp": "29:49",
+        "highlighted_content": null,
+        "id": 23440642,
+        "start_time": 1789.504,
+        "url": "https://faqieh.com/ar/media/901653?t=1789.504"
+      },
+      {
+        "content": "من كتب العلماء منها من القاضي من كتاب الشاعر الشيفر القاضي عياض وغيره لما احتاج الى نقل كلام العلماء في",
+        "end_time": 1819.674,
+        "formatted_timestamp": "30:09",
+        "highlighted_content": null,
+        "id": 23440643,
+        "start_time": 1809.2,
+        "url": "https://faqieh.com/ar/media/901653?t=1809.2"
+      },
+      {
+        "content": "كفر من سب النبي صلى الله عليه وسلم أو وجوب قتله وانتقاض عهد الذمي إذا تعرض لما تقرأها صفحات",
+        "end_time": 1833.146,
+        "formatted_timestamp": "30:20",
+        "highlighted_content": null,
+        "id": 23440644,
+        "start_time": 1820.038,
+        "url": "https://faqieh.com/ar/media/901653?t=1820.038"
+      },
+      {
+        "content": "مع أن مثل هذه الكتب المطولة أو التي مثل كتاب القاضي ما يحفظ تحفظ المتون تحفظ كذا لكن كان رحمه الله قوي الحفظ قوي الحفظ و",
+        "end_time": 1849.232,
+        "formatted_timestamp": "30:33",
+        "highlighted_content": null,
+        "id": 23440645,
+        "start_time": 1833.478,
+        "url": "https://faqieh.com/ar/media/901653?t=1833.478"
+      },
+      {
+        "content": "آتاها الله قوة، ولذلك يقول ابن الذهبي: قلما حديث لا يعرفه ابن تيمية إذا قال لا أعرفه فهو لا يعرفه لا يوجد.",
+        "end_time": 1865.082,
+        "formatted_timestamp": "30:49",
+        "highlighted_content": null,
+        "id": 23440646,
+        "start_time": 1849.232,
+        "url": "https://faqieh.com/ar/media/901653?t=1849.232"
+      },
+      {
+        "content": "قوة الحافظة عنده رحمه الله حتى إن بعض العلماء مثل ابن حجر في مواضع يقول وهذا الحديث قال ابن تيمية أنه لا يوجد",
+        "end_time": 1881.76,
+        "formatted_timestamp": "31:05",
+        "highlighted_content": null,
+        "id": 23440647,
+        "start_time": 1865.478,
+        "url": "https://faqieh.com/ar/media/901653?t=1865.478"
+      },
+      {
+        "content": "ابن حجر يقول قال لا يصح غير صحيح كذا أو غير هذه اللفظة خطأ بل رأيت ما هو أعجب من هذا",
+        "end_time": 1892.88,
+        "formatted_timestamp": "31:21",
+        "highlighted_content": null,
+        "id": 23440648,
+        "start_time": 1881.76,
+        "url": "https://faqieh.com/ar/media/901653?t=1881.76"
+      },
+      {
+        "content": "الشيخ ابن عابدين الحنفي له حاشية على... سماها \"رد المحتار على الدر المختار\" شرح تنوير الأبصار.",
+        "end_time": 1909.664,
+        "formatted_timestamp": "31:32",
+        "highlighted_content": null,
+        "id": 23440649,
+        "start_time": 1892.88,
+        "url": "https://faqieh.com/ar/media/901653?t=1892.88"
+      },
+      {
+        "content": "قال الشيخ ابن تيمية الحنبلي عن أصحابنا كذا قول يعني أنه نقل قولاً وهو يقول إنه ما وجده لكنه كون ابن تيمية يحكيه معناه أنه قول معتقد عن الحنفية ما قال خطأ",
+        "end_time": 1932.346,
+        "formatted_timestamp": "31:49",
+        "highlighted_content": null,
+        "id": 23440650,
+        "start_time": 1909.664,
+        "url": "https://faqieh.com/ar/media/901653?t=1909.664"
+      },
+      {
+        "content": "نقله أنه في قول أصحابه الحنفي مع كثرة اطلاع ابن عابدين صاحب الحاشية على نقولات وأقوال الحنفية",
+        "end_time": 1945.882,
+        "formatted_timestamp": "32:12",
+        "highlighted_content": null,
+        "id": 23440651,
+        "start_time": 1932.486,
+        "url": "https://faqieh.com/ar/media/901653?t=1932.486"
+      },
+      {
+        "content": "فمعرفته رحمه الله في كتب مثل يقول وله اطلاع لم يكن من قبله لسواه من متكلم ها بلساني أنا عندي ولساني عندك بلساني ها وهو الظاهر نعم",
+        "end_time": 1963.45,
+        "formatted_timestamp": "32:26",
+        "highlighted_content": null,
+        "id": 23440652,
+        "start_time": 1946.022,
+        "url": "https://faqieh.com/ar/media/901653?t=1946.022"
+      },
+      {
+        "content": "وهذا نقطع نحن ايضا هذا هذا ونقطع نحن ايضا انه اجماعهم قطعا على البرهان ايضا هو رحمه الله يا شيخ شيخ الاسلام عبارته في تلبيس الجهميه في بيان تلبيس الجهميه يقول قد ثبت بالفطره التي",
+        "end_time": 1984.08,
+        "formatted_timestamp": "32:44",
+        "highlighted_content": null,
+        "id": 23440653,
+        "start_time": 1964.326,
+        "url": "https://faqieh.com/ar/media/901653?t=1964.326"
+      },
+      {
+        "content": "اتفق عليها أهل الفطر السليمة وبالنقول المتواترة عن المرسلين من الأخبار وما نطقت به كتب الله تعالى وما اتفق عليه المؤمنون بالرسل قبل حدوث البدع أن الله فوق العالم",
+        "end_time": 2006.042,
+        "formatted_timestamp": "33:04",
+        "highlighted_content": null,
+        "id": 23440654,
+        "start_time": 1984.08,
+        "url": "https://faqieh.com/ar/media/901653?t=1984.08"
+      },
+      {
+        "content": "أن الله فوق العالم لا هذا حكاية إجماع الرسل والمؤمنون قبل حدوث البدع بعد حدوث البدع هذا خلاف شذري نعم",
+        "end_time": 2018.496,
+        "formatted_timestamp": "33:27",
+        "highlighted_content": null,
+        "id": 23440655,
+        "start_time": 2007.174,
+        "url": "https://faqieh.com/ar/media/901653?t=2007.174"
+      },
+      {
+        "content": "ايضا هو رحمه الله يقطع باجماع الرسل السابقين على ان الله في السماء وكذلك نقطع انهم جاؤوا باثبات الصفات لخالق الاكوان اي انهم مجمعون على اثبات صفات الله صفات الكمال الله عز وجل وكذلك نقطع انهم جاؤوا ب",
+        "end_time": 2038.064,
+        "formatted_timestamp": "33:38",
+        "highlighted_content": null,
+        "id": 23440656,
+        "start_time": 2018.496,
+        "url": "https://faqieh.com/ar/media/901653?t=2018.496"
+      },
+      {
+        "content": "اثبات الكلام لربنا الرحمن مجمعون ايضا علي ان الله متكلم يتكلم بصوت مسموع يسمعونه فالله تعالى يناديهم ويسمعون نداءه",
+        "end_time": 2050.16,
+        "formatted_timestamp": "33:58",
+        "highlighted_content": null,
+        "id": 23440657,
+        "start_time": 2038.064,
+        "url": "https://faqieh.com/ar/media/901653?t=2038.064"
+      },
+      {
+        "content": "وكذلك وكذلك نقطع انهم جاؤوا باثبات المعاد لهذا الابدان ولهذا لا ينكر لا ينكر لا ينكر المعا المعاد احد ينتسب الى دين مساويا ابدا سماوي ابدا ولهذا لا ينكر المعاد المعاد احد ينتسب",
+        "end_time": 2069.904,
+        "formatted_timestamp": "34:10",
+        "highlighted_content": null,
+        "id": 23440658,
+        "start_time": 2050.16,
+        "url": "https://faqieh.com/ar/media/901653?t=2050.16"
+      },
+      {
+        "content": "وإلى دين المعاد وهذا لا ينكر المعاد احد ينتسب الى دين سماوي ابدا حتى اليهود والنصارى يثبتون المعاد ينكره الفلاسفه ينكره بعض قريش والعرب لما كانوا وانكروا البعث اما هو هنا يحكي الحياه",
+        "end_time": 2091.856,
+        "formatted_timestamp": "34:29",
+        "highlighted_content": null,
+        "id": 23440659,
+        "start_time": 2069.904,
+        "url": "https://faqieh.com/ar/media/901653?t=2069.904"
+      },
+      {
+        "content": "الكلام الرسل وكذلك نقطع انهم يعني الرسل جاؤوا باثبات المعاد لهذه الابدان حتى الابدان هذه تعاد نعم حتى اليهود والنصارى يقرون بالمعاد وان هناك جنه ونارا وان",
+        "end_time": 2111.376,
+        "formatted_timestamp": "34:51",
+        "highlighted_content": null,
+        "id": 23440660,
+        "start_time": 2091.856,
+        "url": "https://faqieh.com/ar/media/901653?t=2091.856"
+      },
+      {
+        "content": "الجنة لمن اطاع والنار لمن عصى وكذلك نقطع انهم جاؤوا بتوحيد الاله وما له من ثان لا شك في هذا ايضا قال الله تعالى وما ارسلنا من من قبلك من رسول الا نوحي اليه انه لا اله الا انا فاعبدون وكذلك نقطع انهم جاؤوا ب",
+        "end_time": 2130.896,
+        "formatted_timestamp": "35:11",
+        "highlighted_content": null,
+        "id": 23440661,
+        "start_time": 2111.376,
+        "url": "https://faqieh.com/ar/media/901653?t=2111.376"
+      },
+      {
+        "content": "اثبات القضاء وما لهم قولان قوله اثبات القضاء اي اثبات قضاء الله وان ما شاء الله كان وما لم يشاء لم يكن ولهذا تجدهم يذكرون يذكرون هذا في محاج محاجه محاجة قومهم وان هذا من الله سبحانه وتعالى وهو الذي",
+        "end_time": 2150.416,
+        "formatted_timestamp": "35:30",
+        "highlighted_content": null,
+        "id": 23440662,
+        "start_time": 2130.896,
+        "url": "https://faqieh.com/ar/media/901653?t=2130.896"
+      },
+      {
+        "content": "قدره فالرسل متفقون قطعا في اصول الدين دون شرائع الايمان اصول الدين التي لا تتم العباده الا بها متفقون عليها واما الشرائع والمناهج الذي يسير الناس عليه في عباداتهم من كيفيه او عدد او نحو ذلك ف",
+        "end_time": 2169.936,
+        "formatted_timestamp": "35:50",
+        "highlighted_content": null,
+        "id": 23440663,
+        "start_time": 2150.416,
+        "url": "https://faqieh.com/ar/media/901653?t=2150.416"
+      },
+      {
+        "content": "فإن الرسل مختلفون فيها كما قال الله تعالى في سورة المائدة وهي من آخر ما ما نزل قال قال قال الله تعالى لكل جعلنا منكم شرعة ومنهاجا منهاجا ومنهاجا",
+        "end_time": 2185.056,
+        "formatted_timestamp": "36:09",
+        "highlighted_content": null,
+        "id": 23440664,
+        "start_time": 2169.936,
+        "url": "https://faqieh.com/ar/media/901653?t=2169.936"
+      },
+      {
+        "content": "كل له شرع ومنهاج وذا في الامر لا التوحيد ففاهم ذاني فافهم ذاني فافهم ذاني المنهاج في الامر التشريعي في الاوامر التشريعيه كما قال عز وجل الا له الخلق والامر",
+        "end_time": 2204.954,
+        "formatted_timestamp": "36:25",
+        "highlighted_content": null,
+        "id": 23440665,
+        "start_time": 2185.056,
+        "url": "https://faqieh.com/ar/media/901653?t=2185.056"
+      },
+      {
+        "content": "الخلق القدر تقدير والخلق والامر ما يامر به. نعم. وهذه فائده عظيمه فاختلافهم في الامور لا في الخبر اما في التوحيد فلم يختلفوا فبمعنى بمعنى ان بعضهم بعضهم يؤمر بشيء يا يامر.",
+        "end_time": 2224.896,
+        "formatted_timestamp": "36:45",
+        "highlighted_content": null,
+        "id": 23440666,
+        "start_time": 2205.094,
+        "url": "https://faqieh.com/ar/media/901653?t=2205.094"
+      },
+      {
+        "content": "يؤمر يعني الشريعة ماشي ويؤمر الاخر بخلافه يحل له شيء ويحرمه الاخر كما قال عز وجل عن عيسى وليحل لكم بعض الذي حرم عليكم نعم قال عيسى عليه السلام لنبي لبني اسرائيل وليحل لكم بعض الذي حرم عليكم",
+        "end_time": 2248.592,
+        "formatted_timestamp": "37:04",
+        "highlighted_content": null,
+        "id": 23440667,
+        "start_time": 2224.896,
+        "url": "https://faqieh.com/ar/media/901653?t=2224.896"
+      },
+      {
+        "content": "قوله فافهم ذان ذان المشار اليه الاصول والفروع او ان شئت فقل الاخ الاخبار والاوامر فالاخبار متفقون عليها وهي اصول الايمان السته لكن الاوامر تختلف",
+        "end_time": 2265.786,
+        "formatted_timestamp": "37:28",
+        "highlighted_content": null,
+        "id": 23440668,
+        "start_time": 2248.592,
+        "url": "https://faqieh.com/ar/media/901653?t=2248.592"
+      },
+      {
+        "content": "فالدين في التوحيد دين واحد لم يختلف منهم عليه اثنان دين الاله اختاره اختاره لعباده ولنفسه هو قيم الاديان يعني ان الله سبحانه وتعالى يختار الدين لعباده حسب ما ما يصلحهم وذ وذلك في الشرائع والمنها",
+        "end_time": 2285.552,
+        "formatted_timestamp": "37:45",
+        "highlighted_content": null,
+        "id": 23440669,
+        "start_time": 2265.798,
+        "url": "https://faqieh.com/ar/media/901653?t=2265.798"
+      },
+      {
+        "content": "وأما في الأصول الذي هو توحيد الله فإنه واحد",
+        "end_time": 2290.81,
+        "formatted_timestamp": "38:05",
+        "highlighted_content": null,
+        "id": 23440670,
+        "start_time": 2285.552,
+        "url": "https://faqieh.com/ar/media/901653?t=2285.552"
+      },
+      {
+        "content": "فمن المحال بان يكون ولنفسه دين الاله اي دين الاسلام دين الله دين الله ها اختاره لعباده اليوم اكملت لكم دينكم واتممت عليكم نعمتي وضديت لكم الاسلام دينا ولنفسه",
+        "end_time": 2311.168,
+        "formatted_timestamp": "38:11",
+        "highlighted_content": null,
+        "id": 23440671,
+        "start_time": 2291.366,
+        "url": "https://faqieh.com/ar/media/901653?t=2291.366"
+      },
+      {
+        "content": "هو قيم الاديان هو هذا الدين القيم هذا معنى ذلك الدين القيم فلا تظلموا فيهن انفسكم امر الا تعبدوا الا اياه ذلك الدين القيم اي المستقيم القائم المعتدل قيم المعتدل والقائم",
+        "end_time": 2329.184,
+        "formatted_timestamp": "38:31",
+        "highlighted_content": null,
+        "id": 23440672,
+        "start_time": 2311.168,
+        "url": "https://faqieh.com/ar/media/901653?t=2311.168"
+      },
+      {
+        "content": "فأقم وجهك للدين القيم من قبل أن يأتي يوم لا مرد له من الله إلى غير ذلك، نعم",
+        "end_time": 2338.33,
+        "formatted_timestamp": "38:49",
+        "highlighted_content": null,
+        "id": 23440673,
+        "start_time": 2329.184,
+        "url": "https://faqieh.com/ar/media/901653?t=2329.184"
+      },
+      {
+        "content": "فمن المحال بان يكون لرسله في وصفه في خبران ايوه في وصفه خبران مختلفان وهذا صحيح فمن المحال ان يوجد في كتب الله او فيما جاءت به الرسل خبران مختلفان في صفات الله فهذا لا يمكن ابدا",
+        "end_time": 2358.096,
+        "formatted_timestamp": "38:58",
+        "highlighted_content": null,
+        "id": 23440674,
+        "start_time": 2338.342,
+        "url": "https://faqieh.com/ar/media/901653?t=2338.342"
+      },
+      {
+        "content": "وهذه قاعده في الحقيقه صحيح فمثلا لو قال قائل اذا كان لان اخبار الرسل صدق كخبر الواحد",
+        "end_time": 2367.84,
+        "formatted_timestamp": "39:18",
+        "highlighted_content": null,
+        "id": 23440675,
+        "start_time": 2358.096,
+        "url": "https://faqieh.com/ar/media/901653?t=2358.096"
+      },
+      {
+        "content": "الخبر بخلاف الشرع، الشرع أوامر تشريعات لكن الخبر عن الله الرسل يخبرون بوحي من الله لا يمكن أن يخبر أحدهم بشيء والآخر يخبر بضده يخبر أحدهم أن الله خلق",
+        "end_time": 2387.536,
+        "formatted_timestamp": "39:27",
+        "highlighted_content": null,
+        "id": 23440676,
+        "start_time": 2367.84,
+        "url": "https://faqieh.com/ar/media/901653?t=2367.84"
+      },
+      {
+        "content": "ادم بيده واخر يقول خلق ادم بغير يده وان احدهم يخبر بان الله امر الملائكه ان تسجد فلم يسجدوا مثلا والاخر يقول سجدوا هذا لا ينكر واضح لان هذا اخبار و",
+        "end_time": 2407.056,
+        "formatted_timestamp": "39:47",
+        "highlighted_content": null,
+        "id": 23440677,
+        "start_time": 2387.536,
+        "url": "https://faqieh.com/ar/media/901653?t=2387.536"
+      },
+      {
+        "content": "عن شيء واحد واقع ومجموع الرسل أو جميع الرسل كرسول واحد",
+        "end_time": 2415.04,
+        "formatted_timestamp": "40:07",
+        "highlighted_content": null,
+        "id": 23440678,
+        "start_time": 2407.056,
+        "url": "https://faqieh.com/ar/media/901653?t=2407.056"
+      },
+      {
+        "content": "لأن الذي يخبر خلاف الآخر يكون أحدهما صادقا والآخر كاذبا هذا لا يمكن واضح هذا مقصوده أما الشرائع لأن الله هو الذي يشرع يشرع لهذا شرعة ويشرع لهذا شرعة أخرى نعم",
+        "end_time": 2434.138,
+        "formatted_timestamp": "40:15",
+        "highlighted_content": null,
+        "id": 23440679,
+        "start_time": 2415.04,
+        "url": "https://faqieh.com/ar/media/901653?t=2415.04"
+      },
+      {
+        "content": "فمثلا لو قال قائل اذا كان الله ينزل الى السماء الدنيا حين يبقي ثلث الليل الاخر فهذا ينافي العلو فهذا ينافي العلو قلنا لا ينافيه لان كونه في العلو ثابت بخبر ونزوله الى السماء الدنيا ثابت بخبر والخبران لا يتناقضان",
+        "end_time": 2454.448,
+        "formatted_timestamp": "40:34",
+        "highlighted_content": null,
+        "id": 23440680,
+        "start_time": 2434.694,
+        "url": "https://faqieh.com/ar/media/901653?t=2434.694"
+      },
+      {
+        "content": "لاننا لو جوزنا تناقض الخبرين لجوزنا ان احدهما كاذب وهذا محال ولكن يقال ان الله سبحانه وتعالى ليس كمثله شيء كمثل كمثله شيء فلا يلزم من نزوله الى السماء الدنيا ان يكون غير عال على خلقه. صحيح.",
+        "end_time": 2473.968,
+        "formatted_timestamp": "40:54",
+        "highlighted_content": null,
+        "id": 23440681,
+        "start_time": 2454.448,
+        "url": "https://faqieh.com/ar/media/901653?t=2454.448"
+      },
+      {
+        "content": "{ مع كل شيء قدير} الله على كل شيء قدير ولا يقاس بعباده فلا تضربوا لله الامثال. وكذلك نقطع انهم جاؤوا طيب نقف عند هذا من اجل الشرح. ولله التوفيق والله اعلم وصلى الله على نبينا محمد وعلى اله وصحبه اجمعين.",
+        "end_time": 2495.898,
+        "formatted_timestamp": "41:13",
+        "highlighted_content": null,
+        "id": 23440682,
+        "start_time": 2473.968,
+        "url": "https://faqieh.com/ar/media/901653?t=2473.968"
+      },
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته",
+        "end_time": 2501.274,
+        "formatted_timestamp": "41:36",
+        "highlighted_content": null,
+        "id": 23440683,
+        "start_time": 2496.006,
+        "url": "https://faqieh.com/ar/media/901653?t=2496.006"
+      }
+    ],
+    "segments_count": 141,
+    "url": "https://faqieh.com/ar/media/901653"
+  }
+}
