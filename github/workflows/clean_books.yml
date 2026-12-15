@@ -1,1 +1,192 @@
 
+name: Clean Books
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install python-docx
+        run: pip install python-docx
+
+      - name: Clean all DOCX books
+        run: |
+          python3 - << 'EOF'
+          import os
+          import re
+          from docx import Document
+          from docx.enum.table import WD_TABLE_ALIGNMENT
+          from docx.oxml import OxmlElement, parse_xml
+          from docx.oxml.ns import nsdecls, qn
+          from docx.shared import Inches, Pt, RGBColor
+
+
+          def set_bidi(p):
+              pPr = p._p.get_or_add_pPr()
+              if pPr.find(qn("w:bidi")) is None:
+                  pPr.append(OxmlElement("w:bidi"))
+
+
+          def style_run(run, size=11, bold=False, color="1F2933", font_name="Amiri"):
+              run.font.name = font_name
+              run.font.size = Pt(size)
+              run.font.bold = bold
+              run.font.rtl = True
+              run.font.cs_bold = bold
+              run.font.color.rgb = RGBColor.from_string(color)
+              rPr = run._r.get_or_add_rPr()
+              szCs = OxmlElement("w:szCs")
+              szCs.set(qn("w:val"), str(int(size * 2)))
+              rPr.append(szCs)
+
+
+          def clean_docx_file(src_path, out_path):
+              src = Document(src_path)
+              out = Document()
+              for sec in out.sections:
+                  sec.top_margin = sec.bottom_margin = Inches(1.0)
+                  sec.left_margin = sec.right_margin = Inches(1.0)
+
+              doc_title = (
+                  src.paragraphs[0].text.strip()
+                  if src.paragraphs and src.paragraphs[0].text.strip()
+                  else os.path.splitext(os.path.basename(src_path))[0]
+              )
+              p_title = out.add_paragraph()
+              set_bidi(p_title)
+              p_title.paragraph_format.space_after = Pt(12)
+              style_run(p_title.add_run(doc_title), size=20, bold=True, color="1B4332")
+
+              if src.tables:
+                  rows_data = [[c.text.strip() for c in r.cells] for r in src.tables[0].rows]
+                  if rows_data:
+                      tbl = out.add_table(rows=len(rows_data), cols=len(rows_data[0]))
+                      tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
+                      tbl._tbl.tblPr.append(parse_xml(f"<w:bidiVisual {nsdecls('w')}/>"))
+                      for r_idx, row_vals in enumerate(rows_data):
+                          trPr = tbl.rows[r_idx]._tr.get_or_add_trPr()
+                          trPr.append(parse_xml(f"<w:cantSplit {nsdecls('w')}/>"))
+                          if r_idx == 0:
+                              trPr.append(parse_xml(f"<w:tblHeader {nsdecls('w')}/>"))
+                          for c_idx, val in enumerate(row_vals):
+                              cell = tbl.rows[r_idx].cells[c_idx]
+                              tcPr = cell._tc.get_or_add_tcPr()
+                              if r_idx == 0:
+                                  tcPr.append(parse_xml(f'<w:shd {nsdecls("w")} w:val="clear" w:fill="1B4332"/>'))
+                              elif r_idx % 2 == 0:
+                                  tcPr.append(parse_xml(f'<w:shd {nsdecls("w")} w:val="clear" w:fill="F2F7F4"/>'))
+                              cp = cell.paragraphs[0]
+                              set_bidi(cp)
+                              cp.paragraph_format.space_before = Pt(2)
+                              cp.paragraph_format.space_after = Pt(2)
+                              style_run(
+                                  cp.add_run(val),
+                                  size=10.5 if r_idx == 0 else 10,
+                                  bold=(r_idx == 0),
+                                  color="FFFFFF" if r_idx == 0 else "1F2933",
+                              )
+
+              lessons = []
+              current_title = None
+              hadiths = []
+              in_hadith = False
+
+              for p in src.paragraphs:
+                  t = p.text.strip()
+                  if not t:
+                      continue
+                  if t.startswith("الدرس "):
+                      current_title = t
+                  elif t.startswith("{") and '"content":' in t:
+                      title_to_use = current_title or f"الدرس {len(lessons) + 1}"
+                      segs = re.findall(r'^"content":\s*"(.*)"[،,]?\s*$', t, flags=re.MULTILINE)
+                      paras, buf, buf_len = [], [], 0
+                      for s in segs:
+                          s = s.replace('\\"', '"').replace("\\\\", "\\").strip()
+                          if not s:
+                              continue
+                          buf.append(s)
+                          buf_len += len(s) + 1
+                          if buf_len >= 420 and (s.endswith((".", "؟", "!", "؛", ":")) or buf_len >= 650):
+                              paras.append(" ".join(buf))
+                              buf, buf_len = [], 0
+                      if buf:
+                          paras.append(" ".join(buf))
+                      lessons.append((title_to_use, paras))
+                      current_title = None
+                  elif t.startswith("ثانياً: الأحاديث"):
+                      in_hadith = True
+                  elif in_hadith:
+                      h = t.lstrip("• ").strip()
+                      if h and not h.startswith("﴿"):
+                          hadiths.append(h)
+
+              for title, paras in lessons:
+                  out.add_page_break()
+                  hp = out.add_paragraph()
+                  set_bidi(hp)
+                  hp.paragraph_format.space_before = Pt(6)
+                  hp.paragraph_format.space_after = Pt(8)
+                  hp.paragraph_format.keep_with_next = True
+                  style_run(hp.add_run(title), size=15, bold=True, color="1B4332")
+                  for text in paras:
+                      bp = out.add_paragraph()
+                      set_bidi(bp)
+                      bp.paragraph_format.line_spacing = 1.15
+                      bp.paragraph_format.space_after = Pt(6)
+                      style_run(bp.add_run(text), size=11)
+
+              if hadiths:
+                  out.add_page_break()
+                  hp = out.add_paragraph()
+                  set_bidi(hp)
+                  hp.paragraph_format.keep_with_next = True
+                  style_run(hp.add_run("ملحق الأحاديث النبوية"), size=15, bold=True, color="1B4332")
+                  for h in hadiths:
+                      bp = out.add_paragraph()
+                      set_bidi(bp)
+                      bp.paragraph_format.space_after = Pt(4)
+                      style_run(bp.add_run(f"• {h}"), size=11)
+
+              os.makedirs(os.path.dirname(out_path), exist_ok=True)
+              out.save(out_path)
+              return len(lessons)
+
+
+          root_dir = "books" if os.path.isdir("books") else "."
+          out_root = "books_cleaned"
+          done = 0
+          for dirpath, dirnames, filenames in os.walk(root_dir):
+              dirnames[:] = [d for d in dirnames if d != out_root]
+              for name in sorted(filenames):
+                  if not name.lower().endswith(".docx") or name.startswith("~$"):
+                      continue
+                  src_path = os.path.join(dirpath, name)
+                  rel_path = os.path.relpath(src_path, root_dir)
+                  out_path = os.path.join(out_root, rel_path)
+                  count = clean_docx_file(src_path, out_path)
+                  done += 1
+                  print(f"[تم {done}] {rel_path} -> {count} درس")
+          print(f"اكتمل تنظيف {done} ملفاً في مجلد {out_root}")
+          EOF
+
+      - name: Commit cleaned books
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add books_cleaned
+          git commit -m "تنظيف وتنسيق جميع كتب الوورد" || echo "لا توجد تغييرات"
+          git push
