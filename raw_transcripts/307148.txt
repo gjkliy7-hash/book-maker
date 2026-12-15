@@ -1,0 +1,89 @@
+# التعريف بمعهد " المحطات السبع " | ( انفوجراف ) | #حفظ_القرآن_غيرني | د . حازم شومان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/307148/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/307148/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/307148/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 307148,
+    "segments": [
+      {
+        "content": "اهلا ومرحبا بك في معهد حفظ القرآن غيرني. لتعليم القرآن الكريم اونلاين تحت اشراف فضيلة الشيخ الدكتور حازم شومان. المطلوب لبداية الحفظ وتعلم القرآن الكريم بعد الاخلاص لله تعالى والاستعانة به",
+        "end_time": 19.95,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 10372811,
+        "start_time": 1.1,
+        "url": "https://faqieh.com/ar/media/307148?t=1.1"
+      },
+      {
+        "content": "اختيار المستوى الذي تحب ان تبدأ الحفظ منه. ملء استمارة التقديم حتى تضاف لمجموعة مع معلم القرآن. الدخول للحلقات اليومية المعلنة على القناة للتسميع والمراجعة. ابدأ فورا طريقك الى حفظ وتعلم كتاب الله عز وجل. فالنبي صلى الله عليه وسلم",
+        "end_time": 40.05,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 10372812,
+        "start_time": 20.05,
+        "url": "https://faqieh.com/ar/media/307148?t=20.05"
+      },
+      {
+        "content": "والقائل خيركم من تعلم القرآن وعلمه. الان تستطيع ان تصحح تلاوتك وتحفظ وتسمع على معلم القرآن طوال اليوم يمكنك ايضا تعلم معاني كلمات القرآن الكريم وتدبر اياته من خلال قناة التحفيظ على تليجرام. يمكن",
+        "end_time": 60.05,
+        "formatted_timestamp": "0:40",
+        "highlighted_content": null,
+        "id": 10372813,
+        "start_time": 40.05,
+        "url": "https://faqieh.com/ar/media/307148?t=40.05"
+      },
+      {
+        "content": "ايضا تعلم احكام التجويد وطريقة القراءة الصحيحة للقرآن. من خلال حضور حلقات التجويد العملي في مواعيدها المعلنة على القناة نرتب بفضل الله تعالى لطالب القرآن ما يحتاجه حتى يسهل عليه الحفظ وتعلم القرآن الكريم. وذلك من خلال",
+        "end_time": 80.05,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 10372814,
+        "start_time": 60.05,
+        "url": "https://faqieh.com/ar/media/307148?t=60.05"
+      },
+      {
+        "content": "وضع خطة زمنية لحفظ ومراجعة القرآن الكريم. اتاحة التسميع على المعلمين والمعلمات في حلقات التسميع اليومية نشر سلاسل تجويد النظري على القناة بالاضافة الى التطبيق العملي لها. وذلك في الحلقات اليومية تنزيل معاني الكلمات ومقاطع",
+        "end_time": 100.05,
+        "formatted_timestamp": "1:20",
+        "highlighted_content": null,
+        "id": 10372815,
+        "start_time": 80.05,
+        "url": "https://faqieh.com/ar/media/307148?t=80.05"
+      },
+      {
+        "content": "تشجيعي على الحفظ والتدبر لكتاب الله تعالى. ترتيب حلقات للتسميع على المعلمين بالقراءات العشر. وذلك من خلال حضور القراءات العشر في مواعيدها المعلنة على القناة. تشجيع الطلاب الاوائل بتكريمهم بجوائز وشهادات تقدير. ابدأ",
+        "end_time": 120.05,
+        "formatted_timestamp": "1:40",
+        "highlighted_content": null,
+        "id": 10372816,
+        "start_time": 100.05,
+        "url": "https://faqieh.com/ar/media/307148?t=100.05"
+      },
+      {
+        "content": "ولا تتأخر. وكن ممن اصطفاهم الله. فالله عز وجل هو القائل ثم اورثنا الكتاب الذين اصطفينا من عبادنا وهو القائل ان الذين يتلون كتاب الله واقاموا الصلاة وانفقوا مما رزقناهم سرا وعلانية. يرجون تجارة",
+        "end_time": 139.75,
+        "formatted_timestamp": "2:00",
+        "highlighted_content": null,
+        "id": 10372817,
+        "start_time": 120.05,
+        "url": "https://faqieh.com/ar/media/307148?t=120.05"
+      },
+      {
+        "content": "لن تبور",
+        "end_time": 141.177,
+        "formatted_timestamp": "2:19",
+        "highlighted_content": null,
+        "id": 10372818,
+        "start_time": 139.75,
+        "url": "https://faqieh.com/ar/media/307148?t=139.75"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/307148"
+  }
+}

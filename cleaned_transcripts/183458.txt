@@ -1,0 +1,116 @@
+# 2 8 2016 رسالة أبي داود للشيخ مصطفى العدوي
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/183458/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/183458/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/183458/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 183458،
+"segments": [
+{
+"content": "قل هذه سبيلي ادعو إلى الله على بصيرة أنا ومن من اتبعني وسبحان الله وما أنا من المشركين أنا من المشركين اتفضل الحمد لله والصلاة والسلام على رسول الله. اللهم بارك لشيخنا والحاضرين. واياكم"،
+"end_time": 44. 2،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 3262223،
+"start_time": 0. 45،
+"url": "https://faqieh. com/ar/media/183458؟ t=0. 45"
+}،
+{
+"content": "اقتصاره على الاحكام وانما لم نزق في خاتمة كتاب رسالة ابي داود لاهل مكة وسبق التنويه على ان اسناد هذه الرسالة في من لم يعرفوا إلا ان تداول العلماء لها"،
+"end_time": 69. 6،
+"formatted_timestamp": "0: 45"،
+"highlighted_content": null،
+"id": 3262224،
+"start_time": 45. 05،
+"url": "https://faqieh. com/ar/media/183458؟ t=45. 05"
+}،
+{
+"content": "حملنا على قراءتها والنظر فيها وها هو اخوكم محمد ابن محمود يختم هذه الرسالة بعد ان قرأ فصولا منها اخوكم ابو اويس اتفضل وانما لم اصنف في كتاب السنن إلا الاحكام"،
+"end_time": 90. 75،
+"formatted_timestamp": "1: 10"،
+"highlighted_content": null،
+"id": 3262225،
+"start_time": 70. 1،
+"url": "https://faqieh. com/ar/media/183458؟ t=70. 1"
+}،
+{
+"content": "هذا يفيد ان كتاب سنن ابي داوود كتاب أحكام يفترق هذا الكتاب عن كتاب الامام الترمذي مثلا لان كتاب الامام الترمذي ورحمه الله اورد كتبا أو ابوابا من فضائل"،
+"end_time": 120. 5،
+"formatted_timestamp": "1: 30"،
+"highlighted_content": null،
+"id": 3262226،
+"start_time": 90. 85،
+"url": "https://faqieh. com/ar/media/183458؟ t=90. 85"
+}،
+{
+"content": "سواء فضائل الصحابة أو فضائل القرآن وكذلك اورد ابوابا بالزهد والرقاق ابو داود خلو أو خلف من هذا إذا اورد شيئا من هذا فنادرا يوردوا فعلى ذلك الاحاديث إذا كانت في ابواب الفضائل"،
+"end_time": 151. 35،
+"formatted_timestamp": "2: 01"،
+"highlighted_content": null،
+"id": 3262227،
+"start_time": 121. 65،
+"url": "https://faqieh. com/ar/media/183458؟ t=121. 65"
+}،
+{
+"content": "عند التخريج في الغالب لن تجدها في سنن ابي داوود انما مظنها الترمذي أو ابن ماجة مسلا ازا كانت في الاحكام فما ظنها فمن مظانها سنن ابي داوود وسنن النسائي"،
+"end_time": 170. 35،
+"formatted_timestamp": "2: 32"،
+"highlighted_content": null،
+"id": 3262228،
+"start_time": 152. 1،
+"url": "https://faqieh. com/ar/media/183458؟ t=152. 1"
+}،
+{
+"content": "إذا كانت ثمة اختلافات في اسانيدها وهي من احاديث الاحكام في الغالب النسائي يوردها الغالب ان النسائي يريدها فهذه ملامح ينبغي التفطن لها قال ابو داوود وانما لم اصنف في كتاب السنن إلا الاحكام"،
+"end_time": 195. 55،
+"formatted_timestamp": "2: 51"،
+"highlighted_content": null،
+"id": 3262229،
+"start_time": 171. 1،
+"url": "https://faqieh. com/ar/media/183458؟ t=171. 1"
+}،
+{
+"content": "أي لو ورد إلا الاحكام. احاديس الاحكام. وان اورد احاديث اخرى أحياناً لكن قد تكون فيها قد تكون حوت احكاما من وجهة نزره كامل من وجهة نظره اتفضل وانما لم اصنف في كتاب السنن إلا الاحكام. ولم اصنف كتب الزهد وفضائل الاعمال وغيرها. يعني قل ان وجد في ابيه"،
+"end_time": 226،
+"formatted_timestamp": "3: 16"،
+"highlighted_content": null،
+"id": 3262230،
+"start_time": 196. 4،
+"url": "https://faqieh. com/ar/media/183458؟ t=196. 4"
+}،
+{
+"content": "لداود شيء من هذا. اتفضل فهذه الاربعة الاف والثمانمائة كلها في الاحكام إذا هذا يفيد أنه جمع اربعة الاف وثمانمائة حديث في كتابه السنن نعم اتفضل. فاما احاديث كثيرة في الزهد والفضائل وغيرها من غير هذا لم اخرجه"،
+"end_time": 249. 6،
+"formatted_timestamp": "3: 46"،
+"highlighted_content": null،
+"id": 3262231،
+"start_time": 226،
+"url": "https://faqieh. com/ar/media/183458؟ t=226. 0"
+}،
+{
+"content": "والسلام عليكم ورحمة الله وبركاته وصلى الله وسلم على سيدنا محمد وعلى اله وسلم تسليما. وحسبنا الله ونعم الوكيل وعليكم السلام ورحمة الله وبركاته بارك الله فيكم وما وجه ختامه"،
+"end_time": 268. 25،
+"formatted_timestamp": "4: 10"،
+"highlighted_content": null،
+"id": 3262232،
+"start_time": 250. 2،
+"url": "https://faqieh. com/ar/media/183458؟ t=250. 2"
+}،
+{
+"content": "بحسبنا الله ونعم الوكيل نعم جزاك الله خيرا شكر الله لكم"،
+"end_time": 281. 3،
+"formatted_timestamp": "4: 28"،
+"highlighted_content": null،
+"id": 3262233،
+"start_time": 268. 75،
+"url": "https://faqieh. com/ar/media/183458؟ t=268. 75"
+}
+]،
+"segments_count": 11،
+"url": "https://faqieh. com/ar/media/183458"
+}
+}

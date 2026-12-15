@@ -1,0 +1,2555 @@
+# شرح كتاب الجامع من بلوغ المرام (الشرح الأول) الشيخ فهد بن سليمان الفهيد
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/912807/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/912807/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/912807/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 912807،
+"segments": [
+{
+"content": "وصلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين أما بعد حياكم الله أيها الإخوة الكرام في هذا الدرس الجديد وعبر هذه الإذاعة المباركة"،
+"end_time": 17. 818،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 23799314،
+"start_time": 0. 326،
+"url": "https://faqieh. com/ar/media/912807؟ t=0. 326"
+}،
+{
+"content": "ونسأل الله جل وعلا أن يجعله خالصا لوجهه ومقبولا عنده ونافعا للجميع، والدرس هو التعليق على كتاب الجامع من بلوغ المرام،"،
+"end_time": 35. 258،
+"formatted_timestamp": "0: 18"،
+"highlighted_content": null،
+"id": 23799315،
+"start_time": 18. 662،
+"url": "https://faqieh. com/ar/media/912807؟ t=18. 662"
+}،
+{
+"content": "كتاب بلوغ المرام من أدلة الأحكام لابن حجر العسقلاني رحمه الله تعالى، وهو أحمد بن علي بن حجر"،
+"end_time": 51. 258،
+"formatted_timestamp": "0: 36"،
+"highlighted_content": null،
+"id": 23799316،
+"start_time": 36. 326،
+"url": "https://faqieh. com/ar/media/912807؟ t=36. 326"
+}،
+{
+"content": "العسقلاني المتوفى سنة 52 و800 من الهجرة وهو عالم بل من أكبر علماء الحديث في زمنه وله مؤلفات شهيرة ونافعة سارت بها الركبان"،
+"end_time": 69. 136،
+"formatted_timestamp": "0: 51"،
+"highlighted_content": null،
+"id": 23799317،
+"start_time": 51. 334،
+"url": "https://faqieh. com/ar/media/912807؟ t=51. 334"
+}،
+{
+"content": "منها هذا الكتاب بلوغ المرام من أدلة الأحكام وبلوغ المرام ألفه الشيخ ابن حجر رحمه الله فيما يظهر حسب ما ذكر في ترجمته أنه لأجل ابنه محمد كان له ابن"،
+"end_time": 88. 848،
+"formatted_timestamp": "1: 09"،
+"highlighted_content": null،
+"id": 23799318،
+"start_time": 69. 136،
+"url": "https://faqieh. com/ar/media/912807؟ t=69. 136"
+}،
+{
+"content": "محمد لأجل أن يحفظه في الحديث ويعرف ادله الاحكام فيقال ان ابنه لم يحفظه ولكن سبحان الله حفظه الاف بل مئات الالاف من طلاب العلم وهذا من بركه هذا الكتاب المبارك وشرح هذا الكتاب شروح عظيمه"،
+"end_time": 114. 192،
+"formatted_timestamp": "1: 28"،
+"highlighted_content": null،
+"id": 23799319،
+"start_time": 88. 848،
+"url": "https://faqieh. com/ar/media/912807؟ t=88. 848"
+}،
+{
+"content": "كثيرة جدا وهو مشتمل على أدلة الأحكام يعني الأدلة المتعلقة بالأحكام الشرعية في جميع أبواب الفقه فمن حفظ هذا الكتاب ودرسه ودرس شرحه"،
+"end_time": 133. 946،
+"formatted_timestamp": "1: 54"،
+"highlighted_content": null،
+"id": 23799320،
+"start_time": 114. 192،
+"url": "https://faqieh. com/ar/media/912807؟ t=114. 192"
+}،
+{
+"content": "فإنه يكون نابغا بين أقرانه ويكون طالبا متمكنا في علم الفقه والحديث"،
+"end_time": 146،
+"formatted_timestamp": "2: 14"،
+"highlighted_content": null،
+"id": 23799321،
+"start_time": 134. 022،
+"url": "https://faqieh. com/ar/media/912807؟ t=134. 022"
+}،
+{
+"content": "فإن هذا الكتاب كما قال ابن حجر في أوله حررته تحريرا بالغا... حررته تحريرا بالغا"،
+"end_time": 156. 41،
+"formatted_timestamp": "2: 26"،
+"highlighted_content": null،
+"id": 23799322،
+"start_time": 146،
+"url": "https://faqieh. com/ar/media/912807؟ t=146. 0"
+}،
+{
+"content": "ومن توفيق الله له أنه ختم كتابه هذا بالجامع كتاب سماه كتاب الجامع فأول كتاب في بلوغ المرام هو كتاب الطهارة وختمه بكتاب الجامع نعم"،
+"end_time": 174. 298،
+"formatted_timestamp": "2: 36"،
+"highlighted_content": null،
+"id": 23799323،
+"start_time": 156. 998،
+"url": "https://faqieh. com/ar/media/912807؟ t=156. 998"
+}،
+{
+"content": "بسم الله الرحمن الرحيم قال الحافظ بن حجر رحمه الله تعالى كتاب الجامع باب الادب عن ابي هريره رضي الله عنه أنه قال رسول الله صلى الله عليه وسلم حق المسلم على المسلم ست إذا لقيته فسلم عليه واذا دعاك فان"،
+"end_time": 196. 496،
+"formatted_timestamp": "2: 56"،
+"highlighted_content": null،
+"id": 23799324،
+"start_time": 176. 742،
+"url": "https://faqieh. com/ar/media/912807؟ t=176. 742"
+}،
+{
+"content": "عجيب وإذا استنصحك فانصحه وإذا أتصف حمد الله فسمته وإذا مرض فأدخه وإذا مات فاتبعه رواه مسلم هذا الحديث في هذا الباب وهذا أول باب في كتاب الجامع"،
+"end_time": 214. 176،
+"formatted_timestamp": "3: 16"،
+"highlighted_content": null،
+"id": 23799325،
+"start_time": 196. 496،
+"url": "https://faqieh. com/ar/media/912807؟ t=196. 496"
+}،
+{
+"content": "سماه الجامع لأنه يجمع عدة أبواب؛ الأول باب الأدب، والثاني باب البر والصلة، والثالث باب الزهد والورع، والرابع باب الترهيب من مساوئ الأخلاق،"،
+"end_time": 228. 986،
+"formatted_timestamp": "3: 34"،
+"highlighted_content": null،
+"id": 23799326،
+"start_time": 214. 176،
+"url": "https://faqieh. com/ar/media/912807؟ t=214. 176"
+}،
+{
+"content": "والخامس الترغيب في مكارم الأخلاق، ثم ختم الكتاب بباب الذكر والدعاء."،
+"end_time": 238. 298،
+"formatted_timestamp": "3: 49"،
+"highlighted_content": null،
+"id": 23799327،
+"start_time": 229. 126،
+"url": "https://faqieh. com/ar/media/912807؟ t=229. 126"
+}،
+{
+"content": "إذن هذه يعني تقريبا ستة، إذا جعلنا الذكر والدعاء بابا واحدا، وإذا فصلنا بين الذكر والدعاء ستة أبواب، لأن أغلب أنها متعلقة بالآداب، فإن طالب العلم"،
+"end_time": 255. 738،
+"formatted_timestamp": "3: 58"،
+"highlighted_content": null،
+"id": 23799328،
+"start_time": 238. 502،
+"url": "https://faqieh. com/ar/media/912807؟ t=238. 502"
+}،
+{
+"content": "لا يكفي أن يتعلم الفقه دون أن يتأدب بآداب الشرع، فلهذا من حسن التأليف عند الحافظ"،
+"end_time": 266. 65،
+"formatted_timestamp": "4: 15"،
+"highlighted_content": null،
+"id": 23799329،
+"start_time": 255. 878،
+"url": "https://faqieh. com/ar/media/912807؟ t=255. 878"
+}،
+{
+"content": "رحمه الله الحافظ بن حجر أنه وضع باباً خاصاً بالآداب في ختام بلوغ المرام حتى يتعلم الطالب ويعمل بعلمه ويأخذ بمحاسن الآداب ويترك مساوئها نعم"،
+"end_time": 285. 818،
+"formatted_timestamp": "4: 26"،
+"highlighted_content": null،
+"id": 23799330،
+"start_time": 266. 79،
+"url": "https://faqieh. com/ar/media/912807؟ t=266. 79"
+}،
+{
+"content": "بل يكره ان يسلم حتى السلام دون مصافحه على المراه التي يخشى منها مثل الشابه قد يكون هذا السلام سببا للفتنه وتعلق القلب بها خاصه إذا ردت ردا فيه تغنج في صوتها والله"،
+"end_time": 305. 616،
+"formatted_timestamp": "4: 45"،
+"highlighted_content": null،
+"id": 23799331،
+"start_time": 285. 862،
+"url": "https://faqieh. com/ar/media/912807؟ t=285. 862"
+}،
+{
+"content": "ازل يقول فلا تخضعن بالقول فيطمع الذي في قلبه مرض لكن يجوز ان يسلم على النساء عموما في تغنج فيسلم على المراه العجوز والله ازل يقول أو التي يعني لا يخشى منها الفتنه نعم"،
+"end_time": 321. 248،
+"formatted_timestamp": "5: 05"،
+"highlighted_content": null،
+"id": 23799332،
+"start_time": 305. 616،
+"url": "https://faqieh. com/ar/media/912807؟ t=305. 616"
+}،
+{
+"content": "ثم قال النبي صلى الله عليه وسلم في الحق الثاني وإذا دعاك فأجبه وهذا يدل على تأكد إجابة الدعوة وقد تكون واجبة"،
+"end_time": 333. 728،
+"formatted_timestamp": "5: 21"،
+"highlighted_content": null،
+"id": 23799333،
+"start_time": 321. 248،
+"url": "https://faqieh. com/ar/media/912807؟ t=321. 248"
+}،
+{
+"content": "وقد تكون اجابه الدعوه واجبه مثل الاجابه في العرس دعوه العرس وفي الحديث عن ابن عمر رضي الله عنهما ان رسول الله صلى الله عليه وسلم قال فمن دعي فلم يجب فقد عصى الله ورسوله"،
+"end_time": 351. 584،
+"formatted_timestamp": "5: 33"،
+"highlighted_content": null،
+"id": 23799334،
+"start_time": 333. 728،
+"url": "https://faqieh. com/ar/media/912807؟ t=333. 728"
+}،
+{
+"content": "فمن دعي فلم يجب فقد عصى الله ورسوله وفي لفظ عند مسلم إذا دعا أحدكم أخاه فليجب وفي لفظ إذا دعي أحدكم إلى وليمة عرس فليجب"،
+"end_time": 368. 346،
+"formatted_timestamp": "5: 51"،
+"highlighted_content": null،
+"id": 23799335،
+"start_time": 351. 584،
+"url": "https://faqieh. com/ar/media/912807؟ t=351. 584"
+}،
+{
+"content": "يستثني من ذلك المعذور كالمريض أو المسافر أو المشغول بعمل لا يستطيع تركه أو شده حر أو مطر شديد أو عامل لا يستطيع الخروج من عمله هؤلاء لا يجب عليهم أو أنه يعفو"،
+"end_time": 388. 272،
+"formatted_timestamp": "6: 08"،
+"highlighted_content": null،
+"id": 23799336،
+"start_time": 368. 518،
+"url": "https://faqieh. com/ar/media/912807؟ t=368. 518"
+}،
+{
+"content": "عنه يساع يطلب منه المسامحه يقول اعذرني لا استطيع سامحني حينئذ يسقط الوجوب والحمد لله نعم الجمله الثالثه الحق الثالث قوله صلى الله عليه وسلم واذا استنصحك واذا استنصحك فانصحه"،
+"end_time": 407. 792،
+"formatted_timestamp": "6: 28"،
+"highlighted_content": null،
+"id": 23799337،
+"start_time": 388. 272،
+"url": "https://faqieh. com/ar/media/912807؟ t=388. 272"
+}،
+{
+"content": "وفي اللفظ الذي في الصحيح فانصح له وهذا اصوب والله أعلم فانصح له لان انصح تتعدى بالله واذا استنصحك يعني طلب منك النصح"،
+"end_time": 427. 098،
+"formatted_timestamp": "6: 47"،
+"highlighted_content": null،
+"id": 23799338،
+"start_time": 407. 792،
+"url": "https://faqieh. com/ar/media/912807؟ t=407. 792"
+}،
+{
+"content": "طيب إذا لم يطلب منك النصح هل يجب عليك؟ ننظر إن كان سيقع في ضرر وإثم فحينئذ يجب عليك النصح مثال ذلك"،
+"end_time": 439. 706،
+"formatted_timestamp": "7: 07"،
+"highlighted_content": null،
+"id": 23799339،
+"start_time": 427. 654،
+"url": "https://faqieh. com/ar/media/912807؟ t=427. 654"
+}،
+{
+"content": "رجل قال لك أنا اطلب نصيحتك هل اذهب إلى القريه الفلانيه أو هل سادخل هذا السوق أو هل افعل كذا وكذا وانت تعلم أنه ان فعل ذلك وقع في ضرر أما ان يسرق ماله"،
+"end_time": 458. 746،
+"formatted_timestamp": "7: 19"،
+"highlighted_content": null،
+"id": 23799340،
+"start_time": 439. 718،
+"url": "https://faqieh. com/ar/media/912807؟ t=439. 718"
+}،
+{
+"content": "أو يعتدي عليه أو يقع في الإثم يدعونه إلى المخدرات والخمور ونحو ذلك فتقول له نعم أنا انصحك ان لا تذهب لا تذهب إلى هذا واجب عليك لماذا؟ لانه سيقع عليه ضرر أما إذا كان الامر محتمل مثلا يقول ما رايك اشتري هذه السياره ام تلك؟ اشتري هذه الدار ام تلك؟"،
+"end_time": 485. 776،
+"formatted_timestamp": "7: 38"،
+"highlighted_content": null،
+"id": 23799341،
+"start_time": 458. 918،
+"url": "https://faqieh. com/ar/media/912807؟ t=458. 918"
+}،
+{
+"content": "وكلاهما يعني متقارب هنا النصح مستحب نعم ثم قال صلى الله عليه وسلم في الحق الرابع وإذا عطس فحمد الله فسمته بالسين"،
+"end_time": 504. 922،
+"formatted_timestamp": "8: 05"،
+"highlighted_content": null،
+"id": 23799342،
+"start_time": 485. 776،
+"url": "https://faqieh. com/ar/media/912807؟ t=485. 776"
+}،
+{
+"content": "فسمته و وهذه الروايه ثابته وكذلك شمته بالشين والتسميت والتشميت بمعنى واحد ومعناه هو الدعاء له ومعناه هو الدعاء له"،
+"end_time": 524. 826،
+"formatted_timestamp": "8: 25"،
+"highlighted_content": null،
+"id": 23799343،
+"start_time": 505. 478،
+"url": "https://faqieh. com/ar/media/912807؟ t=505. 478"
+}،
+{
+"content": "وجاء صفة هذا الدعاء في الحديث عن النبي صلى الله عليه وسلم في البخاري قال عليه الصلاة والسلام إذا عطس أحدكم فليقل الحمد لله وليقل له أخوه يرحمك الله"،
+"end_time": 545. 146،
+"formatted_timestamp": "8: 45"،
+"highlighted_content": null،
+"id": 23799344،
+"start_time": 525. 51،
+"url": "https://faqieh. com/ar/media/912807؟ t=525. 51"
+}،
+{
+"content": "وليقل يهديكم الله ويصلح بالكم فالعاطس يقول الحمد لله الذي يسمعه يشمته أو يسمته بالسين أو الشين يعني يقول له يرحمك الله"،
+"end_time": 565. 04،
+"formatted_timestamp": "9: 05"،
+"highlighted_content": null،
+"id": 23799345،
+"start_time": 545. 414،
+"url": "https://faqieh. com/ar/media/912807؟ t=545. 414"
+}،
+{
+"content": "هذا للمسلم أما غير المسلم ممكن تقول يهديك الله أو هداك الله فالعاطس يقول مرة أخيرة يهديكم الله ويصلح بالكم"،
+"end_time": 583. 226،
+"formatted_timestamp": "9: 25"،
+"highlighted_content": null،
+"id": 23799346،
+"start_time": 565. 04،
+"url": "https://faqieh. com/ar/media/912807؟ t=565. 04"
+}،
+{
+"content": "وهذا مستحب وقيل التشميت فرض كفاية ومن الآداب أنه عند العطاس يخمر وجهه هكذا"،
+"end_time": 597. 274،
+"formatted_timestamp": "9: 43"،
+"highlighted_content": null،
+"id": 23799347،
+"start_time": 583. 238،
+"url": "https://faqieh. com/ar/media/912807؟ t=583. 238"
+}،
+{
+"content": "حتى لا يطير الرذاذ على الناس إذا ما عنده شيء يضع يده"،
+"end_time": 605. 722،
+"formatted_timestamp": "9: 57"،
+"highlighted_content": null،
+"id": 23799348،
+"start_time": 597. 574،
+"url": "https://faqieh. com/ar/media/912807؟ t=597. 574"
+}،
+{
+"content": "وايضا قال العلماء لا يلتفت تسوق كذا يلتفت هذا يضر الرقبه ويضر الجسم طيب إذا ما حمد الله العاطس"،
+"end_time": 622. 586،
+"formatted_timestamp": "10: 06"،
+"highlighted_content": null،
+"id": 23799349،
+"start_time": 606. 95،
+"url": "https://faqieh. com/ar/media/912807؟ t=606. 95"
+}،
+{
+"content": "لا تشمته إلا الصغير تعلمه قل الحمد لله أو الداخل الجديد في الإسلام قل إذا عطست الحمد لله"،
+"end_time": 635. 898،
+"formatted_timestamp": "10: 23"،
+"highlighted_content": null،
+"id": 23799350،
+"start_time": 623. 878،
+"url": "https://faqieh. com/ar/media/912807؟ t=623. 878"
+}،
+{
+"content": "والمرأة الشابة إذا عطست وهي أجنبية عن الرجل لا يشمتها مثل ما قلنا في السلام والتشميت للعاطس ثلاثا إذا عطس ثلاث مرات أما إذا عطس الرابعة يدعى له بالعافية"،
+"end_time": 657. 562،
+"formatted_timestamp": "10: 37"،
+"highlighted_content": null،
+"id": 23799351،
+"start_time": 637. 574،
+"url": "https://faqieh. com/ar/media/912807؟ t=637. 574"
+}،
+{
+"content": "ما تقول يرحمك الله الرابع تقول عافاك الله أو شفاك الله ونحو ذلك نعم ثم ذكر النبي صلى الله عليه وسلم الحق السادس فقال واذا مرض فعده"،
+"end_time": 673. 242،
+"formatted_timestamp": "10: 57"،
+"highlighted_content": null،
+"id": 23799352،
+"start_time": 657. 83،
+"url": "https://faqieh. com/ar/media/912807؟ t=657. 83"
+}،
+{
+"content": "وهذا الحديث يدل على أن عيادة المريض واجبة واختلف العلماء في ذلك هل هي واجبة أم سنة مؤكدة؟"،
+"end_time": 685. 21،
+"formatted_timestamp": "11: 13"،
+"highlighted_content": null،
+"id": 23799353،
+"start_time": 673. 606،
+"url": "https://faqieh. com/ar/media/912807؟ t=673. 606"
+}،
+{
+"content": "وجاء في الحديث الآخر في الصحيح قال صلى الله عليه وسلم أطعم الجائع وعود المريض وفك العاني الأسير و"،
+"end_time": 701. 754،
+"formatted_timestamp": "11: 25"،
+"highlighted_content": null،
+"id": 23799354،
+"start_time": 685. 638،
+"url": "https://faqieh. com/ar/media/912807؟ t=685. 638"
+}،
+{
+"content": "أيضا يعني إذا قلنا أنها سنة كما قال الجمهور لكن ننبه أنها سنة لكن قد تكون واجبة إذا كان المريض منحبسا في بيته ولم يزره أحد من المسلمين"،
+"end_time": 720. 73،
+"formatted_timestamp": "11: 42"،
+"highlighted_content": null،
+"id": 23799355،
+"start_time": 702. 246،
+"url": "https://faqieh. com/ar/media/912807؟ t=702. 246"
+}،
+{
+"content": "فحينئذ يكون عيادته حق على أحد المسلمين ان يزوره فرض كفايه وايضا لو كان المريض ابوك أو امك"،
+"end_time": 732. 73،
+"formatted_timestamp": "12: 00"،
+"highlighted_content": null،
+"id": 23799356،
+"start_time": 720. 838،
+"url": "https://faqieh. com/ar/media/912807؟ t=720. 838"
+}،
+{
+"content": "فإنه يكون حينئذ فرض عين عليك لأن الأب والأم واجب عليك برهم وهذا من أعظم البر وكذلك الأخ والأخت ونحو ذلك من القرابة"،
+"end_time": 751. 418،
+"formatted_timestamp": "12: 13"،
+"highlighted_content": null،
+"id": 23799357،
+"start_time": 733. 158،
+"url": "https://faqieh. com/ar/media/912807؟ t=733. 158"
+}،
+{
+"content": "ولو كان المريض مغمى عليه كذلك عيادته مستحبه وداخله في عموم الاجر والثواب حتى لو كان في العنايه المركزه التي يعني قد يكون في بعض الصور لا يدري فان الله عز وجل يعلم ولا يخفى عليه شيء"،
+"end_time": 771. 408،
+"formatted_timestamp": "12: 31"،
+"highlighted_content": null،
+"id": 23799358،
+"start_time": 751. 622،
+"url": "https://faqieh. com/ar/media/912807؟ t=751. 622"
+}،
+{
+"content": "ويكون هناك جبر لخاطر أهله إذا رأوك تعود ويكون فيه دعاء ورقية"،
+"end_time": 779. 898،
+"formatted_timestamp": "12: 51"،
+"highlighted_content": null،
+"id": 23799359،
+"start_time": 771. 408،
+"url": "https://faqieh. com/ar/media/912807؟ t=771. 408"
+}،
+{
+"content": "ويكون فيه عبره للزائر عندما يرى المريض ينكسر قلب المسلم ويرحم اخاه ويقبل على ربه وايضا مصالح اخرى مثل ان الملائكه يعني تدعو له ما دام في فهو في غرفه الجنه"،
+"end_time": 800. 016،
+"formatted_timestamp": "13: 00"،
+"highlighted_content": null،
+"id": 23799360،
+"start_time": 780. 262،
+"url": "https://faqieh. com/ar/media/912807؟ t=780. 262"
+}،
+{
+"content": "أيضاً إلى اخره فلذلك عياده المريض امرها عظيم جدا واذا زار المريض عاد المريض يساله عن حاله وينفس له في الاجل يقول ابشر بخير سيعافيك الله عز جل أنت الآن"،
+"end_time": 817. 744،
+"formatted_timestamp": "13: 20"،
+"highlighted_content": null،
+"id": 23799361،
+"start_time": 800. 016،
+"url": "https://faqieh. com/ar/media/912807؟ t=800. 016"
+}،
+{
+"content": "تتحسن إن شاء الله شيئا فشيئا أيضاً لا يطيل الجلوس عنده حتى يمل منه وانما يكون جلوس بحسب المصلحة"،
+"end_time": 829. 408،
+"formatted_timestamp": "13: 37"،
+"highlighted_content": null،
+"id": 23799362،
+"start_time": 817. 744،
+"url": "https://faqieh. com/ar/media/912807؟ t=817. 744"
+}،
+{
+"content": "وبحسب يعني الانس والافضل ان يكون قصيره الزياره عياده المريض فقط فيها ذكر ورقيه"،
+"end_time": 840،
+"formatted_timestamp": "13: 49"،
+"highlighted_content": null،
+"id": 23799363،
+"start_time": 829. 408،
+"url": "https://faqieh. com/ar/media/912807؟ t=829. 408"
+}،
+{
+"content": "بدون أن يسألك الرقية ولكن إذا رأيته منبسطا إليك ويحب أن تجلس فاجلس وتذكره الأعمال الطيبة التي كان يعملها حتى يقوى حسن ظنه بالله"،
+"end_time": 854. 522،
+"formatted_timestamp": "14: 00"،
+"highlighted_content": null،
+"id": 23799364،
+"start_time": 840،
+"url": "https://faqieh. com/ar/media/912807؟ t=840. 0"
+}،
+{
+"content": "هذا حق المسلم على المسلم أما الكافر إذا مرض فلا باس بعيادته إذا كان يرجو اسلامه مثل ما عاد النبي صلى الله عليه وسلم عمه ابا طالب ومثل ما عاد الغلام اليهودي واسلم اليهودي ابو طالب لم يسلم"،
+"end_time": 875. 072،
+"formatted_timestamp": "14: 15"،
+"highlighted_content": null،
+"id": 23799365،
+"start_time": 855. 11،
+"url": "https://faqieh. com/ar/media/912807؟ t=855. 11"
+}،
+{
+"content": "أما إذا لم يكن في مصلحة وليس من الاقارب ولا يرجى إسلام فلا يعاد المشرك الحق السادس قال صلى الله عليه وسلم واذا مات فاتبعه وهذا اتباع الجنازه سنه ووهو حق للميت وحق لاهل الميت أيضاً"،
+"end_time": 898. 458،
+"formatted_timestamp": "14: 35"،
+"highlighted_content": null،
+"id": 23799366،
+"start_time": 875. 072،
+"url": "https://faqieh. com/ar/media/912807؟ t=875. 072"
+}،
+{
+"content": "هو حق للميت المسلم وحق لأهل الميت فهو إذا اتبع الجنازة قضى حق الميت أخيه المسلم وقضى حق أهله أيضا وصبرهم وواساهم ولا يرفع الصوت بالذكر لا يقول الله أكبر لا إله إلا الله ولا يصيح عندها ولا"،
+"end_time": 924. 112،
+"formatted_timestamp": "14: 59"،
+"highlighted_content": null،
+"id": 23799367،
+"start_time": 899. 078،
+"url": "https://faqieh. com/ar/media/912807؟ t=899. 078"
+}،
+{
+"content": "ليس هناك بكاء برفع الصوت أو تمزيق الثياب ولا يقرأ القرآن ولا يكرر ذكر معين"،
+"end_time": 934. 906،
+"formatted_timestamp": "15: 24"،
+"highlighted_content": null،
+"id": 23799368،
+"start_time": 924. 112،
+"url": "https://faqieh. com/ar/media/912807؟ t=924. 112"
+}،
+{
+"content": "ولا يضحك مكان ضحك أيضاً أو مزاح أو التحدث بامور الدنيا اشترينا وبعنا وسياراتنا جميله وسياراتكم ليس هذا مقام ينبغي فيه الخشوع وتذكر الموت هذا الذي ينبغي"،
+"end_time": 954. 8،
+"formatted_timestamp": "15: 35"،
+"highlighted_content": null،
+"id": 23799369،
+"start_time": 935. 046،
+"url": "https://faqieh. com/ar/media/912807؟ t=935. 046"
+}،
+{
+"content": "لان الانسان سوف يكون هذا حاله هذا حاله لان الآن هو محمول على الاكتاف وانا وانت سوف سنكون نفس هذا ما ندري يمكن ساعات قليله ونكون مثلهم اللهم احسن خاتمتنا واجر اتباع الجنازه اجر عظيم جدا"،
+"end_time": 974. 352،
+"formatted_timestamp": "15: 54"،
+"highlighted_content": null،
+"id": 23799370،
+"start_time": 954. 8،
+"url": "https://faqieh. com/ar/media/912807؟ t=954. 8"
+}،
+{
+"content": "ثوابه كبير، فصحت بذلك الأخبار عن النبي صلى الله عليه وسلم، نعم"،
+"end_time": 983. 002،
+"formatted_timestamp": "16: 14"،
+"highlighted_content": null،
+"id": 23799371،
+"start_time": 974. 352،
+"url": "https://faqieh. com/ar/media/912807؟ t=974. 352"
+}،
+{
+"content": "شيخنا أحسن الله إليكم هذا سائل يسأل هل يجوز له الدعاء أو السعي لكي يتوقف الظالم عن ظلمه الطويل عليه؟"،
+"end_time": 998. 81،
+"formatted_timestamp": "16: 25"،
+"highlighted_content": null،
+"id": 23799372،
+"start_time": 985. 414،
+"url": "https://faqieh. com/ar/media/912807؟ t=985. 414"
+}،
+{
+"content": "هل يجوز ايش الدعاء أو يسعى لكي يتوقف ظل كيف يسعى يعني ممكن يسعى ممكن يسعى بالدعاء يسعى ايه يسعى بالدعاء"،
+"end_time": 1015. 418،
+"formatted_timestamp": "16: 38"،
+"highlighted_content": null،
+"id": 23799373،
+"start_time": 998. 918،
+"url": "https://faqieh. com/ar/media/912807؟ t=998. 918"
+}،
+{
+"content": "يجوز الدعاء على الظالم ها يحاول الدعاء يجوز الدعاء على الظالم بمقدار مظلمته فقط وان ترك ذلك وقال حسبنا الله ونعم الوكيل فهذا خير له"،
+"end_time": 1032. 41،
+"formatted_timestamp": "16: 56"،
+"highlighted_content": null،
+"id": 23799374،
+"start_time": 1016. 646،
+"url": "https://faqieh. com/ar/media/912807؟ t=1016. 646"
+}،
+{
+"content": "ولكن يجوز الدعاء على الظالم بقدر مظلمته ولا يزيد مثال ذلك لو ظلمه في مال فقال اللهم عليك بفلان الذي ظلمني في المال خذ منه بثاري هذا جائز ولكن لو قال"،
+"end_time": 1052. 688،
+"formatted_timestamp": "17: 12"،
+"highlighted_content": null،
+"id": 23799375،
+"start_time": 1032. 934،
+"url": "https://faqieh. com/ar/media/912807؟ t=1032. 934"
+}،
+{
+"content": "اللهم اهلكه اللهم امته على غير الإسلام اللهم يعني قطعه اوصالا هذا حرام هذا الاعتداء نعم"،
+"end_time": 1068. 474،
+"formatted_timestamp": "17: 32"،
+"highlighted_content": null،
+"id": 23799376،
+"start_time": 1052. 688،
+"url": "https://faqieh. com/ar/media/912807؟ t=1052. 688"
+}،
+{
+"content": "احسن الله اليكم شيخنا هذا السائل يسال حول الاستنصاح هل يجوز لنا ان نرفض النصح أو اعطاء النصيحه حيث إننا نشعر لسنا مؤهلا للنصيحه أو"،
+"end_time": 1089. 072،
+"formatted_timestamp": "17: 49"،
+"highlighted_content": null،
+"id": 23799377،
+"start_time": 1069. 318،
+"url": "https://faqieh. com/ar/media/912807؟ t=1069. 318"
+}،
+{
+"content": "نخاف إننا اخطانا في النصيحه. نعم يجوز للانسان ان يترك ابداء النصيحه إذا كان غير متاكد وغير عالم ولكنه يمكن ان يرشده إلى من عنده علم."،
+"end_time": 1108. 986،
+"formatted_timestamp": "18: 09"،
+"highlighted_content": null،
+"id": 23799378،
+"start_time": 1089. 072،
+"url": "https://faqieh. com/ar/media/912807؟ t=1089. 072"
+}،
+{
+"content": "أما إذا كنت تعلم والأمر واضح في الشريعة أو"،
+"end_time": 1117. 018،
+"formatted_timestamp": "18: 30"،
+"highlighted_content": null،
+"id": 23799379،
+"start_time": 1110. 502،
+"url": "https://faqieh. com/ar/media/912807؟ t=1110. 502"
+}،
+{
+"content": "في الواقع الدنيوي فواجب عليك أن تقدم النصح مثال ذلك أنت تعرف صفة الوضوء الشرعي الوضوء للصلاة"،
+"end_time": 1132. 282،
+"formatted_timestamp": "18: 37"،
+"highlighted_content": null،
+"id": 23799380،
+"start_time": 1117. 222،
+"url": "https://faqieh. com/ar/media/912807؟ t=1117. 222"
+}،
+{
+"content": "فقال لك انصحني كيف اتوضا فيجب عليك حينئذ ان تعلمه الوضوء وتنصح له مثال في الدنيا أنت تعرف أين تباع السلع الفلانيه في المكان المناسب"،
+"end_time": 1150. 042،
+"formatted_timestamp": "18: 52"،
+"highlighted_content": null،
+"id": 23799381،
+"start_time": 1132. 71،
+"url": "https://faqieh. com/ar/media/912807؟ t=1132. 71"
+}،
+{
+"content": "وقال لك انصحني كيف سأشتري هذه السلعة وأنت تعرف المكان الصحيح الذي فيه السعر المناسب فحينئذ يجب عليك أن تنصح له"،
+"end_time": 1165. 082،
+"formatted_timestamp": "19: 11"،
+"highlighted_content": null،
+"id": 23799382،
+"start_time": 1151. 366،
+"url": "https://faqieh. com/ar/media/912807؟ t=1151. 366"
+}،
+{
+"content": "الصورة الثالثة الذي أنت لا تعلم، سألك عن مسألة في الطلاق."،
+"end_time": 1172. 128،
+"formatted_timestamp": "19: 25"،
+"highlighted_content": null،
+"id": 23799383،
+"start_time": 1165. 126،
+"url": "https://faqieh. com/ar/media/912807؟ t=1165. 126"
+}،
+{
+"content": "وقال طلاق يتعلق بالزوجه وكذا وحصل كذا وقالت كذا وقلت كذا فلا يجوز لك ان تتكلم وتنصح ولكن تدله على أهل العلم وهكذا في أمور الدنيا لو سالك عن سلعه معينه وانت لا تعرف أين تباع ولا تعرف"،
+"end_time": 1191. 728،
+"formatted_timestamp": "19: 32"،
+"highlighted_content": null،
+"id": 23799384،
+"start_time": 1172. 128،
+"url": "https://faqieh. com/ar/media/912807؟ t=1172. 128"
+}،
+{
+"content": "فعنها شيئا فلا تتكلم بغير علم والله تعالى أعلم بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاة والسلام على أشرف الأنبياء والمرسلين نبينا محمد وعلى آله وصحبه أجمعين أما بعد أحيي جميع الإخوة الكرام ونبدأ بقراءة الحديث الثاني من كتاب الجامع"،
+"end_time": 1219. 824،
+"formatted_timestamp": "19: 51"،
+"highlighted_content": null،
+"id": 23799385،
+"start_time": 1191. 728،
+"url": "https://faqieh. com/ar/media/912807؟ t=1191. 728"
+}،
+{
+"content": "من بلوغ المرام في كتاب الأدب، قال ابن حجر رحمه الله ما جاء في"،
+"end_time": 1225. 52،
+"formatted_timestamp": "20: 19"،
+"highlighted_content": null،
+"id": 23799386،
+"start_time": 1219. 824،
+"url": "https://faqieh. com/ar/media/912807؟ t=1219. 824"
+}،
+{
+"content": "باب ما جاء في حث الانسان على نظره لمن هو دونه عن ابي هريره رضي الله عنه قال رسول الله صلى الله عليه وسلم انظروا إلى من هو اسفل منكم ولا تنظروا إلى من هو فوقكم فهو اجدر إلا تزدروا نعمه الله عليكم متفق عليه"،
+"end_time": 1245. 37،
+"formatted_timestamp": "20: 25"،
+"highlighted_content": null،
+"id": 23799387،
+"start_time": 1225. 52،
+"url": "https://faqieh. com/ar/media/912807؟ t=1225. 52"
+}،
+{
+"content": "هذا الحديث اشتمل على ادب عظيم جدا وهو يطرد الحسد من قلب المسلم وسنشرح هذا بعد قليل إذا هذا الحديث حديث متفق عليه في صحيح مسلم اصله وله عده الفاظ انظروا إلى من هو اسفل منكم ولا تنظروا إلى من هو"،
+"end_time": 1265. 456،
+"formatted_timestamp": "20: 45"،
+"highlighted_content": null،
+"id": 23799388،
+"start_time": 1245. 702،
+"url": "https://faqieh. com/ar/media/912807؟ t=1245. 702"
+}،
+{
+"content": "فوقكم فهو أجدر ألا تزدروا نعمة الله عليكم نعم واللفظ الآخر في البخاري إذا نظر أحدكم إلى من فضل عليه في المال والخلق"،
+"end_time": 1279. 898،
+"formatted_timestamp": "21: 05"،
+"highlighted_content": null،
+"id": 23799389،
+"start_time": 1265. 456،
+"url": "https://faqieh. com/ar/media/912807؟ t=1265. 456"
+}،
+{
+"content": "إذا نظر اللفظ الذي معنى انظروا صيغه الامر أما هذا اللفظ الاخر يوضحه إذا نظر احدكم إلى من فضل عليه يعني صار خير منه وعنده زياده الفضل هو زياده"،
+"end_time": 1300. 528،
+"formatted_timestamp": "21: 20"،
+"highlighted_content": null،
+"id": 23799390،
+"start_time": 1280. 774،
+"url": "https://faqieh. com/ar/media/912807؟ t=1280. 774"
+}،
+{
+"content": "إذا نظر أحدكم إلى من فضل عليه في ماذا؟ قال في المال والخلق"،
+"end_time": 1307. 482،
+"formatted_timestamp": "21: 40"،
+"highlighted_content": null،
+"id": 23799391،
+"start_time": 1300. 528،
+"url": "https://faqieh. com/ar/media/912807؟ t=1300. 528"
+}،
+{
+"content": "ليس الخلق في الخلق فلينظر إلى من هو اسفل منه ممن فضل عليه ممن فضل عليه يعني هذا يوضح لنا قوله الحديث السابق انظروا إلى من هو اسفل منكم يعني في"،
+"end_time": 1328. 144،
+"formatted_timestamp": "21: 48"،
+"highlighted_content": null،
+"id": 23799392،
+"start_time": 1308. 39،
+"url": "https://faqieh. com/ar/media/912807؟ t=1308. 39"
+}،
+{
+"content": "المال وفي الخلق. نعم. وقوله صلى الله عليه وسلم في المال يدخل فيه السكن السيارات المراكب الرواتب والدخل المادي الوظائف"،
+"end_time": 1346. 074،
+"formatted_timestamp": "22: 08"،
+"highlighted_content": null،
+"id": 23799393،
+"start_time": 1328. 144،
+"url": "https://faqieh. com/ar/media/912807؟ t=1328. 144"
+}،
+{
+"content": "الجاه والمنزلة في المجتمع. بعض الناس يعني هذه الأمور تأخذ بلبه. فالأموال يعني"،
+"end_time": 1357. 408،
+"formatted_timestamp": "22: 26"،
+"highlighted_content": null،
+"id": 23799394،
+"start_time": 1346. 822،
+"url": "https://faqieh. com/ar/media/912807؟ t=1346. 822"
+}،
+{
+"content": "سواء كانت نقدا أو في البنك أو في الراتب والوظيفة في العمل أو حتى هذا دكان عنده وهذا دكان آخر عنده عندهم دكان وهذا عنده دكان فدكانه دخله ضعيف ودكان زميله دخله قوي."،
+"end_time": 1377. 274،
+"formatted_timestamp": "22: 37"،
+"highlighted_content": null،
+"id": 23799395،
+"start_time": 1357. 408،
+"url": "https://faqieh. com/ar/media/912807؟ t=1357. 408"
+}،
+{
+"content": "ماذا يفعل هذا المال الأمر الثاني الخلق يدخل فيه ماذا؟ يدخل فيه الطول، الجمال، السلامة من الآفات. مثال ذلك يعني واحد ينظر إلى آخر أجمل منه."،
+"end_time": 1401. 786،
+"formatted_timestamp": "22: 57"،
+"highlighted_content": null،
+"id": 23799396،
+"start_time": 1377. 318،
+"url": "https://faqieh. com/ar/media/912807؟ t=1377. 318"
+}،
+{
+"content": "أو هو قصير وذاك أطول منه أو هو أعور وذاك سليم العينين أو لونه أو فيه عيب في ضروسه مثلا ولا في يده ولا في إلى آخره هذا الخ"،
+"end_time": 1421. 712،
+"formatted_timestamp": "23: 21"،
+"highlighted_content": null،
+"id": 23799397،
+"start_time": 1401. 958،
+"url": "https://faqieh. com/ar/media/912807؟ t=1401. 958"
+}،
+{
+"content": "وهذا الكلام يقال للرجل ويقال أيضاً للمراه نعم وهذا يعني"،
+"end_time": 1431. 024،
+"formatted_timestamp": "23: 41"،
+"highlighted_content": null،
+"id": 23799398،
+"start_time": 1421. 712،
+"url": "https://faqieh. com/ar/media/912807؟ t=1421. 712"
+}،
+{
+"content": "هل نقتصر في هذا على الأمور الدنيوية فقط وأما الأمور الدينية فلا هذا محتمل نقول الأمور الدينية يشرع فيها أمران أولا أن تحمد الله عز وجل على ما أنت فيه إذا كنت على الدين متمسك بالدين"،
+"end_time": 1450. 938،
+"formatted_timestamp": "23: 51"،
+"highlighted_content": null،
+"id": 23799399،
+"start_time": 1431. 024،
+"url": "https://faqieh. com/ar/media/912807؟ t=1431. 024"
+}،
+{
+"content": "فتحمد الله على هذه النعمة تنظر إلى من هو دونك ممن ضيع الدين فتشكر الله سبحانه وتعالى لكن لا يمنع... لا يمنع هذا"،
+"end_time": 1462. 842،
+"formatted_timestamp": "24: 10"،
+"highlighted_content": null،
+"id": 23799400،
+"start_time": 1450. 982،
+"url": "https://faqieh. com/ar/media/912807؟ t=1450. 982"
+}،
+{
+"content": "من أنك تعالج تقصيرك إذا رأيت من هو فوقك فتنافسه في الأعمال الصالحة وتقتدي بأهل الخير وتتشبه بالصالحين وتجاهد نفسك فهذا أمر محمود"،
+"end_time": 1483. 098،
+"formatted_timestamp": "24: 23"،
+"highlighted_content": null،
+"id": 23799401،
+"start_time": 1463. 11،
+"url": "https://faqieh. com/ar/media/912807؟ t=1463. 11"
+}،
+{
+"content": "لا تقول والله أنا خلاص أنا خير ممن تحتي في ناس ما يصلون أنا اصلي إذا لا انظر إلى من فوقي في الدين لا إذا موضوع الدين وموضوع الاعمال الصالحه يكون فيها نظران النظر الاول انك تحمد الله على ما"،
+"end_time": 1503. 024،
+"formatted_timestamp": "24: 43"،
+"highlighted_content": null،
+"id": 23799402،
+"start_time": 1483. 27،
+"url": "https://faqieh. com/ar/media/912807؟ t=1483. 27"
+}،
+{
+"content": "حباك من الدين وما حباك من الإسلام وتحمد الله انك لست بكافر لكن في أمور الاعمال الصالحه مثل الصدقه ومثل قيام الليل وقراءه القرآن وطلب العلم الشرعي في ناس احسن منك ف"،
+"end_time": 1522. 544،
+"formatted_timestamp": "25: 03"،
+"highlighted_content": null،
+"id": 23799403،
+"start_time": 1503. 024،
+"url": "https://faqieh. com/ar/media/912807؟ t=1503. 024"
+}،
+{
+"content": "إذا تجاهد نفسك حتى تسابقهم ما تقول والله أنا لا ساقتصر على ما أنا فيه لماذا نقول هذا لان الحديث قال في المال والخلق يعني ليس في أمور الدين نعم"،
+"end_time": 1538. 992،
+"formatted_timestamp": "25: 22"،
+"highlighted_content": null،
+"id": 23799404،
+"start_time": 1522. 544،
+"url": "https://faqieh. com/ar/media/912807؟ t=1522. 544"
+}،
+{
+"content": "وهذا التوجيه النبوي يفيد المسلم فائده عظيمه جدا وهي ان يستشعر النعم التي من الله بها عليه فلا يستحقرها ولا يزدري النعم مثال ذلك كثير من الناس يتشكون يقول أنا في كذا وانا في"،
+"end_time": 1558. 736،
+"formatted_timestamp": "25: 38"،
+"highlighted_content": null،
+"id": 23799405،
+"start_time": 1538. 992،
+"url": "https://faqieh. com/ar/media/912807؟ t=1538. 992"
+}،
+{
+"content": "كذا وانا في كذا وانا في كذا فنقول له انظر إلى من هو في المستشفي الآن انظر يعني واحد يقول مثلا أنا ما عندي سياره أنا ما عندي دراجه أنا ما عندي كذا"،
+"end_time": 1572. 858،
+"formatted_timestamp": "25: 58"،
+"highlighted_content": null،
+"id": 23799406،
+"start_time": 1558. 736،
+"url": "https://faqieh. com/ar/media/912807؟ t=1558. 736"
+}،
+{
+"content": "فنقول انظر إلى من هو معدم تماما لا يجد لقمه العيش لا يجد سكن يلتحف تحت الشجر ينام تحت الشجر أنت الآن عندك بيت أنت عندك واحد يقول أنا كذا وكذا انظر إلى من هو مقطوع الرجلين فما"،
+"end_time": 1592. 72،
+"formatted_timestamp": "26: 12"،
+"highlighted_content": null،
+"id": 23799407،
+"start_time": 1572. 966،
+"url": "https://faqieh. com/ar/media/912807؟ t=1572. 966"
+}،
+{
+"content": "ماذا يورثك هذا النظر؟ أن تستشعر نعمة الله عليك وتستحضر نعمة الله عليك فلا تنساها"،
+"end_time": 1602. 586،
+"formatted_timestamp": "26: 32"،
+"highlighted_content": null،
+"id": 23799408،
+"start_time": 1592. 72،
+"url": "https://faqieh. com/ar/media/912807؟ t=1592. 72"
+}،
+{
+"content": "ولا تنسى النعم وهذا يجعلك تشكر الله سبحانه وتعالى واذا شكرت زادك الله الفائده الثانيه هي ان قلبك يرتاح لان الانسان إذا صار يتعلق بما عند الاخرين وينظر إلى ما عند الاخرين يبقى في شقاء يبقى في شقاء ولا تطمئن ولهذا يكثر في"،
+"end_time": 1622. 352،
+"formatted_timestamp": "26: 42"،
+"highlighted_content": null،
+"id": 23799409،
+"start_time": 1602. 598،
+"url": "https://faqieh. com/ar/media/912807؟ t=1602. 598"
+}،
+{
+"content": "في الكفار يعني يكثر فيهم القلق ويكثر فيهم يعني الانزعاج النفسي بخلاف المسلم الذي يعمل بهذا الحديث. نعم. وفي هذا الحديث أيضاً يعني أنه جمع الخير كله للمسلم هذا الحديث كيف؟ كيف هذا؟ الجواب ان العبد أما ان يكون في حال"،
+"end_time": 1650. 704،
+"formatted_timestamp": "27: 02"،
+"highlighted_content": null،
+"id": 23799410،
+"start_time": 1622. 352،
+"url": "https://faqieh. com/ar/media/912807؟ t=1622. 352"
+}،
+{
+"content": "خير ونعمه وعباده وطاعه. واما ان يكون في حال خس ونقص ويعني مصائب. فنقول في الحال الاول الذي حال الطاعه وطلب العلم وقراءه القرآن وقيام الليل والطاعات"،
+"end_time": 1670. 352،
+"formatted_timestamp": "27: 30"،
+"highlighted_content": null،
+"id": 23799411،
+"start_time": 1650. 704،
+"url": "https://faqieh. com/ar/media/912807؟ t=1650. 704"
+}،
+{
+"content": "والاعمال الصالحات مهما عمل وسيكون هناك من هو اعلى منه سيكون هناك من هو ايش؟ خير منه فحينئذ ينبغي له ان يسابق إلى الخيرات وينافس ويتذكر أنه عنده نقص فهناك"،
+"end_time": 1689. 872،
+"formatted_timestamp": "27: 50"،
+"highlighted_content": null،
+"id": 23799412،
+"start_time": 1670. 352،
+"url": "https://faqieh. com/ar/media/912807؟ t=1670. 352"
+}،
+{
+"content": "من هو خير منه فيستمر في العمل الصالح ويستمر في الترقي في الاعمال الصالحه أما الاخر الذي هو في مصائب أو في مشاكل أو في صعوبات نقول انظر إلى من هو اسفل منك ستجد كثير من الناس هو دونك واكثر منك مصائب"،
+"end_time": 1709. 392،
+"formatted_timestamp": "28: 09"،
+"highlighted_content": null،
+"id": 23799413،
+"start_time": 1689. 872،
+"url": "https://faqieh. com/ar/media/912807؟ t=1689. 872"
+}،
+{
+"content": "وأكثر منك مشاكل فهذا يجعلك تستشعر أن الله فضلك على هؤلاء الذين دونك فتكثر الشكر لربك عز وجل والعبد إذا فتح له باب الشكر انفتح له الخير كله وإذ تأذى ربكم لئن شكرتم"،
+"end_time": 1729. 024،
+"formatted_timestamp": "28: 29"،
+"highlighted_content": null،
+"id": 23799414،
+"start_time": 1709. 392،
+"url": "https://faqieh. com/ar/media/912807؟ t=1709. 392"
+}،
+{
+"content": "لأزيدنكم ولئن كفرتم إن عذابي لشديد وبهذا نختم الكلام على هذا الحديث وناخذ الحديث الذي بعده إن شاء الله في هذا المجلس"،
+"end_time": 1741. 498،
+"formatted_timestamp": "28: 49"،
+"highlighted_content": null،
+"id": 23799415،
+"start_time": 1729. 024،
+"url": "https://faqieh. com/ar/media/912807؟ t=1729. 024"
+}،
+{
+"content": "قال ابن حجر العسقلاني رحمه الله تعالى وعن النواس بن سمعان أو سمعان يجوز الوجهان رضي الله عنهما قال سألت رسول الله صلى الله عليه وسلم عن البر والإثم فقال البر حسن الخلق والإثم ما حاك في صدرك وكرهت أن يطلع عليه الناس أخرجه مسلم"،
+"end_time": 1770. 16،
+"formatted_timestamp": "29: 05"،
+"highlighted_content": null،
+"id": 23799416،
+"start_time": 1745. 766،
+"url": "https://faqieh. com/ar/media/912807؟ t=1745. 766"
+}،
+{
+"content": "هذا الجواب العظيم من النبي صلى الله عليه وسلم لما سئل عن البر وسئل عن الاثم فقال البر حسن الخلق فهذا يجمع يعني جميع صفات المؤمنين التي يتخلقون بها وقد ذكرها الله في القرآن فيدخل فيه العقائد و"،
+"end_time": 1789. 68،
+"formatted_timestamp": "29: 30"،
+"highlighted_content": null،
+"id": 23799417،
+"start_time": 1770. 16،
+"url": "https://faqieh. com/ar/media/912807؟ t=1770. 16"
+}،
+{
+"content": "يدخل فيه الواجبات والفرائض ويدخل فيه الآداب فهذا من جوامع الكلم مثل قوله صلى الله عليه وسلم الحج عرفة الحج عرفة ومثل قوله صلى الله عليه وسلم الدين النصيحة الدين النصيحة"،
+"end_time": 1813. 978،
+"formatted_timestamp": "29: 49"،
+"highlighted_content": null،
+"id": 23799418،
+"start_time": 1789. 68،
+"url": "https://faqieh. com/ar/media/912807؟ t=1789. 68"
+}،
+{
+"content": "هنا قال: البر حسن الخلق فكل الطاعات هي حسن خلق لأنه قام بحق الله عز وجل تخلق بالأخلاق الواجبة مع الله وكل الإيمان الذي في القلب والذي في الجوارح واللسان هو من التأدب مع الله"،
+"end_time": 1835. 354،
+"formatted_timestamp": "30: 14"،
+"highlighted_content": null،
+"id": 23799419،
+"start_time": 1814. 47،
+"url": "https://faqieh. com/ar/media/912807؟ t=1814. 47"
+}،
+{
+"content": "هذا كلام عظيم جدا ويدخل فيه ومن اثاره المعامله مع الناس الرفق بهم والعدل والاحسان وغير ذلك من صفات المؤمنين نعم وقول صلى الله عليه وسلم والاثم ما"،
+"end_time": 1855. 888،
+"formatted_timestamp": "30: 36"،
+"highlighted_content": null،
+"id": 23799420،
+"start_time": 1836. 134،
+"url": "https://faqieh. com/ar/media/912807؟ t=1836. 134"
+}،
+{
+"content": "حاك في صدرك وكرهت ان يطلع عليه الناس الاثم أي الذنب يعني كيف تميز بين البر الذي يحبه الله وبين الاثم قال ما حاك في صدرك يعني تردد وتضايق منه صدرك وانزعج منه صدرك واضطرب صدرك منه ما ارتحت اليه"،
+"end_time": 1875. 408،
+"formatted_timestamp": "30: 55"،
+"highlighted_content": null،
+"id": 23799421،
+"start_time": 1855. 888،
+"url": "https://faqieh. com/ar/media/912807؟ t=1855. 888"
+}،
+{
+"content": "ولا اطمأننت إليه وكرهت أن يطلع عليه الناس يعني كراهة دينية ما بكرهك مثلا للأشياء المرة"،
+"end_time": 1886. 832،
+"formatted_timestamp": "31: 15"،
+"highlighted_content": null،
+"id": 23799422،
+"start_time": 1875. 408،
+"url": "https://faqieh. com/ar/media/912807؟ t=1875. 408"
+}،
+{
+"content": "أن تكره المر وتكره لا كرهت أن يطلع عليه الناس والمراد بالناس هنا ليس كل الناس المراد أهل العلم والتقوى وأهل الإيمان"،
+"end_time": 1896. 448،
+"formatted_timestamp": "31: 26"،
+"highlighted_content": null،
+"id": 23799423،
+"start_time": 1886. 832،
+"url": "https://faqieh. com/ar/media/912807؟ t=1886. 832"
+}،
+{
+"content": "وأهل الصلاح فهؤلاء تكره أن يطلعوا على حالك وأنت هكذا هذا إثم فإذا هذا الحديث يبين لنا أن الإنسان يستطيع أن يميز بين البر وبين الإثم بهذا"،
+"end_time": 1912. 992،
+"formatted_timestamp": "31: 36"،
+"highlighted_content": null،
+"id": 23799424،
+"start_time": 1896. 448،
+"url": "https://faqieh. com/ar/media/912807؟ t=1896. 448"
+}،
+{
+"content": "البيان الفاصل البر حسن الخلق والإثم ما تردد في صدرك وكرهت ما حاك في صدرك وكرهت أن يطلع عليه الناس هذا يعني يشجعنا جميعا على أن نكون"،
+"end_time": 1928. 4،
+"formatted_timestamp": "31: 52"،
+"highlighted_content": null،
+"id": 23799425،
+"start_time": 1912. 992،
+"url": "https://faqieh. com/ar/media/912807؟ t=1912. 992"
+}،
+{
+"content": "على ما احسن ما يكون من حسن الخلق بتعلم ذلك والتدرب عليه ومجاهده انفسنا ومن اثار حسن الخلق ان الله عز وجل يحبك واذا احبك الله احبتك الملائكه وثم يوضع لك القبول في الارض ومن احبه الله"،
+"end_time": 1948. 08،
+"formatted_timestamp": "32: 08"،
+"highlighted_content": null،
+"id": 23799426،
+"start_time": 1928. 4،
+"url": "https://faqieh. com/ar/media/912807؟ t=1928. 4"
+}،
+{
+"content": "دخل الجنة وإذا أحب أحببك الناس سعدوا بك وسعدت بهم وتهنيت في حياتك فحسن الخلق جامع لكل خير وفقنا الله وإياكم لذلك وصلى الله وسلم على نبينا محمد وعلى آله وصحبه أجمعين"،
+"end_time": 1967. 866،
+"formatted_timestamp": "32: 28"،
+"highlighted_content": null،
+"id": 23799427،
+"start_time": 1948. 08،
+"url": "https://faqieh. com/ar/media/912807؟ t=1948. 08"
+}،
+{
+"content": "سؤال يسأل عن حكم الدعوة عبر مواقع التواصل وكيف يرأي به"،
+"end_time": 1978. 048،
+"formatted_timestamp": "32: 49"،
+"highlighted_content": null،
+"id": 23799428،
+"start_time": 1969. 99،
+"url": "https://faqieh. com/ar/media/912807؟ t=1969. 99"
+}،
+{
+"content": "مقطع قصير في الفيديو ولكن الإشكال أشكل علي لأنه مثلا أدائي في داخل هذا المقطع يمثل الأشياء ليس حقيقيا"،
+"end_time": 1997. 648،
+"formatted_timestamp": "32: 58"،
+"highlighted_content": null،
+"id": 23799429،
+"start_time": 1978. 048،
+"url": "https://faqieh. com/ar/media/912807؟ t=1978. 048"
+}،
+{
+"content": "يعني بـ بالتمثيل كيف يعني مثلا عن شرب الدخن مثلا ثم واحد كانه يشارب الدخن وواحد يعني ينصه على الشاذب يعني اشكل عليه كيفيه هذا الدعوه كيفيه"،
+"end_time": 2032. 528،
+"formatted_timestamp": "33: 17"،
+"highlighted_content": null،
+"id": 23799430،
+"start_time": 1997. 648،
+"url": "https://faqieh. com/ar/media/912807؟ t=1997. 648"
+}،
+{
+"content": "به الدعوة ولكن يقول ما فيه مرأة يعني ما فيه نساء في هذا المقهى بس بارك الله فيك"،
+"end_time": 2041. 856،
+"formatted_timestamp": "33: 52"،
+"highlighted_content": null،
+"id": 23799431،
+"start_time": 2032. 528،
+"url": "https://faqieh. com/ar/media/912807؟ t=2032. 528"
+}،
+{
+"content": "نعم، إذا كان هذا على سبيل التعليم، إذا كان هذا على سبيل التعليم بالمثال، لكن بشرط أن لا يرتكب شرب الدخان، بشرط أن لا يرتكب محذورا، أما إذا كان مراد التمثيليات أن بعض الناس يتخذ التمثيليات سبيلا للدعوة، نقول لا."،
+"end_time": 2061. 69،
+"formatted_timestamp": "34: 01"،
+"highlighted_content": null،
+"id": 23799432،
+"start_time": 2041. 856،
+"url": "https://faqieh. com/ar/media/912807؟ t=2041. 856"
+}،
+{
+"content": "انما تدعوهم بتعليمهم وبيان الاحكام الشرعيه لهم. فالصوره الاولى يعني كانهم يصورون اثنين واحد يدخن واحد لا يدخن وهذا ينصح هذا نقول يعني إذا كان إذا كان على سبيل التعليم في بعض الاحوال نقول لا باس إذا كان على سبيل الت"،
+"end_time": 2082. 416،
+"formatted_timestamp": "34: 22"،
+"highlighted_content": null،
+"id": 23799433،
+"start_time": 2062. 662،
+"url": "https://faqieh. com/ar/media/912807؟ t=2062. 662"
+}،
+{
+"content": "تعليم أما إذا كان هذا التمثيليات لأجل يعني كل الأمور من باب التمثيليات نقول لا ليست التمثيليات مسلكا صحيحا إنما يذكر الوعظ والنصيحة والموعظة وهكذا نعم"،
+"end_time": 2100. 986،
+"formatted_timestamp": "34: 42"،
+"highlighted_content": null،
+"id": 23799434،
+"start_time": 2082. 416،
+"url": "https://faqieh. com/ar/media/912807؟ t=2082. 416"
+}،
+{
+"content": "السائل يسأل عن حكم التأمين الصحي الذي عليه ولي الأمر تحت ولي الأمر يسأل عن حكم هذا العمل يعني التأمين الصحي يعني أجد كلام"،
+"end_time": 2121. 296،
+"formatted_timestamp": "35: 01"،
+"highlighted_content": null،
+"id": 23799435،
+"start_time": 2101. 542،
+"url": "https://faqieh. com/ar/media/912807؟ t=2101. 542"
+}،
+{
+"content": "عليه لأنه يقول أنه من الميسر هل هذا صحيح؟ مسألة التأمين الصحي والتأمين على السيارات هذه اختلف فيها الفقهاء"،
+"end_time": 2137. 466،
+"formatted_timestamp": "35: 21"،
+"highlighted_content": null،
+"id": 23799436،
+"start_time": 2121. 296،
+"url": "https://faqieh. com/ar/media/912807؟ t=2121. 296"
+}،
+{
+"content": "منهم من حرمها لأجل وجود الغرار فقد يرجع إليك مالك وقد لا يرجع ومنهم من أباحها للمصلحة العامة ولكن إذا أمر بها ولي الأمر وألزم بها"،
+"end_time": 2157. 466،
+"formatted_timestamp": "35: 37"،
+"highlighted_content": null،
+"id": 23799437،
+"start_time": 2137. 478،
+"url": "https://faqieh. com/ar/media/912807؟ t=2137. 478"
+}،
+{
+"content": "الرعية فحينئذ يجب طاعتهم لأن ولي الأمر له أن يجتهد ويختار ما فيه المصلحة حسب اجتهاده ولا ينازع في ذلك والله أعلم"،
+"end_time": 2173. 248،
+"formatted_timestamp": "35: 57"،
+"highlighted_content": null،
+"id": 23799438،
+"start_time": 2157. 702،
+"url": "https://faqieh. com/ar/media/912807؟ t=2157. 702"
+}،
+{
+"content": "عندها وقولاً لأني صغيراً وتقول بأنه ربما أتأخر عن الصلاة."،
+"end_time": 2185. 792،
+"formatted_timestamp": "36: 13"،
+"highlighted_content": null،
+"id": 23799439،
+"start_time": 2173. 248،
+"url": "https://faqieh. com/ar/media/912807؟ t=2173. 248"
+}،
+{
+"content": "تتأخر عن الصلاة بانشغال بانشغالها بولدها ولذلك يسأل عن حكم تأخير الصلوات بسبب هذا الأمر"،
+"end_time": 2202. 074،
+"formatted_timestamp": "36: 25"،
+"highlighted_content": null،
+"id": 23799440،
+"start_time": 2185. 792،
+"url": "https://faqieh. com/ar/media/912807؟ t=2185. 792"
+}،
+{
+"content": "صوتك انقطع لكنني سمعت منك تقول إن المرأة مشغولة بولديها وتتأخر أحياناً عن الصلاة بسبب ذلك. كذا السؤال؟ نعم يا شيخ."،
+"end_time": 2216. 416،
+"formatted_timestamp": "36: 43"،
+"highlighted_content": null،
+"id": 23799441،
+"start_time": 2203. 142،
+"url": "https://faqieh. com/ar/media/912807؟ t=2203. 142"
+}،
+{
+"content": "الجواب: لا يجوز أن تتأخر حتى يخرج الوقت، بل يجب أن تؤدي الصلاة في وقتها، وتنتبه لأولادها، والصلاة لا تأخذ وقتا كثيرا، وتأخير الصلاة عن وقتها من كبائر الذنوب، قال تعالى:"،
+"end_time": 2236. 016،
+"formatted_timestamp": "36: 56"،
+"highlighted_content": null،
+"id": 23799442،
+"start_time": 2216. 416،
+"url": "https://faqieh. com/ar/media/912807؟ t=2216. 416"
+}،
+{
+"content": "﴿ أَلَا فِنْ بَعْدِهِمْ خَلْفٌ أَضَاعُوا الصَّلَاةَ وَاتَّبَعُوا الشَّهَوَاتَ فَسَوْفَ يَلْقَوْنَ غَيًّا﴾"،
+"end_time": 2242. 874،
+"formatted_timestamp": "37: 16"،
+"highlighted_content": null،
+"id": 23799443،
+"start_time": 2236. 016،
+"url": "https://faqieh. com/ar/media/912807؟ t=2236. 016"
+}،
+{
+"content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاه والسلام على نبينا محمد وعلى اله وصحبه اجمعين أما بعد فنرحب بكم ايها الاخوه الكرام ونقرا الحديث الذي اورده ابن حجر العسقلاني رحمه الله تعالى في كتاب الجامع من بلوغ"،
+"end_time": 2267. 056،
+"formatted_timestamp": "37: 27"،
+"highlighted_content": null،
+"id": 23799444،
+"start_time": 2247. 302،
+"url": "https://faqieh. com/ar/media/912807؟ t=2247. 302"
+}،
+{
+"content": "مرام قالوا عن ابن مسعود رضي الله عنه قال رسول الله صلى الله عليه وسلم إذا كنتم ثلاثه فلا يتجا فلا يتناجى اثنان دون الاخر حتى تختلطوا بالناس من اجل ان ذلك يحزنه متفق عليه واللفظ لمسلم وهذا ادب عظيم"،
+"end_time": 2286. 576،
+"formatted_timestamp": "37: 47"،
+"highlighted_content": null،
+"id": 23799445،
+"start_time": 2267. 056،
+"url": "https://faqieh. com/ar/media/912807؟ t=2267. 056"
+}،
+{
+"content": "قررته الشريعه وهو ابعاد الحزن عن المسلمين وما يسبب الحزن وناخذ بعض فوائد هذا الحديث بعد قليل إن شاء الله وهذا الحكم الشرعي مبين لنا ان للشريعه في"،
+"end_time": 2306. 096،
+"formatted_timestamp": "38: 06"،
+"highlighted_content": null،
+"id": 23799446،
+"start_time": 2286. 576،
+"url": "https://faqieh. com/ar/media/912807؟ t=2286. 576"
+}،
+{
+"content": "أحكامها مبنية على التعليل والحكم والغايات الحميدة، لأن الرسول صلى الله عليه وسلم قال: من أجل أن ذلك يحزنه، فأي شيء يحزن المسلم فهو أمر منهي عنه."،
+"end_time": 2322. 65،
+"formatted_timestamp": "38: 26"،
+"highlighted_content": null،
+"id": 23799447،
+"start_time": 2306. 096،
+"url": "https://faqieh. com/ar/media/912807؟ t=2306. 096"
+}،
+{
+"content": "لأن المطلوب إفراح المسلم وإدخال السرور عليه، قال الله عز وجل: إنما النجوى من الشيطان ليحزن الذين آمنوا."،
+"end_time": 2333. 658،
+"formatted_timestamp": "38: 42"،
+"highlighted_content": null،
+"id": 23799448،
+"start_time": 2322. 79،
+"url": "https://faqieh. com/ar/media/912807؟ t=2322. 79"
+}،
+{
+"content": "وليس بضار شيئا إلا بإذن الله فلا يصح ان نقول ان الشريعه احكامها"،
+"end_time": 2345. 05،
+"formatted_timestamp": "38: 55"،
+"highlighted_content": null،
+"id": 23799449،
+"start_time": 2335. 366،
+"url": "https://faqieh. com/ar/media/912807؟ t=2335. 366"
+}،
+{
+"content": "لا تفهم عللها ولا معانيها بل نقول أنها معلله لكن إذا لم نفهم بعض العلل أو لم ندركها فلا يعني هذا عدم وجود الحكمه فيها وانما يعني هذا قصور عقولنا عن ادراك الحكمه نعم"،
+"end_time": 2365. 12،
+"formatted_timestamp": "39: 05"،
+"highlighted_content": null،
+"id": 23799450،
+"start_time": 2345. 254،
+"url": "https://faqieh. com/ar/media/912807؟ t=2345. 254"
+}،
+{
+"content": "وفي هذا الأربعة إذا تجد كانوا أربعة وتناجى اثنان فلا يدخل في النهي لأنه لا يشعر بالوحدة والعكس كذلك إذا كانوا أربعة وثلاثة تناجوا سرا وواحد أبعدوه عن الاستماع"،
+"end_time": 2386. 746،
+"formatted_timestamp": "39: 25"،
+"highlighted_content": null،
+"id": 23799451،
+"start_time": 2365. 12،
+"url": "https://faqieh. com/ar/media/912807؟ t=2365. 12"
+}،
+{
+"content": "فإن هذا يحزنه أيضا، ويقال كذلك في من يتحدث بلغة أخرى لا يفهمها واحد من الثلاثة،"،
+"end_time": 2400. 122،
+"formatted_timestamp": "39: 47"،
+"highlighted_content": null،
+"id": 23799452،
+"start_time": 2387. 142،
+"url": "https://faqieh. com/ar/media/912807؟ t=2387. 142"
+}،
+{
+"content": "ولو كانوا ثلاثة وتحدث اثنان بلغة أخرى وتناجوا بها فإن هذا يحزنه وإذا كانوا ثلاثة واستأذنوا بعضهم بعضا"،
+"end_time": 2416. 922،
+"formatted_timestamp": "40: 00"،
+"highlighted_content": null،
+"id": 23799453،
+"start_time": 2400. 614،
+"url": "https://faqieh. com/ar/media/912807؟ t=2400. 614"
+}،
+{
+"content": "في التناجي بأن يقول اثنان هل تسمح لنا يا أخانا أن نتحدث عن موضوع يخصنا؟ لا يضرك وليس فيه علاقة لك لكنه خاص فأذن بذلك"،
+"end_time": 2436. 922،
+"formatted_timestamp": "40: 16"،
+"highlighted_content": null،
+"id": 23799454،
+"start_time": 2416. 934،
+"url": "https://faqieh. com/ar/media/912807؟ t=2416. 934"
+}،
+{
+"content": "فهذا والله أعلم قد اسقط حقه وبهذا يكون زال الحزن عنه أما إذا لم يأذن أو كان الحرج واضحا عليه فلو استأذنوا أيضاً فلا يكفي لانه قد بعض الناس ياذن حياء وهو يتضايق فينتظر رابعا أو"،
+"end_time": 2459. 312،
+"formatted_timestamp": "40: 36"،
+"highlighted_content": null،
+"id": 23799455،
+"start_time": 2436. 934،
+"url": "https://faqieh. com/ar/media/912807؟ t=2436. 934"
+}،
+{
+"content": "هما الاثنان ويتحدث وحدهما خارج المجلس. نعم. أيضاً نختم بهذه المسألة أنه أي شيء يحزن المسلم في المجلس في المجلس فينبغي بل يجب تركه حتى لا يحدث الحزن في قلبه."،
+"end_time": 2478. 864،
+"formatted_timestamp": "40: 59"،
+"highlighted_content": null،
+"id": 23799456،
+"start_time": 2459. 312،
+"url": "https://faqieh. com/ar/media/912807؟ t=2459. 312"
+}،
+{
+"content": "لأن المسلم إذا زارك في بيتك أو زرته أو جلست في مجلس فلا يجوز أن يكون سببا لحزن للمسلم ومن ذلك المزاح فإن بعض الناس يمزح مزاحا شديدا فيتضايق الممزوح معه أو من قيل له"،
+"end_time": 2498. 416،
+"formatted_timestamp": "41: 18"،
+"highlighted_content": null،
+"id": 23799457،
+"start_time": 2478. 864،
+"url": "https://faqieh. com/ar/media/912807؟ t=2478. 864"
+}،
+{
+"content": "المزح ويحزن بسبب ذلك وهذا ينهى عنه من هذا الباب والله تعالى أعلم"،
+"end_time": 2512. 608،
+"formatted_timestamp": "41: 38"،
+"highlighted_content": null،
+"id": 23799458،
+"start_time": 2498. 416،
+"url": "https://faqieh. com/ar/media/912807؟ t=2498. 416"
+}،
+{
+"content": "قال ابن حجر رحمه الله تعالى وعن ابن عمر رضي الله عنهما قال رسول الله صلى الله عليه وسلم لا يقيم الرجل من مجلسه ثم يجلس فيه ولكن تفسحوا وتوسعوا متفق عليه وهذا أيضاً من اداب المجالس واحترام الجالس"،
+"end_time": 2532. 176،
+"formatted_timestamp": "41: 52"،
+"highlighted_content": null،
+"id": 23799459،
+"start_time": 2512. 608،
+"url": "https://faqieh. com/ar/media/912807؟ t=2512. 608"
+}،
+{
+"content": "سين وهذا فيه أمر أمران الأول النهي عن أن تقيم مسلما من مجلسه مثال ذلك المجلس فيه الصدر وفيه على اليمين وعلى اليسار مقاعد"،
+"end_time": 2550. 714،
+"formatted_timestamp": "42: 12"،
+"highlighted_content": null،
+"id": 23799460،
+"start_time": 2532. 176،
+"url": "https://faqieh. com/ar/media/912807؟ t=2532. 176"
+}،
+{
+"content": "أما كراسي واما على الارض فاذا جاء الناس ودخلوا فجلس هذا في هذا المجلس فلا يجوز ان ياتي احدنا ويقول قم من هذا المجلس وارجع وراء هناك آخر المجلس لان هذا استنقاص للمسلم و"،
+"end_time": 2572. 112،
+"formatted_timestamp": "42: 32"،
+"highlighted_content": null،
+"id": 23799461،
+"start_time": 2552. 358،
+"url": "https://faqieh. com/ar/media/912807؟ t=2552. 358"
+}،
+{
+"content": "يسبب الضغن والحقد. الغضب فلذلك نهي عن ان تقيم المسلم من مجلسه حتى لا يحدث في قلبه هذا فمن سبق إلى مكان فهو احق به ولذلك عبد الله بن عمر رضي الله عنهما إذا جاء مجلس وراى وقام"،
+"end_time": 2597. 2،
+"formatted_timestamp": "42: 52"،
+"highlighted_content": null،
+"id": 23799462،
+"start_time": 2572. 112،
+"url": "https://faqieh. com/ar/media/912807؟ t=2572. 112"
+}،
+{
+"content": "له رجل وترك المجلس له لم يجلس فيه لانه لا يقبل الايثار تورعا أو يخشي ان هذا قام حياء"،
+"end_time": 2606. 778،
+"formatted_timestamp": "43: 17"،
+"highlighted_content": null،
+"id": 23799463،
+"start_time": 2597. 2،
+"url": "https://faqieh. com/ar/media/912807؟ t=2597. 2"
+}،
+{
+"content": "وأو يخشى أنه خالف الحديث هذا من تورع ابن عمر رضي الله عنهما أما الجالس المؤذي"،
+"end_time": 2621. 978،
+"formatted_timestamp": "43: 27"،
+"highlighted_content": null،
+"id": 23799464،
+"start_time": 2607. 75،
+"url": "https://faqieh. com/ar/media/912807؟ t=2607. 75"
+}،
+{
+"content": "مثل ان يكون مبتدعا أو مجنونا أو مؤذيا باي نوع من انواع الاذى فلا باس ان يقام ويبعد لكن هذا نادر جدا نعم وربنا جل وعلا يقول يا ايها الذين امنوا إذا قيل لكم تفسحوا في المجالس"،
+"end_time": 2641. 936،
+"formatted_timestamp": "43: 42"،
+"highlighted_content": null،
+"id": 23799465،
+"start_time": 2622. 182،
+"url": "https://faqieh. com/ar/media/912807؟ t=2622. 182"
+}،
+{
+"content": "فافسحوا يفسح الله لكم يعني إذا دخل الداخل والمجلس ضيق ضاق بالجلوس فهنا يقول الرسول صلى الله عليه وسلم تفسحوا وتوسعوا يعني أن الجالسين"،
+"end_time": 2656. 96،
+"formatted_timestamp": "44: 01"،
+"highlighted_content": null،
+"id": 23799466،
+"start_time": 2641. 936،
+"url": "https://faqieh. com/ar/media/912807؟ t=2641. 936"
+}،
+{
+"content": "يوسع بعضهم لبعض حتى يتمكن القادم من الدخول والجلوس وهذا ادب من اداب الشريعه في احترام القادم أيضاً فهنا حفظ الرسول صلى الله عليه وسلم حق الجالس وايضا حفظ حق القادم بالتفسح"،
+"end_time": 2676. 624،
+"formatted_timestamp": "44: 16"،
+"highlighted_content": null،
+"id": 23799467،
+"start_time": 2656. 96،
+"url": "https://faqieh. com/ar/media/912807؟ t=2656. 96"
+}،
+{
+"content": "والتوسع حتى يتمكن من الجلوس فانظر إلى احترام المجلس واداب المجلس كيف قررها الإسلام وضبطها وبين العلل في ذلك لان الشريعه هذه مبنيه على تحصيل الحكم والعلل النافعه المفيده ودرء كل ما فيه"،
+"end_time": 2696. 144،
+"formatted_timestamp": "44: 36"،
+"highlighted_content": null،
+"id": 23799468،
+"start_time": 2676. 624،
+"url": "https://faqieh. com/ar/media/912807؟ t=2676. 624"
+}،
+{
+"content": "شر وغضب وإحن نسأل الله جل وعلا أن يهدينا لهذه الآداب الجميلة العظيمة وموضوع حجز المكان في المسجد غير مشروع"،
+"end_time": 2713. 84،
+"formatted_timestamp": "44: 56"،
+"highlighted_content": null،
+"id": 23799469،
+"start_time": 2696. 144،
+"url": "https://faqieh. com/ar/media/912807؟ t=2696. 144"
+}،
+{
+"content": "يعني مثلا واحد مصلي دخل المسجد وجلس في مكان قرب الإمام ثم وضع سجاده وخرج من المسجد وذهب إلى السوق أو ذهب إلى حاجاته أو ذهب مثلا يغتسل ويفطر ويلبس ثيابا جديدة ويتبخر ويتطهر"،
+"end_time": 2733. 456،
+"formatted_timestamp": "45: 13"،
+"highlighted_content": null،
+"id": 23799470،
+"start_time": 2713. 84،
+"url": "https://faqieh. com/ar/media/912807؟ t=2713. 84"
+}،
+{
+"content": "ويتحدث مع اهله ثم يرجع إلى نفس المكان نقول هذا لا يجوز هذا حرام لان المجلس ليس في المسجد ليس بالتحجر وانما بالتقدم اليه نعم"،
+"end_time": 2750. 234،
+"formatted_timestamp": "45: 33"،
+"highlighted_content": null،
+"id": 23799471،
+"start_time": 2733. 456،
+"url": "https://faqieh. com/ar/media/912807؟ t=2733. 456"
+}،
+{
+"content": "الحديث الثالث في هذا المجلس وهو الأخير قالوا عن ابن عباس رضي الله عنهما قال رسول الله صلى الله عليه وسلم إذا أكل أحدكم طعاما فلا يمسح يده حتى يلعقها أو يلعقها متفق عليه"،
+"end_time": 2770. 554،
+"formatted_timestamp": "45: 52"،
+"highlighted_content": null،
+"id": 23799472،
+"start_time": 2752. 742،
+"url": "https://faqieh. com/ar/media/912807؟ t=2752. 742"
+}،
+{
+"content": "إذا أكل أحدكم طعاما فلا يمسح يده حتى يلعقها، اللاق هو أن يتتبع الطعام بلسانه"،
+"end_time": 2779. 77،
+"formatted_timestamp": "46: 10"،
+"highlighted_content": null،
+"id": 23799473،
+"start_time": 2770. 758،
+"url": "https://faqieh. com/ar/media/912807؟ t=2770. 758"
+}،
+{
+"content": "أن يتتبع الطعام بلسانه يلحس بلسانه ويمص بلسانه ما بقي من آثار الطعام على يده أو يلعقها يعني يجعل غيره يتتبع هذا ويأكل هذا الطعام الذي باقي في اليد"،
+"end_time": 2797. 978،
+"formatted_timestamp": "46: 20"،
+"highlighted_content": null،
+"id": 23799474،
+"start_time": 2780. 486،
+"url": "https://faqieh. com/ar/media/912807؟ t=2780. 486"
+}،
+{
+"content": "الغير هنا المراد من بينهم موده ومحبه ويمون عليه مثل زوجته إذا لم تكره ذلك أو ولده خاصه الاطفال فالاطفال يتلذذون ب التقبيل ويتلذذ"،
+"end_time": 2818. 16،
+"formatted_timestamp": "46: 38"،
+"highlighted_content": null،
+"id": 23799475،
+"start_time": 2798. 406،
+"url": "https://faqieh. com/ar/media/912807؟ t=2798. 406"
+}،
+{
+"content": "ذون بما يكون بينهم وبين ابيهم فياخذ من هذا الطعام وفيه بركه. نعم. والسبب كما تقدم البركه كما جاء في الاحاديث انكم لا تدرون في ايه البركه فتلعق الصحفه الصحن و"،
+"end_time": 2837. 68،
+"formatted_timestamp": "46: 58"،
+"highlighted_content": null،
+"id": 23799476،
+"start_time": 2818. 16،
+"url": "https://faqieh. com/ar/media/912807؟ t=2818. 16"
+}،
+{
+"content": "كذلك الاصابع واليد التي بقي فيها الطعام وايضا في هذا تواضع هذا تواضع ومحافظه"،
+"end_time": 2846. 064،
+"formatted_timestamp": "47: 17"،
+"highlighted_content": null،
+"id": 23799477،
+"start_time": 2837. 68،
+"url": "https://faqieh. com/ar/media/912807؟ t=2837. 68"
+}،
+{
+"content": "على عدم اهمال شيء من نعم الله عز وجل حتى لو كان تافها وايضا في هذا يعني من تطبيق سنه النبي صلى الله عليه وسلم ولا نلتفت إلى كراهيه بعض الناس للاكل باليد فان"،
+"end_time": 2865. 712،
+"formatted_timestamp": "47: 26"،
+"highlighted_content": null،
+"id": 23799478،
+"start_time": 2846. 064،
+"url": "https://faqieh. com/ar/media/912807؟ t=2846. 064"
+}،
+{
+"content": "ما فعله الرسول صلى الله عليه وسلم هو اكمل ما يمكن ان يفعل وهو اكمل الهدي خير الهدي هدي محمد صلى الله عليه وسلم ولكن إذا كان فيه اليد قذاره أو غير نظيفه أو كانت اليد فيها جروح أو فيها حبوب فلا يجوز"،
+"end_time": 2885. 232،
+"formatted_timestamp": "47: 45"،
+"highlighted_content": null،
+"id": 23799479،
+"start_time": 2865. 712،
+"url": "https://faqieh. com/ar/media/912807؟ t=2865. 712"
+}،
+{
+"content": "التعريض الاخرين للضرر لا الزوجة ولا الولد ولا غيرهم نعم"،
+"end_time": 2893. 152،
+"formatted_timestamp": "48: 05"،
+"highlighted_content": null،
+"id": 23799480،
+"start_time": 2885. 232،
+"url": "https://faqieh. com/ar/media/912807؟ t=2885. 232"
+}،
+{
+"content": "وبهذا نختم الكلام على هذه الأحاديث العظيمة المباركة ونسأل الله جل وعلا أن يوفقنا وإياكم لاتباع السنة المحمدية والتمسك بها وصلى الله وسلم على نبينا محمد وعلى آله وصحبه أجمعين"،
+"end_time": 2909. 306،
+"formatted_timestamp": "48: 13"،
+"highlighted_content": null،
+"id": 23799481،
+"start_time": 2893. 152،
+"url": "https://faqieh. com/ar/media/912807؟ t=2893. 152"
+}،
+{
+"content": "شكرا أحسن الله إليكم. هذا رسائل يقول ما الحكم إذا تكلم إذا تكلمنا مع أحد في مجلس ما بدون قصد فهل هذا يدخل في النهي إذا أرخ الحزن على القير جزاكم الله خيرا"،
+"end_time": 2937. 274،
+"formatted_timestamp": "48: 32"،
+"highlighted_content": null،
+"id": 23799482،
+"start_time": 2912. 774،
+"url": "https://faqieh. com/ar/media/912807؟ t=2912. 774"
+}،
+{
+"content": "نعم إذا انتبهتم لذلك وعرفتم أن هذا يدخل الحزن عليه فتتلطفون معه وتعتذرون منه نعم وهذا سائل أحسن الله إليكم يسأل كيف نطبق يعني الـ"،
+"end_time": 2958. 8،
+"formatted_timestamp": "48: 59"،
+"highlighted_content": null،
+"id": 23799483،
+"start_time": 2939. 046،
+"url": "https://faqieh. com/ar/media/912807؟ t=2939. 046"
+}،
+{
+"content": "قول النبي صلى الله عليه وسلم تفسخوا وتوسعوا في مجالس العلم في هذا العصر بحيث ربما يكون الرجل في مجلس ما يحافظ على بعض الأمكنة لصاحب له سيأتي"،
+"end_time": 2978. 554،
+"formatted_timestamp": "49: 18"،
+"highlighted_content": null،
+"id": 23799484،
+"start_time": 2958. 8،
+"url": "https://faqieh. com/ar/media/912807؟ t=2958. 8"
+}،
+{
+"content": "الجواب إن كان هذا الصاحب هو صاحب الدعوة مثل أن يكون رئيس القوم المدعو أو يكون مثلا الزوج في حفلة الزواج له الزوج له كرسي ووالد الزوج له كرسي ووالد الزوج"،
+"end_time": 3003. 28،
+"formatted_timestamp": "49: 38"،
+"highlighted_content": null،
+"id": 23799485،
+"start_time": 2978. 886،
+"url": "https://faqieh. com/ar/media/912807؟ t=2978. 886"
+}،
+{
+"content": "زوجة له كرسي في الحفل فهذا لا بأس به لأن هؤلاء يقصدهم الحضور بالسلام عليهم أما إذا كان المجلس مشترك سواء للعلم أو لمجلس من مجالس الناس فلا يجوز حجز المكان"،
+"end_time": 3023. 034،
+"formatted_timestamp": "50: 03"،
+"highlighted_content": null،
+"id": 23799486،
+"start_time": 3003. 28،
+"url": "https://faqieh. com/ar/media/912807؟ t=3003. 28"
+}،
+{
+"content": "هذا سائل أحسن الله إليكم يسأل إذا كان الرجل معتاد على استعمال الملاعق والشوك هل كذلك يدخل في؟"،
+"end_time": 3040. 122،
+"formatted_timestamp": "50: 24"،
+"highlighted_content": null،
+"id": 23799487،
+"start_time": 3024. 262،
+"url": "https://faqieh. com/ar/media/912807؟ t=3024. 262"
+}،
+{
+"content": "في الحث على لعق يده أم لا إذا كان الطعام ليس في يده ولا يصيب يده فيلعق الصحفة أي الصحن وكذلك الملعقة أو الشوكة حتى لا يبقى من الطعام شيء"،
+"end_time": 3061. 082،
+"formatted_timestamp": "50: 40"،
+"highlighted_content": null،
+"id": 23799488،
+"start_time": 3040. 262،
+"url": "https://faqieh. com/ar/media/912807؟ t=3040. 262"
+}،
+{
+"content": "لما تقدم من الحديث أما إذا كان يصيب الطعام بيده فيلعق يده أيضا فاللاق جاء للصحفة وجاء لليد"،
+"end_time": 3073. 402،
+"formatted_timestamp": "51: 02"،
+"highlighted_content": null،
+"id": 23799489،
+"start_time": 3062. 182،
+"url": "https://faqieh. com/ar/media/912807؟ t=3062. 182"
+}،
+{
+"content": "الآلة التي تنقل الطعام هي مثل الصحفة اللي هي الملعقة أيضا تُلعق لأن هذا احترام للطعام وحفظ للنعمة ولا يدري الإنسان في أي طعامه البركة نعم."،
+"end_time": 3088. 41،
+"formatted_timestamp": "51: 13"،
+"highlighted_content": null،
+"id": 23799490،
+"start_time": 3073. 926،
+"url": "https://faqieh. com/ar/media/912807؟ t=3073. 926"
+}،
+{
+"content": "هذه سائلة أحسن الله إليكم تسأل أنها ذكرت عمرها 21 سنة وتسافر كثيرا لمساعدة مال أهلها أو"،
+"end_time": 3106. 704،
+"formatted_timestamp": "51: 28"،
+"highlighted_content": null،
+"id": 23799491،
+"start_time": 3088. 87،
+"url": "https://faqieh. com/ar/media/912807؟ t=3088. 87"
+}،
+{
+"content": "أمها، وأمها في منطقة، منطقة ما، فتسأل كيف حكم سفرها وكيف نجم في الأحاديث النهي عن السفر حيث ذكرت في بعض الأحاديث يوم وليلة وبعضها يومين ثلاثة أيام وجزاكم الله خيرا"،
+"end_time": 3131. 76،
+"formatted_timestamp": "51: 46"،
+"highlighted_content": null،
+"id": 23799492،
+"start_time": 3106. 704،
+"url": "https://faqieh. com/ar/media/912807؟ t=3106. 704"
+}،
+{
+"content": "الذي عليه الفتوى أن السفر الذي يتعلق بأحكام السفر هو يوم وليلة ومقداره 80 كيلومتر أو 83 كيلومتر فإذا سافرت أكثر من هذا يجب عليها أن يكون معها ذو محرم نعم"،
+"end_time": 3151. 674،
+"formatted_timestamp": "52: 11"،
+"highlighted_content": null،
+"id": 23799493،
+"start_time": 3131. 76،
+"url": "https://faqieh. com/ar/media/912807؟ t=3131. 76"
+}،
+{
+"content": "وهذا سائل أحسن الله إليكم يسأل إذا كان للرجل مال كافٍ للأمرة هل تجب عليه العمرة؟ الحج والعمرة؟"،
+"end_time": 3169. 274،
+"formatted_timestamp": "52: 33"،
+"highlighted_content": null،
+"id": 23799494،
+"start_time": 3153. 702،
+"url": "https://faqieh. com/ar/media/912807؟ t=3153. 702"
+}،
+{
+"content": "ركن من أركان الإسلام مرة واحدة في العمر لمن استطاع إليه سبيلا فإذا تمكن من الحج فإن العمرة تكون مع الحج فيوفر المال للحج وإذا لم يتمكن الحج وتمكن من العمرة"،
+"end_time": 3189. 648،
+"formatted_timestamp": "52: 49"،
+"highlighted_content": null،
+"id": 23799495،
+"start_time": 3169. 83،
+"url": "https://faqieh. com/ar/media/912807؟ t=3169. 83"
+}،
+{
+"content": "فيجب عليه أن يعتمر وإذا لم يتمكن من الحج ولا من العمرة فليس عليه شيء لقوله لمن استطاع إليه سبيلا والله أعلم"،
+"end_time": 3203. 258،
+"formatted_timestamp": "53: 09"،
+"highlighted_content": null،
+"id": 23799496،
+"start_time": 3189. 648،
+"url": "https://faqieh. com/ar/media/912807؟ t=3189. 648"
+}،
+{
+"content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاه والسلام على اشرف الانبياء والمرسلين نبينا محمد وعلى اله وصحبه اجمعين أما بعد نستكمل معكم ايها الاخوه الكرام التعليق على احاديث كتاب"،
+"end_time": 3225. 68،
+"formatted_timestamp": "53: 25"،
+"highlighted_content": null،
+"id": 23799497،
+"start_time": 3205. 926،
+"url": "https://faqieh. com/ar/media/912807؟ t=3205. 926"
+}،
+{
+"content": "الجامع من بلوغ المرام للحافظ بن حجر رحمه الله تعالى قال رحمه الله عن ابي هريره رضي الله عنه قال رسول الله صلى الله عليه وسلم ليسلم الصغير على الكبير"،
+"end_time": 3239. 888،
+"formatted_timestamp": "53: 45"،
+"highlighted_content": null،
+"id": 23799498،
+"start_time": 3225. 68،
+"url": "https://faqieh. com/ar/media/912807؟ t=3225. 68"
+}،
+{
+"content": "والمار على القاعد والقليل على الكثير متفق عليه وفي رواية لمسلم والراكب على الماشي وهذا من آداب السلام العظيمة فالسلام سنة عظيمة من سنن الإسلام وإفشاؤه"،
+"end_time": 3259. 578،
+"formatted_timestamp": "53: 59"،
+"highlighted_content": null،
+"id": 23799499،
+"start_time": 3239. 888،
+"url": "https://faqieh. com/ar/media/912807؟ t=3239. 888"
+}،
+{
+"content": "أمر به الشرع المطهر وهذا من آداب السلام والتفصيل فيه نعم وهذا الحديث فيه الترتيب بين من الذي يبدأ بالسلام ومن الذي يرد السلام فالاول الصغير"،
+"end_time": 3278. 33،
+"formatted_timestamp": "54: 19"،
+"highlighted_content": null،
+"id": 23799500،
+"start_time": 3259. 718،
+"url": "https://faqieh. com/ar/media/912807؟ t=3259. 718"
+}،
+{
+"content": "والكبير إذا التقيا من الذي يبدأ بالسلام؟ الجواب الصغير يبدأ فمثلا لو رجل عمره 20 سنه وتقابل في الطريق مع رجل عمره 40 سنه فمن السنه ان يبدأ الجواب يبدأ الصغير لكن لو سلم الكبير فلا حرج"،
+"end_time": 3301. 082،
+"formatted_timestamp": "54: 38"،
+"highlighted_content": null،
+"id": 23799501،
+"start_time": 3278. 63،
+"url": "https://faqieh. com/ar/media/912807؟ t=3278. 63"
+}،
+{
+"content": "لأن تسليم الصغير على الكبير هو تقدير للكبير هذا هو المقصود الثاني شخصان واحد ماشي يمر"،
+"end_time": 3312. 346،
+"formatted_timestamp": "55: 01"،
+"highlighted_content": null،
+"id": 23799502،
+"start_time": 3301. 222،
+"url": "https://faqieh. com/ar/media/912807؟ t=3301. 222"
+}،
+{
+"content": " في الطريق يمشي على رجليه أو على سيارة أو على دراجة وآخر قاعد عند الدكان أو قاعد على كرسي أو قاعد على الأرض من الذي يسلم على آخر؟ الجواب المار الماشي"،
+"end_time": 3330. 176،
+"formatted_timestamp": "55: 12"،
+"highlighted_content": null،
+"id": 23799503،
+"start_time": 3312. 518،
+"url": "https://faqieh. com/ar/media/912807؟ t=3312. 518"
+}،
+{
+"content": "أاااا ثالث القليل على الكثير يعني التقت مجموعه مع مجموعه مثال على ذلك ثلاث اشخاص يمشون سويا أو اربع اشخاص يمشون سويا فالتقوا بمجموعه كبيره 10 اشخاص أو 20 يمشون سويا من الذي يبدا؟ القليل يبدا وفي الروايه الاخرى"،
+"end_time": 3353. 072،
+"formatted_timestamp": "55: 30"،
+"highlighted_content": null،
+"id": 23799504،
+"start_time": 3330. 176،
+"url": "https://faqieh. com/ar/media/912807؟ t=3330. 176"
+}،
+{
+"content": "والراكب على الماشي لو التقى راكب يعني واحد على دراجة أو على بعير أو على سيارة"،
+"end_time": 3360. 736،
+"formatted_timestamp": "55: 53"،
+"highlighted_content": null،
+"id": 23799505،
+"start_time": 3353. 072،
+"url": "https://faqieh. com/ar/media/912807؟ t=3353. 072"
+}،
+{
+"content": "أو على باخرة وتقابل مع شخص يمشي يعني الباخرة مثلا في النهر أو مثلا يعني يمشي في يعني سيارة وآخر يمشي على رجليه فيقول النبي صلى الله عليه وسلم الراكب على الماشي كل هذه آداب عظيمة فيها"،
+"end_time": 3380. 432،
+"formatted_timestamp": "56: 00"،
+"highlighted_content": null،
+"id": 23799506،
+"start_time": 3360. 736،
+"url": "https://faqieh. com/ar/media/912807؟ t=3360. 736"
+}،
+{
+"content": "ها مزية السلام وترتيب من الذي يبدأ بالسلام. إلا إذا كان واحد قاعد والتقوا فحينئذ لو كان القاعد صغيرا لو كان القاعد يعني جالس على الأرض صغيرا عمره مثلا 15 15 سنة"،
+"end_time": 3400. 89،
+"formatted_timestamp": "56: 20"،
+"highlighted_content": null،
+"id": 23799507،
+"start_time": 3380. 432،
+"url": "https://faqieh. com/ar/media/912807؟ t=3380. 432"
+}،
+{
+"content": "والراكب أو الماشي والمار أكبر كبير فحينئذ الوارد هو الذي يبدأ بالسلام والله تعالى أعلم نعم"،
+"end_time": 3413. 722،
+"formatted_timestamp": "56: 40"،
+"highlighted_content": null،
+"id": 23799508،
+"start_time": 3400. 966،
+"url": "https://faqieh. com/ar/media/912807؟ t=3400. 966"
+}،
+{
+"content": "قال رحمه الله عن علي رضي الله عنه قال رسول الله صلى الله عليه وسلم يجزي عن الجماعه إذا مروا ان يسلم احدهم ويجزي عن الجماعه ان يرد احدهم رواه احمد والبيهقي معنى هذا لو كنا نحن مثلا سته اشخاص سته اشخاص نمشي"،
+"end_time": 3436. 72،
+"formatted_timestamp": "56: 56"،
+"highlighted_content": null،
+"id": 23799509،
+"start_time": 3416. 966،
+"url": "https://faqieh. com/ar/media/912807؟ t=3416. 966"
+}،
+{
+"content": "سويا ودخلنا على ناس في مجلس فكبيرنا كبيرنا مثلا اكبر واحد فينا أو والدنا أو عالمنا يقول السلام عليكم فاولئك يردون هل يرد كل واحد الجواب لو ردوا لا باس لكن يكفي واحد"،
+"end_time": 3456. 24،
+"formatted_timestamp": "57: 16"،
+"highlighted_content": null،
+"id": 23799510،
+"start_time": 3436. 72،
+"url": "https://faqieh. com/ar/media/912807؟ t=3436. 72"
+}،
+{
+"content": "أن يسلم من هؤلاء ويكفي واحد أن يرد من هؤلاء هذا الكلام معنى كلام النبي صلى الله عليه وسلم يجزي عن الجماعة إذا مروا أن يسلم أحدهم يعني ما يحتاج من إحنا ستة السلام عليكم السلام عليكم السلام عليكم السلام عليكم كل واحد يقول كذا لا واحد منا كبير"،
+"end_time": 3475. 76،
+"formatted_timestamp": "57: 36"،
+"highlighted_content": null،
+"id": 23799511،
+"start_time": 3456. 24،
+"url": "https://faqieh. com/ar/media/912807؟ t=3456. 24"
+}،
+{
+"content": "هنا يقول السلام عليكم نحن فلان أو نجينا نسلم عليكم يكفي هذا وكذلك المردو المسلم عليهم يكفي منهم واحد نعم"،
+"end_time": 3488. 826،
+"formatted_timestamp": "57: 55"،
+"highlighted_content": null،
+"id": 23799512،
+"start_time": 3475. 76،
+"url": "https://faqieh. com/ar/media/912807؟ t=3475. 76"
+}،
+{
+"content": "ثم قال رحمه الله عن علي رضي الله عنه قال رسول الله صلى الله عليه وسلم"،
+"end_time": 3497. 264،
+"formatted_timestamp": "58: 11"،
+"highlighted_content": null،
+"id": 23799513،
+"start_time": 3491. 014،
+"url": "https://faqieh. com/ar/media/912807؟ t=3491. 014"
+}،
+{
+"content": "لا تبداوا اليهود ولا النصارى بالسلام واذا لقيتموهم في طريق فاضطروهم إلى اضيقه اخرجه مسلم هذا أيضاً ادب من اداب السلام فغير المسلمين لا يستحقون البداءه بالسلام لان كلمه السلام عظيمه جدا وهي"،
+"end_time": 3516. 88،
+"formatted_timestamp": "58: 17"،
+"highlighted_content": null،
+"id": 23799514،
+"start_time": 3497. 264،
+"url": "https://faqieh. com/ar/media/912807؟ t=3497. 264"
+}،
+{
+"content": "تقال للمسلمين سنشرح هذا بعد قليل نعم الإسلام يعلو ولا يعلى عليه هذا جاء في حديث والاسلام من رحمته جعل احكاما لاهل الكتاب"،
+"end_time": 3534. 394،
+"formatted_timestamp": "58: 36"،
+"highlighted_content": null،
+"id": 23799515،
+"start_time": 3516. 88،
+"url": "https://faqieh. com/ar/media/912807؟ t=3516. 88"
+}،
+{
+"content": "جعل أحكاما لأهل الكتاب تختلف عن أحكام بقية المشركين والكفار. وأهل الكتاب لهم أمور خصهم الإسلام بها وأحكام خصوا بها."،
+"end_time": 3549. 946،
+"formatted_timestamp": "58: 55"،
+"highlighted_content": null،
+"id": 23799516،
+"start_time": 3535. 014،
+"url": "https://faqieh. com/ar/media/912807؟ t=3535. 014"
+}،
+{
+"content": "في مقابل حمايتهم فهم يأخذون حقوقا ويؤدون حقوقا نعم من هذه الأحكام"،
+"end_time": 3559. 994،
+"formatted_timestamp": "59: 10"،
+"highlighted_content": null،
+"id": 23799517،
+"start_time": 3550. 118،
+"url": "https://faqieh. com/ar/media/912807؟ t=3550. 118"
+}،
+{
+"content": "ان اليهودي أو النصراني إذا تقابل مع مسلم في طريق فان المسلم يمشي في طريقه لا يوسع له وانما النصراني هو الذي يذهب يمين أو يسار كيف هذا؟ مثال الطريق لا يتسع إلا لثلاث اشخاص أو اربع اشخاص خلينا نقول"،
+"end_time": 3579. 824،
+"formatted_timestamp": "59: 20"،
+"highlighted_content": null،
+"id": 23799518،
+"start_time": 3560. 07،
+"url": "https://faqieh. com/ar/media/912807؟ t=3560. 07"
+}،
+{
+"content": "أربعة أشخاص أربعة يمشون سويا هكذا يمشون فالطريق يأخذ أربعة وجاء ثلاثة من المسلمين وواحد من النصارى أمامهم"،
+"end_time": 3593. 818،
+"formatted_timestamp": "59: 39"،
+"highlighted_content": null،
+"id": 23799519،
+"start_time": 3579. 824،
+"url": "https://faqieh. com/ar/media/912807؟ t=3579. 824"
+}،
+{
+"content": "ما نقول للمسلمين انضموا لبعضكم حتى تفسحوا لا استمروا أنتم على ما أنتم عليه هو الذي يذهب إلى اضيق الطريق طبعا هذا ما لم تنظم الطرق يعني الآن مثلا الطرق للسيارات في طريق للذاهب وطريق للراجع لا يجوز للانسان ان يعكس ويؤذي الناس"،
+"end_time": 3614. 016،
+"formatted_timestamp": "59: 54"،
+"highlighted_content": null،
+"id": 23799520،
+"start_time": 3594. 118،
+"url": "https://faqieh. com/ar/media/912807؟ t=3594. 118"
+}،
+{
+"content": "ولا يفسد في الارض لكن هذا في حال المشي في طريق ضيق فانك أنت تستمر على ما أنت عليه طبعا هذا في حال عزه الإسلام وقوه المسلمين وفي حال بلاد الإسلام نعم لكن لا يجوز لنا ان نضايقهم في الطريق"،
+"end_time": 3633. 856،
+"formatted_timestamp": "1: 00: 14"،
+"highlighted_content": null،
+"id": 23799521،
+"start_time": 3614. 016،
+"url": "https://faqieh. com/ar/media/912807؟ t=3614. 016"
+}،
+{
+"content": "بمعنى أنه إذا كان الطريق فسيح فناتي ونضايقهم حتى نؤذيهم فيتضايقون في المشي لا ليس هذا المراد وانما المراد إننا لا نفسح لهم وانما نمضي في طريقنا أما ان ناتي نضيق عليهم"،
+"end_time": 3653. 552،
+"formatted_timestamp": "1: 00: 33"،
+"highlighted_content": null،
+"id": 23799522،
+"start_time": 3633. 856،
+"url": "https://faqieh. com/ar/media/912807؟ t=3633. 856"
+}،
+{
+"content": "ونؤذيهم فهذا ليس المقصود في الحديث. نعم. الوثني المشرك عباد الاصنام من باب اولى إلا نبداهم بالسلام ولا نفسح لهم هذا في حال عزه الإسلام وقوه المسلمين."،
+"end_time": 3673. 072،
+"formatted_timestamp": "1: 00: 53"،
+"highlighted_content": null،
+"id": 23799523،
+"start_time": 3653. 552،
+"url": "https://faqieh. com/ar/media/912807؟ t=3653. 552"
+}،
+{
+"content": "طيب إذا كان هو مدير الشركه أو مسؤول كبير واضطررنا لمقابلته فماذا نفعل؟ نقول لا نبداه بالسلام وانما نقول صباح الخير مساء الخير كيف حالك؟ مساء سعيد وننوي صباح الخير"،
+"end_time": 3692. 592،
+"formatted_timestamp": "1: 01: 13"،
+"highlighted_content": null،
+"id": 23799524،
+"start_time": 3673. 072،
+"url": "https://faqieh. com/ar/media/912807؟ t=3673. 072"
+}،
+{
+"content": "للمسلمين صباح الخير للمسلمين جميعا وننوي مساء الخير للمسلمين جميعا ونحو ذلك أو نقول مرحبا هذا جائز لا نبداهم بالسلام لان الرسول صلى الله عليه وسلم نهى عن بداءاتهم بالسلام وقول لا تبداوهم معناه يجوز ال"،
+"end_time": 3712. 112،
+"formatted_timestamp": "1: 01: 32"،
+"highlighted_content": null،
+"id": 23799525،
+"start_time": 3692. 592،
+"url": "https://faqieh. com/ar/media/912807؟ t=3692. 592"
+}،
+{
+"content": "رد عليهم إذا سمعناهم سلموا سلاما صريحا فلو قالوا لنا السلام عليكم نقول وعليكم السلام وهذا جائز لكن إذا قالوا السام عليكم أو كلام نحو ذلك نقول وعليكم نعم"،
+"end_time": 3727. 866،
+"formatted_timestamp": "1: 01: 52"،
+"highlighted_content": null،
+"id": 23799526،
+"start_time": 3712. 112،
+"url": "https://faqieh. com/ar/media/912807؟ t=3712. 112"
+}،
+{
+"content": "قال ابن حجر رحمه الله وعن علي رضي الله عنه عن النبي صلى الله عليه وسلم قال: إذا عطس احدكم فليقل الحمد لله وليقل له اخوه يرحمك الله فاذا قال له يرحمك الله فليقل له يهديكم الله ويصلح بالكم اخرجه البخاري"،
+"end_time": 3751. 856،
+"formatted_timestamp": "1: 02: 12"،
+"highlighted_content": null،
+"id": 23799527،
+"start_time": 3732. 102،
+"url": "https://faqieh. com/ar/media/912807؟ t=3732. 102"
+}،
+{
+"content": "هذا الحديث فيه آداب العطاس سنشرحها الآن. وهذا فيه الآداب التفصيلية، الأول"،
+"end_time": 3763. 194،
+"formatted_timestamp": "1: 02: 31"،
+"highlighted_content": null،
+"id": 23799528،
+"start_time": 3751. 856،
+"url": "https://faqieh. com/ar/media/912807؟ t=3751. 856"
+}،
+{
+"content": "أن العاطس يحمد الله عز وجل وهذا نعمة من الله عز وجل لأن البخار هذا اللي يخرج من الجسم يشعر الإنسان بعده براحة بخلاف ما لو انحبس ولم يخرج يتضايق جدا وربما يسبب له أمراض فإذا خرجت منه هذه"،
+"end_time": 3782. 992،
+"formatted_timestamp": "1: 02: 43"،
+"highlighted_content": null،
+"id": 23799529،
+"start_time": 3763. 238،
+"url": "https://faqieh. com/ar/media/912807؟ t=3763. 238"
+}،
+{
+"content": "العطسه وهذا الريح وهذا الهواء ارتاح جسمه وصار من أسباب العافيه ولهذا يحمد الله عز وجل فاذا حمد الله السامع له من اخوانه المسلمين يقول له يرحمك الله لان هذا"،
+"end_time": 3800. 826،
+"formatted_timestamp": "1: 03: 02"،
+"highlighted_content": null،
+"id": 23799530،
+"start_time": 3782. 992،
+"url": "https://faqieh. com/ar/media/912807؟ t=3782. 992"
+}،
+{
+"content": "من رحمة الله بك فيدعو له لأنه حمد الله عز وجل ثم العاطس نفسه يرد على المشمت له فيقول يهديكم الله"،
+"end_time": 3813. 984،
+"formatted_timestamp": "1: 03: 21"،
+"highlighted_content": null،
+"id": 23799531،
+"start_time": 3801. 446،
+"url": "https://faqieh. com/ar/media/912807؟ t=3801. 446"
+}،
+{
+"content": "ويصلح بالكم فهذا هو الذي يحب يحبه الشرع المطهر عند حال العطاس"،
+"end_time": 3822. 49،
+"formatted_timestamp": "1: 03: 33"،
+"highlighted_content": null،
+"id": 23799532،
+"start_time": 3813. 984،
+"url": "https://faqieh. com/ar/media/912807؟ t=3813. 984"
+}،
+{
+"content": "فالعطاس يحبه الله عز وجل ويكره التثاؤب كما في الحديث الآخر في البخاري وذلك لأن التثاؤب بسبب الثقل وضعف النشاط بخلاف العطاس فإنه يورث نشاط وخفة في الجسم وإقبال على الخير."،
+"end_time": 3842. 416،
+"formatted_timestamp": "1: 03: 42"،
+"highlighted_content": null،
+"id": 23799533،
+"start_time": 3822. 662،
+"url": "https://faqieh. com/ar/media/912807؟ t=3822. 662"
+}،
+{
+"content": "و وايضا لذلك يقول الرسول صلى الله عليه وسلم حق على من على كل مسلم سمعه ان يشمته ولهذا كل من سمع اخاه يقول الحمد لله فيجب عليه ان يشمته حتى لو كان بعيد في المسجد مثلا لكن بعض الناس الله يهديهم ما يرفع صوته ما"،
+"end_time": 3861. 936،
+"formatted_timestamp": "1: 04: 02"،
+"highlighted_content": null،
+"id": 23799534،
+"start_time": 3842. 416،
+"url": "https://faqieh. com/ar/media/912807؟ t=3842. 416"
+}،
+{
+"content": "ما يدري الناس هل حمد الله ام لا ولهذا نؤكد على ان الانسان إذا عطس يحمد الله عز ولو جهرا إلا إذا كان في الصلاه أو في خطبه الجمعه فلا يجهر بذلك ولا يشمته أحد نعم وجوابه بقول يهديكم الله تبارك وتعالى هذا من"،
+"end_time": 3881. 456،
+"formatted_timestamp": "1: 04: 21"،
+"highlighted_content": null،
+"id": 23799535،
+"start_time": 3861. 936،
+"url": "https://faqieh. com/ar/media/912807؟ t=3861. 936"
+}،
+{
+"content": "المكافأه هذا من مكافأه المسلم على دعائه لاخيه المسلم وهذا يبين ان هذا خاص بالمسلم أما اليهودي إذا عطس وقال الحمد لله تقول له يهديك الله"،
+"end_time": 3898. 65،
+"formatted_timestamp": "1: 04: 41"،
+"highlighted_content": null،
+"id": 23799536،
+"start_time": 3881. 456،
+"url": "https://faqieh. com/ar/media/912807؟ t=3881. 456"
+}،
+{
+"content": "تقول له يهديك الله، لا تقول له يرحمك الله لأن الرحمة ليست إلا للمسلمين. نعم. وبهذا نصل إلى ختام التعليق على هذه الأحاديث الأربعة، نسأل الله أن ينفعنا بها وجميع إخواننا المسلمين وصلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين."،
+"end_time": 3919. 152،
+"formatted_timestamp": "1: 04: 59"،
+"highlighted_content": null،
+"id": 23799537،
+"start_time": 3899. 398،
+"url": "https://faqieh. com/ar/media/912807؟ t=3899. 398"
+}،
+{
+"content": "أحسن الله إليكم شيخنا هذا سؤال يسأل حول المال لأوقاف المسجد هل يجوز استعمال هذا المال؟"،
+"end_time": 3937. 722،
+"formatted_timestamp": "1: 05: 19"،
+"highlighted_content": null،
+"id": 23799538،
+"start_time": 3919. 152،
+"url": "https://faqieh. com/ar/media/912807؟ t=3919. 152"
+}،
+{
+"content": "فيما يتعلق بالتشكيل والأمور الإدارية مساكم الله خيرا مسائل الاوقاف تحتاج إلى الرجوع إلى نص الواقف وطبيعه الوقف وامور اخرى لا يمكن الاجابه عنها بمثل هذه البرامج ولعلهم يرجعون اليكم يا شيخ وتنظرون في الموضوع هذا إن شاء الله هذا سائل يا شيخ يسال من"،
+"end_time": 3964. 72،
+"formatted_timestamp": "1: 05: 37"،
+"highlighted_content": null،
+"id": 23799539،
+"start_time": 3937. 766،
+"url": "https://faqieh. com/ar/media/912807؟ t=3937. 766"
+}،
+{
+"content": "اليابان هل يجوز مقيم في اليابان؟ قل هل يجوز تعدد الصلوات في المساجد حيث ان بعض المساجد تصلى فيه الجمعة والعيد وغيرها مرتين فهل يجوز نعم هذا للحاجة نعم للحاجة لا بأس إذا احتاج المسلمون إلى هذا لا بأس إن شاء الله"،
+"end_time": 3989. 744،
+"formatted_timestamp": "1: 06: 04"،
+"highlighted_content": null،
+"id": 23799540،
+"start_time": 3964. 72،
+"url": "https://faqieh. com/ar/media/912807؟ t=3964. 72"
+}،
+{
+"content": "لهو قصده المأموم نفسه هل يشارك يعني في الصلتين؟ لا المأموم لا يشارك يكتفي بالصلاة الأولى هذا سائل يسأل يا شيخ أنه طالب ووالده عنده أموال"،
+"end_time": 4009. 498،
+"formatted_timestamp": "1: 06: 29"،
+"highlighted_content": null،
+"id": 23799541،
+"start_time": 3989. 744،
+"url": "https://faqieh. com/ar/media/912807؟ t=3989. 744"
+}،
+{
+"content": "لكن من هذه الأموال هناك أموال محرما ويعطي هذا الطالب شهريا ويستعمل من المال لحاجاته الضرورية فهو يسال إذا كان لغير الحاجات الضرورية مثلا شراء الكتب ونحوها هل يجوز له في ذلك ما دام مال"،
+"end_time": 4032. 72،
+"formatted_timestamp": "1: 06: 49"،
+"highlighted_content": null،
+"id": 23799542،
+"start_time": 4009. 542،
+"url": "https://faqieh. com/ar/media/912807؟ t=4009. 542"
+}،
+{
+"content": "الوالد المختلط فلا بأس. أما إذا عرف أن المال عين الحرام مثل أن يكون مسروقا عرف أن مثلا الألف أو المليون أو الخمسمائة التي عند الوالد كلها مسروقة من السرقة فلا يأخذ منها شيئا أما إذا"،
+"end_time": 4055. 408،
+"formatted_timestamp": "1: 07: 12"،
+"highlighted_content": null،
+"id": 23799543،
+"start_time": 4032. 72،
+"url": "https://faqieh. com/ar/media/912807؟ t=4032. 72"
+}،
+{
+"content": "كان المال مختلط فيه ما هو حلال وفيه ما هو حرام ثم اعطي من هذا المال فلا يلتفت إلى شيء من ذاك ياخذه إذا كان محتاجا اليه وهذا من الانفاق المطلوب من الوالد لولده نعم وهذه سائله"،
+"end_time": 4073. 664،
+"formatted_timestamp": "1: 07: 35"،
+"highlighted_content": null،
+"id": 23799544،
+"start_time": 4055. 408،
+"url": "https://faqieh. com/ar/media/912807؟ t=4055. 408"
+}،
+{
+"content": "أحسن الله إليكم. تسأل عن حكم المرأة تصلي في مكان"،
+"end_time": 4081. 392،
+"formatted_timestamp": "1: 07: 53"،
+"highlighted_content": null،
+"id": 23799545،
+"start_time": 4073. 664،
+"url": "https://faqieh. com/ar/media/912807؟ t=4073. 664"
+}،
+{
+"content": "في مكان غير مفتوحه وهي تنتقب وتلبس القفازين يعني مكان في بيتها يعني غير مفتوحه يمكن في البيت أو في المسله خاصه للنساء ونحوها لا إذا كانت وحدها ولا يوجد اجانب تكشف عن"،
+"end_time": 4101. 072،
+"formatted_timestamp": "1: 08: 01"،
+"highlighted_content": null،
+"id": 23799546،
+"start_time": 4081. 392،
+"url": "https://faqieh. com/ar/media/912807؟ t=4081. 392"
+}،
+{
+"content": "وجهها تكشف عن وجهها واذا فيها اجانب أو تخشى من أحد يراقبها أو ينظر اليها فلا باس ان تنتقب أو تغطي وجهها. القفازين يا شيخ ليس مشروع في الصلاه ليس مشروع لكن إذا في اجانب"،
+"end_time": 4120. 592،
+"formatted_timestamp": "1: 08: 21"،
+"highlighted_content": null،
+"id": 23799547،
+"start_time": 4101. 072،
+"url": "https://faqieh. com/ar/media/912807؟ t=4101. 072"
+}،
+{
+"content": "يديها أما بقفاز أو بطرف الثوب لا هذا السؤال الاخير احسن الله اليكم هذا سائل يسال عن حكم اجابه السلام بالاشاره فقط دون النقطه"،
+"end_time": 4138. 176،
+"formatted_timestamp": "1: 08: 40"،
+"highlighted_content": null،
+"id": 23799548،
+"start_time": 4120. 592،
+"url": "https://faqieh. com/ar/media/912807؟ t=4120. 592"
+}،
+{
+"content": "هذا غير مشروع. وانما المشروع ان يتكلم بلسانه واما إذا كان بعيد فلا باس ان يشير بيده ولكن ينطق بلسانه ولو بالمخافته. لان السلام بالاشاره مجردا عن الكلام هو سلام اليهود."،
+"end_time": 4157. 872،
+"formatted_timestamp": "1: 08: 58"،
+"highlighted_content": null،
+"id": 23799549،
+"start_time": 4138. 176،
+"url": "https://faqieh. com/ar/media/912807؟ t=4138. 176"
+}،
+{
+"content": "أو تسليم اليهود وقد نهينا عن التشبه بهم فإذا اضطر الإنسان للإشارة يشير بيده ويقول السلام عليكم أو إذا واحد سلم عليه يشير بيده ويقول وعليكم السلام"،
+"end_time": 4173. 178،
+"formatted_timestamp": "1: 09: 17"،
+"highlighted_content": null،
+"id": 23799550،
+"start_time": 4157. 872،
+"url": "https://faqieh. com/ar/media/912807؟ t=4157. 872"
+}،
+{
+"content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاه والسلام على اشرف الانبياء والمرسلين نبينا محمد وعلى اله وصحبه اجمعين أما بعد فنرحب بكم ايها الاخوه الكرام ونكمل القراءه في"،
+"end_time": 4192. 282،
+"formatted_timestamp": "1: 09: 34"،
+"highlighted_content": null،
+"id": 23799551،
+"start_time": 4174. 726،
+"url": "https://faqieh. com/ar/media/912807؟ t=4174. 726"
+}،
+{
+"content": "هذه الأحاديث الشريفة في كتاب الجامع من بلوغ المرام للحافظ بن حجر العسقلاني رحمه الله تعالى قال وعنه رضي الله عنه يعني عن أبي هريرة قال رسول الله صلى الله عليه وسلم لا يشربن أحدكم قائما"،
+"end_time": 4209. 594،
+"formatted_timestamp": "1: 09: 52"،
+"highlighted_content": null،
+"id": 23799552،
+"start_time": 4192. 39،
+"url": "https://faqieh. com/ar/media/912807؟ t=4192. 39"
+}،
+{
+"content": "وهذا الحديث فيه النهي عن الشرب قائماً، واختلف أهل العلم في حكم الشرب قائماً على ثلاثة أقوال، منهم من يقول هو حرام"،
+"end_time": 4227. 418،
+"formatted_timestamp": "1: 10: 10"،
+"highlighted_content": null،
+"id": 23799553،
+"start_time": 4210. 022،
+"url": "https://faqieh. com/ar/media/912807؟ t=4210. 022"
+}،
+{
+"content": "ومنهم من يقول أنه مكروه ومنهم من يقول أنه جائز وهذا والله أعلم الاختلاف لما جاء في ذلك من الاحاديث ان النبي صلى الله عليه وسلم هو بنفسه شرب"،
+"end_time": 4247. 6،
+"formatted_timestamp": "1: 10: 27"،
+"highlighted_content": null،
+"id": 23799554،
+"start_time": 4227. 846،
+"url": "https://faqieh. com/ar/media/912807؟ t=4227. 846"
+}،
+{
+"content": "قائما عده مرات ولذلك الاقرب ان النهي محمول على أنه خلاف الاولى أي المكروه والشرب قائما النهي عن الشرب قائما محمول على خلاف الاولى والشرب"،
+"end_time": 4265. 53،
+"formatted_timestamp": "1: 10: 47"،
+"highlighted_content": null،
+"id": 23799555،
+"start_time": 4247. 6،
+"url": "https://faqieh. com/ar/media/912807؟ t=4247. 6"
+}،
+{
+"content": "قاعدا هو الأفضل والأولى وأن الشرب قائما جائز. فإذا شرب للحاجة ونحو ذلك فهذا جائز إذا شرب قائما للحاجة وإن كان القعود أفضل وإن كان القعود أفضل."،
+"end_time": 4285. 456،
+"formatted_timestamp": "1: 11: 05"،
+"highlighted_content": null،
+"id": 23799556،
+"start_time": 4265. 606،
+"url": "https://faqieh. com/ar/media/912807؟ t=4265. 606"
+}،
+{
+"content": "ويقول الشيخ عبد العزيز بن باز رحمه الله في ما جاء من الامر بالاستقاء قال هذا والله أعلم أنه منسوخ لان الرسول صلى الله عليه وسلم شرب قائما مرات كثيره ولم يستقيل وهو عليه الصلاه والسلام أكثر الناس امتثالا"،
+"end_time": 4305. 072،
+"formatted_timestamp": "1: 11: 25"،
+"highlighted_content": null،
+"id": 23799557،
+"start_time": 4285. 456،
+"url": "https://faqieh. com/ar/media/912807؟ t=4285. 456"
+}،
+{
+"content": "مثالا فلعله منسوخ أو وهم من بعض الرواة والله تعالى أعلم نعم"،
+"end_time": 4310. 81،
+"formatted_timestamp": "1: 11: 45"،
+"highlighted_content": null،
+"id": 23799558،
+"start_time": 4305. 072،
+"url": "https://faqieh. com/ar/media/912807؟ t=4305. 072"
+}،
+{
+"content": "ثم قال رحمه الله عنه يعني عن ابي هريره رضي الله عنه قال رسول الله صلى الله عليه وسلم إذا انتعل احدكم فليبدا باليمين واذا نزع فليبدا بالشمال ولتكن اليمنى اولهما تنعل واخرهما تنزع"،
+"end_time": 4334. 522،
+"formatted_timestamp": "1: 11: 54"،
+"highlighted_content": null،
+"id": 23799559،
+"start_time": 4314. 534،
+"url": "https://faqieh. com/ar/media/912807؟ t=4314. 534"
+}،
+{
+"content": "وهذا فيه ما يؤكد حديث عائشة رضي الله عنها أنها قالت كان النبي صلى الله عليه وسلم يعجبه التيمّن في تنعله يعني لبس النعال"،
+"end_time": 4347. 034،
+"formatted_timestamp": "1: 12: 14"،
+"highlighted_content": null،
+"id": 23799560،
+"start_time": 4334. 598،
+"url": "https://faqieh. com/ar/media/912807؟ t=4334. 598"
+}،
+{
+"content": "وترجله وطهوره وفي شأنه كله فهي تخبر عن فعله وخلقه في نفسه"،
+"end_time": 4357. 434،
+"formatted_timestamp": "1: 12: 27"،
+"highlighted_content": null،
+"id": 23799561،
+"start_time": 4347. 11،
+"url": "https://faqieh. com/ar/media/912807؟ t=4347. 11"
+}،
+{
+"content": "عليه الصلاه والسلام واما هنا فهنا أمر من الرسول صلى الله عليه وسلم للمسلمين إذا تعال احدكم فليبدا إذا هذا ثابت من فعل النبي صلى الله عليه وسلم وثابت من أمر النبي صلى الله عليه وسلم للامه فهذا من الاخلاق"،
+"end_time": 4377. 472،
+"formatted_timestamp": "1: 12: 37"،
+"highlighted_content": null،
+"id": 23799562،
+"start_time": 4357. 702،
+"url": "https://faqieh. com/ar/media/912807؟ t=4357. 702"
+}،
+{
+"content": "النبوية الكريمة والصفات الحميدة التي ينبغي للمؤمن أن يلزمها في لبسه للنعال، فأول ما يبدأ من النعلين يبدأ باليمين"،
+"end_time": 4388. 634،
+"formatted_timestamp": "1: 12: 57"،
+"highlighted_content": null،
+"id": 23799563،
+"start_time": 4377. 472،
+"url": "https://faqieh. com/ar/media/912807؟ t=4377. 472"
+}،
+{
+"content": "حتى يفرغ منها ثم الشمال وإذا أراد أن يخلع نعليه فيبدأ بالشمال ثم اليمين لأن اليمين هي للإكرام والأمور الطيبة"،
+"end_time": 4401. 914،
+"formatted_timestamp": "1: 13: 08"،
+"highlighted_content": null،
+"id": 23799564،
+"start_time": 4388. 87،
+"url": "https://faqieh. com/ar/media/912807؟ t=4388. 87"
+}،
+{
+"content": "واليسار هي الأمور المستقذرة، والأذى ونحو ذلك. نعم. ثم قال رحمه الله وعنه يعني عن أبي هريرة رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: لا يمشي أحدكم في نعل واحدة ولينعلهما جميعا أو ليخلعهما جميعا. متفق عليه."،
+"end_time": 4430. 138،
+"formatted_timestamp": "1: 13: 22"،
+"highlighted_content": null،
+"id": 23799565،
+"start_time": 4402. 15،
+"url": "https://faqieh. com/ar/media/912807؟ t=4402. 15"
+}،
+{
+"content": "وهذا الحديث أيضا فيه أدب عظيم من آداب لبس النعال، وهو أنه لا يمشي في نعل واحدة والرجل الأخرى ليس عليها نعل."،
+"end_time": 4442. 842،
+"formatted_timestamp": "1: 13: 50"،
+"highlighted_content": null،
+"id": 23799566،
+"start_time": 4430. 47،
+"url": "https://faqieh. com/ar/media/912807؟ t=4430. 47"
+}،
+{
+"content": "لأن هذا يعني مشية الشيطان، إن الشيطان يمشي بالنار الواحدة كما ورد، وأيضا هذا فيه عدم العدل بين الأعضاء."،
+"end_time": 4457. 466،
+"formatted_timestamp": "1: 14: 03"،
+"highlighted_content": null،
+"id": 23799567،
+"start_time": 4443. 686،
+"url": "https://faqieh. com/ar/media/912807؟ t=4443. 686"
+}،
+{
+"content": "في الرجل الاخرى يعني لم تكرم بالحمايه والوقايه من الشوك ونحوه وايضا قد يكون هذا فيه شهره الناس يتعجبون منه وينظرون اليه والانسان منهي عن لباس الشهره وايضا قد يكون اختلال وعدم"،
+"end_time": 4477. 584،
+"formatted_timestamp": "1: 14: 17"،
+"highlighted_content": null،
+"id": 23799568،
+"start_time": 4457. 83،
+"url": "https://faqieh. com/ar/media/912807؟ t=4457. 83"
+}،
+{
+"content": "اتزان في المشي إذا مشى فقد يميل ويعثر ويسقط بسبب ان رجل عليها نعل ورجل ليس عليها نعل وهذا يبين لنا ان الشريعه تامر بالعدل وتنهى عن كل ما فيه مضره"،
+"end_time": 4494. 266،
+"formatted_timestamp": "1: 14: 37"،
+"highlighted_content": null،
+"id": 23799569،
+"start_time": 4477. 584،
+"url": "https://faqieh. com/ar/media/912807؟ t=4477. 584"
+}،
+{
+"content": "حتى في لبس الانسان في نفسه، طبعا هذا بعض العلماء قال هو محمول على التحريم، من فعل هذا فقد فعل محرما، لكن جمهور العلماء يقولون هذا من باب الكراهيه وليس من باب التحريم. وهذا ولعل هذا اقرب والله أعلم، لكن ينبغي"،
+"end_time": 4514. 576،
+"formatted_timestamp": "1: 14: 54"،
+"highlighted_content": null،
+"id": 23799570،
+"start_time": 4494. 822،
+"url": "https://faqieh. com/ar/media/912807؟ t=4494. 822"
+}،
+{
+"content": "المؤمن ان يستجيب لتوجيهات الرسول صلى الله عليه وسلم ثم قال المؤلف رحمه الله تعالى وعن ابن عمر رضي الله عنهما قال"،
+"end_time": 4532. 848،
+"formatted_timestamp": "1: 15: 14"،
+"highlighted_content": null،
+"id": 23799571،
+"start_time": 4514. 576،
+"url": "https://faqieh. com/ar/media/912807؟ t=4514. 576"
+}،
+{
+"content": "قال رسول الله صلى الله عليه وسلم: \"لا ينظر الله إلى من جر ثوبه خيلا\" متفق عليه وهذا الحديث يبين حكم"،
+"end_time": 4546. 848،
+"formatted_timestamp": "1: 15: 32"،
+"highlighted_content": null،
+"id": 23799572،
+"start_time": 4532. 848،
+"url": "https://faqieh. com/ar/media/912807؟ t=4532. 848"
+}،
+{
+"content": "\"من كبائر الذنوب لمن ارتكبه، حكم من أسبل إزاره أو ثوبه لأجل الخيلاء\""،
+"end_time": 4556. 634،
+"formatted_timestamp": "1: 15: 46"،
+"highlighted_content": null،
+"id": 23799573،
+"start_time": 4546. 848،
+"url": "https://faqieh. com/ar/media/912807؟ t=4546. 848"
+}،
+{
+"content": "فهذا يعتبر من كبائر الذنوب لا ينظر الله وهذه عقوبه يوم القيامه والناس ينتظرون رحمه الله عز وجل ونظر الله رحمه للعبد فهذا عقوبته أنه لا ينظر الله عز وجل اليه وهذا يدل على"،
+"end_time": 4576. 08،
+"formatted_timestamp": "1: 15: 57"،
+"highlighted_content": null،
+"id": 23799574،
+"start_time": 4557. 83،
+"url": "https://faqieh. com/ar/media/912807؟ t=4557. 83"
+}،
+{
+"content": "إثبات النظر والرؤية لله، ويدل على أن هذا النظر والرؤية منه ما هو رحمة للعباد يتضمن الرحمة"،
+"end_time": 4586. 032،
+"formatted_timestamp": "1: 16: 16"،
+"highlighted_content": null،
+"id": 23799575،
+"start_time": 4576. 08،
+"url": "https://faqieh. com/ar/media/912807؟ t=4576. 08"
+}،
+{
+"content": "ففيه رؤية الله عز وجل وهذه صفته وهو البصير وفيه أيضا تخصيص بعض المؤمنين بالنظر برحمتهم"،
+"end_time": 4596. 762،
+"formatted_timestamp": "1: 16: 26"،
+"highlighted_content": null،
+"id": 23799576،
+"start_time": 4586. 032،
+"url": "https://faqieh. com/ar/media/912807؟ t=4586. 032"
+}،
+{
+"content": "فيبصرهم ويرحمهم فهذا الذي يجر ثوبه خيلاء لا يناله هذا الشيء، نسال الله العافيه والسلامه. وهذا الحديث فيه تفاصيل سنذكرها بعد الترجمه. وقوله صلى الله عليه وسلم ثوبه جاء في الروايات اخرى الازار"،
+"end_time": 4616. 688،
+"formatted_timestamp": "1: 16: 36"،
+"highlighted_content": null،
+"id": 23799577،
+"start_time": 4596. 934،
+"url": "https://faqieh. com/ar/media/912807؟ t=4596. 934"
+}،
+{
+"content": "وهذا يدل على أن المواد جميع ما يلبس فيدخل في ذلك البنطال اللي يسمى السراويل وكذلك العباءة البشت الثوب القميص"،
+"end_time": 4630. 97،
+"formatted_timestamp": "1: 16: 56"،
+"highlighted_content": null،
+"id": 23799578،
+"start_time": 4616. 688،
+"url": "https://faqieh. com/ar/media/912807؟ t=4616. 688"
+}،
+{
+"content": "كل هذا لا يحق للعبد أن يجعله مجرورا مرخيا تحت الكعبين"،
+"end_time": 4639. 514،
+"formatted_timestamp": "1: 17: 11"،
+"highlighted_content": null،
+"id": 23799579،
+"start_time": 4631. 014،
+"url": "https://faqieh. com/ar/media/912807؟ t=4631. 014"
+}،
+{
+"content": " إذا كان على وجه الخيلاء وهذا بالإجماع وقد تقدم أنه من كبائر الذنوب إلا أنه يستثنى من دعت الحاجة إلى أن يجر ثوبه لمرض مثل مريض قال له الأطباء يجب أن تغطي هذا المكان عن الهواء أو عن الماء"،
+"end_time": 4658. 746،
+"formatted_timestamp": "1: 17: 19"،
+"highlighted_content": null،
+"id": 23799580،
+"start_time": 4639. 878،
+"url": "https://faqieh. com/ar/media/912807؟ t=4639. 878"
+}،
+{
+"content": "أو في حال الحرب. لأن الخيلاء في الحرب جائزه لغرض دحر العدو وإذلاله وإصغار العدو ونحو ذلك أما من غير سبب شرعي فلا يجوز للمسلم أن يجر ثيابه خيلاء بقي البحث في حكم من يقول أنا لا"،
+"end_time": 4681. 2،
+"formatted_timestamp": "1: 17: 38"،
+"highlighted_content": null،
+"id": 23799581،
+"start_time": 4658. 95،
+"url": "https://faqieh. com/ar/media/912807؟ t=4658. 95"
+}،
+{
+"content": "لا أفعل ذلك هي لا وسنتكلم عنه بعد الترجمة وأما مسألة الإسبال من غير خيلاء فهذه اختلف فيها العلماء فجمهور العلماء جمهور العلماء يقولون إن هذا مكروه الإسبال من غير خيلاء مكروه كراهة تنزيه لا كراهة تحريم"،
+"end_time": 4706. 202،
+"formatted_timestamp": "1: 18: 01"،
+"highlighted_content": null،
+"id": 23799582،
+"start_time": 4681. 2،
+"url": "https://faqieh. com/ar/media/912807؟ t=4681. 2"
+}،
+{
+"content": "وذهب جمع كبير من أهل العلم ورواية عن أحمد و"،
+"end_time": 4716. 064،
+"formatted_timestamp": "1: 18: 27"،
+"highlighted_content": null،
+"id": 23799583،
+"start_time": 4707. 174،
+"url": "https://faqieh. com/ar/media/912807؟ t=4707. 174"
+}،
+{
+"content": "أيضا اختاره بعض علماء المالكية والشافعية وغيرهم وهو ترجيح الشيخ عبد العزيز بن باز وابن عثيمين والألباني وغيرهم ذهبوا إلى أن الإسبال محرم ولكن تحريمه أقل"،
+"end_time": 4731. 546،
+"formatted_timestamp": "1: 18: 36"،
+"highlighted_content": null،
+"id": 23799584،
+"start_time": 4716. 064،
+"url": "https://faqieh. com/ar/media/912807؟ t=4716. 064"
+}،
+{
+"content": "من تحريم الخيلاء فكلاهما محرم إذا هناك قولان جمهور العلماء يرون ان الاسبال من غير خيلاء مكروه وليس بمحرم والاسبال مع الخيلاء بالاجماع محرم عند الجميع من كبائر الذنوب القول الثاني"،
+"end_time": 4751. 376،
+"formatted_timestamp": "1: 18: 51"،
+"highlighted_content": null،
+"id": 23799585،
+"start_time": 4731. 622،
+"url": "https://faqieh. com/ar/media/912807؟ t=4731. 622"
+}،
+{
+"content": "ان الاسبال من غير خيلاء أيضاً محرم ولكن ليس مثل تحريم اسبال الخيلاء"،
+"end_time": 4759. 994،
+"formatted_timestamp": "1: 19: 11"،
+"highlighted_content": null،
+"id": 23799586،
+"start_time": 4751. 376،
+"url": "https://faqieh. com/ar/media/912807؟ t=4751. 376"
+}،
+{
+"content": "هذا القول له أدلة وهذا القول له أدلة لكن نذكر في مثل هذا المقام المختصر قول النبي صلى الله عليه وسلم ما أسفل من الكعبين من الإزار ففي النار ما أسفل من الكعبين من الإزار ففي النار"،
+"end_time": 4778. 682،
+"formatted_timestamp": "1: 19: 20"،
+"highlighted_content": null،
+"id": 23799587،
+"start_time": 4760. 358،
+"url": "https://faqieh. com/ar/media/912807؟ t=4760. 358"
+}،
+{
+"content": "هذا يبين أن المنطقة التي دون الكعبين والازار نزل تحتها أنه يعذب هذا المكان وهذا الجزء يعذب هذا الجزء من البدن بالنار نسال الله العافيه والسلامه مثل قوله في من ترك الجزء من الوضوء ويل للاعقاب من النار وايضا"،
+"end_time": 4799. 968،
+"formatted_timestamp": "1: 19: 38"،
+"highlighted_content": null،
+"id": 23799588،
+"start_time": 4778. 854،
+"url": "https://faqieh. com/ar/media/912807؟ t=4778. 854"
+}،
+{
+"content": "أم سلامة لما سمعت الحديث قالت رضي الله عنها كيف تصنع النساء بذيولهن؟ ففهمت ان النهي عن الاسبال مطلقا وليس عن الاسبال الخيلاء. أيضاً في حديث رواه ابو داوود والترمذي وغيرهما ان النبي"،
+"end_time": 4821. 168،
+"formatted_timestamp": "1: 19: 59"،
+"highlighted_content": null،
+"id": 23799589،
+"start_time": 4799. 968،
+"url": "https://faqieh. com/ar/media/912807؟ t=4799. 968"
+}،
+{
+"content": "النبي صلى الله عليه وسلم قال لأحد الصحابة: إياك وإسبال الإزار فإن إسبال الإزار من المخيلة وإن الله لا يحب المخيلة"،
+"end_time": 4832. 992،
+"formatted_timestamp": "1: 20: 21"،
+"highlighted_content": null،
+"id": 23799590،
+"start_time": 4821. 168،
+"url": "https://faqieh. com/ar/media/912807؟ t=4821. 168"
+}،
+{
+"content": "إياك وإسبال الإزار فإن إسبال الإزار من المخيلة ولهذا يعني أبو بكر رضي الله عنه لما قال إنه يسترخي علي ثوبي وإزاري فأشده و"،
+"end_time": 4848. 096،
+"formatted_timestamp": "1: 20: 32"،
+"highlighted_content": null،
+"id": 23799591،
+"start_time": 4832. 992،
+"url": "https://faqieh. com/ar/media/912807؟ t=4832. 992"
+}،
+{
+"content": "اربطه ثم يسترخي واربطه قال انك لا تفعل لست ممن يفعل ذلك خيلاء فشهاده النبي صلى الله عليه وسلم خاصه بابي بكر فالانسان يعني حتى المؤمن لو قدر أنه نزل ثوبه لغرض أو لعدم قدرته على ضبطه وربطه فيشبه"،
+"end_time": 4867. 728،
+"formatted_timestamp": "1: 20: 48"،
+"highlighted_content": null،
+"id": 23799592،
+"start_time": 4848. 096،
+"url": "https://faqieh. com/ar/media/912807؟ t=4848. 096"
+}،
+{
+"content": "بكر لكن ليس هذا يعني رضا ولا عاده ولا خيلاء ولهذا يعني الخيلاء منهي عنها والاسبال منها فهذا هو الراجح أنه محرم والله أعلم فيجب على المؤمن ان يحذر من ذلك ولكن لا يجعل ثوبه تحت الركبه"،
+"end_time": 4887. 482،
+"formatted_timestamp": "1: 21: 07"،
+"highlighted_content": null،
+"id": 23799593،
+"start_time": 4867. 728،
+"url": "https://faqieh. com/ar/media/912807؟ t=4867. 728"
+}،
+{
+"content": "فيكون ثوب شهرة انما من نصف الساق إلى الكعب هذا هو ويراعي أيضاً العرف الذي في بلده لا يخرج عن العرف لكن لا يوافقهم في الاسبال تحت الكعبين والنزول تحت الكعبين"،
+"end_time": 4907. 584،
+"formatted_timestamp": "1: 21: 27"،
+"highlighted_content": null،
+"id": 23799594،
+"start_time": 4887. 814،
+"url": "https://faqieh. com/ar/media/912807؟ t=4887. 814"
+}،
+{
+"content": "نعم وفق الله الجميع لكل خير، نعم"،
+"end_time": 4911. 578،
+"formatted_timestamp": "1: 21: 47"،
+"highlighted_content": null،
+"id": 23799595،
+"start_time": 4907. 584،
+"url": "https://faqieh. com/ar/media/912807؟ t=4907. 584"
+}
+]،
+"segments_count": 282،
+"url": "https://faqieh. com/ar/media/912807"
+}
+}

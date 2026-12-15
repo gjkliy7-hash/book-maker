@@ -1,0 +1,1997 @@
+# المفصل في علوم البلاغة 3 - 04 - الفصل العشرين - أ.د. عيسى العاكوب
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/863531/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/863531/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/863531/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 863531,
+    "segments": [
+      {
+        "content": "دار الفقهاء مدى الزمن ترعى علم الأريب الفطن بسم الله والحمد لله والصلاة والسلام على رسول الله اللهم بك أستعين وبك أستبين أصلي وأسلم على نبيك الهادي الأمين ربي اشرح لي صدري ويسر لي أمري واحلل عقدة من لساني يقرأ قولي ربي هيئ لي أن أعلم تعليما جيدا",
+        "end_time": 30.96,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24686442,
+        "start_time": 0.678,
+        "url": "https://faqieh.com/ar/media/863531?t=0.678"
+      },
+      {
+        "content": "وهيئ لمن يتعلمون علي ان يتعلموا تعلما جيدا فانك وحدك من يؤمل وينتظر منه يا رب العالمين نتابع ان شاء الله تعالى ما كنا فيه في شان",
+        "end_time": 48.154,
+        "formatted_timestamp": "0:30",
+        "highlighted_content": null,
+        "id": 24686443,
+        "start_time": 30.96,
+        "url": "https://faqieh.com/ar/media/863531?t=30.96"
+      },
+      {
+        "content": "هذه المرة أأ في شأن أغراض تقديم المفعول ونحوه على الفعل الأساس في الجملة الفعلية أن تبدأ بالفعل",
+        "end_time": 62.618,
+        "formatted_timestamp": "0:48",
+        "highlighted_content": null,
+        "id": 24686444,
+        "start_time": 48.774,
+        "url": "https://faqieh.com/ar/media/863531?t=48.774"
+      },
+      {
+        "content": "والفعل يصور أمرين أو يتحدث عن أمرين: عن حدث وعن زمان لهذا الحدث.",
+        "end_time": 74.33,
+        "formatted_timestamp": "1:03",
+        "highlighted_content": null,
+        "id": 24686445,
+        "start_time": 63.494,
+        "url": "https://faqieh.com/ar/media/863531?t=63.494"
+      },
+      {
+        "content": "فينبغي على طلاب العلم أن يفكروا في هذا الأمر. الاسم ليس فيه حدث،",
+        "end_time": 84.922,
+        "formatted_timestamp": "1:14",
+        "highlighted_content": null,
+        "id": 24686446,
+        "start_time": 74.79,
+        "url": "https://faqieh.com/ar/media/863531?t=74.79"
+      },
+      {
+        "content": "ولا يدل على زمان بل يدل على عين أو شيء بعينه أما الفعل فيدل على حدث مقترن بزمان والمصدر يدل على حدث فإذا قلنا شرب",
+        "end_time": 101.882,
+        "formatted_timestamp": "1:25",
+        "highlighted_content": null,
+        "id": 24686447,
+        "start_time": 85.414,
+        "url": "https://faqieh.com/ar/media/863531?t=85.414"
+      },
+      {
+        "content": "فهذا يدل على أمرين: هذه الكلمة تدل على أمرين: تدل على حدث هو الشرب، وسمي حدث لأنه شيء حدث.",
+        "end_time": 113.85,
+        "formatted_timestamp": "1:42",
+        "highlighted_content": null,
+        "id": 24686448,
+        "start_time": 102.822,
+        "url": "https://faqieh.com/ar/media/863531?t=102.822"
+      },
+      {
+        "content": "وما كان موجودا قبل ذلك فهو حدث من حدث يحدث أي جد وحضر وصار.",
+        "end_time": 125.626,
+        "formatted_timestamp": "1:54",
+        "highlighted_content": null,
+        "id": 24686449,
+        "start_time": 114.118,
+        "url": "https://faqieh.com/ar/media/863531?t=114.118"
+      },
+      {
+        "content": "شرب تدل أيضا على الزمان الماضي أي أن الشرب إنما حصل في الزمان الماضي هذا الحدث إخواني لابد يعني بالمنطق والعقل لابد له من محدث",
+        "end_time": 144.058,
+        "formatted_timestamp": "2:05",
+        "highlighted_content": null,
+        "id": 24686450,
+        "start_time": 125.99,
+        "url": "https://faqieh.com/ar/media/863531?t=125.99"
+      },
+      {
+        "content": "أي موجد هذا الموجد لابد من ذكره في الكلام لابد من أن يبين لأنك لا تستطيع أن تذكر فعلا أو يعني حدثا مقترنا بزمان ولا تذكر فاعله",
+        "end_time": 161.76,
+        "formatted_timestamp": "2:24",
+        "highlighted_content": null,
+        "id": 24686451,
+        "start_time": 144.134,
+        "url": "https://faqieh.com/ar/media/863531?t=144.134"
+      },
+      {
+        "content": "لا بد من ذكر الفاعل، لأن الكلام مبني على الإبانة، على الإيضاح. الكلام هو تعليق كلمة بكلمة من أجل إنتاج معنى يفهمه الإنسان ويقبله. فـ",
+        "end_time": 178.618,
+        "formatted_timestamp": "2:41",
+        "highlighted_content": null,
+        "id": 24686452,
+        "start_time": 161.76,
+        "url": "https://faqieh.com/ar/media/863531?t=161.76"
+      },
+      {
+        "content": "الفعل يدل على حدث مقترن بزمان وله تعلقات بمعناه يتعلق بمجموعة أخرى من الكلمات لكي تكمل المعنى فالحدث يحتاج إلى أن يبين فاعله",
+        "end_time": 198.49,
+        "formatted_timestamp": "2:59",
+        "highlighted_content": null,
+        "id": 24686453,
+        "start_time": 179.174,
+        "url": "https://faqieh.com/ar/media/863531?t=179.174"
+      },
+      {
+        "content": "والكلمة التي التي تدل على الفاعل الحدث اسمها فاعل. أحيانا الحدث يحتاج لا يكتفي بأن يذكر له فاعل فقط، يحتاج إلى مكان أو موقع يقع عليه.",
+        "end_time": 216.73,
+        "formatted_timestamp": "3:18",
+        "highlighted_content": null,
+        "id": 24686454,
+        "start_time": 198.63,
+        "url": "https://faqieh.com/ar/media/863531?t=198.63"
+      },
+      {
+        "content": "أو يحدث فيه، وهذا هو الذي نسميه مفعول به، ومفعول به تعني أن الفعل وقع به، أو فيه، أو عليه، وأحيانا يحتاج إلى مفعول فيه، أي ظرف زمان أو مكان.",
+        "end_time": 235.226,
+        "formatted_timestamp": "3:36",
+        "highlighted_content": null,
+        "id": 24686455,
+        "start_time": 216.742,
+        "url": "https://faqieh.com/ar/media/863531?t=216.742"
+      },
+      {
+        "content": "فتقول مثلا: شربت أو شرب أحمد الشاي صباحاً. فهذه جملة مفيدة وفيها عدد من القيود.",
+        "end_time": 248.442,
+        "formatted_timestamp": "3:55",
+        "highlighted_content": null,
+        "id": 24686456,
+        "start_time": 235.526,
+        "url": "https://faqieh.com/ar/media/863531?t=235.526"
+      },
+      {
+        "content": "ذكرت الفعل وذكرت الفاعل وذكرت المفعول به وذكرت زمان وقوع الفعل وانه حدث في الصباح وهنالك متممات اخرى نسميها المتعلقات بالفعل",
+        "end_time": 268.09,
+        "formatted_timestamp": "4:08",
+        "highlighted_content": null,
+        "id": 24686457,
+        "start_time": 248.614,
+        "url": "https://faqieh.com/ar/media/863531?t=248.614"
+      },
+      {
+        "content": "نظرنا إليها على أنها هي معانٍ أو أسماء دالة على معاني متعلقة بالفعل فهي متعلقات. وأحيانا إذا ذكرنا الفعل نقول متعلقات، متعلقات الفعل لأنها أشياء تتعلق به. فهي متعلقات ومتعلقات وهذا صحيح في أمرين.",
+        "end_time": 293.882,
+        "formatted_timestamp": "4:29",
+        "highlighted_content": null,
+        "id": 24686458,
+        "start_time": 269.286,
+        "url": "https://faqieh.com/ar/media/863531?t=269.286"
+      },
+      {
+        "content": "أخواني في السبك الكلامي في الصياغة الكلامية دائما ونحن في كل ما نأتي وما نذر في هذا العلم إنما نتكئ على ملاحظات",
+        "end_time": 313.466,
+        "formatted_timestamp": "4:54",
+        "highlighted_content": null,
+        "id": 24686459,
+        "start_time": 294.438,
+        "url": "https://faqieh.com/ar/media/863531?t=294.438"
+      },
+      {
+        "content": "علمائنا -جزاهم الله خيرًا- في القرآن الكريم، نظروا في القرآن الكريم، وكان همهم أن يكتشفوا قوانين الجمال اللغوي والأدبي والبياني،",
+        "end_time": 329.786,
+        "formatted_timestamp": "5:13",
+        "highlighted_content": null,
+        "id": 24686460,
+        "start_time": 313.638,
+        "url": "https://faqieh.com/ar/media/863531?t=313.638"
+      },
+      {
+        "content": "في هذا الكتاب العزيز ولذلك استنبطوا علما بأساسيات الكلام فناقشوها زمنا طويلا",
+        "end_time": 342.746,
+        "formatted_timestamp": "5:30",
+        "highlighted_content": null,
+        "id": 24686461,
+        "start_time": 330.374,
+        "url": "https://faqieh.com/ar/media/863531?t=330.374"
+      },
+      {
+        "content": "ولذلك لا تكاد تجد تفسيرا أو كتابا في البلاغة يخلو",
+        "end_time": 352.186,
+        "formatted_timestamp": "5:42",
+        "highlighted_content": null,
+        "id": 24686462,
+        "start_time": 342.982,
+        "url": "https://faqieh.com/ar/media/863531?t=342.982"
+      },
+      {
+        "content": "من تأصيل لهذه المسائل ونحن إذا عرفناها وأخذنا أنفسنا بمعرفتها فإن شاء الله نصل إلى درجة طيبة وإن كان ذلك في البداية لا يبدو لنا لأننا نبحث عن نبحث عن شيء ضئيل أو يعني",
+        "end_time": 372.08,
+        "formatted_timestamp": "5:52",
+        "highlighted_content": null,
+        "id": 24686463,
+        "start_time": 352.326,
+        "url": "https://faqieh.com/ar/media/863531?t=352.326"
+      },
+      {
+        "content": "تتبين أشياء ضئيلة ضمن منظومه كبيره كامله ولكن كما يقال ان القليل بالقليل يكثر هذا القليل اذا فهمته ووعيته جيدا واختزنته في ذهنك وحاولت ان تتامل الكتاب العزيز واللغه العربيه بناء على",
+        "end_time": 394.64,
+        "formatted_timestamp": "6:12",
+        "highlighted_content": null,
+        "id": 24686464,
+        "start_time": 372.08,
+        "url": "https://faqieh.com/ar/media/863531?t=372.08"
+      },
+      {
+        "content": "هذه المعارف البسيطه فهذا يوصلك ان شاء الله الى فهم فلسفه القضيه من اساسها وتصبح ان شاء الله بارعا بهذه المسائل ولا ينبغي ان تستقل القليل الذي عندك",
+        "end_time": 412.832,
+        "formatted_timestamp": "6:34",
+        "highlighted_content": null,
+        "id": 24686465,
+        "start_time": 394.64,
+        "url": "https://faqieh.com/ar/media/863531?t=394.64"
+      },
+      {
+        "content": "وهنالك اشياء قليلها كثير ولذلك لا لا ينبغي ان تستقل انت ما عندك تقول انا ما عندي شيء اترك لا ان تستمر هو هذا الطريق بان جزء منه فان شاء الله تمضي فيه الى النهايه والله سبحانه وتعالى",
+        "end_time": 432.576,
+        "formatted_timestamp": "6:52",
+        "highlighted_content": null,
+        "id": 24686466,
+        "start_time": 412.832,
+        "url": "https://faqieh.com/ar/media/863531?t=412.832"
+      },
+      {
+        "content": "عندما نتقي الله يعلمنا الله كما يقول قرآننا الكريم. اليوم نناقش إخواني تقديم المفعول به، تقديم المفعول ونحوه.",
+        "end_time": 446.106,
+        "formatted_timestamp": "7:12",
+        "highlighted_content": null,
+        "id": 24686467,
+        "start_time": 432.576,
+        "url": "https://faqieh.com/ar/media/863531?t=432.576"
+      },
+      {
+        "content": "مفعول غيره نحو نحو الشيء مثله ولذلك حتى كلمه النحو للاسف لا يشرحون للطلاب ما معنى النحو، ايش معنى النحو؟ من اين جاءت كلمه نحو؟",
+        "end_time": 465.424,
+        "formatted_timestamp": "7:26",
+        "highlighted_content": null,
+        "id": 24686468,
+        "start_time": 446.342,
+        "url": "https://faqieh.com/ar/media/863531?t=446.342"
+      },
+      {
+        "content": "أصلها من عبارة انحو نحو هذا أي اقصد قصد هذا أنت عرفت كلام العرب وعرفت طرائق العرب في البيان وعرفت استعمالاتهم بعد أن عرفت ذلك يقول لك انحو نحو هذا يعني اقصد قصد هذا ائتي بمثل هذا",
+        "end_time": 483.744,
+        "formatted_timestamp": "7:45",
+        "highlighted_content": null,
+        "id": 24686469,
+        "start_time": 465.424,
+        "url": "https://faqieh.com/ar/media/863531?t=465.424"
+      },
+      {
+        "content": "من هنا جاءت كلمة نحو فالنحو قياس لذلك قال الشاعر انما النحو قياس يتبع وبه في كل امر ينتفع قياس النحو من هنا جاءت كلمه نحو بمعنى قصد وبمعنى مثل ولذلك اخواني عندما نقول هنا اغراض وقد شرحتها طويلا",
+        "end_time": 507.312,
+        "formatted_timestamp": "8:03",
+        "highlighted_content": null,
+        "id": 24686470,
+        "start_time": 483.744,
+        "url": "https://faqieh.com/ar/media/863531?t=483.744"
+      },
+      {
+        "content": "لم اغراض تقديم المفعول ونحوه علي الفعل الاساس ان يتقدم الفعل الاساس ان يتقدم الفعل لانه هو المهم عند السامع",
+        "end_time": 521.04,
+        "formatted_timestamp": "8:27",
+        "highlighted_content": null,
+        "id": 24686471,
+        "start_time": 507.312,
+        "url": "https://faqieh.com/ar/media/863531?t=507.312"
+      },
+      {
+        "content": "لكن أحيانا يقدم المفعول المعمول على العام لغرض بلاغي وكل الصيغ التي فيها التي فيها تقديم وتأخير وتعريف وتنكير وحذف ذكر هي صور للمعاني العقلية",
+        "end_time": 538.554,
+        "formatted_timestamp": "8:41",
+        "highlighted_content": null,
+        "id": 24686472,
+        "start_time": 521.04,
+        "url": "https://faqieh.com/ar/media/863531?t=521.04"
+      },
+      {
+        "content": "فعقلنا هو الذي يحتم ان ناتي بالفعل اولا وناتي بالفاعل ثانيا واحيانا نقلب القضيه فناتي بالفاعل اولا نقدمه على الفعل واحيانا المفعول او الظرف او ما الى ذلك وسنرى امثله ونماذج من هذا فهي صور اخواني اريد ان تفهموا",
+        "end_time": 562.032,
+        "formatted_timestamp": "8:59",
+        "highlighted_content": null,
+        "id": 24686473,
+        "start_time": 539.11,
+        "url": "https://faqieh.com/ar/media/863531?t=539.11"
+      },
+      {
+        "content": "هذه القضيه كل ما نقراه هو صور ياتي عليها الكلام لمناسبه المخاطبه",
+        "end_time": 571.584,
+        "formatted_timestamp": "9:22",
+        "highlighted_content": null,
+        "id": 24686474,
+        "start_time": 562.032,
+        "url": "https://faqieh.com/ar/media/863531?t=562.032"
+      },
+      {
+        "content": "لذلك يأتي هذا في تعريف البلاغة، يقولون: البلاغة هي مطابقة الكلام لمقتضى الحال مع فصاحته.",
+        "end_time": 583.002,
+        "formatted_timestamp": "9:31",
+        "highlighted_content": null,
+        "id": 24686475,
+        "start_time": 571.584,
+        "url": "https://faqieh.com/ar/media/863531?t=571.584"
+      },
+      {
+        "content": "البلاغة مطابقة الكلام لمقتضى الحال مع فصاحته، وهذا التعريف أرجو من إخواني أن يحفظوه عن ظهر قلب،",
+        "end_time": 596.96,
+        "formatted_timestamp": "9:43",
+        "highlighted_content": null,
+        "id": 24686476,
+        "start_time": 583.11,
+        "url": "https://faqieh.com/ar/media/863531?t=583.11"
+      },
+      {
+        "content": "وأن يرددوه في أنفسهم زمنا طويلا فإنه تعريف جامع مانع وهذا من تعليم أجدادنا الحقيقة",
+        "end_time": 606.778,
+        "formatted_timestamp": "9:56",
+        "highlighted_content": null,
+        "id": 24686477,
+        "start_time": 596.96,
+        "url": "https://faqieh.com/ar/media/863531?t=596.96"
+      },
+      {
+        "content": "بلاغه مطابقه مطابقه الكلام لمقتضى الحال فانت دائما كلامك تراعي فيه مقتضى حال من تطا من تخاطبه اذا جئت الى شخص مريض لا يستطيع ان يتكلم تكلمه بطريقه خاصه اذا جئت",
+        "end_time": 626.576,
+        "formatted_timestamp": "10:06",
+        "highlighted_content": null,
+        "id": 24686478,
+        "start_time": 606.822,
+        "url": "https://faqieh.com/ar/media/863531?t=606.822"
+      },
+      {
+        "content": "الي من تحب تكلمه بطريقه خاصه اذا جئت الي طفل صغير تكلمه فلماذا تغير كلامك لماذا يغير عقلك كلامك فيقدم ويؤخر ويحذف ويذكر ويعرف وينكر لماذا كل هذه القصه لان لان لان الانسان دائما يراعي",
+        "end_time": 646.096,
+        "formatted_timestamp": "10:26",
+        "highlighted_content": null,
+        "id": 24686479,
+        "start_time": 626.576,
+        "url": "https://faqieh.com/ar/media/863531?t=626.576"
+      },
+      {
+        "content": "بمقتضاه اي متطلب حال من يكلمه فدماغنا في انتاج الكلام يشتغل بطريقه معينه نراعي فيها من نخاطبه",
+        "end_time": 660.24,
+        "formatted_timestamp": "10:46",
+        "highlighted_content": null,
+        "id": 24686480,
+        "start_time": 646.096,
+        "url": "https://faqieh.com/ar/media/863531?t=646.096"
+      },
+      {
+        "content": "لكن قال جاء في الحديث أو في الأثر كلموا الناس على أقدار عقولهم كلموا الناس على أقدار عقولهم وهذا من الحكمة وكان أجدادنا يقولون",
+        "end_time": 674.618,
+        "formatted_timestamp": "11:00",
+        "highlighted_content": null,
+        "id": 24686481,
+        "start_time": 660.24,
+        "url": "https://faqieh.com/ar/media/863531?t=660.24"
+      },
+      {
+        "content": "أن تكلم أن لا تكلم سيد الأمة بكلام الأمة. لا تكلم أو لا تكلم السيد الأمة بكلام الأمة. الأمة لها كلام الأمة مصطلح إسلامي بالمناسبة مصطلح إسلامي جاء في الإسلام أمتي و و و",
+        "end_time": 694.384,
+        "formatted_timestamp": "11:14",
+        "highlighted_content": null,
+        "id": 24686482,
+        "start_time": 674.63,
+        "url": "https://faqieh.com/ar/media/863531?t=674.63"
+      },
+      {
+        "content": "غلامي بدل أن يقولوا عبدي وعبدتي يقولون أمتي وغلامي ومصطلح اسلامي مؤدب جدا لان الانسان عبد لله سبحانه وتعالى في الاساس. الا تكلم سيد الامه بكلام ان تكلم سيد الامه بكلام له مستوى معين وان تكلم الامه بكلام له مستوى معين. ف",
+        "end_time": 718.704,
+        "formatted_timestamp": "11:34",
+        "highlighted_content": null,
+        "id": 24686483,
+        "start_time": 694.384,
+        "url": "https://faqieh.com/ar/media/863531?t=694.384"
+      },
+      {
+        "content": "الاصل كما جاء هنا الاصل في العامل ومصطلح العامل والمعمول كثير ضروري من الضروري الفطنه اليها وفقهها تماما والقائها في اذهاننا العامل والمعمول الفاعل والمفعول",
+        "end_time": 736.41,
+        "formatted_timestamp": "11:58",
+        "highlighted_content": null,
+        "id": 24686484,
+        "start_time": 718.704,
+        "url": "https://faqieh.com/ar/media/863531?t=718.704"
+      },
+      {
+        "content": "الأصل في العامل أن يقدم على معموله لكن الأمر قد يعكس فيتقدم المعمول من مفعول ونحوه أي ومثله من سائر المعمولات كلمة سائر إخواني معناها بقية",
+        "end_time": 756.378,
+        "formatted_timestamp": "12:16",
+        "highlighted_content": null,
+        "id": 24686485,
+        "start_time": 736.422,
+        "url": "https://faqieh.com/ar/media/863531?t=736.422"
+      },
+      {
+        "content": "ليس معناها كل. سائر معناها بقية وليس معناها ويخطئ كثير من الناس فهكذا يفكرون والسائر السؤر ما بقي من الشراب اذا شربت انا الان اشرب الزهورات فاذا بقي شيء اسمه سؤر فماده سعر فيها معنى البقيه",
+        "end_time": 779.6,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 24686486,
+        "start_time": 756.582,
+        "url": "https://faqieh.com/ar/media/863531?t=756.582"
+      },
+      {
+        "content": "ولذلك قال الحديث صلى الله عليه وسلم: سؤر المؤمن شفاء يعني ليس نجسا فيه خير، السؤر معناه البقية",
+        "end_time": 792.656,
+        "formatted_timestamp": "12:59",
+        "highlighted_content": null,
+        "id": 24686487,
+        "start_time": 779.6,
+        "url": "https://faqieh.com/ar/media/863531?t=779.6"
+      },
+      {
+        "content": "والسائر معناه البقيع وسائر الناس يعني بقيه الناس وليس كل الناس كما هو شائع فالاصل في العامل ان يقدم على معموله لكن الامر قد يعكس فيتقدم المعمول",
+        "end_time": 811.056,
+        "formatted_timestamp": "13:12",
+        "highlighted_content": null,
+        "id": 24686488,
+        "start_time": 792.656,
+        "url": "https://faqieh.com/ar/media/863531?t=792.656"
+      },
+      {
+        "content": "من مفعول ونحوه من سائر المعمولات، من بقية المعمولات، على الفعل لأغراض بلاغية تستدعيها المقامات، ومن ذلك:",
+        "end_time": 824.314,
+        "formatted_timestamp": "13:31",
+        "highlighted_content": null,
+        "id": 24686489,
+        "start_time": 811.056,
+        "url": "https://faqieh.com/ar/media/863531?t=811.056"
+      },
+      {
+        "content": "والحمد لله، أنا أشكر رب العزة سبحانه وتعالى أن أتاني هذه اللغة.",
+        "end_time": 835.024,
+        "formatted_timestamp": "13:45",
+        "highlighted_content": null,
+        "id": 24686490,
+        "start_time": 825.19,
+        "url": "https://faqieh.com/ar/media/863531?t=825.19"
+      },
+      {
+        "content": "طبعا انا تارك الكتاب من زمان ادرس في الجامعه غيره ادرس بدلائل الاعجاز لكن اعود اليه الان اقول سبحان الله نعمه يعني نعمه هذا مفيد للطلاب لان لانه يناسب عقولهم انا متاكد باذن الله تعالى انه يناسب العقول ويصقل العقول ويحبب",
+        "end_time": 854.608,
+        "formatted_timestamp": "13:55",
+        "highlighted_content": null,
+        "id": 24686491,
+        "start_time": 835.024,
+        "url": "https://faqieh.com/ar/media/863531?t=835.024"
+      },
+      {
+        "content": "العقول بالعلم ان شاء الله ما فيه يعني هذا الترهل او هذه الاعوجاجات او هذا الكلام هذا من فضل الله سبحانه وكل كلمه جايه في مكانها ان شاء الله تعالى. لكنه قد يعكس الامر فيتقدم المعمول من مفعول ونحوه اي مثله من سائر المعمولات من بقيه المعمولات على الفعل",
+        "end_time": 877.242,
+        "formatted_timestamp": "14:14",
+        "highlighted_content": null,
+        "id": 24686492,
+        "start_time": 854.608,
+        "url": "https://faqieh.com/ar/media/863531?t=854.608"
+      },
+      {
+        "content": "لأغراض بلاغية تستدعيها أي تتطلبها المقامات وعندنا إخواني أبنائي كلمتان عندنا مقام وحال وهما بمعنى واحد تقريبا لكن المقام يراعى فيها المكان",
+        "end_time": 896.026,
+        "formatted_timestamp": "14:37",
+        "highlighted_content": null,
+        "id": 24686493,
+        "start_time": 877.446,
+        "url": "https://faqieh.com/ar/media/863531?t=877.446"
+      },
+      {
+        "content": "مكان القيام، والحال يراعى فيها الزمان. المقام والحال متشابهان، ولكن واحدة يراعى فيها الزمان، وواحدة يراعى فيها المكان. المقام يراعى فيه ينظر فيه إلى المكان.",
+        "end_time": 912.314,
+        "formatted_timestamp": "14:56",
+        "highlighted_content": null,
+        "id": 24686494,
+        "start_time": 896.198,
+        "url": "https://faqieh.com/ar/media/863531?t=896.198"
+      },
+      {
+        "content": "مكان الاقامه والحال ينظر بها الى الى زمان هذا القيام فننتبه الى هذه المصطلحات فانها مفيده ان شاء الله واكثر ما ياتي طلاب العلم من ضيم",
+        "end_time": 928.474,
+        "formatted_timestamp": "15:12",
+        "highlighted_content": null,
+        "id": 24686495,
+        "start_time": 912.39,
+        "url": "https://faqieh.com/ar/media/863531?t=912.39"
+      },
+      {
+        "content": "في تعلم هذه العلوم أنهم لا يفهمون المصطلحات لا يعرفون معناها وهذه مشكلة مشكلة كبيرة ولذلك يكون إن شاء الله عندنا تركيز على تفسير كل المعاني ولو كانت بسيطة",
+        "end_time": 944.922,
+        "formatted_timestamp": "15:28",
+        "highlighted_content": null,
+        "id": 24686496,
+        "start_time": 928.71,
+        "url": "https://faqieh.com/ar/media/863531?t=928.71"
+      },
+      {
+        "content": "ونحبب طلابنا ابناءنا وبناتنا بان يفهموا هذه المصطلحات لانه اتانا ضيم كثير من هذا الجانب وتراجع تعليمنا من ذلك اي بعض ذلك",
+        "end_time": 960.922,
+        "formatted_timestamp": "15:44",
+        "highlighted_content": null,
+        "id": 24686497,
+        "start_time": 944.966,
+        "url": "https://faqieh.com/ar/media/863531?t=944.966"
+      },
+      {
+        "content": "من أغراض تقديم المفعول يعني لماذا يقدم المفعول على الفعل؟ أولا الغرض الأول إفادة التخصيص كلمة إفادة أيضا ضروري نفهمها الإفادة يعني إعطاء معنى الإفادة هي الإفادة المعنوية",
+        "end_time": 981.754,
+        "formatted_timestamp": "16:02",
+        "highlighted_content": null,
+        "id": 24686498,
+        "start_time": 962.182,
+        "url": "https://faqieh.com/ar/media/863531?t=962.182"
+      },
+      {
+        "content": "وذلك يأتي في تعريف كلامه كما يقول الإمام ابن مالك: كلامنا لفظ مفيد كاستقم، كلامنا الكلام لفظ مفيد مثل استقم،",
+        "end_time": 999.322,
+        "formatted_timestamp": "16:24",
+        "highlighted_content": null,
+        "id": 24686499,
+        "start_time": 984.582,
+        "url": "https://faqieh.com/ar/media/863531?t=984.582"
+      },
+      {
+        "content": "استقم مفيد لان فيها فعل امر والفاعل معروف هو من يخاطبه فلو كان فعل امر وحده ما كان كلام لكن عندما ذكر الفعل والفاعل كلام يعني فيه معنى فيه معنى اضافي زائد على",
+        "end_time": 1018.394,
+        "formatted_timestamp": "16:39",
+        "highlighted_content": null,
+        "id": 24686500,
+        "start_time": 999.974,
+        "url": "https://faqieh.com/ar/media/863531?t=999.974"
+      },
+      {
+        "content": "المعنى المفرد فأنت تقول شجرة هذه ليست كلام هذه كلمة لكن عندما تقول الشجرة مزهرة أو مثمرة هذا كلام فمصطلح الكلام أيضا لا يعلمونه للطلاب هذه مشكلة الكلام هو اللفظ المفيد الذي فيه إسناد",
+        "end_time": 1039.002,
+        "formatted_timestamp": "16:59",
+        "highlighted_content": null,
+        "id": 24686501,
+        "start_time": 1019.014,
+        "url": "https://faqieh.com/ar/media/863531?t=1019.014"
+      },
+      {
+        "content": "وفيه انتاج معنى اضافي غير معناه المفرد هذا من الامور الضروريه وارجو لابنائي وبناتي ان ينتبهوا الى هذه الامور واسال الله سبحانه وتعالى ان يكون الاتي افضل افضل كثيرا",
+        "end_time": 1057.818,
+        "formatted_timestamp": "17:19",
+        "highlighted_content": null,
+        "id": 24686502,
+        "start_time": 1039.398,
+        "url": "https://faqieh.com/ar/media/863531?t=1039.398"
+      },
+      {
+        "content": "من الماضي، يكون عندنا جيل من المعلمين، الشبان، الشابات، الذين يخشون الله ويتقون الله ويعلمونا بإخلاص.",
+        "end_time": 1069.626,
+        "formatted_timestamp": "17:37",
+        "highlighted_content": null,
+        "id": 24686503,
+        "start_time": 1057.926,
+        "url": "https://faqieh.com/ar/media/863531?t=1057.926"
+      },
+      {
+        "content": "فان الاجيال ستنهض ويتغير الامر لكن ان ان ان نكتفي باشياء مثل الرموز مثل كلها مبهمه ما ما لا نتعلم، الطلاب لا يتعلمون، الطلاب يحتاجون الى ان تشرح لهم والى ان تتعب انت ايضا، لكن هذا التعب والعناء",
+        "end_time": 1089.658,
+        "formatted_timestamp": "17:49",
+        "highlighted_content": null,
+        "id": 24686504,
+        "start_time": 1069.67,
+        "url": "https://faqieh.com/ar/media/863531?t=1069.67"
+      },
+      {
+        "content": "ولعنت فيه خير كثير والله أنا أسعد كثيرا عندما اذهب الى البيت واكون اعطيت محاضره والله ابقى مرتاح يمكن لليوم الثاني اقول الحمد لله يا ربي انه اعطيتني واشعر الان بعد هذه السن وهي بركه الحمد لله ولكن انه ربنا يعطيني قوه احسن من اول",
+        "end_time": 1114.72,
+        "formatted_timestamp": "18:09",
+        "highlighted_content": null,
+        "id": 24686505,
+        "start_time": 1089.894,
+        "url": "https://faqieh.com/ar/media/863531?t=1089.894"
+      },
+      {
+        "content": "فأنا مسرور من رب العالمين أنا خجل من رب العالمين فهذا يستدعي مني أن أثابر وأن أواصل حتى الآخر وأمل أملي كبير أن يكون عندنا من أبنائنا وبناتنا",
+        "end_time": 1131.408,
+        "formatted_timestamp": "18:34",
+        "highlighted_content": null,
+        "id": 24686506,
+        "start_time": 1114.72,
+        "url": "https://faqieh.com/ar/media/863531?t=1114.72"
+      },
+      {
+        "content": "خاصة في هذه المدينة التي أحبها الحقيقة أحب أن أترك فيها أثرا في الأجيال أن يكون عندنا من أبنائنا وبناتنا أشخاص يحبون التعليم ويعل ويعلمون جيدا",
+        "end_time": 1147.354,
+        "formatted_timestamp": "18:51",
+        "highlighted_content": null,
+        "id": 24686507,
+        "start_time": 1131.408,
+        "url": "https://faqieh.com/ar/media/863531?t=1131.408"
+      },
+      {
+        "content": "فإن آثارهم ستبقى لا تنتهي؛ لذلك أحد الشعراء أهل المعرفة يقول بعد الوفاة:",
+        "end_time": 1158.17,
+        "formatted_timestamp": "19:07",
+        "highlighted_content": null,
+        "id": 24686508,
+        "start_time": 1147.782,
+        "url": "https://faqieh.com/ar/media/863531?t=1147.782"
+      },
+      {
+        "content": "لا تبحث عن مزارنا في التراب فان مزارنا في صدور العارفين. بعد الوفاة بعد ان نذهب من هذه الدنيا اذا اردت ان تزورنا فلا تبحث عنا في التراب فان مزارنا في صدور العارفين.",
+        "end_time": 1175.994,
+        "formatted_timestamp": "19:18",
+        "highlighted_content": null,
+        "id": 24686509,
+        "start_time": 1158.374,
+        "url": "https://faqieh.com/ar/media/863531?t=1158.374"
+      },
+      {
+        "content": "فاهل هذا هذا العلم الطيب ان شاء الله تعالى لا يضيع ولذلك كل امل انه يكون عندنا من ابنائنا وبناتنا",
+        "end_time": 1187.226,
+        "formatted_timestamp": "19:36",
+        "highlighted_content": null,
+        "id": 24686510,
+        "start_time": 1176.326,
+        "url": "https://faqieh.com/ar/media/863531?t=1176.326"
+      },
+      {
+        "content": "من يحبون هذا العلم ويتقنونه ويدرسونه ويصرون على تعليمه ففيه خير خير ان شاء الله في الدنيا والاخره ان شاء الله تعالى. اول شيء الغرض الاول افاده التخصيص اي اعطاء معنى التخصيص وشرع شرحته هو",
+        "end_time": 1207.024,
+        "formatted_timestamp": "19:47",
+        "highlighted_content": null,
+        "id": 24686511,
+        "start_time": 1187.27,
+        "url": "https://faqieh.com/ar/media/863531?t=1187.27"
+      },
+      {
+        "content": "إفادة التخصيص بعدها فاصلة أي قصر الفعل على معموله لا يتعداه إلى غيره كما في قوله سبحانه: إياك نعبد وإياك نستعين، إياك نعبد.",
+        "end_time": 1226.106,
+        "formatted_timestamp": "20:07",
+        "highlighted_content": null,
+        "id": 24686512,
+        "start_time": 1207.024,
+        "url": "https://faqieh.com/ar/media/863531?t=1207.024"
+      },
+      {
+        "content": "معنى إياك نعبد؟ لا نعبد إلا أنت، ولا نستعين إلا بك. هذا إياك نعبد وإياك نستعين تساوي لا نعبد إلا إياك.",
+        "end_time": 1244.25,
+        "formatted_timestamp": "20:26",
+        "highlighted_content": null,
+        "id": 24686513,
+        "start_time": 1226.406,
+        "url": "https://faqieh.com/ar/media/863531?t=1226.406"
+      },
+      {
+        "content": "ولا نستعين إلا بك، ولكن العربي مجرد أن قدم المعمول على العامل، قدم المفعول به على الفعل، أفاد أفاد هذا المعنى. فالعربي يفهم، لو قلت لصديقك: إياك أزور، أي لا أزور،",
+        "end_time": 1265.76,
+        "formatted_timestamp": "20:44",
+        "highlighted_content": null,
+        "id": 24686514,
+        "start_time": 1244.294,
+        "url": "https://faqieh.com/ar/media/863531?t=1244.294"
+      },
+      {
+        "content": "سواك، لا تحتاج أن تقول لا أزور سواك، إياك كذا، فهذه تقديم المفعول على الفعل، تقديم المعمول على العامل.",
+        "end_time": 1278.234,
+        "formatted_timestamp": "21:05",
+        "highlighted_content": null,
+        "id": 24686515,
+        "start_time": 1265.76,
+        "url": "https://faqieh.com/ar/media/863531?t=1265.76"
+      },
+      {
+        "content": "نعم. إياك نعبد وإياك نستعين أي نخصك يا ربي، أي فالتخصيص، أي نخصك يا ربي بالعبادة والاستعانة، لا نعبد غيرك ولا نستعين به. قد كنت شرحت هذا منذ زمن،",
+        "end_time": 1296.384,
+        "formatted_timestamp": "21:19",
+        "highlighted_content": null,
+        "id": 24686516,
+        "start_time": 1279.014,
+        "url": "https://faqieh.com/ar/media/863531?t=1279.014"
+      },
+      {
+        "content": "كتبت ورقه ووزعتها على الطلاب وهي موجوده موجوده في هذا الكتاب على كل حال نص موجود وهي في سوره الفاتحه فنلاحظ ان المولى سبحانه وتعالى",
+        "end_time": 1312.378,
+        "formatted_timestamp": "21:36",
+        "highlighted_content": null,
+        "id": 24686517,
+        "start_time": 1296.384,
+        "url": "https://faqieh.com/ar/media/863531?t=1296.384"
+      },
+      {
+        "content": "يعلمنا تعليم... ربنا يقول لنا قولوا لي كذا... يعني قولوا لي بأفضل طريقة... ربنا...",
+        "end_time": 1322.586,
+        "formatted_timestamp": "21:52",
+        "highlighted_content": null,
+        "id": 24686518,
+        "start_time": 1312.742,
+        "url": "https://faqieh.com/ar/media/863531?t=1312.742"
+      },
+      {
+        "content": "يصوغ من عنده طريقه في اللغه ويقول كلموني بهذه اللغه فانكم ان كلمتموني بهذه اللغه احبكم ربنا هو اللي يقول قولوا هكذا فربنا يقول ذلك ثم نترك ما يجوز الحقيقه ما ربنا علمنا",
+        "end_time": 1342.08,
+        "formatted_timestamp": "22:02",
+        "highlighted_content": null,
+        "id": 24686519,
+        "start_time": 1322.662,
+        "url": "https://faqieh.com/ar/media/863531?t=1322.662"
+      },
+      {
+        "content": "نقول... أول شيء الحمد لله، الحمد لله، جنس والحمد، بالتعريف لأنه",
+        "end_time": 1351.482,
+        "formatted_timestamp": "22:22",
+        "highlighted_content": null,
+        "id": 24686520,
+        "start_time": 1342.08,
+        "url": "https://faqieh.com/ar/media/863531?t=1342.08"
+      },
+      {
+        "content": "جنس المصدر ومعرف اي اقصى درجه اقصى كم من الحصر الحمد جنس الحمد وحقيقه الحمد وماهيه الحمد لله لماذا كل هذه الاشياء لانه رب العالم لثلاثه لانه رب العالم",
+        "end_time": 1370.848,
+        "formatted_timestamp": "22:32",
+        "highlighted_content": null,
+        "id": 24686521,
+        "start_time": 1352.006,
+        "url": "https://faqieh.com/ar/media/863531?t=1352.006"
+      },
+      {
+        "content": "ولأنه الرحمن الرحيم، ولأنه المالك ليوم الدين. لاحظوا عليه إخواني دائما",
+        "end_time": 1378.106,
+        "formatted_timestamp": "22:50",
+        "highlighted_content": null,
+        "id": 24686522,
+        "start_time": 1370.848,
+        "url": "https://faqieh.com/ar/media/863531?t=1370.848"
+      },
+      {
+        "content": "في الشهر الأخير أركز أعلمها لطلابي أقول ربنا سبحانه وتعالى علمنا علمنا أولا لماذا نحبه",
+        "end_time": 1392.794,
+        "formatted_timestamp": "22:58",
+        "highlighted_content": null,
+        "id": 24686523,
+        "start_time": 1378.31,
+        "url": "https://faqieh.com/ar/media/863531?t=1378.31"
+      },
+      {
+        "content": "علمنا أولاً لماذا نحبه، وعلمنا ثانياً إلى أي درجة يصل حبنا. علمنا أن نحبه إلى درجة العبادة، فالعبادة عندنا ليست",
+        "end_time": 1411.226,
+        "formatted_timestamp": "23:14",
+        "highlighted_content": null,
+        "id": 24686524,
+        "start_time": 1394.342,
+        "url": "https://faqieh.com/ar/media/863531?t=1394.342"
+      },
+      {
+        "content": "العبادة عندنا ليست منة منا على الله وليست قهرا من الله لنا. العباده محبه مفرطه زائده لماذا علمنا ربنا الطريق قال احبوني لان صفاتي ليست موجوده في اي مكان اخر فكل كل محب يبحث في حبيبه عن شيء يحبه.",
+        "end_time": 1435.674,
+        "formatted_timestamp": "23:31",
+        "highlighted_content": null,
+        "id": 24686525,
+        "start_time": 1411.622,
+        "url": "https://faqieh.com/ar/media/863531?t=1411.622"
+      },
+      {
+        "content": "وعندما تستقري كل الموجودات والكائنات تجد أن صفات الله لا تشبهها صفاتك، ولذلك ينبغي أن يكون هو سبحانه وتعالى محبوبك.",
+        "end_time": 1451.13,
+        "formatted_timestamp": "23:56",
+        "highlighted_content": null,
+        "id": 24686526,
+        "start_time": 1436.614,
+        "url": "https://faqieh.com/ar/media/863531?t=1436.614"
+      },
+      {
+        "content": "لا ترضى بتاج تحت هذه السماء. أحدنا يحب المال، يحب الأكل، يحب كذا، وكل هذه المحبوسات تنتهي.",
+        "end_time": 1460.922,
+        "formatted_timestamp": "24:11",
+        "highlighted_content": null,
+        "id": 24686527,
+        "start_time": 1451.174,
+        "url": "https://faqieh.com/ar/media/863531?t=1451.174"
+      },
+      {
+        "content": "وليس فيها قوه، وليس عندها شيء. لكن ربنا علمنا قال احبوني لصفاتي، لذلك وجدتها في القران الكريم بهذه الطريقه في ايه الكرسي. قال ربنا الله الله الله لا اله الا هو.",
+        "end_time": 1480.912,
+        "formatted_timestamp": "24:21",
+        "highlighted_content": null,
+        "id": 24686528,
+        "start_time": 1461.158,
+        "url": "https://faqieh.com/ar/media/863531?t=1461.158"
+      },
+      {
+        "content": "أي لا معبود بحق إله معناه معبود بحق لا معبود بحق إلا هو ثم قال لماذا بعد ذلك فربنا إخواني يتعبدنا بأن يبين لنا صفات",
+        "end_time": 1496.794,
+        "formatted_timestamp": "24:40",
+        "highlighted_content": null,
+        "id": 24686529,
+        "start_time": 1480.912,
+        "url": "https://faqieh.com/ar/media/863531?t=1480.912"
+      },
+      {
+        "content": "عظيمة لا تكون إلا له، ولذلك علينا أن نعجب بها وأن نقدرها وأن نحبها وأن تبلغ محبتنا درجة العبادة.",
+        "end_time": 1511.002,
+        "formatted_timestamp": "24:56",
+        "highlighted_content": null,
+        "id": 24686530,
+        "start_time": 1496.934,
+        "url": "https://faqieh.com/ar/media/863531?t=1496.934"
+      },
+      {
+        "content": "لأن الذي يعبد الصنم لأنه يحبه والذي يعبد أي شيء يحبه أو يحب فيه صفة أو قلة الله سبحانه وتعالى قبل أن يطلب منا العبادة",
+        "end_time": 1527.12,
+        "formatted_timestamp": "25:11",
+        "highlighted_content": null,
+        "id": 24686531,
+        "start_time": 1511.366,
+        "url": "https://faqieh.com/ar/media/863531?t=1511.366"
+      },
+      {
+        "content": "ذكر لنا الصفات لاحظوها موجوده في سوره الفاتحه موجوده في ايات الكرسي وحده وراء وحده تجدها بهذه الطريقه من دون عطف الله لا اله الا هو الحي القيوم",
+        "end_time": 1540.8,
+        "formatted_timestamp": "25:27",
+        "highlighted_content": null,
+        "id": 24686532,
+        "start_time": 1527.12,
+        "url": "https://faqieh.com/ar/media/863531?t=1527.12"
+      },
+      {
+        "content": "وراها لا تاخذه سنه ولا نوم وراها له ما في السماء وما في عطف وحده وراء وحده لانه ذاته هو ذاته فلا يحتاج الى عطف لان العطف يفيد اختلاف وهنا لا يوجد اختلاف فلذلك لا حاجه اليه ذلك يا اخواني ارجو ان ارجو ان يعلم هذا الامر حتى في المساجد",
+        "end_time": 1560.496,
+        "formatted_timestamp": "25:40",
+        "highlighted_content": null,
+        "id": 24686533,
+        "start_time": 1540.8,
+        "url": "https://faqieh.com/ar/media/863531?t=1540.8"
+      },
+      {
+        "content": "إخواننا المشايخ الله يجزيهم الخير أن يبين هذا الأمر أننا نعبد الله لأننا نحبه غاية الحب وغاء أقصى غاية الحب أن يعبد المحب أمامه.",
+        "end_time": 1579.514,
+        "formatted_timestamp": "26:00",
+        "highlighted_content": null,
+        "id": 24686534,
+        "start_time": 1560.496,
+        "url": "https://faqieh.com/ar/media/863531?t=1560.496"
+      },
+      {
+        "content": "لذلك ربنا علمنا هذا، لما قال لنا وجهت وجهي للذي فطر الصلاة، وجهت وجهي بكل انا بكليتي متوجه الى الله سبحانه وتعالى، لذلك هذا هو اخواني كلما عرفت صفات الله سبحانه وتعالى ازداد تعلقك بالله، لا تحتاج بعد ذلك لاحد ان يوقظك لان",
+        "end_time": 1603.024,
+        "formatted_timestamp": "26:19",
+        "highlighted_content": null,
+        "id": 24686535,
+        "start_time": 1579.782,
+        "url": "https://faqieh.com/ar/media/863531?t=1579.782"
+      },
+      {
+        "content": "تستيقظ لصلاه الفجر انت واحد عندما تحب الي هذه الدرجه انت تصبح عابد اليا لا تحتاج الي شيء فربنا علمنا هذا الامر",
+        "end_time": 1614.976,
+        "formatted_timestamp": "26:43",
+        "highlighted_content": null,
+        "id": 24686536,
+        "start_time": 1603.024,
+        "url": "https://faqieh.com/ar/media/863531?t=1603.024"
+      },
+      {
+        "content": "القرآن الكريم أكثره في الحديث عن الله سبحانه وتعالى، فهذه إياك نعبد وإياك نستعين،",
+        "end_time": 1625.018,
+        "formatted_timestamp": "26:54",
+        "highlighted_content": null,
+        "id": 24686537,
+        "start_time": 1614.976,
+        "url": "https://faqieh.com/ar/media/863531?t=1614.976"
+      },
+      {
+        "content": "لاحظوا عندما أقرأ ترجمة في اللغة الإنجليزية (لإياك نعبد) أجد أشكال ألوان لكن ما لا تؤدي الغرض.",
+        "end_time": 1636.848,
+        "formatted_timestamp": "27:06",
+        "highlighted_content": null,
+        "id": 24686538,
+        "start_time": 1626.118,
+        "url": "https://faqieh.com/ar/media/863531?t=1626.118"
+      },
+      {
+        "content": "أي نخصك بالعبادة والاستعانة لا نعبد غيرك، حتى ربطت أنا الفقير إلى الله، اجتهدت فقلت: إياك نعبد تأتي على زينة لأنك رب العالمين.",
+        "end_time": 1654.234,
+        "formatted_timestamp": "27:16",
+        "highlighted_content": null,
+        "id": 24686539,
+        "start_time": 1636.848,
+        "url": "https://faqieh.com/ar/media/863531?t=1636.848"
+      },
+      {
+        "content": "وَإِيَّاكَ نَسْتَعِينُ بِأَنَّكَ الرَّحْمَنُ الرَّحِيمُ لأن من ليس رحمن رحيم لا يستعان به، كنت أجتهد في هذا وأقوله هكذا أحيانا أخاف أكون أخطأت، فتبين لي جاءني تأييد من القرآن يقول لي: وربنا الرحمن المستعان.",
+        "end_time": 1676.496,
+        "formatted_timestamp": "27:34",
+        "highlighted_content": null,
+        "id": 24686540,
+        "start_time": 1654.758,
+        "url": "https://faqieh.com/ar/media/863531?t=1654.758"
+      },
+      {
+        "content": "وجدت ان الرحمن هو المستعان الربط بين الرحمن والمستعان هذا ربط هائل فحل لي طبعا هدينا الصراط المستقيم لانك المالك اليوم الدين نعم وكقولك خالدا رايت",
+        "end_time": 1693.37,
+        "formatted_timestamp": "27:56",
+        "highlighted_content": null,
+        "id": 24686541,
+        "start_time": 1676.496,
+        "url": "https://faqieh.com/ar/media/863531?t=1676.496"
+      },
+      {
+        "content": "تقدم المفعول على الفعل بقصد إفادة قصر الرؤية على خالد، وغالبا ما يكون ذلك لرد خطأ المخاطب في شأن المفعول. نعم. ثاني",
+        "end_time": 1712.154,
+        "formatted_timestamp": "28:13",
+        "highlighted_content": null,
+        "id": 24686542,
+        "start_time": 1693.606,
+        "url": "https://faqieh.com/ar/media/863531?t=1693.606"
+      },
+      {
+        "content": "الغرض الثاني هو مجرد الاهتمام بأمر المقدم مجرد الاهتمام والعناية بأمر الكلمة المقدمة تقدم بقولك الحق قلت",
+        "end_time": 1725.786,
+        "formatted_timestamp": "28:32",
+        "highlighted_content": null,
+        "id": 24686543,
+        "start_time": 1712.422,
+        "url": "https://faqieh.com/ar/media/863531?t=1712.422"
+      },
+      {
+        "content": "والعيش الذليل أبيت، قال سيبويه ونقله عنه الشيخ عبد القاهر رحمه الله كلام سيبويه: \"كأنهم -أي العرب- كأنهم يقدمون الذي بيانه أهم لهم وهم ببيانه أعنا\".",
+        "end_time": 1744.816,
+        "formatted_timestamp": "28:46",
+        "highlighted_content": null,
+        "id": 24686544,
+        "start_time": 1726.086,
+        "url": "https://faqieh.com/ar/media/863531?t=1726.086"
+      },
+      {
+        "content": "وإن كانا جميعا يوهمانهم ويعنيهم بطبيعة الجبلة البشرية أن تقدم المهم سبحان الله",
+        "end_time": 1755.77,
+        "formatted_timestamp": "29:04",
+        "highlighted_content": null,
+        "id": 24686545,
+        "start_time": 1744.816,
+        "url": "https://faqieh.com/ar/media/863531?t=1744.816"
+      },
+      {
+        "content": "يعني حتى أمهاتنا اللي ربما يكن أميات وآبائنا يتكلمون يقدمون ويؤخرون لأمر عقلي هذا هذا هذا فطره أنا ترى الأم التي تذهب ابنتها لأول أول سنه في الجامعه",
+        "end_time": 1774.81,
+        "formatted_timestamp": "29:15",
+        "highlighted_content": null,
+        "id": 24686546,
+        "start_time": 1755.846,
+        "url": "https://faqieh.com/ar/media/863531?t=1755.846"
+      },
+      {
+        "content": "وهي تسمع عن الجامعه احيانا بعض الامور صحيحه وغير صحيحه تلاحظ انت تقولها بنتي بنتي ما تقولها بنتي مره واحده تقولها بنتي بنتي وتلاحظ الكلمات التي تركز عليها تقدمها تقدم وتؤخر وتعرف وتنكر فهذه البلاغه فطره في الحقيقه فطر",
+        "end_time": 1794.896,
+        "formatted_timestamp": "29:35",
+        "highlighted_content": null,
+        "id": 24686547,
+        "start_time": 1775.142,
+        "url": "https://faqieh.com/ar/media/863531?t=1775.142"
+      },
+      {
+        "content": "تام ثالثا المسارعه في التبرك به اذا كان مما يتبرك به يسرع اليه العقل او التلذذ به او المسره",
+        "end_time": 1809.594,
+        "formatted_timestamp": "29:54",
+        "highlighted_content": null,
+        "id": 24686548,
+        "start_time": 1794.896,
+        "url": "https://faqieh.com/ar/media/863531?t=1794.896"
+      },
+      {
+        "content": "أو المساءة وهي عكس المسرة، وأمثلة ذلك على الولاء، على الولاء يعني متتابعة، من والى الشيء يواليه ولاء وموالاة،",
+        "end_time": 1824.602,
+        "formatted_timestamp": "30:10",
+        "highlighted_content": null,
+        "id": 24686549,
+        "start_time": 1810.214,
+        "url": "https://faqieh.com/ar/media/863531?t=1810.214"
+      },
+      {
+        "content": "على الولاء يعني عن التتابع بكسر الواو لذلك جاءت الامثله اربعه امثله على النموذج المقدم",
+        "end_time": 1836.57,
+        "formatted_timestamp": "30:24",
+        "highlighted_content": null,
+        "id": 24686550,
+        "start_time": 1824.87,
+        "url": "https://faqieh.com/ar/media/863531?t=1824.87"
+      },
+      {
+        "content": "في المسارعه في التبرك به تقول الله الله سالت وانت تتبرك اي تظهر جانبا من احساسك الديني كما تقول الله سالت وخاتم المرسلين صلى الله عليه وسلم اجبت و",
+        "end_time": 1855.616,
+        "formatted_timestamp": "30:37",
+        "highlighted_content": null,
+        "id": 24686551,
+        "start_time": 1837.19,
+        "url": "https://faqieh.com/ar/media/863531?t=1837.19"
+      },
+      {
+        "content": "النوع الثاني التلذذ بذكره إذا كنت تحب مدينة أنا هنا أذكر لأنني كتبت الكتاب كنت في ليبيا كانت العاصمة اسمها طرابلس فكتبت طرابلس قصدت فأو حلب قصدت تقدم للمسارعة في التلذذ بذكره على لسانك ووطني عشقته",
+        "end_time": 1880.528,
+        "formatted_timestamp": "30:55",
+        "highlighted_content": null,
+        "id": 24686552,
+        "start_time": 1855.616,
+        "url": "https://faqieh.com/ar/media/863531?t=1855.616"
+      },
+      {
+        "content": "في المسره حتى العوام يقولوا يعني اذا واحد اوصى شخصا ان ياتي له بخبر يقول قل قل خير حتى يقولون قل خير يصير خير فيقول خيرا خيرا لقيت",
+        "end_time": 1899.578,
+        "formatted_timestamp": "31:20",
+        "highlighted_content": null,
+        "id": 24686553,
+        "start_time": 1880.528,
+        "url": "https://faqieh.com/ar/media/863531?t=1880.528"
+      },
+      {
+        "content": "أحيانا نحذف \"لقيت\" ونقول \"خير\" ونكتفي بها. هذه هي الفطرة البليغة. خيرًا لقيت وراحة وجدت.",
+        "end_time": 1912.026,
+        "formatted_timestamp": "31:40",
+        "highlighted_content": null,
+        "id": 24686554,
+        "start_time": 1900.038,
+        "url": "https://faqieh.com/ar/media/863531?t=1900.038"
+      },
+      {
+        "content": "هذا للمسرة. أحيانا للمساء إذا كان كنت لا تحب القضية، تقول عن شخص ذهب، تقول: راحلا غير آيب ودعته، تدعو عليه، راحلا غير آيب ودعته، وشرا كفيت.",
+        "end_time": 1930.106,
+        "formatted_timestamp": "31:52",
+        "highlighted_content": null,
+        "id": 24686555,
+        "start_time": 1912.23,
+        "url": "https://faqieh.com/ar/media/863531?t=1912.23"
+      },
+      {
+        "content": "هناك منطق البلاغة الكلام والبيان العالي هو منطق الفطرة الفطرة التي جبل الله سبحانه وتعالى عليها الإنسان أحيانا يكون الغرض كون المعمول محط إنكار",
+        "end_time": 1947.994,
+        "formatted_timestamp": "32:10",
+        "highlighted_content": null,
+        "id": 24686556,
+        "start_time": 1930.278,
+        "url": "https://faqieh.com/ar/media/863531?t=1930.278"
+      },
+      {
+        "content": "كونه مما ينكره السامع أو الشخص، أو لا يريد، ينكره يعني لا يريده، أصلها لا يعرفه،",
+        "end_time": 1966.624,
+        "formatted_timestamp": "32:29",
+        "highlighted_content": null,
+        "id": 24686557,
+        "start_time": 1949.158,
+        "url": "https://faqieh.com/ar/media/863531?t=1949.158"
+      },
+      {
+        "content": "ينكره لا يعرف ولكنها صارت تعنيه لا يستجيده ولا يستسيغه ولا يحبه وانكرتني وما كان الذي نكرت من الحوادث الا الشيب والصلع كما يقول الشاعر العاشر كون المعمول اي وهو وهو المفعول ونحوه",
+        "end_time": 1985.498,
+        "formatted_timestamp": "32:46",
+        "highlighted_content": null,
+        "id": 24686558,
+        "start_time": 1966.624,
+        "url": "https://faqieh.com/ar/media/863531?t=1966.624"
+      },
+      {
+        "content": "محط إنكار كأن تقوله أطول الدهر ترحل وتنزل يعني أنت تنكر عليه أسفاره التي لا تنتهي",
+        "end_time": 1996.378,
+        "formatted_timestamp": "33:05",
+        "highlighted_content": null,
+        "id": 24686559,
+        "start_time": 1985.67,
+        "url": "https://faqieh.com/ar/media/863531?t=1985.67"
+      },
+      {
+        "content": "تقول له أطول الدهر تقدم هنا وتؤخر تقدم المعمول وتؤخر العام أطول الدهر ترحل وتنزل حيث قدم معمول ترحل وهو طول الدهر لماذا لكونه محط الإنكار لأنه",
+        "end_time": 2015.44,
+        "formatted_timestamp": "33:16",
+        "highlighted_content": null,
+        "id": 24686560,
+        "start_time": 1996.582,
+        "url": "https://faqieh.com/ar/media/863531?t=1996.582"
+      },
+      {
+        "content": "أمر تنكره لا تريده، تنكره لا تريده، ومن هذا قول أبي ذؤيب الهذلي وهو شاعر إسلامي مبكر مات له خمسة أبناء بالطاعون،",
+        "end_time": 2030.074,
+        "formatted_timestamp": "33:35",
+        "highlighted_content": null,
+        "id": 24686561,
+        "start_time": 2015.44,
+        "url": "https://faqieh.com/ar/media/863531?t=2015.44"
+      },
+      {
+        "content": "وهو مسلم، فقال قصيدة جميلة سماها \"عينية أبي ذهيب\" منها هذا البيت: أمن المنون وريبها تتوجع والدهر ليس بمعتب من يجزع. أمن المنون؟ المنون الموت.",
+        "end_time": 2046.362,
+        "formatted_timestamp": "33:50",
+        "highlighted_content": null,
+        "id": 24686562,
+        "start_time": 2030.406,
+        "url": "https://faqieh.com/ar/media/863531?t=2030.406"
+      },
+      {
+        "content": "مات لو خمسه اولاد في عام واحد بالطاعون واحد ورا واحد ورا واحد ورا واحد امن المنون وريبها تتوجه قدم المتعلق على المتعلق قدم المعمول على العامل امن المنون",
+        "end_time": 2064.73,
+        "formatted_timestamp": "34:07",
+        "highlighted_content": null,
+        "id": 24686563,
+        "start_time": 2047.206,
+        "url": "https://faqieh.com/ar/media/863531?t=2047.206"
+      },
+      {
+        "content": "وريبها تتوجع، والدهر ليس بمعتد، والزمان لا يعتب من يجزع، وجزع الشخص لم يصبر. جزع الشخص لم يصبر.",
+        "end_time": 2081.21,
+        "formatted_timestamp": "34:24",
+        "highlighted_content": null,
+        "id": 24686564,
+        "start_time": 2064.998,
+        "url": "https://faqieh.com/ar/media/863531?t=2064.998"
+      },
+      {
+        "content": "الجازع هو الشخص الذي يتأثر ويتألم ولا ولا يصبر، وعكسه الصابر. أَمِنَ المَنُونِ وَرَيْبِهَا؟ أَمِنَ المَنُونِ وَرَيْبِهَا؟ الريب هنا معنى صروف الدهر.",
+        "end_time": 2099.226,
+        "formatted_timestamp": "34:41",
+        "highlighted_content": null,
+        "id": 24686565,
+        "start_time": 2081.318,
+        "url": "https://faqieh.com/ar/media/863531?t=2081.318"
+      },
+      {
+        "content": "عندما يقول ربنا تربصوا ريب المنون يعني حادث الموت حادث ريب حاد وتصرف",
+        "end_time": 2110.32,
+        "formatted_timestamp": "35:00",
+        "highlighted_content": null,
+        "id": 24686566,
+        "start_time": 2100.358,
+        "url": "https://faqieh.com/ar/media/863531?t=2100.358"
+      },
+      {
+        "content": "يحدث للانسان امن المنون امن الموت امن المانون وريبها تتوجع يخاطب نفسه طبعا امن المنون وريبها تتوجع والدهر ليس بمعتد من يجزع ويقول بعد ذلك",
+        "end_time": 2126.352,
+        "formatted_timestamp": "35:10",
+        "highlighted_content": null,
+        "id": 24686567,
+        "start_time": 2110.32,
+        "url": "https://faqieh.com/ar/media/863531?t=2110.32"
+      },
+      {
+        "content": "\"أودى بنيَّ وعاقبوني غُصَّة بعد الرقاد وعبرة لا تُقلع \" والنفس راغبة إذا رغبتها وإذا ترد إلى قليل تقنع \"",
+        "end_time": 2139.066,
+        "formatted_timestamp": "35:26",
+        "highlighted_content": null,
+        "id": 24686568,
+        "start_time": 2126.352,
+        "url": "https://faqieh.com/ar/media/863531?t=2126.352"
+      },
+      {
+        "content": "_والنفس راغبة إذا رغبتها وإذا ترد إلى قليل تقنع. الشعر العربي جميل جدا حفظه واستظهاره يعطينا إمكانية الإبداع، كتابة، تأليف، والحديث، والتأثير.",
+        "end_time": 2154.17,
+        "formatted_timestamp": "35:39",
+        "highlighted_content": null,
+        "id": 24686569,
+        "start_time": 2139.142,
+        "url": "https://faqieh.com/ar/media/863531?t=2139.142"
+      },
+      {
+        "content": "في المجتمع، ونحن كلنا، كل منا ينشد أن يكون معلماً،",
+        "end_time": 2161.626,
+        "formatted_timestamp": "35:54",
+        "highlighted_content": null,
+        "id": 24686570,
+        "start_time": 2154.406,
+        "url": "https://faqieh.com/ar/media/863531?t=2154.406"
+      },
+      {
+        "content": "وان يجلس مع مجتمع ولو كان مجتمع الاسره الصغيره ويتكلم بلغه عربيه مبينه وجميله ومؤثره فمن ادوات التاثير والخلابه والسحر واحداث الاثر في النفوس هو حفظ كلام العرب واستظهار",
+        "end_time": 2181.552,
+        "formatted_timestamp": "36:01",
+        "highlighted_content": null,
+        "id": 24686571,
+        "start_time": 2161.798,
+        "url": "https://faqieh.com/ar/media/863531?t=2161.798"
+      },
+      {
+        "content": "ظهر قلب وهذا امر يعين علي التعليم يعين علي التعليم لانه يساعد علي التصرف قدم الشاعر الجار والمجرور وهو من المنون وهما معمول الفعل تتوجه",
+        "end_time": 2195.76,
+        "formatted_timestamp": "36:21",
+        "highlighted_content": null,
+        "id": 24686572,
+        "start_time": 2181.552,
+        "url": "https://faqieh.com/ar/media/863531?t=2181.552"
+      },
+      {
+        "content": "لكونهما محط إنكار وتعجب، ومنه قول الشاعر: أكل امرئٍ تحسبين امرأً ونارٍ توقد بالليل ناراً، هذا يخاطب واحدة ربما تكون",
+        "end_time": 2213.392,
+        "formatted_timestamp": "36:35",
+        "highlighted_content": null,
+        "id": 24686573,
+        "start_time": 2195.76,
+        "url": "https://faqieh.com/ar/media/863531?t=2195.76"
+      },
+      {
+        "content": "زوجه ربما يكون شيء اخر فيقول اكل امرئ يعني كل ما رايتي واحد تفكرينه رجال كل ما رايتي شبح شبح انسان ربما لا يكون اكل امرئ تحسبين امرا وكل نار ونار توقد بالليل نار احيانا لا تكون نار احيانا يكون",
+        "end_time": 2233.008,
+        "formatted_timestamp": "36:53",
+        "highlighted_content": null,
+        "id": 24686574,
+        "start_time": 2213.392,
+        "url": "https://faqieh.com/ar/media/863531?t=2213.392"
+      },
+      {
+        "content": "شيء آخر، الخامس هو مجاراة كلام السامع، مجاراة كلام السامع، كأن تقول محمدا قصدت في إجابة من سألك",
+        "end_time": 2249.338,
+        "formatted_timestamp": "37:13",
+        "highlighted_content": null,
+        "id": 24686575,
+        "start_time": 2233.008,
+        "url": "https://faqieh.com/ar/media/863531?t=2233.008"
+      },
+      {
+        "content": "هو قدم وأخر، هو قال لك من قصدته، قدم المفعول على... على الفعل،",
+        "end_time": 2257.504,
+        "formatted_timestamp": "37:29",
+        "highlighted_content": null,
+        "id": 24686576,
+        "start_time": 2249.798,
+        "url": "https://faqieh.com/ar/media/863531?t=2249.798"
+      },
+      {
+        "content": "من قصدت فتجاري كلامه فتاتي بكلامك على زينه كلامه وتقدم ما قدمه هو هذا اسمه مجاراه اصل كلمه مجاراه يا اخواني ان تمشي ان تجري معه",
+        "end_time": 2272.25,
+        "formatted_timestamp": "37:37",
+        "highlighted_content": null,
+        "id": 24686577,
+        "start_time": 2257.504,
+        "url": "https://faqieh.com/ar/media/863531?t=2257.504"
+      },
+      {
+        "content": "تقول جاريت فلاناً أي مشيت إلى جانبه هو يمشي وأنا أمشي هذا معنى جارى كأنها مأخوذة من جرى هو جرى وأنا جرى وأنا جريت إلى جانبي هذه معنى مجاراة هي مفعلة من الفعل جارى",
+        "end_time": 2290.906,
+        "formatted_timestamp": "37:52",
+        "highlighted_content": null,
+        "id": 24686578,
+        "start_time": 2272.262,
+        "url": "https://faqieh.com/ar/media/863531?t=2272.262"
+      },
+      {
+        "content": "الألف المقصورة: جاراه، الخنساء تقول عن أخيها وأبيها: جارى أباه،",
+        "end_time": 2298.816,
+        "formatted_timestamp": "38:11",
+        "highlighted_content": null,
+        "id": 24686579,
+        "start_time": 2291.014,
+        "url": "https://faqieh.com/ar/media/863531?t=2291.014"
+      },
+      {
+        "content": "اقبل وهما يتعاوران ملاءة الفخذ مثل ما قلت لكم كل ما حفظ الانسان من كلام العرب فهذا شيء طيب ان شاء الله تعالى ومفيد له اا",
+        "end_time": 2314.138,
+        "formatted_timestamp": "38:18",
+        "highlighted_content": null,
+        "id": 24686580,
+        "start_time": 2298.816,
+        "url": "https://faqieh.com/ar/media/863531?t=2298.816"
+      },
+      {
+        "content": "كان تقول محمدا قصدت في اجابه من سالك من قصدت قدمت هنا المفعول ليوافق مقابله في السؤال من الاستفهام. احيانا يكون القصد الحفاظ على الوزن في الشعر او رعايه الفاصله في النثر. هذه فكره اخواني",
+        "end_time": 2334.394,
+        "formatted_timestamp": "38:34",
+        "highlighted_content": null,
+        "id": 24686581,
+        "start_time": 2314.406,
+        "url": "https://faqieh.com/ar/media/863531?t=2314.406"
+      },
+      {
+        "content": "يعني أشرحها بعض الشيء، الشعر العربي إخواني، منظوم بطريقة حقيقة ربما لا يوازيها شعر أمة أخرى،",
+        "end_time": 2348.218,
+        "formatted_timestamp": "38:54",
+        "highlighted_content": null,
+        "id": 24686582,
+        "start_time": 2334.726,
+        "url": "https://faqieh.com/ar/media/863531?t=2334.726"
+      },
+      {
+        "content": "أنا الفقير إلى الله، أعرف الإنجليزية الحمد لله بقدر جيد، وأعرف الفارسية وأقرأ شعرها وترجم منها. لكن لا يوجد شعر يشبه الشعر العربي في الانضباط الوزني. يعني أنت مثلا",
+        "end_time": 2366.682,
+        "formatted_timestamp": "39:09",
+        "highlighted_content": null,
+        "id": 24686583,
+        "start_time": 2349.03,
+        "url": "https://faqieh.com/ar/media/863531?t=2349.03"
+      },
+      {
+        "content": "تأخذ مثال معروف هو النشيد السوري القديم بكل حماة الديار عليكم سلام. لو سألت نفسك هذا التن هذا التنظيم من أين يأتي؟",
+        "end_time": 2386.298,
+        "formatted_timestamp": "39:29",
+        "highlighted_content": null,
+        "id": 24686584,
+        "start_time": 2369.03,
+        "url": "https://faqieh.com/ar/media/863531?t=2369.03"
+      },
+      {
+        "content": "انت بتلاحظ مثلا انا اقول او سآخذ مثالا اخر قصيده ابي القاسم الشابي اذا الشعب يوما اراد الحياه بتلاحظ انت انا هنا غنى وانتبهوا لانني هذه القضيه الشرح يتصل بامر اذا الشعب يوما اراد الحياه",
+        "end_time": 2406.08,
+        "formatted_timestamp": "39:46",
+        "highlighted_content": null,
+        "id": 24686585,
+        "start_time": 2386.31,
+        "url": "https://faqieh.com/ar/media/863531?t=2386.31"
+      },
+      {
+        "content": "فلا بد أن يستجيب القدر ولا بد لليل أن ينجلي ولا بد للقيد أن ينكسر",
+        "end_time": 2417.882,
+        "formatted_timestamp": "40:06",
+        "highlighted_content": null,
+        "id": 24686586,
+        "start_time": 2406.08,
+        "url": "https://faqieh.com/ar/media/863531?t=2406.08"
+      },
+      {
+        "content": "في سر أنتم أحسستم به من كلامي أنه أنتم تأثرتم لماذا يتأثر الإنسان لأن الكلام موزون لأن ما السر فيه؟ السر أنني قرأت فعول",
+        "end_time": 2436.474,
+        "formatted_timestamp": "40:19",
+        "highlighted_content": null,
+        "id": 24686587,
+        "start_time": 2419.046,
+        "url": "https://faqieh.com/ar/media/863531?t=2419.046"
+      },
+      {
+        "content": "أربع مرات في صدر البيت، وأربع مرات في عجوز البيت، يعني أنا فقط الذي قلته هكذا: فعول، فعول، فعول، فعل، فعول، فعول، فعول، لكن ماذا تعني فعول؟ فعول تعني..",
+        "end_time": 2453.818,
+        "formatted_timestamp": "40:36",
+        "highlighted_content": null,
+        "id": 24686588,
+        "start_time": 2436.71,
+        "url": "https://faqieh.com/ar/media/863531?t=2436.71"
+      },
+      {
+        "content": "متحركان فساكن فمتحرك فساكن. فلاحظوا هذا النظام الهائل كل قصيده 100 بيت مؤلفه من فعول اللي هي متحركان فساكن ومتحرك فساكن، ثم تتكرر هي عينها فياتي هذا الطرب هذا الاضطراب وهذا",
+        "end_time": 2473.68,
+        "formatted_timestamp": "40:53",
+        "highlighted_content": null,
+        "id": 24686589,
+        "start_time": 2453.926,
+        "url": "https://faqieh.com/ar/media/863531?t=2453.926"
+      },
+      {
+        "content": "هذه الاستجاده وهذه الجماليه. فالشاعر مضطر احيانا لان ياتي بكلمه تدخل في النظام لان اذا جاء كلمه اطول ما تخرب القصه يقولون البيت مكسور ومكسور انه لا ياتي على نظام",
+        "end_time": 2492.954,
+        "formatted_timestamp": "41:13",
+        "highlighted_content": null,
+        "id": 24686590,
+        "start_time": 2473.68,
+        "url": "https://faqieh.com/ar/media/863531?t=2473.68"
+      },
+      {
+        "content": "متحركان فساكن متحرك فساكن هذا هو السر في الشعر العربي الحقيقه قصيده لو كانت حتى مائتي بيت عندك منظومات الف بيت لكن كلها على",
+        "end_time": 2508.672,
+        "formatted_timestamp": "41:32",
+        "highlighted_content": null,
+        "id": 24686591,
+        "start_time": 2492.998,
+        "url": "https://faqieh.com/ar/media/863531?t=2492.998"
+      },
+      {
+        "content": "على وزن واحد يعني مثلا حتى في المنظومات التعليميه في منظومه ألفيه بن مالك مثلا تعلمت همزات الوصل تعلمتها من ألفيه بن مالك لأنه يقول",
+        "end_time": 2527.93,
+        "formatted_timestamp": "41:48",
+        "highlighted_content": null,
+        "id": 24686592,
+        "start_time": 2508.672,
+        "url": "https://faqieh.com/ar/media/863531?t=2508.672"
+      },
+      {
+        "content": "للوصل همز سابق لا يثبت إلا إذا ابتدي به تستثبت وهو لفعل ماض احتوى على أكثر من أربعة نحو جلاء والأمر والمصدر منه وكذا أمر الثلاث كخش ومضي انفلون.",
+        "end_time": 2546.208,
+        "formatted_timestamp": "42:08",
+        "highlighted_content": null,
+        "id": 24686593,
+        "start_time": 2528.262,
+        "url": "https://faqieh.com/ar/media/863531?t=2528.262"
+      },
+      {
+        "content": "للوصل همز ثابت همز سابق لا يثبت يعني همزه وصل لا تثبت في الدرج الكلام فنظم اجدادنا نظموا العلوم شعرا لماذا؟ هل كانوا اغبياء ام كانوا اذكياء؟ كانوا اذكياء لان الشعر قريب من",
+        "end_time": 2565.936,
+        "formatted_timestamp": "42:26",
+        "highlighted_content": null,
+        "id": 24686594,
+        "start_time": 2546.208,
+        "url": "https://faqieh.com/ar/media/863531?t=2546.208"
+      },
+      {
+        "content": "النفوس لماذا الشعر قريب من النفوس لماذا احسستم انتم عندما قرات اذا الشعب يوما اراد احسستم انتم بشيء من البهجه والرضا والانسجام والتناغم لانني اثرت في اذهانكم امرا موجود بالفطره",
+        "end_time": 2582.784,
+        "formatted_timestamp": "42:45",
+        "highlighted_content": null,
+        "id": 24686595,
+        "start_time": 2565.936,
+        "url": "https://faqieh.com/ar/media/863531?t=2565.936"
+      },
+      {
+        "content": "فأتيت بأمر يناسب الفطرة، ولذلك أحببتم أنتم هذا الكلام. الكلام إذا جاء منظوما بهذه الطريقة الوزنية، أحبته النفس ومالت إليه.",
+        "end_time": 2597.648,
+        "formatted_timestamp": "43:02",
+        "highlighted_content": null,
+        "id": 24686596,
+        "start_time": 2582.784,
+        "url": "https://faqieh.com/ar/media/863531?t=2582.784"
+      },
+      {
+        "content": "فهذا الحفاظ أحيانا يضطر الشاعر إلى من أجل المحافظة على الوزن في الشعر أن يقدمه ويؤخر فهذا ضروري للضرورة وليس لأمر جمالي أو لواو.. في النثر",
+        "end_time": 2614.736,
+        "formatted_timestamp": "43:17",
+        "highlighted_content": null,
+        "id": 24686597,
+        "start_time": 2597.648,
+        "url": "https://faqieh.com/ar/media/863531?t=2597.648"
+      },
+      {
+        "content": "حتى في عالم هندي اسمه عبد الحميد الفراهي رحمه الله عليه يقول العرب حتى في نثرهم يستعملون الشعر حتى في النثر عندهم شعر سبحان الله يعني هذه الأمة",
+        "end_time": 2632.57,
+        "formatted_timestamp": "43:34",
+        "highlighted_content": null,
+        "id": 24686598,
+        "start_time": 2614.736,
+        "url": "https://faqieh.com/ar/media/863531?t=2614.736"
+      },
+      {
+        "content": "انا دائما اقول لاخواني ولهم ما يزعل منا اخوتنا",
+        "end_time": 2637.498,
+        "formatted_timestamp": "43:52",
+        "highlighted_content": null,
+        "id": 24686599,
+        "start_time": 2632.838,
+        "url": "https://faqieh.com/ar/media/863531?t=2632.838"
+      },
+      {
+        "content": "من الاكراد اخوتنا من المسيحيين من اي جنس كان ما يزعلوا منا لما اتكلم على صفات العربيه فكل عندهم ايضا صفات خاصه بهم جميله كل امه عندها صفات ولذلك اذا اذا تكلمنا على جمال اللغه العربيه ما يزعلوا منا لانه عندهم صفات اخرى لو كنت انا ادرسها كنت حكيت عنها",
+        "end_time": 2657.488,
+        "formatted_timestamp": "43:57",
+        "highlighted_content": null,
+        "id": 24686600,
+        "start_time": 2637.734,
+        "url": "https://faqieh.com/ar/media/863531?t=2637.734"
+      },
+      {
+        "content": "ففي البيئه العربيه سبحان الله هذه الصحراء الممتده اللي ما فيها جبال مثلا ولا فيها غابات ولا فيها سحب ولا فيها غمام هذا الوضوح اوجد في انفسهم",
+        "end_time": 2676.122,
+        "formatted_timestamp": "44:17",
+        "highlighted_content": null,
+        "id": 24686601,
+        "start_time": 2657.488,
+        "url": "https://faqieh.com/ar/media/863531?t=2657.488"
+      },
+      {
+        "content": "حبا للغناء والإنشاد لأنه العربي حتى لما يكون أنت تجد راعي الغنم يغني يغني ف.. و.. و.. و.. والغناء هو",
+        "end_time": 2690.832,
+        "formatted_timestamp": "44:36",
+        "highlighted_content": null,
+        "id": 24686602,
+        "start_time": 2676.742,
+        "url": "https://faqieh.com/ar/media/863531?t=2676.742"
+      },
+      {
+        "content": "ترديد لشيء لشيء موجود في الروح فرؤيه الشمس ورؤيه القمر رؤيه السماوات ورؤيه الفصول وتجدد الحياه هذا النظام الكوني الهائل الذي يري في الصحراء العربيه بقوه اوجد هذا النوع من الانتظام",
+        "end_time": 2707.872,
+        "formatted_timestamp": "44:50",
+        "highlighted_content": null,
+        "id": 24686603,
+        "start_time": 2690.832,
+        "url": "https://faqieh.com/ar/media/863531?t=2690.832"
+      },
+      {
+        "content": "في اللغه، ولذلك العرب يحبون حتى مثلا الكهنه والسحره كلهم كلامهم موزون. حتى الذين يشتغلون الان في زماننا يشتغلون بهذه القضايا تجده يقول للناس او للنساء كلاما موزونا. فهي تتاثر السيده تتاثر بهذا الكلام لانه موزون.",
+        "end_time": 2727.568,
+        "formatted_timestamp": "45:07",
+        "highlighted_content": null,
+        "id": 24686604,
+        "start_time": 2707.872,
+        "url": "https://faqieh.com/ar/media/863531?t=2707.872"
+      },
+      {
+        "content": "هذه جبلة موجودة في الانسان في النثر في القرآن الكريم نجد أحيانا تقديما أو تأخيرا مثلا تقديم للمحمول على العامل بسبب من أجل مراعاة الفاصلة والفاصلة هي آخر كلمة في الآية",
+        "end_time": 2747.322,
+        "formatted_timestamp": "45:27",
+        "highlighted_content": null,
+        "id": 24686605,
+        "start_time": 2727.568,
+        "url": "https://faqieh.com/ar/media/863531?t=2727.568"
+      },
+      {
+        "content": "يعني الضحى هي نفسها والضحى هي نفسها فاصلة والليل اذا سجى سجى فاصلة ما ودعاك ربك وما قلق قلق فاصلة تسمي فاصلة وتراعى احيانا لاحداث هذا النوع من التناغم",
+        "end_time": 2764.096,
+        "formatted_timestamp": "45:47",
+        "highlighted_content": null,
+        "id": 24686606,
+        "start_time": 2747.494,
+        "url": "https://faqieh.com/ar/media/863531?t=2747.494"
+      },
+      {
+        "content": "بين نهايات الايات او في النثر حتى في حديث المصطفى صلى الله عليه وسلم مثلا عندما يقول انكم لتكثرون عند الفزع وتقلون عند الطمع لماذا ياتي كلامه هكذا هذا الكلام الموزون المقفى او الكلام الذي فيه نوع من الضرب",
+        "end_time": 2783.824,
+        "formatted_timestamp": "46:04",
+        "highlighted_content": null,
+        "id": 24686607,
+        "start_time": 2764.096,
+        "url": "https://faqieh.com/ar/media/863531?t=2764.096"
+      },
+      {
+        "content": "مما تحبه النفس ومما يريح النفس فإذا الحفاظ وهو مصدر الفعل حافظ الحفاظ على الوزن في الشعر أو رعاية الفاصلة في النثر الأول أي الحفاظ على الوزن في الشعر كقول الشاعر وترمينني بالطرف أي أنت مذنب",
+        "end_time": 2807.6,
+        "formatted_timestamp": "46:23",
+        "highlighted_content": null,
+        "id": 24686608,
+        "start_time": 2783.824,
+        "url": "https://faqieh.com/ar/media/863531?t=2783.824"
+      },
+      {
+        "content": "وتقلينني، لكن إياك لا أقلي. هذا يتكلم على فتاة أو شيء من هذا أو على زوجه أي كان.",
+        "end_time": 2818.682,
+        "formatted_timestamp": "46:47",
+        "highlighted_content": null,
+        "id": 24686609,
+        "start_time": 2807.6,
+        "url": "https://faqieh.com/ar/media/863531?t=2807.6"
+      },
+      {
+        "content": "يقول لها انت ترمينني بالطرف يعني أحيانا نحن في كلامنا أحيانا ينظر إليك شخص فتحس مثلا انه فيه عاتب أو لائم أو كاره أو كذا طبعا",
+        "end_time": 2835.824,
+        "formatted_timestamp": "46:59",
+        "highlighted_content": null,
+        "id": 24686610,
+        "start_time": 2819.11,
+        "url": "https://faqieh.com/ar/media/863531?t=2819.11"
+      },
+      {
+        "content": "فهو يقول وترمينني بالطرف والعين وترمينني بالطرف اي انت مذنب يعني كانك تقولين لي انت مذنب وترمينني بالطرف اي انت مذنب وتقلينني اي تكرهينني لكن اياك لا اقليه الاه يقليه",
+        "end_time": 2854.938,
+        "formatted_timestamp": "47:15",
+        "highlighted_content": null,
+        "id": 24686611,
+        "start_time": 2835.824,
+        "url": "https://faqieh.com/ar/media/863531?t=2835.824"
+      },
+      {
+        "content": "المستعمله لكن مستعمله عندنا بطريقه اخرى طبعا بمعنى كريهه قلاه يقليه بالقاف معنى كريهه وتقلينني انت لكن لكن اياك لا اقلي ما قال لا اقلي اياك اصل الكلام لا اقلي اياك",
+        "end_time": 2874.816,
+        "formatted_timestamp": "47:36",
+        "highlighted_content": null,
+        "id": 24686612,
+        "start_time": 2856.358,
+        "url": "https://faqieh.com/ar/media/863531?t=2856.358"
+      },
+      {
+        "content": "ولكنه قدم للضرورة الشعرية؛ لأنه لو أخر لاختل الوزن. تقلينني تكرهينني، والشاهد قوله: إياك لا أقلي، إذ قدم الشاعر المفعول.",
+        "end_time": 2889.722,
+        "formatted_timestamp": "47:54",
+        "highlighted_content": null,
+        "id": 24686613,
+        "start_time": 2874.816,
+        "url": "https://faqieh.com/ar/media/863531?t=2874.816"
+      },
+      {
+        "content": "ضمير النصب إيا على الفعل أقلي للحفاظ على الوزن في الشعر الثاني وهو رعاية فاصلة النثر الثاني كما في قوله سبحانه وتعالى خذوه",
+        "end_time": 2909.05,
+        "formatted_timestamp": "48:09",
+        "highlighted_content": null,
+        "id": 24686614,
+        "start_time": 2889.798,
+        "url": "https://faqieh.com/ar/media/863531?t=2889.798"
+      },
+      {
+        "content": "فغلوه، خذوه كلمة خذوه من المولى سبحانه وتعالى كلمة صعبة، هذا كلام للملائكة عن الكافر، خذوه فغلوه، غلوه، قيدوه بالغل، الغل بالضم القيد",
+        "end_time": 2926.746,
+        "formatted_timestamp": "48:29",
+        "highlighted_content": null,
+        "id": 24686615,
+        "start_time": 2909.254,
+        "url": "https://faqieh.com/ar/media/863531?t=2909.254"
+      },
+      {
+        "content": "الضم، والغل بالكسر الحقد، خذوه، لاحظوا هذا الإيجاز، البلاغة الإلهية عجيبة، المالك العظيم بكلمتين، خذوه فخلوه،",
+        "end_time": 2944.304,
+        "formatted_timestamp": "48:47",
+        "highlighted_content": null,
+        "id": 24686616,
+        "start_time": 2927.078,
+        "url": "https://faqieh.com/ar/media/863531?t=2927.078"
+      },
+      {
+        "content": "الفاء تفيد الترتيب مباشرة من دون مهلة. خذوه فغلوه قيدوه ثم يعني الأكثر من ذلك والأصعب جاءت ذيك جاءت ثم ثم الجحيم صلوه. صلوه يعني أحرقوه من صلي",
+        "end_time": 2961.498,
+        "formatted_timestamp": "49:04",
+        "highlighted_content": null,
+        "id": 24686617,
+        "start_time": 2944.304,
+        "url": "https://faqieh.com/ar/media/863531?t=2944.304"
+      },
+      {
+        "content": "وفلان يصطلي بالنار، أي يتعرض لها، نعم، ثم الجحيم، لاحظوا خذوه فغلوه جاءت الفاء تربط من دون مهلة، خذوه فغلوه دفعة واحدة، لكن عندما جاء للثانية، والأصعب من ذلك، الأصعب من خذوه فغلوه،",
+        "end_time": 2982.97,
+        "formatted_timestamp": "49:21",
+        "highlighted_content": null,
+        "id": 24686618,
+        "start_time": 2961.894,
+        "url": "https://faqieh.com/ar/media/863531?t=2961.894"
+      },
+      {
+        "content": "ثم الجحيم أصلاً، ثم تأتي في هذا الموطن لتفيد أصلها للبعد.",
+        "end_time": 2993.978,
+        "formatted_timestamp": "49:43",
+        "highlighted_content": null,
+        "id": 24686619,
+        "start_time": 2983.334,
+        "url": "https://faqieh.com/ar/media/863531?t=2983.334"
+      },
+      {
+        "content": "نستعمل كلمات أو أحرف معينة نقول: دخل خالد وسعيد إذا دخلا معا لأن الواو لمطلق الجمع فإذا دخل خالد ودخل بعده سعيد من دون مهلة نقول: دخل خالد فسعيد.",
+        "end_time": 3012.442,
+        "formatted_timestamp": "49:54",
+        "highlighted_content": null,
+        "id": 24686620,
+        "start_time": 2994.022,
+        "url": "https://faqieh.com/ar/media/863531?t=2994.022"
+      },
+      {
+        "content": "خالد فسعيد فإذا أردنا أن خالدا دخل ومضى وقت حتى دخل سعيد نقول دخل خالد ثم سعيد ثم تؤخذ من البعد المكان أحيانا البعد الزماني أو أحيانا للفرق",
+        "end_time": 3031.674,
+        "formatted_timestamp": "50:12",
+        "highlighted_content": null,
+        "id": 24686621,
+        "start_time": 3012.774,
+        "url": "https://faqieh.com/ar/media/863531?t=3012.774"
+      },
+      {
+        "content": "للامر المستبعد معنويا، لذلك ربنا سبحانه وتعالى يقول في الكتاب العزيز في سورة في مطلع سورة الانعام: الحمد لله، الحمد لله الذي خلق السماوات والأرض وجعل الظلمات والنور ثم",
+        "end_time": 3051.642,
+        "formatted_timestamp": "50:31",
+        "highlighted_content": null,
+        "id": 24686622,
+        "start_time": 3031.91,
+        "url": "https://faqieh.com/ar/media/863531?t=3031.91"
+      },
+      {
+        "content": "والأمر المستبعد والغريب والمستبعد جدا الذين كفروا يعدلون بربهم يعدلون من لا يخلق السماوات والأرض ولا يجعل الظلمات النور يساوونه برب العالمين لذلك يا إخواني يا أحبابي أقول دائما",
+        "end_time": 3070.298,
+        "formatted_timestamp": "50:51",
+        "highlighted_content": null,
+        "id": 24686623,
+        "start_time": 3051.814,
+        "url": "https://faqieh.com/ar/media/863531?t=3051.814"
+      },
+      {
+        "content": "دائما القرآن الكريم علمنا أن نؤمن أن نحب الله لأن أفعاله لا تشبهها الأفعال وهذا حج علينا هذا القول",
+        "end_time": 3081.914,
+        "formatted_timestamp": "51:10",
+        "highlighted_content": null,
+        "id": 24686624,
+        "start_time": 3070.662,
+        "url": "https://faqieh.com/ar/media/863531?t=3070.662"
+      },
+      {
+        "content": "الحمد لله الذي خلق السماوات والأرض وجعل الظلمات من نور ثم والمستغرب والمستبعد أن الذين كفروا يعدلون من لا يخلق ولا يجعل",
+        "end_time": 3097.402,
+        "formatted_timestamp": "51:22",
+        "highlighted_content": null,
+        "id": 24686625,
+        "start_time": 3082.406,
+        "url": "https://faqieh.com/ar/media/863531?t=3082.406"
+      },
+      {
+        "content": "وبعدها به تقريبا ياتي شيء من هذا فهذا من معاني اخواني عرفوا من معاني الواو",
+        "end_time": 3108.576,
+        "formatted_timestamp": "51:37",
+        "highlighted_content": null,
+        "id": 24686626,
+        "start_time": 3097.542,
+        "url": "https://faqieh.com/ar/media/863531?t=3097.542"
+      },
+      {
+        "content": "التي لمطلق الجمع، والفاء التي تفيد الترتيب من دون مهلة، وثم التي تفيد الترتيب مع مهلة، مع مضي الوقت، ثم أكثر من ذلك في سلسلة",
+        "end_time": 3124.218,
+        "formatted_timestamp": "51:48",
+        "highlighted_content": null,
+        "id": 24686627,
+        "start_time": 3108.576,
+        "url": "https://faqieh.com/ar/media/863531?t=3108.576"
+      },
+      {
+        "content": "سلسلة مثل سلاسل الحديد، ثم في سلسلة ذرعها يعني مقياسها طولها سبعون ذراعا، فاسلكوه، اسلكوه في هذه السلسلة، يعني هذه أصعب أنواع ال..",
+        "end_time": 3143.184,
+        "formatted_timestamp": "52:04",
+        "highlighted_content": null,
+        "id": 24686628,
+        "start_time": 3124.966,
+        "url": "https://faqieh.com/ar/media/863531?t=3124.966"
+      },
+      {
+        "content": "أصعب أنواع العذاب لاحظوا في هذا المكان وقوله سبحانه فأما اليتيم فلا تقهر قدم اليتيم وهو المفعول على الفعل وهو تقهر وأما السائل فلا تنهر",
+        "end_time": 3161.338,
+        "formatted_timestamp": "52:23",
+        "highlighted_content": null,
+        "id": 24686629,
+        "start_time": 3143.184,
+        "url": "https://faqieh.com/ar/media/863531?t=3143.184"
+      },
+      {
+        "content": "وأصلها لا تنهر السائل لا تقهر اليتيم ولا تنهر فقدم من أجل المحافظة علي الوزن",
+        "end_time": 3170.874,
+        "formatted_timestamp": "52:41",
+        "highlighted_content": null,
+        "id": 24686630,
+        "start_time": 3161.414,
+        "url": "https://faqieh.com/ar/media/863531?t=3161.414"
+      },
+      {
+        "content": "وعلى ايقاع الكلام وقد يسال الانسان يعني هل القران محتاج الى الموسيقى القران ليس محتاجا ولكن القران يستعمل كل ما هو جميل في الروح وفي النفس وما هو عذب وما هو محبوب يستعمله في ايصال المعنى",
+        "end_time": 3188.442,
+        "formatted_timestamp": "52:50",
+        "highlighted_content": null,
+        "id": 24686631,
+        "start_time": 3170.918,
+        "url": "https://faqieh.com/ar/media/863531?t=3170.918"
+      },
+      {
+        "content": "ولذلك استنبطت فكره اعلمها للطلاب باستمرار وهي ان الله سبحانه وتعالى يعلمنا بالجمال. ان الله سبحانه وتعالى يعلمنا بالجمال. القران جميل بألفاظه ومفرداته",
+        "end_time": 3207.866,
+        "formatted_timestamp": "53:08",
+        "highlighted_content": null,
+        "id": 24686632,
+        "start_time": 3188.678,
+        "url": "https://faqieh.com/ar/media/863531?t=3188.678"
+      },
+      {
+        "content": "وطرائق تعبيره وجميل يعني جميل جمال هائل لكي لا ياتيك الامر والنهي هكذا مجردا بالقهر وانما القران يوقظك",
+        "end_time": 3223.802,
+        "formatted_timestamp": "53:27",
+        "highlighted_content": null,
+        "id": 24686633,
+        "start_time": 3207.878,
+        "url": "https://faqieh.com/ar/media/863531?t=3207.878"
+      },
+      {
+        "content": "ويبهجك ويجعلك تنتشي وتفرح وتسر وتتلقى المعنى مع بعض. ذلك هو اقترحت ان تسمى هذه الفكره التعليم بالجمال فكل الكتب صعبه علينا لكن القران الكريم يعلمنا بالجمال وخذ وخذ اي اي اي اي عباره في القران الكريم",
+        "end_time": 3248.666,
+        "formatted_timestamp": "53:43",
+        "highlighted_content": null,
+        "id": 24686634,
+        "start_time": 3223.974,
+        "url": "https://faqieh.com/ar/media/863531?t=3223.974"
+      },
+      {
+        "content": "سبحانه وتعالى: «إليه يصعد الكريم الطيب». «إليه» قدم، إليه يصعد الكريم، هذه أصلها يصعد إليه، لكن قدم «إليه يصعد الكريم».",
+        "end_time": 3266.384,
+        "formatted_timestamp": "54:09",
+        "highlighted_content": null,
+        "id": 24686635,
+        "start_time": 3249.862,
+        "url": "https://faqieh.com/ar/media/863531?t=3249.862"
+      },
+      {
+        "content": "طيب والعمل الصالح يرفعه لاحظوا هذا هذا الجمال لا تجد يعني اعلم طلابي احيانا اقول لهم هنالك اسمه بلاغه الحضاره في القران الكريم في حضاره بلغه القران الكريم",
+        "end_time": 3285.562,
+        "formatted_timestamp": "54:26",
+        "highlighted_content": null,
+        "id": 24686636,
+        "start_time": 3266.384,
+        "url": "https://faqieh.com/ar/media/863531?t=3266.384"
+      },
+      {
+        "content": "المفردة القرآنية مفردة في غاية التهذيب وفي غاية الجمال وفي غاية الروعة وجرسها جميل",
+        "end_time": 3298.928,
+        "formatted_timestamp": "54:46",
+        "highlighted_content": null,
+        "id": 24686637,
+        "start_time": 3286.054,
+        "url": "https://faqieh.com/ar/media/863531?t=3286.054"
+      },
+      {
+        "content": "ولذلك فهي تهذب حتى انني وجدت هذا الامر اخواني وجدته واكرره ولا اخجل من تكراره وجدته حتى نجد احيانا شخصا اميا لم يدخل مدرسه قط ولكنه يذهب الى الجامع ويخدم الجامع ويعي ويسمح",
+        "end_time": 3318.608,
+        "formatted_timestamp": "54:58",
+        "highlighted_content": null,
+        "id": 24686638,
+        "start_time": 3298.928,
+        "url": "https://faqieh.com/ar/media/863531?t=3298.928"
+      },
+      {
+        "content": "كلام العالم أو الشيخ ويجلس معه، وفي كثير من الأحيان لا يفهم ما يقولون،",
+        "end_time": 3326.074,
+        "formatted_timestamp": "55:18",
+        "highlighted_content": null,
+        "id": 24686639,
+        "start_time": 3318.608,
+        "url": "https://faqieh.com/ar/media/863531?t=3318.608"
+      },
+      {
+        "content": "ولكنه احب هذا النوع من الكلام وتجدهم هذا النوع من البشر لاحظته انا من ملاحظاتي وانا العبد الضعيف انه تجد هندامه جميل حتى لو كانت ثيابه عاديه تلقاها نظيفه وجميله ومرتبه ولحيته جميله",
+        "end_time": 3346.064,
+        "formatted_timestamp": "55:26",
+        "highlighted_content": null,
+        "id": 24686640,
+        "start_time": 3326.31,
+        "url": "https://faqieh.com/ar/media/863531?t=3326.31"
+      },
+      {
+        "content": "ومنطقه جميل وادبه جميل وتعلمت انه هي حضاره القران اللفظ القراني متحضر جدا ولذلك تجده يرقق الطباع حتى لو كان واخذ واحد جلف قاسي شرس",
+        "end_time": 3362.874,
+        "formatted_timestamp": "55:46",
+        "highlighted_content": null,
+        "id": 24686641,
+        "start_time": 3346.064,
+        "url": "https://faqieh.com/ar/media/863531?t=3346.064"
+      },
+      {
+        "content": "تجده عندما يقرأ القرآن الكريم يكون نوعاً آخر، أنا أحياناً أسمع بعض قراء القرآن الكريم، الشيخ عبد الباسط، الشيخ محمد صديق المنشاوي، والله أسمع عالم",
+        "end_time": 3379.482,
+        "formatted_timestamp": "56:03",
+        "highlighted_content": null,
+        "id": 24686642,
+        "start_time": 3363.046,
+        "url": "https://faqieh.com/ar/media/863531?t=3363.046"
+      },
+      {
+        "content": "اسماء عالم اتاثر رايت في بعض وسائل الاتصال اشخاص الظاهر انهم من هندوس هندوسيون ليسوا من المسلمين",
+        "end_time": 3389.248,
+        "formatted_timestamp": "56:19",
+        "highlighted_content": null,
+        "id": 24686643,
+        "start_time": 3379.526,
+        "url": "https://faqieh.com/ar/media/863531?t=3379.526"
+      },
+      {
+        "content": "لكن عندما يسمعون قارئ او شاب يتلو القران يبكون يبكون يبكون والدمع ينهل منه فهذا القران امره عجيب هذا هديه الله التي نزلت من السماء الى الارض لذلك ينبغي ان هذا الذي اسميه حضاره القران",
+        "end_time": 3408.512,
+        "formatted_timestamp": "56:29",
+        "highlighted_content": null,
+        "id": 24686644,
+        "start_time": 3389.248,
+        "url": "https://faqieh.com/ar/media/863531?t=3389.248"
+      },
+      {
+        "content": "في حضارة البلاغة القرآنية في علقت على هذين الاول والثاني قلت في المجموعة الاولى قدم المفعول الجحيم على الفعل صلوه وقدم الجار والمجرور في سلسلة على الفعل فاسلكوه مراعاة للفاصلة",
+        "end_time": 3431.232,
+        "formatted_timestamp": "56:48",
+        "highlighted_content": null,
+        "id": 24686645,
+        "start_time": 3408.512,
+        "url": "https://faqieh.com/ar/media/863531?t=3408.512"
+      },
+      {
+        "content": "لآخره، وكذلك إفادة التخصيص، أي قصر الفعل على المفعول لا يتعداه إلى غيره، يقول الزمخشري في بيان معنى التقديم لهذين الموضعين",
+        "end_time": 3445.594,
+        "formatted_timestamp": "57:11",
+        "highlighted_content": null,
+        "id": 24686646,
+        "start_time": 3431.232,
+        "url": "https://faqieh.com/ar/media/863531?t=3431.232"
+      },
+      {
+        "content": "ثم يقول: ثم الجحيم صلوه أي ثم لا تصلوه إلا الجحيم. لا تصلوه إلى أي مكان آخر إلا الجحيم. لك بهذا أفاد بهذا التقديم هذا المعنى. وهي النار العظمى",
+        "end_time": 3463.226,
+        "formatted_timestamp": "57:26",
+        "highlighted_content": null,
+        "id": 24686647,
+        "start_time": 3446.118,
+        "url": "https://faqieh.com/ar/media/863531?t=3446.118"
+      },
+      {
+        "content": "لأنه كان سلطانا يتعظم على الناس، وقالوا: صلي النار، وصلاه شخص آخر النار صلى هو النار تعرض لها وعانى منها وصلاه غيره النار والمعنى",
+        "end_time": 3483.482,
+        "formatted_timestamp": "57:43",
+        "highlighted_content": null,
+        "id": 24686648,
+        "start_time": 3463.302,
+        "url": "https://faqieh.com/ar/media/863531?t=3463.302"
+      },
+      {
+        "content": "والمعنى كما يقول الزمخشري في تقديم السلسلة على السلك مثله في تقديم الجحيم على التصلية أي لا تسلكوه إلا في لا تدخلوه إلا في هذه السلسلة كأنها أفظع",
+        "end_time": 3500.48,
+        "formatted_timestamp": "58:03",
+        "highlighted_content": null,
+        "id": 24686649,
+        "start_time": 3483.494,
+        "url": "https://faqieh.com/ar/media/863531?t=3483.494"
+      },
+      {
+        "content": "من بقية مواضع الإرهاق في الجحيم، كأنها أفظع من سائر مواضع الإرهاق في الجحيم. هذا كلام عالم في الحقيقة.",
+        "end_time": 3513.498,
+        "formatted_timestamp": "58:20",
+        "highlighted_content": null,
+        "id": 24686650,
+        "start_time": 3500.48,
+        "url": "https://faqieh.com/ar/media/863531?t=3500.48"
+      },
+      {
+        "content": "ونحسب أنه إن شاء الله ممن يخشون الله وممن يحبون الله؛ ولذلك يا إخواني عبقرية الإسلام جانب كبير منها أنه دين البشرية كلها.",
+        "end_time": 3528.25,
+        "formatted_timestamp": "58:33",
+        "highlighted_content": null,
+        "id": 24686651,
+        "start_time": 3513.606,
+        "url": "https://faqieh.com/ar/media/863531?t=3513.606"
+      },
+      {
+        "content": "ولذلك تجد أجناس من أقوام مختلفة كل الجينات والعبقريات والإبداع خدم القرآن وخدم الإسلام وخدموه مع شيء آخر لأنهم",
+        "end_time": 3541.018,
+        "formatted_timestamp": "58:48",
+        "highlighted_content": null,
+        "id": 24686652,
+        "start_time": 3528.358,
+        "url": "https://faqieh.com/ar/media/863531?t=3528.358"
+      },
+      {
+        "content": "لانهم يخدمونه ويجتهدون في تفكيك الجماليات والاشاره اليها وتعيينها وهم ينتظرون ثوابا من الله العلم الحديث ليس فيه هذا ما اظن يعني قليل واحد غربي يرجو يرجو",
+        "end_time": 3557.616,
+        "formatted_timestamp": "59:01",
+        "highlighted_content": null,
+        "id": 24686653,
+        "start_time": 3541.222,
+        "url": "https://faqieh.com/ar/media/863531?t=3541.222"
+      },
+      {
+        "content": "فتحا من الله لأنه كشف مسألته هذا خاص بالمسلمين أكثر من نقرأ له من أجدادنا القدامى كانوا يريدون الله في التعليم",
+        "end_time": 3569.744,
+        "formatted_timestamp": "59:17",
+        "highlighted_content": null,
+        "id": 24686654,
+        "start_time": 3557.616,
+        "url": "https://faqieh.com/ar/media/863531?t=3557.616"
+      },
+      {
+        "content": "يقولون إذا علمنا جيدا إذا كشفنا شيئا من أسباب الجماري في الذكر الحكيم فهذا يرفعنا عند الله سبحانه وتعالى، هذا لا تجده عند أمة أخرى، الناس يخترعون ويبدعون ولا يأخذون بهذه.",
+        "end_time": 3586.208,
+        "formatted_timestamp": "59:29",
+        "highlighted_content": null,
+        "id": 24686655,
+        "start_time": 3569.744,
+        "url": "https://faqieh.com/ar/media/863531?t=3569.744"
+      },
+      {
+        "content": "نعم وكذا في المجموعه الثانيه قُدِم المفعول اليتيم على الفعل تقهر وقُدِم المفعول السائل على الفعل تنهر مراعاة للفاصلة أيضاً والفواصل هي أواخر آيات التنزيل بمنزلة قوافي الشعر وهي في المجموعة الأولى الكلمات المنتهية بها",
+        "end_time": 3605.904,
+        "formatted_timestamp": "59:46",
+        "highlighted_content": null,
+        "id": 24686656,
+        "start_time": 3586.208,
+        "url": "https://faqieh.com/ar/media/863531?t=3586.208"
+      },
+      {
+        "content": "الثانيه الكلمات المنتهيه براء الحقيقه تجدون في الكتاب شيئا من الطول ولكنه طول محبب وطول شارح وحكيت لكم ان ابناءنا",
+        "end_time": 3620.64,
+        "formatted_timestamp": "1:00:05",
+        "highlighted_content": null,
+        "id": 24686657,
+        "start_time": 3605.904,
+        "url": "https://faqieh.com/ar/media/863531?t=3605.904"
+      },
+      {
+        "content": "يعني احد الاصدقاء والله ما كنت اعرفه لكن يبدو هو اراد ان يدرس كتابا في البلاغه فاخذ يدرس كتاب الفقير الى الله في المملكه العربيه السعوديه في مكه المكرمه في الحرم المكي",
+        "end_time": 3638.096,
+        "formatted_timestamp": "1:00:20",
+        "highlighted_content": null,
+        "id": 24686658,
+        "start_time": 3620.64,
+        "url": "https://faqieh.com/ar/media/863531?t=3620.64"
+      },
+      {
+        "content": "وقد سرني ذلك كثيرا وهو يقول لي الطلاب يدعون لك بالحرم وهم بالحرم",
+        "end_time": 3645.168,
+        "formatted_timestamp": "1:00:38",
+        "highlighted_content": null,
+        "id": 24686659,
+        "start_time": 3638.096,
+        "url": "https://faqieh.com/ar/media/863531?t=3638.096"
+      },
+      {
+        "content": "قلت اين اما من الله يقولون لو انه الشيخ يختصر لنا شوي قلت له هذا الشرح هو المقصود لكي يتعلم الواحد وهو في البيت لان لان كنت افهم انه اذا اذا لم يفهم الطلبه هذه الامور الصغيره لا يستطيعون ان يفهموا الامور الكبيره الحمد لله رب العالمين",
+        "end_time": 3664.496,
+        "formatted_timestamp": "1:00:45",
+        "highlighted_content": null,
+        "id": 24686660,
+        "start_time": 3645.168,
+        "url": "https://faqieh.com/ar/media/863531?t=3645.168"
+      },
+      {
+        "content": "نسأله سبحانه وتعالى أن يوفقنا وأن يفتح لنا أبواب الخير إنه وحده المؤمل وإنه وحده المرجو السلام عليكم ورحمة الله تعالى وبركاته دار الفقهاء مدى الزمن ترعى علم الأري بالفطن",
+        "end_time": 3687.226,
+        "formatted_timestamp": "1:01:04",
+        "highlighted_content": null,
+        "id": 24686661,
+        "start_time": 3664.496,
+        "url": "https://faqieh.com/ar/media/863531?t=3664.496"
+      }
+    ],
+    "segments_count": 220,
+    "url": "https://faqieh.com/ar/media/863531"
+  }
+}

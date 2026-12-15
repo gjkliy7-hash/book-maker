@@ -1,0 +1,188 @@
+# المقدمة الآجرامية | المقرر (١٠) | برنامج تمكين مهمات العلم
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/49333/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/49333/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/49333/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 49333,
+    "segments": [
+      {
+        "content": "احسن الله اليكم قال رحمه الله باب المفعول الذي لم يسم فاعله وهو الاسم المرفوع الذي لم يذكر معه فاعله فان كان الفعل ماضيا ضم اوله وكسر ما قبل اخره. وان كان مضارعا ضم اوله وفتح ما قبل اخره. وهو على قسمين",
+        "end_time": 20.2,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 1874270,
+        "start_time": 0.2,
+        "url": "https://faqieh.com/ar/media/49333?t=0.2"
+      },
+      {
+        "content": "ظاهر ومضمر فالظاهر نحو قولك ضرب زيد ويضرب زيد واكرم عمرو ويكرم عمرو والمضمر اثنا عشر نحو قولك ضربت وضربنا وضربت وما اشبه ذلك ذكر المصنف رحمه الله تانيا المرفوعات",
+        "end_time": 41.95,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 1874271,
+        "start_time": 20.2,
+        "url": "https://faqieh.com/ar/media/49333?t=20.2"
+      },
+      {
+        "content": "من الاسماء وهو المفعول الذي لم يسمى فاعله مما يسميه غيره نائب الفاعل مما يسميه غيره نائب الفاعل وعليه استقر اصطلاح النحا وعليه استقر اصطلاح النحاة وسماه المتقدمون بالمفعول الذي لم يسمى فاعله",
+        "end_time": 71.1,
+        "formatted_timestamp": "0:42",
+        "highlighted_content": null,
+        "id": 1874272,
+        "start_time": 42.1,
+        "url": "https://faqieh.com/ar/media/49333?t=42.1"
+      },
+      {
+        "content": "لانه كان في الجملة مفعولا لانه كان في الجملة مفعولا فلما حذف الفاعل قدم في محله فلما حذف الفاعل قدم في محله وحده بقوله الاسم المرفوع الذي لم يذكر معه فاعله",
+        "end_time": 94.1,
+        "formatted_timestamp": "1:11",
+        "highlighted_content": null,
+        "id": 1874273,
+        "start_time": 71.2,
+        "url": "https://faqieh.com/ar/media/49333?t=71.2"
+      },
+      {
+        "content": "وهو مبني على ثلاثة اصول الاول انه اسم فليس فعلا ولا حرفا والثاني انه مرفوع فلا يكون منصوبا ولا مخفوضا والثالث ان فاعله لا يذكر معه ان فاعله لا يذكر معه",
+        "end_time": 125.85,
+        "formatted_timestamp": "1:35",
+        "highlighted_content": null,
+        "id": 1874274,
+        "start_time": 95.15,
+        "url": "https://faqieh.com/ar/media/49333?t=95.15"
+      },
+      {
+        "content": "فيحذف الفاعل فيحذف الفاعل. ومنه قوله تعالى يعرف المجرمون بسيماه. يعرف المجرمون بسيماه فاصل الجملة يعرف الملائكة المجرمين بسيماهم واصل الجملة يعرف الملائكة المجرمين بسيماهم فحذف الفاعل هنا وهو الملائكة",
+        "end_time": 160.1,
+        "formatted_timestamp": "2:06",
+        "highlighted_content": null,
+        "id": 1874275,
+        "start_time": 126.9,
+        "url": "https://faqieh.com/ar/media/49333?t=126.9"
+      },
+      {
+        "content": "ثم اقيم المفعول وهو المجرمين في مقام الفاعل فصار نائبا عنه قائما وقامه فصارت الجملة يعرف ايش المجرمون بسيماهم فاعطي المفعول حكم الفاعل لما قام مقامه فاعطي المفعول حكم الفاعل لما اقيم مقامه",
+        "end_time": 194.35,
+        "formatted_timestamp": "2:40",
+        "highlighted_content": null,
+        "id": 1874276,
+        "start_time": 160.3,
+        "url": "https://faqieh.com/ar/media/49333?t=160.3"
+      },
+      {
+        "content": "وسبق ان الحد الذي يذكره صاحب الاجر الرامية عادة منتقد بادراج الحكم فينبغي رفع ذكر الحكم من هذا الحد فيصير نائب الفاعل هو الاسم الذي لم يسمى فاعله هو الاسم الذي لم يسمى فاعله",
+        "end_time": 221.35,
+        "formatted_timestamp": "3:14",
+        "highlighted_content": null,
+        "id": 1874277,
+        "start_time": 194.8,
+        "url": "https://faqieh.com/ar/media/49333?t=194.8"
+      },
+      {
+        "content": "فيحدث تغيير في الجملة فيحدث تغيير في الجملة بحذف الفاعل واقامة المفعول مقامه بحذف الفاعل واقامة المفعول مقامه ويوجب ذلك تغيير صورة الفعل. ويوجب ذلك تغيير صورة الفعل وهو الذي ذكره المصنف بقوله فاذا كان الفعل",
+        "end_time": 249.05,
+        "formatted_timestamp": "3:42",
+        "highlighted_content": null,
+        "id": 1874278,
+        "start_time": 222.05,
+        "url": "https://faqieh.com/ar/media/49333?t=222.05"
+      },
+      {
+        "content": "ماضيا ضم اوله الى اخر ما ذكر فالفعل الماضي اذا اريد حذف فاعله واقامة المفعول مقام واقامة مفعوله مقامه ضم اوله وكسر ما قبل اخره ضم اوله وكسر وقبل اخره",
+        "end_time": 273.95,
+        "formatted_timestamp": "4:09",
+        "highlighted_content": null,
+        "id": 1874279,
+        "start_time": 249.05,
+        "url": "https://faqieh.com/ar/media/49333?t=249.05"
+      },
+      {
+        "content": "فمثلا جملة احب الطلاب النحو احب الطلاب النحو. فاذا اريد حذف الفاعل وهو الطلاب واقامة المفعول مقام الفاعل صارت الجملة احب النحو احب النحو فطرأ على الفعل تغيير فيه ظم اوله",
+        "end_time": 304.85,
+        "formatted_timestamp": "4:34",
+        "highlighted_content": null,
+        "id": 1874280,
+        "start_time": 274.5,
+        "url": "https://faqieh.com/ar/media/49333?t=274.5"
+      },
+      {
+        "content": "وكسر ما قبل اخره والفعل المضارع اذا اريد حذف اذا اريد حذف فاعله واقامة المفعول مقامه لزم ضم اوله وفتح ما قبل اخره. لزم ضم اوله وفتح وما قبل اخره",
+        "end_time": 329.75,
+        "formatted_timestamp": "5:05",
+        "highlighted_content": null,
+        "id": 1874281,
+        "start_time": 305.1,
+        "url": "https://faqieh.com/ar/media/49333?t=305.1"
+      },
+      {
+        "content": "فمثلا جملة يحب الطلاب النحو اذا بنيت  المفعول الذي لم يسمى فاعله صارت الجملة يحب النحو يحب النحو. فضم اوله وفتح ما قبل اخره فيشترك الماضي والامر اللذان يجعلان للمفعول",
+        "end_time": 363.45,
+        "formatted_timestamp": "5:30",
+        "highlighted_content": null,
+        "id": 1874282,
+        "start_time": 330.45,
+        "url": "https://faqieh.com/ar/media/49333?t=330.45"
+      },
+      {
+        "content": "المحذوف فاعله في ان اولهما يضم بان اولهما يضم ويفترقان فيما قبل الاخرة ففي الماضي يكسر ما قبل الاخر. نحو احب النحو وفي المضارع يفتح ما قبل الاخر نحو يحب النحو. وفي ابنية",
+        "end_time": 392.05,
+        "formatted_timestamp": "6:04",
+        "highlighted_content": null,
+        "id": 1874283,
+        "start_time": 364,
+        "url": "https://faqieh.com/ar/media/49333?t=364.0"
+      },
+      {
+        "content": "الفعل ما يكون مبنيا على غير هذا مجعولا على غير هذا التقرير فهذا هو الاصل الكلي له ويوجد اشياء من فروعه غير هذا تذكر في المطولات ثم ذكر المصنف ان نائب الفاعل",
+        "end_time": 414.25,
+        "formatted_timestamp": "6:32",
+        "highlighted_content": null,
+        "id": 1874284,
+        "start_time": 392.25,
+        "url": "https://faqieh.com/ar/media/49333?t=392.25"
+      },
+      {
+        "content": "الذي يسميه هو المفعول الذي لم يسمى فاعله قسمان ظاهر ومضمر وساق امثلتهما وان المضمر اثنى عشر نوعا وكلها ظمائر مبنية في محل رفع نائب فاعل ضمائر مبنية في محل رفع النائب فاعله",
+        "end_time": 444.7,
+        "formatted_timestamp": "6:54",
+        "highlighted_content": null,
+        "id": 1874285,
+        "start_time": 414.55,
+        "url": "https://faqieh.com/ar/media/49333?t=414.55"
+      },
+      {
+        "content": "وكان الاولى في قسمته ان يجعله قسمين وكان الاول في قسمة ان يجعله قسمين. احدهما الصريح وهو الظاهر الصريح وهو الظاهر سواء كان ضميرا او غيره سواء كان ضميرا او غيره",
+        "end_time": 466.95,
+        "formatted_timestamp": "7:24",
+        "highlighted_content": null,
+        "id": 1874286,
+        "start_time": 444.75,
+        "url": "https://faqieh.com/ar/media/49333?t=444.75"
+      },
+      {
+        "content": "وحده ما دل على مسماه بلا قيد. ما دل على مسماه بلا قيدين او مع قيد تكلم او خطاب او مع قيد تكلم وخطاب. والثاني المقدر وهو ما دل على مسماه مع قيد",
+        "end_time": 487.65,
+        "formatted_timestamp": "7:47",
+        "highlighted_content": null,
+        "id": 1874287,
+        "start_time": 467.5,
+        "url": "https://faqieh.com/ar/media/49333?t=467.5"
+      },
+      {
+        "content": "غيبة ما دل على مسماه مع قيد غيبته. والمقدر هو المستتر والمقدر هو المستتر كقوله تعالى وقيل يا ارض فنائب الفاعل ضمير مستتر تقديره هو. نعم",
+        "end_time": 507.3,
+        "formatted_timestamp": "8:07",
+        "highlighted_content": null,
+        "id": 1874288,
+        "start_time": 487.7,
+        "url": "https://faqieh.com/ar/media/49333?t=487.7"
+      }
+    ],
+    "segments_count": 19,
+    "url": "https://faqieh.com/ar/media/49333"
+  }
+}

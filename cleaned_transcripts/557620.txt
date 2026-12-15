@@ -1,0 +1,71 @@
+# 1046 - حكم تعلم علم التجويد وتطبيق قواعده - نور على الدرب
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/557620/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/557620/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/557620/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 557620،
+"segments": [
+{
+"content": "جزاكم الله خيرا. اخينا يسأل أيضاً عن مشروعية علم التجويد والقواعد التي تضمنها هذا العلم ومن بينها ان الغنة تمد بمقدار حركة الاصبع التجويد متلقى اصحاب النبي صلى الله عليه وسلم"،
+"end_time": 23. 15،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 18448902،
+"start_time": 0. 35،
+"url": "https://faqieh. com/ar/media/557620؟ t=0. 35"
+}،
+{
+"content": "فالقرآن تلقوه عن من فوقهم وتلقوه من فوقه من اصحاب النبي صلى الله عليه وسلم واصحاب النبي صلى الله عليه وسلم تلقوه عن نبيهم عليه الصلاة والسلام فهي قراءة متوارثة"،
+"end_time": 36. 7،
+"formatted_timestamp": "0: 23"،
+"highlighted_content": null،
+"id": 18448903،
+"start_time": 23. 35،
+"url": "https://faqieh. com/ar/media/557620؟ t=23. 35"
+}،
+{
+"content": "عن اصحاب النبي صلى الله عليه وسلم ومن بعدهم وصلت الينا فالمشروع المؤمن ان يقرأ كما تلقى عن مشايخ أو مشايخ القراءة لان في هذا تحسينا للقراءة وتجويدا لالفاظ القرآن حتى يؤديها كما"،
+"end_time": 53،
+"formatted_timestamp": "0: 37"،
+"highlighted_content": null،
+"id": 18448904،
+"start_time": 37. 15،
+"url": "https://faqieh. com/ar/media/557620؟ t=37. 15"
+}،
+{
+"content": "ما زالت وما فيه من غنة أو اظهار أو اخفاء كل هذا من التحسينات ليس من الواجبات تحسين والعناية التلاوة على خير وجه قد شجع النبي صلى الله عليه وسلم الناس على"،
+"end_time": 71. 3،
+"formatted_timestamp": "0: 53"،
+"highlighted_content": null،
+"id": 18448905،
+"start_time": 53. 3،
+"url": "https://faqieh. com/ar/media/557620؟ t=53. 3"
+}،
+{
+"content": "إحسان القراءة قال صلى الله عليه وسلم ليس منا من لم يتغنى بالقرآن يجهر به يحسن صوته جاهرا به وثبت عنه عليه الصلاة عليه الصلاة قال زينوا القرآن باصواتكم يعني حسنوا اصواتكم"،
+"end_time": 88. 05،
+"formatted_timestamp": "1: 12"،
+"highlighted_content": null،
+"id": 18448906،
+"start_time": 72. 2،
+"url": "https://faqieh. com/ar/media/557620؟ t=72. 2"
+}،
+{
+"content": "حتى تستلذه المستمع حتى يرتاح له المستمع حتى يستفيد منه المستمع فالتزويد من الاشياء المشروعة لتحسين القراءة ولتأثيرها في القلوب ويتلذذ بها ومن ذلك ما يتعلق بالغنة ويتعلق بالوجود ويتعلق بالتفخيم والتحقيق إلى غير ذلك. نعم. بارك الله فيكم"،
+"end_time": 116. 796،
+"formatted_timestamp": "1: 28"،
+"highlighted_content": null،
+"id": 18448907،
+"start_time": 88. 15،
+"url": "https://faqieh. com/ar/media/557620؟ t=88. 15"
+}
+]،
+"segments_count": 6،
+"url": "https://faqieh. com/ar/media/557620"
+}
+}

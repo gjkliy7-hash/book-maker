@@ -1,0 +1,512 @@
+# شرح المنظومة الجزرية II 1 II الشيخ محمد محمود أحمد الشيخ الشنقيطي
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/71852/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/71852/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/71852/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 71852،
+"segments": [
+{
+"content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين وصلى الله وسلم على النبي الامين وعلى اله واصحابه اجمعين ومن تبعا باحسان إلى يوم الدين نبدا بعون الله تعالى وتوفيقه ما تيسر من التعليق على نظم المقدمه الجزريه وهي منظومه في علم التجويد للامام محمد بن محمد"،
+"end_time": 26. 544،
+"formatted_timestamp": "0: 06"،
+"highlighted_content": null،
+"id": 24690071،
+"start_time": 6. 79،
+"url": "https://faqieh. com/ar/media/71852؟ t=6. 79"
+}،
+{
+"content": "بن محمد بن علي بن يوسف الجزري رحمه الله تعالى وهذا العلم من أهم العلوم لأنه يتعلق بكتاب الله تعالى"،
+"end_time": 40. 09،
+"formatted_timestamp": "0: 26"،
+"highlighted_content": null،
+"id": 24690072،
+"start_time": 26. 544،
+"url": "https://faqieh. com/ar/media/71852؟ t=26. 544"
+}،
+{
+"content": "أي به يقرأ الانسان الكتاب قراءة صحيحة سليمة يخرج الحروف من مخارجها وبصفاتها ويتحرى صفة الأداء المطلوبة في هذا الفن."،
+"end_time": 59. 642،
+"formatted_timestamp": "0: 40"،
+"highlighted_content": null،
+"id": 24690073،
+"start_time": 40. 23،
+"url": "https://faqieh. com/ar/media/71852؟ t=40. 23"
+}،
+{
+"content": "وقد كان هذا العلم جزءا من علم التصريف ثم استلت المباحث المتعلقه بهذا الفن من علم التصريف وافرد بالتاليف ومن أول من افرده بالتاليف من أول من افرده بالتاليف "،
+"end_time": 79. 504،
+"formatted_timestamp": "0: 59"،
+"highlighted_content": null،
+"id": 24690074،
+"start_time": 59. 75،
+"url": "https://faqieh. com/ar/media/71852؟ t=59. 75"
+}،
+{
+"content": "بن ابي مزاحم موسى الخاقاني فقد نظم فيه منظومه ثم الف بعد ذلك الامام مكي بن ابي طالب كتاب الرعايه ثم الف فيه الامام الداني ثم تتابع الناس بعد ذلك على التاليف"،
+"end_time": 99. 024،
+"formatted_timestamp": "1: 19"،
+"highlighted_content": null،
+"id": 24690075،
+"start_time": 79. 504،
+"url": "https://faqieh. com/ar/media/71852؟ t=79. 504"
+}،
+{
+"content": "قال المؤلف رحمه الله تعالى: يقول: راجي عفو رب السامع، أي يقول من يرجو عفو الله سبحانه وتعالى"،
+"end_time": 113. 114،
+"formatted_timestamp": "1: 39"،
+"highlighted_content": null،
+"id": 24690076،
+"start_time": 99. 024،
+"url": "https://faqieh. com/ar/media/71852؟ t=99. 024"
+}،
+{
+"content": "ثم عرف بنفسه فقال محمد بن الجزري وهو محمد بن محمد بن محمد بن علي بن يوسف الجزري منسوب إلى جزيره بن عمر قرب الموصل وهذه الجزيره تحيط بها دجله من ثلاث جهات وهي اليوم في بلاد"،
+"end_time": 133. 936،
+"formatted_timestamp": "1: 54"،
+"highlighted_content": null،
+"id": 24690077،
+"start_time": 114. 182،
+"url": "https://faqieh. com/ar/media/71852؟ t=114. 182"
+}،
+{
+"content": "الترك كان ابوه تاجرا في تلك البلاد وقد مكث 40 سنه لا يولد له ثم حج وشرب زمزم بنيه ان يولد له ولد عالم فرزق محمدا هذا فولد في دمشق ونشا بها"،
+"end_time": 156. 688،
+"formatted_timestamp": "2: 13"،
+"highlighted_content": null،
+"id": 24690078،
+"start_time": 133. 936،
+"url": "https://faqieh. com/ar/media/71852؟ t=133. 936"
+}،
+{
+"content": "ثم رحل إلى مصر واخذ عن الحافظ الامام ابن كثير صاحب التفسير واجازه واخذ أيضاً كذلك عن الامام البلقيني وغيرهم ثم رحل بعد ذلك إلى شيراز وولي قضاءها وتوفي سنه ثلاث"،
+"end_time": 176. 208،
+"formatted_timestamp": "2: 36"،
+"highlighted_content": null،
+"id": 24690079،
+"start_time": 156. 688،
+"url": "https://faqieh. com/ar/media/71852؟ t=156. 688"
+}،
+{
+"content": "وثلاثين وثمانمائة له مؤلفات نافعة منها كتاب الدره الذي افرد فيه القراءات الثلاثه القراءات الثلاث المتممه للعشره وهو كالتكمله لمنظومه الامام الشاطبي رحمه الله تعالى والفها"،
+"end_time": 202. 288،
+"formatted_timestamp": "2: 56"،
+"highlighted_content": null،
+"id": 24690080،
+"start_time": 176. 208،
+"url": "https://faqieh. com/ar/media/71852؟ t=176. 208"
+}،
+{
+"content": "هذه المقدمه وكتاب التمهيد وكلاهما في علم التجويد. وله كتاب نشر في القراءات العشر. وله أيضاً كذلك منظومه في القراءات العشر تسمى طيبه النشر. فله "،
+"end_time": 221. 808،
+"formatted_timestamp": "3: 22"،
+"highlighted_content": null،
+"id": 24690081،
+"start_time": 202. 288،
+"url": "https://faqieh. com/ar/media/71852؟ t=202. 288"
+}،
+{
+"content": "باع طويلة في علوم له باع طويل في علوم القرآن رحمه الله تعالى وقد ذكر في رحلة حجه"،
+"end_time": 236. 154،
+"formatted_timestamp": "3: 41"،
+"highlighted_content": null،
+"id": 24690082،
+"start_time": 221. 808،
+"url": "https://faqieh. com/ar/media/71852؟ t=221. 808"
+}،
+{
+"content": "حين حج من شيراز أنه عرض له بعض الاعراب هذا من اللطائف التي يذكرها بعض أهل العلم في بوادي نجد فااا اخذوا ما عنده من المال اعتدوا عليه واخذوا ما عنده ونظم ذلك في قصيدته الدره"،
+"end_time": 257. 296،
+"formatted_timestamp": "3: 57"،
+"highlighted_content": null،
+"id": 24690083،
+"start_time": 237. 542،
+"url": "https://faqieh. com/ar/media/71852؟ t=237. 542"
+}،
+{
+"content": "فقال غريبه اوطان بنجد نظمتها وعظم اشتغال البال واف وكيف لا صددت عن البيت الحرام وزوريا المقام الرفيع المصطفى اشرف الملا وطوقني الاعراب بالليل غفله فما تركوا شيئا وكدت لاقتلى"،
+"end_time": 277. 05،
+"formatted_timestamp": "4: 17"،
+"highlighted_content": null،
+"id": 24690084،
+"start_time": 257. 296،
+"url": "https://faqieh. com/ar/media/71852؟ t=257. 296"
+}،
+{
+"content": "فما تركوا شيئا وكدت لاقتلى فأدركني اللطف الخفي وردني عنيزة حتى جاءني من تكفل بحملي وإيصالي لطيبة آمنا فيا ربي يسر لي مرادي وسهلا"،
+"end_time": 293. 248،
+"formatted_timestamp": "4: 37"،
+"highlighted_content": null،
+"id": 24690085،
+"start_time": 277. 126،
+"url": "https://faqieh. com/ar/media/71852؟ t=277. 126"
+}،
+{
+"content": "قال يقول راجي عفو رب السامع محمد بن الجزري نسب نفسه إلى جده الشافعي أي منسوب إلى الإمام الشافعي رحمه الله تعالى وهو محمد بن إدريس بن الشافع أي أنه على مذهب الإمام الشافعي في الفقه"،
+"end_time": 313. 21،
+"formatted_timestamp": "4: 53"،
+"highlighted_content": null،
+"id": 24690086،
+"start_time": 293. 248،
+"url": "https://faqieh. com/ar/media/71852؟ t=293. 248"
+}،
+{
+"content": "الحمد لله وصلى الله على نبيه ومصطفاه هذا هو مقول الحمد يقول الحمد لله يقول راجي عفو رب السامع الحمد لله بدأ بحمد الله تعالى بعد ان عرف بنفسه والتعريف بالنفس مطلوب"،
+"end_time": 334،
+"formatted_timestamp": "5: 14"،
+"highlighted_content": null،
+"id": 24690087،
+"start_time": 314. 246،
+"url": "https://faqieh. com/ar/media/71852؟ t=314. 246"
+}،
+{
+"content": "وقد كان النبي صلى الله عليه وسلم يكتب في رسائله إلى الامم والملوك من محمد بن عبد الله صلى الله عليه وسلم إلى فلان بن فلان. وقد اخبرنا الله سبحانه وتعالى عن رساله سليمان إلى أهل اليمن وقد عرف بنفسه في تلك الرساله"،
+"end_time": 353. 754،
+"formatted_timestamp": "5: 34"،
+"highlighted_content": null،
+"id": 24690088،
+"start_time": 334،
+"url": "https://faqieh. com/ar/media/71852؟ t=334. 0"
+}،
+{
+"content": "فكتب فيها أنه من سليمان وانه بسم الله الرحمن الرحيم ثم بعد التعريف بنفسه حمد الله تعالى وصلى على النبي صلى الله عليه وسلم والحمد الثناء بالجميل الحمد لله وصلى الله أي اسال الله تعالى ان يوصل"،
+"end_time": 373. 616،
+"formatted_timestamp": "5: 53"،
+"highlighted_content": null،
+"id": 24690089،
+"start_time": 353. 862،
+"url": "https://faqieh. com/ar/media/71852؟ t=353. 862"
+}،
+{
+"content": "صلي صلاة الرحمة المقرونة بالتعظيم على نبيه ومصطفاه أي على نبيه محمد صلى الله عليه وسلم الذي اصطفاه الله تعالى اختاره والنبي صلى الله عليه وسلم صفوة الصفوة وخيار الخيار"،
+"end_time": 393. 168،
+"formatted_timestamp": "6: 13"،
+"highlighted_content": null،
+"id": 24690090،
+"start_time": 373. 616،
+"url": "https://faqieh. com/ar/media/71852؟ t=373. 616"
+}،
+{
+"content": "وقد ثبت في الصحيح ان النبي صلى الله عليه وسلم قال ان الله اصطفى من ولد ابراهيم من ولد اسماعيل كنانه واصطفى من كنانه قريشا واصطفى من قريش بني هاشم واصطفاني من بني هاشم محمد بدل من قوله على نبيه"،
+"end_time": 412. 88،
+"formatted_timestamp": "6: 33"،
+"highlighted_content": null،
+"id": 24690091،
+"start_time": 393. 168،
+"url": "https://faqieh. com/ar/media/71852؟ t=393. 168"
+}،
+{
+"content": "وآله أي وأصلي على آل محمد صلى الله عليه وسلم وهم أقاربه المؤمنون من بني هاشم اتفاقا ويدخل فيهم بنو المطلب بن عبد مناف عند الإمام الشافعي والإمام أحمد والمؤلف قد صرح بأنه شافعي كما"،
+"end_time": 432. 56،
+"formatted_timestamp": "6: 52"،
+"highlighted_content": null،
+"id": 24690092،
+"start_time": 412. 88،
+"url": "https://faqieh. com/ar/media/71852؟ t=412. 88"
+}،
+{
+"content": "ها ذكرنا محمد وآله وصحبه الصحب اسم جمع صاحب والصحابه اصحاب النبي صلى الله عليه وسلم هم كل من آمن بالنبي صلى الله عليه وسلم واجتمع معه ومات على دينه ولو تخللت ذلك رده على الاصح"،
+"end_time": 455. 258،
+"formatted_timestamp": "7: 12"،
+"highlighted_content": null،
+"id": 24690093،
+"start_time": 432. 56،
+"url": "https://faqieh. com/ar/media/71852؟ t=432. 56"
+}،
+{
+"content": "ومقرئ القرآن أي وأصلي أيضا كذلك على كل من كان مقرئا للقرآن مع محبه أي"،
+"end_time": 467. 056،
+"formatted_timestamp": "7: 35"،
+"highlighted_content": null،
+"id": 24690094،
+"start_time": 455. 43،
+"url": "https://faqieh. com/ar/media/71852؟ t=455. 43"
+}،
+{
+"content": "كل مؤمن لأن كل مؤمن فهو محب له وقوله مع هو بتسكين العين وهي لغة في مع وليست ضرورة قال الشاعر فريشي منكم وهواي معكم"،
+"end_time": 483. 616،
+"formatted_timestamp": "7: 47"،
+"highlighted_content": null،
+"id": 24690095،
+"start_time": 467. 056،
+"url": "https://faqieh. com/ar/media/71852؟ t=467. 056"
+}،
+{
+"content": "وإن كانت زيارتكم لماما وبعد، هذه كلمة يتخلص بها من كلام إلى كلام فيتخلص بها المتكلم من كلام إلى كلام"،
+"end_time": 506. 544،
+"formatted_timestamp": "8: 03"،
+"highlighted_content": null،
+"id": 24690096،
+"start_time": 483. 616،
+"url": "https://faqieh. com/ar/media/71852؟ t=483. 616"
+}،
+{
+"content": "وأصلها أما بعد لكن كثر استعمالها فحذفوا أما هذه فقال: وبعد إن هذه مقدمة"،
+"end_time": 518. 874،
+"formatted_timestamp": "8: 26"،
+"highlighted_content": null،
+"id": 24690097،
+"start_time": 506. 544،
+"url": "https://faqieh. com/ar/media/71852؟ t=506. 544"
+}،
+{
+"content": "المقدمة والمقدمة ما يقدم بين يدي الشيء واصلها اشتقاقها من مقدمة من مقدمة الجيش فيما على قارئه أي هذه نبذة تقدم لطالب العلم الذي يريد ان يكون من أهل التجويد؟"،
+"end_time": 540. 32،
+"formatted_timestamp": "8: 40"،
+"highlighted_content": null،
+"id": 24690098،
+"start_time": 520. 518،
+"url": "https://faqieh. com/ar/media/71852؟ t=520. 518"
+}،
+{
+"content": "فيما على قارئه أي قارئ القرآن أن يعلمه قارئه اعاد الضمير على القرآن لتقدمه في قوله ومقرئ القرآن مع محبه. واراد هنا ان يصرح بما اشار اليه ببراعه الاستهلال حين قال ومقرئ القرآن. وبراعه الاستهلال ضرب من البديع وهي ان يذكر"،
+"end_time": 565. 754،
+"formatted_timestamp": "9: 00"،
+"highlighted_content": null،
+"id": 24690099،
+"start_time": 540. 32،
+"url": "https://faqieh. com/ar/media/71852؟ t=540. 32"
+}،
+{
+"content": "المتكلم في مقدمه كلامه ما يشير إلى مقصوده فهو قال ومقرئ القرآن الحمد لله وصلى الله على نبيه ومصطفاه ومحمد واله وصحبه ومقرئ القرآن مع محبه ولا يخفى ما في هذا من براعه الاستهلال"،
+"end_time": 585. 872،
+"formatted_timestamp": "9: 26"،
+"highlighted_content": null،
+"id": 24690100،
+"start_time": 566. 118،
+"url": "https://faqieh. com/ar/media/71852؟ t=566. 118"
+}،
+{
+"content": "اشاره إلى أنه سيتكلم عن موضوع يتعلق بالقران الكريم ثم صرح بذلك فقال وبعد ان هذه مقدمه وان شئت فتحت الداله تفتح دالها وتكسر مقدمه أو مقدمه فيما على قارئه أي قارئ القرآن ان يعلمه"،
+"end_time": 605. 088،
+"formatted_timestamp": "9: 45"،
+"highlighted_content": null،
+"id": 24690101،
+"start_time": 585. 872،
+"url": "https://faqieh. com/ar/media/71852؟ t=585. 872"
+}،
+{
+"content": "أي فيما يجب على قارئ القرآن أن يعلمه من أمور القراءة"،
+"end_time": 611. 162،
+"formatted_timestamp": "10: 05"،
+"highlighted_content": null،
+"id": 24690102،
+"start_time": 605. 088،
+"url": "https://faqieh. com/ar/media/71852؟ t=605. 088"
+}،
+{
+"content": "إذ واجب عليهم ومحتموا قبل الشروع أولا أن يعلموا مخارج الحروف والصفات ليلفظوا بأفصح اللغات قال لأنه يجب عليهم أي على قارئ القرآن"،
+"end_time": 627. 45،
+"formatted_timestamp": "10: 11"،
+"highlighted_content": null،
+"id": 24690103،
+"start_time": 611. 75،
+"url": "https://faqieh. com/ar/media/71852؟ t=611. 75"
+}،
+{
+"content": "محتم المقام مقام إطناب فلذلك ذكر التحتيم بعد الوجوب وهما بمعنى الواجب والمحتوم معناهما واحد."،
+"end_time": 642. 842،
+"formatted_timestamp": "10: 29"،
+"highlighted_content": null،
+"id": 24690104،
+"start_time": 629. 638،
+"url": "https://faqieh. com/ar/media/71852؟ t=629. 638"
+}،
+{
+"content": "لكن في مقام الإطناب لا بأس بذكر الألفاظ المترادفة، إذ واجب عليهم ومحتم قبل الشروع أي قبل أن يمارسوا قراءة القرآن"،
+"end_time": 659. 354،
+"formatted_timestamp": "10: 43"،
+"highlighted_content": null،
+"id": 24690105،
+"start_time": 643. 11،
+"url": "https://faqieh. com/ar/media/71852؟ t=643. 11"
+}،
+{
+"content": "والإمامة به وإقرأه يجب عليهم قبل ذلك أولاً ان يعلموا مخارج الحروف أي ان يعلموا الحروف العربيه ومخارجها التي تخرج منها وان يعرفوا صفات هذه الحروف ليلفظوا أي لينطقوا بافصح"،
+"end_time": 684. 24،
+"formatted_timestamp": "11: 00"،
+"highlighted_content": null،
+"id": 24690106،
+"start_time": 660. 262،
+"url": "https://faqieh. com/ar/media/71852؟ t=660. 262"
+}،
+{
+"content": "اللغات ان ينطقوا باللغه العربيه التي هي افصح اللغات نطقا صحيحا موافقا لما كانت العرب تنطق به وتتكلم به. واللغات جمع لغه واللغه هي اصوات يعبر"،
+"end_time": 703. 76،
+"formatted_timestamp": "11: 24"،
+"highlighted_content": null،
+"id": 24690107،
+"start_time": 684. 24،
+"url": "https://faqieh. com/ar/media/71852؟ t=684. 24"
+}،
+{
+"content": "بها كل قوم عن أغراضهم هذا في اللغة من حيث هي اللغة من حيث هي بغض النظر عن كونها عربية أو غير عربية هي اصوات يعبر بها كل قوم عن اغراضهم والمقصود هنا اللغة العربية التي هي افصح أي اظهر وابين واحسن"،
+"end_time": 726. 384،
+"formatted_timestamp": "11: 43"،
+"highlighted_content": null،
+"id": 24690108،
+"start_time": 703. 76،
+"url": "https://faqieh. com/ar/media/71852؟ t=703. 76"
+}،
+{
+"content": "اللغات محرر التجويدي أي حال كونهم محرري التجويد أي متقنين للتجويد وهو كما سياتي اعطاء الحروف حقها ومستحقها مخرجا وصفه كما سيبين ذلك ومحررين للمواقف أي لمواضع الوقف التي يقف"،
+"end_time": 753. 36،
+"formatted_timestamp": "12: 06"،
+"highlighted_content": null،
+"id": 24690109،
+"start_time": 726. 384،
+"url": "https://faqieh. com/ar/media/71852؟ t=726. 384"
+}،
+{
+"content": "هنا عليها عند قراءتها وما الذي رسم في المصاحف أو وعارفين أيضاً برسم المصحف العثماني الذي هو المصحف الامام وله خط يختص به وهذا الخط سنه فلا يجوز"،
+"end_time": 776. 752،
+"formatted_timestamp": "12: 33"،
+"highlighted_content": null،
+"id": 24690110،
+"start_time": 753. 36،
+"url": "https://faqieh. com/ar/media/71852؟ t=753. 36"
+}،
+{
+"content": "العدول عنه لا تجوز كتابه المصحف إلا بالرسم العثماني الذي كتب به الصحابه رضوان الله تعالى عليهم والمصحف واما ما احدث الناس من الخطوط بعد ذلك مما يسمى علم الهجاء أو علم الاملاء فانما"،
+"end_time": 796. 272،
+"formatted_timestamp": "12: 56"،
+"highlighted_content": null،
+"id": 24690111،
+"start_time": 776. 752،
+"url": "https://faqieh. com/ar/media/71852؟ t=776. 752"
+}،
+{
+"content": "لا يستعمل في كتابه غير القرآن. و وهو علم مستقل. نعم إذا كتب الانسان ايه لنفسه في دفتر أو نحو ذلك فلا يحرج عليه في ان يكتبها"،
+"end_time": 816. 026،
+"formatted_timestamp": "13: 16"،
+"highlighted_content": null،
+"id": 24690112،
+"start_time": 796. 272،
+"url": "https://faqieh. com/ar/media/71852؟ t=796. 272"
+}،
+{
+"content": "بالاملاء العربي لكن لا تجوز كتابه المصاحف إلا بالرسم العثماني المصاحف لا تجوز كتابتها إلا بالرسم العثماني"،
+"end_time": 833. 658،
+"formatted_timestamp": "13: 36"،
+"highlighted_content": null،
+"id": 24690113،
+"start_time": 816. 262،
+"url": "https://faqieh. com/ar/media/71852؟ t=816. 262"
+}،
+{
+"content": "وهو خط كما قلنا له قواعده المعروفه وكانوا يقولون في قواعد علم الاملاء والهجاء خطان لا يقاس عليهما الخط العثماني والخط العروضي لانك سترى ان كلمه امراه"،
+"end_time": 853. 584،
+"formatted_timestamp": "13: 53"،
+"highlighted_content": null،
+"id": 24690114،
+"start_time": 833. 83،
+"url": "https://faqieh. com/ar/media/71852؟ t=833. 83"
+}،
+{
+"content": "مثلا في بعض مواضع المصحف تبسط تاؤها وفي بعضها تربط وكذلك كلمه شجره تربط تاؤها في بعض مواضع القرآن وتبسط وهذا سنه متبعه يجرى فيها على ما كتبه الصحابه رضوان الله تعالى عليهم ولا يخرج"،
+"end_time": 873. 248،
+"formatted_timestamp": "14: 13"،
+"highlighted_content": null،
+"id": 24690115،
+"start_time": 853. 584،
+"url": "https://faqieh. com/ar/media/71852؟ t=853. 584"
+}،
+{
+"content": "وهذا العلم في الحقيقة ليس من علم التجويد. وكذلك علم المواقف الذي قبله هو علم مستقل أيضاً علم الوقف والابتداء لكن المؤلف اشار اليهما وذكر بعض مباحثهما في هذا النوع"،
+"end_time": 899. 642،
+"formatted_timestamp": "14: 33"،
+"highlighted_content": null،
+"id": 24690116،
+"start_time": 873. 248،
+"url": "https://faqieh. com/ar/media/71852؟ t=873. 248"
+}،
+{
+"content": "لعلاقتهما بهذا العلم قال: من كل مقطوع وموصول بها هذا من مسائل علم الرسم التي سيتكلم عنها فهو سيتكلم عن مبحثين من مباحث علم الرسم مبحث الموصول والمقطوع مثلا مما فيما متى تكتب موصوله متى تكتب مقطوعه إلا"،
+"end_time": 929. 328،
+"formatted_timestamp": "15: 00"،
+"highlighted_content": null،
+"id": 24690117،
+"start_time": 900. 134،
+"url": "https://faqieh. com/ar/media/71852؟ t=900. 134"
+}،
+{
+"content": "إله مثلا أن لا متى تكتب بألف ولام ومتى تكتب ان بالنون هذا باب سيتحدث عنه سيعقد له ترجمه وكذلك أيضاً عقد بابا لتاء الانثى التي لا تكتب بالهاي أي التاء المبسوطه"،
+"end_time": 952. 992،
+"formatted_timestamp": "15: 29"،
+"highlighted_content": null،
+"id": 24690118،
+"start_time": 929. 328،
+"url": "https://faqieh. com/ar/media/71852؟ t=929. 328"
+}،
+{
+"content": "المواضع التي تبسط فيها التاء وما يكتب منها مطلقا مبسوطا وما يكتب مربوطا عقد لذلك بابا أيضاً في آخر هذا الكتاب وهذه الابيات الثلاثه"،
+"end_time": 972. 688،
+"formatted_timestamp": "15: 52"،
+"highlighted_content": null،
+"id": 24690119،
+"start_time": 952. 992،
+"url": "https://faqieh. com/ar/media/71852؟ t=952. 992"
+}،
+{
+"content": "هي كالفهرستي لهذا الكتاب لانها تضمنت معظم مباحثه قال ان يعلموا مخارج الحروف والصفات ليلفظوا بافصح اللغات محرر التجويد والمواقف وما الذي رسم في المصاحف من كل مقطوع وموصول بها"،
+"end_time": 992. 442،
+"formatted_timestamp": "16: 12"،
+"highlighted_content": null،
+"id": 24690120،
+"start_time": 972. 688،
+"url": "https://faqieh. com/ar/media/71852؟ t=972. 688"
+}،
+{
+"content": "وَتَاءِ أُنْثَى لَمْ تَكُنْ تُكْتَبْ بِهَا (1) وقوله لم تكن تكتب بها هو من باب الإدغام الكبير الأصل تكتب بها وهو لغة فصيحة مقروء بها"،
+"end_time": 1015. 194،
+"formatted_timestamp": "16: 32"،
+"highlighted_content": null،
+"id": 24690121،
+"start_time": 992. 55،
+"url": "https://faqieh. com/ar/media/71852؟ t=992. 55"
+}،
+{
+"content": "قرأ بها سوسي عن ابي عمرو وهي أيضاً مسموعه كذلك في اشعار العرب وفي لغتهم يقول ابو دجانه رضي الله تعالى عنه أنا الذي عاهدني أنا الذي عاهدني خليلي ونحن بالسفح من النخيل إلا اقوم"،
+"end_time": 1035. 408،
+"formatted_timestamp": "16: 55"،
+"highlighted_content": null،
+"id": 24690122،
+"start_time": 1015. 654،
+"url": "https://faqieh. com/ar/media/71852؟ t=1015. 654"
+}،
+{
+"content": "«الكيّول أضرب بسيف الله والرسول» «أضرب بسيفي» أي أضرب بسيف الله والرسول»."،
+"end_time": 1047. 322،
+"formatted_timestamp": "17: 15"،
+"highlighted_content": null،
+"id": 24690123،
+"start_time": 1035. 408،
+"url": "https://faqieh. com/ar/media/71852؟ t=1035. 408"
+}،
+{
+"content": "وقال ابن مالك في الكافية: وجائز إن عُدِم المانع أن يُدغم نحو قولنا راح حسن."،
+"end_time": 1057. 146،
+"formatted_timestamp": "17: 28"،
+"highlighted_content": null،
+"id": 24690124،
+"start_time": 1048. 262،
+"url": "https://faqieh. com/ar/media/71852؟ t=1048. 262"
+}،
+{
+"content": "وجائز ان عدم المانع ان يدغم نحو قولنا راح حسن تقول راح حسن مثلا وهذا يسمى بالادغام الكبير نتوقف عند هذا الحد إن شاء الله بارك الله فيكم جزاكم الله خير"،
+"end_time": 1077. 146،
+"formatted_timestamp": "17: 37"،
+"highlighted_content": null،
+"id": 24690125،
+"start_time": 1057. 318،
+"url": "https://faqieh. com/ar/media/71852؟ t=1057. 318"
+}
+]،
+"segments_count": 55،
+"url": "https://faqieh. com/ar/media/71852"
+}
+}

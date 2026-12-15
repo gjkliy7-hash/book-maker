@@ -1,0 +1,80 @@
+# حكم ما يسمى بالتجويد الصناعي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/296808/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/296808/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/296808/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 296808,
+    "segments": [
+      {
+        "content": "اما بالنسبة التجويد الذي يسمونه الصناعي وبعض المدود فهذه سنة وان كان حصل خلاف لبعض المتأخرين يعني في انها هذه واجبة او ليست واجبة وبعض الناس يحكي الاجماع على ان التجويد الصناعي هذا في الغناء وفي المدود انه واجب",
+        "end_time": 27.9,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 13074934,
+        "start_time": 0.45,
+        "url": "https://faqieh.com/ar/media/296808?t=0.45"
+      },
+      {
+        "content": "والحقيقة انه لو حكي الاجماع عكسه لكان هو الصواب والدليل قال الامام النووي رضي الله تعالى عنه في كتابه التبيان واما الذين قرأوا القرآن في ركعة فلا يحصون من السلف لكثرتهم",
+        "end_time": 46.2,
+        "formatted_timestamp": "0:28",
+        "highlighted_content": null,
+        "id": 13074935,
+        "start_time": 28.5,
+        "url": "https://faqieh.com/ar/media/296808?t=28.5"
+      },
+      {
+        "content": "منهم عثمان بن عفان وتميم الداري الى اخر كلامي هل يستطيع يا شيخ انسان ان يقرأ القرآن في ركعة مجودا كما نجوده ما يستطيع ويقومون به في الليل. يقومون خمس ساعات. يختمون القرآن في خمس او ست ساعات",
+        "end_time": 65.05,
+        "formatted_timestamp": "0:46",
+        "highlighted_content": null,
+        "id": 13074936,
+        "start_time": 46.45,
+        "url": "https://faqieh.com/ar/media/296808?t=46.45"
+      },
+      {
+        "content": "في الليل انت لو تقرأه قراءة ما ما يمكنك في الليل يا شيخ اذا تقرأه بغنى وبمدود والى اخره ما يمكنه فلو ادعى انسان ان السلف مجمعين على عدم وجوب التجويد الصناعي عدم وجوبه ليس استحبابه استحبابه",
+        "end_time": 83.6,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 13074937,
+        "start_time": 65.3,
+        "url": "https://faqieh.com/ar/media/296808?t=65.3"
+      },
+      {
+        "content": "يعني هو دين من دين الله تبارك وتعالى جمال جمل الله به كتابه واما من قال من بعض الجهال يعني كما حكى هذا الامام النووي الامام المتولي الشيخ محمد بن احمد",
+        "end_time": 96.9,
+        "formatted_timestamp": "1:23",
+        "highlighted_content": null,
+        "id": 13074938,
+        "start_time": 83.95,
+        "url": "https://faqieh.com/ar/media/296808?t=83.95"
+      },
+      {
+        "content": "الشهيد بالمتولي شيخ المقارئ المصرية انه ناس في عهده تكلموا وقالوا التجويد بدعة هؤلاء جهال هذا جاهل يا شيخ المفترض ان يعلم وان لم يتعلم يضرب. يؤدب لانه انكر سنة من سنن النبي صلى الله عليه وسلم",
+        "end_time": 113.05,
+        "formatted_timestamp": "1:37",
+        "highlighted_content": null,
+        "id": 13074939,
+        "start_time": 97.1,
+        "url": "https://faqieh.com/ar/media/296808?t=97.1"
+      },
+      {
+        "content": "وما جعلت اقامة الاحكام والتعزيرات الا لهذا وامثاله تجويد هو الدين من دين الله هو شعيرة من شعائر القرآن لا ينبغي للانسان ان يتركه",
+        "end_time": 131.379,
+        "formatted_timestamp": "1:53",
+        "highlighted_content": null,
+        "id": 13074940,
+        "start_time": 113.6,
+        "url": "https://faqieh.com/ar/media/296808?t=113.6"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/296808"
+  }
+}

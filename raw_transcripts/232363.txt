@@ -1,0 +1,116 @@
+# 12830 -   توجيه في أذكار الصباح والمساء - نور على الدرب
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/232363/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/232363/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/232363/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 232363,
+    "segments": [
+      {
+        "content": "يرجو ان تتفضلوا بتوجيهه الى اذكار الصباح والمساء لعله يستفيد منها ويستفيد المستمعون ايضا انصحوا المستمع من سائل وغيره",
+        "end_time": 18.522,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25025233,
+        "start_time": 0.166,
+        "url": "https://faqieh.com/ar/media/232363?t=0.166"
+      },
+      {
+        "content": "باقتناء كتاب الأذكار للإمام النووي وهو كتاب مفيد فائده كبيره وكذلك كتاب تحفه الذاكرين شرح عده الحصن الحصين التحفه للشوكاني فهذان كتابان مفيدان وفي كتاب",
+        "end_time": 50.32,
+        "formatted_timestamp": "0:18",
+        "highlighted_content": null,
+        "id": 25025234,
+        "start_time": 18.598,
+        "url": "https://faqieh.com/ar/media/232363?t=18.598"
+      },
+      {
+        "content": "رياض رياض الصالحين جملة كبيرة من الأذكار في الصباح والمساء",
+        "end_time": 58.944,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 25025235,
+        "start_time": 50.32,
+        "url": "https://faqieh.com/ar/media/232363?t=50.32"
+      },
+      {
+        "content": "ومما يمكن ان اقوله ان النبي صلى الله عليه وسلم قال من قال حينما حين يصبح لا اله الا الله وحده لا شريك له له الملك وله الحمد وهو على كل شيء قدير عشر مرات فكان",
+        "end_time": 78.576,
+        "formatted_timestamp": "0:58",
+        "highlighted_content": null,
+        "id": 25025236,
+        "start_time": 58.944,
+        "url": "https://faqieh.com/ar/media/232363?t=58.944"
+      },
+      {
+        "content": "ما اعتق رقبه من ولد اسماعيل ومن قالها حين يمسي فكانما اعتق رقبه من ولد اسماعيل وفي رواه من قالها مائه مره فكانما اعتق عشر رقاب ومن الاذكار عند النوم مثبه",
+        "end_time": 98.096,
+        "formatted_timestamp": "1:18",
+        "highlighted_content": null,
+        "id": 25025237,
+        "start_time": 78.576,
+        "url": "https://faqieh.com/ar/media/232363?t=78.576"
+      },
+      {
+        "content": "في الصحيحين من حديث أبي هريرة حينما أمره النبي أن يحرس الصدقة",
+        "end_time": 107.488,
+        "formatted_timestamp": "1:38",
+        "highlighted_content": null,
+        "id": 25025238,
+        "start_time": 98.096,
+        "url": "https://faqieh.com/ar/media/232363?t=98.096"
+      },
+      {
+        "content": "فامسك رجلا يحثو من الطعام فقال لارفعنك الى رسول الله فقال دعني فاني فقير ذو عيال ولن اعود فتكرر من هذا الرجل العمل ثلاث مرات والنبي كلما يصبح ويرى ابا هريره يقول ما فعل اسير",
+        "end_time": 127.12,
+        "formatted_timestamp": "1:47",
+        "highlighted_content": null,
+        "id": 25025239,
+        "start_time": 107.488,
+        "url": "https://faqieh.com/ar/media/232363?t=107.488"
+      },
+      {
+        "content": "وقت فلما صارت الثالثه قال له ابو هريره هذه ثالث مره تزعم انك لا تعود وتعود لارفعنك الى رسول الله قال دعني اعلمك كلمات ينفعك الله بهن اذا اويت الى فراشك فاقرا اية الكرسي حتى تكملها",
+        "end_time": 149.584,
+        "formatted_timestamp": "2:07",
+        "highlighted_content": null,
+        "id": 25025240,
+        "start_time": 127.12,
+        "url": "https://faqieh.com/ar/media/232363?t=127.12"
+      },
+      {
+        "content": "فانه لا يزال عليك من الله حافظ ولا يقربك شيطان حتى تصبح فلما جاء في الثالثه اخبر ابو هريره النبي بما قال فقال والنبي كل مره يقول له اما انه كذبك وسيعود وفي الثالثه لما اخبر النبي بهذه الكلمه قال اما انه",
+        "end_time": 169.168,
+        "formatted_timestamp": "2:29",
+        "highlighted_content": null,
+        "id": 25025241,
+        "start_time": 149.584,
+        "url": "https://faqieh.com/ar/media/232363?t=149.584"
+      },
+      {
+        "content": "صدقك وهو كذوب أتدري من تخاطب يا أبا هريرة منذ ثلاث قال لا قال ذاك الشيطان فإذا أراد الإنسان أن يبيت وأوى إلى فراشه و",
+        "end_time": 185.466,
+        "formatted_timestamp": "2:49",
+        "highlighted_content": null,
+        "id": 25025242,
+        "start_time": 169.168,
+        "url": "https://faqieh.com/ar/media/232363?t=169.168"
+      },
+      {
+        "content": "قرأ آية الكرسي اعتمادا على الله وتوكلا عليه نفعه ذلك وحرسه الله من الشيطان الرجيم والله أعلم",
+        "end_time": 196.523,
+        "formatted_timestamp": "3:05",
+        "highlighted_content": null,
+        "id": 25025243,
+        "start_time": 185.638,
+        "url": "https://faqieh.com/ar/media/232363?t=185.638"
+      }
+    ],
+    "segments_count": 11,
+    "url": "https://faqieh.com/ar/media/232363"
+  }
+}

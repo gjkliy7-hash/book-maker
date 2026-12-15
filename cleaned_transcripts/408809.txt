@@ -1,0 +1,89 @@
+# ٣٣_أقسام الكلام باعتبار استعماله
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/408809/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/408809/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/408809/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 408809،
+"segments": [
+{
+"content": "هذا باعتبار استعماله أي من وجه آخر ينقسم الكلام إلى حقيقة ومجاز وقد ذهب إلى ان الكلام ينقسم إلى حقيقة ومجاز أكثر المتأخرين من المتكلمين وقالوا أنه واقع في القرآن كما أنه واقع في اللغة العربية ومن ذلك ما سار المؤلف"،
+"end_time": 25. 2،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 12886702،
+"start_time": 0. 4،
+"url": "https://faqieh. com/ar/media/408809؟ t=0. 4"
+}،
+{
+"content": "وهي مسألة كبيرة ينبني عليها ثمار كثيرة لا سيما في كتاب الله ومن أهل العلم من قال ان الحقيقة هو المجاز توجد في لغة العرب ولا توجد في القرآن. فكلام الله كله حقيقة"،
+"end_time": 42. 2،
+"formatted_timestamp": "0: 25"،
+"highlighted_content": null،
+"id": 12886703،
+"start_time": 25. 35،
+"url": "https://faqieh. com/ar/media/408809؟ t=25. 35"
+}،
+{
+"content": "والقول الثالث ان الحقيقة ان المجاز لا يوجد لا في القرآن ولا في لغة العرب وانما هو كله كلام حقيقي ولكنها اساليب من اساليب العرب وهذا هو الذي ذهب اليه"،
+"end_time": 62. 65،
+"formatted_timestamp": "0: 43"،
+"highlighted_content": null،
+"id": 12886704،
+"start_time": 43. 35،
+"url": "https://faqieh. com/ar/media/408809؟ t=43. 35"
+}،
+{
+"content": "المتقدمون من أهل العلم ورجحه شيخ الإسلام العلامة ابن القيم والشنقيطي والف فيه رسالة وبين شيخ الإسلام رحمه الله ان تقسيم الكلام إلى حقيقة ومجاز اصطلاح حادث بعد القرون المفضلة"،
+"end_time": 81. 75،
+"formatted_timestamp": "1: 02"،
+"highlighted_content": null،
+"id": 12886705،
+"start_time": 62. 85،
+"url": "https://faqieh. com/ar/media/408809؟ t=62. 85"
+}،
+{
+"content": "لم يتكلم به أحد من الصحابة ولا من التابعين ولا أحد من الائمة المتبوعين كابي حنيفة ومالك والشافعي واحمد ولا ائمة اللغة كالخليل ابن احمد وابي عمرو ابن العلا وغيرهم وانما اشتهر الكلام"،
+"end_time": 100. 75،
+"formatted_timestamp": "1: 21"،
+"highlighted_content": null،
+"id": 12886706،
+"start_time": 81. 85،
+"url": "https://faqieh. com/ar/media/408809؟ t=81. 85"
+}،
+{
+"content": "على هذا التقسيم في المئة الرابعة وظهرت اوائله في المئة الثالثة ومنه دخل علماء الكلام في نفي الصفات وقالوا ان هذه الصفات ليس المقصود منها كذا وانما هي مجاز"،
+"end_time": 121. 25،
+"formatted_timestamp": "1: 40"،
+"highlighted_content": null،
+"id": 12886707،
+"start_time": 100. 8،
+"url": "https://faqieh. com/ar/media/408809؟ t=100. 8"
+}،
+{
+"content": "وكل ما يسميه القائلون مجازا كل ما يسميه القائلون بالمجاز مجازا فهو عند من يقول بنفيه اسلوب من اساليب اللغة العربية المتنوعة بعضه يتضح المراد منه بلا قيد البعض يحتاج إلى قيد"،
+"end_time": 141. 75،
+"formatted_timestamp": "2: 01"،
+"highlighted_content": null،
+"id": 12886708،
+"start_time": 121. 45،
+"url": "https://faqieh. com/ar/media/408809؟ t=121. 45"
+}،
+{
+"content": "كل منها حقيقة في محله والمؤلف سار على القول الاول وهو المشهور عند أهل الاصول هو المشهور عند أهل الاصول"،
+"end_time": 154. 3،
+"formatted_timestamp": "2: 21"،
+"highlighted_content": null،
+"id": 12886709،
+"start_time": 141. 95،
+"url": "https://faqieh. com/ar/media/408809؟ t=141. 95"
+}
+]،
+"segments_count": 8،
+"url": "https://faqieh. com/ar/media/408809"
+}
+}

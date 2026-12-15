@@ -1,0 +1,116 @@
+# ما أفضل طريقة للتدرج في طلب العلم؟
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/890864/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/890864/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/890864/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 890864,
+    "segments": [
+      {
+        "content": "ما افضل طريقه للتدرج في طلب العلم؟ السلام عليكم ورحمه الله وبركاته، وعليكم السلام ورحمه الله وبركاته. يعني يقولوا هل كليه الشريعه هي طريق ممتاز لطلب العلم؟ نعم، لا شك ان كليه الشريعه طريق من طرق طلب العلم، وليست هي الطريق الوحيد طالب العلم يطلب العلم",
+        "end_time": 19.6,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24125914,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/890864?t=0.0"
+      },
+      {
+        "content": "الدراسة النظامية، ويطلب العلم في الدراسة على العلماء والمشايخ، ويطلب العلم أيضاً في تحصيل الكتب والمتون المتيسرة في هذا",
+        "end_time": 35.584,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 24125915,
+        "start_time": 19.6,
+        "url": "https://faqieh.com/ar/media/890864?t=19.6"
+      },
+      {
+        "content": "ويجتهد في إخلاص النية في هذا الباب، ويجتهد أيضاً إن تيسر له حفظ كتاب الله سبحانه وتعالى، ثم بعد ذلك يسلك ما ذكره أهل العلم من الطريقة في التدرج في طلب العلم، المقصود أنه ليس طلب العلم",
+        "end_time": 55.36,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 24125916,
+        "start_time": 35.584,
+        "url": "https://faqieh.com/ar/media/890864?t=35.584"
+      },
+      {
+        "content": "طريقة واحدة، وعليه أن يجتهد في تحصيل في العناية في العقيدة فعليه مثلا ان ينظر في كتب التوحيد كتب التوحيد خاصة كتب الامام شيخ الاسلام محمد بن عبد الوهاب الاصول الاربعة والمسائل الثلاث وكذلك كشف الشبهات وكتاب التوحيد",
+        "end_time": 83.936,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 24125917,
+        "start_time": 55.36,
+        "url": "https://faqieh.com/ar/media/890864?t=55.36"
+      },
+      {
+        "content": "ويعتني بكتب شيخ الاسلام رحمه الله في الاسماء والصفات الواسطيه والحمويه والتدمريه والحم وخصوصا الحمويه كتاب عظيم وسهل وفيه نقولات عظيمه وياتي يعتني مثلا في الحديث يعتني بالاربعين النوويه والعمده وبلوغ المرام وان تيسر له",
+        "end_time": 103.632,
+        "formatted_timestamp": "1:23",
+        "highlighted_content": null,
+        "id": 24125918,
+        "start_time": 83.936,
+        "url": "https://faqieh.com/ar/media/890864?t=83.936"
+      },
+      {
+        "content": "ان يجي يركز جهده علي حفظ بلوغ المرام لا شك ان فيه علما ان فيه علم عظيم مثل كتاب بلوغ المرام",
+        "end_time": 113.37,
+        "formatted_timestamp": "1:43",
+        "highlighted_content": null,
+        "id": 24125919,
+        "start_time": 103.632,
+        "url": "https://faqieh.com/ar/media/890864?t=103.632"
+      },
+      {
+        "content": "هو معتمد عند أهل العلم في هذه البلاد يعني تقديمه على غيره مع كثرة متون في كتب الحديث، ويقرأ في المصطلح النخبة مثلا البيقونية قد يتدرج ويرتفع إلى ما هو أرفع من هذا.",
+        "end_time": 130.448,
+        "formatted_timestamp": "1:53",
+        "highlighted_content": null,
+        "id": 24125920,
+        "start_time": 113.83,
+        "url": "https://faqieh.com/ar/media/890864?t=113.83"
+      },
+      {
+        "content": "أو السيوطي ونحوهم، وفي النحو الآجي الرومية مثلا، وفي النحو",
+        "end_time": 141.296,
+        "formatted_timestamp": "2:10",
+        "highlighted_content": null,
+        "id": 24125921,
+        "start_time": 130.448,
+        "url": "https://faqieh.com/ar/media/890864?t=130.448"
+      },
+      {
+        "content": "ثم يدرج في هذا الباب حتى يصل إلى ألفية ابن مالك رحمه الله عن الجميع، وفي كتب التفسير يعتني بكتب أئمة",
+        "end_time": 155.296,
+        "formatted_timestamp": "2:21",
+        "highlighted_content": null,
+        "id": 24125922,
+        "start_time": 141.296,
+        "url": "https://faqieh.com/ar/media/890864?t=141.296"
+      },
+      {
+        "content": "البغاوي وابن كثير قبل ذلك من جرير لكن كتاب مطول فينظر شيئا من هذه الكتب ويعتني به مع ملاحظه متابعه حلق العلم وحضور دروس العلماء والمشايخ",
+        "end_time": 174.96,
+        "formatted_timestamp": "2:35",
+        "highlighted_content": null,
+        "id": 24125923,
+        "start_time": 155.296,
+        "url": "https://faqieh.com/ar/media/890864?t=155.296"
+      },
+      {
+        "content": "وما لم يتيسر منها يجتهد في سماعه",
+        "end_time": 177.643,
+        "formatted_timestamp": "2:54",
+        "highlighted_content": null,
+        "id": 24125924,
+        "start_time": 174.96,
+        "url": "https://faqieh.com/ar/media/890864?t=174.96"
+      }
+    ],
+    "segments_count": 11,
+    "url": "https://faqieh.com/ar/media/890864"
+  }
+}

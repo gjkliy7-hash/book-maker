@@ -1,0 +1,4310 @@
+# #مباشر 12 | شرح منظومة مئة المعاني والبيان ٢ | أ.د.عبدالله الشنقيطي | الأحد 12-02-1448 بعد العصر
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/864514/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/864514/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/864514/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 864514,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاة والسلام الأتمان الأكملان على أشرف الخلق وسيد المرسلين نبينا وإمامنا محمد بن عبد الله صلى الله عليه وعلى آله وأصحابه وسلم تسليما كثيرا اللهم اغفر لنا ولوالدينا ولشيخنا ومتعه بالصحة والعافية",
+        "end_time": 356.666,
+        "formatted_timestamp": "5:27",
+        "highlighted_content": null,
+        "id": 25035999,
+        "start_time": 327.302,
+        "url": "https://faqieh.com/ar/media/864514?t=327.302"
+      },
+      {
+        "content": "وأختم لنا وله بخير يا رب العالمين\". قال ابن عبد الحق العمري في درره الباب الثاني في بيان أحوال المسند إليه",
+        "end_time": 372.058,
+        "formatted_timestamp": "5:56",
+        "highlighted_content": null,
+        "id": 25036000,
+        "start_time": 356.774,
+        "url": "https://faqieh.com/ar/media/864514?t=356.774"
+      },
+      {
+        "content": "وانما قدم بيان احوال المسند اليه على احوال المسند لان المسند اليه متقدم على المسند لما سياتي بيانه وما كان مقدما ذاتا فاوصافه مقدمه لذلك قال والمراد بالاحوال الامور",
+        "end_time": 392.208,
+        "formatted_timestamp": "6:12",
+        "highlighted_content": null,
+        "id": 25036001,
+        "start_time": 372.454,
+        "url": "https://faqieh.com/ar/media/864514?t=372.454"
+      },
+      {
+        "content": "العارضة له من حيث انه مسند اليه كحذفه وذكره وتعريفه وتنكيره وغير ذلك من الاعتبارات الراجعة اليه لذاته لا بواسطة الحكم او المسند مثلا او المسند مثلا ككونه مسندا اليه لحكم مؤكد او او متروك التاكيد.",
+        "end_time": 411.728,
+        "formatted_timestamp": "6:32",
+        "highlighted_content": null,
+        "id": 25036002,
+        "start_time": 392.208,
+        "url": "https://faqieh.com/ar/media/864514?t=392.208"
+      },
+      {
+        "content": "وكونه مسندا اليه لمسند مقدم او مؤخر معرف او منكر ونحو ذلك. الحمد لله والصلاه والسلام على خير خلق الله وعلى اله واصحابه ومن اهتدى بهداه. اما بعد فان هذا الباب",
+        "end_time": 431.248,
+        "formatted_timestamp": "6:51",
+        "highlighted_content": null,
+        "id": 25036003,
+        "start_time": 411.728,
+        "url": "https://faqieh.com/ar/media/864514?t=411.728"
+      },
+      {
+        "content": "من الأبواب المهمة في البلاغة وفي النحو لأن المسند إليه هو الجزء الأساسي في الجملة لأن الكلام يتكون من أركان",
+        "end_time": 450.976,
+        "formatted_timestamp": "7:11",
+        "highlighted_content": null,
+        "id": 25036004,
+        "start_time": 431.248,
+        "url": "https://faqieh.com/ar/media/864514?t=431.248"
+      },
+      {
+        "content": "ومكملات أركان الجملة: مسند ومسند إليه، أو مبتدأ أو خبر، أو فعل وفاعل، أو فعل ونائب فاعل، أو موضوع أو محمول، حسب الفنون، و...",
+        "end_time": 471.232,
+        "formatted_timestamp": "7:30",
+        "highlighted_content": null,
+        "id": 25036005,
+        "start_time": 450.976,
+        "url": "https://faqieh.com/ar/media/864514?t=450.976"
+      },
+      {
+        "content": "المسند اليه ذات او منزل منزله ذات. والخبر صفه او منزل منزله صفه. محكوم على تلك الذات بتلك الصفه. والفرق بين الخبر والصفه",
+        "end_time": 490.896,
+        "formatted_timestamp": "7:51",
+        "highlighted_content": null,
+        "id": 25036006,
+        "start_time": 471.232,
+        "url": "https://faqieh.com/ar/media/864514?t=471.232"
+      },
+      {
+        "content": "أن الخبر تتم الفائدة به والصفة لا تتم الفائدة بها وهذه الأمور سهلة لمن تدبرها وتفهمها وأصبح طالب علم له ذوق في الترجيح",
+        "end_time": 508.24,
+        "formatted_timestamp": "8:10",
+        "highlighted_content": null,
+        "id": 25036007,
+        "start_time": 490.896,
+        "url": "https://faqieh.com/ar/media/864514?t=490.896"
+      },
+      {
+        "content": "وفي الاختيار وفي الرفض، فالباب باب مهم، ويشترك فيه البلاغة والنحو، وبالأمس أشرنا إلى أن البلاغة",
+        "end_time": 524.442,
+        "formatted_timestamp": "8:28",
+        "highlighted_content": null,
+        "id": 25036008,
+        "start_time": 508.24,
+        "url": "https://faqieh.com/ar/media/864514?t=508.24"
+      },
+      {
+        "content": "لم تصل من النضج بما وصل له النحو والصرف والمعاجم وقلنا إن هذه لا دخل لنا فيها إلا النقل والحفظ وأن البلاغة مادة",
+        "end_time": 543.674,
+        "formatted_timestamp": "8:44",
+        "highlighted_content": null,
+        "id": 25036009,
+        "start_time": 524.614,
+        "url": "https://faqieh.com/ar/media/864514?t=524.614"
+      },
+      {
+        "content": "لها جانب في الذوق عظيم وكل ما كان الإنسان صاحب ذوق كان أقوى في البلاغة",
+        "end_time": 552.624,
+        "formatted_timestamp": "9:03",
+        "highlighted_content": null,
+        "id": 25036010,
+        "start_time": 543.942,
+        "url": "https://faqieh.com/ar/media/864514?t=543.942"
+      },
+      {
+        "content": "ولو كان متاخرا. اذا النحو ما يمكن واحد ياتي بقاعده جديده، الصرف المعاجم ما ياتي بواحد بمعنى في كلمه لم تقلها العرب لكن البلاغه الباب مفتوح له.",
+        "end_time": 572.304,
+        "formatted_timestamp": "9:12",
+        "highlighted_content": null,
+        "id": 25036011,
+        "start_time": 552.624,
+        "url": "https://faqieh.com/ar/media/864514?t=552.624"
+      },
+      {
+        "content": "اذا كنت بليغا تاتي بالاساليب الجيده وبالامور اللطيفه الجميله ولذلك الماده تحتاج الى اجتهاد لمن يريد ان يستفيد من فهم القران ومن ان يكون",
+        "end_time": 591.824,
+        "formatted_timestamp": "9:32",
+        "highlighted_content": null,
+        "id": 25036012,
+        "start_time": 572.304,
+        "url": "https://faqieh.com/ar/media/864514?t=572.304"
+      },
+      {
+        "content": "صاحب تاثير في الاخرين من فوائد البلاغه العظيمه انك اذا كنت بليغا اذا اتيت بفكرتك لاحد اقتنع بها ما يقدر يقول لك لا نعم و",
+        "end_time": 611.344,
+        "formatted_timestamp": "9:51",
+        "highlighted_content": null,
+        "id": 25036013,
+        "start_time": 591.824,
+        "url": "https://faqieh.com/ar/media/864514?t=591.824"
+      },
+      {
+        "content": "يبدأ الآن بأحوال المسند إليه وهي حال الحذف وحال الذكر وحال التقديم وحال التأخير وحال التعريف وحال التنكيل ذكر وحذف.",
+        "end_time": 630.778,
+        "formatted_timestamp": "10:11",
+        "highlighted_content": null,
+        "id": 25036014,
+        "start_time": 611.344,
+        "url": "https://faqieh.com/ar/media/864514?t=611.344"
+      },
+      {
+        "content": "وتقديم وتأخير وتنكير وتعريف هذه هي أحوال التي تصل إليه فإذا تأمل البليغ لا يقدم إلا عند التقديم",
+        "end_time": 650.618,
+        "formatted_timestamp": "10:31",
+        "highlighted_content": null,
+        "id": 25036015,
+        "start_time": 631.302,
+        "url": "https://faqieh.com/ar/media/864514?t=631.302"
+      },
+      {
+        "content": "ولا يحذف إلا عند فائدة للحذف فكل هذه يعني تعتريها أعراض",
+        "end_time": 659.162,
+        "formatted_timestamp": "10:50",
+        "highlighted_content": null,
+        "id": 25036016,
+        "start_time": 650.95,
+        "url": "https://faqieh.com/ar/media/864514?t=650.95"
+      },
+      {
+        "content": "هذه الاعراض هي مطابقه الكلام لمقتضى الحال يعني الاعراض التي تعرض للاسلوب هو هو مقتضى المقتضى تنكر المقتضى تعرف المقتضى تقدم المقتضى تؤخر هذا هو والماده ان شاء الله",
+        "end_time": 679.152,
+        "formatted_timestamp": "10:59",
+        "highlighted_content": null,
+        "id": 25036017,
+        "start_time": 659.398,
+        "url": "https://faqieh.com/ar/media/864514?t=659.398"
+      },
+      {
+        "content": "يا الله سهلا نرجو الله تعالى أن يرزقنا الفهم والعلم تفضل شيخ صلى الله عليكم",
+        "end_time": 689.85,
+        "formatted_timestamp": "11:19",
+        "highlighted_content": null,
+        "id": 25036018,
+        "start_time": 679.152,
+        "url": "https://faqieh.com/ar/media/864514?t=679.152"
+      },
+      {
+        "content": "قال رحمه الله: الحذف للصون وللإنكار والاحتراز أو للاختبار. أربعة أمور ذكرها هنا، والشارح سيشرحها. الحذف للصون وللإنكار والاحتراز وللاختبار.",
+        "end_time": 710.266,
+        "formatted_timestamp": "11:30",
+        "highlighted_content": null,
+        "id": 25036019,
+        "start_time": 690.278,
+        "url": "https://faqieh.com/ar/media/864514?t=690.278"
+      },
+      {
+        "content": "ويعني لا تحصى كثيرا كثيرا لكن هذا امثله بس ليفهم تفضل نعم. سال الله عليكم قال رحمه الله الحذف اي حذف المسند اليه قدمه على سائر الاحوال لانه عباره عن عدم الاتيان به وهو متقدم على الاتيان لتاخر وجود الحاد",
+        "end_time": 734.736,
+        "formatted_timestamp": "11:50",
+        "highlighted_content": null,
+        "id": 25036020,
+        "start_time": 710.502,
+        "url": "https://faqieh.com/ar/media/864514?t=710.502"
+      },
+      {
+        "content": "الحديث عن عدمه وذكره ها هنا بلفظ الحذف وفي المسند بلفظ الترك تنبيها على ان المسند اليه هو الركن الاعظم الشديد الحاجه اليه حتى اذا لم يذكر فكانه اتي به ثم حذف بخلاف المسند فانه ليس بهذه المثابه فكانه",
+        "end_time": 754.256,
+        "formatted_timestamp": "12:14",
+        "highlighted_content": null,
+        "id": 25036021,
+        "start_time": 734.736,
+        "url": "https://faqieh.com/ar/media/864514?t=734.736"
+      },
+      {
+        "content": "عن اصله. هذا كان هذه وجهه نظر. صحيح الخبر متاخر لكن الخبر ركن والركن لا يقال ما هو مهم الركن جزء ذاتي كونه يقول",
+        "end_time": 773.872,
+        "formatted_timestamp": "12:34",
+        "highlighted_content": null,
+        "id": 25036022,
+        "start_time": 754.256,
+        "url": "https://faqieh.com/ar/media/864514?t=754.256"
+      },
+      {
+        "content": "غير مهم لا قل اسبق منه المبتذل او اكثر تاكيدا هذا الذي ينبغي ان يقال والله اعلم نعم صلى الله عليكم قال واعلم ان الحذف مفتقر الى امرين احدهما قابليه المقام وهو",
+        "end_time": 793.488,
+        "formatted_timestamp": "12:53",
+        "highlighted_content": null,
+        "id": 25036023,
+        "start_time": 773.872,
+        "url": "https://faqieh.com/ar/media/864514?t=773.872"
+      },
+      {
+        "content": "يكون السامع عارفا به لوجود القرائن و والثاني الداعي الموجب لرجحان الحذف على على الذكر هذا مهم وينبغي ان يستصحبه صاحب العلم الحذف يكون لاحد امرين",
+        "end_time": 813.242,
+        "formatted_timestamp": "13:13",
+        "highlighted_content": null,
+        "id": 25036024,
+        "start_time": 793.488,
+        "url": "https://faqieh.com/ar/media/864514?t=793.488"
+      },
+      {
+        "content": "وحصرها فيهم الامر الاول ان يكون للحذف قرينه تدل عليه اما اذا لم يكن للحذف قرينه فانت تضيع الثامن لابد ان يكون في قرينه الامر الثاني ان يكون",
+        "end_time": 834.288,
+        "formatted_timestamp": "13:34",
+        "highlighted_content": null,
+        "id": 25036025,
+        "start_time": 814.534,
+        "url": "https://faqieh.com/ar/media/864514?t=814.534"
+      },
+      {
+        "content": "لهذا الحذف فائدة في البلاغة فإذا اجتمعت احذف فإذا لم تجتمع توقف عن الحذف - تفضل - صلى الله عليكم",
+        "end_time": 848.752,
+        "formatted_timestamp": "13:54",
+        "highlighted_content": null,
+        "id": 25036026,
+        "start_time": 834.288,
+        "url": "https://faqieh.com/ar/media/864514?t=834.288"
+      },
+      {
+        "content": "قال: ولما كان الأول معلوما مقررا في علم النحو أيضا دون الثاني، قصد إلى تفصيل الثاني مع إشارة ما ضمنية إلى الأول فقال:",
+        "end_time": 862.448,
+        "formatted_timestamp": "14:08",
+        "highlighted_content": null,
+        "id": 25036027,
+        "start_time": 848.752,
+        "url": "https://faqieh.com/ar/media/864514?t=848.752"
+      },
+      {
+        "content": "للصون أي صون المسند إليه عن لسانك لتعظيمه نحو قوله تعالى قال رب السماوات والأرض وما بينهما أي هو رب السماوات والأرض",
+        "end_time": 876.698,
+        "formatted_timestamp": "14:22",
+        "highlighted_content": null,
+        "id": 25036028,
+        "start_time": 862.448,
+        "url": "https://faqieh.com/ar/media/864514?t=862.448"
+      },
+      {
+        "content": "أوصوني لسانك عنه تحقيرا له نحو... هذا... هذا كثيرا ما يكون ادعاء",
+        "end_time": 885.952,
+        "formatted_timestamp": "14:36",
+        "highlighted_content": null,
+        "id": 25036029,
+        "start_time": 876.934,
+        "url": "https://faqieh.com/ar/media/864514?t=876.934"
+      },
+      {
+        "content": "أو لوجهة نظر المتكلم. هذا الكلام ما هو ضربة لازم. ولذلك هذا الجانب يخضع للـ... للصوني.",
+        "end_time": 899.386,
+        "formatted_timestamp": "14:45",
+        "highlighted_content": null,
+        "id": 25036030,
+        "start_time": 885.952,
+        "url": "https://faqieh.com/ar/media/864514?t=885.952"
+      },
+      {
+        "content": "رب السماوات والأرض يعني أنه معروف هو رب السماوات والأرض نعم",
+        "end_time": 908.346,
+        "formatted_timestamp": "15:00",
+        "highlighted_content": null,
+        "id": 25036031,
+        "start_time": 900.55,
+        "url": "https://faqieh.com/ar/media/864514?t=900.55"
+      },
+      {
+        "content": "وكثيرا ما يكون يعني الحذف أو الإتيان بالضمير من غير رجوع لمحل",
+        "end_time": 922.416,
+        "formatted_timestamp": "15:08",
+        "highlighted_content": null,
+        "id": 25036032,
+        "start_time": 908.774,
+        "url": "https://faqieh.com/ar/media/864514?t=908.774"
+      },
+      {
+        "content": "لشهرته أو فهمه كما حصل في سورة الحج عند قوله تعالى",
+        "end_time": 935.098,
+        "formatted_timestamp": "15:22",
+        "highlighted_content": null,
+        "id": 25036033,
+        "start_time": 922.416,
+        "url": "https://faqieh.com/ar/media/864514?t=922.416"
+      },
+      {
+        "content": "فليمدد بسبب إلى السماء ثم ليقطع من كان يظن أن لن ينصره الله في الدنيا",
+        "end_time": 947.034,
+        "formatted_timestamp": "15:38",
+        "highlighted_content": null,
+        "id": 25036034,
+        "start_time": 938.726,
+        "url": "https://faqieh.com/ar/media/864514?t=938.726"
+      },
+      {
+        "content": "وان كان هذا ما هو مبتدا ولا خبر ينصره ايوه طيب حين الضمير يرجع لمن؟ لم يذكر احد لكن الكلام والسياق للنبي صلى الله عليه وسلم لانه هو الذي جاء بالوحي وهو الذي جاء بالرساله وهو الذي",
+        "end_time": 968.4,
+        "formatted_timestamp": "15:48",
+        "highlighted_content": null,
+        "id": 25036035,
+        "start_time": 948.646,
+        "url": "https://faqieh.com/ar/media/864514?t=948.646"
+      },
+      {
+        "content": "بينه فقال العلماء الضمير يرجع للنبي صلى الله عليه وسلم وان لم يذكر مذكورا لان السياق يدل عليه ولذلك هذه الايه فيها اشكال من كان يعتقد",
+        "end_time": 983.968,
+        "formatted_timestamp": "16:08",
+        "highlighted_content": null,
+        "id": 25036036,
+        "start_time": 968.4,
+        "url": "https://faqieh.com/ar/media/864514?t=968.4"
+      },
+      {
+        "content": "أن الله تعالى لا ينصر نبيه فليمت غما فإن الله ناصر نبيه لذلك قال فليمدد بسبب أي بحبل إلى السماء إلى السقف ثم يرفع نفسه عن الأرض ويختنق هل يذهبن كيده ما يطير؟",
+        "end_time": 1003.866,
+        "formatted_timestamp": "16:23",
+        "highlighted_content": null,
+        "id": 25036037,
+        "start_time": 983.968,
+        "url": "https://faqieh.com/ar/media/864514?t=983.968"
+      },
+      {
+        "content": "الله ناصر نبيه غضبت او رضيت هذا هذا دين الله وهذا نبي الله منصور فهنا رجع الضمير الى لم يذكر لاجل ايش؟ لاجل الشهره هنا قال رب السماوات والارض اي هو رب السماوات والارض لمعرفه",
+        "end_time": 1023.664,
+        "formatted_timestamp": "16:43",
+        "highlighted_content": null,
+        "id": 25036038,
+        "start_time": 1003.91,
+        "url": "https://faqieh.com/ar/media/864514?t=1003.91"
+      },
+      {
+        "content": "ذلك نعم. صلى الله عليكم. قال اوصوني لسانك عنه تحقيرا له ونحو فاسق فاجر وللانكار اي تاتي الانكار لدى الحاجه لتاتي الانكار وللانكار اي تاتي الانكار لدى الحاجه نحو فاجر",
+        "end_time": 1043.184,
+        "formatted_timestamp": "17:03",
+        "highlighted_content": null,
+        "id": 25036039,
+        "start_time": 1023.664,
+        "url": "https://faqieh.com/ar/media/864514?t=1023.664"
+      },
+      {
+        "content": "فاسق عند قيام القرينة على أن المراد زيد ليتأتى لك أن تقول ما أردت زيدا بل أردت غيره",
+        "end_time": 1053.658,
+        "formatted_timestamp": "17:23",
+        "highlighted_content": null,
+        "id": 25036040,
+        "start_time": 1043.184,
+        "url": "https://faqieh.com/ar/media/864514?t=1043.184"
+      },
+      {
+        "content": "والاحتراز أي عن العبث بناء على الظاهر لدلالة القرينة عليه وإن كان في الحقيقة هو ركن من الكلام أو تخييل العدول إلى أقوى الدليلين من العقل واللفظ فإن الاعتماد عند الذكر على دلالة اللفظ من حيث الظاهر",
+        "end_time": 1073.488,
+        "formatted_timestamp": "17:33",
+        "highlighted_content": null,
+        "id": 25036041,
+        "start_time": 1053.734,
+        "url": "https://faqieh.com/ar/media/864514?t=1053.734"
+      },
+      {
+        "content": "وعند الحذف على دلالة العقل وهو أقوى، لافتقار اللفظ إليه كقوله: قال لي كيف أنت؟ قلت عليلُ.",
+        "end_time": 1083.184,
+        "formatted_timestamp": "17:53",
+        "highlighted_content": null,
+        "id": 25036042,
+        "start_time": 1073.488,
+        "url": "https://faqieh.com/ar/media/864514?t=1073.488"
+      },
+      {
+        "content": "ايوه لانه هنا صون الكلام عن العبث قال لي كيف انت؟ قال عليل لانه اذا قال انا عليل هو سالك فانا حشو ما ينبغي ان يقولها سهر دائم البيت",
+        "end_time": 1102.832,
+        "formatted_timestamp": "18:03",
+        "highlighted_content": null,
+        "id": 25036043,
+        "start_time": 1083.184,
+        "url": "https://faqieh.com/ar/media/864514?t=1083.184"
+      },
+      {
+        "content": "قال لي: كيف أنت؟ قلت: عليم. يعني الإتيان بي أنا سيادة ما لها داعي، والعرب، إذا كان الكلام مفهوماً،",
+        "end_time": 1117.786,
+        "formatted_timestamp": "18:22",
+        "highlighted_content": null,
+        "id": 25036044,
+        "start_time": 1102.832,
+        "url": "https://faqieh.com/ar/media/864514?t=1102.832"
+      },
+      {
+        "content": "يحذفون وفي باب اسمه باب المقتضى او المقتضي في الاصول اصول الفقه كثير من الكلام يقدر في هذا الباب كقوله صلى الله عليه وسلم لا صلاه لمن لم يقرا بفاتحه الكتاب",
+        "end_time": 1137.882,
+        "formatted_timestamp": "18:37",
+        "highlighted_content": null,
+        "id": 25036045,
+        "start_time": 1117.894,
+        "url": "https://faqieh.com/ar/media/864514?t=1117.894"
+      },
+      {
+        "content": "لا حرف نفي... نفي الجنس وصلاته تنفي أي صلاة",
+        "end_time": 1147.002,
+        "formatted_timestamp": "18:58",
+        "highlighted_content": null,
+        "id": 25036046,
+        "start_time": 1138.886,
+        "url": "https://faqieh.com/ar/media/864514?t=1138.886"
+      },
+      {
+        "content": "ومن لم يقرأ بفاتحة الكتاب فقد صلى لكن لم يصلي بفاتحة الكتاب فيكون هنا فيه مقتضى لابد أن يقدر تامة أو صحيحة لا صلاة تامة أو صحيحة",
+        "end_time": 1163.418,
+        "formatted_timestamp": "19:07",
+        "highlighted_content": null,
+        "id": 25036047,
+        "start_time": 1147.686,
+        "url": "https://faqieh.com/ar/media/864514?t=1147.686"
+      },
+      {
+        "content": "قال لما قال له ذو اليدين اقصرت الصلاه او نسيت؟ قالوا كل ذلك لم يقع اي في ظني اي في ظني قال حرمت عليكم الميته اي اكلها حرمت عليكم امهاتكم اي تزوجها",
+        "end_time": 1183.568,
+        "formatted_timestamp": "19:23",
+        "highlighted_content": null,
+        "id": 25036048,
+        "start_time": 1163.814,
+        "url": "https://faqieh.com/ar/media/864514?t=1163.814"
+      },
+      {
+        "content": "قال: فمن كان منكم مريضا أو به أذى من رأسه ففدية أي فحلق ففدية",
+        "end_time": 1195.258,
+        "formatted_timestamp": "19:43",
+        "highlighted_content": null,
+        "id": 25036049,
+        "start_time": 1183.568,
+        "url": "https://faqieh.com/ar/media/864514?t=1183.568"
+      },
+      {
+        "content": "من كان منكم مريضا او على سفر فعده اي فافطر هذا يسمى في عرف الاصول باب المقتضي وهو باب كثير واشياء كثيره والشريعه نزلت باللغه العربيه واللغه الع",
+        "end_time": 1216.208,
+        "formatted_timestamp": "19:56",
+        "highlighted_content": null,
+        "id": 25036050,
+        "start_time": 1196.454,
+        "url": "https://faqieh.com/ar/media/864514?t=1196.454"
+      },
+      {
+        "content": "عربيه بدو يسكنون في الصحراء يتكلمون حيث شاءوا ونحن ما عندنا الا نعرف اساليبهم ونستفيد منها في شاعنات يتكلمون بما شاءوا ولذلك جزا الله علماء المسلمين وجزا سيبويه، سيبويه خدم",
+        "end_time": 1235.728,
+        "formatted_timestamp": "20:16",
+        "highlighted_content": null,
+        "id": 25036051,
+        "start_time": 1216.208,
+        "url": "https://faqieh.com/ar/media/864514?t=1216.208"
+      },
+      {
+        "content": "المسلمين لا يوجد رجل مثل سيبويه جمع النحو وذهب للبدو وذهب لكل محل حتى قال كلمه يقول الكلمه وتكون قاعده قال سيبويه قال فلانة",
+        "end_time": 1253.37,
+        "formatted_timestamp": "20:35",
+        "highlighted_content": null,
+        "id": 25036052,
+        "start_time": 1235.728,
+        "url": "https://faqieh.com/ar/media/864514?t=1235.728"
+      },
+      {
+        "content": "قال سيبويه قال فلانة يعني قال سيبويه في الكتاب قال فلانة لم يقل قالت فلانة ان هذا يجوز فنرجو الله ان يجزيهم عنا خير فنحن يتعين علينا ان ندرس هذه اللغة",
+        "end_time": 1274.32,
+        "formatted_timestamp": "20:54",
+        "highlighted_content": null,
+        "id": 25036053,
+        "start_time": 1254.566,
+        "url": "https://faqieh.com/ar/media/864514?t=1254.566"
+      },
+      {
+        "content": "وأن نعرف أساليبها حتى نستنبط ونرجح ونختار ونقنع الآخرين، والله لا ينبغي لطالب العلم أن يلحن، اللحن مشكل، اللحن",
+        "end_time": 1292.57,
+        "formatted_timestamp": "21:14",
+        "highlighted_content": null,
+        "id": 25036054,
+        "start_time": 1274.32,
+        "url": "https://faqieh.com/ar/media/864514?t=1274.32"
+      },
+      {
+        "content": "نعم، أحد العلماء جاءه شاب غير مستوعب وله نفرة مع سيبويه وقال له: أنتم أمور بس ولكن العلم يرفع بيتكم، قال: وكذلك الجهل",
+        "end_time": 1320.224,
+        "formatted_timestamp": "21:35",
+        "highlighted_content": null,
+        "id": 25036055,
+        "start_time": 1295.11,
+        "url": "https://faqieh.com/ar/media/864514?t=1295.11"
+      },
+      {
+        "content": "كذلك الجهل قال العلم يرفع بيتا يرفع اي العلم بيتا فهو قال يريد ان يشير الى ان اسرتهم انها اسره متواضعه ولكن العلم رفعها قال له انتم اموركم عاديه لكن العلم يرفع بيتك قال وكذلك الجهل",
+        "end_time": 1339.824,
+        "formatted_timestamp": "22:00",
+        "highlighted_content": null,
+        "id": 25036056,
+        "start_time": 1320.224,
+        "url": "https://faqieh.com/ar/media/864514?t=1320.224"
+      },
+      {
+        "content": "اي وكذلك الجهل يرفع يعني يشير له الى انه اخطا ولذلك ينبغي لنا ان نتنبه وان نتعلمه والا نجد مضاضا بان نقول لا ادري لان من اكبر اسباب الضعف",
+        "end_time": 1359.344,
+        "formatted_timestamp": "22:19",
+        "highlighted_content": null,
+        "id": 25036057,
+        "start_time": 1339.824,
+        "url": "https://faqieh.com/ar/media/864514?t=1339.824"
+      },
+      {
+        "content": "استحياء الإنسان أن يظهر أمام الناس بأنه ليس متعلم الذي يستحيي لا يتعلم",
+        "end_time": 1371.77,
+        "formatted_timestamp": "22:39",
+        "highlighted_content": null,
+        "id": 25036058,
+        "start_time": 1359.344,
+        "url": "https://faqieh.com/ar/media/864514?t=1359.344"
+      },
+      {
+        "content": "اذا كنت لا تعرف قل لا اعرف اذا ما قتلت الشيء علما فقل به ولا تقل الشيء الذي انت جاهله فمن كان يهوى ان يرى متصدرا ويكره لا ادري اصيبت مقاتل والكل",
+        "end_time": 1391.648,
+        "formatted_timestamp": "22:51",
+        "highlighted_content": null,
+        "id": 25036059,
+        "start_time": 1371.814,
+        "url": "https://faqieh.com/ar/media/864514?t=1371.814"
+      },
+      {
+        "content": "من اهل المناحي الاربعه يقول لا ادري فكن متبعا اما اذا كان طالب العلم يستحي واذا اخطا يحزن لا اذا اخطات ينبغي ان تنشرح وتفرح لان هذه جزئيه كنت تجهلها فهمت",
+        "end_time": 1411.248,
+        "formatted_timestamp": "23:11",
+        "highlighted_content": null,
+        "id": 25036060,
+        "start_time": 1391.648,
+        "url": "https://faqieh.com/ar/media/864514?t=1391.648"
+      },
+      {
+        "content": "انتهى ولا يمكن ان يتعلم الا من لا يجد مضاضا بالتعلم يتعلم من الكبير ومن الصغير ومن مثله واذا راى معلومه يقيدها ولا يهمه اما الذي يستحيي ويريد ان يظهر امام الناس بالعالم",
+        "end_time": 1430.768,
+        "formatted_timestamp": "23:31",
+        "highlighted_content": null,
+        "id": 25036061,
+        "start_time": 1411.248,
+        "url": "https://faqieh.com/ar/media/864514?t=1411.248"
+      },
+      {
+        "content": "الله يخلف عليه لا يمكن يتعلم نعم والعلم اعظم واشرف من ان يدعيه ما ليس فيه او من يجد مضاضا في انه يقول لا ادري العلم ماده عظيمه",
+        "end_time": 1450.522,
+        "formatted_timestamp": "23:50",
+        "highlighted_content": null,
+        "id": 25036062,
+        "start_time": 1430.768,
+        "url": "https://faqieh.com/ar/media/864514?t=1430.768"
+      },
+      {
+        "content": "فينبغي أن ترفع عن الإنسان يدعيها وهو ليس من أهلها أو أن يتظاهر بها وهو لا أعلم هذا لا يليق ولا يصح إلا الحق ما يكون إلا الحق والدعاية تخرب المشاريع",
+        "end_time": 1467.962,
+        "formatted_timestamp": "24:10",
+        "highlighted_content": null,
+        "id": 25036063,
+        "start_time": 1450.598,
+        "url": "https://faqieh.com/ar/media/864514?t=1450.598"
+      },
+      {
+        "content": "عندك مشروع علمي لا تضيعه بالدعايه. عندك مشروع تجاري لا تخربه بالدعاء. عندك مشروع دعائي لا تخربه بالدعايه. خلي المشروع يتكلم عن نفسه. اما تجعل له دعايه تقول العلامه العلامه تكلم ما هو عالم.",
+        "end_time": 1488.816,
+        "formatted_timestamp": "24:29",
+        "highlighted_content": null,
+        "id": 25036064,
+        "start_time": 1469.062,
+        "url": "https://faqieh.com/ar/media/864514?t=1469.062"
+      },
+      {
+        "content": "ايش الفائده؟ القوي القوي صارع فاذا هو ما هو صارع. فالدعايه تقزم المشاريع. فذلك ينبغي ان نهتم بلب الامور وبحقائقها حتى ننتج ونترقى في الفضائل. نعم.",
+        "end_time": 1507.898,
+        "formatted_timestamp": "24:48",
+        "highlighted_content": null,
+        "id": 25036065,
+        "start_time": 1488.816,
+        "url": "https://faqieh.com/ar/media/864514?t=1488.816"
+      },
+      {
+        "content": "أحسن الله إليكم. قال: لم يقل أنا عليل للاحتراز والتخييل المذكورين.",
+        "end_time": 1516.954,
+        "formatted_timestamp": "25:09",
+        "highlighted_content": null,
+        "id": 25036066,
+        "start_time": 1509.478,
+        "url": "https://faqieh.com/ar/media/864514?t=1509.478"
+      },
+      {
+        "content": "أول الاختبار أي اختبار تنبه السامع عند القرينة هل يتنبه أم لا؟ أو اختبار مقدار تنبهه هل يتنبه بالقرائن الخفية أم لا؟ واعلم أن حذف المسند إليه غير منحصر بما ذكره الناظم بل قد يكون لأمور أخر غير ما ذكر",
+        "end_time": 1536.784,
+        "formatted_timestamp": "25:17",
+        "highlighted_content": null,
+        "id": 25036067,
+        "start_time": 1517.03,
+        "url": "https://faqieh.com/ar/media/864514?t=1517.03"
+      },
+      {
+        "content": "ذكره كان يحذف لضيق المقام عن ذكره او لتعينه او ادعاء التعين او للاخفاء عن غير السامع من الحاضرين او اتباع الاستعمال او نحو ذلك قال والذكر للتعظيم والاهانه والبسط والتنبيه والقرينه",
+        "end_time": 1556.432,
+        "formatted_timestamp": "25:36",
+        "highlighted_content": null,
+        "id": 25036068,
+        "start_time": 1536.784,
+        "url": "https://faqieh.com/ar/media/864514?t=1536.784"
+      },
+      {
+        "content": "ذكر أربعة للذكر: للتعظيم، والإهانة، والبسط، والتنبيه خمسة، وللقرينة، نعم.",
+        "end_time": 1569.392,
+        "formatted_timestamp": "25:56",
+        "highlighted_content": null,
+        "id": 25036069,
+        "start_time": 1556.432,
+        "url": "https://faqieh.com/ar/media/864514?t=1556.432"
+      },
+      {
+        "content": "قال وللتعظيم أي لتعظيم المسند إليه لكون اسمه مما يدل على التعظيم نحن أمير المؤمنين حاضر",
+        "end_time": 1580.192,
+        "formatted_timestamp": "26:09",
+        "highlighted_content": null,
+        "id": 25036070,
+        "start_time": 1569.392,
+        "url": "https://faqieh.com/ar/media/864514?t=1569.392"
+      },
+      {
+        "content": "والإهانة: أي إهانة المسند إليه لكون اسمه مما يدل على الإهانة مثل السارق اللئيم حاضر. والبسط: أي ذكره لأجل بسط الكلام حيث الإصغاء مطلوب نحو هي عصاي أتوكأ عليها.",
+        "end_time": 1597.952,
+        "formatted_timestamp": "26:20",
+        "highlighted_content": null,
+        "id": 25036071,
+        "start_time": 1580.192,
+        "url": "https://faqieh.com/ar/media/864514?t=1580.192"
+      },
+      {
+        "content": "واتبع الله سأل موسى وما تلك بيمينك يا موسى؟ الجواب عصاي لكن لما كان الكلام مع رب العز والجلال ومشافهته شرف وتكريمه متعه وعزه وزينه اسهب",
+        "end_time": 1617.648,
+        "formatted_timestamp": "26:37",
+        "highlighted_content": null,
+        "id": 25036072,
+        "start_time": 1597.952,
+        "url": "https://faqieh.com/ar/media/864514?t=1597.952"
+      },
+      {
+        "content": "هي عصاي أتوكل عليها. واهش بها على غنمي ولي فيها مآرم فكان هذا الكلام مطابق لمقتضى الحال لانه كلام مع رب العزه ومناداة لرب الارباب لذلك هذه الامور يعني الجمال فيها انها تخضع",
+        "end_time": 1640.368,
+        "formatted_timestamp": "26:57",
+        "highlighted_content": null,
+        "id": 25036073,
+        "start_time": 1617.648,
+        "url": "https://faqieh.com/ar/media/864514?t=1617.648"
+      },
+      {
+        "content": "للذوق السليم ولفهم الأساليب ولمعرفه مطابقه الاحوال فهذه الامور اذا فهمها الطالب الماده جميله وسهله اما كل واحد ينقل من الثاني والمثال الذي ذكره القزويني يذكره السكاكي يذكره القزويني ثم التفتساني ثم كل احد ولذلك",
+        "end_time": 1665.68,
+        "formatted_timestamp": "27:20",
+        "highlighted_content": null,
+        "id": 25036074,
+        "start_time": 1640.368,
+        "url": "https://faqieh.com/ar/media/864514?t=1640.368"
+      },
+      {
+        "content": "تجد أغلب المثال الأمثلة هي هي. لذلك البلاغة ما درست كما ينبغي. وذلك أقول لو استكتبنا طلاب الدراسات العليا وأساتذة المادة في",
+        "end_time": 1684.826,
+        "formatted_timestamp": "27:45",
+        "highlighted_content": null,
+        "id": 25036075,
+        "start_time": 1665.68,
+        "url": "https://faqieh.com/ar/media/864514?t=1665.68"
+      },
+      {
+        "content": "معرفة البلاغة هل البلاغة تطبيق النحو في الكلام وإذا أجبنا على سؤالين نفهم البلاغة بم يجمل الكلام؟",
+        "end_time": 1699.194,
+        "formatted_timestamp": "28:05",
+        "highlighted_content": null,
+        "id": 25036076,
+        "start_time": 1685.254,
+        "url": "https://faqieh.com/ar/media/864514?t=1685.254"
+      },
+      {
+        "content": "بم يقبح الكلام؟ إذا أجبت على هذين السؤالين إجابة تامة فهمت البلاغة",
+        "end_time": 1711.354,
+        "formatted_timestamp": "28:21",
+        "highlighted_content": null,
+        "id": 25036077,
+        "start_time": 1701.318,
+        "url": "https://faqieh.com/ar/media/864514?t=1701.318"
+      },
+      {
+        "content": "لان بالجواب على بما يجمل الكلام تعرف الاساليب الجميله. وباجابتك على بما يقبح الكلام تعرف الاساليب الدنيئه فتتقن البلاغه. ولكن نحن نريد الثمن والمجموع. نريد ان نكون علماء من غير",
+        "end_time": 1731.984,
+        "formatted_timestamp": "28:32",
+        "highlighted_content": null,
+        "id": 25036078,
+        "start_time": 1712.23,
+        "url": "https://faqieh.com/ar/media/864514?t=1712.23"
+      },
+      {
+        "content": "أن ندرس نريد أن نكون بلغاء من غير أن نتبع الأساليب نريد الجنة من غير أن نعمل نريد أن نكون أغنياء من غير أن نشتغل نريد أن تحبنا الناس من غير أن نكرمها ونتغاضى عن زلاتها",
+        "end_time": 1751.648,
+        "formatted_timestamp": "28:51",
+        "highlighted_content": null,
+        "id": 25036079,
+        "start_time": 1731.984,
+        "url": "https://faqieh.com/ar/media/864514?t=1731.984"
+      },
+      {
+        "content": "نريد أن نكون أتقياء من غير أن نعف ونكف. ما يمكن. الله خلق الكون بقانون المعاوضة. تبذل تربح، تكف تخسر.",
+        "end_time": 1766.106,
+        "formatted_timestamp": "29:11",
+        "highlighted_content": null,
+        "id": 25036080,
+        "start_time": 1751.648,
+        "url": "https://faqieh.com/ar/media/864514?t=1751.648"
+      },
+      {
+        "content": "هذا لازم نعرف هذا القانون. تبذل تربح، تكف تخسر. المتنبي وهو شاعر مشبوه يقول: لولا المشقة ساد الناس كلهم،",
+        "end_time": 1784.496,
+        "formatted_timestamp": "29:27",
+        "highlighted_content": null,
+        "id": 25036081,
+        "start_time": 1767.174,
+        "url": "https://faqieh.com/ar/media/864514?t=1767.174"
+      },
+      {
+        "content": "لما لا؟ الجود يفقر والإقدام قتال. الجود يفقر والإقدام قتال والسؤدد منحصر في النفس والمال ما في طريق ثالثة تتوسط للناس تعلمهم ترد عنهم الظلم تنفق عليهم تبني لهم المساجد تبني لهم المدارس تمنحهم تعالجهم",
+        "end_time": 1812.256,
+        "formatted_timestamp": "29:44",
+        "highlighted_content": null,
+        "id": 25036082,
+        "start_time": 1784.496,
+        "url": "https://faqieh.com/ar/media/864514?t=1784.496"
+      },
+      {
+        "content": "الفضائل ببذل النفس والمال ولذلك لو كان الانسان يملك شيئا غير نفسه وماله لبذله للجنة ما في شيء اعز من الجنة قال",
+        "end_time": 1829.328,
+        "formatted_timestamp": "30:12",
+        "highlighted_content": null,
+        "id": 25036083,
+        "start_time": 1812.256,
+        "url": "https://faqieh.com/ar/media/864514?t=1812.256"
+      },
+      {
+        "content": "اشترى من المؤمنين انفسهم واموالهم لو كانوا يملكون غير هذا لبذلوه للجنه اذا ينبغي ان نجتهد وان نرفع هممنا وان نكون قدوه في الفضائل وان نعلم ان",
+        "end_time": 1849.072,
+        "formatted_timestamp": "30:29",
+        "highlighted_content": null,
+        "id": 25036084,
+        "start_time": 1829.328,
+        "url": "https://faqieh.com/ar/media/864514?t=1829.328"
+      },
+      {
+        "content": "الفضائل ثمار شجر يسمى علو الهمه. الفضائل ثمار شجر يسمى علو الهمه، ما معنى هذا الكلام؟ لا يمكن ان ينال الفضائل من لا تعلو همته. شاب",
+        "end_time": 1868.122,
+        "formatted_timestamp": "30:49",
+        "highlighted_content": null,
+        "id": 25036085,
+        "start_time": 1849.072,
+        "url": "https://faqieh.com/ar/media/864514?t=1849.072"
+      },
+      {
+        "content": "يريد ان يتفوق ما يروح العصر ليتبارى ما يروح بعد العشاء للمطاعم ليأكل ما يصلي الفجر وينام يجتهد واحد",
+        "end_time": 1886.336,
+        "formatted_timestamp": "31:08",
+        "highlighted_content": null,
+        "id": 25036086,
+        "start_time": 1868.71,
+        "url": "https://faqieh.com/ar/media/864514?t=1868.71"
+      },
+      {
+        "content": "تتوق نفسه الى الجنه ما يبيض طول الليل نائم. واحد تتوق نفسه الى الغناء لابد ياتي للاسواق بدري ويدخل. واحد يريد التقاء ما ينظر في الحرام ولا يتكلم بالحرام.",
+        "end_time": 1906.064,
+        "formatted_timestamp": "31:26",
+        "highlighted_content": null,
+        "id": 25036087,
+        "start_time": 1886.336,
+        "url": "https://faqieh.com/ar/media/864514?t=1886.336"
+      },
+      {
+        "content": "حرام، ولا يفكر في الحرام، إذا نحن ينبغي أن تكون عندنا ثقافة القيام بالأسباب. نقوم بها بالأسباب. عمر لما رأى شابا في المسجد وقت العمل غضب عليهم. وقال قم من ينفق عليه؟ قالوا أخوه، قال أخوه خير",
+        "end_time": 1932.528,
+        "formatted_timestamp": "31:46",
+        "highlighted_content": null,
+        "id": 25036088,
+        "start_time": 1906.064,
+        "url": "https://faqieh.com/ar/media/864514?t=1906.064"
+      },
+      {
+        "content": "منهم، قال الفقهاء: من جلس في المسجد وقت العمل فقد ألحف في السؤال، من جلس في المسجد وقت العمل،",
+        "end_time": 1947.68,
+        "formatted_timestamp": "32:12",
+        "highlighted_content": null,
+        "id": 25036089,
+        "start_time": 1932.528,
+        "url": "https://faqieh.com/ar/media/864514?t=1932.528"
+      },
+      {
+        "content": "وقت العمل فقد الحف في السؤال لان المسلمين ناس فضلاء وشرفاء واحاسيسهم مرتفعه فاذا جاءوا شافوا واحد في المسجد وقت العمل يعني انا ما عندي عمل افطنوا لي ساعدوني",
+        "end_time": 1967.546,
+        "formatted_timestamp": "32:27",
+        "highlighted_content": null,
+        "id": 25036090,
+        "start_time": 1947.68,
+        "url": "https://faqieh.com/ar/media/864514?t=1947.68"
+      },
+      {
+        "content": "صلى الله عليكم. قال رحمه الله: والذكر اي ذكر المسند اليه فلكونه الاصل ولا مقتضى ولا مقتضى للعدول عنه وللتعظيم اي لتعظيم المسند اليه لكون اسمه مما يدل على التعظيم نحو امير المؤمنين حاضر.",
+        "end_time": 1988.314,
+        "formatted_timestamp": "32:49",
+        "highlighted_content": null,
+        "id": 25036091,
+        "start_time": 1969.094,
+        "url": "https://faqieh.com/ar/media/864514?t=1969.094"
+      },
+      {
+        "content": "والإهانة: أي إهانة المسند إليه لكون اسمه مما يدل على الإهانة مثل \"السارق اللئيم حاضر\"",
+        "end_time": 1996.624,
+        "formatted_timestamp": "33:08",
+        "highlighted_content": null,
+        "id": 25036092,
+        "start_time": 1988.326,
+        "url": "https://faqieh.com/ar/media/864514?t=1988.326"
+      },
+      {
+        "content": "والبسط أي ذكره لأجل بسط الكلام حيث الإصغاء مطلوب نحن لعصاي أتوكأ عليها والتنبيه أي ذكر المسند إليه للتنبيه على غباوة السامع بأنه لا يفهم بالقرينة.",
+        "end_time": 2012.416,
+        "formatted_timestamp": "33:16",
+        "highlighted_content": null,
+        "id": 25036093,
+        "start_time": 1996.624,
+        "url": "https://faqieh.com/ar/media/864514?t=1996.624"
+      },
+      {
+        "content": "بل لا يفهم إلا بالتصريح والقرينة أي ذكره للاحتياط لضعف التعويل على القرينة أو التنبيه على غباوة السامع أو زيادة الإيضاح والتقرير وعليه قوله تعالى أولئك على هدى من ربهم وأولئك هم المفلحون",
+        "end_time": 2031.328,
+        "formatted_timestamp": "33:32",
+        "highlighted_content": null,
+        "id": 25036094,
+        "start_time": 2012.416,
+        "url": "https://faqieh.com/ar/media/864514?t=2012.416"
+      },
+      {
+        "content": "وقول الشارح: للاحتياط على ضعف القرينة فيه ركاكة لا تخفى على الفطن والله أعلم.",
+        "end_time": 2038.906,
+        "formatted_timestamp": "33:51",
+        "highlighted_content": null,
+        "id": 25036095,
+        "start_time": 2031.328,
+        "url": "https://faqieh.com/ar/media/864514?t=2031.328"
+      },
+      {
+        "content": "وأما تعريف المسند إليه فلأن الأصل فيه التعريف ولهذا قدمه، وحقيقة التعريف جعل الذات مشارا بها إلى خارج إشارة وضعية.",
+        "end_time": 2052.048,
+        "formatted_timestamp": "33:59",
+        "highlighted_content": null,
+        "id": 25036096,
+        "start_time": 2039.174,
+        "url": "https://faqieh.com/ar/media/864514?t=2039.174"
+      },
+      {
+        "content": "ويكون على وجوه متفاوته تتعلق بها اعراض مختلفه اشار اليها بقوله وان بإضمار يكن معرفا فبالمقامات الثلاث فاعرفا. قال وان بإضمار يكن معرفا قدم المضمر لكونه اعرف المعاني",
+        "end_time": 2071.728,
+        "formatted_timestamp": "34:12",
+        "highlighted_content": null,
+        "id": 25036097,
+        "start_time": 2052.048,
+        "url": "https://faqieh.com/ar/media/864514?t=2052.048"
+      },
+      {
+        "content": "تاتيك من المعارف ستة وقيل سبعة لكن سبعة هذا ما هو ديان النكرة المقصودة أو ما كان هناك المنادى العلمي",
+        "end_time": 2089.018,
+        "formatted_timestamp": "34:31",
+        "highlighted_content": null,
+        "id": 25036098,
+        "start_time": 2071.728,
+        "url": "https://faqieh.com/ar/media/864514?t=2071.728"
+      },
+      {
+        "content": "يكون ايوه هذا قيل انه انه هذا معرف ولكن نكر المقصود ولكن المعارف سته الضمير وبان والاشاره واسم الموصول",
+        "end_time": 2108.186,
+        "formatted_timestamp": "34:49",
+        "highlighted_content": null,
+        "id": 25036099,
+        "start_time": 2089.766,
+        "url": "https://faqieh.com/ar/media/864514?t=2089.766"
+      },
+      {
+        "content": "وأسمال والمضاف وبعدين باقي واحد العلم أقوى المعارف الضمير ثم العلم ثم الإشارة ثم الموصول ثم الباقي، وكل واحد له طرق للتعريف، أي أن الإشارة",
+        "end_time": 2129.754,
+        "formatted_timestamp": "35:08",
+        "highlighted_content": null,
+        "id": 25036100,
+        "start_time": 2108.55,
+        "url": "https://faqieh.com/ar/media/864514?t=2108.55"
+      },
+      {
+        "content": "وهذا الباب يدخل في جوانب كثيرة وبالأخص في التفسير للاستغراق أو لغير ذلك للعموم أو للتخصيص فهو يدخل في بعض الجوانب",
+        "end_time": 2147.45,
+        "formatted_timestamp": "35:30",
+        "highlighted_content": null,
+        "id": 25036101,
+        "start_time": 2130.278,
+        "url": "https://faqieh.com/ar/media/864514?t=2130.278"
+      },
+      {
+        "content": "والباب مهم الحقيقة هو باب المسند هذا، نعم تفضل السلام عليكم",
+        "end_time": 2155.162,
+        "formatted_timestamp": "35:47",
+        "highlighted_content": null,
+        "id": 25036102,
+        "start_time": 2147.558,
+        "url": "https://faqieh.com/ar/media/864514?t=2147.558"
+      },
+      {
+        "content": "قال وان وان بإضمار يكن معرفا قد من مضمر لكونه اعرف المعارف اي ان يكن المسند اليه معرفه بالاضمار بان كان ضمير متكلم او مصاطب او خائب كما اشار اليه بقوله ففي المقامات الثلاث معرفه",
+        "end_time": 2176.464,
+        "formatted_timestamp": "35:56",
+        "highlighted_content": null,
+        "id": 25036103,
+        "start_time": 2156.71,
+        "url": "https://faqieh.com/ar/media/864514?t=2156.71"
+      },
+      {
+        "content": "لا يكون الا مخاطب متكلم او غائب فإذا كان بالخطاب لانك تعرفه لانه يخاطبك او انت المتكلم وهذا اعرفها",
+        "end_time": 2194.4,
+        "formatted_timestamp": "36:16",
+        "highlighted_content": null,
+        "id": 25036104,
+        "start_time": 2176.464,
+        "url": "https://faqieh.com/ar/media/864514?t=2176.464"
+      },
+      {
+        "content": "أو بالغيبة لأن الضمير لا يشترك معه بالتخاطب لأن الضمير لا يكون إلا بالتخاطب أو بكلام متقدم تعرف منه فهو ما ما ما يصلح للاشتراك في هذا",
+        "end_time": 2211.68,
+        "formatted_timestamp": "36:34",
+        "highlighted_content": null,
+        "id": 25036105,
+        "start_time": 2194.4,
+        "url": "https://faqieh.com/ar/media/864514?t=2194.4"
+      },
+      {
+        "content": "إلا إذا تفصل ذلك ل... لعوارض تعرض للغائب... نعم صلى الله عليكم. قال فللمقامات الثلاث فاعرفا اي مقام التكلم نحو انا ضربت ومقام الخطاب انت ضربت ومقام الغيبة لكون المسند اليه مذكورا او في حكم المذكور لقرينة كقوله من البيض الوجوه بني",
+        "end_time": 2240.208,
+        "formatted_timestamp": "36:51",
+        "highlighted_content": null,
+        "id": 25036106,
+        "start_time": 2211.68,
+        "url": "https://faqieh.com/ar/media/864514?t=2211.68"
+      },
+      {
+        "content": "سنان لون لو انك تستضيء بهم اضاءوا هم حلوا من الشرف المعلى ومن حسب العشيره حيث شاءوا وقوله تعالى اعدلوا هو اقرب للتقوى اي العدل اي العدل وقوله وقوله تعالى ولابويه لكل واحد منهما السوء",
+        "end_time": 2262.032,
+        "formatted_timestamp": "37:20",
+        "highlighted_content": null,
+        "id": 25036107,
+        "start_time": 2240.208,
+        "url": "https://faqieh.com/ar/media/864514?t=2240.208"
+      },
+      {
+        "content": "أي ولأبوي الميت قال: والأصل في الخطاب للمعين والترك فيه للعموم البين",
+        "end_time": 2271.52,
+        "formatted_timestamp": "37:42",
+        "highlighted_content": null,
+        "id": 25036108,
+        "start_time": 2262.032,
+        "url": "https://faqieh.com/ar/media/864514?t=2262.032"
+      },
+      {
+        "content": "والأصل في الخطاب للمعين أي الأصل في الخطاب أن يكون لمعين لمعين واحد كان أو أكثر لأن وضع المعارف على أن تستعمل لمعين مع أن الخطاب هو توجيه الكلام إلى حاضر",
+        "end_time": 2289.498,
+        "formatted_timestamp": "37:51",
+        "highlighted_content": null,
+        "id": 25036109,
+        "start_time": 2271.52,
+        "url": "https://faqieh.com/ar/media/864514?t=2271.52"
+      },
+      {
+        "content": "والترك فيه أي في الخطاب أي قد يترك الخطاب مع معين إلى غيره للعموم البين",
+        "end_time": 2299.776,
+        "formatted_timestamp": "38:09",
+        "highlighted_content": null,
+        "id": 25036110,
+        "start_time": 2289.99,
+        "url": "https://faqieh.com/ar/media/864514?t=2289.99"
+      },
+      {
+        "content": "الشامل لكل مخاطب على سبيل البدليه اي ليعم الخطاب كل مخاطب على سبيل البدل نحو ولو ترى اذ المجرمون ناكسو رؤوسهم عند ربهم هذا فيه نوع من الخفاء لان الذي يعم على سبيل",
+        "end_time": 2319.408,
+        "formatted_timestamp": "38:19",
+        "highlighted_content": null,
+        "id": 25036111,
+        "start_time": 2299.776,
+        "url": "https://faqieh.com/ar/media/864514?t=2299.776"
+      },
+      {
+        "content": "البدلية النكرة الفرق بين النكرة والمعرفة أن النكرة تعم على سبيل البدلية والعموم يعم على سبيل الجميع نعم",
+        "end_time": 2338.656,
+        "formatted_timestamp": "38:39",
+        "highlighted_content": null,
+        "id": 25036112,
+        "start_time": 2319.408,
+        "url": "https://faqieh.com/ar/media/864514?t=2319.408"
+      },
+      {
+        "content": "فتقول اكرم رجلا فرجلا يصدق على كل رجل لكن واحد على سبيل البدنيه لكن لم تقول اكرم الرجال يجب عليك ان تكرم كل الرجال على وجه الارض ولذلك قال ما استغرق الصالح دفعه",
+        "end_time": 2360.048,
+        "formatted_timestamp": "38:58",
+        "highlighted_content": null,
+        "id": 25036113,
+        "start_time": 2338.656,
+        "url": "https://faqieh.com/ar/media/864514?t=2338.656"
+      },
+      {
+        "content": "إلا الذين آمنوا قوله إلا الذين آمنوا تدل على أن الإنسان المقصود به هنا كل إنسان فهو هنا كأنه أشار إلى",
+        "end_time": 2371.77,
+        "formatted_timestamp": "39:20",
+        "highlighted_content": null,
+        "id": 25036114,
+        "start_time": 2360.048,
+        "url": "https://faqieh.com/ar/media/864514?t=2360.048"
+      },
+      {
+        "content": "على سبيل البدلية فهذا أصلا يكون في النكرة ما يكون في المعرفة لكن كأن المعرفة هنا مقصود بها النكرة هواية كقوله هنا ولو ترى أي ترى كل رأي",
+        "end_time": 2387.578,
+        "formatted_timestamp": "39:31",
+        "highlighted_content": null,
+        "id": 25036115,
+        "start_time": 2371.782,
+        "url": "https://faqieh.com/ar/media/864514?t=2371.782"
+      },
+      {
+        "content": "لرأى أمرا عظيما يعني يرى من رأى أي نفس يرى يرى الهول في هذا هذا هو المقصود بالكلام أيوا تفضل صلى الله عليكم",
+        "end_time": 2402.298,
+        "formatted_timestamp": "39:48",
+        "highlighted_content": null,
+        "id": 25036116,
+        "start_time": 2388.294,
+        "url": "https://faqieh.com/ar/media/864514?t=2388.294"
+      },
+      {
+        "content": "قال للعموم البين الشامل لكل مخاطب على سبيل البدليه اي ليعم الخطاب كل مخاطب على سبيل البدل نحو ولو ترى اذ المجرمون ناكص رؤوسهم عند ربهم فانه لا يريد بقوله ولو ترى مخاطبا معينا قصدا الى",
+        "end_time": 2422.544,
+        "formatted_timestamp": "40:02",
+        "highlighted_content": null,
+        "id": 25036117,
+        "start_time": 2402.79,
+        "url": "https://faqieh.com/ar/media/864514?t=2402.79"
+      },
+      {
+        "content": "تفظيع حالهم اي تناهت حالهم في الظهور لاهل المحشر الى حيث يمتنع خفاؤها فلا يختص بها رؤيه راء دون راء واذا كان كذلك فلا يختص بهذا الخطاب مخاطب دون مخاطب بل كل من يتاتى منه الرؤيه فله مدخل",
+        "end_time": 2442.208,
+        "formatted_timestamp": "40:22",
+        "highlighted_content": null,
+        "id": 25036118,
+        "start_time": 2422.544,
+        "url": "https://faqieh.com/ar/media/864514?t=2422.544"
+      },
+      {
+        "content": "فله مدخل في هذا الخطاب والله اعلم. قال وعلمي وعلمية فللاحضار وقصد تعظيم او احتقار. قال وبعلمية اي واما كون المسند اليه معرفا بالعلميه",
+        "end_time": 2462.096,
+        "formatted_timestamp": "40:42",
+        "highlighted_content": null,
+        "id": 25036119,
+        "start_time": 2442.208,
+        "url": "https://faqieh.com/ar/media/864514?t=2442.208"
+      },
+      {
+        "content": "أي بإيراده علما، وهو ما وضع لشيء مع جميع مشخصاته وقدمها على بقية المعارف لأنها أعرف منها.",
+        "end_time": 2473.2,
+        "formatted_timestamp": "41:02",
+        "highlighted_content": null,
+        "id": 25036120,
+        "start_time": 2462.096,
+        "url": "https://faqieh.com/ar/media/864514?t=2462.096"
+      },
+      {
+        "content": "العلم ينقسم إلى ثلاثة أقسام: اسم، ولقب، وكنيته. قال في الخلاصة: اسم يعين المسمى مطلقا علمه.",
+        "end_time": 2487.93,
+        "formatted_timestamp": "41:13",
+        "highlighted_content": null,
+        "id": 25036121,
+        "start_time": 2473.2,
+        "url": "https://faqieh.com/ar/media/864514?t=2473.2"
+      },
+      {
+        "content": "واسمن أتى وكنية ولقبا اسمن عبد الله كنية أبو فلان",
+        "end_time": 2499.642,
+        "formatted_timestamp": "41:30",
+        "highlighted_content": null,
+        "id": 25036122,
+        "start_time": 2490.502,
+        "url": "https://faqieh.com/ar/media/864514?t=2490.502"
+      },
+      {
+        "content": "ولقب يعني الفضل أو العباس أو الكريم والعلم موضوع لبيان هذا الشيء ولذلك لو تدخل عليه ال ما تزيده",
+        "end_time": 2519.962,
+        "formatted_timestamp": "41:40",
+        "highlighted_content": null,
+        "id": 25036123,
+        "start_time": 2500.134,
+        "url": "https://faqieh.com/ar/media/864514?t=2500.134"
+      },
+      {
+        "content": "وذكر ذا وحذفه صيان العباس وعباس وفضل والفضل ان لا لانه هو هو معرفه بالعلنيه وان اذا ذات لا تزيدوا وانما هو لذبح ما قد كان عنه نقل ل ل",
+        "end_time": 2540.496,
+        "formatted_timestamp": "42:00",
+        "highlighted_content": null,
+        "id": 25036124,
+        "start_time": 2520.742,
+        "url": "https://faqieh.com/ar/media/864514?t=2520.742"
+      },
+      {
+        "content": "ذبح ما عنه نبطل اما للفضل او لغيره. نعم. كالكريم او اللئيم اعوذ بالله. تفضل. صلى الله عليكم. قال رحمه الله فللاحضار اي فللاحضار المسند اليه في ذهن السامع ابتداء باسم مختص به.",
+        "end_time": 2560.016,
+        "formatted_timestamp": "42:20",
+        "highlighted_content": null,
+        "id": 25036125,
+        "start_time": 2540.496,
+        "url": "https://faqieh.com/ar/media/864514?t=2540.496"
+      },
+      {
+        "content": "وقولنا ابتداءً أي أول مرة احترازًا عن إحضاره ثانية بالضمير الغائب نحو جاءني زيد وهو راكب، وقولنا باسم مختص",
+        "end_time": 2570.976,
+        "formatted_timestamp": "42:40",
+        "highlighted_content": null,
+        "id": 25036126,
+        "start_time": 2560.016,
+        "url": "https://faqieh.com/ar/media/864514?t=2560.016"
+      },
+      {
+        "content": "به اي بالمسند اليه بحيث لا يطلق على غيره باعتبار هذا الوضع نحن قل هو الله احد واحترزنا به عن احضاره بضمير المتكلم والمخاطب واسم الاشاره والموصول والمعرف بلام العهد والاضافه فانه يمكن احضاره",
+        "end_time": 2590.576,
+        "formatted_timestamp": "42:50",
+        "highlighted_content": null,
+        "id": 25036127,
+        "start_time": 2570.976,
+        "url": "https://faqieh.com/ar/media/864514?t=2570.976"
+      },
+      {
+        "content": "بعينه ابتداءً بكل واحد منها لكن ليس شيء منها مختصًا بمسند إليه معين قال وقصد تعظيم أو احتقار كما في الألقاب الصالحة لمدح النحو ركب علي أو ذم النحو هرب معاوية",
+        "end_time": 2609.04,
+        "formatted_timestamp": "43:10",
+        "highlighted_content": null,
+        "id": 25036128,
+        "start_time": 2590.576,
+        "url": "https://faqieh.com/ar/media/864514?t=2590.576"
+      },
+      {
+        "content": "وعن ضربة. يشم فيه رائحه ال رائحه ما هي جيده. ايوه هذا الكلام ايوه ومعاويه رضي الله عنه صحابي جليل وقد اخطا والحق ما",
+        "end_time": 2628.784,
+        "formatted_timestamp": "43:29",
+        "highlighted_content": null,
+        "id": 25036129,
+        "start_time": 2609.04,
+        "url": "https://faqieh.com/ar/media/864514?t=2609.04"
+      },
+      {
+        "content": "ضع عن وتقتل عمار الفئه الباغيه وابن عمر لما قال له معاويه لم اعتزلت؟ قال ندمت بعد ذلك ولكنه صحابي كريم طيب والصحابه غير معصومين فهذا ينبغي",
+        "end_time": 2650.256,
+        "formatted_timestamp": "43:48",
+        "highlighted_content": null,
+        "id": 25036130,
+        "start_time": 2628.784,
+        "url": "https://faqieh.com/ar/media/864514?t=2628.784"
+      },
+      {
+        "content": "أن لا نظلمه وينبغي أن لا نتعداه قال ابن العربي هؤلاء ناس",
+        "end_time": 2656.912,
+        "formatted_timestamp": "44:10",
+        "highlighted_content": null,
+        "id": 25036131,
+        "start_time": 2650.256,
+        "url": "https://faqieh.com/ar/media/864514?t=2650.256"
+      },
+      {
+        "content": "طهر الله منهم سيوفنا فلنطهر السنتنا ولابن العربي كتاب جيد العواصم من القواصم ولابن الوزير اليماني جيد ايضا له كتاب في هذا الجانب وهذا باب وعر والدخول",
+        "end_time": 2676.624,
+        "formatted_timestamp": "44:16",
+        "highlighted_content": null,
+        "id": 25036132,
+        "start_time": 2656.912,
+        "url": "https://faqieh.com/ar/media/864514?t=2656.912"
+      },
+      {
+        "content": "فيه خطير فينبغي الانسان ان لا يدخل فيه الا بعلم ويعلم ولا يتعدى النصوص فكراهيه الصحابه مشكله وتبديعهم جريمه وايضا ترك النصوص الصريحه الصحيحه مشكله فينبغي ان ناخذ",
+        "end_time": 2698.448,
+        "formatted_timestamp": "44:36",
+        "highlighted_content": null,
+        "id": 25036133,
+        "start_time": 2676.624,
+        "url": "https://faqieh.com/ar/media/864514?t=2676.624"
+      },
+      {
+        "content": "ونتعامل مع الامور برفق. نعم. والصحابه وقع بينهم قتال كل واحد متاول. علي والعباس في البخاري. كان بينهم مشكله على وقف فدك.",
+        "end_time": 2718.202,
+        "formatted_timestamp": "44:58",
+        "highlighted_content": null,
+        "id": 25036134,
+        "start_time": 2698.448,
+        "url": "https://faqieh.com/ar/media/864514?t=2698.448"
+      },
+      {
+        "content": "وهو العباس وهو علي فهذه طبيعه البشر فلذلك ينبغي ان ونعلم انهم عدول جميعا من ثبتت صحبته تجاوز القنطره لان الله قال وكلهم وعد الله الحسنى",
+        "end_time": 2739.706,
+        "formatted_timestamp": "45:20",
+        "highlighted_content": null,
+        "id": 25036135,
+        "start_time": 2720.326,
+        "url": "https://faqieh.com/ar/media/864514?t=2720.326"
+      },
+      {
+        "content": "لا تسبوا أصحابي هو الذي نفسي بيده لا... ماذا؟ لو أنفق أحدكم مثل أحد ما بلغ مد أحدهم ولا نصيفه",
+        "end_time": 2760.89,
+        "formatted_timestamp": "45:40",
+        "highlighted_content": null,
+        "id": 25036136,
+        "start_time": 2740.39,
+        "url": "https://faqieh.com/ar/media/864514?t=2740.39"
+      },
+      {
+        "content": "فينبغي أن نبتعد عن هذا أما الذين يسبون الصحابة قالت عائشة رضي الله عنها: ما ترى",
+        "end_time": 2769.85,
+        "formatted_timestamp": "46:01",
+        "highlighted_content": null,
+        "id": 25036137,
+        "start_time": 2761.03,
+        "url": "https://faqieh.com/ar/media/864514?t=2761.03"
+      },
+      {
+        "content": "كرامة الله لاصحابه لما ماتوا وكفت ايديهم عن العمل هيأ الله لهم من يسبهم ليأخذوا حسناته ان كان له حسنات وسبوا ابي بكر وعمر جريمه",
+        "end_time": 2788.848,
+        "formatted_timestamp": "46:09",
+        "highlighted_content": null,
+        "id": 25036138,
+        "start_time": 2769.894,
+        "url": "https://faqieh.com/ar/media/864514?t=2769.894"
+      },
+      {
+        "content": "الشيخين كنت انا وابو بكر كنت انا وعمر مروا ابا بكر فليصلي بالناس اه يا ابن الخطاب ما راك الشيطان سالكا فج الا سلك فجا اخرى والحديث في البخاري ويكون ناس يسبونهم هذا نوع من الالحاد والجرم والكذب",
+        "end_time": 2809.52,
+        "formatted_timestamp": "46:28",
+        "highlighted_content": null,
+        "id": 25036139,
+        "start_time": 2788.848,
+        "url": "https://faqieh.com/ar/media/864514?t=2788.848"
+      },
+      {
+        "content": "لا يعلمه إلا الله ومن يضلل الله فلا هادي له لما تتعجب أبو طالب",
+        "end_time": 2817.69,
+        "formatted_timestamp": "46:49",
+        "highlighted_content": null,
+        "id": 25036140,
+        "start_time": 2809.52,
+        "url": "https://faqieh.com/ar/media/864514?t=2809.52"
+      },
+      {
+        "content": "أبو طالب ربى النبي صلى الله عليه وسلم ويعلم يقينا أنه صادق وكان يقول في شعره الجميل ولقد علمت بأن دين محمد من خير أديان البرية دينا لولا الملامة",
+        "end_time": 2838.4,
+        "formatted_timestamp": "46:58",
+        "highlighted_content": null,
+        "id": 25036141,
+        "start_time": 2818.502,
+        "url": "https://faqieh.com/ar/media/864514?t=2818.502"
+      },
+      {
+        "content": "او حذار مسبة لوجدتني سمحا بذاك مبينا وفي اخر نقطة الصفر عياذا بالله يقول هو على ملة عبد المطلب جاءه شياطين الانس فلذلك من دعائه يا مقلب القلوب",
+        "end_time": 2858.298,
+        "formatted_timestamp": "47:18",
+        "highlighted_content": null,
+        "id": 25036142,
+        "start_time": 2838.4,
+        "url": "https://faqieh.com/ar/media/864514?t=2838.4"
+      },
+      {
+        "content": "ثبت قلوبنا على دينكم هذا الذي يخوف ما الذي كتب لنا في اللوح المحفوظ وكان الإمام سفيان الثوري لما كبرت سنه يكثر البكاء",
+        "end_time": 2876.442,
+        "formatted_timestamp": "47:38",
+        "highlighted_content": null,
+        "id": 25036143,
+        "start_time": 2858.598,
+        "url": "https://faqieh.com/ar/media/864514?t=2858.598"
+      },
+      {
+        "content": "فقال له جلساءه: يا إمام أنت على خير، مما تخاف؟ قال: أنا لا أخاف من ذنوبي، قال: ومما تخاف؟ قال: نخاف",
+        "end_time": 2889.36,
+        "formatted_timestamp": "47:58",
+        "highlighted_content": null,
+        "id": 25036144,
+        "start_time": 2878.406,
+        "url": "https://faqieh.com/ar/media/864514?t=2878.406"
+      },
+      {
+        "content": "أن يؤخذ إيماني قبل أن نموت. يخاف من السابقة. إن الرجل لا يعمل بعمل أهل الجنة فيما يبدو للناس في البخاري حتى لا يكون بينها وبينها إلا ذراع فيسبق عليه القلم فيعمل بعمل أهل النار فيدخلها. أرجو",
+        "end_time": 2908.976,
+        "formatted_timestamp": "48:09",
+        "highlighted_content": null,
+        "id": 25036145,
+        "start_time": 2889.36,
+        "url": "https://faqieh.com/ar/media/864514?t=2889.36"
+      },
+      {
+        "content": "أدعو الله السلامة والعافية ولذلك الواحد يحاسب ويخاف ويدعو ويتجنب المعاصي",
+        "end_time": 2918.16,
+        "formatted_timestamp": "48:28",
+        "highlighted_content": null,
+        "id": 25036146,
+        "start_time": 2908.976,
+        "url": "https://faqieh.com/ar/media/864514?t=2908.976"
+      },
+      {
+        "content": "والاستهتار والاحتقار والسخرية من الدين ومن أولياء الله لأنها سبب في العطب وفي سوء الخاتمة أرجو الله العافية نعم",
+        "end_time": 2933.328,
+        "formatted_timestamp": "48:38",
+        "highlighted_content": null,
+        "id": 25036147,
+        "start_time": 2918.16,
+        "url": "https://faqieh.com/ar/media/864514?t=2918.16"
+      },
+      {
+        "content": "وقصد تعظيم أو احتقار كما في الألقاب الصالحة لمدح النحو ركب علي أو ذم النحو هرب معاوية",
+        "end_time": 2942.816,
+        "formatted_timestamp": "48:53",
+        "highlighted_content": null,
+        "id": 25036148,
+        "start_time": 2933.328,
+        "url": "https://faqieh.com/ar/media/864514?t=2933.328"
+      },
+      {
+        "content": "وعبر في التلخيص بالاهانه موضع الاحتقار وزاد فيه او كنايه قال الشارح عن معنى يصلح له الاسم نحو ابو لهب فعل كذا كنايه عن كونه جهنميا وزاد ايضا او اهانه كأنه جهنمي",
+        "end_time": 2962.266,
+        "formatted_timestamp": "49:02",
+        "highlighted_content": null,
+        "id": 25036149,
+        "start_time": 2942.816,
+        "url": "https://faqieh.com/ar/media/864514?t=2942.816"
+      },
+      {
+        "content": "أبو لهب ناية عن كونه عن كونه جهنمي أيوه عن كونه جهنميا جهنمي أيوه فعلي منسوب الجهنم",
+        "end_time": 2982.33,
+        "formatted_timestamp": "49:25",
+        "highlighted_content": null,
+        "id": 25036150,
+        "start_time": 2965.062,
+        "url": "https://faqieh.com/ar/media/864514?t=2965.062"
+      },
+      {
+        "content": "كاتب جهنمياً كاتب جهنمياً ها؟ جهنمي طيب يمكن ترجع لها",
+        "end_time": 2998.01,
+        "formatted_timestamp": "49:44",
+        "highlighted_content": null,
+        "id": 25036151,
+        "start_time": 2984.454,
+        "url": "https://faqieh.com/ar/media/864514?t=2984.454"
+      },
+      {
+        "content": "كناية عن كونه جهنمي وزاد أيضا أو إيهام استلذاذه أي وجدان العلم",
+        "end_time": 3008.09,
+        "formatted_timestamp": "49:59",
+        "highlighted_content": null,
+        "id": 25036152,
+        "start_time": 2999.718,
+        "url": "https://faqieh.com/ar/media/864514?t=2999.718"
+      },
+      {
+        "content": "لذيذة، نحو قوله بالله يا وبيات القاع قلن لنا ليلاي منكن أم ليلى من البشر",
+        "end_time": 3020.378,
+        "formatted_timestamp": "50:08",
+        "highlighted_content": null,
+        "id": 25036153,
+        "start_time": 3008.198,
+        "url": "https://faqieh.com/ar/media/864514?t=3008.198"
+      },
+      {
+        "content": "ليلاي منكن أم ليلاي من البشر هذا يعني لإستلذاذه ومحبته للكلام فذكره وقال فيه نعم",
+        "end_time": 3033.05,
+        "formatted_timestamp": "50:20",
+        "highlighted_content": null,
+        "id": 25036154,
+        "start_time": 3020.998,
+        "url": "https://faqieh.com/ar/media/864514?t=3020.998"
+      },
+      {
+        "content": "قال بالله يا ظبيات القاع قلن لنا ليلاي منكن ام ليلى من البشر وزاد ايضا او التبرك به نحو الله الهادي ومحمد الشفيع قال التفتزاني او نحو ذلك كالتفاؤل والتطير والتسجيل على السامع وغير ذلك مما يناسب اعتباره في الاعلام",
+        "end_time": 3052.88,
+        "formatted_timestamp": "50:33",
+        "highlighted_content": null,
+        "id": 25036155,
+        "start_time": 3033.126,
+        "url": "https://faqieh.com/ar/media/864514?t=3033.126"
+      },
+      {
+        "content": "انتهى. قال وصلة للجهل والتعظيم للشأن والإيماء والتفخيم. أول شيء في الصيلة قال للجهل. لأنك ما تعرف صلة الموصول إلا بهذا. واحد رأيته في المسجد",
+        "end_time": 3072.608,
+        "formatted_timestamp": "50:52",
+        "highlighted_content": null,
+        "id": 25036156,
+        "start_time": 3052.88,
+        "url": "https://faqieh.com/ar/media/864514?t=3052.88"
+      },
+      {
+        "content": "وناقشته في مساله تتعلق بالنحو بعدين جاء الخبر تقول الذي ناقشته بالامس في المسجد في النحو لا تعرف الا هذا عنه اذا تاتي بهذه الصله للج",
+        "end_time": 3092.176,
+        "formatted_timestamp": "51:12",
+        "highlighted_content": null,
+        "id": 25036157,
+        "start_time": 3072.608,
+        "url": "https://faqieh.com/ar/media/864514?t=3072.608"
+      },
+      {
+        "content": "إعني به لا تعرف غير هذا لا تعرف عنه الا هذا الامر، امر ثاني لا تعلمه هذا هو للجهل، نعم تفضل. حسن الله عليكم قال وصيله اي واما تعريف المسند اليه بالموصوليه اي بايراده اسم موصول وتخصيصه بالصله للجهل",
+        "end_time": 3115.504,
+        "formatted_timestamp": "51:32",
+        "highlighted_content": null,
+        "id": 25036158,
+        "start_time": 3092.176,
+        "url": "https://faqieh.com/ar/media/864514?t=3092.176"
+      },
+      {
+        "content": "جهل أي لجهل المخاطب أي عدم علمه بالأحوال المختصة به سوى الصلة كقولك الذي كان معنا أمس رجل عالم",
+        "end_time": 3126.352,
+        "formatted_timestamp": "51:55",
+        "highlighted_content": null,
+        "id": 25036159,
+        "start_time": 3115.504,
+        "url": "https://faqieh.com/ar/media/864514?t=3115.504"
+      },
+      {
+        "content": "وإنما خص الجهل بالمخاطب لأن ما لا يكون للمتكلم أو لكليهما علم بغير الصلة نحن الذين في بلاد المشرق لا أعرفهم أو لا نعرفهم قليل الجدوى ووقوعه نادر",
+        "end_time": 3143.456,
+        "formatted_timestamp": "52:06",
+        "highlighted_content": null,
+        "id": 25036160,
+        "start_time": 3126.352,
+        "url": "https://faqieh.com/ar/media/864514?t=3126.352"
+      },
+      {
+        "content": "والذين في بلاد المشرق لا نعرف طيب ما الذي تستفيد منه",
+        "end_time": 3152.096,
+        "formatted_timestamp": "52:23",
+        "highlighted_content": null,
+        "id": 25036161,
+        "start_time": 3143.456,
+        "url": "https://faqieh.com/ar/media/864514?t=3143.456"
+      },
+      {
+        "content": "الذين في بلاد مصر منهم طيب لا تعرفهم طيب لما تتكلم ماذا تفيدنا بها لما تأتي بهذا الأسلوب نعم تفضل",
+        "end_time": 3166.81,
+        "formatted_timestamp": "52:32",
+        "highlighted_content": null,
+        "id": 25036162,
+        "start_time": 3152.096,
+        "url": "https://faqieh.com/ar/media/864514?t=3152.096"
+      },
+      {
+        "content": "أحسن الله إليكم قال والتعظيم للشأن والتعظيم للشأن أي شأن الخبر على وجه الإيماء كقوله إن الذي سمك السماء بنى لنا بيتا دعائمه أعز وأطول",
+        "end_time": 3183.44,
+        "formatted_timestamp": "52:47",
+        "highlighted_content": null,
+        "id": 25036163,
+        "start_time": 3167.206,
+        "url": "https://faqieh.com/ar/media/864514?t=3167.206"
+      },
+      {
+        "content": "في قوله ان الذي سمك السماء ايماء الى ان الخبر المبني عليه امر من جنس الرفعه والبناء عند من لم عند من له ذوق سليم ثم فيه تعريض بتعظيم بناء بيته لكونه فعلا من رفع السماء التي لا بناء عليها",
+        "end_time": 3203.184,
+        "formatted_timestamp": "53:03",
+        "highlighted_content": null,
+        "id": 25036164,
+        "start_time": 3183.44,
+        "url": "https://faqieh.com/ar/media/864514?t=3183.44"
+      },
+      {
+        "content": "أعظم منها وأرفع أو شأن غيره أي غير الخبر نحن الذين كذبوا شعيبا كانوا هم الخاسرين",
+        "end_time": 3213.216,
+        "formatted_timestamp": "53:23",
+        "highlighted_content": null,
+        "id": 25036165,
+        "start_time": 3203.184,
+        "url": "https://faqieh.com/ar/media/864514?t=3203.184"
+      },
+      {
+        "content": "ففيه إيماء إلى أن الخبر المبني عليه مما ينبئ عن الخيبة والخسران وتعظيم لشأن شعيب عليه السلام. إذا فلينظر للسياقات، فلينظر للسياقات وللذوق في هذا الذين كذبوا شعيبا.",
+        "end_time": 3233.082,
+        "formatted_timestamp": "53:33",
+        "highlighted_content": null,
+        "id": 25036166,
+        "start_time": 3213.216,
+        "url": "https://faqieh.com/ar/media/864514?t=3213.216"
+      },
+      {
+        "content": "إذن شعيب رسول الذين كذبوه ولذا الذي تأتي للإشمئزاز وللإحترام وراودته التي هو في بيتها وقال الذي نجا منهما",
+        "end_time": 3248.794,
+        "formatted_timestamp": "53:53",
+        "highlighted_content": null,
+        "id": 25036167,
+        "start_time": 3233.35,
+        "url": "https://faqieh.com/ar/media/864514?t=3233.35"
+      },
+      {
+        "content": "قالوا: يا أيها الذين نزل عليه الذكر، فالتعبير بالذي يعطي للمتكلم فسحة، يدل على الاحترام وعلى الاشمئزاز، والصلة تبين...",
+        "end_time": 3268.698,
+        "formatted_timestamp": "54:10",
+        "highlighted_content": null,
+        "id": 25036168,
+        "start_time": 3250.278,
+        "url": "https://faqieh.com/ar/media/864514?t=3250.278"
+      },
+      {
+        "content": "احسن الله اليكم نعم قال والايماء اي الاشاره الاشاره اي تعريف المسند اليه بالموصوليه للاشاره الى طريق بناء الخبر يعني تاتي بالموصول والصله للاشاره الى ان بناء الخبر عليه من اي وجه واي طريق من الثواب والعقاب والمدح والذكر",
+        "end_time": 3289.296,
+        "formatted_timestamp": "54:29",
+        "highlighted_content": null,
+        "id": 25036169,
+        "start_time": 3269.542,
+        "url": "https://faqieh.com/ar/media/864514?t=3269.542"
+      },
+      {
+        "content": "ذمي وغير ذلك نحو قوله تعالى ان الذين يستكبرون عن عبادتي فان فيه ايماء الى ان الخبر المبني عليه امر من جنس العقاب والاذلال وهو قوله سيدخلون جهنم داخرين قال التفتزاني رحمه الله وحاصله اي الايماء ان تاتي",
+        "end_time": 3308.816,
+        "formatted_timestamp": "54:49",
+        "highlighted_content": null,
+        "id": 25036170,
+        "start_time": 3289.296,
+        "url": "https://faqieh.com/ar/media/864514?t=3289.296"
+      },
+      {
+        "content": "بالفاتحه على وجه ينبه الفطن على الخاتمه كالارصاد في علم البديع انتهى ثم قال في المختصر وربما يجعل اي الايماء ذريعه الى الاهانه لشان الخبر نحن ان الذي لا يحسن الفقه قد صنف",
+        "end_time": 3328.336,
+        "formatted_timestamp": "55:08",
+        "highlighted_content": null,
+        "id": 25036171,
+        "start_time": 3308.816,
+        "url": "https://faqieh.com/ar/media/864514?t=3308.816"
+      },
+      {
+        "content": "أيه أو لشأن غيره نحو إن الذي يتبع الشيطان فهو خاسر وقد يجعل ذريعة إلى تحقيق الخبر أي جعله محققا ثابتا نحو إن التي ضربت بيتا مهاجرة بكوفة الجند غانت",
+        "end_time": 3348.752,
+        "formatted_timestamp": "55:28",
+        "highlighted_content": null,
+        "id": 25036172,
+        "start_time": 3328.336,
+        "url": "https://faqieh.com/ar/media/864514?t=3328.336"
+      },
+      {
+        "content": "ودها غولوا فان في ض فان في ضرب ضرب البيت بكوفه بكوفه والمهاجره اليها ايماء الى ان طريق بناء الخبر مما ينبئ عن زوال المحبه وانقطاع الموده ثم انه يحقق زوال المحبه ويقرره حتى كان",
+        "end_time": 3370.064,
+        "formatted_timestamp": "55:48",
+        "highlighted_content": null,
+        "id": 25036173,
+        "start_time": 3348.752,
+        "url": "https://faqieh.com/ar/media/864514?t=3348.752"
+      },
+      {
+        "content": "أنه برهان عليه وهذا معنى تحقيق الخبر وهو مفقود في مثل إن الذي سمك السماء إذ ليس في رفع الله السماء تحقيق وتثبيت لبنائه لهم بيتا",
+        "end_time": 3386.448,
+        "formatted_timestamp": "56:10",
+        "highlighted_content": null,
+        "id": 25036174,
+        "start_time": 3370.064,
+        "url": "https://faqieh.com/ar/media/864514?t=3370.064"
+      },
+      {
+        "content": "فظهر الفرق بين الإيماء وتحقيق الخبر انتهى قال واتفقيني في تعريف المسند إليه بالموصولية قد يكون للتفخيم أي التعظيم والتهويل نحو قوله تعالى {فَغَشِيَهُم مِنَ الْيَمِّ مَا غَشِيَهُم} [فَإِنَّ فِي هَذَا الإِبْهَامِ مِنَ التَّفْخِيمِ مَا لا يَخْفَى}",
+        "end_time": 3409.168,
+        "formatted_timestamp": "56:26",
+        "highlighted_content": null,
+        "id": 25036175,
+        "start_time": 3386.448,
+        "url": "https://faqieh.com/ar/media/864514?t=3386.448"
+      },
+      {
+        "content": "وقد يكون المسند إليه اسم موصول لغير ما ذكر، كاستهجان التصريح بالاسم نحن قولك الذي خرج من السبيلين نقض الوضوء.",
+        "end_time": 3420.08,
+        "formatted_timestamp": "56:49",
+        "highlighted_content": null,
+        "id": 25036176,
+        "start_time": 3409.168,
+        "url": "https://faqieh.com/ar/media/864514?t=3409.168"
+      },
+      {
+        "content": "فإن التصريح باسم الخارج منهما كالغائط ونحوه قبيح أو زيادة التقرير أي تقرير الغرض المسوق له الكلام",
+        "end_time": 3430.368,
+        "formatted_timestamp": "57:00",
+        "highlighted_content": null,
+        "id": 25036177,
+        "start_time": 3420.08,
+        "url": "https://faqieh.com/ar/media/864514?t=3420.08"
+      },
+      {
+        "content": "نحن وراودته التي هو في بيتها عن نفسه فالغرض المسوق له الكلام نزاهة يوسف وطهارة ذيله",
+        "end_time": 3440.24,
+        "formatted_timestamp": "57:10",
+        "highlighted_content": null,
+        "id": 25036178,
+        "start_time": 3430.368,
+        "url": "https://faqieh.com/ar/media/864514?t=3430.368"
+      },
+      {
+        "content": "والمذكور أدل عليه من امرأة العزيز أو زليخا، لأنه إذا كان في بيتها وتمكن من نيل المراد منها ولم يفعل كان غاية في النزاهة.",
+        "end_time": 3453.69,
+        "formatted_timestamp": "57:20",
+        "highlighted_content": null,
+        "id": 25036179,
+        "start_time": 3440.24,
+        "url": "https://faqieh.com/ar/media/864514?t=3440.24"
+      },
+      {
+        "content": "إذن الذي هو في بيتها زيادة في مدح يوسف وإظهار عفته وفضله وراودته التي هو في بيتها",
+        "end_time": 3467.482,
+        "formatted_timestamp": "57:33",
+        "highlighted_content": null,
+        "id": 25036180,
+        "start_time": 3453.702,
+        "url": "https://faqieh.com/ar/media/864514?t=3453.702"
+      },
+      {
+        "content": "ونحن الآن نقول عمته أو عمه لمن يشتغل عنده فهي عمته وراودته",
+        "end_time": 3479.072,
+        "formatted_timestamp": "57:48",
+        "highlighted_content": null,
+        "id": 25036181,
+        "start_time": 3468.038,
+        "url": "https://faqieh.com/ar/media/864514?t=3468.038"
+      },
+      {
+        "content": "فجدير بأن يلبي لكن هو من الفضل والنبل والاستقامة ما لا يكون عند غيره ولذلك ينبغي للشباب أن لا ينسوا موقف يوسف هذا",
+        "end_time": 3496.474,
+        "formatted_timestamp": "57:59",
+        "highlighted_content": null,
+        "id": 25036182,
+        "start_time": 3479.072,
+        "url": "https://faqieh.com/ar/media/864514?t=3479.072"
+      },
+      {
+        "content": "قال: معاذ الله إنه ربي أحسن مثواي فالشاب إذا تعرض له بعض الشياطين ليوقعوا به فيقول لهم: معاذ الله ومن السبع الذين يظلهم الله شاب نشأ في طاعة الله",
+        "end_time": 3516.538,
+        "formatted_timestamp": "58:17",
+        "highlighted_content": null,
+        "id": 25036183,
+        "start_time": 3497.414,
+        "url": "https://faqieh.com/ar/media/864514?t=3497.414"
+      },
+      {
+        "content": "ولا يوجد شيء أضر من المعاصي وبالأخص للشباب لأنها تعرقله عن الفضائل المعاصي تعرقل عن الفضائل وتعوقه فكل مشكلة",
+        "end_time": 3537.28,
+        "formatted_timestamp": "58:37",
+        "highlighted_content": null,
+        "id": 25036184,
+        "start_time": 3517.382,
+        "url": "https://faqieh.com/ar/media/864514?t=3517.382"
+      },
+      {
+        "content": "وراءها معصية فلنبتعد عن ذلك ونعلم أن طاعة الله عز ورفعة وكرامة وأن أكبر أسباب الغنى الاستغفار والصلاة",
+        "end_time": 3553.338,
+        "formatted_timestamp": "58:57",
+        "highlighted_content": null,
+        "id": 25036185,
+        "start_time": 3537.28,
+        "url": "https://faqieh.com/ar/media/864514?t=3537.28"
+      },
+      {
+        "content": "أكبر أسباب الغنى الاستغفار والصلاة ما الدليل على ذلك؟ استغفروا ربكم ويمددكم بأموال",
+        "end_time": 3566.01,
+        "formatted_timestamp": "59:13",
+        "highlighted_content": null,
+        "id": 25036186,
+        "start_time": 3553.99,
+        "url": "https://faqieh.com/ar/media/864514?t=3553.99"
+      },
+      {
+        "content": "قال في آخر طه: وأمر أهلك بالصلاة واصطبر عليها. قال: كيف نعيش خمس صلوات في اليوم والليلة ولا بد من وضوء ولا بد من جماعة؟ قالوا: لا نسألك رزقا نحن نرجو.",
+        "end_time": 3582.458,
+        "formatted_timestamp": "59:26",
+        "highlighted_content": null,
+        "id": 25036187,
+        "start_time": 3566.534,
+        "url": "https://faqieh.com/ar/media/864514?t=3566.534"
+      },
+      {
+        "content": "ما أجمل ديننا وما أحسنه وما أنجعه لحل مشاكل أهل الأرض ولكن نحن نريد الثمن والمذموم وهذا شيء لا يكون نعم صلى الله عليكم",
+        "end_time": 3599.776,
+        "formatted_timestamp": "59:43",
+        "highlighted_content": null,
+        "id": 25036188,
+        "start_time": 3583.462,
+        "url": "https://faqieh.com/ar/media/864514?t=3583.462"
+      },
+      {
+        "content": "قال رحمه الله: او تنبيه المخاطب على خطأ النحو ان الذين ترونهم اخوانكم يشفي غليل صدورهم ان تصرعوا، اي تهلكوا او تصابوا بالحوادث، ففيه من التنبيه على خطأهم في هذا الظن ما ليس في قولك ان القوم الفلاني، والله تعالى اعلم.",
+        "end_time": 3619.642,
+        "formatted_timestamp": "59:59",
+        "highlighted_content": null,
+        "id": 25036189,
+        "start_time": 3599.776,
+        "url": "https://faqieh.com/ar/media/864514?t=3599.776"
+      },
+      {
+        "content": "قال: وَبِإِشَارَةٍ لِّذِي فَهْمٍ فَرْضٍ وبإشارة لذي فهم بطيء بالقرب والبعد او التوسط قال وبإشارة اي وإما تعريف المسند اليه بإيراده اسم إشارة للتعريض بغباوة السامع. ايوه لان الاشارة قيل ثلاثة وقيل اثنان ذلك",
+        "end_time": 3644.464,
+        "formatted_timestamp": "1:00:19",
+        "highlighted_content": null,
+        "id": 25036190,
+        "start_time": 3619.654,
+        "url": "https://faqieh.com/ar/media/864514?t=3619.654"
+      },
+      {
+        "content": "ذاك ذا للقريب وذاك للمتوسل وذلك للبعيد وقال بعض علماء النحو أو اللغة ذاك",
+        "end_time": 3661.37,
+        "formatted_timestamp": "1:00:44",
+        "highlighted_content": null,
+        "id": 25036191,
+        "start_time": 3644.464,
+        "url": "https://faqieh.com/ar/media/864514?t=3644.464"
+      },
+      {
+        "content": "للقريب وذلك للبعيد لا للقريب وذاك وذلك كل للبعيد ولا فيه متوسط ولكن هذا هو قال للتوسطي لان هذا هو المشهور بين الناس نعم أحسن الله إليكم",
+        "end_time": 3680.73,
+        "formatted_timestamp": "1:01:01",
+        "highlighted_content": null,
+        "id": 25036192,
+        "start_time": 3661.99,
+        "url": "https://faqieh.com/ar/media/864514?t=3661.99"
+      },
+      {
+        "content": "قال وبإشارة اي وإما تعريف المسند اليه بإيراده اسم إشارة للتعريض بغباوة السامع حتى كأنه لا يدرك غير المحسوس كما أشار اليه بقوله لذي فهم بطيء فلا يتميز عنده شيء إلا بالحس كقول الفرزدق أولئك آبائي فجئني",
+        "end_time": 3700.88,
+        "formatted_timestamp": "1:01:21",
+        "highlighted_content": null,
+        "id": 25036193,
+        "start_time": 3681.126,
+        "url": "https://faqieh.com/ar/media/864514?t=3681.126"
+      },
+      {
+        "content": "بمثلهم اذا جمعتنا يا جرير المجامع او بيان حال مشار اليه بالقرب نحو هذا زيد والبعد نحو ذلك زيد والتوسط نحو ذاك زيد واخر ذكر التوسط لانه انما يتحقق بعد تحقق الطرفين وربما جعل القرب ذري",
+        "end_time": 3720.4,
+        "formatted_timestamp": "1:01:40",
+        "highlighted_content": null,
+        "id": 25036194,
+        "start_time": 3700.88,
+        "url": "https://faqieh.com/ar/media/864514?t=3700.88"
+      },
+      {
+        "content": "إعة إلى التحقير كقوله تعالى: \"وإذ رأوك وإذا رأوك إن يتخذونك إلا هزوا أهذا الذي بعث الله رسولا\" وربما جعل البعد ذريعة إلى التعظيم كقوله تعالى: \"الم ذلك الكتاب لا ريب فيه\"",
+        "end_time": 3740.096,
+        "formatted_timestamp": "1:02:00",
+        "highlighted_content": null,
+        "id": 25036195,
+        "start_time": 3720.4,
+        "url": "https://faqieh.com/ar/media/864514?t=3720.4"
+      },
+      {
+        "content": "ذهابا إلى بُعد درجته ونحوه وتلك الجنة التي أورثتموها بما كنتم تعملون",
+        "end_time": 3748.4,
+        "formatted_timestamp": "1:02:20",
+        "highlighted_content": null,
+        "id": 25036196,
+        "start_time": 3740.096,
+        "url": "https://faqieh.com/ar/media/864514?t=3740.096"
+      },
+      {
+        "content": "وقد يجعل ذريعة إلى التحقير كما يقال ذلك اللعين فعل كذا وقد يكون تعريف المسند إليه بالإشارة للتنبيه عند تعقيب المشار إليه بأوصاف على أنه أي المشار إليه جدير بما يرد بعد",
+        "end_time": 3768.208,
+        "formatted_timestamp": "1:02:28",
+        "highlighted_content": null,
+        "id": 25036197,
+        "start_time": 3748.4,
+        "url": "https://faqieh.com/ar/media/864514?t=3748.4"
+      },
+      {
+        "content": "بعده من اجلها حقيق بذلك لاجل الاوصاف التي ذكرت بعد المشار اليه نحو الذين يؤمنون بالغيب ويقيمون الصلاه الى قوله تعالى واولئك هم المفلحون وان والسياقات تميز نعم",
+        "end_time": 3788.09,
+        "formatted_timestamp": "1:02:48",
+        "highlighted_content": null,
+        "id": 25036198,
+        "start_time": 3768.208,
+        "url": "https://faqieh.com/ar/media/864514?t=3768.208"
+      },
+      {
+        "content": "قال فانه عقب المشار اليه وهو الذين يؤمنون باوصاف متعدده من الايمان بالغيب واقام الصلاه وغير ذلك ثم عرف المسند اليه بالاشاره تنبيها على ان المشار اليهم احقاء بما يرد بعد اولئك وهو كونهم على هدى عاجلا والفوز",
+        "end_time": 3808.976,
+        "formatted_timestamp": "1:03:09",
+        "highlighted_content": null,
+        "id": 25036199,
+        "start_time": 3789.222,
+        "url": "https://faqieh.com/ar/media/864514?t=3789.222"
+      },
+      {
+        "content": "بالفلاح آجله من اجل اتصافهم بالاوصاف المذكوره وقد يكون المسند اليه معرفا بالاشاره لتمييز لتمييزه اكمل تمييز لغرض من الاغراض كقوله هذا ابو الصقر فردا في محاسنه من نسل شيبان بين الضار والسلم وهما شجرتان",
+        "end_time": 3828.496,
+        "formatted_timestamp": "1:03:28",
+        "highlighted_content": null,
+        "id": 25036200,
+        "start_time": 3808.976,
+        "url": "https://faqieh.com/ar/media/864514?t=3808.976"
+      },
+      {
+        "content": "في البادية يعني يقيمون في البادية لان فقد العز في الحضر. وانا اللي عن هذا ابو الصخر يعني لا مثيل له من نسل شيبان هذه القبيله محترمه في البادية بين الضال والسلم في البادية.",
+        "end_time": 3850.416,
+        "formatted_timestamp": "1:03:48",
+        "highlighted_content": null,
+        "id": 25036201,
+        "start_time": 3828.496,
+        "url": "https://faqieh.com/ar/media/864514?t=3828.496"
+      },
+      {
+        "content": "لأن البادية أحفظ للأعراق والأنساب أما المدن فتضيع فيه الأنساب لأن القبائل لحفظ الإنسان فإذا جاءت الناس للمدن ضاع النسب لأن",
+        "end_time": 3868.384,
+        "formatted_timestamp": "1:04:10",
+        "highlighted_content": null,
+        "id": 25036202,
+        "start_time": 3850.416,
+        "url": "https://faqieh.com/ar/media/864514?t=3850.416"
+      },
+      {
+        "content": "المدني يحمي كل واحد اما البادية ما فيها سلطة تحميه فيكون الامور تختلف نعم",
+        "end_time": 3879.61,
+        "formatted_timestamp": "1:04:28",
+        "highlighted_content": null,
+        "id": 25036203,
+        "start_time": 3868.384,
+        "url": "https://faqieh.com/ar/media/864514?t=3868.384"
+      },
+      {
+        "content": "صلى الله عليكم قال: وأن لعهد أو حقيقة وقد يفيد الاستغراق أو لمن فرد",
+        "end_time": 3888.698,
+        "formatted_timestamp": "1:04:40",
+        "highlighted_content": null,
+        "id": 25036204,
+        "start_time": 3880.134,
+        "url": "https://faqieh.com/ar/media/864514?t=3880.134"
+      },
+      {
+        "content": "وال لعهد اي واما تعريف المسند اليه بال وعبر عنها في التلخيص باللام فللاشاره الى معهود فاطلق المصدر واراد به فباللام فللاشاره الى بل لبعض اقوال العلماء في النحو الحظ",
+        "end_time": 3908.56,
+        "formatted_timestamp": "1:04:48",
+        "highlighted_content": null,
+        "id": 25036205,
+        "start_time": 3888.806,
+        "url": "https://faqieh.com/ar/media/864514?t=3888.806"
+      },
+      {
+        "content": "تعريف او اللام فقط او اللام اشاره الى القول الثاني فلما لا يبين هذا هو هو يعترض على على الشارح ونحن نعترض عليه شويه كذا ايه تفضل سلام عليكم",
+        "end_time": 3928.506,
+        "formatted_timestamp": "1:05:08",
+        "highlighted_content": null,
+        "id": 25036206,
+        "start_time": 3908.56,
+        "url": "https://faqieh.com/ar/media/864514?t=3908.56"
+      },
+      {
+        "content": "قل فاطلق المصدر واراد به اسم المفعول اي حصته من الحقيقه معهوده بين المتكلم والمخاطب واحدا كان او اثنين او جماعه لتقدم ذكره صريحا ويسمى العهد الخارجي الحقيقي او كنايه ويسمى العهد الخارجي التقديري نحو قوله تعالى وليس الذكر ك",
+        "end_time": 3948.816,
+        "formatted_timestamp": "1:05:29",
+        "highlighted_content": null,
+        "id": 25036207,
+        "start_time": 3929.062,
+        "url": "https://faqieh.com/ar/media/864514?t=3929.062"
+      },
+      {
+        "content": "الانثى اي ليس الذكر الذي طلبت او اي ليس الذكر الذي طلبت امراه عمرانك التي وهبت لها اي كالانثى التي وهبت لها الانثى اشاره الى ما سبق ذكره صريح في قوله تعالى قالت ربي اني وضعتها انثى",
+        "end_time": 3968.336,
+        "formatted_timestamp": "1:05:48",
+        "highlighted_content": null,
+        "id": 25036208,
+        "start_time": 3948.816,
+        "url": "https://faqieh.com/ar/media/864514?t=3948.816"
+      },
+      {
+        "content": "لكنه ليس مسندا ليس مسندا اليه والذكر اشاره الى ما سبق ذكره كنايه في قوله تعالى اني نذرت لك ما في بطني محررا فان فنذرها تريد ذكرا لان الاناث لسنا",
+        "end_time": 3987.856,
+        "formatted_timestamp": "1:06:08",
+        "highlighted_content": null,
+        "id": 25036209,
+        "start_time": 3968.336,
+        "url": "https://faqieh.com/ar/media/864514?t=3968.336"
+      },
+      {
+        "content": "أهلا للقيام بالمسيري، لطروء وحدوث شيء عليهن يمنعهن من ممارسة المساجد. فقال: وليس الذكر كالأنثى.",
+        "end_time": 4003.642,
+        "formatted_timestamp": "1:06:27",
+        "highlighted_content": null,
+        "id": 25036210,
+        "start_time": 3987.856,
+        "url": "https://faqieh.com/ar/media/864514?t=3987.856"
+      },
+      {
+        "content": "حقيقه الذكر تختلف عن حقيقه الانثى. اذا هذا هو المصروف ايوه جنس ما هذه الحقيقه تختلف عن هذه الحقيقه ولكن بعض النساء يكن افضل من الرجال كمولا من الرجال ولم يكمل من النساء الا",
+        "end_time": 4023.52,
+        "formatted_timestamp": "1:06:43",
+        "highlighted_content": null,
+        "id": 25036211,
+        "start_time": 4003.718,
+        "url": "https://faqieh.com/ar/media/864514?t=4003.718"
+      },
+      {
+        "content": "أربعة و... وقال فالصالحات قانتات حافظات للغيب خير متاع الدنيا",
+        "end_time": 4032.698,
+        "formatted_timestamp": "1:07:03",
+        "highlighted_content": null,
+        "id": 25036212,
+        "start_time": 4023.52,
+        "url": "https://faqieh.com/ar/media/864514?t=4023.52"
+      },
+      {
+        "content": "المرأة الصالحة إن نظرت إليها أسرتك، وإن أمرتها أطاعتك، وإن غبت عنها حفظتك في نفسها ومالك، فالصالحات قانتات حافظات للغيب، ولكن",
+        "end_time": 4047.792,
+        "formatted_timestamp": "1:07:12",
+        "highlighted_content": null,
+        "id": 25036213,
+        "start_time": 4032.806,
+        "url": "https://faqieh.com/ar/media/864514?t=4032.806"
+      },
+      {
+        "content": "حقيقة الرجولة يعني تختلف عن المرأة قال تعالى: وليست ذكر كالأنثى وقال: الرجال قوامون على النساء وقال: بما أنفقوا من أموالهم",
+        "end_time": 4064.986,
+        "formatted_timestamp": "1:07:27",
+        "highlighted_content": null,
+        "id": 25036214,
+        "start_time": 4047.792,
+        "url": "https://faqieh.com/ar/media/864514?t=4047.792"
+      },
+      {
+        "content": "وَلِذَٰلِكَ الْوَظِيفَةُ لِلْمَرْأَةِ ضَرُورَةٌ... أيوه، الْوَظِيفَةُ لِلْمَرْأَةِ ضَرُورَةٌ تقدر بقدرها الله لم يجب عليها نفقه ولا كسوه ولا مهر ولا شيء فوظيفتها ضروره والرجل يجب عليه الانفاق ويجب عليه القوامه وهذا الانفاق هو الذي",
+        "end_time": 4094.672,
+        "formatted_timestamp": "1:07:45",
+        "highlighted_content": null,
+        "id": 25036215,
+        "start_time": 4065.99,
+        "url": "https://faqieh.com/ar/media/864514?t=4065.99"
+      },
+      {
+        "content": "جعل الدرجه فاذا كانت هي تنفق استوت الرؤوس فاذا استوت الرؤوس جاءت الاشكالات وكثرت الطلاق وكثرت النفره والحساسيات واصبحت تظن انه يريد مالها",
+        "end_time": 4114.426,
+        "formatted_timestamp": "1:08:14",
+        "highlighted_content": null,
+        "id": 25036216,
+        "start_time": 4094.672,
+        "url": "https://faqieh.com/ar/media/864514?t=4094.672"
+      },
+      {
+        "content": "وأصبح أهلها يتحسسون وجاءت الخلافات ولذلك للرجال حقوق وللنساء حقوق ولذلك هذا الحق إذا تعداه الرجل تستوي الرؤوس القوامة",
+        "end_time": 4134.682,
+        "formatted_timestamp": "1:08:34",
+        "highlighted_content": null,
+        "id": 25036217,
+        "start_time": 4114.694,
+        "url": "https://faqieh.com/ar/media/864514?t=4114.694"
+      },
+      {
+        "content": "بالعداله اما اذا لم يعدل تستوى الرؤوس فابعدوا حكما من اهله وحكما من اهلنا استوت الرؤوس الان ما رايت اجمل من الاسلام فحري بنا ان نفهم ديننا وان نعمل به وان ننشره الحل في الاسلام",
+        "end_time": 4154.688,
+        "formatted_timestamp": "1:08:54",
+        "highlighted_content": null,
+        "id": 25036218,
+        "start_time": 4134.822,
+        "url": "https://faqieh.com/ar/media/864514?t=4134.822"
+      },
+      {
+        "content": "سكان الأرض لا يحل مشاكلهم إلا الإسلام هذه أمور يجب أن نبينها للناس وأن ندعو لها وأن نفهمها نعم",
+        "end_time": 4167.994,
+        "formatted_timestamp": "1:09:14",
+        "highlighted_content": null,
+        "id": 25036219,
+        "start_time": 4154.688,
+        "url": "https://faqieh.com/ar/media/864514?t=4154.688"
+      },
+      {
+        "content": "إذن هذا الذي يريد أنه لي حقيقة، تفضل. صلى الله عليكم",
+        "end_time": 4178.522,
+        "formatted_timestamp": "1:09:28",
+        "highlighted_content": null,
+        "id": 25036220,
+        "start_time": 4168.998,
+        "url": "https://faqieh.com/ar/media/864514?t=4168.998"
+      },
+      {
+        "content": "قال فان لفظ ماء وان كان يعم الذكور والاناث لكن التحرير وهو ان يعتق الولد لخدمه بيت المقدس انما يكون للذكور دون الاناث وهو مسند اليه وقد يستغنى عن تقديم ذكره لتقدم علم المخاطب نحو خرج الامير اذا لم اذا لم",
+        "end_time": 4198.896,
+        "formatted_timestamp": "1:09:39",
+        "highlighted_content": null,
+        "id": 25036221,
+        "start_time": 4179.142,
+        "url": "https://faqieh.com/ar/media/864514?t=4179.142"
+      },
+      {
+        "content": "يكن في البلد الا امير واحد وظاهر صنيع الشارح يؤذن بان الانثى في قوله وليس الذكر كالانثى مثال للمسند اليه المعمودي الذي تقدم ذكره صريحا مع انه مخالف للواقع فتامل او حقيقه اي او للاشاره الى الحقيقه",
+        "end_time": 4218.416,
+        "formatted_timestamp": "1:09:58",
+        "highlighted_content": null,
+        "id": 25036222,
+        "start_time": 4198.896,
+        "url": "https://faqieh.com/ar/media/864514?t=4198.896"
+      },
+      {
+        "content": "نفسها ومفهوم المسمى من غير اعتبار لما صدق عليه من الافراد كقولك الرجل خير من المراه قال في المطول ومنه اللام الداخله على المعرف على المعرفات نحن الانسان حيوان ناطق والكلمه لفظ وضع",
+        "end_time": 4237.936,
+        "formatted_timestamp": "1:10:18",
+        "highlighted_content": null,
+        "id": 25036223,
+        "start_time": 4218.416,
+        "url": "https://faqieh.com/ar/media/864514?t=4218.416"
+      },
+      {
+        "content": "بمعنى المفرد ونحو ذلك لان التعريف للماهيات انتهى وقد يفيد المعرف باللام المشار بها الى الحقيقه الاستغراق نحو ان الانسان لفي خسر اشير باللام الى الحقيقه لكن لم يقصد",
+        "end_time": 4257.456,
+        "formatted_timestamp": "1:10:37",
+        "highlighted_content": null,
+        "id": 25036224,
+        "start_time": 4237.936,
+        "url": "https://faqieh.com/ar/media/864514?t=4237.936"
+      },
+      {
+        "content": "بها الماهية من حيث هي هي ولا من حيث تحققها في ضمن بعض الافراد بل في ضمن الجميع بدليل صحه الاستثناء الذي شرطه دخول المستثنى في المستثنى منه لو سكت عن ذكره قال في التلخيص وهو اي الاستغراق ضربان حقيقي",
+        "end_time": 4280.272,
+        "formatted_timestamp": "1:10:57",
+        "highlighted_content": null,
+        "id": 25036225,
+        "start_time": 4257.456,
+        "url": "https://faqieh.com/ar/media/864514?t=4257.456"
+      },
+      {
+        "content": "نحو قوله تعالى عالم الغيب والشهادة أي كل غيب وشهادة",
+        "end_time": 4286.64,
+        "formatted_timestamp": "1:11:20",
+        "highlighted_content": null,
+        "id": 25036226,
+        "start_time": 4280.272,
+        "url": "https://faqieh.com/ar/media/864514?t=4280.272"
+      },
+      {
+        "content": "وعرفي نحن جمع الامير الصاغه اي صاغه بلده او مملكته انتهى. تفضل. او لمن فرد اي قد ياتي المعرف بلام الحقيقه لواحد من الافراد باعتبار عهديته في الذهن كقولك ادخل",
+        "end_time": 4306.288,
+        "formatted_timestamp": "1:11:26",
+        "highlighted_content": null,
+        "id": 25036227,
+        "start_time": 4286.64,
+        "url": "https://faqieh.com/ar/media/864514?t=4286.64"
+      },
+      {
+        "content": "ادخلي السوق حيث لا عهد في الخارج ومثله قوله تعالى واخاف ان ياكله الذئب والله اعلم هذا فيه شويه دقه يقول لك الذئب هنا والسوق المقصود بها",
+        "end_time": 4323.536,
+        "formatted_timestamp": "1:11:46",
+        "highlighted_content": null,
+        "id": 25036228,
+        "start_time": 4306.288,
+        "url": "https://faqieh.com/ar/media/864514?t=4306.288"
+      },
+      {
+        "content": "اي سوق يعني اشتري لنا ادخل السوق يعني اذهب واشتري سوق اي سوق واكله الذئب ما معقول ياكله كل الذئاب اي ذئب من الذئاب اكله الذيب ما يسطر",
+        "end_time": 4343.216,
+        "formatted_timestamp": "1:12:03",
+        "highlighted_content": null,
+        "id": 25036229,
+        "start_time": 4323.536,
+        "url": "https://faqieh.com/ar/media/864514?t=4323.536"
+      },
+      {
+        "content": "عليه الذيب هنا هذا هو المقصود نعم تفضل احسن الله عليكم قال وبإضافة فالاختصار نعم وللذم او احتقار قال وبإضافة اي تعريف المسند اليه بالاضافة الى شيء من المعارف فالاختصار اي",
+        "end_time": 4362.736,
+        "formatted_timestamp": "1:12:23",
+        "highlighted_content": null,
+        "id": 25036230,
+        "start_time": 4343.216,
+        "url": "https://faqieh.com/ar/media/864514?t=4343.216"
+      },
+      {
+        "content": "لان الاضافه اخصر طريق الى احضاره في ذهن السامع كقوله هوايا مع الركب اليمانين مصعد جنيب وجثماني بمكه موثق فهوايا اقل من الذي اهوى الذي اهوى زياده لكن هواي",
+        "end_time": 4381.21,
+        "formatted_timestamp": "1:12:42",
+        "highlighted_content": null,
+        "id": 25036231,
+        "start_time": 4362.736,
+        "url": "https://faqieh.com/ar/media/864514?t=4362.736"
+      },
+      {
+        "content": "إذن يؤتى بالاضافه للاختصار تعريف بالاضافه للاختصار نعم. صلى الله عليكم. قال فلفظ هوايا اخسر من الذي اهواه. نعم وللذم اي وقد يكون تعريف المسند اليه بالاضافه للذم نحن علماء البلد فعلوا كذا.",
+        "end_time": 4404.56,
+        "formatted_timestamp": "1:13:01",
+        "highlighted_content": null,
+        "id": 25036232,
+        "start_time": 4381.926,
+        "url": "https://faqieh.com/ar/media/864514?t=4381.926"
+      },
+      {
+        "content": "أو احتقاري أي أو يكون تعريفه بالإضافة إلى -بالإضافة لاحتقار المضاف نحو ولد الحجام حاضر.",
+        "end_time": 4417.28,
+        "formatted_timestamp": "1:13:24",
+        "highlighted_content": null,
+        "id": 25036233,
+        "start_time": 4404.56,
+        "url": "https://faqieh.com/ar/media/864514?t=4404.56"
+      },
+      {
+        "content": "أو المضاف إليه نحو ضارب زيد حاضر، أو غيرهما نحو ولد الحجام جليس زيد. وقد يكون تعريف المسند إليه بالإضافة لتضمنها تعظيما لشأن المضاف إليه نحو عبد حضر، أو المضاف نحو",
+        "end_time": 4436.944,
+        "formatted_timestamp": "1:13:37",
+        "highlighted_content": null,
+        "id": 25036234,
+        "start_time": 4417.28,
+        "url": "https://faqieh.com/ar/media/864514?t=4417.28"
+      },
+      {
+        "content": "عبد الخليفة ركب أو غيرهما نحن عبد السلطان عندي قال في المطول وقد تكون الإضافة لإغنائها عن تفصيل متعذر نحن اتفق أهل الحق على كذا",
+        "end_time": 4453.248,
+        "formatted_timestamp": "1:13:56",
+        "highlighted_content": null,
+        "id": 25036235,
+        "start_time": 4436.944,
+        "url": "https://faqieh.com/ar/media/864514?t=4436.944"
+      },
+      {
+        "content": "أو متعسر النحو: أهل البلد فعلوا كذا. أو لأنه يمنع عن التفصيل مانع كتقديم بعض على بعض من غير مرجح نحو حضر اليوم علماء البلد وكالتصريح بذمهم وإهانتهم نحو علماء البلد فعلوا كذا وكسئامة السامع أو المخاطب نحو حضر أهل السوق",
+        "end_time": 4477.136,
+        "formatted_timestamp": "1:14:13",
+        "highlighted_content": null,
+        "id": 25036236,
+        "start_time": 4453.248,
+        "url": "https://faqieh.com/ar/media/864514?t=4453.248"
+      },
+      {
+        "content": "او لتضمن الاضافه تحريضا علي اكرام او علي اكرام او اذلال او نحوهما نحو صديقك او عدوك بالباب ومنه قوله تعالى لا تضار والده بولدها ولا مولود له بولده",
+        "end_time": 4493.392,
+        "formatted_timestamp": "1:14:37",
+        "highlighted_content": null,
+        "id": 25036237,
+        "start_time": 4477.136,
+        "url": "https://faqieh.com/ar/media/864514?t=4477.136"
+      },
+      {
+        "content": "فإنه لما نويت المرأة عن المضارة أضيف الولد إليها استعطافا لها عليه وكذا الوالد أو لتضر... هذا من الإعجاز لا تضار والدة بولدها",
+        "end_time": 4509.786,
+        "formatted_timestamp": "1:14:53",
+        "highlighted_content": null,
+        "id": 25036238,
+        "start_time": 4493.392,
+        "url": "https://faqieh.com/ar/media/864514?t=4493.392"
+      },
+      {
+        "content": "إذا فك الإدغام احتمال أن يكون اسم فاعل أو اسم مفعول والقرآن حمال الوجوه لا تضار والدته لا تضاري الوالدة بولدها",
+        "end_time": 4528.474,
+        "formatted_timestamp": "1:15:10",
+        "highlighted_content": null,
+        "id": 25036239,
+        "start_time": 4510.086,
+        "url": "https://faqieh.com/ar/media/864514?t=4510.086"
+      },
+      {
+        "content": "أبوه فتطلب منه أكثر مما يطلب، ولا يضارن والد بولده فيمنعها من إرضاع الولد،",
+        "end_time": 4542.81,
+        "formatted_timestamp": "1:15:29",
+        "highlighted_content": null,
+        "id": 25036240,
+        "start_time": 4529.67,
+        "url": "https://faqieh.com/ar/media/864514?t=4529.67"
+      },
+      {
+        "content": "ولذلك القرآن يأتي ب ب بمعاني كثيرة ولذلك لا تضار أضغم فالكلام يحتمل تضاريل وتضار وقال هناك في الحد وأطعموا القانعا",
+        "end_time": 4562.202,
+        "formatted_timestamp": "1:15:44",
+        "highlighted_content": null,
+        "id": 25036241,
+        "start_time": 4544.742,
+        "url": "https://faqieh.com/ar/media/864514?t=4544.742"
+      },
+      {
+        "content": "والمعتر القانع السائم والقانع المتعفف والمعتر الواسطه بينهما كما قال ابن جزي الكلبي في تسهيله اطعموا السائل واطعموا المتعفف واطعموا الواسطه بينهما الذي لا يسال ولا يتألم",
+        "end_time": 4586.512,
+        "formatted_timestamp": "1:16:03",
+        "highlighted_content": null,
+        "id": 25036242,
+        "start_time": 4563.014,
+        "url": "https://faqieh.com/ar/media/864514?t=4563.014"
+      },
+      {
+        "content": "يعرض لك نفسه هكذا او يحك عليك شويه لتنتبه ذلك قال الحر عبد ينقنع والحر عبد ان قنع فاقنع ولا تقنع فما شيء يسين سوى الطمع فالقانع",
+        "end_time": 4604.602,
+        "formatted_timestamp": "1:16:26",
+        "highlighted_content": null,
+        "id": 25036243,
+        "start_time": 4586.512,
+        "url": "https://faqieh.com/ar/media/864514?t=4586.512"
+      },
+      {
+        "content": "اسم فاعل من قنع وقنع وهذا إعجاز وإيجاز وجلال وكمال ما رأيت مثل ديننا ولا كتابنا فحري بنا أن نتجمل به وأن نعمل به وأن ننقذ سكان الأرض من النار",
+        "end_time": 4622.202,
+        "formatted_timestamp": "1:16:44",
+        "highlighted_content": null,
+        "id": 25036244,
+        "start_time": 4604.934,
+        "url": "https://faqieh.com/ar/media/864514?t=4604.934"
+      },
+      {
+        "content": "حري بأمة محمد صلى الله عليه وسلم أن تخطط لإنقاذ السكان أهل الأرض من النار وهذا لا يكون إلا بفهم الدين والعمل به ودعوة الناس إليه نعم صلى الله عليكم",
+        "end_time": 4640.96,
+        "formatted_timestamp": "1:17:02",
+        "highlighted_content": null,
+        "id": 25036245,
+        "start_time": 4622.534,
+        "url": "https://faqieh.com/ar/media/864514?t=4622.534"
+      },
+      {
+        "content": "قال رحمه الله او لتضمنها استهزاء او تهكما نحو ان رسول ان رسولكم الذي ارسل اليكم لمجنون او اعتبارا لطيفا مجازيا وهو الاضافه بادنى ملابسه من غير تملك واختصاص نحو كوكب الخرقاء او لانه لا",
+        "end_time": 4660.592,
+        "formatted_timestamp": "1:17:20",
+        "highlighted_content": null,
+        "id": 25036246,
+        "start_time": 4640.96,
+        "url": "https://faqieh.com/ar/media/864514?t=4640.96"
+      },
+      {
+        "content": "طريق الى احضاره سوى الاضافه نحو غلام زيد بالباب او لافاده الاضافه جنسيه وتعميما كقولهم تدلك على خزامى الارض النفحه من رائحتها النفحه من رائحتها يعني على جنس الخزامى وذلك لان الاسم المفرد",
+        "end_time": 4680.112,
+        "formatted_timestamp": "1:17:40",
+        "highlighted_content": null,
+        "id": 25036247,
+        "start_time": 4660.592,
+        "url": "https://faqieh.com/ar/media/864514?t=4660.592"
+      },
+      {
+        "content": "حامل لمعنى الجنسيه والفرديه فاذا اضيف اضافه هي من خوا هي من خواص الجنس دون الفرد علم ان القصد به الى الجنس كالوصف في نحو ولا طائر يطير بجناحيه انتهى قال وان منكرا فللتحقير والضد والاف",
+        "end_time": 4699.632,
+        "formatted_timestamp": "1:18:00",
+        "highlighted_content": null,
+        "id": 25036248,
+        "start_time": 4680.112,
+        "url": "https://faqieh.com/ar/media/864514?t=4680.112"
+      },
+      {
+        "content": "افراد والتكثير قال وان منكرا اي وان يكن المسند اليه منكرا وللتحقير والضد اي ضد التحقير وهو التعظيم ايوه",
+        "end_time": 4711.45,
+        "formatted_timestamp": "1:18:19",
+        "highlighted_content": null,
+        "id": 25036249,
+        "start_time": 4699.632,
+        "url": "https://faqieh.com/ar/media/864514?t=4699.632"
+      },
+      {
+        "content": "قال وقد جمعهما بقوله له حاجب في كل امر يشينه وليس له عن طالب العرف حاجبه. حاجب الاول معرف والثاني منكر له حاجب في كل امر له مانع من الحجا والعقل والفضل",
+        "end_time": 4732.08,
+        "formatted_timestamp": "1:18:32",
+        "highlighted_content": null,
+        "id": 25036250,
+        "start_time": 4712.326,
+        "url": "https://faqieh.com/ar/media/864514?t=4712.326"
+      },
+      {
+        "content": "يمنعه عن يفعل ما لا ينبغي له مانع يمنعه عن عمل الشين",
+        "end_time": 4741.114,
+        "formatted_timestamp": "1:18:52",
+        "highlighted_content": null,
+        "id": 25036251,
+        "start_time": 4732.08,
+        "url": "https://faqieh.com/ar/media/864514?t=4732.08"
+      },
+      {
+        "content": "له حاجب ايوه وقال وليس له عن فعل الخير مانع لا يحجبه اي شيء لا يكون عنده اي شيء يحجبه عن فعل الخير ولو كان ضئيلا له",
+        "end_time": 4761.616,
+        "formatted_timestamp": "1:19:01",
+        "highlighted_content": null,
+        "id": 25036252,
+        "start_time": 4741.862,
+        "url": "https://faqieh.com/ar/media/864514?t=4741.862"
+      },
+      {
+        "content": "حاجب في كل أمر يشينه له مانع يشينه عن الشين من العقل والفضل والكرم والسؤدد ثم قال وليس له",
+        "end_time": 4780.314,
+        "formatted_timestamp": "1:19:21",
+        "highlighted_content": null,
+        "id": 25036253,
+        "start_time": 4761.616,
+        "url": "https://faqieh.com/ar/media/864514?t=4761.616"
+      },
+      {
+        "content": "وليس له عن طالب العرف حاجب وليس له عن طالب الخير حاجب أي حاجب ما ما عنده",
+        "end_time": 4791.68,
+        "formatted_timestamp": "1:19:40",
+        "highlighted_content": null,
+        "id": 25036254,
+        "start_time": 4780.454,
+        "url": "https://faqieh.com/ar/media/864514?t=4780.454"
+      },
+      {
+        "content": "بواب ولا عند بابه شيء يمنعه من أن يأتيه المستجدي يريد خيرا فالأول للتعظيم والثاني للتحقيق كلام جميل",
+        "end_time": 4805.498,
+        "formatted_timestamp": "1:19:51",
+        "highlighted_content": null,
+        "id": 25036255,
+        "start_time": 4791.68,
+        "url": "https://faqieh.com/ar/media/864514?t=4791.68"
+      },
+      {
+        "content": "حفظاً. سلام الله عليكم. قال رحمه الله: فقوله له حاجب أي مانع عظيم وقوله وليس له عن طالب العرف حاجبه أي مانع حقير فكيف بالمانع العظيم؟ والإفراد أي قد يكون منكراً للقصد إلى فرد مما يقع عليه اسم الجنس نحو قوله تعالى.",
+        "end_time": 4825.392,
+        "formatted_timestamp": "1:20:05",
+        "highlighted_content": null,
+        "id": 25036256,
+        "start_time": 4805.638,
+        "url": "https://faqieh.com/ar/media/864514?t=4805.638"
+      },
+      {
+        "content": "وَجَاءَ رَجُلٌ مِنْ أَقَصَى الْمَدِينَةِ يَسْعَى قَالَ يَا مُوسَى إِنَّ الْمَلَأَ يَأْتَمِرُونَ بِكَ لِيَقْتُلُوكَ فَاخْرُجْ إِنِّي لَكَ مِنَ النَّاصِحِينَ - الآية 42",
+        "end_time": 4837.568,
+        "formatted_timestamp": "1:20:25",
+        "highlighted_content": null,
+        "id": 25036257,
+        "start_time": 4825.392,
+        "url": "https://faqieh.com/ar/media/864514?t=4825.392"
+      },
+      {
+        "content": "فرد من أشخاص الرجال والتكثير كقولهم إن له لإبلا وإن له لغنما أي كثيرة",
+        "end_time": 4849.344,
+        "formatted_timestamp": "1:20:37",
+        "highlighted_content": null,
+        "id": 25036258,
+        "start_time": 4837.568,
+        "url": "https://faqieh.com/ar/media/864514?t=4837.568"
+      },
+      {
+        "content": "قال وضده كم عمة لك يا جرير وخالة اي كثير من العمات ان كم تاتي للتكفير فهي داله هنا على التكفير والسياق هو الذي يميز نعم سلام اللهم آمين قال",
+        "end_time": 4869.072,
+        "formatted_timestamp": "1:20:49",
+        "highlighted_content": null,
+        "id": 25036259,
+        "start_time": 4849.344,
+        "url": "https://faqieh.com/ar/media/864514?t=4849.344"
+      },
+      {
+        "content": "وضده والوصف للتبيين والمدح والتخصيص والتعيين قال وضده اي ضد التكثير وهو التقليل نحو قوله تعالى ورضوان من الله اكبر اي شيء اي رضوان قليل اكبر من كل شيء من الله",
+        "end_time": 4886.874,
+        "formatted_timestamp": "1:21:09",
+        "highlighted_content": null,
+        "id": 25036260,
+        "start_time": 4869.072,
+        "url": "https://faqieh.com/ar/media/864514?t=4869.072"
+      },
+      {
+        "content": "نعم سبحان الذي أسرى بعبده ليلا قالوا ولو قليل الليل هذا قليل ولكنه في قدرة الله ومعجزته عظيم نعم أحسن الله عليكم",
+        "end_time": 4904.986,
+        "formatted_timestamp": "1:21:27",
+        "highlighted_content": null,
+        "id": 25036261,
+        "start_time": 4887.238,
+        "url": "https://faqieh.com/ar/media/864514?t=4887.238"
+      },
+      {
+        "content": "أي وشيء ما من رضوانه أكبر من ذلك كله لأن رضاه سبب سبب كل سعادة وفلاح قال في المختصر: والفرق بين التعظيم والتكثير أن التعظيم بحسب ارتفاع الشأن وعلو الطبقة والتكثير باعتبار الكميات والمقادير",
+        "end_time": 4926.688,
+        "formatted_timestamp": "1:21:46",
+        "highlighted_content": null,
+        "id": 25036262,
+        "start_time": 4906.854,
+        "url": "https://faqieh.com/ar/media/864514?t=4906.854"
+      },
+      {
+        "content": "تحقيقا كما في الابل تحقيقا كما في الابل او تقديرا كما في الرضوان وكذا التحقير والتقليل انتهى ومعنى قوله وكذا التحقير والتقليل اي ان التحقير يستعمل في انحطاط الشان والتقليل باعتبار الكميات قال في التلخيص وقد جاء التنكير للتعظيم",
+        "end_time": 4946.288,
+        "formatted_timestamp": "1:22:06",
+        "highlighted_content": null,
+        "id": 25036263,
+        "start_time": 4926.688,
+        "url": "https://faqieh.com/ar/media/864514?t=4926.688"
+      },
+      {
+        "content": "والتكثير نحو ان يكذبوك فقد كذبت رسل من قبلك اي ذوو عدد كثير وذوو ايات عظام. رسل جمعت جمعت الامرين وان يكذبوك فقد كذبت رسل كثيره عظماء. فالتنكير هنا جمع بين",
+        "end_time": 4965.808,
+        "formatted_timestamp": "1:22:26",
+        "highlighted_content": null,
+        "id": 25036264,
+        "start_time": 4946.288,
+        "url": "https://faqieh.com/ar/media/864514?t=4946.288"
+      },
+      {
+        "content": "التكفير والتعظيم، نعم... صلى الله عليكم قال في المطول ويجيء اي التنكير للتحقير والتقليل ايضا نحو اعطاني شيئا اي حقيرا قليلا فالتعظيم والتكثير قد يجتمعان وقد يفترقان وكذا التحقير والتقليل وقد ينكر المسند اليه لعدم علم المتكلم بجهه من جهات التعريف حقيقه او تجاهله او لانه يمنع",
+        "end_time": 4989.52,
+        "formatted_timestamp": "1:22:45",
+        "highlighted_content": null,
+        "id": 25036265,
+        "start_time": 4965.808,
+        "url": "https://faqieh.com/ar/media/864514?t=4965.808"
+      },
+      {
+        "content": "التعريف مانع مانع كقوله إذا سئم إذا سئمت مهنده يمين لطول الحمل بدله شمالا",
+        "end_time": 4999.152,
+        "formatted_timestamp": "1:23:09",
+        "highlighted_content": null,
+        "id": 25036266,
+        "start_time": 4989.52,
+        "url": "https://faqieh.com/ar/media/864514?t=4989.52"
+      },
+      {
+        "content": "لم لم يقل يمينه احترازا عن التصريح بنسبه السامه الى يمين الممدوح انتهى كلامه والوصف اي وصف المسند اليه وقدم من التوابع ذكر الوصف لكثره وقوعه واعتباراته يكون للتبيين اي مبينا",
+        "end_time": 5018.864,
+        "formatted_timestamp": "1:23:19",
+        "highlighted_content": null,
+        "id": 25036267,
+        "start_time": 4999.152,
+        "url": "https://faqieh.com/ar/media/864514?t=4999.152"
+      },
+      {
+        "content": "المسند إليه كاشفا عن معناه كقولك الجسم الطويل العريض العميق يحتاج إلى فراغ يشغله.",
+        "end_time": 5028.474,
+        "formatted_timestamp": "1:23:38",
+        "highlighted_content": null,
+        "id": 25036268,
+        "start_time": 5018.864,
+        "url": "https://faqieh.com/ar/media/864514?t=5018.864"
+      },
+      {
+        "content": "فإن هذه الأوصاف مما يوضح الجسم ويقع تعريفا له والمدح أي قد يكون الوصف للمدح أو الذم أو الترحم نحو جاء زيد العالم أو الجاهل أو المسكين",
+        "end_time": 5044.272,
+        "formatted_timestamp": "1:23:48",
+        "highlighted_content": null,
+        "id": 25036269,
+        "start_time": 5028.998,
+        "url": "https://faqieh.com/ar/media/864514?t=5028.998"
+      },
+      {
+        "content": "حيث يتعين الموصوف قبل ذكر الوصف وإلا لكان الوصف مخصصا والتخصيص أي قد يكون الوصف لتخصيص المسند إليه أي مقللا اشتراكه أو رافعا احتماله",
+        "end_time": 5060.592,
+        "formatted_timestamp": "1:24:04",
+        "highlighted_content": null,
+        "id": 25036270,
+        "start_time": 5044.272,
+        "url": "https://faqieh.com/ar/media/864514?t=5044.272"
+      },
+      {
+        "content": "قال في المختصر: وفي عرف النحاة التخصيص عبارة عن تقليل الاشتراك في النكرات والتوضيح عبارة... التخصيص التقليل في الاشتراك في المعارف.",
+        "end_time": 5074.97,
+        "formatted_timestamp": "1:24:20",
+        "highlighted_content": null,
+        "id": 25036271,
+        "start_time": 5060.592,
+        "url": "https://faqieh.com/ar/media/864514?t=5060.592"
+      },
+      {
+        "content": "لكن ايوه لان التخصيص في العمومات والتقييد في النكرات ولكن لا مانع لان هذا كان في عرف البلاغيين وهذا اصطلاح لان التخصيص في العمومات",
+        "end_time": 5095.45,
+        "formatted_timestamp": "1:24:35",
+        "highlighted_content": null,
+        "id": 25036272,
+        "start_time": 5075.846,
+        "url": "https://faqieh.com/ar/media/864514?t=5075.846"
+      },
+      {
+        "content": "والتقييد في النكرة تحرير رقبة مؤمنة حرمت عليكم والدم قال دما مسوحا قيد الدم بالمسوح اي هو هذا لكن في هذا يمكن يعطي هذا محل هذا او هذا في البلاغ نعم ما علق عليه المحشرين",
+        "end_time": 5125.264,
+        "formatted_timestamp": "1:24:55",
+        "highlighted_content": null,
+        "id": 25036273,
+        "start_time": 5095.846,
+        "url": "https://faqieh.com/ar/media/864514?t=5095.846"
+      },
+      {
+        "content": "طيب تفضل قال نعم والتخصيص أي قد يكون الوصف لتخصيص المسند إليه أو المقل أي مقللا اشتراكه أو رافعا احتماله",
+        "end_time": 5141.792,
+        "formatted_timestamp": "1:25:25",
+        "highlighted_content": null,
+        "id": 25036274,
+        "start_time": 5125.264,
+        "url": "https://faqieh.com/ar/media/864514?t=5125.264"
+      },
+      {
+        "content": "قال في المختصر: وفي عرف النحاة التخصيص عبارة عن تقليل الاشتراك في النكرات، والتوضيح عبارة عن رفع الاحتمال في المعارف نحن زيد التاجر عندنا، فإن وصفه بالتاجر يرفع احتمال التاجر وغيره، والتعيين",
+        "end_time": 5159.184,
+        "formatted_timestamp": "1:25:41",
+        "highlighted_content": null,
+        "id": 25036275,
+        "start_time": 5141.792,
+        "url": "https://faqieh.com/ar/media/864514?t=5141.792"
+      },
+      {
+        "content": "هو شرط في افاده الوصف المدح المدح او الذم او الترحم واذا لم يكن متعينا قبل ذكر الوصف كان الوصف مخصصا كما قدمناه وقد يكون الوصف للتاكيد نحن امس الدابر كان يوما عظيما ان لفظ امس مما يدل على الدبور",
+        "end_time": 5178.832,
+        "formatted_timestamp": "1:25:59",
+        "highlighted_content": null,
+        "id": 25036276,
+        "start_time": 5159.184,
+        "url": "https://faqieh.com/ar/media/864514?t=5159.184"
+      },
+      {
+        "content": "قد يكون الوصف لبيان المقصود وتفسيره كقوله تعالى وما من دابة في الارض ولا طائر يطير بجناحيه. حيث وصف دابة وطائرا بما هو من خواص الجنس لبيان ان القصد منها منهما الى الجنس دون الفرد وبهذا الاعتبار افاد هذا الوصف زيادة",
+        "end_time": 5198.352,
+        "formatted_timestamp": "1:26:18",
+        "highlighted_content": null,
+        "id": 25036277,
+        "start_time": 5178.832,
+        "url": "https://faqieh.com/ar/media/864514?t=5178.832"
+      },
+      {
+        "content": "التعميم والإحاطة هكذا ذكره التفتزاني رحمه الله وكونه مؤكدا فيحصل لدفع وهم كونه لا يشمل",
+        "end_time": 5209.85,
+        "formatted_timestamp": "1:26:38",
+        "highlighted_content": null,
+        "id": 25036278,
+        "start_time": 5198.352,
+        "url": "https://faqieh.com/ar/media/864514?t=5198.352"
+      },
+      {
+        "content": "قال: وكونه أي المسند إليه مؤكدا فيحصل لدفع وهمي أي توهمي",
+        "end_time": 5218.512,
+        "formatted_timestamp": "1:26:50",
+        "highlighted_content": null,
+        "id": 25036279,
+        "start_time": 5210.598,
+        "url": "https://faqieh.com/ar/media/864514?t=5210.598"
+      },
+      {
+        "content": "كونه لا يشمل أي عدم شموله نحن جاءني القوم كلهم أو أجمعون لئلا يتوهم أن بعضهم لم يجئ إلا أنك لم تعتد بهم.",
+        "end_time": 5231.696,
+        "formatted_timestamp": "1:26:58",
+        "highlighted_content": null,
+        "id": 25036280,
+        "start_time": 5218.512,
+        "url": "https://faqieh.com/ar/media/864514?t=5218.512"
+      },
+      {
+        "content": "أو أنك جعلت الفعل الواقع من البعض كالواقع من الكل بناءً على أنهم في حكم شخص واحد قال: والسهو والتجوز المباح ثم بيانه فللإيضاح.",
+        "end_time": 5246.138,
+        "formatted_timestamp": "1:27:11",
+        "highlighted_content": null,
+        "id": 25036281,
+        "start_time": 5231.696,
+        "url": "https://faqieh.com/ar/media/864514?t=5231.696"
+      },
+      {
+        "content": "قال: والسهو أو لدفع توهم السهو نحن جاءني زيد زيد لئلا يتوهم أن الجائي غير زيد وإنما ذكر زيد على سبيل السهو ولدفع توهم التجوز المباح أي التكلم بالمجاز",
+        "end_time": 5263.568,
+        "formatted_timestamp": "1:27:26",
+        "highlighted_content": null,
+        "id": 25036282,
+        "start_time": 5246.182,
+        "url": "https://faqieh.com/ar/media/864514?t=5246.182"
+      },
+      {
+        "content": "نَحْنُ قَطَعَ اللِّصَّ الْأَمِيرُ... الْأَمِيرُ أو نفسه أو عينه لئلا يتوهم أن القاطع بعض غلمانه وقد يكون التوكيد للتقرير أي تقرير المسند إليه أي تحقيق مدلوله ومفهومه أي جعله مقرر مقررا ومحققا ثابتا بحيث لا يظن به غيره نحن جاءني زيد زيد",
+        "end_time": 5287.088,
+        "formatted_timestamp": "1:27:43",
+        "highlighted_content": null,
+        "id": 25036283,
+        "start_time": 5263.568,
+        "url": "https://faqieh.com/ar/media/864514?t=5263.568"
+      },
+      {
+        "content": "إذا ظن المتكلم غفلة السامع عن سماع لفظه المسند إليه أو عن حمله على معناه والله أعلم ثم بيانه أي تعقيب المسند إليه بعطف البيان بل الإيضاح أي إيضاح المسند إليه",
+        "end_time": 5305.978,
+        "formatted_timestamp": "1:28:07",
+        "highlighted_content": null,
+        "id": 25036284,
+        "start_time": 5287.088,
+        "url": "https://faqieh.com/ar/media/864514?t=5287.088"
+      },
+      {
+        "content": "قال: باسم به يختص والإبدال يزيد تقريراً لما يقال. قال: باسم به يختص نحن قدم صديقك خالد. قال في المختصر:",
+        "end_time": 5320.026,
+        "formatted_timestamp": "1:28:26",
+        "highlighted_content": null,
+        "id": 25036285,
+        "start_time": 5306.118,
+        "url": "https://faqieh.com/ar/media/864514?t=5306.118"
+      },
+      {
+        "content": "ولا يلزم أن يكون الثاني أوضح لجواز أن يحصل الإيضاح من اجتماعهما، وقد يكون عطف البيان بغير اسم يخصه كقوله {وَالْمُؤْمِنِ الْعَائِذَاتِ الطَّيْرَ}.",
+        "end_time": 5335.152,
+        "formatted_timestamp": "1:28:40",
+        "highlighted_content": null,
+        "id": 25036286,
+        "start_time": 5320.55,
+        "url": "https://faqieh.com/ar/media/864514?t=5320.55"
+      },
+      {
+        "content": "فإن الطير عطف بيان للعائذات مع أنه ليس اسم يختص بها وقد يجيء عطف البيان لغير الإيضاح كما في قوله تعالى جعل الله تعالى",
+        "end_time": 5350.32,
+        "formatted_timestamp": "1:28:55",
+        "highlighted_content": null,
+        "id": 25036287,
+        "start_time": 5335.152,
+        "url": "https://faqieh.com/ar/media/864514?t=5335.152"
+      },
+      {
+        "content": "\"الطير طير والمؤمن والمؤمن العائدات\" يعني كأنه طير يعني قصدها تطير لا طيارة العائدات كأن الكلام مهم.",
+        "end_time": 5368.186,
+        "formatted_timestamp": "1:29:10",
+        "highlighted_content": null,
+        "id": 25036288,
+        "start_time": 5350.32,
+        "url": "https://faqieh.com/ar/media/864514?t=5350.32"
+      },
+      {
+        "content": "طيب اقرأ ماذا قال عليها قال فإن الطير عطف بيان للعائذات",
+        "end_time": 5376.432,
+        "formatted_timestamp": "1:29:28",
+        "highlighted_content": null,
+        "id": 25036289,
+        "start_time": 5368.55,
+        "url": "https://faqieh.com/ar/media/864514?t=5368.55"
+      },
+      {
+        "content": "مع انه ليس اسما يختص بها. قال وقد يجيء عطف البيان لغير الايضاح كما في قوله تعالى: جعل الله الكعبه البيت الحرام قياما للناس. ذكر صاحب الكشاف ان البيت الحرام عطف بيان للكعبه جيء به للمدح لا للايضاح كما تجيء الصفه لذلك.",
+        "end_time": 5396.016,
+        "formatted_timestamp": "1:29:36",
+        "highlighted_content": null,
+        "id": 25036290,
+        "start_time": 5376.432,
+        "url": "https://faqieh.com/ar/media/864514?t=5376.432"
+      },
+      {
+        "content": "انتهى والابدال من المسند اليه يزيد تقريرا لما يقال قال في المختصر هذا من عاده افتنان صاحب المفتاح حيث قال في التاكيد للتقرير وها هنا لزياده التقرير ومع هذا لا يخلو عن نكته وهي الايماء الى ان",
+        "end_time": 5415.536,
+        "formatted_timestamp": "1:29:56",
+        "highlighted_content": null,
+        "id": 25036291,
+        "start_time": 5396.016,
+        "url": "https://faqieh.com/ar/media/864514?t=5396.016"
+      },
+      {
+        "content": "الغرض من البدل هو ان يكون مقصودا بالنسبه والتقرير زياده تحصل تبعا وضمنا بخلاف التاكيد فان الغرض منه نفس التقرير والتحقيق نحن جاءني زيد اخوك",
+        "end_time": 5431.392,
+        "formatted_timestamp": "1:30:15",
+        "highlighted_content": null,
+        "id": 25036292,
+        "start_time": 5415.536,
+        "url": "https://faqieh.com/ar/media/864514?t=5415.536"
+      },
+      {
+        "content": "في بدل الكل ويحصل التقرير بالتكرير وجاءني القوم اكثرهم في بدل البعض وسلب زيد ثوبه في بدل الاشتمال وبيان التقرير فيهما ان المتبوع يش يشتمل على التابع اجمالا حتى كانه مذكور اما في بعض اما في البعض فظاهر",
+        "end_time": 5450.992,
+        "formatted_timestamp": "1:30:31",
+        "highlighted_content": null,
+        "id": 25036293,
+        "start_time": 5431.392,
+        "url": "https://faqieh.com/ar/media/864514?t=5431.392"
+      },
+      {
+        "content": "واما في الاشتمال فلان معناه ان يشتمل المبدل منه على على البدل لا كاشتمال الظرف على المظروف بل من حيث بل من حيث انه يكون مشعرا به اجمالا ومتقاضيا له بوجه ما بحيث تبقى النفس عند ذكر المبدل منه متشوفه",
+        "end_time": 5470.512,
+        "formatted_timestamp": "1:30:50",
+        "highlighted_content": null,
+        "id": 25036294,
+        "start_time": 5450.992,
+        "url": "https://faqieh.com/ar/media/864514?t=5450.992"
+      },
+      {
+        "content": "إلى ذكره منتظرة له قال وبالجملة يجب أن يكون المتبوع فيه بحيث يطلق ويراد به التابع نحن أعجبني زيد إذا أعجبك علمه بخلاف ضربت زيدا إذا ضربت إذا ضربت حماره ولهذا صرحوا بأن",
+        "end_time": 5490.032,
+        "formatted_timestamp": "1:31:10",
+        "highlighted_content": null,
+        "id": 25036295,
+        "start_time": 5470.512,
+        "url": "https://faqieh.com/ar/media/864514?t=5470.512"
+      },
+      {
+        "content": "نحو بان نحو جاءني زيد اخوه بدل غلط لا لا بدل اشتمال كما زعم بعض النحاه ثم بدل البعض بدل البعض والاشتمال بل بدل الكل ايضا لا يخلو عن ايضاح وتفسير ولم يتعرض لبدل الغلط لان",
+        "end_time": 5509.552,
+        "formatted_timestamp": "1:31:30",
+        "highlighted_content": null,
+        "id": 25036296,
+        "start_time": 5490.032,
+        "url": "https://faqieh.com/ar/media/864514?t=5490.032"
+      },
+      {
+        "content": "أنه لا يقع في فصيح الكلام انتهى. لأن الكلام هنا عن البلاغة وبذل الغلط ليس بلاغة فلا يأتي به نعم قال والعطف تفصيل مع اقتراب أو رد سامع إلى الصواب.",
+        "end_time": 5527.168,
+        "formatted_timestamp": "1:31:49",
+        "highlighted_content": null,
+        "id": 25036297,
+        "start_time": 5509.552,
+        "url": "https://faqieh.com/ar/media/864514?t=5509.552"
+      },
+      {
+        "content": "قال: والعطف أي جعل الشيء معطوفا على المسند إليه فلكون... فلكون... فلكون فيه تفصيل للمسند إليه مع اقتراب أي مع اختصار نحن جاءني زيد وعمرو",
+        "end_time": 5541.552,
+        "formatted_timestamp": "1:32:07",
+        "highlighted_content": null,
+        "id": 25036298,
+        "start_time": 5527.168,
+        "url": "https://faqieh.com/ar/media/864514?t=5527.168"
+      },
+      {
+        "content": "فإن فيه تفصيلا للفاعل بأن زيد وعمرو من غير دلاله على على تفصيل الفعل على أن المجيئين كانا معا أو مترتبين مع مهله أو بلا مهله واحترز بقوله مع اقتراب أي اختصار أي أي اختصار عن نحو جاءني زيد وجاءني عمرو",
+        "end_time": 5561.136,
+        "formatted_timestamp": "1:32:21",
+        "highlighted_content": null,
+        "id": 25036299,
+        "start_time": 5541.552,
+        "url": "https://faqieh.com/ar/media/864514?t=5541.552"
+      },
+      {
+        "content": "فإن فيه تفصيلا للمسند إليه مع أنه ليس من عطف المسند إليه قال في المختصر أو لتفصيل المسند إليه بأنه قد حصل من أحد المذكورين أولا ومن الآخر بعده مع مهلة بلا أو بلا مهلة كذلك أي مع اختصار واحترز بقوله كذلك",
+        "end_time": 5580.656,
+        "formatted_timestamp": "1:32:41",
+        "highlighted_content": null,
+        "id": 25036300,
+        "start_time": 5561.136,
+        "url": "https://faqieh.com/ar/media/864514?t=5561.136"
+      },
+      {
+        "content": "عن نحو جاءني زيد وعمر بعده بيوم او سنه نحو جاءني زيد فعمر او ثم عمر او جاء القوم حتي خالد",
+        "end_time": 5590.272,
+        "formatted_timestamp": "1:33:00",
+        "highlighted_content": null,
+        "id": 25036301,
+        "start_time": 5580.656,
+        "url": "https://faqieh.com/ar/media/864514?t=5580.656"
+      },
+      {
+        "content": "ثلاثة مشتركة في تفصيل المسند إلا أن الفاء تدل على التعقيب من غير تراخٍ وثم على التراخي.",
+        "end_time": 5601.664,
+        "formatted_timestamp": "1:33:10",
+        "highlighted_content": null,
+        "id": 25036302,
+        "start_time": 5590.272,
+        "url": "https://faqieh.com/ar/media/864514?t=5590.272"
+      },
+      {
+        "content": "هنا بس قوله هنا (والعطف تفصيل مع اقترابي) هنا يريد بالاقتراب قرب القرب ما هو البعد.",
+        "end_time": 5615.322,
+        "formatted_timestamp": "1:33:21",
+        "highlighted_content": null,
+        "id": 25036303,
+        "start_time": 5601.664,
+        "url": "https://faqieh.com/ar/media/864514?t=5601.664"
+      },
+      {
+        "content": "يعني هذا الذي وكذلك سيأتيك أنه يقول إذا تجزم إذا لا تجزم وإنما ما بعد إذا يعني مؤذن بتحقيق الوقوع",
+        "end_time": 5630.33,
+        "formatted_timestamp": "1:33:36",
+        "highlighted_content": null,
+        "id": 25036304,
+        "start_time": 5616.166,
+        "url": "https://faqieh.com/ar/media/864514?t=5616.166"
+      },
+      {
+        "content": "احيانا لانه يختصر بعض العبارات تكون شبه المهمه وكل هذا سياتي ان شاء الله في النوم تفضل سال الله اليكم قال وحتى على ان اجزاء ما قبلها مترتبه في الذهن من الاضعف الى الاقوى او بالعكس معنى تفصيل",
+        "end_time": 5650.928,
+        "formatted_timestamp": "1:33:51",
+        "highlighted_content": null,
+        "id": 25036305,
+        "start_time": 5631.174,
+        "url": "https://faqieh.com/ar/media/864514?t=5631.174"
+      },
+      {
+        "content": "فيها ان يعتبر تعلقه بالمتبوع اولا وبالتابع ثانيه من حيث انه اقوى اجزاء المتبوع او اضعف او اضعفها ولا يشترط فيها الترتيب الخارجي فان قلت في هذه الثلاثه ايضا تفصيل للمسند اليه فلم لم يقل او لتفصيلهما معا قل",
+        "end_time": 5670.448,
+        "formatted_timestamp": "1:34:10",
+        "highlighted_content": null,
+        "id": 25036306,
+        "start_time": 5650.928,
+        "url": "https://faqieh.com/ar/media/864514?t=5650.928"
+      },
+      {
+        "content": "قلت فرق بين ان يكون الشيء حاصلا من شيء وبين ان يكون مقصودا منه وتفصيل المسند اليه في هذه الثلاثه وان كان حاصلا وان كان حاصلا لكن ليس العطف بهذه الثلاثه لاجله لان الكلام اذا اشتمل على قيد زائد على مجرد الاثبات او النفي فهو الغرض",
+        "end_time": 5690.016,
+        "formatted_timestamp": "1:34:30",
+        "highlighted_content": null,
+        "id": 25036307,
+        "start_time": 5670.448,
+        "url": "https://faqieh.com/ar/media/864514?t=5670.448"
+      },
+      {
+        "content": "الخاص والمقصود من الكلام ففي هذه الثلاثه تفصيل المسند اليه كانه امر كان معلوما وانما سيق الكلام لبيان لبيان ان مجيء احدهما كان بعد الاخر فليتامل وهذا البحث مما اورده الشيخ في دلائل الاعجاز ووصى بالمحافظه عليه.",
+        "end_time": 5709.584,
+        "formatted_timestamp": "1:34:50",
+        "highlighted_content": null,
+        "id": 25036308,
+        "start_time": 5690.016,
+        "url": "https://faqieh.com/ar/media/864514?t=5690.016"
+      },
+      {
+        "content": "انتهى أو رد سامع اي عن الخطا في الحكم الى الصواب في ذلك الحكم نحن جاء زيد لا عمرو لمن اعتقد ان عمرا جاء جاءك دون زيد او انهما جاءك جميعا والاول قصر قلب والثاني قصر افراد وسياتي تقريرهما في باب القصر ان",
+        "end_time": 5733.68,
+        "formatted_timestamp": "1:35:09",
+        "highlighted_content": null,
+        "id": 25036309,
+        "start_time": 5709.584,
+        "url": "https://faqieh.com/ar/media/864514?t=5709.584"
+      },
+      {
+        "content": "ان شاء الله تعالى وقد يكون العطف لصرف الحكم عن محكوم عليه الى محكوم عليه اخر نحن جاءني زيد بل عمر او ما جاءني عمر بل زيد او يكون للشك من المتكلم او لتشكيك السامع اي ايقاعه في الشك نحن جاءني زيد او عمر",
+        "end_time": 5752.528,
+        "formatted_timestamp": "1:35:33",
+        "highlighted_content": null,
+        "id": 25036310,
+        "start_time": 5733.68,
+        "url": "https://faqieh.com/ar/media/864514?t=5733.68"
+      },
+      {
+        "content": "أو للإبهام نحن وإنا أو إياكم لعلى هدى أو في ضلال مبين أو للتخيير أو للإباحة نحن ليدخل الدار زيد أو عمرو",
+        "end_time": 5763.392,
+        "formatted_timestamp": "1:35:52",
+        "highlighted_content": null,
+        "id": 25036311,
+        "start_time": 5752.528,
+        "url": "https://faqieh.com/ar/media/864514?t=5752.528"
+      },
+      {
+        "content": "والفرق بينهما ان في الاباحه يجوز الجمع بخلاف التخيير. قال والفصل للتخصيص والتقديم فلاهتمام يحصل التقسيم. والفصل اي تعقيب المسند اليه بضمير الفصل. ايوه والفصل هنا مقصود به هو ضمير الفصل.",
+        "end_time": 5783.024,
+        "formatted_timestamp": "1:36:03",
+        "highlighted_content": null,
+        "id": 25036312,
+        "start_time": 5763.392,
+        "url": "https://faqieh.com/ar/media/864514?t=5763.392"
+      },
+      {
+        "content": "نعم. الكلام مهم. ايوه. قال والفصل اي تعقيب المسند اليه بضمير الفصل وانما جعل من احوال المسند اليه لانه يقترن به اولا ولانه في المعنى عباره عنه وفي اللفظ مطابق له قال الشارح بعد نقله هذا التعليل",
+        "end_time": 5802.544,
+        "formatted_timestamp": "1:36:23",
+        "highlighted_content": null,
+        "id": 25036313,
+        "start_time": 5783.024,
+        "url": "https://faqieh.com/ar/media/864514?t=5783.024"
+      },
+      {
+        "content": "من عباره التفتزاني وتوضيحه لها بقوله افرادا وتثنيه وجمعا وغير ذلك والا فضمير الفصل في نحو زيد هو القائم مثلا من احوال المسند لان زيدا مبتدا وهو مبتدا ثان والقائم والقائم خبره والقائم",
+        "end_time": 5822.064,
+        "formatted_timestamp": "1:36:42",
+        "highlighted_content": null,
+        "id": 25036314,
+        "start_time": 5802.544,
+        "url": "https://faqieh.com/ar/media/864514?t=5802.544"
+      },
+      {
+        "content": "خبره والمبتدا الثاني وخبره خبر المبتدا الاول فوقع المبتدا الثاني مع خبره مسندا فاذا كيف يكون ضمير الفصل من احوال المسند اليه فليتامل انتهى قلت كان الشارح ذهل عما نقله من التعليل حتى",
+        "end_time": 5841.584,
+        "formatted_timestamp": "1:37:02",
+        "highlighted_content": null,
+        "id": 25036315,
+        "start_time": 5822.064,
+        "url": "https://faqieh.com/ar/media/864514?t=5822.064"
+      },
+      {
+        "content": "كما بان ضمير الفصل من احوال المسند فقط وامر بالتامل لان ضمير الفصل في المثال الذي ذكره مطابق للمسند اليه الذي هو زيد الذي هو زيد في الافراد والتذكير والتعريف وهو في المعنى عباره عنه مقترن به اولا وكانه",
+        "end_time": 5861.104,
+        "formatted_timestamp": "1:37:21",
+        "highlighted_content": null,
+        "id": 25036316,
+        "start_time": 5841.584,
+        "url": "https://faqieh.com/ar/media/864514?t=5841.584"
+      },
+      {
+        "content": "وايضا ذهل عن قول المحقق التفتزاني في المطول علي ان التحقيق ان فائدته ترجع اليهما جميعا لانه يجعل احدهما مخصصا ومقصورا والاخر مخصصا به ومقصورا عليه انتهى هذا وعباره التفتزاني تفيد ان الفصل من الاحوال المش",
+        "end_time": 5880.624,
+        "formatted_timestamp": "1:37:41",
+        "highlighted_content": null,
+        "id": 25036317,
+        "start_time": 5861.104,
+        "url": "https://faqieh.com/ar/media/864514?t=5861.104"
+      },
+      {
+        "content": "تركتي بين المسند اليه والمسند باعتبار ان فائدته ترجع اليهما جميعا لا انه خاص بالمسند ان لم تعتبر ما ذكر من التعليل فتامل يكون للتخصيص اذا هذا الكلام معقول زيد",
+        "end_time": 5898.81,
+        "formatted_timestamp": "1:38:00",
+        "highlighted_content": null,
+        "id": 25036318,
+        "start_time": 5880.624,
+        "url": "https://faqieh.com/ar/media/864514?t=5880.624"
+      },
+      {
+        "content": "هو العالم. زيد مبتدأ وهو مبتدأ والعالم هو الخبر وهو عالم. هذا المبتدأ والخبر خبر عن زيد. هو الله أحد.",
+        "end_time": 5918.426,
+        "formatted_timestamp": "1:38:19",
+        "highlighted_content": null,
+        "id": 25036319,
+        "start_time": 5899.814,
+        "url": "https://faqieh.com/ar/media/864514?t=5899.814"
+      },
+      {
+        "content": "هو مبتدا والله مبتدا واحد خبر والمبتدا والخبر خبر عن هو هو هنا قال هذا الكلام عن الخبر والكلام عن المسلم عن المبتدا ليش؟ قال اصلا المبتدا الكلام",
+        "end_time": 5938.32,
+        "formatted_timestamp": "1:38:38",
+        "highlighted_content": null,
+        "id": 25036320,
+        "start_time": 5918.566,
+        "url": "https://faqieh.com/ar/media/864514?t=5918.566"
+      },
+      {
+        "content": "يتطلب الكلام عن الخبر لأنه متعلق به وهو متعلق بالاثنين والكلام فيه نوع من الإيهام نعم",
+        "end_time": 5951.866,
+        "formatted_timestamp": "1:38:58",
+        "highlighted_content": null,
+        "id": 25036321,
+        "start_time": 5938.32,
+        "url": "https://faqieh.com/ar/media/864514?t=5938.32"
+      },
+      {
+        "content": "لكن هذا هو الذي يقصد والله اعلم. سلام عليكم. ايوه. قال رحمه الله يكون للتخصيص اي لتخصيص المسند اليه بالمسند يعني لقصر المسند على المسند اليه لان معنى قولنا زيد هو القائم ان القيام مقصور على زيد لا يتجاوزه الى عمق ولهذا يقال في تاكيد",
+        "end_time": 5972.752,
+        "formatted_timestamp": "1:39:12",
+        "highlighted_content": null,
+        "id": 25036322,
+        "start_time": 5952.998,
+        "url": "https://faqieh.com/ar/media/864514?t=5952.998"
+      },
+      {
+        "content": "كيده لا لا عنه والتقديم اي تقديم المسند اليه علي المسند تقديما لا علي نيه التاخير فلا فلا يرد ما قيل انه انما يقال مقدم او مؤخر للمزال لا للقار",
+        "end_time": 5989.722,
+        "formatted_timestamp": "1:39:32",
+        "highlighted_content": null,
+        "id": 25036323,
+        "start_time": 5972.752,
+        "url": "https://faqieh.com/ar/media/864514?t=5972.752"
+      },
+      {
+        "content": "فلاهتمام فلاهتمام قال فلاهتمام أي فلكون ذكره أهم ولا يكفي في التقديم مجرد ذكر الاهتمام بل لابد ان يبين ان الاهتمام من اي جهه وباي سبب فلهذا فصله بقوله يحصل التقسيم اي تفصيل جهه الاهتمام وسببه قال كالاصل",
+        "end_time": 6023.6,
+        "formatted_timestamp": "1:39:50",
+        "highlighted_content": null,
+        "id": 25036324,
+        "start_time": 5990.79,
+        "url": "https://faqieh.com/ar/media/864514?t=5990.79"
+      },
+      {
+        "content": "التمكين والتعجل وقد يفيد الاختصاص ان ولي قال كالاصل اي لكون تقديم المسند اليه هو الاصل لانه محكوم عليه ولا بد من تحققه قبل الحكم فقصدوا ان يكون في الذكر ايضا مقدما ولا مقتضى لل",
+        "end_time": 6043.12,
+        "formatted_timestamp": "1:40:23",
+        "highlighted_content": null,
+        "id": 25036325,
+        "start_time": 6023.6,
+        "url": "https://faqieh.com/ar/media/864514?t=6023.6"
+      },
+      {
+        "content": "عدول عن ذلك الاصل اذ لو كان معه امر يقتضي العدول عنه فلا يقدم كما في الفاعل فان مرتبه العامل التقدم التقدم على المعمول قال والتمكين اي واما ان يقدم المسند اليه لاجل تمكين الخبر في ذهن",
+        "end_time": 6062.64,
+        "formatted_timestamp": "1:40:43",
+        "highlighted_content": null,
+        "id": 25036326,
+        "start_time": 6043.12,
+        "url": "https://faqieh.com/ar/media/864514?t=6043.12"
+      },
+      {
+        "content": "سامع لأن في المبتدأ تشويقا إليه أي إلى الخبر، ومن هذا كان حق الكلام تطويل المسند إليه.",
+        "end_time": 6073.434,
+        "formatted_timestamp": "1:41:02",
+        "highlighted_content": null,
+        "id": 25036327,
+        "start_time": 6062.64,
+        "url": "https://faqieh.com/ar/media/864514?t=6062.64"
+      },
+      {
+        "content": "قال: ومعلوم أن حصول الشيء بعد الشوق ألذ وأوقع في النفس كقول أبي العلاء المعري من قصيدة يرثي بها فقيها حنفيا: والذي حارت البرية فيه حيوان مستحدث من جماد.",
+        "end_time": 6091.77,
+        "formatted_timestamp": "1:41:13",
+        "highlighted_content": null,
+        "id": 25036328,
+        "start_time": 6073.926,
+        "url": "https://faqieh.com/ar/media/864514?t=6073.926"
+      },
+      {
+        "content": "قال والتعدل اي واما ان يقدم المسند اليه لتعجيل لتعجيل المسرة او المساءة او للتفاؤل او التطير نحو سعد في ذلك لتعجيل المسرة و",
+        "end_time": 6110.592,
+        "formatted_timestamp": "1:41:32",
+        "highlighted_content": null,
+        "id": 25036329,
+        "start_time": 6092.198,
+        "url": "https://faqieh.com/ar/media/864514?t=6092.198"
+      },
+      {
+        "content": "السفاح في دار صديقك لتعجيل المساءة وإما أن يقدم لإيهام المسند المسند إليه لا لا يزول عن الخاطر لكونه مطلوبا.",
+        "end_time": 6123.808,
+        "formatted_timestamp": "1:41:50",
+        "highlighted_content": null,
+        "id": 25036330,
+        "start_time": 6110.592,
+        "url": "https://faqieh.com/ar/media/864514?t=6110.592"
+      },
+      {
+        "content": "أو أنه يستلذ لكونه محبوبا، وإما لنحو ذلك مثل إظهار تعظيمه أو تحقيره، وقد يفيد تقديم المسند إليه الاختصاص بالخبر الفعلي إن ولي المسند إليه.",
+        "end_time": 6141.466,
+        "formatted_timestamp": "1:42:03",
+        "highlighted_content": null,
+        "id": 25036331,
+        "start_time": 6123.808,
+        "url": "https://faqieh.com/ar/media/864514?t=6123.808"
+      },
+      {
+        "content": "قال نفيًا وقد على خلاف الظاهر يأتيك أولى والتفات دائر",
+        "end_time": 6152.794,
+        "formatted_timestamp": "1:42:21",
+        "highlighted_content": null,
+        "id": 25036332,
+        "start_time": 6141.99,
+        "url": "https://faqieh.com/ar/media/864514?t=6141.99"
+      },
+      {
+        "content": "قال نفي أي حرف نفي بأن وقع بعده بلا فصل نحو ما أنا قلت هذا مع أنه مقول لغيري",
+        "end_time": 6162.96,
+        "formatted_timestamp": "1:42:32",
+        "highlighted_content": null,
+        "id": 25036333,
+        "start_time": 6152.87,
+        "url": "https://faqieh.com/ar/media/864514?t=6152.87"
+      },
+      {
+        "content": "التقديم يفيد نفي الفعل عن المتكلم وثبوته لغيره على الوجه الذي نفي عنه من العموم والخصوص فلا يقال هذا إلا في شيء ثبت أنه مقول لغيره وأنت تريد نفي كونك القائل",
+        "end_time": 6177.84,
+        "formatted_timestamp": "1:42:42",
+        "highlighted_content": null,
+        "id": 25036334,
+        "start_time": 6162.96,
+        "url": "https://faqieh.com/ar/media/864514?t=6162.96"
+      },
+      {
+        "content": "لا نفي القول ولا يلزم منه ان يكون جميع من سواك قائلا لان التخصيص انما هو بالنسبه الى من توهم المخاطب المخاطب اشتراكك معه في القول او انفرادك به دونه لا بالنسبه الى جميع من في العالم. واعلم ان جميع",
+        "end_time": 6197.424,
+        "formatted_timestamp": "1:42:57",
+        "highlighted_content": null,
+        "id": 25036335,
+        "start_time": 6177.84,
+        "url": "https://faqieh.com/ar/media/864514?t=6177.84"
+      },
+      {
+        "content": "ما ذكر من أحوال المسند إليه مقتضى الظاهر وقد على خلاف مقتضى الظاهر لاقتضاء الحال إياه يأتي فيوضع المضمر موضع المظهر.",
+        "end_time": 6213.136,
+        "formatted_timestamp": "1:43:17",
+        "highlighted_content": null,
+        "id": 25036336,
+        "start_time": 6197.424,
+        "url": "https://faqieh.com/ar/media/864514?t=6197.424"
+      },
+      {
+        "content": "هذا على الظاهر ولكن هذه الحالة قد تغير حسب الأحوال ولذلك هذا الذي قلنا إنه يخضع للذوق وللفهم نعم فقولك",
+        "end_time": 6229.018,
+        "formatted_timestamp": "1:43:33",
+        "highlighted_content": null,
+        "id": 25036337,
+        "start_time": 6213.136,
+        "url": "https://faqieh.com/ar/media/864514?t=6213.136"
+      },
+      {
+        "content": "نعم - أحسن الله عليكم كقولك: نعم رجلا زيد مكان نعم الرجل",
+        "end_time": 6236.384,
+        "formatted_timestamp": "1:43:49",
+        "highlighted_content": null,
+        "id": 25036338,
+        "start_time": 6229.222,
+        "url": "https://faqieh.com/ar/media/864514?t=6229.222"
+      },
+      {
+        "content": "في أحد القولين وكقولهم هو أو هي زيد عالم مكان الشأن أو القصة وقد يوضع المظهر موضع المضمى نحو قل هو الله أحد الله الصمد لم يقل هو الصمد",
+        "end_time": 6255.13,
+        "formatted_timestamp": "1:43:56",
+        "highlighted_content": null,
+        "id": 25036339,
+        "start_time": 6236.384,
+        "url": "https://faqieh.com/ar/media/864514?t=6236.384"
+      },
+      {
+        "content": "ونظيره من غير باب المسند اليه وبالحق انزلناه وبالحق نزل حيث لم يقل وبه نزل وكان يتلقى المخاطب بغير ما يترقب بحمل كلامه على خلاف مراده كأولى اي لكونه اولى بالقص",
+        "end_time": 6274.896,
+        "formatted_timestamp": "1:44:15",
+        "highlighted_content": null,
+        "id": 25036340,
+        "start_time": 6255.142,
+        "url": "https://faqieh.com/ar/media/864514?t=6255.142"
+      },
+      {
+        "content": "سوى الإرادة كقول العبد العبد تبعذر كقول القبعثري. قبعثرا هذا هو القبعثري. جاء الحجاج وهدده. قال له الحجاج لاحملنك على الادهم. قال له مثل الامير يحمل على الادهم والاشهب. قال له ويحك",
+        "end_time": 6298.896,
+        "formatted_timestamp": "1:44:34",
+        "highlighted_content": null,
+        "id": 25036341,
+        "start_time": 6274.896,
+        "url": "https://faqieh.com/ar/media/864514?t=6274.896"
+      },
+      {
+        "content": "أك إنه حديد يعني احملنك على ادهم يعني نقيدك بحديد قال له مثل الامير يحمل على الادهم والاشهاب يعني الفرس قال له ويحك انه حديد يعني قيد قال له لان يكون حديدا خير من ان يكون بليدا فاستحيا لان يكون الفرس جوادا",
+        "end_time": 6321.872,
+        "formatted_timestamp": "1:44:58",
+        "highlighted_content": null,
+        "id": 25036342,
+        "start_time": 6298.896,
+        "url": "https://faqieh.com/ar/media/864514?t=6298.896"
+      },
+      {
+        "content": "خير من أن يكون بليد، فهذا لذكاء القبعثرة هذا صار هذا مثل عندهم",
+        "end_time": 6329.434,
+        "formatted_timestamp": "1:45:21",
+        "highlighted_content": null,
+        "id": 25036343,
+        "start_time": 6321.872,
+        "url": "https://faqieh.com/ar/media/864514?t=6321.872"
+      },
+      {
+        "content": "هو هذا من اسلوب الحكيم او نعم وهو ان يجيب بغير ما طلب منه صلى الله عليه وسلم ايوه كأولى اي لكونه اولى بالقصد والاراده كقول القبعثري للحجاج وقد قال له متوعدا لا",
+        "end_time": 6349.36,
+        "formatted_timestamp": "1:45:29",
+        "highlighted_content": null,
+        "id": 25036344,
+        "start_time": 6329.606,
+        "url": "https://faqieh.com/ar/media/864514?t=6329.606"
+      },
+      {
+        "content": "أحملنك على الأدهم أي القيد مثل الأمير يحمل على الأدهم والأشهب فإنه أبرز وعيده في معرض الوعد وأراه بألطف وجه أن من كان على صفته من السلطان وبسطة اليد فجدير أن يعطي لا أن يقيد.",
+        "end_time": 6369.296,
+        "formatted_timestamp": "1:45:49",
+        "highlighted_content": null,
+        "id": 25036345,
+        "start_time": 6349.36,
+        "url": "https://faqieh.com/ar/media/864514?t=6349.36"
+      },
+      {
+        "content": "والأدهم من الخيل هو الذي غلب سواده حتى ذهب ما فيه من البياض، والأشهب هو الذي غلب بياضه حتى ذهب ما فيه من السواد، فمراد الحجاج القيد، تنبه على أن الحمل على الفرس أولى بأن يقصده الأمير، وكذا قوله له لما قال في الثانية: إنه لحديد.",
+        "end_time": 6389.04,
+        "formatted_timestamp": "1:46:09",
+        "highlighted_content": null,
+        "id": 25036346,
+        "start_time": 6369.296,
+        "url": "https://faqieh.com/ar/media/864514?t=6369.296"
+      },
+      {
+        "content": "لان يكون حديدا خير من ان يكون بليدا فحمل الحديد ايضا على فحمل فحمل الحديد ايضا على خلاف مراده تنبيها على انه الاولى وقد سمى السكاكي هذا اسلوب الحكيم والتفات دائري اي بين التكلم",
+        "end_time": 6410.128,
+        "formatted_timestamp": "1:46:29",
+        "highlighted_content": null,
+        "id": 25036347,
+        "start_time": 6389.04,
+        "url": "https://faqieh.com/ar/media/864514?t=6389.04"
+      },
+      {
+        "content": "والخطاب والغيبة والالتفات ولذلك يقال الله تعالى لما سال الصحابه وقالوا يا نبي الله ما بال الهلال يبدو صغيرا ثم لم يزدد يكبر حتى يصير بدرا قال تعالى يسالونك عن الاهله قل هي مواقيت للناس والحج فقفل الباب",
+        "end_time": 6437.296,
+        "formatted_timestamp": "1:46:50",
+        "highlighted_content": null,
+        "id": 25036348,
+        "start_time": 6410.128,
+        "url": "https://faqieh.com/ar/media/864514?t=6410.128"
+      },
+      {
+        "content": "عنه المواقيت للناس والحج في عددهم وبيوعهم وصومهم وحجهم ثم بين لهم وليس البر بان تاتوا البيوت من ظهورهم ولكن البر من اتقى نعم احسن الله عليكم",
+        "end_time": 6457.05,
+        "formatted_timestamp": "1:47:17",
+        "highlighted_content": null,
+        "id": 25036349,
+        "start_time": 6437.296,
+        "url": "https://faqieh.com/ar/media/864514?t=6437.296"
+      },
+      {
+        "content": "والتفات دائري أي بين التكلم والخطاب والغيبة، والالتفات عند الجمهور هو التعبير عن معنى بطريق من الطرق الثلاثة بعد التعبير عنه بآخر منها.",
+        "end_time": 6471.034,
+        "formatted_timestamp": "1:47:37",
+        "highlighted_content": null,
+        "id": 25036350,
+        "start_time": 6457.318,
+        "url": "https://faqieh.com/ar/media/864514?t=6457.318"
+      },
+      {
+        "content": "مثل الالتفات من التكلم إلى الخطاب قوله تعالى: وما لي لا أعبد الذي فطرني وإليه ترجعون ومن التكلم إلى الغيبة فطرني بعدين قال: وإليه نعم",
+        "end_time": 6486.33,
+        "formatted_timestamp": "1:47:51",
+        "highlighted_content": null,
+        "id": 25036351,
+        "start_time": 6471.206,
+        "url": "https://faqieh.com/ar/media/864514?t=6471.206"
+      },
+      {
+        "content": "ومن التكلم إلى الغيبة: إنا أعطيناك الكوثر فصل لربك وانهر أعطيناك منا نحن أعطيناك",
+        "end_time": 6497.882,
+        "formatted_timestamp": "1:48:07",
+        "highlighted_content": null,
+        "id": 25036352,
+        "start_time": 6487.078,
+        "url": "https://faqieh.com/ar/media/864514?t=6487.078"
+      },
+      {
+        "content": "فصل لربك وانفع، نعم. ومن الخطاب إلى التكلم قول علقمة بن بن عبدة طحا بك قلب في الحسان طروب، بعيد الشباب عصر حان مشيب طحا بك قلب في",
+        "end_time": 6517.472,
+        "formatted_timestamp": "1:48:18",
+        "highlighted_content": null,
+        "id": 25036353,
+        "start_time": 6498.534,
+        "url": "https://faqieh.com/ar/media/864514?t=6498.534"
+      },
+      {
+        "content": "في الحسان طروب بعيد الشباب بعيد الشباب عصر حان مشيب تكلف ليلى وقد شط وليها وعادت عواد بيننا وخطوب هذا الشعر قوي جدا يعني هنا",
+        "end_time": 6537.024,
+        "formatted_timestamp": "1:48:37",
+        "highlighted_content": null,
+        "id": 25036354,
+        "start_time": 6517.472,
+        "url": "https://faqieh.com/ar/media/864514?t=6517.472"
+      },
+      {
+        "content": "طحا بك وبعدين قال حان مشيب يعني تكلم عن الغيبه بعدها نعم. أحسن الله اليكم ومن الخطاب الى التكلم قول علقمه بن عبدتا طحا بك قلب في الحسان طروب بعيد الشباب عصر حان مشيب يكلفني ليله وقد شط وليها وعادت عواد",
+        "end_time": 6560.368,
+        "formatted_timestamp": "1:48:57",
+        "highlighted_content": null,
+        "id": 25036355,
+        "start_time": 6537.024,
+        "url": "https://faqieh.com/ar/media/864514?t=6537.024"
+      },
+      {
+        "content": "بيننا وخطوب ومن الخطاب الى الغيبة قوله تعالى: حتى إذا كنتم في الفلك وجرينا بهم. ومن الغيبة إلى التكلم كنتم وجرينا. أيوه. ومن الغيبة إلى التكلم: والله الذي أرسل الرياح فتثير سحابا فسقناه. ومن الغيبة إلى الخطاب",
+        "end_time": 6581.744,
+        "formatted_timestamp": "1:49:20",
+        "highlighted_content": null,
+        "id": 25036356,
+        "start_time": 6560.368,
+        "url": "https://faqieh.com/ar/media/864514?t=6560.368"
+      },
+      {
+        "content": "قوله تعالى: مالك يوم الدين إياك نعبد وإياك نستعين وثم لما دعا قروب فخاطبه لما دعا ومجد قروب فخاطبه الحمد لله رب العالمين الرحمن بعدين قال اياك نعم نعم صلى الله عليكم",
+        "end_time": 6605.952,
+        "formatted_timestamp": "1:49:41",
+        "highlighted_content": null,
+        "id": 25036357,
+        "start_time": 6581.744,
+        "url": "https://faqieh.com/ar/media/864514?t=6581.744"
+      },
+      {
+        "content": "قال: وثم أمور من خلاف مقتضى الظاهر تطلب من المطول فلا نطيل بذكرها",
+        "end_time": 6614.938,
+        "formatted_timestamp": "1:50:05",
+        "highlighted_content": null,
+        "id": 25036358,
+        "start_time": 6605.952,
+        "url": "https://faqieh.com/ar/media/864514?t=6605.952"
+      },
+      {
+        "content": "تطلب من المطول فلا نطيل بذكرها والله اعلم. تنبيه لم يذكر الناظم رحمه الله تعالى في احوال المسند اليه تاخيره استغناء بما سيورده في تقديم المسند وقال في التلخيص واما تاخيره اي تاخير المسند اليه",
+        "end_time": 6635.264,
+        "formatted_timestamp": "1:50:15",
+        "highlighted_content": null,
+        "id": 25036359,
+        "start_time": 6615.462,
+        "url": "https://faqieh.com/ar/media/864514?t=6615.462"
+      },
+      {
+        "content": "فالاقتض فالاقتضاء المقام تقديم المسند اي على المسند اليه لاشتماله على وجه من الوجوه المقتضيه للتقديم ككونه متضمنا للاستفهام نحو اين زيد ومتى القتال وغيره من الاعتبارات",
+        "end_time": 6654.832,
+        "formatted_timestamp": "1:50:35",
+        "highlighted_content": null,
+        "id": 25036360,
+        "start_time": 6635.264,
+        "url": "https://faqieh.com/ar/media/864514?t=6635.264"
+      },
+      {
+        "content": "الاتي بيانها في الباب الاتي بان الاستفهام له الصداره فتقول اين زيد فزيد مبتدئ لكن مؤخر لان الاستفهام له الصداره وكذلك متى القتال متى استفهام فتقدم على المبتدئ وهكذا يعني ان المسند اليه",
+        "end_time": 6681.552,
+        "formatted_timestamp": "1:50:54",
+        "highlighted_content": null,
+        "id": 25036361,
+        "start_time": 6654.832,
+        "url": "https://faqieh.com/ar/media/864514?t=6654.832"
+      },
+      {
+        "content": "اخر لداع من دواعي التاخير بس تفضل صلى الله عليكم قال الباب الثالث احوال المسند قال لما مضى الترك مع القرينه ذكر او يفيدنا تعيينا هذا البيت كانه يحيل الى ما ذكره",
+        "end_time": 6701.178,
+        "formatted_timestamp": "1:51:21",
+        "highlighted_content": null,
+        "id": 25036362,
+        "start_time": 6681.552,
+        "url": "https://faqieh.com/ar/media/864514?t=6681.552"
+      },
+      {
+        "content": "الباب سيختصر فيه لما مضى من دواعي الذكر ودواعي الحذف ودواعي التعريف ودواعي التنكيد لما مضى",
+        "end_time": 6712.976,
+        "formatted_timestamp": "1:51:41",
+        "highlighted_content": null,
+        "id": 25036363,
+        "start_time": 6701.67,
+        "url": "https://faqieh.com/ar/media/864514?t=6701.67"
+      },
+      {
+        "content": "قد يكون الخبر كذلك في المبتدا فلما مضى هذا اختصرت كثير من الامثله التي جاء بها في المبتدا وهي ايضا تصلح للخبر لاجل السبب ايوه فهذه لما مضى مهمه جدا ايوه تفضل صلى الله عليكم قال لما مضى الترك",
+        "end_time": 6732.656,
+        "formatted_timestamp": "1:51:52",
+        "highlighted_content": null,
+        "id": 25036364,
+        "start_time": 6712.976,
+        "url": "https://faqieh.com/ar/media/864514?t=6712.976"
+      },
+      {
+        "content": "اي ترك المسند لما مضى في حذف المسند اليه المشار اليه بقوله الحذف للصون وللانكار والاحتراز او للاختبار قال في المطول وانما قال في المسند اليه حذفه وفي المسند تركه رعايه للطبقه وهو ان المسند اليه اقوم ركن في",
+        "end_time": 6752.176,
+        "formatted_timestamp": "1:52:12",
+        "highlighted_content": null,
+        "id": 25036365,
+        "start_time": 6732.656,
+        "url": "https://faqieh.com/ar/media/864514?t=6732.656"
+      },
+      {
+        "content": "الكلام واعظمه والاحتياج اليه فوق الاحتياج الى المسند فحيث لم يذكر لفظا فكان فكانه اتي به لفرط الاحتياج اليه ثم اسقط لغرض لغرض بخلاف المسند فانه ليس بهذه المثابه في الاحتياج فيجوز ان يترك ولا يؤتى به لغرض",
+        "end_time": 6771.696,
+        "formatted_timestamp": "1:52:32",
+        "highlighted_content": null,
+        "id": 25036366,
+        "start_time": 6752.176,
+        "url": "https://faqieh.com/ar/media/864514?t=6752.176"
+      },
+      {
+        "content": "كقول ضاب ابن ضاب ابن الحارث البرجمي: «ومن يك أمسى بالمدينة رحله فإني وقيار بها لغريب». البيت خبر ومعناه التحسر على الغربة والتوجع من الكربة.",
+        "end_time": 6788.058,
+        "formatted_timestamp": "1:52:51",
+        "highlighted_content": null,
+        "id": 25036367,
+        "start_time": 6771.696,
+        "url": "https://faqieh.com/ar/media/864514?t=6771.696"
+      },
+      {
+        "content": "حذف المسند من الثاني والمعنى إني لغريب وقيار أيضاً كذلك وقيار كذلك ومن يك أمسى بالمدينة رحله فإني وقيار بها لغريب فإني لغريب وقيار غريب",
+        "end_time": 6808.538,
+        "formatted_timestamp": "1:53:08",
+        "highlighted_content": null,
+        "id": 25036368,
+        "start_time": 6788.55,
+        "url": "https://faqieh.com/ar/media/864514?t=6788.55"
+      },
+      {
+        "content": "لكن حذفه لفهم السياق. نعم تفضل احسن الله اليكم قال حذف حذف المسند من الثاني والمعنى اني لغريب وطيار ايضا غريب لقصد الاختصار وقصد الاحتراز عن العبث في الظاهر مع ضيق المقام بسبب التحسر ومحافظه الوزن وكقوله نحن بما عندنا وانت بما عندك راض و",
+        "end_time": 6832.592,
+        "formatted_timestamp": "1:53:28",
+        "highlighted_content": null,
+        "id": 25036369,
+        "start_time": 6808.742,
+        "url": "https://faqieh.com/ar/media/864514?t=6808.742"
+      },
+      {
+        "content": "نحن بما عندنا راضون وأنت بما عندك راض ولذلك أحيانا يحذف وأحيانا يقدر كقوله",
+        "end_time": 6849.658,
+        "formatted_timestamp": "1:53:52",
+        "highlighted_content": null,
+        "id": 25036370,
+        "start_time": 6832.592,
+        "url": "https://faqieh.com/ar/media/864514?t=6832.592"
+      },
+      {
+        "content": "إذا ما الغانيات فرسن يوما وسججنا الحواجب والعيونا أي وكحلنا العيون",
+        "end_time": 6860.538,
+        "formatted_timestamp": "1:54:10",
+        "highlighted_content": null,
+        "id": 25036371,
+        "start_time": 6850.15,
+        "url": "https://faqieh.com/ar/media/864514?t=6850.15"
+      },
+      {
+        "content": "وكقوله متقلدا سيفا وربحا الربح لا يتقلد وانما يوضع في الكنانه ايوه فهذا ولذلك السياقات تبين هذه الامور وتوضحها نعم صلى الله عليكم قال فحذف",
+        "end_time": 6880.528,
+        "formatted_timestamp": "1:54:20",
+        "highlighted_content": null,
+        "id": 25036372,
+        "start_time": 6860.774,
+        "url": "https://faqieh.com/ar/media/864514?t=6860.774"
+      },
+      {
+        "content": "خبر نحن اذ التقدير نحن بما عندنا راضون للاحتراز عن العبث من غير ضيق المقام كما في قوله زيد منطلق وعمرو اي وعمرو كذلك ونحوي خرجت فاذا زيد اي موجود او حاضر او واقف او بالباب او ما اشبه ذلك فحذف لما مر مع اتباع الاستعلام.",
+        "end_time": 6900.048,
+        "formatted_timestamp": "1:54:40",
+        "highlighted_content": null,
+        "id": 25036373,
+        "start_time": 6880.528,
+        "url": "https://faqieh.com/ar/media/864514?t=6880.528"
+      },
+      {
+        "content": "ونحو قوله إن محلا وإن مرتحلا اي ان لنا في الدنيا حلولا وان لنا عنها الى الاخره ارتحالا وحذف المسند لقصد الاختصار والعدول الى اقوى الدليلين اعني العقل وضيق المقام اعني المحافظه على الشعر ولا بد للحذف من قرينه كما اشار اليها بقوله مع القرينه الداله على المعنى",
+        "end_time": 6925.712,
+        "formatted_timestamp": "1:55:00",
+        "highlighted_content": null,
+        "id": 25036374,
+        "start_time": 6900.048,
+        "url": "https://faqieh.com/ar/media/864514?t=6900.048"
+      },
+      {
+        "content": "محذوف كوقوع الكلام جوابا لسؤال محقق كقوله تعالى ولئن سالتهم من خلق السماوات والارض ليقولن الله اي خلقهن الله او مقدر نحو قول ضرار بن نهشل ليبكى ليبكى يزيد ضارع يزيد ضارع لخصومه",
+        "end_time": 6945.232,
+        "formatted_timestamp": "1:55:25",
+        "highlighted_content": null,
+        "id": 25036375,
+        "start_time": 6925.712,
+        "url": "https://faqieh.com/ar/media/864514?t=6925.712"
+      },
+      {
+        "content": "ومغتبط مما تطيح الطوائح كأنه قيل من يبكيه فقال ضارع اي اي يبكيه من يذل لاجل خصومة لانه كان ملجأ وظهرا للاذلاء والضعفاء",
+        "end_time": 6963.93,
+        "formatted_timestamp": "1:55:45",
+        "highlighted_content": null,
+        "id": 25036376,
+        "start_time": 6945.232,
+        "url": "https://faqieh.com/ar/media/864514?t=6945.232"
+      },
+      {
+        "content": "والذكر أي ذكر المسند لما... لما مضى في ذكر المسند إليه من قوله والذكر للتعظيم إلى آخره",
+        "end_time": 6972.768,
+        "formatted_timestamp": "1:56:03",
+        "highlighted_content": null,
+        "id": 25036377,
+        "start_time": 6963.942,
+        "url": "https://faqieh.com/ar/media/864514?t=6963.942"
+      },
+      {
+        "content": "ولما مر من ان الذكر هو الاصل ولا مقتضى للحذف نحن زيد قائم ومن الاحتياط لضعف التعويل على القرينه نحن ولئن سالتهم من خلق السماوات والارض ليقولن خلقهن العزيز العليم ومن التعريض بغباوه السامع نحن محمد نبينا في جواب من قال من نبيكم وقول",
+        "end_time": 6992.4,
+        "formatted_timestamp": "1:56:12",
+        "highlighted_content": null,
+        "id": 25036378,
+        "start_time": 6972.768,
+        "url": "https://faqieh.com/ar/media/864514?t=6972.768"
+      },
+      {
+        "content": "وقوله تعالى: بل فعله كبيرهم هذا، بعد قوله أأنت فعلت هذا بآلهتنا يا إبراهيم، وغير ذلك، وقد يكون ذكر المسند للتعيين كما أشار إليه بقوله: أو يفيدنا تعيينه، أو يفيدنا تعيينه.",
+        "end_time": 7010.864,
+        "formatted_timestamp": "1:56:32",
+        "highlighted_content": null,
+        "id": 25036379,
+        "start_time": 6992.4,
+        "url": "https://faqieh.com/ar/media/864514?t=6992.4"
+      },
+      {
+        "content": "من كونه اسما فيفيد الثبوت او فعلا فيفيد التجدد وقال في المطول او ان يدل على قصد التعجب من المسند اليه كقولك زيد يقاوم الاسد عند قيام القرائن كسل سيفه وتلطخ ثوبه ونحو ذلك.",
+        "end_time": 7030.682,
+        "formatted_timestamp": "1:56:50",
+        "highlighted_content": null,
+        "id": 25036380,
+        "start_time": 7010.864,
+        "url": "https://faqieh.com/ar/media/864514?t=7010.864"
+      },
+      {
+        "content": "قوله وكونه فعلا فللتقييد فللتقيد بالوقت مع إفادة التجدد. يعني الفعل يريد الشيء التقيد والتجدد لان الفعل يريد الحدوث وبعدين التقيد بالوقت",
+        "end_time": 7051.354,
+        "formatted_timestamp": "1:57:11",
+        "highlighted_content": null,
+        "id": 25036381,
+        "start_time": 7031.366,
+        "url": "https://faqieh.com/ar/media/864514?t=7031.366"
+      },
+      {
+        "content": "زمن اما الاسم فيريد الدوام والثبوت وهذه الامور قد تخرج عن اصلها لعوارض تعرض والذوق هو الذي يميز لنا نعم تفضل سلام الله عليكم قال وكونه اي المسند",
+        "end_time": 7071.808,
+        "formatted_timestamp": "1:57:31",
+        "highlighted_content": null,
+        "id": 25036382,
+        "start_time": 7051.942,
+        "url": "https://faqieh.com/ar/media/864514?t=7051.942"
+      },
+      {
+        "content": "فعلا فللتقيد أي تقيد المسند بالوقت بالوقت اي باحد الازمنه الثلاثه اعني الماضي وهو الزمان الذي قبل زمان تكلمك والمستقبل وهو الزمان الذي يترقب وجوده بعد هذا الزمان والحال وهو اجزاء من اواخر الماضي واوائل المستقبل متعاقبه من غير",
+        "end_time": 7097.52,
+        "formatted_timestamp": "1:57:51",
+        "highlighted_content": null,
+        "id": 25036383,
+        "start_time": 7071.808,
+        "url": "https://faqieh.com/ar/media/864514?t=7071.808"
+      },
+      {
+        "content": "من غير مهلة وتراخٍ كما يقال زيد يصلي... زيد يصلي",
+        "end_time": 7105.008,
+        "formatted_timestamp": "1:58:17",
+        "highlighted_content": null,
+        "id": 25036384,
+        "start_time": 7097.52,
+        "url": "https://faqieh.com/ar/media/864514?t=7097.52"
+      },
+      {
+        "content": "والحال ان بعض صلاته ماض وبعضها باق فجعلوا الصلاه الواقعه في الانات الكثيره المتعاقبه واقعه في الحال وكون المسلم الفعل ينقسم الى ثلاث اقسام فعل مستقبل وهو الامر لانه لا",
+        "end_time": 7124.624,
+        "formatted_timestamp": "1:58:25",
+        "highlighted_content": null,
+        "id": 25036385,
+        "start_time": 7105.008,
+        "url": "https://faqieh.com/ar/media/864514?t=7105.008"
+      },
+      {
+        "content": "يمكن أن يحدث إلا بعد إقامة الأمر وفعل ماضي وهو الذي انتهى وقته وفعل مضارع وهو محتمل للحال والاستقبال المضارع يمكن ان يكون للحال يتكلم ويمكن ان يكون للمستقبل زيد سوف يتكلم",
+        "end_time": 7151.674,
+        "formatted_timestamp": "1:58:44",
+        "highlighted_content": null,
+        "id": 25036386,
+        "start_time": 7124.624,
+        "url": "https://faqieh.com/ar/media/864514?t=7124.624"
+      },
+      {
+        "content": "لان سوف تمحض الفعل للمستقبل اما الامر فهو للمستقبل مطلقه لانه لا يحدث الا بعد الامر فهو مستقبل نعم صلى الله عليكم وفي بعض الحروف تدخل تجعل الفعل",
+        "end_time": 7171.44,
+        "formatted_timestamp": "1:59:11",
+        "highlighted_content": null,
+        "id": 25036387,
+        "start_time": 7151.686,
+        "url": "https://faqieh.com/ar/media/864514?t=7151.686"
+      },
+      {
+        "content": "فعل ماضي لم لم اذا دخلت على المضارع تقلبه ماضي نعم لم يكن كلا اي ما كان كلا نعم صلى الله عليكم",
+        "end_time": 7186.192,
+        "formatted_timestamp": "1:59:31",
+        "highlighted_content": null,
+        "id": 25036388,
+        "start_time": 7171.44,
+        "url": "https://faqieh.com/ar/media/864514?t=7171.44"
+      },
+      {
+        "content": "قال رحمه الله وكون المسند فعلا فللتقيد بأحد الازمنه الثلاثه على اقصر وجه بخلاف الاسم نحن زيد قائم امس او الان او غدا فانه يحتاج الى انضمام قرينه واما الفعل فأحد الازمنه جزء جزء مفهومه فهو بصيغته يدل",
+        "end_time": 7205.936,
+        "formatted_timestamp": "1:59:46",
+        "highlighted_content": null,
+        "id": 25036389,
+        "start_time": 7186.192,
+        "url": "https://faqieh.com/ar/media/864514?t=7186.192"
+      },
+      {
+        "content": "عليه مع إفادة التجدد الذي هو من لوازم الزمان الذي هو جزء من مفهوم الفعل وتجدد الجزء وحدوثه يقتضي تجدد يقتضي تجدد الكل وحدوثه وظاهر أن الزمان غير غير قار الذات",
+        "end_time": 7223.424,
+        "formatted_timestamp": "2:00:05",
+        "highlighted_content": null,
+        "id": 25036390,
+        "start_time": 7205.936,
+        "url": "https://faqieh.com/ar/media/864514?t=7205.936"
+      },
+      {
+        "content": "لا تجتمع أجزاؤه بعضها مع بعض كقول طريف بن تميم او كلما وردت عكاظ قبيله بعثوا الي عريفهم يتوسموا اي يصدر عنهم توسم الوجوه شيئا فشيئا ولحظه فلحظه فالشاهد كما اشار اليه التفتزاني في يتوسموا وقال بعض المحشين على",
+        "end_time": 7246,
+        "formatted_timestamp": "2:00:23",
+        "highlighted_content": null,
+        "id": 25036391,
+        "start_time": 7223.424,
+        "url": "https://faqieh.com/ar/media/864514?t=7223.424"
+      },
+      {
+        "content": "المختصر ويحتمل ان يكون في ورد وردت وفي قوله بعثوا اذ لا امتناع في شيء من ذلك فانه كلما وجد المسند فعلا لابد وان يفيد ذلك انتهى. لا يختص بواحد على اخر.",
+        "end_time": 7265.52,
+        "formatted_timestamp": "2:00:46",
+        "highlighted_content": null,
+        "id": 25036392,
+        "start_time": 7246,
+        "url": "https://faqieh.com/ar/media/864514?t=7246.0"
+      },
+      {
+        "content": "لان السياق يفهم منه التجدد تفضل صلى الله عليكم وقول الشارح واحترز بقوله مع افاده التجدد عن الصفه المشبهه نحن زيد كريم فانها لا تعمل الا بمعني الماضي",
+        "end_time": 7281.808,
+        "formatted_timestamp": "2:01:05",
+        "highlighted_content": null,
+        "id": 25036393,
+        "start_time": 7265.52,
+        "url": "https://faqieh.com/ar/media/864514?t=7265.52"
+      },
+      {
+        "content": "فتكون مقيدة بأحد الازمنه الثلاثه على اخصر وجه مع انها ليست بفعل غير ظاهر فان الصفه المشبهه. الصفه المشبهه تعمل في الماضي وقال لا تعمل الا بمعنى الماضي. الصفه المشبهه واسم",
+        "end_time": 7301.392,
+        "formatted_timestamp": "2:01:21",
+        "highlighted_content": null,
+        "id": 25036394,
+        "start_time": 7281.808,
+        "url": "https://faqieh.com/ar/media/864514?t=7281.808"
+      },
+      {
+        "content": "الفاعل الفرق بينهم أن اسم الفاعل قام بالفعل والصفة المشبهة وقع عليه الفعل وابن مالك طول فيها قال صفة استحسن جر فاعلي معنى بها المشبهة اسم الفاعل وكونها",
+        "end_time": 7317.37,
+        "formatted_timestamp": "2:01:41",
+        "highlighted_content": null,
+        "id": 25036395,
+        "start_time": 7301.392,
+        "url": "https://faqieh.com/ar/media/864514?t=7301.392"
+      },
+      {
+        "content": "لحاضر كطاهر قلب جميل ظاهر كلام طويل الصفة المشبهة كميت وطويل وقصير واسم الفاعل كقائم وجالس وفاهم",
+        "end_time": 7335.514,
+        "formatted_timestamp": "2:01:57",
+        "highlighted_content": null,
+        "id": 25036396,
+        "start_time": 7317.638,
+        "url": "https://faqieh.com/ar/media/864514?t=7317.638"
+      },
+      {
+        "content": "فالصفه المشبهه هي التي تكون من الصفات التي تقع على الفعل لا يكون بها واسم الفاعل هو الذي قام بالفعل تقول زيد ضارب هذا اسم فاعل لكن زيد ميت هذه الصفه المشبهه مشبهه باسم الفاعل",
+        "end_time": 7356.688,
+        "formatted_timestamp": "2:02:16",
+        "highlighted_content": null,
+        "id": 25036397,
+        "start_time": 7336.838,
+        "url": "https://faqieh.com/ar/media/864514?t=7336.838"
+      },
+      {
+        "content": "وهو طول فيها ما كان يقول لي الشيخ رحمه الله عليه الوالد تفضل صلى الله عليكم قال فإن الصفه المشبهه لا تتقيد بالماضي دائما وانما عملها مقيد بكونها بمعنى الماضي المستمر الى زمن الحال ويعبر",
+        "end_time": 7376.304,
+        "formatted_timestamp": "2:02:36",
+        "highlighted_content": null,
+        "id": 25036398,
+        "start_time": 7356.688,
+        "url": "https://faqieh.com/ar/media/864514?t=7356.688"
+      },
+      {
+        "content": "عبر عنها بالحال وصرح ابن هشام بانها للزمن الحاضر الدائم دون الماضي المنقطع والمستقبل فعلى هذا تقيدت بالحال لا بالماضي فانتفى التقييد الذي ذكره وخرجت بقوله وكون وكونه وكوني وكون",
+        "end_time": 7395.824,
+        "formatted_timestamp": "2:02:56",
+        "highlighted_content": null,
+        "id": 25036399,
+        "start_time": 7376.304,
+        "url": "https://faqieh.com/ar/media/864514?t=7376.304"
+      },
+      {
+        "content": "كونه فعلا وايضا قد ذكر الناظم ان كون المسند فعلا للتقي للتقييد بالوقت ولا يلزم منه ان كل ما هو متقيد بالوقت ان يكون فعلا فسقط اعتراض الشارح من اصله والله اعلم وايضا قال ابن الحاجب في الكافيه",
+        "end_time": 7415.344,
+        "formatted_timestamp": "2:03:15",
+        "highlighted_content": null,
+        "id": 25036400,
+        "start_time": 7395.824,
+        "url": "https://faqieh.com/ar/media/864514?t=7395.824"
+      },
+      {
+        "content": "وايضا قال ابن الحاجب في الكافيه فان الصفه فان قال في الكافيه في الصفه المشبهه وتعمل عمل فعلها مطلقا قال الجامي اي من غير اشتراط زمن لكونها بمعنى الثبوت فلا معنى",
+        "end_time": 7434.864,
+        "formatted_timestamp": "2:03:35",
+        "highlighted_content": null,
+        "id": 25036401,
+        "start_time": 7415.344,
+        "url": "https://faqieh.com/ar/media/864514?t=7415.344"
+      },
+      {
+        "content": "اشتراطه فيها انتهى كلامهما فعلى هذا لا تتقيد بزمان اذ ليست فعلا والظاهر ان قول الناظم مع افاده التجدد بيان للواقع لا للاحتراز كما تفهمه عباره التفتزاني كما تفهمه عباره التفتزاني في المختصر حيث قال ولما كان التجدد لازما للزمان لكونه",
+        "end_time": 7457.84,
+        "formatted_timestamp": "2:03:54",
+        "highlighted_content": null,
+        "id": 25036402,
+        "start_time": 7434.864,
+        "url": "https://faqieh.com/ar/media/864514?t=7434.864"
+      },
+      {
+        "content": "غير قاري الذات اي لا تجتمع اجزاؤه في الوجود والزمان جزء من مفهوم الفعل",
+        "end_time": 7465.6,
+        "formatted_timestamp": "2:04:17",
+        "highlighted_content": null,
+        "id": 25036403,
+        "start_time": 7457.84,
+        "url": "https://faqieh.com/ar/media/864514?t=7457.84"
+      },
+      {
+        "content": "كان الفعل مع إفادة التقيد بأحد الأزمنة مفيدا للتجدد وإليه أشار بقوله مع إفادة التجدد انتهى قال: واسما فلانعدام ذا ومفردا لأن نفس الحكم فيه قصدا",
+        "end_time": 7483.354,
+        "formatted_timestamp": "2:04:25",
+        "highlighted_content": null,
+        "id": 25036404,
+        "start_time": 7465.6,
+        "url": "https://faqieh.com/ar/media/864514?t=7465.6"
+      },
+      {
+        "content": "وَاسْمًا أي وَكَوْنُ الْمُسْنَدِ اسْمًا فالانعدام ذا اي لعدم التقييد المذكور مع افاده التجدد بل يكون لافاده الدوام والثبوت لاغراض تتعلق بذلك كما في مقام المدح وما اشبه ذلك مما يناسبه الدوام والثبوت كقوله لا يالف الدرهم المضروب صرتنا لكن يمر علينا",
+        "end_time": 7508.432,
+        "formatted_timestamp": "2:04:43",
+        "highlighted_content": null,
+        "id": 25036405,
+        "start_time": 7483.398,
+        "url": "https://faqieh.com/ar/media/864514?t=7483.398"
+      },
+      {
+        "content": "إلها وهو منطلق يعني من هذا البيت لجؤية بن النظف",
+        "end_time": 7516.314,
+        "formatted_timestamp": "2:05:08",
+        "highlighted_content": null,
+        "id": 25036406,
+        "start_time": 7508.432,
+        "url": "https://faqieh.com/ar/media/864514?t=7508.432"
+      },
+      {
+        "content": "في الحماسة وكنت نبحث عن من قائله وهو يقول قالت طريفة لا تبقى ما تبقى دراهمنا وما بنا سرف فيها ولا خرق",
+        "end_time": 7531.002,
+        "formatted_timestamp": "2:05:17",
+        "highlighted_content": null,
+        "id": 25036407,
+        "start_time": 7517.478,
+        "url": "https://faqieh.com/ar/media/864514?t=7517.478"
+      },
+      {
+        "content": "إنا إذا اجتمعت يوماً دراهمنا ظلت إلى طرق الخيرات تستبق لا يألف الدرهم المطلوب صرتنا لكن يمر عليها وهو منطلق حتى يصير إلى نذل يخلده يكاد من سره إياه ينمزق",
+        "end_time": 7551.056,
+        "formatted_timestamp": "2:05:31",
+        "highlighted_content": null,
+        "id": 25036408,
+        "start_time": 7531.302,
+        "url": "https://faqieh.com/ar/media/864514?t=7531.302"
+      },
+      {
+        "content": "فالحقيقه بابيات جميله ومحل الشاهد انه هنا عبر بالاسم لان هذا دوام للفضل ولعدم زواله نعم. صلى الله عليكم. وهو الحقيقه يقول لجؤيت ابن النضر وفي كتاب الحماس",
+        "end_time": 7570.576,
+        "formatted_timestamp": "2:05:51",
+        "highlighted_content": null,
+        "id": 25036409,
+        "start_time": 7551.056,
+        "url": "https://faqieh.com/ar/media/864514?t=7551.056"
+      },
+      {
+        "content": "قال يعني ان الانطلاق ثابت له دائم من غير اعتبار تجدد قال في المطول قال الشيخ عبد القاهر المقصود من الاخبار ان كان هو الاثبات المطلق المطلق فينبغي ان يكون بالاسم وان كان الغرض لا يتم الا باشعار زمان ذلك",
+        "end_time": 7590.096,
+        "formatted_timestamp": "2:06:10",
+        "highlighted_content": null,
+        "id": 25036410,
+        "start_time": 7570.576,
+        "url": "https://faqieh.com/ar/media/864514?t=7570.576"
+      },
+      {
+        "content": "فينبغي أن يكون بالفعل. هذا عبد القاهر هو الذي أتى بأشياء جيدة وهو الذي أتى بنظرية النظم وأن البلاغة تطبيق النحو في الكلام.",
+        "end_time": 7606.362,
+        "formatted_timestamp": "2:06:30",
+        "highlighted_content": null,
+        "id": 25036411,
+        "start_time": 7590.096,
+        "url": "https://faqieh.com/ar/media/864514?t=7590.096"
+      },
+      {
+        "content": "ولم يستطع أن يبرهن على ذلك. أتى ببصمات لكن لم يكمل ونحن ندعو الجميع أننا نعمل",
+        "end_time": 7620.954,
+        "formatted_timestamp": "2:06:47",
+        "highlighted_content": null,
+        "id": 25036412,
+        "start_time": 7607.27,
+        "url": "https://faqieh.com/ar/media/864514?t=7607.27"
+      },
+      {
+        "content": "يعمل مؤتمر لإيصال البلاغة ببقية علوم اللغة العربية بالكتاب والمناقشة والبحث وهذه المادة ذات الماء وتقوي",
+        "end_time": 7636.474,
+        "formatted_timestamp": "2:07:01",
+        "highlighted_content": null,
+        "id": 25036413,
+        "start_time": 7621.222,
+        "url": "https://faqieh.com/ar/media/864514?t=7621.222"
+      },
+      {
+        "content": "إلا بمعرفة النقد هذه المادة روحها النقد النقد ومن أجمل الكتب فيه كتب الخالديين الأشباه والنظائر",
+        "end_time": 7652.73,
+        "formatted_timestamp": "2:07:17",
+        "highlighted_content": null,
+        "id": 25036414,
+        "start_time": 7637.254,
+        "url": "https://faqieh.com/ar/media/864514?t=7637.254"
+      },
+      {
+        "content": "وكتب قدامه بن جعفر النثر ونقد النثر ونقد السير وكتاب الكامل للمبرد وعيون الاخبار لابن قتيبه وهو قمه في الادب وكتابه ادب الكاتب وكتاب ابي علي القاليل",
+        "end_time": 7673.232,
+        "formatted_timestamp": "2:07:33",
+        "highlighted_content": null,
+        "id": 25036415,
+        "start_time": 7653.478,
+        "url": "https://faqieh.com/ar/media/864514?t=7653.478"
+      },
+      {
+        "content": "أمالي وذيله والجميع سبقهم الجاحظ ما فيه أكثر قوة في الأدب من الجاحظ ولكنه رجل مشبوه نرجو الله أن يهدينا",
+        "end_time": 7690.33,
+        "formatted_timestamp": "2:07:53",
+        "highlighted_content": null,
+        "id": 25036416,
+        "start_time": 7673.232,
+        "url": "https://faqieh.com/ar/media/864514?t=7673.232"
+      },
+      {
+        "content": "ترجمه له الحافظ الذهبي في السير في سطرين. اظن سطرين ونصف سطر ترجمه للجاحظ في سطرين وترجمه لمالك والشافعي في مجلد لان كثره الترجمه تدل",
+        "end_time": 7710.544,
+        "formatted_timestamp": "2:08:10",
+        "highlighted_content": null,
+        "id": 25036417,
+        "start_time": 7690.79,
+        "url": "https://faqieh.com/ar/media/864514?t=7690.79"
+      },
+      {
+        "content": "على كثره الفضائل رحمه الله على الجميع وهذه الماده الحقيقه ماده شيقه وجميله ومليئه بما يمتع النفس من الاساليب وبالاخص الشعر الجميل والاوصاف الجميله",
+        "end_time": 7730.064,
+        "formatted_timestamp": "2:08:30",
+        "highlighted_content": null,
+        "id": 25036418,
+        "start_time": 7710.544,
+        "url": "https://faqieh.com/ar/media/864514?t=7710.544"
+      },
+      {
+        "content": "ولذلك أبيات عبد الله بن الزبير عبد الله بن الزبير الذي يمدح فيها عمرو",
+        "end_time": 7740.208,
+        "formatted_timestamp": "2:08:50",
+        "highlighted_content": null,
+        "id": 25036419,
+        "start_time": 7730.064,
+        "url": "https://faqieh.com/ar/media/864514?t=7730.064"
+      },
+      {
+        "content": "هذه من النوادر يقول فيها ساشكر عمرا ما تراخت منيتي ايادي لن تمنن وان هي جلتي فتى غير محجوب الغنى عن صديقه ولا مظهر الشكوى اذا النعل زلتي راى خلتي",
+        "end_time": 7758.88,
+        "formatted_timestamp": "2:09:00",
+        "highlighted_content": null,
+        "id": 25036420,
+        "start_time": 7740.208,
+        "url": "https://faqieh.com/ar/media/864514?t=7740.208"
+      },
+      {
+        "content": "من حيث يخفى مكانها فكانت قذا عينيه حتى تجلت مدح فوفى وكفى",
+        "end_time": 7767.514,
+        "formatted_timestamp": "2:09:18",
+        "highlighted_content": null,
+        "id": 25036421,
+        "start_time": 7758.88,
+        "url": "https://faqieh.com/ar/media/864514?t=7758.88"
+      },
+      {
+        "content": "فالحقيقه بعض الناس يكون موفق في كلامه ومن اجمل الشعر شعر زهير الذي كان يمدح هرم بالسنان ويقول ان تلقى يوما على علته هرما تلقى السماحه منه والندى خلقا",
+        "end_time": 7788.474,
+        "formatted_timestamp": "2:09:28",
+        "highlighted_content": null,
+        "id": 25036422,
+        "start_time": 7768.486,
+        "url": "https://faqieh.com/ar/media/864514?t=7768.486"
+      },
+      {
+        "content": "وليس مانع ذي قربى ولا وذي رحم حتى يقول ولا معدم من خابط ورقا",
+        "end_time": 7798.426,
+        "formatted_timestamp": "2:09:48",
+        "highlighted_content": null,
+        "id": 25036423,
+        "start_time": 7788.71,
+        "url": "https://faqieh.com/ar/media/864514?t=7788.71"
+      },
+      {
+        "content": "كما ان الذي عنده العصا ويضرب الشجره لينزل الورق لابد ان تنزل ورقات من جاءه لابد ان يجد عنده شيء فالشعر الجميل جميل والمعاني الجميله جميله وهذا يعرف بالبلاغه وبالاساليب والسياقات",
+        "end_time": 7818.864,
+        "formatted_timestamp": "2:09:59",
+        "highlighted_content": null,
+        "id": 25036424,
+        "start_time": 7799.11,
+        "url": "https://faqieh.com/ar/media/864514?t=7799.11"
+      },
+      {
+        "content": "ومطابقه الكلام لمقتضيات احوال الناس تفضل صلى الله عليكم قال يعني ان الانطلاق ثابت له دائم من غير اعتبار تجدد قال في المطول قال الشيخ عبد القاهر المقصود من من الاخبار ان كان هو الاثبات المطلق",
+        "end_time": 7838.384,
+        "formatted_timestamp": "2:10:18",
+        "highlighted_content": null,
+        "id": 25036425,
+        "start_time": 7818.864,
+        "url": "https://faqieh.com/ar/media/864514?t=7818.864"
+      },
+      {
+        "content": "لقا فينبغي ان يكون بالاسم وان كان الغرض لا يتم الا باشعار زمان ذلك الثبوت فينبغي ان يكون بالفعل وقال ايضا موضوع الاسم على ان يثبت على ان يثبت به الشيء للشيء من غير اقتضاء انه يتجدد",
+        "end_time": 7857.904,
+        "formatted_timestamp": "2:10:38",
+        "highlighted_content": null,
+        "id": 25036426,
+        "start_time": 7838.384,
+        "url": "https://faqieh.com/ar/media/864514?t=7838.384"
+      },
+      {
+        "content": "ويحدث شيئا فشيئا فلا تعرض في زيد منطلق لأكثر من إثبات الانطلاق فعلا له كما في زيد طويل وعمر قصير.",
+        "end_time": 7871.68,
+        "formatted_timestamp": "2:10:57",
+        "highlighted_content": null,
+        "id": 25036427,
+        "start_time": 7857.904,
+        "url": "https://faqieh.com/ar/media/864514?t=7857.904"
+      },
+      {
+        "content": "وأما الفعل فإنه يقصد فيه التجدد والحدوث ومعنى زيد ينطلق أن الانطلاق يحصل منه جزءا فجزءا وهو يزاوله ويزجيه ويزجيه انتهى",
+        "end_time": 7885.104,
+        "formatted_timestamp": "2:11:11",
+        "highlighted_content": null,
+        "id": 25036428,
+        "start_time": 7871.68,
+        "url": "https://faqieh.com/ar/media/864514?t=7871.68"
+      },
+      {
+        "content": "ومفردا اي وكون المسند مفردا اي غير جمله فلكونه غير سببي ولان نفس الحكم فيه قصد لا انه قصد تقوي الحكم اذ لو كان سببيا نحو زيد قام",
+        "end_time": 7904.784,
+        "formatted_timestamp": "2:11:25",
+        "highlighted_content": null,
+        "id": 25036429,
+        "start_time": 7885.104,
+        "url": "https://faqieh.com/ar/media/864514?t=7885.104"
+      },
+      {
+        "content": "أبوه أو مفيدا للتقوي نحو زيد قام وهو جملة قطعا",
+        "end_time": 7912.016,
+        "formatted_timestamp": "2:11:44",
+        "highlighted_content": null,
+        "id": 25036430,
+        "start_time": 7904.784,
+        "url": "https://faqieh.com/ar/media/864514?t=7904.784"
+      },
+      {
+        "content": "قال في المختصر ويمكن ان يفسر المسند السببي بجمله علقت على مبتدئ بعائد لا يكون مسندا لا يكون مسندا اليه في تلك الجمله فخرج المسند في نحو زيد منطلق ابوه لانه مفرد وفي نحو قل هو الله احد لان تعليق",
+        "end_time": 7931.76,
+        "formatted_timestamp": "2:11:52",
+        "highlighted_content": null,
+        "id": 25036431,
+        "start_time": 7912.016,
+        "url": "https://faqieh.com/ar/media/864514?t=7912.016"
+      },
+      {
+        "content": "ا عن المبتدا ليس بعائد ونحو وفي نحو زيد قام وزيد هو قائم لان العائد مسند اليه ودخل فيه نحو زيد ابوه قائم وزيد قام ابوه وزيد مررت به وزيد ضربت عمرا في داره وزيد ضربته ونحو ذلك من",
+        "end_time": 7951.28,
+        "formatted_timestamp": "2:12:11",
+        "highlighted_content": null,
+        "id": 25036432,
+        "start_time": 7931.76,
+        "url": "https://faqieh.com/ar/media/864514?t=7931.76"
+      },
+      {
+        "content": "نحو ذلك من الجمل التي وقعت خبر مبتدئ ولا تفيد التقوي انتهى قال والفعل بالمفعول ان تقيد ونحوه فليفيد فليفد",
+        "end_time": 7965.626,
+        "formatted_timestamp": "2:12:31",
+        "highlighted_content": null,
+        "id": 25036433,
+        "start_time": 7951.28,
+        "url": "https://faqieh.com/ar/media/864514?t=7951.28"
+      },
+      {
+        "content": "فليفيد أزيدا ونحوه فليفيد أزيدا قال والفعل معنى زيادة قال والفعل وما أشبهه من اسم الفاعل والمفعول ونحوهما بالمفعول متعلق بأن بإن تقيد أي إن تقيد الفعل",
+        "end_time": 7985.424,
+        "formatted_timestamp": "2:12:45",
+        "highlighted_content": null,
+        "id": 25036434,
+        "start_time": 7965.67,
+        "url": "https://faqieh.com/ar/media/864514?t=7965.67"
+      },
+      {
+        "content": "وما أشبهه بالمفعول المطلق أو المفعول به أو فيه أو له أو معه ونحوه أي نحو المفعول من الحال من الحال والتمييز والاستثناء فتقييده بذلك لتربية الفائدة كما أشار إليها الناظم بقوله فليفيد أزيدا.",
+        "end_time": 8004.992,
+        "formatted_timestamp": "2:13:05",
+        "highlighted_content": null,
+        "id": 25036435,
+        "start_time": 7985.424,
+        "url": "https://faqieh.com/ar/media/864514?t=7985.424"
+      },
+      {
+        "content": "لأن الحكم كلما زاد خصوصا زاد غرابة وكلما زاد غرابة زاد إفادة كما يظهر بالنظر إلى قولنا شيء ما موجود وفلان ابن فلان حفظ التوراة سنة كذا في بلد كذا قال وتركه لمال لمال",
+        "end_time": 8024.56,
+        "formatted_timestamp": "2:13:24",
+        "highlighted_content": null,
+        "id": 25036436,
+        "start_time": 8004.992,
+        "url": "https://faqieh.com/ar/media/864514?t=8004.992"
+      },
+      {
+        "content": "«منه وإن» بالشرط لاعتبار ما يجيء من أداته والجزم أصل في «إذا» «لا إن ولو» «ولا لذاك منع ذا».",
+        "end_time": 8037.168,
+        "formatted_timestamp": "2:13:44",
+        "highlighted_content": null,
+        "id": 25036437,
+        "start_time": 8024.56,
+        "url": "https://faqieh.com/ar/media/864514?t=8024.56"
+      },
+      {
+        "content": "شوف الجزم أصل في إذا هذا يوهم السامع والجزم أصل في إذا لأن ما بعد إذا يكون محقق إذا جاءك المنافقون وإن هي للشك",
+        "end_time": 8055.258,
+        "formatted_timestamp": "2:13:57",
+        "highlighted_content": null,
+        "id": 25036438,
+        "start_time": 8037.168,
+        "url": "https://faqieh.com/ar/media/864514?t=8037.168"
+      },
+      {
+        "content": "فالذي يظن ينظر في البيت يظن للجزم بكلمة إذا لا الجزم يأتي بإذا إذا سرق لكن ما وراءها يجزم بأنه سيقع إذا جاءك المنافق يعني",
+        "end_time": 8073.296,
+        "formatted_timestamp": "2:14:15",
+        "highlighted_content": null,
+        "id": 25036439,
+        "start_time": 8055.814,
+        "url": "https://faqieh.com/ar/media/864514?t=8055.814"
+      },
+      {
+        "content": "المحقق انهم سياتوا ويقولوا هذا اما ان فيا للشك وان طائفتان من الملا اقتتلوا فاقتتالهم بعيد لكن ان حصل فهنا لانه يوهم يوهم الكلام انه اذا للجزم",
+        "end_time": 8093.104,
+        "formatted_timestamp": "2:14:33",
+        "highlighted_content": null,
+        "id": 25036440,
+        "start_time": 8073.296,
+        "url": "https://faqieh.com/ar/media/864514?t=8073.296"
+      },
+      {
+        "content": "ما هي للجزم نعم باختصاره المنظومه مختصره جدا تفضل وصلى الله عليكم قال رحمه الله وتركه اي ترك التقييد لمانع منه اي من الزائد المعبر به عن تربيه الفائده كعدم العلم بالمقيدات او عدم الاحتياج اليها",
+        "end_time": 8112.688,
+        "formatted_timestamp": "2:14:53",
+        "highlighted_content": null,
+        "id": 25036441,
+        "start_time": 8093.104,
+        "url": "https://faqieh.com/ar/media/864514?t=8093.104"
+      },
+      {
+        "content": "أو خوف انقضاء الفرصة أو عدم إرادة أن يطلع السامع أو غيره من الحاضرين على زمان الفعل أو مكانه أو غير ذلك لأغراض تتعلق به أو خوف أو خوف أن أن يتصور المخاطب أو أن المتكلم مقدار أو قادر على التكلم فيتولد منه عداوة وما",
+        "end_time": 8132.208,
+        "formatted_timestamp": "2:15:12",
+        "highlighted_content": null,
+        "id": 25036442,
+        "start_time": 8112.688,
+        "url": "https://faqieh.com/ar/media/864514?t=8112.688"
+      },
+      {
+        "content": "أشبه ذلك وإن تقيد الفعل بالشرط بالشرط نحن أكرمك إن تكرمني أو إن تكرمني أكرمك فتقيده",
+        "end_time": 8145.722,
+        "formatted_timestamp": "2:15:32",
+        "highlighted_content": null,
+        "id": 25036443,
+        "start_time": 8132.208,
+        "url": "https://faqieh.com/ar/media/864514?t=8132.208"
+      },
+      {
+        "content": "فتقيده لاعتبار ما يجيء من اداته حرفا كانت الاداه او اسما. وتقييد الفعل بالشرط لا يعرف الا بمعرفه ما بين ادواته من من التفصيل وذلك مبين في علم النحو فليرجع اليه ولكن لا بد من النظر ها هنا في",
+        "end_time": 8165.488,
+        "formatted_timestamp": "2:15:45",
+        "highlighted_content": null,
+        "id": 25036444,
+        "start_time": 8145.734,
+        "url": "https://faqieh.com/ar/media/864514?t=8145.734"
+      },
+      {
+        "content": "ان واذا ولو لكثره مباحثها الشريفه المهمله في علم النحو فلهذا قال الناظم والجزم اصل في اذا اي الجزم بوقوع الشرط في الاستقبال في اعتقاد المتكلم اصل في اذا لا ان اي ليس الجزم بوقوع الشرط",
+        "end_time": 8185.008,
+        "formatted_timestamp": "2:16:05",
+        "highlighted_content": null,
+        "id": 25036445,
+        "start_time": 8165.488,
+        "url": "https://faqieh.com/ar/media/864514?t=8165.488"
+      },
+      {
+        "content": "ما هي مهملة في النحو إذا جاءت ولو حرف شرط في مضي ويقل لاؤها مستقبلا لكن قبل وهو في...",
+        "end_time": 8197.92,
+        "formatted_timestamp": "2:16:25",
+        "highlighted_content": null,
+        "id": 25036446,
+        "start_time": 8185.008,
+        "url": "https://faqieh.com/ar/media/864514?t=8185.008"
+      },
+      {
+        "content": "كائن لكن لو أن بها قد تقترن، ما هو قوله هذا في محل نظر، قول الناظم",
+        "end_time": 8207.386,
+        "formatted_timestamp": "2:16:37",
+        "highlighted_content": null,
+        "id": 25036447,
+        "start_time": 8197.92,
+        "url": "https://faqieh.com/ar/media/864514?t=8197.92"
+      },
+      {
+        "content": "قال وهي في النحو ليس قوله قال فتقييد الفعل بالشرط لا يعرف الا بمعرفه ما بين ادواته من التفصيل وذلك مبين في علم النحو فليرجع اليه ولكن لا بد من النظر ها هنا في ان واذا ولو لكثره مباحث",
+        "end_time": 8227.984,
+        "formatted_timestamp": "2:16:48",
+        "highlighted_content": null,
+        "id": 25036448,
+        "start_time": 8208.23,
+        "url": "https://faqieh.com/ar/media/864514?t=8208.23"
+      },
+      {
+        "content": "الشريفة المهملة في علم النحو. ليش مهملة في علم النحو؟ يقال يرفع الواحد يشوف ما الذي يهمل فيه؟ ما قال في الحاشية ماذا قال؟",
+        "end_time": 8243.674,
+        "formatted_timestamp": "2:17:07",
+        "highlighted_content": null,
+        "id": 25036449,
+        "start_time": 8227.984,
+        "url": "https://faqieh.com/ar/media/864514?t=8227.984"
+      },
+      {
+        "content": "قال الجار والمجرور في علم النحو متعلقان باسم المفعول المهمله لقوله في المختصر لان فيها ابحاثا كثيره لم يتعرض لها في علم النحو. ايوه هو هذا ناقل من المطول. هناك شروح التلخيص التفتزاني وغيره هذا محل نظر على كل حال.",
+        "end_time": 8263.92,
+        "formatted_timestamp": "2:17:24",
+        "highlighted_content": null,
+        "id": 25036450,
+        "start_time": 8244.166,
+        "url": "https://faqieh.com/ar/media/864514?t=8244.166"
+      },
+      {
+        "content": "تفضل. صلى الله عليك. كان من حقه ان يقول ومن المبادئ الابحاث التي اهملت معناها كذا لم يترك في النحو وكذا لم يترك اما ان تقول اهمل تاتينا بامثله على الاهمال اما تاتينا بكلام",
+        "end_time": 8283.472,
+        "formatted_timestamp": "2:17:43",
+        "highlighted_content": null,
+        "id": 25036451,
+        "start_time": 8263.92,
+        "url": "https://faqieh.com/ar/media/864514?t=8263.92"
+      },
+      {
+        "content": "عامل يعني هذا قد يشكك الواحد ولذلك ينبغي للمحقق ان يهتم بما يحتاجه الناس ايوا صلى الله عليكم",
+        "end_time": 8299.824,
+        "formatted_timestamp": "2:18:03",
+        "highlighted_content": null,
+        "id": 25036452,
+        "start_time": 8283.472,
+        "url": "https://faqieh.com/ar/media/864514?t=8283.472"
+      },
+      {
+        "content": "لهذا قال الناظم: والجزم أصل في إذا اي الجزم بوقوع الشرط في الاستقبال في اعتقاد المتكلم اصل في اذا لا ان اي ليس الجزم بوقوع الشرط في الاستقبال اصلا في ان لان اصل ان عدم الجزم بوقوع الشرط اذا وان يشتركان في الاستقبال بخلاف لو ويفترق",
+        "end_time": 8323.12,
+        "formatted_timestamp": "2:18:19",
+        "highlighted_content": null,
+        "id": 25036453,
+        "start_time": 8299.824,
+        "url": "https://faqieh.com/ar/media/864514?t=8299.824"
+      },
+      {
+        "content": "في الجزم بالوقوع وعدم الجزم به ولان اصل اذا الجزم بالوقوع غلب لفظ الماضي في الاستعمال لدلالته على الوقوع قطعا وان نقل ها هنا الى معنى الاستقبال مع اذا ولفظ المستقبل مع ان نحو اذا ظرف لما يستقبل من الزمان",
+        "end_time": 8342.656,
+        "formatted_timestamp": "2:18:43",
+        "highlighted_content": null,
+        "id": 25036454,
+        "start_time": 8323.12,
+        "url": "https://faqieh.com/ar/media/864514?t=8323.12"
+      },
+      {
+        "content": "خافض لشرطه منصوب بجزائه وإذ ظرف لما مضى من الزمان وقد يتعاوران قد يستعمل إذ موضع إذا وإذا موضع إذ و وهي",
+        "end_time": 8360.922,
+        "formatted_timestamp": "2:19:02",
+        "highlighted_content": null,
+        "id": 25036455,
+        "start_time": 8342.656,
+        "url": "https://faqieh.com/ar/media/864514?t=8342.656"
+      },
+      {
+        "content": "مضافة دائما، تقول: إذ جاء زيد وقت مجيء زيد، هي مضافة لشرطها،",
+        "end_time": 8372.57,
+        "formatted_timestamp": "2:19:21",
+        "highlighted_content": null,
+        "id": 25036456,
+        "start_time": 8361.094,
+        "url": "https://faqieh.com/ar/media/864514?t=8361.094"
+      },
+      {
+        "content": "إذا جاءك المنافقون أي وقت مجيء المنافقين لك عامل فيها جزاؤها تفضل -صلى الله عليكم",
+        "end_time": 8384.346,
+        "formatted_timestamp": "2:19:33",
+        "highlighted_content": null,
+        "id": 25036457,
+        "start_time": 8373.094,
+        "url": "https://faqieh.com/ar/media/864514?t=8373.094"
+      },
+      {
+        "content": "قال نحن فإذا جاءتهم الحسنة قالوا لنا هذه وإن تصيبهم سيئة يتطيروا بموسى ومن معه لأن المراد الحسنة المطلقة التي حصولها مقطوع به ولهذا عرفت تعريف الجنس والسيئة نادرة بالنسبة إليها ولهذا نكرت.",
+        "end_time": 8404.176,
+        "formatted_timestamp": "2:19:44",
+        "highlighted_content": null,
+        "id": 25036458,
+        "start_time": 8384.358,
+        "url": "https://faqieh.com/ar/media/864514?t=8384.358"
+      },
+      {
+        "content": "ولو اي وليس الجزم بوقوع الشرط ايضا اصل في لو بل هي كما قال في المختصر ولو للشرط اي لتعليق حصول مضمون الجزاء بحصول مضمون الشرط فرضا في الماضي مع القطع بانتفاء الشرط فيلزم انتفاء الجزاء كما تقول لو جئتني اكرمتك.",
+        "end_time": 8424.72,
+        "formatted_timestamp": "2:20:04",
+        "highlighted_content": null,
+        "id": 25036459,
+        "start_time": 8404.176,
+        "url": "https://faqieh.com/ar/media/864514?t=8404.176"
+      },
+      {
+        "content": "معلقا الاكرام بالمجيء حرف امتناع لامتناع ولولا حرف امتناع لوجود نعم سال الله عليكم",
+        "end_time": 8435.354,
+        "formatted_timestamp": "2:20:24",
+        "highlighted_content": null,
+        "id": 25036460,
+        "start_time": 8424.72,
+        "url": "https://faqieh.com/ar/media/864514?t=8424.72"
+      },
+      {
+        "content": "معلقا الاكرام بالمجيء مع مع القطع بانتفائه فيلزم انتفاء الاكرام فهي الامتناع الثاني اعني الجزاء الامتناع الاول اعني الشرط يعني ان الجزاء منتف بسبب انتفاء الشرط هذا هو المشهور بين الجمهور انتهى ولا لذا لذاك منع ذا",
+        "end_time": 8455.61,
+        "formatted_timestamp": "2:20:35",
+        "highlighted_content": null,
+        "id": 25036461,
+        "start_time": 8435.622,
+        "url": "https://faqieh.com/ar/media/864514?t=8435.622"
+      },
+      {
+        "content": "أي وليست لو لامتناع... لامتناع الشرط لامتناع الجزاء أي وليست لو لامتناع للشرط لامتناع الجزاء كما ذهب إليه بعضهم، وفي لو مذاهب وأبحاث لا يحتملها هذا المختصر، فتطلب من المطول وغيره من كتب هذا العلم والله أعلم.",
+        "end_time": 8480.954,
+        "formatted_timestamp": "2:20:55",
+        "highlighted_content": null,
+        "id": 25036462,
+        "start_time": 8455.974,
+        "url": "https://faqieh.com/ar/media/864514?t=8455.974"
+      },
+      {
+        "content": "قال: والوصف والتعريف والتأخير وعكسه يُعرف والتنكير. قال: والوصف أي وصف المسند المُخصص له نحن زي...",
+        "end_time": 8494.138,
+        "formatted_timestamp": "2:21:20",
+        "highlighted_content": null,
+        "id": 25036463,
+        "start_time": 8480.966,
+        "url": "https://faqieh.com/ar/media/864514?t=8480.966"
+      },
+      {
+        "content": "أيوه أي وصف المسند المخصص المخصص له نحو زيد رجل عالم لكون الفائده اتم لان زياده الخصوص توجب اتميه الفائده وقد يتخصص المسند بالاضافه نحن زيد غلام رجل وحكمه حكم ما لو تخصص بالوصف والتعريف اي تعريف المسند",
+        "end_time": 8529.296,
+        "formatted_timestamp": "2:21:34",
+        "highlighted_content": null,
+        "id": 25036464,
+        "start_time": 8494.31,
+        "url": "https://faqieh.com/ar/media/864514?t=8494.31"
+      },
+      {
+        "content": "بل فل فلإفادة السامع حكمًا على أمر معلوم له بإحدى طرق التعريف بأن يكون مضمرًا أو علمًا أو اسم إشارة أو موصولًا أو معرفًا باللام أو لم يبين لتقدمه في أنواع التعريف المسند إليه هنا اختصر تفضل",
+        "end_time": 8548.944,
+        "formatted_timestamp": "2:22:09",
+        "highlighted_content": null,
+        "id": 25036465,
+        "start_time": 8529.296,
+        "url": "https://faqieh.com/ar/media/864514?t=8529.296"
+      },
+      {
+        "content": "صلى الله عليكم. قال او مضافا الى احد هؤلاء اضافه معنويه باخ باخر مثله اي حكما على امر اخر مثله في كونه معلوما للسامع باحدى طرق التعريف سواء اتحد الطريقان نحن الراكب هو المنطلق او اختلف نحو",
+        "end_time": 8568.592,
+        "formatted_timestamp": "2:22:28",
+        "highlighted_content": null,
+        "id": 25036466,
+        "start_time": 8548.944,
+        "url": "https://faqieh.com/ar/media/864514?t=8548.944"
+      },
+      {
+        "content": "زيد هو المنطلق فيجب عند عند تعريف المسند تعريف المسند اليه اذ ليس في كلامهم مسند اليه نكره ومسند معرفه في الجمل في الجمل الخبريه قال والتاخير اي تاخير المسند فلان ذكر المسند اليه اهم كما",
+        "end_time": 8588.112,
+        "formatted_timestamp": "2:22:48",
+        "highlighted_content": null,
+        "id": 25036467,
+        "start_time": 8568.592,
+        "url": "https://faqieh.com/ar/media/864514?t=8568.592"
+      },
+      {
+        "content": "مره في تقديم المسند اليه وعكسه اي عكس التاخير وهو التقديم فلتخ فلتخصيصه بالمسند اليه اي اي لقصر المسند اليه على اي لقصر المسند احسن الله عليكم اي لقصر المسند اليه على المسند نحو تميمي زين",
+        "end_time": 8607.632,
+        "formatted_timestamp": "2:23:08",
+        "highlighted_content": null,
+        "id": 25036468,
+        "start_time": 8588.112,
+        "url": "https://faqieh.com/ar/media/864514?t=8588.112"
+      },
+      {
+        "content": "يعني انه مقصور على التميميه لا يتجاوزها الى القيسيه او لان تقديم المسند للتنبيه من اول الامر على انه اي المسند خبر لا نعت كقول حسان في مدح النبي صلى الله عليه وسلم له همم لا منتهى لكبارها",
+        "end_time": 8626.528,
+        "formatted_timestamp": "2:23:27",
+        "highlighted_content": null,
+        "id": 25036469,
+        "start_time": 8607.632,
+        "url": "https://faqieh.com/ar/media/864514?t=8607.632"
+      },
+      {
+        "content": "وهمته الصغرى أجل من الدهر إذ لم يقل همم له",
+        "end_time": 8632.282,
+        "formatted_timestamp": "2:23:46",
+        "highlighted_content": null,
+        "id": 25036470,
+        "start_time": 8626.528,
+        "url": "https://faqieh.com/ar/media/864514?t=8626.528"
+      },
+      {
+        "content": "يعرف يعرف اي الوصف والتعريف والتاخير وعكسه يعرف اكثرها مما تقدم في المسند اليه والتنكير ايضا يعرف مما تقدم في المسند اليه فيكون لعدم اراده الحصر والعهد الدال عليهما والتعريف كقولك زيد كاتب وعمرو شاعر",
+        "end_time": 8652.112,
+        "formatted_timestamp": "2:23:52",
+        "highlighted_content": null,
+        "id": 25036471,
+        "start_time": 8632.358,
+        "url": "https://faqieh.com/ar/media/864514?t=8632.358"
+      },
+      {
+        "content": "شاعر أو للتفخيم نحو هدى للمتقين على أن هدى خبر لمبتدأ محذوف أو خبر بعد خبر لذلك الكتاب أو للتحقير نحو ما زيد شيئا",
+        "end_time": 8670.08,
+        "formatted_timestamp": "2:24:12",
+        "highlighted_content": null,
+        "id": 25036472,
+        "start_time": 8652.112,
+        "url": "https://faqieh.com/ar/media/864514?t=8652.112"
+      },
+      {
+        "content": "وأما كون المسند جملة فلعكس ما ذكره في كونه مفردا",
+        "end_time": 8676.186,
+        "formatted_timestamp": "2:24:30",
+        "highlighted_content": null,
+        "id": 25036473,
+        "start_time": 8670.08,
+        "url": "https://faqieh.com/ar/media/864514?t=8670.08"
+      },
+      {
+        "content": "اعني يكون جمله للتقوي نحن زيد قام او لكونه سببيا نحن زيد ابوه قائم كما يؤخذ ذلك بالقوه من مفهوم النظم من قوله ومفردا لان نفس الحكم فيه قصد كما قررناه هناك والله تعالى اعلم.",
+        "end_time": 8696.464,
+        "formatted_timestamp": "2:24:36",
+        "highlighted_content": null,
+        "id": 25036474,
+        "start_time": 8676.71,
+        "url": "https://faqieh.com/ar/media/864514?t=8676.71"
+      },
+      {
+        "content": "نكتفي بها صلى الله عليك ما شاء الله ما شاء الله كم الساعة الآن",
+        "end_time": 8708.57,
+        "formatted_timestamp": "2:24:56",
+        "highlighted_content": null,
+        "id": 25036475,
+        "start_time": 8696.464,
+        "url": "https://faqieh.com/ar/media/864514?t=8696.464"
+      }
+    ],
+    "segments_count": 477,
+    "url": "https://faqieh.com/ar/media/864514"
+  }
+}

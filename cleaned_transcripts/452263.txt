@@ -1,0 +1,80 @@
+# ‏الإمالة بقلب الفتحة ياء مثل: "مجراها" في حفص عن عاصم وبعض القراء يميل كل ألف أصلها ياء مثل:"والضحى"
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/452263/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/452263/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/452263/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 452263،
+"segments": [
+{
+"content": "هذا الباب يسمى باب الامالة في القراءة. وهو نوع من انواع أحكام القراءة كيف تقرأ القرآن هذا نوع لان يعني المؤلف سيدخل الآن في أحكام التجويد والتلاوة. من أحكام التجويد أحكام التلاوة"،
+"end_time": 16. 9،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 14727348،
+"start_time": 0. 4،
+"url": "https://faqieh. com/ar/media/452263؟ t=0. 4"
+}،
+{
+"content": "الامالة. كيف الامالة ان تميل الفتحة فتقلبها ياء هذي موجودة عندنا في المصحف لكن حفصا عن عاصم لا يميل إلا في موضع واحد قال الله سبحانه وتعالى وقال اركبوا فيها"،
+"end_time": 35. 05،
+"formatted_timestamp": "0: 17"،
+"highlighted_content": null،
+"id": 14727349،
+"start_time": 17. 05،
+"url": "https://faqieh. com/ar/media/452263؟ t=17. 05"
+}،
+{
+"content": "بسم الله مجيء اليها. مجريها ومرساها هادي تسمى امالة أنت املت الفتحة فقلبتها ياء فقلت مجريها والا الاصل بسم الله مجراها ومرساها هذي تسمى امالة حفص عن عاصم لا يميل إلا هذا الموضع"،
+"end_time": 56. 6،
+"formatted_timestamp": "0: 35"،
+"highlighted_content": null،
+"id": 14727350،
+"start_time": 35. 3،
+"url": "https://faqieh. com/ar/media/452263؟ t=35. 3"
+}،
+{
+"content": "بعض القراء يميل ماذا؟ يميل كل الف كل الف اصلها ياء منقلب من الياء تمال الضحى اصلها ظحايا فضحي اصلها ياء فانت إذا قرأتها لك ان تقرأ بالفتح"،
+"end_time": 77. 9،
+"formatted_timestamp": "0: 57"،
+"highlighted_content": null،
+"id": 14727351،
+"start_time": 57. 15،
+"url": "https://faqieh. com/ar/media/452263؟ t=57. 15"
+}،
+{
+"content": "ولك ان تغرها ان تقرأها بالامالة. فتقول والضحى هذا فتح كما هي قراءتنا هناك قراءة اخرى بالامالة مثل ما ذكر انواع متوسطة وامالة شديدة قوية ويقرأ بعضهم يقول والضحى والليل إذا سجى"،
+"end_time": 99. 15،
+"formatted_timestamp": "1: 18"،
+"highlighted_content": null،
+"id": 14727352،
+"start_time": 78. 15،
+"url": "https://faqieh. com/ar/media/452263؟ t=78. 15"
+}،
+{
+"content": "هذي تسمى امالة هذي قراءات يقول افرده بالتصنيف جماعة منهم جماعة من القراء منهم ابن القاصح. هذا من علماء بغداد وسكن مصر وله مؤلفات توفي سنة ثمان مئة وواحد من علماء قراء أو من علماء القراءات"،
+"end_time": 118. 45،
+"formatted_timestamp": "1: 39"،
+"highlighted_content": null،
+"id": 14727353،
+"start_time": 99. 2،
+"url": "https://faqieh. com/ar/media/452263؟ t=99. 2"
+}،
+{
+"content": "الف كتابا اسمه قرة العين في الفتح والامانة وبين اللفظين يقول الامام الداني رحمه الله ان الامالة لغة العرب كانوا يميلون أهل مكة وقريش لا تميل لا تميل"،
+"end_time": 139. 238،
+"formatted_timestamp": "1: 59"،
+"highlighted_content": null،
+"id": 14727354،
+"start_time": 119. 25،
+"url": "https://faqieh. com/ar/media/452263؟ t=119. 25"
+}
+]،
+"segments_count": 7،
+"url": "https://faqieh. com/ar/media/452263"
+}
+}

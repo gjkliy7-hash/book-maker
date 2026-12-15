@@ -1,0 +1,1682 @@
+# #مباشر ( شرح عمدة الأحكام ) لمعالي الشيخ صالح بن حميد | الاثنين 13-02-1448 بعد العصر
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/877330/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/877330/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/877330/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 877330,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم، الحمد لله رب العالمين وصلى الله وسلم وبارك على خير خلقه نبينا محمد",
+        "end_time": 59.76,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 25014798,
+        "start_time": 50.438,
+        "url": "https://faqieh.com/ar/media/877330?t=50.438"
+      },
+      {
+        "content": "سيدي الأولين والآخرين والمبعوثين رحمة للعالمين وعلى آله الطيبين الطاهرين وعلى أزواجه أمهات المؤمنين وعلى أصحابه الغر الميامين والتابعين ومن تبعهم بإحسان إلى يوم الدين",
+        "end_time": 75.322,
+        "formatted_timestamp": "0:59",
+        "highlighted_content": null,
+        "id": 25014799,
+        "start_time": 59.76,
+        "url": "https://faqieh.com/ar/media/877330?t=59.76"
+      },
+      {
+        "content": "سبحانك لا علم لنا الا ما علمتنا انك انت العليم الحكيم اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما نسألك اللهم علما نافعا وقبلا خاشعا وانسانا ذاكرا وعملا صالحا متقبلا وتجاره لا تبور ونعوذ بك اللهم من علم لا ينفع",
+        "end_time": 95.792,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 25014800,
+        "start_time": 76.038,
+        "url": "https://faqieh.com/ar/media/877330?t=76.038"
+      },
+      {
+        "content": "من قلب لا يخشع ومن عين لا تدمع ومن نفس لا تشبع من دعوة يستجاب لها لا زلنا مع حديث ابن عباس",
+        "end_time": 108.544,
+        "formatted_timestamp": "1:35",
+        "highlighted_content": null,
+        "id": 25014801,
+        "start_time": 95.792,
+        "url": "https://faqieh.com/ar/media/877330?t=95.792"
+      },
+      {
+        "content": "رضي الله عنهما في بعث النبي صلى الله عليه وسلم معاذا رضي الله عنه إلى اليمن وفي موضوع الزكاة",
+        "end_time": 120.858,
+        "formatted_timestamp": "1:48",
+        "highlighted_content": null,
+        "id": 25014802,
+        "start_time": 108.544,
+        "url": "https://faqieh.com/ar/media/877330?t=108.544"
+      },
+      {
+        "content": "وقلنا في الجلسه الاولى جلسه الامس ان هذا هو الحديث الاول من احاديث كتاب الزكاه وقد اورد المصنف خمسه احاديث في هذا الباب وكما هو معلوم ان من",
+        "end_time": 141.36,
+        "formatted_timestamp": "2:01",
+        "highlighted_content": null,
+        "id": 25014803,
+        "start_time": 121.606,
+        "url": "https://faqieh.com/ar/media/877330?t=121.606"
+      },
+      {
+        "content": "شرط هذا المؤلف رحمه الله الشيخ عبد الغني المقدسي أنه يريد في كتابه عمدة الأحكام الأحاديث المتفق عليها فأورد هذا الحديث وتكلمنا عن الزكاة من حيث معناها من حيث معناها في اللغة وفي الاصطلاح",
+        "end_time": 160.88,
+        "formatted_timestamp": "2:21",
+        "highlighted_content": null,
+        "id": 25014804,
+        "start_time": 141.36,
+        "url": "https://faqieh.com/ar/media/877330?t=141.36"
+      },
+      {
+        "content": "وأيضا تكلمنا عن بعث النبي صلى الله عليه وسلم معادا وأنه كان في السنة العاشرة وقيل في التاسعة وأيضا لم يعد رضي الله عنه من اليمن إلا في خلافة عمر.",
+        "end_time": 178.97,
+        "formatted_timestamp": "2:40",
+        "highlighted_content": null,
+        "id": 25014805,
+        "start_time": 160.88,
+        "url": "https://faqieh.com/ar/media/877330?t=160.88"
+      },
+      {
+        "content": "في خلافة عمر ثم ذهب إلى الشام وتوفي بالشام رحمه الله رضي الله عنه و...",
+        "end_time": 188.144,
+        "formatted_timestamp": "2:59",
+        "highlighted_content": null,
+        "id": 25014806,
+        "start_time": 179.11,
+        "url": "https://faqieh.com/ar/media/877330?t=179.11"
+      },
+      {
+        "content": "قلنا كذلك انه حينما بعثه النبي صلى الله عليه وسلم وفي بعض الروايات بعثه بعثه مع مع ابي موسى وقال لهما يسرا ولا تعسرا وبشرا ولا تنفرا وتطاوعا ولا تختلفا وقلنا ايضا ان كتاب السير ذكروا ان النبي",
+        "end_time": 207.728,
+        "formatted_timestamp": "3:08",
+        "highlighted_content": null,
+        "id": 25014807,
+        "start_time": 188.144,
+        "url": "https://faqieh.com/ar/media/877330?t=188.144"
+      },
+      {
+        "content": "صلى الله وسلم على خمسه اليمن ومنهم خالد بن سعيد على صنعاء وزياد بن لبيد على حضرموت والمهاجر بن ابي اميه على كنده وابو موسى على زبيد وعدنان والسامي",
+        "end_time": 227.248,
+        "formatted_timestamp": "3:27",
+        "highlighted_content": null,
+        "id": 25014808,
+        "start_time": 207.728,
+        "url": "https://faqieh.com/ar/media/877330?t=207.728"
+      },
+      {
+        "content": "ومعانا على الجند وذكرنا كذلك ايضا ما جاء في اول الحديث في قوله صلى الله عليه وسلم انك ستاتي قوما اهل الكتاب وقلنا انه قال هذا ليعلمه ان من بعد",
+        "end_time": 251.44,
+        "formatted_timestamp": "3:47",
+        "highlighted_content": null,
+        "id": 25014809,
+        "start_time": 227.248,
+        "url": "https://faqieh.com/ar/media/877330?t=227.248"
+      },
+      {
+        "content": "إليهم ليسوا أهل جاهلية وإنما هم أهل كتاب بمعنى أن عندهم علما عندهم علما ليستعد لأسئلتهم ولقاء مجادلاتهم ومعلوم أن",
+        "end_time": 267.578,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 25014810,
+        "start_time": 251.44,
+        "url": "https://faqieh.com/ar/media/877330?t=251.44"
+      },
+      {
+        "content": "الذهاب الي اهل العلم او الي البيئه العلميه يختلف عن الذهاب الي اميين والي من هم مثل اهل الجاهليه",
+        "end_time": 276.576,
+        "formatted_timestamp": "4:27",
+        "highlighted_content": null,
+        "id": 25014811,
+        "start_time": 267.622,
+        "url": "https://faqieh.com/ar/media/877330?t=267.622"
+      },
+      {
+        "content": "وخاصة مثل المشركين وليستعد لمقابلتهم وأيضا ليكون الخطاب خطاب دعوته مناسبا لمثل هؤلاء وقال فإذا جئتهم فادعهم إلى أن يشهدوا أن لا إله إلا الله وقلنا إن هذا هو أول الأمور",
+        "end_time": 296.378,
+        "formatted_timestamp": "4:36",
+        "highlighted_content": null,
+        "id": 25014812,
+        "start_time": 276.576,
+        "url": "https://faqieh.com/ar/media/877330?t=276.576"
+      },
+      {
+        "content": "أول ما يجب على الداعية أن يدعو إلى التوحيد وهو الشهادتان شهادة أن لا إله إلا الله وأن محمد رسول الله وأيضا",
+        "end_time": 307.568,
+        "formatted_timestamp": "4:56",
+        "highlighted_content": null,
+        "id": 25014813,
+        "start_time": 296.422,
+        "url": "https://faqieh.com/ar/media/877330?t=296.422"
+      },
+      {
+        "content": "اللفظ إلى أن يشهدوا وقلنا إن لفظ الشهادة يعني النطق وليس مجرد الاعتقاد بالقلب أو الإقرار بالقلب فلا بد من الشهادة يعني لا بد من التلفظ أن يشهدوا أن لا إله إلا الله وأن محمد رسول الله",
+        "end_time": 327.184,
+        "formatted_timestamp": "5:07",
+        "highlighted_content": null,
+        "id": 25014814,
+        "start_time": 307.568,
+        "url": "https://faqieh.com/ar/media/877330?t=307.568"
+      },
+      {
+        "content": "رسول الله ثم قال فإنهم أطاعوا لك بذلك وقلنا إن العلماء قالوا إن الفرق بين أطاعوك وأطاعوا لك أن أطاعوا لك بمعنى انقادوا والانقياد كما ذكر العلماء هو أوسع من الطاعة",
+        "end_time": 344.282,
+        "formatted_timestamp": "5:27",
+        "highlighted_content": null,
+        "id": 25014815,
+        "start_time": 327.184,
+        "url": "https://faqieh.com/ar/media/877330?t=327.184"
+      },
+      {
+        "content": "الانقياد أوسع من الطاعة ففي زيادة على مجرد الطاعة يعني انقياد بمعنى استجابة مع الفعل إن قعد يعني استجاب وأذعن وسلم وطبق",
+        "end_time": 359.642,
+        "formatted_timestamp": "5:44",
+        "highlighted_content": null,
+        "id": 25014816,
+        "start_time": 344.454,
+        "url": "https://faqieh.com/ar/media/877330?t=344.454"
+      },
+      {
+        "content": "ولهذا وكانت ورد بعض في بعض الروايات انهم اطاعوك بذلك لكن اطاعوا لك بذلك فالفعل لما تعدى باللام تغير معناه او او الزياده في المعنى الزياده في المبنى في المبنى كما يقول علماء",
+        "end_time": 380.208,
+        "formatted_timestamp": "6:00",
+        "highlighted_content": null,
+        "id": 25014817,
+        "start_time": 360.454,
+        "url": "https://faqieh.com/ar/media/877330?t=360.454"
+      },
+      {
+        "content": "زيادة في المعنى. فالمقصود ان اطاعوا لك بمعنى انقادوا والانقياد الطاعه وزياده. الانقياد طاعه وزياده بمعنى فيه استجابه من حيث المباشره بالفعل.",
+        "end_time": 399.962,
+        "formatted_timestamp": "6:20",
+        "highlighted_content": null,
+        "id": 25014818,
+        "start_time": 380.208,
+        "url": "https://faqieh.com/ar/media/877330?t=380.208"
+      },
+      {
+        "content": "فاخبرهم ان الله قد فرض عليهم خمس صلوات في كل يوم وليله وقلنا ان الصلاه هي اهم اركان الاسلام بعد الشهادتين الصلاه هي اهم اركان الاسلام الشهادتين وهناك خمس صلوات في اليومين الليله ومعلومات هي ان الظهر والعصر",
+        "end_time": 420.08,
+        "formatted_timestamp": "6:40",
+        "highlighted_content": null,
+        "id": 25014819,
+        "start_time": 400.326,
+        "url": "https://faqieh.com/ar/media/877330?t=400.326"
+      },
+      {
+        "content": "صل والمغرب والعشاء والفجر ولا بد للمسلم ان ياتي بها جميعها في اوقاتها وبشروطها واركانها",
+        "end_time": 431.92,
+        "formatted_timestamp": "7:00",
+        "highlighted_content": null,
+        "id": 25014820,
+        "start_time": 420.08,
+        "url": "https://faqieh.com/ar/media/877330?t=420.08"
+      },
+      {
+        "content": "ومعلوم انه فب وايضا ال ال ياتيها ايضا المسلم المكلف المقيم الغير المعذور ياتي ايضا مع جماعه المسلمين في مساجدهم وتكلمنا عن هذا بالامس وايضا ال كل ما سبق من اول كتاب",
+        "end_time": 451.6,
+        "formatted_timestamp": "7:11",
+        "highlighted_content": null,
+        "id": 25014821,
+        "start_time": 431.92,
+        "url": "https://faqieh.com/ar/media/877330?t=431.92"
+      },
+      {
+        "content": "المبارك كله كان عن الصلاه واحكامها ثم قال فانهم اطاعوا لك بذلك فاخبرهم ان الله قد فرض عليهم صدقه تؤخذ من اغنيائهم فترد على فقرائهم وهنا الحديث عن الزكاه",
+        "end_time": 471.216,
+        "formatted_timestamp": "7:31",
+        "highlighted_content": null,
+        "id": 25014822,
+        "start_time": 451.6,
+        "url": "https://faqieh.com/ar/media/877330?t=451.6"
+      },
+      {
+        "content": "في أحكامها وقلنا إن الزكاة معناها أن ما تجمع بين النماء والطهر تجمع بين النماء والطهر سواء النماء قد تكون في اللغة والطهر هي بما معنى شرعي يعني كون الزكاة",
+        "end_time": 489.872,
+        "formatted_timestamp": "7:51",
+        "highlighted_content": null,
+        "id": 25014823,
+        "start_time": 471.216,
+        "url": "https://faqieh.com/ar/media/877330?t=471.216"
+      },
+      {
+        "content": "المفروضة وهي ما يؤدى من المال أنه بمعنى الطهر هذا شرعي",
+        "end_time": 496.41,
+        "formatted_timestamp": "8:09",
+        "highlighted_content": null,
+        "id": 25014824,
+        "start_time": 489.872,
+        "url": "https://faqieh.com/ar/media/877330?t=489.872"
+      },
+      {
+        "content": "لأنه لأن الله عز وجل عز وجل يقول في في في خذ من أموالهم صدقة تطهرهم وتزكيهم بها تطهرهم وتزكيهم هذا أمر شرعي ف",
+        "end_time": 516.304,
+        "formatted_timestamp": "8:16",
+        "highlighted_content": null,
+        "id": 25014825,
+        "start_time": 496.55,
+        "url": "https://faqieh.com/ar/media/877330?t=496.55"
+      },
+      {
+        "content": "بينما الزكاة بمعنى النماء هذا الواوي الزكاة بمعنى أنه يقال زكا زكا زرع بمعنى نما وأما الطهر فهو أيضا مما أضفاه الشرع على معنى",
+        "end_time": 531.504,
+        "formatted_timestamp": "8:36",
+        "highlighted_content": null,
+        "id": 25014826,
+        "start_time": 516.304,
+        "url": "https://faqieh.com/ar/media/877330?t=516.304"
+      },
+      {
+        "content": "الزكاة اللغوية، كما قلنا في الصلاة الصلاة أصلها الدعاء الصلاة لغة الدعاء لكنها أن تكون بمعنى",
+        "end_time": 541.722,
+        "formatted_timestamp": "8:51",
+        "highlighted_content": null,
+        "id": 25014827,
+        "start_time": 531.504,
+        "url": "https://faqieh.com/ar/media/877330?t=531.504"
+      },
+      {
+        "content": "أقوال وأفعال مفتتحة بالتكبير مختتمة بالتسليم هذا شرعي هذا كما يقول يعبر العلماء حقيقة شرعية حقيقة شرعية بينما الصلاة بمعنى اللغة بمعنى الدعاء حقيقة لغوية ذلك الزكاة في",
+        "end_time": 561.488,
+        "formatted_timestamp": "9:01",
+        "highlighted_content": null,
+        "id": 25014828,
+        "start_time": 541.734,
+        "url": "https://faqieh.com/ar/media/877330?t=541.734"
+      },
+      {
+        "content": "انما حقيقه لغويه بينما معنى الطور هذا يدخل فيه الحقيقه الشرعيه وبمعنى انه اخبر ان النبي صلى الله عليه وسلم اخبر ان من زكى او اخرج الزكاه فانها",
+        "end_time": 580.352,
+        "formatted_timestamp": "9:21",
+        "highlighted_content": null,
+        "id": 25014829,
+        "start_time": 561.488,
+        "url": "https://faqieh.com/ar/media/877330?t=561.488"
+      },
+      {
+        "content": "طهرة له وطهرة لماله، فهي تطهره وتطهر ماله وأيضا قال النبي صلى الله صلى الله عليه وسلم ما نقص مال من صدقه مع بل تزده بل تزده بمعنى ان ان الزكاة هي في ظاهرها انها تنقص المال من حيث هذا جزء المقتطع والمع",
+        "end_time": 606.032,
+        "formatted_timestamp": "9:40",
+        "highlighted_content": null,
+        "id": 25014830,
+        "start_time": 580.352,
+        "url": "https://faqieh.com/ar/media/877330?t=580.352"
+      },
+      {
+        "content": "وطأ لمستحقيه من مصالح الزكاة الا ان حقيقته انها نماء لان الله اولا يبارك له في ماله وفي نفسه وايضا يزيد وبكل معاني الزياده والبركه والخير. فهذا من حيث معناها في اللغه وفي الاصطلاح وقلنا",
+        "end_time": 628.08,
+        "formatted_timestamp": "10:06",
+        "highlighted_content": null,
+        "id": 25014831,
+        "start_time": 606.032,
+        "url": "https://faqieh.com/ar/media/877330?t=606.032"
+      },
+      {
+        "content": "انها بمعنى اصلاح انها حق واجب في مال مخصوص لطائفه مخصوصه في وقت مخصوص فحق مخصوص اللي هو النصيب سواء كان العشر او نصف العشر او ربع العشر كما مر معنا في وسوف تاتي شوي بالتفاصيل العشر هذا اللي فيما سقط فيما سقت السماء او سقعت الغيوم",
+        "end_time": 653.36,
+        "formatted_timestamp": "10:28",
+        "highlighted_content": null,
+        "id": 25014832,
+        "start_time": 628.08,
+        "url": "https://faqieh.com/ar/media/877330?t=628.08"
+      },
+      {
+        "content": "والانهار والنصف العسر فيما احتاج سقيه الي مؤونه من اا سواء ال ال الصواني او سواء دواب او علي الات",
+        "end_time": 666.544,
+        "formatted_timestamp": "10:53",
+        "highlighted_content": null,
+        "id": 25014833,
+        "start_time": 653.36,
+        "url": "https://faqieh.com/ar/media/877330?t=653.36"
+      },
+      {
+        "content": "فهذا إذا كان بهذا فيكون نصف العشر وربع العشر فيما يتعلق ب ال ال التجاره ونحوها وكذلك وكذا كذا في الأموال أيضا في الإبل لها والغنم والبقر لها نصابها المعلوم المقصود أنها حق مخصوص بمعنى أن",
+        "end_time": 686.176,
+        "formatted_timestamp": "11:06",
+        "highlighted_content": null,
+        "id": 25014834,
+        "start_time": 666.544,
+        "url": "https://faqieh.com/ar/media/877330?t=666.544"
+      },
+      {
+        "content": "قدر معين في مال مخصوص وهي هذه الاموال وهي الابعاد السائمه الابل والبقر والغنم وزروع الثمار وليس وليس كل وليس كل ما لبث من الارض وايضا كذلك التجاره",
+        "end_time": 707.984,
+        "formatted_timestamp": "11:26",
+        "highlighted_content": null,
+        "id": 25014835,
+        "start_time": 686.176,
+        "url": "https://faqieh.com/ar/media/877330?t=686.176"
+      },
+      {
+        "content": "المال المعد للتجاره ايضا فيه فهو من الاموال الزكويه وكذلك اذا للطائفه مخصوصه وهم المصارف الثمانيه الذين ذكرهم الله بقوله انما الصدقات للفقراء والمساكين والعاملين عليها والمؤلفه قلوبهم وفي الرقاب والغارمين وفي سبيل الله وابن السبيل وسوف ياتي",
+        "end_time": 735.216,
+        "formatted_timestamp": "11:47",
+        "highlighted_content": null,
+        "id": 25014836,
+        "start_time": 707.984,
+        "url": "https://faqieh.com/ar/media/877330?t=707.984"
+      },
+      {
+        "content": "تفاصيل في هذا ان شاء الله ولطائفه في وقت مخصوص الوقت المخصوص هذا هو الحول للحوليات الحول للحوليات و",
+        "end_time": 747.84,
+        "formatted_timestamp": "12:15",
+        "highlighted_content": null,
+        "id": 25014837,
+        "start_time": 735.216,
+        "url": "https://faqieh.com/ar/media/877330?t=735.216"
+      },
+      {
+        "content": "غيره مما له مما له وقته كالحصاد او المزروع والزروع والثمار هذه وقت حصادها وتحقه يوم حصاده كالتمر والعنب وغيرها مما",
+        "end_time": 764.16,
+        "formatted_timestamp": "12:27",
+        "highlighted_content": null,
+        "id": 25014838,
+        "start_time": 747.84,
+        "url": "https://faqieh.com/ar/media/877330?t=747.84"
+      },
+      {
+        "content": "مما تجب فيه الزكاه من الماء من من الزروع والثمار هذه وقت",
+        "end_time": 770.896,
+        "formatted_timestamp": "12:44",
+        "highlighted_content": null,
+        "id": 25014839,
+        "start_time": 764.16,
+        "url": "https://faqieh.com/ar/media/877330?t=764.16"
+      },
+      {
+        "content": "إخراج زكاتها هو حينما يكون وقت حصادها فإذا هذا هو الوقت المخصوص قال ف.. ف..",
+        "end_time": 789.184,
+        "formatted_timestamp": "12:50",
+        "highlighted_content": null,
+        "id": 25014840,
+        "start_time": 770.896,
+        "url": "https://faqieh.com/ar/media/877330?t=770.896"
+      },
+      {
+        "content": "تؤخذ فرض عليهم طبعا بمعنى انها واجبه على الاغنياء واجبه على من ملك نصابا من ملك نصابا وهو قدر معلوم تجب عليه الزكاه بشروطه وذكر العلماء ان للزكاه",
+        "end_time": 808.848,
+        "formatted_timestamp": "13:09",
+        "highlighted_content": null,
+        "id": 25014841,
+        "start_time": 789.184,
+        "url": "https://faqieh.com/ar/media/877330?t=789.184"
+      },
+      {
+        "content": "الشروط الخمسه وهي اننا الاسلام فلا فلا تصح الزكاه من الكافر واذا اسلم فلا يطالب بما مضى لكنه يحاسب عليها يحاسب عليها فكما يقول العلماء ان الكفار مخاطبون بفروع الشريعه ولهذا قالوا لم نكن من المصلين ولم نكن",
+        "end_time": 832.944,
+        "formatted_timestamp": "13:28",
+        "highlighted_content": null,
+        "id": 25014842,
+        "start_time": 808.848,
+        "url": "https://faqieh.com/ar/media/877330?t=808.848"
+      },
+      {
+        "content": "المسكين فهم محاسبون عليها وان كانت لا تصح وان كانت لا تصح منهم لكن فلا تصح الا من مسلم فاول شروط الاسلام وهو طبعا لا تصح كما قلنا من كافر ومن شروط",
+        "end_time": 852.464,
+        "formatted_timestamp": "13:52",
+        "highlighted_content": null,
+        "id": 25014843,
+        "start_time": 832.944,
+        "url": "https://faqieh.com/ar/media/877330?t=832.944"
+      },
+      {
+        "content": "فيها كذلك أيضا ال... ال... ملك النصاب بمعنى أن يملك نصابا",
+        "end_time": 860.378,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 25014844,
+        "start_time": 852.464,
+        "url": "https://faqieh.com/ar/media/877330?t=852.464"
+      },
+      {
+        "content": "وكل نوع من المال له نصابه وسوف ياتي معنا ان شاء الله في الحديث في الحديث الذي بعد هذا المقادير مقادير الانصبه في الاموال الزكويه فمثلا الابل المعده السائمه يعني",
+        "end_time": 879.386,
+        "formatted_timestamp": "14:20",
+        "highlighted_content": null,
+        "id": 25014845,
+        "start_time": 860.39,
+        "url": "https://faqieh.com/ar/media/877330?t=860.39"
+      },
+      {
+        "content": "ومعدة للذري والنسل هذه فيها زكاه لكن متى؟ اذا بلغت نصابا اول نصابها خمس اذا بلغت خمسا ففيها شاه اذا بلغت خمسا ففيها شاه نصابها ثم عشر فيها شاهان وخمسه فيها ثلاث شاه",
+        "end_time": 899.152,
+        "formatted_timestamp": "14:39",
+        "highlighted_content": null,
+        "id": 25014846,
+        "start_time": 879.398,
+        "url": "https://faqieh.com/ar/media/877330?t=879.398"
+      },
+      {
+        "content": "في اربع اشياء ثم 25 فيها بنت بخار على تفاصيل معلومه وقد تاتي ياتي الكلام على تفاصيلها المقصود ان ان يملك نصابا والغنم 40 والبقر 30 وال",
+        "end_time": 918.896,
+        "formatted_timestamp": "14:59",
+        "highlighted_content": null,
+        "id": 25014847,
+        "start_time": 899.152,
+        "url": "https://faqieh.com/ar/media/877330?t=899.152"
+      },
+      {
+        "content": "الـ... زرع الثمار ايضا تكون كما قال ست ستون وسقا على على تفاصيل ان شاء الله في الحديث الذي بعد هذا المقصود انه لابد ان يملك نصابا وايضا من من الشروط",
+        "end_time": 940.976,
+        "formatted_timestamp": "15:18",
+        "highlighted_content": null,
+        "id": 25014848,
+        "start_time": 918.896,
+        "url": "https://faqieh.com/ar/media/877330?t=918.896"
+      },
+      {
+        "content": "قالوا الحرية بمعنى أن يكون حرا فإن العبد الرقيق لا زكاة عليه لماذا؟ لأنه هو نفسه مال لأنه هو مال يباع كما هو عليه ويشترى وما ملكت يداه سيده فهو يعني لا... لا... لا يملك",
+        "end_time": 958.266,
+        "formatted_timestamp": "15:40",
+        "highlighted_content": null,
+        "id": 25014849,
+        "start_time": 940.976,
+        "url": "https://faqieh.com/ar/media/877330?t=940.976"
+      },
+      {
+        "content": "وأيضا من الشروط مضي الحول في الحوليات لابد أن يمضي عليه الحول",
+        "end_time": 966.992,
+        "formatted_timestamp": "15:58",
+        "highlighted_content": null,
+        "id": 25014850,
+        "start_time": 958.822,
+        "url": "https://faqieh.com/ar/media/877330?t=958.822"
+      },
+      {
+        "content": "يعني سنة هجرية أو سنة قمرية لابد أن يحول الحول على المال وقد بلغ نصابا أما لو حال الحول وهو لم يبلغ نصابا لا شيء لا زكاة عليه فلابد أن يحول على المال",
+        "end_time": 985.552,
+        "formatted_timestamp": "16:06",
+        "highlighted_content": null,
+        "id": 25014851,
+        "start_time": 966.992,
+        "url": "https://faqieh.com/ar/media/877330?t=966.992"
+      },
+      {
+        "content": "الحول وكذلك أيضا إذا الحول زر الثمار هو حصادها وقت حصادها هذا هو حولها",
+        "end_time": 998.144,
+        "formatted_timestamp": "16:25",
+        "highlighted_content": null,
+        "id": 25014852,
+        "start_time": 985.552,
+        "url": "https://faqieh.com/ar/media/877330?t=985.552"
+      },
+      {
+        "content": "ما عدا ذكر العلماء الربح ربح التجاره هذا حوله حول اصله فلو ان عندك مثلا 10 الاف ريال وفي السنه الاولى هي 10 الاف",
+        "end_time": 1017.776,
+        "formatted_timestamp": "16:38",
+        "highlighted_content": null,
+        "id": 25014853,
+        "start_time": 998.144,
+        "url": "https://faqieh.com/ar/media/877330?t=998.144"
+      },
+      {
+        "content": "وفي السنه في السنه الثانيه ربحت فصارت 12000 وربحها لم ياتي الا في اثناء السنه فانه اذا جاءت السنه ثانيه السنه او حول راس المال فانك تزكي ال حول",
+        "end_time": 1037.296,
+        "formatted_timestamp": "16:57",
+        "highlighted_content": null,
+        "id": 25014854,
+        "start_time": 1017.776,
+        "url": "https://faqieh.com/ar/media/877330?t=1017.776"
+      },
+      {
+        "content": "راس المال مع ربحه زكيه مع ربحه فاذا كان حولك في رجب مثلا اذا كان الحول في رجب وفي اول سنه كان 10 الاف فلما جاء رجب الثاني كان 12 الف بينما انت لم تملك لم لم لم تحصل على الربح الا في محرم فانه فان حوله",
+        "end_time": 1059.12,
+        "formatted_timestamp": "17:17",
+        "highlighted_content": null,
+        "id": 25014855,
+        "start_time": 1037.296,
+        "url": "https://faqieh.com/ar/media/877330?t=1037.296"
+      },
+      {
+        "content": "او حول اصله يزكي في رجب وان كان ما مضي عند المكسب الا سته اشهر المقصود ان ان ان الربح او ال ال",
+        "end_time": 1069.242,
+        "formatted_timestamp": "17:39",
+        "highlighted_content": null,
+        "id": 25014856,
+        "start_time": 1059.12,
+        "url": "https://faqieh.com/ar/media/877330?t=1059.12"
+      },
+      {
+        "content": "الربح ربح ربح رأس المال حوله حول اصله كما يقرر اهل العلم. المقصود انه لابد من مضي الحول على المال على المال في الحوليات. كذلك اذا قالوا لابد من الاستقرار. الاستقرار بمعنى ان",
+        "end_time": 1089.264,
+        "formatted_timestamp": "17:49",
+        "highlighted_content": null,
+        "id": 25014857,
+        "start_time": 1069.51,
+        "url": "https://faqieh.com/ar/media/877330?t=1069.51"
+      },
+      {
+        "content": "أن يكون مثلا المكاتب المكاتب طبعا هو الرقيق الذي كاتبه سيده ليحرره فجاء العبد لسيده وقال يا سيدي انا اريد ان اشتري نفسي وطبعا اذا طلب فانه يجاب طلبه الرجل فكاتبوهم ان علموا خيرا فيكاتب",
+        "end_time": 1115.232,
+        "formatted_timestamp": "18:09",
+        "highlighted_content": null,
+        "id": 25014858,
+        "start_time": 1089.264,
+        "url": "https://faqieh.com/ar/media/877330?t=1089.264"
+      },
+      {
+        "content": "فيتفق معه مثلا على 10000 وكل سنه يقول انا اعطيك 2000 فيدفع فلما جاء يعني السنه الثالثه والرابعه قال انا ما استطيع اذا هذا يعتبر كما يقال عجز",
+        "end_time": 1134.864,
+        "formatted_timestamp": "18:35",
+        "highlighted_content": null,
+        "id": 25014859,
+        "start_time": 1115.232,
+        "url": "https://faqieh.com/ar/media/877330?t=1115.232"
+      },
+      {
+        "content": "نفسه اذا فمال فالماله غير مستقر لانك لا تدري هل يعني وهو عنده فلوس المكاثب عنده فلوس مكاثب عنده مبالغ طيبه يعني لكنه لا يدري هل ان ان يكون حرا او لا فلا",
+        "end_time": 1154.384,
+        "formatted_timestamp": "18:54",
+        "highlighted_content": null,
+        "id": 25014860,
+        "start_time": 1134.864,
+        "url": "https://faqieh.com/ar/media/877330?t=1134.864"
+      },
+      {
+        "content": "يعني لم يسدد جميع الاقساط فانه يعود رقيقا كما هو معلوم ولهذا العلماء يقولون ان المكاتب قن من بقي عليه درهم",
+        "end_time": 1167.568,
+        "formatted_timestamp": "19:14",
+        "highlighted_content": null,
+        "id": 25014861,
+        "start_time": 1154.384,
+        "url": "https://faqieh.com/ar/media/877330?t=1154.384"
+      },
+      {
+        "content": "قن ما بقي عليه درهم المقصود وكذلك اذا احيانا قد يكون المال اذا كان عند مماطل فايضا هذا يقول انه غير مستقر وامثله امثلته كثيره فلابد في في المال حتى",
+        "end_time": 1187.248,
+        "formatted_timestamp": "19:27",
+        "highlighted_content": null,
+        "id": 25014862,
+        "start_time": 1167.568,
+        "url": "https://faqieh.com/ar/media/877330?t=1167.568"
+      },
+      {
+        "content": "التجربه فيزا ان يكون مستقرا بمعني ليس يعني احتمال الا يدخل ملكه",
+        "end_time": 1194.736,
+        "formatted_timestamp": "19:47",
+        "highlighted_content": null,
+        "id": 25014863,
+        "start_time": 1187.248,
+        "url": "https://faqieh.com/ar/media/877330?t=1187.248"
+      },
+      {
+        "content": "أو أن يخرج من ملكه فهذه الشروط الاسلام والحرية وملك النصابي والاستقرار ومضي الحول و",
+        "end_time": 1211.514,
+        "formatted_timestamp": "19:54",
+        "highlighted_content": null,
+        "id": 25014864,
+        "start_time": 1194.736,
+        "url": "https://faqieh.com/ar/media/877330?t=1194.736"
+      },
+      {
+        "content": "قال تؤخذ من أغنيائهم فترد في فقرائهم بعض العلماء فهم من هذا أن ال...",
+        "end_time": 1223.834,
+        "formatted_timestamp": "20:12",
+        "highlighted_content": null,
+        "id": 25014865,
+        "start_time": 1212.166,
+        "url": "https://faqieh.com/ar/media/877330?t=1212.166"
+      },
+      {
+        "content": "مال الاغنياء تبقى في بلادهم بمعنى اغنياء مثلا الشام لاهل الشام اغنياء العراق لفقراء العراق اغنياء الجزيره لفقراء الجزيره وهكذا والنبي",
+        "end_time": 1244.048,
+        "formatted_timestamp": "20:24",
+        "highlighted_content": null,
+        "id": 25014866,
+        "start_time": 1224.294,
+        "url": "https://faqieh.com/ar/media/877330?t=1224.294"
+      },
+      {
+        "content": "صلى الله عليه وسلم يخاطب معاده وهو في اليمن بمعنى ان فقراء مال اغنياء اليمن يكون لفقراء اليمن لكن العلماء قالوا لا هذا لا يلزم انما اراد الاغنياء هنا الجنس والفقراء الجنس سواء اغنياء ليس المراد اغنياء المكان",
+        "end_time": 1263.568,
+        "formatted_timestamp": "20:44",
+        "highlighted_content": null,
+        "id": 25014867,
+        "start_time": 1244.048,
+        "url": "https://faqieh.com/ar/media/877330?t=1244.048"
+      },
+      {
+        "content": "وفق المكاوينات الاغنياء من حيث هم اغنياء بغض النظر عن انتسابهم الى بلدهم او الى بلد اي الى اي بلد وان كان لا شك طبعا ان اغنياء ان فقراء البلد اولى الفقراء البلد اولى واحق لكن",
+        "end_time": 1283.136,
+        "formatted_timestamp": "21:03",
+        "highlighted_content": null,
+        "id": 25014868,
+        "start_time": 1263.568,
+        "url": "https://faqieh.com/ar/media/877330?t=1263.568"
+      },
+      {
+        "content": "لو... لو أنه دفعها إلى غيرهم أو لـ ااا سبب صحيح مثلا قد يكونوا اقرباء ويكونوا اشد فقرا او يكون حاجتهم عاجله او نحو ذلك فال فال فالاخراج صحيح والزكاه صحيحه وقد خرجت او او وقعت موقعها فقال تؤخذوا من",
+        "end_time": 1306,
+        "formatted_timestamp": "21:23",
+        "highlighted_content": null,
+        "id": 25014869,
+        "start_time": 1283.136,
+        "url": "https://faqieh.com/ar/media/877330?t=1283.136"
+      },
+      {
+        "content": "اغنيائهم فترد على فقرائهم. وطبعا هنا لم يذكر الا الفقراء. لم يذكر المصارف الاخرى طبعا قد يكون على الاغلب وانهم اكثر حاجه والا لا شك انها",
+        "end_time": 1325.536,
+        "formatted_timestamp": "21:46",
+        "highlighted_content": null,
+        "id": 25014870,
+        "start_time": 1306,
+        "url": "https://faqieh.com/ar/media/877330?t=1306.0"
+      },
+      {
+        "content": "المصارف كلها مطلوبه وايضا يستدلوا به على انه يجوز صرف الزكاه لنوع ما لنوع واحد من انواع من مصارف الزكاه يعني يجوز ان تضع الزكاه كلها في الفقراء يعني ولا تعطي المساكين ولا تعطي مثلا الغارمين ولا تعطي",
+        "end_time": 1345.072,
+        "formatted_timestamp": "22:05",
+        "highlighted_content": null,
+        "id": 25014871,
+        "start_time": 1325.536,
+        "url": "https://faqieh.com/ar/media/877330?t=1325.536"
+      },
+      {
+        "content": "غيرهم من من اصحاب مصارف الزكاه. لكن لكن هذا يعني هذا مما استدل به لانه فقرائهم، لكن صحيح انه لا يلزم يعني يعطي الفقراء ويعطي المصارف الاخرى. لكن لو لا شك طبعا انه ينظر في الاشد حاجة.",
+        "end_time": 1364.64,
+        "formatted_timestamp": "22:25",
+        "highlighted_content": null,
+        "id": 25014872,
+        "start_time": 1345.072,
+        "url": "https://faqieh.com/ar/media/877330?t=1345.072"
+      },
+      {
+        "content": "مثلا غارمون مثلا قد يكون غارم عليه دين كبير ويستحق فإنه وإن كان بل حتى حتى وإن كان غنيا الغارم هو يعطى وإن كان غنيا",
+        "end_time": 1379.216,
+        "formatted_timestamp": "22:44",
+        "highlighted_content": null,
+        "id": 25014873,
+        "start_time": 1364.64,
+        "url": "https://faqieh.com/ar/media/877330?t=1364.64"
+      },
+      {
+        "content": "عليه... الغارمون كما يذكر العلماء نوعان غارم لنفسه وغارم لغيره، فالغارم لغيره هو أحيانا بعض الوجهاء",
+        "end_time": 1393.808,
+        "formatted_timestamp": "22:59",
+        "highlighted_content": null,
+        "id": 25014874,
+        "start_time": 1379.216,
+        "url": "https://faqieh.com/ar/media/877330?t=1379.216"
+      },
+      {
+        "content": "والرجال الكرام أنهم يتحملون ديون الآخرين إما إصلاح ذات البين وإما لأنه كريم فعلا يغرم لديون الآخرين ويبقى عليه",
+        "end_time": 1407.712,
+        "formatted_timestamp": "23:13",
+        "highlighted_content": null,
+        "id": 25014875,
+        "start_time": 1393.808,
+        "url": "https://faqieh.com/ar/media/877330?t=1393.808"
+      },
+      {
+        "content": "يعني ديون كثيره لانه يدفع لهؤلاء المحتاجين او لهؤلاء المدينين فهذا يعطي من الزكاه وان كان غنيا يعطي من الزكاه ما يسدد الغرامات التي عليه وان كان غنيا ومثله العاملون عليها يعطي",
+        "end_time": 1427.344,
+        "formatted_timestamp": "23:27",
+        "highlighted_content": null,
+        "id": 25014876,
+        "start_time": 1407.712,
+        "url": "https://faqieh.com/ar/media/877330?t=1407.712"
+      },
+      {
+        "content": "العامل عليه هذا السعاه الذين يبعثهم الامام لياخذوا الصدقات من الناس فهذا هو العامل عليها او ابن السبيل احيانا من السبيل قد ينقطع مسافر هو",
+        "end_time": 1441.264,
+        "formatted_timestamp": "23:47",
+        "highlighted_content": null,
+        "id": 25014877,
+        "start_time": 1427.344,
+        "url": "https://faqieh.com/ar/media/877330?t=1427.344"
+      },
+      {
+        "content": "وانقطع به السبيل في لم يستطع ان يصل بلده لانه سرقت مثلا سرق ماله او سرقت فعلا متاعه فصار يعني محتاجا فهذا يعطي من الزكاه وان كان في بلده غنيا وان كان والمقصود ان الفقراء",
+        "end_time": 1460.912,
+        "formatted_timestamp": "24:01",
+        "highlighted_content": null,
+        "id": 25014878,
+        "start_time": 1441.264,
+        "url": "https://faqieh.com/ar/media/877330?t=1441.264"
+      },
+      {
+        "content": "هنا هم الاكثر الاغلب والا قد تعطى لغير فقير لان الزكاه مواساه الزكاه من حكمته انها مواساه بمعنى ان الاغنياء يواسون اصحاب الحاجات",
+        "end_time": 1477.04,
+        "formatted_timestamp": "24:20",
+        "highlighted_content": null,
+        "id": 25014879,
+        "start_time": 1460.912,
+        "url": "https://faqieh.com/ar/media/877330?t=1460.912"
+      },
+      {
+        "content": "من فقراء ومساكين وغارمين وغيرهم فا فا وهذا من وقلنا بالامس ان هذا من حكمه مشروعيه الزكاه من حكمه مشروع مش من حكمه مشروعيتها انها فعلا اا تبث روح التعاون وروح ال ال ال المساعده وروح العون وروح تفقد الغني",
+        "end_time": 1501.04,
+        "formatted_timestamp": "24:37",
+        "highlighted_content": null,
+        "id": 25014880,
+        "start_time": 1477.04,
+        "url": "https://faqieh.com/ar/media/877330?t=1477.04"
+      },
+      {
+        "content": "لاخواننا الفقراء وتفقد المسلمين بعضهم بعضا توخذ من اغنيائهم فترد علي فقرائهم فكما قلت يعني",
+        "end_time": 1517.978,
+        "formatted_timestamp": "25:01",
+        "highlighted_content": null,
+        "id": 25014881,
+        "start_time": 1501.04,
+        "url": "https://faqieh.com/ar/media/877330?t=1501.04"
+      },
+      {
+        "content": "استفيد منه كما ان بعضهم قال انه تصرف لنوع واحد وايضا نقل الزكاه ايضا هل تنقل او لا تنقل قلنا صحيح انها تنقل لغير بلد الغني و",
+        "end_time": 1532.506,
+        "formatted_timestamp": "25:17",
+        "highlighted_content": null,
+        "id": 25014882,
+        "start_time": 1517.99,
+        "url": "https://faqieh.com/ar/media/877330?t=1517.99"
+      },
+      {
+        "content": "ومما استدلوا به على انها تنقل عن باب الغدير ان النبي صلى الله عليه وسلم حينما كان حينما كان كان يبعث العمال على الزكاه كانوا ياتون بها المدينه ما ما قال للعمال وزعوها على اهلها او على اصحابها اصحابها على بلاد الاغنياء او على مناطق الاغنياء",
+        "end_time": 1552.56,
+        "formatted_timestamp": "25:32",
+        "highlighted_content": null,
+        "id": 25014883,
+        "start_time": 1532.806,
+        "url": "https://faqieh.com/ar/media/877330?t=1532.806"
+      },
+      {
+        "content": "إنما يأخذون بها ويأتون بها إلى النبي صلى الله عليه وسلم في المدينة ويوزعها في مصاريفها",
+        "end_time": 1562.33,
+        "formatted_timestamp": "25:52",
+        "highlighted_content": null,
+        "id": 25014884,
+        "start_time": 1552.56,
+        "url": "https://faqieh.com/ar/media/877330?t=1552.56"
+      },
+      {
+        "content": "يؤخذ من أغنيائهم فتردوا على فقرائهم قال: فإنهم أطاعوا لك بذلك فإياك وكرائم أموالهم الكرائم النفائس",
+        "end_time": 1575.162,
+        "formatted_timestamp": "26:04",
+        "highlighted_content": null,
+        "id": 25014885,
+        "start_time": 1564.582,
+        "url": "https://faqieh.com/ar/media/877330?t=1564.582"
+      },
+      {
+        "content": "الكريم ولهذا وصف كريم عجيب جاء في يعني في نعت اللي اشياء كثيره كرائم الاموال كرائم الاخلاق كرائم كتاب كريم اجر كريم رزق كريم",
+        "end_time": 1594.544,
+        "formatted_timestamp": "26:15",
+        "highlighted_content": null,
+        "id": 25014886,
+        "start_time": 1575.59,
+        "url": "https://faqieh.com/ar/media/877330?t=1575.59"
+      },
+      {
+        "content": "بمعنى الشيء... الشيء... ال... ال... ال... يعني حسب وروده في ما نُعِد",
+        "end_time": 1602.298,
+        "formatted_timestamp": "26:34",
+        "highlighted_content": null,
+        "id": 25014887,
+        "start_time": 1594.544,
+        "url": "https://faqieh.com/ar/media/877330?t=1594.544"
+      },
+      {
+        "content": "الرزق الكريم يعني الطيب الذي لا لا لا ضرر فيه. الأجر الكريم يعني الكبير والعظيم. وكتاب كريم بمعنى انه كتاب سواء القرآن العظيم كتاب كريم لكن مثلا كتاب سليمان حينما جاء الى بلقيس قال كتاب كريم بمعنى انه كتاب",
+        "end_time": 1622.192,
+        "formatted_timestamp": "26:42",
+        "highlighted_content": null,
+        "id": 25014888,
+        "start_time": 1602.438,
+        "url": "https://faqieh.com/ar/media/877330?t=1602.438"
+      },
+      {
+        "content": "يدل علي علي نبل من ارسله ويدل على نبل مضمونه فاذا هذا هذا معنى كريم هنا كرائم الاموال يعني النفائس فلا تاخذ الكريمه فالنبي صلى الله عليه وسلم حذره ونهاه ان ياخذ كرام الاموال وهي السمينه والنفيسه عند اصحابها",
+        "end_time": 1646.128,
+        "formatted_timestamp": "27:02",
+        "highlighted_content": null,
+        "id": 25014889,
+        "start_time": 1622.192,
+        "url": "https://faqieh.com/ar/media/877330?t=1622.192"
+      },
+      {
+        "content": "فإنما يأخذ الأوساط ولا يعطي اللئيمة أيضا يعني العجفاء والمريضة",
+        "end_time": 1653.232,
+        "formatted_timestamp": "27:26",
+        "highlighted_content": null,
+        "id": 25014890,
+        "start_time": 1646.128,
+        "url": "https://faqieh.com/ar/media/877330?t=1646.128"
+      },
+      {
+        "content": "وللضعيفة لا انما يعطيه الوسط وهذا من عدل الاسلام عدل الاسلام ورحمته فوارافق بالاغنياء ورفق بالفقراء قال ف ف فليس فليس لعامل الزكاة ولا لل لمن يعني",
+        "end_time": 1672.816,
+        "formatted_timestamp": "27:33",
+        "highlighted_content": null,
+        "id": 25014891,
+        "start_time": 1653.232,
+        "url": "https://faqieh.com/ar/media/877330?t=1653.232"
+      },
+      {
+        "content": "له سلطة أن يأخذ الزكاة من الأغنياء، أن يأخذ النفائس، إنما يأخذ الأوساط، يأخذ الوسط، لا يأخذ الرديء ولا يأخذ العالي جدا",
+        "end_time": 1684.794,
+        "formatted_timestamp": "27:52",
+        "highlighted_content": null,
+        "id": 25014892,
+        "start_time": 1672.816,
+        "url": "https://faqieh.com/ar/media/877330?t=1672.816"
+      },
+      {
+        "content": "وغالبا العالي هو الذي تتعلق به نفسه الغني اما لجماله والى جودته او لسمنه او غلاء ثمنه او نحو ذلك او حتى الماخذ كما قال والحامل ايضا فلا ياخذوها او الفحل ايضا لا ياخذوه فهذه كلها من الاشياء التي غالبا يحتفظ بها",
+        "end_time": 1704.816,
+        "formatted_timestamp": "28:05",
+        "highlighted_content": null,
+        "id": 25014893,
+        "start_time": 1685.062,
+        "url": "https://faqieh.com/ar/media/877330?t=1685.062"
+      },
+      {
+        "content": "صاحبها لانها لها مكانتها عنده في ماله ولا ولا يقبل منه ايضا اللئيمة والرديئة كما قلنا المريضة او العجفاء بمعنى الهزيلة او المعيبة العرجاء او نحو ذلك فقال واياك",
+        "end_time": 1726.24,
+        "formatted_timestamp": "28:24",
+        "highlighted_content": null,
+        "id": 25014894,
+        "start_time": 1704.816,
+        "url": "https://faqieh.com/ar/media/877330?t=1704.816"
+      },
+      {
+        "content": "وكرائم أموالهم ثم قال واتقي دعوة المظلوم اتقي دعوة المظلوم طبعا هذه كلمة خاصة أنها يعني أحيانا الظلم غالبا يقع من متسلط",
+        "end_time": 1744.186,
+        "formatted_timestamp": "28:46",
+        "highlighted_content": null,
+        "id": 25014895,
+        "start_time": 1726.24,
+        "url": "https://faqieh.com/ar/media/877330?t=1726.24"
+      },
+      {
+        "content": "غالبا الظلم يقع من انسان له سلطه او سواء سلطه حقيقيه من ال ال السلطان او سلطه لمكانته هو لانه اما قوي واما لانه غني واما لانه يعني مثل رب البيت احيانا ال ال ال ال",
+        "end_time": 1763.088,
+        "formatted_timestamp": "29:04",
+        "highlighted_content": null,
+        "id": 25014896,
+        "start_time": 1744.998,
+        "url": "https://faqieh.com/ar/media/877330?t=1744.998"
+      },
+      {
+        "content": "الظلم يقع من المتسلط يقع من القوي أيا كان مكانه ومركزه فعلى هذا الذي وهبه الله قوة",
+        "end_time": 1775.184,
+        "formatted_timestamp": "29:23",
+        "highlighted_content": null,
+        "id": 25014897,
+        "start_time": 1763.088,
+        "url": "https://faqieh.com/ar/media/877330?t=1763.088"
+      },
+      {
+        "content": "أو وهبه سلطانا أو وهبه نفوذا أن يتقي الظلم قد يكون من الإدارة قد يكون من المدرسة قد يكون يعني شيخ قبيلة قد يكون أيا كان مقامه فإياه الظلم وغالبا يقع منه الظلم إن لم يردعه إيمان",
+        "end_time": 1794.768,
+        "formatted_timestamp": "29:35",
+        "highlighted_content": null,
+        "id": 25014898,
+        "start_time": 1775.184,
+        "url": "https://faqieh.com/ar/media/877330?t=1775.184"
+      },
+      {
+        "content": "ويردعه دين ويردعه قلوب كريم فإنه يظلم فالنبي صلى الله عليه وسلم لأنه طبعا هو الأمير وهو الوالي ولهذا بعثه قال العلماء بعثه واليا وقاضيا ومعلما",
+        "end_time": 1809.338,
+        "formatted_timestamp": "29:54",
+        "highlighted_content": null,
+        "id": 25014899,
+        "start_time": 1794.768,
+        "url": "https://faqieh.com/ar/media/877330?t=1794.768"
+      },
+      {
+        "content": "معاذ قاضي ومعلم وموالي فليس له سلطة أو حتى إن صح التعبير قد يكون جمع السلطات الثلاث التنفيذية والتشريعية والقضائية إلخ",
+        "end_time": 1826.352,
+        "formatted_timestamp": "30:09",
+        "highlighted_content": null,
+        "id": 25014900,
+        "start_time": 1809.67,
+        "url": "https://faqieh.com/ar/media/877330?t=1809.67"
+      },
+      {
+        "content": "يهبه الله مكانا في المجتمع غالبا يصلح أن يصدر منه الظلم والمظلوم ما أحيانا ما يملك أنه يدافع إما لضعفه",
+        "end_time": 1844.538,
+        "formatted_timestamp": "30:26",
+        "highlighted_content": null,
+        "id": 25014901,
+        "start_time": 1826.352,
+        "url": "https://faqieh.com/ar/media/877330?t=1826.352"
+      },
+      {
+        "content": "ويمل جبروت الظالم لكنه يملك الدعاء والدعاء سلاح ولهذا قال ليس بينها وبين الله حجاب يعني مانع",
+        "end_time": 1857.722,
+        "formatted_timestamp": "30:44",
+        "highlighted_content": null,
+        "id": 25014902,
+        "start_time": 1844.582,
+        "url": "https://faqieh.com/ar/media/877330?t=1844.582"
+      },
+      {
+        "content": "الحجاب هو المانع معناه أنها يعني ليس لها أي... حتى قالوا ولو كانت من كافر ولو من فاسق لأن الظلم الله لا يحبه",
+        "end_time": 1876.698,
+        "formatted_timestamp": "30:58",
+        "highlighted_content": null,
+        "id": 25014903,
+        "start_time": 1858.79,
+        "url": "https://faqieh.com/ar/media/877330?t=1858.79"
+      },
+      {
+        "content": "والله ينتصر المظلوم مهما كان مهما كان حاله لان الظلم جور الظلم تسلط ليس له اي مبرر ولا مسوغ ولهذا اوصي يعني كل من له سلطه ان يتقي الله وان يخاف",
+        "end_time": 1895.36,
+        "formatted_timestamp": "31:17",
+        "highlighted_content": null,
+        "id": 25014904,
+        "start_time": 1877.606,
+        "url": "https://faqieh.com/ar/media/877330?t=1877.606"
+      },
+      {
+        "content": "وغالبا يقعون غالبا المظلوم إذا دعا الدعوة تستجاب فإنها ترتفع كما جاء في الحديث في الخبر وارجعي قل الله لانصرنك ولو بعد حين فتعود عليه وتعود على اولاده وعلى اهله وعلى ماله اتقي دعوه المظلوم والاتقاء بمعنى اجعل بينك وبين الظلم وقايه",
+        "end_time": 1924.922,
+        "formatted_timestamp": "31:35",
+        "highlighted_content": null,
+        "id": 25014905,
+        "start_time": 1895.36,
+        "url": "https://faqieh.com/ar/media/877330?t=1895.36"
+      },
+      {
+        "content": "التقي دعوة المظلوم، ولهذا يعني... هذه يعني كلمة يعني قد يكون النبي صلى الله صلى الله عليه وسلم ختم بها هذا الحديث العظيم باحكامه و ب ولكنها ان صح التعبير قاعده دستوريه قاعده لكل السلوكيات ولكل من يعني وهبه الله سلطانا او",
+        "end_time": 1955.344,
+        "formatted_timestamp": "32:06",
+        "highlighted_content": null,
+        "id": 25014906,
+        "start_time": 1926.886,
+        "url": "https://faqieh.com/ar/media/877330?t=1926.886"
+      },
+      {
+        "content": "قوه او نفوذا باي حال كما قلنا مدير او استاذ او معلم او مشرف او او مراقب او حتي احيانا حتي ال ال",
+        "end_time": 1966.32,
+        "formatted_timestamp": "32:35",
+        "highlighted_content": null,
+        "id": 25014907,
+        "start_time": 1955.344,
+        "url": "https://faqieh.com/ar/media/877330?t=1955.344"
+      },
+      {
+        "content": "مراقبين الاسواق مراقب البلديات سواء او او التجاره او الجهات التي تراقب الاسواق بانواعها غالبا يصلون الظلم ويتسلطون هذا يعني",
+        "end_time": 1980.896,
+        "formatted_timestamp": "32:46",
+        "highlighted_content": null,
+        "id": 25014908,
+        "start_time": 1966.32,
+        "url": "https://faqieh.com/ar/media/877330?t=1966.32"
+      },
+      {
+        "content": "عليه ان يتقي الله ويتقي دعوه المظلوم لو دعا عليه تصيبه تصيبه في اولاده في اهله في ماله فانه ليس بينها وبين الله وبين ليس بينها وبين الله حجاب يعني صارف ليس بينها وبين الحجاب يعني",
+        "end_time": 2000.56,
+        "formatted_timestamp": "33:00",
+        "highlighted_content": null,
+        "id": 25014909,
+        "start_time": 1980.896,
+        "url": "https://faqieh.com/ar/media/877330?t=1980.896"
+      },
+      {
+        "content": "ليس هناك صارف يصرفها ليس هناك صارف يصرفها هذا هو ما يتعلق بهذا الحديث المبارك واقرا الحديث اللي بعده تفضل",
+        "end_time": 2017.786,
+        "formatted_timestamp": "33:20",
+        "highlighted_content": null,
+        "id": 25014910,
+        "start_time": 2000.56,
+        "url": "https://faqieh.com/ar/media/877330?t=2000.56"
+      },
+      {
+        "content": "الحمد لله والصلاة والسلام على سيدنا محمد ( أنا أبي سعيد وخلاص",
+        "end_time": 2061.466,
+        "formatted_timestamp": "33:52",
+        "highlighted_content": null,
+        "id": 25014911,
+        "start_time": 2032.934,
+        "url": "https://faqieh.com/ar/media/877330?t=2032.934"
+      },
+      {
+        "content": "الحديث 67 بعد المئة عن أبي سعيد الخبري رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم ليس فيما دون فن فيه",
+        "end_time": 2078.768,
+        "formatted_timestamp": "34:22",
+        "highlighted_content": null,
+        "id": 25014912,
+        "start_time": 2062.022,
+        "url": "https://faqieh.com/ar/media/877330?t=2062.022"
+      },
+      {
+        "content": "أواق صدقة، ولا فيما دون خمس أوط صدقة، ولا فيما دون خمسة أوسط صدقة. هذا حديث أبي سعيد أيضا في الصحيحين. في أنواع الأموال أو",
+        "end_time": 2098.48,
+        "formatted_timestamp": "34:38",
+        "highlighted_content": null,
+        "id": 25014913,
+        "start_time": 2078.768,
+        "url": "https://faqieh.com/ar/media/877330?t=2078.768"
+      },
+      {
+        "content": "بعض انواع الاموال الزكويه فقال قال رسول الله صلى الله عليه وسلم ليس فيما دون خمس اوراق صدقه",
+        "end_time": 2109.84,
+        "formatted_timestamp": "34:58",
+        "highlighted_content": null,
+        "id": 25014914,
+        "start_time": 2098.48,
+        "url": "https://faqieh.com/ar/media/877330?t=2098.48"
+      },
+      {
+        "content": "يعني أواق من الفضة أواق من الفضة لم يذكر الجنس ولكن أجد في رواية أخرى جاء في حديث آخر أنه في حديث",
+        "end_time": 2123.408,
+        "formatted_timestamp": "35:09",
+        "highlighted_content": null,
+        "id": 25014915,
+        "start_time": 2109.84,
+        "url": "https://faqieh.com/ar/media/877330?t=2109.84"
+      },
+      {
+        "content": "في حديث المرفوع عن علي رضي الله عنه قال: ليس... حديث... حديث... حديث... عند...",
+        "end_time": 2139.706,
+        "formatted_timestamp": "35:23",
+        "highlighted_content": null,
+        "id": 25014916,
+        "start_time": 2123.408,
+        "url": "https://faqieh.com/ar/media/877330?t=2123.408"
+      },
+      {
+        "content": "في ال آآآ ذكر ال آآآ أنه قال خمس ورق من الوريق",
+        "end_time": 2159.52,
+        "formatted_timestamp": "35:42",
+        "highlighted_content": null,
+        "id": 25014917,
+        "start_time": 2142.278,
+        "url": "https://faqieh.com/ar/media/877330?t=2142.278"
+      },
+      {
+        "content": "الحديث الثاني ولا في خمس دود من الإبل ولا في خمس أوسق من من من التمر من التمر صدقه فهنا لكن هنا لم يذكر الجنس الجنس المالي أو نوع المال إنما قال خمس أواق والمقصود من الورق أي من الفضه.",
+        "end_time": 2179.12,
+        "formatted_timestamp": "35:59",
+        "highlighted_content": null,
+        "id": 25014918,
+        "start_time": 2159.52,
+        "url": "https://faqieh.com/ar/media/877330?t=2159.52"
+      },
+      {
+        "content": "خمس من الورق، والأواق طبعا كما ذكر الشارح جمع أوقية وفيها أواق وأواقي،",
+        "end_time": 2194.074,
+        "formatted_timestamp": "36:19",
+        "highlighted_content": null,
+        "id": 25014919,
+        "start_time": 2179.12,
+        "url": "https://faqieh.com/ar/media/877330?t=2179.12"
+      },
+      {
+        "content": "فيها بالياء المشدده والياء المخففه. اوقي مفردها اوقي واوقي الاوقية بالتشديد وهي طبعا وحده وزن والاوقية الاوقية 40 درهمان.",
+        "end_time": 2213.082,
+        "formatted_timestamp": "36:34",
+        "highlighted_content": null,
+        "id": 25014920,
+        "start_time": 2194.15,
+        "url": "https://faqieh.com/ar/media/877330?t=2194.15"
+      },
+      {
+        "content": "رقية أربعون درهما ولهذا الـ الـ الخمس تكون ميتين بمعنى مئتي درهم",
+        "end_time": 2221.306,
+        "formatted_timestamp": "36:53",
+        "highlighted_content": null,
+        "id": 25014921,
+        "start_time": 2213.126,
+        "url": "https://faqieh.com/ar/media/877330?t=2213.126"
+      },
+      {
+        "content": "والنقي 40 درهما والنصاب اذا مائتا درهم والمقصود حينما نقول درهم المقصود الذهب الفضه الخالصه والذهب الخالص مثلا حينما نقول عيار 21 او عيار 18",
+        "end_time": 2242.848,
+        "formatted_timestamp": "37:03",
+        "highlighted_content": null,
+        "id": 25014922,
+        "start_time": 2223.014,
+        "url": "https://faqieh.com/ar/media/877330?t=2223.014"
+      },
+      {
+        "content": "عيار 24 طبعا عيار 18 معناته أنه نسبة الذهب فيه ليس كله ذهب يعني فيه مادة أخرى",
+        "end_time": 2256.272,
+        "formatted_timestamp": "37:22",
+        "highlighted_content": null,
+        "id": 25014923,
+        "start_time": 2242.848,
+        "url": "https://faqieh.com/ar/media/877330?t=2242.848"
+      },
+      {
+        "content": "وغالبا لا لا لا يضعون هذا غشا انما يضعونه من اجل السبك كلما كان يعني لان الذهب الخالص سبكه صعب لكن مهما كان تبقى يبقى اغلى كلما كان اكثر ذهبا فعيار",
+        "end_time": 2275.952,
+        "formatted_timestamp": "37:36",
+        "highlighted_content": null,
+        "id": 25014924,
+        "start_time": 2256.272,
+        "url": "https://faqieh.com/ar/media/877330?t=2256.272"
+      },
+      {
+        "content": "عيار 21 عيار 18 عيار اقل بعد عيار 12 فالنصاب يحسب بالذهب الخالص مثلا عيار 18",
+        "end_time": 2293.584,
+        "formatted_timestamp": "37:55",
+        "highlighted_content": null,
+        "id": 25014925,
+        "start_time": 2275.952,
+        "url": "https://faqieh.com/ar/media/877330?t=2275.952"
+      },
+      {
+        "content": "لابد ان تذهب الى المختصين من الصاغه وغيرهم يبينون كم نسبه الذهب من الماده الاخرى فالمقصود وكذلك الفضه الفضه غالبا لا تسبك الفضه ولا الذهب الا معها ماده اخرى حتى تجعلها",
+        "end_time": 2313.328,
+        "formatted_timestamp": "38:13",
+        "highlighted_content": null,
+        "id": 25014926,
+        "start_time": 2293.584,
+        "url": "https://faqieh.com/ar/media/877330?t=2293.584"
+      },
+      {
+        "content": "سهرة السبت فالمقصود الذهب حينما يقول حينما يقول خمس أواق يعني من الفضة الخالصة من الفضة الخالصة وكذلك الحلي حينما يعني حينما تجب في زكاة",
+        "end_time": 2331.248,
+        "formatted_timestamp": "38:33",
+        "highlighted_content": null,
+        "id": 25014927,
+        "start_time": 2313.328,
+        "url": "https://faqieh.com/ar/media/877330?t=2313.328"
+      },
+      {
+        "content": "فلابد ان يكون ذا يعني يحسب وزن الذهب الخالص خمسه وثمانين غرام خالص ليست خمسه غرام من المسبوك المسبوك قد يكون فيه نسبه من انواع اخري من الحديد ولا النحاس او ما يعني انواع اخرى",
+        "end_time": 2350.832,
+        "formatted_timestamp": "38:51",
+        "highlighted_content": null,
+        "id": 25014928,
+        "start_time": 2331.248,
+        "url": "https://faqieh.com/ar/media/877330?t=2331.248"
+      },
+      {
+        "content": "تجعله سهل السبك وسهل الصياغة المقصود لا إذا برأت 85 إجرام خالص حين تجب فيه الزكاة المقصود هنا الذهب الخالص أو الفضة الخالصة",
+        "end_time": 2368.57,
+        "formatted_timestamp": "39:10",
+        "highlighted_content": null,
+        "id": 25014929,
+        "start_time": 2350.832,
+        "url": "https://faqieh.com/ar/media/877330?t=2350.832"
+      },
+      {
+        "content": "ليس فيما دون خمس أواق صدقة الصدقة المفروض الزكاة وان كانت الصدقة تطلق على الواجب وعلى المستحب لكن المقصود هنا الصدقة وانما الصدقات يعني الواجبة الصدقة هنا بمعنى الواجب",
+        "end_time": 2390.586,
+        "formatted_timestamp": "39:29",
+        "highlighted_content": null,
+        "id": 25014930,
+        "start_time": 2369.19,
+        "url": "https://faqieh.com/ar/media/877330?t=2369.19"
+      },
+      {
+        "content": "ليس فيما دون خمس أواق، وقال بعضهم خمس أواق بالإضافة، وقيل خمس أواق بالقطع الإضافة، ولكن اللي يبدو ال ال ال الأفصح والأكثر.",
+        "end_time": 2410.896,
+        "formatted_timestamp": "39:51",
+        "highlighted_content": null,
+        "id": 25014931,
+        "start_time": 2391.142,
+        "url": "https://faqieh.com/ar/media/877330?t=2391.142"
+      },
+      {
+        "content": "هنا هو الاضافه خمس خمس ذود ليس خمس ذود وخمسه او سوق وليس خمسه او سوق وهكذا خمس اواق صدقه في في ال",
+        "end_time": 2430.416,
+        "formatted_timestamp": "40:10",
+        "highlighted_content": null,
+        "id": 25014932,
+        "start_time": 2410.896,
+        "url": "https://faqieh.com/ar/media/877330?t=2410.896"
+      },
+      {
+        "content": "وكما قلنا الوقية 40 درهما والدرهم 200 و و و و و و و و و و و النصاب 200 درهم النصاب 200 درهم و",
+        "end_time": 2447.962,
+        "formatted_timestamp": "40:30",
+        "highlighted_content": null,
+        "id": 25014933,
+        "start_time": 2430.416,
+        "url": "https://faqieh.com/ar/media/877330?t=2430.416"
+      },
+      {
+        "content": "والفضة، ورق دون خمس أواق من ورق صدقة. الفضة هي كما قلنا يعني اللوقية 40 درهما، والنصاب 40 يعني مائتي درهم.",
+        "end_time": 2467.994,
+        "formatted_timestamp": "40:49",
+        "highlighted_content": null,
+        "id": 25014934,
+        "start_time": 2449.83,
+        "url": "https://faqieh.com/ar/media/877330?t=2449.83"
+      },
+      {
+        "content": "آآآ ال ال ال النصاب 100 درهم من الفضة تعادل في العملة السعودية 56 ريال",
+        "end_time": 2480.474,
+        "formatted_timestamp": "41:08",
+        "highlighted_content": null,
+        "id": 25014935,
+        "start_time": 2468.518,
+        "url": "https://faqieh.com/ar/media/877330?t=2468.518"
+      },
+      {
+        "content": "ستة وخمسين هي الفضة طبعا لا يستعمل الفضة يستعمل ورق لكن الفضة ال ال ال ال وهي موجودة عند الصرافين وموجودة عند مؤسسة النقل لمن يريد مثلا ان يعرف النصاب فا فا",
+        "end_time": 2500.432,
+        "formatted_timestamp": "41:20",
+        "highlighted_content": null,
+        "id": 25014936,
+        "start_time": 2480.678,
+        "url": "https://faqieh.com/ar/media/877330?t=2480.678"
+      },
+      {
+        "content": "حينما كان يعني قبل يمكن 60 70 سنة كانوا يتعاملون بالريال الفضة او الاكثر حتى اكثر يمكن 70 80 سنة كانوا يتعاملون بريال فضة فكان النصاب 56 ريال 56 ريال فضة تعادل 200 درهم تعادل 200 درهم",
+        "end_time": 2520.186,
+        "formatted_timestamp": "41:40",
+        "highlighted_content": null,
+        "id": 25014937,
+        "start_time": 2500.432,
+        "url": "https://faqieh.com/ar/media/877330?t=2500.432"
+      },
+      {
+        "content": "ليس فيما دون خمس أواق صدقة ولا فيما دون خمس ذود صدقة، الذود طبعا",
+        "end_time": 2542.096,
+        "formatted_timestamp": "42:08",
+        "highlighted_content": null,
+        "id": 25014938,
+        "start_time": 2528.902,
+        "url": "https://faqieh.com/ar/media/877330?t=2528.902"
+      },
+      {
+        "content": "كما قالوا العلماء لا لا واحد له من جنسه من الابل طبعا والكلام عن الابل الكلام على الابل والابل كما قلنا قبل قليل هي الذي تجب فيه الزكاه من جنسه هو اذا كان للذر والنسل",
+        "end_time": 2561.712,
+        "formatted_timestamp": "42:22",
+        "highlighted_content": null,
+        "id": 25014939,
+        "start_time": 2542.096,
+        "url": "https://faqieh.com/ar/media/877330?t=2542.096"
+      },
+      {
+        "content": "لأن عندنا الإبل ملاكها على ثلاثة أقسام مالك يملكها ل... ياكل منها ويشرب فقط يعني ما ما لا يربيها للذري والنسل عنده اشياء لكنه ف... فهذه لا زكاة فيها",
+        "end_time": 2594.576,
+        "formatted_timestamp": "42:41",
+        "highlighted_content": null,
+        "id": 25014940,
+        "start_time": 2561.712,
+        "url": "https://faqieh.com/ar/media/877330?t=2561.712"
+      },
+      {
+        "content": "أما إذا كان للذر والنسل وبلغت نصابا فهي زكاة أو أعدها ليس للذر وإنما للتجارة يعني يبيعها في السوق تجارة هذه زكاتها من قيمتها وليس من جنسها",
+        "end_time": 2614.49,
+        "formatted_timestamp": "43:14",
+        "highlighted_content": null,
+        "id": 25014941,
+        "start_time": 2594.576,
+        "url": "https://faqieh.com/ar/media/877330?t=2594.576"
+      },
+      {
+        "content": "انما التي للجنس هي ما كانت للذر والنسر بمعنى اصحابها يطلقونها في البريه او حتى في حظائر وليس ليست للتجاره ب ب ب ب ب بنبيعها بانفسها لا انما",
+        "end_time": 2635.152,
+        "formatted_timestamp": "43:35",
+        "highlighted_content": null,
+        "id": 25014942,
+        "start_time": 2615.398,
+        "url": "https://faqieh.com/ar/media/877330?t=2615.398"
+      },
+      {
+        "content": "اولادها وتدر عنده والنسل الى اخره فهذه وسائمه طبعا فهذه الزكاه في في جنسها وهي التي هنا خمس ذود والذود كما قلنا مجموعه المجموعه من الابل ما بين الواحد الى العشر",
+        "end_time": 2654.672,
+        "formatted_timestamp": "43:55",
+        "highlighted_content": null,
+        "id": 25014943,
+        "start_time": 2635.152,
+        "url": "https://faqieh.com/ar/media/877330?t=2635.152"
+      },
+      {
+        "content": "ذود مثل الرهط مثل الرهط ما بين الواحد إلى العشرة و... و... و... و... و...",
+        "end_time": 2665.088,
+        "formatted_timestamp": "44:14",
+        "highlighted_content": null,
+        "id": 25014944,
+        "start_time": 2654.672,
+        "url": "https://faqieh.com/ar/media/877330?t=2654.672"
+      },
+      {
+        "content": "والابل التي تجب فيها الزكاه من جنسها هي ما كانت للذري والنسل فاذا كانت اربعا فلا زكاه فيها اذا كانت اربع ما فيها زكاه اقل النصاب خمس وحال عليه الحول وكان",
+        "end_time": 2684.656,
+        "formatted_timestamp": "44:25",
+        "highlighted_content": null,
+        "id": 25014945,
+        "start_time": 2665.088,
+        "url": "https://faqieh.com/ar/media/877330?t=2665.088"
+      },
+      {
+        "content": "لا ترعى ترى الحول واكثرها ترعى في الحول وهي ترعى وللذر والنسل وعصاب اذا اجتمعت هذه الثلاثه اصبحت فيها الزكاه من جنسها وان كان الابل في الخمس ليس من",
+        "end_time": 2705.616,
+        "formatted_timestamp": "44:44",
+        "highlighted_content": null,
+        "id": 25014946,
+        "start_time": 2684.656,
+        "url": "https://faqieh.com/ar/media/877330?t=2684.656"
+      },
+      {
+        "content": "جنسها فيها شيء فيها شهر لكن اذا بلغت 25 صار من جنسها اذا بلغت 25 صار فيها من جنسها ف",
+        "end_time": 2714.96,
+        "formatted_timestamp": "45:05",
+        "highlighted_content": null,
+        "id": 25014947,
+        "start_time": 2705.616,
+        "url": "https://faqieh.com/ar/media/877330?t=2705.616"
+      },
+      {
+        "content": "فالنبي صلى الله عليه وسلم هنا جاء بالنفي ما ليس فيه زكاه ما يدل على ان الاصل الزكاه الاصل هو الزكاه فقال ليس فيما دون خمس ذود",
+        "end_time": 2734.874,
+        "formatted_timestamp": "45:14",
+        "highlighted_content": null,
+        "id": 25014948,
+        "start_time": 2714.96,
+        "url": "https://faqieh.com/ar/media/877330?t=2714.96"
+      },
+      {
+        "content": "صدقة، يعني دول خمس، طبعا ال... هنا داود يعني من الإبل. داود من الإبل. فإذا كانت أقل من خمس لا زكاة فيها. إذا كانت خمس فيها شاء كما قلنا، عشر شاتان، خمسة عشر ثلاث شياه، عشرون أربع شياه، خمسة وعشرين فيها فيها بنت وخاطر. ما بلغت سنة.",
+        "end_time": 2760.698,
+        "formatted_timestamp": "45:34",
+        "highlighted_content": null,
+        "id": 25014949,
+        "start_time": 2734.95,
+        "url": "https://faqieh.com/ar/media/877330?t=2734.95"
+      },
+      {
+        "content": "هذا اذا كانت من من كما قلنا للذري والنساء، اما اذا كانت للتجاره بمعنى هو يبيع في الابل في السوق هذه لا زكاة زكاتها من قيمتها وليس من وليس من جنسها ولا فيما دون خمسه او سوق صدقه",
+        "end_time": 2781.914,
+        "formatted_timestamp": "46:01",
+        "highlighted_content": null,
+        "id": 25014950,
+        "start_time": 2761.926,
+        "url": "https://faqieh.com/ar/media/877330?t=2761.926"
+      },
+      {
+        "content": "طبعا الأواق كما قلنا هي... وحدة وزن الأواق الأوقيه وحدة وزن",
+        "end_time": 2796.608,
+        "formatted_timestamp": "46:23",
+        "highlighted_content": null,
+        "id": 25014951,
+        "start_time": 2783.846,
+        "url": "https://faqieh.com/ar/media/877330?t=2783.846"
+      },
+      {
+        "content": "عندنا الآن في الوقت الحاضر كان عندنا وزن وكان فيه في الحجاز كان في أوقية راحت الأوقية راحت الأوقية أصبحت الآن كيلو صار وحدة الوزن كيلو وتقريبا توحدت بالكيلو وكيلو وطن ومضاعفاته فالأواق وحدة وزن.",
+        "end_time": 2816.208,
+        "formatted_timestamp": "46:36",
+        "highlighted_content": null,
+        "id": 25014952,
+        "start_time": 2796.608,
+        "url": "https://faqieh.com/ar/media/877330?t=2796.608"
+      },
+      {
+        "content": "الوسق وحدة كيل الوسق ستون صاع الوسق 60 أصاع بالسنة النبوية. فالمقصود الأولى وحدة وزن، والإبل وحدة عدد، وهذه وحدة كيل.",
+        "end_time": 2841.626,
+        "formatted_timestamp": "46:56",
+        "highlighted_content": null,
+        "id": 25014953,
+        "start_time": 2816.208,
+        "url": "https://faqieh.com/ar/media/877330?t=2816.208"
+      },
+      {
+        "content": "الوسق ستون ساعة، وفإذا كان ستون ساعة وخمسة تصير ثلاثمائة، فيكون النصام ثلاثمائة ساعة في الساع النبوي، في الساع النبوي.",
+        "end_time": 2858.33,
+        "formatted_timestamp": "47:21",
+        "highlighted_content": null,
+        "id": 25014954,
+        "start_time": 2841.83,
+        "url": "https://faqieh.com/ar/media/877330?t=2841.83"
+      },
+      {
+        "content": "تقريبا يقول العلماء أن يصل في حدود يمكن كيلو ونصف يعني في حدود الآن في الوقت الحاضر كيلو ونصف وبعضهم يبلغه ثلاثة كيلو لكنه كثير لا كيلو ونصف يعني هو المعقول",
+        "end_time": 2874.81,
+        "formatted_timestamp": "47:39",
+        "highlighted_content": null,
+        "id": 25014955,
+        "start_time": 2859.27,
+        "url": "https://faqieh.com/ar/media/877330?t=2859.27"
+      },
+      {
+        "content": "وهو بالصاع النجدي الصاع النجدي اكبر من الصاع النبوي وكذلك هنا كان كان بالحجاز الكيلة الايضا والكيلة ايضا حجازيه اكبر من الصاع النبوي تقريبا صاع",
+        "end_time": 2894.944,
+        "formatted_timestamp": "47:55",
+        "highlighted_content": null,
+        "id": 25014956,
+        "start_time": 2875.014,
+        "url": "https://faqieh.com/ar/media/877330?t=2875.014"
+      },
+      {
+        "content": "بالصاع النبوي تقريبا صاعين وثمانيه وعشرين يعني مائتي يعني ال ال النصاب ثلاثمائه ساع نبوي تساوي مائتين وثمانيه وعشرين",
+        "end_time": 2914.544,
+        "formatted_timestamp": "48:14",
+        "highlighted_content": null,
+        "id": 25014957,
+        "start_time": 2894.944,
+        "url": "https://faqieh.com/ar/media/877330?t=2894.944"
+      },
+      {
+        "content": "عشرين صاع نجدي و280 تقريبا كيلة حجازية لكن راحت كلها غالبا انتهت يعني يستدلونها وغالبا الاوزان يعني الكيل موجود بس انا لا اعرفه جيدا",
+        "end_time": 2934.576,
+        "formatted_timestamp": "48:34",
+        "highlighted_content": null,
+        "id": 25014958,
+        "start_time": 2914.544,
+        "url": "https://faqieh.com/ar/media/877330?t=2914.544"
+      },
+      {
+        "content": "لأن لا تعاطى أهو، لكن أعرف أن غالبا الوحدات القديمة تقريبا تلاشت يعني لا تكاد تكون موجودة،",
+        "end_time": 2949.84,
+        "formatted_timestamp": "48:54",
+        "highlighted_content": null,
+        "id": 25014959,
+        "start_time": 2934.576,
+        "url": "https://faqieh.com/ar/media/877330?t=2934.576"
+      },
+      {
+        "content": "ليس ليس فيما دون خمس اواقل صدقه ولا فيما دون خمس صدقه ولا فيما دون خمسه اوسق صدقه اوسق طبعا من التمر كما قلنا من المزروع التمر والعنب الذره والشعير والارز وغيرها من من من",
+        "end_time": 2969.52,
+        "formatted_timestamp": "49:09",
+        "highlighted_content": null,
+        "id": 25014960,
+        "start_time": 2949.84,
+        "url": "https://faqieh.com/ar/media/877330?t=2949.84"
+      },
+      {
+        "content": "من المكيلات وغيرها من المكيلات اذا هو النبي صلى الله عليه وسلم ذكر هنا انواع الوحدات وحدة الوزن ووحدة العدد ووحدة الكيل",
+        "end_time": 2984.378,
+        "formatted_timestamp": "49:29",
+        "highlighted_content": null,
+        "id": 25014961,
+        "start_time": 2969.52,
+        "url": "https://faqieh.com/ar/media/877330?t=2969.52"
+      },
+      {
+        "content": "ذكر العلماء طبعا المقادير القديمة لا تحتاج- لا نحتاج إلى أن يعني...",
+        "end_time": 2996.832,
+        "formatted_timestamp": "49:50",
+        "highlighted_content": null,
+        "id": 25014962,
+        "start_time": 2990.086,
+        "url": "https://faqieh.com/ar/media/877330?t=2990.086"
+      },
+      {
+        "content": "نريدها هنا لأنها يعني قد لا لكن اللي يفيدكم الصعق النبوي الصعق النبوي مقداره بالضبط أربع أفنات باليد ملئ اليد",
+        "end_time": 3013.338,
+        "formatted_timestamp": "49:56",
+        "highlighted_content": null,
+        "id": 25014963,
+        "start_time": 2996.832,
+        "url": "https://faqieh.com/ar/media/877330?t=2996.832"
+      },
+      {
+        "content": "يدا معتدلة لا هي صغيرة ولا كبيرة أربع حفنات بملء اليد الكف. يعني الكفين طبعا. أربع حفنات تساوي أو تعادل الصاع النبوي. تعادل الصاع النبوي. وهو أربع حفنات بمليئة.",
+        "end_time": 3035.824,
+        "formatted_timestamp": "50:13",
+        "highlighted_content": null,
+        "id": 25014964,
+        "start_time": 3013.574,
+        "url": "https://faqieh.com/ar/media/877330?t=3013.574"
+      },
+      {
+        "content": "بقدر الكف المعتدل لا هو كب اليد الكبيرة ولا اليد الصغيرة هذا هو الذي قد يفيده في هذا فيما ذكره أهل العلم رحمهم الله",
+        "end_time": 3049.05,
+        "formatted_timestamp": "50:35",
+        "highlighted_content": null,
+        "id": 25014965,
+        "start_time": 3035.824,
+        "url": "https://faqieh.com/ar/media/877330?t=3035.824"
+      },
+      {
+        "content": "الشيخ رحمه الله، في في في شرحه، يعني يأتي بأمور علمية جميلة، بس عل- لم نقف عندها، لكنها لطيفة حقيقة يعني.",
+        "end_time": 3074.97,
+        "formatted_timestamp": "50:59",
+        "highlighted_content": null,
+        "id": 25014966,
+        "start_time": 3059.206,
+        "url": "https://faqieh.com/ar/media/877330?t=3059.206"
+      },
+      {
+        "content": "لأنه يأتي مقام آخر نبسطه القول فيها، فهو جميل يعني.  وتفيد طالب العلم، خاصة في النقاش والمراجعات العلمية.",
+        "end_time": 3094.074,
+        "formatted_timestamp": "51:15",
+        "highlighted_content": null,
+        "id": 25014967,
+        "start_time": 3075.462,
+        "url": "https://faqieh.com/ar/media/877330?t=3075.462"
+      },
+      {
+        "content": "يقول دائما نقف عندها في كلام أصولي على كل حال لما لما نتكلم عن العام ودلالته وقطعية وظنية إلخ. والتعليق قال",
+        "end_time": 3135.674,
+        "formatted_timestamp": "51:35",
+        "highlighted_content": null,
+        "id": 25014968,
+        "start_time": 3095.75,
+        "url": "https://faqieh.com/ar/media/877330?t=3095.75"
+      },
+      {
+        "content": "يقول وقد تنازع من بعض المتأخرين في القسم الأول في كون المقصود منه عدم التعميم قال: فطالب بعضهم بالدليل، هذا المقصود، فطالب بعضهم بالدليل على ذلك، قال الشيخ بن دقيق رحمه الله",
+        "end_time": 3164.032,
+        "formatted_timestamp": "52:15",
+        "highlighted_content": null,
+        "id": 25014969,
+        "start_time": 3135.686,
+        "url": "https://faqieh.com/ar/media/877330?t=3135.686"
+      },
+      {
+        "content": "وهذا الطلب ليس بجيد؛ لأن هذا أمر يُعرف من سياق الكلام.",
+        "end_time": 3171.354,
+        "formatted_timestamp": "52:44",
+        "highlighted_content": null,
+        "id": 25014970,
+        "start_time": 3164.032,
+        "url": "https://faqieh.com/ar/media/877330?t=3164.032"
+      },
+      {
+        "content": "ودلالة السياق لا يقام عليها دليل وكذلك لو فهم المقصود من الكلام وطولب بالدليل عليه لعسر قال - وهذا جميل جدا- فالناظر",
+        "end_time": 3191.61,
+        "formatted_timestamp": "52:53",
+        "highlighted_content": null,
+        "id": 25014971,
+        "start_time": 3173.19,
+        "url": "https://faqieh.com/ar/media/877330?t=3173.19"
+      },
+      {
+        "content": "المناظر يرجع إلى دينه ونصح به. هذه الكلمة عجيبة، عجيبة، بمعنى لما أحيانا يعني الفهوم",
+        "end_time": 3210.81,
+        "formatted_timestamp": "53:11",
+        "highlighted_content": null,
+        "id": 25014972,
+        "start_time": 3191.942,
+        "url": "https://faqieh.com/ar/media/877330?t=3191.942"
+      },
+      {
+        "content": "أنت تفهم فهما جيدا، وفعلا وقد يكون صاحبك أدرك أن فهمك صحيح، فقال لك ما هو الدليل؟ الشيخ يقول: لا، أحيانا الفهم لا يقام عليه الدليل.",
+        "end_time": 3230.842,
+        "formatted_timestamp": "53:31",
+        "highlighted_content": null,
+        "id": 25014973,
+        "start_time": 3211.334,
+        "url": "https://faqieh.com/ar/media/877330?t=3211.334"
+      },
+      {
+        "content": "لان المفهوم تختلف والمفهوم احيانا ينزل الله عليك فهما لا ما افهم انا انت تفهم انا لا افهم فكونك فهمت فعلا وفهمك واضح انه صحيح فلا فلا اطالبك بالدليل لان",
+        "end_time": 3251.184,
+        "formatted_timestamp": "53:51",
+        "highlighted_content": null,
+        "id": 25014974,
+        "start_time": 3231.43,
+        "url": "https://faqieh.com/ar/media/877330?t=3231.43"
+      },
+      {
+        "content": "هذه الفهوم والتي فعلا يعني يهبها الله بعض المحاورين لا يطالب بالدليل",
+        "end_time": 3262.362,
+        "formatted_timestamp": "54:11",
+        "highlighted_content": null,
+        "id": 25014975,
+        "start_time": 3251.184,
+        "url": "https://faqieh.com/ar/media/877330?t=3251.184"
+      },
+      {
+        "content": "لأنه يقول فالناظر اللي هو الفاهم اللي هو أنت يرجع إلى ذوقه أو إلى ملكته اللي أعطاه الله عز وجل. والنا والمناظر اللي هو أنا أعطيه دليل لا يرجع إلى دينه وإنصافه إذا كنت منصف وما ما دفع",
+        "end_time": 3282.128,
+        "formatted_timestamp": "54:22",
+        "highlighted_content": null,
+        "id": 25014976,
+        "start_time": 3262.374,
+        "url": "https://faqieh.com/ar/media/877330?t=3262.374"
+      },
+      {
+        "content": "لطلب الدليل للهوى ما ما دفعني يعني لانه احيانا فعلا الاشياء يعني الفهوم تختلف وفهمي صحيح بس انا غير لا اطالب بالدليل لاني انا لان لان والشيخ يقول دلاله",
+        "end_time": 3301.648,
+        "formatted_timestamp": "54:42",
+        "highlighted_content": null,
+        "id": 25014977,
+        "start_time": 3282.128,
+        "url": "https://faqieh.com/ar/media/877330?t=3282.128"
+      },
+      {
+        "content": "ذات السياق لا يقام عليها دليل. حينما افهم انا من هذا النص كذا لا تطالبني بالدليل على فهمي. وخاصة إذا كان صحيح أمرك إذا كان غلط ترده. إذا كان غلط تقول غلط خلاص من حقك. لكن تقول لا.",
+        "end_time": 3321.296,
+        "formatted_timestamp": "55:01",
+        "highlighted_content": null,
+        "id": 25014978,
+        "start_time": 3301.648,
+        "url": "https://faqieh.com/ar/media/877330?t=3301.648"
+      },
+      {
+        "content": "وش الدليل؟ يعني واضح انك معترف بانه صح معترف بفهمه صح ولكن فلا سلبي بالدليل ولهذا قال الامر يرجع الى دينه وانصافه اذا سلم الهوى خلاص سلم اما مجرد يعني تردني",
+        "end_time": 3340.944,
+        "formatted_timestamp": "55:21",
+        "highlighted_content": null,
+        "id": 25014979,
+        "start_time": 3321.296,
+        "url": "https://faqieh.com/ar/media/877330?t=3321.296"
+      },
+      {
+        "content": "لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا لا",
+        "end_time": 3356.256,
+        "formatted_timestamp": "55:40",
+        "highlighted_content": null,
+        "id": 25014980,
+        "start_time": 3340.944,
+        "url": "https://faqieh.com/ar/media/877330?t=3340.944"
+      },
+      {
+        "content": "أما أما تخطيني صح، ولا أفهمك غلط من حقك تقول غلط، لكن تقول لا، صحيح كلامك، بس هذا الدليل؟ لا ما ينتهي الدليل. إنما أقول، أنا أقول اتق الله، وانصف، وادع الهوى. فالكلام، وقفت عنده وقتا طويلا يا شيخ.",
+        "end_time": 3376.058,
+        "formatted_timestamp": "55:56",
+        "highlighted_content": null,
+        "id": 25014981,
+        "start_time": 3356.256,
+        "url": "https://faqieh.com/ar/media/877330?t=3356.256"
+      },
+      {
+        "content": "على كل حال نكتفي بهذا القدر صلى الله على محمد وآله وسلم، أم الأسئلة؟",
+        "end_time": 3384.73,
+        "formatted_timestamp": "56:16",
+        "highlighted_content": null,
+        "id": 25014982,
+        "start_time": 3376.582,
+        "url": "https://faqieh.com/ar/media/877330?t=3376.582"
+      }
+    ],
+    "segments_count": 185,
+    "url": "https://faqieh.com/ar/media/877330"
+  }
+}

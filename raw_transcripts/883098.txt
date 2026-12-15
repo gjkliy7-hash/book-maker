@@ -1,0 +1,458 @@
+# البخاري ( 356 ) أبواب ما جاء في السهو ح ( 1224 ـ 1227 ) ـ الشيخ مصطفى العدوي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/883098/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/883098/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/883098/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 883098,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته. بسم الله الرحمن الرحيم. الحمد لله رب العالمين والصلاة والسلام على نبينا محمد الأمين.",
+        "end_time": 16.122,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24579094,
+        "start_time": 0.614,
+        "url": "https://faqieh.com/ar/media/883098?t=0.614"
+      },
+      {
+        "content": "وعلى آله وصحبه ومن دعا بدعوته إلى يوم الدنيا بعد قال الإمام البخاري رحمه الله تعالى بسم الله الرحمن الرحيم كتاب السهو",
+        "end_time": 30.106,
+        "formatted_timestamp": "0:16",
+        "highlighted_content": null,
+        "id": 24579095,
+        "start_time": 16.39,
+        "url": "https://faqieh.com/ar/media/883098?t=16.39"
+      },
+      {
+        "content": "هذا كتاب من كتب الإمام البخاري في ثنايا الصحيح كتاب الصلاة كتاب الحج كتاب العمل في الصلاة كتاب السهو من العلماء من فرق بين السهو والنسيان",
+        "end_time": 50.138,
+        "formatted_timestamp": "0:31",
+        "highlighted_content": null,
+        "id": 24579096,
+        "start_time": 31.814,
+        "url": "https://faqieh.com/ar/media/883098?t=31.814"
+      },
+      {
+        "content": "ولم يرتضي هذا التفريق فريق من العلماء قالوا بل هما بمعنى واحد السهو والنسيان والسهو والنسيان جبل عليهما بنو آدم",
+        "end_time": 68.314,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 24579097,
+        "start_time": 50.182,
+        "url": "https://faqieh.com/ar/media/883098?t=50.182"
+      },
+      {
+        "content": "النسيان جبل عليه بنو آدم وقال الرسول صلى الله عليه وسلم اللهم إني بشر أنسى كما ينسى البشر",
+        "end_time": 83.472,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 24579098,
+        "start_time": 69.19,
+        "url": "https://faqieh.com/ar/media/883098?t=69.19"
+      },
+      {
+        "content": "فقال أهل الإيمان: ربنا لا تؤاخذنا إن نسينا أو أخطأنا. قال الله قد فعلت. فالنسيان من شأن بني آدم حتى أهل الصلاح. إني نسيت الحوت.",
+        "end_time": 101.146,
+        "formatted_timestamp": "1:23",
+        "highlighted_content": null,
+        "id": 24579099,
+        "start_time": 83.472,
+        "url": "https://faqieh.com/ar/media/883098?t=83.472"
+      },
+      {
+        "content": "\"وكانت الأولى أيضا من موسى نسيانا، أخرقتها لتغرق أهلها، وهكذا عموم بني آدم\".",
+        "end_time": 114.426,
+        "formatted_timestamp": "1:42",
+        "highlighted_content": null,
+        "id": 24579100,
+        "start_time": 102.374,
+        "url": "https://faqieh.com/ar/media/883098?t=102.374"
+      },
+      {
+        "content": "السهو في الصلاة، قال: باب ما جاء في السهو إذا قام من ركعتي الفريضة.",
+        "end_time": 131.386,
+        "formatted_timestamp": "1:55",
+        "highlighted_content": null,
+        "id": 24579101,
+        "start_time": 115.046,
+        "url": "https://faqieh.com/ar/media/883098?t=115.046"
+      },
+      {
+        "content": "قبل البدء في هذا، الحافظ ابن حجر يقول، وأرجو الإصغاء لما سينقل عنه، واختلف في حكمه، يعني في حكم السهو،",
+        "end_time": 148.474,
+        "formatted_timestamp": "2:11",
+        "highlighted_content": null,
+        "id": 24579102,
+        "start_time": 131.782,
+        "url": "https://faqieh.com/ar/media/883098?t=131.782"
+      },
+      {
+        "content": "فقال الشافعية: مسنون كله، كل السهو مسنون سواء بزيادة في عدد الركعات أو بنقص في عدد الركعات أو في الواجبات أو في الأركان، قال الشافعية: مسنون كله.",
+        "end_time": 169.05,
+        "formatted_timestamp": "2:29",
+        "highlighted_content": null,
+        "id": 24579103,
+        "start_time": 149.83,
+        "url": "https://faqieh.com/ar/media/883098?t=149.83"
+      },
+      {
+        "content": "وعن المالكية: السجود للنقص واجب دون الزيادة. المالكية يقولون: السجود للنقص واجب دون زيادة فلا يجب لها سجود سهو. إذا شككت أنك صليت خمسا لا يجب عليك أن تسجد للسهو لكن إذا شككت أنك صليت ثلاثا وأتيت بالرابعة تسجد للسهو.",
+        "end_time": 198.618,
+        "formatted_timestamp": "2:49",
+        "highlighted_content": null,
+        "id": 24579104,
+        "start_time": 169.542,
+        "url": "https://faqieh.com/ar/media/883098?t=169.542"
+      },
+      {
+        "content": "وعن الحنابلة التفصيل بين الواجبات غير الأركان فيجب لتركها سهوا وترك الواجبات وبين السنن القولية فلا يجب.",
+        "end_time": 217.658,
+        "formatted_timestamp": "3:19",
+        "highlighted_content": null,
+        "id": 24579105,
+        "start_time": 199.142,
+        "url": "https://faqieh.com/ar/media/883098?t=199.142"
+      },
+      {
+        "content": "وكذا يجب إذا ساها بزيادة فعل أو قول يبطلها عمله يبطلها يبطلها ظن عمدا ها؟",
+        "end_time": 234.874,
+        "formatted_timestamp": "3:38",
+        "highlighted_content": null,
+        "id": 24579106,
+        "start_time": 218.214,
+        "url": "https://faqieh.com/ar/media/883098?t=218.214"
+      },
+      {
+        "content": "وعن حنفية واجب كله حجتهم قالوا في حديث ابن مسعود ثم ليسجد سجدتين",
+        "end_time": 251.194,
+        "formatted_timestamp": "3:55",
+        "highlighted_content": null,
+        "id": 24579107,
+        "start_time": 235.558,
+        "url": "https://faqieh.com/ar/media/883098?t=235.558"
+      },
+      {
+        "content": "ومثل أول مسلم من حساب سعيد والأمر الوجوب سأتي تفصيل ذلك. إجمالا الأحاديث التي وردت في السهو وردت متى يسجد حتى لا يدري كم صلى.",
+        "end_time": 270.352,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 24579108,
+        "start_time": 251.206,
+        "url": "https://faqieh.com/ar/media/883098?t=251.206"
+      },
+      {
+        "content": "لا يدري كم صلى. هذا في عدد الركعات. ورد أيضا أنه لما قام من",
+        "end_time": 279.162,
+        "formatted_timestamp": "4:30",
+        "highlighted_content": null,
+        "id": 24579109,
+        "start_time": 270.352,
+        "url": "https://faqieh.com/ar/media/883098?t=270.352"
+      },
+      {
+        "content": "جلوس كان واجبا عليه سجد للسهو هاتان الحالتان فقط اللتان وردت فيهما نصوص لا يدري كم صلى وكم صلى هل تشمل عدد الركعات عدد السجادات والركوع او",
+        "end_time": 299.376,
+        "formatted_timestamp": "4:39",
+        "highlighted_content": null,
+        "id": 24579110,
+        "start_time": 279.91,
+        "url": "https://faqieh.com/ar/media/883098?t=279.91"
+      },
+      {
+        "content": "انطلاقات العلماء كلها من فهم هذين النصين، قال: باب ما جاء في السهو إذا قام من ركعتي الفريضة، حدثنا عبد الله بن يوسف التنيسي الدمشقي",
+        "end_time": 318.624,
+        "formatted_timestamp": "4:59",
+        "highlighted_content": null,
+        "id": 24579111,
+        "start_time": 299.376,
+        "url": "https://faqieh.com/ar/media/883098?t=299.376"
+      },
+      {
+        "content": "قال أخبرنا مالك بن أنس وهو إمام دار الهجرة عن ابن شهاب ومحمد بن مسلم بن شهاب الزهري عن عبد الرحمن الأعرج",
+        "end_time": 334.394,
+        "formatted_timestamp": "5:18",
+        "highlighted_content": null,
+        "id": 24579112,
+        "start_time": 318.624,
+        "url": "https://faqieh.com/ar/media/883098?t=318.624"
+      },
+      {
+        "content": "وعن عبدالله بن بحينة رضي الله عنه أنه قال صلى لنا رسول الله صلى الله عليه وسلم ركعتين من بعض الصلوات",
+        "end_time": 351.162,
+        "formatted_timestamp": "5:34",
+        "highlighted_content": null,
+        "id": 24579113,
+        "start_time": 334.598,
+        "url": "https://faqieh.com/ar/media/883098?t=334.598"
+      },
+      {
+        "content": "ثم قام فلم يجلس. ترك التشهد الأوسط. فقام الناس معه. فلما قضى صلاته ونظرنا تسليمه كبر قبل التسليم. كبر قبل التسليم.",
+        "end_time": 371.12,
+        "formatted_timestamp": "5:52",
+        "highlighted_content": null,
+        "id": 24579114,
+        "start_time": 352.262,
+        "url": "https://faqieh.com/ar/media/883098?t=352.262"
+      },
+      {
+        "content": "التسليم فسجد سجدتين وهو جالس ثم سلم. الشاهد ثم قام فلم يجلس قام الناس معه فلما قضى صلاته نظرنا تسليمه",
+        "end_time": 390.618,
+        "formatted_timestamp": "6:11",
+        "highlighted_content": null,
+        "id": 24579115,
+        "start_time": 371.12,
+        "url": "https://faqieh.com/ar/media/883098?t=371.12"
+      },
+      {
+        "content": "كبر قبل التسليم فسجد سجدتين وهو جالس ثم سلم استفدنا من هذا الحديث أمر وهو أنه سجد قبل السلام وكان قد ترك التشهد الأوسط يعني فيه نقص",
+        "end_time": 411.344,
+        "formatted_timestamp": "6:31",
+        "highlighted_content": null,
+        "id": 24579116,
+        "start_time": 391.59,
+        "url": "https://faqieh.com/ar/media/883098?t=391.59"
+      },
+      {
+        "content": "في الصلاة، سجد قبل السلام، بعض علماء الحنابلة يقولون إذا شككت في الزيادة،",
+        "end_time": 428.346,
+        "formatted_timestamp": "6:51",
+        "highlighted_content": null,
+        "id": 24579117,
+        "start_time": 411.344,
+        "url": "https://faqieh.com/ar/media/883098?t=411.344"
+      },
+      {
+        "content": "تسجد بعد التسليم حتى لا تكن في الصلاة زيادة إلى زيادة وإذا شككت أنك نقصت في الصلاة سجدت قبل التسليم لتتميم النقص.",
+        "end_time": 446.074,
+        "formatted_timestamp": "7:09",
+        "highlighted_content": null,
+        "id": 24579118,
+        "start_time": 429.158,
+        "url": "https://faqieh.com/ar/media/883098?t=429.158"
+      },
+      {
+        "content": "قَالُوا وَهَذَا يَقْتَضِيهِ النَّظَرُ الصَّحِيحُ إذا شككت بنقص فاسجد قبل أن تسلم، إذا شككت بزيادة فاسجد بعد أن تسلم. وهذا من ناحية النظر قد يكون له قبول لكن النصوص لا تساعد عليه.",
+        "end_time": 469.792,
+        "formatted_timestamp": "7:26",
+        "highlighted_content": null,
+        "id": 24579119,
+        "start_time": 446.95,
+        "url": "https://faqieh.com/ar/media/883098?t=446.95"
+      },
+      {
+        "content": "النصوص منها ما هو عام من غير تقييد قبل التسليم أو بعد التسليم ومنها ما ينقض هذه القاعدة وسيأتي إن شاء الله لذلك مزيد",
+        "end_time": 485.498,
+        "formatted_timestamp": "7:49",
+        "highlighted_content": null,
+        "id": 24579120,
+        "start_time": 469.792,
+        "url": "https://faqieh.com/ar/media/883098?t=469.792"
+      },
+      {
+        "content": "حدثنا عبد الله بن يوسف أخبرنا مالك عن يحيى بن سعيد عن عبد الرحمن الأعرج عن عبد الله بن بحينة هنا إشكال",
+        "end_time": 502.234,
+        "formatted_timestamp": "8:05",
+        "highlighted_content": null,
+        "id": 24579121,
+        "start_time": 485.958,
+        "url": "https://faqieh.com/ar/media/883098?t=485.958"
+      },
+      {
+        "content": "السند الأول عبد الله بن يوسف أخبرنا مالك عن ابن شهاب وهنا عبد الله بن يوسف أخبرنا مالك عن يحيى بن سعيد",
+        "end_time": 514.362,
+        "formatted_timestamp": "8:24",
+        "highlighted_content": null,
+        "id": 24579122,
+        "start_time": 504.422,
+        "url": "https://faqieh.com/ar/media/883098?t=504.422"
+      },
+      {
+        "content": "ممكن أن نقول لمالك شيخان ابن شهاب ويحيى ابن سعيد لكن الإشكالية أن الشيخ واحد الذي بعدهما عبد الرحمن بن هرمز الأعرج عن عبد الله بن بحينة فهذا وهم أو ماذا؟",
+        "end_time": 532.48,
+        "formatted_timestamp": "8:34",
+        "highlighted_content": null,
+        "id": 24579123,
+        "start_time": 514.982,
+        "url": "https://faqieh.com/ar/media/883098?t=514.982"
+      },
+      {
+        "content": "هذا المفروض الذي ينبغي أن يحرر وهذا الشيء يخص علماء الحديث هل لمالك شيخان؟",
+        "end_time": 544.496,
+        "formatted_timestamp": "8:52",
+        "highlighted_content": null,
+        "id": 24579124,
+        "start_time": 532.48,
+        "url": "https://faqieh.com/ar/media/883098?t=532.48"
+      },
+      {
+        "content": "شيقان أخذ منهما عن عبدالرحمن الأعرج أم أن هذا وهم؟ بس من من الوهم؟ السند الأول البخاري عن عبدالله بن يوسف عن مالك، والثاني البخاري عن عبدالله بن يوسف عن مالك، إلا إذا كان مالك هو الذي",
+        "end_time": 563.29,
+        "formatted_timestamp": "9:04",
+        "highlighted_content": null,
+        "id": 24579125,
+        "start_time": 544.496,
+        "url": "https://faqieh.com/ar/media/883098?t=544.496"
+      },
+      {
+        "content": "وهم قال عن عبد الله بن بحينة رضي الله عنه قال إن رسول الله صلى الله عليه وسلم قال من اثنتين من الظهر",
+        "end_time": 575.472,
+        "formatted_timestamp": "9:23",
+        "highlighted_content": null,
+        "id": 24579126,
+        "start_time": 563.43,
+        "url": "https://faqieh.com/ar/media/883098?t=563.43"
+      },
+      {
+        "content": "لم يجلس بينهما فلما قضى صلاته سجد سجدتين ثم سلم بعد ذلك",
+        "end_time": 594.272,
+        "formatted_timestamp": "9:35",
+        "highlighted_content": null,
+        "id": 24579127,
+        "start_time": 575.472,
+        "url": "https://faqieh.com/ar/media/883098?t=575.472"
+      },
+      {
+        "content": "الزيادة هنا زيادة بيان الصلاة وإنها الظهر طبعا ذكر في الشرح",
+        "end_time": 613.498,
+        "formatted_timestamp": "9:54",
+        "highlighted_content": null,
+        "id": 24579128,
+        "start_time": 594.272,
+        "url": "https://faqieh.com/ar/media/883098?t=594.272"
+      },
+      {
+        "content": "نساء ونسيان جائزان على الأنبياء عليهم الصلاة والسلام فيما طريقه التشريع وأن محل سجود السهو آخر الصلاة فلو سجد للسهو قبل أن يتشهد ساهياً عاد عند من يوجب التشهد الأخير وهم الجمهور.",
+        "end_time": 636.282,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 24579129,
+        "start_time": 614.918,
+        "url": "https://faqieh.com/ar/media/883098?t=614.918"
+      },
+      {
+        "content": "هذا عند من يوجب التشهد الأخير وهم الجمهور باب إذا صلى خمسا حدثنا أبو الوليد حدثنا شعبة عن الحكم عن إبراهيم",
+        "end_time": 657.114,
+        "formatted_timestamp": "10:39",
+        "highlighted_content": null,
+        "id": 24579130,
+        "start_time": 639.078,
+        "url": "https://faqieh.com/ar/media/883098?t=639.078"
+      },
+      {
+        "content": "الحكم بن عتيب عن إبراهيم النخعي عن علقمة وابن قيس النخعي، علقمة من التابعين الاثنان، علقمة بن وقاص.",
+        "end_time": 669.754,
+        "formatted_timestamp": "10:57",
+        "highlighted_content": null,
+        "id": 24579131,
+        "start_time": 657.318,
+        "url": "https://faqieh.com/ar/media/883098?t=657.318"
+      },
+      {
+        "content": "يروي عن عمر حديث نعم الاعمال بالنيات وعن قامه بن قيس ناخع يروي عن ابن مسعود عن عبد الله رضي الله عنه وهو ابن مسعود معروف بالاختصاص ان رسول الله صلى الله عليه وسلم صلى الظهر خمسا فقيل له ازيد في الصلاه",
+        "end_time": 689.744,
+        "formatted_timestamp": "11:09",
+        "highlighted_content": null,
+        "id": 24579132,
+        "start_time": 669.99,
+        "url": "https://faqieh.com/ar/media/883098?t=669.99"
+      },
+      {
+        "content": "فقال: وما ذاك؟ قال صليت خمسا فسجد سجدتين بعد ما سلم. ما زاد فسجد سجدتين بعد ما سلم. هو أصلا كان قد سلم. كان قد سلم.",
+        "end_time": 713.626,
+        "formatted_timestamp": "11:29",
+        "highlighted_content": null,
+        "id": 24579133,
+        "start_time": 689.744,
+        "url": "https://faqieh.com/ar/media/883098?t=689.744"
+      },
+      {
+        "content": "قال إذا سلم في ركعتين أو في ثلاث فسجد سجدتين مثل سجود الصلاة أو أطول هل هناك ذكر يقال في سجود السهو لم يثبت في ذلك خبر",
+        "end_time": 736.57,
+        "formatted_timestamp": "11:58",
+        "highlighted_content": null,
+        "id": 24579134,
+        "start_time": 718.054,
+        "url": "https://faqieh.com/ar/media/883098?t=718.054"
+      },
+      {
+        "content": "حدثنا آدم وحدثنا شعبة عن سعد بن إبراهيم عن أبي سلمة عن أبي هريرة.",
+        "end_time": 744.25,
+        "formatted_timestamp": "12:16",
+        "highlighted_content": null,
+        "id": 24579135,
+        "start_time": 736.582,
+        "url": "https://faqieh.com/ar/media/883098?t=736.582"
+      },
+      {
+        "content": "صلى بنا النبي صلى الله عليه وسلم الظهر والعصر فسلم فقال له ذو اليدين: الصلاة يا رسول الله نقصت؟",
+        "end_time": 759.258,
+        "formatted_timestamp": "12:25",
+        "highlighted_content": null,
+        "id": 24579136,
+        "start_time": 745.286,
+        "url": "https://faqieh.com/ar/media/883098?t=745.286"
+      },
+      {
+        "content": "فقال النبي صلى الله عليه وسلم: أحق ما يقول؟ قالوا: نعم، فصلى ركعتين أخريين ثم سجد سجدتين.",
+        "end_time": 771.6,
+        "formatted_timestamp": "12:39",
+        "highlighted_content": null,
+        "id": 24579137,
+        "start_time": 759.878,
+        "url": "https://faqieh.com/ar/media/883098?t=759.878"
+      },
+      {
+        "content": "قال سعد: ورأيت عروة بن الزبير صلى من المغرب ركعتين فسلم وتكلم ثم صلى ما بقي وسجد سجدتين وقال: هكذا فعل النبي عليه الصلاة والسلام.",
+        "end_time": 789.562,
+        "formatted_timestamp": "12:51",
+        "highlighted_content": null,
+        "id": 24579138,
+        "start_time": 771.6,
+        "url": "https://faqieh.com/ar/media/883098?t=771.6"
+      },
+      {
+        "content": "هنا أحق ما يقول قالوا نعم فصلى ركعتين ثم سجد سجدتين لم يفصل في السجدتين قبل التسليم أو بعد التسليم والله سبحانه وتعالى أعلى وأعلم",
+        "end_time": 808.346,
+        "formatted_timestamp": "13:10",
+        "highlighted_content": null,
+        "id": 24579139,
+        "start_time": 790.502,
+        "url": "https://faqieh.com/ar/media/883098?t=790.502"
+      },
+      {
+        "content": "هنا النبي تكلم ثم نبه فأتم. هذه الفعلة اخذ منها بعض العلماء قولا ذكره ابن رشد في كتابه بدايه المجتهد ونهايه المقتصد ما الفائده التي اخذت قالوا هل يجوز الكلام في الصلاه لمصلحه الصلاه؟ نحن نصلي",
+        "end_time": 838.224,
+        "formatted_timestamp": "13:29",
+        "highlighted_content": null,
+        "id": 24579140,
+        "start_time": 809.254,
+        "url": "https://faqieh.com/ar/media/883098?t=809.254"
+      },
+      {
+        "content": "مهتمين، والإمام لُبِّسَتْ عليه صلاته، لم يدرِ نقول سبحان الله لا يعرف ما الذي ما الذي وقع فيه فقال له قال انت صليت خمسا انت لم تسجد هل هذا جائز؟ تلك من مسائل الخلاف بين العلماء اوردها ابن رشد في كتاب",
+        "end_time": 866.128,
+        "formatted_timestamp": "13:58",
+        "highlighted_content": null,
+        "id": 24579141,
+        "start_time": 838.224,
+        "url": "https://faqieh.com/ar/media/883098?t=838.224"
+      },
+      {
+        "content": "بدايه المجتهد ونهايه المقتصد حجه القائلين هو بالجواز هذا الحديث بارك الله فيكم وجزاكم الله خيرا وصل اللهم وسلم وبارك على نبينا محمد السلام عليكم ورحمه الله وبركاته",
+        "end_time": 885.803,
+        "formatted_timestamp": "14:26",
+        "highlighted_content": null,
+        "id": 24579142,
+        "start_time": 866.128,
+        "url": "https://faqieh.com/ar/media/883098?t=866.128"
+      }
+    ],
+    "segments_count": 49,
+    "url": "https://faqieh.com/ar/media/883098"
+  }
+}

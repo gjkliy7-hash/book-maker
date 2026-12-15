@@ -1,0 +1,1565 @@
+# فقه الأخلاق ( 365 ) الفطنة ـ الشيخ مصطفى العدوي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/72775/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/72775/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/72775/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 72775,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاة والسلام على نبينا محمد الأمين وعلى آله وصحبه",
+        "end_time": 16.378,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24902818,
+        "start_time": 0.006,
+        "url": "https://faqieh.com/ar/media/72775?t=0.006"
+      },
+      {
+        "content": "من دعا بدعوته واهتدى بهديه إلى يوم الدين وبعد فيقول الله سبحانه وتعالى: فاذكروني أذكركم واشكروا لي ولا تكفرون. كذا فإن الله يقول:",
+        "end_time": 31.29,
+        "formatted_timestamp": "0:16",
+        "highlighted_content": null,
+        "id": 24902819,
+        "start_time": 16.678,
+        "url": "https://faqieh.com/ar/media/72775?t=16.678"
+      },
+      {
+        "content": "يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللَّهَ ذِكْرًا كَثِيرًا وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا فَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَٰهِ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةً إِلَّا بِاللَّهِ",
+        "end_time": 48.89,
+        "formatted_timestamp": "0:32",
+        "highlighted_content": null,
+        "id": 24902820,
+        "start_time": 32.038,
+        "url": "https://faqieh.com/ar/media/72775?t=32.038"
+      },
+      {
+        "content": "وكذا فإن الله يقول في كتابه الكريم إن الله وملائكته يصلون على النبي يا أيها الذين آمنوا صلوا عليه وسلموا تسليما اللهم صل على محمد وعلى آل محمد كما صليت على إبراهيم وعلى آل محمد",
+        "end_time": 69.168,
+        "formatted_timestamp": "0:49",
+        "highlighted_content": null,
+        "id": 24902821,
+        "start_time": 49.414,
+        "url": "https://faqieh.com/ar/media/72775?t=49.414"
+      },
+      {
+        "content": "على آل إبراهيم إنك حميد مجيد اللهم بارك على محمد وعلى آل محمد كما باركت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد",
+        "end_time": 83.802,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 24902822,
+        "start_time": 69.168,
+        "url": "https://faqieh.com/ar/media/72775?t=69.168"
+      },
+      {
+        "content": "الشكر بعد شكر الله تعالى موصول للإخوة والأخوات المتابعين والمتابعات ووفقهم الله لكل خير كذا فإنه موصول لإخواننا الذين يبذلون جهدا لإخراج المجلس لإخوانهم سلمهم الله أستعينوا بال-",
+        "end_time": 104.048,
+        "formatted_timestamp": "1:24",
+        "highlighted_content": null,
+        "id": 24902823,
+        "start_time": 84.294,
+        "url": "https://faqieh.com/ar/media/72775?t=84.294"
+      },
+      {
+        "content": "بسم الله على هذا الدرس من دروس فقه الأخلاق وموضوعنا في ليلتنا هذه عن الفطنة",
+        "end_time": 111.706,
+        "formatted_timestamp": "1:44",
+        "highlighted_content": null,
+        "id": 24902824,
+        "start_time": 104.048,
+        "url": "https://faqieh.com/ar/media/72775?t=104.048"
+      },
+      {
+        "content": "وأقول ابتداء إن الأخلاق الحسان تنال بسؤال الله إياها، كما أنها تنال بالنظر في كتاب الله عز وجل وسنة رسوله صلى الله عليه وسلم.",
+        "end_time": 127.546,
+        "formatted_timestamp": "1:52",
+        "highlighted_content": null,
+        "id": 24902825,
+        "start_time": 112.422,
+        "url": "https://faqieh.com/ar/media/72775?t=112.422"
+      },
+      {
+        "content": "هكذا تنال الأخلاق الحسان بالتدرب عليها العلم بالتعلم والحلم بالتحلم فمن يتحرى الخير يؤته ومن يتقي الشر يوقر.",
+        "end_time": 142.714,
+        "formatted_timestamp": "2:07",
+        "highlighted_content": null,
+        "id": 24902826,
+        "start_time": 127.91,
+        "url": "https://faqieh.com/ar/media/72775?t=127.91"
+      },
+      {
+        "content": "\"ومن يتصبر يصبره الله، من يستغني يغنيه الله، ومن يستعف يعفه الله\"",
+        "end_time": 150.522,
+        "formatted_timestamp": "2:23",
+        "highlighted_content": null,
+        "id": 24902827,
+        "start_time": 143.11,
+        "url": "https://faqieh.com/ar/media/72775?t=143.11"
+      },
+      {
+        "content": "كذا تنال الأخلاق الحسان بمصادقة الصالحين من ذوي الأخلاق الحسان فالجليس الصالح إما أن يحذيك وإما أن تبتاع منه وإما أن تجد منه ريحا طيبة.",
+        "end_time": 165.018,
+        "formatted_timestamp": "2:31",
+        "highlighted_content": null,
+        "id": 24902828,
+        "start_time": 151.046,
+        "url": "https://faqieh.com/ar/media/72775?t=151.046"
+      },
+      {
+        "content": "نرجع إلى موضوعين هو الفطنة، والفطنة هي الفهم. التنبه للشيء الذي تقصد معرفته، وقد قال الله تعالى في كتابه الكريم في شأن أقوام {وَلَتَعْرِفَنَّهُمْ فِي لَحْنِ الْقَوْلِ}.",
+        "end_time": 190.074,
+        "formatted_timestamp": "2:45",
+        "highlighted_content": null,
+        "id": 24902829,
+        "start_time": 165.862,
+        "url": "https://faqieh.com/ar/media/72775?t=165.862"
+      },
+      {
+        "content": "وقال تعالى: «قَدِ بَدَتِ الْبَغْضَاءُ مِنْ أَفْوَاهِهِم»، فيفهم الشخص من خلال الألفاظ الخارجة مقاصد هؤلاء المنافقين أو ما تدور به.",
+        "end_time": 207.002,
+        "formatted_timestamp": "3:11",
+        "highlighted_content": null,
+        "id": 24902830,
+        "start_time": 191.046,
+        "url": "https://faqieh.com/ar/media/72775?t=191.046"
+      },
+      {
+        "content": "أفئدتهم، ما يدور في أفئدتهم. قال: ولتعرفنهم في لحن القول. وقال في شأن أيضا مصارف الزكاة من الصالحين.",
+        "end_time": 221.114,
+        "formatted_timestamp": "3:27",
+        "highlighted_content": null,
+        "id": 24902831,
+        "start_time": 207.43,
+        "url": "https://faqieh.com/ar/media/72775?t=207.43"
+      },
+      {
+        "content": "تعرفهم بسيماهم لا يسألون الناس إلحافا. فالشخص الفطن الذي يتفطن إلى ما يريد يتفطن ويعرف من خلال الملابسات المحيطة ما يراد والله تعالى أعلم.",
+        "end_time": 241.274,
+        "formatted_timestamp": "3:41",
+        "highlighted_content": null,
+        "id": 24902832,
+        "start_time": 221.446,
+        "url": "https://faqieh.com/ar/media/72775?t=221.446"
+      },
+      {
+        "content": "إذن الفطنة هي التفطن للشيء أو التنبه للشيء الذي تراد معرفته، ولقد قال الرسول صلى الله عليه وسلم",
+        "end_time": 257.594,
+        "formatted_timestamp": "4:01",
+        "highlighted_content": null,
+        "id": 24902833,
+        "start_time": 241.35,
+        "url": "https://faqieh.com/ar/media/72775?t=241.35"
+      },
+      {
+        "content": "ليس المسكين الذي ترده اللقمة واللقمتان والتمرة والتمرتان، ولكن المسكين الذي لا يجد غنى يغنيه ولا يتفطن له فيتصدق عليه.",
+        "end_time": 273.786,
+        "formatted_timestamp": "4:17",
+        "highlighted_content": null,
+        "id": 24902834,
+        "start_time": 257.99,
+        "url": "https://faqieh.com/ar/media/72775?t=257.99"
+      },
+      {
+        "content": "على المسلم أن يكون فطناً أما الحديث الذي في هذا الصدد وإن كان ينبغي أن يكون المؤمن عليه",
+        "end_time": 285.274,
+        "formatted_timestamp": "4:34",
+        "highlighted_content": null,
+        "id": 24902835,
+        "start_time": 274.278,
+        "url": "https://faqieh.com/ar/media/72775?t=274.278"
+      },
+      {
+        "content": "إلا أن سنده ضعيف وهو المؤمن كيس فطن فهو حديث غير ثابت الإسناد عن رسول الله صلى الله عليه وسلم أقول الرسول صلى الله عليه وسلم كان فطنا عليه الصلاة والسلام ثم",
+        "end_time": 305.456,
+        "formatted_timestamp": "4:45",
+        "highlighted_content": null,
+        "id": 24902836,
+        "start_time": 285.702,
+        "url": "https://faqieh.com/ar/media/72775?t=285.702"
+      },
+      {
+        "content": "قال لأصحابه عند رؤيته مكرز في صلح الحديبية: أتاكم مكرز وهو رجل فاجر، فالرسول لحظ مكرزا ويعرف خصاله.",
+        "end_time": 322.906,
+        "formatted_timestamp": "5:05",
+        "highlighted_content": null,
+        "id": 24902837,
+        "start_time": 305.456,
+        "url": "https://faqieh.com/ar/media/72775?t=305.456"
+      },
+      {
+        "content": "وكذلك قال الرسول صلى الله عليه وسلم، تأكم أروة بن مسعود الثقفي ومن قوم يعظمون البدن، فاستقبلوه بالتكبير والتهليل،",
+        "end_time": 342.97,
+        "formatted_timestamp": "5:23",
+        "highlighted_content": null,
+        "id": 24902838,
+        "start_time": 323.27,
+        "url": "https://faqieh.com/ar/media/72775?t=323.27"
+      },
+      {
+        "content": "فقال لقومه وكان آنذاك كافرا قبل أن يسلم: ما أرى أن يصد هؤلاء عن البيت.",
+        "end_time": 351.706,
+        "formatted_timestamp": "5:43",
+        "highlighted_content": null,
+        "id": 24902839,
+        "start_time": 343.302,
+        "url": "https://faqieh.com/ar/media/72775?t=343.302"
+      },
+      {
+        "content": "الرسول صلى الله عليه وسلم كان فطنا صلى الله عليه وسلم وسيد ولد آدم ويفهم بما علمه الله سبحانه وتعالى",
+        "end_time": 366.362,
+        "formatted_timestamp": "5:52",
+        "highlighted_content": null,
+        "id": 24902840,
+        "start_time": 352.294,
+        "url": "https://faqieh.com/ar/media/72775?t=352.294"
+      },
+      {
+        "content": "فأذكر صورا لفطنة الرسول صلى الله عليه وسلم، تفطنه للشيء. لقد",
+        "end_time": 378.432,
+        "formatted_timestamp": "6:06",
+        "highlighted_content": null,
+        "id": 24902841,
+        "start_time": 366.534,
+        "url": "https://faqieh.com/ar/media/72775?t=366.534"
+      },
+      {
+        "content": "جاء المسور بن مخرمة مع أبيه إلى رسول الله صلى الله عليه وسلم فطفق أبوه وكان في خلق مخرمة شيء يقول ابني ادعوه يا بني ويرفع صوته عند بيت رسول الله عليه الصلاة والسلام",
+        "end_time": 398.16,
+        "formatted_timestamp": "6:18",
+        "highlighted_content": null,
+        "id": 24902842,
+        "start_time": 378.432,
+        "url": "https://faqieh.com/ar/media/72775?t=378.432"
+      },
+      {
+        "content": "وأبوي يقول: يا أبي هون هذا رسول الله صلى الله عليه وسلم",
+        "end_time": 402.97,
+        "formatted_timestamp": "6:38",
+        "highlighted_content": null,
+        "id": 24902843,
+        "start_time": 398.16,
+        "url": "https://faqieh.com/ar/media/72775?t=398.16"
+      },
+      {
+        "content": "يقول مخرمة هو ليس بجبار. تفطن النبي إلى مطلب الرجل فخرج رسول الله صلى الله عليه وسلم بقباء مزرد بالذهب قائلا: يا مخرمة هذا خبأته لك.",
+        "end_time": 422.736,
+        "formatted_timestamp": "6:42",
+        "highlighted_content": null,
+        "id": 24902844,
+        "start_time": 402.982,
+        "url": "https://faqieh.com/ar/media/72775?t=402.982"
+      },
+      {
+        "content": "هذا خبأت لك يعني مدخلك هذا من مدة وأعطاه إياه ثم قال هل رضي مخرمة؟ قال رضي مخرمة يا رسول الله.",
+        "end_time": 434.106,
+        "formatted_timestamp": "7:02",
+        "highlighted_content": null,
+        "id": 24902845,
+        "start_time": 422.736,
+        "url": "https://faqieh.com/ar/media/72775?t=422.736"
+      },
+      {
+        "content": "إن النبي صلى الله عليه وسلم كان يتفطن لأحوال أزواجه، فتفطن لحال عائشة رضي الله عنها، وقال لها: يا عائشة إني أعرف إن كنت عني راضية،",
+        "end_time": 453.242,
+        "formatted_timestamp": "7:14",
+        "highlighted_content": null,
+        "id": 24902846,
+        "start_time": 434.726,
+        "url": "https://faqieh.com/ar/media/72775?t=434.726"
+      },
+      {
+        "content": "وإن كنت علي غضبا قالت وكيف تعرف ذلك؟ صلوات ربي وسلام عليك قال إن كنت عني راضية قلت وربي محمد وإن قلت علي وإن كنت",
+        "end_time": 467.642,
+        "formatted_timestamp": "7:33",
+        "highlighted_content": null,
+        "id": 24902847,
+        "start_time": 453.798,
+        "url": "https://faqieh.com/ar/media/72775?t=453.798"
+      },
+      {
+        "content": "علي غضب؟ قلت: لا ورب إبراهيم. قالت: أجل، يا رسول الله، والله لا أهجر إلا اسمك، يا رسول الله، لا أهجر إلا اسمك.",
+        "end_time": 480.624,
+        "formatted_timestamp": "7:47",
+        "highlighted_content": null,
+        "id": 24902848,
+        "start_time": 467.718,
+        "url": "https://faqieh.com/ar/media/72775?t=467.718"
+      },
+      {
+        "content": "تفطن الرسول صلى الله عليه وسلم إلى أعداد المشركين يوم بدر فقال للذي أسر من رعاة المشركين أو الصحابة يسألونه كم المشركون يقولون كثير يضربونه ويحبون أن يسمع أن أهل الشرك كثير",
+        "end_time": 500.602,
+        "formatted_timestamp": "8:00",
+        "highlighted_content": null,
+        "id": 24902849,
+        "start_time": 480.624,
+        "url": "https://faqieh.com/ar/media/72775?t=480.624"
+      },
+      {
+        "content": "فقال النبي صلى الله عليه وسلم ، كان يصلي: الرجل إذا كذبكم تركتموه، وإذا صدقكم... إذا كذبكم تركتموه، وإذا صدقكم ضربتموه، ثم إن النبي صلى الله عليه وسلم",
+        "end_time": 519.322,
+        "formatted_timestamp": "8:20",
+        "highlighted_content": null,
+        "id": 24902850,
+        "start_time": 500.742,
+        "url": "https://faqieh.com/ar/media/72775?t=500.742"
+      },
+      {
+        "content": "قال له: كم ينحرون في اليوم؟ قال: أياما ينحرون تسعة من الإبل وأياما عشرة من الإبل ما بين التسعة والعشر. فقال النبي صلى الله عليه وسلم: القوم ما بين التسعمائة والألف.",
+        "end_time": 538.042,
+        "formatted_timestamp": "8:39",
+        "highlighted_content": null,
+        "id": 24902851,
+        "start_time": 519.622,
+        "url": "https://faqieh.com/ar/media/72775?t=519.622"
+      },
+      {
+        "content": "فتفطن النبي صلى الله عليه وسلم لعدد المشركين. وكان يتفطن لأهل النفاق أيضا فقد قال لأصحابه: سيدخل عليكم رجل الآن ينظر بعيني شيطان.",
+        "end_time": 558.746,
+        "formatted_timestamp": "8:58",
+        "highlighted_content": null,
+        "id": 24902852,
+        "start_time": 538.086,
+        "url": "https://faqieh.com/ar/media/72775?t=538.086"
+      },
+      {
+        "content": "عياذا بالله من الشياطين، شياطين الإنس، إن النبي صلى الله عليه وسلم جاءه رجل في المسجد بذل الهيئة، بذل الهيئة،",
+        "end_time": 576.026,
+        "formatted_timestamp": "9:18",
+        "highlighted_content": null,
+        "id": 24902853,
+        "start_time": 558.854,
+        "url": "https://faqieh.com/ar/media/72775?t=558.854"
+      },
+      {
+        "content": "جاء مره ومرتين وثلاث فتفطن النبي صلى الله عليه وسلم له فأعطاه النبي صلى الله عليه وسلم ثوبين سمينا النبي حث أصحابه على الصدقه على الصدقه فقام هذا الرجل الذي أعطي ثوبين",
+        "end_time": 596.176,
+        "formatted_timestamp": "9:36",
+        "highlighted_content": null,
+        "id": 24902854,
+        "start_time": 576.422,
+        "url": "https://faqieh.com/ar/media/72775?t=576.422"
+      },
+      {
+        "content": "قام يتصدق بواحد منهما فقال النبي صلى الله عليه وسلم إن هذا جاء وأثر حاجة وبدت عليه حاجة",
+        "end_time": 609.424,
+        "formatted_timestamp": "9:56",
+        "highlighted_content": null,
+        "id": 24902855,
+        "start_time": 596.176,
+        "url": "https://faqieh.com/ar/media/72775?t=596.176"
+      },
+      {
+        "content": "فأعطيته ثوبين فإذا هو يتص فقلت لكم تصدقوا لعلكم تتصدقون عليه في قلت لكم حسستكم على الصدقه كي تتفطنوا له كي تتفطنوا له فتتصدقوا عليه فإذا به",
+        "end_time": 629.248,
+        "formatted_timestamp": "10:09",
+        "highlighted_content": null,
+        "id": 24902856,
+        "start_time": 609.424,
+        "url": "https://faqieh.com/ar/media/72775?t=609.424"
+      },
+      {
+        "content": "يأتي بثوب من التي أعطيته هدية، أو أعطيته صدقة. يتصدق بها فرد اليه الثوب وزجره النبي عليه السلام في الشهيد ان الرسول عليه الصلاه والسلام اراد من اصحابه ان يتفطنوا لحال هذا الرجل فيتصدقوا عليه وهي احد الوجوه للعلماء لما قال النبي صلى الله عليه",
+        "end_time": 655.088,
+        "formatted_timestamp": "10:29",
+        "highlighted_content": null,
+        "id": 24902857,
+        "start_time": 629.248,
+        "url": "https://faqieh.com/ar/media/72775?t=629.248"
+      },
+      {
+        "content": "صلى الله عليه وسلم في صلاة الجمعة في خطبة الجمعة",
+        "end_time": 660.122,
+        "formatted_timestamp": "10:55",
+        "highlighted_content": null,
+        "id": 24902858,
+        "start_time": 655.088,
+        "url": "https://faqieh.com/ar/media/72775?t=655.088"
+      },
+      {
+        "content": "وجاء رجل اسمه سليك الغطفاني فجلس ولم يصلي تحية المسجد فقال النبي صلى الله عليه وسلم: يا سليك هل صليت؟ قال: لا قال قم فاركع ركعتين.",
+        "end_time": 678.074,
+        "formatted_timestamp": "11:00",
+        "highlighted_content": null,
+        "id": 24902859,
+        "start_time": 660.518,
+        "url": "https://faqieh.com/ar/media/72775?t=660.518"
+      },
+      {
+        "content": "قَالَ كُنْ فَرْكَا رَكْعَتَيْنِ. قال بعض العلماء: إنما قال له النبي صلى الله عليه وسلم ذلك حتى يتفطن الناس لفقره فيتصدقون عليه، فعلى المؤمن أن يكون كيسا فطنا.",
+        "end_time": 698.618,
+        "formatted_timestamp": "11:18",
+        "highlighted_content": null,
+        "id": 24902860,
+        "start_time": 678.118,
+        "url": "https://faqieh.com/ar/media/72775?t=678.118"
+      },
+      {
+        "content": "أن يكون كيسا فطنا، وهي نماذج من سير الصالحين في هذا الباب، باب التفطن، زوج عبد زوج عمرو بن العاص ولده عبد الله بن عمرو امرأة",
+        "end_time": 717.018,
+        "formatted_timestamp": "11:38",
+        "highlighted_content": null,
+        "id": 24902861,
+        "start_time": 698.758,
+        "url": "https://faqieh.com/ar/media/72775?t=698.758"
+      },
+      {
+        "content": "من أسرة طيبة وكريمة، زوجه امرأة طيبة، فكان يتعاهد ابنته يسألها عن أحوالهم فتقول له: عبد الله رجل صالح، عبد الله رجل صالح، يقوم الليل ويصوم النهار،",
+        "end_time": 742.746,
+        "formatted_timestamp": "11:57",
+        "highlighted_content": null,
+        "id": 24902862,
+        "start_time": 717.478,
+        "url": "https://faqieh.com/ar/media/72775?t=717.478"
+      },
+      {
+        "content": "3 أيام فتفطن عمرو بن العاص لمرادها، وأن ابنه لا يعاشرها، أو زاهد في جماعها،",
+        "end_time": 756.506,
+        "formatted_timestamp": "12:23",
+        "highlighted_content": null,
+        "id": 24902863,
+        "start_time": 743.046,
+        "url": "https://faqieh.com/ar/media/72775?t=743.046"
+      },
+      {
+        "content": "فشكاه إلى النبي صلى الله عليه وسلم، فقال الرسول صلى الله عليه وسلم: يا عبد الله بن عمرو، إن لأهلك عليك حقا وإن لنفسك عليك حقا،",
+        "end_time": 773.722,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 24902864,
+        "start_time": 756.998,
+        "url": "https://faqieh.com/ar/media/72775?t=756.998"
+      },
+      {
+        "content": "كما قال سلمان لأبي الدرداء نحوا من هذا الكلام وإن لربك عليك حقا إن لضيفك عليك حقا أو نحو هذا الحديث عن رسول الله صلى الله عليه وسلم قال عليه الصلاة والسلام في حديث لعبد الله بن عمرو بن عافية أصحابه",
+        "end_time": 793.914,
+        "formatted_timestamp": "12:53",
+        "highlighted_content": null,
+        "id": 24902865,
+        "start_time": 773.926,
+        "url": "https://faqieh.com/ar/media/72775?t=773.926"
+      },
+      {
+        "content": "لدي نفسي بيد إني لأتقاكم لله وأخشاكم له ولكني أصوم وأفطر وأنام وأقوم.",
+        "end_time": 803.674,
+        "formatted_timestamp": "13:13",
+        "highlighted_content": null,
+        "id": 24902866,
+        "start_time": 793.99,
+        "url": "https://faqieh.com/ar/media/72775?t=793.99"
+      },
+      {
+        "content": "وأكل اللحم وتزوج النساء فمن رغب عن سنتي فليس مني. شهيدي تفطن عمرو بن العاص لشكوى زوجة ابنه لما قالت مثنية بخير في الظاهر قالت إن عبد الله رجل صالح يقوم الليل ويصوم النهار.",
+        "end_time": 823.888,
+        "formatted_timestamp": "13:24",
+        "highlighted_content": null,
+        "id": 24902867,
+        "start_time": 804.134,
+        "url": "https://faqieh.com/ar/media/72775?t=804.134"
+      },
+      {
+        "content": "تفطن عبد الله فتفطن عمرو بن العاص وعلم مرادها وعلم مرادها فكان الشخص يكون فطنا ويكون كيسا عاقلا وعلم مرادها",
+        "end_time": 839.034,
+        "formatted_timestamp": "13:43",
+        "highlighted_content": null,
+        "id": 24902868,
+        "start_time": 823.888,
+        "url": "https://faqieh.com/ar/media/72775?t=823.888"
+      },
+      {
+        "content": "لقد صعد النبي صلى الله عليه وسلم المنبر ذات يوم فلما صعد المنبر قال: إن عبدا خيره الله بين الدنيا وبين ما عنده.",
+        "end_time": 855.418,
+        "formatted_timestamp": "13:59",
+        "highlighted_content": null,
+        "id": 24902869,
+        "start_time": 839.27,
+        "url": "https://faqieh.com/ar/media/72775?t=839.27"
+      },
+      {
+        "content": "فاختار هذا العبد ما عند الله سبحانه وتعالى، فإذا بأبي بكر الصديق يبكي، تفطن أبو بكر الصديق إلى أن الرسول سيموت.",
+        "end_time": 870.266,
+        "formatted_timestamp": "14:15",
+        "highlighted_content": null,
+        "id": 24902870,
+        "start_time": 855.782,
+        "url": "https://faqieh.com/ar/media/72775?t=855.782"
+      },
+      {
+        "content": "طبعا أبو سعيد الخضري يقول تعجبنا النبي يقول إن عبدا خيره الله بين الدنيا وبين ما عنده فاختار ما عند الله ما الذي ينكي أبا بكر قال أبو سعيد فكان أبو بكر أفهامنا كان أبو بكر",
+        "end_time": 888.41,
+        "formatted_timestamp": "14:30",
+        "highlighted_content": null,
+        "id": 24902871,
+        "start_time": 870.95,
+        "url": "https://faqieh.com/ar/media/72775?t=870.95"
+      },
+      {
+        "content": "أفهمنا وأعلمنا، فكان المخير هو رسول الله، وعلم أبو بكر أن الرسول سيموت، واختار ما عند الله عز وجل، فلذا بكى أبو بكر الصديق.",
+        "end_time": 906.714,
+        "formatted_timestamp": "14:48",
+        "highlighted_content": null,
+        "id": 24902872,
+        "start_time": 888.582,
+        "url": "https://faqieh.com/ar/media/72775?t=888.582"
+      },
+      {
+        "content": "رضي الله تعالى عنه فلما بكى قال النبي صلى الله عليه وسلم: إن أمن الناس علي في صحبته",
+        "end_time": 915.984,
+        "formatted_timestamp": "15:06",
+        "highlighted_content": null,
+        "id": 24902873,
+        "start_time": 906.79,
+        "url": "https://faqieh.com/ar/media/72775?t=906.79"
+      },
+      {
+        "content": "وماله أبو بكر الصديق ولو كنت متخذا خليلا لاتخذت أبا بكر خليلا ألا يبقين في المسجد باب إلا سد إلا باب أبي بكر رضي الله عنه.",
+        "end_time": 934.266,
+        "formatted_timestamp": "15:15",
+        "highlighted_content": null,
+        "id": 24902874,
+        "start_time": 915.984,
+        "url": "https://faqieh.com/ar/media/72775?t=915.984"
+      },
+      {
+        "content": "تفطن أبو بكر وعلم ما يريده النبي عليه الصلاة والسلام على الشخص أن يكون فطنا فطنا حاضر الذهن ولذلك أيضا ففي هذا الصدد",
+        "end_time": 952.346,
+        "formatted_timestamp": "15:35",
+        "highlighted_content": null,
+        "id": 24902875,
+        "start_time": 935.366,
+        "url": "https://faqieh.com/ar/media/72775?t=935.366"
+      },
+      {
+        "content": "كان رسول الله صلى الله عليه وسلم يأكل الجمار من النخل ثم قال للصحابه ان من الشجر شجره مثلها مثل المؤمن اخبروني ما هي فوقع الناس في شجر البوادي استنبط عبد الله بن عمر من ان لم",
+        "end_time": 972.176,
+        "formatted_timestamp": "15:52",
+        "highlighted_content": null,
+        "id": 24902876,
+        "start_time": 952.422,
+        "url": "https://faqieh.com/ar/media/72775?t=952.422"
+      },
+      {
+        "content": "من يأكل الجمر يأكل من النخل فوقع في نفسي أنها النخلة",
+        "end_time": 977.146,
+        "formatted_timestamp": "16:12",
+        "highlighted_content": null,
+        "id": 24902877,
+        "start_time": 972.176,
+        "url": "https://faqieh.com/ar/media/72775?t=972.176"
+      },
+      {
+        "content": "فنظر فإذا الصحابة خلفه كبار السن فاستحيا أن يتكلم فقال النبي هي النخلة قال عبد الله بن عمر لأبيه عمر: والله يا أبي لقد وقع في نفسي أنها النخلة ولكني استحييتها.",
+        "end_time": 994.842,
+        "formatted_timestamp": "16:17",
+        "highlighted_content": null,
+        "id": 24902878,
+        "start_time": 977.99,
+        "url": "https://faqieh.com/ar/media/72775?t=977.99"
+      },
+      {
+        "content": "قال يا بني لو كنت قلتها كان أحب إلي من كذا وكذا فعلى الشخص أن يكون فطنا حريصا على الخير لقد كان ربيعة بن كعب يخدم رسول الله صلى الله عليه وسلم ربيعة بن كعب الأسلمي كان يخطب",
+        "end_time": 1016.058,
+        "formatted_timestamp": "16:36",
+        "highlighted_content": null,
+        "id": 24902879,
+        "start_time": 996.07,
+        "url": "https://faqieh.com/ar/media/72775?t=996.07"
+      },
+      {
+        "content": "عفوا كان يخدم رسول الله صلى الله عليه وسلم فقال النبي صلى الله عليه وسلم يا ربيعة بن كعب ألك حاجة؟ قال يا رسول الله نعم لي حاجة",
+        "end_time": 1031.13,
+        "formatted_timestamp": "16:57",
+        "highlighted_content": null,
+        "id": 24902880,
+        "start_time": 1017.99,
+        "url": "https://faqieh.com/ar/media/72775?t=1017.99"
+      },
+      {
+        "content": "أسألك مرافقتك في الجنة يا رسول الله، قال أو غير ذلك؟ قال لا ما لي حاجة، هو ذاك.",
+        "end_time": 1040.73,
+        "formatted_timestamp": "17:11",
+        "highlighted_content": null,
+        "id": 24902881,
+        "start_time": 1031.622,
+        "url": "https://faqieh.com/ar/media/72775?t=1031.622"
+      },
+      {
+        "content": "قال إذا فأعني على نفسك بكثرة السجود. أعني على نفسك بكثرة السجود. والرسول صلى الله عليه وسلم جاءه أعرابي فقال يا رسول الله علمني كلاما أقوله علمني كلاما أقوله يا رسول الله.",
+        "end_time": 1060.16,
+        "formatted_timestamp": "17:21",
+        "highlighted_content": null,
+        "id": 24902882,
+        "start_time": 1041.222,
+        "url": "https://faqieh.com/ar/media/72775?t=1041.222"
+      },
+      {
+        "content": "قَالَ قُلْ لَا إِلَٰهِ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ ۖ اللَّهُ أَكْبَرُ كَبِيرًا وَالْحَمْدُ لَّٰهِ كَثِيرًا",
+        "end_time": 1067.92,
+        "formatted_timestamp": "17:40",
+        "highlighted_content": null,
+        "id": 24902883,
+        "start_time": 1060.16,
+        "url": "https://faqieh.com/ar/media/72775?t=1060.16"
+      },
+      {
+        "content": "سبحان الله رب العالمين لا حول ولا قوة الا بالله العزيز الحكيم. الخبر افصح مسلم. فالرجل لما سمع هذا من رسول الله قل لا اله الا الله وحده لا شريك له. الله اكبر كبيرا والحمد لله كثيرا. وسبحان الله رب العالمين ولا حول ولا قوة الا بالله",
+        "end_time": 1087.632,
+        "formatted_timestamp": "17:47",
+        "highlighted_content": null,
+        "id": 24902884,
+        "start_time": 1067.92,
+        "url": "https://faqieh.com/ar/media/72775?t=1067.92"
+      },
+      {
+        "content": "لا قوة الا بالله العزيز الحكيم. الرجل قال هؤلاء لربي فماذا لي يا رسول الله؟ خلاص انا قلت هذه الاذكار فتمجيد وثناء على ربي فماذا لي؟ قال قل اللهم اغفر لي وارحمني واهدني وارزقني. الرجل يتفطن يريد شيئا لنفسه ايضا.",
+        "end_time": 1107.328,
+        "formatted_timestamp": "18:07",
+        "highlighted_content": null,
+        "id": 24902885,
+        "start_time": 1087.632,
+        "url": "https://faqieh.com/ar/media/72775?t=1087.632"
+      },
+      {
+        "content": "أيضا من باب التفطن، جاءت امرأة تسأل رسول الله صلى الله عليه وسلم عن الغسل من المحيط،",
+        "end_time": 1119.93,
+        "formatted_timestamp": "18:27",
+        "highlighted_content": null,
+        "id": 24902886,
+        "start_time": 1107.328,
+        "url": "https://faqieh.com/ar/media/72775?t=1107.328"
+      },
+      {
+        "content": "فقال النبي علمها قال لها بعد أن علمها خذي فرصة ممسكة فتطهري بها قالت كيف أتطهر يا رسول الله قال سبحان الله تطهري قال كيف قالت عائشة فتفطنت لها فاستبزتها",
+        "end_time": 1139.92,
+        "formatted_timestamp": "18:39",
+        "highlighted_content": null,
+        "id": 24902887,
+        "start_time": 1119.974,
+        "url": "https://faqieh.com/ar/media/72775?t=1119.974"
+      },
+      {
+        "content": "أخذتها بعيدا عن رسول الله صلى الله عليه وسلم، فقلت لها: تتبعي بها أثر الدم، فالفطنة مطلوبة أيها الإخوة، إن سليمان عليه السلام لما",
+        "end_time": 1159.482,
+        "formatted_timestamp": "18:59",
+        "highlighted_content": null,
+        "id": 24902888,
+        "start_time": 1139.92,
+        "url": "https://faqieh.com/ar/media/72775?t=1139.92"
+      },
+      {
+        "content": "ذهب الذئب بولد من أولاد المرأتين اللتين كانتا ترعيان الغنم تحاكما إلى داوود في الولد المتبقي كل امرأة تدعي أنه لها فقضى به داوود للكبرى فخرجتا من عنده",
+        "end_time": 1179.61,
+        "formatted_timestamp": "19:19",
+        "highlighted_content": null,
+        "id": 24902889,
+        "start_time": 1159.974,
+        "url": "https://faqieh.com/ar/media/72775?t=1159.974"
+      },
+      {
+        "content": "فالتقط بسليمان عليه السلام فقال: أنا أشقه بينكما نصفين، تنجب سكين. فقالت الصغرى: لا تفعل يرحمك الله. فتفطن من قرينة الشفقة أن الولد للصغرى فقضى به للصغرى.",
+        "end_time": 1200.272,
+        "formatted_timestamp": "19:40",
+        "highlighted_content": null,
+        "id": 24902890,
+        "start_time": 1180.294,
+        "url": "https://faqieh.com/ar/media/72775?t=1180.294"
+      },
+      {
+        "content": "وكذا تفطن الشاهد من أهل امرأة العزيز قائلا إن كان قميصه قد من قبل فكذا فصدقت وهو من الكاذبين وإن كان قميصه قد من دبر فكذبت وهو من الصادقين.",
+        "end_time": 1219.834,
+        "formatted_timestamp": "20:00",
+        "highlighted_content": null,
+        "id": 24902891,
+        "start_time": 1200.272,
+        "url": "https://faqieh.com/ar/media/72775?t=1200.272"
+      },
+      {
+        "content": "تفضل عبد الله بن عباس لنزول سوره النصر في اواخر حياه النبي عليه الصلاه والسلام فقد سال عمر اصحاب رسول الله ما تقولون في قوله تعالى اذا جاء نصر الله والفتح ورأيت الناس يدخلون في دين الله افواجا فسبحوا",
+        "end_time": 1240.144,
+        "formatted_timestamp": "20:20",
+        "highlighted_content": null,
+        "id": 24902892,
+        "start_time": 1220.39,
+        "url": "https://faqieh.com/ar/media/72775?t=1220.39"
+      },
+      {
+        "content": "بحمد ربك وأستغفره أنه كان توابا فقال الصحابة أمرنا إذا فتح الله علينا ونصرنا أن نسبح بحمد ربنا ونستغفره فقال ما تقول يا ابن عباس قال يا أمير المؤمنين أقول",
+        "end_time": 1258.362,
+        "formatted_timestamp": "20:40",
+        "highlighted_content": null,
+        "id": 24902893,
+        "start_time": 1240.144,
+        "url": "https://faqieh.com/ar/media/72775?t=1240.144"
+      },
+      {
+        "content": "إن هذه السورة نعت إلى النبي أجله أي كأنها قالت له",
+        "end_time": 1264.698,
+        "formatted_timestamp": "20:58",
+        "highlighted_content": null,
+        "id": 24902894,
+        "start_time": 1258.374,
+        "url": "https://faqieh.com/ar/media/72775?t=1258.374"
+      },
+      {
+        "content": "أنك ستموت يا رسول الله فسبح بحمد ربك واستغفره إنه كان توابا فأخذ من قرينة الاستغفار الاستغفار يكون في نهايات الأعمال ونهايات الحياة أن الرسول سيموت بالفعل بعدها بأيام مات النبي عليه...",
+        "end_time": 1284.56,
+        "formatted_timestamp": "21:04",
+        "highlighted_content": null,
+        "id": 24902895,
+        "start_time": 1264.806,
+        "url": "https://faqieh.com/ar/media/72775?t=1264.806"
+      },
+      {
+        "content": "عليه الصلاة والسلام مات رسول الله صلى الله عليه وسلم لأن الأعمال كما أسلفت تختم بالاستغفار",
+        "end_time": 1297.21,
+        "formatted_timestamp": "21:24",
+        "highlighted_content": null,
+        "id": 24902896,
+        "start_time": 1284.56,
+        "url": "https://faqieh.com/ar/media/72775?t=1284.56"
+      },
+      {
+        "content": "الصلاة قال رسول الله قال أبو بكر لرسول الله علمني دعاء أدعو به في صلاتي يا رسول الله قال قل اللهم اغفر لي وارحمني واهدني وعافني قال قل اللهم إني ظلمت نفسي ظلما كثيرا ولا يغفر الذنوب إلا أنت",
+        "end_time": 1313.882,
+        "formatted_timestamp": "21:37",
+        "highlighted_content": null,
+        "id": 24902897,
+        "start_time": 1297.606,
+        "url": "https://faqieh.com/ar/media/72775?t=1297.606"
+      },
+      {
+        "content": "فاغفر لي مغفرة من عندك إنك أنت الغفور الرحيم. أقول وبالله تعالى التوفيق هكذا الشخص المسلم يكون فاطنا فاطنا عليه الصلاة والسلام.",
+        "end_time": 1334.106,
+        "formatted_timestamp": "21:54",
+        "highlighted_content": null,
+        "id": 24902898,
+        "start_time": 1314.118,
+        "url": "https://faqieh.com/ar/media/72775?t=1314.118"
+      },
+      {
+        "content": "رسولنا الصلاة والسلام على المسلم عموما أن يكون فطنا متفطنا يقظا... يقظا... عائشة تفطنت إلى أن الرسول تغير.",
+        "end_time": 1348.624,
+        "formatted_timestamp": "22:14",
+        "highlighted_content": null,
+        "id": 24902899,
+        "start_time": 1334.598,
+        "url": "https://faqieh.com/ar/media/72775?t=1334.598"
+      },
+      {
+        "content": "أو تغيرت نفسيته عليها، قالت عائشة في حديث الإفك: \"ويريبني أنني لم أجد، أنا لا أدري عن شيء، لكن يريبني أنني لم أعهد من رسول الله\".",
+        "end_time": 1365.242,
+        "formatted_timestamp": "22:28",
+        "highlighted_content": null,
+        "id": 24902900,
+        "start_time": 1348.624,
+        "url": "https://faqieh.com/ar/media/72775?t=1348.624"
+      },
+      {
+        "content": "اللطف الذي كنت أحد منه إذا مرضت، إنما يدخل فيقول السلام عليكم كيف أتيكم؟ فهذا الذي كان يريبني فتفطنت أن الأمور فيها شيء فعلى المؤمن أن يكون",
+        "end_time": 1384.634,
+        "formatted_timestamp": "22:46",
+        "highlighted_content": null,
+        "id": 24902901,
+        "start_time": 1366.022,
+        "url": "https://faqieh.com/ar/media/72775?t=1366.022"
+      },
+      {
+        "content": "فطنا. على المؤمن أن يكون فطنا. أيها الإخوة، كونوا يقظين، لقد قال ربكم",
+        "end_time": 1400.186,
+        "formatted_timestamp": "23:04",
+        "highlighted_content": null,
+        "id": 24902902,
+        "start_time": 1384.966,
+        "url": "https://faqieh.com/ar/media/72775?t=1384.966"
+      },
+      {
+        "content": "في شأنكم مع أهل نفاق أو غيرهم فأنتم أولئك تحبونهم ولا يحبونكم وتؤمنون بالكتاب كله وإذا لقوكم قالوا آمنا وإذا خلوا عضوا عليكم الأنامل من الغيظ",
+        "end_time": 1418.906,
+        "formatted_timestamp": "23:21",
+        "highlighted_content": null,
+        "id": 24902903,
+        "start_time": 1401.03,
+        "url": "https://faqieh.com/ar/media/72775?t=1401.03"
+      },
+      {
+        "content": "قل موتوا بغيظكم إن الله على كل شيء قدير وليس معنى الفتنة الظنون السيئة إنما الظنون التي تبنى على قرائن قوية تدخل في التفطن وقال الرسول صلى الله عليه وسلم",
+        "end_time": 1439.008,
+        "formatted_timestamp": "23:39",
+        "highlighted_content": null,
+        "id": 24902904,
+        "start_time": 1419.142,
+        "url": "https://faqieh.com/ar/media/72775?t=1419.142"
+      },
+      {
+        "content": "في حديثه «ما أظن فلانا وفلانا يعلمان من أمر ديننا شيئا».",
+        "end_time": 1447.386,
+        "formatted_timestamp": "23:59",
+        "highlighted_content": null,
+        "id": 24902905,
+        "start_time": 1439.008,
+        "url": "https://faqieh.com/ar/media/72775?t=1439.008"
+      },
+      {
+        "content": "لقد تفطن العبد الصالح في قصه موسى لما قالت له ابنته: يا ابت استاجره ان خيرا من استاجرت القوي الامين فتفطن لمرادها قال لموسى عليه السلام اني اريد ان اوكحك احد ابنتي هاتين على ان تاجرني ثماني حجر",
+        "end_time": 1467.664,
+        "formatted_timestamp": "24:07",
+        "highlighted_content": null,
+        "id": 24902906,
+        "start_time": 1447.91,
+        "url": "https://faqieh.com/ar/media/72775?t=1447.91"
+      },
+      {
+        "content": "عزيز، فين 18 فمن عندك؟ على المؤمن أن يكون فطنا فاهما لما يدور حوله، والمستعان هو الله.",
+        "end_time": 1483.898,
+        "formatted_timestamp": "24:27",
+        "highlighted_content": null,
+        "id": 24902907,
+        "start_time": 1467.664,
+        "url": "https://faqieh.com/ar/media/72775?t=1467.664"
+      },
+      {
+        "content": "ومن أراد الفطنة فليسأل ربه ذلك. فالفهم من الله وفهم المقاصد من الله سبحانه وتعالى.",
+        "end_time": 1496.304,
+        "formatted_timestamp": "24:44",
+        "highlighted_content": null,
+        "id": 24902908,
+        "start_time": 1484.166,
+        "url": "https://faqieh.com/ar/media/72775?t=1484.166"
+      },
+      {
+        "content": "والمستعان هو الله. أستعين بالله للإجابة على هذه الأسئلة وما توفيقي إلا بالله. السلام عليكم. السلام عليكم. وعليكم السلام ورحمة الله وبركاته. دلوقتي يا شيخ أنا بتعب على حضرتك سؤال. تفضل اسأل.",
+        "end_time": 1512.154,
+        "formatted_timestamp": "24:56",
+        "highlighted_content": null,
+        "id": 24902909,
+        "start_time": 1496.304,
+        "url": "https://faqieh.com/ar/media/72775?t=1496.304"
+      },
+      {
+        "content": "دلوقتي أنا حاسة والعياذ بالله أن أنا عايشة في حرام علشان أنا جوزي دايماً بيحلف بالطلاق في وقت خناقاتنا على حاجات كتيرة جداً أنا مش فاكراها وساعات الحلفونات دي بتقع فأنا مش عارفة يعني ماذا ماذا قال لك الزوج؟",
+        "end_time": 1530.362,
+        "formatted_timestamp": "25:12",
+        "highlighted_content": null,
+        "id": 24902910,
+        "start_time": 1512.166,
+        "url": "https://faqieh.com/ar/media/72775?t=1512.166"
+      },
+      {
+        "content": "مثلا علي الطلاق لا معلمك الادب علي الطلاق ما انتي رايحه في لا دي هذه الاشياء درج المصريون عليها ولا يقصدون بها طلاقا زوجك قال لك كم مره انت طالق",
+        "end_time": 1544.538,
+        "formatted_timestamp": "25:31",
+        "highlighted_content": null,
+        "id": 24902911,
+        "start_time": 1531.142,
+        "url": "https://faqieh.com/ar/media/72775?t=1531.142"
+      },
+      {
+        "content": "قال لي مرة واحدة بس وقال لي يعني كان واحدة بتعاني تقول لي روحي وانتي بسرعة بسكته ما بخليهوش يكملها طب خلاص المرة الواحدة محسوب",
+        "end_time": 1555.456,
+        "formatted_timestamp": "25:44",
+        "highlighted_content": null,
+        "id": 24902912,
+        "start_time": 1544.678,
+        "url": "https://faqieh.com/ar/media/72775?t=1544.678"
+      },
+      {
+        "content": "واللي ما يخلوش يكملها مش بيتحسب؟ لا ما تتحسبش. والحيفانات برضه؟ الحيفانات برضه، لدرجه المصيبه كفاره يمين. يعني انا يعني اطمن ان انا مش لا طمني ان شاء الله. ماشي يا شيخ شكرا. الله يكرمك. السلام عليكم. السلام عليكم يا شيخ.",
+        "end_time": 1574.192,
+        "formatted_timestamp": "25:55",
+        "highlighted_content": null,
+        "id": 24902913,
+        "start_time": 1555.456,
+        "url": "https://faqieh.com/ar/media/72775?t=1555.456"
+      },
+      {
+        "content": "عليكم السلام ورحمه الله وبركاته. يا شيخ كنت امبارح سالتك عن حديث لكن انقطع الاتصال ولم اعرف حكمه. ما الحديث؟ الحديث هو ما جلس قوم لم مجلسا لم يذكروا الله ولم يصلوا عليه الا كان عليهم ترام. في سنه في سنه",
+        "end_time": 1593.776,
+        "formatted_timestamp": "26:14",
+        "highlighted_content": null,
+        "id": 24902914,
+        "start_time": 1574.192,
+        "url": "https://faqieh.com/ar/media/72775?t=1574.192"
+      },
+      {
+        "content": "إضعاف. تمام يا شيخ. شكرا. السلام عليكم. السلام عليكم. عليكم السلام ورحمه الله وبركاته. عندي سؤالان يا سيدنا ابو طالب. تفضل. ما تختار في محمد بن عمرو بن علقمه؟ محمد بن عمرو بن علقمه",
+        "end_time": 1612.666,
+        "formatted_timestamp": "26:33",
+        "highlighted_content": null,
+        "id": 24902915,
+        "start_time": 1593.776,
+        "url": "https://faqieh.com/ar/media/72775?t=1593.776"
+      },
+      {
+        "content": "إذا أتى بما لا يخالف عمومات الشريعة يحسن حديثه، إذا أتى بما يشك في مخالفة عمومات الشريعة، يحسن حديثه.",
+        "end_time": 1625.594,
+        "formatted_timestamp": "26:52",
+        "highlighted_content": null,
+        "id": 24902916,
+        "start_time": 1612.806,
+        "url": "https://faqieh.com/ar/media/72775?t=1612.806"
+      },
+      {
+        "content": "أو يشك في رفعه ووقفه يتوقف فيه، لأنه كثيرا ما كان يرفع الموقوفات، يرفع الموقوفات، يعني يكون الشيء مثلا.",
+        "end_time": 1637.402,
+        "formatted_timestamp": "27:06",
+        "highlighted_content": null,
+        "id": 24902917,
+        "start_time": 1626.406,
+        "url": "https://faqieh.com/ar/media/72775?t=1626.406"
+      },
+      {
+        "content": "عن أبي هريرة فيقول عن أبي هريرة عن رسول الله هذا ينتبه له وكل حديث من أحاديثه يدرس استقلالا نعم",
+        "end_time": 1650.16,
+        "formatted_timestamp": "27:17",
+        "highlighted_content": null,
+        "id": 24902918,
+        "start_time": 1637.542,
+        "url": "https://faqieh.com/ar/media/72775?t=1637.542"
+      },
+      {
+        "content": "علي بن زيد بن جدعان لا اختار انه شخص ضعيف ضعيف ايوه نعم طيب افترض نريد ترشيح لكتاب في اسماء الله الحسنى شرح اسماء الله الحسنى في كتب كثيره جدا في هذا الباب",
+        "end_time": 1667.386,
+        "formatted_timestamp": "27:30",
+        "highlighted_content": null,
+        "id": 24902919,
+        "start_time": 1650.16,
+        "url": "https://faqieh.com/ar/media/72775?t=1650.16"
+      },
+      {
+        "content": "كتب كثيرة جدا في هذا الباب منها وإن كان يعني الله يغفر له ويسامحه يا رب منها نعم سأقول لك عدة كتب",
+        "end_time": 1686.234,
+        "formatted_timestamp": "27:47",
+        "highlighted_content": null,
+        "id": 24902920,
+        "start_time": 1667.43,
+        "url": "https://faqieh.com/ar/media/72775?t=1667.43"
+      },
+      {
+        "content": "يعني اعلم أولا يا سيدي يا ولدي اعلم أولا أنه لم يحصل اتفاق على الأسماء الحسنى المذكورة في الكتب كلها.",
+        "end_time": 1703.61,
+        "formatted_timestamp": "28:08",
+        "highlighted_content": null,
+        "id": 24902921,
+        "start_time": 1688.774,
+        "url": "https://faqieh.com/ar/media/72775?t=1688.774"
+      },
+      {
+        "content": "هناك أسماء حسنى متفق عليها أسماء حسنى متفق عليها أسماء حسنى مختلف فيها",
+        "end_time": 1714.554,
+        "formatted_timestamp": "28:24",
+        "highlighted_content": null,
+        "id": 24902922,
+        "start_time": 1704.134,
+        "url": "https://faqieh.com/ar/media/72775?t=1704.134"
+      },
+      {
+        "content": "أسماء حسنى الراجح أنها ليست بأسماء الحسنى، ولماذا هذه الاختلافات؟ الاختلافات أحيانا ترجع إلى صحة الحديث وضعفه، فمثلا \"اللهم إني أسألك يا حنان يا منان\"",
+        "end_time": 1732.058,
+        "formatted_timestamp": "28:35",
+        "highlighted_content": null,
+        "id": 24902923,
+        "start_time": 1715.238,
+        "url": "https://faqieh.com/ar/media/72775?t=1715.238"
+      },
+      {
+        "content": "أيوه، في رواية إنما أنا قاسم والله يعطي وهي رواية الأكثرين جاءت الرواية بلفظ آخر إنما أنا قاسم والله المعطي",
+        "end_time": 1767.194,
+        "formatted_timestamp": "28:52",
+        "highlighted_content": null,
+        "id": 24902924,
+        "start_time": 1732.454,
+        "url": "https://faqieh.com/ar/media/72775?t=1732.454"
+      },
+      {
+        "content": "فإذا صححت لفظة المعطي، ستعتبر المعطي من أسماء الله الحسنى. إذا ضعفت لفظة المعطي، إذا ضعفت لفظة المعطي لن تصحح.",
+        "end_time": 1783.04,
+        "formatted_timestamp": "29:27",
+        "highlighted_content": null,
+        "id": 24902925,
+        "start_time": 1767.558,
+        "url": "https://faqieh.com/ar/media/72775?t=1767.558"
+      },
+      {
+        "content": "المعطي، والصواب أن اللفظ شاد، والصواب بالفعل، والله يعطي، وكذلك المحسن.",
+        "end_time": 1794.138,
+        "formatted_timestamp": "29:43",
+        "highlighted_content": null,
+        "id": 24902926,
+        "start_time": 1783.04,
+        "url": "https://faqieh.com/ar/media/72775?t=1783.04"
+      },
+      {
+        "content": "فلن تستطيع أن تقول كل الأسماء جمعت في كتاب واحد، فهنالك كتب في أسماء الله الحسنى موجودة ومشروحة، هناك كتاب الشيخ عبد الرزاق بن عبد المحسن العباد.",
+        "end_time": 1810.33,
+        "formatted_timestamp": "29:54",
+        "highlighted_content": null,
+        "id": 24902927,
+        "start_time": 1794.246,
+        "url": "https://faqieh.com/ar/media/72775?t=1794.246"
+      },
+      {
+        "content": "من أهل مدينة رسول الله صلى الله عليه وسلم وهناك كتاب أيضا للشيخ محمود عبد الرازق الرضواني الله يغفر له ويهديه يا رب",
+        "end_time": 1824.602,
+        "formatted_timestamp": "30:10",
+        "highlighted_content": null,
+        "id": 24902928,
+        "start_time": 1810.438,
+        "url": "https://faqieh.com/ar/media/72775?t=1810.438"
+      },
+      {
+        "content": "كتاب طيب ولكن ايضا كسائر الكتب يعني هو شرح طيب للحديث ولكن في بعض المؤاخذات في الاسماء على سبيل المثال ان الله طيب هل الطيب اسم من اسماء الله ام هي صفه من صفات الله ان الله جميل",
+        "end_time": 1844.56,
+        "formatted_timestamp": "30:24",
+        "highlighted_content": null,
+        "id": 24902929,
+        "start_time": 1824.806,
+        "url": "https://faqieh.com/ar/media/72775?t=1824.806"
+      },
+      {
+        "content": "هل الجميل من اسماء الله؟ وهل ندعو الله به يا جميل؟ او انه صفه من صفات الله؟ في بعض الاختلافات لكن في الجمله كتاب طيب. ولنا كتاب في الاسماء الحسنى ايضا طيب لكنه مختصر. الحمد لله تفضل. حديثنا هو",
+        "end_time": 1864.08,
+        "formatted_timestamp": "30:44",
+        "highlighted_content": null,
+        "id": 24902930,
+        "start_time": 1844.56,
+        "url": "https://faqieh.com/ar/media/72775?t=1844.56"
+      },
+      {
+        "content": "إن الله طيب لا يقبل إلا طيبا، هذا في مسلم. أي لكن بعض العلماء... إصبر، أنا سأتكلم. هو في مسلم، إن الله طيب لا يقبل إلا طيبا، فيه فضيل ابن مرزوق.",
+        "end_time": 1881.274,
+        "formatted_timestamp": "31:04",
+        "highlighted_content": null,
+        "id": 24902931,
+        "start_time": 1864.08,
+        "url": "https://faqieh.com/ar/media/72775?t=1864.08"
+      },
+      {
+        "content": "فضيلة ابن مرزوق ضعيف لكن من العلماء من قال إن مسلما بإخراجه له يعد توثيقا له لكن مازال النزاع قائما لكن المعنى له شواهد",
+        "end_time": 1898.938,
+        "formatted_timestamp": "31:21",
+        "highlighted_content": null,
+        "id": 24902932,
+        "start_time": 1881.414,
+        "url": "https://faqieh.com/ar/media/72775?t=1881.414"
+      },
+      {
+        "content": "السلام عليكم عليكم السلام تفضل كيف حالك يا شيخ حالي طيب يا أختي يا شيخ ممكن أخذ مفضلة فاتحة؟ تفضلي",
+        "end_time": 1918.042,
+        "formatted_timestamp": "31:39",
+        "highlighted_content": null,
+        "id": 24902933,
+        "start_time": 1899.878,
+        "url": "https://faqieh.com/ar/media/72775?t=1899.878"
+      },
+      {
+        "content": "آآآ أنا يا شيخ آآآ أنا خريجة من الطبيب وأنا قدامي قدمت سواء أسنان أو أو صيدلة ما أنت سألت السؤال ده مكتوبا من يومين أو من ثلاثة أيام كنت",
+        "end_time": 1932.688,
+        "formatted_timestamp": "31:58",
+        "highlighted_content": null,
+        "id": 24902934,
+        "start_time": 1918.726,
+        "url": "https://faqieh.com/ar/media/72775?t=1918.726"
+      },
+      {
+        "content": "طرح علي سؤال على الشاشة واحدة بتخير بين أسنان وبين صيدلة وبين هندسة ها؟ دي نقطة تانية عايزة أوضحها اتفضلي وضحها",
+        "end_time": 1945.232,
+        "formatted_timestamp": "32:12",
+        "highlighted_content": null,
+        "id": 24902935,
+        "start_time": 1932.688,
+        "url": "https://faqieh.com/ar/media/72775?t=1932.688"
+      },
+      {
+        "content": "شندتك لم تظهر للآن؟ لا بس أنا من حتة تانية فجاه كان عندي نتيجة هيه؟ لا أنا من دولة تانية أخدت الـ- أخدت الـ- أخدت الـ-",
+        "end_time": 1978.97,
+        "formatted_timestamp": "32:25",
+        "highlighted_content": null,
+        "id": 24902936,
+        "start_time": 1945.232,
+        "url": "https://faqieh.com/ar/media/72775?t=1945.232"
+      },
+      {
+        "content": "والله هي وقت اللي عندي قلته يعني هي مسألة نصف ساعة فقط، الآن من بنها للزقازيق نصف ساعة صح كده ولا أنا غلطان؟ أظن نصف ساعة نعم؟ أيوه أظن نصف ساعة أو ساعة أو ساعة أه والرفقة آمنة",
+        "end_time": 1996.186,
+        "formatted_timestamp": "32:59",
+        "highlighted_content": null,
+        "id": 24902937,
+        "start_time": 1979.686,
+        "url": "https://faqieh.com/ar/media/72775?t=1979.686"
+      },
+      {
+        "content": "فأنت مازال الخير لك، استشي أنتم أعلم بأمور دنياكم. شوف. نعم. ما يمنعك أن تقولي إذا أصبحت وإذا أمسيت يا حي يا قيوم برحمتك أستغيث؟",
+        "end_time": 2013.658,
+        "formatted_timestamp": "33:16",
+        "highlighted_content": null,
+        "id": 24902938,
+        "start_time": 1996.774,
+        "url": "https://faqieh.com/ar/media/72775?t=1996.774"
+      },
+      {
+        "content": "أصلح لي شاني كله ولا تكلني إلى نفسي ترفطين أبدا. السند فيه ضعف يسير لكن أخذ به في فضائل الأعمال. بارك الله فيك. هل غسل اليدين بعد الاستيقاظ من النوم مستحب؟",
+        "end_time": 2032.186,
+        "formatted_timestamp": "33:34",
+        "highlighted_content": null,
+        "id": 24902939,
+        "start_time": 2014.022,
+        "url": "https://faqieh.com/ar/media/72775?t=2014.022"
+      },
+      {
+        "content": "إذا أردت أن تضع يدك في الإناء، فاغسلها قال رسول الله صلى الله عليه وسلم إذا قام أحدكم من النوم فليضع يده في الإناء حتى يغسلها ثلاثا فإنه لا يدري لا يدري أين باتت يده فقد تكون يدك مست عورتك ومست قذرا فاغسل يدك",
+        "end_time": 2059.258,
+        "formatted_timestamp": "33:52",
+        "highlighted_content": null,
+        "id": 24902940,
+        "start_time": 2032.454,
+        "url": "https://faqieh.com/ar/media/72775?t=2032.454"
+      },
+      {
+        "content": "هذا كلام بعض العلماء وبعضهم قال إذا كنت تلبس سراويل محكمة وتعرف أن يدك لم تصل إلى النجس فقد دريت أين وقعت يدك لا فهذا قول على العموم اتبع سنة الرسول عليه الصلاة والسلام ولن تضيع",
+        "end_time": 2078.202,
+        "formatted_timestamp": "34:19",
+        "highlighted_content": null,
+        "id": 24902941,
+        "start_time": 2059.334,
+        "url": "https://faqieh.com/ar/media/72775?t=2059.334"
+      },
+      {
+        "content": "السلام عليكم وعليكم السلام ورحمة الله وبركاته تفضل شيخنا الفاضل الله يكرمك شيخي انا حاب اسالك سؤال عن الخلع",
+        "end_time": 2095.354,
+        "formatted_timestamp": "34:41",
+        "highlighted_content": null,
+        "id": 24902942,
+        "start_time": 2081.702,
+        "url": "https://faqieh.com/ar/media/72775?t=2081.702"
+      },
+      {
+        "content": "الخلع الآن كان فيه مشكلة قديمة بيني وبين زوجتي من 3-4 شهور وتراضينا واصطلحنا يعني",
+        "end_time": 2106.97,
+        "formatted_timestamp": "34:55",
+        "highlighted_content": null,
+        "id": 24902943,
+        "start_time": 2095.878,
+        "url": "https://faqieh.com/ar/media/72775?t=2095.878"
+      },
+      {
+        "content": "والآن زوجتي يعني رجعت تاني للمشكلة مع قبل الصبح وعايزة يعني عايزة تخدم حابة تخدم هي المرة الأولى تم الخلع أو لم يتم؟ ما تم",
+        "end_time": 2121.824,
+        "formatted_timestamp": "35:08",
+        "highlighted_content": null,
+        "id": 24902944,
+        "start_time": 2108.102,
+        "url": "https://faqieh.com/ar/media/72775?t=2108.102"
+      },
+      {
+        "content": "ما تم، ما تم، خلاص كأن شيئا لم يكن. والسؤال الآن؟ الآن صار رجعت لشيء ما يخص يعني ما يخص الشيء القديم يعني. تريد أن تختلع؟",
+        "end_time": 2134.304,
+        "formatted_timestamp": "35:21",
+        "highlighted_content": null,
+        "id": 24902945,
+        "start_time": 2121.824,
+        "url": "https://faqieh.com/ar/media/72775?t=2121.824"
+      },
+      {
+        "content": "نعم طيب السؤال ايضا السؤال الان هل نحن الان الاشكال نحن متزوجين زواج اسلامي في دوله اوروبيه يعني ما ما عندنا خلاص اللي زوجوكم الذين زوجوكم يغضون في شانكم او من يقوم مقامهم امراه لا تريد الزوج ماذا ستصنع؟ افترض",
+        "end_time": 2153.872,
+        "formatted_timestamp": "35:34",
+        "highlighted_content": null,
+        "id": 24902946,
+        "start_time": 2134.304,
+        "url": "https://faqieh.com/ar/media/72775?t=2134.304"
+      },
+      {
+        "content": "إن امرأة لا تريدك ماذا ستصنع؟ أكيد أن تخلع أكيد. طيب. طيب. لكن الذي أعرفه يا شيخ أنه...",
+        "end_time": 2165.498,
+        "formatted_timestamp": "35:53",
+        "highlighted_content": null,
+        "id": 24902947,
+        "start_time": 2153.872,
+        "url": "https://faqieh.com/ar/media/72775?t=2153.872"
+      },
+      {
+        "content": "يكون بعوض صح؟ ترد اليك الصداقه تردين عليه حديقته او ما اتفقتما عليه. فلا جناح عليهما فيما افتدى الدهر. خير شكرا شكرا السلام عليكم. عليكم السلام ورحمه الله وبركاته. نعم لو سمحت يا شيخ.",
+        "end_time": 2185.712,
+        "formatted_timestamp": "36:06",
+        "highlighted_content": null,
+        "id": 24902948,
+        "start_time": 2166.406,
+        "url": "https://faqieh.com/ar/media/72775?t=2166.406"
+      },
+      {
+        "content": "في شخص عايز يشتري سياره بالتبسيط من معرض مباشره بينه وبين المعرض دون بنك خالص بس المعرض بيقول له ضمانه لحقي مش هنقل لك العربيه الا بعد ما تخلص اخر القسط هيبقى باسمك طول الفتره دي هيكون هيكون باسم المعرض فهل ده جائز ولا لا يجوز؟ لا جائز جائز يعني ده مش اللي هو الايجار",
+        "end_time": 2205.392,
+        "formatted_timestamp": "36:25",
+        "highlighted_content": null,
+        "id": 24902949,
+        "start_time": 2185.712,
+        "url": "https://faqieh.com/ar/media/72775?t=2185.712"
+      },
+      {
+        "content": "التمليك لا لا لا لا مساله ثانيه طب ايه صورته يا شيخ لو سمحت للايجار المنتهي بالتمليك ايه صوره الايجار المنتهي بالتمليك انا ااجر منك هذه السياره ب 2000 جنيه في الشهر بعد سنتين او 3 سنين تؤول السياره الي",
+        "end_time": 2221.946,
+        "formatted_timestamp": "36:45",
+        "highlighted_content": null,
+        "id": 24902950,
+        "start_time": 2205.392,
+        "url": "https://faqieh.com/ar/media/72775?t=2205.392"
+      },
+      {
+        "content": "ذا الإيجار منتهي بالتملك وهو غير مشروع في الحقيقة. اه لكن الصورة ديت جايزة لا دي صورة بيع عقد بيع بس كل ما هنالك قال لن اسلمك صورة العقد الا اذا سلمتني الفلوس كاملة اه مش هندلها لك باسمك الا لما اكون سددت لي كل الاقساط وسددناها باسم المعرض يعني ماشي ياخد ضماناته الله يسلمك",
+        "end_time": 2248.186,
+        "formatted_timestamp": "37:02",
+        "highlighted_content": null,
+        "id": 24902951,
+        "start_time": 2222.822,
+        "url": "https://faqieh.com/ar/media/72775?t=2222.822"
+      },
+      {
+        "content": "يقول تقدمت لخطبة فتاة متبناه منذ عمر شهرين ولا تعرف أهلها الحقيقيين فمن يكون وليها الشرعي؟ المأذون القاضي يكون وليها الشرعي إن لم يوجد فأهلها الذين عفوا يعني من ربوها؟",
+        "end_time": 2271.296,
+        "formatted_timestamp": "37:31",
+        "highlighted_content": null,
+        "id": 24902952,
+        "start_time": 2251.366,
+        "url": "https://faqieh.com/ar/media/72775?t=2251.366"
+      },
+      {
+        "content": "في غياب الولي الشرعي يكونون أولياء لها والله أعلم. تقول إذا طلبت الطلاق من زوجي بسبب تكرار محادثاتي غير اللائقة مع الفتيات ولدينا ولدان صغيران هل يحق لي شرعا له شرعا نقول له إذا طلبت الطلاق فلن يكون لك أي حقوق قضية تنظر هل هو طلاق؟",
+        "end_time": 2299.408,
+        "formatted_timestamp": "37:51",
+        "highlighted_content": null,
+        "id": 24902953,
+        "start_time": 2271.296,
+        "url": "https://faqieh.com/ar/media/72775?t=2271.296"
+      },
+      {
+        "content": "للضرر أو ليس للضرر إن كان ذنوب يفعلها هو ولا تمسكي بشيء اسمه على نفسه من زكات أشياء تضر بك فلا بد أن ينظر ما وجه الضرر اللاحق بك فليس كل ضرر يستوجب طلاقا.",
+        "end_time": 2318.928,
+        "formatted_timestamp": "38:19",
+        "highlighted_content": null,
+        "id": 24902954,
+        "start_time": 2299.408,
+        "url": "https://faqieh.com/ar/media/72775?t=2299.408"
+      },
+      {
+        "content": "السلام عليكم وعليكم السلام ورحمة الله نعم تفضل تفضل نعم أيوا أسمعك",
+        "end_time": 2336.858,
+        "formatted_timestamp": "38:38",
+        "highlighted_content": null,
+        "id": 24902955,
+        "start_time": 2318.928,
+        "url": "https://faqieh.com/ar/media/72775?t=2318.928"
+      },
+      {
+        "content": "تفضل السؤال الأول أخي يريد أن يعقل من ابنه وأخوك يريد أن يعقل من ابنه أخوك يريد أن يعقل عن ابنه",
+        "end_time": 2356.826,
+        "formatted_timestamp": "38:57",
+        "highlighted_content": null,
+        "id": 24902956,
+        "start_time": 2337.702,
+        "url": "https://faqieh.com/ar/media/72775?t=2337.702"
+      },
+      {
+        "content": "فاشترى معي ذلك. اشتريه؟ هذه استطاعته فأحدهما خصي. جديين يعني شيخ يعني معي. يعني هل تجوز العقيقة بالجدي المخصي؟ تجوز. طيب السؤال الآخر ااا",
+        "end_time": 2378.266,
+        "formatted_timestamp": "39:19",
+        "highlighted_content": null,
+        "id": 24902957,
+        "start_time": 2359.494,
+        "url": "https://faqieh.com/ar/media/72775?t=2359.494"
+      },
+      {
+        "content": "ما حكم الصلاة خلف إمام يلحن لحن جري في الفتحة كقول مثلا صراط الذين بدل من الذين في الزاي بدل الذات؟ تظن الرجل الفلاح الذي يذهب مع بهيمته إلى الحقل",
+        "end_time": 2395.61,
+        "formatted_timestamp": "39:38",
+        "highlighted_content": null,
+        "id": 24902958,
+        "start_time": 2378.278,
+        "url": "https://faqieh.com/ar/media/72775?t=2378.278"
+      },
+      {
+        "content": "ويؤدي فرائض الله وصلى هكذا تظن أن صلاته باطلة وأنه معذور بجهله.",
+        "end_time": 2403.706,
+        "formatted_timestamp": "39:56",
+        "highlighted_content": null,
+        "id": 24902959,
+        "start_time": 2396.166,
+        "url": "https://faqieh.com/ar/media/72775?t=2396.166"
+      },
+      {
+        "content": "لا لا لا انا اتكلم عن نفسي انا الان يعني انا هو هل عفوا عفوا اصل انت راجل متنطع هل انت تتعمد ان تقول الذين ولا احيانا تخرج منك رغما عنك بلهجه اهل بلدك ولا يا شيخ يا شيخ يعني مثلا هو",
+        "end_time": 2424.176,
+        "formatted_timestamp": "40:04",
+        "highlighted_content": null,
+        "id": 24902960,
+        "start_time": 2404.422,
+        "url": "https://faqieh.com/ar/media/72775?t=2404.422"
+      },
+      {
+        "content": "مشكلة متعلمي التجويد بسرعة يريدون إبطال صلاة الناس ولكن يخرج يخرج من لم تخرج السين من مخرجها الصحيح لا أخرجتها ليس لها همس",
+        "end_time": 2440.144,
+        "formatted_timestamp": "40:24",
+        "highlighted_content": null,
+        "id": 24902961,
+        "start_time": 2424.176,
+        "url": "https://faqieh.com/ar/media/72775?t=2424.176"
+      },
+      {
+        "content": "والصاد لم تطلع لها صفير والذال لم تخرج صح نخرج اللسان في الذال نخرج لكن كلامي على عامه المصريين الذين لا يستطيعون اخراج الذال من مخرجها الصحيح في الحاله دي معفو عنها يا اخي الكريم الله اعلم",
+        "end_time": 2460.058,
+        "formatted_timestamp": "40:40",
+        "highlighted_content": null,
+        "id": 24902962,
+        "start_time": 2440.144,
+        "url": "https://faqieh.com/ar/media/72775?t=2440.144"
+      },
+      {
+        "content": "زوج كثير الخصام ومعدد سافر بالعام هو بحار وهذا شغله وينسحب من المسؤوليه الا ماديا فقط ويقاسم بالشهر اثناء سفره تريد الزوجه الثانيه الطلاق ولديها طفل بما تنصح حسب ظروفها لكن بهذه الطريقه التي تذكرها يعني هي لا تتعب",
+        "end_time": 2488.016,
+        "formatted_timestamp": "41:04",
+        "highlighted_content": null,
+        "id": 24902963,
+        "start_time": 2464.838,
+        "url": "https://faqieh.com/ar/media/72775?t=2464.838"
+      },
+      {
+        "content": "العفف بهذه الطريقة فإذا كانت هذه المرأة يجري فيها ما يجري من النساء يجري فيها ما يجري في النساء من رغبتها في التعفف وكذا هذه الطريقة التي تذكر لا تناسب امرأة تريد العفاف لكن إن كان عندها شيء من البرود.",
+        "end_time": 2507.6,
+        "formatted_timestamp": "41:28",
+        "highlighted_content": null,
+        "id": 24902964,
+        "start_time": 2488.016,
+        "url": "https://faqieh.com/ar/media/72775?t=2488.016"
+      },
+      {
+        "content": "ولا تفكر في الموضوعات هذه النسائية. تختلف المسألة فالنصيحة لا تعمم. تقول عملائي يطلبوا من زوجي تصنيع زيوت لهم.",
+        "end_time": 2521.722,
+        "formatted_timestamp": "41:47",
+        "highlighted_content": null,
+        "id": 24902965,
+        "start_time": 2507.6,
+        "url": "https://faqieh.com/ar/media/72775?t=2507.6"
+      },
+      {
+        "content": "يأخذ منهم عربون لشراء الزيت هل يلزم نفع نقود شراء الزيت كاملا؟ لا هو مصنع على ما أنت تتكلمين يطلبون تصنيع زيوت لهم الزيوت يجوز فيها العربون يا أم عمار بارك الله فيك",
+        "end_time": 2538.49,
+        "formatted_timestamp": "42:02",
+        "highlighted_content": null,
+        "id": 24902966,
+        "start_time": 2522.054,
+        "url": "https://faqieh.com/ar/media/72775?t=2522.054"
+      },
+      {
+        "content": "في يمامة جت عند صديقتي في البلكونة عملت عشت ولاقو فيه يمامتين كبروا شوية كانوا عايزين يأخذوهم هموم مش موجودة تجيلهم أكل هل يجوز؟",
+        "end_time": 2557.754,
+        "formatted_timestamp": "42:19",
+        "highlighted_content": null,
+        "id": 24902967,
+        "start_time": 2539.558,
+        "url": "https://faqieh.com/ar/media/72775?t=2539.558"
+      },
+      {
+        "content": "تجيلهم أكل، مو مش موجودة يعني، كبروا يصلحون للذبح، اذبحهم أكلين، لكن لا يصلحون للذبح، اتركيهم. السلام عليكم. وعليكم السلام. نعم.",
+        "end_time": 2577.52,
+        "formatted_timestamp": "42:38",
+        "highlighted_content": null,
+        "id": 24902968,
+        "start_time": 2558.406,
+        "url": "https://faqieh.com/ar/media/72775?t=2558.406"
+      },
+      {
+        "content": "أخوك مصطفى كنت أود أسأل ما أين أجد شرح أركان الإمام؟ نعم أين أجد شرح أركان الإمام؟ والله لنا كتاب طيب اسمه",
+        "end_time": 2594.362,
+        "formatted_timestamp": "42:57",
+        "highlighted_content": null,
+        "id": 24902969,
+        "start_time": 2577.52,
+        "url": "https://faqieh.com/ar/media/72775?t=2577.52"
+      },
+      {
+        "content": "الصحيح من أبواب الإيمان والتوحيد والمعتقد ممكن تجده فيه ما حكم النكت الفكاهية فيما لا يتجاوز الأدب والله يا أخي أحمد بن علي ما رأيت الرسول ينكت نكتا فكاهية",
+        "end_time": 2614.842,
+        "formatted_timestamp": "43:16",
+        "highlighted_content": null,
+        "id": 24902970,
+        "start_time": 2596.134,
+        "url": "https://faqieh.com/ar/media/72775?t=2596.134"
+      },
+      {
+        "content": "بل ورد حديث حسنه بعض العلماء ويل للذي يكذب ليضحك الناس ويل له عن طريق باز بن حكيم عن نبي عن جده وسنده قابل للتحسين بارك الله فيك",
+        "end_time": 2630.522,
+        "formatted_timestamp": "43:35",
+        "highlighted_content": null,
+        "id": 24902971,
+        "start_time": 2615.878,
+        "url": "https://faqieh.com/ar/media/72775?t=2615.878"
+      },
+      {
+        "content": "بهذا القدر أجتزئ حمدا الله شاكرا لأنعمه مصليا مسلما على رسول الله صلى الله عليه وسلم",
+        "end_time": 2640.976,
+        "formatted_timestamp": "43:52",
+        "highlighted_content": null,
+        "id": 24902972,
+        "start_time": 2632.55,
+        "url": "https://faqieh.com/ar/media/72775?t=2632.55"
+      },
+      {
+        "content": "اللهم لك الحمد حمدا كثيرا طيبا مباركا فيه ملأ السماوات وملأ الأرض وملأ ما بينهما ملأ ما شئت بشيء من بعد أهل الثناء والمجد أحق ما قال العبد وكلنا لك عبد",
+        "end_time": 2654.544,
+        "formatted_timestamp": "44:00",
+        "highlighted_content": null,
+        "id": 24902973,
+        "start_time": 2640.976,
+        "url": "https://faqieh.com/ar/media/72775?t=2640.976"
+      },
+      {
+        "content": "اللهم لا مانع لما أعطيت ولا معطي لما منعت ولا ينفع ذا الجد منك الجد. اللهم لك الحمد أن تنور السماوات والأرض ومن فيهن ولك الحمد أن تقيم السماوات والأرض ومن فيهن.",
+        "end_time": 2669.114,
+        "formatted_timestamp": "44:14",
+        "highlighted_content": null,
+        "id": 24902974,
+        "start_time": 2654.544,
+        "url": "https://faqieh.com/ar/media/72775?t=2654.544"
+      },
+      {
+        "content": "ولك الحمد أنت ملك السماوات والأرض وما فيهن، لك الحمد أنت الحق وقولك حق ولقاؤك حق، الجنة حق والنار حق ونبينا حق ومحمد صلى الله عليه وسلم حق، الساعة حق.",
+        "end_time": 2687.642,
+        "formatted_timestamp": "44:29",
+        "highlighted_content": null,
+        "id": 24902975,
+        "start_time": 2669.126,
+        "url": "https://faqieh.com/ar/media/72775?t=2669.126"
+      },
+      {
+        "content": "اللهم بك آمنا وعليك توكلنا وإليك أنابنا وبك خاصمنا وإليك حكمنا وإليك أسلمنا فاغفر لنا ما قدمنا وما أخرنا وما أسررنا وما أعلنا وما أسرفنا وما أنت تعلم به منا أنت المقدم وأنت المؤخر لا إله إلا أنت",
+        "end_time": 2708.25,
+        "formatted_timestamp": "44:49",
+        "highlighted_content": null,
+        "id": 24902976,
+        "start_time": 2689.542,
+        "url": "https://faqieh.com/ar/media/72775?t=2689.542"
+      },
+      {
+        "content": "اللهم صل على محمد وعلى آل محمد كما صليت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد. اللهم بارك على محمد وعلى آل محمد كما باركت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد.",
+        "end_time": 2727.77,
+        "formatted_timestamp": "45:10",
+        "highlighted_content": null,
+        "id": 24902977,
+        "start_time": 2710.502,
+        "url": "https://faqieh.com/ar/media/72775?t=2710.502"
+      },
+      {
+        "content": "الشكر بعد شكر الله تعالى موصول لإخواننا وأخواتنا وفقهم الله وكذا للعاملين معنا سلمهم الله اللهم آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار ربنا اغفر لنا ذنوبنا وإسرافنا في أمرنا وثبت ربنا",
+        "end_time": 2747.76,
+        "formatted_timestamp": "45:28",
+        "highlighted_content": null,
+        "id": 24902978,
+        "start_time": 2728.006,
+        "url": "https://faqieh.com/ar/media/72775?t=2728.006"
+      },
+      {
+        "content": "أقدامنا وأنصرنا على القوم الكافرين. اللهم زدنا ولا تنقصنا وأكرمنا ولا تهنا وأثرنا ولا تؤثر علينا وأنصرنا على من بغى علينا يا رب العالمين.",
+        "end_time": 2761.978,
+        "formatted_timestamp": "45:47",
+        "highlighted_content": null,
+        "id": 24902979,
+        "start_time": 2747.76,
+        "url": "https://faqieh.com/ar/media/72775?t=2747.76"
+      },
+      {
+        "content": "اللهم يا ربنا يا ولي الإسلام وأهله مسكنا بالعروة الوسطى حتى نلقاك.",
+        "end_time": 2769.264,
+        "formatted_timestamp": "46:02",
+        "highlighted_content": null,
+        "id": 24902980,
+        "start_time": 2762.598,
+        "url": "https://faqieh.com/ar/media/72775?t=2762.598"
+      },
+      {
+        "content": "ربنا اغفر لنا ولإخواننا الذين سبقونا بالإيمان ولا تجعل في قلوبنا غلا للذين آمنوا ربنا إنك رؤوف رحيم ربنا اصرف عنا عذاب جهنم إن عذابها كان غراما إنها ساءت مستقرا ومقاما",
+        "end_time": 2786.784,
+        "formatted_timestamp": "46:09",
+        "highlighted_content": null,
+        "id": 24902981,
+        "start_time": 2769.264,
+        "url": "https://faqieh.com/ar/media/72775?t=2769.264"
+      },
+      {
+        "content": "ربنا هب لنا من أزواجنا وذرياتنا قرة أعين واجعلنا للمتقين إماما",
+        "end_time": 2793.658,
+        "formatted_timestamp": "46:26",
+        "highlighted_content": null,
+        "id": 24902982,
+        "start_time": 2786.784,
+        "url": "https://faqieh.com/ar/media/72775?t=2786.784"
+      },
+      {
+        "content": "ربنا أوجهنا أن نشكر نعمك التي أنعمت علينا وعلى والدينا وأن نعمل صالحا ترضاه وأصلح لنا في ذرياتنا إنا تبنا إليك وإنا من المسلمين",
+        "end_time": 2807.802,
+        "formatted_timestamp": "46:34",
+        "highlighted_content": null,
+        "id": 24902983,
+        "start_time": 2794.278,
+        "url": "https://faqieh.com/ar/media/72775?t=2794.278"
+      },
+      {
+        "content": "اللهم انا نعوذ بك من طوارق الليل والنهار الا طارقا يطرق بخير يا رحمن. اللهم انا نعوذ بك من زوال نعمتك وتحول عافيتك وفجاءه نقمتك وجميع سخطك. ونعوذ بك من الحول بعد الكور يا رب العالمين. اللهم انا نعوذ بك من جهد البلاء",
+        "end_time": 2828.272,
+        "formatted_timestamp": "46:48",
+        "highlighted_content": null,
+        "id": 24902984,
+        "start_time": 2808.518,
+        "url": "https://faqieh.com/ar/media/72775?t=2808.518"
+      },
+      {
+        "content": "ودرك الشقاء وسوء القضاء وشماته الاعداء. اللهم انا نعوذ بك من علم لا ينفع وقلب لا يخشع وعين لا تدمع ونفس لا تشبع ودعاء لا يسمع يا رب العالمين. اللهم خذ بأيدينا ونواصينا للبر والتقوى.",
+        "end_time": 2847.898,
+        "formatted_timestamp": "47:08",
+        "highlighted_content": null,
+        "id": 24902985,
+        "start_time": 2828.272,
+        "url": "https://faqieh.com/ar/media/72775?t=2828.272"
+      },
+      {
+        "content": "توفنا على كلمتي الإيمان والهدى وأنت راض عنا يا رب العالمين",
+        "end_time": 2854.554,
+        "formatted_timestamp": "47:28",
+        "highlighted_content": null,
+        "id": 24902986,
+        "start_time": 2848.134,
+        "url": "https://faqieh.com/ar/media/72775?t=2848.134"
+      },
+      {
+        "content": "اللهم ارزقنا يا خير الرازقين واغفر لنا يا خير الغافرين وافتح علينا يا خير الفاتحين وانصرنا يا خير الناصرين احفظنا وارحمنا يا خير حافظنا يا أرحم الراحمين",
+        "end_time": 2868.986,
+        "formatted_timestamp": "47:37",
+        "highlighted_content": null,
+        "id": 24902987,
+        "start_time": 2857.318,
+        "url": "https://faqieh.com/ar/media/72775?t=2857.318"
+      },
+      {
+        "content": "أرفع درجاتنا في عليين يا ذا الفواضل يا ذا المعارج يا ذا الجلال والإكرام يا رب العالمين",
+        "end_time": 2877.69,
+        "formatted_timestamp": "47:48",
+        "highlighted_content": null,
+        "id": 24902988,
+        "start_time": 2868.998,
+        "url": "https://faqieh.com/ar/media/72775?t=2868.998"
+      },
+      {
+        "content": "اللهم طيب أقوالنا وحسن أخلاقنا وأصلح أمالنا وأخلص نوايانا وأصل سخيم قلوبنا يا رب العالمين سبحانك اللهم وبحمدك نشهد أن لا إله إلا أنت نستغفرك ونتوب إليك والسلام عليكم ورحمة الله وبركاته",
+        "end_time": 2897.882,
+        "formatted_timestamp": "47:59",
+        "highlighted_content": null,
+        "id": 24902989,
+        "start_time": 2879.334,
+        "url": "https://faqieh.com/ar/media/72775?t=2879.334"
+      }
+    ],
+    "segments_count": 172,
+    "url": "https://faqieh.com/ar/media/72775"
+  }
+}
