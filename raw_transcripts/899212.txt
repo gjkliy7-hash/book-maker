@@ -1,0 +1,251 @@
+# معرفة القراء الكبار للذهبي-المجلس ١٥٨
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/899212/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/899212/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/899212/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 899212,
+    "segments": [
+      {
+        "content": "اللهم اغفر لنا ولشيخنا وللحاضرين والمستمعين ولجميع المسلمين اليوم هو اليوم الخامس عشر من شهر جمادة الأولى العام الثامن والأربعين بعد الأربعمائة والألف على صاحبها أفضل صلاة",
+        "end_time": 20.016,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23531709,
+        "start_time": 0.262,
+        "url": "https://faqieh.com/ar/media/899212?t=0.262"
+      },
+      {
+        "content": "أزكى سلام، قال الإمام الذهبي -رحمه الله- في كتابه طبقات القراء:",
+        "end_time": 28.058,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 23531710,
+        "start_time": 20.016,
+        "url": "https://faqieh.com/ar/media/899212?t=20.016"
+      },
+      {
+        "content": "قال رحمه الله ابن السندي منصور بن محمد أبو القاسم ابن السندي مقرئ ليس بالمشهور، قرأ بواسط على الشمشاطي وعلى إبراهيم بن أحمد",
+        "end_time": 45.882,
+        "formatted_timestamp": "0:28",
+        "highlighted_content": null,
+        "id": 23531711,
+        "start_time": 28.39,
+        "url": "https://faqieh.com/ar/media/899212?t=28.39"
+      },
+      {
+        "content": "البزوري ببغداد وعلى غيرهما تلا عليه مقرئ أصبهان أبو عبد الله أحمد بن محمد الملنجي وهو قديم الموت لم يعمر",
+        "end_time": 60.058,
+        "formatted_timestamp": "0:45",
+        "highlighted_content": null,
+        "id": 23531712,
+        "start_time": 45.99,
+        "url": "https://faqieh.com/ar/media/899212?t=45.99"
+      },
+      {
+        "content": "وقد تلى عليه أبو الفضل الأوزاعي.. القاضي رضي الله عنه قصده مات مبكراً... نعم",
+        "end_time": 69.626,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 23531713,
+        "start_time": 60.646,
+        "url": "https://faqieh.com/ar/media/899212?t=60.646"
+      },
+      {
+        "content": "وقد تلا عليه أبو الفضل الخزاعي بالبصرة حق حق عند العامة كلمة يعني إذا سأل أحد عن شخص",
+        "end_time": 81.05,
+        "formatted_timestamp": "1:10",
+        "highlighted_content": null,
+        "id": 23531714,
+        "start_time": 70.054,
+        "url": "https://faqieh.com/ar/media/899212?t=70.054"
+      },
+      {
+        "content": "أظنه حيًا وهو قد مات من زمن طويل قالوا فلان قد شبع موت يعني كناية عن أن موته تقدم نعم أحسن الله إليكم وقد تلى عليه أبو الفضل الخزاعي بالبصرة بحرف أبي جعفر عن قراءته على محمد بن",
+        "end_time": 101.552,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 23531715,
+        "start_time": 81.798,
+        "url": "https://faqieh.com/ar/media/899212?t=81.798"
+      },
+      {
+        "content": "ابن جعفر الاصبهاني انتهت ترجمه رحمه الله الذي يليه القزاز نعم نعم احسن منصور بن محمد بن منصور الشيخ ابو الحسن البغدادي المقرئ القزاز",
+        "end_time": 119.898,
+        "formatted_timestamp": "1:41",
+        "highlighted_content": null,
+        "id": 23531716,
+        "start_time": 101.552,
+        "url": "https://faqieh.com/ar/media/899212?t=101.552"
+      },
+      {
+        "content": "قرأ لأبي عمرو على أبي بكر بن مجاهد وكان من آخر أصحابه موتى قرأ عليه أبو نصر أحمد بن مسرور الخباز وأبو علي الحسن بن علي العطار ونصر",
+        "end_time": 136.634,
+        "formatted_timestamp": "1:59",
+        "highlighted_content": null,
+        "id": 23531717,
+        "start_time": 119.91,
+        "url": "https://faqieh.com/ar/media/899212?t=119.91"
+      },
+      {
+        "content": "ابن عبد العزيز الفارسي. واخرون وكانت تلاوه ونصر ونصر نعم نعم واخرون وكان تلاوه ابن مسرور عليه في سنه 87 و300 وتلى عليه الفارسي في حدود",
+        "end_time": 156.592,
+        "formatted_timestamp": "2:16",
+        "highlighted_content": null,
+        "id": 23531718,
+        "start_time": 136.838,
+        "url": "https://faqieh.com/ar/media/899212?t=136.838"
+      },
+      {
+        "content": "سنة 400، قال الخطيب منصور الحربي القزاز حدث عن نفطويه النحوي:",
+        "end_time": 166.08,
+        "formatted_timestamp": "2:36",
+        "highlighted_content": null,
+        "id": 23531719,
+        "start_time": 156.592,
+        "url": "https://faqieh.com/ar/media/899212?t=156.592"
+      },
+      {
+        "content": "وعبد الرحمن بن محمد الزهري، حدثنا عنه الخلال وأبو القاسم التنوخي، وكان ثقة، قال لي الصيمري: كان مولده في سنة 93 ومائتين، قلت:",
+        "end_time": 182.064,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 23531720,
+        "start_time": 166.08,
+        "url": "https://faqieh.com/ar/media/899212?t=166.08"
+      },
+      {
+        "content": "ولم يؤرخ له موتى. انتهت ترجمة رحمه الله. نعم. الذي يلي. مقرئ أبي قرة عبيد الله بن إبراهيم أبو القاسم البغدادي المقرئ ويعرف بمقرئ أبي قرة شيخ معمر.",
+        "end_time": 200.432,
+        "formatted_timestamp": "3:02",
+        "highlighted_content": null,
+        "id": 23531721,
+        "start_time": 182.064,
+        "url": "https://faqieh.com/ar/media/899212?t=182.064"
+      },
+      {
+        "content": "قرأ فيما فيما زعم على ابن مجاهد برواية أبي عمرو قرأ عليه أبو علي قلام بن راس. كلمة فيما زعم كأن الخبر فيما يبدو لم ينقل إلا عنهم. نعم. أحسن الله عليك. قرأ عليه أبو علي.",
+        "end_time": 220.288,
+        "formatted_timestamp": "3:20",
+        "highlighted_content": null,
+        "id": 23531722,
+        "start_time": 200.432,
+        "url": "https://faqieh.com/ar/media/899212?t=200.432"
+      },
+      {
+        "content": "غلام الهراس بواسطة ختمة في سنة تسع وثمانين وثلاثمائة والله تعالى أعلم. نعم. انتهت ترجمته رحمه الله. قاضي تكريت الفرج بن محمد بن جعفر المقرئ قاضي تكريت.",
+        "end_time": 237.808,
+        "formatted_timestamp": "3:40",
+        "highlighted_content": null,
+        "id": 23531723,
+        "start_time": 220.288,
+        "url": "https://faqieh.com/ar/media/899212?t=220.288"
+      },
+      {
+        "content": "قرأ على أبي بكر النقاش وابن مقثم قرأ عليه الحسن بن محمد صاحب الروضه وغيره ان تظهر جبهته رحمه الله الذي يليه الحسين الحسين بن علي بن ثابت الامام ابو عبد الله البغدادي المقرئ الاعمى ناظم القصيده التي في القراءات السبع نظمها في ايام",
+        "end_time": 262.576,
+        "formatted_timestamp": "3:57",
+        "highlighted_content": null,
+        "id": 23531724,
+        "start_time": 237.808,
+        "url": "https://faqieh.com/ar/media/899212?t=237.808"
+      },
+      {
+        "content": "النقّاش قيل إنه كان يحضر مجلس مجلس ابن الأنباري فيحفظ ما يمليه، قال الخطيب:",
+        "end_time": 272.336,
+        "formatted_timestamp": "4:22",
+        "highlighted_content": null,
+        "id": 23531725,
+        "start_time": 262.576,
+        "url": "https://faqieh.com/ar/media/899212?t=262.576"
+      },
+      {
+        "content": "روى لنا عنه القصيدة أحمد بن محمد العتيقي، توفي في رمضان سنة 78 و300، انتهت ترجمة رحمه الله، الذي يليه طالب، طالب بن عثمان بن محمد بن سليمان، الإمام أبو أبو أحمد الأزدي النحوي.",
+        "end_time": 292.048,
+        "formatted_timestamp": "4:32",
+        "highlighted_content": null,
+        "id": 23531726,
+        "start_time": 272.336,
+        "url": "https://faqieh.com/ar/media/899212?t=272.336"
+      },
+      {
+        "content": "من قراء بغداد قرأ عليه ابي الحسن ابي الحسين بن بويان بحرف ابي عمرو ترى علي تلى عليه ابو حسن الشمرقاني والحسن ابن عبد الله العطار شيخا ابن سوار لم اظفر له بترجمه. انتهت الترجمه.",
+        "end_time": 312.144,
+        "formatted_timestamp": "4:52",
+        "highlighted_content": null,
+        "id": 23531727,
+        "start_time": 292.048,
+        "url": "https://faqieh.com/ar/media/899212?t=292.048"
+      },
+      {
+        "content": "الذي يليه ابن العلاف علي بن محمد بن يوسف الإمام أبو الحسن بن العلاف البغدادي المقرئ من كبار أئمة أهل الأداء قرأ على النقاش وأبي طاهر بن أبي هاشم",
+        "end_time": 329.648,
+        "formatted_timestamp": "5:12",
+        "highlighted_content": null,
+        "id": 23531728,
+        "start_time": 312.144,
+        "url": "https://faqieh.com/ar/media/899212?t=312.144"
+      },
+      {
+        "content": "وأبي عيسى بكار، وزيد بن أبي بلال، وأبي علي النقار، تصدر للإقراء مدة",
+        "end_time": 337.792,
+        "formatted_timestamp": "5:29",
+        "highlighted_content": null,
+        "id": 23531729,
+        "start_time": 329.648,
+        "url": "https://faqieh.com/ar/media/899212?t=329.648"
+      },
+      {
+        "content": "وحدث عن علي بن محمد المصري الواعظ وجماعه قرأ عليه الحسن بن محمد صاحب الروضه وابو الفتح بن شيطا واحمد بن محمد القنطري وابو علي الشمرقاني والحسن بن علي العطار واحمد بن رضوان",
+        "end_time": 357.488,
+        "formatted_timestamp": "5:37",
+        "highlighted_content": null,
+        "id": 23531730,
+        "start_time": 337.792,
+        "url": "https://faqieh.com/ar/media/899212?t=337.792"
+      },
+      {
+        "content": "الصيدلاني وحدث عنه ابنه ابو طاهر محمد وعبد العزيز الازجي وثقه الخطيب مولود مولده في سنه عشر وثلاثمائه ومات سنه سته وتسعين وثلاثمائه انتهت ترجمه رحمه الله حصلت في ذكر سبحان الله",
+        "end_time": 377.008,
+        "formatted_timestamp": "5:57",
+        "highlighted_content": null,
+        "id": 23531731,
+        "start_time": 357.488,
+        "url": "https://faqieh.com/ar/media/899212?t=357.488"
+      },
+      {
+        "content": "أئمة وقراء ومقرئون نسي الناس أمرهم، وبقيت أسماءهم وأوصافهم، وأشهر أسماءهم،",
+        "end_time": 390.01,
+        "formatted_timestamp": "6:17",
+        "highlighted_content": null,
+        "id": 23531732,
+        "start_time": 377.008,
+        "url": "https://faqieh.com/ar/media/899212?t=377.008"
+      },
+      {
+        "content": "وبعضهم تواريخ الميلاد والوفاة والفضل بعد الله جل وعلا لقراءة القرآن الكريم انظر في قبورهم من قرون لكن القرآن يرفع على أصحابه إن الله يرفع الكتاب الطويل ويضع بها خلفه اذكر سيرهم فيترحم عليهم",
+        "end_time": 410.048,
+        "formatted_timestamp": "6:30",
+        "highlighted_content": null,
+        "id": 23531733,
+        "start_time": 390.214,
+        "url": "https://faqieh.com/ar/media/899212?t=390.214"
+      },
+      {
+        "content": "يحد احدهم رحمهم الله الدكتور راشد موجود نعم حسن لك",
+        "end_time": 417.007,
+        "formatted_timestamp": "6:50",
+        "highlighted_content": null,
+        "id": 23531734,
+        "start_time": 410.048,
+        "url": "https://faqieh.com/ar/media/899212?t=410.048"
+      }
+    ],
+    "segments_count": 26,
+    "url": "https://faqieh.com/ar/media/899212"
+  }
+}

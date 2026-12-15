@@ -1,0 +1,773 @@
+# 28-شرح الموقظة للذهبي لفضيلة الشيخ سعد بن شايم الحضيري
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/351493/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/351493/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/351493/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 351493،
+"segments": [
+{
+"content": "الحمد لله والصلاة والسلام على رسول الله وبعد وصلنا في الكتاب الموقظة للذهبي رحمه الله إلى الكلام عن الحديث المقلوب وهو نوع من أنواع الحديث الضعيف"،
+"end_time": 19. 258،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 24807120،
+"start_time": 0،
+"url": "https://faqieh. com/ar/media/351493؟ t=0. 0"
+}،
+{
+"content": "بسم الله الرحمن الرحيم والحمد لله رب العالمين والصلاه والسلام على نبينا محمد وعلى اله وصحبه اجمعين. اللهم اغفر لنا ولشيخنا ولوالدينا والحاضرين والمستمعين ولجميع المسلمين قال الذهبي رحمه الله وغفر له المقلوب هو ما رواه الشيخ باسناد لم"،
+"end_time": 42. 416،
+"formatted_timestamp": "0: 22"،
+"highlighted_content": null،
+"id": 24807121،
+"start_time": 22. 662،
+"url": "https://faqieh. com/ar/media/351493؟ t=22. 662"
+}،
+{
+"content": "{الم يكن كذلك فينقلبوا عليه وينيطوا من إسعاد } وينط؟ أي نطة يقفز الذهبي أحيانا يأتي بألفاظ هي صحيحة مثلا لكنها مألوفة أنها عامية"،
+"end_time": 59. 834،
+"formatted_timestamp": "0: 42"،
+"highlighted_content": null،
+"id": 24807122،
+"start_time": 42. 416،
+"url": "https://faqieh. com/ar/media/351493؟ t=42. 416"
+}،
+{
+"content": "هي ينط ذهب يقفز وينط من إسناد حديث إلى متن آخر بعده"،
+"end_time": 70. 33،
+"formatted_timestamp": "1: 00"،
+"highlighted_content": null،
+"id": 24807123،
+"start_time": 60. 55،
+"url": "https://faqieh. com/ar/media/351493؟ t=60. 55"
+}،
+{
+"content": "أو أن ينقلب عليه اسم راوي مثل مر مرة بن كعب بكعب بن مرة وسعد بن سنان بسنان بن سعد هذا الآن المقلوب"،
+"end_time": 84. 16،
+"formatted_timestamp": "1: 10"،
+"highlighted_content": null،
+"id": 24807124،
+"start_time": 70. 726،
+"url": "https://faqieh. com/ar/media/351493؟ t=70. 726"
+}،
+{
+"content": "المقلوب على نوعين مقلوب في المتن قلب في المتن وقلب في الإسناد يقلب"،
+"end_time": 90. 992،
+"formatted_timestamp": "1: 24"،
+"highlighted_content": null،
+"id": 24807125،
+"start_time": 84. 16،
+"url": "https://faqieh. com/ar/media/351493؟ t=84. 16"
+}،
+{
+"content": "يعني في المتن له امثله مثلا ذكروا من ضمنها حديث السبعه الذين يظلهم الله في ظله حديث قال ورجل تصدق بصدقه بيمينه فاخفاها حتى لا تعلم شماله ما انفقت يمينه رجل"،
+"end_time": 110. 64،
+"formatted_timestamp": "1: 30"،
+"highlighted_content": null،
+"id": 24807126،
+"start_time": 90. 992،
+"url": "https://faqieh. com/ar/media/351493؟ t=90. 992"
+}،
+{
+"content": "تصدق بصدقة فأخفاها حتى لا تعلم شماله ما أنفقت يمينه هكذا في الصحيحين وفي غيرها"،
+"end_time": 119. 776،
+"formatted_timestamp": "1: 50"،
+"highlighted_content": null،
+"id": 24807127،
+"start_time": 110. 64،
+"url": "https://faqieh. com/ar/media/351493؟ t=110. 64"
+}،
+{
+"content": "أخطأ بعض الرواة ورواه وقلبه عكس فقال: حتى لا تعلم يمينه ما أنفقت شماله. هذا من المقلوب قلبه الراوي. وهذه الرواية في صحيح مسلم"،
+"end_time": 135. 386،
+"formatted_timestamp": "1: 59"،
+"highlighted_content": null،
+"id": 24807128،
+"start_time": 119. 776،
+"url": "https://faqieh. com/ar/media/351493؟ t=119. 776"
+}،
+{
+"content": "كأنه أوردها لأن مسلم رحمه الله أحيانا يورد الروايات ليبين المخالفة فيها طيب"،
+"end_time": 144. 762،
+"formatted_timestamp": "2: 15"،
+"highlighted_content": null،
+"id": 24807129،
+"start_time": 135. 622،
+"url": "https://faqieh. com/ar/media/351493؟ t=135. 622"
+}،
+{
+"content": "ومثال آخر الحديث حديث ابن عمر حديث عائشة أن النبي صلى الله عليه وسلم قال: إن بلالا يؤذن بليل فكلوا واشربوا حتى يؤذن ابن أم مكتوم يؤذن بليل"،
+"end_time": 162. 586،
+"formatted_timestamp": "2: 25"،
+"highlighted_content": null،
+"id": 24807130،
+"start_time": 145. 158،
+"url": "https://faqieh. com/ar/media/351493؟ t=145. 158"
+}،
+{
+"content": "يعني قبل طلوع الفجر في الصيام فكلوا واشربوا في رمضان اخطأ بعض الرواة على ما قيل وانه قال ان بلال ان ابن ام مكتوم يخ يؤذن بليل فكلوا واشربوا حتى يؤذن بلال عكس"،
+"end_time": 182. 426،
+"formatted_timestamp": "2: 42"،
+"highlighted_content": null،
+"id": 24807131،
+"start_time": 162. 726،
+"url": "https://faqieh. com/ar/media/351493؟ t=162. 726"
+}،
+{
+"content": "والصواب أن الذي يؤذن مع طلوع الفجر هو ابن أم مكتوم حتى يقول تقول عائشة وكان رجلا أعمى لا يؤذن حتى يقال له أصبحت يعني له رقيب يركن معه فيقول أصبحت يعني طلع الفجر فيؤذن"،
+"end_time": 201. 434،
+"formatted_timestamp": "3: 03"،
+"highlighted_content": null،
+"id": 24807132،
+"start_time": 183. 046،
+"url": "https://faqieh. com/ar/media/351493؟ t=183. 046"
+}،
+{
+"content": "هذا نماذج من القلب في المتن القلب في المتن يقلب لفظة في الحديث طيب ومنها ما يختلف فيه هل هو مقلوب أم لا"،
+"end_time": 220. 32،
+"formatted_timestamp": "3: 22"،
+"highlighted_content": null،
+"id": 24807133،
+"start_time": 202. 758،
+"url": "https://faqieh. com/ar/media/351493؟ t=202. 758"
+}،
+{
+"content": "ذكر بعضهم في حديث النزول على الركبة فقال أن النبي صلى الله عليه وسلم قال: لا يبرك أحدكم بروك البعير"،
+"end_time": 235. 546،
+"formatted_timestamp": "3: 40"،
+"highlighted_content": null،
+"id": 24807134،
+"start_time": 220. 32،
+"url": "https://faqieh. com/ar/media/351493؟ t=220. 32"
+}،
+{
+"content": "ولينزل على يديه فقال بعض العلماء هذا خطا الصواب أنه ولينزل على ركبتيه لان البعير ينزل على يديه في الظاهر لكن هو يضرب على ركبتيه"،
+"end_time": 256. 442،
+"formatted_timestamp": "3: 57"،
+"highlighted_content": null،
+"id": 24807135،
+"start_time": 237. 318،
+"url": "https://faqieh. com/ar/media/351493؟ t=237. 318"
+}،
+{
+"content": "ركبتاه في يديه، طيب على كل بعضهم قال هذا مقلوب كما ذكر ابن القيم وهذا محل خلاف لا هذا لهما مبحث لأنه محل بحث."،
+"end_time": 273. 728،
+"formatted_timestamp": "4: 17"،
+"highlighted_content": null،
+"id": 24807136،
+"start_time": 257. 062،
+"url": "https://faqieh. com/ar/media/351493؟ t=257. 062"
+}،
+{
+"content": "الشاهد هذا مثل هذا النوع من القلب في... في المتن"،
+"end_time": 278. 234،
+"formatted_timestamp": "4: 33"،
+"highlighted_content": null،
+"id": 24807137،
+"start_time": 273. 728،
+"url": "https://faqieh. com/ar/media/351493؟ t=273. 728"
+}،
+{
+"content": "القلب في المتن يعرفونه بمراجعة المتون يعرفون الأحفظ والأضبط والأتقن ها مثلا حديث إن الله يدخل"،
+"end_time": 293. 754،
+"formatted_timestamp": "4: 38"،
+"highlighted_content": null،
+"id": 24807138،
+"start_time": 278. 79،
+"url": "https://faqieh. com/ar/media/351493؟ t=278. 79"
+}،
+{
+"content": "في يوم القيامة وأنه حتى تقول جهنم يقول لجهنم هل امتلأت وتقول هل من مزيد قال فيخلق الله خلقا فيدخلهم فيها"،
+"end_time": 310. 01،
+"formatted_timestamp": "4: 54"،
+"highlighted_content": null،
+"id": 24807139،
+"start_time": 294. 278،
+"url": "https://faqieh. com/ar/media/351493؟ t=294. 278"
+}،
+{
+"content": "هذه انقلبت على الراوي، والرواية التي في الصحيحين أن هذا في الجنة، يفضل منها فضل، فيخلق الله له خلقاً فيدخلهم إياه."،
+"end_time": 325. 53،
+"formatted_timestamp": "5: 10"،
+"highlighted_content": null،
+"id": 24807140،
+"start_time": 310. 342،
+"url": "https://faqieh. com/ar/media/351493؟ t=310. 342"
+}،
+{
+"content": "واما النار فيضع عليها قدمه فتنزوي وتقول قط فوهم بعضهم وعكس وجعل ايش يخلق الخلق جعله لاهل النار لاهل النار فهذا من المقلوب"،
+"end_time": 344. 09،
+"formatted_timestamp": "5: 25"،
+"highlighted_content": null،
+"id": 24807141،
+"start_time": 325. 542،
+"url": "https://faqieh. com/ar/media/351493؟ t=325. 542"
+}،
+{
+"content": "ويعرفونه بمقارنة الروايات والأضبط وهذا المقلوب القلب يدخل في الشاذ"،
+"end_time": 352. 666،
+"formatted_timestamp": "5: 44"،
+"highlighted_content": null،
+"id": 24807142،
+"start_time": 344. 71،
+"url": "https://faqieh. com/ar/media/351493؟ t=344. 71"
+}،
+{
+"content": "يقول لك مقلوب لكنه مثل إن كان شاذ إن كان في الحفاظ وإن كان في الضعيف يخالف الثقات فهو في المنكر لكن اصطلحوا على تسميته المقلوب وصفا له"،
+"end_time": 369. 04،
+"formatted_timestamp": "5: 53"،
+"highlighted_content": null،
+"id": 24807143،
+"start_time": 353. 062،
+"url": "https://faqieh. com/ar/media/351493؟ t=353. 062"
+}،
+{
+"content": "وصفا له لانه الذي حصل فيه القلب طيب القسم الثاني القلب في الاسناد وهو ما حكاه الشيخ ما ذكر"،
+"end_time": 384. 442،
+"formatted_timestamp": "6: 09"،
+"highlighted_content": null،
+"id": 24807144،
+"start_time": 369. 04،
+"url": "https://faqieh. com/ar/media/351493؟ t=369. 04"
+}،
+{
+"content": "ما ذكر فيها إلا ما يتعلق أي نعم ما يتعلق بالقلب بالاسناد ما ذكره فيما بعد ما يتعلق بالمتن القلب في الاسناد على نوعين قلب وهم فيغير الاسم"،
+"end_time": 404. 666،
+"formatted_timestamp": "6: 25"،
+"highlighted_content": null،
+"id": 24807145،
+"start_time": 385. 798،
+"url": "https://faqieh. com/ar/media/351493؟ t=385. 798"
+}،
+{
+"content": "فيقلب الاسم مثلا هنا مثل ايش؟ مثل مُرَّة بن كعب وكعب بن مُرَّة وهذا يحصل"،
+"end_time": 414. 298،
+"formatted_timestamp": "6: 46"،
+"highlighted_content": null،
+"id": 24807146،
+"start_time": 406. 022،
+"url": "https://faqieh. com/ar/media/351493؟ t=406. 022"
+}،
+{
+"content": "كثيرا، في بالذات مثل بأسماء حصر فيها القلب، فالراوي هو مُرَّه بن كعب بن مُرَّه فيقول: مُرَّه بن كعب فيخطئ."،
+"end_time": 428. 922،
+"formatted_timestamp": "6: 54"،
+"highlighted_content": null،
+"id": 24807147،
+"start_time": 414. 694،
+"url": "https://faqieh. com/ar/media/351493؟ t=414. 694"
+}،
+{
+"content": "فيخطب فيقلبه أو سعد بن سنان فيقول سنان بن سعد يعكس والقسم الثاني لا قلب الأسانيد سرقة للحديث"،
+"end_time": 446. 618،
+"formatted_timestamp": "7: 10"،
+"highlighted_content": null،
+"id": 24807148،
+"start_time": 430. 63،
+"url": "https://faqieh. com/ar/media/351493؟ t=430. 63"
+}،
+{
+"content": "أو سرقة الحديث وتكثرا أو يقلبها وهما يخطب فيركب إسناد على إسناد وهما أو سرقة أو امتحانا ثلاث أنواع امتحان يمتحن الشيخ"،
+"end_time": 465. 498،
+"formatted_timestamp": "7: 27"،
+"highlighted_content": null،
+"id": 24807149،
+"start_time": 447. 558،
+"url": "https://faqieh. com/ar/media/351493؟ t=447. 558"
+}،
+{
+"content": "يقول الشيخ: فمن فعل ذلك خطأ فقريب. من فعل ذلك خطأ قال مرة بن كعب والحديث عن كعب بن مرة يقول: هذا أمره قريب."،
+"end_time": 484. 058،
+"formatted_timestamp": "7: 47"،
+"highlighted_content": null،
+"id": 24807150،
+"start_time": 467. 622،
+"url": "https://faqieh. com/ar/media/351493؟ t=467. 622"
+}،
+{
+"content": "أو يروي الحديث عن سعيد بن المسيب عن ابن عمر فيقول عن سعيد عن أبي هريرة قال هذا من الأمثلة يذكرونها"،
+"end_time": 497. 402،
+"formatted_timestamp": "8: 04"،
+"highlighted_content": null،
+"id": 24807151،
+"start_time": 484. 198،
+"url": "https://faqieh. com/ar/media/351493؟ t=484. 198"
+}،
+{
+"content": "لماذا؟ لأن سعيدا معروف بالرواية عن أبي هريرة كثيرا من كثرة ما هو يحفظ رواية عن أبي هريرة حديثه عن ابن عمر يقول عن أبي هريرة هذا نوع من القلب نوع من القلب"،
+"end_time": 516. 474،
+"formatted_timestamp": "8: 19"،
+"highlighted_content": null،
+"id": 24807152،
+"start_time": 499. 11،
+"url": "https://faqieh. com/ar/media/351493؟ t=499. 11"
+}،
+{
+"content": "طيب قال إذا كان خطأ فقريب يعني من باب الوهم ومن تعمد ذلك"،
+"end_time": 526. 33،
+"formatted_timestamp": "8: 37"،
+"highlighted_content": null،
+"id": 24807153،
+"start_time": 517. 574،
+"url": "https://faqieh. com/ar/media/351493؟ t=517. 574"
+}،
+{
+"content": "وركب متنا على إسناد ليس له فهو سارق الحديث هؤلاء الذين يسرقون الأحاديث حديث لم يسمعه فيركب له إسنادا أو يأخذ إسناده إسنادا ويتبنى ويتبناه"،
+"end_time": 545. 594،
+"formatted_timestamp": "8: 46"،
+"highlighted_content": null،
+"id": 24807154،
+"start_time": 526. 47،
+"url": "https://faqieh. com/ar/media/351493؟ t=526. 47"
+}،
+{
+"content": "ويوجد وهو الذي يقال في حقه فلان يسرق الحديث هو وضع كذاب وقد لا يكذب في متن الحديث وقد يكون الحديث صحيحا فيأتي"،
+"end_time": 563. 856،
+"formatted_timestamp": "9: 05"،
+"highlighted_content": null،
+"id": 24807155،
+"start_time": 545. 99،
+"url": "https://faqieh. com/ar/media/351493؟ t=545. 99"
+}،
+{
+"content": "ويركب له اسنادا من شيوخه الذين يعرفهم اسانيده مثلا فيصبح الحديث باسناد جديد فهو في زعمه أنه ما كذب على النبي صلى الله عليه وسلم لان الحديث معروف وصحيح عن النبي صلى الله عليه وسلم لكنه يكذب في ايش؟ في تركيب الاسناد"،
+"end_time": 583. 568،
+"formatted_timestamp": "9: 23"،
+"highlighted_content": null،
+"id": 24807156،
+"start_time": 563. 856،
+"url": "https://faqieh. com/ar/media/351493؟ t=563. 856"
+}،
+{
+"content": "فيستغربون الناس ويقولون حديث بهذا الإسناد فيسمعونه منه وهذا كثير يوجد إسراق الحديث كثير وعدوا من الوضاعين وعدوا"،
+"end_time": 601. 05،
+"formatted_timestamp": "9: 43"،
+"highlighted_content": null،
+"id": 24807157،
+"start_time": 583. 568،
+"url": "https://faqieh. com/ar/media/351493؟ t=583. 568"
+}،
+{
+"content": "حتى كان منهم من الحفاظ الكبار يعدون لكن سرق مرة حديثا ركب إسنادا فسقط سليمان الشاذكوني رحمه الله مرة واحدة فعلها فسقط من كبار الحفاظ"،
+"end_time": 620. 858،
+"formatted_timestamp": "10: 02"،
+"highlighted_content": null،
+"id": 24807158،
+"start_time": 602. 598،
+"url": "https://faqieh. com/ar/media/351493؟ t=602. 598"
+}،
+{
+"content": "ولم يضع حديثا إنما ركب إسنادا فعله في موضع اضطر له فسقط ولو كان حافظا لذلك إذا ترجموا له يقولون حافظ مثلا يكذب"،
+"end_time": 638. 33،
+"formatted_timestamp": "10: 21"،
+"highlighted_content": null،
+"id": 24807159،
+"start_time": 621. 702،
+"url": "https://faqieh. com/ar/media/351493؟ t=621. 702"
+}،
+{
+"content": "على كل قال ومن ذلك ان يسرق حديثا ما سمعه فيدعي سماعه من رجل هذا نوع وما سمعه فياخذ اسناده ويقول عن فلان كذا ويركب الاسناد والحديث باسناده هذا نوع من السرقه"،
+"end_time": 659. 002،
+"formatted_timestamp": "10: 39"،
+"highlighted_content": null،
+"id": 24807160،
+"start_time": 639. 846،
+"url": "https://faqieh. com/ar/media/351493؟ t=639. 846"
+}،
+{
+"content": "هذا أيضا نوع من... من... من القلب يقلبه عمدا... يقلبه عمدا"،
+"end_time": 669. 402،
+"formatted_timestamp": "10: 59"،
+"highlighted_content": null،
+"id": 24807161،
+"start_time": 659. 846،
+"url": "https://faqieh. com/ar/media/351493؟ t=659. 846"
+}،
+{
+"content": "قالوا وإن أتى وإن سرق فأتى بإسناد ضعيف لمتن لم يثبت سنده فهو أخف جرما ممن سرق حديثا لم يصح متنه وركب له إسنادا صحيحا فإن هذا نوع من الوضع والافتراء"،
+"end_time": 688. 986،
+"formatted_timestamp": "11: 10"،
+"highlighted_content": null،
+"id": 24807162،
+"start_time": 670. 502،
+"url": "https://faqieh. com/ar/media/351493؟ t=670. 502"
+}،
+{
+"content": "يقول وان سرق فاتى باسناد ضعيف لما ركب اسنادا ركب اسنادا ضعيفا هذا هو سارق لكنه بين للناس ان الاسناد ضعيف حتى ما يعتمدوا عليه"،
+"end_time": 707. 226،
+"formatted_timestamp": "11: 29"،
+"highlighted_content": null،
+"id": 24807163،
+"start_time": 689. 958،
+"url": "https://faqieh. com/ar/media/351493؟ t=689. 958"
+}،
+{
+"content": "ويركبه لمتن أصلا ضعيف فلو ركب إسنادا صحيحا لهذا المتن الضعيف أوهم الناس ان هذا الحديث صحيح لكن لما ركب له إسنادا ضعيفا ها جعل الناس يعتمدون على نقد المتن فيقولون فيه فلان ضعيف يخف يقول أخف"،
+"end_time": 732. 736،
+"formatted_timestamp": "11: 47"،
+"highlighted_content": null،
+"id": 24807164،
+"start_time": 707. 462،
+"url": "https://faqieh. com/ar/media/351493؟ t=707. 462"
+}،
+{
+"content": "أخف جرما ممن سرق حديثا ضعيفا وركب له إسنادا صحيحا سيعتمد من لا يعرف حاله على هذا الإسناد فيحكم له بالصحة هذا جرم عظيم"،
+"end_time": 748. 922،
+"formatted_timestamp": "12: 12"،
+"highlighted_content": null،
+"id": 24807165،
+"start_time": 732. 736،
+"url": "https://faqieh. com/ar/media/351493؟ t=732. 736"
+}،
+{
+"content": "لأنه قال: نوع من الوضع والافتراء يدخل في الحديث من كذب علي متعمدا"،
+"end_time": 758. 074،
+"formatted_timestamp": "12: 30"،
+"highlighted_content": null،
+"id": 24807166،
+"start_time": 750. 022،
+"url": "https://faqieh. com/ar/media/351493؟ t=750. 022"
+}،
+{
+"content": "قال فإن كان ذلك في متون الحلال والحرام فهو أعظم إثما وقد تبوأ بيتا في جهنم الحديث من كذب علي متعمدا فليتبوأ قعده من النار"،
+"end_time": 773. 978،
+"formatted_timestamp": "12: 38"،
+"highlighted_content": null،
+"id": 24807167،
+"start_time": 758. 086،
+"url": "https://faqieh. com/ar/media/351493؟ t=758. 086"
+}،
+{
+"content": "في رواية: فليتبوأ بيتا في جهنم قال واما سرقة السماع قبل هذه سرقة أو نكملها أول شيء قال واما سرقة السماع وادعاء ما لم يسمع من الكتب والاجزاء فهذا كذب مجرد"،
+"end_time": 795. 568،
+"formatted_timestamp": "12: 55"،
+"highlighted_content": null،
+"id": 24807168،
+"start_time": 775. 046،
+"url": "https://faqieh. com/ar/media/351493؟ t=775. 046"
+}،
+{
+"content": "كذب مجرد ليس من الكذب على الرسول صلى الله عليه وسلم بل من الكذب على الشيوخ ولن يفلح من تعاناه وقل من ستر الله عليه منهم فمنهم من يفتضح في حياته ومنهم من يفتضح بعد وفاته فنسال الله الستر والعفو"،
+"end_time": 815. 392،
+"formatted_timestamp": "13: 15"،
+"highlighted_content": null،
+"id": 24807169،
+"start_time": 795. 568،
+"url": "https://faqieh. com/ar/media/351493؟ t=795. 568"
+}،
+{
+"content": "هذا الآن يأتي إلى كتاب يروى هو أصل مصنف ورواه الناس مثلا يأتي إلى صحيح البخاري"،
+"end_time": 825. 36،
+"formatted_timestamp": "13: 35"،
+"highlighted_content": null،
+"id": 24807170،
+"start_time": 815. 392،
+"url": "https://faqieh. com/ar/media/351493؟ t=815. 392"
+}،
+{
+"content": "فيجد الأسانيد فيلحق اسمه من ضمنهم ويقول هذا الحديث سمعته عفوا هذا الكتاب سمعته من شيخ فلان وعن فلان عن فلان فيسرق ايش السماع"،
+"end_time": 841. 552،
+"formatted_timestamp": "13: 45"،
+"highlighted_content": null،
+"id": 24807171،
+"start_time": 825. 36،
+"url": "https://faqieh. com/ar/media/351493؟ t=825. 36"
+}،
+{
+"content": "سي بخاري ثابت من دون من دون هذا الرجل واحاديثه والسماوات ثابت عند الناس وموجود لكن هو الحق نفسه بهم ادعاء وتكثرا فهذا كذاب لكنه ليس كذا لم يكذب على النبي صلى الله عليه وسلم لان الكتب معروفه وليس العمده"،
+"end_time": 861. 136،
+"formatted_timestamp": "14: 01"،
+"highlighted_content": null،
+"id": 24807172،
+"start_time": 841. 552،
+"url": "https://faqieh. com/ar/media/351493؟ t=841. 552"
+}،
+{
+"content": "هذا على روايته لكنه كذاب ما يفلح ما يفلح وقل من ستر الله عليه منهم يقول كثير منهم افتضح أما في حياته"،
+"end_time": 875. 872،
+"formatted_timestamp": "14: 21"،
+"highlighted_content": null،
+"id": 24807173،
+"start_time": 861. 136،
+"url": "https://faqieh. com/ar/media/351493؟ t=861. 136"
+}،
+{
+"content": "فيوجد من يفضحه ويكشف واما يطالب ب.. ورقه تسمى الطباق وتكتب بها اسماء الذين حضروا السماع لان الشيخ يكون عنده فقاعات يدون الحضور ثم الشيخ يقول سمع علي ذلك كله"،
+"end_time": 912. 762،
+"formatted_timestamp": "14: 35"،
+"highlighted_content": null،
+"id": 24807174،
+"start_time": 875. 872،
+"url": "https://faqieh. com/ar/media/351493؟ t=875. 872"
+}،
+{
+"content": "فلان ما سرد من الاسماء فيكون اسمه من ضمن هذا الطباق فيعرف"،
+"end_time": 921. 466،
+"formatted_timestamp": "15: 12"،
+"highlighted_content": null،
+"id": 24807175،
+"start_time": 912. 998،
+"url": "https://faqieh. com/ar/media/351493؟ t=912. 998"
+}،
+{
+"content": "فإذا قال سمعته كذا يقال أين فيبحث في الطبقات الموجودة من سماع الشيوخ فلا يوجد اسمه فيفترض ومنهم بعد موته"،
+"end_time": 933. 392،
+"formatted_timestamp": "15: 21"،
+"highlighted_content": null،
+"id": 24807176،
+"start_time": 921. 67،
+"url": "https://faqieh. com/ar/media/351493؟ t=921. 67"
+}،
+{
+"content": "أيضا ومنهم من اتهم في حياته ثم وجد ذلك بعد موته العكس وجد هذا وفي حياته قالوا أنه يدعي"،
+"end_time": 947. 898،
+"formatted_timestamp": "15: 33"،
+"highlighted_content": null،
+"id": 24807177،
+"start_time": 933. 392،
+"url": "https://faqieh. com/ar/media/351493؟ t=933. 392"
+}،
+{
+"content": "كذا ولم كذا ولم يثبت وفي حياته قيل له اثبت فلم يجد وجد ثم بعد موته وجد مثل ابن العربي رحمه الله وغيره وقبله هناك نوع من انواع"،
+"end_time": 966. 32،
+"formatted_timestamp": "15: 48"،
+"highlighted_content": null،
+"id": 24807178،
+"start_time": 948. 134،
+"url": "https://faqieh. com/ar/media/351493؟ t=948. 134"
+}،
+{
+"content": "الـ وكانوا يصنعونه ولذلك يقول ابن حجر في شرح النزهة وغيره أنه لا يجوز إلا في الامتحان للحاجة ويبين بعد ذلك"،
+"end_time": 991. 546،
+"formatted_timestamp": "16: 06"،
+"highlighted_content": null،
+"id": 24807179،
+"start_time": 966. 32،
+"url": "https://faqieh. com/ar/media/351493؟ t=966. 32"
+}،
+{
+"content": "لا يبقي الإسناد كما هو، يبين أنه صنعه للامتحان، حتى لا ينقل عنه هذا الإسناد أنه من مسموعاته."،
+"end_time": 1002. 874،
+"formatted_timestamp": "16: 32"،
+"highlighted_content": null،
+"id": 24807180،
+"start_time": 992. 358،
+"url": "https://faqieh. com/ar/media/351493؟ t=992. 358"
+}،
+{
+"content": "كانوا يصنعون ذلك ويعرضون على المشايخ وفيها قصه طريفه ليحيى بن معين مع ابي نعيم الفضل بن دكين جاء احمد بن حنبل ويحيى بن معين"،
+"end_time": 1023. 962،
+"formatted_timestamp": "16: 44"،
+"highlighted_content": null،
+"id": 24807181،
+"start_time": 1004. 582،
+"url": "https://faqieh. com/ar/media/351493؟ t=1004. 582"
+}،
+{
+"content": "وأحمد بن منصور إلى الفضل بن دكين الحافظ الكبير رحمه الله الثقة فقال إني أريد أن أمتحنه"،
+"end_time": 1037. 274،
+"formatted_timestamp": "17: 04"،
+"highlighted_content": null،
+"id": 24807182،
+"start_time": 1024. 71،
+"url": "https://faqieh. com/ar/media/351493؟ t=1024. 71"
+}،
+{
+"content": "وفي الحقيقة هذا لم يقلب عليه أنا وهمت هذا ليس من القلب وانما أدخل عليه أدخل عليه بعض الاحاديث ليست من حديثه فقال احمد لا تفعل الرجل ثقة ما يحتاج امتحان قال لابد"،
+"end_time": 1058. 522،
+"formatted_timestamp": "17: 19"،
+"highlighted_content": null،
+"id": 24807183،
+"start_time": 1039. 526،
+"url": "https://faqieh. com/ar/media/351493؟ t=1039. 526"
+}،
+{
+"content": "على طريقتهم في التثبت للرواد، فلما جلسوا عنده، كان يجلس على دكان، دكان تعرفون الدكة هذه،"،
+"end_time": 1069. 92،
+"formatted_timestamp": "17: 38"،
+"highlighted_content": null،
+"id": 24807184،
+"start_time": 1058. 534،
+"url": "https://faqieh. com/ar/media/351493؟ t=1058. 534"
+}،
+{
+"content": "ها؟ مرتفعة وجلس أحمد عن يمينه وابن منصور عن يساره وجلس يحيى أمامه يقرأ عليه حديث ويقرأ عليه من حديثه الذي سمع منه"،
+"end_time": 1087. 482،
+"formatted_timestamp": "17: 49"،
+"highlighted_content": null،
+"id": 24807185،
+"start_time": 1069. 92،
+"url": "https://faqieh. com/ar/media/351493؟ t=1069. 92"
+}،
+{
+"content": "فإذا مر بحد أدخل حديث كل مجموعة أحاديث يدخل حديثا ليس من حديثه فلما مر بأول حديث من المدخلات قال ليس من حديثي لا أعرفه اضرب عليه"،
+"end_time": 1105. 53،
+"formatted_timestamp": "18: 08"،
+"highlighted_content": null،
+"id": 24807186،
+"start_time": 1088. 134،
+"url": "https://faqieh. com/ar/media/351493؟ t=1088. 134"
+}،
+{
+"content": "ثم الثانية ومر بأحاديث ثم أدخل حديثا ثالثا ثانيا قال أضرب عليه ليس من حديثي ثم الثالثة ففطن"،
+"end_time": 1118. 394،
+"formatted_timestamp": "18: 25"،
+"highlighted_content": null،
+"id": 24807187،
+"start_time": 1105. 894،
+"url": "https://faqieh. com/ar/media/351493؟ t=1105. 894"
+}،
+{
+"content": "ففطن، فالتفت إلى أحمد، فقال: أما أنت فأنت أكبر منه، ما تسويها يا أخي"،
+"end_time": 1127. 994،
+"formatted_timestamp": "18: 38"،
+"highlighted_content": null،
+"id": 24807188،
+"start_time": 1118. 854،
+"url": "https://faqieh. com/ar/media/351493؟ t=1118. 854"
+}،
+{
+"content": "وأما أنت فأنت أصغر منها لابن منصور ولا أراها إلا منك فرفسه برجله حتى سقط من الدكة الدكان وقام وتركه فقال أحمد أما قلت لك"،
+"end_time": 1141. 392،
+"formatted_timestamp": "18: 48"،
+"highlighted_content": null،
+"id": 24807189،
+"start_time": 1128. 486،
+"url": "https://faqieh. com/ar/media/351493؟ t=1128. 486"
+}،
+{
+"content": "إن الرجل ثقة، فقال: والله لرفسته لي أحب إلى من رحلتي إلى فونان، سمى أحد العلماء، أظنه قال عبد الرزاق."،
+"end_time": 1152. 976،
+"formatted_timestamp": "19: 01"،
+"highlighted_content": null،
+"id": 24807190،
+"start_time": 1141. 392،
+"url": "https://faqieh. com/ar/media/351493؟ t=1141. 392"
+}،
+{
+"content": "لانه يقول ايش؟ اني اطمأنيت على ضبطه وثقته ثقته من القلب الذي ذكروه في الامتحان قصه البخاري رواها الخطيب البغدادي عن طريق ابن عدي رحمه الله عن جماعه سمعها سمعه منهم من أهل بغداد"،
+"end_time": 1172. 768،
+"formatted_timestamp": "19: 12"،
+"highlighted_content": null،
+"id": 24807191،
+"start_time": 1152. 976،
+"url": "https://faqieh. com/ar/media/351493؟ t=1152. 976"
+}،
+{
+"content": "أن البخاري لما قدم إلى بغداد تسامع به الناس واجتمعوا فقال بعض أهل الحديث في بغداد لنمتحن البخاري وحفظه"،
+"end_time": 1184. 698،
+"formatted_timestamp": "19: 32"،
+"highlighted_content": null،
+"id": 24807192،
+"start_time": 1172. 768،
+"url": "https://faqieh. com/ar/media/351493؟ t=1172. 768"
+}،
+{
+"content": "فجاءوا بعشرة من طلاب الحديث وأعطوهم مئة حديث كل واحد له عشرة أحاديث وقلبوا أسانيدها"،
+"end_time": 1199. 04،
+"formatted_timestamp": "19: 45"،
+"highlighted_content": null،
+"id": 24807193،
+"start_time": 1185. 254،
+"url": "https://faqieh. com/ar/media/351493؟ t=1185. 254"
+}،
+{
+"content": "ومتونه فجعلوا اسانيد هذا الحديث لذلك المتن فجعلوا هذه المائه حديث كلها مقلوبه مركب لاسناد لمتن فلما جلس واجتمع الناس اجتمع الفقهاء والعلماء والنظاره الذين ياتون"،
+"end_time": 1218. 672،
+"formatted_timestamp": "19: 59"،
+"highlighted_content": null،
+"id": 24807194،
+"start_time": 1199. 04،
+"url": "https://faqieh. com/ar/media/351493؟ t=1199. 04"
+}،
+{
+"content": "يحضرون لأنهم يعرفون أنه سيملي البخاري من حفظه أو يقرأ عليه من حديثه فلما قرأ الأول عشرة أحاديث كلها مقلوبة الأسانيد"،
+"end_time": 1233. 466،
+"formatted_timestamp": "20: 18"،
+"highlighted_content": null،
+"id": 24807195،
+"start_time": 1218. 672،
+"url": "https://faqieh. com/ar/media/351493؟ t=1218. 672"
+}،
+{
+"content": "فقرأ الحديث الأول قال لا أعرفه، الثاني قال لا أعرفه، الثالث عشرة"،
+"end_time": 1239. 578،
+"formatted_timestamp": "20: 34"،
+"highlighted_content": null،
+"id": 24807196،
+"start_time": 1234. 662،
+"url": "https://faqieh. com/ar/media/351493؟ t=1234. 662"
+}،
+{
+"content": "البخاري يقول لا أعرفه والناس يتعجبون ثم العشرة الأخرى ثم الثالثة ثم إلى المائة كلها يقول لا أعرفه فتعجب الناس أما الفهماء فقالوا فطن لهم"،
+"end_time": 1257. 114،
+"formatted_timestamp": "20: 40"،
+"highlighted_content": null،
+"id": 24807197،
+"start_time": 1240. 902،
+"url": "https://faqieh. com/ar/media/351493؟ t=1240. 902"
+}،
+{
+"content": "وأما غيرهم فقالوا هذا البخاري الذي يقولون يحفظ كل هذه المئة ما عرفها فلما فرغوا كلهم قال فرغتم قال نعم فنظر إلى الأول وقال له أنت قلت"،
+"end_time": 1274. 33،
+"formatted_timestamp": "20: 57"،
+"highlighted_content": null،
+"id": 24807198،
+"start_time": 1257. 574،
+"url": "https://faqieh. com/ar/media/351493؟ t=1257. 574"
+}،
+{
+"content": "10 أحاديث الأول قلت فيه كذا وكذا وهو خطأ وإنما هذا الإسناد هو لحديث كذا وكذا الذي مع فلان فأعاد ترتيبها كما هي أعاد المقلوب رحمه الله"،
+"end_time": 1292. 88،
+"formatted_timestamp": "21: 14"،
+"highlighted_content": null،
+"id": 24807199،
+"start_time": 1274. 534،
+"url": "https://faqieh. com/ar/media/351493؟ t=1274. 534"
+}،
+{
+"content": "ابن حجر قال كان شيخنا العراقي يقول عن بعض الشيوخ أو عنه هو أنه يقول لم أعجب أن البخاري لم يعرفها لأنه حافظ ولم يعرف هذه"،
+"end_time": 1311. 008،
+"formatted_timestamp": "21: 32"،
+"highlighted_content": null،
+"id": 24807200،
+"start_time": 1292. 88،
+"url": "https://faqieh. com/ar/media/351493؟ t=1292. 88"
+}،
+{
+"content": "وأنه بينها لكن أعجب كيف حفظها على الخطأ من أول مرة ثم ردها إلى الصواب من أول سماع حفظها على الخطأ وقال قلت كذا وكذا فهذا القلب مراد به الامتحان"،
+"end_time": 1327. 866،
+"formatted_timestamp": "21: 51"،
+"highlighted_content": null،
+"id": 24807201،
+"start_time": 1311. 008،
+"url": "https://faqieh. com/ar/media/351493؟ t=1311. 008"
+}،
+{
+"content": "المراد به الامتحان نعوذ بالله من الامتحان ونسأله الهدى والسداد وان يجعلنا من أهل الحديث والسنه وان يوفقنا لطاعته ومرضاته وان يوفق ولاة امورنا وايدهم بتاييده يوفقهم وان يحفظنا ويحفظ بلادنا من كل سوء وبلاء وفتنه وبلدان المسلمين أنه جواد كريم والله أعلم"،
+"end_time": 1352. 72،
+"formatted_timestamp": "22: 08"،
+"highlighted_content": null،
+"id": 24807202،
+"start_time": 1328. 454،
+"url": "https://faqieh. com/ar/media/351493؟ t=1328. 454"
+}،
+{
+"content": "صلى الله عليه وسلم وبارك على نبينا محمد"،
+"end_time": 1355،
+"formatted_timestamp": "22: 32"،
+"highlighted_content": null،
+"id": 24807203،
+"start_time": 1352. 72،
+"url": "https://faqieh. com/ar/media/351493؟ t=1352. 72"
+}
+]،
+"segments_count": 84،
+"url": "https://faqieh. com/ar/media/351493"
+}
+}

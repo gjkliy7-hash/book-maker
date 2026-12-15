@@ -1,0 +1,2177 @@
+# 38- شرح كتاب (لب الأصول) اختصار جمع الجوامع | الكتاب الثاني: السنة
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/882935/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/882935/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/882935/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 882935,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين وصلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين أما بعد",
+        "end_time": 15.386,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24523543,
+        "start_time": 0.582,
+        "url": "https://faqieh.com/ar/media/882935?t=0.582"
+      },
+      {
+        "content": "حياكم الله جميعا أيها الأفاضل في مجلس جديد من مجالسنا في شرح كتاب لب الأصول لشيخ الإسلام زكريا الأنصاري رحمه الله تعالى رحمة واسعة ونفعنا الله بعلومه في الدنيا والآخرة",
+        "end_time": 32.592,
+        "formatted_timestamp": "0:15",
+        "highlighted_content": null,
+        "id": 24523544,
+        "start_time": 15.974,
+        "url": "https://faqieh.com/ar/media/882935?t=15.974"
+      },
+      {
+        "content": "وفي مستهل هذا المجلس المبارك نسال الله تبارك وتعالى ان يمن علينا جميعا بالعلم النافع وان يرزقنا واياكم العمل الصالح الذي يرضيه عنا. اللهم اجعل عملنا كله صالحا. واجعله لوجهك خالصا ولا تجعل فيه لاحد غيرك شيئا. اللهم انا نعوذ بك",
+        "end_time": 52.304,
+        "formatted_timestamp": "0:32",
+        "highlighted_content": null,
+        "id": 24523545,
+        "start_time": 32.592,
+        "url": "https://faqieh.com/ar/media/882935?t=32.592"
+      },
+      {
+        "content": "أن نشرك بك شيئا نعلمه ونستغفرك لما لا نعلمه يقول النبي صلى الله عليه وسلم انما الاعمال بالنيات وانما لكل امرئ ما نوى فمن كانت هجرته الى الله ورسوله فهجرته الى الله ورسوله ومن كانت هجرته",
+        "end_time": 71.824,
+        "formatted_timestamp": "0:52",
+        "highlighted_content": null,
+        "id": 24523546,
+        "start_time": 52.304,
+        "url": "https://faqieh.com/ar/media/882935?t=52.304"
+      },
+      {
+        "content": "دنيا يصيبها أو امرأة ينكحها فهجرته إلى ما هاجر إليه",
+        "end_time": 78.256,
+        "formatted_timestamp": "1:11",
+        "highlighted_content": null,
+        "id": 24523547,
+        "start_time": 71.824,
+        "url": "https://faqieh.com/ar/media/882935?t=71.824"
+      },
+      {
+        "content": "وبعده بارك الله فيكم كنا وصلنا في شرح هذا الكتاب المبارك الى الكلام عن مبحث السنه وقول المؤلف رحمه الله مساله الخبر اما مقطوع بكذبه قطعا كالمعلوم خلافه ضروره",
+        "end_time": 97.936,
+        "formatted_timestamp": "1:18",
+        "highlighted_content": null,
+        "id": 24523548,
+        "start_time": 78.256,
+        "url": "https://faqieh.com/ar/media/882935?t=78.256"
+      },
+      {
+        "content": "أو استدلالا وكل خبر أوهم باطلا ولم يقبل تأويلا فموضوع أو نقص منه ما يزيل الوهم وسبب وضعه نسيان أو تنفير أو غلط أو غيرها أو في الأصح",
+        "end_time": 117.338,
+        "formatted_timestamp": "1:37",
+        "highlighted_content": null,
+        "id": 24523549,
+        "start_time": 97.936,
+        "url": "https://faqieh.com/ar/media/882935?t=97.936"
+      },
+      {
+        "content": "كخبر مدعي الرسالة بلا معجزة وتصديق الصادق، وخبر نُقِب عنه ولم يوجد عند أهله، وما نُقل أحدا فيما تتوفر الدواعي على نقله، قال: وإما",
+        "end_time": 136.32,
+        "formatted_timestamp": "1:57",
+        "highlighted_content": null,
+        "id": 24523550,
+        "start_time": 117.734,
+        "url": "https://faqieh.com/ar/media/882935?t=117.734"
+      },
+      {
+        "content": "بصدقه كخبر الصادق وبعض المنسوب للنبي صلى الله عليه وسلم والمتواتر الان المؤلف رحمه الله بعدما بين لنا في الدرس الماضي الخبر وبين لنا اقسام الخبر ومدلول الخبر ومورد الصدق وال",
+        "end_time": 155.952,
+        "formatted_timestamp": "2:16",
+        "highlighted_content": null,
+        "id": 24523551,
+        "start_time": 136.32,
+        "url": "https://faqieh.com/ar/media/882935?t=136.32"
+      },
+      {
+        "content": "كذب الآن يتكلم عن أقسام الخبر ويبين لنا رحمه الله تعالى أن الخبر إما أن يكون صادقا وإما أن يكون كاذبا كما مر معنا",
+        "end_time": 170.608,
+        "formatted_timestamp": "2:35",
+        "highlighted_content": null,
+        "id": 24523552,
+        "start_time": 155.952,
+        "url": "https://faqieh.com/ar/media/882935?t=155.952"
+      },
+      {
+        "content": "والخبر الكاذب إما أن يكون مقطوعا بكذبه، وإما أن يكون غير ذلك يعني أن يكون كاذبا في الأصح.",
+        "end_time": 183.162,
+        "formatted_timestamp": "2:50",
+        "highlighted_content": null,
+        "id": 24523553,
+        "start_time": 170.608,
+        "url": "https://faqieh.com/ar/media/882935?t=170.608"
+      },
+      {
+        "content": "كذلك بالنسبة للخبر الصادق كما سنبين فيقول هنا رحمه الله: الخبر إما مقطوع بكذبه قطعًا كالمعلوم خلافه ضرورة أو استدلالًا، ما معنى هذا الكلام؟ يقول إن الخبر",
+        "end_time": 203.29,
+        "formatted_timestamp": "3:04",
+        "highlighted_content": null,
+        "id": 24523554,
+        "start_time": 184.07,
+        "url": "https://faqieh.com/ar/media/882935?t=184.07"
+      },
+      {
+        "content": "الخبر على أنواع منه خبر مقطوع بكذبه والخبر المقطوع بكذبه ماذا يسمى عند العلماء؟ الخبر المقطوع بكذبه يسمى الحديث أو الخبر الموضوع. يسمى الحديث أو الخبر الموضوع.",
+        "end_time": 227.44,
+        "formatted_timestamp": "3:23",
+        "highlighted_content": null,
+        "id": 24523555,
+        "start_time": 203.974,
+        "url": "https://faqieh.com/ar/media/882935?t=203.974"
+      },
+      {
+        "content": "والخبر الموضوع أو الخبر المكذوب قد يقطع بكذبه ضرورة أو استدلالا فهما قسمان طيب ما معنى المقطوع أو المعلوم كذبه قال",
+        "end_time": 246.01,
+        "formatted_timestamp": "3:47",
+        "highlighted_content": null,
+        "id": 24523556,
+        "start_time": 227.44,
+        "url": "https://faqieh.com/ar/media/882935?t=227.44"
+      },
+      {
+        "content": "إما أن يكون هذا مقطوع بكذبه لأنه مخالف للمعلوم ضرورة.",
+        "end_time": 262.426,
+        "formatted_timestamp": "4:07",
+        "highlighted_content": null,
+        "id": 24523557,
+        "start_time": 247.654,
+        "url": "https://faqieh.com/ar/media/882935?t=247.654"
+      },
+      {
+        "content": "يعني إيش؟ ما معنى هذا الكلام؟ يعني إذا كان الخبر على خلاف ما دل عليه ضرورة، فهذا مقطوع بكذب.",
+        "end_time": 274.992,
+        "formatted_timestamp": "4:23",
+        "highlighted_content": null,
+        "id": 24523558,
+        "start_time": 263.878,
+        "url": "https://faqieh.com/ar/media/882935?t=263.878"
+      },
+      {
+        "content": "مثل أن يقول القائل مثلا: السماء تحتنا، أو أن يقول الأرض فوقنا. هذا معلوم مخالفته للواقع ضرورة، تمام؟ يعني لو قال لك قائل: السماء فوقنا.",
+        "end_time": 293.082,
+        "formatted_timestamp": "4:34",
+        "highlighted_content": null,
+        "id": 24523559,
+        "start_time": 274.992,
+        "url": "https://faqieh.com/ar/media/882935?t=274.992"
+      },
+      {
+        "content": "هذا صدق، طب لو قال السماء تحتنا والأرض فوقنا، هذا معلوم كذبه ضرورة، هذا معلوم كذبه ضرورة، ليش؟ لأنه خلاف ما دل عليه الواقع بالضرورة.",
+        "end_time": 313.434,
+        "formatted_timestamp": "4:53",
+        "highlighted_content": null,
+        "id": 24523560,
+        "start_time": 293.606,
+        "url": "https://faqieh.com/ar/media/882935?t=293.606"
+      },
+      {
+        "content": "فهمنا يا مشايخ؟ وكذلك كالجمع بين الضدين أو النقيضين، كما لو قال لك قائل مثلا: فلان موجود ومعدوم،",
+        "end_time": 330.17,
+        "formatted_timestamp": "5:13",
+        "highlighted_content": null,
+        "id": 24523561,
+        "start_time": 313.478,
+        "url": "https://faqieh.com/ar/media/882935?t=313.478"
+      },
+      {
+        "content": "فهذا قد جمع بين الضدين في ذات واحدة. فهذا أيضاً مقطوع بكذبه لأنه مخالف للواقع ضرورة.",
+        "end_time": 342.65,
+        "formatted_timestamp": "5:31",
+        "highlighted_content": null,
+        "id": 24523562,
+        "start_time": 331.206,
+        "url": "https://faqieh.com/ar/media/882935?t=331.206"
+      },
+      {
+        "content": "لأنه معلوم عند العلماء وعند غيرهم أيضاً أن الوجود والعدم نقيضان لا يجتمعان في ذات واحدة.",
+        "end_time": 356.25,
+        "formatted_timestamp": "5:44",
+        "highlighted_content": null,
+        "id": 24523563,
+        "start_time": 344.294,
+        "url": "https://faqieh.com/ar/media/882935?t=344.294"
+      },
+      {
+        "content": "فالشيء إما أن يكون موجودا وإما أن يكون معدوما. فلا يمكن أن يجتمعا في ذات واحدة. فلو قال لك قائل إن هذا الشيء موجود ومعدوم في ذات الوقت، فهذا خبر مقطوع.",
+        "end_time": 373.52,
+        "formatted_timestamp": "5:56",
+        "highlighted_content": null,
+        "id": 24523564,
+        "start_time": 356.966,
+        "url": "https://faqieh.com/ar/media/882935?t=356.966"
+      },
+      {
+        "content": "بكذبه، لماذا؟ لمخالفته للواقع ضرورة، ويمكن كذلك أن يكون مقطوعا بكذبه لأنه مخالف للواقع استدلالا،",
+        "end_time": 389.434,
+        "formatted_timestamp": "6:13",
+        "highlighted_content": null,
+        "id": 24523565,
+        "start_time": 373.52,
+        "url": "https://faqieh.com/ar/media/882935?t=373.52"
+      },
+      {
+        "content": "لأنه مخالف الواقع استدلالا. ما مثال ذلك؟ مثلوا على ذلك بقول الفلاسفة: العالم قديم. العالم قديم يعني ايش؟ يعني العالم أزلي بأزلية الله سبحانه وتعالى.",
+        "end_time": 410.042,
+        "formatted_timestamp": "6:30",
+        "highlighted_content": null,
+        "id": 24523566,
+        "start_time": 390.47,
+        "url": "https://faqieh.com/ar/media/882935?t=390.47"
+      },
+      {
+        "content": "لا شك أن هذا كفر هذا كفر فلو قال قائل مثلا العالم قديم فهذا خبر مقطوع بكذبه هل من جهة الضرورة ولا من جهة الاستدلال؟ من جهة الاستدلال من جهة الاستدلال",
+        "end_time": 429.85,
+        "formatted_timestamp": "6:50",
+        "highlighted_content": null,
+        "id": 24523567,
+        "start_time": 410.47,
+        "url": "https://faqieh.com/ar/media/882935?t=410.47"
+      },
+      {
+        "content": "قال: وكل خبر أوهم باطلا، ولم يقبل تأويلا. كذلك الإخبار عن النبي صلى الله عليه وسلم بما يوهم باطلا، ولم يقبل التأويل؛ يعني لا يتأتى تأويله.",
+        "end_time": 447.354,
+        "formatted_timestamp": "7:09",
+        "highlighted_content": null,
+        "id": 24523568,
+        "start_time": 429.926,
+        "url": "https://faqieh.com/ar/media/882935?t=429.926"
+      },
+      {
+        "content": "كما روي في الخبر أن الله تبارك وتعالى خلق نفسه، تعالى الله عن ذلك علوا كبيرا، فهذا يوهم باطلا ولا يقبل التأويل.",
+        "end_time": 464.058,
+        "formatted_timestamp": "7:27",
+        "highlighted_content": null,
+        "id": 24523569,
+        "start_time": 447.398,
+        "url": "https://faqieh.com/ar/media/882935?t=447.398"
+      },
+      {
+        "content": "يوهم باطلا يعني إيش؟ يعني يوهم أن الله سبحانه وتعالى مخلوق وحادث والله عز وجل منزه عن ذلك.",
+        "end_time": 476.602,
+        "formatted_timestamp": "7:44",
+        "highlighted_content": null,
+        "id": 24523570,
+        "start_time": 464.902,
+        "url": "https://faqieh.com/ar/media/882935?t=464.902"
+      },
+      {
+        "content": "منزه عن الحدوث سبحانه وبحمده. فهذا الخبر وأشباهه من الموضوعات المكذوبة على النبي صلى الله عليه وسلم نقول هذا مما نقطع بكذبه",
+        "end_time": 495.13,
+        "formatted_timestamp": "7:56",
+        "highlighted_content": null,
+        "id": 24523571,
+        "start_time": 476.774,
+        "url": "https://faqieh.com/ar/media/882935?t=476.774"
+      },
+      {
+        "content": "هذا مما نقطع بكذبه، لأن النبي صلى الله عليه وسلم معصوم عن قول الباطل، كذلك",
+        "end_time": 511.162,
+        "formatted_timestamp": "8:15",
+        "highlighted_content": null,
+        "id": 24523572,
+        "start_time": 495.43,
+        "url": "https://faqieh.com/ar/media/882935?t=495.43"
+      },
+      {
+        "content": "من هذه الأنواع التي نقطع بكذبها من الأخبار يعني قال رحمه الله أو نقص منه ما يزيل الوهم",
+        "end_time": 527.77,
+        "formatted_timestamp": "8:33",
+        "highlighted_content": null,
+        "id": 24523573,
+        "start_time": 513.062,
+        "url": "https://faqieh.com/ar/media/882935?t=513.062"
+      },
+      {
+        "content": "أو نقص منه ما يزيل الوهم. يعني لو كان فيه كذلك ما يزيل الوهم أو نقص منه ما يزيل الوهم أي بسبب الرواية. فهذا نقطع بكذبه وبالمثال يتضح المقال.",
+        "end_time": 547.642,
+        "formatted_timestamp": "8:49",
+        "highlighted_content": null,
+        "id": 24523574,
+        "start_time": 529.894,
+        "url": "https://faqieh.com/ar/media/882935?t=529.894"
+      },
+      {
+        "content": "ما ثبت في الصحيحين أن النبي صلى الله عليه وسلم صلى بالصحابة صلاة العشاء في آخر حياته فلما سلم من صلاته قام فقال",
+        "end_time": 566.202,
+        "formatted_timestamp": "9:07",
+        "highlighted_content": null,
+        "id": 24523575,
+        "start_time": 547.782,
+        "url": "https://faqieh.com/ar/media/882935?t=547.782"
+      },
+      {
+        "content": "أرأيتكم ليلتكم هذه؟ فإن على رأس مائة سنة منها لا يبقى ممن هو اليوم على ظهر الأرض منكم.",
+        "end_time": 581.274,
+        "formatted_timestamp": "9:27",
+        "highlighted_content": null,
+        "id": 24523576,
+        "start_time": 567.046,
+        "url": "https://faqieh.com/ar/media/882935?t=567.046"
+      },
+      {
+        "content": "يعني النبي صلى الله عليه وسلم صلى العشاء في مرة مع الصحابة تمام في ذات ليلة",
+        "end_time": 590.874,
+        "formatted_timestamp": "9:44",
+        "highlighted_content": null,
+        "id": 24523577,
+        "start_time": 584.134,
+        "url": "https://faqieh.com/ar/media/882935?t=584.134"
+      },
+      {
+        "content": "ثم توجه للصحابه وذكر لهم عليه الصلاه والسلام انه بعد 100 سنه من هذه اللحظه من هذا الوقت لن يبقى احد من الصحابه كلهم يعني لا تاتي المائه سنه الا والكل سيموت.",
+        "end_time": 610.8,
+        "formatted_timestamp": "9:51",
+        "highlighted_content": null,
+        "id": 24523578,
+        "start_time": 591.238,
+        "url": "https://faqieh.com/ar/media/882935?t=591.238"
+      },
+      {
+        "content": "تمام، فهذا الخبر غلط الناس في مقالته، وسبب هذا الغلط هو أن",
+        "end_time": 624.058,
+        "formatted_timestamp": "10:10",
+        "highlighted_content": null,
+        "id": 24523579,
+        "start_time": 610.8,
+        "url": "https://faqieh.com/ar/media/882935?t=610.8"
+      },
+      {
+        "content": "ابن عمر رضي الله عنه وأرضاه راوي هذا الحديث لم يسمع لفظة اليوم، وهنا لما أزيلت هذه اللفظة من الحديث أوهم باطلا.",
+        "end_time": 639.034,
+        "formatted_timestamp": "10:24",
+        "highlighted_content": null,
+        "id": 24523580,
+        "start_time": 624.23,
+        "url": "https://faqieh.com/ar/media/882935?t=624.23"
+      },
+      {
+        "content": "ماذا سمع ابن عمر وماذا حدث؟ قال: أرأيتكم ليلتكم هذه على رأس مائة سنة منها لا يبقى ممن هو على ظهر الأرض أحد، ولم يسمعوا كلمة اليوم.",
+        "end_time": 657.594,
+        "formatted_timestamp": "10:40",
+        "highlighted_content": null,
+        "id": 24523581,
+        "start_time": 640.102,
+        "url": "https://faqieh.com/ar/media/882935?t=640.102"
+      },
+      {
+        "content": "فهذا أوهم باطلا ولم يقبل تأويلا بسبب نقص حصل فيه، كما جاء أيضا في حديث أبي سعيد الخدري رضي الله عنه: \"لا تأتي مائة سنة وعلى الأرض نفس منفوسة اليوم\".",
+        "end_time": 676.538,
+        "formatted_timestamp": "10:58",
+        "highlighted_content": null,
+        "id": 24523582,
+        "start_time": 658.054,
+        "url": "https://faqieh.com/ar/media/882935?t=658.054"
+      },
+      {
+        "content": "هذا واضح أن النبي صلى الله عليه وسلم أراد ايش؟ أراد أنه بعد مائة سنة من لحظة ما تكلم بهذا الحديث، تمام؟",
+        "end_time": 691.12,
+        "formatted_timestamp": "11:18",
+        "highlighted_content": null,
+        "id": 24523583,
+        "start_time": 678.182,
+        "url": "https://faqieh.com/ar/media/882935?t=678.182"
+      },
+      {
+        "content": "لما روى أبو سعيد الخدري هذا الحديث قال إيش؟ قال: لا تأتي مائة سنة وعلى الأرض نفس منفوسة اليوم، ده التقييد باليوم في حديث أبي سعيد أفهمنا وجه الغلط في رواية ابن عمر.",
+        "end_time": 711.002,
+        "formatted_timestamp": "11:31",
+        "highlighted_content": null,
+        "id": 24523584,
+        "start_time": 691.12,
+        "url": "https://faqieh.com/ar/media/882935?t=691.12"
+      },
+      {
+        "content": "فهمنا كيف؟ فإذن نعلم أن كل خبر أوهم باطلاً ولم يقبل تأويلاً، فهو إما موضوع، وإما أنه حصل فيه نقص. هذا النقص لو ذكر لازال هذا",
+        "end_time": 728.09,
+        "formatted_timestamp": "11:51",
+        "highlighted_content": null,
+        "id": 24523585,
+        "start_time": 711.558,
+        "url": "https://faqieh.com/ar/media/882935?t=711.558"
+      },
+      {
+        "content": "هذا النقص لو ذكر لازال هذا الوهم، يعني لو ذكر النقص مثلا في حديث ابن عمر لازال الوهم.",
+        "end_time": 738.682,
+        "formatted_timestamp": "12:08",
+        "highlighted_content": null,
+        "id": 24523586,
+        "start_time": 728.486,
+        "url": "https://faqieh.com/ar/media/882935?t=728.486"
+      },
+      {
+        "content": "ثم ذكر رحمه الله تعالى بعد ذلك أسباب الوضع في الحديث أسباب الوضع في الأحاديث فلو سألتكم يا مشايخ ما هي الأسباب التي تجعل الراوي",
+        "end_time": 756.832,
+        "formatted_timestamp": "12:18",
+        "highlighted_content": null,
+        "id": 24523587,
+        "start_time": 738.854,
+        "url": "https://faqieh.com/ar/media/882935?t=738.854"
+      },
+      {
+        "content": "يكذب في حديثه ما هي الاسباب التي تجعل الراوي يكذب على رسول الله صلى الله عليه وسلم فهنا ذكر لك جمله من الاسباب",
+        "end_time": 770.72,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 24523588,
+        "start_time": 756.832,
+        "url": "https://faqieh.com/ar/media/882935?t=756.832"
+      },
+      {
+        "content": "قال: وسبب وضعه يعني سبب الكذب في الحديث أو الخبر نسيان أو تنفير أو غلط أو غيرها.",
+        "end_time": 780.666,
+        "formatted_timestamp": "12:50",
+        "highlighted_content": null,
+        "id": 24523589,
+        "start_time": 770.72,
+        "url": "https://faqieh.com/ar/media/882935?t=770.72"
+      },
+      {
+        "content": "فالسبب الأول لوضع الحديث والكذب على رسول الله صلى الله عليه وسلم أو الكذب في الخبر النسيان، إيش معنى النسيان؟ يعني النسيان من الراوي لما رواه، النسيان من الراوي لما رواه.",
+        "end_time": 800.122,
+        "formatted_timestamp": "13:00",
+        "highlighted_content": null,
+        "id": 24523590,
+        "start_time": 780.774,
+        "url": "https://faqieh.com/ar/media/882935?t=780.774"
+      },
+      {
+        "content": "إذن هذا الحديث سيكون موضوعا لكن عن قصد ولا عن غير قصد؟ ها؟ لما يكون السبب هو النسيان، هنا عن غير قصد",
+        "end_time": 815.322,
+        "formatted_timestamp": "13:20",
+        "highlighted_content": null,
+        "id": 24523591,
+        "start_time": 800.358,
+        "url": "https://faqieh.com/ar/media/882935?t=800.358"
+      },
+      {
+        "content": "سببه النسيان. تفهم من هذا أن الوضع والكذب قد يكون بقصدٍ وتعمدٍ.",
+        "end_time": 823.61,
+        "formatted_timestamp": "13:36",
+        "highlighted_content": null,
+        "id": 24523592,
+        "start_time": 816.326,
+        "url": "https://faqieh.com/ar/media/882935?t=816.326"
+      },
+      {
+        "content": "وقد يكون بغير قصد. فقال هنا: وسبب وضعه نسيان، يبقى النسيان من الراوي لما رواه فيذكر غيره يعني غير الحديث الذي يريد روايته.",
+        "end_time": 841.722,
+        "formatted_timestamp": "13:43",
+        "highlighted_content": null,
+        "id": 24523593,
+        "start_time": 823.686,
+        "url": "https://faqieh.com/ar/media/882935?t=823.686"
+      },
+      {
+        "content": "فيذكر غيره يظن أنه ما يريد فيرويه طيب هذا هو السبب الأول السبب الثاني قال أو تنفير قال أو تنفير",
+        "end_time": 861.146,
+        "formatted_timestamp": "14:01",
+        "highlighted_content": null,
+        "id": 24523594,
+        "start_time": 841.766,
+        "url": "https://faqieh.com/ar/media/882935?t=841.766"
+      },
+      {
+        "content": "تنفير يعني إيش؟ يعني يريد الكاذب أو الوضّاع أن ينفر الناس، أن يجعل الناس ينفرون من شيء معين.",
+        "end_time": 880.56,
+        "formatted_timestamp": "14:22",
+        "highlighted_content": null,
+        "id": 24523595,
+        "start_time": 862.118,
+        "url": "https://faqieh.com/ar/media/882935?t=862.118"
+      },
+      {
+        "content": "فيضع أحاديث لينفر الناس عنها من أجل أن يجعل الناس يبتعدون عن هذا الشيء فيفتري الكذب ويضع الأخبار المكذوبة",
+        "end_time": 897.658,
+        "formatted_timestamp": "14:40",
+        "highlighted_content": null,
+        "id": 24523596,
+        "start_time": 880.56,
+        "url": "https://faqieh.com/ar/media/882935?t=880.56"
+      },
+      {
+        "content": "تنفيرا عن الإسلام مثلا، ومن أمثلة ذلك كما في شرح المنهاج للقاضي البيضاوي رحمه الله، ما روى بعض الزنادقة أنه قيل",
+        "end_time": 915.674,
+        "formatted_timestamp": "14:57",
+        "highlighted_content": null,
+        "id": 24523597,
+        "start_time": 897.83,
+        "url": "https://faqieh.com/ar/media/882935?t=897.83"
+      },
+      {
+        "content": "خبرًا يعني لا داعي لذكره، ذكره القاضي البيضاوي رحمه الله تعالى في كتابه، قيل: يا رسول الله، مما خلق ربنا فقال:",
+        "end_time": 934.746,
+        "formatted_timestamp": "15:18",
+        "highlighted_content": null,
+        "id": 24523598,
+        "start_time": 918.054,
+        "url": "https://faqieh.com/ar/media/882935?t=918.054"
+      },
+      {
+        "content": "خلق خيلا فأجراها فعرقت فخلق نفسه من ذلك العرق تعالى الله عما يقولون عما يقول الظالمون علوا كبيرا فهذا مما وضعه الزنادقة",
+        "end_time": 953.274,
+        "formatted_timestamp": "15:35",
+        "highlighted_content": null,
+        "id": 24523599,
+        "start_time": 935.718,
+        "url": "https://faqieh.com/ar/media/882935?t=935.718"
+      },
+      {
+        "content": "من أجل أن ينفروا الناس عن الإسلام أصلا، لأن الشخص إذا سمع أن الإله والرب الذي يعبده المسلمون، خلقا، وأنه مخلوق من هذا الشيء.",
+        "end_time": 968.186,
+        "formatted_timestamp": "15:53",
+        "highlighted_content": null,
+        "id": 24523600,
+        "start_time": 953.382,
+        "url": "https://faqieh.com/ar/media/882935?t=953.382"
+      },
+      {
+        "content": "فهذا فيه تنفير للناس عن اعتناق الإسلام وعن الدخول فيه وهذا خبر مكذوب موضوع على رسول الله صلى الله عليه وسلم من وضع الزنادقة والكفار والعياذ بالله",
+        "end_time": 987.344,
+        "formatted_timestamp": "16:09",
+        "highlighted_content": null,
+        "id": 24523601,
+        "start_time": 969.478,
+        "url": "https://faqieh.com/ar/media/882935?t=969.478"
+      },
+      {
+        "content": "قال: \"أو غلطٌ\" السبب الثالث من أسباب الوضع الغلط، إيش معنى الغلط؟ يعني يسبق لسان الراوي إلى غير ما رواه لا يقصد أن يقول هذا فيقع في الغلط في الرواية وهذا كما تلاحظون قريب من الأول.",
+        "end_time": 1009.024,
+        "formatted_timestamp": "16:27",
+        "highlighted_content": null,
+        "id": 24523602,
+        "start_time": 987.344,
+        "url": "https://faqieh.com/ar/media/882935?t=987.344"
+      },
+      {
+        "content": "الذي تكلمنا عن السبب الاول لما تكلمنا عنه قلنا من اسباب الوضع في الحديث ايش النسيان وقريب من النسيان الغلط.",
+        "end_time": 1019.728,
+        "formatted_timestamp": "16:49",
+        "highlighted_content": null,
+        "id": 24523603,
+        "start_time": 1009.024,
+        "url": "https://faqieh.com/ar/media/882935?t=1009.024"
+      },
+      {
+        "content": "فيمكن ان يمثل بالغلط بالقصه المشهوره في كتب علوم الحديث ان شريك بن عبد الله رحمه الله تعالى كان يحدث عن النبي صلى الله عليه وسلم",
+        "end_time": 1037.018,
+        "formatted_timestamp": "16:59",
+        "highlighted_content": null,
+        "id": 24523604,
+        "start_time": 1019.728,
+        "url": "https://faqieh.com/ar/media/882935?t=1019.728"
+      },
+      {
+        "content": "وبينما هو يحدث، ساق الإسناد، قال: حدثنا فلان... قال: حدثنا فلان... قال: حدثنا فلان... وعندما انتهى من قراءة الإسناد،",
+        "end_time": 1054.714,
+        "formatted_timestamp": "17:17",
+        "highlighted_content": null,
+        "id": 24523605,
+        "start_time": 1037.254,
+        "url": "https://faqieh.com/ar/media/882935?t=1037.254"
+      },
+      {
+        "content": "وقبل أن يذكر الحديث، دخل إلى المجلس أحد العباد، اسمه ثابت البناني.",
+        "end_time": 1067.866,
+        "formatted_timestamp": "17:34",
+        "highlighted_content": null,
+        "id": 24523606,
+        "start_time": 1054.726,
+        "url": "https://faqieh.com/ar/media/882935?t=1054.726"
+      },
+      {
+        "content": "وكان ثابت رضي الله عنه ورحمه صاحب عبادة وصاحب صلاة وكان في وجهه نور إذا رأيته رأيت نور الطاعة في وجهه وهذا معروف",
+        "end_time": 1086.49,
+        "formatted_timestamp": "17:47",
+        "highlighted_content": null,
+        "id": 24523607,
+        "start_time": 1067.91,
+        "url": "https://faqieh.com/ar/media/882935?t=1067.91"
+      },
+      {
+        "content": "هذا معروف أهل الطاعة يعرفون أهل الطاعة من وجوههم لو كان صاحب قرآن صاحب قيام كان صادقا صاحب خلق",
+        "end_time": 1103.642,
+        "formatted_timestamp": "18:06",
+        "highlighted_content": null,
+        "id": 24523608,
+        "start_time": 1086.598,
+        "url": "https://faqieh.com/ar/media/882935?t=1086.598"
+      },
+      {
+        "content": "يمكن أن تعرف هذا في وجهه قبل أن تعرفه أصلا، ولا تعرف أنه صاحب عبادة، ولا تطلع ولم تكن تطلع أصلا على شيء من ذلك، وهذا رأيته بنفسي، يعني كنت في مرة",
+        "end_time": 1122.048,
+        "formatted_timestamp": "18:24",
+        "highlighted_content": null,
+        "id": 24523609,
+        "start_time": 1104.806,
+        "url": "https://faqieh.com/ar/media/882935?t=1104.806"
+      },
+      {
+        "content": "في داخلة لأحد المكتبات تبيع الكتب وما شابه ذلك، كان فيها أحد حملة القرآن، فدخل شخص أعرفه أنا",
+        "end_time": 1135.328,
+        "formatted_timestamp": "18:42",
+        "highlighted_content": null,
+        "id": 24523610,
+        "start_time": 1122.048,
+        "url": "https://faqieh.com/ar/media/882935?t=1122.048"
+      },
+      {
+        "content": "وهذا الشخص يعني كان صاحب عباده وقيام معروف عنه هذا الشيء وقران وخلق فلما دخل قال لهذا الشخص هذا الشخص صاحب قران واخذ يتكلم معه ويحث على الذهاب الى احد المشايخ للقراءه عليه ونحو",
+        "end_time": 1154.992,
+        "formatted_timestamp": "18:55",
+        "highlighted_content": null,
+        "id": 24523611,
+        "start_time": 1135.328,
+        "url": "https://faqieh.com/ar/media/882935?t=1135.328"
+      },
+      {
+        "content": "ذلك فعرف انه صاحب قران وانه من اهل العباده وانه من اهل الصلاه وهو لم يكن يعرفه قبل ذلك اصلا بمجرد ان راه",
+        "end_time": 1167.024,
+        "formatted_timestamp": "19:14",
+        "highlighted_content": null,
+        "id": 24523612,
+        "start_time": 1154.992,
+        "url": "https://faqieh.com/ar/media/882935?t=1154.992"
+      },
+      {
+        "content": "فنور الطاعة يمكن أن تعرفه في الوجه إذا كنت من صاحب من أصحاب الطاعة لكن هذا لا يعرفه كل أحد لو كان الشخص منغمسا في المعاصي بعيدا عن الله سبحانه وتعالى هل يستطيع أن يميز بين أصحاب الطاعة وبين غيرهم؟ لا يمكن أبدا هذا إنسان",
+        "end_time": 1186.752,
+        "formatted_timestamp": "19:27",
+        "highlighted_content": null,
+        "id": 24523613,
+        "start_time": 1167.024,
+        "url": "https://faqieh.com/ar/media/882935?t=1167.024"
+      },
+      {
+        "content": "مخذول ببعده عن طاعه الله سبحانه تبارك وتعالى ان تتقوا الله يجعل لكم فرقانا كما قال ربنا سبحانه وتعالى فالشاهد هنا ان شريك ابن عبد الله لما كان في هذا المجلس يقول حدثنا فلان قال حدث",
+        "end_time": 1206.384,
+        "formatted_timestamp": "19:46",
+        "highlighted_content": null,
+        "id": 24523614,
+        "start_time": 1186.752,
+        "url": "https://faqieh.com/ar/media/882935?t=1186.752"
+      },
+      {
+        "content": "حدثنا فلان قال حدثنا فلان حتى اذا انتهى من الاسناد وقبل ان يذكر الحديث دخل ثابت البناني رحمه الله تعالى وكان في وجهه نور فقال شريك لما راى ثابت البناني قال من",
+        "end_time": 1225.904,
+        "formatted_timestamp": "20:06",
+        "highlighted_content": null,
+        "id": 24523615,
+        "start_time": 1206.384,
+        "url": "https://faqieh.com/ar/media/882935?t=1206.384"
+      },
+      {
+        "content": "كثرت صلاته بالليل حسن وجهه بالنهار، من كثرت صلاته بالليل حسن وجهه بالنهار، هكذا قال",
+        "end_time": 1240.858,
+        "formatted_timestamp": "20:25",
+        "highlighted_content": null,
+        "id": 24523616,
+        "start_time": 1225.904,
+        "url": "https://faqieh.com/ar/media/882935?t=1225.904"
+      },
+      {
+        "content": "فظن الحاضرون أن هذا هو متن الحديث فهمتم؟ ظن الحاضرون أن هذا إيش؟ هو متن الحديث فروى الحاضرون هذا الحديث بهذا الإسناد.",
+        "end_time": 1257.754,
+        "formatted_timestamp": "20:41",
+        "highlighted_content": null,
+        "id": 24523617,
+        "start_time": 1241.382,
+        "url": "https://faqieh.com/ar/media/882935?t=1241.382"
+      },
+      {
+        "content": "طيب هل هذا حديث عن النبي صلى الله عليه وسلم؟",
+        "end_time": 1262.138,
+        "formatted_timestamp": "20:57",
+        "highlighted_content": null,
+        "id": 24523618,
+        "start_time": 1257.894,
+        "url": "https://faqieh.com/ar/media/882935?t=1257.894"
+      },
+      {
+        "content": "ها ليس حديثا عن النبي لكن فهموا غلطا انه حديث عن رسول الله صلى الله عليه وسلم لانه قاله شريك بن عبد الله بعدما ساق الاسناد بتمامه يبقى اذا هذا حديث موضوع مكذوب على رسول الله صلى الله عليه وسلم",
+        "end_time": 1282.128,
+        "formatted_timestamp": "21:02",
+        "highlighted_content": null,
+        "id": 24523619,
+        "start_time": 1262.374,
+        "url": "https://faqieh.com/ar/media/882935?t=1262.374"
+      },
+      {
+        "content": "لكن ليس عن تعمد انما على وجه الغلط ويذكر هذا احيانا ايضا كمثال في للمدرج في الحديث من جهه السند او من جهه المد نعم قال رحمه الله تعالى او غيرها",
+        "end_time": 1302.074,
+        "formatted_timestamp": "21:22",
+        "highlighted_content": null,
+        "id": 24523620,
+        "start_time": 1282.128,
+        "url": "https://faqieh.com/ar/media/882935?t=1282.128"
+      },
+      {
+        "content": "أو غيرها يعني هناك أسباب أخرى وهو لم يستوعب الأسباب من الأسباب في وضع الحديث أيضا التي ذكرها العلماء التقرب إلى الأمراء والسلاطين يعني يمكن للراوي أن يكذب",
+        "end_time": 1319.568,
+        "formatted_timestamp": "21:42",
+        "highlighted_content": null,
+        "id": 24523621,
+        "start_time": 1302.342,
+        "url": "https://faqieh.com/ar/media/882935?t=1302.342"
+      },
+      {
+        "content": "رسول الله صلى الله عليه وسلم من أجل أن يتقرب إلى السلاطين أو إلى الحكام أو إلى الأمراء. ومن أشهر الأمثلة على ذلك ما حصل من غياث ابن إبراهيم",
+        "end_time": 1334.746,
+        "formatted_timestamp": "21:59",
+        "highlighted_content": null,
+        "id": 24523622,
+        "start_time": 1319.568,
+        "url": "https://faqieh.com/ar/media/882935?t=1319.568"
+      },
+      {
+        "content": "حينما كان المهدي، الخليفة المهدي، أحد الخلفاء العباسيين، كان يلعب بالحمام، كان يحب الحمام، الطائر المعروف.",
+        "end_time": 1347.066,
+        "formatted_timestamp": "22:15",
+        "highlighted_content": null,
+        "id": 24523623,
+        "start_time": 1335.142,
+        "url": "https://faqieh.com/ar/media/882935?t=1335.142"
+      },
+      {
+        "content": "فدخل عليه في ذلك الوقت غياث بن إبراهيم، وأراد أن يدخل السرور على قلب الخليفة، تعرف بعض الكذبة من جلساء السوء",
+        "end_time": 1364.506,
+        "formatted_timestamp": "22:27",
+        "highlighted_content": null,
+        "id": 24523624,
+        "start_time": 1347.206,
+        "url": "https://faqieh.com/ar/media/882935?t=1347.206"
+      },
+      {
+        "content": "حتى يتقرب إلى الخليفة أو إلى الأمير أو إلى الحاكم لا يظهر عيبا فيه يعني يشعره يشعر هذا الخليفة أنه قد بلغ الكمال في كل شيء حتى في وقت لهوه ولعبه",
+        "end_time": 1383.226,
+        "formatted_timestamp": "22:45",
+        "highlighted_content": null,
+        "id": 24523625,
+        "start_time": 1365.254,
+        "url": "https://faqieh.com/ar/media/882935?t=1365.254"
+      },
+      {
+        "content": "فلما رأى غياث بن إبراهيم الخليفة يلعب بالحمام وأنه يحب الحمام",
+        "end_time": 1391.226,
+        "formatted_timestamp": "23:03",
+        "highlighted_content": null,
+        "id": 24523626,
+        "start_time": 1383.91,
+        "url": "https://faqieh.com/ar/media/882935?t=1383.91"
+      },
+      {
+        "content": "روى حديثا عن النبي صلى الله عليه وسلم وزاد فيه بزياده. هذه الزياده موضوعه مكذوبه لم يقلها رسول الله صلى الله عليه وسلم انما زادها غياث بن ابراهيم من اجل الخليفه. فقال",
+        "end_time": 1410.586,
+        "formatted_timestamp": "23:11",
+        "highlighted_content": null,
+        "id": 24523627,
+        "start_time": 1391.334,
+        "url": "https://faqieh.com/ar/media/882935?t=1391.334"
+      },
+      {
+        "content": "لا سبق إلا في نصل أو خف أو حافر أو جناح... أو جناح... أو جناح، جناح يعني الطائر، فزاد ووضع هذه الزيادة من عنده.",
+        "end_time": 1430.394,
+        "formatted_timestamp": "23:31",
+        "highlighted_content": null,
+        "id": 24523628,
+        "start_time": 1411.014,
+        "url": "https://faqieh.com/ar/media/882935?t=1411.014"
+      },
+      {
+        "content": "لماذا وضعها؟ ولماذا زادها؟ من أجل أن يتقرب إلى الخليفة ويفوز بحبه، فلما سمع الخليفة بذلك أمر بالمال لغياث بن إبراهيم",
+        "end_time": 1449.754,
+        "formatted_timestamp": "23:51",
+        "highlighted_content": null,
+        "id": 24523629,
+        "start_time": 1431.43,
+        "url": "https://faqieh.com/ar/media/882935?t=1431.43"
+      },
+      {
+        "content": "ليش؟ لأنه أدخل على قلبه الإيش؟ السرور، فهمتم هذا؟ فلما انصرف غياث بن إبراهيم عن مجلس الخليفة قال الخليفة: أشهدوا",
+        "end_time": 1466.682,
+        "formatted_timestamp": "24:10",
+        "highlighted_content": null,
+        "id": 24523630,
+        "start_time": 1450.662,
+        "url": "https://faqieh.com/ar/media/882935?t=1450.662"
+      },
+      {
+        "content": "أن قفا هذا قفا كذاب، يعني الخليفة يعلم أنه كاذب، أنه كذاب، وأن ما فعله هذا إنما فعله من أجل أن يفوز ببعض المال.",
+        "end_time": 1484.986,
+        "formatted_timestamp": "24:27",
+        "highlighted_content": null,
+        "id": 24523631,
+        "start_time": 1467.462,
+        "url": "https://faqieh.com/ar/media/882935?t=1467.462"
+      },
+      {
+        "content": "ويقال إن الخليفة قد ندم على ذلك وأمر بذبح الحمام لأنه",
+        "end_time": 1496.272,
+        "formatted_timestamp": "24:46",
+        "highlighted_content": null,
+        "id": 24523632,
+        "start_time": 1486.278,
+        "url": "https://faqieh.com/ar/media/882935?t=1486.278"
+      },
+      {
+        "content": "لأن لعبه بالحمام كان سببا في أن يكذب هذا الشخص على رسول الله صلى الله عليه وسلم، القصة هذه يعني فيها كلام عند المحدثين، لكن تذكر في كتب علوم الحديث ل كمثال يعني على أسباب",
+        "end_time": 1516.25,
+        "formatted_timestamp": "24:56",
+        "highlighted_content": null,
+        "id": 24523633,
+        "start_time": 1496.272,
+        "url": "https://faqieh.com/ar/media/882935?t=1496.272"
+      },
+      {
+        "content": "ان من اسباب وضع الاحاديث الكذب او التقرب الى الخلفاء والامراء اذا هذا سبب ومن الاسباب ايضا للكذب والوضع كما يقول العلماء التعصب التعصب",
+        "end_time": 1535.322,
+        "formatted_timestamp": "25:16",
+        "highlighted_content": null,
+        "id": 24523634,
+        "start_time": 1516.486,
+        "url": "https://faqieh.com/ar/media/882935?t=1516.486"
+      },
+      {
+        "content": "لذلك تجد أن بعض المتعصبين ربما وضعوا الأحاديث لذم بعض الأئمة وبعض العلماء كالأحاديث التي وضعت في ذم الإمام الشافعي من الذي وضع هذه الأحاديث بعض المنتسبين إلى مذهب أبي حنيفة",
+        "end_time": 1555.45,
+        "formatted_timestamp": "25:35",
+        "highlighted_content": null,
+        "id": 24523635,
+        "start_time": 1535.462,
+        "url": "https://faqieh.com/ar/media/882935?t=1535.462"
+      },
+      {
+        "content": "فبعض المنتسبين إلى مذهب أبي حنيفة وضع حديثا في ذم الإمام الشافعي وهو حديث سيكون في أمتي رجل أشد عليها من إبليس تخيل",
+        "end_time": 1575.194,
+        "formatted_timestamp": "25:56",
+        "highlighted_content": null,
+        "id": 24523636,
+        "start_time": 1556.326,
+        "url": "https://faqieh.com/ar/media/882935?t=1556.326"
+      },
+      {
+        "content": "رجل أشد عليها من إيش؟ من إبليس يقال له محمد بن إدريس، تمام؟ وأبو حنيفة سراج أمتي",
+        "end_time": 1589.434,
+        "formatted_timestamp": "26:15",
+        "highlighted_content": null,
+        "id": 24523637,
+        "start_time": 1575.238,
+        "url": "https://faqieh.com/ar/media/882935?t=1575.238"
+      },
+      {
+        "content": "وأبو حنيفة سراج أمته. فطبعا حديث ضعيف موضوع مكذوب قاتل الله من وضعه، ومن الأسباب التي تذكر في هذا أن أحد الرواة جاءه ابنه يبكي",
+        "end_time": 1609.402,
+        "formatted_timestamp": "26:30",
+        "highlighted_content": null,
+        "id": 24523638,
+        "start_time": 1590.726,
+        "url": "https://faqieh.com/ar/media/882935?t=1590.726"
+      },
+      {
+        "content": "يعني عادة من الكُتَّاب من دار التحفيظ من المكان الذي يحفظ فيه القران وهو يبكي كان يتعلم في الكتاب فضربه المعلم فعاد ولده يبكي فقال له والده ما الذي يبكيك؟ قال ضربني المعلم فقال هذا",
+        "end_time": 1632.688,
+        "formatted_timestamp": "26:51",
+        "highlighted_content": null,
+        "id": 24523639,
+        "start_time": 1611.046,
+        "url": "https://faqieh.com/ar/media/882935?t=1611.046"
+      },
+      {
+        "content": "اب او هذا الوالد لا اخزينهم فقال روى حديث هكذا بكل بساطة يعني وسهولة قال حدثنا فلان أنه قال حدثنا فلان أنه قال حدثنا فلان أن رسول الله صلى الله عليه وسلم قال معلموا صبيانكم شراركم",
+        "end_time": 1658.49,
+        "formatted_timestamp": "27:12",
+        "highlighted_content": null,
+        "id": 24523640,
+        "start_time": 1632.688,
+        "url": "https://faqieh.com/ar/media/882935?t=1632.688"
+      },
+      {
+        "content": "يعني أشر الناس هم معلموا الصبيان، فوضع حديثا وكذب على رسول الله صلى الله عليه وسلم لماذا؟ نكاية في معلم ولده الذي ضربه",
+        "end_time": 1675.258,
+        "formatted_timestamp": "27:38",
+        "highlighted_content": null,
+        "id": 24523641,
+        "start_time": 1658.95,
+        "url": "https://faqieh.com/ar/media/882935?t=1658.95"
+      },
+      {
+        "content": "ومن الأسباب كذلك التي ذكرها العلماء أسباب وضع الحديث الجهل. الجهل، خاصة من بعض المتعبدين فيضعون أحاديث في فضائل بعض الأعمال.",
+        "end_time": 1693.12,
+        "formatted_timestamp": "27:56",
+        "highlighted_content": null,
+        "id": 24523642,
+        "start_time": 1676.55,
+        "url": "https://faqieh.com/ar/media/882935?t=1676.55"
+      },
+      {
+        "content": "لماذا يضعون ويكذبون على رسول الله صلى الله عليه وسلم في وضع احاديث فضائل الاعمال من اجل ترغيب الناس في التعبد ومن اشهر هذه الامثله الحديث الطويل في فضائل سور القران",
+        "end_time": 1712.698,
+        "formatted_timestamp": "28:13",
+        "highlighted_content": null,
+        "id": 24523643,
+        "start_time": 1693.12,
+        "url": "https://faqieh.com/ar/media/882935?t=1693.12"
+      },
+      {
+        "content": "فيذكر القرآن سور القرآن سورة سورة ويذكر مع كل سورة من سور القرآن فضائل لهذه السورة كذلك من من هذه الأسباب كما قالوا التجارة وإرادة الكسب",
+        "end_time": 1732.794,
+        "formatted_timestamp": "28:33",
+        "highlighted_content": null,
+        "id": 24523644,
+        "start_time": 1713.606,
+        "url": "https://faqieh.com/ar/media/882935?t=1713.606"
+      },
+      {
+        "content": "التجار يريد ان يكذب على رسول الله صلى الله عليه وسلم من اجل ترويج السلعه حتى تروج السلعه ويشتريها الناس فمثلا كان بعض التجار",
+        "end_time": 1751.802,
+        "formatted_timestamp": "28:53",
+        "highlighted_content": null,
+        "id": 24523645,
+        "start_time": 1733.03,
+        "url": "https://faqieh.com/ar/media/882935?t=1733.03"
+      },
+      {
+        "content": "يبيع الجرجير، الجرجير هذا نوع من انواع الخضروات تمام فيريد من الناس",
+        "end_time": 1760.928,
+        "formatted_timestamp": "29:12",
+        "highlighted_content": null,
+        "id": 24523646,
+        "start_time": 1752.038,
+        "url": "https://faqieh.com/ar/media/882935?t=1752.038"
+      },
+      {
+        "content": "أن يشتروا الجرجير ويروج هذا بين الناس، فوضع حديثا فقال: لو تعلمون ما في الجرجير لزرعتموه ولو تحت السرير.",
+        "end_time": 1775.034,
+        "formatted_timestamp": "29:20",
+        "highlighted_content": null,
+        "id": 24523647,
+        "start_time": 1760.928,
+        "url": "https://faqieh.com/ar/media/882935?t=1760.928"
+      },
+      {
+        "content": "وآخر كان يبيع الهريسة ونوع من أنواع الحلوى المعروفة وروى حديثا فيقول عليكم بالهريسة فإنها تشد الظهر يعني تقوي الظهر",
+        "end_time": 1794.746,
+        "formatted_timestamp": "29:36",
+        "highlighted_content": null,
+        "id": 24523648,
+        "start_time": 1776.55,
+        "url": "https://faqieh.com/ar/media/882935?t=1776.55"
+      },
+      {
+        "content": "وطبعا انتم تعرفون جيدا ان عامه الناس كبيرهم وصغيرهم الان وهذا تقريبا كان منذ قديم يعانون من الام الظهر تجد الشاب ما زال في ريعان شبابه ويشتكي من الام الظهر فهذا كان داء قديما ايضا فحتي يروج",
+        "end_time": 1814.672,
+        "formatted_timestamp": "29:54",
+        "highlighted_content": null,
+        "id": 24523649,
+        "start_time": 1794.918,
+        "url": "https://faqieh.com/ar/media/882935?t=1794.918"
+      },
+      {
+        "content": "الهريسه قال عليكم بالهريسه فانها تشد الظهر فهذه بعض الاسباب في وضع الحديث والعلماء رحمهم الله تعالى لهم جهود عظيمه في محاربه الحديث الموضوع ولهذا صنفوا التصانيف الخاصه التي تجمع الاحاديث الموضوعه حتى يحذروا",
+        "end_time": 1840.976,
+        "formatted_timestamp": "30:14",
+        "highlighted_content": null,
+        "id": 24523650,
+        "start_time": 1814.672,
+        "url": "https://faqieh.com/ar/media/882935?t=1814.672"
+      },
+      {
+        "content": "الناس منها ومن اشهر المصنفات في هذا ما كتبه الحافظ ابن الجوزي رحمه الله وان كان قد تعقب في بعض الاحاديث التي اوردها في هذا الكتاب وله كتاب اسمه الموضوعات له كتاب اسمه الموضوعات كذلك",
+        "end_time": 1867.184,
+        "formatted_timestamp": "30:40",
+        "highlighted_content": null,
+        "id": 24523651,
+        "start_time": 1840.976,
+        "url": "https://faqieh.com/ar/media/882935?t=1840.976"
+      },
+      {
+        "content": "غيره من الأئمة كالإمام الشوكاني رحمه الله له كتاب أيضا كتاب الفوائد المجموعة في الأحاديث الموضوعة",
+        "end_time": 1879.29,
+        "formatted_timestamp": "31:07",
+        "highlighted_content": null,
+        "id": 24523652,
+        "start_time": 1867.184,
+        "url": "https://faqieh.com/ar/media/882935?t=1867.184"
+      },
+      {
+        "content": "وهذا الكتاب أيضا مطبوع ومشهور عند طلاب العلم فالعلماء رحمه الله تعالى رحمهم الله تعالى يقولون الحديث الموضوع لا تجوز روايته نعم تفضل يا شيخ محمد",
+        "end_time": 1897.114,
+        "formatted_timestamp": "31:20",
+        "highlighted_content": null,
+        "id": 24523653,
+        "start_time": 1880.742,
+        "url": "https://faqieh.com/ar/media/882935?t=1880.742"
+      },
+      {
+        "content": "طيب الحمد لله وبعد. فبنقول يا مشايخ بارك الله فيكم ان العلماء ذكروا ان الحديث الموضوع لا تجوز روايته الحديث الموضوع لا تجوز روايته ولا يجوز كذلك ذكره ممن يعلم انه موضوع.",
+        "end_time": 1916.88,
+        "formatted_timestamp": "31:37",
+        "highlighted_content": null,
+        "id": 24523654,
+        "start_time": 1897.126,
+        "url": "https://faqieh.com/ar/media/882935?t=1897.126"
+      },
+      {
+        "content": "إذا كنت تعلم أن هذا الحديث مكذوب أو أنه موضوع فلا يجوز لك أن تذكره ولا يجوز لك أن ترويه إلا لبيان وضعه أو لبيان كذبه على رسول الله صلى الله عليه وسلم",
+        "end_time": 1931.642,
+        "formatted_timestamp": "31:56",
+        "highlighted_content": null,
+        "id": 24523655,
+        "start_time": 1916.88,
+        "url": "https://faqieh.com/ar/media/882935?t=1916.88"
+      },
+      {
+        "content": "روى الإمام مسلم في مقدمة صحيحه: وعندما اقول في مقدمه الصحيح تفهم من هذا انه لا يشترط فيما ذكره رحمه الله تعالى في مقدمه الصحيح الصحه فشرط الصحه ليس في مقدمه الصحيح وانما في الاحاديث التي ذكرها رحمه الله تعالى",
+        "end_time": 1957.232,
+        "formatted_timestamp": "32:12",
+        "highlighted_content": null,
+        "id": 24523656,
+        "start_time": 1932.39,
+        "url": "https://faqieh.com/ar/media/882935?t=1932.39"
+      },
+      {
+        "content": "في اثناء الكتاب ولذلك ما رواه الامام مسلم في مقدمه الصحيح ليس له حكم ما اورده في الصحيح فروى الامام مسلم في مقدمه صحيحه ان النبي صلى الله عليه وسلم قال من حدث عني بحديث",
+        "end_time": 1976.752,
+        "formatted_timestamp": "32:37",
+        "highlighted_content": null,
+        "id": 24523657,
+        "start_time": 1957.232,
+        "url": "https://faqieh.com/ar/media/882935?t=1957.232"
+      },
+      {
+        "content": "من حدث عني بحديث يرى أنه كذب فهو أحد الكاذبين، وأنا أقول أنه كذب،",
+        "end_time": 1991.93,
+        "formatted_timestamp": "32:56",
+        "highlighted_content": null,
+        "id": 24523658,
+        "start_time": 1976.752,
+        "url": "https://faqieh.com/ar/media/882935?t=1976.752"
+      },
+      {
+        "content": "ضبطه العلماء بضبط اخر قال فهو احد الكاذبين بالمثنى والامام النووي رحمه الله تعالى قال عن هذا الضبط اللي هو احد الكاذبين هو ضبط حسن اما يرى يعني يظن ان هذا الحديث كذب او يرى",
+        "end_time": 2012.41,
+        "formatted_timestamp": "33:12",
+        "highlighted_content": null,
+        "id": 24523659,
+        "start_time": 1992.422,
+        "url": "https://faqieh.com/ar/media/882935?t=1992.422"
+      },
+      {
+        "content": "هو أن هذا الحديث كذب فهو أحد الكاذبين أو أحد الكاذبين، طيب فعلى ذلك ذكر هنا رحمه الله تعالى جملة من الأسباب للوقوع في الكذب في الخبر كما وضحنا.",
+        "end_time": 2029.53,
+        "formatted_timestamp": "33:33",
+        "highlighted_content": null,
+        "id": 24523660,
+        "start_time": 2013.478,
+        "url": "https://faqieh.com/ar/media/882935?t=2013.478"
+      },
+      {
+        "content": "قال رحمه الله: أو في الأصح كخبر مدعي الرسالة ايش معنى أو في الأصح؟ يعني قد يقطع بخبر الكذب في الأصح، يبقى ليس القطع بكذبه قطعًا بلا خلاف، وإنما أورد صورًا هل نقطع فيها بالكذب؟",
+        "end_time": 2055.52,
+        "formatted_timestamp": "33:50",
+        "highlighted_content": null,
+        "id": 24523661,
+        "start_time": 2030.278,
+        "url": "https://faqieh.com/ar/media/882935?t=2030.278"
+      },
+      {
+        "content": "بكذب الخبر هذا مما اختلف فيه العلماء بعض العلماء قال كما قال شيخ الإسلام هنا أيضا هذا مما نقطع بكذبه وبعض العلماء قال لا هذا ليس مما يقطع بكذبه",
+        "end_time": 2072.384,
+        "formatted_timestamp": "34:15",
+        "highlighted_content": null,
+        "id": 24523662,
+        "start_time": 2055.52,
+        "url": "https://faqieh.com/ar/media/882935?t=2055.52"
+      },
+      {
+        "content": "فهمتم هذه المسألة يا مشايخ؟ يبقى ما سأذكره الآن سيذكر لنا صور بعض العلماء قال هذا أيضا من المقطوع بكذبه وبعض العلماء قال هذا ليس من المقطوع بكذبه مثل ماذا قال كخبر مدعي الرسالة.",
+        "end_time": 2092.346,
+        "formatted_timestamp": "34:32",
+        "highlighted_content": null,
+        "id": 24523663,
+        "start_time": 2072.384,
+        "url": "https://faqieh.com/ar/media/882935?t=2072.384"
+      },
+      {
+        "content": "قال كخبر مدعي الرسالة. فالقطع بالكذب هنا ليس محل إجماع، لكن على الأصح أننا نقطع بكذب من يدعي الرسالة، من يدعي النبوة.",
+        "end_time": 2112.432,
+        "formatted_timestamp": "34:53",
+        "highlighted_content": null,
+        "id": 24523664,
+        "start_time": 2093.542,
+        "url": "https://faqieh.com/ar/media/882935?t=2093.542"
+      },
+      {
+        "content": "طيب مقابل الأصح أننا لا نقطع بكذبه قال بلا معجزة وتصديق الصادق يعني إذا ادعى شخص الرسالة أو النبوة ادعى أنه رسول من عند الله تبارك وتعالى.",
+        "end_time": 2130.874,
+        "formatted_timestamp": "35:12",
+        "highlighted_content": null,
+        "id": 24523665,
+        "start_time": 2112.432,
+        "url": "https://faqieh.com/ar/media/882935?t=2112.432"
+      },
+      {
+        "content": "وليس معه معجزة تبين صدقه، هذا أولا، وليس هناك تصديق الصادق له،",
+        "end_time": 2142.65,
+        "formatted_timestamp": "35:31",
+        "highlighted_content": null,
+        "id": 24523666,
+        "start_time": 2131.046,
+        "url": "https://faqieh.com/ar/media/882935?t=2131.046"
+      },
+      {
+        "content": "من المراد بالصادق هنا يعني النبي الذي قبله تمام النبي الذي قبله لم يقل انه صادق",
+        "end_time": 2155.264,
+        "formatted_timestamp": "35:43",
+        "highlighted_content": null,
+        "id": 24523667,
+        "start_time": 2143.686,
+        "url": "https://faqieh.com/ar/media/882935?t=2143.686"
+      },
+      {
+        "content": "فليس معه معجزه وليس له وليس معه تصديق من صادق فخبر هذا الشخص هل هو مقطوع بكذبه نعم الاصح انه مقطوع بكذبه ليش؟ قالوا لان الرساله عن الله تبارك وتعالى دعوه",
+        "end_time": 2174.864,
+        "formatted_timestamp": "35:55",
+        "highlighted_content": null,
+        "id": 24523668,
+        "start_time": 2155.264,
+        "url": "https://faqieh.com/ar/media/882935?t=2155.264"
+      },
+      {
+        "content": "أنه أو ادعاء أنه رسول من عند الله سبحانه وتعالى هذا على خلاف العادة هذا على خلاف العادة والعادة تقتضي وتقطع بكذب من يدعي ويخالف ذلك بلا دليل",
+        "end_time": 2193.312,
+        "formatted_timestamp": "36:14",
+        "highlighted_content": null,
+        "id": 24523669,
+        "start_time": 2174.864,
+        "url": "https://faqieh.com/ar/media/882935?t=2174.864"
+      },
+      {
+        "content": "فلهذا نقطع بكذب هذا الشخص. طيب إذن تلاحظ هنا أنه يقول إيش؟ كخبر مدعي الرسالة. طيب مدعي النبوة ادعى أنه يوحى إليه.",
+        "end_time": 2209.786,
+        "formatted_timestamp": "36:33",
+        "highlighted_content": null,
+        "id": 24523670,
+        "start_time": 2193.312,
+        "url": "https://faqieh.com/ar/media/882935?t=2193.312"
+      },
+      {
+        "content": "ادعى أنه يوحى إليه لكن لا يبلغ، يبقى مقتضى كلام المؤلف رحمه الله أننا لا نقطع بكذب مدعي النبوة.",
+        "end_time": 2222.842,
+        "formatted_timestamp": "36:49",
+        "highlighted_content": null,
+        "id": 24523671,
+        "start_time": 2209.798,
+        "url": "https://faqieh.com/ar/media/882935?t=2209.798"
+      },
+      {
+        "content": "لا نقطع بكاتب ايش؟ مدعي النبوة بخلاف مدعي الرسالة ايش الفرق بين مدعي الرسالة ومدعي النبوة؟ مدعي الرسالة مأمور بالتبليغ كما يقول العلماء مدعي النبوة غير مأمور بالتبليغ",
+        "end_time": 2242.714,
+        "formatted_timestamp": "37:04",
+        "highlighted_content": null,
+        "id": 24523672,
+        "start_time": 2224.102,
+        "url": "https://faqieh.com/ar/media/882935?t=2224.102"
+      },
+      {
+        "content": "تمام فلو جاء من يدعي النبوة وأخبرنا بخبر هل نقطع بكذبه ولا لا؟ فقالوا هنا أننا لا نقطع بكذبه",
+        "end_time": 2256.656,
+        "formatted_timestamp": "37:23",
+        "highlighted_content": null,
+        "id": 24523673,
+        "start_time": 2243.014,
+        "url": "https://faqieh.com/ar/media/882935?t=2243.014"
+      },
+      {
+        "content": "وهذا طبعا لابد ان تنتبه لمساله ان هذا قبل نزول الوحي قبل نزول قول الله سبحانه وتعالى ولكن رسول الله وخاتم النبيين لكن الان بعد ان ختمت الرساله والنبوه بالنبي صلى الله عليه",
+        "end_time": 2276.336,
+        "formatted_timestamp": "37:36",
+        "highlighted_content": null,
+        "id": 24523674,
+        "start_time": 2256.656,
+        "url": "https://faqieh.com/ar/media/882935?t=2256.656"
+      },
+      {
+        "content": "صلى الله عليه وسلم لو جاء شخص وادعى النبوة هل نقطع بكذبه ولا لا نقطع ها نقطع بكذبه قولا واحدا تمام",
+        "end_time": 2289.44,
+        "formatted_timestamp": "37:56",
+        "highlighted_content": null,
+        "id": 24523675,
+        "start_time": 2276.336,
+        "url": "https://faqieh.com/ar/media/882935?t=2276.336"
+      },
+      {
+        "content": "فاذا هذه المساله مفترضه فيما قبل رساله النبي صلى الله عليه وسلم. اما بعد مبعث رسول الله صلى الله عليه وسلم فانه لا نبي بعده عليه الصلاه والسلام. وبالتالي لو جاء شخص وادعى الرساله او ادعى النبوه فنحن نقطع بكذب",
+        "end_time": 2309.008,
+        "formatted_timestamp": "38:09",
+        "highlighted_content": null,
+        "id": 24523676,
+        "start_time": 2289.44,
+        "url": "https://faqieh.com/ar/media/882935?t=2289.44"
+      },
+      {
+        "content": "بكذب هذا المدعي ثم قال: وخبر قال: وخبر نقب عنه ولم يوجد عند أهله",
+        "end_time": 2326.042,
+        "formatted_timestamp": "38:29",
+        "highlighted_content": null,
+        "id": 24523677,
+        "start_time": 2309.008,
+        "url": "https://faqieh.com/ar/media/882935?t=2309.008"
+      },
+      {
+        "content": "خبر نقب عنه يعني إيش نقب عنه؟ يعني فتش وبحث عن هذا الخبر ولم يوجد عند أهله، ولم يوجد عند أهله.",
+        "end_time": 2341.402,
+        "formatted_timestamp": "38:47",
+        "highlighted_content": null,
+        "id": 24523678,
+        "start_time": 2327.302,
+        "url": "https://faqieh.com/ar/media/882935?t=2327.302"
+      },
+      {
+        "content": "فهذا أيضا مما يقطع بكذبه على الأصح الخبر الذي بحث عنه في كتب الحديث وكتب الاصول الحديثيه ولم نجده موجودا عند الائمه ممن رووا الاحاديث فان العاده تقطع بكذب ناقل هذا الحديث وهذا طبعا بعد ان",
+        "end_time": 2374.896,
+        "formatted_timestamp": "39:05",
+        "highlighted_content": null,
+        "id": 24523679,
+        "start_time": 2345.798,
+        "url": "https://faqieh.com/ar/media/882935?t=2345.798"
+      },
+      {
+        "content": "استقرت الاخبار هذا بعد ان استقرت الاخبار ودونت الكتب وكتبت فيها الاحاديث فاننا نقطع بكذب من ادعى هذا الخبر ونقل هذا الخبر طيب قبل استقرار الاخبار قبل تدوين الاحاديث هل نقطع بذلك؟",
+        "end_time": 2397.36,
+        "formatted_timestamp": "39:34",
+        "highlighted_content": null,
+        "id": 24523680,
+        "start_time": 2374.896,
+        "url": "https://faqieh.com/ar/media/882935?t=2374.896"
+      },
+      {
+        "content": "الجواب: لا، لا نقطع بذلك. ليش؟ لأن الرواة يروي بعضهم ما ليس عند غيره. الرواة يروي بعضهم ما ليس",
+        "end_time": 2410.01,
+        "formatted_timestamp": "39:57",
+        "highlighted_content": null,
+        "id": 24523681,
+        "start_time": 2397.36,
+        "url": "https://faqieh.com/ar/media/882935?t=2397.36"
+      },
+      {
+        "content": "فمن أجل أن نقطع بكذب الخبر هذا بعيد، لا يمكن هنا أننا لا نقطع أننا نقطع بكذبه، قال بعد ذلك: وما نقل أحدا.",
+        "end_time": 2425.658,
+        "formatted_timestamp": "40:10",
+        "highlighted_content": null,
+        "id": 24523682,
+        "start_time": 2410.374,
+        "url": "https://faqieh.com/ar/media/882935?t=2410.374"
+      },
+      {
+        "content": "فيما تتوافر الدواعي على نقله. ما نقل أحدا، فيما تتوافر الدواعي على نقله. هذا أيضا مما يقطع بكذبه.",
+        "end_time": 2442.97,
+        "formatted_timestamp": "40:25",
+        "highlighted_content": null,
+        "id": 24523683,
+        "start_time": 2425.702,
+        "url": "https://faqieh.com/ar/media/882935?t=2425.702"
+      },
+      {
+        "content": "هذا أيضا مما يقطع بكذبه الذي ينقل آحاد ليس على سبيل التواتر إنما نقل على سبيل الآحاد نقله واحد عن واحد أو اثنين مثلا أو ثلاثة المهم أنه لم يبلغ لم يبلغ عدد التواتر فهنا",
+        "end_time": 2463.706,
+        "formatted_timestamp": "40:43",
+        "highlighted_content": null,
+        "id": 24523684,
+        "start_time": 2443.718,
+        "url": "https://faqieh.com/ar/media/882935?t=2443.718"
+      },
+      {
+        "content": "ننظر لو كانت الدواعي تتوفر على نقل هذا الخبر ومع ذلك وجدنا ان بعض الناس فقط هم الذين نقلوه فهذا دليل على كذبه فهذا دليل على كذبه كما لو كان هذا الخبر مما يتعلق",
+        "end_time": 2483.824,
+        "formatted_timestamp": "41:04",
+        "highlighted_content": null,
+        "id": 24523685,
+        "start_time": 2464.07,
+        "url": "https://faqieh.com/ar/media/882935?t=2464.07"
+      },
+      {
+        "content": "تتعلق مثلا باصل من اصول الدين فهذا تتوافر الهمم على نقله تواترا لا آحادا فإذا نقلت آحادا فهذا دليل على أنه غير صحيح، طيب من أوضح الأمثلة على ذلك يا",
+        "end_time": 2504.512,
+        "formatted_timestamp": "41:23",
+        "highlighted_content": null,
+        "id": 24523686,
+        "start_time": 2483.824,
+        "url": "https://faqieh.com/ar/media/882935?t=2483.824"
+      },
+      {
+        "content": "من أوضح الأمثلة على ذلك ما ينقله الرافضة من إمامة علي بن أبي طالب رضي الله تعالى عنه وأنه مستحق للإمامة على أبي بكر وعمر",
+        "end_time": 2521.498,
+        "formatted_timestamp": "41:44",
+        "highlighted_content": null,
+        "id": 24523687,
+        "start_time": 2504.512,
+        "url": "https://faqieh.com/ar/media/882935?t=2504.512"
+      },
+      {
+        "content": "فنجد مثلا إن الإمامية يروون خبرًا: أنت الخليفة من بعدي، نظرنا.",
+        "end_time": 2532.506,
+        "formatted_timestamp": "42:02",
+        "highlighted_content": null,
+        "id": 24523688,
+        "start_time": 2522.406,
+        "url": "https://faqieh.com/ar/media/882935?t=2522.406"
+      },
+      {
+        "content": "فوجدنا أن هذا الخبر يتعلق بأصل من أصول الدين، وهو الخلافة والإمامة، فهي عند الرافضة",
+        "end_time": 2543.578,
+        "formatted_timestamp": "42:13",
+        "highlighted_content": null,
+        "id": 24523689,
+        "start_time": 2533.51,
+        "url": "https://faqieh.com/ar/media/882935?t=2533.51"
+      },
+      {
+        "content": "كما تعلمون هي أصل من أصول الدين بل هي أهم الأصول عند الرافضة ومع ذلك نظرنا فوجدنا أن هذا الخبر لم ينقل تواترا وإنما نقل آحادا.",
+        "end_time": 2561.178,
+        "formatted_timestamp": "42:23",
+        "highlighted_content": null,
+        "id": 24523690,
+        "start_time": 2543.846,
+        "url": "https://faqieh.com/ar/media/882935?t=2543.846"
+      },
+      {
+        "content": "فعدم تواتر هذا الخبر في أصل هو من أهم أصول الدين، هذا دليل على أنه كذب، وأنه غير صحيح، وأن فئة فقط هم الذين تناقلوا هذا الخبر لهواهم.",
+        "end_time": 2580.314,
+        "formatted_timestamp": "42:41",
+        "highlighted_content": null,
+        "id": 24523691,
+        "start_time": 2561.638,
+        "url": "https://faqieh.com/ar/media/882935?t=2561.638"
+      },
+      {
+        "content": "أو لبدعتهم، وقد يناقش الرافضة في هذا أيضا من باب يعني تتمة المعلومة أن يقال لهم: هل علي بن أبي طالب رضي الله عنه علم بهذا الخبر أم لا؟",
+        "end_time": 2598.586,
+        "formatted_timestamp": "43:00",
+        "highlighted_content": null,
+        "id": 24523692,
+        "start_time": 2580.326,
+        "url": "https://faqieh.com/ar/media/882935?t=2580.326"
+      },
+      {
+        "content": "فإن قالوا لم يعلم... فإن قالوا لم يعلم فإنهم جهلوه رضي الله عنه وإن قالوا علم فيقال إذا كيف ترك",
+        "end_time": 2617.05,
+        "formatted_timestamp": "43:18",
+        "highlighted_content": null,
+        "id": 24523693,
+        "start_time": 2598.79,
+        "url": "https://faqieh.com/ar/media/882935?t=2598.79"
+      },
+      {
+        "content": "أمرا واجبا وأصلا مهما كهذا الأصل ولم ينقله ولم يروه ويخبر به فعلى كل الأحوال",
+        "end_time": 2631.354,
+        "formatted_timestamp": "43:37",
+        "highlighted_content": null,
+        "id": 24523694,
+        "start_time": 2617.958,
+        "url": "https://faqieh.com/ar/media/882935?t=2617.958"
+      },
+      {
+        "content": "فعلى كل الأحوال نقول: إن هذا مما يقطع بكذبه أيضًا على الأصح. خبر مدعي الرسالة بلا معجزة وتصديق الصادق، وخبر نُقِب عنه ولم يوجد عند أهله، وكذلك ما نُقِل آحادًا فيما تتوفر الدواعي على نقله.",
+        "end_time": 2650.266,
+        "formatted_timestamp": "43:51",
+        "highlighted_content": null,
+        "id": 24523695,
+        "start_time": 2631.782,
+        "url": "https://faqieh.com/ar/media/882935?t=2631.782"
+      },
+      {
+        "content": "ثم قال بعد ذلك رحمه الله: واما بصدقه. ايش معنى واما بصدقه؟ يعني الخبر قد يقطع بكونه صادقا خبر الصادق خبر هذا",
+        "end_time": 2670.33,
+        "formatted_timestamp": "44:11",
+        "highlighted_content": null,
+        "id": 24523696,
+        "start_time": 2651.11,
+        "url": "https://faqieh.com/ar/media/882935?t=2651.11"
+      },
+      {
+        "content": "قد يقطع بكونه صادقا كخبر الصادق خبر الصادق هو رب العالمين سبحانه وتعالى خبر رب العالمين سبحانه وتعالى مقطوع بصدقه لان الله عز وجل منزه عن الكذب الله تبارك وتعالى منزه عن",
+        "end_time": 2690.288,
+        "formatted_timestamp": "44:30",
+        "highlighted_content": null,
+        "id": 24523697,
+        "start_time": 2670.534,
+        "url": "https://faqieh.com/ar/media/882935?t=2670.534"
+      },
+      {
+        "content": "الكذب فكل خبر جاء عن الله سبحانه وتعالى كذلك خبر",
+        "end_time": 2698.432,
+        "formatted_timestamp": "44:50",
+        "highlighted_content": null,
+        "id": 24523698,
+        "start_time": 2690.288,
+        "url": "https://faqieh.com/ar/media/882935?t=2690.288"
+      },
+      {
+        "content": "جاءنا عن رسول الله صلى الله عليه وسلم مباشرة فهذا مقطوع بصدقه انتبه انت الان امام رسول الله صلى الله عليه وسلم جالس امام",
+        "end_time": 2712.528,
+        "formatted_timestamp": "44:58",
+        "highlighted_content": null,
+        "id": 24523699,
+        "start_time": 2698.432,
+        "url": "https://faqieh.com/ar/media/882935?t=2698.432"
+      },
+      {
+        "content": "فأخبرك رسول الله صلى الله عليه وسلم بخبر مباشرة هكذا هذا الخبر مقطوع بصدقه ولا لا؟ نعم هذا الخبر مقطوع بصدقه إذا سمعته من رسول الله صلى الله عليه وسلم مباشرة تمام ولهذا يقول هنا",
+        "end_time": 2732.208,
+        "formatted_timestamp": "45:12",
+        "highlighted_content": null,
+        "id": 24523700,
+        "start_time": 2712.528,
+        "url": "https://faqieh.com/ar/media/882935?t=2712.528"
+      },
+      {
+        "content": "كخبر الصادق قال وبعض المنسوب للنبي صلى الله عليه وسلم ايش معنى ايش معنى مع بعض المنسوب يعني هناك ايضا بعض ما هو منقول عن رسول الله صلى الله عليه وسلم نحن نقطع بصدقه",
+        "end_time": 2751.386,
+        "formatted_timestamp": "45:32",
+        "highlighted_content": null,
+        "id": 24523701,
+        "start_time": 2732.208,
+        "url": "https://faqieh.com/ar/media/882935?t=2732.208"
+      },
+      {
+        "content": "يبقى انت لم تسمع مباشره من رسول الله وانما سمعت بواسطه ومع ذلك نقطع بصدق هذا الخبر تمام يا مشايخ فاهمنا قال والمتواتر",
+        "end_time": 2769.178,
+        "formatted_timestamp": "45:51",
+        "highlighted_content": null,
+        "id": 24523702,
+        "start_time": 2751.942,
+        "url": "https://faqieh.com/ar/media/882935?t=2751.942"
+      },
+      {
+        "content": "قال: والمتواتر. يعني كذلك الخبر المتواتر هذا مقطوع بصدقه وما هو الخبر المتواتر؟ عرفه لنا فقال: وهو خبر جمع",
+        "end_time": 2787.002,
+        "formatted_timestamp": "46:09",
+        "highlighted_content": null,
+        "id": 24523703,
+        "start_time": 2769.254,
+        "url": "https://faqieh.com/ar/media/882935?t=2769.254"
+      },
+      {
+        "content": "يمتنع تواطؤهم على الكذب عن محسوس، وحصول العلم آية اجتماع شرائطه، ولا تكفي الأربعة، والأصح أن ما زاد عليها صالح من غير ضبط.",
+        "end_time": 2807.226,
+        "formatted_timestamp": "46:27",
+        "highlighted_content": null,
+        "id": 24523704,
+        "start_time": 2787.686,
+        "url": "https://faqieh.com/ar/media/882935?t=2787.686"
+      },
+      {
+        "content": "وأنه لا يشترط فيه إسلام، ولا عدم احتواء بلد، وأن العلم فيه ضروري.",
+        "end_time": 2818.362,
+        "formatted_timestamp": "46:47",
+        "highlighted_content": null,
+        "id": 24523705,
+        "start_time": 2807.27,
+        "url": "https://faqieh.com/ar/media/882935?t=2807.27"
+      },
+      {
+        "content": "يعرف لنا ما هو الخبر المتواتر. الخبر المتواتر، الخبر المتواتر أي المتواتر لفظا ومعنى، انتبه لهذه المسألة.",
+        "end_time": 2835.418,
+        "formatted_timestamp": "46:58",
+        "highlighted_content": null,
+        "id": 24523706,
+        "start_time": 2818.918,
+        "url": "https://faqieh.com/ar/media/882935?t=2818.918"
+      },
+      {
+        "content": "المتواتر لفظا ومعنى هذا هو المقطوع بصدقه كذلك المتواتر لفظا هذا أيضا مقطوع بصدقه طيب المتواتر معنى",
+        "end_time": 2853.178,
+        "formatted_timestamp": "47:15",
+        "highlighted_content": null,
+        "id": 24523707,
+        "start_time": 2835.43,
+        "url": "https://faqieh.com/ar/media/882935?t=2835.43"
+      },
+      {
+        "content": "هذا ليس مقطوعا بصدقي. فعندنا الآن المتواتر لفظا ومعنى هذا مقطوع بصدقه. المتواتر لفظا فهذا مقطوع بصدقه. طيب المتواتر معنى هذا ليس مقطوعا بصدقه. لماذا يا مشايخ قالوا",
+        "end_time": 2878.138,
+        "formatted_timestamp": "47:34",
+        "highlighted_content": null,
+        "id": 24523708,
+        "start_time": 2854.694,
+        "url": "https://faqieh.com/ar/media/882935?t=2854.694"
+      },
+      {
+        "content": "لأن المتواتر معنى جاء من عدة طرق... جاء من عدة أسانيد تدل على معنى كلي... تدل على معنى كلي... هذه الطرق",
+        "end_time": 2898.042,
+        "formatted_timestamp": "47:59",
+        "highlighted_content": null,
+        "id": 24523709,
+        "start_time": 2879.078,
+        "url": "https://faqieh.com/ar/media/882935?t=2879.078"
+      },
+      {
+        "content": "هي طرق أحاد في ذاتها فهمتم هذا هذه الطرق هي طرق أحاد في ذاتها لكن أفادت التواتر من جهة الايش من جهة المعنى فقط",
+        "end_time": 2914.938,
+        "formatted_timestamp": "48:18",
+        "highlighted_content": null,
+        "id": 24523710,
+        "start_time": 2898.63,
+        "url": "https://faqieh.com/ar/media/882935?t=2898.63"
+      },
+      {
+        "content": "تمام كده؟ طيب، ممكن نضرب مثلًا على هذا بـ المتواتر المعنوي يعني.",
+        "end_time": 2923.994,
+        "formatted_timestamp": "48:35",
+        "highlighted_content": null,
+        "id": 24523711,
+        "start_time": 2915.366,
+        "url": "https://faqieh.com/ar/media/882935?t=2915.366"
+      },
+      {
+        "content": "برفع النبي صلى الله عليه وسلم يده في الدعاء هذا متواتر من جهه الايش من جهه المعنى فجاءت احاديث آحاد كثيرة",
+        "end_time": 2936.096,
+        "formatted_timestamp": "48:44",
+        "highlighted_content": null,
+        "id": 24523712,
+        "start_time": 2924.454,
+        "url": "https://faqieh.com/ar/media/882935?t=2924.454"
+      },
+      {
+        "content": "في عدة مواضع وفي عدة أزمنة وفي عدة أوقات فيها أن النبي صلى الله عليه وسلم كان إذا دعا رفع يديه مثل ماذا؟ مثل رفع اليدين عند الاستسقاء",
+        "end_time": 2955.13,
+        "formatted_timestamp": "48:56",
+        "highlighted_content": null,
+        "id": 24523713,
+        "start_time": 2936.096,
+        "url": "https://faqieh.com/ar/media/882935?t=2936.096"
+      },
+      {
+        "content": "تمام، فهذا حديث آحد أنه كان إذا استسقى رفع يديه، طيب هل يمكن أن يكون هذا الخبر ضعيف؟ يمكن لكن عندنا أحاديث أخرى",
+        "end_time": 2973.434,
+        "formatted_timestamp": "49:15",
+        "highlighted_content": null,
+        "id": 24523714,
+        "start_time": 2955.462,
+        "url": "https://faqieh.com/ar/media/882935?t=2955.462"
+      },
+      {
+        "content": "بمجموعها تدل على وجود هذا المعنى، أعني رفع اليدين عند الدعاء.",
+        "end_time": 2982.074,
+        "formatted_timestamp": "49:33",
+        "highlighted_content": null,
+        "id": 24523715,
+        "start_time": 2973.894,
+        "url": "https://faqieh.com/ar/media/882935?t=2973.894"
+      },
+      {
+        "content": "فهو من جهة المعنى متواتر لكن من جهة الطرق التي جاءت بها أو منها هذه الأحاديث هي أحاديث آحاد لا يستبعد أن يكون فيها ما هو ضعيف",
+        "end_time": 2999.29,
+        "formatted_timestamp": "49:42",
+        "highlighted_content": null,
+        "id": 24523716,
+        "start_time": 2982.278,
+        "url": "https://faqieh.com/ar/media/882935?t=2982.278"
+      },
+      {
+        "content": "يبين من المقطوع بصدقه المتواتر لفظا ومعنى او لفظا فقط او معنى من جهه المعنى كما بينا طيب ما هو",
+        "end_time": 3013.946,
+        "formatted_timestamp": "49:59",
+        "highlighted_content": null,
+        "id": 24523717,
+        "start_time": 2999.494,
+        "url": "https://faqieh.com/ar/media/882935?t=2999.494"
+      },
+      {
+        "content": "الخبر المتواتر يبين لنا ان الخبر المتواتر هو ما اخبر به جمع خرج بذلك ما اخبر به واحد فانه لا يكون متواترا ويمتنع تواطؤهم على الكذب",
+        "end_time": 3034.234,
+        "formatted_timestamp": "50:14",
+        "highlighted_content": null,
+        "id": 24523718,
+        "start_time": 3014.246,
+        "url": "https://faqieh.com/ar/media/882935?t=3014.246"
+      },
+      {
+        "content": "فخرج بذلك ما رواه جمع: لا يمتنع تواطؤهم على الكذب، فهذا ليس بمتواتر، طيب، عن مثلهم",
+        "end_time": 3052.57,
+        "formatted_timestamp": "50:36",
+        "highlighted_content": null,
+        "id": 24523719,
+        "start_time": 3036.006,
+        "url": "https://faqieh.com/ar/media/882935?t=3036.006"
+      },
+      {
+        "content": "الى المخبر عنه يعني لابد ان يكون روايه هذا الخبر من جمع يمتنع تواطؤهم على الكذب وان يكونوا قد رووا هذا الخبر عن مثلهم يعني عن جمع اخر يستحيل ان يجتمع هؤلاء على الكذب",
+        "end_time": 3072.794,
+        "formatted_timestamp": "50:53",
+        "highlighted_content": null,
+        "id": 24523720,
+        "start_time": 3053.03,
+        "url": "https://faqieh.com/ar/media/882935?t=3053.03"
+      },
+      {
+        "content": "يبقى إذن الجمع هنا موجود في طبقة واحدة ولا في كل الطبقات؟ في كل الطبقات، فهمتم هذا؟ موجود في كل الطبقات.",
+        "end_time": 3086.784,
+        "formatted_timestamp": "51:13",
+        "highlighted_content": null,
+        "id": 24523721,
+        "start_time": 3073.734,
+        "url": "https://faqieh.com/ar/media/882935?t=3073.734"
+      },
+      {
+        "content": "قال عن محسوس، ايش معنى عن محسوس؟ يعني سمعت، رأيت، شممت، فخرج بذلك ما لو أسند هذا الخبر إلى غير محسوس طيب، إذن",
+        "end_time": 3105.76,
+        "formatted_timestamp": "51:26",
+        "highlighted_content": null,
+        "id": 24523722,
+        "start_time": 3086.784,
+        "url": "https://faqieh.com/ar/media/882935?t=3086.784"
+      },
+      {
+        "content": "ما المراد بالمحسوس هنا؟ يعني ما يدرك بالحواس؛ السمع والبصر، فالإخبار عن مشاهدة، الإخبار عن سمع، الإخبار عن لمس إلى غير ذلك.",
+        "end_time": 3119.834,
+        "formatted_timestamp": "51:45",
+        "highlighted_content": null,
+        "id": 24523723,
+        "start_time": 3105.76,
+        "url": "https://faqieh.com/ar/media/882935?t=3105.76"
+      },
+      {
+        "content": "يبقى إذا تفهم من هذا -بارك الله فيك- أن المعقول لا يقطع بصدقه، ليش؟ لجواز الغلط والكذب فيه في غير معصوم.",
+        "end_time": 3138.714,
+        "formatted_timestamp": "52:00",
+        "highlighted_content": null,
+        "id": 24523724,
+        "start_time": 3120.102,
+        "url": "https://faqieh.com/ar/media/882935?t=3120.102"
+      },
+      {
+        "content": "ومثل العلماء على ذلك بخبر الفلاسفه في قدم العاده. الفلاسفه هؤلاء جمع وليس جمعا؟ ها؟ الفلاسفه جمع وليس جمعا؟ جمع صحيح ويتناقلون هذا طبقه عن طبقه.",
+        "end_time": 3159.642,
+        "formatted_timestamp": "52:20",
+        "highlighted_content": null,
+        "id": 24523725,
+        "start_time": 3140.486,
+        "url": "https://faqieh.com/ar/media/882935?t=3140.486"
+      },
+      {
+        "content": "ويستحيل... يستحيل أن يتفق كل هؤلاء على الكذب، لكن نظرنا فوجدنا أن هذا الخبر.",
+        "end_time": 3172.346,
+        "formatted_timestamp": "52:40",
+        "highlighted_content": null,
+        "id": 24523726,
+        "start_time": 3160.454,
+        "url": "https://faqieh.com/ar/media/882935?t=3160.454"
+      },
+      {
+        "content": "لا يستند إلى أمر محسوس، وإنما يستند إلى ماذا؟ يستند إلى أمر معقول، وهو قدم العالم وأزلية العالم،",
+        "end_time": 3189.306,
+        "formatted_timestamp": "52:53",
+        "highlighted_content": null,
+        "id": 24523727,
+        "start_time": 3173.158,
+        "url": "https://faqieh.com/ar/media/882935?t=3173.158"
+      },
+      {
+        "content": "ولهذا لا يدخل في قسم المتواتر فإخبار الفلاسفة بقدم العالم هذا مما يقطع بكذبه ولا يمكن أن يدخل في المتواتر لأنه لا يستند على ايش؟ لا يستند على محسوس وإنما يستند على معقول فهمتم هذا؟ طيب.",
+        "end_time": 3214.106,
+        "formatted_timestamp": "53:10",
+        "highlighted_content": null,
+        "id": 24523728,
+        "start_time": 3190.054,
+        "url": "https://faqieh.com/ar/media/882935?t=3190.054"
+      },
+      {
+        "content": "ثم بين لنا بعد ذلك فقال: وحصول العلم آية اجتماع شرائطه. إذن كيف نعرف أن هذا الخبر قد بلغ مبلغ التواتر؟",
+        "end_time": 3241.882,
+        "formatted_timestamp": "53:43",
+        "highlighted_content": null,
+        "id": 24523729,
+        "start_time": 3223.942,
+        "url": "https://faqieh.com/ar/media/882935?t=3223.942"
+      },
+      {
+        "content": "يقول هنا إنه ضابط هذا، ضابط هذا حصول العلم، حصول العلم، يعني حصول العلم الذي يكون من مضمون هذا الخبر.",
+        "end_time": 3260.57,
+        "formatted_timestamp": "54:02",
+        "highlighted_content": null,
+        "id": 24523730,
+        "start_time": 3242.374,
+        "url": "https://faqieh.com/ar/media/882935?t=3242.374"
+      },
+      {
+        "content": "وهو علم ضروري، كما سنعرف إن شاء الله في كلامه، فعلامة اجتماع هذه الشرائط، الشرائط الثلاثة التي ذكرها في تعريف المتواتر، أن يرويه جمع",
+        "end_time": 3274.608,
+        "formatted_timestamp": "54:21",
+        "highlighted_content": null,
+        "id": 24523731,
+        "start_time": 3261.734,
+        "url": "https://faqieh.com/ar/media/882935?t=3261.734"
+      },
+      {
+        "content": "عن مثله ويمتنع تواطؤهم على الكذب ومستندهم في هذا هو الحس علامه اجتماع هذه الشروط الثلاثه في المتواتر هو ان يكون هو حصول العلم فلو حصل عندنا العلم يعني الضروري",
+        "end_time": 3294.256,
+        "formatted_timestamp": "54:34",
+        "highlighted_content": null,
+        "id": 24523732,
+        "start_time": 3274.608,
+        "url": "https://faqieh.com/ar/media/882935?t=3274.608"
+      },
+      {
+        "content": "فهذا علامة على اجتماع الشرائط. تمام؟ يعني العلم الضروري اليقين. قال بعد ذلك: ولا تكفي الأربعة.",
+        "end_time": 3311.898,
+        "formatted_timestamp": "54:54",
+        "highlighted_content": null,
+        "id": 24523733,
+        "start_time": 3294.256,
+        "url": "https://faqieh.com/ar/media/882935?t=3294.256"
+      },
+      {
+        "content": "ايش معنى لا تكفي الاربعه يشير بهذا الى ايش احنا اتفقنا ان المتواتر لابد ان يرويه جمع صح ولا لا طيب هل يكفي ان يكون هذا الجمع اربعه هل يكفي ان يكون هذا الجمع اربعه",
+        "end_time": 3328.282,
+        "formatted_timestamp": "55:12",
+        "highlighted_content": null,
+        "id": 24523734,
+        "start_time": 3312.326,
+        "url": "https://faqieh.com/ar/media/882935?t=3312.326"
+      },
+      {
+        "content": "فهنا يقول: هذا العدد اللي هو الأربعة لا يكفي، لا يكفي أن يتناقل الخبر المتواتر أربعة فقط، لأن هؤلاء الأربعة، انتبه الآن، لأن هؤلاء الأربعة لو شهدوا في الزنا،",
+        "end_time": 3348.304,
+        "formatted_timestamp": "55:29",
+        "highlighted_content": null,
+        "id": 24523735,
+        "start_time": 3329.318,
+        "url": "https://faqieh.com/ar/media/882935?t=3329.318"
+      },
+      {
+        "content": "فإنهم يحتاجون إلى التزكية، يحتاجون إلى التعديل، يحتاج القاضي إلى تزكيتهم، فلما احتاجوا إلى التزكية دلّ هذا على إيش؟",
+        "end_time": 3364.41,
+        "formatted_timestamp": "55:48",
+        "highlighted_content": null,
+        "id": 24523736,
+        "start_time": 3348.304,
+        "url": "https://faqieh.com/ar/media/882935?t=3348.304"
+      },
+      {
+        "content": "دل هذا على ان شهادتهم ما افادت العلم يبقى اذا الاربعه لا تكفي في حصول التواتر تمام يا مشايخ تمام طيب قال والاصح",
+        "end_time": 3383.546,
+        "formatted_timestamp": "56:04",
+        "highlighted_content": null,
+        "id": 24523737,
+        "start_time": 3364.582,
+        "url": "https://faqieh.com/ar/media/882935?t=3364.582"
+      },
+      {
+        "content": "أن ما زاد عليها صالح من غير ضبط، يعني ما زاد على الأربعة هل يصلح؟",
+        "end_time": 3392.752,
+        "formatted_timestamp": "56:23",
+        "highlighted_content": null,
+        "id": 24523738,
+        "start_time": 3383.91,
+        "url": "https://faqieh.com/ar/media/882935?t=3383.91"
+      },
+      {
+        "content": "أن يكون متواتراً؟ نعم، يصلح أن يكون متواتراً. يصلح لأن يكون عدداً في حصول التواتر من غير ضبط، وهذا يختلف باختلاف الوقائع. فالخمسة قد يحصل بها التواتر في واقعة.",
+        "end_time": 3412.73,
+        "formatted_timestamp": "56:32",
+        "highlighted_content": null,
+        "id": 24523739,
+        "start_time": 3392.752,
+        "url": "https://faqieh.com/ar/media/882935?t=3392.752"
+      },
+      {
+        "content": "وقد لا يحصل بها التواتر في واقعة أخرى. كذلك الستة قد يحصل بها التواتر في واقعة، وقد",
+        "end_time": 3424.912,
+        "formatted_timestamp": "56:52",
+        "highlighted_content": null,
+        "id": 24523740,
+        "start_time": 3412.742,
+        "url": "https://faqieh.com/ar/media/882935?t=3412.742"
+      },
+      {
+        "content": "لا يحصل بها في واقعة أخرى، فإذن الأصح كما قال العلماء: إن المتواتر لا يشترط له عدد معين يكفي الكثرة فوق الأربعة.",
+        "end_time": 3441.338,
+        "formatted_timestamp": "57:04",
+        "highlighted_content": null,
+        "id": 24523741,
+        "start_time": 3424.912,
+        "url": "https://faqieh.com/ar/media/882935?t=3424.912"
+      },
+      {
+        "content": "بعض العلماء له اجتهاد اخر في هذه المساله فبعضهم من حدد عددا معينا وقال اقل التواتر عشره وان ما دون العشره هو احاد وهذا قول السخاوي من الشافعي",
+        "end_time": 3464.602,
+        "formatted_timestamp": "57:25",
+        "highlighted_content": null,
+        "id": 24523742,
+        "start_time": 3445.158,
+        "url": "https://faqieh.com/ar/media/882935?t=3445.158"
+      },
+      {
+        "content": "ومنهم من قال: أقل عدد التواتر 12، لماذا؟ قال: لأنه عدد النقباء الذين نسبهم موسى عليه السلام لبني إسرائيل",
+        "end_time": 3482.97,
+        "formatted_timestamp": "57:45",
+        "highlighted_content": null,
+        "id": 24523743,
+        "start_time": 3465.35,
+        "url": "https://faqieh.com/ar/media/882935?t=3465.35"
+      },
+      {
+        "content": "ليعلموه بأحوال بني إسرائيل، قال الله عز وجل: وجعلنا منهم اثني عشر نقيبا",
+        "end_time": 3492.346,
+        "formatted_timestamp": "58:03",
+        "highlighted_content": null,
+        "id": 24523744,
+        "start_time": 3483.27,
+        "url": "https://faqieh.com/ar/media/882935?t=3483.27"
+      },
+      {
+        "content": "ومنهم من قال اعد اقل عدد التواتر 20 لان الله سبحانه وتعالى قال ان يكن منكم 20 صابرون يغلبوا 200 ومنهم من قال اقل عدد التواتر 40",
+        "end_time": 3510.208,
+        "formatted_timestamp": "58:12",
+        "highlighted_content": null,
+        "id": 24523745,
+        "start_time": 3492.678,
+        "url": "https://faqieh.com/ar/media/882935?t=3492.678"
+      },
+      {
+        "content": "لأن الله سبحانه وتعالى قال: يا أيها النبي حسبك الله ومن اتبعك من المؤمنين وكانوا أربعين رجلا ومنهم من قال عدد التواتر أقله سبعون",
+        "end_time": 3526.768,
+        "formatted_timestamp": "58:30",
+        "highlighted_content": null,
+        "id": 24523746,
+        "start_time": 3510.208,
+        "url": "https://faqieh.com/ar/media/882935?t=3510.208"
+      },
+      {
+        "content": "لأن الله تعالى قال: واختار موسى قومه سبعين رجلا لميقاتنا. هناك أقوال كثيرة جدا وكلها أقوال ضعيفة لا ترقي إلى",
+        "end_time": 3542.266,
+        "formatted_timestamp": "58:46",
+        "highlighted_content": null,
+        "id": 24523747,
+        "start_time": 3526.768,
+        "url": "https://faqieh.com/ar/media/882935?t=3526.768"
+      },
+      {
+        "content": "الاحتجاج: هذه الأدلة لا ترقى إلى الاحتجاج، يعني في أقل المتواتر؛ لأنها لا تتعلق بالأخبار. فالأصح أنه لا يضبط بعدد معين، بل يكفي الكثرة.",
+        "end_time": 3561.658,
+        "formatted_timestamp": "59:02",
+        "highlighted_content": null,
+        "id": 24523748,
+        "start_time": 3542.47,
+        "url": "https://faqieh.com/ar/media/882935?t=3542.47"
+      },
+      {
+        "content": "فيما زاد على الأربعة قال رحمه الله تعالى: وأنه لا يشترط فيه إسلام لا يشترط فيه إسلام إيش معنى هذا الكلام؟ يعني هل يشترط في المخبر في",
+        "end_time": 3580.282,
+        "formatted_timestamp": "59:21",
+        "highlighted_content": null,
+        "id": 24523749,
+        "start_time": 3561.83,
+        "url": "https://faqieh.com/ar/media/882935?t=3561.83"
+      },
+      {
+        "content": "الخبر المتواتر ان يكون مسلما ان يكون مسلما فيقول هنا رحمه الله المتواتر لا يشترط في اسلام لا يشترط فيما يحصل به التواتر من عدد ان يكون الرواه مسلمون او مسلمين",
+        "end_time": 3599.472,
+        "formatted_timestamp": "59:40",
+        "highlighted_content": null,
+        "id": 24523750,
+        "start_time": 3580.326,
+        "url": "https://faqieh.com/ar/media/882935?t=3580.326"
+      },
+      {
+        "content": "ولا يشترط كذلك أن يكونوا بالغين ولا يشترط أن يكونوا عدولا فهمتم هذا؟ قال ولا عدم قال ولا عدم احتواء بلد",
+        "end_time": 3618.394,
+        "formatted_timestamp": "59:59",
+        "highlighted_content": null,
+        "id": 24523751,
+        "start_time": 3599.472,
+        "url": "https://faqieh.com/ar/media/882935?t=3599.472"
+      },
+      {
+        "content": "يعني لا يشترط كذلك في عدد التواتر ألا يحتويهم بلد، بل يجوز.",
+        "end_time": 3626.992,
+        "formatted_timestamp": "1:00:18",
+        "highlighted_content": null,
+        "id": 24523752,
+        "start_time": 3618.438,
+        "url": "https://faqieh.com/ar/media/882935?t=3618.438"
+      },
+      {
+        "content": "إذا أخبر عدد من بلد واحد أن يكون الخبر متواترا، يعني مثلا أخبرني عدد من ماليزيا تمام بأن قصر السلطان بأن السلطان قد رزق بولد.",
+        "end_time": 3645.178,
+        "formatted_timestamp": "1:00:26",
+        "highlighted_content": null,
+        "id": 24523753,
+        "start_time": 3626.992,
+        "url": "https://faqieh.com/ar/media/882935?t=3626.992"
+      },
+      {
+        "content": "هل هذا الخبر يصلح ان يكون متواترا يصلح ولا لا يصلح يصلح مع ان رواه هذا الخبر من بلد واحد فهمتم هذا ليش لماذا",
+        "end_time": 3665.178,
+        "formatted_timestamp": "1:00:46",
+        "highlighted_content": null,
+        "id": 24523754,
+        "start_time": 3646.406,
+        "url": "https://faqieh.com/ar/media/882935?t=3646.406"
+      },
+      {
+        "content": "لأنه قد توفرت الشروط، رواه جمع يستحيل العادة أن يتواطؤوا على الكذب، ومستندهم فيما رووه وأخباره به هو الحس، فإنهم رأوا أو سمعوا. فهمتم هذا؟ طيب.",
+        "end_time": 3684.41,
+        "formatted_timestamp": "1:01:05",
+        "highlighted_content": null,
+        "id": 24523755,
+        "start_time": 3665.926,
+        "url": "https://faqieh.com/ar/media/882935?t=3665.926"
+      },
+      {
+        "content": "مقابل هذه الأقوال أنه يشترط إسلام من ينقل خبر التواتر، فعلى ذلك لو كانوا من الكفار فلا يصح أن يكون متواترا.",
+        "end_time": 3696.986,
+        "formatted_timestamp": "1:01:24",
+        "highlighted_content": null,
+        "id": 24523756,
+        "start_time": 3684.486,
+        "url": "https://faqieh.com/ar/media/882935?t=3684.486"
+      },
+      {
+        "content": "\"كذلك منهم من يشترط العدالة، ومنهم من يشترط البلوغ، ومنهم من يشترط ألا يحويهم بلد\". لماذا قالوا: \"حتى نتأكد عدم تواطؤ هؤلاء على الكذب\".",
+        "end_time": 3713.466,
+        "formatted_timestamp": "1:01:37",
+        "highlighted_content": null,
+        "id": 24523757,
+        "start_time": 3697.094,
+        "url": "https://faqieh.com/ar/media/882935?t=3697.094"
+      },
+      {
+        "content": "فيُجاب عن ذلك بأن هذه الكثرة تمنع من التواطؤ على الكذب.",
+        "end_time": 3722.384,
+        "formatted_timestamp": "1:01:54",
+        "highlighted_content": null,
+        "id": 24523758,
+        "start_time": 3714.694,
+        "url": "https://faqieh.com/ar/media/882935?t=3714.694"
+      },
+      {
+        "content": "هذه الكثرة تمنع من التواطؤ على الكذب حتى وان لم يكونوا حتى وان كانوا من بلد واحد حتى وان لم يكونوا مسلمين حتى وان لم يكونوا عدولا حتى وان لم يكونوا بالغين",
+        "end_time": 3736.602,
+        "formatted_timestamp": "1:02:02",
+        "highlighted_content": null,
+        "id": 24523759,
+        "start_time": 3722.384,
+        "url": "https://faqieh.com/ar/media/882935?t=3722.384"
+      },
+      {
+        "content": "قال: وأن العلم فيه ضروري. يعني الأصح أن العلم المستفاد من الخبر المتواتر علم ضروري. علم ضروري. ما معنى العلم الضروري؟ العلم الضروري",
+        "end_time": 3756.176,
+        "formatted_timestamp": "1:02:17",
+        "highlighted_content": null,
+        "id": 24523760,
+        "start_time": 3737.126,
+        "url": "https://faqieh.com/ar/media/882935?t=3737.126"
+      },
+      {
+        "content": "هو الذي لا يتوقف على نظر ولا استدلال. وقد بينا لكم فيما مضى أن العلم الضروري يستفاد بأحد أمرين.",
+        "end_time": 3768.986,
+        "formatted_timestamp": "1:02:36",
+        "highlighted_content": null,
+        "id": 24523761,
+        "start_time": 3756.176,
+        "url": "https://faqieh.com/ar/media/882935?t=3756.176"
+      },
+      {
+        "content": "إما أن يستفاد بأحد الحواس الخمس، وإما أن يستفاد بالمتواتر، وهذا قول جمهور العلماء، قالوا إن العلم.",
+        "end_time": 3783.674,
+        "formatted_timestamp": "1:02:49",
+        "highlighted_content": null,
+        "id": 24523762,
+        "start_time": 3769.318,
+        "url": "https://faqieh.com/ar/media/882935?t=3769.318"
+      },
+      {
+        "content": "المستفاد من المتواتر هو علم ضروري. يعني إيش علم ضروري؟ يعني يحصل عند سماعه من غير احتياج إلى نظر واستدلال.",
+        "end_time": 3796.256,
+        "formatted_timestamp": "1:03:03",
+        "highlighted_content": null,
+        "id": 24523763,
+        "start_time": 3783.942,
+        "url": "https://faqieh.com/ar/media/882935?t=3783.942"
+      },
+      {
+        "content": "بل يحصل حتى للصبيان، فبمجرد ما تسمع هذا الخبر، يقع صدقه عندك ولا تستطيع أن تدفعه. تمام؟ طيب، يقابل هذا القول،",
+        "end_time": 3813.114,
+        "formatted_timestamp": "1:03:16",
+        "highlighted_content": null,
+        "id": 24523764,
+        "start_time": 3796.256,
+        "url": "https://faqieh.com/ar/media/882935?t=3796.256"
+      },
+      {
+        "content": "أن العلم الحاصل بالتواتر علم نظري. يعني إيش علم نظري؟ يعني متوقف على النظر والاستدلال. طيب.",
+        "end_time": 3830.106,
+        "formatted_timestamp": "1:03:33",
+        "highlighted_content": null,
+        "id": 24523765,
+        "start_time": 3813.862,
+        "url": "https://faqieh.com/ar/media/882935?t=3813.862"
+      },
+      {
+        "content": "قال: ثم إن أخبروا عن محسوس لهم فذاك، قال: ثم إن أخبروا",
+        "end_time": 3840.25,
+        "formatted_timestamp": "1:03:51",
+        "highlighted_content": null,
+        "id": 24523766,
+        "start_time": 3831.974,
+        "url": "https://faqieh.com/ar/media/882935?t=3831.974"
+      },
+      {
+        "content": "عن محسوس لهم فذاك، وإلا كفى ذلك، وأن علمه لكثرة العدد متفق، وللقرائن قد يختلف. الآن يقول إن الإخبار... إن الإخبار",
+        "end_time": 3859.258,
+        "formatted_timestamp": "1:04:00",
+        "highlighted_content": null,
+        "id": 24523767,
+        "start_time": 3840.614,
+        "url": "https://faqieh.com/ar/media/882935?t=3840.614"
+      },
+      {
+        "content": "بهذا الخبر عن محسوس يعني ان اخبر اهل التواتر او من نقل الخبر المتواتر لو اخبروا عن محسوس تمام وهذا يعني غير هنا",
+        "end_time": 3878.874,
+        "formatted_timestamp": "1:04:19",
+        "highlighted_content": null,
+        "id": 24523768,
+        "start_time": 3859.75,
+        "url": "https://faqieh.com/ar/media/882935?t=3859.75"
+      },
+      {
+        "content": "اللفظة التي جاءت في جمع الجوامع في جمع الجوامع قال ان اخبروا عن عيان لكن هنا قال عن عن ايش؟ عن محسوس لان المحسوس اعم من العيان قال ان اخبروا عن محسوس عن محسوس لهم فذاك يعني هذا واضح وهذا اذا كانوا طبقه واحده قالوا راينا او قالوا",
+        "end_time": 3902.448,
+        "formatted_timestamp": "1:04:39",
+        "highlighted_content": null,
+        "id": 24523769,
+        "start_time": 3879.43,
+        "url": "https://faqieh.com/ar/media/882935?t=3879.43"
+      },
+      {
+        "content": "سمعنا فهنا أخبروا عن محسوس وكانوا طبقة واحدة فهذا الأمر واضح لأن الشروط تحققت تمام وحصل بذلك فحصل بذلك العلم الضروري تمام",
+        "end_time": 3919.056,
+        "formatted_timestamp": "1:05:02",
+        "highlighted_content": null,
+        "id": 24523770,
+        "start_time": 3902.448,
+        "url": "https://faqieh.com/ar/media/882935?t=3902.448"
+      },
+      {
+        "content": "قال: وإلا كفى ذلك، يعني إيش؟ أي كفى ذلك إخبار الطبقة الأولى عن المحسوس في حصول التواتر.",
+        "end_time": 3929.856,
+        "formatted_timestamp": "1:05:19",
+        "highlighted_content": null,
+        "id": 24523771,
+        "start_time": 3919.056,
+        "url": "https://faqieh.com/ar/media/882935?t=3919.056"
+      },
+      {
+        "content": "بشرط أن يتحقق الشرطان الأخيران في بقية الطبقات، وهو أن يكون في كل طبقة جمع، تحيل العادة أن يتواطؤوا على الكذب، تمام؟ فلو أخبروا عن محسوس.",
+        "end_time": 3948.122,
+        "formatted_timestamp": "1:05:29",
+        "highlighted_content": null,
+        "id": 24523772,
+        "start_time": 3929.856,
+        "url": "https://faqieh.com/ar/media/882935?t=3929.856"
+      },
+      {
+        "content": "يبقى هنا في هذه الحالة قد اجتمعت الشروط، ويكفي ذلك، ويكفي ذلك، طيب، ثم قال بعد ذلك: وإن علمه... وإن علمه",
+        "end_time": 3965.658,
+        "formatted_timestamp": "1:05:48",
+        "highlighted_content": null,
+        "id": 24523773,
+        "start_time": 3948.326,
+        "url": "https://faqieh.com/ar/media/882935?t=3948.326"
+      },
+      {
+        "content": "وأن علمه لكثرة العدد متفق، وللقرائن قد يختلف. يعني يريد أن يقول: إن العلم الحاصل بالتواتر هل هو متفاوت أم متفق؟",
+        "end_time": 3979.77,
+        "formatted_timestamp": "1:06:06",
+        "highlighted_content": null,
+        "id": 24523774,
+        "start_time": 3966.022,
+        "url": "https://faqieh.com/ar/media/882935?t=3966.022"
+      },
+      {
+        "content": "هذه المسألة فيها ثلاثة أقوال، واختار المصنف رحمه الله تعالى التفصيل، وهو أن هذا العلم، يعني العلم الحاصل بالتواتر، إذا كان لكثرة العدد فإنه متفق.",
+        "end_time": 3999.632,
+        "formatted_timestamp": "1:06:20",
+        "highlighted_content": null,
+        "id": 24523775,
+        "start_time": 3980.294,
+        "url": "https://faqieh.com/ar/media/882935?t=3980.294"
+      },
+      {
+        "content": "يعني روى هذا الخبر جمع تحيل العادة على تواطئهم على الكذب فلأجل كثرة العدد فهذا متفق للسامعين فيجب أن يحصل لكل السامعين يعني العلم هنا متفق لكل السامعين.",
+        "end_time": 4016.352,
+        "formatted_timestamp": "1:06:39",
+        "highlighted_content": null,
+        "id": 24523776,
+        "start_time": 3999.632,
+        "url": "https://faqieh.com/ar/media/882935?t=3999.632"
+      },
+      {
+        "content": "لكن الاختلاف في هذا العلم انما يكون بالقرائن فيختلف العلم الحاصل بالتواتر باختلاف القرائن",
+        "end_time": 4031.034,
+        "formatted_timestamp": "1:06:56",
+        "highlighted_content": null,
+        "id": 24523777,
+        "start_time": 4016.352,
+        "url": "https://faqieh.com/ar/media/882935?t=4016.352"
+      },
+      {
+        "content": "تمام؟ فيمكن أن تكون هذه قرائن زائدة، تمام؟ وهناك قرائن مثلاً لازمة، وهناك قرائن أخرى ضعيفة، فهنا يحصل التفاوت بين العلم.",
+        "end_time": 4049.498,
+        "formatted_timestamp": "1:07:11",
+        "highlighted_content": null,
+        "id": 24523778,
+        "start_time": 4031.238,
+        "url": "https://faqieh.com/ar/media/882935?t=4031.238"
+      },
+      {
+        "content": "في الخبر التواتر المتواتر تمام، يبقى إذن الخبر المتواتر بالنسبة للسابعين هو متفق، متفق للكل. أما بالنسبة للقرائن فيمكن أن يختلف الخبر المتواتر في قوته بحسب الإيش؟ بحسب القرائن.",
+        "end_time": 4071.93,
+        "formatted_timestamp": "1:07:29",
+        "highlighted_content": null,
+        "id": 24523779,
+        "start_time": 4049.51,
+        "url": "https://faqieh.com/ar/media/882935?t=4049.51"
+      },
+      {
+        "content": "طيب طيب طيب نتوقف هنا يا مشايخ نتوقف هنا ونكمل ان شاء الله تعالى في درسنا القادم واترك لكم المجال لو عندكم سؤال او شيء يحتاج الي توضيح في هذا الذي ذكرناه واسال الله عز وجل ان يعلمنا واياكم ما ينفعنا وان ينفعنا بما علمنا",
+        "end_time": 4108.474,
+        "formatted_timestamp": "1:07:51",
+        "highlighted_content": null,
+        "id": 24523780,
+        "start_time": 4071.942,
+        "url": "https://faqieh.com/ar/media/882935?t=4071.942"
+      },
+      {
+        "content": "وأن يزيدنا علما وأن يجعل ما قلناه وما سمعناه زادا إلى حسن المصير إليه وعتادا إلى يمن القدوم عليه إنه بكل جميل كفيل وهو حسبنا ونعم الوكيل",
+        "end_time": 4125.696,
+        "formatted_timestamp": "1:08:28",
+        "highlighted_content": null,
+        "id": 24523781,
+        "start_time": 4108.934,
+        "url": "https://faqieh.com/ar/media/882935?t=4108.934"
+      },
+      {
+        "content": "وصل اللهم وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين بارك الله فيكم لو في عندكم أي سؤال أو في شيء يحتاج توضيح",
+        "end_time": 4138.458,
+        "formatted_timestamp": "1:08:45",
+        "highlighted_content": null,
+        "id": 24523782,
+        "start_time": 4125.696,
+        "url": "https://faqieh.com/ar/media/882935?t=4125.696"
+      }
+    ],
+    "segments_count": 240,
+    "url": "https://faqieh.com/ar/media/882935"
+  }
+}

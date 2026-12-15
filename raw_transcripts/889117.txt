@@ -1,0 +1,269 @@
+# 169-خمس من مسائل البيوت لفضيلة الشيخ عبدالعزيز بن محمد السدحان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/889117/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/889117/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/889117/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 889117,
+    "segments": [
+      {
+        "content": "وصلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين أما بعد سيكون الكلام في هذا المجلس عن أربع مسائل",
+        "end_time": 17.626,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24189272,
+        "start_time": 0.678,
+        "url": "https://faqieh.com/ar/media/889117?t=0.678"
+      },
+      {
+        "content": "تتعلق بالبيوت في بيوتنا. المسألة الأولى فيما يتعلق بالخدم من ذكور أو إناث",
+        "end_time": 34.874,
+        "formatted_timestamp": "0:17",
+        "highlighted_content": null,
+        "id": 24189273,
+        "start_time": 17.83,
+        "url": "https://faqieh.com/ar/media/889117?t=17.83"
+      },
+      {
+        "content": "لا يقصّر أهل البيوت في طعامهم وشرابهم، وفيما زاد من كماليات الملابس وغيرها، ويحرصون على ذلك،",
+        "end_time": 51.328,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 24189274,
+        "start_time": 35.718,
+        "url": "https://faqieh.com/ar/media/889117?t=35.718"
+      },
+      {
+        "content": "وهذا مشكور منهم وهو براءه للذمه قبل كل شيء الا ان الملحظ ان بعض العاملين في البيوت من نساء او رجال ياتون بعقائد فيها خلل قواد",
+        "end_time": 70.96,
+        "formatted_timestamp": "0:51",
+        "highlighted_content": null,
+        "id": 24189275,
+        "start_time": 51.328,
+        "url": "https://faqieh.com/ar/media/889117?t=51.328"
+      },
+      {
+        "content": "عقديه قوليه او فعليه. لجهل لعدم وجود المعتقد السليم عند عامه اهل بلدهم فياتون الينا ويمكث بعضهم في بيوتنا سنين ويرجع او ترجع كما اتوا.",
+        "end_time": 90.714,
+        "formatted_timestamp": "1:10",
+        "highlighted_content": null,
+        "id": 24189276,
+        "start_time": 70.96,
+        "url": "https://faqieh.com/ar/media/889117?t=70.96"
+      },
+      {
+        "content": "وهذا من التقصير في حقهم فالواجب اذا علمت انت او علمت انا ان في العامل عندي او المراه العامله فيها خلل في عقيدتها او مسكين او المسكينه تجهل الاحكام في الطهاره والصلاه فالواجب اعلام",
+        "end_time": 116.624,
+        "formatted_timestamp": "1:32",
+        "highlighted_content": null,
+        "id": 24189277,
+        "start_time": 92.038,
+        "url": "https://faqieh.com/ar/media/889117?t=92.038"
+      },
+      {
+        "content": "هؤلاء اما صوتا او يعني باشرطه او بتسجيل او قراءه او الذهاب بهم الى مكاتب الجاليات لاصلاح الخلل هذه المساله الاولى",
+        "end_time": 136.144,
+        "formatted_timestamp": "1:56",
+        "highlighted_content": null,
+        "id": 24189278,
+        "start_time": 116.624,
+        "url": "https://faqieh.com/ar/media/889117?t=116.624"
+      },
+      {
+        "content": "المسألة الثانية من مسائل البيوت تتعلق بالعاملين في البيوت من خدم أو سائقين بعض الناس مثلا مرتب السائق عنده مثلا",
+        "end_time": 154,
+        "formatted_timestamp": "2:16",
+        "highlighted_content": null,
+        "id": 24189279,
+        "start_time": 136.144,
+        "url": "https://faqieh.com/ar/media/889117?t=136.144"
+      },
+      {
+        "content": "1000 ريال مثلا فيعطيه من الزكاه 1000 مثلا ويطالبه بعمل مضاعف هذا لا يجوز الزكاه يستحقها صاحبها تملكا لا معاوضه فرضها الله لهم الفقراء بدون معاوضه",
+        "end_time": 173.712,
+        "formatted_timestamp": "2:34",
+        "highlighted_content": null,
+        "id": 24189280,
+        "start_time": 154,
+        "url": "https://faqieh.com/ar/media/889117?t=154.0"
+      },
+      {
+        "content": "يعطي السائق زيادة على مرتبه مثلا ثم يقول غسل سيارات الجيران او روح اذهب واغسل كذا مالك حق",
+        "end_time": 186.944,
+        "formatted_timestamp": "2:53",
+        "highlighted_content": null,
+        "id": 24189281,
+        "start_time": 173.712,
+        "url": "https://faqieh.com/ar/media/889117?t=173.712"
+      },
+      {
+        "content": "وهذا ليس تفضلا مني او منك، هذا يجب ان نكف عنه. المساله الثالثه من مسائل البيوت في بيوتنا صدقات مدفونه صدقات مدفونه تتلف وتنتهي في البيوت",
+        "end_time": 206.746,
+        "formatted_timestamp": "3:06",
+        "highlighted_content": null,
+        "id": 24189282,
+        "start_time": 186.944,
+        "url": "https://faqieh.com/ar/media/889117?t=186.944"
+      },
+      {
+        "content": "مع أن فيها نفعا عظيما للفقراء وفيها أجر عظيم لنا الملابس ملابس النساء والرجال والأطفال وأجلكم الله والأحذية في البيوت عشرات الملابس",
+        "end_time": 227.322,
+        "formatted_timestamp": "3:27",
+        "highlighted_content": null,
+        "id": 24189283,
+        "start_time": 207.334,
+        "url": "https://faqieh.com/ar/media/889117?t=207.334"
+      },
+      {
+        "content": "وكل منا ادرى ببيته ملابس مكدسه زائده هذه صدقات مدهونه ينبغي ان نهتم بهذا الامر نشتريها بمبالغ كبيره ثم",
+        "end_time": 247.216,
+        "formatted_timestamp": "3:47",
+        "highlighted_content": null,
+        "id": 24189284,
+        "start_time": 227.462,
+        "url": "https://faqieh.com/ar/media/889117?t=227.462"
+      },
+      {
+        "content": "تلبس مره او مرتين ثم تركم في الدواليب والارفف حتى ياكل الدهر عليها ويشرب ومن احسن ما توظف في هذه الملابس ان تؤخذ وتغسل كرامه للفقير",
+        "end_time": 266.736,
+        "formatted_timestamp": "4:07",
+        "highlighted_content": null,
+        "id": 24189285,
+        "start_time": 247.216,
+        "url": "https://faqieh.com/ar/media/889117?t=247.216"
+      },
+      {
+        "content": "ومراه منك ثم تذهب به الى بيت الفقراء وفيها نفع عظيم وبخاصه اننا في الشتاء او على ابواب الشتاء والفقير يتكلف في شراء ملابس له ولزوجته ولاولاده",
+        "end_time": 286.256,
+        "formatted_timestamp": "4:26",
+        "highlighted_content": null,
+        "id": 24189286,
+        "start_time": 266.736,
+        "url": "https://faqieh.com/ar/media/889117?t=266.736"
+      },
+      {
+        "content": "فاذا اتاه منك ومن زيد ومن عمرو ملابس نظيفه مطيبه حتى لا نجرح مشاعر الفقير ولا نخرم مروءتنا ولا ناثم عند الله حتى ما تكون صدقه بمن وأذى تعطى الفقراء تخلص",
+        "end_time": 305.776,
+        "formatted_timestamp": "4:46",
+        "highlighted_content": null,
+        "id": 24189287,
+        "start_time": 286.256,
+        "url": "https://faqieh.com/ar/media/889117?t=286.256"
+      },
+      {
+        "content": "انت ليس تخلصا بل تقربت الى الله بهذه الملابس وقد تكون الصدقه العينيه افضل للفقير من الصدقه الماليه شخص اعطاه 100 ريال وشخص اعطاه ملابس له لاولاده هذا افضل له",
+        "end_time": 325.424,
+        "formatted_timestamp": "5:05",
+        "highlighted_content": null,
+        "id": 24189288,
+        "start_time": 305.776,
+        "url": "https://faqieh.com/ar/media/889117?t=305.776"
+      },
+      {
+        "content": "هذه مسألة ثالثة مسألة رابعة في البيوت الطعام الزائد اللحم والأرز بخاصة",
+        "end_time": 340.752,
+        "formatted_timestamp": "5:25",
+        "highlighted_content": null,
+        "id": 24189289,
+        "start_time": 325.424,
+        "url": "https://faqieh.com/ar/media/889117?t=325.424"
+      },
+      {
+        "content": "بعض الناس إذا قام من مائدته ترك الخدم أو الخادمة أو الأهل يفعلون بهذه النعم إما إتلاف في النفايات أو غير ذلك",
+        "end_time": 356.192,
+        "formatted_timestamp": "5:40",
+        "highlighted_content": null,
+        "id": 24189290,
+        "start_time": 340.752,
+        "url": "https://faqieh.com/ar/media/889117?t=340.752"
+      },
+      {
+        "content": "هذا اللحم الزائد الذي الذي اكلته وباقي فضلات منه تستطيع ان تحصل به اجورا عظيمه بل هو من ابواب الجنه اذا وظفته في مكانه الصحيح رجل من بغايا بني اسرائيل كلب",
+        "end_time": 375.792,
+        "formatted_timestamp": "5:56",
+        "highlighted_content": null,
+        "id": 24189291,
+        "start_time": 356.192,
+        "url": "https://faqieh.com/ar/media/889117?t=356.192"
+      },
+      {
+        "content": "أجلكم الله يلهث من العطش فسقاه فغفر الله له ويقول عليه الصلاه والسلام في كل ذات كبد رطبه أجر هذا اللحم الزايد لماذا لا يجمع يوضع في مكان القطط او الكلاب",
+        "end_time": 395.376,
+        "formatted_timestamp": "6:15",
+        "highlighted_content": null,
+        "id": 24189292,
+        "start_time": 375.792,
+        "url": "https://faqieh.com/ar/media/889117?t=375.792"
+      },
+      {
+        "content": "حتى لو تضع عند مكان النفايات تأتي هذه الحيوانات لتأكله أما رميه في النفايات مباشرة فلا والأرز كذلك هناك عمال مساكين نحن نقول",
+        "end_time": 414.96,
+        "formatted_timestamp": "6:35",
+        "highlighted_content": null,
+        "id": 24189293,
+        "start_time": 395.376,
+        "url": "https://faqieh.com/ar/media/889117?t=395.376"
+      },
+      {
+        "content": "أنف نفوسنا منه إذا أخذ ونظف وأصبح منظره مألوفا هناك من يسد به جوعته فينبغي العناية بهذا الأمر أمر أو مسألة خامسة من مسائل البيوت",
+        "end_time": 434.714,
+        "formatted_timestamp": "6:54",
+        "highlighted_content": null,
+        "id": 24189294,
+        "start_time": 414.96,
+        "url": "https://faqieh.com/ar/media/889117?t=414.96"
+      },
+      {
+        "content": "بعض البيوت لا يصلى فيها او لا يصلي فيها الا صلاه المراه فقط وينبغي ان نعمر بيوتنا بالصلاه كما كان عليه الصلاه والسلام قال عليه الصلاه والسلام لا تجعلوا بيوتكم قبورا",
+        "end_time": 455.194,
+        "formatted_timestamp": "7:15",
+        "highlighted_content": null,
+        "id": 24189295,
+        "start_time": 435.206,
+        "url": "https://faqieh.com/ar/media/889117?t=435.206"
+      },
+      {
+        "content": "المقابر ما يصلى فيها لكن نصلي نحن في بيوتنا وخاصه يعني صلاه الفرض في المسجد الافضل والاكمل والاعظم اجرا والموافق للسنه ان نصلي النوافل البعديه في بيوتنا",
+        "end_time": 475.61,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 24189296,
+        "start_time": 455.622,
+        "url": "https://faqieh.com/ar/media/889117?t=455.622"
+      },
+      {
+        "content": "وكذلك الوتر. قال عليه الصلاه والسلام: افضل صلاه الرجل في بيته الا المكتوبه. وقال عليه الصلاه والسلام: صلاه المرء نافله حيث لا يراه الناس تفضل على صلاه حيث يراه الناس.",
+        "end_time": 496.048,
+        "formatted_timestamp": "7:56",
+        "highlighted_content": null,
+        "id": 24189297,
+        "start_time": 476.294,
+        "url": "https://faqieh.com/ar/media/889117?t=476.294"
+      },
+      {
+        "content": "الناس ب 25 درجه بل ان اهل الحرمين مكه والمدينه الافضل لهم صلاه النوافل في بيوتهم كما يقول اهل العلم الامام احمد والشاطبي وغيره فينبغي ان تعمر البيوت بالصلاه تصلي مره في",
+        "end_time": 515.568,
+        "formatted_timestamp": "8:16",
+        "highlighted_content": null,
+        "id": 24189298,
+        "start_time": 496.048,
+        "url": "https://faqieh.com/ar/media/889117?t=496.048"
+      },
+      {
+        "content": "مجلس الرجال مره في مجلس صاله تعمر البيت ليكثر الاجر وفق الله الجميع وصلي الله وسلم علي نبينا محمد وعلي اله وصحبه اجمعين",
+        "end_time": 527.279,
+        "formatted_timestamp": "8:35",
+        "highlighted_content": null,
+        "id": 24189299,
+        "start_time": 515.568,
+        "url": "https://faqieh.com/ar/media/889117?t=515.568"
+      }
+    ],
+    "segments_count": 28,
+    "url": "https://faqieh.com/ar/media/889117"
+  }
+}

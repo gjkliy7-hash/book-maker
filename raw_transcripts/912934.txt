@@ -1,0 +1,836 @@
+# 39 || شرح دليل الطالب || كتاب البيع || فضيلة الشيخ أد. #سامي_الصقير|| 26 جمادى الآخرة 1448هـ
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/912934/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/912934/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/912934/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 912934,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم والصلاه والسلام على نبينا محمد وعلى اله وصحبه اجمعين. اللهم اغفر لنا ولشيخنا ومشايخنا ولاه امورنا ووالدينا والمسلمين اجمعين. قال الشيخ مروان بن يوسف الكرمي رحمه الله تعالى في كتابه دليل الطالب في كتاب البيع قال رحمه الله باب الحواره وشروطها خمسه",
+        "end_time": 20.048,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23829243,
+        "start_time": 0.294,
+        "url": "https://faqieh.com/ar/media/912934?t=0.294"
+      },
+      {
+        "content": "احدها اتفاق الدينين في الدينين في الجنس والصفه والحلول والاجل. الثاني علم قدر علم قدر كل من الدينين. الثالث استقرار المال المحال عليه لا المحال به. الرابع كونه يصح السلم فيه. الخامس رضا المحيل رضا المحيل لا المحتال ان كان",
+        "end_time": 39.568,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 23829244,
+        "start_time": 20.048,
+        "url": "https://faqieh.com/ar/media/912934?t=20.048"
+      },
+      {
+        "content": "محال عليه مليئا وهو من له القدره على الوفاء وليس مماطلا ويمكن حضوره لمجلس الحكم فمتى توفرت الشروط برئ المحيل من من المدين بسم الله الرحمن الرحيم الحمد لله وصلى الله وسلم على رسول الله",
+        "end_time": 56.57,
+        "formatted_timestamp": "0:39",
+        "highlighted_content": null,
+        "id": 23829245,
+        "start_time": 39.568,
+        "url": "https://faqieh.com/ar/media/912934?t=39.568"
+      },
+      {
+        "content": "وعلى آله وأصحابه ومن اهتدى بهداه، تقدم أن الحوالة هي نقل الحق من ذمة إلى ذمة، وأنها من محاسن الشريعة،",
+        "end_time": 73.786,
+        "formatted_timestamp": "0:56",
+        "highlighted_content": null,
+        "id": 23829246,
+        "start_time": 56.742,
+        "url": "https://faqieh.com/ar/media/912934?t=56.742"
+      },
+      {
+        "content": "وهي عن الحوالة عقد عقد إرفاق منفرد بنفسه هي عقد إرفاق منفرد بنفسه وليست بيعا كما قاله بعضهم لأنها لو كانت بيعا لما جازت لأنها لأنها بيع دين بدين",
+        "end_time": 97.392,
+        "formatted_timestamp": "1:14",
+        "highlighted_content": null,
+        "id": 23829247,
+        "start_time": 74.886,
+        "url": "https://faqieh.com/ar/media/912934?t=74.886"
+      },
+      {
+        "content": "ولو كانت بيع لما جاز التفرق قبل القبض لأنه بيع مال بمال من جنسه فهو ربا",
+        "end_time": 107.104,
+        "formatted_timestamp": "1:37",
+        "highlighted_content": null,
+        "id": 23829248,
+        "start_time": 97.392,
+        "url": "https://faqieh.com/ar/media/912934?t=97.392"
+      },
+      {
+        "content": "ولان لفظها يشعر بذلك لان لفظها حواله فهي من التحول لا من البيع وهذا القول هو الذي عليه اكثر العلماء ان الحواله عقد ارفاق منفرد بنفسه وليست بيع",
+        "end_time": 126.8,
+        "formatted_timestamp": "1:47",
+        "highlighted_content": null,
+        "id": 23829249,
+        "start_time": 107.104,
+        "url": "https://faqieh.com/ar/media/912934?t=107.104"
+      },
+      {
+        "content": "يعني يقول رحمه الله وشروطها خمسة أي شروط صحة الحوالة خمسة",
+        "end_time": 133.872,
+        "formatted_timestamp": "2:06",
+        "highlighted_content": null,
+        "id": 23829250,
+        "start_time": 126.8,
+        "url": "https://faqieh.com/ar/media/912934?t=126.8"
+      },
+      {
+        "content": "أحدها اتفاق الدينين اتفاق الدينين وذلك بأن يتماثل الدينان في الجنس والصفة والحلول والأجل",
+        "end_time": 150.618,
+        "formatted_timestamp": "2:13",
+        "highlighted_content": null,
+        "id": 23829251,
+        "start_time": 133.872,
+        "url": "https://faqieh.com/ar/media/912934?t=133.872"
+      },
+      {
+        "content": "فلا بد أولا من اتفاق الدينين في الجنس كدنانير بدنانير، ودراهم بدراهم، وذهب بذهب، وفضة بفضة؛ لأن الحوالة نقل للحق، والحق ينتقل بصفته.",
+        "end_time": 173.786,
+        "formatted_timestamp": "2:30",
+        "highlighted_content": null,
+        "id": 23829252,
+        "start_time": 150.63,
+        "url": "https://faqieh.com/ar/media/912934?t=150.63"
+      },
+      {
+        "content": "ولأنه إذا أحاله على غير الجنس فهو بيع في الحقيقة، لأنه بيع دين على غير من هو عليه، إذن لابد في الحوالة أولا من اتفاق الدينين في الجنس.",
+        "end_time": 191.2,
+        "formatted_timestamp": "2:54",
+        "highlighted_content": null,
+        "id": 23829253,
+        "start_time": 174.31,
+        "url": "https://faqieh.com/ar/media/912934?t=174.31"
+      },
+      {
+        "content": "فيحيل دنانير على دنانير دولارات على دولارات ريالات على ريالات ثانيا الصفة فلا يصح بجيد على رديء أو بالعكس",
+        "end_time": 208.058,
+        "formatted_timestamp": "3:11",
+        "highlighted_content": null,
+        "id": 23829254,
+        "start_time": 191.2,
+        "url": "https://faqieh.com/ar/media/912934?t=191.2"
+      },
+      {
+        "content": "يعني اتفاق الدينين في الصفة فلو أحال من عليه دراهم صحاح بمكسرة أو أحال ببر رديء على بر جيد فإنه لا يصح",
+        "end_time": 226.81,
+        "formatted_timestamp": "3:28",
+        "highlighted_content": null,
+        "id": 23829255,
+        "start_time": 208.806,
+        "url": "https://faqieh.com/ar/media/912934?t=208.806"
+      },
+      {
+        "content": "وظاهر كلامهم أنه لا يصح ولو رضي المحال والمحيل أي لو تراضيا وقيل إنهما إذا تراضيا فإنه يصح لأن الحق لا يعدوهما",
+        "end_time": 245.466,
+        "formatted_timestamp": "3:47",
+        "highlighted_content": null,
+        "id": 23829256,
+        "start_time": 227.43,
+        "url": "https://faqieh.com/ar/media/912934?t=227.43"
+      },
+      {
+        "content": "إذن: المذهب أنه لا بد أن يتفق الدينان في الوصف، فلا يصح بجيد على رديء أو العكس، وظاهر كلامهم: ولو رضي المحال أو المحيط.",
+        "end_time": 261.754,
+        "formatted_timestamp": "4:06",
+        "highlighted_content": null,
+        "id": 23829257,
+        "start_time": 246.022,
+        "url": "https://faqieh.com/ar/media/912934?t=246.022"
+      },
+      {
+        "content": "قالوا لأنها أي الحوالة عقد إرفاق كالقرض واختلاف الوصف يخرجها عن موضوعها إذا اختلف الوصف أخرجها عن موضوعها وصارت كأنها عقد معاوضة والقول الثاني أنه يصح",
+        "end_time": 279.952,
+        "formatted_timestamp": "4:21",
+        "highlighted_content": null,
+        "id": 23829258,
+        "start_time": 261.798,
+        "url": "https://faqieh.com/ar/media/912934?t=261.798"
+      },
+      {
+        "content": "إذا تراضيا لأن الحق لا يعدوما. ثالثا يقول والحلول والأجل يعني أن يتفقا حلولا وتأجيلا فلو كان أحدهما حالا والآخر مؤجلا لم يصح.",
+        "end_time": 299.802,
+        "formatted_timestamp": "4:39",
+        "highlighted_content": null,
+        "id": 23829259,
+        "start_time": 279.952,
+        "url": "https://faqieh.com/ar/media/912934?t=279.952"
+      },
+      {
+        "content": "لأن الحلول والتأجيل وصف للدين والحوالة نقل للحق بصفته. هذا هو المذهب والقول الثاني أنه يصح إذا تراضيا ولا سيما بمؤجل عن حال",
+        "end_time": 320.384,
+        "formatted_timestamp": "4:59",
+        "highlighted_content": null,
+        "id": 23829260,
+        "start_time": 299.846,
+        "url": "https://faqieh.com/ar/media/912934?t=299.846"
+      },
+      {
+        "content": "لأنه زاده خيرا، وهذا القول أصح، فلو أحاله... فلو كان دين حال وأحاله على دين مؤجل",
+        "end_time": 331.93,
+        "formatted_timestamp": "5:20",
+        "highlighted_content": null,
+        "id": 23829261,
+        "start_time": 320.384,
+        "url": "https://faqieh.com/ar/media/912934?t=320.384"
+      },
+      {
+        "content": "فيصح أو كان الدين معجلا فأحاله على دين حال وتراضيا على ذلك فإنه يصح أيضا من الشروط ذكر المؤلف علم قدر كل من الدينين",
+        "end_time": 348.506,
+        "formatted_timestamp": "5:32",
+        "highlighted_content": null,
+        "id": 23829262,
+        "start_time": 332.038,
+        "url": "https://faqieh.com/ar/media/912934?t=332.038"
+      },
+      {
+        "content": "فلا بد أن يعلم القدر ولا بد أيضا أن يتساويا في القدر فلا يصح بخمسة على ستة لأن هذا يشبه البيع",
+        "end_time": 363.28,
+        "formatted_timestamp": "5:49",
+        "highlighted_content": null,
+        "id": 23829263,
+        "start_time": 349.286,
+        "url": "https://faqieh.com/ar/media/912934?t=349.286"
+      },
+      {
+        "content": "فلو احال كان يطلبه مثلا خمسه قال احلتك بخمستك على السته التي اطلب فلانا فهذا لا يصح لانه يشبه البيع والبيع مع التفاضل لا يجوز لكن لو احاله بخمسه واسقط عنه",
+        "end_time": 382.928,
+        "formatted_timestamp": "6:03",
+        "highlighted_content": null,
+        "id": 23829264,
+        "start_time": 363.28,
+        "url": "https://faqieh.com/ar/media/912934?t=363.28"
+      },
+      {
+        "content": "الزائد صح فلو كان مثلا يطلبه انسان يطلب سته الاف والمدين يطلب شخصا اخر خمسه الاف فاحاله وابرأه من الزائد يعني المحتال ابرأه من الزائد فانه يصح",
+        "end_time": 405.584,
+        "formatted_timestamp": "6:22",
+        "highlighted_content": null,
+        "id": 23829265,
+        "start_time": 382.928,
+        "url": "https://faqieh.com/ar/media/912934?t=382.928"
+      },
+      {
+        "content": "وعلى هذا فالطريق للتصحيح أن يحيله ويبرئه من الزائد، طيب، لو أحاله بأقل... لو أحاله بأقل على قدره من الأكثر",
+        "end_time": 419.808,
+        "formatted_timestamp": "6:45",
+        "highlighted_content": null,
+        "id": 23829266,
+        "start_time": 405.584,
+        "url": "https://faqieh.com/ar/media/912934?t=405.584"
+      },
+      {
+        "content": "او العكس فانه يصح فمثلا يطلبه 5000 فقال احلتك بخمستك على 5 من عشره التي اطلب فلانا مثاله رجل يطلبني 5000 وانا اطلب زيدا 10000 فقلت له احل",
+        "end_time": 439.472,
+        "formatted_timestamp": "6:59",
+        "highlighted_content": null,
+        "id": 23829267,
+        "start_time": 419.808,
+        "url": "https://faqieh.com/ar/media/912934?t=419.808"
+      },
+      {
+        "content": "بخمستك على خمسه من العشره التي اطلب زيدا فانه يصح في هذه الحال كذلك ايضا لو احاله لو احاله بالاكثر على على قدره من الاقل رجل يطلبني عشره الاف",
+        "end_time": 458.992,
+        "formatted_timestamp": "7:19",
+        "highlighted_content": null,
+        "id": 23829268,
+        "start_time": 439.472,
+        "url": "https://faqieh.com/ar/media/912934?t=439.472"
+      },
+      {
+        "content": "وانا اطلب زيدا 5000 فقلته فقلت له احلتك بخمسه من عشره على خمسه بخمسه من عشره على خمسه فانه يصح اذا لو احاله بخمسه من عشره على خمسه او بخمسه على خمسه من عشره فيصح",
+        "end_time": 478.512,
+        "formatted_timestamp": "7:38",
+        "highlighted_content": null,
+        "id": 23829269,
+        "start_time": 458.992,
+        "url": "https://faqieh.com/ar/media/912934?t=458.992"
+      },
+      {
+        "content": "ولهذا قال العلماء لا يؤثر الفاضل طيب الصور نرجع للصور اولا صور الحواله بالنسبه للقدر ان يحيله بقدره فهذا جائز الثاني احاله بالبعض على قدره",
+        "end_time": 498.266,
+        "formatted_timestamp": "7:58",
+        "highlighted_content": null,
+        "id": 23829270,
+        "start_time": 478.512,
+        "url": "https://faqieh.com/ar/media/912934?t=478.512"
+      },
+      {
+        "content": "من الأكثر كخمسة من عشره على خمسه احاله بالبعض على قدره مثاله يطلبني عشره الاف وانا اطلب زيدا خمسه فاحلته بخمسه على خمسه من عشره فاحلته بخمسه من عشره على خمسه يصح",
+        "end_time": 521.936,
+        "formatted_timestamp": "8:19",
+        "highlighted_content": null,
+        "id": 23829271,
+        "start_time": 499.302,
+        "url": "https://faqieh.com/ar/media/912934?t=499.302"
+      },
+      {
+        "content": "الثاني أن يحيله بالدين على بعضه كخمسة على خمسة من عشرة",
+        "end_time": 533.914,
+        "formatted_timestamp": "8:41",
+        "highlighted_content": null,
+        "id": 23829272,
+        "start_time": 521.936,
+        "url": "https://faqieh.com/ar/media/912934?t=521.936"
+      },
+      {
+        "content": "مثاله رجل يطلبني خمسة آلاف وأنا أطلب زيدا عشرة فأحلته بخمسته على خمسة من العشرة التي أطلب زيدا طيب أحاله بأقل على أكثر",
+        "end_time": 549.28,
+        "formatted_timestamp": "8:54",
+        "highlighted_content": null,
+        "id": 23829273,
+        "start_time": 534.086,
+        "url": "https://faqieh.com/ar/media/912934?t=534.086"
+      },
+      {
+        "content": "بان قال يطلبه عشره قال احلتك بعش احلتك بعشرتك على خمسه التي اطلب فلانا فهذا لا يصح لانه معاوضه والعكس احاله بالاكثر على الاقل كما لو احاله بعشره بخمسه",
+        "end_time": 568.848,
+        "formatted_timestamp": "9:09",
+        "highlighted_content": null,
+        "id": 23829274,
+        "start_time": 549.28,
+        "url": "https://faqieh.com/ar/media/912934?t=549.28"
+      },
+      {
+        "content": "على عشرة إذن الصور كم خمس ثم قال ثم قال المؤلف رحمه الله نعم",
+        "end_time": 582.778,
+        "formatted_timestamp": "9:28",
+        "highlighted_content": null,
+        "id": 23829275,
+        "start_time": 568.848,
+        "url": "https://faqieh.com/ar/media/912934?t=568.848"
+      },
+      {
+        "content": "لا مو على قدره يعني انت تطلبني 5000 نعم وانا اطلب زيدا عشره احلتك بخمستك على العشره كامله اي لا تصلح اما بقدرها فيصلح نعم نعيد الصور احاله بقدره واضح",
+        "end_time": 603.6,
+        "formatted_timestamp": "9:43",
+        "highlighted_content": null,
+        "id": 23829276,
+        "start_time": 583.718,
+        "url": "https://faqieh.com/ar/media/912934?t=583.718"
+      },
+      {
+        "content": "أحاله بالبعض على الكل مثاله تطلبني عشرة فأحلتك بخمسة منها على خمسة واضح طيب الثالث عكسها",
+        "end_time": 619.578,
+        "formatted_timestamp": "10:03",
+        "highlighted_content": null,
+        "id": 23829277,
+        "start_time": 603.6,
+        "url": "https://faqieh.com/ar/media/912934?t=603.6"
+      },
+      {
+        "content": "تطلبني خمسة فأحلتك على خمسة من عشرة يصح الرابع صوره الرابعه تطلبني خمسه فاحلتك على عشره كامله والخامس تطلبني عشره فاحلتك على خمسه هذا لا يجوز لانه يكون معاوضه يقول المؤلف رحمه الله الثاني",
+        "end_time": 646.064,
+        "formatted_timestamp": "10:19",
+        "highlighted_content": null,
+        "id": 23829278,
+        "start_time": 619.91,
+        "url": "https://faqieh.com/ar/media/912934?t=619.91"
+      },
+      {
+        "content": "علم قدر كل من الدينين يعني قدر الدين الذي على المحيل وقدره الذي على المحال عليه لان الدين لان الحواله يعتبر فيها التسليم والتماثل وما لا يعرف قدره لا يمكن تسليمه الثالث",
+        "end_time": 665.584,
+        "formatted_timestamp": "10:46",
+        "highlighted_content": null,
+        "id": 23829279,
+        "start_time": 646.064,
+        "url": "https://faqieh.com/ar/media/912934?t=646.064"
+      },
+      {
+        "content": "استقرار المال المحال عليه لا المحال به يعني ان تكون الحواله على دين مستقر والدين المستقر هو الثابت لان ما ليس بمستقر عرضه للسقوط",
+        "end_time": 684.57,
+        "formatted_timestamp": "11:05",
+        "highlighted_content": null,
+        "id": 23829280,
+        "start_time": 665.584,
+        "url": "https://faqieh.com/ar/media/912934?t=665.584"
+      },
+      {
+        "content": "فلا تصح الحوالة على الصداق قبل الدخول لأنه غير مستقر لأن مقتضى الحوالة إلزام المحال عليه بالدين مطلقا",
+        "end_time": 701.696,
+        "formatted_timestamp": "11:25",
+        "highlighted_content": null,
+        "id": 23829281,
+        "start_time": 685.062,
+        "url": "https://faqieh.com/ar/media/912934?t=685.062"
+      },
+      {
+        "content": "بالدين مطلقا، إذن لا يصح لا تصح الحوالة على الصداقة قبل الدخول فمثلا رجل تزوج امرأة عقد على امرأة وأمهرها خمسين ألفا ولم يدخل بها",
+        "end_time": 716.698,
+        "formatted_timestamp": "11:41",
+        "highlighted_content": null,
+        "id": 23829282,
+        "start_time": 701.696,
+        "url": "https://faqieh.com/ar/media/912934?t=701.696"
+      },
+      {
+        "content": "وكان رجل آخر يطلب هذه المرأه يطلبها 50 الفا فقالت له أحلتك بدينك على زوجي أنا أستحق مهرا عليه قدره 50 الفا فهل يصح؟ لا يصح لماذا؟",
+        "end_time": 736.912,
+        "formatted_timestamp": "11:57",
+        "highlighted_content": null,
+        "id": 23829283,
+        "start_time": 717.158,
+        "url": "https://faqieh.com/ar/media/912934?t=717.158"
+      },
+      {
+        "content": "لأنها لأن الزوج لو طلق الزوجة قبل الدخول تنصف المهر ها تنصف المهر فلا فلا تصح إلا على دين مستقر وكذلك أيضا مال الكتابة لأنه دين غير مستقل غير مستقر ودين السلم",
+        "end_time": 756.48,
+        "formatted_timestamp": "12:16",
+        "highlighted_content": null,
+        "id": 23829284,
+        "start_time": 736.912,
+        "url": "https://faqieh.com/ar/media/912934?t=736.912"
+      },
+      {
+        "content": "ولهذا قال المؤلف رحمه الله استقرار المال المحال عليه لا المحال به، فلو أحال المشتري البائع بثمن المبيع مدة الخيار",
+        "end_time": 772.698,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 23829285,
+        "start_time": 756.48,
+        "url": "https://faqieh.com/ar/media/912934?t=756.48"
+      },
+      {
+        "content": "على دين مستقر له في ذمة شخص صح لأن هذا محال به",
+        "end_time": 782.256,
+        "formatted_timestamp": "12:52",
+        "highlighted_content": null,
+        "id": 23829286,
+        "start_time": 772.934,
+        "url": "https://faqieh.com/ar/media/912934?t=772.934"
+      },
+      {
+        "content": "مثاله انسان اشترى سياره من من اخر ب 100000 ريال وقال بشرط ان لي لي الخيار او لنا الخيار لمده اسبوع فأحال المشتري المشتري احال البائع الذي يطلبه 100 احاله على زيت",
+        "end_time": 802,
+        "formatted_timestamp": "13:02",
+        "highlighted_content": null,
+        "id": 23829287,
+        "start_time": 782.256,
+        "url": "https://faqieh.com/ar/media/912934?t=782.256"
+      },
+      {
+        "content": "الذي يطلبه مائة ألف يصح أو لا؟ يصح كذلك أيضا لو أحال الزوج زوجته بمهرها قبل الدخول",
+        "end_time": 813.818,
+        "formatted_timestamp": "13:22",
+        "highlighted_content": null,
+        "id": 23829288,
+        "start_time": 802,
+        "url": "https://faqieh.com/ar/media/912934?t=802.0"
+      },
+      {
+        "content": "رجل عقد على امرأة وأمهرها مائة ألف فقال أعطني المهر فقال أحلتك بمهلك على فلان أنا أطلب فلانا مائة ألف هذا محال به",
+        "end_time": 831.504,
+        "formatted_timestamp": "13:35",
+        "highlighted_content": null,
+        "id": 23829289,
+        "start_time": 815.686,
+        "url": "https://faqieh.com/ar/media/912934?t=815.686"
+      },
+      {
+        "content": "لا يشترط ان يكون ايش مستقرا اذا المستقر هو المحال عليه استقرار المال المحال عليه اما المحال به فلا يشترط ان يكون مستقرا ففي المثال السابق في مساله الزوجيه الزوجه لا الزوجه لا يصح ان تحيل",
+        "end_time": 851.248,
+        "formatted_timestamp": "13:51",
+        "highlighted_content": null,
+        "id": 23829290,
+        "start_time": 831.504,
+        "url": "https://faqieh.com/ar/media/912934?t=831.504"
+      },
+      {
+        "content": "على مهرها قبل الدخول لانه دين غير مستقر الزوج يصح ان يحيل زوجته بمهرها على زيت الذي يطلبه كذا وكذا لانه دين مستقر ثم قال المؤلف رحمه الله",
+        "end_time": 871.002,
+        "formatted_timestamp": "14:11",
+        "highlighted_content": null,
+        "id": 23829291,
+        "start_time": 851.248,
+        "url": "https://faqieh.com/ar/media/912934?t=851.248"
+      },
+      {
+        "content": "ها؟ هو قبل الدخول إذا دخل استقر ثم قال رحمه الله الرابع كونه يصح السلم فيه أي كون الدين",
+        "end_time": 883.264,
+        "formatted_timestamp": "14:31",
+        "highlighted_content": null,
+        "id": 23829292,
+        "start_time": 871.974,
+        "url": "https://faqieh.com/ar/media/912934?t=871.974"
+      },
+      {
+        "content": "مما يصح السلم فيه فلا تصح الحواله على ما لا يصح السلم فيه لان من شرط السلم ان يكون ان من شرط السلم ان يكون مما يمكن ضبطه بالصفات فقوله رحمه الله كونه اي المحال به",
+        "end_time": 902.992,
+        "formatted_timestamp": "14:43",
+        "highlighted_content": null,
+        "id": 23829293,
+        "start_time": 883.264,
+        "url": "https://faqieh.com/ar/media/912934?t=883.264"
+      },
+      {
+        "content": "يصح السلم فيه اي مما يمكن ضبطه بالصفه والذي يصح السلم فيه كما تقدم كل مكيل او موزون لا صناعه نعم والذي يصح السلم فيه هو المكيل المثلي المثلي من مكيل او موزون او معدود او مدروع فما ينضبط بالصفه يصح السلم فيه",
+        "end_time": 927.728,
+        "formatted_timestamp": "15:02",
+        "highlighted_content": null,
+        "id": 23829294,
+        "start_time": 902.992,
+        "url": "https://faqieh.com/ar/media/912934?t=902.992"
+      },
+      {
+        "content": "وعلى هذا فقوله رحمه الله: كونه يصح السلم فيه، أي مما يمكن ضبطه بالصفة.",
+        "end_time": 936.224,
+        "formatted_timestamp": "15:27",
+        "highlighted_content": null,
+        "id": 23829295,
+        "start_time": 927.728,
+        "url": "https://faqieh.com/ar/media/912934?t=927.728"
+      },
+      {
+        "content": "لأن ما لا يمكن ضبطه بالصفة لا يمكن التسليم فيه كاملا ويحصل الخلاف الخامس رضا المحيل لا المحتال رضا المحيل لا المحتال عندنا الآن ثلاثة",
+        "end_time": 955.994,
+        "formatted_timestamp": "15:36",
+        "highlighted_content": null,
+        "id": 23829296,
+        "start_time": 936.224,
+        "url": "https://faqieh.com/ar/media/912934?t=936.224"
+      },
+      {
+        "content": "محيل، ومحال، ومحال عليه، أما المحيل، الذي عليه الحق، فيشترط رضاه.",
+        "end_time": 966.938,
+        "formatted_timestamp": "15:56",
+        "highlighted_content": null,
+        "id": 23829297,
+        "start_time": 956.262,
+        "url": "https://faqieh.com/ar/media/912934?t=956.262"
+      },
+      {
+        "content": "ويدل لذلك قول النبي صلى الله عليه وسلم: «وَإِذَا أُحِيلَ أَحَدُكُمْ عَلَىٰ مَلِيءٍ فَلْيَتْبَعْ»، وهذا يدل على أن الأمر موكول أو موكل إلى المحيط،",
+        "end_time": 983.312,
+        "formatted_timestamp": "16:07",
+        "highlighted_content": null,
+        "id": 23829298,
+        "start_time": 967.558,
+        "url": "https://faqieh.com/ar/media/912934?t=967.558"
+      },
+      {
+        "content": "ولأن الحق على المحيل فلا يلزمه أن يؤديه غيره عنه إذا المحيل لابد من رضاه فلو فرض مثلا شخصا يطلبني 10,000 وجاء يطالبني فقلت أعطيك إياها يا شيخ قال أحلني على فلان",
+        "end_time": 1003.168,
+        "formatted_timestamp": "16:23",
+        "highlighted_content": null,
+        "id": 23829299,
+        "start_time": 983.312,
+        "url": "https://faqieh.com/ar/media/912934?t=983.312"
+      },
+      {
+        "content": "احين يعلم لابد ان ارضى انا لان الحق ايش؟ علي فلا ارضى ان يستوفيه من غيري ان ربما لو استوفى من غيري يعلم الذي اطلبه مثلا ان ان فلان يطلبني كذا وكذا فيكثر الكلام اذا المحيل المحيل",
+        "end_time": 1022.896,
+        "formatted_timestamp": "16:43",
+        "highlighted_content": null,
+        "id": 23829300,
+        "start_time": 1003.168,
+        "url": "https://faqieh.com/ar/media/912934?t=1003.168"
+      },
+      {
+        "content": "حيل لابد من رضاه لعموم لظاهر قوله عليه الصلاه والسلام واذا احيل احدكم على مليء فليتبع ومن جهه النظر ان الحق عليه فلا يلزمه ان يؤديه غيره عنه المحال عليه المحال عليه",
+        "end_time": 1042.416,
+        "formatted_timestamp": "17:02",
+        "highlighted_content": null,
+        "id": 23829301,
+        "start_time": 1022.896,
+        "url": "https://faqieh.com/ar/media/912934?t=1022.896"
+      },
+      {
+        "content": "يعني جئت تطلبني 5000 وانا اطلب زيدا 5000 زيد محال علي هل يشترط رضاه؟ نقول لا يشترط رضاه لانني المحيل الذي هو انا ان استوفي الحق بنفسي وبوكيلي وهذا المحتال بمنزله",
+        "end_time": 1062.17,
+        "formatted_timestamp": "17:22",
+        "highlighted_content": null,
+        "id": 23829302,
+        "start_time": 1042.416,
+        "url": "https://faqieh.com/ar/media/912934?t=1042.416"
+      },
+      {
+        "content": "الوكيل في القبض فلا يشترط الرضا لانه يقال لزيد انت يجب عليك ان تؤدي الحق الذي عليك سواء اعطيته صاحب الدين الذي هو المحيل او اعطيته المحتال اما المحتال المحتال",
+        "end_time": 1081.562,
+        "formatted_timestamp": "17:42",
+        "highlighted_content": null,
+        "id": 23829303,
+        "start_time": 1062.47,
+        "url": "https://faqieh.com/ar/media/912934?t=1062.47"
+      },
+      {
+        "content": "فهل يشترط رضاه أو لا؟ الجواب أن في ذلك تفصيلا، فإن أحيل على مليء باذل فلا يشترط رضاه",
+        "end_time": 1092.4,
+        "formatted_timestamp": "18:02",
+        "highlighted_content": null,
+        "id": 23829304,
+        "start_time": 1082.15,
+        "url": "https://faqieh.com/ar/media/912934?t=1082.15"
+      },
+      {
+        "content": "وإن أحيل على معسر أو مماطل فيشترط رضاه فلا يلزمه القبول إذن هؤلاء الثلاثة محيل ومحال عليه ومحال أو محتال",
+        "end_time": 1107.36,
+        "formatted_timestamp": "18:12",
+        "highlighted_content": null,
+        "id": 23829305,
+        "start_time": 1092.4,
+        "url": "https://faqieh.com/ar/media/912934?t=1092.4"
+      },
+      {
+        "content": "المحيل لابد من رضاه لأن الحق عليه فلا يلزمه أن يؤديه غيره عنه. المحال عليه لا يعتبر رضاه لأن المحيل له أن يستوفي الحق بنفسه وبوكيله.",
+        "end_time": 1127.312,
+        "formatted_timestamp": "18:27",
+        "highlighted_content": null,
+        "id": 23829306,
+        "start_time": 1107.36,
+        "url": "https://faqieh.com/ar/media/912934?t=1107.36"
+      },
+      {
+        "content": "يعني لو أحلت فلانا على زيد الذي أطلبه ما يجي زيد يقول لا ما أرضى يقول أنت عليك أن تدفع الدين سواء أتيتك أنا أو أتاك وكيلي أو أتاك المحتال أما المحتال",
+        "end_time": 1142.336,
+        "formatted_timestamp": "18:47",
+        "highlighted_content": null,
+        "id": 23829307,
+        "start_time": 1127.312,
+        "url": "https://faqieh.com/ar/media/912934?t=1127.312"
+      },
+      {
+        "content": "وهو المحال فهل يشترط رضاه؟ الجواب ان في ذلك تفصيلا فان احيل على مليء باذل فانه يجب ان يحتال وان يقبل الحواله لقول النبي صلى الله عليه وسلم واذا احيل احدكم على مليء فليتبع واما",
+        "end_time": 1161.936,
+        "formatted_timestamp": "19:02",
+        "highlighted_content": null,
+        "id": 23829308,
+        "start_time": 1142.336,
+        "url": "https://faqieh.com/ar/media/912934?t=1142.336"
+      },
+      {
+        "content": "اما اذا احيل على مماطل او معسر فلا يلزمه القبول وهذا التفصيل هو المشهور من مذهب الامام احمد رحمه الله وهو مذهب اهل الظاهر بظاهر او بل بصريح قول النبي صلى الله عليه وسلم",
+        "end_time": 1181.536,
+        "formatted_timestamp": "19:21",
+        "highlighted_content": null,
+        "id": 23829309,
+        "start_time": 1161.936,
+        "url": "https://faqieh.com/ar/media/912934?t=1161.936"
+      },
+      {
+        "content": "مطل الغني ظلم واذا احيل احدكم على مليء فليتبع فدل الحديث على وجوب قبول الحواله على المليء لقوله فليتبع وهذا امر والاصل في الامر الوجوب ولان قوله صلى الله عليه وسلم فليتبع في مقابل",
+        "end_time": 1201.136,
+        "formatted_timestamp": "19:41",
+        "highlighted_content": null,
+        "id": 23829310,
+        "start_time": 1181.536,
+        "url": "https://faqieh.com/ar/media/912934?t=1181.536"
+      },
+      {
+        "content": "قوله مطل الغني ظلم فذكر المحرم وهو الظلم وذكر ما يقابله وهو الواجب فعلى هذا اذا احيل على مليء فانه يتبع",
+        "end_time": 1215.264,
+        "formatted_timestamp": "20:01",
+        "highlighted_content": null,
+        "id": 23829311,
+        "start_time": 1201.136,
+        "url": "https://faqieh.com/ar/media/912934?t=1201.136"
+      },
+      {
+        "content": "وجوبا ومذهب جمهور العلماء رحمهم الله على ان الامر في قول النبي صلى الله عليه وسلم واذا احيل احدكم على بني فليتبع ان الامر ليس الوجوب بل هو الاستحباب وعللوا ذلك بان الانسان لا يلزمه ان يستوفي حق",
+        "end_time": 1234.864,
+        "formatted_timestamp": "20:15",
+        "highlighted_content": null,
+        "id": 23829312,
+        "start_time": 1215.264,
+        "url": "https://faqieh.com/ar/media/912934?t=1215.264"
+      },
+      {
+        "content": "من غير من عليه الحق لا يلزمه أن يستوفي حقه من غير من هو عليه الحق فمثلا لو كنت تطلبني عشرة آلاف وأحلتك بدينك على زيد تقول أنا ما يلزمني الذي الذي أطلبه من هو أنت",
+        "end_time": 1255.802,
+        "formatted_timestamp": "20:34",
+        "highlighted_content": null,
+        "id": 23829313,
+        "start_time": 1234.864,
+        "url": "https://faqieh.com/ar/media/912934?t=1234.864"
+      },
+      {
+        "content": "الذي اطلبه انت فانت ذمتك هي المشغوله بديني فلا يجوز ان ينقل هذا الدين الى غيره لكن القول الاول اظهر بظاهر الحديث وهو قول النبي صلى الله عليه وسلم واذا احيل احدكم على",
+        "end_time": 1275.952,
+        "formatted_timestamp": "20:56",
+        "highlighted_content": null,
+        "id": 23829314,
+        "start_time": 1256.198,
+        "url": "https://faqieh.com/ar/media/912934?t=1256.198"
+      },
+      {
+        "content": "مليء فليتبع اما اذا احيل على غير مليء فانه ايش لا يلزمه القبول ولهذا المؤلف رحمه الله قال الخامس رضا المحيل لا المحتال اذا كان المحال عليه مليئا وعلم من",
+        "end_time": 1295.472,
+        "formatted_timestamp": "21:15",
+        "highlighted_content": null,
+        "id": 23829315,
+        "start_time": 1275.952,
+        "url": "https://faqieh.com/ar/media/912934?t=1275.952"
+      },
+      {
+        "content": "من قوله إذا كان المحال عليه مليئا أنه إذا كان غير مليء فإنه لا يلزمه أيش؟ لا يلزمه قبول",
+        "end_time": 1307.024,
+        "formatted_timestamp": "21:35",
+        "highlighted_content": null,
+        "id": 23829316,
+        "start_time": 1295.472,
+        "url": "https://faqieh.com/ar/media/912934?t=1295.472"
+      },
+      {
+        "content": "لا يلزمه قبول لانه ربما ماطل به ولم يوفه حقه ربما ماطل به ولم يوفه حقه اذا اذا هؤلاء الثلاثه نقول محيل ومحال ومحال عليهم اما بالنسبه للمحيل فلا بد من رضاه واما",
+        "end_time": 1326.608,
+        "formatted_timestamp": "21:47",
+        "highlighted_content": null,
+        "id": 23829317,
+        "start_time": 1307.024,
+        "url": "https://faqieh.com/ar/media/912934?t=1307.024"
+      },
+      {
+        "content": "بالنسبة للمحال عليه فلا يشترط رضاه، وأما بالنسبة للمحتال فإن أحيل على مليء باذل فإنه يلزمه",
+        "end_time": 1338.496,
+        "formatted_timestamp": "22:06",
+        "highlighted_content": null,
+        "id": 23829318,
+        "start_time": 1326.608,
+        "url": "https://faqieh.com/ar/media/912934?t=1326.608"
+      },
+      {
+        "content": "وإن أحيل على معسر أو مماطل فإنه في هذه الحال لا يلزمه القبول، ثم قال المؤلف رحمه الله",
+        "end_time": 1350.266,
+        "formatted_timestamp": "22:18",
+        "highlighted_content": null,
+        "id": 23829319,
+        "start_time": 1338.496,
+        "url": "https://faqieh.com/ar/media/912934?t=1338.496"
+      },
+      {
+        "content": "نعم، إن كان المحال عليه مليئا، ثم بين المليء، قال: وهو من له القدرة على الوفاء وليس مماطلا.",
+        "end_time": 1363.024,
+        "formatted_timestamp": "22:30",
+        "highlighted_content": null,
+        "id": 23829320,
+        "start_time": 1350.534,
+        "url": "https://faqieh.com/ar/media/912934?t=1350.534"
+      },
+      {
+        "content": "ويمكن حضوره لمجلس الحكم هذا المليء المليء هو من كان باذلا من كان عنده قدره على الوفاء بان يكون غنيا وثانيا ان لا يكون مماطلا وثالثا ان يمكن احضاره الى مجلس",
+        "end_time": 1382.816,
+        "formatted_timestamp": "22:43",
+        "highlighted_content": null,
+        "id": 23829321,
+        "start_time": 1363.024,
+        "url": "https://faqieh.com/ar/media/912934?t=1363.024"
+      },
+      {
+        "content": "الحكم، إذن هو القادر المليء هو القادر بماله وحاله وقوله، القادر بماله أن يكون غنيا فلو أحاله على معسر",
+        "end_time": 1395.994,
+        "formatted_timestamp": "23:02",
+        "highlighted_content": null,
+        "id": 23829322,
+        "start_time": 1382.816,
+        "url": "https://faqieh.com/ar/media/912934?t=1382.816"
+      },
+      {
+        "content": "فإنه لا يلزمه القبول القادر بقوله لو أحاله على مماطل مثلا تطلبني 5000 فأحلتك على زيد وزيد مماطل كل يوم يقول غدا الأسبوع القادم بعد شهر حينئذ لا يلزمه القبول الثالث",
+        "end_time": 1416.496,
+        "formatted_timestamp": "23:16",
+        "highlighted_content": null,
+        "id": 23829323,
+        "start_time": 1396.742,
+        "url": "https://faqieh.com/ar/media/912934?t=1396.742"
+      },
+      {
+        "content": "بحاله يعني ان يمكن احضاره الى مجلس الحكم فلو احاله على ابيه مثاله تطلبني 5000 قلت اعطني 5000 قلت انا اطلب اباك 5000 احلتك بالخمسه على ابيك يلزمه قبول",
+        "end_time": 1436.016,
+        "formatted_timestamp": "23:36",
+        "highlighted_content": null,
+        "id": 23829324,
+        "start_time": 1416.496,
+        "url": "https://faqieh.com/ar/media/912934?t=1416.496"
+      },
+      {
+        "content": "لا لماذا؟ لان اباه لو ابى ما يمكن يحضره مجلس الحكم الانسان لا يمكن ان يحاكم ايش والده لا يمكن ان يحاكم ولهذا قال المؤلف ويمكن حضوره الى مجلس لمجلس الحكم يعني مجلس",
+        "end_time": 1455.536,
+        "formatted_timestamp": "23:56",
+        "highlighted_content": null,
+        "id": 23829325,
+        "start_time": 1436.016,
+        "url": "https://faqieh.com/ar/media/912934?t=1436.016"
+      },
+      {
+        "content": "القضاء هذا هو المليء إذن المليء من كان قادرا بماله وحاله وقوله بماله أن يكون غنيا بحاله",
+        "end_time": 1468.592,
+        "formatted_timestamp": "24:15",
+        "highlighted_content": null,
+        "id": 23829326,
+        "start_time": 1455.536,
+        "url": "https://faqieh.com/ar/media/912934?t=1455.536"
+      },
+      {
+        "content": "أن يكون بحاله ألا يكون مماطلا بقوله ألا يكون مماطلا بحاله أن يمكن إحضاره إلى مجلس الحكم ويأتي إن شاء الله تعالى بقية الكلام الله أعلم",
+        "end_time": 1483.994,
+        "formatted_timestamp": "24:28",
+        "highlighted_content": null,
+        "id": 23829327,
+        "start_time": 1468.592,
+        "url": "https://faqieh.com/ar/media/912934?t=1468.592"
+      },
+      {
+        "content": "نعم، كيف يسقط؟ خلاص تنتقل الحوالة تنقل الحق الحواله تنقل الحق اذا احاله على ملي الحق الحق بالحواله ينتقل من ذمه المحيل الى ذمه المحال عليه فلا يملك المحتال او المحال عليه الرجوع لا يملك الرجوع الا ان يكون ايش مغرورا",
+        "end_time": 1514.96,
+        "formatted_timestamp": "24:44",
+        "highlighted_content": null,
+        "id": 23829328,
+        "start_time": 1484.87,
+        "url": "https://faqieh.com/ar/media/912934?t=1484.87"
+      },
+      {
+        "content": "بأن قال له أحلتك على فلان وهو مليء ثم تبين أنه غير مليء. واضح؟ نعم. ها؟ أين يعسر المليء؟ أيش؟ أين يعسر المليء؟ المؤمن العبرة بحال بحال الحوالة. نعم.",
+        "end_time": 1534.65,
+        "formatted_timestamp": "25:14",
+        "highlighted_content": null,
+        "id": 23829329,
+        "start_time": 1514.96,
+        "url": "https://faqieh.com/ar/media/912934?t=1514.96"
+      },
+      {
+        "content": "نعم بشيء بشيئين ليس فيه ليس فيهما ليس فيهما نعم ما يجوز لو وافق يعني مثلا حاله فقلنا باي شيء لا يجد فيه ذره مثلا برتقال على تفاح مثلا نعم ورضي ورضي الاخر ولا لا ما يجوز يعني يقولون هذا اثار",
+        "end_time": 1560.944,
+        "formatted_timestamp": "25:37",
+        "highlighted_content": null,
+        "id": 23829330,
+        "start_time": 1537.062,
+        "url": "https://faqieh.com/ar/media/912934?t=1537.062"
+      },
+      {
+        "content": "صار معاوضة مبادلة والمبادلة هذه تعتبر بيعا. يعني الآن مثلا أنت تطلبني مثل بر. نعم ها؟ نعم فرضا اترك البرتقال برتقال تطلبني برتقال وأنا أطلب فلان تفاح. نعم فقلت أحلتك بالبرتقال على التفاح.",
+        "end_time": 1584.4,
+        "formatted_timestamp": "26:00",
+        "highlighted_content": null,
+        "id": 23829331,
+        "start_time": 1560.944,
+        "url": "https://faqieh.com/ar/media/912934?t=1560.944"
+      },
+      {
+        "content": "لا يصح يعني هذا صار صار معاوضه انا انت الان ثبت لك في ذمتي ايش؟ برتقال فاعطيتك تفاح هذا معاوضه والحواله عقد ارفاق فيخرج فتخرج فيخرجها عن موضوعها يعني سواء يعني الفصل من ذلك سواء كان يجب ان يكون الربا او لا يجب اي نعم",
+        "end_time": 1606,
+        "formatted_timestamp": "26:24",
+        "highlighted_content": null,
+        "id": 23829332,
+        "start_time": 1584.4,
+        "url": "https://faqieh.com/ar/media/912934?t=1584.4"
+      },
+      {
+        "content": "لا ليست مساله ربا لان نحن قلنا انها عقد عقد إرفاق قلنا الحواله عقد إرفاق نعم كيف؟ لا يصح",
+        "end_time": 1625.594,
+        "formatted_timestamp": "26:46",
+        "highlighted_content": null,
+        "id": 23829333,
+        "start_time": 1606,
+        "url": "https://faqieh.com/ar/media/912934?t=1606.0"
+      }
+    ],
+    "segments_count": 91,
+    "url": "https://faqieh.com/ar/media/912934"
+  }
+}

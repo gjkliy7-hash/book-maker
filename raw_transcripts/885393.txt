@@ -1,0 +1,1529 @@
+# 007-آداب طلب العلم لفضيلة الشيخ عبدالعزيز بن محمد السدحان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/885393/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/885393/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/885393/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 885393,
+    "segments": [
+      {
+        "content": "والصلاة والسلام على أشرف الأنبياء والمرسلين نبينا محمد وعلى آله وصحبه أجمعين أما بعد",
+        "end_time": 10.656,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 24339352,
+        "start_time": 1.414,
+        "url": "https://faqieh.com/ar/media/885393?t=1.414"
+      },
+      {
+        "content": "الله ربي وربكم أسأل أن ينفع المتكلم والسامعين والمتسببين وأن يبارك في هذه الدورة وأن يجزي القائمين عليها والحاضرين والمنتفعين خير الجزاء",
+        "end_time": 28.218,
+        "formatted_timestamp": "0:10",
+        "highlighted_content": null,
+        "id": 24339353,
+        "start_time": 10.656,
+        "url": "https://faqieh.com/ar/media/885393?t=10.656"
+      },
+      {
+        "content": "أيها الشبيبة من طلبة العلم، في هذا المجلس المبارك أتحدث إليكم عن موضوع لا أشك ولا أستريب أنكم جميعا قد قرأتم عنه كثيرا، وسمعتم فيه كثيرا، لكن هذا الموضوع حري بأن يطرق",
+        "end_time": 54.618,
+        "formatted_timestamp": "0:28",
+        "highlighted_content": null,
+        "id": 24339354,
+        "start_time": 28.614,
+        "url": "https://faqieh.com/ar/media/885393?t=28.614"
+      },
+      {
+        "content": "وحري بأن يتدارس لأن هذا الموضوع يجعل طالب العلم بعد توفيق الله تعالى متميزا في جميع شؤونه، في حضوره وذهابه، في حضره وسفره، في منزله ومسجده وكليته،",
+        "end_time": 80.736,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 24339355,
+        "start_time": 55.206,
+        "url": "https://faqieh.com/ar/media/885393?t=55.206"
+      },
+      {
+        "content": "وما يتبع ذلك، آداب طالب العلم، ويكفي في أهمية هذا الموضوع كثرة الكتابة فيه",
+        "end_time": 95.194,
+        "formatted_timestamp": "1:20",
+        "highlighted_content": null,
+        "id": 24339356,
+        "start_time": 80.736,
+        "url": "https://faqieh.com/ar/media/885393?t=80.736"
+      },
+      {
+        "content": "بل ولو تصفحت كتب التراجم لرأيت مئات بل عشرات المئات من الآثار عن الصحابة",
+        "end_time": 112.57,
+        "formatted_timestamp": "1:35",
+        "highlighted_content": null,
+        "id": 24339357,
+        "start_time": 95.718,
+        "url": "https://faqieh.com/ar/media/885393?t=95.718"
+      },
+      {
+        "content": "وكل هذا بعد السنة النبوية، بعد القرآن والسنة عن الصحابة والتابعين ومن تبعهم، مما يتعلق بأدب طالب العلم. وسيكون كلامي في هذا المجلس مقسما إلى مسائل.",
+        "end_time": 132.56,
+        "formatted_timestamp": "1:52",
+        "highlighted_content": null,
+        "id": 24339358,
+        "start_time": 112.806,
+        "url": "https://faqieh.com/ar/media/885393?t=112.806"
+      },
+      {
+        "content": "المسألة الأولى تتعلق بعناية الشرائع السماوية بالأخلاق الحميدة. جميع الشرائع السماوية كلها تحث على حسن الأخلاق وتنهى عن سيء الأخلاق.",
+        "end_time": 153.754,
+        "formatted_timestamp": "2:12",
+        "highlighted_content": null,
+        "id": 24339359,
+        "start_time": 132.56,
+        "url": "https://faqieh.com/ar/media/885393?t=132.56"
+      },
+      {
+        "content": "ومن المعلوم أن أدرى الناس بالأخلاق وأدرى الناس بسيء الأخلاق هم أهل العلم وتلاميذه",
+        "end_time": 167.45,
+        "formatted_timestamp": "2:34",
+        "highlighted_content": null,
+        "id": 24339360,
+        "start_time": 154.694,
+        "url": "https://faqieh.com/ar/media/885393?t=154.694"
+      },
+      {
+        "content": "ولهذا عُني الإسلام عناية عظيمة بشأن الأخلاق، والأخلاق أولى الناس لزوما لها طالب العلم، ويكفي",
+        "end_time": 182.522,
+        "formatted_timestamp": "2:48",
+        "highlighted_content": null,
+        "id": 24339361,
+        "start_time": 168.582,
+        "url": "https://faqieh.com/ar/media/885393?t=168.582"
+      },
+      {
+        "content": "في بيان شرف الاخلاق قوله تعالى وانك لعلى خلق عظيم يقول بعض علماء الشافعيه تعظيم العظماء للشيء يدل على توغله في العظمه فكيف اذا كان المعظم اعظم عظيم وهو الله",
+        "end_time": 202.768,
+        "formatted_timestamp": "3:03",
+        "highlighted_content": null,
+        "id": 24339362,
+        "start_time": 183.014,
+        "url": "https://faqieh.com/ar/media/885393?t=183.014"
+      },
+      {
+        "content": "الله جل وعلا اثنى على عظيم خلق النبي صلى الله عليه وسلم والنبي عليه السلام اعظم الناس اخلاقا واكرمهم سجايا ومع فضله وعلو خلقه كان يقول في دعائه اللهم اهدني لاحسن",
+        "end_time": 222.288,
+        "formatted_timestamp": "3:22",
+        "highlighted_content": null,
+        "id": 24339363,
+        "start_time": 202.768,
+        "url": "https://faqieh.com/ar/media/885393?t=202.768"
+      },
+      {
+        "content": "الاخلاق لا يهدي لاحسنها الا انت واصرف عني سيئها لا يصرف عني سيئها الا انت وكان يقول اللهم كما حسنت او كما احسنت خلقي فحسن خلقي ومن عظيم شان الاخلاق ان",
+        "end_time": 241.808,
+        "formatted_timestamp": "3:42",
+        "highlighted_content": null,
+        "id": 24339364,
+        "start_time": 222.288,
+        "url": "https://faqieh.com/ar/media/885393?t=222.288"
+      },
+      {
+        "content": "النبي عليه الصلاه والسلام جعلها قربة تساوي قربا يظن بعض الناس انه لا يوازيها شيء من الاعمال التطوعيه قال عليه الصلاه والسلام ان الرجل ليدرك بحسن خلقه",
+        "end_time": 261.504,
+        "formatted_timestamp": "4:01",
+        "highlighted_content": null,
+        "id": 24339365,
+        "start_time": 241.808,
+        "url": "https://faqieh.com/ar/media/885393?t=241.808"
+      },
+      {
+        "content": "درجة القائم بالليل الصائم بالنهار. وأختم بهذا الحديث الذي يجعل الأخلاق عبارة عن أصل العمل.",
+        "end_time": 274.832,
+        "formatted_timestamp": "4:21",
+        "highlighted_content": null,
+        "id": 24339366,
+        "start_time": 261.504,
+        "url": "https://faqieh.com/ar/media/885393?t=261.504"
+      },
+      {
+        "content": "أو من أصول العمل، قال عليه الصلاة والسلام: العمل كالإناء، إن طاب أسفله طاب أعلاه.",
+        "end_time": 285.562,
+        "formatted_timestamp": "4:34",
+        "highlighted_content": null,
+        "id": 24339367,
+        "start_time": 274.832,
+        "url": "https://faqieh.com/ar/media/885393?t=274.832"
+      },
+      {
+        "content": "وإن خبث أسفله خبث أعلاه، ألا وإن سوء الخلق يفسد العمل كما يفسد الخل العسل، أو كما قال صلى الله عليه وسلم",
+        "end_time": 302.97,
+        "formatted_timestamp": "4:45",
+        "highlighted_content": null,
+        "id": 24339368,
+        "start_time": 285.926,
+        "url": "https://faqieh.com/ar/media/885393?t=285.926"
+      },
+      {
+        "content": "المسألة الثانية: كتب الأخلاق كثيرة، وكتب الأخلاق المتعلقة بطالب العلم أيضا كثيرة،",
+        "end_time": 318.042,
+        "formatted_timestamp": "5:03",
+        "highlighted_content": null,
+        "id": 24339369,
+        "start_time": 303.366,
+        "url": "https://faqieh.com/ar/media/885393?t=303.366"
+      },
+      {
+        "content": "وقلت لكم آنفا ان في كتب التراجم مئات وعشرات المئات من الاثار التي لو جمعت بل قد جمع بعضهم بعضها لكانت سجلا حافلا من الحث على حسن الاخلاق القوليه والفقه",
+        "end_time": 339.088,
+        "formatted_timestamp": "5:19",
+        "highlighted_content": null,
+        "id": 24339370,
+        "start_time": 319.334,
+        "url": "https://faqieh.com/ar/media/885393?t=319.334"
+      },
+      {
+        "content": "فعليه وفي شان طلبه العلم هناك كتب كثيره اذكر لكم كتابين وحري بطالب العلم ان يقراهما لان فيها انموذجا مما ينبغي ان يكون عليه طالب العلم",
+        "end_time": 358.608,
+        "formatted_timestamp": "5:39",
+        "highlighted_content": null,
+        "id": 24339371,
+        "start_time": 339.088,
+        "url": "https://faqieh.com/ar/media/885393?t=339.088"
+      },
+      {
+        "content": "في مذاكرته، في حضوره للدروس، في التعامل مع الناس. الأول كتاب للإمام الخطيب البغدادي رحمه الله تعالى اسمه الجامع في أخلاق الراوي والسامع بهذا الاسم",
+        "end_time": 381.018,
+        "formatted_timestamp": "5:58",
+        "highlighted_content": null,
+        "id": 24339372,
+        "start_time": 358.608,
+        "url": "https://faqieh.com/ar/media/885393?t=358.608"
+      },
+      {
+        "content": "يقع في مجلدين وقد ولو تصفح احدكم فارس الكتاب المجلدين لراى عجبا مما يتعلق بالاخلاق الشموليه لطالب العلم في جميع شؤونه الكتاب",
+        "end_time": 401.264,
+        "formatted_timestamp": "6:21",
+        "highlighted_content": null,
+        "id": 24339373,
+        "start_time": 381.51,
+        "url": "https://faqieh.com/ar/media/885393?t=381.51"
+      },
+      {
+        "content": "الكتاب الآخر: تذكرة السامع والمتكلم في آداب العالم والمتعلم، وهذا الكتاب لابن جماعة الكناني وأيضا هناك كتاب ثالث للإمام ابن عبد البر",
+        "end_time": 429.306,
+        "formatted_timestamp": "6:41",
+        "highlighted_content": null,
+        "id": 24339374,
+        "start_time": 401.264,
+        "url": "https://faqieh.com/ar/media/885393?t=401.264"
+      },
+      {
+        "content": "القرطبي المالكي عليه رحمة الله ورحم من قبله كتاب جامع بيان العلم وفضله وما ينبغي في روايته وحمله وحري بطالب العلم",
+        "end_time": 447.29,
+        "formatted_timestamp": "7:09",
+        "highlighted_content": null,
+        "id": 24339375,
+        "start_time": 429.702,
+        "url": "https://faqieh.com/ar/media/885393?t=429.702"
+      },
+      {
+        "content": "أن يعنى بقراءة مثل هذه الكتب، لأن حسن الأخلاق تجمل طالب العلم، وتعينه على المواصلة في ركاب الطلب، وتجعل له قبولا في مجالسه، في تعليمه،",
+        "end_time": 467.536,
+        "formatted_timestamp": "7:27",
+        "highlighted_content": null,
+        "id": 24339376,
+        "start_time": 447.75,
+        "url": "https://faqieh.com/ar/media/885393?t=447.75"
+      },
+      {
+        "content": "في مواعظه المسألة الثالثة سبقت الإشارة لها أن طالب العلم",
+        "end_time": 483.098,
+        "formatted_timestamp": "7:47",
+        "highlighted_content": null,
+        "id": 24339377,
+        "start_time": 467.536,
+        "url": "https://faqieh.com/ar/media/885393?t=467.536"
+      },
+      {
+        "content": "أولى الناس بتمثل الأخلاق النبوية وأن يسعى إليها جاهدا، لأن التأثير في الناس ليس فقط بالكلام،",
+        "end_time": 497.904,
+        "formatted_timestamp": "8:04",
+        "highlighted_content": null,
+        "id": 24339378,
+        "start_time": 484.422,
+        "url": "https://faqieh.com/ar/media/885393?t=484.422"
+      },
+      {
+        "content": "دخل أناس في دين الإسلام على أيدي أناس لا يقرؤون كتاب لا يكتبون سوادا في بياض لا يقرؤون ويكتبون من عامة المسلمين ولكن الأخلاق تأسر ناظرها وتأسر سامعها",
+        "end_time": 517.754,
+        "formatted_timestamp": "8:17",
+        "highlighted_content": null,
+        "id": 24339379,
+        "start_time": 497.904,
+        "url": "https://faqieh.com/ar/media/885393?t=497.904"
+      },
+      {
+        "content": "ولهذا صاحب العلم أو صاحب الأخلاق لو كان علمه يسيرا يكون له قبول أما من شان أخلاقه",
+        "end_time": 532.442,
+        "formatted_timestamp": "8:39",
+        "highlighted_content": null,
+        "id": 24339380,
+        "start_time": 519.878,
+        "url": "https://faqieh.com/ar/media/885393?t=519.878"
+      },
+      {
+        "content": "بما يشينها من سيء القول او الفعل فان ذلك مما يعكر على الناس او يعكر على قبول دعوته وهذا مشاهد ومسموع ومحسوس فان ترى بعض الناس",
+        "end_time": 553.082,
+        "formatted_timestamp": "8:53",
+        "highlighted_content": null,
+        "id": 24339381,
+        "start_time": 533.446,
+        "url": "https://faqieh.com/ar/media/885393?t=533.446"
+      },
+      {
+        "content": "إذا رأيته تأثرت بسمته ووقاره فزادك حبا للخير وفي المقابل ترى بعض الناس قد ملئ علما لكن تشعر بالنفور من سيئ الطباع ولهذا من جميل ما ذكر في تاثير السمت على صاحبه وعلى الاخرين",
+        "end_time": 577.178,
+        "formatted_timestamp": "9:13",
+        "highlighted_content": null,
+        "id": 24339382,
+        "start_time": 553.414,
+        "url": "https://faqieh.com/ar/media/885393?t=553.414"
+      },
+      {
+        "content": "ما ذكره ابن حجر في التقريب في ترجمه الربيع بن خثيم. قال عنه ابن مسعود رضي الله تعالى عنه: لو راه النبي صلى الله عليه وسلم لاحبه. وهذه اشاده عظيمه.",
+        "end_time": 596.122,
+        "formatted_timestamp": "9:37",
+        "highlighted_content": null,
+        "id": 24339383,
+        "start_time": 577.286,
+        "url": "https://faqieh.com/ar/media/885393?t=577.286"
+      },
+      {
+        "content": "ومن قالها ابن مسعود من الثلة المقدمة في الصحابة في الإقراء والفقه لو رآه النبي عليه السلام لأحبه لسمته",
+        "end_time": 612.08,
+        "formatted_timestamp": "9:56",
+        "highlighted_content": null,
+        "id": 24339384,
+        "start_time": 596.326,
+        "url": "https://faqieh.com/ar/media/885393?t=596.326"
+      },
+      {
+        "content": "بل كان بعض الكبراء من اهل العلم يتاثرون من بعض من يحضر دروسهم من طلاب العلم لما عليهم من السمت والوقار وسياتي مزيد بيان لهذا الامر كتب اهل العلم في التراجم",
+        "end_time": 631.84,
+        "formatted_timestamp": "10:12",
+        "highlighted_content": null,
+        "id": 24339385,
+        "start_time": 612.08,
+        "url": "https://faqieh.com/ar/media/885393?t=612.08"
+      },
+      {
+        "content": "تراجم أئمة مفردة كترجمة الشافعي للرازي وابن حجر والبيهقي وابن أبي حاتم وكترجمة الإمام أبي حنيفة لابن المكي وكترجمة الإمام مالك للزواوي",
+        "end_time": 651.52,
+        "formatted_timestamp": "10:31",
+        "highlighted_content": null,
+        "id": 24339386,
+        "start_time": 631.84,
+        "url": "https://faqieh.com/ar/media/885393?t=631.84"
+      },
+      {
+        "content": "وكترجمه الامام احمد بن الجوزي هذه الكتب في شان الائمه الاربعه عليهم رحمه الله تجد فصولا مستقله في تلك الكتب عن الاخلاق عن الصفات فاذا قراها طالب العلم تاثر كثيرا بل قد يستحي من",
+        "end_time": 671.088,
+        "formatted_timestamp": "10:51",
+        "highlighted_content": null,
+        "id": 24339387,
+        "start_time": 651.52,
+        "url": "https://faqieh.com/ar/media/885393?t=651.52"
+      },
+      {
+        "content": "نفسه لتقصيره التقصير الكثير في جانب اولئك عندما كانوا شبابا وانما كنت او كنا جميعا يا طلبه العلم من احرص الناس او من اولى الناس بلزوم هذه الاخلاق لان الناس ينظرون الينا",
+        "end_time": 690.842,
+        "formatted_timestamp": "11:11",
+        "highlighted_content": null,
+        "id": 24339388,
+        "start_time": 671.088,
+        "url": "https://faqieh.com/ar/media/885393?t=671.088"
+      },
+      {
+        "content": "ويسمعون أخبارنا، ويتسارقون السمع في شؤوننا، فإن أحسنا تأثر الناس حسنا،",
+        "end_time": 701.562,
+        "formatted_timestamp": "11:31",
+        "highlighted_content": null,
+        "id": 24339389,
+        "start_time": 691.366,
+        "url": "https://faqieh.com/ar/media/885393?t=691.366"
+      },
+      {
+        "content": "وإن أسأنا تأثر بعض الناس سوءا. إن كان خيرا إن كان الأمر خيرا فلنا ولهم. وإن كان الأمر سوءا فعلينا لا عليهم. فلزاما علينا أن نعنى بقراءة ما كتب في مناقب أهل العلم من حيث الصفات والأخلاق",
+        "end_time": 721.328,
+        "formatted_timestamp": "11:41",
+        "highlighted_content": null,
+        "id": 24339390,
+        "start_time": 701.574,
+        "url": "https://faqieh.com/ar/media/885393?t=701.574"
+      },
+      {
+        "content": "والفضائل. المساله الرابعه ان هذا الكلام مقدمه وساذكر لكم نتيجه بعد هذه المقدمه اذا عرفنا فضل الاخلاق والنصوص الوارده فيها او بعض ما ورد فيها وعرفنا ان طالب العلم اولى الناس بلزوم هذه الاخلاق هذه كل",
+        "end_time": 740.848,
+        "formatted_timestamp": "12:01",
+        "highlighted_content": null,
+        "id": 24339391,
+        "start_time": 721.328,
+        "url": "https://faqieh.com/ar/media/885393?t=721.328"
+      },
+      {
+        "content": "مقدمات وعرفنا ان العلماء افردوا مصنفات مستقله في شان اخلاق طالب العلم وعرفنا ان كتب التراجم تمتلئ بالاثار الكثيره عن الاخلاق وعن فضل الاخلاق هذه المقدمات",
+        "end_time": 760.368,
+        "formatted_timestamp": "12:20",
+        "highlighted_content": null,
+        "id": 24339392,
+        "start_time": 740.848,
+        "url": "https://faqieh.com/ar/media/885393?t=740.848"
+      },
+      {
+        "content": "يعقبها نتيجه ثم ماذا المساله الخامسه ترتيبا اداب او من الاداب التي ينبغي ان يسلكها طالب العلم فيما يتعلق بالتحصيل العلمي او بحضور الدروس",
+        "end_time": 779.888,
+        "formatted_timestamp": "12:40",
+        "highlighted_content": null,
+        "id": 24339393,
+        "start_time": 760.368,
+        "url": "https://faqieh.com/ar/media/885393?t=760.368"
+      },
+      {
+        "content": "حضور الدروس لها أمور ثلاثة: أمر يسبقها، وأمر في أثنائها، وأمر يلحقها أو يتبعها، وأمر يسبقها",
+        "end_time": 794.944,
+        "formatted_timestamp": "12:59",
+        "highlighted_content": null,
+        "id": 24339394,
+        "start_time": 779.888,
+        "url": "https://faqieh.com/ar/media/885393?t=779.888"
+      },
+      {
+        "content": "وهنا اقف وقفه واقول لكم نحن لا نعاني او طلبه العلم كلنا من هؤلاء لا نعاني من قله الدروس الدروس بالعشرات ناهيك عن الدروس المسجله ناهيك عن الشبكه العنكبوتيه",
+        "end_time": 814.72,
+        "formatted_timestamp": "13:14",
+        "highlighted_content": null,
+        "id": 24339395,
+        "start_time": 794.944,
+        "url": "https://faqieh.com/ar/media/885393?t=794.944"
+      },
+      {
+        "content": "وما يخرج بين ثانيه اخرى من برامج تحوي الاف الدروس نحن لا نعاني من قله الدروس ولكن السؤال الذي يطرح نفسه كيف نستفيد من هذه الدروس؟ الجواب كما ذكرت لكم فيه امور واداب قبل الدرس",
+        "end_time": 834.64,
+        "formatted_timestamp": "13:34",
+        "highlighted_content": null,
+        "id": 24339396,
+        "start_time": 814.72,
+        "url": "https://faqieh.com/ar/media/885393?t=814.72"
+      },
+      {
+        "content": "واداب وامور في اثناء الدرس واداب وامور بعد فراغ الشيخ من الدرس اما",
+        "end_time": 844.64,
+        "formatted_timestamp": "13:54",
+        "highlighted_content": null,
+        "id": 24339397,
+        "start_time": 834.64,
+        "url": "https://faqieh.com/ar/media/885393?t=834.64"
+      },
+      {
+        "content": "فيما يكون قبل الدرس فيما يتعلق بصدق النيه وطيب الطويه لن اتكلم فيه لان هذا امر قد قرأ فيه الجميع وليس هذا المجال فيه",
+        "end_time": 860.186,
+        "formatted_timestamp": "14:04",
+        "highlighted_content": null,
+        "id": 24339398,
+        "start_time": 844.64,
+        "url": "https://faqieh.com/ar/media/885393?t=844.64"
+      },
+      {
+        "content": "بعض الشبيبة من طلاب العلم يصاب بنوع من الياس والاحباط اذا حضر الدرس مره ومرتين ولم يفهم بعضهم يجني على نفسه بعدم الفهم يحضر درسا مره ويغاب مرتين ويحضر مرتين ويغاب اربعا ومن الخلل",
+        "end_time": 885.52,
+        "formatted_timestamp": "14:20",
+        "highlighted_content": null,
+        "id": 24339399,
+        "start_time": 860.902,
+        "url": "https://faqieh.com/ar/media/885393?t=860.902"
+      },
+      {
+        "content": "الذي لاحظت لاحظته في بعض الشبيبه انه يجعل الدرس عرضا والاشغال والترفيه عن النفس اصلا والصواب العكس مثلا يقول عندي اليوم رحله او عندي زياره اترك الدرس",
+        "end_time": 905.04,
+        "formatted_timestamp": "14:45",
+        "highlighted_content": null,
+        "id": 24339400,
+        "start_time": 885.52,
+        "url": "https://faqieh.com/ar/media/885393?t=885.52"
+      },
+      {
+        "content": "اذهب الى الزياره الاصل ان تقول عندي درس فارجع او الغي او اوخر هذه الزياره او هذا الامر الى بعد الفراغ من الدرس اجعل الدرس اصلا واجعل ما غيره من الاشغال عرضا الا ما كان من الاشغال لا يقبل التاخير ف",
+        "end_time": 924.56,
+        "formatted_timestamp": "15:05",
+        "highlighted_content": null,
+        "id": 24339401,
+        "start_time": 905.04,
+        "url": "https://faqieh.com/ar/media/885393?t=905.04"
+      },
+      {
+        "content": "هذا انت تقدر الامر بقدره اذا قبل الدرس بعض او في اثناء الحضور يصاب بعضهم بنوع من الاحباط لم افهم مره ومرتين وثلاثا ما يضرك يقول العسكري رحمه الله تعالى عانيت من سوء الحفظ مده",
+        "end_time": 944.08,
+        "formatted_timestamp": "15:24",
+        "highlighted_content": null,
+        "id": 24339402,
+        "start_time": 924.56,
+        "url": "https://faqieh.com/ar/media/885393?t=924.56"
+      },
+      {
+        "content": "طويله فجاهدت نفسي الجهاد المفاعله فعل الاسباب واستفراغ الوسع في علاج هذا الامر قال فجاهدت نفسي وعالجتها",
+        "end_time": 961.658,
+        "formatted_timestamp": "15:44",
+        "highlighted_content": null,
+        "id": 24339403,
+        "start_time": 944.08,
+        "url": "https://faqieh.com/ar/media/885393?t=944.08"
+      },
+      {
+        "content": "فحفظت قصيده من مائتي بيت في ليله واحده والذين جاهدوا فينا لنهدينهم سبلنا يا ايها الشباب فيكم الذكاء انا ما امدحكم ولكن اعرف كثيرا من هؤلاء الشاكله فيه ذكاء وفيه فطنه وفيه تفرغ في الاوقات وفيه قدره",
+        "end_time": 981.488,
+        "formatted_timestamp": "16:01",
+        "highlighted_content": null,
+        "id": 24339404,
+        "start_time": 961.734,
+        "url": "https://faqieh.com/ar/media/885393?t=961.734"
+      },
+      {
+        "content": "على الكتابه وقدره على السماع وقدره على القراءه لكن ينقصنا الترتيب والتهذيب وابعاد القنوط والياس عن النفس العلم ما يحصل في يوم ولا في شهر ولا في سنه طريقه لا ينتهي ولكن واذا كانت النفوس كبارا تعبت في مراقبه",
+        "end_time": 1001.008,
+        "formatted_timestamp": "16:21",
+        "highlighted_content": null,
+        "id": 24339405,
+        "start_time": 981.488,
+        "url": "https://faqieh.com/ar/media/885393?t=981.488"
+      },
+      {
+        "content": "هذه الأجسام، أعرف شبابا كانوا يحضرون في دروس بعض المشايخ",
+        "end_time": 1011.578,
+        "formatted_timestamp": "16:41",
+        "highlighted_content": null,
+        "id": 24339406,
+        "start_time": 1001.008,
+        "url": "https://faqieh.com/ar/media/885393?t=1001.008"
+      },
+      {
+        "content": "بعضهم اعرفه يحضر من اكثر من عشرين سنه حصل خيرا لا لا شك وبعضهم يحضر من خمس سنوات وحصل اكثر من صاحب العشرين السبب بعد توفيق الله تعالى الجلد والصبر والمراقبه",
+        "end_time": 1032.112,
+        "formatted_timestamp": "16:52",
+        "highlighted_content": null,
+        "id": 24339407,
+        "start_time": 1012.358,
+        "url": "https://faqieh.com/ar/media/885393?t=1012.358"
+      },
+      {
+        "content": "راجعه وعدم التفريط في الدرس وجعل الدرس اصلا وما سوى عرضه والاهتمام بحيث انه يتغيب عن الدرس او تاخر تقرا في عينيه الحرقه لشعوره بلذه العلم",
+        "end_time": 1048.186,
+        "formatted_timestamp": "17:12",
+        "highlighted_content": null,
+        "id": 24339408,
+        "start_time": 1032.112,
+        "url": "https://faqieh.com/ar/media/885393?t=1032.112"
+      },
+      {
+        "content": "ايضا من الامور النافعه قبل الدرس مراجعه الدرس قبل شرح الشيخ له. وانا انصحكم نصيحه من اسباب التلذذ بالعلم والفهم قبل ان تحضر الى الدرس. اقرا الدرس ان استطعت وحدك او",
+        "end_time": 1068.304,
+        "formatted_timestamp": "17:28",
+        "highlighted_content": null,
+        "id": 24339409,
+        "start_time": 1048.55,
+        "url": "https://faqieh.com/ar/media/885393?t=1048.55"
+      },
+      {
+        "content": "اذا ضعفت نفسك مع زيد من اخوانك او مع عمرو المهم لا تاتي احرص ان لا تاتي الى الدرس الا وقد مررت عليه وتدارسته مع نفسك او مع بعض اخوانك ستجني خيرا ومن لم يجرب ليس يعرف قدره فجرب تجد تصديق",
+        "end_time": 1087.824,
+        "formatted_timestamp": "17:48",
+        "highlighted_content": null,
+        "id": 24339410,
+        "start_time": 1068.304,
+        "url": "https://faqieh.com/ar/media/885393?t=1068.304"
+      },
+      {
+        "content": "ما قد ذكرناها انا ما فعلت ذلك ولكن سمعت ممن جرب هذا الشيء انه استفاد وافاد والمراجعه قبل الدرس تجلس مع بعض اخوانك تقرا المتن ان كان الشرح متلا او النظم ان كان المشروح نظما او ايا كان من البحوث",
+        "end_time": 1107.344,
+        "formatted_timestamp": "18:07",
+        "highlighted_content": null,
+        "id": 24339411,
+        "start_time": 1087.824,
+        "url": "https://faqieh.com/ar/media/885393?t=1087.824"
+      },
+      {
+        "content": "العلميه عقديا او فقهيا او مصطلحا تقرا صحيح سيخفى عليك الكثير لكن مجرد مرور النظر وسماع السماع لما سيشرح الشيخ هذه مفاتيح تفتح بعض ما استغلق عليك وتهيئ النفس",
+        "end_time": 1126.864,
+        "formatted_timestamp": "18:27",
+        "highlighted_content": null,
+        "id": 24339412,
+        "start_time": 1107.344,
+        "url": "https://faqieh.com/ar/media/885393?t=1107.344"
+      },
+      {
+        "content": "استقبال ما يقول الشيخ. ايضا التبكير من الاداب للطالب العلم التبكير بحضور الدرس من فوائد التبكير يعني قربك عند الشيخ ابلغ فيما لو كنت في اخر حلقه",
+        "end_time": 1146.384,
+        "formatted_timestamp": "18:46",
+        "highlighted_content": null,
+        "id": 24339413,
+        "start_time": 1126.864,
+        "url": "https://faqieh.com/ar/media/885393?t=1126.864"
+      },
+      {
+        "content": "درس الجلسة أبلغ فيما أن تكون خلف الشيخ كل ما كنت قريب عند الشيخ وتسمع وترى فذلك ابلغ ومن اللطائف عند الجمع اذا اختلفت الروايات في الاسناد ذكروا قرابه مائه وجه في الجمع او في ترجيح",
+        "end_time": 1172.944,
+        "formatted_timestamp": "19:06",
+        "highlighted_content": null,
+        "id": 24339414,
+        "start_time": 1146.384,
+        "url": "https://faqieh.com/ar/media/885393?t=1146.384"
+      },
+      {
+        "content": "من ضمن الترجيح: إذا اختلف راويان في لفظة، فأثبتها أحدهم ونفاها الآخر.",
+        "end_time": 1184.122,
+        "formatted_timestamp": "19:32",
+        "highlighted_content": null,
+        "id": 24339415,
+        "start_time": 1172.944,
+        "url": "https://faqieh.com/ar/media/885393?t=1172.944"
+      },
+      {
+        "content": "ذكروا وجوها في الترجيح ومن ضمنها أن ينظر في الأقرب للشيخ فالأقرب هو الذي ترجح روايته لأن سمعه آكد ممن بعد عن الشيخ",
+        "end_time": 1198.714,
+        "formatted_timestamp": "19:44",
+        "highlighted_content": null,
+        "id": 24339416,
+        "start_time": 1184.358,
+        "url": "https://faqieh.com/ar/media/885393?t=1184.358"
+      },
+      {
+        "content": "ايضا فيما يتعلق قبل في اثناء الطلب الحذر من طلب العلم للشهرة والتكثر والتصدر. هذا المأخذ أو هذا الأدب السيء يفسد على طالب العلم دينه ودنياه.",
+        "end_time": 1223.482,
+        "formatted_timestamp": "19:58",
+        "highlighted_content": null,
+        "id": 24339417,
+        "start_time": 1198.758,
+        "url": "https://faqieh.com/ar/media/885393?t=1198.758"
+      },
+      {
+        "content": "فلا يتلذذ ولا يستشعر طعم العلم اذا كان همه الشهره ان يقول صدروني او ان يفرح بان يقدم على غيره لا يكن هذا الهم في نفسك ان جاءك الثناء فذلك من عاجل بشراك واحذر دخول العجب قد يعجب الانسان لكن يجاهد نفسه قال ابن القيم رحمه الله",
+        "end_time": 1248.848,
+        "formatted_timestamp": "20:24",
+        "highlighted_content": null,
+        "id": 24339418,
+        "start_time": 1224.134,
+        "url": "https://faqieh.com/ar/media/885393?t=1224.134"
+      },
+      {
+        "content": "رحمه الله لا يجتمع حب ثناء الناس والاخلاص في قلب عبد فاقبل على حب ثناء الناس فاذبحه بسكين الاخلاص لكن لو قدر مدحك الناس واثنوا عليك فاحمد الله وسل الله التوفيق والمزيد من فضله وسل الله ان يثبتك لان مدح الناس",
+        "end_time": 1268.368,
+        "formatted_timestamp": "20:48",
+        "highlighted_content": null,
+        "id": 24339419,
+        "start_time": 1248.848,
+        "url": "https://faqieh.com/ar/media/885393?t=1248.848"
+      },
+      {
+        "content": "الناس والاعجاب واذا اشربت الاعناق لدخولك او لجلوسك النفس قد تضعف قال احد السلف يسال شيخه قال اني احضر مجلسا فاذا كثر الجمع طابت نفسي",
+        "end_time": 1288.048,
+        "formatted_timestamp": "21:08",
+        "highlighted_content": null,
+        "id": 24339420,
+        "start_time": 1268.368,
+        "url": "https://faqieh.com/ar/media/885393?t=1268.368"
+      },
+      {
+        "content": "فإذا قلّ الجمع ضعفت نفسي وخارت قواي قال مجلس سوء عليك فلا تحضره يضاف إلى هذا أن عليه أن يجاهد نفسه وأن يحاول إبعاد هذا الأمر العجب ولا يستسلم للشيطان",
+        "end_time": 1307.962,
+        "formatted_timestamp": "21:28",
+        "highlighted_content": null,
+        "id": 24339421,
+        "start_time": 1288.048,
+        "url": "https://faqieh.com/ar/media/885393?t=1288.048"
+      },
+      {
+        "content": "وكلما شعرت بهذا في نفسك أي العجب تذكر فضل الله تعالى عليك هو الذي أنعم عليك وهو الذي أسبغ عليك هذه النعمة التي أحبها الناس فيك",
+        "end_time": 1324.912,
+        "formatted_timestamp": "21:48",
+        "highlighted_content": null,
+        "id": 24339422,
+        "start_time": 1308.038,
+        "url": "https://faqieh.com/ar/media/885393?t=1308.038"
+      },
+      {
+        "content": "ثم احذر هذا داخل في اثناء الطلب احذر من الحسد بعض الناس اذا اوغر قلبه بالحسد تنكد في حفظه وفي قراءته وفي حضوره الدروس يبقى قلقا",
+        "end_time": 1344.672,
+        "formatted_timestamp": "22:04",
+        "highlighted_content": null,
+        "id": 24339423,
+        "start_time": 1324.912,
+        "url": "https://faqieh.com/ar/media/885393?t=1324.912"
+      },
+      {
+        "content": "حتى أن بعضهم قد يقرأ كثيرا ويشتري كتبا لكن لا يستفيد لأن هناك آفة",
+        "end_time": 1355.456,
+        "formatted_timestamp": "22:24",
+        "highlighted_content": null,
+        "id": 24339424,
+        "start_time": 1344.672,
+        "url": "https://faqieh.com/ar/media/885393?t=1344.672"
+      },
+      {
+        "content": "هناك فيروس ولهذا قال شيخ الإسلام في وصيه الصغرى: ومن الناس من لا تزيده كثرة الكتب إلا حيرة وضلالة إما اتباع الهوى",
+        "end_time": 1369.936,
+        "formatted_timestamp": "22:35",
+        "highlighted_content": null,
+        "id": 24339425,
+        "start_time": 1355.456,
+        "url": "https://faqieh.com/ar/media/885393?t=1355.456"
+      },
+      {
+        "content": "او بعض الناس نعوذ بالله عنده عامل الحسد ان يمن الله على اخيه بعلم بحفظ بفهم بحسن صوت ما رزقه هو فهذا الامر اعني الحسد من اكبر العقبات التي تذهب عنك بهاء اخلاق",
+        "end_time": 1389.52,
+        "formatted_timestamp": "22:49",
+        "highlighted_content": null,
+        "id": 24339426,
+        "start_time": 1369.936,
+        "url": "https://faqieh.com/ar/media/885393?t=1369.936"
+      },
+      {
+        "content": "طالب العلم في اثناء الدرس فيما قبل الدرس المراجعه تجريد النفس من الحسد والغيره الشهره في اثناء الدرس قلت لك التبكير والقرب من الشيخ",
+        "end_time": 1407.226,
+        "formatted_timestamp": "23:09",
+        "highlighted_content": null,
+        "id": 24339427,
+        "start_time": 1389.52,
+        "url": "https://faqieh.com/ar/media/885393?t=1389.52"
+      },
+      {
+        "content": "عدم الاشتغال بما يشغلك عن الشيخ. ألاحظ من بعض الطلاب في بعض دروس العلم العبث بالجوال الكلام مع زميله تقليب الكتاب والشيخ يشرح",
+        "end_time": 1427.514,
+        "formatted_timestamp": "23:27",
+        "highlighted_content": null,
+        "id": 24339428,
+        "start_time": 1407.526,
+        "url": "https://faqieh.com/ar/media/885393?t=1407.526"
+      },
+      {
+        "content": "المكالمة مع صاحبه حيث تتنافى مع اخلاق طالب العلم. ولهذا ذكر الذهبي في السير في تذكيرة الحفار اثرا جميلا عن احمد بن سنان، احمد بن سنان يصف طلاب العلم في مجلس الامام عبد الرحمن بن مهدي شيخ الامام احمد.",
+        "end_time": 1447.706,
+        "formatted_timestamp": "23:47",
+        "highlighted_content": null,
+        "id": 24339429,
+        "start_time": 1427.718,
+        "url": "https://faqieh.com/ar/media/885393?t=1427.718"
+      },
+      {
+        "content": "يقول كانوا في مجلس عبد الرحمن بن مهدي لا يسمع لهم صوت",
+        "end_time": 1458.138,
+        "formatted_timestamp": "24:07",
+        "highlighted_content": null,
+        "id": 24339430,
+        "start_time": 1447.974,
+        "url": "https://faqieh.com/ar/media/885393?t=1447.974"
+      },
+      {
+        "content": "ولا يبرأ قلم كل شيء مجهز حتى كان على رؤوسهم الطير سمت طالب العلم اذا رايته في مجلس العلم وقار وانصات واصغاء كامل لما يقول الشيخ ويكتب الفوائد لا شك ان هذا",
+        "end_time": 1478.64,
+        "formatted_timestamp": "24:18",
+        "highlighted_content": null,
+        "id": 24339431,
+        "start_time": 1458.886,
+        "url": "https://faqieh.com/ar/media/885393?t=1458.886"
+      },
+      {
+        "content": "يدل دلاله واضحه على تادب هذا الطالب باداب طالب العلم في مجلس العلم. في اثناء المجلس من الاداب اختيار الوقت نص اهل العلم اختيار الوقت المناسب للسؤال مع صيغه السؤال احيانا",
+        "end_time": 1498.394,
+        "formatted_timestamp": "24:38",
+        "highlighted_content": null,
+        "id": 24339432,
+        "start_time": 1478.64,
+        "url": "https://faqieh.com/ar/media/885393?t=1478.64"
+      },
+      {
+        "content": "يقاطع الطالب الشيخ في اثناء كلامه وكان الاولى ان يهتبل اي فرصه عند وقوف الشيخ او عند فصل الشيخ بين مسالتين اذا كان السؤال مداخله ثم صيغه السؤال ولهذا بعض طلاب العلم",
+        "end_time": 1518.608,
+        "formatted_timestamp": "24:58",
+        "highlighted_content": null,
+        "id": 24339433,
+        "start_time": 1498.854,
+        "url": "https://faqieh.com/ar/media/885393?t=1498.854"
+      },
+      {
+        "content": "يستحي من السؤال. يسمع اشياء مشكله لو سال الشيخ عنها ازال اشكاله لكنه يستحي وهذا الحياء في غير محله. قيل ابن عباس رضي الله تعالى عنهما ان لك هذا العلم قال بلسان سؤول وقلب",
+        "end_time": 1538.128,
+        "formatted_timestamp": "25:18",
+        "highlighted_content": null,
+        "id": 24339434,
+        "start_time": 1518.608,
+        "url": "https://faqieh.com/ar/media/885393?t=1518.608"
+      },
+      {
+        "content": "قلب عاقول اذا احسن الطالب التعامل مع الشيخ سواء في الدرس او في غير الدرس اخذ خيرا كثيرا يقول عكرمه او غيره ما اخذت هذا العلم الكثير من ابن عباس",
+        "end_time": 1557.808,
+        "formatted_timestamp": "25:38",
+        "highlighted_content": null,
+        "id": 24339435,
+        "start_time": 1538.128,
+        "url": "https://faqieh.com/ar/media/885393?t=1538.128"
+      },
+      {
+        "content": "إلا بترفقي به ولاحظ الكلمة الجميلة إلا بترفقي به أعرف متى أسأل وكيف أسأل وعن أي شيء أسأل",
+        "end_time": 1573.008,
+        "formatted_timestamp": "25:57",
+        "highlighted_content": null,
+        "id": 24339436,
+        "start_time": 1557.808,
+        "url": "https://faqieh.com/ar/media/885393?t=1557.808"
+      },
+      {
+        "content": "فالشيخ إذا رأى هذا هذه الصفات في تلميذه تشجع وأحب هذا النهج وأعطاه ما كان يجهل. أيضا فيما يتعلق بحضور مجلس العلم من آداب طالب العلم الجلسة",
+        "end_time": 1592.8,
+        "formatted_timestamp": "26:13",
+        "highlighted_content": null,
+        "id": 24339437,
+        "start_time": 1573.008,
+        "url": "https://faqieh.com/ar/media/885393?t=1573.008"
+      },
+      {
+        "content": "التي درسها التلميذ في حلقة العلم. يقول بعضهم بأن حديث جبريل عليه السلام لما وضع يديه",
+        "end_time": 1603.856,
+        "formatted_timestamp": "26:32",
+        "highlighted_content": null,
+        "id": 24339438,
+        "start_time": 1592.8,
+        "url": "https://faqieh.com/ar/media/885393?t=1592.8"
+      },
+      {
+        "content": "أسند ركبتيه إلى ركبتيه، فيه الحرص على القرب من الشيخ ووضع يديه على فخذيه، فيه الأدب في الجلوس في حلقة العلم.",
+        "end_time": 1619.546,
+        "formatted_timestamp": "26:43",
+        "highlighted_content": null,
+        "id": 24339439,
+        "start_time": 1603.856,
+        "url": "https://faqieh.com/ar/media/885393?t=1603.856"
+      },
+      {
+        "content": "وتلاحظ أن طالب العلم يأسرك في حركاته وسكناته. أذكر أني درست في مرحلة ثانوية بعض الطلاب أنت تستحي منه",
+        "end_time": 1637.178,
+        "formatted_timestamp": "27:00",
+        "highlighted_content": null,
+        "id": 24339440,
+        "start_time": 1620.038,
+        "url": "https://faqieh.com/ar/media/885393?t=1620.038"
+      },
+      {
+        "content": "لحسن هيئته في جلوسه، وحسن اختياره وقت السؤال، ثم أدبه في السؤال.",
+        "end_time": 1647.482,
+        "formatted_timestamp": "27:17",
+        "highlighted_content": null,
+        "id": 24339441,
+        "start_time": 1637.894,
+        "url": "https://faqieh.com/ar/media/885393?t=1637.894"
+      },
+      {
+        "content": "وبعضهم تستاء على النقيض لا هيئه في جلوس ولا حسن اختيار وقت السؤال ولا حتى صيغه السؤال. فطالب العلم من اولى الناس بالعنايه بهذه الامور. آداب وامور بعد درس العلم.",
+        "end_time": 1668.538,
+        "formatted_timestamp": "27:28",
+        "highlighted_content": null,
+        "id": 24339442,
+        "start_time": 1648.55,
+        "url": "https://faqieh.com/ar/media/885393?t=1648.55"
+      },
+      {
+        "content": "مجالس العلم عند أهل العلم مجلسان: مجلس السماع والتحديث ومجلس المذاكرة.",
+        "end_time": 1681.37,
+        "formatted_timestamp": "27:48",
+        "highlighted_content": null,
+        "id": 24339443,
+        "start_time": 1668.582,
+        "url": "https://faqieh.com/ar/media/885393?t=1668.582"
+      },
+      {
+        "content": "مجلس السماع والتحديث مجلس رسمي كهذا المجلس شخص يتكلم والبقيه يستمعون يكتبون المذاكره مجلس اخر اذا انتهى الدرس",
+        "end_time": 1701.306,
+        "formatted_timestamp": "28:01",
+        "highlighted_content": null,
+        "id": 24339444,
+        "start_time": 1681.702,
+        "url": "https://faqieh.com/ar/media/885393?t=1681.702"
+      },
+      {
+        "content": "افترق التلاميذ هذا معه اح واحد واولئك اثنان وهؤلاء ثلاثه وهؤلاء خمسه هذا يكمل لهذا وهذا يكمل او يسمع على هذا وهذا يسال هذا حتى يكمل بعضهم ما فاته يتذاكرون ما سمعوا",
+        "end_time": 1721.594,
+        "formatted_timestamp": "28:21",
+        "highlighted_content": null,
+        "id": 24339445,
+        "start_time": 1701.606,
+        "url": "https://faqieh.com/ar/media/885393?t=1701.606"
+      },
+      {
+        "content": "حتى ينصرف الجميع وقد اكمل او اخذ من فاته شيء ممن اثبته وهذه تجعل للدرس ولما قاله الشيخ ثبات زياده في الثبات والرسوخ",
+        "end_time": 1741.648,
+        "formatted_timestamp": "28:41",
+        "highlighted_content": null,
+        "id": 24339446,
+        "start_time": 1721.798,
+        "url": "https://faqieh.com/ar/media/885393?t=1721.798"
+      },
+      {
+        "content": "فأنت الآن قد يفوتك كلمة من الشيخ أو فائدة إما سرحان أو ثقلت يد عن كتابتها فإذا فرغ الدرس أو فرغ الشيخ من الدرس تقول لأحد أصحابك هل كتبت الفائدة هذه؟ إن كان كتبها أخذتها منه إلا",
+        "end_time": 1761.264,
+        "formatted_timestamp": "29:01",
+        "highlighted_content": null,
+        "id": 24339447,
+        "start_time": 1741.648,
+        "url": "https://faqieh.com/ar/media/885393?t=1741.648"
+      },
+      {
+        "content": "لم يكن قد كتبها سيهتم بها وهلم جرا. ولهذا كان طلاب العلم حريصين على ان لا يفوتهم شيء من الدرس. من باب الترويح اذكر لكم طرفه ذكرها السمعاني في كتاب ادب الاملاء والاستملاء. يقول كان احد كان",
+        "end_time": 1780.784,
+        "formatted_timestamp": "29:21",
+        "highlighted_content": null,
+        "id": 24339448,
+        "start_time": 1761.264,
+        "url": "https://faqieh.com/ar/media/885393?t=1761.264"
+      },
+      {
+        "content": "كانوا في حلقه الشيخ فكان الطلاب يكتبون المهم ان بعض ان احدهم شعر بحكه في ظهره والشيخ يتكلم وهو يكتب هذا التلميذ خشي ان اشتغل",
+        "end_time": 1800.304,
+        "formatted_timestamp": "29:40",
+        "highlighted_content": null,
+        "id": 24339449,
+        "start_time": 1780.784,
+        "url": "https://faqieh.com/ar/media/885393?t=1780.784"
+      },
+      {
+        "content": "ما في ظهره فاته شيء من كلام الشيخ فاستمر يكتب وقال أتصبر أو أصابر نفسي حتى يفرغ الشيخ يكتب ويشعر بحكه",
+        "end_time": 1816.672,
+        "formatted_timestamp": "30:00",
+        "highlighted_content": null,
+        "id": 24339450,
+        "start_time": 1800.304,
+        "url": "https://faqieh.com/ar/media/885393?t=1800.304"
+      },
+      {
+        "content": "فلما انتهى الدرس واراد القيام قال له من خلفه يا فلان انتهى الكاغد الكاغد الورق الذي معي فكتبت بقيه الدرس في ظهرك فالحق بي حتى انقل طبعا هذا لا يكون او لن نصل للحاله هذه",
+        "end_time": 1836.512,
+        "formatted_timestamp": "30:16",
+        "highlighted_content": null,
+        "id": 24339451,
+        "start_time": 1816.672,
+        "url": "https://faqieh.com/ar/media/885393?t=1816.672"
+      },
+      {
+        "content": "اعتقد ان همه الاخوه ان شاء الله اعلى وفيهم من الحرص ان شاء الله ما يجعلهم يحضرون من الاوراق ما يكفيه ان شاء الله",
+        "end_time": 1847.04,
+        "formatted_timestamp": "30:36",
+        "highlighted_content": null,
+        "id": 24339452,
+        "start_time": 1836.512,
+        "url": "https://faqieh.com/ar/media/885393?t=1836.512"
+      },
+      {
+        "content": "أيضا من الأخلاق أو من الآداب الطالب والأمور التي ينبغي بعد الدرس أن يكثر من مراجعة الدرس ليستقر في ذهنه ذكروا في",
+        "end_time": 1863.866,
+        "formatted_timestamp": "30:47",
+        "highlighted_content": null,
+        "id": 24339453,
+        "start_time": 1847.04,
+        "url": "https://faqieh.com/ar/media/885393?t=1847.04"
+      },
+      {
+        "content": "بعض تراجم أهل العلم أنه إذا حفظ المتن كرره عشر مرات وبعضهم قد جعل برنامجا له يقول اذا حفظت المتنى استقبلت الجهات الاربع الغرب والش والغرب والشرق والجنوب والشمال وكل جهه استقبلها اكرر الفوائد والعلم",
+        "end_time": 1889.146,
+        "formatted_timestamp": "31:04",
+        "highlighted_content": null,
+        "id": 24339454,
+        "start_time": 1864.006,
+        "url": "https://faqieh.com/ar/media/885393?t=1864.006"
+      },
+      {
+        "content": "عشرا او عشرين او ثلاثين مره وذكروا عن بعض الشافعيه عليهم رحمه الله انه كان اذا استفاد فائده او حفظ شيئا ذهب الي قمطره",
+        "end_time": 1901.472,
+        "formatted_timestamp": "31:29",
+        "highlighted_content": null,
+        "id": 24339455,
+        "start_time": 1889.222,
+        "url": "https://faqieh.com/ar/media/885393?t=1889.222"
+      },
+      {
+        "content": "الجسر فيها سبعون درجه قال فكنت كلما وقفت على درجه رددت المتن وهلم جره هذه الطريقه وبخاصه من كان حفظه ضعيفا ترسخ الحفظ",
+        "end_time": 1918.778,
+        "formatted_timestamp": "31:41",
+        "highlighted_content": null,
+        "id": 24339456,
+        "start_time": 1901.472,
+        "url": "https://faqieh.com/ar/media/885393?t=1901.472"
+      },
+      {
+        "content": "وأنا أقول لكم من باب الفائدة العلمية تكرير الدرس لفوائد",
+        "end_time": 1928.634,
+        "formatted_timestamp": "32:00",
+        "highlighted_content": null,
+        "id": 24339457,
+        "start_time": 1920.262,
+        "url": "https://faqieh.com/ar/media/885393?t=1920.262"
+      },
+      {
+        "content": "مع نفسك أو مع أهل بيتك أو مع أحد زملائك من أعظم الأسباب بعد توفيق الله لرسوخ الحفظ مثلا شرح الشيخ متنا أو قطعة من المتن وليكن مثلا",
+        "end_time": 1946.304,
+        "formatted_timestamp": "32:09",
+        "highlighted_content": null,
+        "id": 24339458,
+        "start_time": 1929.254,
+        "url": "https://faqieh.com/ar/media/885393?t=1929.254"
+      },
+      {
+        "content": "النذر باب النذر أن تعلق مع الشيخ إذا انتهى الدرس وذهبت إلى المنزل وحدك أو كان معك أحد أصحابك فحاول أن تستعيد الدرس تقول الشيخ عرف النذر لغة وشرعا لغة كذا شرعا كذا",
+        "end_time": 1969.36,
+        "formatted_timestamp": "32:26",
+        "highlighted_content": null,
+        "id": 24339459,
+        "start_time": 1946.304,
+        "url": "https://faqieh.com/ar/media/885393?t=1946.304"
+      },
+      {
+        "content": "سيكون في اخطاء لكن هذا البذل النفسي والمحاوله تزيد رسوخ العلم وتعطيك ملكه في تسهيل الحفظ وهكذا وفي شيء مجرب",
+        "end_time": 1987.258,
+        "formatted_timestamp": "32:49",
+        "highlighted_content": null,
+        "id": 24339460,
+        "start_time": 1969.36,
+        "url": "https://faqieh.com/ar/media/885393?t=1969.36"
+      },
+      {
+        "content": "قد جربته وانتفعت به. إذا حفظت شيئا أو فوائد متعددة،",
+        "end_time": 1997.376,
+        "formatted_timestamp": "33:07",
+        "highlighted_content": null,
+        "id": 24339461,
+        "start_time": 1987.366,
+        "url": "https://faqieh.com/ar/media/885393?t=1987.366"
+      },
+      {
+        "content": "حاول ان تسجلها بصوتك. تسجلها بصوتك ثم تسمع سبحان الله قد يكون هذا عند قوم دون اخرين سماع الانسان الفوائد بصوته قد يكون ابلغ في رسوخها في ذهنه. اعدها مره ومرتين وثلاثا ستجد ان شاء الله مصداقا",
+        "end_time": 2017.104,
+        "formatted_timestamp": "33:17",
+        "highlighted_content": null,
+        "id": 24339462,
+        "start_time": 1997.376,
+        "url": "https://faqieh.com/ar/media/885393?t=1997.376"
+      },
+      {
+        "content": "ذلك. مسألة قبل الأخيرة، هناك أمور أنبه عليها طلبة العلم وأبدأ بنفسي،",
+        "end_time": 2032.112,
+        "formatted_timestamp": "33:37",
+        "highlighted_content": null,
+        "id": 24339463,
+        "start_time": 2017.104,
+        "url": "https://faqieh.com/ar/media/885393?t=2017.104"
+      },
+      {
+        "content": "الحذر من الجدل العقيم. الجدل الذي يغر الصدور ويكون دافعه الهوى ليس طلب الحق، اغلق الباب على هذا الامر ولا تفتح لنفسك بابا ما ضل قوم بعد هدى الا اوتوا الجدل.",
+        "end_time": 2051.856,
+        "formatted_timestamp": "33:52",
+        "highlighted_content": null,
+        "id": 24339464,
+        "start_time": 2032.112,
+        "url": "https://faqieh.com/ar/media/885393?t=2032.112"
+      },
+      {
+        "content": "ان ابغض الرجال الى الله الالد الخصم كثير خصومه جدال وما يتبع ذلك. الامر الثاني الحذر من اضاعه الاوقات كن من ابخل الناس في وقتك ان يضيع بدون فائده.",
+        "end_time": 2070.752,
+        "formatted_timestamp": "34:11",
+        "highlighted_content": null,
+        "id": 24339465,
+        "start_time": 2051.856,
+        "url": "https://faqieh.com/ar/media/885393?t=2051.856"
+      },
+      {
+        "content": "رأيت في سماحة الشيخ بن باز أمرًا قرأته أو قرأت مثيله في كتاب أدب الإملاء والاستملاء من حرص أهل العلم على أوقاتهم أن الثواني لها حساب",
+        "end_time": 2091.194,
+        "formatted_timestamp": "34:30",
+        "highlighted_content": null,
+        "id": 24339466,
+        "start_time": 2070.752,
+        "url": "https://faqieh.com/ar/media/885393?t=2070.752"
+      },
+      {
+        "content": "كان المحدث اذا حدث بحديث او ذكر الاسناد هناك مبلغ الحلقات العلم كبيره مجلس الامام احمد يحضره 5000 وانت تعلم ليس هناك مكبرات صوت فكان",
+        "end_time": 2111.536,
+        "formatted_timestamp": "34:51",
+        "highlighted_content": null,
+        "id": 24339467,
+        "start_time": 2091.782,
+        "url": "https://faqieh.com/ar/media/885393?t=2091.782"
+      },
+      {
+        "content": "المحدث يجلس على كرسي ثم يقول حدثنا فلان في شخص يعني عن امتار عن الشيخ يسمع كلام الشيخ ثم يرفع صوته بما قال الشيخ ليكتب من وراءه",
+        "end_time": 2131.056,
+        "formatted_timestamp": "35:11",
+        "highlighted_content": null,
+        "id": 24339468,
+        "start_time": 2111.536,
+        "url": "https://faqieh.com/ar/media/885393?t=2111.536"
+      },
+      {
+        "content": "ما قال الشيخ ثم شخص ثاني حتى يغطونا جميع الحاضرين",
+        "end_time": 2138.144,
+        "formatted_timestamp": "35:31",
+        "highlighted_content": null,
+        "id": 24339469,
+        "start_time": 2131.056,
+        "url": "https://faqieh.com/ar/media/885393?t=2131.056"
+      },
+      {
+        "content": "بدء الشيخ كلامه اذا قال الشيخ حدثنا فلان ثم بلغ الاول والثاني كلها ثواني معدوده ثم الشيخ يكمل يقول السمعاني او راوي الاثر كان الشيخ اذا قال حدثنا فلان ثم قال من بعده حدثنا الشيخ يستغل هذه اللحظات بالاستغفار او التهليل وكل",
+        "end_time": 2157.872,
+        "formatted_timestamp": "35:38",
+        "highlighted_content": null,
+        "id": 24339470,
+        "start_time": 2138.144,
+        "url": "https://faqieh.com/ar/media/885393?t=2138.144"
+      },
+      {
+        "content": "ثواني معدوده رايت سماحه الوالد الشيخ بن بارز عليه رحمه الله وجمعنا واياكم واياه في الهدف الاعلى اذا كلم بالهاتف او طلب مسؤولا بالهاتف فحولوه على المسؤول ترى الشيخ قد وضع",
+        "end_time": 2177.392,
+        "formatted_timestamp": "35:57",
+        "highlighted_content": null,
+        "id": 24339471,
+        "start_time": 2157.872,
+        "url": "https://faqieh.com/ar/media/885393?t=2157.872"
+      },
+      {
+        "content": "سماعة الهادف على اذنه وهو يستغفر استغفر الله استغفر الله حتى يجاوبه الاخر وهذا دليل على تقدير الوقت عنده والوقت انفس ما عنيت بحفظه واراه اسهل ما عليك يضيعه",
+        "end_time": 2196.064,
+        "formatted_timestamp": "36:17",
+        "highlighted_content": null,
+        "id": 24339472,
+        "start_time": 2177.392,
+        "url": "https://faqieh.com/ar/media/885393?t=2177.392"
+      },
+      {
+        "content": "ايضا مما ينبغي ان يتادب به طالب العلم الحذر او طلب النصيحه والفرح بها طلب النصيحه ان تجالس اخوانا لك",
+        "end_time": 2215.706,
+        "formatted_timestamp": "36:36",
+        "highlighted_content": null,
+        "id": 24339473,
+        "start_time": 2196.064,
+        "url": "https://faqieh.com/ar/media/885393?t=2196.064"
+      },
+      {
+        "content": "وطلب النصيحة كشاف يرقع الأخطاء ويرتق الشقوق فاحرص رعاك الله على طلب النصيحة ويجب على من استنصح أن يمحض النصح لأخيه",
+        "end_time": 2233.104,
+        "formatted_timestamp": "36:56",
+        "highlighted_content": null,
+        "id": 24339474,
+        "start_time": 2216.134,
+        "url": "https://faqieh.com/ar/media/885393?t=2216.134"
+      },
+      {
+        "content": "فربما يرى فيك أخوك أمرًا خفي عليك أو يشينك به الناس أيضا الحرص",
+        "end_time": 2246.464,
+        "formatted_timestamp": "37:13",
+        "highlighted_content": null,
+        "id": 24339475,
+        "start_time": 2233.104,
+        "url": "https://faqieh.com/ar/media/885393?t=2233.104"
+      },
+      {
+        "content": "على ملازمة من تستفيد او يفيدك من اصحابك. الاصحاب انواع اناس كالطعام تحتاجه عند الحج فقط، اناس كالداء مرض، وناس كالدواء يزيدك عافيه باذن الله. احرص",
+        "end_time": 2266.266,
+        "formatted_timestamp": "37:26",
+        "highlighted_content": null,
+        "id": 24339476,
+        "start_time": 2246.464,
+        "url": "https://faqieh.com/ar/media/885393?t=2246.464"
+      },
+      {
+        "content": "على أن تكثر من زيارة من يفيدك من إخوانك وتستفيد من أخلاقه ثم أيضا من الآداب لزوم المروءة، المروءة",
+        "end_time": 2280.506,
+        "formatted_timestamp": "37:46",
+        "highlighted_content": null,
+        "id": 24339477,
+        "start_time": 2266.726,
+        "url": "https://faqieh.com/ar/media/885393?t=2266.726"
+      },
+      {
+        "content": "مرؤه طالب العلم تزيده قبولا عند الناس ولهذا تجد ان بعض طلاب العلم اذا توسعوا في المباحات خرموا مروءتهم فقلت هيبتهم عند الناس وقس امام المسجد ومؤذن المسجد اذا",
+        "end_time": 2300.336,
+        "formatted_timestamp": "38:00",
+        "highlighted_content": null,
+        "id": 24339478,
+        "start_time": 2280.582,
+        "url": "https://faqieh.com/ar/media/885393?t=2280.582"
+      },
+      {
+        "content": "توسع في المباحات وخرب مروءته تجرا عليه جماعته سخريه تهكم لا مبالاه بكلامه وهو السبب اما اذا حفظ مروءته حتى لو كان قليل البضاعه العلميه يكون له هيبه ولهذا المروءه امرها مهم في",
+        "end_time": 2319.856,
+        "formatted_timestamp": "38:20",
+        "highlighted_content": null,
+        "id": 24339479,
+        "start_time": 2300.336,
+        "url": "https://faqieh.com/ar/media/885393?t=2300.336"
+      },
+      {
+        "content": "كتاب الشهادات في الفقه يقولون في اشتراط علامات اوصاف الشاهد وان يكون سليما من خوارم المروءه طبعا ذكروا خوارم المروءه عندهم ان ياكل بحضره الناس ان يمد رجليه ان يمشي بين الناس",
+        "end_time": 2339.376,
+        "formatted_timestamp": "38:39",
+        "highlighted_content": null,
+        "id": 24339480,
+        "start_time": 2319.856,
+        "url": "https://faqieh.com/ar/media/885393?t=2319.856"
+      },
+      {
+        "content": "لهيئه الله تاريخ، المهم احفظ نفسك، احفظ مروءتك، لا تخر. أخيراً، طالب العلم والتعامل مع الآخرين. سأذكرها رؤوس أقلام حتى لا أطيل.",
+        "end_time": 2359.29,
+        "formatted_timestamp": "38:59",
+        "highlighted_content": null,
+        "id": 24339481,
+        "start_time": 2339.376,
+        "url": "https://faqieh.com/ar/media/885393?t=2339.376"
+      },
+      {
+        "content": "وقبل الآخرين التعامل مع التعبد لله تعالى كن سباقا إلى الفرائض متكثرا من النوافل",
+        "end_time": 2373.754,
+        "formatted_timestamp": "39:21",
+        "highlighted_content": null,
+        "id": 24339482,
+        "start_time": 2361.094,
+        "url": "https://faqieh.com/ar/media/885393?t=2361.094"
+      },
+      {
+        "content": "ذكروا ان الاعمش رحمه الله تعالى 50 سنه وقيل اكثر لم تفته تكبيره الاحرام ابراهيم ابن ميمون الصائغ ذكر ابن حجر في التهذيب كان نجارا وكان",
+        "end_time": 2393.808,
+        "formatted_timestamp": "39:34",
+        "highlighted_content": null,
+        "id": 24339483,
+        "start_time": 2374.054,
+        "url": "https://faqieh.com/ar/media/885393?t=2374.054"
+      },
+      {
+        "content": "كان اذا رفع المطرقه ثم سمع سمع الاذان ما ردها ارقاها خلفه فكن سباقا الى الخيرات ولهذا من اخلاق الانبياء عليهم السلام انهم كانوا يسارعون الى الخيرات سابقوا سارعوا اليس من العيب",
+        "end_time": 2413.328,
+        "formatted_timestamp": "39:53",
+        "highlighted_content": null,
+        "id": 24339484,
+        "start_time": 2393.808,
+        "url": "https://faqieh.com/ar/media/885393?t=2393.808"
+      },
+      {
+        "content": "أن ترى طالب العلم آخر الناس حضورا في المسجد ألا أليس من العيب والنقص أن ترى طالب العلم يحضر الجمعة قبيل دخول الخطيب وقد ذكر بعض علماء الشافعية أن",
+        "end_time": 2432.96,
+        "formatted_timestamp": "40:13",
+        "highlighted_content": null,
+        "id": 24339485,
+        "start_time": 2413.328,
+        "url": "https://faqieh.com/ar/media/885393?t=2413.328"
+      },
+      {
+        "content": "انهم كانوا في الزمن الاول كان الناس في الزمن الاول يذهبون الى الجوامع بعد الفج بعد خروجهم من صلاه فجر بالسوج طمعا في ادراك الصف الاول والساعات الاولى واعرف شابا اعرفه بوصفه لا باسمه ويشاهد",
+        "end_time": 2452.592,
+        "formatted_timestamp": "40:32",
+        "highlighted_content": null,
+        "id": 24339486,
+        "start_time": 2432.96,
+        "url": "https://faqieh.com/ar/media/885393?t=2432.96"
+      },
+      {
+        "content": "يشرفنا ان نعرف اسمه يقول لي بعض من حدثني انه كان في يوم الخميس او اذا كان يوم الخميس ينام بعد صلاه العشاء ثم",
+        "end_time": 2472.154,
+        "formatted_timestamp": "40:52",
+        "highlighted_content": null,
+        "id": 24339487,
+        "start_time": 2452.592,
+        "url": "https://faqieh.com/ar/media/885393?t=2452.592"
+      },
+      {
+        "content": "يصلي قبيل الفجر ما شاء الله أن يصلي ويمكث في مصلاه إذا صلى الفجر إلى ارتفاع الشمس ثم يحضر منزله ويغتسل",
+        "end_time": 2489.792,
+        "formatted_timestamp": "41:12",
+        "highlighted_content": null,
+        "id": 24339488,
+        "start_time": 2472.806,
+        "url": "https://faqieh.com/ar/media/885393?t=2472.806"
+      },
+      {
+        "content": "ويتطيب، ويلبس أحسن ثيابه، ثم يذهب إلى الجامع. يقول لي صاح المحدث من حدثني أنه يراجع كثيرا من حفظه أجزاء كثيرة ناهيك عن ما حصل له من التبكير الصف الأول والقرب من الإمام",
+        "end_time": 2516.928,
+        "formatted_timestamp": "41:29",
+        "highlighted_content": null,
+        "id": 24339489,
+        "start_time": 2489.792,
+        "url": "https://faqieh.com/ar/media/885393?t=2489.792"
+      },
+      {
+        "content": "هذا اثر فينا جميعا مجرد ان وصلنا خبره فكيف اذا كان هذا الامر في غيره يعني في اكثر في كثير مما نري لا شك ان هذه دعوه صامته لكن الماساه ان ترى بعض",
+        "end_time": 2536.496,
+        "formatted_timestamp": "41:56",
+        "highlighted_content": null,
+        "id": 24339490,
+        "start_time": 2516.928,
+        "url": "https://faqieh.com/ar/media/885393?t=2516.928"
+      },
+      {
+        "content": "بعض طلاب العلم اخر الناس يجرون اقدامهم جرا إذا كان بعض عامة المسلمين لا يعرف أنه قام يقذف خلف الإمام لا يعرف أنه قام يقذف خلف الإمام مرة كنت راكبا مع أحد الفضلاء فأشار لي إلى شخص",
+        "end_time": 2560.698,
+        "formatted_timestamp": "42:16",
+        "highlighted_content": null,
+        "id": 24339491,
+        "start_time": 2536.496,
+        "url": "https://faqieh.com/ar/media/885393?t=2536.496"
+      },
+      {
+        "content": "هيئته لا تدل على أنه طالب علم، فقال لي هذا الرجل نسيبنا إمام مسجد، يقول بأن هذا الشاب",
+        "end_time": 2576.602,
+        "formatted_timestamp": "42:41",
+        "highlighted_content": null,
+        "id": 24339492,
+        "start_time": 2561.446,
+        "url": "https://faqieh.com/ar/media/885393?t=2561.446"
+      },
+      {
+        "content": "لم يفقده في صلاه الفجر ثمان سنوات يصلي خلفه مباشره الانسان يتاثر نفسيا اذا راى من نفسه بعض طلاب العلم قصورا واضحا التعامل مع الاخرين مع الوالدين",
+        "end_time": 2596.57,
+        "formatted_timestamp": "42:56",
+        "highlighted_content": null,
+        "id": 24339493,
+        "start_time": 2576.742,
+        "url": "https://faqieh.com/ar/media/885393?t=2576.742"
+      },
+      {
+        "content": "اتمنى اوصيكم بان تقرؤون تراجم كبار اهل العلم الائمه ابو حنيفه مالك الشافعي الامام احمد المشهورون ابن تيميه النووي وغيرهم تقرا امورا تتعجب بر",
+        "end_time": 2619.28,
+        "formatted_timestamp": "43:19",
+        "highlighted_content": null,
+        "id": 24339494,
+        "start_time": 2599.526,
+        "url": "https://faqieh.com/ar/media/885393?t=2599.526"
+      },
+      {
+        "content": "الوالدين الامام ابو حنيفه رحمه الله تعالى تساله امه عن مساله الطهاره فاجابها وهو في وقته من كالشيخ ابن باز عندنا رحمه الله في وقته",
+        "end_time": 2637.146,
+        "formatted_timestamp": "43:39",
+        "highlighted_content": null,
+        "id": 24339495,
+        "start_time": 2619.28,
+        "url": "https://faqieh.com/ar/media/885393?t=2619.28"
+      },
+      {
+        "content": "فلم تقنع امه بجوابه فقالت قم بي الى علقمه من علقمه هذا؟ علقمه فيما اذكر الان امام مسجد ابي حنيفه يعني يصلي اماما في الحي الذي يسكن فيه ابو حنيفه يقول الراوي صاحب كتاب",
+        "end_time": 2657.392,
+        "formatted_timestamp": "43:57",
+        "highlighted_content": null,
+        "id": 24339496,
+        "start_time": 2637.638,
+        "url": "https://faqieh.com/ar/media/885393?t=2637.638"
+      },
+      {
+        "content": "مناقب أبي حنيفة وأخبار أبي حنيفة بن مكي رأيت ذكر عن الراوية أنها قال رأيت أبا حنيفة قد أركب أمه على الحمار يقودها إلى مسجد علقمة",
+        "end_time": 2672.346,
+        "formatted_timestamp": "44:17",
+        "highlighted_content": null,
+        "id": 24339497,
+        "start_time": 2657.392,
+        "url": "https://faqieh.com/ar/media/885393?t=2657.392"
+      },
+      {
+        "content": "فلما وصل إليه قال: يا علقمة هذه أمي تسألك. تخيل يأتيك الشيخ ابن باز أو الفوزان أو الشيخ عبد الله أو غيره ويقول: هذه أمي تسألك يا فلان.",
+        "end_time": 2687.706,
+        "formatted_timestamp": "44:32",
+        "highlighted_content": null,
+        "id": 24339498,
+        "start_time": 2672.39,
+        "url": "https://faqieh.com/ar/media/885393?t=2672.39"
+      },
+      {
+        "content": "فتعجب علقمة، فقال: يا أماه، ولدك إمام المشرق والمغرب، فقالت افتني يا علقمه في كذا وكذا، الشاب احرج فاشار له ابو حنيفه بالجواب فاجابها قالت هذا العلم لا علم ابي حنيفه ارجع به انظر كيف البر حيوى بن شريح في مجلس العلم تاتيه امها العجوز",
+        "end_time": 2717.488,
+        "formatted_timestamp": "44:49",
+        "highlighted_content": null,
+        "id": 24339499,
+        "start_time": 2689.19,
+        "url": "https://faqieh.com/ar/media/885393?t=2689.19"
+      },
+      {
+        "content": "ادخل قم قم قم اعطي الدجاج الحب فيستأذن من الطلاب وينزل يعطيهم الحب ثم يرجع حجر الادبر",
+        "end_time": 2728.08,
+        "formatted_timestamp": "45:17",
+        "highlighted_content": null,
+        "id": 24339500,
+        "start_time": 2717.488,
+        "url": "https://faqieh.com/ar/media/885393?t=2717.488"
+      },
+      {
+        "content": "إذا فرش لأمه فراش تقلب عليه فتعجب من راه قال لما؟ قال اخشى ان يكون تحته حجر فيؤذيها المهم آثار تكتب بماء الذهب اليس مما تستبشع الآذان سماعه ان ينقل لك",
+        "end_time": 2747.664,
+        "formatted_timestamp": "45:28",
+        "highlighted_content": null,
+        "id": 24339501,
+        "start_time": 2728.08,
+        "url": "https://faqieh.com/ar/media/885393?t=2728.08"
+      },
+      {
+        "content": "عن بعض من يحضر دروس العلم أنه سيء الخلق مع والديه لا شك أن هذه جريمة في حقه",
+        "end_time": 2758.458,
+        "formatted_timestamp": "45:47",
+        "highlighted_content": null,
+        "id": 24339502,
+        "start_time": 2747.664,
+        "url": "https://faqieh.com/ar/media/885393?t=2747.664"
+      },
+      {
+        "content": "التعامل مع الصغار الصغار يحاكون اخاهم طالب العلم او والدهم الصغار يتاثرون بوالدهم ان كان طالب علم ايا كان يعكس اثره عليهم تنعكس اخلاقه عليهم",
+        "end_time": 2778.96,
+        "formatted_timestamp": "45:59",
+        "highlighted_content": null,
+        "id": 24339503,
+        "start_time": 2759.206,
+        "url": "https://faqieh.com/ar/media/885393?t=2759.206"
+      },
+      {
+        "content": "ولهذا عُني النبي عليه السلام بالصغار يعلم الصغار يأتي شاب تطيش يده في انية الطعام",
+        "end_time": 2790.97,
+        "formatted_timestamp": "46:18",
+        "highlighted_content": null,
+        "id": 24339504,
+        "start_time": 2778.96,
+        "url": "https://faqieh.com/ar/media/885393?t=2778.96"
+      },
+      {
+        "content": "في الصفحة في الصحفة فيقول يا غلام سم الله أول أدب وكل بيمينك ثاني أدب وكل مما يليك أدب ثالث",
+        "end_time": 2805.306,
+        "formatted_timestamp": "46:31",
+        "highlighted_content": null,
+        "id": 24339505,
+        "start_time": 2791.078,
+        "url": "https://faqieh.com/ar/media/885393?t=2791.078"
+      },
+      {
+        "content": "الحسن يأكل تمرة من تمر صدقة فيدخل النبي صلى الله عليه وسلم يده فيها ويخرجها ويقول كخ كخ إنها لا تحل لنا أهل البيت العناية بالصغار أو الشباب الصغار",
+        "end_time": 2821.818,
+        "formatted_timestamp": "46:45",
+        "highlighted_content": null,
+        "id": 24339506,
+        "start_time": 2805.51,
+        "url": "https://faqieh.com/ar/media/885393?t=2805.51"
+      },
+      {
+        "content": "اهل البيت اولادك يتاثرون بك ولهذا تجد ان الصغير يصف بجانب ابيه اذا جاء يتنفى في البيت وانا اوصيكم طلبه العلم بالمحافظه على النوافل في البيت فضلا عن انها السنه فيها اثار تربويه ولهذا شرعت تاثره",
+        "end_time": 2841.648,
+        "formatted_timestamp": "47:01",
+        "highlighted_content": null,
+        "id": 24339507,
+        "start_time": 2821.894,
+        "url": "https://faqieh.com/ar/media/885393?t=2821.894"
+      },
+      {
+        "content": "الصغار تاثر المقصرين من اهل البيت الا تكون البيت مقابر وهلم جره طالب العلم مع رحمه من الاداب صله الرحم هذه واجبه فاذا كان طالب العلم قاطعا رحمه لم يؤث بل يستهجن ارحامه علمه ونصحه",
+        "end_time": 2861.216,
+        "formatted_timestamp": "47:21",
+        "highlighted_content": null,
+        "id": 24339508,
+        "start_time": 2841.648,
+        "url": "https://faqieh.com/ar/media/885393?t=2841.648"
+      },
+      {
+        "content": "اما اذا كان قدوه ورتب وقته في زيارتهم سواء اتصال هاتفيا او مكال او زياره بنفسه او تحميل السلام هذا يجعله يجعل الرابطه واللحمه تزداد فيؤثر ويتاثر الناس باخلاقه",
+        "end_time": 2880.186,
+        "formatted_timestamp": "47:41",
+        "highlighted_content": null,
+        "id": 24339509,
+        "start_time": 2861.216,
+        "url": "https://faqieh.com/ar/media/885393?t=2861.216"
+      },
+      {
+        "content": "أيضا مع العصاة العصاة مرضى وطالب العلم طبيب فاذا اساء اليهم زاد الالم سرايه فيهم والجنايه زادت ولهذا احيانا تجد طالب علم يزيد المنكر نكاره بعنف انكاره على صاحبه بينما ترى شخص قليل البضاعة",
+        "end_time": 2904.24,
+        "formatted_timestamp": "48:00",
+        "highlighted_content": null,
+        "id": 24339510,
+        "start_time": 2880.614,
+        "url": "https://faqieh.com/ar/media/885393?t=2880.614"
+      },
+      {
+        "content": "لكن عنده أخلاق يأسر صاحب المنكر ويتغير المنكر بخلقه ايضا مما ينبغي على طالب العلم توقير كبير السن قال عليه الصلاه والسلام: ليس منا من لم يوقر كبيرنا جاء ابو بكر الصديق رضي الله عنه فاحضر اباه فقال عليه الصلاه والسلام يخاطب الصديق رضي الله",
+        "end_time": 2933.488,
+        "formatted_timestamp": "48:24",
+        "highlighted_content": null,
+        "id": 24339511,
+        "start_time": 2904.24,
+        "url": "https://faqieh.com/ar/media/885393?t=2904.24"
+      },
+      {
+        "content": "هل تركت الشيخ حتى نأتيه تقديرا لمقامه لمقام ولده بعض ائمه المساجد عندهم كبار سن يصلون معهم او بعض طلاب العلم بعض طلاب العلم من مؤذن او امام او مأموم يصلي معه في المسجد كبار السن ولا يحظون باحترامه كبير السن شاب رسول في الاسلام يعبد الله",
+        "end_time": 2961.424,
+        "formatted_timestamp": "48:53",
+        "highlighted_content": null,
+        "id": 24339512,
+        "start_time": 2933.488,
+        "url": "https://faqieh.com/ar/media/885393?t=2933.488"
+      },
+      {
+        "content": "قبل ان تخلق يقول لا اله الا الله قبل وانت في العدم يمرغ جبينه لله السجود وانت في العدم ما حق هذا الرجل توقيره احترامه قبل راسه اذا سافر وعاد افرح بلقائه اذا مر فعد وخاصه انه ينظر لك ان",
+        "end_time": 2980.944,
+        "formatted_timestamp": "49:21",
+        "highlighted_content": null,
+        "id": 24339513,
+        "start_time": 2961.424,
+        "url": "https://faqieh.com/ar/media/885393?t=2961.424"
+      },
+      {
+        "content": "في عمر احد ابنائه ايضا مما ينبغي في اخلاق طالع مع الناس اصلاح ذات البين اصلح ذات البين قربه عظيمه واحرص رعاك الله على ادخال السرور هذا مهموم هذا مريض هذا في خصومه مع صاحب الله احرص على ادخال السرور قال عليه الصلاه",
+        "end_time": 3006.864,
+        "formatted_timestamp": "49:40",
+        "highlighted_content": null,
+        "id": 24339514,
+        "start_time": 2980.944,
+        "url": "https://faqieh.com/ar/media/885393?t=2980.944"
+      },
+      {
+        "content": "عليه الصلاه والسلام لما ذكر من القربات قال او سرور تدخله على مسلم قضاء الحوائج اذا كان قدره على الشفاعه اذا كان قدره على قضاء حاجته لا تظن هذا بالامر الهين قال عليه الصلاه والسلام لئن امشي في حاجه اخي",
+        "end_time": 3026.528,
+        "formatted_timestamp": "50:06",
+        "highlighted_content": null,
+        "id": 24339515,
+        "start_time": 3006.864,
+        "url": "https://faqieh.com/ar/media/885393?t=3006.864"
+      },
+      {
+        "content": "احب الي من ان اعتكف في مسجدي هذا شهرا قال الراوي يعني مسجد المدينه قضاء الحوائج تنفيس الكروبات جاء حديث من نفس من فرج قيل من فرج اي فرجها كلها فرج كل الكروبات اما من نفس من خفف فلا",
+        "end_time": 3046.192,
+        "formatted_timestamp": "50:26",
+        "highlighted_content": null,
+        "id": 24339516,
+        "start_time": 3026.528,
+        "url": "https://faqieh.com/ar/media/885393?t=3026.528"
+      },
+      {
+        "content": "لا تحرمن نفسك من خير انت قادر على تحصيله ولا تحرمن اخاك من سرور انت قادر على ادخاله. اقف عند هذا الحد وقد اطلت عليكم وهذا ليس من الاداب ولكن يشفع لي سعه صدوركم شكر الله لكم و",
+        "end_time": 3065.712,
+        "formatted_timestamp": "50:46",
+        "highlighted_content": null,
+        "id": 24339517,
+        "start_time": 3046.192,
+        "url": "https://faqieh.com/ar/media/885393?t=3046.192"
+      },
+      {
+        "content": "الله ربي وربكم اسال ان يجعلنا واياكم مباركين اينما كنا وان يرزقنا واياكم الاخلاص في السر والعلن وفي القول والعمل واعتذر مره اخري من طول الكلام ولكن لعلمي بحرصكم وسعه صدوركم",
+        "end_time": 3085.328,
+        "formatted_timestamp": "51:05",
+        "highlighted_content": null,
+        "id": 24339518,
+        "start_time": 3065.712,
+        "url": "https://faqieh.com/ar/media/885393?t=3065.712"
+      },
+      {
+        "content": "تجرات علي ذلك شكر الله لكم والسلام عليكم",
+        "end_time": 3088.974,
+        "formatted_timestamp": "51:25",
+        "highlighted_content": null,
+        "id": 24339519,
+        "start_time": 3085.328,
+        "url": "https://faqieh.com/ar/media/885393?t=3085.328"
+      }
+    ],
+    "segments_count": 168,
+    "url": "https://faqieh.com/ar/media/885393"
+  }
+}

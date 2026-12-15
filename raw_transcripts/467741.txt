@@ -1,0 +1,80 @@
+# 108. المسارعة إلى الصلاة - الشيخ عبد القادر شيبة الحمد رحمه الله
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/467741/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/467741/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/467741/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 467741,
+    "segments": [
+      {
+        "content": "اقصى غايات الحب مع اقصى غايات الذل. انا قلت لك وينك انت تصير في عمل من الاعمال حلال انت بتبي تكد على الحلال في الحلال. وعملك في الحلال لكن اذا قال للمنادي الله اكبر خلاص",
+        "end_time": 21.65,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 14107860,
+        "start_time": 0.05,
+        "url": "https://faqieh.com/ar/media/467741?t=0.05"
+      },
+      {
+        "content": "ولذلك جاء في الخبر عن عائشة رضي الله عنها جاء في الخبر عن عائشة رضي الله عنها كان النبي عليه السلام يحدثنا ونحدثه كان النبي عليه السلام يحدثنا ونحدثه فاذا حضرت الصلاة كأنه لا يعرفنا ولا نعرفه",
+        "end_time": 38.75,
+        "formatted_timestamp": "0:21",
+        "highlighted_content": null,
+        "id": 14107861,
+        "start_time": 21.65,
+        "url": "https://faqieh.com/ar/media/467741?t=21.65"
+      },
+      {
+        "content": "كان النبي يحدثنا ونحدثه. يعني يدخل معنا النبي كان عليه الصلاة والسلام يؤنس جليسه. يعني ما هو يتمنى نسوا لأ. هو مهمته ان يؤنس جليسه. لو واحد سلم عليه ما عمره سحب يده من يد انسان سلم عليه",
+        "end_time": 58.75,
+        "formatted_timestamp": "0:38",
+        "highlighted_content": null,
+        "id": 14107862,
+        "start_time": 38.75,
+        "url": "https://faqieh.com/ar/media/467741?t=38.75"
+      },
+      {
+        "content": "الا اذا تعبدك لو مد يده عشان يسلم على واحد ما يسحب على رقبته ابدا لو مسك هذاك مهما مسك ما يطلق. الا اذا سحب هذاك اذا اطلق راس اليد. هذي الطبيعة",
+        "end_time": 75.55,
+        "formatted_timestamp": "0:58",
+        "highlighted_content": null,
+        "id": 14107863,
+        "start_time": 58.75,
+        "url": "https://faqieh.com/ar/media/467741?t=58.75"
+      },
+      {
+        "content": "وطبيعته اذا اذا ناس جلسوا يتحدثون في الدنيا بدون طبعا ما كان واحد يقدر يطعن على عرض واحد او او يأبى الواحد في مجلس النبي على ذلك جاء في الاثر وفي مجلس رسول الله وفي مجلس رسول الله صلى الله عليه وسلم لا تؤذن فيه الحرم. اي لا",
+        "end_time": 96.35,
+        "formatted_timestamp": "1:15",
+        "highlighted_content": null,
+        "id": 14107864,
+        "start_time": 75.55,
+        "url": "https://faqieh.com/ar/media/467741?t=75.55"
+      },
+      {
+        "content": "احد بقبيح عند رسول الله صلى الله عليه وسلم. فاذا كانوا جالسين تكلموا في التجارة يتكلم معه في الزراعة يتكلم معه في البداية تكلم معه في العبادة تكلم معه فاي عمل يتكلم معهم فاذا جاءت الصلاة",
+        "end_time": 112.1,
+        "formatted_timestamp": "1:36",
+        "highlighted_content": null,
+        "id": 14107865,
+        "start_time": 96.35,
+        "url": "https://faqieh.com/ar/media/467741?t=96.35"
+      },
+      {
+        "content": "ما كأنه يعرف واحد من الجالسين لا قريب وتقول عائشة كان يحادثنا او يحدثنا ونحدثه فاذا حضرت الصلاة كانه لا يعرفنا ولا نعرفه",
+        "end_time": 124.8,
+        "formatted_timestamp": "1:52",
+        "highlighted_content": null,
+        "id": 14107866,
+        "start_time": 112.25,
+        "url": "https://faqieh.com/ar/media/467741?t=112.25"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/467741"
+  }
+}

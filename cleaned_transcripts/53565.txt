@@ -1,0 +1,80 @@
+# شحذ الهمة في الطلب
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/53565/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/53565/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/53565/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 53565،
+"segments": [
+{
+"content": "ما في المقام لذي عقل وذي ادب من راحة فدع الاوطان واغتربي سافر تجد عوضا عمن تفارقه وانصب اتعب فان لذيذ العيش في النصب. العيش اللذيذ في التعب. ليس في الراحة"،
+"end_time": 20. 55،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 822119،
+"start_time": 0. 55،
+"url": "https://faqieh. com/ar/media/53565؟ t=0. 55"
+}،
+{
+"content": "صراحة هذي لا تخرج عالما. إذا اردت ان ترتاح تتمشى تروح كل يوم في نزهة وتلعب كرة وتلعب كذا لن تكون عالما. لكن إذا تعبت تركت النوم من اجل"،
+"end_time": 40. 55،
+"formatted_timestamp": "0: 20"،
+"highlighted_content": null،
+"id": 822120،
+"start_time": 20. 55،
+"url": "https://faqieh. com/ar/media/53565؟ t=20. 55"
+}،
+{
+"content": "للقراءة تركت الكلام مع اصدقائك من اجل الكتابة. هنا ستكون عالما. أما الراحة والخمول والكلام الذي لا فائدة منه لا يخرج علماء. قال وانصب فان لذيذ العيش في النصب اني رأيت وقوف الماء يفسده ان ساح طابا وان لم يجري لم يطب. الماء لو بقى عندك"،
+"end_time": 70. 55،
+"formatted_timestamp": "0: 40"،
+"highlighted_content": null،
+"id": 822121،
+"start_time": 40. 55،
+"url": "https://faqieh. com/ar/media/53565؟ t=40. 55"
+}،
+{
+"content": "ماء خليت الماء شهر ترجع بعد شهر فيه طحالب تغير. لكن لو كان الماء يجري يتحرك لا تغير. أنت كذلك لو تسافر اليوم هنا درس. غدا هناك درس بعدها في معهد بن باز درس ثم اذهب إلى الجامعة ادرس"،
+"end_time": 90. 55،
+"formatted_timestamp": "1: 10"،
+"highlighted_content": null،
+"id": 822122،
+"start_time": 70. 55،
+"url": "https://faqieh. com/ar/media/53565؟ t=70. 55"
+}،
+{
+"content": "تتحرك سوف تثمر. إذا بقيت في مكانك إذا جاك أحد عمل محاضرة ودرس حضرت ما في خلاص لن تكون عالما. اني رأيت وقوف الماء يفسده ان ساح طاب وان لم يجري"،
+"end_time": 110. 55،
+"formatted_timestamp": "1: 30"،
+"highlighted_content": null،
+"id": 822123،
+"start_time": 90. 55،
+"url": "https://faqieh. com/ar/media/53565؟ t=90. 55"
+}،
+{
+"content": "والازدق لولا فراق الارض ما افترست. لولا الاسد يبقى في حق المكان لن يفترس. لا بد يتحرك نمشي والازد لولا فراق الارض ما افترست والسهم لولا فراق القوس لم يصب. والشمس لو وقفت في الفلك دائما"،
+"end_time": 130. 55،
+"formatted_timestamp": "1: 50"،
+"highlighted_content": null،
+"id": 822124،
+"start_time": 110. 55،
+"url": "https://faqieh. com/ar/media/53565؟ t=110. 55"
+}،
+{
+"content": "لملها الناس من عقم ومن عرب. فان تغرب هذا عز مطلبه وان تغرب ذاك عزك الذهبي"،
+"end_time": 139. 85،
+"formatted_timestamp": "2: 10"،
+"highlighted_content": null،
+"id": 822125،
+"start_time": 130. 55،
+"url": "https://faqieh. com/ar/media/53565؟ t=130. 55"
+}
+]،
+"segments_count": 7،
+"url": "https://faqieh. com/ar/media/53565"
+}
+}

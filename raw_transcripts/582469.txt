@@ -1,0 +1,71 @@
+# ما هي أهم الكتب الفقهية في المذهب الحنبلي؟ وما هو الفرق بين كتابي المقنع، والإقناع؟
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/582469/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/582469/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/582469/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 582469,
+    "segments": [
+      {
+        "content": "احسن الله اليكم صاحب الفضيلة هذا سائل يقول ما هي اهم الكتب الفقهية في المذهب الحنبلي؟ وما هو الفرق بين كتابي المقنع والاقناع ما هي الكتب ايه؟ اهم الكتب الفقهية في المذهب الحنبلي. نعم. وما هو الفرق بين المقنع والاقناع",
+        "end_time": 19.25,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 9630569,
+        "start_time": 0.75,
+        "url": "https://faqieh.com/ar/media/582469?t=0.75"
+      },
+      {
+        "content": "وهل حفظ متن الزاد امر لا بد منه لطالب العلم الكتب الفقهية في المذهب الحنبلي كثيرة ولله الحمد وهي درجات منها المختصر ومنها المتوسط ومنها المطول هذا من المختصرات  آآ زاد المستقنع",
+        "end_time": 44.7,
+        "formatted_timestamp": "0:19",
+        "highlighted_content": null,
+        "id": 9630570,
+        "start_time": 19.35,
+        "url": "https://faqieh.com/ar/media/582469?t=19.35"
+      },
+      {
+        "content": "باختصار المقنع ومنها متن الدليل ومنها عمدة عمدة الفقه ومنها اخصر المختصين هذي كلها مختصرات في الفقه الحنبلي واما الاقناع فهو من تأليف موسى الحجاوي مؤلف زاد المستقلم واما المقنع فهو من تأليف ابن قدامة. الموفق ابن قدامة",
+        "end_time": 82.85,
+        "formatted_timestamp": "0:45",
+        "highlighted_content": null,
+        "id": 9630571,
+        "start_time": 45.1,
+        "url": "https://faqieh.com/ar/media/582469?t=45.1"
+      },
+      {
+        "content": "من تأليف الموفق ابن قدامة رحمه الله ولا يقتصر على قول واحد وانما فيه اكثر من قول في المذهب. يذكر الروايتين ويذكر بعض بعض الوجوه ويذكر لتدريب طالب العلم على الترجيح. لتدريب طالب العلم على الترجيح ومعرفة الاقوال. وترجيح الراجح",
+        "end_time": 109.4,
+        "formatted_timestamp": "1:22",
+        "highlighted_content": null,
+        "id": 9630572,
+        "start_time": 82.95,
+        "url": "https://faqieh.com/ar/media/582469?t=82.95"
+      },
+      {
+        "content": "واما الاقناع فهو متن. متن يقتصر على قول واحد. ما هو مثل المقنع او المقنع اوسع منه وهو جيد الاقناع كتاب جيد من كتب المذهب المعتمدة مع المنتهى مع متن المنتهى. وهو",
+        "end_time": 135.4,
+        "formatted_timestamp": "1:49",
+        "highlighted_content": null,
+        "id": 9630573,
+        "start_time": 109.4,
+        "url": "https://faqieh.com/ar/media/582469?t=109.4"
+      },
+      {
+        "content": "يعني يتنافس مع متن المنتهى ولهذا تجدون دائما التعبير عن قال في المنتهى قال في الاقناع قال في الاقناع والمنتهى تنافس الكتابان يتنافسان نعم",
+        "end_time": 153.228,
+        "formatted_timestamp": "2:15",
+        "highlighted_content": null,
+        "id": 9630574,
+        "start_time": 135.95,
+        "url": "https://faqieh.com/ar/media/582469?t=135.95"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/582469"
+  }
+}

@@ -1,0 +1,1025 @@
+# شرح الأصول الستة (الشرح الثاني) (02)-ترجمة الشيخ محمد بن عبد الوهاب للشيخ عبدالعزيز السدحان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/899535/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/899535/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/899535/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 899535,
+    "segments": [
+      {
+        "content": "كتاب الأصول الستة للشيخ محمد بن عبد الوهاب رحمه الله تعالى",
+        "end_time": 12.89,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23351712,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/899535?t=0.0"
+      },
+      {
+        "content": "جرت عادة أهل العلم قبل الكلام عن التعليق على المتن أو الشرح أن يذكر شيء من ترجمة صاحب المتن وهذا من البر به من باب اجتذاب الدعاء له",
+        "end_time": 41.882,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 23351713,
+        "start_time": 23.814,
+        "url": "https://faqieh.com/ar/media/899535?t=23.814"
+      },
+      {
+        "content": "ومن باب ذكره بالجميل، ومن باب رد الجميل له، وأنا أسألكم أولا هل أقول ترجمة المؤلف أو ترجمة المصنف؟",
+        "end_time": 60.634,
+        "formatted_timestamp": "0:42",
+        "highlighted_content": null,
+        "id": 23351714,
+        "start_time": 42.278,
+        "url": "https://faqieh.com/ar/media/899535?t=42.278"
+      },
+      {
+        "content": "ترجمة المؤلف أو ترجمة المصنف، لكن... لكني أريد من المجيب التعليل، المصنف لكذا، المؤلف لكذا،",
+        "end_time": 85.274,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 23351715,
+        "start_time": 69.382,
+        "url": "https://faqieh.com/ar/media/899535?t=69.382"
+      },
+      {
+        "content": "العلم، طبعاً بعض أهل العلم يقول أمران يعني لا فرق بينهما، ولا مشاحة في ماذا؟ في الاصطلاح، لكن بعضهم من باب ملح العلم",
+        "end_time": 101.466,
+        "formatted_timestamp": "1:25",
+        "highlighted_content": null,
+        "id": 23351716,
+        "start_time": 85.35,
+        "url": "https://faqieh.com/ar/media/899535?t=85.35"
+      },
+      {
+        "content": "من بنيات ولا من اولاد؟ من بنيات لماذا؟ قل من اولاد طيب ليش ما تقول من اولاد؟ طيب هم يقولون يا ايها الاكارم التاليف الجمع ولكن الله",
+        "end_time": 134.01,
+        "formatted_timestamp": "1:54",
+        "highlighted_content": null,
+        "id": 23351717,
+        "start_time": 114.886,
+        "url": "https://faqieh.com/ar/media/899535?t=114.886"
+      },
+      {
+        "content": "وفي البخاري باب تأليف القرآن يعني ماذا؟ باب ايش؟ جمع القرآن جمع القرآن قالوا المؤلف من يكون عمله في الكتاب ماذا؟ الجمع كما قال اخوكم",
+        "end_time": 153.818,
+        "formatted_timestamp": "2:14",
+        "highlighted_content": null,
+        "id": 23351718,
+        "start_time": 134.726,
+        "url": "https://faqieh.com/ar/media/899535?t=134.726"
+      },
+      {
+        "content": "والمصنف من ينحت من ذهنه، أنا أسألكم الآن الأربعون النووية تأليف أو تصنيف؟ لأنها ماذا؟ طيب، رياض الصالحين تأليف، بلوغ المرام تأليف",
+        "end_time": 172.442,
+        "formatted_timestamp": "2:34",
+        "highlighted_content": null,
+        "id": 23351719,
+        "start_time": 154.502,
+        "url": "https://faqieh.com/ar/media/899535?t=154.502"
+      },
+      {
+        "content": "طيب اقتضاء الصراط المستقيم واضح الآن طيب هذه الأصول الستة نعم قد تجمع باثنين وقد يقال تأليف أو تصنيف",
+        "end_time": 191.386,
+        "formatted_timestamp": "2:53",
+        "highlighted_content": null,
+        "id": 23351720,
+        "start_time": 173.126,
+        "url": "https://faqieh.com/ar/media/899535?t=173.126"
+      },
+      {
+        "content": "الشيخ محمد، أو بعض الأئمة الذين كان لهم شأن كشيخ أسامة بن تيمية وقبلهم الأئمة الأربعة والمصلحون الشيخ محمد رحمه الله الشوكاني و",
+        "end_time": 209.37,
+        "formatted_timestamp": "3:13",
+        "highlighted_content": null,
+        "id": 23351721,
+        "start_time": 193.062,
+        "url": "https://faqieh.com/ar/media/899535?t=193.062"
+      },
+      {
+        "content": "كبار المشايخ الشيخ باز هؤلاء لهم تراجم لا يحصيها العد الا بصعوبه لهذا ترجمهم مبسوطه وموجوده تاره استقلالا وتاره تبعا لغيرهم لكني ساذكر اشياء يسيره",
+        "end_time": 228.16,
+        "formatted_timestamp": "3:29",
+        "highlighted_content": null,
+        "id": 23351722,
+        "start_time": 209.51,
+        "url": "https://faqieh.com/ar/media/899535?t=209.51"
+      },
+      {
+        "content": "طبعا الشيخ محمد بن عبد الوهاب رحمه الله تعالى ولد في عام 1206 في بلدة العيينة على الصحيح ومنهم من قال في غيرها وكان في صغره فيه نبوغ ونباهة",
+        "end_time": 246.97,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 23351723,
+        "start_time": 228.16,
+        "url": "https://faqieh.com/ar/media/899535?t=228.16"
+      },
+      {
+        "content": "وقرأ على والده شيئا من الفقه الحنبلي وكان أبوه يتعجب منه يقول استفدت من ولدي محمد في بعض الأحكام وكان يلحظ عليه ذلك وبدأ في طلب العلم جادا",
+        "end_time": 267.866,
+        "formatted_timestamp": "4:08",
+        "highlighted_content": null,
+        "id": 23351724,
+        "start_time": 248.134,
+        "url": "https://faqieh.com/ar/media/899535?t=248.134"
+      },
+      {
+        "content": "كما قال الخطيب على طالب العلم قبل الرحلة أن يأخذ عن مشايخ أهل بلده أخذ عن والده وعن غيره ثم رحل إلى سافر إلى مكة والمدينة والبصرة مرارا",
+        "end_time": 285.402,
+        "formatted_timestamp": "4:28",
+        "highlighted_content": null,
+        "id": 23351725,
+        "start_time": 268.582,
+        "url": "https://faqieh.com/ar/media/899535?t=268.582"
+      },
+      {
+        "content": "وأراد الذهاب إلى الشام ولكن لم يتمكن من ذلك، وعكف وجد في طلب العلم، وبخاصة علم التوحيد والعقيدة، ومما زاد في ذلك ما رأى",
+        "end_time": 299.77,
+        "formatted_timestamp": "4:45",
+        "highlighted_content": null,
+        "id": 23351726,
+        "start_time": 285.478,
+        "url": "https://faqieh.com/ar/media/899535?t=285.478"
+      },
+      {
+        "content": "في من حوله وما ترمت إلى سمعه من الأنباء من البدع الشركية العقدية المخرجة من الملة ناهيك عن ما أقل من ذلك فجد في الطلب والتحصيل و",
+        "end_time": 317.338,
+        "formatted_timestamp": "4:59",
+        "highlighted_content": null,
+        "id": 23351727,
+        "start_time": 299.91,
+        "url": "https://faqieh.com/ar/media/899535?t=299.91"
+      },
+      {
+        "content": "من قرائن أحواله أن له نية وخبيئة عمل عظيمة ونية صادقة في الطلب فحص علم وعمل ودعا وصبر واحتسب نحسبه كذلك والله حسيبه",
+        "end_time": 337.21,
+        "formatted_timestamp": "5:17",
+        "highlighted_content": null,
+        "id": 23351728,
+        "start_time": 317.99,
+        "url": "https://faqieh.com/ar/media/899535?t=317.99"
+      },
+      {
+        "content": "وتميز رحمه الله في دعوته وفي مؤلفاته وهذا ينبغي أيها الأكارم أن نجعلها نصب العيان وهي تابعة لوصايا العلم",
+        "end_time": 356.954,
+        "formatted_timestamp": "5:39",
+        "highlighted_content": null,
+        "id": 23351729,
+        "start_time": 339.526,
+        "url": "https://faqieh.com/ar/media/899535?t=339.526"
+      },
+      {
+        "content": "سهولة الألفاظ في مؤلفاته طبعا سيرته وخصومات هذه محلها كتب مطولة مع خصومة الأعداء له وحسدهم له وحربهم له مع ذلك ما زاده إلا إيمانا وتسليما نحسبه كذلك والله حسيبه",
+        "end_time": 374.288,
+        "formatted_timestamp": "5:57",
+        "highlighted_content": null,
+        "id": 23351730,
+        "start_time": 357.51,
+        "url": "https://faqieh.com/ar/media/899535?t=357.51"
+      },
+      {
+        "content": "قبل ذكر بعض صفات المصنفات، عمره الله فوق التسعين بسنتين تقريبا، ومات في",
+        "end_time": 386.656,
+        "formatted_timestamp": "6:14",
+        "highlighted_content": null,
+        "id": 23351731,
+        "start_time": 374.288,
+        "url": "https://faqieh.com/ar/media/899535?t=374.288"
+      },
+      {
+        "content": "عفوا ولد عام 1115 أنا أخطأت 1115 وتوفي في سنة 1206 تقريبا قرابة إحدى وتسعين أو اثنتين وتسعين سنة مات",
+        "end_time": 402.682,
+        "formatted_timestamp": "6:26",
+        "highlighted_content": null,
+        "id": 23351732,
+        "start_time": 386.656,
+        "url": "https://faqieh.com/ar/media/899535?t=386.656"
+      },
+      {
+        "content": "في شهر شوال أظن في آخره كما ذكر ابن غنام في تاريخه وخلف ثروة علمية مكتوبة وطلاب من أبنائه وأحفاده وغيرهم وانتشرت دعوته",
+        "end_time": 421.05,
+        "formatted_timestamp": "6:42",
+        "highlighted_content": null,
+        "id": 23351733,
+        "start_time": 402.726,
+        "url": "https://faqieh.com/ar/media/899535?t=402.726"
+      },
+      {
+        "content": "وتعدت أقطار الجزيرة ولا يزال النفع بحمد الله إلى الساعة ومما زاد في انتشار دعوته -سبحان الله العظيم-",
+        "end_time": 438.842,
+        "formatted_timestamp": "7:02",
+        "highlighted_content": null,
+        "id": 23351734,
+        "start_time": 422.15,
+        "url": "https://faqieh.com/ar/media/899535?t=422.15"
+      },
+      {
+        "content": "كثرة خصومه، وهذه سنة ماضية ذكر الشوكاني وغيره أن الإمام إذا برز قدح فيه وكان له مدافعون فالخصوم يحيون الدعوة",
+        "end_time": 455.866,
+        "formatted_timestamp": "7:19",
+        "highlighted_content": null,
+        "id": 23351735,
+        "start_time": 439.206,
+        "url": "https://faqieh.com/ar/media/899535?t=439.206"
+      },
+      {
+        "content": "وينشرونها لانها من سنه الله انه اذا هوجم الصالحون قيض الله لهم ماذا؟ مدافعين ان الله يدافع عن الذين امنوا فانتشرت دعوته وهذا العداء الذي له قابله دفاع",
+        "end_time": 475.194,
+        "formatted_timestamp": "7:36",
+        "highlighted_content": null,
+        "id": 23351736,
+        "start_time": 456.07,
+        "url": "https://faqieh.com/ar/media/899535?t=456.07"
+      },
+      {
+        "content": "وزياده في الانتشار ودائما سبحان الله يجري اجر العام العالم وطالب العلم ايا كان طالب العلم كيف اذا كان عالما يجري اجره في من انتفع بدعوته وفي من حاربها وشوه سمعته",
+        "end_time": 495.088,
+        "formatted_timestamp": "7:55",
+        "highlighted_content": null,
+        "id": 23351737,
+        "start_time": 475.846,
+        "url": "https://faqieh.com/ar/media/899535?t=475.846"
+      },
+      {
+        "content": "ولما قيل لامنا عائشه رضي الله عنها يا اماه ان بالباب اقواما يشتمون ابا بكر وعمر فقالت رضي الله تعالى عنها ايهن اولئك قوم احبهم الله قطع عنهم العمل ولم يقطع عنهم ماذا؟ الاجر والثواب فمن اغتابك",
+        "end_time": 514.832,
+        "formatted_timestamp": "8:15",
+        "highlighted_content": null,
+        "id": 23351738,
+        "start_time": 495.088,
+        "url": "https://faqieh.com/ar/media/899535?t=495.088"
+      },
+      {
+        "content": "فقد جلب لك ثوابا ومن دافع عنك فقد جلب لنفسه ثوابا فالشاهد ان سمعته كذب عليه والبس ما ليس له وافتري عليه",
+        "end_time": 532.224,
+        "formatted_timestamp": "8:34",
+        "highlighted_content": null,
+        "id": 23351739,
+        "start_time": 514.832,
+        "url": "https://faqieh.com/ar/media/899535?t=514.832"
+      },
+      {
+        "content": "ولكن وعند الله تجتمع الخصوم. تميزت مؤلفات الشيخ بخصائص سهولة الألفاظ، وهذه يا أخوان لا بد أن ننتبه لها، في أثناء تبليغ العلم لا تعقد العلم،",
+        "end_time": 549.04,
+        "formatted_timestamp": "8:52",
+        "highlighted_content": null,
+        "id": 23351740,
+        "start_time": 532.224,
+        "url": "https://faqieh.com/ar/media/899535?t=532.224"
+      },
+      {
+        "content": "كما يفعل بعض المعلمين أو بعض الخطبة إذا ارتقى المنبر تحتاج إلى أن يكون معك القاموس المحيط أو لسان العرب حتى تفكك ألفاظه فلا ينبغي هذا",
+        "end_time": 562.458,
+        "formatted_timestamp": "9:09",
+        "highlighted_content": null,
+        "id": 23351741,
+        "start_time": 549.04,
+        "url": "https://faqieh.com/ar/media/899535?t=549.04"
+      },
+      {
+        "content": "ينبغي أن تكون الألفاظ كما قالت أمنا عائشة رضي الله عنها كان كلام رسول الله صلى الله عليه وسلم فصلا لو عده العدل لاحصاه من وضوح وسهولة إيصال العلم ورسلهم أفصح الخلق ومع ذلك يعني بعض الناس",
+        "end_time": 581.05,
+        "formatted_timestamp": "9:22",
+        "highlighted_content": null,
+        "id": 23351742,
+        "start_time": 562.47,
+        "url": "https://faqieh.com/ar/media/899535?t=562.47"
+      },
+      {
+        "content": "يتشدق أو يتعنت أو يتعمد إخراج الألفاظ أو اختيار الألفاظ الصعبة، لا",
+        "end_time": 589.818,
+        "formatted_timestamp": "9:41",
+        "highlighted_content": null,
+        "id": 23351743,
+        "start_time": 581.894,
+        "url": "https://faqieh.com/ar/media/899535?t=581.894"
+      },
+      {
+        "content": "يا أخي المصطلحات الأجنبية كما قال شيخ الإسلام، ويجوز مخاطبة كل أهل اصطلاح باصطلاحهم إذا دعت الحاجة إلى ذلك.",
+        "end_time": 602.8,
+        "formatted_timestamp": "9:50",
+        "highlighted_content": null,
+        "id": 23351744,
+        "start_time": 590.118,
+        "url": "https://faqieh.com/ar/media/899535?t=590.118"
+      },
+      {
+        "content": "وكانت المعاني صحيحه اذا ما دعت الحاجه لست بحاجه بعض الناس يقول خطيبنا قال كذا ما معنى الكلام هذا اليوم تكلم واحد وذكر كلام لو تكلم بلغه اخرى افهمها",
+        "end_time": 617.152,
+        "formatted_timestamp": "10:02",
+        "highlighted_content": null,
+        "id": 23351745,
+        "start_time": 602.8,
+        "url": "https://faqieh.com/ar/media/899535?t=602.8"
+      },
+      {
+        "content": "فحاول ان يكون ايصالك للعلم سهلا واضحا جليا كالشمس في النهار اولا لافاده المستمع ثانيا لازاله اللبس الحاصل بادخال الفاظ قد يكون فيها عسر وصعوبه فهم هذا شيء اعرفه لهذا سبحان الله لاحظ كلام",
+        "end_time": 636.784,
+        "formatted_timestamp": "10:17",
+        "highlighted_content": null,
+        "id": 23351746,
+        "start_time": 617.152,
+        "url": "https://faqieh.com/ar/media/899535?t=617.152"
+      },
+      {
+        "content": "مثلا خذ الشيخ المعز رحمه الله في مجلسه في كلمته يحضر العالم",
+        "end_time": 643.856,
+        "formatted_timestamp": "10:36",
+        "highlighted_content": null,
+        "id": 23351747,
+        "start_time": 636.784,
+        "url": "https://faqieh.com/ar/media/899535?t=636.784"
+      },
+      {
+        "content": "وطالب العلم القوي وطالب العلم المبتدئ والعامي كلهم يقومون يقولون قد فهمنا كلامه ما في صعوبه انا ضربت مثال بالشيخ بن باز لانه يعني شيخ الاكثر حاضرين فانت وانا كطلاب علم مبتدئين ينبغي ان نوصل العلم بعدم التكلف في الالفاظ",
+        "end_time": 663.44,
+        "formatted_timestamp": "10:43",
+        "highlighted_content": null,
+        "id": 23351748,
+        "start_time": 643.856,
+        "url": "https://faqieh.com/ar/media/899535?t=643.856"
+      },
+      {
+        "content": "أذكر من اللطائف شيخنا في بعض كتب الشروح رحم رحمة الله عليهم، طبعاً العلماء يتكلمون بأسلوب شيخنا شيخنا أقسم الله عليك ما ودنا نقطع أخ متضرر ويقول لصاحب سيارة فورد رصاصي رقم اللوحة اثنين خمسة ستة أربعة أغلق عليه أتمنى",
+        "end_time": 684.784,
+        "formatted_timestamp": "11:03",
+        "highlighted_content": null,
+        "id": 23351749,
+        "start_time": 663.44,
+        "url": "https://faqieh.com/ar/media/899535?t=663.44"
+      },
+      {
+        "content": "أتمنى أنه... أتمنى أنه يزيل السيارة. هذه يا اخوان ترى ما اخذ مع احترامنا اذكر ايام درس الشيخ مجبريل كان بعض الجيران يتذمر وحق له من ايقاف سياره بعض الطلاب امام ابواب الجيران او يعني لا مؤاخذه اراج السيارات يا اخي قف بعيد لو على الشارع تمشي ربع ساعه ثلث ساعه تحت",
+        "end_time": 709.104,
+        "formatted_timestamp": "11:24",
+        "highlighted_content": null,
+        "id": 23351750,
+        "start_time": 684.784,
+        "url": "https://faqieh.com/ar/media/899535?t=684.784"
+      },
+      {
+        "content": "احفظ سمعتك أو ذات طريق المسلمين، قال عليه السلام: من آذى المسلمين في طرقهم وجبت عليه لعنتهم.",
+        "end_time": 716.858,
+        "formatted_timestamp": "11:49",
+        "highlighted_content": null,
+        "id": 23351751,
+        "start_time": 709.104,
+        "url": "https://faqieh.com/ar/media/899535?t=709.104"
+      },
+      {
+        "content": "فالحذر. الله يحسنك. سيارة فورد رصاصي اللوحة اثنين خمسة ستة أربعة. لعل أخان الوقف يعني أراد أن يخرج لكن ربما أنه نسي. طيب.",
+        "end_time": 732.89,
+        "formatted_timestamp": "11:56",
+        "highlighted_content": null,
+        "id": 23351752,
+        "start_time": 716.902,
+        "url": "https://faqieh.com/ar/media/899535?t=716.902"
+      },
+      {
+        "content": "لعل ان شاء الله نسيوا، ولعل ان شاء الله الشاهد",
+        "end_time": 740.314,
+        "formatted_timestamp": "12:15",
+        "highlighted_content": null,
+        "id": 23351753,
+        "start_time": 735.462,
+        "url": "https://faqieh.com/ar/media/899535?t=735.462"
+      },
+      {
+        "content": "وقد يكون ليس معنا في مكان آخر الشاهد مؤلفات الشيخ محمد قلت لكم سهولة الألفاظ وعلينا أن نعود أنفسنا سهولة إيصال العلم نعم كيف من اللطائف من اللطائف أحسنت",
+        "end_time": 759.77,
+        "formatted_timestamp": "12:20",
+        "highlighted_content": null,
+        "id": 23351754,
+        "start_time": 740.646,
+        "url": "https://faqieh.com/ar/media/899535?t=740.646"
+      },
+      {
+        "content": "ذكرتوني بكلمة لأحد الأدباء يقول: هات كلام مقطعة إن ردوك هم معك ما ردوك استمر. يقول: حديث نهى أن يضع الرجل يديه على خاصرته",
+        "end_time": 779.546,
+        "formatted_timestamp": "12:45",
+        "highlighted_content": null,
+        "id": 23351755,
+        "start_time": 765.286,
+        "url": "https://faqieh.com/ar/media/899535?t=765.286"
+      },
+      {
+        "content": "وش الخاصرة؟ قال: الخاصرة هي عظم بين الحرقوة والقصيرة الان عندنا شيء مجهول اللي هو الخاصره ثم اتي عندنا كم صار عندنا الحين؟ الحرقوه الخاصره والحرقوه والقصيره فحاول ان توصل طبعا هذول علماء يخاطبون لكن انا وانت نحاول ان نوصل العلم باسلوب ما نتعمد",
+        "end_time": 807.568,
+        "formatted_timestamp": "13:00",
+        "highlighted_content": null,
+        "id": 23351756,
+        "start_time": 780.102,
+        "url": "https://faqieh.com/ar/media/899535?t=780.102"
+      },
+      {
+        "content": "اقحام عبارات اظهار احنا عندنا يعني نفس بلاغي او نفس لغوي لا لا لا هذا مقامه التعليم والتدريس تذكروا ان ابا عمرو بن العلاء ذكر الذهبي وغيره وهو من ائمه النحو اذا جلس بين العامة ما في تكلف خاطب العامه بلسانه بلهجتهم",
+        "end_time": 827.322,
+        "formatted_timestamp": "13:27",
+        "highlighted_content": null,
+        "id": 23351757,
+        "start_time": 807.568,
+        "url": "https://faqieh.com/ar/media/899535?t=807.568"
+      },
+      {
+        "content": "إذن سهولة الألفاظ، الثاني أيها الأكارم عدم الإسهاب والإنشاء والتكرار لغير فائدة، بعض الوعاظ وبعض الخطباء يكرر الكلام",
+        "end_time": 842.32,
+        "formatted_timestamp": "13:47",
+        "highlighted_content": null,
+        "id": 23351758,
+        "start_time": 827.398,
+        "url": "https://faqieh.com/ar/media/899535?t=827.398"
+      },
+      {
+        "content": "أكثر كلام إنشائي يملل السامعين إعادة وتكرار وإنشاء وتشعب لا يا أخي أنت تحترم عقول الناس احترم عقل السائل احترم عقل الجالسين فتكلم بأسلوب سهل واضح لا تكلف فيه ولا تنطع",
+        "end_time": 861.146,
+        "formatted_timestamp": "14:02",
+        "highlighted_content": null,
+        "id": 23351759,
+        "start_time": 842.32,
+        "url": "https://faqieh.com/ar/media/899535?t=842.32"
+      },
+      {
+        "content": "يتبعه وضوح المقصد اذا كان بعض الفضلاء المشايخ يعني سبحان الله جوابه تتلذذ كما قال الشافعي لما سئل كيف شهوتك للعلم؟ قال اسمع الفائده فتلتذ بها اذناي فاتمنى ان كل اعضائي تسمع حتى تلتذ كما تلتذ اذناي.",
+        "end_time": 881.264,
+        "formatted_timestamp": "14:21",
+        "highlighted_content": null,
+        "id": 23351760,
+        "start_time": 861.478,
+        "url": "https://faqieh.com/ar/media/899535?t=861.478"
+      },
+      {
+        "content": "نعطي الجواب المقصود بأسلوب سهل سلس دون تعقيد أو تعسير، أيضا التقسيم العددي",
+        "end_time": 893.04,
+        "formatted_timestamp": "14:41",
+        "highlighted_content": null,
+        "id": 23351761,
+        "start_time": 881.264,
+        "url": "https://faqieh.com/ar/media/899535?t=881.264"
+      },
+      {
+        "content": "سبحان الله، الجواب إذا كان في إذا احتاج إلى تقسيم عددي كما سيأتي في الأصول فيه نوع من السهولة، وسيأتي إن شاء الله في المقدمة. يعني أحيانا يكون الجواب يحتاج منك إلى أن تقول: الأول كذا، الثاني كذا، الثالث كذا.",
+        "end_time": 911.546,
+        "formatted_timestamp": "14:53",
+        "highlighted_content": null,
+        "id": 23351762,
+        "start_time": 893.04,
+        "url": "https://faqieh.com/ar/media/899535?t=893.04"
+      },
+      {
+        "content": "من باب تصور الحالات، أما أن يكون في الحالة هذه، أو الحالة هذه، أو الحالة هذه.",
+        "end_time": 919.034,
+        "formatted_timestamp": "15:12",
+        "highlighted_content": null,
+        "id": 23351763,
+        "start_time": 912.55,
+        "url": "https://faqieh.com/ar/media/899535?t=912.55"
+      },
+      {
+        "content": "وهذا ظاهر في المنهج النبوي وسياتي ان شاء الله عندما نسمع مقدمه المتن. ايضا من اسلوب الشيخ رحمه الله في مؤلفاته ايراد الادله وهذه سبحان الله هي الاصل تعطي الفتيا قوه",
+        "end_time": 936.768,
+        "formatted_timestamp": "15:19",
+        "highlighted_content": null,
+        "id": 23351764,
+        "start_time": 919.366,
+        "url": "https://faqieh.com/ar/media/899535?t=919.366"
+      },
+      {
+        "content": "تعطيه يعني العامل السائل اطمئنان الجواب وثقه في اثناء عمله او اعتقاده ايراد الادله",
+        "end_time": 946.842,
+        "formatted_timestamp": "15:36",
+        "highlighted_content": null,
+        "id": 23351765,
+        "start_time": 936.768,
+        "url": "https://faqieh.com/ar/media/899535?t=936.768"
+      },
+      {
+        "content": "وعلى طالب العلم، علينا كلنا علينا جميعا كطلاب علم، أن نعوّد ألسنتنا حفظ الأدلة الشرعية؛ لأن حفظ الدليل -سبحان الله العظيم- يرسِّخ المعلومة.",
+        "end_time": 961.146,
+        "formatted_timestamp": "15:47",
+        "highlighted_content": null,
+        "id": 23351766,
+        "start_time": 947.11,
+        "url": "https://faqieh.com/ar/media/899535?t=947.11"
+      },
+      {
+        "content": "ذكر الشاطبي أو غيره نقلا قال: كان ابن عباس إذا أفتى الفتيا كأن على جوابه حالة من النور أدلته وتفصيله",
+        "end_time": 975.162,
+        "formatted_timestamp": "16:03",
+        "highlighted_content": null,
+        "id": 23351767,
+        "start_time": 963.782,
+        "url": "https://faqieh.com/ar/media/899535?t=963.782"
+      },
+      {
+        "content": "أيضا من أسلوب الشيخ في بعض رسائله وعلينا أسلوب لطيف تصدير الدعاء للسائل أو المخاطب أو المدعو اعلم أشهدك الله لطاعته اعلم علمك الله وإياي",
+        "end_time": 995.802,
+        "formatted_timestamp": "16:17",
+        "highlighted_content": null,
+        "id": 23351768,
+        "start_time": 977.286,
+        "url": "https://faqieh.com/ar/media/899535?t=977.286"
+      },
+      {
+        "content": "اعلم رحمك الله تعالى يا اخوان تصدير الجواب تصدير الفائده تصدير التعليم بدعوه يفتح صدر واذن المدعو او السائل وخاصه اذا كان على خطا في عمله او على معصيه",
+        "end_time": 1015.642,
+        "formatted_timestamp": "16:35",
+        "highlighted_content": null,
+        "id": 23351769,
+        "start_time": 995.846,
+        "url": "https://faqieh.com/ar/media/899535?t=995.846"
+      },
+      {
+        "content": "إذا رأيت شخص على معصية وقلت: بارك الله فيك هذا العمل رحم وبارك الله رضي الله عنك ورضي عن والديك هذا العمل خطأ",
+        "end_time": 1027.744,
+        "formatted_timestamp": "16:55",
+        "highlighted_content": null,
+        "id": 23351770,
+        "start_time": 1015.974,
+        "url": "https://faqieh.com/ar/media/899535?t=1015.974"
+      },
+      {
+        "content": "هذه المقوله خطا يعني مجرد انك فتحت صدره بفضل الله وقلبه بفضل الله بدعاء انت سيتقبل منك في ظاهر كلامه قد يكون غير مقتنع لكن سيتقبل في الظاهر والغالب الغالب ان هذا القبول سيسري الى باطنه",
+        "end_time": 1047.61,
+        "formatted_timestamp": "17:07",
+        "highlighted_content": null,
+        "id": 23351771,
+        "start_time": 1027.744,
+        "url": "https://faqieh.com/ar/media/899535?t=1027.744"
+      },
+      {
+        "content": "أيضا عدم الشماتة بالمردود عليه أو المخطئ عدم الشماتة وهذا منهج الأنبياء عليهم الصلاة والسلام من الذي قال للأنبياء",
+        "end_time": 1071.696,
+        "formatted_timestamp": "17:35",
+        "highlighted_content": null,
+        "id": 23351772,
+        "start_time": 1055.174,
+        "url": "https://faqieh.com/ar/media/899535?t=1055.174"
+      },
+      {
+        "content": "ولكن لا تحبون الناصحين، ونصحت لكم ولكن لا تحبون الناصحين، ما هي بشماتة هذه بس يذكرهم من هذا النبي؟ وين الحفاظ؟ أنا ما أدري ولكن لا تحبون الناصحين، ونصحت لكم ولكن من هو؟ صالح",
+        "end_time": 1090.336,
+        "formatted_timestamp": "17:51",
+        "highlighted_content": null,
+        "id": 23351773,
+        "start_time": 1071.696,
+        "url": "https://faqieh.com/ar/media/899535?t=1071.696"
+      },
+      {
+        "content": "والآخر الذي قال: فكيف آسى على قوم كافرين؟ ما شمت، لا، يذكرهم نصحت لكم، بينت لكم، أما الشماتة إياك فقد تبتلى ويعافيه الله",
+        "end_time": 1105.648,
+        "formatted_timestamp": "18:10",
+        "highlighted_content": null,
+        "id": 23351774,
+        "start_time": 1090.336,
+        "url": "https://faqieh.com/ar/media/899535?t=1090.336"
+      },
+      {
+        "content": "لا تشمت بل لا تشمت لمن شمات فيك قال صلى الله عليه وسلم في حديث سبحان الله حديث جابر بن سليم وقيل سليم بن جابر في آخره وإن امرؤ شتمك وعيرك",
+        "end_time": 1123.674,
+        "formatted_timestamp": "18:25",
+        "highlighted_content": null,
+        "id": 23351775,
+        "start_time": 1105.648,
+        "url": "https://faqieh.com/ar/media/899535?t=1105.648"
+      },
+      {
+        "content": "بما يعلم فيك فلا تعيره بما تعلم فيه فإنما وبال ذلك عليه فلا تشمت أنت طالب علم أنت معلم غدا شيخ وإمام لا تشمت بما ولهذا من الخطأ إذا",
+        "end_time": 1141.568,
+        "formatted_timestamp": "18:43",
+        "highlighted_content": null,
+        "id": 23351776,
+        "start_time": 1123.718,
+        "url": "https://faqieh.com/ar/media/899535?t=1123.718"
+      },
+      {
+        "content": "يتناقلوا في الرسائل في وسائل التواصل شخص على امر شركي يقوم بحركات فيضحك عليه لا تضحك لا لا تضحك احمد الله ان الله عافاك والادب النبوي من راى مبتلى فليقل ماذا يقول يشمت الحمد لله الذي عافاني",
+        "end_time": 1161.232,
+        "formatted_timestamp": "19:01",
+        "highlighted_content": null,
+        "id": 23351777,
+        "start_time": 1141.568,
+        "url": "https://faqieh.com/ar/media/899535?t=1141.568"
+      },
+      {
+        "content": "مما ابتلاك به، وفضلنا على كثير ممن خلق تفضيلا. كان السائل يطرح سؤالا في الجامع الكبير فذكر خبرا عن راقصة، فضحك الحاضرون، والشيخ هنباز أدنى وبكى",
+        "end_time": 1178.874,
+        "formatted_timestamp": "19:21",
+        "highlighted_content": null,
+        "id": 23351778,
+        "start_time": 1161.232,
+        "url": "https://faqieh.com/ar/media/899535?t=1161.232"
+      },
+      {
+        "content": "فالسائل أثابه الله ليقرأ استدرك من قوله قال يا أخواننا لا ينبغي هنا السخرية هنا الاعتبار وأن يحمد الله أن يحمد الله العبد على نعمه وعلى عافيته فإياك والشماتة",
+        "end_time": 1196.794,
+        "formatted_timestamp": "19:38",
+        "highlighted_content": null,
+        "id": 23351779,
+        "start_time": 1178.886,
+        "url": "https://faqieh.com/ar/media/899535?t=1178.886"
+      },
+      {
+        "content": "أيضا إذا كان جوابك فيه تعرف غير مكتمل أوصي صاحبك السائل أن يسأل غيرك للتأكد والتثبت أنت جاوبته حسب علمك فتقول سل غيري من باب حتى يطمئن قلبك",
+        "end_time": 1220.272,
+        "formatted_timestamp": "20:03",
+        "highlighted_content": null,
+        "id": 23351780,
+        "start_time": 1203.302,
+        "url": "https://faqieh.com/ar/media/899535?t=1203.302"
+      },
+      {
+        "content": "وأحذركم وأحذر نفسي من مسلك شيطاني لبس به الشيطان على بعض طلاب العلم واسمعوا هذا الشيء أنت بين عشيرتك أو بين أناس يجلونك",
+        "end_time": 1238.074,
+        "formatted_timestamp": "20:20",
+        "highlighted_content": null,
+        "id": 23351781,
+        "start_time": 1220.272,
+        "url": "https://faqieh.com/ar/media/899535?t=1220.272"
+      },
+      {
+        "content": "ويعظمونك ثم سالك احدهم سؤالا وانت تعرف من نفسك عدم العلم به فياتيك الشيطان ويقول لا تقل لا اعرف لكن اعطه جوابا عاما تقول قد ذكر بعض العلم لا تقرب الى الله بقول لا ادري لا ادري",
+        "end_time": 1258.81,
+        "formatted_timestamp": "20:38",
+        "highlighted_content": null,
+        "id": 23351782,
+        "start_time": 1238.95,
+        "url": "https://faqieh.com/ar/media/899535?t=1238.95"
+      },
+      {
+        "content": "لا أعرف، الرسول عليه الصلاة والسلام يقول وهو الذي وهو أفضل البشر وأعلم الناس بالله وأعلم العلماء",
+        "end_time": 1271.44,
+        "formatted_timestamp": "20:58",
+        "highlighted_content": null,
+        "id": 23351783,
+        "start_time": 1258.95,
+        "url": "https://faqieh.com/ar/media/899535?t=1258.95"
+      },
+      {
+        "content": "يقول: لا أدري صلى الله عليه وسلم يقولها لا أدري هل كان تبع نبيا أم لا؟ لا أدري هل كان ذو القرنين نبيا أو لا؟ لا أدري هل الكفارات هل حدود كفارات لأهلها أو لا؟ يقول: لا أدري لاحظ لا أدري",
+        "end_time": 1288.698,
+        "formatted_timestamp": "21:11",
+        "highlighted_content": null,
+        "id": 23351784,
+        "start_time": 1271.44,
+        "url": "https://faqieh.com/ar/media/899535?t=1271.44"
+      },
+      {
+        "content": "وقد قال العلماء من ترك لا ادري اصيبت مقاتله وينبغي ان يورث العالم طلابه لا ادري وجاء رجل الى الى الامام مالك وقيل انه ساله في الروايه عن 60 مساله اجاب عن ثلاث وقال في الباقي لا ادري قال انت الامام مالك",
+        "end_time": 1311.642,
+        "formatted_timestamp": "21:31",
+        "highlighted_content": null,
+        "id": 23351785,
+        "start_time": 1291.654,
+        "url": "https://faqieh.com/ar/media/899535?t=1291.654"
+      },
+      {
+        "content": "تقول: لا أدري، سأرجع الأندلس، فإذا سألوني ماذا أقول لهم؟ فقال بكل هدوء، قال: قل لهم إن مالكا لا يدري، انتهى الأمر، لا أدري.",
+        "end_time": 1326.592,
+        "formatted_timestamp": "21:53",
+        "highlighted_content": null,
+        "id": 23351786,
+        "start_time": 1313.094,
+        "url": "https://faqieh.com/ar/media/899535?t=1313.094"
+      },
+      {
+        "content": "ولا تقف ما ليس لك به علم، ذكر ابن القيم في آية الموقعين أن الله رتب المنكرات تصاعديا، بدأ بأخفها شرا، ثم",
+        "end_time": 1339.216,
+        "formatted_timestamp": "22:06",
+        "highlighted_content": null,
+        "id": 23351787,
+        "start_time": 1326.592,
+        "url": "https://faqieh.com/ar/media/899535?t=1326.592"
+      },
+      {
+        "content": "قل إنما حرم ربي الفواحش ما ظهر منها بطن أعظم والإثم والبغي بغير الحق أعظم وأن تشركوا بالله ما لم ينزل بسلطان الأعظم وأن تقولوا قيل الشرك من أسبابه القول على الله بغير علم",
+        "end_time": 1357.44,
+        "formatted_timestamp": "22:19",
+        "highlighted_content": null,
+        "id": 23351788,
+        "start_time": 1339.216,
+        "url": "https://faqieh.com/ar/media/899535?t=1339.216"
+      },
+      {
+        "content": "فالحذر كل الحذر من هذا المسلك وانتبهوا له نقرأ في أول متن",
+        "end_time": 1371.738,
+        "formatted_timestamp": "22:37",
+        "highlighted_content": null,
+        "id": 23351789,
+        "start_time": 1357.44,
+        "url": "https://faqieh.com/ar/media/899535?t=1357.44"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم والحمد لله رب العالمين والصلاة والسلام على اشرف الانبياء والمرسلين نبينا محمد عليه افضل الصلاة وتم التسليم اما بعد اللهم اغفر لنا ولشيخنا ولوالدينا والحاضرين برحمتك يا ارحم الراحمين",
+        "end_time": 1399.024,
+        "formatted_timestamp": "22:54",
+        "highlighted_content": null,
+        "id": 23351790,
+        "start_time": 1374.662,
+        "url": "https://faqieh.com/ar/media/899535?t=1374.662"
+      },
+      {
+        "content": "مين قال المصنف رحمه الله تعالى بسم الله الرحمن الرحيم من اعجب العجاب واكبر الايات الداله على قدره الملك الغلاب. الحمد لله قوله بسم الله الرحمن الرحيم هذه مقدمه قال بعضهم",
+        "end_time": 1420.336,
+        "formatted_timestamp": "23:19",
+        "highlighted_content": null,
+        "id": 23351791,
+        "start_time": 1399.024,
+        "url": "https://faqieh.com/ar/media/899535?t=1399.024"
+      },
+      {
+        "content": "بأن المؤلف أو المصنف رحمه الله لم يقدم لهذه الرسالة، والجواب أن البسملة تعتبر مقدمة، وكما قيل الاستفتاح بها مقدمة عظيمة",
+        "end_time": 1437.786,
+        "formatted_timestamp": "23:40",
+        "highlighted_content": null,
+        "id": 23351792,
+        "start_time": 1420.336,
+        "url": "https://faqieh.com/ar/media/899535?t=1420.336"
+      },
+      {
+        "content": "ويكفي أنها من الاستفتاحات لسور القرآن الكريم وقد ذكر بعض اهل العلم انها سوره انها ايه في النمل بالاجماع ولكنها تقرا في اوائل السور ولا تعد ايه منها باستثناء سوره النمل فهي ايه منها بالاجماع وقوله من اعجب العجاب",
+        "end_time": 1464.016,
+        "formatted_timestamp": "23:57",
+        "highlighted_content": null,
+        "id": 23351793,
+        "start_time": 1437.926,
+        "url": "https://faqieh.com/ar/media/899535?t=1437.926"
+      },
+      {
+        "content": "التعجب شعور نفساني في النفس قد يظهر على ملامح الوجه كما قيل في البشارة سميت البشارة بالبشارة لأن سامعها",
+        "end_time": 1479.93,
+        "formatted_timestamp": "24:24",
+        "highlighted_content": null,
+        "id": 23351794,
+        "start_time": 1464.016,
+        "url": "https://faqieh.com/ar/media/899535?t=1464.016"
+      },
+      {
+        "content": "يتغير اثر بشره وجهه عند سماعها سواء كانت بخير بشرناهم بغلام حليم او بشر فبشرهم بعذاب اليم يطلق او تطلق البشاره على امور الخير وامور الشر وهنا قال من اعجب العجاب يعني بالغ في العجب منتهاه يقال",
+        "end_time": 1500.176,
+        "formatted_timestamp": "24:40",
+        "highlighted_content": null,
+        "id": 23351795,
+        "start_time": 1480.422,
+        "url": "https://faqieh.com/ar/media/899535?t=1480.422"
+      },
+      {
+        "content": "قال: عجيب وعجاب وطويل وماذا؟ وطوال يعني منتهى الطول فكأن الشيخ يقول هنا هذا الامر يعني من اعجب العجاب يعني بلغ في العجب شيئا عظيما خلاف ما يتعجب منه الناس تتعجب من حدث امامك من قول سمع تصرف الى اخره لكن بعض الامور تاخذ الالباب ويبلغ العجب",
+        "end_time": 1527.264,
+        "formatted_timestamp": "25:00",
+        "highlighted_content": null,
+        "id": 23351796,
+        "start_time": 1500.176,
+        "url": "https://faqieh.com/ar/media/899535?t=1500.176"
+      },
+      {
+        "content": "منتهاه فكأن الشيخ قال من اعجب العجاب وقد صدق رحمه الله واجاد في هذا الوصف لما سياتي من التناقضات وتقلب المفاهيم وانتكاس الفطر في افهام كثير من الناس نعم يا شيخ اسال الله يهديكم واكبر الايات",
+        "end_time": 1546.832,
+        "formatted_timestamp": "25:27",
+        "highlighted_content": null,
+        "id": 23351797,
+        "start_time": 1527.264,
+        "url": "https://faqieh.com/ar/media/899535?t=1527.264"
+      },
+      {
+        "content": "الداله علي قدره الملك الغلام الايات تنقسم الي قسمين ايات شرعيه القوانين وايات كونيه",
+        "end_time": 1555.104,
+        "formatted_timestamp": "25:46",
+        "highlighted_content": null,
+        "id": 23351798,
+        "start_time": 1546.832,
+        "url": "https://faqieh.com/ar/media/899535?t=1546.832"
+      },
+      {
+        "content": "ما يستدل بها على ملكوت الله ووحدانيته عز وجل. والشيء العجيب قال هذا ايه من ايات الله عجيب. وسياتي ان شاء الله هذا العجيب اللي تعجب منه الشيخ وسيعجب منه كل من قراه وسمعه وعلمه. نعم. صلى الله عليكم. سيد",
+        "end_time": 1574.704,
+        "formatted_timestamp": "25:55",
+        "highlighted_content": null,
+        "id": 23351799,
+        "start_time": 1555.104,
+        "url": "https://faqieh.com/ar/media/899535?t=1555.104"
+      },
+      {
+        "content": "ستة أصول بينها الله تعالى بيانا واضحا للعوام فوق ما يظن الظنون",
+        "end_time": 1590.266,
+        "formatted_timestamp": "26:14",
+        "highlighted_content": null,
+        "id": 23351800,
+        "start_time": 1574.704,
+        "url": "https://faqieh.com/ar/media/899535?t=1574.704"
+      },
+      {
+        "content": "هذا المنهج في الحقيقة الترقيم العددي يسهل أولا ضبط العلم أو نقل العلم",
+        "end_time": 1601.402,
+        "formatted_timestamp": "26:30",
+        "highlighted_content": null,
+        "id": 23351801,
+        "start_time": 1590.534,
+        "url": "https://faqieh.com/ar/media/899535?t=1590.534"
+      },
+      {
+        "content": "وفهم العلم، والعمل بالعلم، سواء إيجابيا عملا أو سلبيا للتحذير منه، وأنا أسألكم الآن، أعطوني أحاديث فيها رقم اثنين حديثا واحدا،",
+        "end_time": 1616.666,
+        "formatted_timestamp": "26:41",
+        "highlighted_content": null,
+        "id": 23351802,
+        "start_time": 1601.478,
+        "url": "https://faqieh.com/ar/media/899535?t=1601.478"
+      },
+      {
+        "content": "أنا قلت اثنين، نعم، كلمتان أتمنى لا يجيب أحد إلا بإذنه،",
+        "end_time": 1626.714,
+        "formatted_timestamp": "26:58",
+        "highlighted_content": null,
+        "id": 23351803,
+        "start_time": 1618.63,
+        "url": "https://faqieh.com/ar/media/899535?t=1618.63"
+      },
+      {
+        "content": "كلمتان خايفتان عن اللسان إلى آخره سبحان الله وبحمده سبحان الله العظيم من الفائدة هذا الحديث رواه الشيخان عن أبي هريرة رضي الله تعالى عنه وهو آخر حديث في بلوغ المرام",
+        "end_time": 1644.026,
+        "formatted_timestamp": "27:06",
+        "highlighted_content": null,
+        "id": 23351804,
+        "start_time": 1626.79,
+        "url": "https://faqieh.com/ar/media/899535?t=1626.79"
+      },
+      {
+        "content": "وقد افادني شيخي العلامه الشيخ عبد الله بن عقيل رحمه الله تعالى فائده حول ختم ابن حجر كتاب البلوغ بهذا الحديث. ولا ادري هل هي من مقوله او من منقوله لكن جزاه الله عنا جميعا خيرا يقول ان ابن حجر في بلوغ",
+        "end_time": 1664.368,
+        "formatted_timestamp": "27:24",
+        "highlighted_content": null,
+        "id": 23351805,
+        "start_time": 1644.614,
+        "url": "https://faqieh.com/ar/media/899535?t=1644.614"
+      },
+      {
+        "content": "المرام رحمه الله تعالى يذكر الصحابي ثم يذكر متن الحديث ثم يذكر ما يذكر ماذا؟ الراوي الا هذا الحديث قدم الراوي ثم اعقبه بالصحابي ثم ختم بالحديث فقال وروى الشيخان",
+        "end_time": 1683.952,
+        "formatted_timestamp": "27:44",
+        "highlighted_content": null,
+        "id": 23351806,
+        "start_time": 1664.368,
+        "url": "https://faqieh.com/ar/media/899535?t=1664.368"
+      },
+      {
+        "content": "عن ابي هريره رضي الله تعالى عنه قال قال صلى الله عليه وسلم كلمتان خفيفتان على اللسان حبيبتان الى الرحمن ثقيلتان في الميزان سبحان الله وبحمده سبحان الله العظيم انا اسالكم لماذا سلك",
+        "end_time": 1702.72,
+        "formatted_timestamp": "28:03",
+        "highlighted_content": null,
+        "id": 23351807,
+        "start_time": 1683.952,
+        "url": "https://faqieh.com/ar/media/899535?t=1683.952"
+      },
+      {
+        "content": "او ختم ابن حجر كتابه بهذه الطريقه في هذا الحديث. هذا اخو الصواب من الرضاعه. كلام طيب بس انك",
+        "end_time": 1722.106,
+        "formatted_timestamp": "28:22",
+        "highlighted_content": null,
+        "id": 23351808,
+        "start_time": 1702.72,
+        "url": "https://faqieh.com/ar/media/899535?t=1702.72"
+      },
+      {
+        "content": "قيل: حتى يكون آخر الكتاب سبحان الله العظيم الاصل ان يكون اخر كتاب رواه الشيخان اليس كذلك؟ لكن قدم الشيخين وقدم الصحابي بعد الشي ثم الصحابي وجعل الخاتمه سبحان الله وبحمده سبحان الله العظيم. نعم اريد حديث فيه ذكر ثلاثه.",
+        "end_time": 1755.066,
+        "formatted_timestamp": "28:42",
+        "highlighted_content": null,
+        "id": 23351809,
+        "start_time": 1722.758,
+        "url": "https://faqieh.com/ar/media/899535?t=1722.758"
+      },
+      {
+        "content": "أحسنت ثلاث من كنا فيه كان منافقا خالصا ثلاث في أمتي من الجهلية باب رفع الصوت بالعلم نعم أحسنت لهم أجران ثلاثة لهم أجران طيب أربعة رقم أربعة",
+        "end_time": 1781.05,
+        "formatted_timestamp": "29:21",
+        "highlighted_content": null,
+        "id": 23351810,
+        "start_time": 1761.702,
+        "url": "https://faqieh.com/ar/media/899535?t=1761.702"
+      },
+      {
+        "content": "يا أخواننا راشد أنت ممنوع من الكلام - ما شاء الله تبارك الله - نعم، وكذلك حديث أبي كبش الماري: إنما الدنيا لماذا؟",
+        "end_time": 1799.322,
+        "formatted_timestamp": "29:43",
+        "highlighted_content": null,
+        "id": 23351811,
+        "start_time": 1783.558,
+        "url": "https://faqieh.com/ar/media/899535?t=1783.558"
+      },
+      {
+        "content": "لأربعة نفر، طيب لو عدد خمسة من يعطيني أحد؟ يا أخوان وش رأيكم؟ أنا عندي طريقة، كل من أجاب",
+        "end_time": 1813.882,
+        "formatted_timestamp": "29:59",
+        "highlighted_content": null,
+        "id": 23351812,
+        "start_time": 1799.494,
+        "url": "https://faqieh.com/ar/media/899535?t=1799.494"
+      },
+      {
+        "content": "سأعطيه 50 ريال فإن تكلم أحد بإذن يدفع 50 ريال خلاص شيخ راجي توافق على هذا الشيء أنت إمام توافق العلم عندك طيب حتى يا أخوان نضبط الدرس حديث فيه لفظ خمسة",
+        "end_time": 1833.85,
+        "formatted_timestamp": "30:15",
+        "highlighted_content": null,
+        "id": 23351813,
+        "start_time": 1815.174,
+        "url": "https://faqieh.com/ar/media/899535?t=1815.174"
+      },
+      {
+        "content": "خمس من الفطرة ما شاء الله آخر ما شاء الله هذه الأسئلة يا اخوان أريد منكم من نفسي شحذ الذهن اغتنم خمسا طيب لفظ ستة في حديث",
+        "end_time": 1849.114,
+        "formatted_timestamp": "30:35",
+        "highlighted_content": null,
+        "id": 23351814,
+        "start_time": 1835.59,
+        "url": "https://faqieh.com/ar/media/899535?t=1835.59"
+      },
+      {
+        "content": "هكذا ورد؟ أنا ما أدري، أعرف خمس اللي قال الأخ، طيب، نعم، صوت روي، لا، ستة، خمسة وواحد.",
+        "end_time": 1872.73,
+        "formatted_timestamp": "30:55",
+        "highlighted_content": null,
+        "id": 23351815,
+        "start_time": 1855.078,
+        "url": "https://faqieh.com/ar/media/899535?t=1855.078"
+      },
+      {
+        "content": "حديث: اعدد ستا بين يدي الساعة موتي بيت المقدس سبعة في حديثان مشهوران سبعة يضرهم حديث آخر اجتنبوا",
+        "end_time": 1906.266,
+        "formatted_timestamp": "31:13",
+        "highlighted_content": null,
+        "id": 23351816,
+        "start_time": 1873.318,
+        "url": "https://faqieh.com/ar/media/899535?t=1873.318"
+      },
+      {
+        "content": "طيب، حديث في أخذ عشرة، فيه... أحسنت عشرة في الجنة، فإذا قال لكم قائل لماذا نقول العشرة مبشرين مع أن في أكثر من عشرة؟ الجواب لأن العشرة جاؤوا في حديث واحد بالعدد عشرة. طيب.",
+        "end_time": 1937.114,
+        "formatted_timestamp": "31:47",
+        "highlighted_content": null,
+        "id": 23351817,
+        "start_time": 1907.302,
+        "url": "https://faqieh.com/ar/media/899535?t=1907.302"
+      },
+      {
+        "content": "يقول ستة أصول: الأصل قاعدة الشيء وأساسه وعليه يبنى غيره، وهذه الستة الأصول تجمع قواعد الإسلام الكبار",
+        "end_time": 1956.058,
+        "formatted_timestamp": "32:17",
+        "highlighted_content": null,
+        "id": 23351818,
+        "start_time": 1937.894,
+        "url": "https://faqieh.com/ar/media/899535?t=1937.894"
+      },
+      {
+        "content": "ويدخل تحتها جميع أركان الإسلام نصا وأركان الإيمان وضما وتضمنا وإشارة يقول بينها الله لاحظ العباره الدقيقه بينها الله بيانا شافيا واضحا المبين هو الله",
+        "end_time": 1976.41,
+        "formatted_timestamp": "32:37",
+        "highlighted_content": null,
+        "id": 23351819,
+        "start_time": 1957.766,
+        "url": "https://faqieh.com/ar/media/899535?t=1957.766"
+      },
+      {
+        "content": "ولا أبين من بيان الله جل وعلا وكل شيء فصلناه تفصيله بينها الله بيانا تأكيد شافيا وصف شافيا يعني ما فيه غموض واضحا",
+        "end_time": 1995.674,
+        "formatted_timestamp": "32:57",
+        "highlighted_content": null,
+        "id": 23351820,
+        "start_time": 1977.03,
+        "url": "https://faqieh.com/ar/media/899535?t=1977.03"
+      },
+      {
+        "content": "مؤكدات معنوية قيل التأكيد اللفظي إعادة اللفظ بحروفه دكا دكا جما جما أما المعنوي بلفظ بمعناه",
+        "end_time": 2010.432,
+        "formatted_timestamp": "33:15",
+        "highlighted_content": null,
+        "id": 23351821,
+        "start_time": 1995.942,
+        "url": "https://faqieh.com/ar/media/899535?t=1995.942"
+      },
+      {
+        "content": "فسجد الملائكة كلهم أجمعون فلاحظ بينها الله تعالى بينها الله يكفي هذا لكن مع ذلك بيانا شافيا واضحا لمن يعني العوام",
+        "end_time": 2028.122,
+        "formatted_timestamp": "33:30",
+        "highlighted_content": null,
+        "id": 23351822,
+        "start_time": 2010.432,
+        "url": "https://faqieh.com/ar/media/899535?t=2010.432"
+      },
+      {
+        "content": "إذا كان هذا العوام فمن باب أولى أن يفهمه أهل العلم ويتقنوه ويحذقوه وفوق ما يظن الظانون يعني يعني كأنه يقول له بلغ البيان في الكمال أعلاه وفي الوضوح منتهاه",
+        "end_time": 2043.937,
+        "formatted_timestamp": "33:48",
+        "highlighted_content": null,
+        "id": 23351823,
+        "start_time": 2028.326,
+        "url": "https://faqieh.com/ar/media/899535?t=2028.326"
+      }
+    ],
+    "segments_count": 112,
+    "url": "https://faqieh.com/ar/media/899535"
+  }
+}

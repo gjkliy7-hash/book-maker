@@ -1,0 +1,71 @@
+# [2 -3022] هل الأفضل لطالب العلم أن يحفظ متون الحديث في الفقه أو يبدأ بحفظ كلام أهل العلم كالعمدة؟
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/569361/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/569361/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/569361/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 569361,
+    "segments": [
+      {
+        "content": "فضيلة الشيخ وفقكم الله يقول هل الافضل لطالب العلم ان يحفظ متون متون الحديث بالفقه كعمدة الاحكام وبلوغ المرام او انه يبدأ بحفظ كلام اهل العلم كالعمدة والزاد يا اخي اهم شيء ما هو بالحفظ فقط اهم شيء ان تجد المدرس المتخصص فاذا وجدت المدرس المتخصص",
+        "end_time": 30.55,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 9702907,
+        "start_time": 1.05,
+        "url": "https://faqieh.com/ar/media/569361?t=1.05"
+      },
+      {
+        "content": "في الفن الذي تريده تحفظ وتقرأ عليه يشرح لك هذا طريق طلب العلم وما هو يعني تقتصر على فن واحد؟ تحفظ متن الفقه فقط تحفظ متن الفقه ويشرح لك تحفظ متن البلوغ في الحديث ويشرحه لك المدرس. تحفظ متن القطر مثلا او الملحى",
+        "end_time": 58.6,
+        "formatted_timestamp": "0:30",
+        "highlighted_content": null,
+        "id": 9702908,
+        "start_time": 30.55,
+        "url": "https://faqieh.com/ar/media/569361?t=30.55"
+      },
+      {
+        "content": "اولى جرومية في النحو يشرح لك المدرس تاخذ من كل فن بمختصر وتحفظ هذه المتون شيئا فشيئا ما انت بتحفظها جميع دفعة واحدة شيء فشيء  على خطوة خطوة ومن سار على الدرب وصل. وتحفظ وتقرأ على اهل العلم يشرحون لك",
+        "end_time": 83.1,
+        "formatted_timestamp": "0:58",
+        "highlighted_content": null,
+        "id": 9702909,
+        "start_time": 58.6,
+        "url": "https://faqieh.com/ar/media/569361?t=58.6"
+      },
+      {
+        "content": "نعم والعلم العلم يخدم بعضه بعضا يخدم بعضه بعضا. فعلم الفقه يحتاج الى الحديث يحتاج الى النحو واللغة العربية يحتاج الى التفسير لان العلم يخدم بعضه بعضا. الا تكتفي بفن واحد. تقول ابخلصه ولا خلصت؟ ما تخلصه وانت ما تاخذ الفنون الاخرى اللي تباريه",
+        "end_time": 113.6,
+        "formatted_timestamp": "1:23",
+        "highlighted_content": null,
+        "id": 9702910,
+        "start_time": 83.7,
+        "url": "https://faqieh.com/ar/media/569361?t=83.7"
+      },
+      {
+        "content": "وتوظحه لك نعم المكتبة الصوتية لمعالي الشيخ صالح بن فوزان الفوزان حفظه الله فتاوى شرح كتاب العمدة في الفقه للامام ابن قدامة المقدسي الحنبلي رحمه الله مرتبة على ابواب فقهية",
+        "end_time": 137.3,
+        "formatted_timestamp": "1:53",
+        "highlighted_content": null,
+        "id": 9702911,
+        "start_time": 113.6,
+        "url": "https://faqieh.com/ar/media/569361?t=113.6"
+      },
+      {
+        "content": "اعداد مشروع كبار العلماء بالكويت اعزها الله بالتوحيد والسنة",
+        "end_time": 143.882,
+        "formatted_timestamp": "2:18",
+        "highlighted_content": null,
+        "id": 9702912,
+        "start_time": 138.15,
+        "url": "https://faqieh.com/ar/media/569361?t=138.15"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/569361"
+  }
+}

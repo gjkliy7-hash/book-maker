@@ -1,0 +1,134 @@
+# ما الطريقة الأفضل لدراسة الفقه ؟
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/499454/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/499454/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/499454/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 499454,
+    "segments": [
+      {
+        "content": "جزاكم الله خيرا واحسن اليك. يقول السائل ما افضل طريقة في دراسة الكتب والرسوخ فيه؟ مع شيء من التبسيط بارك الله فيكم دراسة الفقه والاصول يكون بالرجوع الى الاصول في فن",
+        "end_time": 20.1,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 13831528,
+        "start_time": 0.1,
+        "url": "https://faqieh.com/ar/media/499454?t=0.1"
+      },
+      {
+        "content": "والاحسن ان امكن الانسان ان يأخذ اصل او متن من متن الفقه في البلد الذي هو فيه على المذهب المعروف في هذا البلد. فيعتني بهذا المتن قراءة شرح روح متيسرة وايضا ان كان هنالك بعض الحواشي شرح يقرأ شرحا او شرحين من الجروح المتيسرة ثم ان امكن",
+        "end_time": 50.1,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 13831529,
+        "start_time": 20.1,
+        "url": "https://faqieh.com/ar/media/499454?t=20.1"
+      },
+      {
+        "content": "ان يقرأه على شيخ ممن اعتنى بهذا الكتاب في مذهب معين مذهب حتى اذا لان عليه انتقل الى كتاب ارفع منه ثم عليه ان يجعل بالتوازي معه كتاب في الحديث. كتاب ليكون في قرون",
+        "end_time": 70.1,
+        "formatted_timestamp": "0:50",
+        "highlighted_content": null,
+        "id": 13831530,
+        "start_time": 50.1,
+        "url": "https://faqieh.com/ar/media/499454?t=50.1"
+      },
+      {
+        "content": "موجونا يكون في قلوبهم موزونا حتى لا يشد. فيعتني بالحديث فيقرأ متن من متون الحديث مختصر اذا كان قصد الاحكام مثل مثلا عمدة الاحكام لعبد الحافظ عبد الغني عبد الواحد المقدسي او",
+        "end_time": 90.1,
+        "formatted_timestamp": "1:10",
+        "highlighted_content": null,
+        "id": 13831531,
+        "start_time": 70.1,
+        "url": "https://faqieh.com/ar/media/499454?t=70.1"
+      },
+      {
+        "content": "الملقن رحمه الله ابن الملقن الملغى في الاحكام آآ لانها قريبة من عدة الاحكام تزيد عليها تقريبا تمارين حديث عليها وغالب احاديث البلوغة من صحيحين الا حديث يسيرة فيه السنن نحو اربعة احاديث خمسة احاديث وبعض الافراد عند مسلم او عند البخاري",
+        "end_time": 120.1,
+        "formatted_timestamp": "1:30",
+        "highlighted_content": null,
+        "id": 13831532,
+        "start_time": 90.1,
+        "url": "https://faqieh.com/ar/media/499454?t=90.1"
+      },
+      {
+        "content": "معا عملة الاحكام اشهر لانها خدمت ولها شروح كثيرة شروح كثيرة و من احسن الجروح البلغة من احسن الجروح عند الاحكام العدة شرح العمدة علاء الدين العطار رحمنا العطار رحمه الله الحافظ الكبير تلميذ الامام النووي سنة سبع سبعمئة واربعة وعشرين واربعة وثلاثين",
+        "end_time": 150.1,
+        "formatted_timestamp": "2:00",
+        "highlighted_content": null,
+        "id": 13831533,
+        "start_time": 120.1,
+        "url": "https://faqieh.com/ar/media/499454?t=120.1"
+      },
+      {
+        "content": "من افضل شروح العمدة وقد آآ صاغ كلام آآ لا شك رحمه الله امتن لكن شيخ النقيب رحمه الله فيه قوة ذي قوة فهو كالشارح له رحمه الله وشرح ابن منط وشرح",
+        "end_time": 170.1,
+        "formatted_timestamp": "2:30",
+        "highlighted_content": null,
+        "id": 13831534,
+        "start_time": 150.1,
+        "url": "https://faqieh.com/ar/media/499454?t=150.1"
+      },
+      {
+        "content": "هذا ربما هو اوسع الشروط كلها. فيأخذ مثلا متن في الحديث نعمة في الفقه. آآ ويعتني بها مع حضور ما تيسر في نقل العلم ونحو ذلك اذا تدرج في العلم وامكن",
+        "end_time": 190.1,
+        "formatted_timestamp": "2:50",
+        "highlighted_content": null,
+        "id": 13831535,
+        "start_time": 170.1,
+        "url": "https://faqieh.com/ar/media/499454?t=170.1"
+      },
+      {
+        "content": "ان يصعد الى كتاب ارفع فلا بأس اطلع على الخلاف والادلة والمآخذ هذا طيب ومن افضل كتب في هذا خاصة في مذهب احمد رحمه الله كتاب الشرح الكبير شرح المقنع شرح المقنع مع العناية في كتب بعض كتب قواعد",
+        "end_time": 210.1,
+        "formatted_timestamp": "3:10",
+        "highlighted_content": null,
+        "id": 13831536,
+        "start_time": 190.1,
+        "url": "https://faqieh.com/ar/media/499454?t=190.1"
+      },
+      {
+        "content": "دراسة هذا الكتاب كما تقدم على شيخ ولا يفوته ايضا العناية بمتن في الاحكام ثم بعد ذلك يتدرج الى ما هو ارفع مثل قلوب المرام نعم. البلغة انا ما اعرف للشرح يعني شرح ما اعرف للشرح معشر",
+        "end_time": 240.1,
+        "formatted_timestamp": "3:30",
+        "highlighted_content": null,
+        "id": 13831537,
+        "start_time": 210.1,
+        "url": "https://faqieh.com/ar/media/499454?t=210.1"
+      },
+      {
+        "content": "من سنوات هنا في الحرم في ستة ايام. ولها ايضا شرحوها ايضا. لكن شرح مطبوع مع الكتاب غير مشهود ورحمه الله جمع ادلة المنهاج البلغة في احاديث الاحكام في احاديث الاحكام اصله كتاب",
+        "end_time": 270.1,
+        "formatted_timestamp": "4:00",
+        "highlighted_content": null,
+        "id": 13831538,
+        "start_time": 240.1,
+        "url": "https://faqieh.com/ar/media/499454?t=240.1"
+      },
+      {
+        "content": "مطول كتاب مطول آآ حديث قرابة الف وثمان مئة حديث الف وثمان مئة حديث نفس الملقب رحمه الله ولادلة المنهاج النووي النووي. وهو شرح المنهاج. ثم اختصر منه هذه الاخبار. اختصر منه هذا لاعلان الاخبار في الصحيحين البخاري",
+        "end_time": 290.1,
+        "formatted_timestamp": "4:30",
+        "highlighted_content": null,
+        "id": 13831539,
+        "start_time": 270.1,
+        "url": "https://faqieh.com/ar/media/499454?t=270.1"
+      },
+      {
+        "content": "سماها البلغة رحمه الله",
+        "end_time": 293.047,
+        "formatted_timestamp": "4:50",
+        "highlighted_content": null,
+        "id": 13831540,
+        "start_time": 290.1,
+        "url": "https://faqieh.com/ar/media/499454?t=290.1"
+      }
+    ],
+    "segments_count": 13,
+    "url": "https://faqieh.com/ar/media/499454"
+  }
+}

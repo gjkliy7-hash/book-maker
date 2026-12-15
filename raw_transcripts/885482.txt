@@ -1,0 +1,1511 @@
+# 093-عبر من حياة الشيخ بكر بن عبد الله أبو زيد لفضيلة الشيخ عبدالعزيز بن محمد السدحان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/885482/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/885482/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/885482/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 885482,
+    "segments": [
+      {
+        "content": "الحمد لله رب العالمين وصلى الله وسلم وبارك على رسول الله أما بعد تراجم العلماء والنظر في سيرهم وآثارهم نوع من أنواع العلم",
+        "end_time": 17.434,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24348040,
+        "start_time": 0.006,
+        "url": "https://faqieh.com/ar/media/885482?t=0.006"
+      },
+      {
+        "content": "بل قد قال الإمام أبو حنيفة رحمه الله فيما معناه: بأن النظر في أخبار الرجال أحب إلي من كثير من الفقه",
+        "end_time": 32.384,
+        "formatted_timestamp": "0:18",
+        "highlighted_content": null,
+        "id": 24348041,
+        "start_time": 18.726,
+        "url": "https://faqieh.com/ar/media/885482?t=18.726"
+      },
+      {
+        "content": "ولعل مراده رحمه الله أن النظر في السير والتراجم والأخبار مما يورث الهمة ويقوي العزيمة",
+        "end_time": 47.226,
+        "formatted_timestamp": "0:32",
+        "highlighted_content": null,
+        "id": 24348042,
+        "start_time": 32.384,
+        "url": "https://faqieh.com/ar/media/885482?t=32.384"
+      },
+      {
+        "content": "ويجعل طالب العلم القارئ يحتذي حذو أولئك الأفذاذ من أهل العلم من مفسرين وقراء ومحدثين وفقهاء",
+        "end_time": 64.656,
+        "formatted_timestamp": "0:47",
+        "highlighted_content": null,
+        "id": 24348043,
+        "start_time": 47.814,
+        "url": "https://faqieh.com/ar/media/885482?t=47.814"
+      },
+      {
+        "content": "والناظر في فهارس المكتبات الاسلاميه يرى ما لا يحصيه ديوان كاتب من كتب التراجم المتنوعه فهناك تراجم مفرده كمناقب",
+        "end_time": 84.304,
+        "formatted_timestamp": "1:04",
+        "highlighted_content": null,
+        "id": 24348044,
+        "start_time": 64.656,
+        "url": "https://faqieh.com/ar/media/885482?t=64.656"
+      },
+      {
+        "content": "الإمام أحمد لابن الجوزي. وكمناقب الإمام مالك للزواوي. وكمناقب الإمام أبي حنيفة للمكي والصيمري. وكمناقب الإمام الشافعي للبيـ..",
+        "end_time": 103.824,
+        "formatted_timestamp": "1:24",
+        "highlighted_content": null,
+        "id": 24348045,
+        "start_time": 84.304,
+        "url": "https://faqieh.com/ar/media/885482?t=84.304"
+      },
+      {
+        "content": "ومن عناية أهل العلم بالتراجم التفنن والتنوع في تصنيف التراجم",
+        "end_time": 120.16,
+        "formatted_timestamp": "1:43",
+        "highlighted_content": null,
+        "id": 24348046,
+        "start_time": 103.824,
+        "url": "https://faqieh.com/ar/media/885482?t=103.824"
+      },
+      {
+        "content": "فما سبق من التراجم المفرده وهناك تراجم تعنى بمذهب معين كطبقات الحنابله للقاضي ابن ابي يعلى وذيل عليها ابن رجب وكطبقات الشافعي",
+        "end_time": 139.76,
+        "formatted_timestamp": "2:00",
+        "highlighted_content": null,
+        "id": 24348047,
+        "start_time": 120.16,
+        "url": "https://faqieh.com/ar/media/885482?t=120.16"
+      },
+      {
+        "content": "(السكينة الأرضية) للسبك وكالفرائد البهية في تراجم الحنفية للقرشي وشجرة النور الزكية في تراجم المالكية. وهناك تراجم تعنى بقطر معين كتاريخ بغداد",
+        "end_time": 164.186,
+        "formatted_timestamp": "2:19",
+        "highlighted_content": null,
+        "id": 24348048,
+        "start_time": 139.76,
+        "url": "https://faqieh.com/ar/media/885482?t=139.76"
+      },
+      {
+        "content": "للخطيب البغدادي، وتاريخ دمشق لابن عساكر، وتاريخ حلب لابن العديم،",
+        "end_time": 179.354,
+        "formatted_timestamp": "2:44",
+        "highlighted_content": null,
+        "id": 24348049,
+        "start_time": 164.422,
+        "url": "https://faqieh.com/ar/media/885482?t=164.422"
+      },
+      {
+        "content": "وهناك كتب تُعنى بتراجم جمع من أهل العلم عنوا بفن معين",
+        "end_time": 192.794,
+        "formatted_timestamp": "2:59",
+        "highlighted_content": null,
+        "id": 24348050,
+        "start_time": 179.91,
+        "url": "https://faqieh.com/ar/media/885482?t=179.91"
+      },
+      {
+        "content": "ففي تراجم القراء كتاب للإمام الذهبي رحمه الله تعالى معرفة القراء الكبار",
+        "end_time": 203.952,
+        "formatted_timestamp": "3:13",
+        "highlighted_content": null,
+        "id": 24348051,
+        "start_time": 193.126,
+        "url": "https://faqieh.com/ar/media/885482?t=193.126"
+      },
+      {
+        "content": "وكتاب في طبقات المفسرين للداوودي وكتاب اخر في الفن نفسه للامام السيوطي. وهناك طبقات المحدثين",
+        "end_time": 223.536,
+        "formatted_timestamp": "3:23",
+        "highlighted_content": null,
+        "id": 24348052,
+        "start_time": 203.952,
+        "url": "https://faqieh.com/ar/media/885482?t=203.952"
+      },
+      {
+        "content": "وأخبار المحدثين إما عموما أو إلى قطر معين ككتاب ابن ناصر الدين. وهناك تراجم خاصه للحفاظ. ككتاب الامام الذهبي تذكره الحفاظ وذيل عليه ابن فهد. وهناك تراجم",
+        "end_time": 252.89,
+        "formatted_timestamp": "3:43",
+        "highlighted_content": null,
+        "id": 24348053,
+        "start_time": 223.536,
+        "url": "https://faqieh.com/ar/media/885482?t=223.536"
+      },
+      {
+        "content": "لنوع معين من الرواة كرواة الحديث فهناك الكمال للمقدسي وتهذيبه للمزي. ثم بعدهم تهذيب التهذيب لابن حجر، ثم أيضا تقريب التهذيب لابن حجر. وكتاب ميزان الاعتدال في نقد الرجال.",
+        "end_time": 286.592,
+        "formatted_timestamp": "4:14",
+        "highlighted_content": null,
+        "id": 24348054,
+        "start_time": 254.342,
+        "url": "https://faqieh.com/ar/media/885482?t=254.342"
+      },
+      {
+        "content": "للإمام الذهبي وكتاب الجرح والتعديل للإمام الرازي وكتاب ديوان الضعفاء والمتروكين وخلق من المجهولين وثقات فيهم لين للإمام الذهبي",
+        "end_time": 303.328,
+        "formatted_timestamp": "4:46",
+        "highlighted_content": null,
+        "id": 24348055,
+        "start_time": 286.592,
+        "url": "https://faqieh.com/ar/media/885482?t=286.592"
+      },
+      {
+        "content": "وهذا الامر يطول ولكن المراد ذكر شاهد من عنايه اهل العلم باخبار التراجم وقراءه كتب التراجم كما سبق الاشاره آنفا تبعث الهمه في النفوس",
+        "end_time": 323.13,
+        "formatted_timestamp": "5:03",
+        "highlighted_content": null,
+        "id": 24348056,
+        "start_time": 303.328,
+        "url": "https://faqieh.com/ar/media/885482?t=303.328"
+      },
+      {
+        "content": "وتزيد العزيمة فتجعل طالب العلم يتدارك أمره وينظر إلى ذهاب ورحيل أهل العلم فيزداد استشعارا لمسؤوليته وفقه الله",
+        "end_time": 341.424,
+        "formatted_timestamp": "5:23",
+        "highlighted_content": null,
+        "id": 24348057,
+        "start_time": 323.526,
+        "url": "https://faqieh.com/ar/media/885482?t=323.526"
+      },
+      {
+        "content": "وفي هذا المقام، سأذكر شيئا من ترجمة الشيخ البليغ الفقيه بكر بن عبد الله أبو زيد: جعل الله الفردوس الأعلى مثواه",
+        "end_time": 363.226,
+        "formatted_timestamp": "5:41",
+        "highlighted_content": null,
+        "id": 24348058,
+        "start_time": 341.424,
+        "url": "https://faqieh.com/ar/media/885482?t=341.424"
+      },
+      {
+        "content": "ومن المعلوم ان موت العالم ثلمه كبيره ذلك لفضل اهل العلم ولعظيم اثرهم على الناس جميعا ولانهم اهل الرفعه",
+        "end_time": 383.408,
+        "formatted_timestamp": "6:03",
+        "highlighted_content": null,
+        "id": 24348059,
+        "start_time": 363.654,
+        "url": "https://faqieh.com/ar/media/885482?t=363.654"
+      },
+      {
+        "content": "الحقيقية. الرفعة رفعتان، رفعة عامة ورفعة خاصة، الرفعة العامة لأهل الإيمان على غيرهم.",
+        "end_time": 397.376,
+        "formatted_timestamp": "6:23",
+        "highlighted_content": null,
+        "id": 24348060,
+        "start_time": 383.408,
+        "url": "https://faqieh.com/ar/media/885482?t=383.408"
+      },
+      {
+        "content": "والرفعة الخاصة لفضل أهل العلم على سائر أهل الإيمان قال بعض أهل العلم اجتمعت الرفعتان في قوله تعالى: يرفع الله الذين آمنوا منكم",
+        "end_time": 415.776,
+        "formatted_timestamp": "6:37",
+        "highlighted_content": null,
+        "id": 24348061,
+        "start_time": 397.376,
+        "url": "https://faqieh.com/ar/media/885482?t=397.376"
+      },
+      {
+        "content": "هذه الرفعه الاولى والثانيه والذين اوتوا العلم درجات فأهل العلم شرفهم الله به ورفع درجتهم على غيره اذا تفاخر اهل الانساب بانسابهم فالعلم فوقهم",
+        "end_time": 435.44,
+        "formatted_timestamp": "6:55",
+        "highlighted_content": null,
+        "id": 24348062,
+        "start_time": 415.776,
+        "url": "https://faqieh.com/ar/media/885482?t=415.776"
+      },
+      {
+        "content": "وإذا تفاخر أهل الأموال بأموالهم فأصحاب العلم فوقهم، وإذا تفاخر أصحاب الأحساب بأحسابهم فأهل العلم فوقهم. وهذه رفعة حقيقية.",
+        "end_time": 454.65,
+        "formatted_timestamp": "7:15",
+        "highlighted_content": null,
+        "id": 24348063,
+        "start_time": 435.44,
+        "url": "https://faqieh.com/ar/media/885482?t=435.44"
+      },
+      {
+        "content": "ولهذا جاء فضلهم في آيات كثيرة يقول ابن القيم رحمه الله تعالى في ذكر فضل اهل العلم لو لم يكن من فضلهم الا ان الله استشهدهم مع نفسه وملائكته دون غيرهم من الناس",
+        "end_time": 482.618,
+        "formatted_timestamp": "7:35",
+        "highlighted_content": null,
+        "id": 24348064,
+        "start_time": 455.078,
+        "url": "https://faqieh.com/ar/media/885482?t=455.078"
+      },
+      {
+        "content": "شهد الله انه لا اله الا هو والملائكه اولو العلم ولم يامر الله نبيه عليه الصلاه والسلام بالزياده من شيء الا من العلم وقل ربي زدني علما جعلهم الله مخرجا من الفتن قال الذين اوتوا العلم",
+        "end_time": 502.704,
+        "formatted_timestamp": "8:02",
+        "highlighted_content": null,
+        "id": 24348065,
+        "start_time": 482.95,
+        "url": "https://faqieh.com/ar/media/885482?t=482.95"
+      },
+      {
+        "content": "ان الخزي اليوم والسوء على الكافرين ادرى الناس بمخارج الفتن واما في السنه فقد صنف غير واحد من اهل العلم مصنفات مستقله في فضل اهل العلم فهناك كتاب الاجر",
+        "end_time": 522.224,
+        "formatted_timestamp": "8:22",
+        "highlighted_content": null,
+        "id": 24348066,
+        "start_time": 502.704,
+        "url": "https://faqieh.com/ar/media/885482?t=502.704"
+      },
+      {
+        "content": "لأخلاق العلماء. وهناك كتاب الخطيب البغدادي شرف أصحاب الحديث. وكتب أخرى كثيرة. ومن ثناء النبي عليه الصلاة والسلام على أهل العلم",
+        "end_time": 541.978,
+        "formatted_timestamp": "8:42",
+        "highlighted_content": null,
+        "id": 24348067,
+        "start_time": 522.224,
+        "url": "https://faqieh.com/ar/media/885482?t=522.224"
+      },
+      {
+        "content": "أن جعل فضلهم كفضل القمر على سائر الكواكب. فضل العالم على العابد كفضل القمر على سائر الكواكب. ذكر ابن القيم رحمه الله تعالى كلاما في كتابه مفتاح دار السعاده مفاده حول هذا الحديث.",
+        "end_time": 565.68,
+        "formatted_timestamp": "9:02",
+        "highlighted_content": null,
+        "id": 24348068,
+        "start_time": 542.566,
+        "url": "https://faqieh.com/ar/media/885482?t=542.566"
+      },
+      {
+        "content": "أن الكوكب له ضوء لكن ضوءه ضعيف يضيء حول نفسه. أما ضوء القمر فيعم الدنيا بأسرها. وهكذا العابد له نفع ولكن نفعه يسير على نفسه وعلى آل بيته وقد يزيد. أما العالم فنفعه",
+        "end_time": 594.64,
+        "formatted_timestamp": "9:25",
+        "highlighted_content": null,
+        "id": 24348069,
+        "start_time": 565.68,
+        "url": "https://faqieh.com/ar/media/885482?t=565.68"
+      },
+      {
+        "content": "عام في حياته وبعد مماته من فضل اهل العلم انه يستغفر لهم من في السماوات ومن في الارض حتى الحيتان يقول بعض شراح الحديث كابن رجب فيما اذكر وان",
+        "end_time": 614.16,
+        "formatted_timestamp": "9:54",
+        "highlighted_content": null,
+        "id": 24348070,
+        "start_time": 594.64,
+        "url": "https://faqieh.com/ar/media/885482?t=594.64"
+      },
+      {
+        "content": "انما خص او ذكر الحيوان لان اهل العلم ادرى الناس باحكام الحيوان من حيث الذبح وحل اللحم من حرمته فهم يبينون للناس كل ما يحتاجون في امور معتقدهم",
+        "end_time": 633.914,
+        "formatted_timestamp": "10:14",
+        "highlighted_content": null,
+        "id": 24348071,
+        "start_time": 614.16,
+        "url": "https://faqieh.com/ar/media/885482?t=614.16"
+      },
+      {
+        "content": "وفي امور اموالهم وفي امور اهليهم وفي امور بهائمهم وانعامهم في مطاعمهم ومشاربهم للاجر كلام سديد في ذكر خصال اهل العلم او في ذكر شيء من خصال اهل العلم يقول رحمه الله",
+        "end_time": 654,
+        "formatted_timestamp": "10:34",
+        "highlighted_content": null,
+        "id": 24348072,
+        "start_time": 634.246,
+        "url": "https://faqieh.com/ar/media/885482?t=634.246"
+      },
+      {
+        "content": "هم أفضل من العباد وأعلى درجة من الزهاد حياتهم غنيمة وموتهم مصيبة يذكرون الغافل ويعلمون الجاهل",
+        "end_time": 673.632,
+        "formatted_timestamp": "10:54",
+        "highlighted_content": null,
+        "id": 24348073,
+        "start_time": 654,
+        "url": "https://faqieh.com/ar/media/885482?t=654.0"
+      },
+      {
+        "content": "لا يتوقع لهم بائقة ولا يخاف منهم غائلة صاحب العلم يردعه علمه وتقواه ان يخون او يخدع ثم قال بحسن تأديبهم",
+        "end_time": 691.824,
+        "formatted_timestamp": "11:13",
+        "highlighted_content": null,
+        "id": 24348074,
+        "start_time": 673.632,
+        "url": "https://faqieh.com/ar/media/885482?t=673.632"
+      },
+      {
+        "content": "يتنازع او يتنازع المطيعون وبجميل موعظتهم يرجع المقصرون من اطاعهم رشد ومن عصاهم عنت هم سراج العباد ومن ار",
+        "end_time": 711.472,
+        "formatted_timestamp": "11:31",
+        "highlighted_content": null,
+        "id": 24348075,
+        "start_time": 691.824,
+        "url": "https://faqieh.com/ar/media/885482?t=691.824"
+      },
+      {
+        "content": "البلاد وله كلام طويل رحمه الله تعالى في ذكر مآثرهم وفضائلهم بيت القصيد في هذا المجلس عن الشيخ بكر بن عبد الله ابو زيد",
+        "end_time": 728.192,
+        "formatted_timestamp": "11:51",
+        "highlighted_content": null,
+        "id": 24348076,
+        "start_time": 711.472,
+        "url": "https://faqieh.com/ar/media/885482?t=711.472"
+      },
+      {
+        "content": "الشيخ العالم المحقق صاحب القلم البليغ المدافع عن حياض التوحيد الرافع لراية نصر السنه مع اخوانه العلماء والقامع للبدعه كنيته ابو عبد الله",
+        "end_time": 748.058,
+        "formatted_timestamp": "12:08",
+        "highlighted_content": null,
+        "id": 24348077,
+        "start_time": 728.192,
+        "url": "https://faqieh.com/ar/media/885482?t=728.192"
+      },
+      {
+        "content": "ونسبه بكر بن عبد الله بن محمد بن عبد الله بن بكر بن عثمان بن يحيى بن غيهب ينتهي نسبه إلى قبيلة بني زيد",
+        "end_time": 768.986,
+        "formatted_timestamp": "12:28",
+        "highlighted_content": null,
+        "id": 24348078,
+        "start_time": 748.998,
+        "url": "https://faqieh.com/ar/media/885482?t=748.998"
+      },
+      {
+        "content": "القبيلة المشهورة في حاضرة الوشم وعالية نجد ولد رحمه الله في عام 1365 للهجرة النبوية على صاحبها أتم الصلاة و",
+        "end_time": 789.008,
+        "formatted_timestamp": "12:49",
+        "highlighted_content": null,
+        "id": 24348079,
+        "start_time": 769.254,
+        "url": "https://faqieh.com/ar/media/885482?t=769.254"
+      },
+      {
+        "content": "نشأ نشأة كريمة في بيت صلاح وعفاف وثرى، دراسته وبعض مشايخه في أول أمره",
+        "end_time": 808.64,
+        "formatted_timestamp": "13:09",
+        "highlighted_content": null,
+        "id": 24348080,
+        "start_time": 789.008,
+        "url": "https://faqieh.com/ar/media/885482?t=789.008"
+      },
+      {
+        "content": "درس في الكتاب ثم التحق بالمدرسه الابتدائيه حتى وصل السنه الثانيه في بلده الدوادمي ثم انتقل الى الرياض العاصمه",
+        "end_time": 828.208,
+        "formatted_timestamp": "13:28",
+        "highlighted_content": null,
+        "id": 24348081,
+        "start_time": 808.64,
+        "url": "https://faqieh.com/ar/media/885482?t=808.64"
+      },
+      {
+        "content": "في عام 1375 وأتم دراسته الابتدائيه ثم درس في المعهد العلمي ثم درس في كليه الشريعه منتسبا وتخرج منها في عام 1377",
+        "end_time": 847.728,
+        "formatted_timestamp": "13:48",
+        "highlighted_content": null,
+        "id": 24348082,
+        "start_time": 828.208,
+        "url": "https://faqieh.com/ar/media/885482?t=828.208"
+      },
+      {
+        "content": "وثمانين ألف وثلاثمائة وثمانية وثمانين وكان ترتيبه الأول مع أنه كان منتسبا مما يدلك على نبوغه في أول شبابه",
+        "end_time": 863.898,
+        "formatted_timestamp": "14:07",
+        "highlighted_content": null,
+        "id": 24348083,
+        "start_time": 847.728,
+        "url": "https://faqieh.com/ar/media/885482?t=847.728"
+      },
+      {
+        "content": "ثم درس في المعهد العالي للقضاء ونال رساله الماجستير في عام 1399 1400 ثم نال الدكتوراه في عام 1403 وكانت رسالته بعنوان احكام الجنايه على النفس وما دون",
+        "end_time": 888.336,
+        "formatted_timestamp": "14:24",
+        "highlighted_content": null,
+        "id": 24348084,
+        "start_time": 864.166,
+        "url": "https://faqieh.com/ar/media/885482?t=864.166"
+      },
+      {
+        "content": "عند ابن قيم الجوزية دراسه وموازنه في المعهد العالي للقضاء في الفقه المقارن وكان احد المناقشين له العلامه الفقيه الشيخ",
+        "end_time": 907.856,
+        "formatted_timestamp": "14:48",
+        "highlighted_content": null,
+        "id": 24348085,
+        "start_time": 888.336,
+        "url": "https://faqieh.com/ar/media/885482?t=888.336"
+      },
+      {
+        "content": "الشيخ صالح الفوزان حفظه الله تعالى من مشايخ الشيخ بكر",
+        "end_time": 917.504,
+        "formatted_timestamp": "15:07",
+        "highlighted_content": null,
+        "id": 24348086,
+        "start_time": 907.856,
+        "url": "https://faqieh.com/ar/media/885482?t=907.856"
+      },
+      {
+        "content": "أخذ اللغة رحمه الله تعالى عن الشيخ صالح بن عبد الله المطلق قاضي متقاعد في الرياض، كان هذا الشيخ الفاضل بارعا في اللغة والأدب ويحفظ",
+        "end_time": 937.136,
+        "formatted_timestamp": "15:17",
+        "highlighted_content": null,
+        "id": 24348087,
+        "start_time": 917.504,
+        "url": "https://faqieh.com/ar/media/885482?t=917.504"
+      },
+      {
+        "content": "من مقامات الحريري 25 مقامه وقد ضبطها الشيخ بكر عليه واخذ كذلك عنه علم الميقات وحفظ منظومه في ذلك",
+        "end_time": 951.024,
+        "formatted_timestamp": "15:37",
+        "highlighted_content": null,
+        "id": 24348088,
+        "start_time": 937.136,
+        "url": "https://faqieh.com/ar/media/885482?t=937.136"
+      },
+      {
+        "content": "من مشايخه شيخ الاسلام الشيخ الامام ابن باز رحمه الله تعالى قرأ عليه عددا من الرسائل ودرس عليه كتاب الحج من المنتقى وكان ذلك في المسجد الحرام",
+        "end_time": 970.842,
+        "formatted_timestamp": "15:51",
+        "highlighted_content": null,
+        "id": 24348089,
+        "start_time": 951.024,
+        "url": "https://faqieh.com/ar/media/885482?t=951.024"
+      },
+      {
+        "content": "ومن مشايخه أيضا الشيخ المفسر البليغ الشيخ محمد الأمين الشنقيطي صاحب أضواء البيان",
+        "end_time": 985.152,
+        "formatted_timestamp": "16:11",
+        "highlighted_content": null,
+        "id": 24348090,
+        "start_time": 971.718,
+        "url": "https://faqieh.com/ar/media/885482?t=971.718"
+      },
+      {
+        "content": "قرأ الشيخ علي بكر بعض تفسيره أضواء البيان وقرأ عليه بعض رسائله كرسالة للشنقيطي في آداب البحث والمناظرة وكذلك قرأ عليه في بعض كتب علم أصول الفقه",
+        "end_time": 1004.986,
+        "formatted_timestamp": "16:25",
+        "highlighted_content": null,
+        "id": 24348091,
+        "start_time": 985.152,
+        "url": "https://faqieh.com/ar/media/885482?t=985.152"
+      },
+      {
+        "content": "وبعض كتب اللغة والنسب. وكان الشيخ الشنقيطي يقول لبكر: إن هذا العلم، علم النسب وقبائل الرواة، لم يتلقه عني في جزيرة العرب إلا أنت. وهذه منقبة فريدة تفرد بها الشيخ",
+        "end_time": 1025.008,
+        "formatted_timestamp": "16:45",
+        "highlighted_content": null,
+        "id": 24348092,
+        "start_time": 1005.254,
+        "url": "https://faqieh.com/ar/media/885482?t=1005.254"
+      },
+      {
+        "content": "بكر عن الشيخ الشنقيطي رحمه الله تعالى رحم الله تعالى الجميع ذكر ذلك الشيخ بكر نفسه في كتابه طبقات النسابين في صفحه 258 و98 ايضا ظهر تاثير الشيخ",
+        "end_time": 1044.528,
+        "formatted_timestamp": "17:05",
+        "highlighted_content": null,
+        "id": 24348093,
+        "start_time": 1025.008,
+        "url": "https://faqieh.com/ar/media/885482?t=1025.008"
+      },
+      {
+        "content": "الشنقيطي على الشيخ بكر ومن قرأ كتب الشيخ بكر رأى قوة السبك والبلاغة وللشيخ الشنقيطي رحمه الله تعالى دور وأثر واضح على تلميذه الشيخ بكر وكان بكر بارا به وبجميع مشايخه",
+        "end_time": 1064.208,
+        "formatted_timestamp": "17:24",
+        "highlighted_content": null,
+        "id": 24348094,
+        "start_time": 1044.528,
+        "url": "https://faqieh.com/ar/media/885482?t=1044.528"
+      },
+      {
+        "content": "فلا يذكرهم الا بالثناء والدعاء ايضا استجاز الشيخ بكر من الشيخ العلامه سليمان بن عبد الرحمن بن حمدان المدرس في الحرم المكي تلاميذ الشيخ بكر درس الشيخ بكر كما سياتي رحمه الله تعالى درس في الحرم النبوي ودرس",
+        "end_time": 1083.888,
+        "formatted_timestamp": "17:44",
+        "highlighted_content": null,
+        "id": 24348095,
+        "start_time": 1064.208,
+        "url": "https://faqieh.com/ar/media/885482?t=1064.208"
+      },
+      {
+        "content": "في المعهد العالي ودرس في الدراسات العليا في كليه الشريعه وكل من درس عنده فهو من تلاميذه واوسع من ذلك واعظم كل من استفاد من كتبه فقد يعد من تلاميذه",
+        "end_time": 1103.408,
+        "formatted_timestamp": "18:03",
+        "highlighted_content": null,
+        "id": 24348096,
+        "start_time": 1083.888,
+        "url": "https://faqieh.com/ar/media/885482?t=1083.888"
+      },
+      {
+        "content": "يده حكما اعمال الشيخ بكر رحمه الله تعالى في عام 1384 عمل امينا للمكتبه العامه في الجامعه الاسلاميه في المدينه النبويه وفي عام 1384",
+        "end_time": 1122.928,
+        "formatted_timestamp": "18:23",
+        "highlighted_content": null,
+        "id": 24348097,
+        "start_time": 1103.408,
+        "url": "https://faqieh.com/ar/media/885482?t=1103.408"
+      },
+      {
+        "content": "أختير للقضاء فعمل قاضيا في محكمة المدينة الكبرى ومكث فيها إلى عام 1400 للهجرة وفي عام 1390 عين مدرسا في الحرم",
+        "end_time": 1142.448,
+        "formatted_timestamp": "18:42",
+        "highlighted_content": null,
+        "id": 24348098,
+        "start_time": 1122.928,
+        "url": "https://faqieh.com/ar/media/885482?t=1122.928"
+      },
+      {
+        "content": "أيها الأخوة الكرام وفي عام 1391 صدر مرسوم ملكي بتعيينه اماما وخطيبا في المسجد النبوي الشريف ومكث في ذلك الى عام 1396",
+        "end_time": 1164.688,
+        "formatted_timestamp": "19:02",
+        "highlighted_content": null,
+        "id": 24348099,
+        "start_time": 1142.448,
+        "url": "https://faqieh.com/ar/media/885482?t=1142.448"
+      },
+      {
+        "content": "الهجرة النبوية وكان يدرس في الحرم النبوي الفرائض والحديث وغيرها في عام 1400 انتقل من المدينة وعين وكيلا لوزارة العدل واستمر وكيلا الى عام",
+        "end_time": 1184.208,
+        "formatted_timestamp": "19:24",
+        "highlighted_content": null,
+        "id": 24348100,
+        "start_time": 1164.688,
+        "url": "https://faqieh.com/ar/media/885482?t=1164.688"
+      },
+      {
+        "content": "1412 وفي تلك الفتره في عام 1405 عين ممثلا للمملكه العربيه السعوديه في مجمع الفقه الدولي ثم اختير",
+        "end_time": 1203.728,
+        "formatted_timestamp": "19:44",
+        "highlighted_content": null,
+        "id": 24348101,
+        "start_time": 1184.208,
+        "url": "https://faqieh.com/ar/media/885482?t=1184.208"
+      },
+      {
+        "content": "رئيسا له وهذا المنصب لا يتولاه إلا من كانت له مكانه والشيخ بكر أهل لها رحمه الله تعالى",
+        "end_time": 1219.744,
+        "formatted_timestamp": "20:03",
+        "highlighted_content": null,
+        "id": 24348102,
+        "start_time": 1203.728,
+        "url": "https://faqieh.com/ar/media/885482?t=1203.728"
+      },
+      {
+        "content": "في عام 1406 عين في المجمع الفقهي برابطة العالم الإسلامي ثم في عام 1412 للهجرة أي 12 صدر أمر أيضا ملكي",
+        "end_time": 1239.472,
+        "formatted_timestamp": "20:19",
+        "highlighted_content": null,
+        "id": 24348103,
+        "start_time": 1219.744,
+        "url": "https://faqieh.com/ar/media/885482?t=1219.744"
+      },
+      {
+        "content": "بتعيينه في المرتبه الممتازه عضوا في اللجنه الدائمه للافتاء وهيئه كبار العلماء. مع هذا كله كان له مشاركه في عدد من اللجان والمؤتمرات داخل المملكه وخارجها. بعد هذا يقال",
+        "end_time": 1259.258,
+        "formatted_timestamp": "20:39",
+        "highlighted_content": null,
+        "id": 24348104,
+        "start_time": 1239.472,
+        "url": "https://faqieh.com/ar/media/885482?t=1239.472"
+      },
+      {
+        "content": "أن الرباط على ثغور الإسلام يختلف فكل منا على ثغر من ثغور الإسلام ونشر العلم وتبصير الناس وبيان السنه والتحذير من البدعه من أعظم الثغور",
+        "end_time": 1279.312,
+        "formatted_timestamp": "20:59",
+        "highlighted_content": null,
+        "id": 24348105,
+        "start_time": 1259.558,
+        "url": "https://faqieh.com/ar/media/885482?t=1259.558"
+      },
+      {
+        "content": "وقد يفتح الله على عبد في باب ما لا يفتح على غيره والشيخ بكر رحمه الله تعالى قد انعم الله تعالى عليه فكان على ثغور كثيره في نشر العلم والإفا",
+        "end_time": 1298.832,
+        "formatted_timestamp": "21:19",
+        "highlighted_content": null,
+        "id": 24348106,
+        "start_time": 1279.312,
+        "url": "https://faqieh.com/ar/media/885482?t=1279.312"
+      },
+      {
+        "content": "الإفتاء والتأليف والتحقيق وما سوى ذلك تولى المنبر فنشر علما من فوقه وتولى المحراب فصلى بالناس ونصح للناس وتولى الافتاء وتولى رئاسه كما سمعنا بعض المجامع والمؤتمرات",
+        "end_time": 1325.434,
+        "formatted_timestamp": "21:38",
+        "highlighted_content": null,
+        "id": 24348107,
+        "start_time": 1298.832,
+        "url": "https://faqieh.com/ar/media/885482?t=1298.832"
+      },
+      {
+        "content": "والمنظمات الشرعية وأما قلمه فحسبك به من قلم بفضل الله كان هذا القلم",
+        "end_time": 1342.976,
+        "formatted_timestamp": "22:05",
+        "highlighted_content": null,
+        "id": 24348108,
+        "start_time": 1325.99,
+        "url": "https://faqieh.com/ar/media/885482?t=1325.99"
+      },
+      {
+        "content": "رحمًا ولودًا لكثير من أنواع العلم، كتب في غاية التحقيق، ألفاظ في غاية البلاغة، قلة مبنى،",
+        "end_time": 1359.856,
+        "formatted_timestamp": "22:22",
+        "highlighted_content": null,
+        "id": 24348109,
+        "start_time": 1342.976,
+        "url": "https://faqieh.com/ar/media/885482?t=1342.976"
+      },
+      {
+        "content": "وعظيم معنى قوة في المبنى مع اختصار غير مخل وأثر عظيم في المعنى مع عدم استطراد مخل من أعظم أيضا جهود الشيخ بكر ومن أعماله المباركة إشرافه",
+        "end_time": 1379.706,
+        "formatted_timestamp": "22:39",
+        "highlighted_content": null,
+        "id": 24348110,
+        "start_time": 1359.856,
+        "url": "https://faqieh.com/ar/media/885482?t=1359.856"
+      },
+      {
+        "content": "على بعض المشاريع العلميه ومن اعظمها آثار شيخ الاسلام ابن تيميه وما لحقها من اعمال، وآثار ابن الامام ابن القيم الجوزيه وما لحقها من اعمال. الامام ابن..",
+        "end_time": 1400.336,
+        "formatted_timestamp": "23:00",
+        "highlighted_content": null,
+        "id": 24348111,
+        "start_time": 1380.582,
+        "url": "https://faqieh.com/ar/media/885482?t=1380.582"
+      },
+      {
+        "content": "القيم والشيخ بكر بينهما صله وثيقه ومما اشتهر في كتب التراجم التلازم بين عالمين او بين راويين او بين تلميذ وشيخ ملازمه تامه يعرف بها",
+        "end_time": 1419.968,
+        "formatted_timestamp": "23:20",
+        "highlighted_content": null,
+        "id": 24348112,
+        "start_time": 1400.336,
+        "url": "https://faqieh.com/ar/media/885482?t=1400.336"
+      },
+      {
+        "content": "وإذا تقرأ في بعض الكتب مثلا فلان الوكيعي قيل لعنايته بحديث وكيع بن الجراح رحمه الله تعالى وهذا المسلك أعني تخصص إمام بكتب إمام آخر كما سلف مألوف",
+        "end_time": 1439.834,
+        "formatted_timestamp": "23:39",
+        "highlighted_content": null,
+        "id": 24348113,
+        "start_time": 1419.968,
+        "url": "https://faqieh.com/ar/media/885482?t=1419.968"
+      },
+      {
+        "content": "ومن جميل ما يذكر في هذا المقام انني او ان ان هناك علماء او اناس خدموا علماء خدمه متميزه واذكر امثله ثلاثه مثال متقدم في الزمن ومثال",
+        "end_time": 1459.76,
+        "formatted_timestamp": "24:00",
+        "highlighted_content": null,
+        "id": 24348114,
+        "start_time": 1440.006,
+        "url": "https://faqieh.com/ar/media/885482?t=1440.006"
+      },
+      {
+        "content": "مثال متوسط ومثال متاخر المتقدم الامام الشافعي ممن تميز وقيده الله لعلمه البيهقي حتى قال الامام الجويني فيما اذكر لكل شافعي بعد",
+        "end_time": 1479.28,
+        "formatted_timestamp": "24:19",
+        "highlighted_content": null,
+        "id": 24348115,
+        "start_time": 1459.76,
+        "url": "https://faqieh.com/ar/media/885482?t=1459.76"
+      },
+      {
+        "content": "ذا الشافعي للشافعي عليه المنة إلا البيهقي فإن المنة عليه للشافعي لأنه نشر كتبه ونصر مذهبه فقد عُني الإمام البيهقي رحمه الله تعالى عناية تامة بعلم الشافعي",
+        "end_time": 1498.8,
+        "formatted_timestamp": "24:39",
+        "highlighted_content": null,
+        "id": 24348116,
+        "start_time": 1479.28,
+        "url": "https://faqieh.com/ar/media/885482?t=1479.28"
+      },
+      {
+        "content": "وهذا امر مشهور عند الشافعيه بخاصه وعند غيرهم بعامه اما الامام المتوسط في زمنه فالامام شيخ الاسلام ابن تيميه رحمه الله تعالى فقد قيض الله له",
+        "end_time": 1518.32,
+        "formatted_timestamp": "24:58",
+        "highlighted_content": null,
+        "id": 24348117,
+        "start_time": 1498.8,
+        "url": "https://faqieh.com/ar/media/885482?t=1498.8"
+      },
+      {
+        "content": "الشيخ عبد الرحمن بن محمد بن محمد بن قاسم الشيخ ابن القاسم رحمه الله تعالى خدم علم شيخ الاسلام فبفضل الله تعالى ثم بجهد الشيخ عبد الرحمن قرب الله ما كان بعيدا وجمع الله ما كان متفرقا وطبع ما كان مخطوطا واما",
+        "end_time": 1548.112,
+        "formatted_timestamp": "25:18",
+        "highlighted_content": null,
+        "id": 24348118,
+        "start_time": 1518.32,
+        "url": "https://faqieh.com/ar/media/885482?t=1518.32"
+      },
+      {
+        "content": "في الزمن المتاخر فالامام الشيخ ابن باز رحمه الله تعالى قيض الله له الشيخ الدكتور محمد بن سعد الشويعر فعُني بفتاوى الشيخ باذن الشيخ قراءه توثيقا فاخرج الله",
+        "end_time": 1567.648,
+        "formatted_timestamp": "25:48",
+        "highlighted_content": null,
+        "id": 24348119,
+        "start_time": 1548.112,
+        "url": "https://faqieh.com/ar/media/885482?t=1548.112"
+      },
+      {
+        "content": "هذه الفتاوى مقروءة على صاحبها بعناية الشيخ الشويعر وفقه الله تعالى وجزاه الله خيرا يلحق بشيخ الاسلام ابن تيميه رحمه الله تعالى تلميذه البار الامام ابن القيم رحمه",
+        "end_time": 1587.184,
+        "formatted_timestamp": "26:07",
+        "highlighted_content": null,
+        "id": 24348120,
+        "start_time": 1567.648,
+        "url": "https://faqieh.com/ar/media/885482?t=1567.648"
+      },
+      {
+        "content": "رحمه الله تعالى فممن قيض له وتميز به الشيخ بكر فالشيخ بكر رحمه الله تعالى عني بعلوم هذا الامام وله كتب كثيره",
+        "end_time": 1604.928,
+        "formatted_timestamp": "26:27",
+        "highlighted_content": null,
+        "id": 24348121,
+        "start_time": 1587.184,
+        "url": "https://faqieh.com/ar/media/885482?t=1587.184"
+      },
+      {
+        "content": "خاصة بابن القيم رحمه الله تعالى وقد سمعنا آنفا أن رسالته الدكتوراه أيضا متعلقه بهذا الإمام رحم الله الجميع مصنفات الشيخ بكر",
+        "end_time": 1624.704,
+        "formatted_timestamp": "26:44",
+        "highlighted_content": null,
+        "id": 24348122,
+        "start_time": 1604.928,
+        "url": "https://faqieh.com/ar/media/885482?t=1604.928"
+      },
+      {
+        "content": "الكتاب عنوان على صاحبه وكما قيل من صنف فقد عرض عقله على الناس في طبق لان الكتاب يكشف مقدره صاحبه العقليه",
+        "end_time": 1644.304,
+        "formatted_timestamp": "27:04",
+        "highlighted_content": null,
+        "id": 24348123,
+        "start_time": 1624.704,
+        "url": "https://faqieh.com/ar/media/885482?t=1624.704"
+      },
+      {
+        "content": "والعلميه وكتب الشيخ بكر مما او مما اشتهرت وسارت مسير الشمس وتلقفتها الايدي بل كان طلاب العلم اهل العلم يتشوقون لما يصدر وذلك",
+        "end_time": 1664.058,
+        "formatted_timestamp": "27:24",
+        "highlighted_content": null,
+        "id": 24348124,
+        "start_time": 1644.304,
+        "url": "https://faqieh.com/ar/media/885482?t=1644.304"
+      },
+      {
+        "content": "لما تميزت به تلك المؤلفات من الخصائص ومن الطرائف اني قابلت الشيخ بكر مره في معرض الكتاب في الرياض فسلمت عليه وقبلت راسه وقلت يا شيخ كيف",
+        "end_time": 1683.888,
+        "formatted_timestamp": "27:44",
+        "highlighted_content": null,
+        "id": 24348125,
+        "start_time": 1664.134,
+        "url": "https://faqieh.com/ar/media/885482?t=1664.134"
+      },
+      {
+        "content": "كيف رؤيتك للمعرض فقال فيه كثير منفوخ ولكن ليس فيه روح بمعني الكلمه هذه اي فيه كتب حشوها اكثر من فائدتها ولهذا تري كما ستسمع الان ان",
+        "end_time": 1703.408,
+        "formatted_timestamp": "28:03",
+        "highlighted_content": null,
+        "id": 24348126,
+        "start_time": 1683.888,
+        "url": "https://faqieh.com/ar/media/885482?t=1683.888"
+      },
+      {
+        "content": "ان من خصائص او ان هذه الخصله تخلو منها جميع كتب الشيخ بكر فمن صفات كتب الشيخ بكر ومن اميزها فيما يتعلق بالمعتقد تعظيم شان السنه واهل السنه والتحذير المتكرر دون املاك",
+        "end_time": 1722.928,
+        "formatted_timestamp": "28:23",
+        "highlighted_content": null,
+        "id": 24348127,
+        "start_time": 1703.408,
+        "url": "https://faqieh.com/ar/media/885482?t=1703.408"
+      },
+      {
+        "content": "من اهل البدع من خصائصها قوه السبك اللفظي وان شئت فقل جزاله المعنى وبلاغه المبنى ثالثا لغه العلم بعض الناس اذا تكلم ترى او تسمع في كلامه لغه العلم واذا كتب",
+        "end_time": 1742.682,
+        "formatted_timestamp": "28:42",
+        "highlighted_content": null,
+        "id": 24348128,
+        "start_time": 1722.928,
+        "url": "https://faqieh.com/ar/media/885482?t=1722.928"
+      },
+      {
+        "content": "تقرأ في كتابته لغه اهل العلم واحسب ان هذه واضحه جليه في كتب الشيخ بكر. رابعا كثره اللطائف النفيسه والفوائد البديعه خامسا",
+        "end_time": 1762.896,
+        "formatted_timestamp": "29:03",
+        "highlighted_content": null,
+        "id": 24348129,
+        "start_time": 1743.142,
+        "url": "https://faqieh.com/ar/media/885482?t=1743.142"
+      },
+      {
+        "content": "الغيره على الدليل والدفع عن حياضه. سادسا حسن الترتيب والتقسيم ولهذا تجد ان الكلام ياخذ بعضه برقاب بعض في اسلوب شيق اذا كان مرتبا مقسما. سابعا تنوع",
+        "end_time": 1782.416,
+        "formatted_timestamp": "29:22",
+        "highlighted_content": null,
+        "id": 24348130,
+        "start_time": 1762.896,
+        "url": "https://faqieh.com/ar/media/885482?t=1762.896"
+      },
+      {
+        "content": "المباحث العلميه كتابه كتاب في المعتقد واخر في فقه الصلاه العبادات واخر في فقه المعاملات واخر في الادب والسلوك واخر في الالفاظ وما سوى ذلك",
+        "end_time": 1801.936,
+        "formatted_timestamp": "29:42",
+        "highlighted_content": null,
+        "id": 24348131,
+        "start_time": 1782.416,
+        "url": "https://faqieh.com/ar/media/885482?t=1782.416"
+      },
+      {
+        "content": "حديقه ذات ثمار متنوعه ايضا من اللطائف خاصيه الثامنه عنايه الشيخ بغلاف الكتاب كان يقول لي يقول كل ما كان كتاب العلم خليا من الزخارف والنقوش والرسوم كلما",
+        "end_time": 1821.456,
+        "formatted_timestamp": "30:01",
+        "highlighted_content": null,
+        "id": 24348132,
+        "start_time": 1801.936,
+        "url": "https://faqieh.com/ar/media/885482?t=1801.936"
+      },
+      {
+        "content": "كان ذلك اهيب في معنى كلامه واقبل ولهذا تري في غالب كتبه انها يعني ذات غلاف ليس فيه زخارف ولا نقوش بل ارضيه بيضاء عليها عنوان الكتاب واسم مؤلفه ايضا",
+        "end_time": 1840.976,
+        "formatted_timestamp": "30:21",
+        "highlighted_content": null,
+        "id": 24348133,
+        "start_time": 1821.456,
+        "url": "https://faqieh.com/ar/media/885482?t=1821.456"
+      },
+      {
+        "content": "تجنب الاسهاب. وهذه سمه في كتاب الشيخ بكر. تقرا في بعض الكتب فتمل من القراءه. تقرا صفحه صفحتين ثلاثا عشرا لا تخرج الا بفائده او فائدتين. بينما قد تقرا في بعض الكتب",
+        "end_time": 1860.56,
+        "formatted_timestamp": "30:40",
+        "highlighted_content": null,
+        "id": 24348134,
+        "start_time": 1840.976,
+        "url": "https://faqieh.com/ar/media/885482?t=1840.976"
+      },
+      {
+        "content": "صفحة واحدة كل سطر فيه فائدة وهذا من فضل الله عز وجل وكتب الشيخ بكر من قراها وتمعن فيها راى فيها فوائد كثيرة تخالف غيرها وقبل الانتقال",
+        "end_time": 1880.144,
+        "formatted_timestamp": "31:00",
+        "highlighted_content": null,
+        "id": 24348135,
+        "start_time": 1860.56,
+        "url": "https://faqieh.com/ar/media/885482?t=1860.56"
+      },
+      {
+        "content": "حبذا ان ابناءه واحسب انهم سيفعلون ان شاء الله يجمعون تلك الرسائل الكثيره في سلسله واحده حتي يسهل يعني اقتنائها ويعني تكون تلك",
+        "end_time": 1899.664,
+        "formatted_timestamp": "31:20",
+        "highlighted_content": null,
+        "id": 24348136,
+        "start_time": 1880.144,
+        "url": "https://faqieh.com/ar/media/885482?t=1880.144"
+      },
+      {
+        "content": "كلها محصوره في هذه المجموعه هناك مصنف للشيخ بكر هذا المصنف احب ان اقف عنده وقفه وهو كتاب او مصنف سماه جزء في زياره النساء للقبور هذا",
+        "end_time": 1919.184,
+        "formatted_timestamp": "31:39",
+        "highlighted_content": null,
+        "id": 24348137,
+        "start_time": 1899.664,
+        "url": "https://faqieh.com/ar/media/885482?t=1899.664"
+      },
+      {
+        "content": "كتاب رساله لطيفه وكتاب لطيف في فتره لما طبع هذا الكتاب اشاع بعض الناس ان الكتاب ليس للشيخ بكر بل للشيخ حماد الانصاري وذكروا ان هذا الكتاب",
+        "end_time": 1938.832,
+        "formatted_timestamp": "31:59",
+        "highlighted_content": null,
+        "id": 24348138,
+        "start_time": 1919.184,
+        "url": "https://faqieh.com/ar/media/885482?t=1919.184"
+      },
+      {
+        "content": "منشور في مجله الجامعه الاسلاميه باسم الشيخ حماد الانصاري وبعض الناس يذكر هذا الكلام من باب التثبت واللبس الذي حصل فاتيت الى الشيخ بكر رحمه الله في مكتبه",
+        "end_time": 1958.48,
+        "formatted_timestamp": "32:18",
+        "highlighted_content": null,
+        "id": 24348139,
+        "start_time": 1938.832,
+        "url": "https://faqieh.com/ar/media/885482?t=1938.832"
+      },
+      {
+        "content": "وأخبرته بهذا الإشكال فإذا به قد بلغته عشرات المكالمات عن هذا الكتاب فقال لي بهدوء وسمت عندك فاكس او حتى أرسل لك",
+        "end_time": 1978.234,
+        "formatted_timestamp": "32:38",
+        "highlighted_content": null,
+        "id": 24348140,
+        "start_time": 1958.48,
+        "url": "https://faqieh.com/ar/media/885482?t=1958.48"
+      },
+      {
+        "content": "فقلت ساتيك غدا فاخذت ورقه منه فيها ان الشيخ حماد الانصاري رحمه الله تعالى يبين ويقول للشيخ بكر ان الكتاب كتابك يا شيخ وقد جاءه الشيخ حماد بعض الصحفيين من من المجله لينشروا",
+        "end_time": 1998.544,
+        "formatted_timestamp": "32:58",
+        "highlighted_content": null,
+        "id": 24348141,
+        "start_time": 1978.79,
+        "url": "https://faqieh.com/ar/media/885482?t=1978.79"
+      },
+      {
+        "content": "مقالات ورسائل له فاشار الى بعض رسائله وكان من ضمنها هذه الرساله التي اعطاها الشيخ بكر حماد ليقراها فنشرت باسم الشيخ حماد ثم بين الشيخ حماد ان الرساله اخذت خطا والا",
+        "end_time": 2018.064,
+        "formatted_timestamp": "33:18",
+        "highlighted_content": null,
+        "id": 24348142,
+        "start_time": 1998.544,
+        "url": "https://faqieh.com/ar/media/885482?t=1998.544"
+      },
+      {
+        "content": "فالاصل فهي للشيخ بكر على الشيخين رحمه الله تعالى ذكرت هذا لفائده وهي احسان الظن باهل العلم وعدم التسرع في تخطئتهم واشنع من ذلك الف",
+        "end_time": 2037.584,
+        "formatted_timestamp": "33:38",
+        "highlighted_content": null,
+        "id": 24348143,
+        "start_time": 2018.064,
+        "url": "https://faqieh.com/ar/media/885482?t=2018.064"
+      },
+      {
+        "content": "فرح بالشماته بهم فطالب العلم من اولى الناس ان يحسن ظنه باهل العلم وان يتجنب التسرع والعجله فقد قال صلى الله عليه وسلم ما صاحب الرفق شيئا الا زانه كتاب اخر ايضا جرى مع الشيخ",
+        "end_time": 2057.338,
+        "formatted_timestamp": "33:57",
+        "highlighted_content": null,
+        "id": 24348144,
+        "start_time": 2037.584,
+        "url": "https://faqieh.com/ar/media/885482?t=2037.584"
+      },
+      {
+        "content": "بكر فيه حديث. الف الشيخ بكر رحمه الله تعالى كتابا يتعلق بتضعيف حديث العجم في الصلاه. حديث ذكره الشيخ ناصر الالباني رحمه الله تعالى في كتابه صفه الصلاه واخرج الشيخ بكر رساله في بيان",
+        "end_time": 2077.168,
+        "formatted_timestamp": "34:17",
+        "highlighted_content": null,
+        "id": 24348145,
+        "start_time": 2057.414,
+        "url": "https://faqieh.com/ar/media/885482?t=2057.414"
+      },
+      {
+        "content": "ضعف هذا الحديث اذا قرات كلام الشيخ بكر ترى ادبا في الحوار ادبا في النقاش كما هي سمه اهل العلم وقد فهم بعضهم ان هذا من طعن الشيخ في الشيخ ناصر",
+        "end_time": 2096.688,
+        "formatted_timestamp": "34:37",
+        "highlighted_content": null,
+        "id": 24348146,
+        "start_time": 2077.168,
+        "url": "https://faqieh.com/ar/media/885482?t=2077.168"
+      },
+      {
+        "content": "هذا لا يجوز شرعا ولا يتصور عقلا بين عالمين من علماء السنه الاجلاء كل يسعى في نشرها ولهذا كلمت الشيخ بكر رحمه الله فقال سمعت هذا ولكن هكذا قال",
+        "end_time": 2116.208,
+        "formatted_timestamp": "34:56",
+        "highlighted_content": null,
+        "id": 24348147,
+        "start_time": 2096.688,
+        "url": "https://faqieh.com/ar/media/885482?t=2096.688"
+      },
+      {
+        "content": "والله لن يفرح اعداء السنه مني بكلمه في شان الالباني رحمه الله تعالى ولهذا كان من بر الشيخين ببعضهما ثناء كل منهما على صاحبه وعند الشيخ بكر مصنف بعنوان اختيارات الشي",
+        "end_time": 2135.728,
+        "formatted_timestamp": "35:16",
+        "highlighted_content": null,
+        "id": 24348148,
+        "start_time": 2116.208,
+        "url": "https://faqieh.com/ar/media/885482?t=2116.208"
+      },
+      {
+        "content": "شيخ الالباني وتحقيقاته يقول الشيخ بكر عنه عن هذا الكتاب وقد قطعت فيه مرحله وكنت ابين بايجاز سلف او سلفه من اهل العلم يعني قصد الشيخ بكر ان يبين",
+        "end_time": 2155.28,
+        "formatted_timestamp": "35:35",
+        "highlighted_content": null,
+        "id": 24348149,
+        "start_time": 2135.728,
+        "url": "https://faqieh.com/ar/media/885482?t=2135.728"
+      },
+      {
+        "content": "أن للشيخ ناصر في آرائه سلفا ثم قال: وقصدي تقريب فقه الدليل من ناحيه وإحباط المقوله الشائعه عنه عن الشيخ ناصر أنه ليس فقيها أو أن لديه شذوذ أو أنه لديه شذوذ في الرأي.",
+        "end_time": 2174.448,
+        "formatted_timestamp": "35:55",
+        "highlighted_content": null,
+        "id": 24348150,
+        "start_time": 2155.28,
+        "url": "https://faqieh.com/ar/media/885482?t=2155.28"
+      },
+      {
+        "content": "وهذا من محبة الشيخ او محبة الشيخين لبعضهما البعض ولهذا من جميل كلام الشيخ بكر لما ذكر بعض الطعن في الشيخ الالباني من بعض الطاعنين في الشيخ ناصر قال الشيخ بكر في كلام",
+        "end_time": 2194.096,
+        "formatted_timestamp": "36:14",
+        "highlighted_content": null,
+        "id": 24348151,
+        "start_time": 2174.448,
+        "url": "https://faqieh.com/ar/media/885482?t=2174.448"
+      },
+      {
+        "content": "الذهبي وهذا عين التجاهل وغمط الناس اشياءهم بغير حق وارتسام علميه الالباني في نفوس اهل العلم ونصرته للسنه وعقيده السلف ونصرته للسنه وعقيده السلف امر لا ينازع",
+        "end_time": 2213.616,
+        "formatted_timestamp": "36:34",
+        "highlighted_content": null,
+        "id": 24348152,
+        "start_time": 2194.096,
+        "url": "https://faqieh.com/ar/media/885482?t=2194.096"
+      },
+      {
+        "content": "فيه الا عدو جاهل ولهذا كان الشيخ ناصر يثني على الشيخ بكر وكان الشيخ بكر يثني ويستفيد من كتب الشيخ ناصر على الجميع رحمه الله مما حدثني به الشيخ بكر لما دخلت عليه في مكتبه في اول امره في الافتاء",
+        "end_time": 2233.136,
+        "formatted_timestamp": "36:53",
+        "highlighted_content": null,
+        "id": 24348153,
+        "start_time": 2213.616,
+        "url": "https://faqieh.com/ar/media/885482?t=2213.616"
+      },
+      {
+        "content": "رايته قد وضع اوراقا او دفترا على مكتبه وكان يقول وهو يتبسم ضاحكا ان اسئله الناس فتحت لي ابوابا من الخير وذكرتني بعض ما قد نسيت فهذا سؤال في كذا وهذا سؤال فتح علي باب كذا",
+        "end_time": 2252.736,
+        "formatted_timestamp": "37:13",
+        "highlighted_content": null,
+        "id": 24348154,
+        "start_time": 2233.136,
+        "url": "https://faqieh.com/ar/media/885482?t=2233.136"
+      },
+      {
+        "content": "ثم رايت عنده مجموعه من الاوراق قد علق فيها بعض التعاليق وهذا الامر مشهور عند اهل العلم في فتاوى الشيخ ابن سعدي رحمه الله تعالى سال الشيخ سائل فقال في ضمن سؤله لقد اكثرنا عليك يا شيخ فاجاب الشيخ",
+        "end_time": 2272.336,
+        "formatted_timestamp": "37:32",
+        "highlighted_content": null,
+        "id": 24348155,
+        "start_time": 2252.736,
+        "url": "https://faqieh.com/ar/media/885482?t=2252.736"
+      },
+      {
+        "content": "بما معناه ان المنه لكم علي. لماذا؟ لان السائل يفتح بعض المغالق قال ابن عباس في او غيره لولا السائل لذهب نصف العلم. كم من مؤلف الف كتابا بسبب سؤال سائل. هناك",
+        "end_time": 2291.856,
+        "formatted_timestamp": "37:52",
+        "highlighted_content": null,
+        "id": 24348156,
+        "start_time": 2272.336,
+        "url": "https://faqieh.com/ar/media/885482?t=2272.336"
+      },
+      {
+        "content": "مؤلفات كثيره اذا قرات مقدمتها تجد ان صاحبها او ان مصنفها يقول سالني بعض الافاضل سالني من يعز علي ان اجيبه وهلم جرا الشيخ بكر رحمه الله تعالى بعدما جاء من المدينه لم يكن له محاضرات",
+        "end_time": 2311.61,
+        "formatted_timestamp": "38:11",
+        "highlighted_content": null,
+        "id": 24348157,
+        "start_time": 2291.856,
+        "url": "https://faqieh.com/ar/media/885482?t=2291.856"
+      },
+      {
+        "content": "ولم يكن له دروس لكنه على ثغر عظيم وقد زرته في بيته رحمه الله وقلت له لماذا تشارك يا شيخ بكر في هذه المحاضرات او يكون لك درس فامتنع فقلت له",
+        "end_time": 2331.76,
+        "formatted_timestamp": "38:32",
+        "highlighted_content": null,
+        "id": 24348158,
+        "start_time": 2312.006,
+        "url": "https://faqieh.com/ar/media/885482?t=2312.006"
+      },
+      {
+        "content": "ساكلم الشيخ عبد العزيز بن باز حتى يامرك فقال لا اسمح لك فقلت اتقرب الى الله بمعصيتك في هذا فضحك وقال لا تتعب نفسك قد كلمني في الطائف مع بعض المشايخ فقال في الاخير يكفينا قلمه",
+        "end_time": 2351.28,
+        "formatted_timestamp": "38:51",
+        "highlighted_content": null,
+        "id": 24348159,
+        "start_time": 2331.76,
+        "url": "https://faqieh.com/ar/media/885482?t=2331.76"
+      },
+      {
+        "content": "يكفينا قلمه وانت تعلم ان بعض الناس قد يفتح الله عليه على منبره ما لا يفتح على قلمه وبعض الناس قد يفتح الله له في وعظه ما لا يفتح على غيره والشيخ بكر رحمه الله",
+        "end_time": 2370.8,
+        "formatted_timestamp": "39:11",
+        "highlighted_content": null,
+        "id": 24348160,
+        "start_time": 2351.28,
+        "url": "https://faqieh.com/ar/media/885482?t=2351.28"
+      },
+      {
+        "content": "قد زاول التدريس في الحرم النبوي وزاول التدريس في المعهد العالي للقضاء وزاول التدريس في الدراسات العليا في كليه الشريعه وكتبه عظيمه عظيمه عظيمه من موقف لي مع الشيخ بكر وانا اذكر مواقفي الشخصيه من",
+        "end_time": 2390.32,
+        "formatted_timestamp": "39:30",
+        "highlighted_content": null,
+        "id": 24348161,
+        "start_time": 2370.8,
+        "url": "https://faqieh.com/ar/media/885482?t=2370.8"
+      },
+      {
+        "content": "من باب السند العالي زرته وكان رحمه الله تعالى يعنى بالفائده النفيسه فقلت له يا شيخ عندي بحث في الزيادات الضعيفه في المتون الصحيحه يعني حديث ضعيف صحيح تكون فيه زياده مشهور هذا",
+        "end_time": 2409.84,
+        "formatted_timestamp": "39:50",
+        "highlighted_content": null,
+        "id": 24348162,
+        "start_time": 2390.32,
+        "url": "https://faqieh.com/ar/media/885482?t=2390.32"
+      },
+      {
+        "content": "امر ومعلوم عند الجميع ان شاء الله. اضرب مثالا قال صلى الله عليه وسلم: من بنى لله مسجدا ولو كمفحص قطاة لبيضها بنى الله له بيتا في الجنه. كلمه لبيضها لا تصح في الحديث.",
+        "end_time": 2429.594,
+        "formatted_timestamp": "40:09",
+        "highlighted_content": null,
+        "id": 24348163,
+        "start_time": 2409.84,
+        "url": "https://faqieh.com/ar/media/885482?t=2409.84"
+      },
+      {
+        "content": "مثال اخر: يا ايها الناس افشوا السلام واطعموا الطعام وصلوا الارحام وصلوا بالليل والناس نيام واضربوا الهام تدخلوا الجنه بسلام. في الحديث جمله زائده ما هي؟",
+        "end_time": 2449.92,
+        "formatted_timestamp": "40:30",
+        "highlighted_content": null,
+        "id": 24348164,
+        "start_time": 2430.054,
+        "url": "https://faqieh.com/ar/media/885482?t=2430.054"
+      },
+      {
+        "content": "واضربوا العام فكان الشيخ لما اخبرته بهذا البحث اهتم به وقال عندي فيه شيء فذهبت الى بيتي فاتصل بالبيت من الغد",
+        "end_time": 2469.786,
+        "formatted_timestamp": "40:49",
+        "highlighted_content": null,
+        "id": 24348165,
+        "start_time": 2449.92,
+        "url": "https://faqieh.com/ar/media/885482?t=2449.92"
+      },
+      {
+        "content": "وقال البحث الذي عندك اما ان تعطيني ما عندك او ان اعطيك ما عندي فقلت يا شيخ قد يخرج كتاب او يخرج او يكتب مؤلفان كتابين بعنوان واحد وانا لست في مقامك",
+        "end_time": 2489.584,
+        "formatted_timestamp": "41:09",
+        "highlighted_content": null,
+        "id": 24348166,
+        "start_time": 2469.83,
+        "url": "https://faqieh.com/ar/media/885482?t=2469.83"
+      },
+      {
+        "content": "من تلاميذه ولكن هذا البحث انا ساستمر فيه فقال رحمه الله بزجر كان يداعبني اسمع كم عندك او كم قد جمعت من زياده فالاكثر يعطي صاحب الاقل الاقل يعطي الاكثر قلت كم عندك يا شيخ بكر قال كم",
+        "end_time": 2509.104,
+        "formatted_timestamp": "41:29",
+        "highlighted_content": null,
+        "id": 24348167,
+        "start_time": 2489.584,
+        "url": "https://faqieh.com/ar/media/885482?t=2489.584"
+      },
+      {
+        "content": "عندك انت فقلت يا شيخ انا سالته قال انا اكبر منك كم عندك من زياده؟ الشيخ بكر ذكي وله الف مخرج وانا مسكين فذكرني الله حديث ان لله تسعه وتسعين اسما وه",
+        "end_time": 2528.624,
+        "formatted_timestamp": "41:49",
+        "highlighted_content": null,
+        "id": 24348168,
+        "start_time": 2509.104,
+        "url": "https://faqieh.com/ar/media/885482?t=2509.104"
+      },
+      {
+        "content": "هذا العدد لا يفيد الحصر. ان تقول عندي درهم صحيح قد يكون معك عشره فتقول املك درهما لكن لا تنفي غيره الذي جمعته تلك الساعه 75 زياده فقلت يا شيخ عندي 15 فقال مسكين عندي مثلها",
+        "end_time": 2548.144,
+        "formatted_timestamp": "42:08",
+        "highlighted_content": null,
+        "id": 24348169,
+        "start_time": 2528.624,
+        "url": "https://faqieh.com/ar/media/885482?t=2528.624"
+      },
+      {
+        "content": "وزيادة عندي 35 قلت الحمد لله يا شيخ عندي ضعفك وزيادة عندي 75 فقال تعال فاتيت في الليل في منزله رحمه الله واعطاني بعض الزيادات وقال الباقي معلقه فاعطاني تقريبا علق",
+        "end_time": 2567.792,
+        "formatted_timestamp": "42:28",
+        "highlighted_content": null,
+        "id": 24348170,
+        "start_time": 2548.144,
+        "url": "https://faqieh.com/ar/media/885482?t=2548.144"
+      },
+      {
+        "content": "خمس او ست وقال الباقي يحتاج الى جمع فقلت يا شيخ كتب الشيخ ناصر كلها قد جردتها واخذت ما فيها وكنت في نيتي ان يقدم له الشيخ لكن رحمه الله تعالى موت الشيخ وجنازته قال الامام احمد كلمه عظيمه وهي",
+        "end_time": 2587.44,
+        "formatted_timestamp": "42:47",
+        "highlighted_content": null,
+        "id": 24348171,
+        "start_time": 2567.792,
+        "url": "https://faqieh.com/ar/media/885482?t=2567.792"
+      },
+      {
+        "content": "بيننا وبينكم يوم الجنائز منذ أن ترامت الأنباء إلى مسامع الناس بموت الشيخ بكر في يوم الثلاثاء السابع والعشرين من شهر الله المحرم",
+        "end_time": 2606.96,
+        "formatted_timestamp": "43:07",
+        "highlighted_content": null,
+        "id": 24348172,
+        "start_time": 2587.44,
+        "url": "https://faqieh.com/ar/media/885482?t=2587.44"
+      },
+      {
+        "content": "لعام 1429 للهجره النبويه بيته لا يوصل اليه بسهوله وبخاصه ان كثير من الناس لا يعرفونه والمسجد بعيد نسبيا عن بيته ومع هذا كله ولعل الجميع او لعل الكثير منكم قد راى تلك الجموع",
+        "end_time": 2626.48,
+        "formatted_timestamp": "43:26",
+        "highlighted_content": null,
+        "id": 24348173,
+        "start_time": 2606.96,
+        "url": "https://faqieh.com/ar/media/885482?t=2606.96"
+      },
+      {
+        "content": "حتى أنني سمعت بعدما انتهت صلاة الجنازة عليه قول بعضهم الذين ما صلوا أكثر من الذين صلوا ومن رأى كثرة الجموع والزحام",
+        "end_time": 2646.08,
+        "formatted_timestamp": "43:46",
+        "highlighted_content": null,
+        "id": 24348174,
+        "start_time": 2626.48,
+        "url": "https://faqieh.com/ar/media/885482?t=2626.48"
+      },
+      {
+        "content": "يتذكر كلمه الامام احمد رحمه الله تعالى. من العبر في سيره الشيخ بكر رحمه الله تعالى. معرفه الشيخ بكر بفضل مشايخه وذكره لهم بالجميل. وهذا من انصاف",
+        "end_time": 2665.68,
+        "formatted_timestamp": "44:06",
+        "highlighted_content": null,
+        "id": 24348175,
+        "start_time": 2646.08,
+        "url": "https://faqieh.com/ar/media/885482?t=2646.08"
+      },
+      {
+        "content": "وعافه رحمه الله تعالى وعدله. وكلما كان التلميذ بارا بشيخه حيا وميتا فاعلم ان ذلك ممن نفعه الله بالعلم. ثانيا الاستفاده من كل احد. تجد الشيخ بكر رحمه الله تعالى في مصنفاته",
+        "end_time": 2685.2,
+        "formatted_timestamp": "44:25",
+        "highlighted_content": null,
+        "id": 24348176,
+        "start_time": 2665.68,
+        "url": "https://faqieh.com/ar/media/885482?t=2665.68"
+      },
+      {
+        "content": "يذكر بأن الفائده هذه نبه عليها بعض اهل العلم واستفاد من كتاب كذا ومن كتاب كذا وقد يكون بعض ممن ذكرهم في عمر اولاده او اخوانه الصغار وقد يقول قال وماذا في هذا الجواب ان بعض الناس قد يستثقل",
+        "end_time": 2704.954,
+        "formatted_timestamp": "44:45",
+        "highlighted_content": null,
+        "id": 24348177,
+        "start_time": 2685.2,
+        "url": "https://faqieh.com/ar/media/885482?t=2685.2"
+      },
+      {
+        "content": "أن يذكر من هو أصغر من السنا وعلما والإنصاف عزيز. ثالثا البعد عن الشهرة مع ما وصل إليه الشيخ بكر واشتهار كتبه وتشوق كثير إلى أن يجالسه إلا أنه كان بعيدا عن ذلك.",
+        "end_time": 2724.784,
+        "formatted_timestamp": "45:05",
+        "highlighted_content": null,
+        "id": 24348178,
+        "start_time": 2705.03,
+        "url": "https://faqieh.com/ar/media/885482?t=2705.03"
+      },
+      {
+        "content": "وهذا منهج السلف الصالح عليهم رحمة الله كان بعض السلف إذا مر مع طريق ورآه الناس رجع من طريق آخر حتى لا يعرف",
+        "end_time": 2736.314,
+        "formatted_timestamp": "45:24",
+        "highlighted_content": null,
+        "id": 24348179,
+        "start_time": 2724.784,
+        "url": "https://faqieh.com/ar/media/885482?t=2724.784"
+      },
+      {
+        "content": "رابعا الحرص والشغف بالفائده. مره كنت اهاتفه فقلت يا شيخ ذكر الذهبي كلاما عن الدولاب نقله عن الدار قطني فائده فيها تحريف في الكلام ف",
+        "end_time": 2756.464,
+        "formatted_timestamp": "45:36",
+        "highlighted_content": null,
+        "id": 24348180,
+        "start_time": 2736.71,
+        "url": "https://faqieh.com/ar/media/885482?t=2736.71"
+      },
+      {
+        "content": "فقال رحمه الله دائما بصوت عال قلم قلم فاحضر القلم وكان يتشكر تعطيه فائده فيتشكر منك ويعطيك 100 فائده ولا تشعر بانه اعطاك اياها وهكذا العلماء",
+        "end_time": 2775.744,
+        "formatted_timestamp": "45:56",
+        "highlighted_content": null,
+        "id": 24348181,
+        "start_time": 2756.464,
+        "url": "https://faqieh.com/ar/media/885482?t=2756.464"
+      },
+      {
+        "content": "يذكر ان الخليل بن احمد الفراهيدي رحمه الله تعالى كان اذا اتاه انسان بفائده اظهر التشكر له والدعاء له مع انه ادرى بهذه الفائده قبل ان يخلق من نقلها اليه ومع هذا كان يعطي الفوائد الكثيره دون",
+        "end_time": 2795.424,
+        "formatted_timestamp": "46:15",
+        "highlighted_content": null,
+        "id": 24348182,
+        "start_time": 2775.744,
+        "url": "https://faqieh.com/ar/media/885482?t=2775.744"
+      },
+      {
+        "content": "ذكر لمدح أو فخر من نفسه خامسا النظر إلى واقع الأمة وتشخيص الدواء لكن الشيخ بكر",
+        "end_time": 2808.592,
+        "formatted_timestamp": "46:35",
+        "highlighted_content": null,
+        "id": 24348183,
+        "start_time": 2795.424,
+        "url": "https://faqieh.com/ar/media/885482?t=2795.424"
+      },
+      {
+        "content": "واخوانه اهل العلم يشخصون علاج الامه بحسب المنظور الشرعي من القران الكريم وثابت السنه وليس بالعواطف الجياشه والاندفاعات المقيته وهذا مما يبين منهج العالم",
+        "end_time": 2828.208,
+        "formatted_timestamp": "46:48",
+        "highlighted_content": null,
+        "id": 24348184,
+        "start_time": 2808.592,
+        "url": "https://faqieh.com/ar/media/885482?t=2808.592"
+      },
+      {
+        "content": "من غير العالم من المتعالمين وغيرهم. سادسا العنايه بجانب المعتقد تشعر بالدفع بل ترى الدفع عن حياض التوحيد والسنه والغيره عليها.",
+        "end_time": 2846.202,
+        "formatted_timestamp": "47:08",
+        "highlighted_content": null,
+        "id": 24348185,
+        "start_time": 2828.208,
+        "url": "https://faqieh.com/ar/media/885482?t=2828.208"
+      },
+      {
+        "content": "السابع التحذير من البدع والمخالفين للحق حتى صنف مصنفا مشهورا الرد على المخالف من أصول الإسلام وألف هجر المبتدع",
+        "end_time": 2864.442,
+        "formatted_timestamp": "47:26",
+        "highlighted_content": null,
+        "id": 24348186,
+        "start_time": 2846.246,
+        "url": "https://faqieh.com/ar/media/885482?t=2846.246"
+      },
+      {
+        "content": "الثامن عنايته باللغه العربيه وذم الدخيل وبخاصه فيما يتعلق بالمصطلحات الشرعيه. وهناك كتاب له تغريب الالقاب العلميه وكتاب اخر عموم الالفاظ معجم المناهي اللفظيه. تاسعا من العبر في حياه الشيخ",
+        "end_time": 2884.304,
+        "formatted_timestamp": "47:44",
+        "highlighted_content": null,
+        "id": 24348187,
+        "start_time": 2864.55,
+        "url": "https://faqieh.com/ar/media/885482?t=2864.55"
+      },
+      {
+        "content": "بكر البركه في الوقت مع مشاغله الوظيفيه مع مشاغله الوظيفيه الكثيره ومع حضوره المؤتمرات وسفره الا انك تري البركه في الوقت يصدق ذلك تلك المؤلفات التي تتوالد من رحم قلمه",
+        "end_time": 2903.824,
+        "formatted_timestamp": "48:04",
+        "highlighted_content": null,
+        "id": 24348188,
+        "start_time": 2884.304,
+        "url": "https://faqieh.com/ar/media/885482?t=2884.304"
+      },
+      {
+        "content": "ما بين فينة وأخرى عاشرا القبول لمصنفاته القبول لمصنفاته هذا ان شاء الله من علامات الاخلاص للمؤلف وهنا وقفه بعد موت الشيخ بكر ان يقال لطالب العلم احرص رعاك الله على لزوم الراسخين في العلم",
+        "end_time": 2933.146,
+        "formatted_timestamp": "48:23",
+        "highlighted_content": null,
+        "id": 24348189,
+        "start_time": 2903.824,
+        "url": "https://faqieh.com/ar/media/885482?t=2903.824"
+      },
+      {
+        "content": "فهم يقبضون بسنه الله تعالى. فكم من طالب علم عض انام لا يديه. عض اصابعه لفوات علماء كانوا في بلده ولكن لزهده وتلبيس الشيطان وتثبيط الزاهدين في العلم رحلوا.",
+        "end_time": 2954.16,
+        "formatted_timestamp": "48:54",
+        "highlighted_content": null,
+        "id": 24348190,
+        "start_time": 2934.374,
+        "url": "https://faqieh.com/ar/media/885482?t=2934.374"
+      },
+      {
+        "content": "ولهذا عقد الخطيب البغدادي مبحثا في كتاب الرحله في طلب الحديث سماه ذكر من رحل الى شيخ يبتغي علو اسناده فمات قبل ظفر الطالب ببلوغ مراده يحكى ان بعض السلف اذا اتى الى مدينه ليروي عن شيخ ثم بلغ ان الشيخ",
+        "end_time": 2973.712,
+        "formatted_timestamp": "49:14",
+        "highlighted_content": null,
+        "id": 24348191,
+        "start_time": 2954.16,
+        "url": "https://faqieh.com/ar/media/885482?t=2954.16"
+      },
+      {
+        "content": "قد مات يداخله هم وغم يعني يشعر بالخساره والفادحه وايضا يقول بعض الناس ماذا استفيد احضر عند شيخ راسخ في العلم لا افهم لغته ليس الحضور عند كبار المشايخ من باب فقط ان نسمع علمهم هذه فائده واحده",
+        "end_time": 2993.466,
+        "formatted_timestamp": "49:33",
+        "highlighted_content": null,
+        "id": 24348192,
+        "start_time": 2973.712,
+        "url": "https://faqieh.com/ar/media/885482?t=2973.712"
+      },
+      {
+        "content": "ولكن اسمع كيف كان المتقدمون يفهمون يقول ابو بكر المطوعي حضرت مجلس الامام احمد وكان عنده 6000 500 يكتبون والباقون يعني نسبه واحد الى 12 الباقون ينظرون الى فقه الى علم الى خلقه",
+        "end_time": 3013.232,
+        "formatted_timestamp": "49:53",
+        "highlighted_content": null,
+        "id": 24348193,
+        "start_time": 2993.478,
+        "url": "https://faqieh.com/ar/media/885482?t=2993.478"
+      },
+      {
+        "content": "وسمته ويقول اخر ولعله المطوعي حضرت عند الامام احمد والله ما كتبت سوادا في بياض ولكن كنت ارى اخلاقه وسمته ووقاره فرؤيه الشيخ والجلوس في حلقته فضل على الاجر اجر الحلق وسماع العلم ان ترى اخلاق",
+        "end_time": 3032.752,
+        "formatted_timestamp": "50:13",
+        "highlighted_content": null,
+        "id": 24348194,
+        "start_time": 3013.232,
+        "url": "https://faqieh.com/ar/media/885482?t=3013.232"
+      },
+      {
+        "content": "أخلاق العالم كيف يتعامل؟ كيف يربي؟ كيف يامر؟ كيف يعلم؟ بعد هذا يقال مع موت اهل العلم فالله تعالى حافظ لدينه وقد مات النبي صلى الله عليه وسلم والدين محفوظ ومات الخلفاء",
+        "end_time": 3052.272,
+        "formatted_timestamp": "50:32",
+        "highlighted_content": null,
+        "id": 24348195,
+        "start_time": 3032.752,
+        "url": "https://faqieh.com/ar/media/885482?t=3032.752"
+      },
+      {
+        "content": "العلماء والدين محفوظ وهكذا من سنه الله تعالى في اهل العلم ان يقبضون فينبغي لطالب العلم عند موت اهل العلم ان يتدارك وان يستشعر ان المسؤوليه عليه اعظم فهذه امانه اداها المشايخ",
+        "end_time": 3071.888,
+        "formatted_timestamp": "50:52",
+        "highlighted_content": null,
+        "id": 24348196,
+        "start_time": 3052.272,
+        "url": "https://faqieh.com/ar/media/885482?t=3052.272"
+      },
+      {
+        "content": "وبقي الحمل على طلابهم فاذا استشعر طالب العلم هذه المسؤوليه وقدرها حق قدرها وصدق في نيته وطابت طويته فتح الله عليه وبارك في عمره ووقته وقلمه وهنا ملحظ وهو او تراجم العلماء جرى",
+        "end_time": 3091.504,
+        "formatted_timestamp": "51:11",
+        "highlighted_content": null,
+        "id": 24348197,
+        "start_time": 3071.888,
+        "url": "https://faqieh.com/ar/media/885482?t=3071.888"
+      },
+      {
+        "content": "عادة بعض اهل العلم ان يترجم لنفسه وقد صنف الشيخ بكر رحمه الله تعالى مصنفا بعنوان العلماء الذين ترجموا لانفسهم وقد حدثني عبد عبد الله بن الشيخ بكر ان الشيخ بكرا رحمه الله تعالى صنف مصنفا في سيرته يعني ترجم لنفسه وقد اخ",
+        "end_time": 3111.024,
+        "formatted_timestamp": "51:31",
+        "highlighted_content": null,
+        "id": 24348198,
+        "start_time": 3091.504,
+        "url": "https://faqieh.com/ar/media/885482?t=3091.504"
+      },
+      {
+        "content": "اخبرني الشيخ عبد الله اخبرني الشيخ عبد الله بن بكر انه سيسعي ان شاء الله تعالى الى نشر هذه الترجمه الذاتيه وقد كتب عبد الله بن بكر ترجمه لابيه الشيخ بكر في مقدمه فتاوى اللجنه الدائمه اخيرا",
+        "end_time": 3130.544,
+        "formatted_timestamp": "51:51",
+        "highlighted_content": null,
+        "id": 24348199,
+        "start_time": 3111.024,
+        "url": "https://faqieh.com/ar/media/885482?t=3111.024"
+      },
+      {
+        "content": "مسرد مصنفات الشيخ بكر امامي فيما ذكره عبد الله بن بن الشيخ في مقدمه اللجنه ذكر 66 مصنفه وهذه المصنفات متنوعه وفيها اشياء وهي قليله شارك فيها الشيخ",
+        "end_time": 3150.064,
+        "formatted_timestamp": "52:10",
+        "highlighted_content": null,
+        "id": 24348200,
+        "start_time": 3130.544,
+        "url": "https://faqieh.com/ar/media/885482?t=3130.544"
+      },
+      {
+        "content": "بالتحقيق وهي متنوعه تلك المصنفات فمن ضمنها طفل الانابيب والتامين وبطاقه التخفيض والتقريب لعلوم ابن القيم واختيارات ابن تيميه للبرهان ابن القيم وهذا بتحقيقه وحكم الانتماء الي الفرق والاحزاب والجماعات الاسلاميه ومعجم",
+        "end_time": 3169.584,
+        "formatted_timestamp": "52:30",
+        "highlighted_content": null,
+        "id": 24348201,
+        "start_time": 3150.064,
+        "url": "https://faqieh.com/ar/media/885482?t=3150.064"
+      },
+      {
+        "content": "المناهي اللفظيه والتعالم وحليه طالب العلم وادب الهاتف وكذلك مرويات دعاء ختم القران الكريم وكذلك ايضا طبقات النسابين وكذلك تحريف النصوص والرد علي المخ",
+        "end_time": 3189.104,
+        "formatted_timestamp": "52:49",
+        "highlighted_content": null,
+        "id": 24348202,
+        "start_time": 3169.584,
+        "url": "https://faqieh.com/ar/media/885482?t=3169.584"
+      },
+      {
+        "content": "خالف وكذلك ايضا مدينه النبي صلى الله عليه وسلم راي العين وهذه المؤلفات ان شاء الله لعلها تخرج قريبا مجموعه في سلسله واحده لينتفع بها القريب والبعيد ويجري اجرها علي",
+        "end_time": 3208.624,
+        "formatted_timestamp": "53:09",
+        "highlighted_content": null,
+        "id": 24348203,
+        "start_time": 3189.104,
+        "url": "https://faqieh.com/ar/media/885482?t=3189.104"
+      },
+      {
+        "content": "صاحبها ومن نشر ومن اعان الله باسمائه الحسني وبصفاته العلي اساله جل وعلا ان يتغمد الشيخ بكرا وان يجعل مستقره في الفردوس الاعلى وان يجمعنا واياكم ووالدينا في جنات النعيم في فردوسه الاعلى شكر الله لكم والسلام عليكم ورحمه الله",
+        "end_time": 3228.144,
+        "formatted_timestamp": "53:28",
+        "highlighted_content": null,
+        "id": 24348204,
+        "start_time": 3208.624,
+        "url": "https://faqieh.com/ar/media/885482?t=3208.624"
+      },
+      {
+        "content": "ورحمة الله وبركاته والحمد لله الذي بنعمته تتم الصالحات",
+        "end_time": 3233.657,
+        "formatted_timestamp": "53:48",
+        "highlighted_content": null,
+        "id": 24348205,
+        "start_time": 3228.144,
+        "url": "https://faqieh.com/ar/media/885482?t=3228.144"
+      }
+    ],
+    "segments_count": 166,
+    "url": "https://faqieh.com/ar/media/885482"
+  }
+}

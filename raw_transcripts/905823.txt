@@ -1,0 +1,2690 @@
+# كنز الراغبين (1) - 23 - الفصل العشرين - أ. د. عبد العزيز الخطيب
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/905823/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/905823/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/905823/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 905823,
+    "segments": [
+      {
+        "content": "دار الفقهاء مدى الزمن ترعى علم الأريب الفطن بسم الله الرحمن الرحيم الحمد لله رب العالمين وصلى الله وسلم وبارك على سيدنا محمد وعلى آله وصحبه لدينا الآن مسائل",
+        "end_time": 30.458,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 23047317,
+        "start_time": 0.678,
+        "url": "https://faqieh.com/ar/media/905823?t=0.678"
+      },
+      {
+        "content": "لكنها مرتبة بترتيب صاحب الكتاب صاحب المنهاج رحمه الله وأسكنه فسيح جناته",
+        "end_time": 43.578,
+        "formatted_timestamp": "0:30",
+        "highlighted_content": null,
+        "id": 23047318,
+        "start_time": 30.534,
+        "url": "https://faqieh.com/ar/media/905823?t=30.534"
+      },
+      {
+        "content": "المسألة الأولى، قال رحمه الله: \"لا قضاء ولا قضاء على ذي حيض أو نفاس أو جنون أو إغماء بخلاف السكر\"",
+        "end_time": 73.626,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 23047319,
+        "start_time": 55.814,
+        "url": "https://faqieh.com/ar/media/905823?t=55.814"
+      },
+      {
+        "content": "المغمى عليه لا قضاء عليه إذا كان والحائض والنفساء والمجنون و...",
+        "end_time": 87.034,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 23047320,
+        "start_time": 76.198,
+        "url": "https://faqieh.com/ar/media/905823?t=76.198"
+      },
+      {
+        "content": "والمغمى عليه لا قضاء عليهم في الأوقات لا يقضون الأوقات التي يستغرق",
+        "end_time": 98.266,
+        "formatted_timestamp": "1:27",
+        "highlighted_content": null,
+        "id": 23047321,
+        "start_time": 87.462,
+        "url": "https://faqieh.com/ar/media/905823?t=87.462"
+      },
+      {
+        "content": "الوقت كله يعني بمعنى الحيض والنفاس واضح لكن الإغماء إن... إن أغمي عليه",
+        "end_time": 110.112,
+        "formatted_timestamp": "1:38",
+        "highlighted_content": null,
+        "id": 23047322,
+        "start_time": 98.726,
+        "url": "https://faqieh.com/ar/media/905823?t=98.726"
+      },
+      {
+        "content": "قبل دخول الوقت قبل دخول وقت الظهر مثلا واستمر إلى أن أذن العصر لا يقضي هذا الوقت",
+        "end_time": 123.194,
+        "formatted_timestamp": "1:50",
+        "highlighted_content": null,
+        "id": 23047323,
+        "start_time": 110.112,
+        "url": "https://faqieh.com/ar/media/905823?t=110.112"
+      },
+      {
+        "content": "لأنه لأنه لأن الوقت لأن الإغماق قد استغرق الوقت كله فلو أدرك من أول الوقت مثلا ما يسع الصلاة ما يسع الصلاة",
+        "end_time": 143.994,
+        "formatted_timestamp": "2:06",
+        "highlighted_content": null,
+        "id": 23047324,
+        "start_time": 126.918,
+        "url": "https://faqieh.com/ar/media/905823?t=126.918"
+      },
+      {
+        "content": "فلو أدرك من أول الوقت ما يسع الصلاة ثم أغمي عليه",
+        "end_time": 155.002,
+        "formatted_timestamp": "2:24",
+        "highlighted_content": null,
+        "id": 23047325,
+        "start_time": 144.838,
+        "url": "https://faqieh.com/ar/media/905823?t=144.838"
+      },
+      {
+        "content": "واستمر للمغرب للعشاء إلى آخره وقت الظهر فقط هذا الظهر الذي أدرك منه زمنا يسع الصلاة يجب عليه أن يقضيه والباقي لا قضاء عليه فيه",
+        "end_time": 170.746,
+        "formatted_timestamp": "2:35",
+        "highlighted_content": null,
+        "id": 23047326,
+        "start_time": 155.302,
+        "url": "https://faqieh.com/ar/media/905823?t=155.302"
+      },
+      {
+        "content": "هذه واحدة الثانية لو بقي الآن من الأخير لو بقي من الوقت لو بقي من الوقت ما يتسع لتكبيرة الإحرام فقط",
+        "end_time": 187.77,
+        "formatted_timestamp": "2:51",
+        "highlighted_content": null,
+        "id": 23047327,
+        "start_time": 171.11,
+        "url": "https://faqieh.com/ar/media/905823?t=171.11"
+      },
+      {
+        "content": "بقي من الوقت ما يتسع لتكبيره الاحرام، طبعا هذه تنضبط بالساعات وحتى اصحاب التوقيت يضبطونها. لو بقي من الوقت من وقت الظهر مثلا ما يتسع ل",
+        "end_time": 207.514,
+        "formatted_timestamp": "3:08",
+        "highlighted_content": null,
+        "id": 23047328,
+        "start_time": 188.358,
+        "url": "https://faqieh.com/ar/media/905823?t=188.358"
+      },
+      {
+        "content": "لصلاة الظهر ما عفوا ما يتسع لتكبيرة الإحرام بالظهر يكبر على فرض ما... على فرض",
+        "end_time": 224.058,
+        "formatted_timestamp": "3:29",
+        "highlighted_content": null,
+        "id": 23047329,
+        "start_time": 209.03,
+        "url": "https://faqieh.com/ar/media/905823?t=209.03"
+      },
+      {
+        "content": "ما متطهر لبين ما توضا وكذا راح انتهى الوقت لكن ادرك من الوقت وهو طاهر ادرك من ادرك من الوقت وهو صاحي غير مغمي عليه ولا مجنون ادركت من الوقت وهي طاهره من الحيض او",
+        "end_time": 244.784,
+        "formatted_timestamp": "3:45",
+        "highlighted_content": null,
+        "id": 23047330,
+        "start_time": 225.03,
+        "url": "https://faqieh.com/ar/media/905823?t=225.03"
+      },
+      {
+        "content": "النفاس بمقدار ما يتسع لتكبيره الاحرام بالاخير مو بالاول بالاخير لو بقي من الوقت دقيقه يتسع لتكبيره الاحرام اذا نقول لها اقضي هذا الوقت ثبت ثبت وقت الظهر في ذمتها او",
+        "end_time": 264.304,
+        "formatted_timestamp": "4:04",
+        "highlighted_content": null,
+        "id": 23047331,
+        "start_time": 244.784,
+        "url": "https://faqieh.com/ar/media/905823?t=244.784"
+      },
+      {
+        "content": "حاله ثانيه ايضا هي واحد اثنين يتبع لهذا او ادركت من وقت الثانيه التي تجمع معها ادركت من العصر او ادركت من العشاء باعتبار باعتبار ان",
+        "end_time": 283.824,
+        "formatted_timestamp": "4:24",
+        "highlighted_content": null,
+        "id": 23047332,
+        "start_time": 264.304,
+        "url": "https://faqieh.com/ar/media/905823?t=264.304"
+      },
+      {
+        "content": "أن حالة الجمع تصح تصح بين الظهر والعصر وبين المغرب والعشاء فلو أدركت لاحظوا الأولى لو أدركت من الوقت ما يتسع لتكبيرة الإحرام ثبت هذا الوقت في ذمتها",
+        "end_time": 303.488,
+        "formatted_timestamp": "4:43",
+        "highlighted_content": null,
+        "id": 23047333,
+        "start_time": 283.824,
+        "url": "https://faqieh.com/ar/media/905823?t=283.824"
+      },
+      {
+        "content": "أو ثبت هذا الوقت في ذمة المغمى عليه، إذا أدركت أو أدرك المغمى عليه من وقت الثانية التي تجمع معها ما يتسع",
+        "end_time": 320.474,
+        "formatted_timestamp": "5:03",
+        "highlighted_content": null,
+        "id": 23047334,
+        "start_time": 303.488,
+        "url": "https://faqieh.com/ar/media/905823?t=303.488"
+      },
+      {
+        "content": "وبقي من الوقت تكبيره اي وجبت الصلاه لادراك جزء من الوقت وفي قول يشترط ركعه ايضا يجب تجب الصلاه يصلي يصلي وقت العصر بطبيعه الحال ان كان ادرك تكبيره الاحرام خلص يصلي",
+        "end_time": 343.664,
+        "formatted_timestamp": "5:23",
+        "highlighted_content": null,
+        "id": 23047335,
+        "start_time": 323.91,
+        "url": "https://faqieh.com/ar/media/905823?t=323.91"
+      },
+      {
+        "content": "يكبر ويصلي اذا ما غير متوضئ ادركت من من الصلاه الثانيه من صلاه العصر او من صلاه العشاء ادركت ما يتسع لتكبيره الاحرام تصلي الظهر والعصر تقضي الظهر والعصر",
+        "end_time": 363.408,
+        "formatted_timestamp": "5:43",
+        "highlighted_content": null,
+        "id": 23047336,
+        "start_time": 343.664,
+        "url": "https://faqieh.com/ar/media/905823?t=343.664"
+      },
+      {
+        "content": "صارت واضحه المثل اذا ادركت من وقت من من من اخر الوقت من اخر وقت الظهر او من اخر وقت العشاء المغرب او او ادركت من اخر وقت الثانيه المغرب اخر وقت الثانيه تصلي تقضي",
+        "end_time": 383.152,
+        "formatted_timestamp": "6:03",
+        "highlighted_content": null,
+        "id": 23047337,
+        "start_time": 363.408,
+        "url": "https://faqieh.com/ar/media/905823?t=363.408"
+      },
+      {
+        "content": "ماذا تقضي الظهر والعصر بطبيعه الحال ما راح تحسن تغتسل من من حيضها من نفاسها يتوضا من اغمائه ما راح يلحق ولكن ادرك جزءا يلزمه ان يصلي ان يقضي هذا الوقت والذي بعده",
+        "end_time": 407.898,
+        "formatted_timestamp": "6:23",
+        "highlighted_content": null,
+        "id": 23047338,
+        "start_time": 383.152,
+        "url": "https://faqieh.com/ar/media/905823?t=383.152"
+      },
+      {
+        "content": "يقول رحمه الله: لو زالت هذه الاسباب اي الكفر والصبا والحيض والنفاس والجنون والاغماء، وبقي من الوقت تكبيره اي تكبيره اي قدرها وجبت الصلاه.",
+        "end_time": 428.016,
+        "formatted_timestamp": "6:48",
+        "highlighted_content": null,
+        "id": 23047339,
+        "start_time": 408.262,
+        "url": "https://faqieh.com/ar/media/905823?t=408.262"
+      },
+      {
+        "content": "أي صلاة التي أدرك من وقتها بمقدار زمن يتسع لتكبيرة الإحرام، لإدراك جزء من الوقت كما يجب على المسافر الإتمام باقتدائه بمقيم.",
+        "end_time": 444.058,
+        "formatted_timestamp": "7:08",
+        "highlighted_content": null,
+        "id": 23047340,
+        "start_time": 428.016,
+        "url": "https://faqieh.com/ar/media/905823?t=428.016"
+      },
+      {
+        "content": "يعني لها نظيرات هذه المثل لها نظائر منها لو اقتدى... لو اقتدى مسافر بمقيم يتم",
+        "end_time": 456.186,
+        "formatted_timestamp": "7:25",
+        "highlighted_content": null,
+        "id": 23047341,
+        "start_time": 445.158,
+        "url": "https://faqieh.com/ar/media/905823?t=445.158"
+      },
+      {
+        "content": "والعكس لا، لو اقتدى مسافر بمتم لوجب عليه الإتمام، لو اقتدى مسافر ب...",
+        "end_time": 467.642,
+        "formatted_timestamp": "7:37",
+        "highlighted_content": null,
+        "id": 23047342,
+        "start_time": 457.606,
+        "url": "https://faqieh.com/ar/media/905823?t=457.606"
+      },
+      {
+        "content": "لو اقتدى حاضر بمسافر، حاضر بمسافر، مقيم بمسافر بالعكس الـ",
+        "end_time": 478.362,
+        "formatted_timestamp": "7:48",
+        "highlighted_content": null,
+        "id": 23047343,
+        "start_time": 468.838,
+        "url": "https://faqieh.com/ar/media/905823?t=468.838"
+      },
+      {
+        "content": "ال ال ال الإمام يقصر ثم يقول نحن أتموا صلاتكم مثلا أتموا صلاتكم يرحمكم الله فإنا قوم سفر أنا مسافر كملوا صلاتكم لحالكم هذا الم يكمل المقيم كما يجب على المسافر الإتمام باقتدائه ب",
+        "end_time": 499.216,
+        "formatted_timestamp": "7:59",
+        "highlighted_content": null,
+        "id": 23047344,
+        "start_time": 479.462,
+        "url": "https://faqieh.com/ar/media/905823?t=479.462"
+      },
+      {
+        "content": "مقيم في جزء من الصلاة وفي قول يشترط ركعه ما في قول الصحيح انه هو الاول الصحيح انه لو ادرك تكبير بمقدار زمنا يتسع لتكبيره الاحرام وجب عليه ان يقضي هذا الوقت هذا الوقت او الذي او الوقت الذي يجمع",
+        "end_time": 521.872,
+        "formatted_timestamp": "8:19",
+        "highlighted_content": null,
+        "id": 23047345,
+        "start_time": 499.216,
+        "url": "https://faqieh.com/ar/media/905823?t=499.216"
+      },
+      {
+        "content": "اجمعوا معه أيضا وفي قول يشترط ركعة، والأظهر على الأول، والأظهر وجوب الظهر بإدراك تكبيرة تكبيرة، هي الشطر الثاني من المسألة.",
+        "end_time": 543.386,
+        "formatted_timestamp": "8:41",
+        "highlighted_content": null,
+        "id": 23047346,
+        "start_time": 521.872,
+        "url": "https://faqieh.com/ar/media/905823?t=521.872"
+      },
+      {
+        "content": "والأظهر وجوب العصر ووجوب العشاء كمان لأن المغرب وجوب المغرب والعشاء وجوب الظهر والعصر والأظهر وجوب الظهر بإدراك تكريرة آخر وقت العصر ووجوب أيضا",
+        "end_time": 570.298,
+        "formatted_timestamp": "9:03",
+        "highlighted_content": null,
+        "id": 23047347,
+        "start_time": 543.974,
+        "url": "https://faqieh.com/ar/media/905823?t=543.974"
+      },
+      {
+        "content": "ووجوب العشاء بإدراك... بإدراك... بوجوب العشاء نفس الظهر والعصر مرتبطان والمغرب والعشاء مرتبطان لان وقت الثاني وقت بالاولي في جواز الجمع فكذا في الوجوب والثاني لا يجب الصحيح انه يجب الاظهر انه يجب",
+        "end_time": 599.056,
+        "formatted_timestamp": "9:33",
+        "highlighted_content": null,
+        "id": 23047348,
+        "start_time": 573.67,
+        "url": "https://faqieh.com/ar/media/905823?t=573.67"
+      },
+      {
+        "content": "نحن ناخذ بالاظهر ونترك الظاهر بطبيعه الحال فكذا في الوجوب والثاني لا تجب الظهر والمغرب بما ذكر بل لا بد من زياده اربع ركعات للظهر في المقيم وركعتين في المسافر وثلاث للمغرب لان جمع الصلاتين الم",
+        "end_time": 618.576,
+        "formatted_timestamp": "9:59",
+        "highlighted_content": null,
+        "id": 23047349,
+        "start_time": 599.056,
+        "url": "https://faqieh.com/ar/media/905823?t=599.056"
+      },
+      {
+        "content": "الحق به انما يتحقق اذا تمت الاولي وشرع في الثانيه في الوقت ولا تجب واحده من انتهينا الان هذه الان يعني كاحتراز ايش قال قال ولا",
+        "end_time": 635.962,
+        "formatted_timestamp": "10:18",
+        "highlighted_content": null,
+        "id": 23047350,
+        "start_time": 618.576,
+        "url": "https://faqieh.com/ar/media/905823?t=618.576"
+      },
+      {
+        "content": "على العباره ولا تجب واحده من الصبح والعصر والعشاء بإدراك جزء مما بعدها يعني ما في جمع بين الصبح ولا تجب واحده",
+        "end_time": 653.05,
+        "formatted_timestamp": "10:36",
+        "highlighted_content": null,
+        "id": 23047351,
+        "start_time": 636.038,
+        "url": "https://faqieh.com/ar/media/905823?t=636.038"
+      },
+      {
+        "content": "من الصبح والعصر والعشاء بإدراك جزء مما بعدها لانتفاء الجمع بينهما إدراك بإدراك الأخيرة الثانية تجب الأولى إذا كان يمكن الجمع بينهما ولا يشترط في الوجوب إدراك زمن الطهارة",
+        "end_time": 674.65,
+        "formatted_timestamp": "10:54",
+        "highlighted_content": null,
+        "id": 23047352,
+        "start_time": 654.662,
+        "url": "https://faqieh.com/ar/media/905823?t=654.662"
+      },
+      {
+        "content": "ولكن يشترط فيه امتداد السلامة من الموانع. زمن إمكان الطهارة والصلاة طيب الآن مسألة ثانية ولو بلغ بالسن هذه الصورة يعني تكاد تكون افتراضية ولو بلغ بالسن",
+        "end_time": 699.13,
+        "formatted_timestamp": "11:15",
+        "highlighted_content": null,
+        "id": 23047353,
+        "start_time": 675.462,
+        "url": "https://faqieh.com/ar/media/905823?t=675.462"
+      },
+      {
+        "content": "أتمها ولو بلغ فيها أي وهو في الصلاة وصل حد البلوغ بالسن لأنه البلوغ إما أن يكون بالطبيعة",
+        "end_time": 716.026,
+        "formatted_timestamp": "11:40",
+        "highlighted_content": null,
+        "id": 23047354,
+        "start_time": 700.102,
+        "url": "https://faqieh.com/ar/media/905823?t=700.102"
+      },
+      {
+        "content": "وقد مر معنا واما ان يكون بالسن السن تسع سنين في الانثى تسع سنين الامكان",
+        "end_time": 729.178,
+        "formatted_timestamp": "11:56",
+        "highlighted_content": null,
+        "id": 23047355,
+        "start_time": 716.774,
+        "url": "https://faqieh.com/ar/media/905823?t=716.774"
+      },
+      {
+        "content": "فبلغت بالسن أتم بلغت بالسن وهي في في الصلاه وجب عليها الاتمام ولكن هل تجزئها هذه الصلاه ام تعيدها قال لا تجزئها أتمها وجوبا وأجزأته على الصحيح",
+        "end_time": 747.248,
+        "formatted_timestamp": "12:09",
+        "highlighted_content": null,
+        "id": 23047356,
+        "start_time": 729.894,
+        "url": "https://faqieh.com/ar/media/905823?t=729.894"
+      },
+      {
+        "content": "على الصحيح انها تجزئه لا يقضيها ايضا لا لا يعيدها مره ثانيه والثاني لا يجب اتمامه بل يستحب الصحيح انها انه يتمها وجوبا لانه لانه لما بدأ بها",
+        "end_time": 766.016,
+        "formatted_timestamp": "12:27",
+        "highlighted_content": null,
+        "id": 23047357,
+        "start_time": 747.248,
+        "url": "https://faqieh.com/ar/media/905823?t=747.248"
+      },
+      {
+        "content": "بدأ بها وهي صحيحة فيمكن والصحيح يبنى على الصحيح ما بنى على على أساس باطل بنى على أساس صحيح أو صورة أخرى أو بلغ بعدها في الوقت بالسن أو الاحتلام أو الحيض فلا إعادة على الصحيح",
+        "end_time": 785.792,
+        "formatted_timestamp": "12:46",
+        "highlighted_content": null,
+        "id": 23047358,
+        "start_time": 766.016,
+        "url": "https://faqieh.com/ar/media/905823?t=766.016"
+      },
+      {
+        "content": "لا يعيد إذن إن بلغ وهو في الصلاة أتم الصلاة ولكن لو أنه صلى أو لو ولكن لو أنه صلى",
+        "end_time": 802.17,
+        "formatted_timestamp": "13:05",
+        "highlighted_content": null,
+        "id": 23047359,
+        "start_time": 785.792,
+        "url": "https://faqieh.com/ar/media/905823?t=785.792"
+      },
+      {
+        "content": "بلغ بعدها في الوقت بالسن أو الاحتلام أو الحيض فلا إعادة على الصحيح صلت الظهر",
+        "end_time": 817.242,
+        "formatted_timestamp": "13:23",
+        "highlighted_content": null,
+        "id": 23047360,
+        "start_time": 803.558,
+        "url": "https://faqieh.com/ar/media/905823?t=803.558"
+      },
+      {
+        "content": "بعد نصف ساعة جاءه الحيض لأول مرة صلاتها التي فتبني على ما صح لا تعيد هذه الصلاه ايضا ولذلك قال فلا اعاده على الصحيح لانها صلتها او لانه صلاها وهي صحيحه وقد مضت على الصحه فلا يعيد",
+        "end_time": 843.162,
+        "formatted_timestamp": "13:37",
+        "highlighted_content": null,
+        "id": 23047361,
+        "start_time": 817.862,
+        "url": "https://faqieh.com/ar/media/905823?t=817.862"
+      },
+      {
+        "content": "ولو حاضت أو نفست أو جن أو أغمي عليه أول الوقت",
+        "end_time": 850.778,
+        "formatted_timestamp": "14:03",
+        "highlighted_content": null,
+        "id": 23047362,
+        "start_time": 843.238,
+        "url": "https://faqieh.com/ar/media/905823?t=843.238"
+      },
+      {
+        "content": "واستغرقه ما ذكر وجبت تلك الصلاة إن أدرك من إن أدرك من عرض من عرض من عرض له ذلك قبل",
+        "end_time": 863.568,
+        "formatted_timestamp": "14:11",
+        "highlighted_content": null,
+        "id": 23047363,
+        "start_time": 851.174,
+        "url": "https://faqieh.com/ar/media/905823?t=851.174"
+      },
+      {
+        "content": "ما يعرض قدر الفرض كما ذكرنا المسألة الثانية هذه بعد دخل الوقت دخل الوقت بعد عشر دقائق وهو صاحي لا شيء فيه",
+        "end_time": 880.474,
+        "formatted_timestamp": "14:23",
+        "highlighted_content": null,
+        "id": 23047364,
+        "start_time": 863.568,
+        "url": "https://faqieh.com/ar/media/905823?t=863.568"
+      },
+      {
+        "content": "بعد عشر دقائق اغمي عليه ثم صحى بعد بعد ساعه ساعتين ثلاث ساعات ما بهمنا",
+        "end_time": 889.728,
+        "formatted_timestamp": "14:41",
+        "highlighted_content": null,
+        "id": 23047365,
+        "start_time": 881.958,
+        "url": "https://faqieh.com/ar/media/905823?t=881.958"
+      },
+      {
+        "content": "هل يقضي هذه الصلاه؟ قال نعم يقضيها، ليه؟ لانه ادرك جزءا من الوقت يمكنه ان يقيم فيها الصلاه، ادركه من بدايه الوقت. فاذا بمجرد ما ودخول الوقت دخول الوقت",
+        "end_time": 909.392,
+        "formatted_timestamp": "14:49",
+        "highlighted_content": null,
+        "id": 23047366,
+        "start_time": 889.728,
+        "url": "https://faqieh.com/ar/media/905823?t=889.728"
+      },
+      {
+        "content": "سبب للوجوب هذا إذا دخل الوقت وجب عليه أن يصلي وجوبا موسعا",
+        "end_time": 917.69,
+        "formatted_timestamp": "15:09",
+        "highlighted_content": null,
+        "id": 23047367,
+        "start_time": 909.392,
+        "url": "https://faqieh.com/ar/media/905823?t=909.392"
+      },
+      {
+        "content": "حتى يمضي إلى أن يبقى من الوقت مقدار ما يسع الفرد ينقلب هذا الوجوب الموسع إلى وجوب مضيق ضاق ضاق عليه فلا يجوز أن يعني لا يصلي السنة حتى",
+        "end_time": 936.666,
+        "formatted_timestamp": "15:18",
+        "highlighted_content": null,
+        "id": 23047368,
+        "start_time": 918.086,
+        "url": "https://faqieh.com/ar/media/905823?t=918.086"
+      },
+      {
+        "content": "بقي ما يتسع للفرض فقط يصلي الفرض ثم بعد ذلك يقضي السنن قضاء ما نفي بالسنه ولو حاضت او جن اول الوقت وجبت تلك الصلاه ان ادرك من عرض من عرض له ذلك قبل ما عرض",
+        "end_time": 956.752,
+        "formatted_timestamp": "15:36",
+        "highlighted_content": null,
+        "id": 23047369,
+        "start_time": 936.998,
+        "url": "https://faqieh.com/ar/media/905823?t=936.998"
+      },
+      {
+        "content": "أ قدر الفرض كأخف ما يمكن يعني الواجب يقرأ كأخف ما يمكنه لتمكنه من فعله بان كان متطهرا اذا لا تشترط الطهاره كما ذكر بان كان متطهرا فان لم تجزئ طهارته قبل الوقت",
+        "end_time": 977.52,
+        "formatted_timestamp": "15:56",
+        "highlighted_content": null,
+        "id": 23047370,
+        "start_time": 956.752,
+        "url": "https://faqieh.com/ar/media/905823?t=956.752"
+      },
+      {
+        "content": "كالمتهم اشترط إدراك زمن الطهارة أيضا وإلا أي وإن لم يدرك قدر الفرض فلا تجب تلك الصلاة",
+        "end_time": 987.834,
+        "formatted_timestamp": "16:17",
+        "highlighted_content": null,
+        "id": 23047371,
+        "start_time": 977.52,
+        "url": "https://faqieh.com/ar/media/905823?t=977.52"
+      },
+      {
+        "content": "لو مثلا شوف في فرق اول الوقت واخر الوقت لو ادرك من اول الوقت لو ادرك من اخر الوقت مقدار ما يكبر للاحرام وجب عليه وجبت هذه الصلاه وثبتت في ذمته لو",
+        "end_time": 1008.624,
+        "formatted_timestamp": "16:28",
+        "highlighted_content": null,
+        "id": 23047372,
+        "start_time": 988.87,
+        "url": "https://faqieh.com/ar/media/905823?t=988.87"
+      },
+      {
+        "content": "أدرك من أول الوقت ما يتسع لركعة ثم ثم أغمي عليه هل يجب عليه أن يقضي هذا الوقت؟ لا",
+        "end_time": 1027.098,
+        "formatted_timestamp": "16:48",
+        "highlighted_content": null,
+        "id": 23047373,
+        "start_time": 1008.624,
+        "url": "https://faqieh.com/ar/media/905823?t=1008.624"
+      },
+      {
+        "content": "لو أدرك من أول الوقت مقدار ما يسع مقدار ما يسع ما يجب في الصلاه ادرك لو بدي اصلي فرض الظهر فرض الظهر اربع ركعات قرات الفاتحه فقط في في هذه الركعات الله اكبر سبحان رب العالمين يعني اقل ما يجب بده تقريبا ست دقائق سبع دقائق فلو",
+        "end_time": 1052.656,
+        "formatted_timestamp": "17:07",
+        "highlighted_content": null,
+        "id": 23047374,
+        "start_time": 1027.558,
+        "url": "https://faqieh.com/ar/media/905823?t=1027.558"
+      },
+      {
+        "content": "أو أدرك من أول الوقت ما أكثر ست دقائق أو سبع دقائق أو أكثر",
+        "end_time": 1060.346,
+        "formatted_timestamp": "17:32",
+        "highlighted_content": null,
+        "id": 23047375,
+        "start_time": 1052.656,
+        "url": "https://faqieh.com/ar/media/905823?t=1052.656"
+      },
+      {
+        "content": "ثبت الفرض في ذمته ويجب عليه قضاؤه بعد ان يصحو من اغمائه يقضي هذا الوقت ليه؟ لانه ادرك زمنا يتسع للصلاه صارت واضحه المساله طيب",
+        "end_time": 1079.098,
+        "formatted_timestamp": "17:40",
+        "highlighted_content": null,
+        "id": 23047376,
+        "start_time": 1060.646,
+        "url": "https://faqieh.com/ar/media/905823?t=1060.646"
+      },
+      {
+        "content": "فصل في الأذان. طيب فصل في الأذان بس ننبه إلى قضية ثم نقرأ مجرد قراءة واضحة ما تحتاج إلى بيان. الأذان كما نعلم معناه الإعلام بدخول الإعلام.",
+        "end_time": 1100.826,
+        "formatted_timestamp": "18:01",
+        "highlighted_content": null,
+        "id": 23047377,
+        "start_time": 1081.222,
+        "url": "https://faqieh.com/ar/media/905823?t=1081.222"
+      },
+      {
+        "content": "ومنه قوله تعالى: وَأَدِّنْ فِي النَّاسِ يَأْتُوكَ وأذن في الناس بالحج. علمهم. أذن بيسمعوا وينادي. قال كيف ألم أن أنادي أنادي أهل قال نعم عليك الأذان وعلينا الإجابة. أذن ويسمع كل ويسمع ويسمع كل بني آدم وهم في",
+        "end_time": 1125.658,
+        "formatted_timestamp": "18:21",
+        "highlighted_content": null,
+        "id": 23047378,
+        "start_time": 1101.894,
+        "url": "https://faqieh.com/ar/media/905823?t=1101.894"
+      },
+      {
+        "content": "اصلاب ابائهم وامهاتهم فمن اجاب وقال نعم يحج ومن لم يجب معنى ذلك لا لا يقسم له الحج فعلى اي حال الاذان معناه الاعلام لكن لما راى",
+        "end_time": 1145.882,
+        "formatted_timestamp": "18:46",
+        "highlighted_content": null,
+        "id": 23047379,
+        "start_time": 1126.31,
+        "url": "https://faqieh.com/ar/media/905823?t=1126.31"
+      },
+      {
+        "content": "لما كان الصحابة مجتمعين وتحادثوا في شأن الإعلام عن دخول الوقت، فقال بعضهم:",
+        "end_time": 1157.76,
+        "formatted_timestamp": "19:06",
+        "highlighted_content": null,
+        "id": 23047380,
+        "start_time": 1146.726,
+        "url": "https://faqieh.com/ar/media/905823?t=1146.726"
+      },
+      {
+        "content": "كما هو في حديث عبد الله بن زيد فقال بعضهم نتخذ ناقوسا كناقوس النصارى فلم يعجب النبي صلى يعجب النبي صلى الله عليه وسلم هذا الراي",
+        "end_time": 1177.53,
+        "formatted_timestamp": "19:17",
+        "highlighted_content": null,
+        "id": 23047381,
+        "start_time": 1157.76,
+        "url": "https://faqieh.com/ar/media/905823?t=1157.76"
+      },
+      {
+        "content": "وقال بعضهم: نتخذ بوقا كبوق اليهود زميرة مو زميرة حسن زميرة لا زميرة الزمر يعني البوق اللي على شكل المكبر",
+        "end_time": 1193.626,
+        "formatted_timestamp": "19:37",
+        "highlighted_content": null,
+        "id": 23047382,
+        "start_time": 1177.894,
+        "url": "https://faqieh.com/ar/media/905823?t=1177.894"
+      },
+      {
+        "content": "مو زمر زمر اهل البوادي هذا اسمه بوق نتخذ بوقا كبوق اليهود فلم يعجب النبي صلى الله عليه وسلم هذا الراي ثم تفرق القوم ولم ينزل شيء",
+        "end_time": 1213.69,
+        "formatted_timestamp": "19:53",
+        "highlighted_content": null,
+        "id": 23047383,
+        "start_time": 1193.926,
+        "url": "https://faqieh.com/ar/media/905823?t=1193.926"
+      },
+      {
+        "content": "وإذا بعبد الله بن زيد يرى في المنام شخصا شخصا بدأ يحد يحدثه بدنا شيء ندخل فيه نعلم الناس فيه بدخول وقت الصلاة",
+        "end_time": 1234.458,
+        "formatted_timestamp": "20:14",
+        "highlighted_content": null,
+        "id": 23047384,
+        "start_time": 1214.822,
+        "url": "https://faqieh.com/ar/media/905823?t=1214.822"
+      },
+      {
+        "content": "قال كذا كذا، قال: لا، ألا أعلمك خيرا من هذا؟ قال: نعم، قال",
+        "end_time": 1243.674,
+        "formatted_timestamp": "20:36",
+        "highlighted_content": null,
+        "id": 23047385,
+        "start_time": 1236.23,
+        "url": "https://faqieh.com/ar/media/905823?t=1236.23"
+      },
+      {
+        "content": "قل الله أكبر الله أكبر الله أكبر الله أكبر إلى آخر الأذان فلما استيقظ أسرع إلى النبي صلى الله عليه وسلم",
+        "end_time": 1257.402,
+        "formatted_timestamp": "20:43",
+        "highlighted_content": null,
+        "id": 23047386,
+        "start_time": 1243.942,
+        "url": "https://faqieh.com/ar/media/905823?t=1243.942"
+      },
+      {
+        "content": "قال الرؤيا كذا وكذا وجاء عمر بن الخطاب رضي الله عنه وقال والله يا رسول الله لقد رأيت مثل الذي رأى نفس الرؤيا شفتها أنا",
+        "end_time": 1271.226,
+        "formatted_timestamp": "20:57",
+        "highlighted_content": null,
+        "id": 23047387,
+        "start_time": 1257.414,
+        "url": "https://faqieh.com/ar/media/905823?t=1257.414"
+      },
+      {
+        "content": "فأمر النبي صلى الله عليه وسلم أن يؤذن، هل أمر النبي بلالا بالتأذين بناء على الرؤية؟ أو أيش؟",
+        "end_time": 1286.33,
+        "formatted_timestamp": "21:12",
+        "highlighted_content": null,
+        "id": 23047388,
+        "start_time": 1272.838,
+        "url": "https://faqieh.com/ar/media/905823?t=1272.838"
+      },
+      {
+        "content": "ما هو بناء على رؤيا عبد الله بن زيد نزل الوحي في تلك الاونه بس هذه النقطه ننتبه عليها لم يامر النبي صلى الله عليه وسلم بالتاذين بناء على رؤيا عبد الله بن زيد ولا بناء على رؤيا عمر",
+        "end_time": 1305.242,
+        "formatted_timestamp": "21:26",
+        "highlighted_content": null,
+        "id": 23047389,
+        "start_time": 1286.438,
+        "url": "https://faqieh.com/ar/media/905823?t=1286.438"
+      },
+      {
+        "content": "الأحكام لا تؤخذ من الرؤى والأحلام ولكن وافق نزول الوحي مجيء عبد الله بن زيد وعمر بن الخطاب",
+        "end_time": 1320.826,
+        "formatted_timestamp": "21:47",
+        "highlighted_content": null,
+        "id": 23047390,
+        "start_time": 1307.014,
+        "url": "https://faqieh.com/ar/media/905823?t=1307.014"
+      },
+      {
+        "content": "بصيغة الأذان نفسها، فقال أمر النبي صلى الله عليه وسلم بلالا أن يؤذن",
+        "end_time": 1329.882,
+        "formatted_timestamp": "22:01",
+        "highlighted_content": null,
+        "id": 23047391,
+        "start_time": 1321.19,
+        "url": "https://faqieh.com/ar/media/905823?t=1321.19"
+      },
+      {
+        "content": "هذه النقطة فقط والآن نقرأ قراءة تفضل اقرأ بسم الله فصل في بيان الأذان والإقامة الأذان بالمعجمة والإقامة أي كل منهما بالمعجم أذان مو أذان يعني ما نقول أذان بدون نقطة لا بالإعجام",
+        "end_time": 1349.712,
+        "formatted_timestamp": "22:09",
+        "highlighted_content": null,
+        "id": 23047392,
+        "start_time": 1329.958,
+        "url": "https://faqieh.com/ar/media/905823?t=1329.958"
+      },
+      {
+        "content": "بالنقط يعني اذان بالذال هذا معنى الاعجام نعم كل منهما سنه مؤكده لمواظبه السلف والخلف عليها عليهما وقيل فرض كفايه لانهما قيل فرض لكن الصحيح انها سنه مؤكده",
+        "end_time": 1369.392,
+        "formatted_timestamp": "22:29",
+        "highlighted_content": null,
+        "id": 23047393,
+        "start_time": 1349.712,
+        "url": "https://faqieh.com/ar/media/905823?t=1349.712"
+      },
+      {
+        "content": "لانهما من شعائر الاسلام الظاهره. فان اتفق اهل بلد على تركهما قوتلوا على الثاني دون الاول. قولي على على الداء على على القول الذي يقول بانها فرض كفايه. في قولان الصحيح انها سنه مؤكده.",
+        "end_time": 1389.072,
+        "formatted_timestamp": "22:49",
+        "highlighted_content": null,
+        "id": 23047394,
+        "start_time": 1369.392,
+        "url": "https://faqieh.com/ar/media/905823?t=1369.392"
+      },
+      {
+        "content": "وقيل الأذان والإقامة فرض كفاية على هذا استدلالا بقوله تعالى بقول النبي صلى الله عليه وسلم لبعض القوم جاؤوا وجاؤوا اليه عليه الصلاه والسلام وعلمهم اكثر من واحد قال فليؤد قال لهم",
+        "end_time": 1414.896,
+        "formatted_timestamp": "23:09",
+        "highlighted_content": null,
+        "id": 23047395,
+        "start_time": 1389.072,
+        "url": "https://faqieh.com/ar/media/905823?t=1389.072"
+      },
+      {
+        "content": "في النهاية فليؤذ إذا حضرت الصلاة كذا كذا فليؤذن أحدكم فليؤذن أحدكم وليؤمكم أكبركم فليؤذن",
+        "end_time": 1429.466,
+        "formatted_timestamp": "23:34",
+        "highlighted_content": null,
+        "id": 23047396,
+        "start_time": 1414.896,
+        "url": "https://faqieh.com/ar/media/905823?t=1414.896"
+      },
+      {
+        "content": "الفعل فعل مضارع مسبوق بلام الامر هذه الصيغه هذه من صيغ الوجوب من الصيغ التي تدل على وجوب المامور به قد ياتيون بالامر وامر اهلك بالصلاه وقد يكون",
+        "end_time": 1449.392,
+        "formatted_timestamp": "23:49",
+        "highlighted_content": null,
+        "id": 23047397,
+        "start_time": 1429.638,
+        "url": "https://faqieh.com/ar/media/905823?t=1429.638"
+      },
+      {
+        "content": "يكون الامر بفعل المضارع المسبوق بلام الامر وقد يكون وقد يعني نقول بالوجوب بناء علي",
+        "end_time": 1461.152,
+        "formatted_timestamp": "24:09",
+        "highlighted_content": null,
+        "id": 23047398,
+        "start_time": 1449.392,
+        "url": "https://faqieh.com/ar/media/905823?t=1449.392"
+      },
+      {
+        "content": "بناء على الاسم المؤكد لفعله او نقول المفعول المطلق كقوله صلى الله عليه وسلم ل لآل ياسر صبرا ال ياسر يعني اصبروا صبرا فكل هذه الصيغ",
+        "end_time": 1480.848,
+        "formatted_timestamp": "24:21",
+        "highlighted_content": null,
+        "id": 23047399,
+        "start_time": 1461.152,
+        "url": "https://faqieh.com/ar/media/905823?t=1461.152"
+      },
+      {
+        "content": "تدل على الوجوب فليؤذن اذا يدل على الوجوب فليؤذن دليل القول بان الاذان والاقامه فرض كفايه نعم",
+        "end_time": 1494.682,
+        "formatted_timestamp": "24:40",
+        "highlighted_content": null,
+        "id": 23047400,
+        "start_time": 1480.848,
+        "url": "https://faqieh.com/ar/media/905823?t=1480.848"
+      },
+      {
+        "content": "وإنما يشرعان للمكتوبة دون النافلة، ويقال في العيد ونحوه، مما تشرع فيه الجماعة كالكسوف والاستسقاء والتراويح، الصلاة جامعة، لوروده في حديث الشيخين في الكسوف ويقاس به نحوها. الصلاة الجامعة فيها.",
+        "end_time": 1514.8,
+        "formatted_timestamp": "24:55",
+        "highlighted_content": null,
+        "id": 23047401,
+        "start_time": 1495.046,
+        "url": "https://faqieh.com/ar/media/905823?t=1495.046"
+      },
+      {
+        "content": "إعرابات كثيرة أريح هذه الإعرابات الصلاة جامعة خلاص من تمندخل حالنا بمتاهات النحويين نعم لوروده",
+        "end_time": 1526.458,
+        "formatted_timestamp": "25:14",
+        "highlighted_content": null,
+        "id": 23047402,
+        "start_time": 1514.8,
+        "url": "https://faqieh.com/ar/media/905823?t=1514.8"
+      },
+      {
+        "content": "لوروده في حديث الشيخين في الكسوف ويقاس به نحوه ونصب الصلاه على الاغراء وجامعه على الحال الصلاه جامعه الصلاه جامعه على انها على انها مضبوطه بنصب الاول",
+        "end_time": 1546.8,
+        "formatted_timestamp": "25:27",
+        "highlighted_content": null,
+        "id": 23047403,
+        "start_time": 1527.046,
+        "url": "https://faqieh.com/ar/media/905823?t=1527.046"
+      },
+      {
+        "content": "ونصب الثاني الصلاة مفعول به على الإغراء جامعة حال لكن أيسر الإعرابات الصلاة جامعة كما قاله في الدقائق",
+        "end_time": 1565.498,
+        "formatted_timestamp": "25:46",
+        "highlighted_content": null,
+        "id": 23047404,
+        "start_time": 1546.8,
+        "url": "https://faqieh.com/ar/media/905823?t=1546.8"
+      },
+      {
+        "content": "والجديد ندبه أي الأذان للمنفرد بالصلاة في صحراء أو بلد إن لم يبلغه أذان المؤذنين وكذا إن بلغه كما صححه المصنف في التحقيق والتنقيح والأصل فيه الحديث الآتي والقديم لا يندب له للمنفرد",
+        "end_time": 1585.296,
+        "formatted_timestamp": "26:05",
+        "highlighted_content": null,
+        "id": 23047405,
+        "start_time": 1565.542,
+        "url": "https://faqieh.com/ar/media/905823?t=1565.542"
+      },
+      {
+        "content": "يعني نقول ال الأذان الأذان سنة مؤكدة للجماعة وللمنفرد للجماعة للجماعة متفق عليه ولل والجديد ندبه أيضا للمنفرد",
+        "end_time": 1605.114,
+        "formatted_timestamp": "26:25",
+        "highlighted_content": null,
+        "id": 23047406,
+        "start_time": 1585.296,
+        "url": "https://faqieh.com/ar/media/905823?t=1585.296"
+      },
+      {
+        "content": "أنه مندوب أيضا ولو كان منفردا والقديم لا يندب له لأن المقصود من الأذان الإعلام وهو منتفخ في المنفرد قال الرافعي بعد ذكر القولين كالوجيز والجمهور والجمهور اقتصروا على أنه يؤذن ولم يتعرضوا للخلاف",
+        "end_time": 1625.472,
+        "formatted_timestamp": "26:45",
+        "highlighted_content": null,
+        "id": 23047407,
+        "start_time": 1605.542,
+        "url": "https://faqieh.com/ar/media/905823?t=1605.542"
+      },
+      {
+        "content": "وأفصح في الروضة بترجيح طريقهم واكتفى عنها هنا بذكر الجديد كالمحرر ويكفي في أذانه إسماع نفسه بخلاف أذان الإعلام. نعم.",
+        "end_time": 1640.026,
+        "formatted_timestamp": "27:05",
+        "highlighted_content": null,
+        "id": 23047408,
+        "start_time": 1625.472,
+        "url": "https://faqieh.com/ar/media/905823?t=1625.472"
+      },
+      {
+        "content": "ويرفع صوته ندبا هذا المؤذن الجماعه مؤذن المسجد اما انا لو بدي الان اروح اذن دخلت المسجد اذن يستحب لي ان اذن ان كنا جماعه فالاذان مستحب ثم نقيم وان كنت منفردا لوحدي بدي اصلي اؤذن ايضا",
+        "end_time": 1659.952,
+        "formatted_timestamp": "27:20",
+        "highlighted_content": null,
+        "id": 23047409,
+        "start_time": 1640.198,
+        "url": "https://faqieh.com/ar/media/905823?t=1640.198"
+      },
+      {
+        "content": "ولكن ما بمسك ما امسك المكبر واذن بعد الناس يقولوا معناها صار الناس صلوا وراحوا معناها نحن غلطانين بصلاتنا الى اخره خاصه الذين لم ياتوا الى المسجد الساعه خربانه الى اخره نعم روى البخاري عن عبد الله بن عبد الرحمن بن ابي صعصع",
+        "end_time": 1679.472,
+        "formatted_timestamp": "27:39",
+        "highlighted_content": null,
+        "id": 23047410,
+        "start_time": 1659.952,
+        "url": "https://faqieh.com/ar/media/905823?t=1659.952"
+      },
+      {
+        "content": "أن أبا سعيد الخدري رضي الله عنه قال له: إني أراك تحب الغنم والبادية فإذا كنت في غنمك أو باديتك فأذنت للسلامة إني أراك هذا من كلام النبي عليه الصلاة والسلام لأبي سعيد أن أبا سعيد الخدري قال له إني أراك تحب البادئ",
+        "end_time": 1698.992,
+        "formatted_timestamp": "27:59",
+        "highlighted_content": null,
+        "id": 23047411,
+        "start_time": 1679.472,
+        "url": "https://faqieh.com/ar/media/905823?t=1679.472"
+      },
+      {
+        "content": "الغنم والباديه فاذا كنت في غنمك او باديتك فاذنت للصلاه فارفع صوتك بالنداء فانه لا يسمع مدى صوت المؤذن جن ولا انس ولا شيء الا شهد له يوم القيامه سمعته من رسول الله صلى الله عليه وسلم اي سمعت ما قلت",
+        "end_time": 1718.512,
+        "formatted_timestamp": "28:18",
+        "highlighted_content": null,
+        "id": 23047412,
+        "start_time": 1698.992,
+        "url": "https://faqieh.com/ar/media/905823?t=1698.992"
+      },
+      {
+        "content": "لك بخطاب لي كما فهمه الوار الماوردي والامام والغذا والغزالي واورده باللفظ الدال على ذلك ليظهر الاستدلال به على اذان المنفرد ورفع صوته به وقيل ان ضمير سمعته لقوله لا يسمع الى اخره",
+        "end_time": 1738.032,
+        "formatted_timestamp": "28:38",
+        "highlighted_content": null,
+        "id": 23047413,
+        "start_time": 1718.512,
+        "url": "https://faqieh.com/ar/media/905823?t=1718.512"
+      },
+      {
+        "content": "فقط الا بمسجد وقعت فيه جماعه لا لا نرفع اصوات نرفع الصوت في غير المسجد الذي صلي الان صلينا الظهر جاء واحد كما ذكرنا واراد ان يصلي لا يرفع صوته يرفع صوته بمقدار ما يسمع هو فقط",
+        "end_time": 1760.304,
+        "formatted_timestamp": "28:58",
+        "highlighted_content": null,
+        "id": 23047414,
+        "start_time": 1738.032,
+        "url": "https://faqieh.com/ar/media/905823?t=1738.032"
+      },
+      {
+        "content": "نعم قال في الروضة كأصلها \"وانصرفوا\" أي فلا يرفع في ذلك لئلا يتوهم السامعون دخول وقت صلاة أخرى سيما في يوم الغيم وذكر المسجد جري على الغالب ومثله الرباط ونحوه من أمكنة الجماعة.",
+        "end_time": 1782.224,
+        "formatted_timestamp": "29:20",
+        "highlighted_content": null,
+        "id": 23047415,
+        "start_time": 1760.304,
+        "url": "https://faqieh.com/ar/media/905823?t=1760.304"
+      },
+      {
+        "content": "هذا على الغالب انه فيها جماعه لكن حتى لو صلينا في البيت جماعه نؤذن لو قام هو وزوجته يصليان يؤذن ويقيم مع زوجته بالبيت بمقدار ما يسمعان",
+        "end_time": 1796.288,
+        "formatted_timestamp": "29:42",
+        "highlighted_content": null,
+        "id": 23047416,
+        "start_time": 1782.224,
+        "url": "https://faqieh.com/ar/media/905823?t=1782.224"
+      },
+      {
+        "content": "ما راح يفتح الشبابيك ويصير يأذن نعم ولو أقيمت جماعة ثانية في المسجد سن لهم الأذان في الأظهر ولا يرفع فيه الصوت خوف اللبس على السامعين تمام وتسن الإقامة في المسألتين على القولين فيهما",
+        "end_time": 1815.2,
+        "formatted_timestamp": "29:56",
+        "highlighted_content": null,
+        "id": 23047417,
+        "start_time": 1796.288,
+        "url": "https://faqieh.com/ar/media/905823?t=1796.288"
+      },
+      {
+        "content": "ويقيم للفائتة من يريد فعلها، ولا يؤذن لها في الجديد. والقديم يؤذن لها: أي حيث تفعل الجماعة، ليجامع القديم.",
+        "end_time": 1829.114,
+        "formatted_timestamp": "30:15",
+        "highlighted_content": null,
+        "id": 23047418,
+        "start_time": 1815.2,
+        "url": "https://faqieh.com/ar/media/905823?t=1815.2"
+      },
+      {
+        "content": "ليجامع القديم السابق في المؤداة. شوف كلمة مختصرة. إن كانوا فاتتهم الصلاة بهذه الجماعة.",
+        "end_time": 1842.394,
+        "formatted_timestamp": "30:30",
+        "highlighted_content": null,
+        "id": 23047419,
+        "start_time": 1830.278,
+        "url": "https://faqieh.com/ar/media/905823?t=1830.278"
+      },
+      {
+        "content": "فاتتهم صلاة الظهر والعصر والمغرب كمان حتى وقد فات ذلك على النبي صلى الله عليه وسلم ثم لم بسبب القتال في معركة الخندق ففي هذه الحال يؤذن",
+        "end_time": 1862.768,
+        "formatted_timestamp": "30:42",
+        "highlighted_content": null,
+        "id": 23047420,
+        "start_time": 1842.822,
+        "url": "https://faqieh.com/ar/media/905823?t=1842.822"
+      },
+      {
+        "content": "أحدهم ثم يقيم للأولى ثم يقيم للثانية ثم للثالثة ثم للرابعة إلى آخره.",
+        "end_time": 1871.536,
+        "formatted_timestamp": "31:02",
+        "highlighted_content": null,
+        "id": 23047421,
+        "start_time": 1862.768,
+        "url": "https://faqieh.com/ar/media/905823?t=1862.768"
+      },
+      {
+        "content": "اذا يؤذن اذانا واحدا للاولى والمكتوبات الباقيات يقيم لكل واحدة ان كانوا جماعة وان كان منفردا ايضا هذه خلاصة المسالة كلها وان كان منفردا وعليه صلوات يريد ان يقضيها",
+        "end_time": 1891.418,
+        "formatted_timestamp": "31:11",
+        "highlighted_content": null,
+        "id": 23047422,
+        "start_time": 1871.536,
+        "url": "https://faqieh.com/ar/media/905823?t=1871.536"
+      },
+      {
+        "content": "سواء فاتته لعذر أو لغير عذر يؤذن للأولى ثم يقيم لكل فائتة إقامة فقط. فاته خمس صلوات ويريد أن يقضي يؤذن للأولى ثم يقيم لكل فائتة إقامة فقط. فاته خمس صلوات ويريد أن يقضي.",
+        "end_time": 1909.914,
+        "formatted_timestamp": "31:32",
+        "highlighted_content": null,
+        "id": 23047423,
+        "start_time": 1892.806,
+        "url": "https://faqieh.com/ar/media/905823?t=1892.806"
+      },
+      {
+        "content": "الصبح يؤذن للصبح ويصلي ثم يقيم للظهر ثم يقيم للعصر ثم يقيم للمغرب ثم يقيم للعشاء نعم",
+        "end_time": 1920.634,
+        "formatted_timestamp": "31:50",
+        "highlighted_content": null,
+        "id": 23047424,
+        "start_time": 1910.086,
+        "url": "https://faqieh.com/ar/media/905823?t=1910.086"
+      },
+      {
+        "content": "فإنه إذا لم يؤذن المنفرد لها فالفائتة أولى، كما قاله الرافعي، وعلى ما تقدم عنه من اقتصار الجمهور في المؤداة، على أنه يؤذن",
+        "end_time": 1936.176,
+        "formatted_timestamp": "32:01",
+        "highlighted_content": null,
+        "id": 23047425,
+        "start_time": 1921.734,
+        "url": "https://faqieh.com/ar/media/905823?t=1921.734"
+      },
+      {
+        "content": "يجري القديم هنا على إطلاقه ويدل للجديد حديث أبي سعيد الخدري رضي الله عنه أنه صلى الله عليه وسلم فاته يوم الخندق الظهر والعصر والمغرب فدعا بلالا أنه فاته يوم الخندق الظهر الظهر والعصر والمغرب فدعا بلالا",
+        "end_time": 1955.872,
+        "formatted_timestamp": "32:16",
+        "highlighted_content": null,
+        "id": 23047426,
+        "start_time": 1936.176,
+        "url": "https://faqieh.com/ar/media/905823?t=1936.176"
+      },
+      {
+        "content": "فامره فاقام الظهر فصلاها ثم اقام العصر فصلاها ثم اقام المغرب فصلاها ثم اقام العشاء فصلاها اذا اذن اذن للاولى في روايه ثانيه اذن للاولى لكن على اي حال محل الشاهد وين اذن اذن",
+        "end_time": 1975.44,
+        "formatted_timestamp": "32:35",
+        "highlighted_content": null,
+        "id": 23047427,
+        "start_time": 1955.872,
+        "url": "https://faqieh.com/ar/media/905823?t=1955.872"
+      },
+      {
+        "content": "الاولى ثم اقام للثانية ثم اقام للثالث الاولى اقام لها لكن اذن اولا ثم اقام للاولى ثم اقام للثانية فقط اقام بدون اذن ثم اقام للثالثة بدون اذان نعم",
+        "end_time": 1993.274,
+        "formatted_timestamp": "32:55",
+        "highlighted_content": null,
+        "id": 23047428,
+        "start_time": 1975.44,
+        "url": "https://faqieh.com/ar/media/905823?t=1975.44"
+      },
+      {
+        "content": "إيش؟ تقول العشاء مو حاضرة، لماذا لم يؤذن لها؟ العشاء هو يصلي العشاء لماذا لم يؤذن للعشاء أذن الأذان الأول أذن أذن أذن أولا ثم ثم قضى",
+        "end_time": 2020.122,
+        "formatted_timestamp": "33:16",
+        "highlighted_content": null,
+        "id": 23047429,
+        "start_time": 1996.358,
+        "url": "https://faqieh.com/ar/media/905823?t=1996.358"
+      },
+      {
+        "content": "ثم قضى أيش؟ الظهر، ثم العصر بإقامة، ثم المغرب بإقامة",
+        "end_time": 2028.282,
+        "formatted_timestamp": "33:40",
+        "highlighted_content": null,
+        "id": 23047430,
+        "start_time": 2020.582,
+        "url": "https://faqieh.com/ar/media/905823?t=2020.582"
+      },
+      {
+        "content": "فاتته ايش؟ فاته يوم الخندق الظهر والعصر والمغرب فدعا بلالا فامره فاقام الظهر فصلاها ثم اقام العصر فصلاها ثم اقام المغرب فصلاها اين الاذان؟ الاذان اذن قبل الظهر قبل ان يصلي",
+        "end_time": 2048.336,
+        "formatted_timestamp": "33:48",
+        "highlighted_content": null,
+        "id": 23047431,
+        "start_time": 2028.582,
+        "url": "https://faqieh.com/ar/media/905823?t=2028.582"
+      },
+      {
+        "content": "ظهر فيأتي معنا نعم رواه الشافعي واحمد في مسنديهما باسناد صحيح كما قاله في شرح المهذب، واستدل في المهذب للقديم بحديث ابن مسعود رضي الله عنه في ذلك ايضا، وفيه فامر بلالا فاذن ثم فقام فصلى الظهر هذا الدليل الثاني. فصلى العصر.",
+        "end_time": 2072.24,
+        "formatted_timestamp": "34:08",
+        "highlighted_content": null,
+        "id": 23047432,
+        "start_time": 2048.336,
+        "url": "https://faqieh.com/ar/media/905823?t=2048.336"
+      },
+      {
+        "content": "يعني حديث يوضح حديثا اخر ننظر للادله بكمالها فامر بلالا فاذن ثم اقام فصلى الظهر ثم اقام فصلى العصر ثم اقام فصلى المغرب العشاء لحاله ما لنا في اذن للعشاء وصلى",
+        "end_time": 2091.76,
+        "formatted_timestamp": "34:32",
+        "highlighted_content": null,
+        "id": 23047433,
+        "start_time": 2072.24,
+        "url": "https://faqieh.com/ar/media/905823?t=2072.24"
+      },
+      {
+        "content": "إلى آخره رواه الترمذي ففيه زيادة علم زيادة علم بالأذان على الأول فقدم عليه ثم ظهر أنه منقطع فإن الراوي عن المتصورين كما يقولون الزيادة من الثقة مقبولة فيه زيادة علم كلمة كلمة إيش زيادة من",
+        "end_time": 2111.28,
+        "formatted_timestamp": "34:51",
+        "highlighted_content": null,
+        "id": 23047434,
+        "start_time": 2091.76,
+        "url": "https://faqieh.com/ar/media/905823?t=2091.76"
+      },
+      {
+        "content": "من العلم وهي فأمر بلالا فأذن ثم أقام نعم فإن الراوي عن ابن مسعود رضي الله عنه وهو ابنه أبو عبيدة لم يسمعا منه كما قاله الترمذي لصغر سنه فقدم فقدم الأول عليه في الجديد. ترجيح بين الدليلين. قلت: القديم أظهر والله أعلم.",
+        "end_time": 2137.104,
+        "formatted_timestamp": "35:11",
+        "highlighted_content": null,
+        "id": 23047435,
+        "start_time": 2111.28,
+        "url": "https://faqieh.com/ar/media/905823?t=2111.28"
+      },
+      {
+        "content": "لحديث مسلم انه صلى الله عليه وسلم نام هو واصحابه عن الصبح حتى طلعت الشمس فساروا حتى ارتفعت ثم نزل فتوضا ثم اذن بلال للصلاه فصلى رسول الله صلى الله عليه وسلم ركعتين ثم صلى صلاه الغداء. تمام.",
+        "end_time": 2156.954,
+        "formatted_timestamp": "35:37",
+        "highlighted_content": null,
+        "id": 23047436,
+        "start_time": 2137.104,
+        "url": "https://faqieh.com/ar/media/905823?t=2137.104"
+      },
+      {
+        "content": "فإن كان... إذا يؤذن... يؤذن للأولى يؤذنون الحديث ما في غير فاتتهم صلاة الصبح ومع القضاء يؤذن إذا قضى صلاة الصبح فأذن لها قلت هي رقم كم رقم 16",
+        "end_time": 2179.706,
+        "formatted_timestamp": "35:58",
+        "highlighted_content": null,
+        "id": 23047437,
+        "start_time": 2158.278,
+        "url": "https://faqieh.com/ar/media/905823?t=2158.278"
+      },
+      {
+        "content": "مع ذلك أتأكد أن يعني تأكدوا من التي من السابقة أظن السابقة خمستاش وهذه ستاش السابقة مضت",
+        "end_time": 2197.466,
+        "formatted_timestamp": "36:20",
+        "highlighted_content": null,
+        "id": 23047438,
+        "start_time": 2180.166,
+        "url": "https://faqieh.com/ar/media/905823?t=2180.166"
+      },
+      {
+        "content": "15 نعم هي 16 رقم 16 نستفيد من من عد من عد التعقيبات للامام النووي على المحرر بالترقيم فان كانت فوائد",
+        "end_time": 2217.914,
+        "formatted_timestamp": "36:39",
+        "highlighted_content": null,
+        "id": 23047439,
+        "start_time": 2199.942,
+        "url": "https://faqieh.com/ar/media/905823?t=2199.942"
+      },
+      {
+        "content": "لم يؤذن لغير الأولى كما سبق في في صلاة الخندق إن كان هناك فوائد يؤذن ايش؟ للأولى فقط ويقيم لكل فائتة فإن كانت نعم",
+        "end_time": 2235.648,
+        "formatted_timestamp": "36:59",
+        "highlighted_content": null,
+        "id": 23047440,
+        "start_time": 2219.366,
+        "url": "https://faqieh.com/ar/media/905823?t=2219.366"
+      },
+      {
+        "content": "فإن كان فوائت لم يؤذن لغير الأولى قطعا وفي الأولى الخلاف ويندب في الأولى الأظهر أنه يؤذن نعم",
+        "end_time": 2249.402,
+        "formatted_timestamp": "37:15",
+        "highlighted_content": null,
+        "id": 23047441,
+        "start_time": 2235.648,
+        "url": "https://faqieh.com/ar/media/905823?t=2235.648"
+      },
+      {
+        "content": "ويندب لجماعة النساء الإقامة انتهينا من موضوع الآن موضوع يعني يؤذن للأولى أو للثانية أو كذا انتهي الآن هل يندب الآذان لجماعة النساء؟",
+        "end_time": 2264.73,
+        "formatted_timestamp": "37:29",
+        "highlighted_content": null,
+        "id": 23047442,
+        "start_time": 2249.734,
+        "url": "https://faqieh.com/ar/media/905823?t=2249.734"
+      },
+      {
+        "content": "هل تندم الإقامة لجماعة النساء؟ نعم ويندب لجماعة النساء الاقامة بان تاتي بها احداهن لا الاذان على المشهور فيهما لان الاذان يخاف من رفع المراه الصوت به الفتنه والاقامه لاستنهاض الحاضرين ليس فيها رفع الاذان ليس فيها رفع الاذان والث",
+        "end_time": 2292.816,
+        "formatted_timestamp": "37:46",
+        "highlighted_content": null,
+        "id": 23047443,
+        "start_time": 2266.374,
+        "url": "https://faqieh.com/ar/media/905823?t=2266.374"
+      },
+      {
+        "content": "ثاني يندبان بان تاتي بهما واحده منهن لكن لا ترفع صوتها فوق ما تسمع ما تسمع صواحبها والثالث لا يندبان المشهور على المذهب ما هو اذا؟ الاول عدم نبي الاذان المشهور الاول انها ان",
+        "end_time": 2314.416,
+        "formatted_timestamp": "38:12",
+        "highlighted_content": null,
+        "id": 23047444,
+        "start_time": 2292.816,
+        "url": "https://faqieh.com/ar/media/905823?t=2292.816"
+      },
+      {
+        "content": "نساء لا يؤذن لا سواء كن جماعات كنا جماعة أو المرأة منفردة فقط تقيم الصلاة دخل كما هو الواقع الآن دخل الوقت وتريد أن تصلي هل تؤذن سمعت الآذان في",
+        "end_time": 2335.034,
+        "formatted_timestamp": "38:34",
+        "highlighted_content": null,
+        "id": 23047445,
+        "start_time": 2314.416,
+        "url": "https://faqieh.com/ar/media/905823?t=2314.416"
+      },
+      {
+        "content": "أذان الحي أو لم تسمع لا تؤذن وإنما تقيم فقط وتصلي نعم والثالث لا يندبان الأذان لما تقدم والإقامة تبع له ويجري الخلاف في المنفردة بناء على ندب الأذان للمنفرد قال في شرح المهذب والخنث الم",
+        "end_time": 2355.376,
+        "formatted_timestamp": "38:55",
+        "highlighted_content": null,
+        "id": 23047446,
+        "start_time": 2335.622,
+        "url": "https://faqieh.com/ar/media/905823?t=2335.622"
+      },
+      {
+        "content": "وَالْخُنْثَى الْمُشْكِلُ فِي هَذَا كُلِّهِ كَالْمَرْأَةِ الآن سيتحدث عن صفة الأذان في أحيانا بعض المحققين يضعون عناوين جانبية",
+        "end_time": 2381.21,
+        "formatted_timestamp": "39:15",
+        "highlighted_content": null,
+        "id": 23047447,
+        "start_time": 2355.376,
+        "url": "https://faqieh.com/ar/media/905823?t=2355.376"
+      },
+      {
+        "content": "بين قوسين علي الهامش كل ما صار وبيترك سطر مثل هنا مثلا بيكتب صفه الاذان بخط خط صغير على على هامش الصفحه يعني من باب ال من باب التنسيق الحسن",
+        "end_time": 2406.138,
+        "formatted_timestamp": "39:42",
+        "highlighted_content": null,
+        "id": 23047448,
+        "start_time": 2382.118,
+        "url": "https://faqieh.com/ar/media/905823?t=2382.118"
+      },
+      {
+        "content": "لكن ما ما يدخل في في صلب الكتاب اذا دخل في صلب الكتاب معناها من شغل من شغل الشارح ولذلك يضعونها جانبا نعم التكبير في اوله",
+        "end_time": 2425.946,
+        "formatted_timestamp": "40:06",
+        "highlighted_content": null,
+        "id": 23047449,
+        "start_time": 2406.566,
+        "url": "https://faqieh.com/ar/media/905823?t=2406.566"
+      },
+      {
+        "content": "أربع وفي الإقامة متنى فهي 11 تكبيرة والأذان 19 تكبيرة بالترجيع ويسمو الترجيع يعني الترجيع المقصود به أن يردد الأذان قبل الجهر",
+        "end_time": 2446.832,
+        "formatted_timestamp": "40:27",
+        "highlighted_content": null,
+        "id": 23047450,
+        "start_time": 2427.014,
+        "url": "https://faqieh.com/ar/media/905823?t=2427.014"
+      },
+      {
+        "content": "أن يردد كلمات أشهد أن أشهد أن لا إله إلا الله أشهد أن لا إله إلا الله أشهد أن محمدا رسول الله أشهد أن محمدا رسول الله وهكذا يسمع نفسه بالكلمات قبل أن يجهر بها",
+        "end_time": 2465.21,
+        "formatted_timestamp": "40:46",
+        "highlighted_content": null,
+        "id": 23047451,
+        "start_time": 2446.832,
+        "url": "https://faqieh.com/ar/media/905823?t=2446.832"
+      },
+      {
+        "content": "ويسمو ادراجها ويسمو الادراج والترتيل الترتيل في الاذان على مهلو كلمه كلمه ما المقصود بالكلمه هلا كلمه كلمه وربما يراد بها حرف وربما يراد بها",
+        "end_time": 2491.546,
+        "formatted_timestamp": "41:12",
+        "highlighted_content": null,
+        "id": 23047452,
+        "start_time": 2472.038,
+        "url": "https://faqieh.com/ar/media/905823?t=2472.038"
+      },
+      {
+        "content": "كلمة وربما يراد بها جملة وربما يراد ربما يراد بها جمله كلا انها كلمه هو قائلها ايش قال؟ قال رب ارجعون لعلي اعمل صالحا ترضاه كلا انها كلمه هو قائلها لكن ما في رجعه فكان فرب ارجع رب ارجعون",
+        "end_time": 2519.76,
+        "formatted_timestamp": "41:32",
+        "highlighted_content": null,
+        "id": 23047453,
+        "start_time": 2492.934,
+        "url": "https://faqieh.com/ar/media/905823?t=2492.934"
+      },
+      {
+        "content": "کوني لعلي أعمل صالحا فيما ترضاه اي كل سماها كلمه وقد تكون الكلمه عباره عن خطبه كامله والله فلان القى كلمه جيده",
+        "end_time": 2532.944,
+        "formatted_timestamp": "41:59",
+        "highlighted_content": null,
+        "id": 23047454,
+        "start_time": 2519.76,
+        "url": "https://faqieh.com/ar/media/905823?t=2519.76"
+      },
+      {
+        "content": "منسقة مرتبة فهنا قال ولذلك كلمات الله أكبر الله أكبر الله أكبر الله أكبر صار كم؟ أربعة الله أكبر",
+        "end_time": 2548.816,
+        "formatted_timestamp": "42:12",
+        "highlighted_content": null,
+        "id": 23047455,
+        "start_time": 2532.944,
+        "url": "https://faqieh.com/ar/media/905823?t=2532.944"
+      },
+      {
+        "content": "الله اكبر الله اكبر الله اكبر صار اربعه اشهد ان لا اله الا الله اشهد ان لا اله الا الله اشهد ان محمدا رسول الله اشهد ان محمدا رسول الله حي على الصلاه حي على الصلاه حي على الفلاح حي",
+        "end_time": 2568.432,
+        "formatted_timestamp": "42:28",
+        "highlighted_content": null,
+        "id": 23047456,
+        "start_time": 2548.816,
+        "url": "https://faqieh.com/ar/media/905823?t=2548.816"
+      },
+      {
+        "content": "اعلى الفلاح الله اكبر الله الله اكبر الله اكبر لا اله الا الله صار كم صار خمسطعش",
+        "end_time": 2579.386,
+        "formatted_timestamp": "42:48",
+        "highlighted_content": null,
+        "id": 23047457,
+        "start_time": 2568.432,
+        "url": "https://faqieh.com/ar/media/905823?t=2568.432"
+      },
+      {
+        "content": "إذا حسبنا الترجيع بصير 19، نعم، والترجيع وهو كما في الدقائق أن يأتي بالشهادتين مرتين سرا،",
+        "end_time": 2594.586,
+        "formatted_timestamp": "43:01",
+        "highlighted_content": null,
+        "id": 23047458,
+        "start_time": 2581.286,
+        "url": "https://faqieh.com/ar/media/905823?t=2581.286"
+      },
+      {
+        "content": "قبل قولهما جهرا كما ذكر أشهد أن لا إله إلا الله بعد ذلك يجهر يسنه",
+        "end_time": 2607.93,
+        "formatted_timestamp": "43:17",
+        "highlighted_content": null,
+        "id": 23047459,
+        "start_time": 2597.958,
+        "url": "https://faqieh.com/ar/media/905823?t=2597.958"
+      },
+      {
+        "content": "هذا بده يكون المؤذن من من أهل العلم والفقه، أما إذا كان بس مجرد مجرد صوت، صوته حسن قبل قبل وإلى الآن يمكن ماشي بالأوقاف، بيعملوا مسابقة للأئمة والخطباء والمؤذنين.",
+        "end_time": 2628.602,
+        "formatted_timestamp": "43:28",
+        "highlighted_content": null,
+        "id": 23047460,
+        "start_time": 2608.646,
+        "url": "https://faqieh.com/ar/media/905823?t=2608.646"
+      },
+      {
+        "content": "أنا بتذكر سنة سنة تسعة وستين أو سبعين عملت الأوقاف مسابقة لتعيين لتوظيف مؤذنين وخطباء وأئمة في مقرر",
+        "end_time": 2655.61,
+        "formatted_timestamp": "43:50",
+        "highlighted_content": null,
+        "id": 23047461,
+        "start_time": 2630.822,
+        "url": "https://faqieh.com/ar/media/905823?t=2630.822"
+      },
+      {
+        "content": "بالنسبة للأئمة والخطباء بالنسبة للأئمة والخطباء في مقرر كتاب تنوير القلوب ويسألون كتاب في خط كتابه وبالنسبة للخطباء يضاف إلى تنوير القلوب تفضل ألق لك كلمة",
+        "end_time": 2675.162,
+        "formatted_timestamp": "44:16",
+        "highlighted_content": null,
+        "id": 23047462,
+        "start_time": 2656.55,
+        "url": "https://faqieh.com/ar/media/905823?t=2656.55"
+      },
+      {
+        "content": "يسمعوا كيفية الإلقاء حتى كان درس خطابة كان في درس خطابة بالثانوية الشرعي درس خطابة ساعة بالأسبوع",
+        "end_time": 2687.77,
+        "formatted_timestamp": "44:35",
+        "highlighted_content": null,
+        "id": 23047463,
+        "start_time": 2675.686,
+        "url": "https://faqieh.com/ar/media/905823?t=2675.686"
+      },
+      {
+        "content": "في سنة من السنوات كان كان يدرس الخطابة الشيخ محمد الحكيم الله يرحمه",
+        "end_time": 2697.114,
+        "formatted_timestamp": "44:50",
+        "highlighted_content": null,
+        "id": 23047464,
+        "start_time": 2690.31,
+        "url": "https://faqieh.com/ar/media/905823?t=2690.31"
+      },
+      {
+        "content": "ساعة واحدة بالاسبوع لكن يعلموه الخطاب لا يا ابني هيك بدك ترفع صوتك مد الكلمات طالع طالع الكلمات متل العادة يعني حتى يعتاد فايضا المؤذن قل اؤذن",
+        "end_time": 2715.738,
+        "formatted_timestamp": "44:58",
+        "highlighted_content": null,
+        "id": 23047465,
+        "start_time": 2698.342,
+        "url": "https://faqieh.com/ar/media/905823?t=2698.342"
+      },
+      {
+        "content": "كما يقال كنسلوه هذا ما هو خرج اذان ما صوته ما بيطلع ما بيساوي شيء وهكذا نعم والمراد بالسر والجهر اذا يسن يسن ايش",
+        "end_time": 2737.296,
+        "formatted_timestamp": "45:18",
+        "highlighted_content": null,
+        "id": 23047466,
+        "start_time": 2718.534,
+        "url": "https://faqieh.com/ar/media/905823?t=2718.534"
+      },
+      {
+        "content": "ويسن الادراج في الاقامه الله اكبر الله اكبر اشهد ان لا اله الا الله اشهد ان محمدا رسول الله حي على الصلاه حي على هذا ادراج الترتيل بالاذان الله اكبر الله اكبر ويقف اشهد ان لا كما هو كما هو المعهود المسموع",
+        "end_time": 2757.114,
+        "formatted_timestamp": "45:37",
+        "highlighted_content": null,
+        "id": 23047467,
+        "start_time": 2737.296,
+        "url": "https://faqieh.com/ar/media/905823?t=2737.296"
+      },
+      {
+        "content": "التثويب أن يقال في الصبح الصلاة خير من النوم يضيف من باب يعني قوموا انهضوا يا يا نائمين إلى الصواب الذي هو خير من النوم نعم",
+        "end_time": 2771.194,
+        "formatted_timestamp": "45:57",
+        "highlighted_content": null,
+        "id": 23047468,
+        "start_time": 2757.158,
+        "url": "https://faqieh.com/ar/media/905823?t=2757.158"
+      },
+      {
+        "content": "في حديث ابي داوود وغيره باسناد جيد كما قاله في شرح المهذب قال وسواء ما كان وسواء ما قبل الفجر وما بعده انتهى وقيل سواء كان الاذان الاول او الاذان الثاني يعني ما قبل الفجر الاذان الاول ما بعد الفجر اذا دخل وقت",
+        "end_time": 2793.584,
+        "formatted_timestamp": "46:13",
+        "highlighted_content": null,
+        "id": 23047469,
+        "start_time": 2773.83,
+        "url": "https://faqieh.com/ar/media/905823?t=2773.83"
+      },
+      {
+        "content": "في الأذان الثاني عند دخول الوقت حقيقة الأول بمثابة التشويق ونهـ.. وإنهاض الهمم نعم",
+        "end_time": 2806.202,
+        "formatted_timestamp": "46:33",
+        "highlighted_content": null,
+        "id": 23047470,
+        "start_time": 2793.584,
+        "url": "https://faqieh.com/ar/media/905823?t=2793.584"
+      },
+      {
+        "content": "وقيل إن ثوب في الأول لم يثوب في الثاني، واحترز بالصبح عما عداها فيكره فيكره فيه التثويب كما قاله في الروضة. الناس فايقين، ما في حاجة الأذان الأول ما الغرض من الأذان الأول؟ أن يستيقظ النائمون.",
+        "end_time": 2827.328,
+        "formatted_timestamp": "46:47",
+        "highlighted_content": null,
+        "id": 23047471,
+        "start_time": 2807.526,
+        "url": "https://faqieh.com/ar/media/905823?t=2807.526"
+      },
+      {
+        "content": "فيصلي من اراد ان ادرك ان يصلي شيئا من التهجد ثم ينتظر الاذان اما في حال الظهر والعصر والمغرب والعشاء الناس الناس كلهم مستيقظون ولذلك لا يصوم. نعم ويسن ان يؤذن قائما لحديث الشيخين يا بلال",
+        "end_time": 2846.896,
+        "formatted_timestamp": "47:07",
+        "highlighted_content": null,
+        "id": 23047472,
+        "start_time": 2827.328,
+        "url": "https://faqieh.com/ar/media/905823?t=2827.328"
+      },
+      {
+        "content": "قم فنادي صفه الاذان ما يستحب في الاذان كعنوان جانبي ماذا يستحب ان يكون ان يؤذن وهو قائم يستحب ان يتوجه الى الى القبله يستحب ان يرفع صوته يستحب ان يضع",
+        "end_time": 2866.896,
+        "formatted_timestamp": "47:26",
+        "highlighted_content": null,
+        "id": 23047473,
+        "start_time": 2846.896,
+        "url": "https://faqieh.com/ar/media/905823?t=2846.896"
+      },
+      {
+        "content": "يده علي علي خده والسبابه في في في صماخ الاذن الي اخره يستحب ان يلتفت يمينا وشمالا اشهد ان لا اله الا الله يمين اشهد ان لا اله الا الله يسار اشهد ان محمدا رسول الله يمين اشهد ان",
+        "end_time": 2886.544,
+        "formatted_timestamp": "47:46",
+        "highlighted_content": null,
+        "id": 23047474,
+        "start_time": 2866.896,
+        "url": "https://faqieh.com/ar/media/905823?t=2866.896"
+      },
+      {
+        "content": "محمدا رسول الله يسار حي علي الصلاه يمين حي علي الصلاه يسار وهكذا فهذه كلها مستحبات مستحبات الاذان نعم ولانه ابلغ في الاعلام للقبله",
+        "end_time": 2901.168,
+        "formatted_timestamp": "48:06",
+        "highlighted_content": null,
+        "id": 23047475,
+        "start_time": 2886.544,
+        "url": "https://faqieh.com/ar/media/905823?t=2886.544"
+      },
+      {
+        "content": "لأنه المنقول سلفا وخلفا والإقامة كالأذان فيما ذكر ويسن الالتفات فيهما في الحيعلتين يمينا في الأولى وشمالا. حيعلتين يعني حي على الصلاة. يمينا في الأولى وشمالا في الثانية من غير تحويل صدره عن القبلة وقدميه عن مكانهما ويشترط",
+        "end_time": 2920.784,
+        "formatted_timestamp": "48:21",
+        "highlighted_content": null,
+        "id": 23047476,
+        "start_time": 2901.168,
+        "url": "https://faqieh.com/ar/media/905823?t=2901.168"
+      },
+      {
+        "content": "ترتيبه وموالاته لان تركهما يخل بالاعلام وفي قول لا يضر كلام وسكوت طويلان بين كلماته كغيره من الاذكار قال في شرح المهذب المراد ما لم يفحش الطول بحيث لا يعد مع الاول اذانا ولا يضر اليسيران جذ",
+        "end_time": 2940.304,
+        "formatted_timestamp": "48:40",
+        "highlighted_content": null,
+        "id": 23047477,
+        "start_time": 2920.784,
+        "url": "https://faqieh.com/ar/media/905823?t=2920.784"
+      },
+      {
+        "content": "جزمة وفي رفع الصوت بالكلام اليسير تردد للجويني تردد للجويني ويبني في ترك الترتيب فيه على المنتظم منه ولو ترك كلمة منه أتى بها وأعاد ما بعدها",
+        "end_time": 2957.68,
+        "formatted_timestamp": "49:00",
+        "highlighted_content": null,
+        "id": 23047478,
+        "start_time": 2940.304,
+        "url": "https://faqieh.com/ar/media/905823?t=2940.304"
+      },
+      {
+        "content": "غلط يعيد إلى الأول يرجع إلى الأول ويعيد ما بعده يكمل غلط في الأذان فيعيد محل الصح ما بعد الصح الذي أخطأ فيه يعيده",
+        "end_time": 2975.162,
+        "formatted_timestamp": "49:17",
+        "highlighted_content": null,
+        "id": 23047479,
+        "start_time": 2957.68,
+        "url": "https://faqieh.com/ar/media/905823?t=2957.68"
+      },
+      {
+        "content": "وشرط وشرط المؤذن الاسلام والتمييز فلا يصح اذان الكافر وغير المميز من صبي ومجنون وسكران لانه عباده وليسوا من اهلها والذكوره فلا يصح اذان المراه والخنثى المشكل للرجال اذا كان اذانها اذا كانت المراه لا",
+        "end_time": 2995.728,
+        "formatted_timestamp": "49:35",
+        "highlighted_content": null,
+        "id": 23047480,
+        "start_time": 2975.974,
+        "url": "https://faqieh.com/ar/media/905823?t=2975.974"
+      },
+      {
+        "content": "تطالب بالأذان لنفسها فلأن لا تطالب لغيرها من باب أولى فيشترط في المؤذن أن يكون مسلما مميزا عاقلا",
+        "end_time": 3011.322,
+        "formatted_timestamp": "49:55",
+        "highlighted_content": null,
+        "id": 23047481,
+        "start_time": 2995.728,
+        "url": "https://faqieh.com/ar/media/905823?t=2995.728"
+      },
+      {
+        "content": "مسلما با عاقلا ولكن لا يشترط ان يكون بالغا لو اذن صبي مميز يصح اذانه",
+        "end_time": 3020.026,
+        "formatted_timestamp": "50:11",
+        "highlighted_content": null,
+        "id": 23047482,
+        "start_time": 3011.43,
+        "url": "https://faqieh.com/ar/media/905823?t=3011.43"
+      },
+      {
+        "content": "والذكورة فلا يصح أذان المرأة والخنثى، نعم. فلا يصح أذان المرأة والخنثى المشكل للرجال كإمامتهما لهم وسبق أذانهما لنفسهما وللنساء، ويكره للمحدث حدثًا أصغر لحديث الترمذي لا يؤذن إلا متوضئ.",
+        "end_time": 3040.928,
+        "formatted_timestamp": "50:21",
+        "highlighted_content": null,
+        "id": 23047483,
+        "start_time": 3021.062,
+        "url": "https://faqieh.com/ar/media/905823?t=3021.062"
+      },
+      {
+        "content": "وللجنب اشد كراهه لحديث الترمذي لا يؤذن الا متوضئ، الصحيح ان هذا الحديث موقوف على ابي هريره نفسه انه من كلام ابي هريره، لكن يؤخذ به لان ابا هريره لا يقول ذلك من عند",
+        "end_time": 3060.56,
+        "formatted_timestamp": "50:40",
+        "highlighted_content": null,
+        "id": 23047484,
+        "start_time": 3040.928,
+        "url": "https://faqieh.com/ar/media/905823?t=3040.928"
+      },
+      {
+        "content": "به فهو محمول على سماعه من النبي صلى الله عليه وسلم مع ذلك يسمى حديثا موقوفا فنقول الصحيح انه موقوف على أبي هريرة وللموقوف حكم المرفوع",
+        "end_time": 3078.33,
+        "formatted_timestamp": "51:00",
+        "highlighted_content": null,
+        "id": 23047485,
+        "start_time": 3060.56,
+        "url": "https://faqieh.com/ar/media/905823?t=3060.56"
+      },
+      {
+        "content": "في الاخذ به في في المسائل التي ليست من مسائل الاجتهاد اي مس عباده العبادات مبني العبادات كما ذكرنا اكثر من مره مبنيه على التوقيف لا على الاجتهاد نعم",
+        "end_time": 3097.434,
+        "formatted_timestamp": "51:18",
+        "highlighted_content": null,
+        "id": 23047486,
+        "start_time": 3078.918,
+        "url": "https://faqieh.com/ar/media/905823?t=3078.918"
+      },
+      {
+        "content": "والإقامة أغلظ وللجنب أشد كراهة لغلظ الجنابة والإقامة أغلظ والإقامة أغلظ من الأذان في الحدث والجنابة لقربها من الصلاة ويسن صيت أي عالي الصوت عالي الصوت لأنه أبلغ في الإعلام حسن الصوت",
+        "end_time": 3122.192,
+        "formatted_timestamp": "51:37",
+        "highlighted_content": null,
+        "id": 23047487,
+        "start_time": 3097.766,
+        "url": "https://faqieh.com/ar/media/905823?t=3097.766"
+      },
+      {
+        "content": "لأنه أبعث على الإجابة بالحضور عدل لأنه يخبر بأوقات الصلاة والإمامة أفضل منه أي من الأذان في الأصح لأنها للقيام بحقوقها أشق منه.",
+        "end_time": 3137.968,
+        "formatted_timestamp": "52:02",
+        "highlighted_content": null,
+        "id": 23047488,
+        "start_time": 3122.192,
+        "url": "https://faqieh.com/ar/media/905823?t=3122.192"
+      },
+      {
+        "content": "قلت: الأصح أنه أفضل منها والله أعلم. هل وظيفة الأذان أفضل أم وظيفة الإمامة أفضل؟",
+        "end_time": 3149.818,
+        "formatted_timestamp": "52:17",
+        "highlighted_content": null,
+        "id": 23047489,
+        "start_time": 3137.968,
+        "url": "https://faqieh.com/ar/media/905823?t=3137.968"
+      },
+      {
+        "content": "الأص... قال رحمه الله قلت الأصح أن وظيفة الإمام وظيفة المؤذن أفضل من الإمامة، قلت هي رقم 17.",
+        "end_time": 3165.722,
+        "formatted_timestamp": "52:30",
+        "highlighted_content": null,
+        "id": 23047490,
+        "start_time": 3150.342,
+        "url": "https://faqieh.com/ar/media/905823?t=3150.342"
+      },
+      {
+        "content": "لأنه لإعلامه بالوقت أس- أكثر نفعا منها. والثاني... هذا هو الميزان. كلما كان... كلما كان العمل أن يعني متعديا...",
+        "end_time": 3183.354,
+        "formatted_timestamp": "52:49",
+        "highlighted_content": null,
+        "id": 23047491,
+        "start_time": 3169.062,
+        "url": "https://faqieh.com/ar/media/905823?t=3169.062"
+      },
+      {
+        "content": "العبادة التي العبادة التي يتعدى نفعها الى الاخرين افضل من العبادة التي يتعد التي يقتصر فيها على على الفرد",
+        "end_time": 3198.106,
+        "formatted_timestamp": "53:05",
+        "highlighted_content": null,
+        "id": 23047492,
+        "start_time": 3185.222,
+        "url": "https://faqieh.com/ar/media/905823?t=3185.222"
+      },
+      {
+        "content": "لأنه صار أنفع أكثر. والثالث هما سواء في الفضيلة.",
+        "end_time": 3205.946,
+        "formatted_timestamp": "53:18",
+        "highlighted_content": null,
+        "id": 23047493,
+        "start_time": 3198.214,
+        "url": "https://faqieh.com/ar/media/905823?t=3198.214"
+      },
+      {
+        "content": "وشرطه أي الأذان الوقت لأنه للإعلام به فلا يصح قبله إلا الصبح فمن فمن نصف الليل يصح الأذان لها كما صححه في الروضة.",
+        "end_time": 3223.834,
+        "formatted_timestamp": "53:28",
+        "highlighted_content": null,
+        "id": 23047494,
+        "start_time": 3208.006,
+        "url": "https://faqieh.com/ar/media/905823?t=3208.006"
+      },
+      {
+        "content": "ليه؟ لأن لأن الأذان الأول حقيقة لإيقاظ النائم. لإيقاظ النائم، لإيقاظ النائمين للتهجد، لإيقاظ النائمين للاستعداد للصلاة، ما المقصود بما يدخل الوقت أصلاً؟",
+        "end_time": 3243.514,
+        "formatted_timestamp": "53:43",
+        "highlighted_content": null,
+        "id": 23047495,
+        "start_time": 3223.878,
+        "url": "https://faqieh.com/ar/media/905823?t=3223.878"
+      },
+      {
+        "content": "إنما يدخل الوقت بطلوع الفجر الصادق فهذيك بمثابة ما نسميه نحن بالتشويق",
+        "end_time": 3253.914,
+        "formatted_timestamp": "54:03",
+        "highlighted_content": null,
+        "id": 23047496,
+        "start_time": 3243.526,
+        "url": "https://faqieh.com/ar/media/905823?t=3243.526"
+      },
+      {
+        "content": "الاذان الاول بمثابه التشويق ونحن بنسميه تشويق والعوام بيقولوا عم يجوق بالجيم سوى بالجيم عم يجوق ما عم يتجو هذا عم يشوي يشوق الناس للنهوض الى الص الى العباده فالاذان الاول بمثابه التشويق وليس اعلان",
+        "end_time": 3275.152,
+        "formatted_timestamp": "54:15",
+        "highlighted_content": null,
+        "id": 23047497,
+        "start_time": 3255.398,
+        "url": "https://faqieh.com/ar/media/905823?t=3255.398"
+      },
+      {
+        "content": "تامن بدخول الوقت، نعم، وقيل: من سبع، يبقى من الليل من سبع يبقى من الليل في الشتاء ونصف سبع في الصيف تقريبا لحديث فيه ورجحه الرافعي وكأنه أراده بقوله في المحرر آخر الليل قال في الدقائق قول المنهاج نصف الليل أوضح من قول غيره آخر",
+        "end_time": 3302.672,
+        "formatted_timestamp": "54:35",
+        "highlighted_content": null,
+        "id": 23047498,
+        "start_time": 3275.152,
+        "url": "https://faqieh.com/ar/media/905823?t=3275.152"
+      },
+      {
+        "content": "الليل والاصل في ذلك حديث الشيخين ان نصف الليل التشويق يكون من من نصف من مضي نصف الليل الاول سواء هذا هو المعتمد التشويق الاذان الاول",
+        "end_time": 3317.184,
+        "formatted_timestamp": "55:02",
+        "highlighted_content": null,
+        "id": 23047499,
+        "start_time": 3302.672,
+        "url": "https://faqieh.com/ar/media/905823?t=3302.672"
+      },
+      {
+        "content": "الأذان الأول يبدأ وقته من نصف الـ من بداية النصف الثاني من الليل",
+        "end_time": 3326.202,
+        "formatted_timestamp": "55:17",
+        "highlighted_content": null,
+        "id": 23047500,
+        "start_time": 3317.184,
+        "url": "https://faqieh.com/ar/media/905823?t=3317.184"
+      },
+      {
+        "content": "سواء كان الفصل صيفا او شتاء بغض النظر عن كونه صيف او شتاء وقيل يبدا من من من السدس الاخير من الليل",
+        "end_time": 3340.096,
+        "formatted_timestamp": "55:28",
+        "highlighted_content": null,
+        "id": 23047501,
+        "start_time": 3328.102,
+        "url": "https://faqieh.com/ar/media/905823?t=3328.102"
+      },
+      {
+        "content": "وهو مناسب لكن لو سبق احسن نعم والاصل في ذلك حديث الشيخين ان بلالا يؤذن بليل فكلوا واشربوا حتى يؤذن ابن ام مكتوم ويسن مؤذنان للمسجد يؤذن واحد للصبح قبل الفجر واخر بعده للحديث المذكور",
+        "end_time": 3359.792,
+        "formatted_timestamp": "55:40",
+        "highlighted_content": null,
+        "id": 23047502,
+        "start_time": 3340.096,
+        "url": "https://faqieh.com/ar/media/905823?t=3340.096"
+      },
+      {
+        "content": "كما يؤذن إن بلالا يؤذن بليل صوته حسن ثم ياتي وهذا بشوف هذا عندنا عم يشوف يراقبون يعرفون خاصه اهل واهل البوادي بيعرفوا متى متى تغرب الشمس متى يطلع المغرب ايمتى بصير وقت العشاء بدون لا ساعه ولا شيء فطره",
+        "end_time": 3386.192,
+        "formatted_timestamp": "55:59",
+        "highlighted_content": null,
+        "id": 23047503,
+        "start_time": 3359.792,
+        "url": "https://faqieh.com/ar/media/905823?t=3359.792"
+      },
+      {
+        "content": "فان لم يكن الا واحد اذن لها المرتين استحبابا ايضا فان اقتصر على مره فالاولى ان يكون بعد الفجر. طبيعي لانه لان الوقت قد دخل دخل دخول رسمي ويسن لسامعه",
+        "end_time": 3405.808,
+        "formatted_timestamp": "56:26",
+        "highlighted_content": null,
+        "id": 23047504,
+        "start_time": 3386.192,
+        "url": "https://faqieh.com/ar/media/905823?t=3386.192"
+      },
+      {
+        "content": "أي المؤذن مثل قوله لحديث الشيخين أن يؤذن ويسن لسامعه أي المؤذن لسامع المؤذن",
+        "end_time": 3416.09,
+        "formatted_timestamp": "56:45",
+        "highlighted_content": null,
+        "id": 23047505,
+        "start_time": 3405.808,
+        "url": "https://faqieh.com/ar/media/905823?t=3405.808"
+      },
+      {
+        "content": "مثل قوله أن يقول مثل قوله أن يقول مثل يردد وراه كل ما خلصت جمله الله أكبر الله أكبر السامع الله أكبر الله أكبر حتى وإن كان يقرأ القرآن يتوقف عن قراءة القرآن ويجيب المؤذن",
+        "end_time": 3434.778,
+        "formatted_timestamp": "56:56",
+        "highlighted_content": null,
+        "id": 23047506,
+        "start_time": 3416.262,
+        "url": "https://faqieh.com/ar/media/905823?t=3416.262"
+      },
+      {
+        "content": "لقول النبي صلى الله عليه وسلم، إذا سأل... إذا... إذا سمعتم المؤذن فقولوا مثل ما يقول، قولوا فعل،",
+        "end_time": 3447.098,
+        "formatted_timestamp": "57:15",
+        "highlighted_content": null,
+        "id": 23047507,
+        "start_time": 3435.59,
+        "url": "https://faqieh.com/ar/media/905823?t=3435.59"
+      },
+      {
+        "content": "مبني على حذف النون طيب قولوا فعل امر والامر يدل على الوجوب ولذلك اذا سمع المؤذن يتوقف وان كان في قراءه قران يتوقف فضلا عن ان يكون في كلام عادي",
+        "end_time": 3467.322,
+        "formatted_timestamp": "57:28",
+        "highlighted_content": null,
+        "id": 23047508,
+        "start_time": 3448.454,
+        "url": "https://faqieh.com/ar/media/905823?t=3448.454"
+      },
+      {
+        "content": "كحديث الشيخين اذا سمعتم النداء فقولوا مثل ما يقول المؤذن الا في حيعلتيه فيقول بدل كل منهما لا حول ولا قوه الا بالله لحديث مسلم واذا قال حي على الصلاه قال اي سامعه لا حول ولا قوه الا بالله واذا قال حي على كل حي على",
+        "end_time": 3487.152,
+        "formatted_timestamp": "57:47",
+        "highlighted_content": null,
+        "id": 23047509,
+        "start_time": 3467.398,
+        "url": "https://faqieh.com/ar/media/905823?t=3467.398"
+      },
+      {
+        "content": "تين يقولوا الحوقلة لا حول ولا قوة إلا بالله ايش اسمها حوقلة حوقل يحوقل هون حيعل يحيعل نعم",
+        "end_time": 3500.666,
+        "formatted_timestamp": "58:07",
+        "highlighted_content": null,
+        "id": 23047510,
+        "start_time": 3487.152,
+        "url": "https://faqieh.com/ar/media/905823?t=3487.152"
+      },
+      {
+        "content": "وإذا قال حي على الفلاح قال لا حول ولا قوة إلا بالله والإقامة كالأذان في ذلك ويأتي لتكرير الحيعلتين فيه بحوعق-بحوقعة-بحوعقة",
+        "end_time": 3514.33,
+        "formatted_timestamp": "58:20",
+        "highlighted_content": null,
+        "id": 23047511,
+        "start_time": 3500.71,
+        "url": "https://faqieh.com/ar/media/905823?t=3500.71"
+      },
+      {
+        "content": "قالتين بحوقع لتين أيضا كما قاله في شرح المهذب ويقول بدل كلمة الإقامة أقامها الله وأدامها لحديث في أبي داوود يعني معنى معنى ذلك أن السامع",
+        "end_time": 3533.53,
+        "formatted_timestamp": "58:34",
+        "highlighted_content": null,
+        "id": 23047512,
+        "start_time": 3514.374,
+        "url": "https://faqieh.com/ar/media/905823?t=3514.374"
+      },
+      {
+        "content": "أنه يستحب للسامع أن يقول... لسامع الأذان أن يقول مثل قول المؤذن",
+        "end_time": 3544.154,
+        "formatted_timestamp": "58:53",
+        "highlighted_content": null,
+        "id": 23047513,
+        "start_time": 3533.798,
+        "url": "https://faqieh.com/ar/media/905823?t=3533.798"
+      },
+      {
+        "content": "فإذا أقيمت الصلاة أيضا هذا السامع الذي ينتظر الصلاة يتابع المقيم فيقول مثل ما يقول",
+        "end_time": 3553.818,
+        "formatted_timestamp": "59:04",
+        "highlighted_content": null,
+        "id": 23047514,
+        "start_time": 3544.166,
+        "url": "https://faqieh.com/ar/media/905823?t=3544.166"
+      },
+      {
+        "content": "إلا في في الأذان إذا قال حي على الصلاة يقول لا حول ولا قوة إلا بالله يقول الحوقلة بحوقلتين في في الإقامة",
+        "end_time": 3567.936,
+        "formatted_timestamp": "59:15",
+        "highlighted_content": null,
+        "id": 23047515,
+        "start_time": 3555.398,
+        "url": "https://faqieh.com/ar/media/905823?t=3555.398"
+      },
+      {
+        "content": "لما نقول حي على الصلاة حي على الفلاح موجود هو ما بده حدا يدعوه هو موجود داخل المسجد يقول أقامها الله وأدامها ما دامت السماوات والأرض نعم",
+        "end_time": 3584.032,
+        "formatted_timestamp": "59:27",
+        "highlighted_content": null,
+        "id": 23047516,
+        "start_time": 3567.936,
+        "url": "https://faqieh.com/ar/media/905823?t=3567.936"
+      },
+      {
+        "content": "قلت: وإلا في التثويب فيقول: أي بدل كل من كلمتيه كما قاله في شرح المهذب صدقت وبررت والله أعلم.",
+        "end_time": 3595.962,
+        "formatted_timestamp": "59:44",
+        "highlighted_content": null,
+        "id": 23047517,
+        "start_time": 3584.032,
+        "url": "https://faqieh.com/ar/media/905823?t=3584.032"
+      },
+      {
+        "content": "صدقت في قولك الصلاة خير من النوم صادق الكلام صدق وبررت يعني قل يعني فعلت البر بررت يعني فعلت البر فعلت أمرا خيرا",
+        "end_time": 3610.522,
+        "formatted_timestamp": "59:56",
+        "highlighted_content": null,
+        "id": 23047518,
+        "start_time": 3596.422,
+        "url": "https://faqieh.com/ar/media/905823?t=3596.422"
+      },
+      {
+        "content": "قال في الكفاية بخبر ورد فيه الكفاية قلنا لمن؟ لابن الرفعة الكفاية لابن الرفعة أظن مطبوع مطبوع نعم طبعاً في دار المنهاج",
+        "end_time": 3631.066,
+        "formatted_timestamp": "1:00:11",
+        "highlighted_content": null,
+        "id": 23047519,
+        "start_time": 3611.782,
+        "url": "https://faqieh.com/ar/media/905823?t=3611.782"
+      },
+      {
+        "content": "ويستحب أن يجيب في كل كلمة عقبها. ما يؤخر للأخير. أنت مشغول بالكلام والحديث.",
+        "end_time": 3650.97,
+        "formatted_timestamp": "1:00:40",
+        "highlighted_content": null,
+        "id": 23047520,
+        "start_time": 3640.55,
+        "url": "https://faqieh.com/ar/media/905823?t=3640.55"
+      },
+      {
+        "content": "كنا نكون في المسجد النبوي فعلاً نتألم يعني المؤذن في المسجد النبوي يؤذن وهذا مشغول",
+        "end_time": 3662.906,
+        "formatted_timestamp": "1:00:51",
+        "highlighted_content": null,
+        "id": 23047521,
+        "start_time": 3651.59,
+        "url": "https://faqieh.com/ar/media/905823?t=3651.59"
+      },
+      {
+        "content": "يجيب ما في واحد يجيب مؤذن لا المدرس ولا الطلبه اللي جالسين على والطلبه في بعض الحلقات كانت كبيره في يعني مجموعه كبيره ما شاء الله 20 30 40 50 واحد",
+        "end_time": 3679.632,
+        "formatted_timestamp": "1:01:03",
+        "highlighted_content": null,
+        "id": 23047522,
+        "start_time": 3663.974,
+        "url": "https://faqieh.com/ar/media/905823?t=3663.974"
+      },
+      {
+        "content": "يستمر في درسه يا أخي وخاصة في المسجد النبوي جالس في المسجد أجب أجب أجب مؤدن المسجد النبوي وأحيانا هذا الحقيقة من الجفاء",
+        "end_time": 3695.866,
+        "formatted_timestamp": "1:01:19",
+        "highlighted_content": null,
+        "id": 23047523,
+        "start_time": 3679.632,
+        "url": "https://faqieh.com/ar/media/905823?t=3679.632"
+      },
+      {
+        "content": "أو من جملة الجفاء أحيانا يستمر في درسه الناس عم خلص أذان ما أجابوا الناس باشرت تصلي السنة كمان استمر بدها يعني الآن هل بقي النفع كله بس مشان هالدقيقتين؟",
+        "end_time": 3716.41,
+        "formatted_timestamp": "1:01:36",
+        "highlighted_content": null,
+        "id": 23047524,
+        "start_time": 3696.422,
+        "url": "https://faqieh.com/ar/media/905823?t=3696.422"
+      },
+      {
+        "content": "الناس عم تصلي السنه وانت عم عم بتشوش وموضوع المكبر موجود عم بتشوش على الناس كلها الناس عم تصلي السنه خلص اذان كل الناس باشروا بصلاه السنه واحيانا تقام الصلاه حتى يوقف يعني كل هالفتره فتره تقريبا",
+        "end_time": 3736.704,
+        "formatted_timestamp": "1:01:56",
+        "highlighted_content": null,
+        "id": 23047525,
+        "start_time": 3716.934,
+        "url": "https://faqieh.com/ar/media/905823?t=3716.934"
+      },
+      {
+        "content": "10 دقائق مؤقتة لأنه طيب 10 دقائق مستمرة بلا 10 دقائق خلي الطلبة اللي والطلبة مداومين أصلا الطلبة عم يستمعوا من أول الدرس إلى آخر الدرس والكتاب مقرر لبين ما ينتهي طيب لا يعني",
+        "end_time": 3753.146,
+        "formatted_timestamp": "1:02:16",
+        "highlighted_content": null,
+        "id": 23047526,
+        "start_time": 3736.704,
+        "url": "https://faqieh.com/ar/media/905823?t=3736.704"
+      },
+      {
+        "content": "ويسن لكل من المؤذن وسامعه ان يصلي على النبي صلى الله عليه وسلم بعد فراغه لحديث مسلم اذا سمعتم المؤذن فقولوا مثل ما يقول ثم صلوا علي وقياس المؤذن على السامع في الصلاه ثم يقول اللهم رب",
+        "end_time": 3776.496,
+        "formatted_timestamp": "1:02:36",
+        "highlighted_content": null,
+        "id": 23047527,
+        "start_time": 3756.742,
+        "url": "https://faqieh.com/ar/media/905823?t=3756.742"
+      },
+      {
+        "content": "بهذه الدعوة التامة والصلاة القائمة آت سيدنا محمدا صلى الله عليه وسلم الوسيلة والفضيلة وابعثه مقاما محمودا الذي وعدته لحديث البخاري من قال حين يسمع النداء ذلك حلت له شفاعتي يوم القيامة أي حصل",
+        "end_time": 3796.016,
+        "formatted_timestamp": "1:02:56",
+        "highlighted_content": null,
+        "id": 23047528,
+        "start_time": 3776.496,
+        "url": "https://faqieh.com/ar/media/905823?t=3776.496"
+      },
+      {
+        "content": "والمؤذن يسمع نفسه في رواية في رواية وابعثه المقام بالتعريف في رواية وابعثه المقاما المحمودا الذي وعدته",
+        "end_time": 3811.13,
+        "formatted_timestamp": "1:03:16",
+        "highlighted_content": null,
+        "id": 23047529,
+        "start_time": 3796.016,
+        "url": "https://faqieh.com/ar/media/905823?t=3796.016"
+      },
+      {
+        "content": "الهون مقاما نكرة محمودا نكرة لكن وبعثه المقام المحمودة في رواية بالتعريف",
+        "end_time": 3825.562,
+        "formatted_timestamp": "1:03:31",
+        "highlighted_content": null,
+        "id": 23047530,
+        "start_time": 3811.398,
+        "url": "https://faqieh.com/ar/media/905823?t=3811.398"
+      },
+      {
+        "content": "لكن ال بالإقامة يمكن سيأتي معنا اللهم رب هذه الدعوة التامة والصلاة القائمة آت محمدا الوسيلة",
+        "end_time": 3845.37,
+        "formatted_timestamp": "1:03:48",
+        "highlighted_content": null,
+        "id": 23047531,
+        "start_time": 3828.486,
+        "url": "https://faqieh.com/ar/media/905823?t=3828.486"
+      },
+      {
+        "content": "والفضيلة ما هيك في منقول عن الإمام الرافع والدرجة العالية الرفيعة هل وردت في السنة؟ لا وكثير من الفقهاء الذين لا يدققون",
+        "end_time": 3865.21,
+        "formatted_timestamp": "1:04:06",
+        "highlighted_content": null,
+        "id": 23047532,
+        "start_time": 3846.086,
+        "url": "https://faqieh.com/ar/media/905823?t=3846.086"
+      },
+      {
+        "content": "انسان غلط ما هو معصوم من الخطا سمع سامعه وراسخه بذهنه قال وضعها ادرجها في هذا مدرج اسمه مدرج في الحديث فلا فالاولى عدمها الاولى ان لا يقولها ومع ذلك نبه عليها الامام النووي في الم",
+        "end_time": 3885.104,
+        "formatted_timestamp": "1:04:25",
+        "highlighted_content": null,
+        "id": 23047533,
+        "start_time": 3865.35,
+        "url": "https://faqieh.com/ar/media/905823?t=3865.35"
+      },
+      {
+        "content": "الجوع بان والدرجه العاليه الرفيعه ليست من الحديث في شيء لا بروايه صحيحه ولا بغير صحيحه ما وردت اطلاقا وانما هي من كلام الرافعي ومشى على هذا الكلام كثير",
+        "end_time": 3904.624,
+        "formatted_timestamp": "1:04:45",
+        "highlighted_content": null,
+        "id": 23047534,
+        "start_time": 3885.104,
+        "url": "https://faqieh.com/ar/media/905823?t=3885.104"
+      },
+      {
+        "content": "من الفقهاء دون ان يدققوا في اصل الحديث لذلك نقول من يعني من",
+        "end_time": 3914.234,
+        "formatted_timestamp": "1:05:04",
+        "highlighted_content": null,
+        "id": 23047535,
+        "start_time": 3904.624,
+        "url": "https://faqieh.com/ar/media/905823?t=3904.624"
+      },
+      {
+        "content": "أراد أن يؤلف، أراد أن يكتب في خاصة الكتابات، الكلام ربما يعني ينسى، لكن من أراد أن يكتب فليوثق.",
+        "end_time": 3925.146,
+        "formatted_timestamp": "1:05:15",
+        "highlighted_content": null,
+        "id": 23047536,
+        "start_time": 3915.334,
+        "url": "https://faqieh.com/ar/media/905823?t=3915.334"
+      },
+      {
+        "content": "خاصة الأحاديث النبوية يوثقها من مصادرها لا يعتمد على حفظه فقط حظ ضالنا لكن لما رأيناها في المجموع هي ما هي من الحديث خط ما عاد نقولها",
+        "end_time": 3941.882,
+        "formatted_timestamp": "1:05:25",
+        "highlighted_content": null,
+        "id": 23047537,
+        "start_time": 3925.382,
+        "url": "https://faqieh.com/ar/media/905823?t=3925.382"
+      },
+      {
+        "content": "نعم، فإذا على أي حال كلمة والدرجة العالية الرفيعة ليست من الحديث، لا ما لم ترد لا في صحيح ولا ضعيف. يعني لو وردت في حديث ضعيف ربما نقول يتسار باعتبارها دعاء، لكن ما وردت لا في صحيح ولا ضعيف. نعم.",
+        "end_time": 3966.768,
+        "formatted_timestamp": "1:05:47",
+        "highlighted_content": null,
+        "id": 23047538,
+        "start_time": 3947.014,
+        "url": "https://faqieh.com/ar/media/905823?t=3947.014"
+      },
+      {
+        "content": "دعوة الأذان والوسيلة منزلة في الجنة رجا رسول الله صلى الله عليه وسلم أن تكون له والمقام المذكور والمراد في قوله تعالى عسى أن يبعثك ربك مقاما محمودا وهو مقام الشفاعة في فصل القضاء يوم القيامة",
+        "end_time": 3986.304,
+        "formatted_timestamp": "1:06:06",
+        "highlighted_content": null,
+        "id": 23047539,
+        "start_time": 3966.768,
+        "url": "https://faqieh.com/ar/media/905823?t=3966.768"
+      },
+      {
+        "content": "يحمده فيه الاولون والاخرون والاخرون وقوله الذي وعدته بدل مما قبله لا نعت. مقام للذي وعدته فصل استقبال القبلة أي الكعبة",
+        "end_time": 4005.76,
+        "formatted_timestamp": "1:06:26",
+        "highlighted_content": null,
+        "id": 23047540,
+        "start_time": 3986.304,
+        "url": "https://faqieh.com/ar/media/905823?t=3986.304"
+      },
+      {
+        "content": "شرط لصلاة القادر عليه، فلا تصح صلاته بدونه إجماع بخلاف العاجز عنه كمريض لا يجد من يوجهه إلى القبلة ومربوط على خشبة فيصلي على حاله ويعيد، ويعتبر الاستقبال بالصدر لا بالوجه أيضا، لأن الالتفاف",
+        "end_time": 4025.456,
+        "formatted_timestamp": "1:06:45",
+        "highlighted_content": null,
+        "id": 23047541,
+        "start_time": 4005.76,
+        "url": "https://faqieh.com/ar/media/905823?t=4005.76"
+      },
+      {
+        "content": "فات به لا يبطل الصلاه كما يؤخذ مما سياتي من كراهته الا في شده الخوف اي لا يشترط الاستقبال فيها كما سياتي في بابه للضروره سواء فيه الفرض والنفل والا في نفل السفر اذا استقبال",
+        "end_time": 4044.976,
+        "formatted_timestamp": "1:07:05",
+        "highlighted_content": null,
+        "id": 23047542,
+        "start_time": 4025.456,
+        "url": "https://faqieh.com/ar/media/905823?t=4025.456"
+      },
+      {
+        "content": "القبلة شرط لصحة الصلاة فلا تصح الصلاة من غير استقبال الا الا في شدة الخوف اذا التحم المقاتلون مع",
+        "end_time": 4063.674,
+        "formatted_timestamp": "1:07:24",
+        "highlighted_content": null,
+        "id": 23047543,
+        "start_time": 4044.976,
+        "url": "https://faqieh.com/ar/media/905823?t=4044.976"
+      },
+      {
+        "content": "الكفره او مع الفجره اذا التحم القتال عندئذ يمكن للانسان ان يؤدي الصلاه كيفما توجه كان على وضوء وحضرت الصلاه يصلي ويلتفت يمينا وشمالا ويتسامح في الحركات ايضا قال هذا عم يحرك ايديه",
+        "end_time": 4084.048,
+        "formatted_timestamp": "1:07:44",
+        "highlighted_content": null,
+        "id": 23047544,
+        "start_time": 4064.294,
+        "url": "https://faqieh.com/ar/media/905823?t=4064.294"
+      },
+      {
+        "content": "ايده يصوب ويعمل وكذا هذه الحركات ايضا يتسامح بها فحركاته لا لا تفسد الصلاه وعدم استقباله للقبله لا يفسد الصلاه ايضا لانه في شده خوف حاله خاصه والا ايضا في",
+        "end_time": 4103.568,
+        "formatted_timestamp": "1:08:04",
+        "highlighted_content": null,
+        "id": 23047545,
+        "start_time": 4084.048,
+        "url": "https://faqieh.com/ar/media/905823?t=4084.048"
+      },
+      {
+        "content": "نفل في السفر النفل النفل المقصود به هنا إلا وإلا في نفل السفر فللمسافر أن أن يصلي نفلا مطلقا",
+        "end_time": 4119.92,
+        "formatted_timestamp": "1:08:23",
+        "highlighted_content": null,
+        "id": 23047546,
+        "start_time": 4103.568,
+        "url": "https://faqieh.com/ar/media/905823?t=4103.568"
+      },
+      {
+        "content": "ماشي قد اصلي اصلي وبقرا لي اذا كان حافظ حفظ جيد بقرا لي نص جزء بقرا خمس صفحات كل كل ركعه نفلا لا لا مانع من ذلك ان استطاع ان يستقبل القبله في اول الصلاه",
+        "end_time": 4139.866,
+        "formatted_timestamp": "1:08:39",
+        "highlighted_content": null,
+        "id": 23047547,
+        "start_time": 4119.92,
+        "url": "https://faqieh.com/ar/media/905823?t=4119.92"
+      },
+      {
+        "content": "لزمه ان يستقبل ثم بعد كيف ما توجهت الدابه او كيف ما توجهت الطائره او كيف ما توجهت السياره ما بهم هالحالتين شده الخوف والنفل في في السفر لو اراد ان يصلي الفرد في السفر لابد من من",
+        "end_time": 4159.664,
+        "formatted_timestamp": "1:08:59",
+        "highlighted_content": null,
+        "id": 23047548,
+        "start_time": 4139.91,
+        "url": "https://faqieh.com/ar/media/905823?t=4139.91"
+      },
+      {
+        "content": "استقبال القبلة. فإذا حضرت الفريضة نزل كان النبي صلى الله عليه وسلم يصلي على راحلته فإذا حضرت المكتوبة نزل ينزل ويتوجه ليه؟ لأنه يتسامح كقاعدة فقهية عندنا يتسامح",
+        "end_time": 4182.384,
+        "formatted_timestamp": "1:09:19",
+        "highlighted_content": null,
+        "id": 23047549,
+        "start_time": 4159.664,
+        "url": "https://faqieh.com/ar/media/905823?t=4159.664"
+      },
+      {
+        "content": "في النفل ما لا يتسامح في الفرض قاعده عامه يتسامح في النفل ما لا يتسامح في الفرض",
+        "end_time": 4193.472,
+        "formatted_timestamp": "1:09:42",
+        "highlighted_content": null,
+        "id": 23047550,
+        "start_time": 4182.384,
+        "url": "https://faqieh.com/ar/media/905823?t=4182.384"
+      },
+      {
+        "content": "والقاعده ماخوذه من الحديث من هذا الحديث كان النبي صلى الله عليه وسلم يصلي النافله على راحلته فاذا اراد الفريضه نزل اخذت يعني هذا مستند القاعده يتسامح في النفل ما لا يتسامح في الفرض نعم الا في شده",
+        "end_time": 4213.04,
+        "formatted_timestamp": "1:09:53",
+        "highlighted_content": null,
+        "id": 23047551,
+        "start_time": 4193.472,
+        "url": "https://faqieh.com/ar/media/905823?t=4193.472"
+      },
+      {
+        "content": "دة الخوف فللمسافر التنفل راكبا وماشيا اي صوب مقصده مقصده كما يؤخذ مما سياتي لانه صلى الله عليه وسلم كان يصلي على راحلته في السفر حيث ما توجهت به اي في جهه مقصده رواه الشيخ",
+        "end_time": 4232.56,
+        "formatted_timestamp": "1:10:13",
+        "highlighted_content": null,
+        "id": 23047552,
+        "start_time": 4213.04,
+        "url": "https://faqieh.com/ar/media/905823?t=4213.04"
+      },
+      {
+        "content": "شيخان وفي روايه لهما غير انه لا يصلي عليها المكتوبه تمام وفي روايه فاذا اراد حسب الروايه الفاظ فاذا اراد الفريضه نزل الروايه هنا غير انه لا يصلي عليها المكتوبه وفي روايه نعم وفي روايه للبخاري فاذا",
+        "end_time": 4252.08,
+        "formatted_timestamp": "1:10:32",
+        "highlighted_content": null,
+        "id": 23047553,
+        "start_time": 4232.56,
+        "url": "https://faqieh.com/ar/media/905823?t=4232.56"
+      },
+      {
+        "content": "أراد أن يصلي المكتوب نزل فاستقبل القبلة. وألحق الماشي بالراكب وسواء الر وألحق الماشي بالراكب وسواء الراتبة وغيرها وغيرها وقيل لا يجوز العيد والكسوف والاستسقاء",
+        "end_time": 4271.6,
+        "formatted_timestamp": "1:10:52",
+        "highlighted_content": null,
+        "id": 23047554,
+        "start_time": 4252.08,
+        "url": "https://faqieh.com/ar/media/905823?t=4252.08"
+      },
+      {
+        "content": "ضاء للراكب وفي شرح المهذب والماشي لندرتها قيل الصحيح أنه كل كل ما هو فرض يجوز يجوز فيه استقبال غير القبلة",
+        "end_time": 4288.634,
+        "formatted_timestamp": "1:11:11",
+        "highlighted_content": null,
+        "id": 23047555,
+        "start_time": 4271.6,
+        "url": "https://faqieh.com/ar/media/905823?t=4271.6"
+      },
+      {
+        "content": "ليه من أين أخذ من قوله فإذا أراد... فإذا أراد أن يصلي المكتوبة",
+        "end_time": 4299.354,
+        "formatted_timestamp": "1:11:29",
+        "highlighted_content": null,
+        "id": 23047556,
+        "start_time": 4289.67,
+        "url": "https://faqieh.com/ar/media/905823?t=4289.67"
+      },
+      {
+        "content": "المفروضة، فكل ما سواها يجوز يجوز فيه استقبال غير القبلة نعم، لكن إن كان هذا هذا إن كان لا يمكنه الاستقبال ماشي ماشي ماشي بالسيارة، ماشي بالطيارة، أما إذا كان جالس",
+        "end_time": 4319.408,
+        "formatted_timestamp": "1:11:39",
+        "highlighted_content": null,
+        "id": 23047557,
+        "start_time": 4299.654,
+        "url": "https://faqieh.com/ar/media/905823?t=4299.654"
+      },
+      {
+        "content": "جالس جلسوا للاستراحة نزل نزلت السيارة في استراحة أكلوا وشربوا قال أنا بدي أصلي الفرض صلى الفرض واستقبل القبلة بعدين توجه للشمال صلى هذا لا يجوز",
+        "end_time": 4335.162,
+        "formatted_timestamp": "1:11:59",
+        "highlighted_content": null,
+        "id": 23047558,
+        "start_time": 4319.408,
+        "url": "https://faqieh.com/ar/media/905823?t=4319.408"
+      },
+      {
+        "content": "النص على راحلته مو على على جلو في وقت جلوسه للاستراحه على الراحل ما بيحسن لا يركع ولا يسجد ولا يتحرك ولا بيحسن يوجه يوجه الجمل الى غير القبله الى القبله لانه ماشي باتجاه الشمال او ماشي باتجاه الشرق.",
+        "end_time": 4356.282,
+        "formatted_timestamp": "1:12:16",
+        "highlighted_content": null,
+        "id": 23047559,
+        "start_time": 4336.294,
+        "url": "https://faqieh.com/ar/media/905823?t=4336.294"
+      },
+      {
+        "content": "فكلمة النفل إذا كان لا يمكنه استقبال القبلة، فإن كان يمكنه استقبال القبلة وإن كان مسافرا، لابد من يشترط فيها استقبال القبلة، نعم.",
+        "end_time": 4375.13,
+        "formatted_timestamp": "1:12:37",
+        "highlighted_content": null,
+        "id": 23047560,
+        "start_time": 4357.286,
+        "url": "https://faqieh.com/ar/media/905823?t=4357.286"
+      },
+      {
+        "content": "وألحق الماشي بالراكب هو هو ماشي باتجاه الشمال وماشي ماشي انا بصلي ركعتين بصلي سنه الضحى وانا ماشي نعم ولا يشترط طول سفره على المشهور والثاني يشترط كالقصر سواء كان",
+        "end_time": 4402.864,
+        "formatted_timestamp": "1:12:59",
+        "highlighted_content": null,
+        "id": 23047561,
+        "start_time": 4379.654,
+        "url": "https://faqieh.com/ar/media/905823?t=4379.654"
+      },
+      {
+        "content": "سواء كان السفر قصيرا أو طويلا مجرد ما يسمى سفرا",
+        "end_time": 4410.874,
+        "formatted_timestamp": "1:13:22",
+        "highlighted_content": null,
+        "id": 23047562,
+        "start_time": 4402.864,
+        "url": "https://faqieh.com/ar/media/905823?t=4402.864"
+      },
+      {
+        "content": "رايح أسافر لمسافة تلاتة أربعة كيلو خارج حلب خلص بمجرد ما طلعت برة حلب بحسب المسافة بحسب المسافة مسافة ميل ميل تقريبا ألف وتمنمائة متر يعني اتنين كيلو",
+        "end_time": 4429.466,
+        "formatted_timestamp": "1:13:31",
+        "highlighted_content": null,
+        "id": 23047563,
+        "start_time": 4411.206,
+        "url": "https://faqieh.com/ar/media/905823?t=4411.206"
+      },
+      {
+        "content": "يسمى سفرا وين بدك تروح؟ والله رايح بدي اروح على القريه الفلانيه برا حلب رايح على عناددان، عناددان ما هي داخل حلب. لكن المسافه قصيره الباب ما هي داخل حلب، لكن المسافه 30 35 كيلو ما ما يعني ما",
+        "end_time": 4449.392,
+        "formatted_timestamp": "1:13:49",
+        "highlighted_content": null,
+        "id": 23047564,
+        "start_time": 4429.638,
+        "url": "https://faqieh.com/ar/media/905823?t=4429.638"
+      },
+      {
+        "content": "ليست بعيدة بحيث تقصر فيها الصلاة ما يسمى سفرا، نعم.",
+        "end_time": 4459.29,
+        "formatted_timestamp": "1:14:09",
+        "highlighted_content": null,
+        "id": 23047565,
+        "start_time": 4449.392,
+        "url": "https://faqieh.com/ar/media/905823?t=4449.392"
+      },
+      {
+        "content": "وفرق الاول بان النفل ليه؟ منين هذه التفريعات عملا بالقاعده يتسامح في النفل ما لا يتسامح في الفرض ماخوذه من الحديث فإذا أراد أن يصلي المكتوبة نزل نعم",
+        "end_time": 4480.026,
+        "formatted_timestamp": "1:14:20",
+        "highlighted_content": null,
+        "id": 23047566,
+        "start_time": 4460.038,
+        "url": "https://faqieh.com/ar/media/905823?t=4460.038"
+      },
+      {
+        "content": "بأن النفل يتوسع فيه كجوازه قاعدا للقادر على القيام ويشترط ما سيأتي في باب صلاة المسافر أن لا يكون السفر معصية أن يقصد به موضع أو يقصد به موضع معين فليس للعاصي بسفره والهائم التنفل راكئا",
+        "end_time": 4500.464,
+        "formatted_timestamp": "1:14:40",
+        "highlighted_content": null,
+        "id": 23047567,
+        "start_time": 4480.71,
+        "url": "https://faqieh.com/ar/media/905823?t=4480.71"
+      },
+      {
+        "content": "التنفل الغائبه هو الذي لا يقصد موضعا وين والله عم اتمشى وين ما رحت هذا لا هذا لا لا يرخص له في سفره الهائم في سفره هو الذي يخرج من بلده هائما على وجهه بحيث لا يكون له اتجاه",
+        "end_time": 4521.104,
+        "formatted_timestamp": "1:15:00",
+        "highlighted_content": null,
+        "id": 23047568,
+        "start_time": 4500.464,
+        "url": "https://faqieh.com/ar/media/905823?t=4500.464"
+      },
+      {
+        "content": "يستقر فيه، هذا لا يرخص له، الثاني العاصي بالسفر، الذي يكون سفره سفر معصيه وين رايح؟ قال رايح سمعان في في واحد جاي بالقريه الفلانيه في عنده شويه مدخ مخدرات رايح يشتريها وهو حريص على الصلاه اقصر لا لا تقصر امسح على الخفين لا تمسح على الخف",
+        "end_time": 4549.264,
+        "formatted_timestamp": "1:15:21",
+        "highlighted_content": null,
+        "id": 23047569,
+        "start_time": 4521.104,
+        "url": "https://faqieh.com/ar/media/905823?t=4521.104"
+      },
+      {
+        "content": "لا لان هذه القاعده الثالثه لان الرخص هذا التعليل او قاعد ممكن ان نسميه قاعد الرخص لا تناط بالمعاصي لا ترتبط بالمعاصي نعم",
+        "end_time": 4567.472,
+        "formatted_timestamp": "1:15:49",
+        "highlighted_content": null,
+        "id": 23047570,
+        "start_time": 4549.264,
+        "url": "https://faqieh.com/ar/media/905823?t=4549.264"
+      },
+      {
+        "content": "فإن أمكن استقبال الراكب في مرقد في جميع صلاته وإتمام ركوعه وسجوده لزمه، لزمه ذلك لتيسره عليه، وإلا أي وإن لم يمكن يمكن الراكب ذلك،",
+        "end_time": 4587.386,
+        "formatted_timestamp": "1:16:07",
+        "highlighted_content": null,
+        "id": 23047571,
+        "start_time": 4567.472,
+        "url": "https://faqieh.com/ar/media/905823?t=4567.472"
+      },
+      {
+        "content": "فالأصح أنه إن سهل الاستقبال وجب وإلا فلا يجب. كان كان راكبا في سفينه او كان راكب كانت راكبه في هودج. ايش هو الهودج؟ الهودج عباره عن يعني مثل الصندوق صندوق",
+        "end_time": 4623.93,
+        "formatted_timestamp": "1:16:27",
+        "highlighted_content": null,
+        "id": 23047572,
+        "start_time": 4587.782,
+        "url": "https://faqieh.com/ar/media/905823?t=4587.782"
+      },
+      {
+        "content": "بهذا الشكل مربع مثلا له قوائم أربع هنا قائمه عصا هنا عصا هنا عصا هنا عصا",
+        "end_time": 4633.562,
+        "formatted_timestamp": "1:17:04",
+        "highlighted_content": null,
+        "id": 23047573,
+        "start_time": 4624.102,
+        "url": "https://faqieh.com/ar/media/905823?t=4624.102"
+      },
+      {
+        "content": "ومجلل مجلل بقطعة قماش مشان الظل تركب فيه المرأة فإذا كان هذا الهودج الهودج تركب فيه على الجمل ولذلك تسمى راحلة",
+        "end_time": 4650.266,
+        "formatted_timestamp": "1:17:13",
+        "highlighted_content": null,
+        "id": 23047574,
+        "start_time": 4633.638,
+        "url": "https://faqieh.com/ar/media/905823?t=4633.638"
+      },
+      {
+        "content": "تركب اذا كان هذا الهوجد الهودج ثابتا مستقرا كبيرا بحيث يتسع لها ان تركع وتسجد وما الى ذلك ولا تخشى من من السقوط او كان ثابت مثبت لزمها ذلك ما يمكن يمكن ان",
+        "end_time": 4670.368,
+        "formatted_timestamp": "1:17:30",
+        "highlighted_content": null,
+        "id": 23047575,
+        "start_time": 4650.502,
+        "url": "https://faqieh.com/ar/media/905823?t=4650.502"
+      },
+      {
+        "content": "تصلي إلى أي جهة ويسقط عنها الركوع والسجود وعندئذ تؤمن بالركوع وتؤمن بالسجود و",
+        "end_time": 4681.37,
+        "formatted_timestamp": "1:17:50",
+        "highlighted_content": null,
+        "id": 23047576,
+        "start_time": 4670.368,
+        "url": "https://faqieh.com/ar/media/905823?t=4670.368"
+      },
+      {
+        "content": "ويسقط عنها الوقوف ويسقط عنها التوجه إلى القبلة أيضا فما تيسر منه ما تيسر من هذه الأشياء لزمتها وما لم يتيسر لا يلزمه",
+        "end_time": 4697.21,
+        "formatted_timestamp": "1:18:01",
+        "highlighted_content": null,
+        "id": 23047577,
+        "start_time": 4681.702,
+        "url": "https://faqieh.com/ar/media/905823?t=4681.702"
+      },
+      {
+        "content": "ومثل الهودج قديما عندما كان الناس يحجون على الإبل، الإبل يضعون صندوقين، صندوق كبير، ما بتعرفوها، صندوق كبير",
+        "end_time": 4715.45,
+        "formatted_timestamp": "1:18:17",
+        "highlighted_content": null,
+        "id": 23047578,
+        "start_time": 4697.254,
+        "url": "https://faqieh.com/ar/media/905823?t=4697.254"
+      },
+      {
+        "content": "الجمل عليه صندوقين صندوق يمين وصندوق يسار مربوطات مع بعضهم محطوطات فوق الجمل هذا الصندوق يتسع لواحد وهذا الصندوق يتسع لواحد فاذا كان",
+        "end_time": 4731.68,
+        "formatted_timestamp": "1:18:35",
+        "highlighted_content": null,
+        "id": 23047579,
+        "start_time": 4715.718,
+        "url": "https://faqieh.com/ar/media/905823?t=4715.718"
+      },
+      {
+        "content": "موس... إذا كان موسرا عنده ما يكفيه من المال و وجد راحلة ولكن ما وجد",
+        "end_time": 4744.25,
+        "formatted_timestamp": "1:18:51",
+        "highlighted_content": null,
+        "id": 23047580,
+        "start_time": 4731.68,
+        "url": "https://faqieh.com/ar/media/905823?t=4731.68"
+      },
+      {
+        "content": "الشخص الذي يكون عدله في الطرف الثاني ايش بده كيف بده يركب ما بيحسن يركب لأن يلزمه الحج هذه مسائل قديمة هاي صندوقة جميلية بيقولوا لها",
+        "end_time": 4762.432,
+        "formatted_timestamp": "1:19:05",
+        "highlighted_content": null,
+        "id": 23047581,
+        "start_time": 4745.702,
+        "url": "https://faqieh.com/ar/media/905823?t=4745.702"
+      },
+      {
+        "content": "في صندوق اصغر نص هي هذيك سموها صندوق الجحيشيه بحطوا بحطوها للحمير لنقل الخضار والفواكه وما الى ذلك الان ما صار صناديق بلاستيك صغيره كلها لكن قديما كان الحج على",
+        "end_time": 4782.16,
+        "formatted_timestamp": "1:19:22",
+        "highlighted_content": null,
+        "id": 23047582,
+        "start_time": 4762.432,
+        "url": "https://faqieh.com/ar/media/905823?t=4762.432"
+      },
+      {
+        "content": "بالصندوق يحدون على الابل بهذه الطريقه صندوق على اليمين وصندوق على اليسار فاذا كان الصندوق واسعا بحيث يمكنه ان يركع ويسجد ولا يؤثر عليه لزمه ان يركع ويسجد نعم",
+        "end_time": 4800.186,
+        "formatted_timestamp": "1:19:42",
+        "highlighted_content": null,
+        "id": 23047583,
+        "start_time": 4782.16,
+        "url": "https://faqieh.com/ar/media/905823?t=4782.16"
+      },
+      {
+        "content": "صندوق الأرضية المستوية صندوق ارضه مستوي مثل شكل الطاوله، شكل الطاوله هيك وله لفوق لفوق طبعا خشب صندوق صندوق عادي صندوق عادي من فوق على ظهر الجمل في في حبل مربوط من هون مربوط من هون حبلين او",
+        "end_time": 4824.08,
+        "formatted_timestamp": "1:20:02",
+        "highlighted_content": null,
+        "id": 23047584,
+        "start_time": 4802.022,
+        "url": "https://faqieh.com/ar/media/905823?t=4802.022"
+      },
+      {
+        "content": "واربعه حبلين واحد مربوط من قدام وواحد من هنا وواحد مربوط من هنا ايضا موضوع علي ظهر الجمل نعم",
+        "end_time": 4836.858,
+        "formatted_timestamp": "1:20:24",
+        "highlighted_content": null,
+        "id": 23047585,
+        "start_time": 4824.08,
+        "url": "https://faqieh.com/ar/media/905823?t=4824.08"
+      },
+      {
+        "content": "فاذا كان هذا الصندوق واسعا بحيث يمكنه ان يركع وان يسجد لزمه الركوع والسجود ما يمكنه ان يسجد خلص وهو وهو جالس يومئ ايماء نعم والسهل",
+        "end_time": 4854.624,
+        "formatted_timestamp": "1:20:36",
+        "highlighted_content": null,
+        "id": 23047586,
+        "start_time": 4836.87,
+        "url": "https://faqieh.com/ar/media/905823?t=4836.87"
+      },
+      {
+        "content": "بأن تكون الدابة واقفة وأمكن انحرافه عليها أو تحريفها أو سائرة وبيده زمامها وهي سهلة وغير السهل أن تكون مقطورة أو صعبة والثاني لا يجب مطلقا لأن وجوبه",
+        "end_time": 4874.224,
+        "formatted_timestamp": "1:20:54",
+        "highlighted_content": null,
+        "id": 23047587,
+        "start_time": 4854.624,
+        "url": "https://faqieh.com/ar/media/905823?t=4854.624"
+      },
+      {
+        "content": "يشوش عليه السير والثالث يجب مطلقا فان تعذر لم تصح الصلاه الصحيح انه يلزمه ان تيسر الجمل راكب عليه اثنين فقط وقائد الواحد عم ماسك زمام وماشي",
+        "end_time": 4892.89,
+        "formatted_timestamp": "1:21:14",
+        "highlighted_content": null,
+        "id": 23047588,
+        "start_time": 4874.224,
+        "url": "https://faqieh.com/ar/media/905823?t=4874.224"
+      },
+      {
+        "content": "كيف يمكنه ولا يمكنه ربما يكون عباره ربما يكون هؤلاء يمشون في قطار نحن اول طلب نقول من القطارات يعني الترام ما في قطارات القطار معناه جمال",
+        "end_time": 4913.114,
+        "formatted_timestamp": "1:21:34",
+        "highlighted_content": null,
+        "id": 23047589,
+        "start_time": 4894.406,
+        "url": "https://faqieh.com/ar/media/905823?t=4894.406"
+      },
+      {
+        "content": "10 15 20 100 100 جمل ربما كل واحد مربوط مربوط بالثاني هذا قطار هذا ما بيحتاج يديره يمين او يسار جمال مقطوره ففي هذه الحال لا يلزمه استقبال القبله اذا اراد ان يصلي النافله",
+        "end_time": 4933.344,
+        "formatted_timestamp": "1:21:53",
+        "highlighted_content": null,
+        "id": 23047590,
+        "start_time": 4913.414,
+        "url": "https://faqieh.com/ar/media/905823?t=4913.414"
+      },
+      {
+        "content": "فإن أرادوا الفريضة توقف هذا القطار من الإبل، الإبل المقطورة، توقف هذا القطار ونزلوا وصلوا الفريضة، بعد ذلك يصلي ما يشاء من النفل. نعم. فإن أمكن",
+        "end_time": 4952.09,
+        "formatted_timestamp": "1:22:13",
+        "highlighted_content": null,
+        "id": 23047591,
+        "start_time": 4933.344,
+        "url": "https://faqieh.com/ar/media/905823?t=4933.344"
+      },
+      {
+        "content": "ويختص وجوب الاستقبال بالتحرم وقيل يشترط في السلام أيضا ولا يشترط فيما بينهما جزما وقال ابن الصباغ القياس أنه ما دام واقفا لا يصلي إلا إلى القبلة ويدل للأول أنه صلى الله عليه وسلم كان إذا سافر فأراد أن يتطوع استقبل بنا",
+        "end_time": 4979.344,
+        "formatted_timestamp": "1:22:32",
+        "highlighted_content": null,
+        "id": 23047592,
+        "start_time": 4952.486,
+        "url": "https://faqieh.com/ar/media/905823?t=4952.486"
+      },
+      {
+        "content": "\"وقته القبلة فكبر ثم صلى حيث وجهه... حيث وجهة ركابه.\" حيث وجهه ركابه. مركوب ركاب بمعنى مركوب. ثم صلى حيث وجهه ركابه.",
+        "end_time": 4994.88,
+        "formatted_timestamp": "1:22:59",
+        "highlighted_content": null,
+        "id": 23047593,
+        "start_time": 4979.344,
+        "url": "https://faqieh.com/ar/media/905823?t=4979.344"
+      },
+      {
+        "content": "يعني مركوبه وهو الجمل بالاول هذا ما ما ما على اساس مقطورة لا على اساس جمل واحد راكبه دار الجمل الله اكبر وبعدها",
+        "end_time": 5010.394,
+        "formatted_timestamp": "1:23:14",
+        "highlighted_content": null,
+        "id": 23047594,
+        "start_time": 4994.88,
+        "url": "https://faqieh.com/ar/media/905823?t=4994.88"
+      },
+      {
+        "content": "زمام بإيده وجهوا أو واحد ماسك رسن الجمل وداره وتم ماشي صارت واضحة المسألة نعم",
+        "end_time": 5021.146,
+        "formatted_timestamp": "1:23:30",
+        "highlighted_content": null,
+        "id": 23047595,
+        "start_time": 5010.726,
+        "url": "https://faqieh.com/ar/media/905823?t=5010.726"
+      },
+      {
+        "content": "رواه أبو داود بإسناد الحسن كما قاله في شرح المهذب: \"ويحرم انحرافه عن طريقه، لأنه بدل عن القبلة، إلا إلى القبلة، لأنها الأصل، فإن انحرف إلى غيرها عامدا بطلت صلاته، أو ناسيا وعاد على قرب لم تبطل\".",
+        "end_time": 5042.976,
+        "formatted_timestamp": "1:23:43",
+        "highlighted_content": null,
+        "id": 23047596,
+        "start_time": 5023.142,
+        "url": "https://faqieh.com/ar/media/905823?t=5023.142"
+      },
+      {
+        "content": "وَإِنْ طَالَ بطلت في الاصح اذا طال الانحراف انحرف عن القبله شايفه محروف عن القبله وطال تبطل صلاته لانه رايح بهذا الاتجاه وقبلت قبلته صحيحه انحرف الجمل او نفس الذي او الشخص",
+        "end_time": 5063.792,
+        "formatted_timestamp": "1:24:02",
+        "highlighted_content": null,
+        "id": 23047597,
+        "start_time": 5042.976,
+        "url": "https://faqieh.com/ar/media/905823?t=5042.976"
+      },
+      {
+        "content": "الذي يقود الجمل انحرف نحو اليسار غير طريقه لكن ان كان غيرت لانه في شجره شوك امامه او صخره امامه بسرعه غيرها ورجع استقر هذا لا يؤثر لكن ان طال معنى ذلك سار في غير اتجاه القبله من غير حاجه تبطل صلاته",
+        "end_time": 5083.312,
+        "formatted_timestamp": "1:24:23",
+        "highlighted_content": null,
+        "id": 23047598,
+        "start_time": 5063.792,
+        "url": "https://faqieh.com/ar/media/905823?t=5063.792"
+      },
+      {
+        "content": "وَيُومِئُ ويومئ بركوعه وبسجوده أخفض وبسجوده أخفض من ركوعه أي يكفيه الإيماء بهما ولابد من كون السجود أخفض من من الركوع تمييزا بينهما روى البخاري أنه صلى الله عليه وسلم كان يصلي في السفر على راحة",
+        "end_time": 5105.968,
+        "formatted_timestamp": "1:24:43",
+        "highlighted_content": null,
+        "id": 23047599,
+        "start_time": 5083.312,
+        "url": "https://faqieh.com/ar/media/905823?t=5083.312"
+      },
+      {
+        "content": "حيلته حيث توجهت به يومئ إيماء الا الفرائض وفي حديث الترمذي في صلاته صلى الله عليه وسلم على الراحله بالإيماء يجعل السجود اخفض من الركوع والاظهر ان الماشي",
+        "end_time": 5125.488,
+        "formatted_timestamp": "1:25:05",
+        "highlighted_content": null,
+        "id": 23047600,
+        "start_time": 5105.968,
+        "url": "https://faqieh.com/ar/media/905823?t=5105.968"
+      },
+      {
+        "content": "يتم ركوعه وسجوده ويستقبل فيهما وفي إحرامه أي يلزمه ذلك لسهولته عليه باللبس ولا يمشي أي لا يجوز له المشي إلا في قيامه وتشهده لطولهما والثاني يكفيه أن يومئ-",
+        "end_time": 5145.008,
+        "formatted_timestamp": "1:25:25",
+        "highlighted_content": null,
+        "id": 23047601,
+        "start_time": 5125.488,
+        "url": "https://faqieh.com/ar/media/905823?t=5125.488"
+      },
+      {
+        "content": "أن يومئ بالركوع والسجود كالراكب ولا يلزمه الاستقبال فيهما ويلزمه في الإحرام في الأصح ولا يلزمه على القولين في السلام على الأصح فقط في الإحرام كان ما كان راكب.",
+        "end_time": 5163.258,
+        "formatted_timestamp": "1:25:45",
+        "highlighted_content": null,
+        "id": 23047602,
+        "start_time": 5145.008,
+        "url": "https://faqieh.com/ar/media/905823?t=5145.008"
+      },
+      {
+        "content": "بإمكانه ماشي بهذا الاتجاه ماشي بعكس القبلة ففي هذه الحال يريد أن يصلي النافلة",
+        "end_time": 5173.146,
+        "formatted_timestamp": "1:26:03",
+        "highlighted_content": null,
+        "id": 23047603,
+        "start_time": 5163.462,
+        "url": "https://faqieh.com/ar/media/905823?t=5163.462"
+      },
+      {
+        "content": "يمكنه ان يستقبل القبله فلا يجوز عدم استقبالها وان ليه؟ لانه ماشي بامكانه تم واقف يتوجه للقبله ويصلي ركعتين لله عز وجل، الله اكبر وبعد ذلك انذار هذا ممكن بالنسبه له ولانه ماشي غير الراكب ولذلك",
+        "end_time": 5193.52,
+        "formatted_timestamp": "1:26:13",
+        "highlighted_content": null,
+        "id": 23047604,
+        "start_time": 5173.766,
+        "url": "https://faqieh.com/ar/media/905823?t=5173.766"
+      },
+      {
+        "content": "ميز قال ولا يمشي والاظهر ان الماشي يتم ركوعه وسجوده لانه يمكنه ان يركع ويسجد ويستقبل القبله ايضا من بطبيعه الحال ومتى يمشي يمشي",
+        "end_time": 5212.666,
+        "formatted_timestamp": "1:26:33",
+        "highlighted_content": null,
+        "id": 23047605,
+        "start_time": 5193.52,
+        "url": "https://faqieh.com/ar/media/905823?t=5193.52"
+      },
+      {
+        "content": "أثناء القراءة، أثناء الركوع لا يمشي، أثناء السجود لا يمشي. نعم.",
+        "end_time": 5220.154,
+        "formatted_timestamp": "1:26:52",
+        "highlighted_content": null,
+        "id": 23047606,
+        "start_time": 5212.774,
+        "url": "https://faqieh.com/ar/media/905823?t=5212.774"
+      },
+      {
+        "content": "ولو صلى فرضًا على دابة واستقبل وأتم ركوعه وسجوده وهي واقفة جاز. وإن لم تكن معقولة لاستقراره في نفسه، أو سائرة فلا يجوز، لأنها سائرة... أو سائرة فلا يجوز.",
+        "end_time": 5239.2,
+        "formatted_timestamp": "1:27:01",
+        "highlighted_content": null,
+        "id": 23047607,
+        "start_time": 5221.606,
+        "url": "https://faqieh.com/ar/media/905823?t=5221.606"
+      },
+      {
+        "content": "كانت كانت امرأة راكبة كما ذكرنا في الهودج أو الركاب اللي رايحين على الحج راكبين في الصندوقين يمين ويسار",
+        "end_time": 5250.938,
+        "formatted_timestamp": "1:27:19",
+        "highlighted_content": null,
+        "id": 23047608,
+        "start_time": 5239.2,
+        "url": "https://faqieh.com/ar/media/905823?t=5239.2"
+      },
+      {
+        "content": "والذي يجر الجمل شخص بالأجرة هدول بالأجرة معروفين وبين مكة والمدينة كانوا يروحوا بالأجرة على الجمل يركبون الجمل ويروحوا ففي هذه الحال وقف بدنا نصلي",
+        "end_time": 5266.554,
+        "formatted_timestamp": "1:27:31",
+        "highlighted_content": null,
+        "id": 23047609,
+        "start_time": 5251.846,
+        "url": "https://faqieh.com/ar/media/905823?t=5251.846"
+      },
+      {
+        "content": "نصلي الفرض وقف توجهوا صلي توجه الجمل كذا وجهوا والصندوق كبير صلوا الفريضه صلوا الفريضه ما في حرج هو الان توجهوا للقبله ويركع ويسجد مثل العاده ما شرط ينزل لتحت انما ينزل للفريضه",
+        "end_time": 5286.416,
+        "formatted_timestamp": "1:27:46",
+        "highlighted_content": null,
+        "id": 23047610,
+        "start_time": 5266.662,
+        "url": "https://faqieh.com/ar/media/905823?t=5266.662"
+      },
+      {
+        "content": "التي إذا لم يمكنه فعلها في الصندوق ومن صلى في الكعبة",
+        "end_time": 5299.168,
+        "formatted_timestamp": "1:28:06",
+        "highlighted_content": null,
+        "id": 23047611,
+        "start_time": 5286.416,
+        "url": "https://faqieh.com/ar/media/905823?t=5286.416"
+      },
+      {
+        "content": "نقف هنا، نقف هنا، وصلى الله وسلم وبارك على سيدنا محمد وعلى آله وصحبه",
+        "end_time": 5310.01,
+        "formatted_timestamp": "1:28:19",
+        "highlighted_content": null,
+        "id": 23047612,
+        "start_time": 5299.168,
+        "url": "https://faqieh.com/ar/media/905823?t=5299.168"
+      },
+      {
+        "content": "وسلم تسليما كثيرا إلى يوم الدين. دار الفقهاء مدى الزمن، ترعى علم الأريب الفطن.",
+        "end_time": 5324.762,
+        "formatted_timestamp": "1:28:30",
+        "highlighted_content": null,
+        "id": 23047613,
+        "start_time": 5310.086,
+        "url": "https://faqieh.com/ar/media/905823?t=5310.086"
+      }
+    ],
+    "segments_count": 297,
+    "url": "https://faqieh.com/ar/media/905823"
+  }
+}
