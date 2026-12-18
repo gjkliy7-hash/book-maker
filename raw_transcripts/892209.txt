@@ -1,0 +1,1250 @@
+# الدروس العلمية لفضيلة الشيخ أ.د. علي بن غازي التويجري - كـتاب بلوغ المرام
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/892209/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/892209/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/892209/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 892209,
+    "segments": [
+      {
+        "content": "بسم الله الحمد لله والصلاه والسلام على رسول الله وعلى اله وصحبه ومن والاه وبعد قال الحافظ ابن حجر رحمه الله في كتاب بلوغ المرام من ادله الاحكام من كتاب الصلاه من باب صفه الصلاه",
+        "end_time": 26.704,
+        "formatted_timestamp": "0:07",
+        "highlighted_content": null,
+        "id": 24026229,
+        "start_time": 7.43,
+        "url": "https://faqieh.com/ar/media/892209?t=7.43"
+      },
+      {
+        "content": "وعن عائشه رضي الله عنها قالت كان رسول الله صلى الله عليه وسلم يستفتح الصلاه بالتكبير والقراءه بالحمد لله رب العالمين وكان اذا ركع لم يشخص راسه ولم يصوبه ولكن بين ذلك وكان اذا رفع من",
+        "end_time": 46.448,
+        "formatted_timestamp": "0:26",
+        "highlighted_content": null,
+        "id": 24026230,
+        "start_time": 26.704,
+        "url": "https://faqieh.com/ar/media/892209?t=26.704"
+      },
+      {
+        "content": "من الركوع لم يسجُد حتى يستوي قائمًا، وإذا رفع من السجود لم يسجُد حتى يستوي جالسًا، وكان يقول في كل ركعتين التحية، وكان يفرشُ رجلَه اليُسرى وينصِبُ اليُمنى، وكان ينهَى عن",
+        "end_time": 65.968,
+        "formatted_timestamp": "0:46",
+        "highlighted_content": null,
+        "id": 24026231,
+        "start_time": 46.448,
+        "url": "https://faqieh.com/ar/media/892209?t=46.448"
+      },
+      {
+        "content": "عقبة الشيطان وينهى ان يفترش الرجل ذراعيه افتراش السبع وكان يختم الصلاه بالتسنيم اخرجه مسلم وله عله. بسم الله الرحمن الرحيم الحمد لله رب العالمين الرحمن",
+        "end_time": 85.488,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 24026232,
+        "start_time": 65.968,
+        "url": "https://faqieh.com/ar/media/892209?t=65.968"
+      },
+      {
+        "content": "الرحيم صلى الله وسلم وبارك وانعم علي عبده ورسوله نبينا محمد وعلى اله وصحبه اجمعين اما بعد",
+        "end_time": 97.274,
+        "formatted_timestamp": "1:25",
+        "highlighted_content": null,
+        "id": 24026233,
+        "start_time": 85.488,
+        "url": "https://faqieh.com/ar/media/892209?t=85.488"
+      },
+      {
+        "content": "فانبه علي انه الاربعاء القادم باذن الله لن يكون عندنا بعد صلاه العشاء درس في البلوغ يوم الاربعاء فقط واما يوم الخميس نعود الى درسنا اذا لن يكون عندنا درس",
+        "end_time": 119.312,
+        "formatted_timestamp": "1:39",
+        "highlighted_content": null,
+        "id": 24026234,
+        "start_time": 99.558,
+        "url": "https://faqieh.com/ar/media/892209?t=99.558"
+      },
+      {
+        "content": "هذا اليوم في البلوغ الا مثله الخميس القادم اما يوم الاربعاء فلن يكون هناك درس. يقول الحافظ بن حجر رحمه الله وعن عائشه رضي الله عنها قالت كان رسول الله صلى الله عليه وسلم يستفتح الصلاه ب",
+        "end_time": 138.832,
+        "formatted_timestamp": "1:59",
+        "highlighted_content": null,
+        "id": 24026235,
+        "start_time": 119.312,
+        "url": "https://faqieh.com/ar/media/892209?t=119.312"
+      },
+      {
+        "content": "بالتكبير والقراءة ب الحمد لله رب العالمين أورد الحافظ ابن حجر حديث أم المؤمنين عائشة ولكن قال في آخره أخرجه مسلم وله عله فنتكلم على مقصود أو العله التي أشار إليها الحافظ ابن حجر",
+        "end_time": 165.04,
+        "formatted_timestamp": "2:18",
+        "highlighted_content": null,
+        "id": 24026236,
+        "start_time": 138.832,
+        "url": "https://faqieh.com/ar/media/892209?t=138.832"
+      },
+      {
+        "content": "وهو أن هذا الحديث أخرجه مسلم في كتاب الصلاح باب ما يجمع صفة الصلاح من طريق حسين المعلم عن بديل بن ميسره عن أبي الجوزاء عن عائشه به",
+        "end_time": 184.794,
+        "formatted_timestamp": "2:45",
+        "highlighted_content": null,
+        "id": 24026237,
+        "start_time": 165.04,
+        "url": "https://faqieh.com/ar/media/892209?t=165.04"
+      },
+      {
+        "content": "وهذا الإسناد ظاهره الصحة رجاله كلهم ثقات لكنه معلول بسبب أن أبا الجوزي وهو أوس بن عبد الله الربعي",
+        "end_time": 205.37,
+        "formatted_timestamp": "3:07",
+        "highlighted_content": null,
+        "id": 24026238,
+        "start_time": 187.078,
+        "url": "https://faqieh.com/ar/media/892209?t=187.078"
+      },
+      {
+        "content": "لم يسمع من عائشه ولهذا ذكر الحافظ ابن حجر",
+        "end_time": 216.192,
+        "formatted_timestamp": "3:26",
+        "highlighted_content": null,
+        "id": 24026239,
+        "start_time": 206.47,
+        "url": "https://faqieh.com/ar/media/892209?t=206.47"
+      },
+      {
+        "content": "أو ذكر ذلك أنه لم يسمع من عائشة ذكره ابن عدي وابن عبد البر وغيرهما وذكر ابن حجر عن أبي الجوزة أنه قال أرسلت رسولا إلى عائشة يسألها فذكر الحديث",
+        "end_time": 232.922,
+        "formatted_timestamp": "3:36",
+        "highlighted_content": null,
+        "id": 24026240,
+        "start_time": 216.192,
+        "url": "https://faqieh.com/ar/media/892209?t=216.192"
+      },
+      {
+        "content": "فهو لم يسمع منها مباشره بناء علي ذلك والواسطه الذي ارسله مجهول لو علمنا انه صحابي لا اشكال",
+        "end_time": 251.77,
+        "formatted_timestamp": "3:55",
+        "highlighted_content": null,
+        "id": 24026241,
+        "start_time": 235.206,
+        "url": "https://faqieh.com/ar/media/892209?t=235.206"
+      },
+      {
+        "content": "لكن يحتمل انه صحابي او غير صحابي وغير الصحابي اذا كان مجهول لابد يعرف من هو والا لا يقبل الحديث لكن لو كان صحابي جهاله الصحابي لا تضر",
+        "end_time": 265.274,
+        "formatted_timestamp": "4:12",
+        "highlighted_content": null,
+        "id": 24026242,
+        "start_time": 252.678,
+        "url": "https://faqieh.com/ar/media/892209?t=252.678"
+      },
+      {
+        "content": "فهذا الحديث انه ارسل الى عائشه ظاهره انه لم يشافهها فرجع الحديث الى انه عن مجهول هكذا الذين عللوا الحديث ولكن قال في نصب الرايه",
+        "end_time": 287.194,
+        "formatted_timestamp": "4:27",
+        "highlighted_content": null,
+        "id": 24026243,
+        "start_time": 267.206,
+        "url": "https://faqieh.com/ar/media/892209?t=267.206"
+      },
+      {
+        "content": "لا مانع من جواز كونه توجه إليها بعد ذلك فشافهها كما قال ابن حجر",
+        "end_time": 297.44,
+        "formatted_timestamp": "4:47",
+        "highlighted_content": null,
+        "id": 24026244,
+        "start_time": 287.654,
+        "url": "https://faqieh.com/ar/media/892209?t=287.654"
+      },
+      {
+        "content": "فانه مات سنه 83 كما في التقريب. اي بعد 26 سنه من وفاه عائشه ومعلوم حرص التابعين على السماع من الصحابه يقول الحافظ ابو الحسين القرشي ادراك ابي الجوزه هذا ل",
+        "end_time": 317.008,
+        "formatted_timestamp": "4:57",
+        "highlighted_content": null,
+        "id": 24026245,
+        "start_time": 297.44,
+        "url": "https://faqieh.com/ar/media/892209?t=297.44"
+      },
+      {
+        "content": "عائشه معلوم لا يختلف فيه وسماعه منها جائز ممكن ادراكه لزمنها هذا لا خلاف فيه كان موجودا وبلغ حد السماع وضبط الروايه وعائشه موجوده وهذا ممكن",
+        "end_time": 336.528,
+        "formatted_timestamp": "5:17",
+        "highlighted_content": null,
+        "id": 24026246,
+        "start_time": 317.008,
+        "url": "https://faqieh.com/ar/media/892209?t=317.008"
+      },
+      {
+        "content": "لكن بقي هل سمع منها ام لا يعني هو معاصر لها لكن هل تم اللقاء اللقي بينهما",
+        "end_time": 351.194,
+        "formatted_timestamp": "5:36",
+        "highlighted_content": null,
+        "id": 24026247,
+        "start_time": 336.528,
+        "url": "https://faqieh.com/ar/media/892209?t=336.528"
+      },
+      {
+        "content": "قال وسماعه منها جائز ممكن لكونهما جميعا كانا في عصر واحد وهذا ومثله محمول على السماع عند مسلم كما نص عليه في مقدمه كتابه الصحيح الا ان تقوم دلاله بينه على ان ذلك الراوي لم يلقى من روى عنه او لم يسمع منه شيئا فحينئذ يكون",
+        "end_time": 372.304,
+        "formatted_timestamp": "5:52",
+        "highlighted_content": null,
+        "id": 24026248,
+        "start_time": 352.55,
+        "url": "https://faqieh.com/ar/media/892209?t=352.55"
+      },
+      {
+        "content": "الحديث مرسلا هي المساله باختصار الفرق بين مسلم والبخاري مسلم البخاري يشترط مع المعاصره ثبوت اللقيه",
+        "end_time": 389.888,
+        "formatted_timestamp": "6:12",
+        "highlighted_content": null,
+        "id": 24026249,
+        "start_time": 372.304,
+        "url": "https://faqieh.com/ar/media/892209?t=372.304"
+      },
+      {
+        "content": "معاصر له وثبت ثبت انه لقاه لقيه وروى عنه وشرطه اشد واقوي",
+        "end_time": 398.33,
+        "formatted_timestamp": "6:29",
+        "highlighted_content": null,
+        "id": 24026250,
+        "start_time": 389.888,
+        "url": "https://faqieh.com/ar/media/892209?t=389.888"
+      },
+      {
+        "content": "اما مسلم فانه يكتفي بالمعاصره المهم انه كان معاصر له وايضا لا يكون الراوي معروف بالتدريس اذا كان غير معروف بالتدريس وهو معاصر فانه",
+        "end_time": 418.336,
+        "formatted_timestamp": "6:38",
+        "highlighted_content": null,
+        "id": 24026251,
+        "start_time": 398.374,
+        "url": "https://faqieh.com/ar/media/892209?t=398.374"
+      },
+      {
+        "content": "يحمل حديثه علي الاتصال وانه لقيه ومسلم في المقدمه تقريبا هذا موضوعها",
+        "end_time": 430.048,
+        "formatted_timestamp": "6:58",
+        "highlighted_content": null,
+        "id": 24026252,
+        "start_time": 418.336,
+        "url": "https://faqieh.com/ar/media/892209?t=418.336"
+      },
+      {
+        "content": "وشنع على من خالفه وعلى اشتراط اللقيا حتى ان بعضهم قال يقصد شيخه البخاري بهذا يرد على شيخه والجمهور على ما عليه البخاري انه لا يكفي مجرد المعاصره لابد",
+        "end_time": 449.616,
+        "formatted_timestamp": "7:10",
+        "highlighted_content": null,
+        "id": 24026253,
+        "start_time": 430.048,
+        "url": "https://faqieh.com/ar/media/892209?t=430.048"
+      },
+      {
+        "content": "ان يكون مع المعاصره اللقيا وهذا شرط متين في حفظ السنه سنه النبي صلى الله عليه وسلم اذا لماذا رواه مسلم لان مسلم ما يشترط",
+        "end_time": 464.048,
+        "formatted_timestamp": "7:29",
+        "highlighted_content": null,
+        "id": 24026254,
+        "start_time": 449.616,
+        "url": "https://faqieh.com/ar/media/892209?t=449.616"
+      },
+      {
+        "content": "اللقيه يشترط المعاصره وانه لا يكون مدلس وكلا هذين الامرين موجودان في ابي الجوزه اوس الربعي فراى انه متصل ورواه لكن الحافظ بن حجر قال له عله لان الحافظ بن حجر علي راي الجمهور",
+        "end_time": 483.728,
+        "formatted_timestamp": "7:44",
+        "highlighted_content": null,
+        "id": 24026255,
+        "start_time": 464.048,
+        "url": "https://faqieh.com/ar/media/892209?t=464.048"
+      },
+      {
+        "content": "انه لا تكفي المعاصره لابد من ثبوت اللقيا هذا ما يتعلق بالعله التي اشار اليها الحافظ في قوله اخرجه مسلم وله بقوله وله عله",
+        "end_time": 498.298,
+        "formatted_timestamp": "8:03",
+        "highlighted_content": null,
+        "id": 24026256,
+        "start_time": 483.728,
+        "url": "https://faqieh.com/ar/media/892209?t=483.728"
+      },
+      {
+        "content": "والحقيقة أن رواية أبي الجوزة اوس بن عبد الله الربعي عن عائشه اثبت سماعه منها فيما ذكره اهل العلم قالوا مسلم اثبت انه سمع منها واثبته ابن خزيمه وابن طاهر والحازمي من المحدثين كل هؤلاء قالوا انه سمع منها",
+        "end_time": 527.088,
+        "formatted_timestamp": "8:22",
+        "highlighted_content": null,
+        "id": 24026257,
+        "start_time": 502.246,
+        "url": "https://faqieh.com/ar/media/892209?t=502.246"
+      },
+      {
+        "content": "وعلى كل حال ليس هذا هو الان محل يعني الذي نريد ان نتكلم عنه لكن هذه هي العله التي اشار اليها الحافظ ثم قال وعن عائشه رضي الله عنها قالت كان رسول الله صلى الله عليه وسلم يستفتح الصلاه بالتكبير والقراءه ب الحمد لله رب العالمين.",
+        "end_time": 549.6,
+        "formatted_timestamp": "8:47",
+        "highlighted_content": null,
+        "id": 24026258,
+        "start_time": 527.088,
+        "url": "https://faqieh.com/ar/media/892209?t=527.088"
+      },
+      {
+        "content": "هذا دليل أن تكبيرة الإحرام ركن وأنه لا بد منها وأنه لا تنعقد الصلاة إلا بتكبيرة الإحرام",
+        "end_time": 567.424,
+        "formatted_timestamp": "9:09",
+        "highlighted_content": null,
+        "id": 24026259,
+        "start_time": 549.6,
+        "url": "https://faqieh.com/ar/media/892209?t=549.6"
+      },
+      {
+        "content": "لانه اجتمع على ذلك قول النبي صلى الله عليه وسلم وفعله وقد مر معنا في حديث المسيئ في صلاته انه قال له اذا قمت فتوضا ثم استقبل القبله ثم كبر هذا امر والامر يقتضي الوجوب وقال في الحديث الاخر",
+        "end_time": 587.024,
+        "formatted_timestamp": "9:27",
+        "highlighted_content": null,
+        "id": 24026260,
+        "start_time": 567.424,
+        "url": "https://faqieh.com/ar/media/892209?t=567.424"
+      },
+      {
+        "content": "عن الصلاه افتتاحها بالتكبير تحريمها التكبير وتحليلها التسليم وهو صلى الله عليه وسلم لزم ذلك في فعله لا يصلي الا ويكبر تكبيره الاحرام في اول الصلاه فرضا او نفلا ومن هنا قال اهل العلم ان تكبيره الاحرام ركن لا تنعقد الصلاه الا بها وهذا دل عليه حديث",
+        "end_time": 619.184,
+        "formatted_timestamp": "9:47",
+        "highlighted_content": null,
+        "id": 24026261,
+        "start_time": 587.024,
+        "url": "https://faqieh.com/ar/media/892209?t=587.024"
+      },
+      {
+        "content": "في دعائشة كان رسول الله صلى الله عليه وسلم يستفتح الصلاة بالتكبير ولا يجزي شيء غير التكبير لو ان انسانا بدأ يقرأ الفاتحة قبل ان يكبر",
+        "end_time": 633.242,
+        "formatted_timestamp": "10:19",
+        "highlighted_content": null,
+        "id": 24026262,
+        "start_time": 619.184,
+        "url": "https://faqieh.com/ar/media/892209?t=619.184"
+      },
+      {
+        "content": "او قال الله اعظم الله اجل ما يجزئ شيء عن الله اكبر",
+        "end_time": 642.522,
+        "formatted_timestamp": "10:33",
+        "highlighted_content": null,
+        "id": 24026263,
+        "start_time": 633.318,
+        "url": "https://faqieh.com/ar/media/892209?t=633.318"
+      },
+      {
+        "content": "قال والقراءة بالحمد لله رب العالمين يستفتح القراءة ب الحمد لله رب العالمين يعني بأول سورة الفاتحة",
+        "end_time": 659.258,
+        "formatted_timestamp": "10:44",
+        "highlighted_content": null,
+        "id": 24026264,
+        "start_time": 644.198,
+        "url": "https://faqieh.com/ar/media/892209?t=644.198"
+      },
+      {
+        "content": "هذا الحديث استدل به من يقول من اهل العلم ان البسمله ليست بايه من الفاتحه لان العلماء اختلفوا هل البسمله ايه من الفاتحه ام لا",
+        "end_time": 680.762,
+        "formatted_timestamp": "11:01",
+        "highlighted_content": null,
+        "id": 24026265,
+        "start_time": 661.606,
+        "url": "https://faqieh.com/ar/media/892209?t=661.606"
+      },
+      {
+        "content": "فبعض اهل العلم يرى انها من الفاتحه وبناء على ذلك اذا جهر او صلى صلاه جهريه جهر بالبسملة ايضا ومنهم من يرى انها",
+        "end_time": 699.706,
+        "formatted_timestamp": "11:21",
+        "highlighted_content": null,
+        "id": 24026266,
+        "start_time": 681.574,
+        "url": "https://faqieh.com/ar/media/892209?t=681.574"
+      },
+      {
+        "content": "ليست بآية من الفاتحة وإنما هي آية في أول كل سورة وليست منها وهذا هو القول الصحيح أن البسملة آية مستقلة في أول كل سورة وليست منها",
+        "end_time": 722.394,
+        "formatted_timestamp": "11:40",
+        "highlighted_content": null,
+        "id": 24026267,
+        "start_time": 700.102,
+        "url": "https://faqieh.com/ar/media/892209?t=700.102"
+      },
+      {
+        "content": "الا براءه براءه ليس في اولها بسمن التوبه ليس في اولها بسمن لانها نزلت بالعذاب علي المنافقين فناسب عدم ذكر البسمن لان فيها الرحمن الرحيم",
+        "end_time": 737.05,
+        "formatted_timestamp": "12:03",
+        "highlighted_content": null,
+        "id": 24026268,
+        "start_time": 723.11,
+        "url": "https://faqieh.com/ar/media/892209?t=723.11"
+      },
+      {
+        "content": "وهذا القول هو القول الصحيح ان البسمله ليست بآيه ان البسمله آيه مستقله في اول كل سوره سوى براءه ولكن ليست من السوره والدليل على ذلك",
+        "end_time": 756.57,
+        "formatted_timestamp": "12:17",
+        "highlighted_content": null,
+        "id": 24026269,
+        "start_time": 737.862,
+        "url": "https://faqieh.com/ar/media/892209?t=737.862"
+      },
+      {
+        "content": "حديث ابن عباس في صحيح مسلم عن النبي صلى الله عليه واله وسلم قال يقول الله جل وعلا قسمت الصلاة بيني وبين عبدي نصفين",
+        "end_time": 773.082,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 24026270,
+        "start_time": 756.646,
+        "url": "https://faqieh.com/ar/media/892209?t=756.646"
+      },
+      {
+        "content": "فاذا قال الحمد لله رب العالمين قال حمد حمدني عبدي واذا قال الرحمن الرحيم قال اثنى علي عبدي واذا قال مالك يوم الدين قال مجدني عبدي واذا قال اياك نعبد واياك نستعين قال اثنى علي عبد قال هذا بيني وبين عبد",
+        "end_time": 793.168,
+        "formatted_timestamp": "12:53",
+        "highlighted_content": null,
+        "id": 24026271,
+        "start_time": 773.414,
+        "url": "https://faqieh.com/ar/media/892209?t=773.414"
+      },
+      {
+        "content": "ولعبدي ما سأل اياك نعبد هذه لله وما امروا الا ليعبدوا الله مخلصين له الدين وما خلقت الجن والانس الا ليعبدون واياك نستعين هذه للعبد يسأل الله الاعانه ثم بقيه السوره اهدنا الصراط المستقيم صراط الذين انعمت عليهم غير المغضوب عليهم مرض",
+        "end_time": 812.688,
+        "formatted_timestamp": "13:13",
+        "highlighted_content": null,
+        "id": 24026272,
+        "start_time": 793.168,
+        "url": "https://faqieh.com/ar/media/892209?t=793.168"
+      },
+      {
+        "content": "ان هذا لعبدي ولعبدي ما سال ما وجه الدلاله وجه الدلاله من جهتين",
+        "end_time": 820.73,
+        "formatted_timestamp": "13:32",
+        "highlighted_content": null,
+        "id": 24026273,
+        "start_time": 812.688,
+        "url": "https://faqieh.com/ar/media/892209?t=812.688"
+      },
+      {
+        "content": "الجهة الأولى أن الله قال قسمت الصلاة بيني وبين عبدي نصفين والصلاة هنا هي الفاتحة ثم قال فإذا قال الحمد لله ولم يقل فإذا قال بسم الله ما قال فإذا قال بسم الله",
+        "end_time": 840.56,
+        "formatted_timestamp": "13:40",
+        "highlighted_content": null,
+        "id": 24026274,
+        "start_time": 820.806,
+        "url": "https://faqieh.com/ar/media/892209?t=820.806"
+      },
+      {
+        "content": "الوجه الثاني ان الله اخبر ان الفاتحه سبع ايات فقال ولقد اتيناك سبعا من المثاني والقران العظيم وفسر النبي صلى الله عليه وسلم السبع المثاني بانها الفاتحه في في صحيح البخاري من حديث ابي سعيد بن",
+        "end_time": 860.08,
+        "formatted_timestamp": "14:00",
+        "highlighted_content": null,
+        "id": 24026275,
+        "start_time": 840.56,
+        "url": "https://faqieh.com/ar/media/892209?t=840.56"
+      },
+      {
+        "content": "معلا قال لاخبرنك باعظم سوره في كتاب الله قبل ان تخرج من باب المسجد ثم قال له النبي صلى الله عليه وسلم فاتحه الكتاب هي السبع المثاني والقران العظيم الذي اوتيته اذا الفاتحه كم ايه؟ سبع ايات بنص القران",
+        "end_time": 879.834,
+        "formatted_timestamp": "14:20",
+        "highlighted_content": null,
+        "id": 24026276,
+        "start_time": 860.08,
+        "url": "https://faqieh.com/ar/media/892209?t=860.08"
+      },
+      {
+        "content": "ما اولها اولها الحمد لله رب العالمين بتفسير الله في الحديث القدسي هي سبع ايات يعني ثلاث ايات ونصف لله وثلاث ايات ونصف للعبد والله بين هذا في الحديث القدسي قال اذا قال الحمد لله قال حميدنا عبده هذه الايه الاولى الرحمن الرحيم",
+        "end_time": 899.92,
+        "formatted_timestamp": "14:40",
+        "highlighted_content": null,
+        "id": 24026277,
+        "start_time": 880.166,
+        "url": "https://faqieh.com/ar/media/892209?t=880.166"
+      },
+      {
+        "content": "ثنى علي عبدي مالك يوم الدين مجدني عبدي هذه ثلاث ايات واذا قال اياك نعبد واياك نستعين قال هذا بيني وبين عبدي اياك نعبد هذه لله يعني هي ثلاث ايات ونصف لله من غير البسملة",
+        "end_time": 915.674,
+        "formatted_timestamp": "14:59",
+        "highlighted_content": null,
+        "id": 24026278,
+        "start_time": 899.92,
+        "url": "https://faqieh.com/ar/media/892209?t=899.92"
+      },
+      {
+        "content": "ولهذه السنة أن يقرأ القارئ أن يقف في قوله صراط الذين انعمت عليهم السنه ان يقف على عليهم غير المغضوب عليهم ولا الضالين هذه آيه اخرى لكن بعض القراء يلتزم بالقراءه هو يقرا بقراءه بقراءه حفص مثلا",
+        "end_time": 941.562,
+        "formatted_timestamp": "15:15",
+        "highlighted_content": null,
+        "id": 24026279,
+        "start_time": 915.814,
+        "url": "https://faqieh.com/ar/media/892209?t=915.814"
+      },
+      {
+        "content": "والكوفيون يعدون البسملة من الفاتحة ولهذا لو تنظر في المصحف مصحف المجمع على قراءة حفص تجد بعد بسم الله الرحمن الرحيم رقم واحد في الفاتحه خاصه لكن العد اجتهادي العد اجتهادي من القراء لكن الذي ذكرناه نحن نص ولهذا",
+        "end_time": 966.906,
+        "formatted_timestamp": "15:41",
+        "highlighted_content": null,
+        "id": 24026280,
+        "start_time": 941.862,
+        "url": "https://faqieh.com/ar/media/892209?t=941.862"
+      },
+      {
+        "content": "من عدها آية قال لا بد ان يقرأها ومن ترك قراءة البسمله فصلته باطلة ولا بد ان يجهر بها اذا كانت الصلاة جهرية ما في فرق بين الايه الاولى والاخيره والصواب ان البسمله ايه مستقله ليست من الفاتحه",
+        "end_time": 988.794,
+        "formatted_timestamp": "16:08",
+        "highlighted_content": null,
+        "id": 24026281,
+        "start_time": 968.806,
+        "url": "https://faqieh.com/ar/media/892209?t=968.806"
+      },
+      {
+        "content": "ولا من غيرها لكنها في اول كل سوره لقول ابن عباس في سنن ابي داوود بسند صحيح ما كان النبي صلى الله عليه وسلم يعرف فصل السوره حتى تنزل عليه بسم الله الرحمن الرحيم",
+        "end_time": 1008.186,
+        "formatted_timestamp": "16:29",
+        "highlighted_content": null,
+        "id": 24026282,
+        "start_time": 989.894,
+        "url": "https://faqieh.com/ar/media/892209?t=989.894"
+      },
+      {
+        "content": "ومما يدل على صحه هذا القول حديث عائشه فانها تقول كان النبي صل صلى الله عليه واله وسلم يستفتح الصلاه بالتكبير والقراءه ب الحمد لله رب العالمين ما يستفتح القراءه ببسم الله الرحمن الرحيم",
+        "end_time": 1027.098,
+        "formatted_timestamp": "16:48",
+        "highlighted_content": null,
+        "id": 24026283,
+        "start_time": 1008.55,
+        "url": "https://faqieh.com/ar/media/892209?t=1008.55"
+      },
+      {
+        "content": "ويدل عليه ايضا صراحه ما الحديث المتفق عليه من حديث انس وفيه",
+        "end_time": 1037.952,
+        "formatted_timestamp": "17:07",
+        "highlighted_content": null,
+        "id": 24026284,
+        "start_time": 1027.462,
+        "url": "https://faqieh.com/ar/media/892209?t=1027.462"
+      },
+      {
+        "content": "قال كانوا يفتتحون الصلاه بالحمد بالحمد او بالحمد لله رب العالمين. وجاء في صحيح مسلم من حديث انس نفسه ما يدل صراحه على ذلك فقال صليت خلف رسول الله يقول انس",
+        "end_time": 1057.664,
+        "formatted_timestamp": "17:17",
+        "highlighted_content": null,
+        "id": 24026285,
+        "start_time": 1037.952,
+        "url": "https://faqieh.com/ar/media/892209?t=1037.952"
+      },
+      {
+        "content": "رضي الله عنه خادم النبي صلى الله عليه وسلم صليت خلف رسول الله وخلف ابي بكر وخلف عثمان وخلف عمر وخلف عثمان فما كانوا فكانوا يستفتحون بي الحمد لله رب العالمين",
+        "end_time": 1077.53,
+        "formatted_timestamp": "17:37",
+        "highlighted_content": null,
+        "id": 24026286,
+        "start_time": 1057.664,
+        "url": "https://faqieh.com/ar/media/892209?t=1057.664"
+      },
+      {
+        "content": "لا يذكرون بسم الله الرحمن الرحيم في اول قراءه ولا في اخرها هذا نص صريح النبي ما كان يجهر بها ابو بكر ما كان يجهر بها عمر ما كان يجهر بها عثمان ما كان يجهر بها وهؤلاء كلهم قد صلى انس خلفهم",
+        "end_time": 1097.53,
+        "formatted_timestamp": "17:57",
+        "highlighted_content": null,
+        "id": 24026287,
+        "start_time": 1077.542,
+        "url": "https://faqieh.com/ar/media/892209?t=1077.542"
+      },
+      {
+        "content": "فما دام انهم لم يجهروا بها دل علي انها ليست من الفاتحه لو كانت من الفاتحه ما الفرق بين الايه الاولي والايه الاخيره",
+        "end_time": 1109.146,
+        "formatted_timestamp": "18:19",
+        "highlighted_content": null,
+        "id": 24026288,
+        "start_time": 1099.078,
+        "url": "https://faqieh.com/ar/media/892209?t=1099.078"
+      },
+      {
+        "content": "ولكن هل يعني ذلك انهم كانوا لا يستفتحون لا يقرؤون بسم الله لا يقرؤونها سرا مثل الاستفتاح مثل دعاء الاستفتاح ومثل الاستعاذه والبسمنه هذه تقال سرا ثم يجهروا بالحمد لله رب العالمين",
+        "end_time": 1130.032,
+        "formatted_timestamp": "18:30",
+        "highlighted_content": null,
+        "id": 24026289,
+        "start_time": 1110.278,
+        "url": "https://faqieh.com/ar/media/892209?t=1110.278"
+      },
+      {
+        "content": "امين هذه المساله الاولي المساله الثانيه انه كان اذا ركع",
+        "end_time": 1139.802,
+        "formatted_timestamp": "18:50",
+        "highlighted_content": null,
+        "id": 24026290,
+        "start_time": 1130.032,
+        "url": "https://faqieh.com/ar/media/892209?t=1130.032"
+      },
+      {
+        "content": "لم يشخص راسه ولم يصوبه ومعنى لم يشخص راسه يعني لم يرفعه لم يشخصه يعني لم يرفعه عن مستوى ظهره فكان يركع ويجافي بين عضديه",
+        "end_time": 1159.664,
+        "formatted_timestamp": "18:59",
+        "highlighted_content": null,
+        "id": 24026291,
+        "start_time": 1139.878,
+        "url": "https://faqieh.com/ar/media/892209?t=1139.878"
+      },
+      {
+        "content": "ويمسك ركبتيه بيديه ويسوي ظهره ويجعل راسه مستويا مع ظهره فلا يشخصه يعني يرفعه ومنه الشاخص اذا كان امامك شيء تقول هذا شاخص يعني لا يرفعه عن مستو",
+        "end_time": 1179.216,
+        "formatted_timestamp": "19:19",
+        "highlighted_content": null,
+        "id": 24026292,
+        "start_time": 1159.664,
+        "url": "https://faqieh.com/ar/media/892209?t=1159.664"
+      },
+      {
+        "content": "مستوى الظهر ولم يصوبه يعني لم يخفضه لم ينزله عن رأسه لم ينزله عن مستوى ظهره وهذه السنه ان يكون الانسان في الركوع رأسه مستوٍ مع ظهره",
+        "end_time": 1198.736,
+        "formatted_timestamp": "19:39",
+        "highlighted_content": null,
+        "id": 24026293,
+        "start_time": 1179.216,
+        "url": "https://faqieh.com/ar/media/892209?t=1179.216"
+      },
+      {
+        "content": "فلا يرفعه ولا ينزله ولكن بين ذلك الذي بين ذلك بين الرفع والخفض هو الوسط المساواة مع الظهر قال وكان إذا رفع من الركوع",
+        "end_time": 1222.682,
+        "formatted_timestamp": "19:58",
+        "highlighted_content": null,
+        "id": 24026294,
+        "start_time": 1198.736,
+        "url": "https://faqieh.com/ar/media/892209?t=1198.736"
+      },
+      {
+        "content": "وكان إذا رفع... وكان إذا رفع من الركوع لم يسجد حتى يستوي قائما",
+        "end_time": 1235.578,
+        "formatted_timestamp": "20:23",
+        "highlighted_content": null,
+        "id": 24026295,
+        "start_time": 1223.078,
+        "url": "https://faqieh.com/ar/media/892209?t=1223.078"
+      },
+      {
+        "content": "هذا يدل على ما سبق أن دل عليه حديث المسيء في صلاته وهو الطمأنينة فالطمأنينة ركن في الصلاة",
+        "end_time": 1249.882,
+        "formatted_timestamp": "20:35",
+        "highlighted_content": null,
+        "id": 24026296,
+        "start_time": 1235.59,
+        "url": "https://faqieh.com/ar/media/892209?t=1235.59"
+      },
+      {
+        "content": "لانه في حديث المسيء في صلاته قال ثم اركع حتى تطمئن راكعا ثم ارفع حتى تطمئن قائما وهنا في الحديث هذا قال فإذا وكان إذا رفع من الركوع لم يسجد حتى يستوي",
+        "end_time": 1270.56,
+        "formatted_timestamp": "20:50",
+        "highlighted_content": null,
+        "id": 24026297,
+        "start_time": 1250.758,
+        "url": "https://faqieh.com/ar/media/892209?t=1250.758"
+      },
+      {
+        "content": "قائما يعني يعود كل فقار الى محله كل مفصل الى محله فدل علي انه لا بد من ان يمكث الانسان بعد ان يرفع من السجود قائما",
+        "end_time": 1286.864,
+        "formatted_timestamp": "21:10",
+        "highlighted_content": null,
+        "id": 24026298,
+        "start_time": 1270.56,
+        "url": "https://faqieh.com/ar/media/892209?t=1270.56"
+      },
+      {
+        "content": "ولو بقدر ما يقول ربنا ولك الحمد ربنا ولك الحمد ثم يركع ثم يسجد لا باس لكن يرفع يسجد من غير ان يستقر ويطمئن ولو لحظه يسيره لم ياتي بركن الطمانينه في هذا الموضع والطمانينه",
+        "end_time": 1306.48,
+        "formatted_timestamp": "21:26",
+        "highlighted_content": null,
+        "id": 24026299,
+        "start_time": 1286.864,
+        "url": "https://faqieh.com/ar/media/892209?t=1286.864"
+      },
+      {
+        "content": "ركن من أركان الصلاة ثم قال وإذا وإذا رفع من السجود لم يسجد حتى يستوي جالسا أيضا الطمأنينة في الجلسة بين السجدتين قال وكان يقول في كل ركعتين التحية",
+        "end_time": 1337.882,
+        "formatted_timestamp": "21:46",
+        "highlighted_content": null,
+        "id": 24026300,
+        "start_time": 1306.48,
+        "url": "https://faqieh.com/ar/media/892209?t=1306.48"
+      },
+      {
+        "content": "وسياتي الكلام ان شاء الله عليها مفصلا ونذكر الصفات الوارده لكن ثبت عن النبي صلى الله عليه وسلم اكثر من تشهد يعني التحيه يعني التحيات لله والصلوات الطيبات السلام عليك ايها النبي ورحمه الله وبركاته وورد اكثر من صيغه في التحيه",
+        "end_time": 1357.978,
+        "formatted_timestamp": "22:17",
+        "highlighted_content": null,
+        "id": 24026301,
+        "start_time": 1337.99,
+        "url": "https://faqieh.com/ar/media/892209?t=1337.99"
+      },
+      {
+        "content": "والصواب ان ذلك كله من السنه وان الافضل ان ياتي تاره بهذه الصيغه وتاره بهذه الصيغه حتى يكون ذلك اكمل في اتباع النبي صلى الله عليه واله وسلم كما سبق ان ذكرنا ذلك",
+        "end_time": 1378.608,
+        "formatted_timestamp": "22:38",
+        "highlighted_content": null,
+        "id": 24026302,
+        "start_time": 1358.854,
+        "url": "https://faqieh.com/ar/media/892209?t=1358.854"
+      },
+      {
+        "content": "في الاستفتاح فقد ثبت عن النبي صلى الله عليه وسلم اكثر من صيغه استفتاح فالافضل المسلم مره ياتي بهذا ومره ياتي بهذا حتى يكون ذلك اكمل في اتباعه لرسول الله صلى الله عليه وسلم لان الله يقول لقد كان لكم في رسول الله اسوه حسنه والنبي",
+        "end_time": 1398.128,
+        "formatted_timestamp": "22:58",
+        "highlighted_content": null,
+        "id": 24026303,
+        "start_time": 1378.608,
+        "url": "https://faqieh.com/ar/media/892209?t=1378.608"
+      },
+      {
+        "content": "صلى الله عليه وسلم كان ياتي بهذا مره وبهذا مره لكن قوله هنا يقول في كل ركعتين التحيه التشهد",
+        "end_time": 1414.874,
+        "formatted_timestamp": "23:18",
+        "highlighted_content": null,
+        "id": 24026304,
+        "start_time": 1398.128,
+        "url": "https://faqieh.com/ar/media/892209?t=1398.128"
+      },
+      {
+        "content": "اما ان يكون التشهد الاول واما ان يكون التشهد الثاني والتشهد الثاني لا يكون الا في الصلوات المفروضات في الثلاثيه المغرب وفي الرباعيه الظهر والعصر والعشاء اما الفجر",
+        "end_time": 1436.624,
+        "formatted_timestamp": "23:36",
+        "highlighted_content": null,
+        "id": 24026305,
+        "start_time": 1416.678,
+        "url": "https://faqieh.com/ar/media/892209?t=1416.678"
+      },
+      {
+        "content": "ما فيها إلا تشهد واحد لكن كل ركعتين بعدهما تشهد فإن كان التشهد هو الأول",
+        "end_time": 1450.074,
+        "formatted_timestamp": "23:56",
+        "highlighted_content": null,
+        "id": 24026306,
+        "start_time": 1436.624,
+        "url": "https://faqieh.com/ar/media/892209?t=1436.624"
+      },
+      {
+        "content": "فإن هذا التشهد واجب في الصلاة وليس بركن ولو تركه الإنسان ناسيًا ساهيًا فصلاته صحيحة وعليه أن يسجد سجود السهو قبل أن يسلم لقول النبي صلى الله عليه وسلم",
+        "end_time": 1470.618,
+        "formatted_timestamp": "24:10",
+        "highlighted_content": null,
+        "id": 24026307,
+        "start_time": 1450.63,
+        "url": "https://faqieh.com/ar/media/892209?t=1450.63"
+      },
+      {
+        "content": "إذا قام أحدكم يعني ترك التشهد ثم ذكر فليرجع ما لم يستتم قائما يعني إذا قمت",
+        "end_time": 1487.77,
+        "formatted_timestamp": "24:30",
+        "highlighted_content": null,
+        "id": 24026308,
+        "start_time": 1470.886,
+        "url": "https://faqieh.com/ar/media/892209?t=1470.886"
+      },
+      {
+        "content": "فقالوا سبحان الله صف وأنت ما زلت في القيام ما استتم بدنك قياما ما استم استويت قائما ارجع وتشهد",
+        "end_time": 1504.528,
+        "formatted_timestamp": "24:47",
+        "highlighted_content": null,
+        "id": 24026309,
+        "start_time": 1487.942,
+        "url": "https://faqieh.com/ar/media/892209?t=1487.942"
+      },
+      {
+        "content": "ثم قم اكمل صلاته واما اذا استتم بك القيام وقفت قياما تاما فلا ترجع واسجد سجدتين قبل سجود السهو قبل السلام هكذا بين النبي صلى الله عليه وسلم لو كان ركنا لابد ان ترجعي",
+        "end_time": 1524.24,
+        "formatted_timestamp": "25:04",
+        "highlighted_content": null,
+        "id": 24026310,
+        "start_time": 1504.528,
+        "url": "https://faqieh.com/ar/media/892209?t=1504.528"
+      },
+      {
+        "content": "وأما التشهد الثاني فهو ركن ركن الصلاة ومن ترك الركن الثاني من الصلاة الذي هو التشهد الثاني الأخير بطلت صلاته سهوا أو عمدا ماذا يصنع؟",
+        "end_time": 1543.76,
+        "formatted_timestamp": "25:24",
+        "highlighted_content": null,
+        "id": 24026311,
+        "start_time": 1524.24,
+        "url": "https://faqieh.com/ar/media/892209?t=1524.24"
+      },
+      {
+        "content": "إن كان الوقت قريباً ياتي بركعه كامله الركعه التي نعم ياتي بالتشهد الاخير ويسلم وان كان قد طال الفصل ما تذكر الا بعد نصف ساعه مثلا يعيد الصلاه من جديد لان الركن تبطل الصلاه بتركه عمدا او سهوا",
+        "end_time": 1569.626,
+        "formatted_timestamp": "25:43",
+        "highlighted_content": null,
+        "id": 24026312,
+        "start_time": 1543.76,
+        "url": "https://faqieh.com/ar/media/892209?t=1543.76"
+      },
+      {
+        "content": "الركن تبطل الصلاه ترقي سهونا وعمدا بخلاف الواجب وقد مر معنا في درس ماضي ان العلماء تنازعوا",
+        "end_time": 1581.648,
+        "formatted_timestamp": "26:09",
+        "highlighted_content": null,
+        "id": 24026313,
+        "start_time": 1569.99,
+        "url": "https://faqieh.com/ar/media/892209?t=1569.99"
+      },
+      {
+        "content": "هل صلاه الفجر التشهد بعده بعد ركعتين هل هو مثل التشهد الاول من الصلاه الثلاثيه والرباعيه ام انه هو التشهد الاخير والنبي صلى الله عليه وسلم كان في",
+        "end_time": 1601.232,
+        "formatted_timestamp": "26:21",
+        "highlighted_content": null,
+        "id": 24026314,
+        "start_time": 1581.648,
+        "url": "https://faqieh.com/ar/media/892209?t=1581.648"
+      },
+      {
+        "content": "التشهد الاخير يفضي بمقعدته الى الارض ويخرج يده رجله اليسرى من جهه اليمين بخلاف التشهد الاول كان يفترش اليسرى وذكرنا خلاف اهل العلم وذكرنا الدليل الصحيح على ان",
+        "end_time": 1620.986,
+        "formatted_timestamp": "26:41",
+        "highlighted_content": null,
+        "id": 24026315,
+        "start_time": 1601.232,
+        "url": "https://faqieh.com/ar/media/892209?t=1601.232"
+      },
+      {
+        "content": "التشه ان اي تشهد بعد ركعتين سواء كان في صلاه الفجر او في غيرها من النوافل انه يفترش رجله اليسرى ولا يتورك وذكرنا الحديث الذي ذكره صححه الشيخ الالباني في صفه الصلاه",
+        "end_time": 1641.21,
+        "formatted_timestamp": "27:01",
+        "highlighted_content": null,
+        "id": 24026316,
+        "start_time": 1621.222,
+        "url": "https://faqieh.com/ar/media/892209?t=1621.222"
+      },
+      {
+        "content": "بعد ذلك قال وكان ينهى قال وكان يفرش رجله اليسرى وينصب اليمنى يفرش اليسرى ويجلس عليها وينصب اليمنى وكان ينهى عن عقبه الشيطان وعقبه الشيطان فسرها",
+        "end_time": 1661.68,
+        "formatted_timestamp": "27:21",
+        "highlighted_content": null,
+        "id": 24026317,
+        "start_time": 1641.926,
+        "url": "https://faqieh.com/ar/media/892209?t=1641.926"
+      },
+      {
+        "content": "أو فسرت بثلاث بثلاث تفسيرات، الأول أن يفرش قدميه فيجعل ظهورهما نحو الأرض ويجلس على عقبيه،",
+        "end_time": 1678.01,
+        "formatted_timestamp": "27:41",
+        "highlighted_content": null,
+        "id": 24026318,
+        "start_time": 1661.68,
+        "url": "https://faqieh.com/ar/media/892209?t=1661.68"
+      },
+      {
+        "content": "كما ذكره ابن دقيق العيد يعني بدل أن ينصب رجليه ويجعل يجعل أصابعهما إلى القبلة لا يفرشهما ويؤخرهما ويجلس عليهما",
+        "end_time": 1694.618,
+        "formatted_timestamp": "27:58",
+        "highlighted_content": null,
+        "id": 24026319,
+        "start_time": 1678.95,
+        "url": "https://faqieh.com/ar/media/892209?t=1678.95"
+      },
+      {
+        "content": "الاثنتين لأن العقبين يبقيان مرتفعان شيئا وان كانت الرجل قد فرشها على الارض هذه عقبه الشيطان يفرش رجليه الاثنتين ثم يجلس على عقبيه هذا القول",
+        "end_time": 1715.248,
+        "formatted_timestamp": "28:15",
+        "highlighted_content": null,
+        "id": 24026320,
+        "start_time": 1695.494,
+        "url": "https://faqieh.com/ar/media/892209?t=1695.494"
+      },
+      {
+        "content": "الأول هذه عقبة الشيطان يعني أنت إما أن تفترش اليسرى وتنصب اليمنى أو في الأخير تنصب اليمنى وتدخل اليسرى تحت اليمنى",
+        "end_time": 1730.586,
+        "formatted_timestamp": "28:35",
+        "highlighted_content": null,
+        "id": 24026321,
+        "start_time": 1715.248,
+        "url": "https://faqieh.com/ar/media/892209?t=1715.248"
+      },
+      {
+        "content": "أو صفة أخرى وبعضهم قال هذه عقبة الشيطان وهو أنه يجعل ينصب قدميه كلتيهما ما يفرشهما ويجلس عليهما هذه سنة",
+        "end_time": 1752.41,
+        "formatted_timestamp": "28:52",
+        "highlighted_content": null,
+        "id": 24026322,
+        "start_time": 1732.582,
+        "url": "https://faqieh.com/ar/media/892209?t=1732.582"
+      },
+      {
+        "content": "كما في صحيح مسلم أن ابن عباس قال له أحد جلسائه إنا لنرى هذه الجلسة وهو أن يجلس ينصب القدمين",
+        "end_time": 1765.536,
+        "formatted_timestamp": "29:12",
+        "highlighted_content": null,
+        "id": 24026323,
+        "start_time": 1752.614,
+        "url": "https://faqieh.com/ar/media/892209?t=1752.614"
+      },
+      {
+        "content": "ويجلس عليهما قالوا انه انا نراه جفاء بالرجل جفاء ما يعرف يصلي قال سنه ابي القاسم قال ابن عباس سنه ابي القاسم صلى الله عليه وسلم فهذه لو فعلها الانسان احيانا لحاجه لا باس",
+        "end_time": 1783.354,
+        "formatted_timestamp": "29:25",
+        "highlighted_content": null,
+        "id": 24026324,
+        "start_time": 1765.536,
+        "url": "https://faqieh.com/ar/media/892209?t=1765.536"
+      },
+      {
+        "content": "أحيانا مثلا تصلي في مكان ما هو ظليل ما بظل او تراب كثير",
+        "end_time": 1794.33,
+        "formatted_timestamp": "29:43",
+        "highlighted_content": null,
+        "id": 24026325,
+        "start_time": 1783.75,
+        "url": "https://faqieh.com/ar/media/892209?t=1783.75"
+      },
+      {
+        "content": "لو فرشت قدمك لو فرشت اليسرى وجلست عليها لو افترشتها وجلست عليها أصابتك حرارة الشمس أو خشونة الأرض والحصى يتعبك",
+        "end_time": 1813.402,
+        "formatted_timestamp": "29:55",
+        "highlighted_content": null,
+        "id": 24026326,
+        "start_time": 1795.846,
+        "url": "https://faqieh.com/ar/media/892209?t=1795.846"
+      },
+      {
+        "content": "او تتسخ في ثيابها هذا عذر لكن ما يجعلها دائما لان اعم الاغلب من النبي صلى الله عليه وسلم انه كان يفترش",
+        "end_time": 1824.09,
+        "formatted_timestamp": "30:13",
+        "highlighted_content": null,
+        "id": 24026327,
+        "start_time": 1813.766,
+        "url": "https://faqieh.com/ar/media/892209?t=1813.766"
+      },
+      {
+        "content": "والقول الثاني في عقبه الشيطان ان يلصق الرجل اليتيه بالارض وينصب ساقيه وفخذيه ويضع يديه على الارض هذا تفسير ابي عبيده معمر المثنى وغيره ما صفته يجلس على مؤخرته",
+        "end_time": 1844.72,
+        "formatted_timestamp": "30:24",
+        "highlighted_content": null,
+        "id": 24026328,
+        "start_time": 1824.966,
+        "url": "https://faqieh.com/ar/media/892209?t=1824.966"
+      },
+      {
+        "content": "إدارته وينصب رجليه يعني ينصب ساقيه ويرفع ركبتيه ويضع يديه على الأرض هذه عقبة الشيطان",
+        "end_time": 1859.098,
+        "formatted_timestamp": "30:44",
+        "highlighted_content": null,
+        "id": 24026329,
+        "start_time": 1844.72,
+        "url": "https://faqieh.com/ar/media/892209?t=1844.72"
+      },
+      {
+        "content": "ما تصلح هذه في الصلاه في الشهد الاخير ما تفعل هذا تجلس على مقعدتك وتنصب رجليك امامك وتفعل بيديك هكذا هذه عقبه الشيطان على قول بعض اهل العلم والثالث",
+        "end_time": 1879.514,
+        "formatted_timestamp": "30:59",
+        "highlighted_content": null,
+        "id": 24026330,
+        "start_time": 1859.526,
+        "url": "https://faqieh.com/ar/media/892209?t=1859.526"
+      },
+      {
+        "content": "قالوا أن يضع إليتيه على عقبيه بين السجدتين ولو ذك- وهو الذي ذكره أبو عبيد القاسم بن سلام",
+        "end_time": 1890.032,
+        "formatted_timestamp": "31:19",
+        "highlighted_content": null,
+        "id": 24026331,
+        "start_time": 1879.75,
+        "url": "https://faqieh.com/ar/media/892209?t=1879.75"
+      },
+      {
+        "content": "وقال هو الذي يجعل بعض الناس الذي يجعله بعض الناس الاقعاء وهذا المعنى لا شك انه اقعاء كما ثبت في الصحيح لكنه غير منهي عنه ايه لانه كما ذكرت لكم هذه ابن عباس الاقعاء ان ينصب رجليه",
+        "end_time": 1909.616,
+        "formatted_timestamp": "31:30",
+        "highlighted_content": null,
+        "id": 24026332,
+        "start_time": 1890.032,
+        "url": "https://faqieh.com/ar/media/892209?t=1890.032"
+      },
+      {
+        "content": "ينصبهما مثل ما ينصب اليمنى اذا افترش اليسرى ينصب اليمنى واليسرى ويجلس عليهما هذا ايقاع هذا ليس عقبه الشيطان لان ابن عباس قال سنه ابي القاسم واخبر انه راى النبي صلى الله عليه وسلم يفعل ذلك فلا يمكن ان تكون هي عقبه الشيطان",
+        "end_time": 1929.136,
+        "formatted_timestamp": "31:49",
+        "highlighted_content": null,
+        "id": 24026333,
+        "start_time": 1909.616,
+        "url": "https://faqieh.com/ar/media/892209?t=1909.616"
+      },
+      {
+        "content": "التي نهى عنها النبي صلى الله عليه وسلم لان النبي اذا نهى عن شيء هو ابعد الناس عن الوقوع فيه صلوات الله وسلامه وبركاته عليه فهذه عقبه الشيطان التي يعني على ما ذكره اهل العلم الوارده في الحديث قال وينهى ان يفترس الرجل ذراعيه افتراس السبع",
+        "end_time": 1948.656,
+        "formatted_timestamp": "32:09",
+        "highlighted_content": null,
+        "id": 24026334,
+        "start_time": 1929.136,
+        "url": "https://faqieh.com/ar/media/892209?t=1929.136"
+      },
+      {
+        "content": "ومعني افتراش سبع يعني يبسطهما بعض الناس اذا سجد يبسط ذراعيه علي الارض ما يجافي",
+        "end_time": 1960.8,
+        "formatted_timestamp": "32:28",
+        "highlighted_content": null,
+        "id": 24026335,
+        "start_time": 1948.656,
+        "url": "https://faqieh.com/ar/media/892209?t=1948.656"
+      },
+      {
+        "content": "ويوتر يديه ويجافي يباعدهما ويرفعهما عن الارض لا يبسطهما هذا افتراس السبع هذه صفه السبع اذا ربض جاء بعض الروايات افتراس الكلب",
+        "end_time": 1976.474,
+        "formatted_timestamp": "32:40",
+        "highlighted_content": null,
+        "id": 24026336,
+        "start_time": 1960.8,
+        "url": "https://faqieh.com/ar/media/892209?t=1960.8"
+      },
+      {
+        "content": "ما يرفع يديه عن الارض يبسطها على الارض مباشره فالساجد الذي يفعل هذا شابه السبع او شابه الكلب والنبي نهى ان يبسط الرجل يديه او يفترش يديه مثل ما يفترش السبع لماذا لان السنه",
+        "end_time": 1995.584,
+        "formatted_timestamp": "32:57",
+        "highlighted_content": null,
+        "id": 24026337,
+        "start_time": 1977.094,
+        "url": "https://faqieh.com/ar/media/892209?t=1977.094"
+      },
+      {
+        "content": "أن يجافي بين ساقيه ويجافي فخذيه عن ساقيه وبطنه عن فخذيه لكن الذي يفترش يلصق فخذيه بساقيه وبطنه بفخذيه فيكون قريبا من الارض يفترش",
+        "end_time": 2015.482,
+        "formatted_timestamp": "33:15",
+        "highlighted_content": null,
+        "id": 24026338,
+        "start_time": 1995.584,
+        "url": "https://faqieh.com/ar/media/892209?t=1995.584"
+      },
+      {
+        "content": "النبي صلى الله عليه وسلم نهى عن هذا ونهى وينهى ان يفترش الرجل ذراعيه افتراش السبع وكان يختم يختم الصلاه بالتسليم يجعل اخر الصلاه التسليم يسلم وهذا كما جاء",
+        "end_time": 2035.536,
+        "formatted_timestamp": "33:35",
+        "highlighted_content": null,
+        "id": 24026339,
+        "start_time": 2015.782,
+        "url": "https://faqieh.com/ar/media/892209?t=2015.782"
+      },
+      {
+        "content": "في الحديث تحريمها التكبير وتحليلها التسليم مما يذكر في هذا الحديث نعم افتراشه مره معنا افتراش اليدين وافتراش الذراعين نعم هذا ما يتعلق باحكام هذا الحديث نعم",
+        "end_time": 2070.394,
+        "formatted_timestamp": "33:55",
+        "highlighted_content": null,
+        "id": 24026340,
+        "start_time": 2035.536,
+        "url": "https://faqieh.com/ar/media/892209?t=2035.536"
+      },
+      {
+        "content": "عن ابن عمر رضي الله عنهما ان رسول الله صلى الله عليه وسلم كان يرفع يديه حذو منكبيه اذا افتتح الصلاه واذا كبر للركوع واذا رفع راسه من الركوع متفق عليه وفي حديث ابي حميد عند ابي داوود يرفع يديه حتى",
+        "end_time": 2096.944,
+        "formatted_timestamp": "34:37",
+        "highlighted_content": null,
+        "id": 24026341,
+        "start_time": 2077.19,
+        "url": "https://faqieh.com/ar/media/892209?t=2077.19"
+      },
+      {
+        "content": "حتى يحاذي بهما منكبيه ثم يكبر ولمسلم عن مالك بن الحويرث نحو حديث ابن عمر لكن قال حتى يحاذي بهما فروع اذنيه ثم اورد الحافظ بن الحجر رحمه الله ثلاث احاديث",
+        "end_time": 2116.698,
+        "formatted_timestamp": "34:56",
+        "highlighted_content": null,
+        "id": 24026342,
+        "start_time": 2096.944,
+        "url": "https://faqieh.com/ar/media/892209?t=2096.944"
+      },
+      {
+        "content": "في مسألتين المسأله الاولى في رفع اليدين مع التكبير والمسأله الثانيه في المكان الذي يرفع يديه اليه",
+        "end_time": 2136.56,
+        "formatted_timestamp": "35:16",
+        "highlighted_content": null,
+        "id": 24026343,
+        "start_time": 2116.998,
+        "url": "https://faqieh.com/ar/media/892209?t=2116.998"
+      },
+      {
+        "content": "فاما التكبير فانه اورد حديث ابن عمر المتفق عليه ان النبي صلى الله عليه وسلم كان يرفع يديه حذو منكبه وقلنا ان حذو بمعنى حذاء يعني مقابل مقابل المنكبين هذا المنكب",
+        "end_time": 2156.474,
+        "formatted_timestamp": "35:36",
+        "highlighted_content": null,
+        "id": 24026344,
+        "start_time": 2136.56,
+        "url": "https://faqieh.com/ar/media/892209?t=2136.56"
+      },
+      {
+        "content": "وهذا المنكب فهذه صفه ترفعهما هكذا مقابل المنكبين هذه صفه وهذا متفق عليه وفي حديث ابي وفي حديث مالك ابن الحويرث فيه زياده حتى يحاذي بهما فروع اذنيه",
+        "end_time": 2176.272,
+        "formatted_timestamp": "35:56",
+        "highlighted_content": null,
+        "id": 24026345,
+        "start_time": 2156.518,
+        "url": "https://faqieh.com/ar/media/892209?t=2156.518"
+      },
+      {
+        "content": "أين الفروع أكثر أهل العلم على أن الفروع الأعلى الفرع الأصل الذي يقيل فرع الشجرة يعني الأعلى منها",
+        "end_time": 2187.232,
+        "formatted_timestamp": "36:16",
+        "highlighted_content": null,
+        "id": 24026346,
+        "start_time": 2176.272,
+        "url": "https://faqieh.com/ar/media/892209?t=2176.272"
+      },
+      {
+        "content": "فقالوا يرفع مقابل الأذنين مقابل أعلى الأذنين فيكون عندنا صفتان إما ترفعهما كأنك تنظر إلى عينيك",
+        "end_time": 2199.472,
+        "formatted_timestamp": "36:27",
+        "highlighted_content": null,
+        "id": 24026347,
+        "start_time": 2187.232,
+        "url": "https://faqieh.com/ar/media/892209?t=2187.232"
+      },
+      {
+        "content": "أو تقريبا الحاجب يقابل فروع الأذنين أعلى الأذنين هذه صفة وصفة هكذا يعني إذا جاء يكبر إما أن يقول هكذا الله أكبر أو يقول هكذا الله أكبر صفة",
+        "end_time": 2219.28,
+        "formatted_timestamp": "36:39",
+        "highlighted_content": null,
+        "id": 24026348,
+        "start_time": 2199.472,
+        "url": "https://faqieh.com/ar/media/892209?t=2199.472"
+      },
+      {
+        "content": "إما إلى حذو منكبيه وإما إلى حيال أذنيه أو فروع أذنيه ومن العلماء من قال هي صفة واحدة",
+        "end_time": 2231.738,
+        "formatted_timestamp": "36:59",
+        "highlighted_content": null,
+        "id": 24026349,
+        "start_time": 2219.28,
+        "url": "https://faqieh.com/ar/media/892209?t=2219.28"
+      },
+      {
+        "content": "فمن قال فروع اذنيه نظر الى اعلى اليدين الاصابع حيال الاذنين حيال فروع الاذنين اعلى الاذنين واسفل الكف حيال المنكب بعضهم قال هي صفه واحده ولكن الذي يظهر والله اعلم انهما صفتان",
+        "end_time": 2252,
+        "formatted_timestamp": "37:12",
+        "highlighted_content": null,
+        "id": 24026350,
+        "start_time": 2232.038,
+        "url": "https://faqieh.com/ar/media/892209?t=2232.038"
+      },
+      {
+        "content": "صفه حيال المنكبين وصفه اعلى حيال فروع الاذنين ولا يحتاج اذا جيت تكبر انك تروح تمسك اذنك تدور الاذن وين لا لا المساله تقريبيه يا اخي الله اكبر والحمد لله النبي كان يفرق بين يديه",
+        "end_time": 2271.962,
+        "formatted_timestamp": "37:32",
+        "highlighted_content": null,
+        "id": 24026351,
+        "start_time": 2252,
+        "url": "https://faqieh.com/ar/media/892209?t=2252.0"
+      },
+      {
+        "content": "المؤلف ما كان يمسك أذنيه ثم يذهب أبدا ما يحتاج تمسك أذنيه ومسك الأذنين عند التكبير هذا من البدع",
+        "end_time": 2283.392,
+        "formatted_timestamp": "37:52",
+        "highlighted_content": null,
+        "id": 24026352,
+        "start_time": 2272.358,
+        "url": "https://faqieh.com/ar/media/892209?t=2272.358"
+      },
+      {
+        "content": "ما فعله النبي صلى الله عليه وسلم والصحابي ما قال فامسك اذنه قال حيال فروع اذنه حيال محاذي ما معنى محاذي يعني ما هو ممسك به لو ما امسك قال امسك بهما",
+        "end_time": 2297.328,
+        "formatted_timestamp": "38:03",
+        "highlighted_content": null,
+        "id": 24026353,
+        "start_time": 2283.392,
+        "url": "https://faqieh.com/ar/media/892209?t=2283.392"
+      },
+      {
+        "content": "المسألة الثانية: الرفع. رفع اليدين مع التكبير. ففي حديث ابن عمر ذكر ثلاث مواضع.",
+        "end_time": 2308.922,
+        "formatted_timestamp": "38:17",
+        "highlighted_content": null,
+        "id": 24026354,
+        "start_time": 2297.328,
+        "url": "https://faqieh.com/ar/media/892209?t=2297.328"
+      },
+      {
+        "content": "قال كان إذا افتتح الصلاة قال كان يرفع يديه حذو منكبيه إذا افتتح الصلاة يعني تكبيرة الإحرام الله أكبر لابد ترفع يديك في تكبيرة الإحرام وإذا كبر للركوع يريد يركع الله أكبر سبحان ربي العظيم وإذا رفع رأسه من الركوع",
+        "end_time": 2328.928,
+        "formatted_timestamp": "38:29",
+        "highlighted_content": null,
+        "id": 24026355,
+        "start_time": 2309.03,
+        "url": "https://faqieh.com/ar/media/892209?t=2309.03"
+      },
+      {
+        "content": "سمع الله لمن حمده هذه ثلاث مواطن ترفع يديك فيها وهذا الحديث متفق عليه وهناك موطن رابع جاء من حديث ابن عمر نفسه في صحيح البخاري",
+        "end_time": 2346.298,
+        "formatted_timestamp": "38:48",
+        "highlighted_content": null,
+        "id": 24026356,
+        "start_time": 2328.928,
+        "url": "https://faqieh.com/ar/media/892209?t=2328.928"
+      },
+      {
+        "content": "وفيه كان إذا دخل في الصلاة كبر الدخول في الصلاة تكبيرة الإحرام كبر ورفع يديه وإذا ركع كبر ورفع يديه",
+        "end_time": 2364.336,
+        "formatted_timestamp": "39:07",
+        "highlighted_content": null,
+        "id": 24026357,
+        "start_time": 2347.398,
+        "url": "https://faqieh.com/ar/media/892209?t=2347.398"
+      },
+      {
+        "content": "وإذا قال سمع الله لمن حمده رفع يديه وإذا قام من الركعتين رفع يديه",
+        "end_time": 2374.266,
+        "formatted_timestamp": "39:24",
+        "highlighted_content": null,
+        "id": 24026358,
+        "start_time": 2364.336,
+        "url": "https://faqieh.com/ar/media/892209?t=2364.336"
+      },
+      {
+        "content": "الركعتين يعني التشهد الاول بعد الشهد الاول انت الان تشهدت الشهد الاول تريد تقوم للركعه الثالثه السنه ان ترفع يديك",
+        "end_time": 2387.984,
+        "formatted_timestamp": "39:34",
+        "highlighted_content": null,
+        "id": 24026359,
+        "start_time": 2374.726,
+        "url": "https://faqieh.com/ar/media/892209?t=2374.726"
+      },
+      {
+        "content": "لان ابن عمر ذكر ان النبي صلى الله عليه وسلم يفعل ذلك لكن الحديث المتفق عليه عندنا الان فيه ثلاث مواضع",
+        "end_time": 2396.224,
+        "formatted_timestamp": "39:47",
+        "highlighted_content": null,
+        "id": 24026360,
+        "start_time": 2387.984,
+        "url": "https://faqieh.com/ar/media/892209?t=2387.984"
+      },
+      {
+        "content": "فثبت الان ان رفع اليدين مع رفع اليدين في الصلاه في اربعه مواضع عند تكبيره الاحرام عند اراده الركوع عند الرفع من الركوع عند القيام من من التشهد الاول او من الركعتين",
+        "end_time": 2415.792,
+        "formatted_timestamp": "39:56",
+        "highlighted_content": null,
+        "id": 24026361,
+        "start_time": 2396.224,
+        "url": "https://faqieh.com/ar/media/892209?t=2396.224"
+      },
+      {
+        "content": "بين واما ما جاء في بعض الاحاديث ان النبي صلى الله عليه وسلم كان يكبر في كل رفع وخفض كان يرفع يديه في كل رفع وخفض تكلم عليه اهل العلم واكثر اهلهم على ان الاحاديث الوارده فيها ضعيفه ولا تقوى",
+        "end_time": 2437.808,
+        "formatted_timestamp": "40:15",
+        "highlighted_content": null,
+        "id": 24026362,
+        "start_time": 2415.792,
+        "url": "https://faqieh.com/ar/media/892209?t=2415.792"
+      },
+      {
+        "content": "ولو كان النبي صلى الله عليه وسلم يفعله ما خفي على ابن عمر وابن عمر بين انه لا يرفع يديه الا في اربعه مواضع لانه لو كان يرفع يديه في كل خفض ورفع الصلاه كلها تكبير الا سمع الله ليما حميدا او",
+        "end_time": 2457.36,
+        "formatted_timestamp": "40:37",
+        "highlighted_content": null,
+        "id": 24026363,
+        "start_time": 2437.808,
+        "url": "https://faqieh.com/ar/media/892209?t=2437.808"
+      },
+      {
+        "content": "اذا ارد يسجد او اذا قام من السجده الاولى الى الجلسه بين السجدتين لا هذه يكتفي بالتكبير ورفع اليدين في هذه المواضع الاربعه هذه التي ثبت فيها الحديث",
+        "end_time": 2472.954,
+        "formatted_timestamp": "40:57",
+        "highlighted_content": null,
+        "id": 24026364,
+        "start_time": 2457.36,
+        "url": "https://faqieh.com/ar/media/892209?t=2457.36"
+      },
+      {
+        "content": "نعم ونكتفي بهذا القدر والله اعلم وصلى الله وسلم وبارك معنا مع عبده ورسوله نبينا محمد",
+        "end_time": 2481.946,
+        "formatted_timestamp": "41:15",
+        "highlighted_content": null,
+        "id": 24026365,
+        "start_time": 2475.814,
+        "url": "https://faqieh.com/ar/media/892209?t=2475.814"
+      }
+    ],
+    "segments_count": 137,
+    "url": "https://faqieh.com/ar/media/892209"
+  }
+}

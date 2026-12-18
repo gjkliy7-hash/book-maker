@@ -1,0 +1,89 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ  ح149
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/880136/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/880136/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/880136/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 880136,
+    "segments": [
+      {
+        "content": "فتاوى مختارة مختارة اسألوا اهل الذكر انكن لا تعلمون فتاوى مختارة. مع سماحة المفتي  سؤال وجه لسماحة المفتي يطلب فيه السائل توجيه كلمة حول فضل بر الوالدين والاثار المترتبة على هذا البر على حياة المرء",
+        "end_time": 33.9,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 18009602,
+        "start_time": 3.4,
+        "url": "https://faqieh.com/ar/media/880136?t=3.4"
+      },
+      {
+        "content": "فاجاب سماحته يا اخي امران عظيمان بر الوالدين اجره عظيم الله يقول وقضى ربك الا تعبدوا الا اياه وبالوالدين احسانا مما يبلغن عندك الكبر احدهما او كلاهما فلا تقل لهما اف",
+        "end_time": 55.7,
+        "formatted_timestamp": "0:34",
+        "highlighted_content": null,
+        "id": 18009603,
+        "start_time": 34.45,
+        "url": "https://faqieh.com/ar/media/880136?t=34.45"
+      },
+      {
+        "content": "ولا تنهرهما وقل لهما قولا كريما بركم الابوين امتثال لامر ربك وطاعة نبيك صلى الله عليه وسلم ومن بر بابويه فليبشر بالخير العظيم من رب العالمين لانه نفذ امر الله. والمنفذ لاوامر الله لهم الجزاء العظيم. فان الله جل وعلا امر بوالديه واعبدوا الله",
+        "end_time": 81.8,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 18009604,
+        "start_time": 55.8,
+        "url": "https://faqieh.com/ar/media/880136?t=55.8"
+      },
+      {
+        "content": "ولا تشركوا بي شيئا وبالوالدين احسانا وقضى ربك الا تعبدوا الا اياه وبالوالدين احسانا. وقال ووصينا الانسان ووصينا الانسان في وادي احسان كل هذه الايات تدل على وجوب بر الوالدين ومن ادى الواجب ومر بابويه فهو على خير عظيم وفضل",
+        "end_time": 107.05,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 18009605,
+        "start_time": 81.8,
+        "url": "https://faqieh.com/ar/media/880136?t=81.8"
+      },
+      {
+        "content": "كبير النبي صلى الله عليه وسلم استأذنه رجل الجهاد قال احي والدك؟ قال نعم قال ارجع ففيهما فجاهد. فجعل برهما جهادا في سبيل الله. بل برهما افضل من جهاد التطوع",
+        "end_time": 124.5,
+        "formatted_timestamp": "1:47",
+        "highlighted_content": null,
+        "id": 18009606,
+        "start_time": 107.05,
+        "url": "https://faqieh.com/ar/media/880136?t=107.05"
+      },
+      {
+        "content": "فلهذا بر الوالدين اجره عظيم في الدنيا والاخرة في موافق امر الله والاستجابة لامر الله وفيه ايضا طاعة رسوله صلى الله عليه وسلم وفيه ايضا الفضل العظيم بان يجعل الله عاقبة ولدك البر بك والاحسان",
+        "end_time": 144.5,
+        "formatted_timestamp": "2:04",
+        "highlighted_content": null,
+        "id": 18009607,
+        "start_time": 124.5,
+        "url": "https://faqieh.com/ar/media/880136?t=124.5"
+      },
+      {
+        "content": "وابليني قلبك وبركة في رزقك ونسأة في اجلك من احب ان ينسأ له في اثره فليصل دار رحمه واي رحم اعظم وافضل من الابوين فبرهما احسان وخير وعقوقهما لئامة وقلة وفاء نسأل الله السلامة والعافية",
+        "end_time": 168.6,
+        "formatted_timestamp": "2:24",
+        "highlighted_content": null,
+        "id": 18009608,
+        "start_time": 144.5,
+        "url": "https://faqieh.com/ar/media/880136?t=144.5"
+      },
+      {
+        "content": "فتاوى مختارة اسألوا اهل الذكر انكم لا تعلمون مع سماحة المفتي",
+        "end_time": 188.2,
+        "formatted_timestamp": "2:49",
+        "highlighted_content": null,
+        "id": 18009609,
+        "start_time": 169.95,
+        "url": "https://faqieh.com/ar/media/880136?t=169.95"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/880136"
+  }
+}

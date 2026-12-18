@@ -1,0 +1,1421 @@
+# فقه الأخلاق ( 412 ) التقليد ـ الشيخ مصطفى العدوي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/885855/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/885855/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/885855/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 885855,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاة والسلام على نبينا محمد الأمين وعلى آله وصحبه",
+        "end_time": 18.266,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24335405,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/885855?t=0.0"
+      },
+      {
+        "content": "\"وَمَنْ دَعَا بِدَعْوَتِهِ وَاهْتَدَى بِهَدْيِهِ إِلَى يَوْمِ الدِّينِ وَبَعْدِ فَيَقُولُ اللَّهُ سُبْحَانَهُ فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونَ\"",
+        "end_time": 31.354,
+        "formatted_timestamp": "0:18",
+        "highlighted_content": null,
+        "id": 24335406,
+        "start_time": 18.31,
+        "url": "https://faqieh.com/ar/media/885855?t=18.31"
+      },
+      {
+        "content": "سبحان الله والحمد لله ولا إله إلا الله والله أكبر ولا حول ولا قوة إلا بالله وكذا فإن الله يقول",
+        "end_time": 44.026,
+        "formatted_timestamp": "0:31",
+        "highlighted_content": null,
+        "id": 24335407,
+        "start_time": 31.782,
+        "url": "https://faqieh.com/ar/media/885855?t=31.782"
+      },
+      {
+        "content": "إن الله وملائكته يصلون على النبي يأيها الذين آمنوا صلوا عليه وسلموا تسليما",
+        "end_time": 53.338,
+        "formatted_timestamp": "0:44",
+        "highlighted_content": null,
+        "id": 24335408,
+        "start_time": 44.262,
+        "url": "https://faqieh.com/ar/media/885855?t=44.262"
+      },
+      {
+        "content": "اللهم صل على محمد وعلى آل محمد كما صليت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد اللهم بارك على محمد وعلى آل محمد",
+        "end_time": 69.21,
+        "formatted_timestamp": "0:53",
+        "highlighted_content": null,
+        "id": 24335409,
+        "start_time": 53.542,
+        "url": "https://faqieh.com/ar/media/885855?t=53.542"
+      },
+      {
+        "content": "كما باركت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد",
+        "end_time": 75.77,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 24335410,
+        "start_time": 69.67,
+        "url": "https://faqieh.com/ar/media/885855?t=69.67"
+      },
+      {
+        "content": "الشكر بعد شكر الله تعالى موصول للإخوة والأخوات المتابعين والمتابعات وفقهم الله لكل خير وكذا فإنه موصول لإخواننا الذين يبذلون جهدا لإخراج المجلس لإخوانهم سلمهم الله هذا درس من...",
+        "end_time": 96.176,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 24335411,
+        "start_time": 76.422,
+        "url": "https://faqieh.com/ar/media/885855?t=76.422"
+      },
+      {
+        "content": "دروس فقه الأخلاق وقد سبق البيان عن أن الأخلاق الحسان تنال بسؤال الله إياها وبتوفيق الله لها كما أنها تنال بالنظر في كتاب الله عز وجل وسنة رسول الله صلى الله عليه وسلم كما أنها",
+        "end_time": 115.696,
+        "formatted_timestamp": "1:36",
+        "highlighted_content": null,
+        "id": 24335412,
+        "start_time": 96.176,
+        "url": "https://faqieh.com/ar/media/885855?t=96.176"
+      },
+      {
+        "content": "نال بالتدرب عليها فالعلم بالتعلم والحلم بالتحلم ومن يتحرى الخير يؤته ومن يتقي الشر يوقع ومن يستغني يغنيه الله ومن يستعف يعفه الله ومن يتصبر يصبره الله.",
+        "end_time": 132.57,
+        "formatted_timestamp": "1:55",
+        "highlighted_content": null,
+        "id": 24335413,
+        "start_time": 115.696,
+        "url": "https://faqieh.com/ar/media/885855?t=115.696"
+      },
+      {
+        "content": "كذلك تنال الأخلاق الحسان بمصادقة الصالحين من ذوي الأخلاق الحسان، فهم القوم لا يشقى بهم جليسهم.",
+        "end_time": 144.986,
+        "formatted_timestamp": "2:13",
+        "highlighted_content": null,
+        "id": 24335414,
+        "start_time": 133.318,
+        "url": "https://faqieh.com/ar/media/885855?t=133.318"
+      },
+      {
+        "content": "ولقد قال النبي صلى الله عليه وسلم: \"مثل الجليس الصالح كحامل المسك، إما أن يحذيك وإما أن تبتاع منه وإما أن تجد منه ريحا طيبة\".",
+        "end_time": 158.362,
+        "formatted_timestamp": "2:25",
+        "highlighted_content": null,
+        "id": 24335415,
+        "start_time": 145.094,
+        "url": "https://faqieh.com/ar/media/885855?t=145.094"
+      },
+      {
+        "content": "موضوعنا في ليلتنا هذه عن التقليد، التقليد ما يحذر منه وما يباح، التقليد ما يحذر منه وما يباح، يعني أعني الممنوع من التقليد.",
+        "end_time": 178.746,
+        "formatted_timestamp": "2:39",
+        "highlighted_content": null,
+        "id": 24335416,
+        "start_time": 159.046,
+        "url": "https://faqieh.com/ar/media/885855?t=159.046"
+      },
+      {
+        "content": "المقلد من التقليد هو مأخوذ مادة قلد فلان فلانا يعني وضع القلادة في رقبته كأنه يسوق فالمقلد كأنه مساق المقلد كأنه مساق",
+        "end_time": 198.426,
+        "formatted_timestamp": "2:58",
+        "highlighted_content": null,
+        "id": 24335417,
+        "start_time": 178.918,
+        "url": "https://faqieh.com/ar/media/885855?t=178.918"
+      },
+      {
+        "content": "فنحن مع التقليد وبيان أقسامه والمباح منه وغير المباح. أقول بالله تعالى التوفيق، التقليد أنواع، أولا تقليد مع الإعراض عما أنزل الله سبحانه، يعني تعرض عن ما أنزل الله،",
+        "end_time": 223.162,
+        "formatted_timestamp": "3:18",
+        "highlighted_content": null,
+        "id": 24335418,
+        "start_time": 198.79,
+        "url": "https://faqieh.com/ar/media/885855?t=198.79"
+      },
+      {
+        "content": "تترك ما أنزل الله سبحانه وتعالى وتقلد غير الله في هذا الباب.",
+        "end_time": 233.306,
+        "formatted_timestamp": "3:43",
+        "highlighted_content": null,
+        "id": 24335419,
+        "start_time": 223.398,
+        "url": "https://faqieh.com/ar/media/885855?t=223.398"
+      },
+      {
+        "content": "تقلد البشر ليس الرسل تعرض عما أنزل الله وتتبع الآباء تتبع الأجداد تتبع الأهواء تتبع الأسلاف تتبع الأعراف تتبع.",
+        "end_time": 252.666,
+        "formatted_timestamp": "3:53",
+        "highlighted_content": null,
+        "id": 24335420,
+        "start_time": 233.478,
+        "url": "https://faqieh.com/ar/media/885855?t=233.478"
+      },
+      {
+        "content": "شيخ من المشايخ بغير برهان لكن مع ذلك هو متضمن للإعراض عما أنزل الله سبحانه وتعالى، فهذا نوع مذموم فاعله الذي يترك ما أنزل الله ويتبع غير ما أنزل الله سبحانه وتعالى،",
+        "end_time": 277.69,
+        "formatted_timestamp": "4:12",
+        "highlighted_content": null,
+        "id": 24335421,
+        "start_time": 252.806,
+        "url": "https://faqieh.com/ar/media/885855?t=252.806"
+      },
+      {
+        "content": "اتبع شيخ قبيلة، اتبع أيًا كان رئيسًا ملكًا أيًا كان، قال تعالى: «وإذا قيل لهم اتبعوا ما أنزل الله قالوا بل نتبع ما ألفينا عليه آباءنا».",
+        "end_time": 293.178,
+        "formatted_timestamp": "4:37",
+        "highlighted_content": null,
+        "id": 24335422,
+        "start_time": 277.894,
+        "url": "https://faqieh.com/ar/media/885855?t=277.894"
+      },
+      {
+        "content": "أولو كان آباؤهم لا يعقلون شيئا ولا يهتدون ولقد قال الله تعالى إذا قيل لهم تعالوا إلى ما أنزل الله قالوا حسبنا ما وجدنا عليه آباءنا أن يعرضوا عن ما أنزل الله ويقولون يكفينا",
+        "end_time": 316.64,
+        "formatted_timestamp": "4:53",
+        "highlighted_content": null,
+        "id": 24335423,
+        "start_time": 293.542,
+        "url": "https://faqieh.com/ar/media/885855?t=293.542"
+      },
+      {
+        "content": "ما كان عليه آباؤنا من قبل؟ قالوا بل نتبع ما وجدنا عليه آباءنا، بل نتبع ما ألفينا عليه آباءنا.",
+        "end_time": 327.834,
+        "formatted_timestamp": "5:16",
+        "highlighted_content": null,
+        "id": 24335424,
+        "start_time": 316.64,
+        "url": "https://faqieh.com/ar/media/885855?t=316.64"
+      },
+      {
+        "content": "هذا تقليد محرم بلا شك لانك تترك ما انزل الله سبحانه وتعالى وترضى بان تتبع ما عليه الاباء والاجداد قال تعالى وكذلك ما ارسلنا من قبلك في قرية من نذير الا قال مترفوها انا وجدنا آل",
+        "end_time": 347.856,
+        "formatted_timestamp": "5:28",
+        "highlighted_content": null,
+        "id": 24335425,
+        "start_time": 328.102,
+        "url": "https://faqieh.com/ar/media/885855?t=328.102"
+      },
+      {
+        "content": "«أبأنا على أمة وإنا على آثارهم مقتدون»، وقال سبحانه وتعالى: «إذا فعلوا فاحشة قالوا: وجدنا عليها آبأنا والله أمرنا بها».",
+        "end_time": 365.178,
+        "formatted_timestamp": "5:47",
+        "highlighted_content": null,
+        "id": 24335426,
+        "start_time": 347.856,
+        "url": "https://faqieh.com/ar/media/885855?t=347.856"
+      },
+      {
+        "content": "قُلْ إِنَّ اللَّهَ لَا يَأْمُرُ بِالْفَحْشَاءِ أَتَقُولُونَ عَلَى اللَّهِ مَا لَا تَعْلَمُونَ",
+        "end_time": 372.474,
+        "formatted_timestamp": "6:05",
+        "highlighted_content": null,
+        "id": 24335427,
+        "start_time": 365.318,
+        "url": "https://faqieh.com/ar/media/885855?t=365.318"
+      },
+      {
+        "content": "\"قل أمر ربي بالقسط وأقيموا وجوهكم عند كل مسجد وادعوه مخلصين له الدين كما بدأكم تعودون فريقا هادى وفريقا حق عليهم الضلالة.\"",
+        "end_time": 388.346,
+        "formatted_timestamp": "6:12",
+        "highlighted_content": null,
+        "id": 24335428,
+        "start_time": 372.646,
+        "url": "https://faqieh.com/ar/media/885855?t=372.646"
+      },
+      {
+        "content": "إِنَّهُمُ اتَّخَذُوا الشَّيَاطِينَ أَوْلِيَاء مِنْ دُونِ اللَّهِ وَيَحْسَبُونَ أَنَّهُم مُّهْتَدُونَ إِنَّهُمُ اتَّخَذُوا الشَّيَاطِينَ أَوْلِيَاء مِنْ دُونِ اللَّهِ وَيَحْسَبُونَ أَنَّهُم مُّهْتَدُونَ",
+        "end_time": 405.402,
+        "formatted_timestamp": "6:28",
+        "highlighted_content": null,
+        "id": 24335429,
+        "start_time": 388.71,
+        "url": "https://faqieh.com/ar/media/885855?t=388.71"
+      },
+      {
+        "content": "هذا النوع من التقليد مذموم وممنوع هو الإعراض عما أنزل الله والاكتفاء بما عليه الآباء والأجداد وقد ذم الله سبحانه وتعالى هذا زمن",
+        "end_time": 425.082,
+        "formatted_timestamp": "6:46",
+        "highlighted_content": null,
+        "id": 24335430,
+        "start_time": 406.662,
+        "url": "https://faqieh.com/ar/media/885855?t=406.662"
+      },
+      {
+        "content": "شديدًا في عدة مواطن من كتابه الكريم. النوع الثاني من التقليد، تقليد من لا يعلم أنه حجة،",
+        "end_time": 436.762,
+        "formatted_timestamp": "7:05",
+        "highlighted_content": null,
+        "id": 24335431,
+        "start_time": 425.702,
+        "url": "https://faqieh.com/ar/media/885855?t=425.702"
+      },
+      {
+        "content": "تقلد شخص من البشر ليس بحجة. تقلد ممثل تقلد رئيس تقلد ملك تقلد من لا تعلم انه ليس بحجة. النوع الثالث من التقليد المذموم ذما شديدا التقليد بعد قيام الحجة عليك.",
+        "end_time": 456.688,
+        "formatted_timestamp": "7:16",
+        "highlighted_content": null,
+        "id": 24335432,
+        "start_time": 436.934,
+        "url": "https://faqieh.com/ar/media/885855?t=436.934"
+      },
+      {
+        "content": "فقد تقلد أنت جاهل ولك عذرك حينئذ إلى حد ما، لكن إذا كنت تعلم والحجة قامت عليك، فالتقليد وترك ما أنزل الله حرام بلا شك وبلا ريب.",
+        "end_time": 475.482,
+        "formatted_timestamp": "7:36",
+        "highlighted_content": null,
+        "id": 24335433,
+        "start_time": 456.688,
+        "url": "https://faqieh.com/ar/media/885855?t=456.688"
+      },
+      {
+        "content": "لقد قال الله سبحانه وتعالى يوم تقلب وجوههم في النار يقولون يا ليتنا أطعنا الله وأطعنا الرسول وقالوا ربنا إنا أطعنا سادتنا وكبراءنا فأضلونا السبيلا ربنا آتهم ضعفين من",
+        "end_time": 496.592,
+        "formatted_timestamp": "7:56",
+        "highlighted_content": null,
+        "id": 24335434,
+        "start_time": 476.838,
+        "url": "https://faqieh.com/ar/media/885855?t=476.838"
+      },
+      {
+        "content": "\"العذاب والعنهم لعنا كبيرا\" قالوا \"ربنا إنا أطعنا سادتنا وكبراءنا فأضلونا السبيل ربنا آتهم ضعفين من العذاب والعنهم لعنا كبيرا\"",
+        "end_time": 514.97,
+        "formatted_timestamp": "8:16",
+        "highlighted_content": null,
+        "id": 24335435,
+        "start_time": 496.592,
+        "url": "https://faqieh.com/ar/media/885855?t=496.592"
+      },
+      {
+        "content": "هكذا دعوا على من أضلهم وحجبهم عن طريق الحق وطريق الصواب بأن يلعنه الله سبحانه وتعالى يوم القيامة.",
+        "end_time": 532.496,
+        "formatted_timestamp": "8:36",
+        "highlighted_content": null,
+        "id": 24335436,
+        "start_time": 516.358,
+        "url": "https://faqieh.com/ar/media/885855?t=516.358"
+      },
+      {
+        "content": "إذن هناك ثلاثة أنواع من أنواع التقليد: الإعراض عما أنزل الله",
+        "end_time": 539.93,
+        "formatted_timestamp": "8:52",
+        "highlighted_content": null,
+        "id": 24335437,
+        "start_time": 532.496,
+        "url": "https://faqieh.com/ar/media/885855?t=532.496"
+      },
+      {
+        "content": "واتباع ما عليه البشر تقليد البشر أو تقليد الآباء والأجداد، الثاني تقليد من لا تعلم أنه حجة بغير حجة.",
+        "end_time": 552.73,
+        "formatted_timestamp": "9:00",
+        "highlighted_content": null,
+        "id": 24335438,
+        "start_time": 540.582,
+        "url": "https://faqieh.com/ar/media/885855?t=540.582"
+      },
+      {
+        "content": "التقليد وهو أشده ذما ويمكن ارجاعو إلى الأول التقليد بعد قيام الحجة على الأشخاص التقليد بعد قيام الحجة على الأشخاص",
+        "end_time": 570.938,
+        "formatted_timestamp": "9:12",
+        "highlighted_content": null,
+        "id": 24335439,
+        "start_time": 552.806,
+        "url": "https://faqieh.com/ar/media/885855?t=552.806"
+      },
+      {
+        "content": "الأشخاص يعني الحجة تأتيه من كتاب الله ومن سنة رسول الله ومع ذلك يترك الحجة ويقلد البشر فهذا أشده ذما هذا أشده ذما",
+        "end_time": 590.458,
+        "formatted_timestamp": "9:31",
+        "highlighted_content": null,
+        "id": 24335440,
+        "start_time": 571.014,
+        "url": "https://faqieh.com/ar/media/885855?t=571.014"
+      },
+      {
+        "content": "طبعا وقد يكون التقليد في شيء محرم هذا لكن قد يكون التقليد في امور مباحه امور مباحه في اكل في شرب في امور مباحه لا يخالف بها الشخص نصا من كتاب الله ولا نصا من سنه رسول الله صلى الله عليه وسلم",
+        "end_time": 612.336,
+        "formatted_timestamp": "9:52",
+        "highlighted_content": null,
+        "id": 24335441,
+        "start_time": 592.582,
+        "url": "https://faqieh.com/ar/media/885855?t=592.582"
+      },
+      {
+        "content": "فهذا التقليد في الأمور المباحة. يلبس مثل لبس فلان مع عدم مخالفة هذا اللبس لأمر الله ولا لأمر رسوله صلى الله عليه وسلم. حينئذ لا بأس بذلك.",
+        "end_time": 630.96,
+        "formatted_timestamp": "10:12",
+        "highlighted_content": null,
+        "id": 24335442,
+        "start_time": 612.336,
+        "url": "https://faqieh.com/ar/media/885855?t=612.336"
+      },
+      {
+        "content": "لكن مثلا إذا لبس الرجل الذهب وقيل له لم تلبس الذهب؟ قال وجدت فلانا من الناس يلبس الذهب من الرجال فلبسته فهذا طبعا قال فالنص",
+        "end_time": 648.57,
+        "formatted_timestamp": "10:30",
+        "highlighted_content": null,
+        "id": 24335443,
+        "start_time": 630.96,
+        "url": "https://faqieh.com/ar/media/885855?t=630.96"
+      },
+      {
+        "content": "لكن إذا قلت له الذهب حرام حرمه رسول الله صلى الله عليه وسلم ومع ذلك أصر على لبس الذهب فالمسألة انتقلت إلى شيء أشد انتقلت إلى التحريم إذا كنت في الأول ممكن تعذر بجهلك لكن إذا بينت",
+        "end_time": 668.368,
+        "formatted_timestamp": "10:48",
+        "highlighted_content": null,
+        "id": 24335444,
+        "start_time": 648.614,
+        "url": "https://faqieh.com/ar/media/885855?t=648.614"
+      },
+      {
+        "content": "لك الحجة المانعة من لبس الذهب كرجل حينئذ إذا استمررت على ما أنت فيه إثمك يزداد عياذا بالله من الإثم.",
+        "end_time": 686.01,
+        "formatted_timestamp": "11:08",
+        "highlighted_content": null,
+        "id": 24335445,
+        "start_time": 668.368,
+        "url": "https://faqieh.com/ar/media/885855?t=668.368"
+      },
+      {
+        "content": "فإذن ممكن أن ندخل شيئا أو نوعا من أنواع التقليد، التقليد في المباحات، التقليد في الأمور المباحة.",
+        "end_time": 697.594,
+        "formatted_timestamp": "11:26",
+        "highlighted_content": null,
+        "id": 24335446,
+        "start_time": 686.182,
+        "url": "https://faqieh.com/ar/media/885855?t=686.182"
+      },
+      {
+        "content": "التي ليس فيها نص من كتاب الله يمنع أو من سنة رسول الله صلى الله عليه وسلم تمنع.",
+        "end_time": 707.802,
+        "formatted_timestamp": "11:37",
+        "highlighted_content": null,
+        "id": 24335447,
+        "start_time": 697.638,
+        "url": "https://faqieh.com/ar/media/885855?t=697.638"
+      },
+      {
+        "content": "يبدأ التقليد أيضا المحمود أو يأتي التقليد المحمود وهو النوع الخامس حينئذ وهو تقليد الصالحين",
+        "end_time": 722.554,
+        "formatted_timestamp": "11:47",
+        "highlighted_content": null,
+        "id": 24335448,
+        "start_time": 707.814,
+        "url": "https://faqieh.com/ar/media/885855?t=707.814"
+      },
+      {
+        "content": "الذين يعملون بالدليل من كتاب الله ومن سنه رسول الله صلى الله عليه وسلم. لقد قال الله تعالى: لقد كان لكم في رسول الله اسوه حسنه لمن كان يرجو الله واليوم الاخر وذكر الله كثيرا. لقد قال الله",
+        "end_time": 743.12,
+        "formatted_timestamp": "12:03",
+        "highlighted_content": null,
+        "id": 24335449,
+        "start_time": 723.366,
+        "url": "https://faqieh.com/ar/media/885855?t=723.366"
+      },
+      {
+        "content": "تعالى أولئك الذين هدى الله فبهداهم مقتدر لقد قال تعالى لقد كان لكم فيهم أي في أتباع إبراهيم عليه السلام أسوة حسنة وأيضا قال الله سبحانه وتعالى",
+        "end_time": 762.874,
+        "formatted_timestamp": "12:23",
+        "highlighted_content": null,
+        "id": 24335450,
+        "start_time": 743.12,
+        "url": "https://faqieh.com/ar/media/885855?t=743.12"
+      },
+      {
+        "content": "وَاتَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَيَّ هذي أدلة في تجويز تقليد الصالحين فيما هم عليه من الأدلة وَاتَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَيَّ",
+        "end_time": 777.914,
+        "formatted_timestamp": "12:43",
+        "highlighted_content": null,
+        "id": 24335451,
+        "start_time": 763.078,
+        "url": "https://faqieh.com/ar/media/885855?t=763.078"
+      },
+      {
+        "content": "أولئك الذين هدى الله فبهداه مقتدر ومن يشاقن الرسول من بعد ما تبين له الهدى ويتبع غير سبيل المؤمنين نوله ما تولى فالمؤمنون لهم سبيل قد كان لكم في رسول الله أسوة حسنة",
+        "end_time": 797.84,
+        "formatted_timestamp": "12:58",
+        "highlighted_content": null,
+        "id": 24335452,
+        "start_time": 778.086,
+        "url": "https://faqieh.com/ar/media/885855?t=778.086"
+      },
+      {
+        "content": "قد كان لكم فيهم أسوة حسنة يعني في أتباع إبراهيم صلى الله عليه وسلم ولقد قال الرسول عليه الصلاة والسلام تركت فيكم ما إن تمسكتم به لن تضلوا بعدي كتاب الله عز وجل.",
+        "end_time": 815.866,
+        "formatted_timestamp": "13:17",
+        "highlighted_content": null,
+        "id": 24335453,
+        "start_time": 797.84,
+        "url": "https://faqieh.com/ar/media/885855?t=797.84"
+      },
+      {
+        "content": "كتاب الله عز وجل، هذا اتباع للكتاب والسنة، القائمون بهذا الكتاب العزيز يتبعون.",
+        "end_time": 830.362,
+        "formatted_timestamp": "13:35",
+        "highlighted_content": null,
+        "id": 24335454,
+        "start_time": 815.878,
+        "url": "https://faqieh.com/ar/media/885855?t=815.878"
+      },
+      {
+        "content": "لأنهم قائمون بالكتاب العزيز، أما إذا علمت عنهم مخالفة للكتاب العزيز أو للسنة مع صلاحهم لا يتبع إذا خالفوا كتاب الله، لا يتبع إذا خالفوا سنة رسول الله صلى الله عليه وسلم.",
+        "end_time": 850.624,
+        "formatted_timestamp": "13:50",
+        "highlighted_content": null,
+        "id": 24335455,
+        "start_time": 830.694,
+        "url": "https://faqieh.com/ar/media/885855?t=830.694"
+      },
+      {
+        "content": "ولذا فإن الصحابة كان بعضهم يعترض على بعض إذا رآه ليس بموافق لسنة النبي عليه الصلاة والسلام، وقد اعترض عمران بن حصين رضي الله تعالى عنه على أمير المؤمنين عمر بن الخطاب رضي الله عنه لما رآه يمنع من الحج.",
+        "end_time": 875.376,
+        "formatted_timestamp": "14:10",
+        "highlighted_content": null,
+        "id": 24335456,
+        "start_time": 850.624,
+        "url": "https://faqieh.com/ar/media/885855?t=850.624"
+      },
+      {
+        "content": "فقال عمران بن حصين تمتعنا مع رسول الله صلى الله عليه وسلم ثم قال رجل برايه ما شاء هكذا قال عمران بن حصين طبعا عمر كان مجتهدا لكن اجتهاد في وجود النص لا يجوز فالشاهد ان",
+        "end_time": 895.12,
+        "formatted_timestamp": "14:35",
+        "highlighted_content": null,
+        "id": 24335457,
+        "start_time": 875.376,
+        "url": "https://faqieh.com/ar/media/885855?t=875.376"
+      },
+      {
+        "content": "إن عمران بن حصين اعترض على عمر لذلك وكذلك اعترض علي بن أبي طالب رضي الله عنه على عثمان بن عفان في نفس المسألة لما اتبع عثمان سبيل عمر في النهي عن متعة الحج قام عمر علي بن أبي طالب رضي الله تعالى عنه أعلن اعتراضه قال تمتعنا",
+        "end_time": 920.08,
+        "formatted_timestamp": "14:55",
+        "highlighted_content": null,
+        "id": 24335458,
+        "start_time": 895.12,
+        "url": "https://faqieh.com/ar/media/885855?t=895.12"
+      },
+      {
+        "content": "تمتع الناس في زمن رسول الله وجاء التمتع في كتاب الله فكيف تنهى عن أمر كهذا؟ فقال عثمان: دعنا منك يا علي. قال: كيف أدعك لبيك حجة في عمرة؟",
+        "end_time": 935.738,
+        "formatted_timestamp": "15:20",
+        "highlighted_content": null,
+        "id": 24335459,
+        "start_time": 920.08,
+        "url": "https://faqieh.com/ar/media/885855?t=920.08"
+      },
+      {
+        "content": "ونوى القرآن الذي هو ممنوع ضمن يمنعونه مع التمتع عن المانعين، فالشهيد من ذلك أن أي شخص مهما كان إذا اجتهد في مسألة وخالفه الدليل فالدليل هو المتبع.",
+        "end_time": 953.562,
+        "formatted_timestamp": "15:35",
+        "highlighted_content": null,
+        "id": 24335460,
+        "start_time": 935.814,
+        "url": "https://faqieh.com/ar/media/885855?t=935.814"
+      },
+      {
+        "content": "فما أن الرسول صلى الله عليه وسلم قال عليكم بسنتي وسنة الخلفاء الراشدين المهديين من بعدي عدوا عليها بالنواجد إلا أن عمران بن حصين لما جاء عمر بما يرى عمران بن حصين أنه خالف الدليل أعلن عن مخالفته له",
+        "end_time": 973.392,
+        "formatted_timestamp": "15:53",
+        "highlighted_content": null,
+        "id": 24335461,
+        "start_time": 953.638,
+        "url": "https://faqieh.com/ar/media/885855?t=953.638"
+      },
+      {
+        "content": "بل انتقده عمر عفوا وكذلك أعلن علي عن مخالفته لعثمان لما منع عثمان رضي الله تعالى عنه من التمتع.",
+        "end_time": 986.01,
+        "formatted_timestamp": "16:13",
+        "highlighted_content": null,
+        "id": 24335462,
+        "start_time": 973.392,
+        "url": "https://faqieh.com/ar/media/885855?t=973.392"
+      },
+      {
+        "content": "فعموما إذا الآن نستطيع أن نقسم التقليد أقساما نستطيع أن نقسم التقليد أقساما الأول الإكتزاء بما عليه الآباء والأجداد",
+        "end_time": 1002.49,
+        "formatted_timestamp": "16:26",
+        "highlighted_content": null,
+        "id": 24335463,
+        "start_time": 986.278,
+        "url": "https://faqieh.com/ar/media/885855?t=986.278"
+      },
+      {
+        "content": "مع الإعراض عن كتاب الله عز وجل لا يفكر في القرآن ولا في السنة إنما إنا وجدنا آباءنا على أمة وإنا على آثارهم مقتدون.",
+        "end_time": 1015.008,
+        "formatted_timestamp": "16:42",
+        "highlighted_content": null,
+        "id": 24335464,
+        "start_time": 1002.662,
+        "url": "https://faqieh.com/ar/media/885855?t=1002.662"
+      },
+      {
+        "content": "تقليد من ليس بحجة تقليد من ليس بحجة تأتي إلى فاسق تقلده في أمور دينك تأتي إلى فاسق تقلده في أمور دينك الثالث التقليد بعد قيام الحجة عليك",
+        "end_time": 1032,
+        "formatted_timestamp": "16:55",
+        "highlighted_content": null,
+        "id": 24335465,
+        "start_time": 1015.008,
+        "url": "https://faqieh.com/ar/media/885855?t=1015.008"
+      },
+      {
+        "content": "التقليد بعد قيام الحجة عليك، وإذا قيل لهم: \"تعالوا إلى ما أنزل الله إلى الرسول.\" قالوا: \"حسبنا ما وجدنا عليه آباءنا، ولقد قال ربنا سبحانه وتعالى:",
+        "end_time": 1048.026,
+        "formatted_timestamp": "17:12",
+        "highlighted_content": null,
+        "id": 24335466,
+        "start_time": 1032,
+        "url": "https://faqieh.com/ar/media/885855?t=1032.0"
+      },
+      {
+        "content": "في كتابه الكريم وإذا قيل لهم تعالوا إلى ما أنزل الله وإلى الرسول قالوا حسبنا ما ألفينا عليه آبائنا بل نتبع ما ألفينا عليه آبائنا التقليد الرابع التقليد في الأمور المباحة الأمور المباحة",
+        "end_time": 1066.032,
+        "formatted_timestamp": "17:29",
+        "highlighted_content": null,
+        "id": 24335467,
+        "start_time": 1049.318,
+        "url": "https://faqieh.com/ar/media/885855?t=1049.318"
+      },
+      {
+        "content": "فالأمر في هذا يسير، النوع الخامس التقليد المباح والمحمود، أن تقلد رسول الله، تقلد الصالحين الذين تعلم عنهم أنهم يتبعون الدليل لقول الله تعالى: واتبع سبيل من أناب إليَّ",
+        "end_time": 1082.304,
+        "formatted_timestamp": "17:46",
+        "highlighted_content": null,
+        "id": 24335468,
+        "start_time": 1066.032,
+        "url": "https://faqieh.com/ar/media/885855?t=1066.032"
+      },
+      {
+        "content": "أُولَئِكَ الَّذِينَ هَدَى اللَّهُ فَبِهُدَا وَهُمُ اقْتَدِرُوا \"لقد كان لكم في رسول الله أسوة حسنة لمن كان يرجو الله اليوم الآخر وذكر الله كثيرا\" فكذا يفصل في مسألة التقليد لابد فيه من التفصيل تقليد",
+        "end_time": 1107.2,
+        "formatted_timestamp": "18:02",
+        "highlighted_content": null,
+        "id": 24335469,
+        "start_time": 1082.304,
+        "url": "https://faqieh.com/ar/media/885855?t=1082.304"
+      },
+      {
+        "content": "من ليس بحجة بدون حجة وقد انتشر في زماننا هذا في وسط الشباب تقليد الكفار عياذا بالله وهذا تقليد محرم تقليد الكفار في ملابسهم تقليد الكفار في طرائق اكلهم فيما هو خاص بالكفار",
+        "end_time": 1126.896,
+        "formatted_timestamp": "18:27",
+        "highlighted_content": null,
+        "id": 24335470,
+        "start_time": 1107.2,
+        "url": "https://faqieh.com/ar/media/885855?t=1107.2"
+      },
+      {
+        "content": "أفعال الكفار فهذا بلا شك مذموم وبحسبه قد يكون حراما قولا واحدا وقد تكون فيه الكراهية",
+        "end_time": 1142.362,
+        "formatted_timestamp": "18:46",
+        "highlighted_content": null,
+        "id": 24335471,
+        "start_time": 1126.896,
+        "url": "https://faqieh.com/ar/media/885855?t=1126.896"
+      },
+      {
+        "content": "هذا ولقد قال الإمام أحمد رحمه الله لا تقلدني ولا تقلد مالكا ولا الشافعي ولا الأوزاعي ولا الثورية وخذ من حيث أخذوا وخذ من حيث أخذوا وقال عبد الله بن عباس رضي الله عنهما يوشك أن تتساقط عليكم حجارة من السماء",
+        "end_time": 1162.832,
+        "formatted_timestamp": "19:03",
+        "highlighted_content": null,
+        "id": 24335472,
+        "start_time": 1143.078,
+        "url": "https://faqieh.com/ar/media/885855?t=1143.078"
+      },
+      {
+        "content": "أقول قال رسول الله صلى الله عليه وسلم وتقولون قال أبو بكر قال عمر أقول لكم قال رسول الله وتقولون قال أبو بكر قال عمر لقد شاع التقليد في أوساط بعض القبائل",
+        "end_time": 1182.618,
+        "formatted_timestamp": "19:22",
+        "highlighted_content": null,
+        "id": 24335473,
+        "start_time": 1162.832,
+        "url": "https://faqieh.com/ar/media/885855?t=1162.832"
+      },
+      {
+        "content": "لا يزوجون إلا رجلا منهم، يقلد بعضهم بعضا في ذلك، لا يزوجون إلا رجلا من القبيلة، وإن حدت عن هذه",
+        "end_time": 1193.168,
+        "formatted_timestamp": "19:43",
+        "highlighted_content": null,
+        "id": 24335474,
+        "start_time": 1183.398,
+        "url": "https://faqieh.com/ar/media/885855?t=1183.398"
+      },
+      {
+        "content": "حتى لو كان المتقدم من القبيلة فاسقا لو حدت عن هذا وأصرت الفتاة على أن تتزوج برجل صالح أكرهوها إكراها وأجبروها إجبارا",
+        "end_time": 1206.938,
+        "formatted_timestamp": "19:53",
+        "highlighted_content": null,
+        "id": 24335475,
+        "start_time": 1193.168,
+        "url": "https://faqieh.com/ar/media/885855?t=1193.168"
+      },
+      {
+        "content": "مع أن قد تكون القبيلة كلها جاهلة لا تعرف شيئا عن الله ولا عن رسول الله إنما يتبعون كل ناعق همج رعاع يتبعون كل ناعق ويجبرون الناس على اتباعهم.",
+        "end_time": 1223.6,
+        "formatted_timestamp": "20:06",
+        "highlighted_content": null,
+        "id": 24335476,
+        "start_time": 1206.982,
+        "url": "https://faqieh.com/ar/media/885855?t=1206.982"
+      },
+      {
+        "content": "واتباع الاسلاف والاعراف السائده في اوسطهم هذا بلا شك صدم كتاب الله وصدم سنه رسول الله صلى الله عليه وسلم بلا شك ان هذا يذم عياذا بالله من مخالفه الله ومخالفه",
+        "end_time": 1243.28,
+        "formatted_timestamp": "20:23",
+        "highlighted_content": null,
+        "id": 24335477,
+        "start_time": 1223.6,
+        "url": "https://faqieh.com/ar/media/885855?t=1223.6"
+      },
+      {
+        "content": "أمره ومخالفة رسوله صلى الله عليه وسلم أشد هذا التقليد وأنكاه أن تأتيك الحجة من كتاب الله ومن سنة رسول الله عليه الصلاة والسلام وتتركها عن عمد وقصد وتتبع الأسلاف والأعراف",
+        "end_time": 1262.8,
+        "formatted_timestamp": "20:43",
+        "highlighted_content": null,
+        "id": 24335478,
+        "start_time": 1243.28,
+        "url": "https://faqieh.com/ar/media/885855?t=1243.28"
+      },
+      {
+        "content": "كما سمعتم من قول الله تعالى وإذا فعلوا فاحشة قالوا وجدنا عليها آباءنا والله أمرنا بها قل إن الله لا يأمر بالفحشاء أتقولون على الله ما لا تعلمون قل أمر ربي بالقسط وأقيموا وجوهكم عند كل مسجد وادعوهم",
+        "end_time": 1282.32,
+        "formatted_timestamp": "21:02",
+        "highlighted_content": null,
+        "id": 24335479,
+        "start_time": 1262.8,
+        "url": "https://faqieh.com/ar/media/885855?t=1262.8"
+      },
+      {
+        "content": "مخلصين له الدين كما بداكم تعودون فريقا هدا وفريقا حق عليهم الضلاله انهم اتخذوا الشياطين اولياء من دون الله ويحسبون انهم مهتدون.",
+        "end_time": 1301.914,
+        "formatted_timestamp": "21:22",
+        "highlighted_content": null,
+        "id": 24335480,
+        "start_time": 1282.32,
+        "url": "https://faqieh.com/ar/media/885855?t=1282.32"
+      },
+      {
+        "content": "هذا وبهذا القدر يعتز والامر واسع جدا لان التقليد هذه الايام من الناس من يقلد لاعب كره من الناس من يقلد رئيسا منهم من يقلد ملكا منهم من يقلد ممثلا من الممثلين انتشر",
+        "end_time": 1321.744,
+        "formatted_timestamp": "21:41",
+        "highlighted_content": null,
+        "id": 24335481,
+        "start_time": 1301.99,
+        "url": "https://faqieh.com/ar/media/885855?t=1301.99"
+      },
+      {
+        "content": "التقليد في أوساط الناس وخاصة أوساط النساء فأصبحت النساء يقلدن النسوة الكافرات ويقلدن الموضة التي دخلت عليهم من بلاد الكفر بغض النظر عن هل هذه الموضة موافقة لكتاب الله أو موافقة لسنة رسول الله",
+        "end_time": 1341.264,
+        "formatted_timestamp": "22:01",
+        "highlighted_content": null,
+        "id": 24335482,
+        "start_time": 1321.744,
+        "url": "https://faqieh.com/ar/media/885855?t=1321.744"
+      },
+      {
+        "content": "أم لا؟ هذا هو جدر التنوير في هذا الباب على",
+        "end_time": 1345.808,
+        "formatted_timestamp": "22:21",
+        "highlighted_content": null,
+        "id": 24335483,
+        "start_time": 1341.264,
+        "url": "https://faqieh.com/ar/media/885855?t=1341.264"
+      },
+      {
+        "content": "حديث أصحابك النجوم بأيهم اقتديتم اهتديتم؟ هو حديث تالف الإسناد ليس له إسناد ثابت عن رسول الله بل أسانيد منها الموضوع ومنها المكذوب ومنها الضعيف جدا.",
+        "end_time": 1362.298,
+        "formatted_timestamp": "22:25",
+        "highlighted_content": null,
+        "id": 24335484,
+        "start_time": 1345.808,
+        "url": "https://faqieh.com/ar/media/885855?t=1345.808"
+      },
+      {
+        "content": "إن الله قال في الكتاب العزيز: \"قل هاتوا برهانكم إن كنتم صادقين\". أيها المسلم يا من تتبع الكتاب والسنة وتقلد رسول الله لا تستوحش الطريق فإن النبي قال:",
+        "end_time": 1378.176,
+        "formatted_timestamp": "22:42",
+        "highlighted_content": null,
+        "id": 24335485,
+        "start_time": 1362.438,
+        "url": "https://faqieh.com/ar/media/885855?t=1362.438"
+      },
+      {
+        "content": "بدأ الإسلام غريبا وسيعود غريبا كما بدأ فطوبى للغرباء فطوبى للغرباء هذا ولا يدخل في التقليد أو في لا يدخل في التقليد كونك أكلت طعاما لكون شخص يحب هذا الطعام",
+        "end_time": 1398.128,
+        "formatted_timestamp": "22:58",
+        "highlighted_content": null,
+        "id": 24335486,
+        "start_time": 1378.176,
+        "url": "https://faqieh.com/ar/media/885855?t=1378.176"
+      },
+      {
+        "content": "لا يدخل هذا في التقليد كان مثلا الولد يرى امه تاكل بشعراها مثلا بطاطا او بطاطس او نحو ذلك فيحب البطاطس لذلك لا يدخل هذا في الممنوع وانس بن مالك يقول رايت النبي صلى الله عليه وسلم يتتبع الدباء من اطراف",
+        "end_time": 1417.84,
+        "formatted_timestamp": "23:18",
+        "highlighted_content": null,
+        "id": 24335487,
+        "start_time": 1398.128,
+        "url": "https://faqieh.com/ar/media/885855?t=1398.128"
+      },
+      {
+        "content": "القصعة فلم أزل أحب الدباء من يومئذ هذا وبهذا القدر أجتزئ ومع الإجابة على الأسئلة وبالله تعالى التوفيق يسأل عن صحة حديث إذا جاءكم من ترضون دينه وخلقه فزوجوه هذا الحديث ضعيف الإسناد",
+        "end_time": 1437.36,
+        "formatted_timestamp": "23:37",
+        "highlighted_content": null,
+        "id": 24335488,
+        "start_time": 1417.84,
+        "url": "https://faqieh.com/ar/media/885855?t=1417.84"
+      },
+      {
+        "content": "اخت ايمان من كل طرقه اسناده مضطرب وضعيف وفي زياده هي اضعف الا تفعلوه تكن فتنه في الارض وفساد كبير واما التكافؤ فمطلوب في النكاح لكن ليس بشرط بمعنى اذا تزوجت الثريه فقيرا بموافقه",
+        "end_time": 1456.88,
+        "formatted_timestamp": "23:57",
+        "highlighted_content": null,
+        "id": 24335489,
+        "start_time": 1437.36,
+        "url": "https://faqieh.com/ar/media/885855?t=1437.36"
+      },
+      {
+        "content": "وموافقة أوليائها الزواج جائز مع أنه ليس هناك تكافؤ في المال لكن إن طلب أهلها التكافؤ في المال التكافؤ في المال فلهم ذلك كقول النبي عليه الصلاة والسلام",
+        "end_time": 1473.424,
+        "formatted_timestamp": "24:16",
+        "highlighted_content": null,
+        "id": 24335490,
+        "start_time": 1456.88,
+        "url": "https://faqieh.com/ar/media/885855?t=1456.88"
+      },
+      {
+        "content": "لفاطمة بنت قيس لما قالت إن معاوية وأبا جهم خطباني يا رسول الله قال أما معاوية فصعلوك لا مال له وأما أبو جهم فلا يضع عصاه على عاتقه ولكن أنكحي أسامة بن زيد فالتكافؤ يستحب ومطلب ولكن يلفت النظر إلى أمره",
+        "end_time": 1493.168,
+        "formatted_timestamp": "24:33",
+        "highlighted_content": null,
+        "id": 24335491,
+        "start_time": 1473.424,
+        "url": "https://faqieh.com/ar/media/885855?t=1473.424"
+      },
+      {
+        "content": "نتكافئ من جهه الرجل اما المراه فلا تكافئ الرجل اصلا ولذلك ازواج النبي عليه السلام لا يكافئنه لا يكافئنه مع ذلك تزوجهن السلام عليكم وعليكم السلام ورحمه الله وبركاته",
+        "end_time": 1507.226,
+        "formatted_timestamp": "24:53",
+        "highlighted_content": null,
+        "id": 24335492,
+        "start_time": 1493.168,
+        "url": "https://faqieh.com/ar/media/885855?t=1493.168"
+      },
+      {
+        "content": "الحمد لله تفضل. شيخنا في مؤتمر للدكتور طه اساتذه الجامعه الدكاتره يعني بيعلموا الدكاتره ان هم ازاي بخصوص عمليات التجميل العامله للوش وغيره فالمطلوب مني انا اني اعمل موقع الكتروني",
+        "end_time": 1527.76,
+        "formatted_timestamp": "25:08",
+        "highlighted_content": null,
+        "id": 24335493,
+        "start_time": 1508.006,
+        "url": "https://faqieh.com/ar/media/885855?t=1508.006"
+      },
+      {
+        "content": "اا يعلن عن المؤتمر ده عشان الناس تيجي تحضر المؤتمر وبتعلم اا التقنيات الحديثه عمليه التجميل فطبعا انا مش عمليه التجميل دي شامله للتجميل اللي هو العادي ولا اللي مثلا عنها حوادث او حروب عملك مقتصر علي الاعلان عن هذا الاجتماع ولن نسمي",
+        "end_time": 1547.28,
+        "formatted_timestamp": "25:27",
+        "highlighted_content": null,
+        "id": 24335494,
+        "start_time": 1527.76,
+        "url": "https://faqieh.com/ar/media/885855?t=1527.76"
+      },
+      {
+        "content": "بمؤتمر ان المؤتمر من الائتمار وفي الغالب يكون في الشر لكن عملك انك",
+        "end_time": 1553.696,
+        "formatted_timestamp": "25:47",
+        "highlighted_content": null,
+        "id": 24335495,
+        "start_time": 1547.28,
+        "url": "https://faqieh.com/ar/media/885855?t=1547.28"
+      },
+      {
+        "content": "ستعلن عن هذا الاجتماع إعلانك عن الاجتماع في هذا لا بأس به بعد هذا ينتقل الطبيب الحريص على دينه إلى الممنوع من هذه العمليات وإلى المباح",
+        "end_time": 1567.418,
+        "formatted_timestamp": "25:53",
+        "highlighted_content": null,
+        "id": 24335496,
+        "start_time": 1553.696,
+        "url": "https://faqieh.com/ar/media/885855?t=1553.696"
+      },
+      {
+        "content": "أما أصل إعلانك عن هذا الاجتماع، لا إثم عليك إن شاء الله. تفضل.",
+        "end_time": 1575.45,
+        "formatted_timestamp": "26:07",
+        "highlighted_content": null,
+        "id": 24335497,
+        "start_time": 1567.526,
+        "url": "https://faqieh.com/ar/media/885855?t=1567.526"
+      },
+      {
+        "content": "في الذكاء الاصطناعي دلوقتي في ناس بتعمل صور اشخاص وتحطها برضه في المواقع الالكترونيه وهكذا. لحاجه او لغير حاجه. يعني مثلا نفس الموقع الالكتروني بتاع الاطباء ده عمليات التجميل وهكذا فبنعمل",
+        "end_time": 1595.568,
+        "formatted_timestamp": "26:15",
+        "highlighted_content": null,
+        "id": 24335498,
+        "start_time": 1575.814,
+        "url": "https://faqieh.com/ar/media/885855?t=1575.814"
+      },
+      {
+        "content": "إذا كان عموما لحاجة عموما فلا بأس، إذا كان لغير حاجة ابتعد. شكرا.",
+        "end_time": 1606.65,
+        "formatted_timestamp": "26:35",
+        "highlighted_content": null,
+        "id": 24335499,
+        "start_time": 1595.568,
+        "url": "https://faqieh.com/ar/media/885855?t=1595.568"
+      },
+      {
+        "content": "هل يجوز شراء لابتوب وطابعة من أموال الزكاة إذا كانا ضروريين لحصر المستحقين وتسليمهم للزكاة؟ إذا كانت هذه هيئة لتوزيع الزكوات لها أن تشتري ذلك لها أن تأخذ تنقلات ال-",
+        "end_time": 1625.2,
+        "formatted_timestamp": "26:47",
+        "highlighted_content": null,
+        "id": 24335500,
+        "start_time": 1607.11,
+        "url": "https://faqieh.com/ar/media/885855?t=1607.11"
+      },
+      {
+        "content": "الموظفين لديها من أموال الزكاة لأنها دخل في ضمن العمالة عليها والله أعلم.",
+        "end_time": 1634.938,
+        "formatted_timestamp": "27:05",
+        "highlighted_content": null,
+        "id": 24335501,
+        "start_time": 1625.2,
+        "url": "https://faqieh.com/ar/media/885855?t=1625.2"
+      },
+      {
+        "content": "يتفق مع صاحب العمل على راتب 2500 ريال ثم دفع لي 1500 ريال فقط هل يجوز لي أخذ شيء من المستودع تعويضا عن حقي لماذا علل حذف الألف ريال هل قال أنك لم تعمل هل لماذا علل؟",
+        "end_time": 1653.498,
+        "formatted_timestamp": "27:15",
+        "highlighted_content": null,
+        "id": 24335502,
+        "start_time": 1635.078,
+        "url": "https://faqieh.com/ar/media/885855?t=1635.078"
+      },
+      {
+        "content": "خصم الألف ريال ينظر إلى سبب خصمه للألف ريال فإذا كنت أديت العمل المطلوب منك على الوجه الأكمل ولكنه غدر جائز لك أن تأخذ بقدر مظلمتك فالنبي عليه الصلاة والسلام قال لهند لما جاءت...",
+        "end_time": 1673.488,
+        "formatted_timestamp": "27:33",
+        "highlighted_content": null,
+        "id": 24335503,
+        "start_time": 1653.734,
+        "url": "https://faqieh.com/ar/media/885855?t=1653.734"
+      },
+      {
+        "content": "وقالت: إن أبا سفيان رجل شحيح لا يعطيني ما يكفيني ولدي، هل علي جناح أن آخذ من ماله بغير علمه ما يكفيني ولدي؟ قال: خذي ما يكفيك ولدك بالمعروف.",
+        "end_time": 1688.25,
+        "formatted_timestamp": "27:53",
+        "highlighted_content": null,
+        "id": 24335504,
+        "start_time": 1673.488,
+        "url": "https://faqieh.com/ar/media/885855?t=1673.488"
+      },
+      {
+        "content": "خذي ما يكفيك ولدك بالمعروف ولأن الله قال وجزاء سيئة سيئة مثلها لكن إذا كان بإمكانك أن تنتقل من العمل انتقل منه ولا تعيش طيلة وقتك على هذه الطريقة.",
+        "end_time": 1709.786,
+        "formatted_timestamp": "28:11",
+        "highlighted_content": null,
+        "id": 24335505,
+        "start_time": 1691.75,
+        "url": "https://faqieh.com/ar/media/885855?t=1691.75"
+      },
+      {
+        "content": "أنصحك بالبعد. ابن عمر وردت عنه من عدة طرق يا أخي عبد الله أنه كان يقبض على اللحية ويأخذ ما زاد على القبضة. لكن ليس هذا وقت التخريج. النصر موجود ثابت.",
+        "end_time": 1726.394,
+        "formatted_timestamp": "28:30",
+        "highlighted_content": null,
+        "id": 24335506,
+        "start_time": 1710.342,
+        "url": "https://faqieh.com/ar/media/885855?t=1710.342"
+      },
+      {
+        "content": "قل عمرها خمستاشر عاما وأريد أن أرتدي النقاب لكن أمي حلفت أني مش ألبسه لا مانع أن تخالفي أمك إنما الطاعة في المعروف وتكفر وهي ليس عليها كفارة لأنها حلفت على شيء لا تملكه حلفت على شيء لا تملكه بارك الله فيك",
+        "end_time": 1748.122,
+        "formatted_timestamp": "28:48",
+        "highlighted_content": null,
+        "id": 24335507,
+        "start_time": 1728.134,
+        "url": "https://faqieh.com/ar/media/885855?t=1728.134"
+      },
+      {
+        "content": "السلام عليكم عليكم السلام ورحمه الله وبركاته. اتفضل يا شيخنا الفاضل لسان حضرتك طيب وانت طيب يا شاب عنده 35 سنه. نعم. فانيلاته الداخليه البيضه قبل ما بنغسلها بتبقى عاديه جدا ونضيفه اول ما تتحط في مايه تتبل بيظهر فيها بقع",
+        "end_time": 1771.92,
+        "formatted_timestamp": "29:10",
+        "highlighted_content": null,
+        "id": 24335508,
+        "start_time": 1750.822,
+        "url": "https://faqieh.com/ar/media/885855?t=1750.822"
+      },
+      {
+        "content": "هذه طبيعة بعض الأقمشة ليس فيها سحر ولا جن ولا عفريت في الفانيلا إنما هذه طبيعة بعض الأقمشة حتى يشوفني هو لو اشترى حاجات جديدة خالص طبيعة بعض الأقمشة هكذا",
+        "end_time": 1790.106,
+        "formatted_timestamp": "29:31",
+        "highlighted_content": null,
+        "id": 24335509,
+        "start_time": 1771.92,
+        "url": "https://faqieh.com/ar/media/885855?t=1771.92"
+      },
+      {
+        "content": "طبيعة بعض الأقمشة هكذا. غيره يا شيخ ما في عفريت في الفانيلا الله يغفر لك. إيه اللي دخل عفريت في الفانيلا؟ الله يهديكي بس. احنا مش عارفين في إيه. ما فيش حاجة. قلت لك طبيعة بعض الأقمشة هكذا. شكرا.",
+        "end_time": 1806.97,
+        "formatted_timestamp": "29:50",
+        "highlighted_content": null,
+        "id": 24335510,
+        "start_time": 1790.534,
+        "url": "https://faqieh.com/ar/media/885855?t=1790.534"
+      },
+      {
+        "content": "السلام عليكم وعليكم السلام ورحمة الله وبركاته تفضل حابب أسأل عن حكم تجارة برامج الكراك تربح منها علما بأن البرامج ديت يعني أصحابها بيدعموا الإحتلال السوري إذا كان أصحابها كفاراً",
+        "end_time": 1832.282,
+        "formatted_timestamp": "30:08",
+        "highlighted_content": null,
+        "id": 24335511,
+        "start_time": 1808.262,
+        "url": "https://faqieh.com/ar/media/885855?t=1808.262"
+      },
+      {
+        "content": "محاربين كفار ومحاربين فمن العلماء من يلخص في هذا أما إذا لم يكونوا كذلك فلا أفتيك بالسرقة بارك الله فيك السلام عليكم",
+        "end_time": 1850.906,
+        "formatted_timestamp": "30:33",
+        "highlighted_content": null,
+        "id": 24335512,
+        "start_time": 1833.382,
+        "url": "https://faqieh.com/ar/media/885855?t=1833.382"
+      },
+      {
+        "content": "عليكم السلام ورحمة الله وبركاته تفضل بخصوص حديث من رغب عن سنتي فليس مني الآن يوجد الكثير من السنن المستحبات فهل يعني إذا الشخص لم يفعل سنة لا هذا هذا إجمالا يا أخي الكريم هذا فيه تفصيل لابد فيه من التفصيل",
+        "end_time": 1879.152,
+        "formatted_timestamp": "30:51",
+        "highlighted_content": null,
+        "id": 24335513,
+        "start_time": 1851.846,
+        "url": "https://faqieh.com/ar/media/885855?t=1851.846"
+      },
+      {
+        "content": "لا بد في هذا السؤال من التفصيل، هل هي سنن؟ هل هي سنن؟ بمعنى الفرائض؟",
+        "end_time": 1890.32,
+        "formatted_timestamp": "31:19",
+        "highlighted_content": null,
+        "id": 24335514,
+        "start_time": 1879.152,
+        "url": "https://faqieh.com/ar/media/885855?t=1879.152"
+      },
+      {
+        "content": "هل هي سنن تعني المباحات مثلا الظهر له سنه قبليه وسنه بعديه انا ما صليتها لا ادخل في الحديث لان النبي عليه الصلاه والسلام قال خمس صلاه في اليوم والليله قال السائل هل علي غيرها قال لا الا ان تطوع لكن الرسول",
+        "end_time": 1910.064,
+        "formatted_timestamp": "31:30",
+        "highlighted_content": null,
+        "id": 24335515,
+        "start_time": 1890.32,
+        "url": "https://faqieh.com/ar/media/885855?t=1890.32"
+      },
+      {
+        "content": "كان يصلي صلاه الليل ويصوم الاثنين عليه الصلاه والسلام وكذلك صلى الله عليه وسلم يصلي سننا ويفعل اشياء كثيره من السنن فليس معنى هذا ان كل من يترك شيء من هذا ليس من رسول الله فلا بد من النظر الى",
+        "end_time": 1929.584,
+        "formatted_timestamp": "31:50",
+        "highlighted_content": null,
+        "id": 24335516,
+        "start_time": 1910.064,
+        "url": "https://faqieh.com/ar/media/885855?t=1910.064"
+      },
+      {
+        "content": "فقه الحديث وما السنه التي تركها الشخص حتى نقول انه ليس من رسول الله في هذا الباب. وايضا كلمه ليس وايضا كلمه ليس من ليس مني ليس مني في هذا الصدد ليس منا من لطم الخدود ليس معناه انه كفر ليس مني ليس على طريقته",
+        "end_time": 1951.28,
+        "formatted_timestamp": "32:09",
+        "highlighted_content": null,
+        "id": 24335517,
+        "start_time": 1929.584,
+        "url": "https://faqieh.com/ar/media/885855?t=1929.584"
+      },
+      {
+        "content": "وليس على هدي في المصائب من يلطم الخدود ويشق الجيوب ويشق الجيوب هذا هذا الحديث يحتاج إلى محاضرة واسعة",
+        "end_time": 1966.298,
+        "formatted_timestamp": "32:31",
+        "highlighted_content": null,
+        "id": 24335518,
+        "start_time": 1951.28,
+        "url": "https://faqieh.com/ar/media/885855?t=1951.28"
+      },
+      {
+        "content": "الحديث الذي تذكره هذا من رغب عن سنتي فليس مني يحتاج إلى محاضرة تفصيلية واسعة ما معنى من رغب عن سنتي ما معنى سنتي هنا ما معنى ليس مني محتاج محاضرة موسعة",
+        "end_time": 1984.858,
+        "formatted_timestamp": "32:46",
+        "highlighted_content": null,
+        "id": 24335519,
+        "start_time": 1966.47,
+        "url": "https://faqieh.com/ar/media/885855?t=1966.47"
+      },
+      {
+        "content": "طب ممكن بس يا شيخ تعطيني بس ملخص ما انا لخصت لك انا قلت لك قلت لك ليس كل السنن لان من ترك صيام الاثنين ومن اتبع الرسول سنته صيام الاثنين فلا بد فيها من تفصيل بارك الله فيك لا لا لا لا لا لا استطيع ان لا استطيع الاستسال معك",
+        "end_time": 2005.872,
+        "formatted_timestamp": "33:06",
+        "highlighted_content": null,
+        "id": 24335520,
+        "start_time": 1986.118,
+        "url": "https://faqieh.com/ar/media/885855?t=1986.118"
+      },
+      {
+        "content": "للموضوع قلت لك يحتاج إلى محاضرة شكرا هل الحلم بالامتحان وعدم الجواب يكون سحر تعطيل؟ لا يا ريحان كل الناس كلنا الآن نحلم أننا في داخلين امتحان غدًا ولم نذاكر وليس هذا من سحر تعطيل ولا شيء يا ريحان صحصح يا ريحان",
+        "end_time": 2029.146,
+        "formatted_timestamp": "33:25",
+        "highlighted_content": null,
+        "id": 24335521,
+        "start_time": 2005.872,
+        "url": "https://faqieh.com/ar/media/885855?t=2005.872"
+      },
+      {
+        "content": "ما حكم من يؤخر العقيقة وهو متيسر؟ العقيقة سنة مستحبة وليست بالواجبة، قال الإمام الشافعي رحمه الله أفرط فيها رجلان، رجل قال بسنيتها بوجوبها ورجل قال ببدعيتها، والصواب أن يؤخر العقيقة وهو متيسر.",
+        "end_time": 2051.12,
+        "formatted_timestamp": "33:51",
+        "highlighted_content": null,
+        "id": 24335522,
+        "start_time": 2031.366,
+        "url": "https://faqieh.com/ar/media/885855?t=2031.366"
+      },
+      {
+        "content": "سنة عن رسول الله صلى الله عليه وسلم تقول أنا منتقب أنا منتقب وأخي فرح وقريب وأمي غاضبة مني أني لا أريد الحضور لأن به أغاني",
+        "end_time": 2069.562,
+        "formatted_timestamp": "34:11",
+        "highlighted_content": null,
+        "id": 24335523,
+        "start_time": 2051.12,
+        "url": "https://faqieh.com/ar/media/885855?t=2051.12"
+      },
+      {
+        "content": "هل أحضر خصوصا أن عندها سبعون سنة؟ ماشي، واحد السؤال، تحتاجون أن أساعدها؟",
+        "end_time": 2086.138,
+        "formatted_timestamp": "34:30",
+        "highlighted_content": null,
+        "id": 24335524,
+        "start_time": 2070.47,
+        "url": "https://faqieh.com/ar/media/885855?t=2070.47"
+      },
+      {
+        "content": "فهل ممكن أحضر خمس دقائق يراني الناس وأجلس في السيارة باقي مدة الفرح؟ طيب إذا جلست في السيارة تساعديها في ماذا يا أختي؟ إذا كان الفرح فيه معاصي فيه معاصي واضحة لا تذهبي من الأصل والطاعة في المعروف بارك الله فيك، أما أمك تساعديها في ماذا؟ تقول لي ستركب.",
+        "end_time": 2107.088,
+        "formatted_timestamp": "34:47",
+        "highlighted_content": null,
+        "id": 24335525,
+        "start_time": 2087.334,
+        "url": "https://faqieh.com/ar/media/885855?t=2087.334"
+      },
+      {
+        "content": "جايبين السيارة باقي مدة الفراغ فأي مساعدة هذه الله قال ولله على الناس حج البيت من استطاع إليه سبيلا ومن كفر فإن الله غني عن العالمين مرتكب كبيرة أما إذا كان يجحد فريضة الحج يكفر لكن إذا كان لا يجحدها وتكاسل عنها مرتكب لكبيرة إذا كان مستطيعا للحج",
+        "end_time": 2134.042,
+        "formatted_timestamp": "35:07",
+        "highlighted_content": null,
+        "id": 24335526,
+        "start_time": 2107.088,
+        "url": "https://faqieh.com/ar/media/885855?t=2107.088"
+      },
+      {
+        "content": "يقول صديقي يعمل في محل ملابس بأمريكا وحلف أن يستمر في العمل لنهاية الشهر ثم اكتشف وجود ملابس سياحة غير محتشمة ليلزمه الوفاء إن أراد أن يترك كفر عن يمينه قال رسول الله صلى الله عليه وسلم إني أحلف اليمين على شيء ثم أعمل",
+        "end_time": 2157.712,
+        "formatted_timestamp": "35:37",
+        "highlighted_content": null,
+        "id": 24335527,
+        "start_time": 2137.958,
+        "url": "https://faqieh.com/ar/media/885855?t=2137.958"
+      },
+      {
+        "content": "أرى غيرها خيرا منها فأكفر عن يميني وأفعل الذي هو خير. نعم. طيب غير موظف حكومي أذن له بالجلوس في البيت مؤقتا.",
+        "end_time": 2177.146,
+        "formatted_timestamp": "35:57",
+        "highlighted_content": null,
+        "id": 24335528,
+        "start_time": 2157.712,
+        "url": "https://faqieh.com/ar/media/885855?t=2157.712"
+      },
+      {
+        "content": "حتى ينقل لعمل مناسب واستمر راتبه لمدة شهرين ما حكم هذا الراتب الذي أذن له والمسؤول عن إعطاء هذا الإذن فالراتب حلال إذا كان المدير قال له اجلس في البيت إلى أن نرى لك عملا مناسبا",
+        "end_time": 2197.328,
+        "formatted_timestamp": "36:17",
+        "highlighted_content": null,
+        "id": 24335529,
+        "start_time": 2177.574,
+        "url": "https://faqieh.com/ar/media/885855?t=2177.574"
+      },
+      {
+        "content": "التكدس عندنا فلا يسمع عليه حينئذ، وبالله التوفيق. ما نصيحتكم لمن يحفظ القرآن وينسى سريعا؟ يكثر من مراجعة القرآن ويصلي به في صلاة الليل وفي الأثر إذا قام صاحب القرآن فقرأه بالليل والنهار في الحديث ذكره إن لم يقم به نسيه.",
+        "end_time": 2221.85,
+        "formatted_timestamp": "36:37",
+        "highlighted_content": null,
+        "id": 24335530,
+        "start_time": 2197.328,
+        "url": "https://faqieh.com/ar/media/885855?t=2197.328"
+      },
+      {
+        "content": "هل يجوز إعدام الأجنة المجمدة المحفوظة في المختبر بعد نجاح الحقل؟ نعم يجوز، نعم يجوز ذلك.",
+        "end_time": 2239.61,
+        "formatted_timestamp": "37:06",
+        "highlighted_content": null,
+        "id": 24335531,
+        "start_time": 2226.246,
+        "url": "https://faqieh.com/ar/media/885855?t=2226.246"
+      },
+      {
+        "content": "قل ما عدم رغبتي في استخدامها مستقبلا نعم يجوز ذلك بارك الله فيك المنية أصلا المني بيخرج من الرجل وفيه في المنية حياة لكن أمرنا بحفظه بارك الله فيك",
+        "end_time": 2257.274,
+        "formatted_timestamp": "37:20",
+        "highlighted_content": null,
+        "id": 24335532,
+        "start_time": 2240.262,
+        "url": "https://faqieh.com/ar/media/885855?t=2240.262"
+      },
+      {
+        "content": "هل حجز بالتقسيط مع شركة السياحة حرام؟ لا نستطيع أن نحرمه لكن ما الصورة بالضبط؟ بارك الله فيك صورة العقد",
+        "end_time": 2275.226,
+        "formatted_timestamp": "37:40",
+        "highlighted_content": null,
+        "id": 24335533,
+        "start_time": 2260.518,
+        "url": "https://faqieh.com/ar/media/885855?t=2260.518"
+      },
+      {
+        "content": "يقول أمي تتهم أبي بالعودة لزوجته السابقة وتسبه، فقلت لها غضبا اعتبره متزوج وخلاص، ثم اعتذرت ولم تسامحني، ما عليك أنت مشكلة، ما عليك مشكلة.",
+        "end_time": 2297.466,
+        "formatted_timestamp": "37:58",
+        "highlighted_content": null,
+        "id": 24335534,
+        "start_time": 2278.406,
+        "url": "https://faqieh.com/ar/media/885855?t=2278.406"
+      },
+      {
+        "content": "أمك تسب أباك تسب أباك لكن كلمة العودة للزوجة السابقة ماذا تعني بها هل يرجع لها كزوجة أو يتعامل معها في الحرام؟ إذا كان يتعامل معها في الحرام يختلف عن ما إذا كان يريد مراجعتها بارك الله فيك",
+        "end_time": 2319.386,
+        "formatted_timestamp": "38:17",
+        "highlighted_content": null,
+        "id": 24335535,
+        "start_time": 2297.67,
+        "url": "https://faqieh.com/ar/media/885855?t=2297.67"
+      },
+      {
+        "content": "هل فرض على الزوجة أن تساعد الزوج بمرتبها طالما تشتغل؟ ليس بفرض عليها. أذن لها بالزواج فالمال لها إن ساعدته فشيء حسن وإلا فلا يفرض عليها ذلك.",
+        "end_time": 2340.058,
+        "formatted_timestamp": "38:44",
+        "highlighted_content": null,
+        "id": 24335536,
+        "start_time": 2324.486,
+        "url": "https://faqieh.com/ar/media/885855?t=2324.486"
+      },
+      {
+        "content": "يعمل في قطاع خاص وصاحب العمل يخصم يوم الغياب يخصم المرتب على 26 يوم.",
+        "end_time": 2355.802,
+        "formatted_timestamp": "39:03",
+        "highlighted_content": null,
+        "id": 24335537,
+        "start_time": 2343.59,
+        "url": "https://faqieh.com/ar/media/885855?t=2343.59"
+      },
+      {
+        "content": "إذا كان وضح لك العقد في البداية فالمهم عند شروطهم.",
+        "end_time": 2369.562,
+        "formatted_timestamp": "39:23",
+        "highlighted_content": null,
+        "id": 24335538,
+        "start_time": 2363.75,
+        "url": "https://faqieh.com/ar/media/885855?t=2363.75"
+      },
+      {
+        "content": "ما النصيحة لمن تقدم لها شخص سيسكن في إيجار على حسب حاله يعني هل راتبه طيب ويستطيع إقامة الأسرة تتزوجه يعني مش...",
+        "end_time": 2390.586,
+        "formatted_timestamp": "39:36",
+        "highlighted_content": null,
+        "id": 24335539,
+        "start_time": 2376.998,
+        "url": "https://faqieh.com/ar/media/885855?t=2376.998"
+      },
+      {
+        "content": "يقول أعمل طبيب تحاليل طبية وأتعامل مع عينات من دم وبول وغير ذلك هل أدع ذكر الله؟",
+        "end_time": 2413.53,
+        "formatted_timestamp": "40:00",
+        "highlighted_content": null,
+        "id": 24335540,
+        "start_time": 2400.262,
+        "url": "https://faqieh.com/ar/media/885855?t=2400.262"
+      },
+      {
+        "content": "وأنا أحمل هذه العينات أن أستمر في الذكر، استمر في الذكر. قالت عائشة رضي الله عنها: كان رسول الله صلى الله عليه وسلم يذكر الله على كل أحيانه. أرسل رسائل يا فاطمة.",
+        "end_time": 2430.778,
+        "formatted_timestamp": "40:13",
+        "highlighted_content": null,
+        "id": 24335541,
+        "start_time": 2413.926,
+        "url": "https://faqieh.com/ar/media/885855?t=2413.926"
+      },
+      {
+        "content": "في الكتاب كل معلمة تصلي مع طالبتها في غرفتها هل يجوز لنا أن نصلي قبل انتهي المعلمة الأخرى من الصلاة؟ نعم يجوز خاصة النساء لا تجب عليهن الجماعة.",
+        "end_time": 2447.93,
+        "formatted_timestamp": "40:32",
+        "highlighted_content": null,
+        "id": 24335542,
+        "start_time": 2432.998,
+        "url": "https://faqieh.com/ar/media/885855?t=2432.998"
+      },
+      {
+        "content": "تقول زوجي طلقني كنت بنتخانق وشتمته رح رن علي الطلاق وهو غاضب خرجت منه كالسهم دون أن يشعر باللفظ إن صدقتي في هذا التوصيف فلا يقع مثل هذا الطلاق ولكنه يسأل هو الذي يسأل ليس أنت",
+        "end_time": 2473.274,
+        "formatted_timestamp": "40:55",
+        "highlighted_content": null,
+        "id": 24335543,
+        "start_time": 2455.334,
+        "url": "https://faqieh.com/ar/media/885855?t=2455.334"
+      },
+      {
+        "content": "بهذا القدر أجتزئ حمدا الله شاكرا لأنوامه مصليا مسلما على رسول الله صلى الله عليه وسلم.",
+        "end_time": 2486.752,
+        "formatted_timestamp": "41:17",
+        "highlighted_content": null,
+        "id": 24335544,
+        "start_time": 2477.318,
+        "url": "https://faqieh.com/ar/media/885855?t=2477.318"
+      },
+      {
+        "content": "ثم الشكر موصول لإخواني الذين يبذلون جهدا لإخراج المجلس لإخوانهم. اللهم لك الحمد حمدا كثيرا طيبا مباركا فيه من السماوات ومن الأرض ومن ما بينهما ومن ما شئت من شيء بعد أهل الثناء والمجد حق ما قال العبد وكلنا لك عبد.",
+        "end_time": 2506.714,
+        "formatted_timestamp": "41:26",
+        "highlighted_content": null,
+        "id": 24335545,
+        "start_time": 2486.752,
+        "url": "https://faqieh.com/ar/media/885855?t=2486.752"
+      },
+      {
+        "content": "اللهم لا مانع لما أعطيت ولا معطي لما منعت ولا ينفع ذا الجد منك الجد اللهم لك الحمد أنت نور السماوات والأرض ومن فيهن ولك الحمد أنت ملك السماوات والأرض ومن فيهن ولك الحمد أنت قيم السماوات والأرض ومن فيهن",
+        "end_time": 2526.48,
+        "formatted_timestamp": "41:46",
+        "highlighted_content": null,
+        "id": 24335546,
+        "start_time": 2506.726,
+        "url": "https://faqieh.com/ar/media/885855?t=2506.726"
+      },
+      {
+        "content": "لك الحمد انت الحق وقولك حق ولقاؤك حق والجنه حق والنار حق ونبينا حق ومحمد صلى الله عليه وسلم حق والسعه حق اللهم بك امنا وعليك توكلنا واليك انبنا وبك خاصمنا واليك حاكمنا ولك اسلمنا فاغفر لنا ما قلنا",
+        "end_time": 2546,
+        "formatted_timestamp": "42:06",
+        "highlighted_content": null,
+        "id": 24335547,
+        "start_time": 2526.48,
+        "url": "https://faqieh.com/ar/media/885855?t=2526.48"
+      },
+      {
+        "content": "قدمنا وما أخرنا وما أسررنا وما أعلنا وما أسرفنا وما أنت أعلم به منا أنت المقدم وأنت المؤخر لا إله إلا أنت اللهم صل على محمد وعلى آل محمد كما صليت على إبراهيم وعلى آل إبراهيم إنك حميد",
+        "end_time": 2565.52,
+        "formatted_timestamp": "42:26",
+        "highlighted_content": null,
+        "id": 24335548,
+        "start_time": 2546,
+        "url": "https://faqieh.com/ar/media/885855?t=2546.0"
+      },
+      {
+        "content": "مجيد. اللهم بارك على محمد وعلى آل محمد، كما باركت على إبراهيم وعلى آل إبراهيم، إنك حميد مجيد.",
+        "end_time": 2576.752,
+        "formatted_timestamp": "42:45",
+        "highlighted_content": null,
+        "id": 24335549,
+        "start_time": 2565.52,
+        "url": "https://faqieh.com/ar/media/885855?t=2565.52"
+      },
+      {
+        "content": "اللهم اتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار. ربنا اغفر لنا ذنوبنا وإسرافنا في أمرنا وثبت أقدامنا وانصرنا على القوم الكافرين. اللهم زدنا ولا تنقصنا وأكرمنا ولا تهنا وآثرنا ولا تؤثر علينا وانصرنا على",
+        "end_time": 2596.4,
+        "formatted_timestamp": "42:56",
+        "highlighted_content": null,
+        "id": 24335550,
+        "start_time": 2576.752,
+        "url": "https://faqieh.com/ar/media/885855?t=2576.752"
+      },
+      {
+        "content": "من بغى علينا يا رب العالمين. اللهم خذ بأيدينا ونواصينا للبر والتقوى، وتوفنا على كلمتي الإيمان والهدى، وأنت راض عنا يا رب العالمين.",
+        "end_time": 2609.69,
+        "formatted_timestamp": "43:16",
+        "highlighted_content": null,
+        "id": 24335551,
+        "start_time": 2596.4,
+        "url": "https://faqieh.com/ar/media/885855?t=2596.4"
+      },
+      {
+        "content": "ربنا اغفر لنا ولإخواننا الذين سبقونا بالإيمان ولا تجعل في قلوبنا غلة للذين آمنوا ربنا إنك رؤوف رحيم",
+        "end_time": 2621.21,
+        "formatted_timestamp": "43:32",
+        "highlighted_content": null,
+        "id": 24335552,
+        "start_time": 2612.134,
+        "url": "https://faqieh.com/ar/media/885855?t=2612.134"
+      },
+      {
+        "content": "ربنا اصرف عنا عذاب جهنم إن عذابها كان غراما إنها ساءت مستقرا ومقاما ربنا هب لنا من أزواجنا وذرياتنا قرة أعين واجعلنا للمتقين إماما",
+        "end_time": 2635.162,
+        "formatted_timestamp": "43:41",
+        "highlighted_content": null,
+        "id": 24335553,
+        "start_time": 2621.478,
+        "url": "https://faqieh.com/ar/media/885855?t=2621.478"
+      },
+      {
+        "content": "ربنا أرجو أن نشكر نعمك التي أنعمت علينا وعلى والدينا وأن نعمل صالحا ترضاه وأصلح لنا في ذريتنا إنا تبنا إليك وإنا من المسلمين",
+        "end_time": 2649.178,
+        "formatted_timestamp": "43:55",
+        "highlighted_content": null,
+        "id": 24335554,
+        "start_time": 2635.654,
+        "url": "https://faqieh.com/ar/media/885855?t=2635.654"
+      },
+      {
+        "content": "اللهم انا نعوذ بك من طوارق الليل والنهار الا طريقا يطرق بخير يا رحمن اللهم انا نعوذ بك من زوال نعمتك وتحول عافيتك وفجاءة نقمتك وجميع سخطك ونعوذ بك يا ربنا من الحول بعد الكون يا رب العالمين اللهم انا نعوذ بك من الحول بعد الكون يا رب العالمين",
+        "end_time": 2669.776,
+        "formatted_timestamp": "44:10",
+        "highlighted_content": null,
+        "id": 24335555,
+        "start_time": 2650.022,
+        "url": "https://faqieh.com/ar/media/885855?t=2650.022"
+      },
+      {
+        "content": "إنا نعوذ بك من جهد البلاء ودرك الشقاء وسوء القضاء وشماتة الأعداء. اللهم إنا نعوذ بك أن نزل أو نزل أو نضل أو نضل أو نظلم أو نظلم أو نجهل أو يجهل علينا يا رب العالمين.",
+        "end_time": 2684.602,
+        "formatted_timestamp": "44:29",
+        "highlighted_content": null,
+        "id": 24335556,
+        "start_time": 2669.776,
+        "url": "https://faqieh.com/ar/media/885855?t=2669.776"
+      },
+      {
+        "content": "اللهم خذ بأيدينا ونواصينا للبر والتقوى يا رب العالمين اللهم ارزقنا يا خير الرازقين واغفر لنا يا خير الغافرين وافتح علينا يا خير الفاتحين وانصرنا يا خير الناصرين احفظنا وارحمنا يا خير حافظا يا ارحم الراحمين ارفع درجات",
+        "end_time": 2706.128,
+        "formatted_timestamp": "44:46",
+        "highlighted_content": null,
+        "id": 24335557,
+        "start_time": 2686.374,
+        "url": "https://faqieh.com/ar/media/885855?t=2686.374"
+      },
+      {
+        "content": "أتنا في علينا يا ذا الفاضل يا ذا المعارج يا ذا الجلال والإكرام اللهم طيب أقوالنا وحسن أخلاقنا وأصلح أعمالنا وأخلص نوايانا واسلل سخاء قلوبنا يا رب العالمين.",
+        "end_time": 2721.722,
+        "formatted_timestamp": "45:06",
+        "highlighted_content": null,
+        "id": 24335558,
+        "start_time": 2706.128,
+        "url": "https://faqieh.com/ar/media/885855?t=2706.128"
+      },
+      {
+        "content": "سبحانك اللهم وبحمدك أن نشهد أن لا إله إلا أنت نستغفرك ونتوب إليك والسلام عليكم ورحمة الله وبركاته السلام عليكم وعليكم السلام ورحمة الله وبركاته كيف حالك شيخ مصطفى الحمد لله تفضل",
+        "end_time": 2739.472,
+        "formatted_timestamp": "45:21",
+        "highlighted_content": null,
+        "id": 24335559,
+        "start_time": 2721.862,
+        "url": "https://faqieh.com/ar/media/885855?t=2721.862"
+      },
+      {
+        "content": "الله يبارك فيك ويحفظك. يا رب. أحبك الله، تفضل. أنا أريد طلب علم الحديث، بارك الله فيك. كلمني على الهاتف الخاص يا مجد.",
+        "end_time": 2751.546,
+        "formatted_timestamp": "45:39",
+        "highlighted_content": null,
+        "id": 24335560,
+        "start_time": 2739.472,
+        "url": "https://faqieh.com/ar/media/885855?t=2739.472"
+      }
+    ],
+    "segments_count": 156,
+    "url": "https://faqieh.com/ar/media/885855"
+  }
+}

@@ -1,0 +1,1322 @@
+# 079-سنن قل العمل بها-2 لفضيلة الشيخ عبدالعزيز بن محمد السدحان
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/885468/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/885468/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/885468/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 885468,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمة الله وبركاته. الحمد لله رب العالمين وصلى الله وسلم وبارك على رسول الله، في هذا اليوم الخميس السابع",
+        "end_time": 15.962,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 24281783,
+        "start_time": 0,
+        "url": "https://faqieh.com/ar/media/885468?t=0.0"
+      },
+      {
+        "content": "من الشهر الثاني للعام السابع والثلاثين بعد المئة الرابعة والأخير للهجرة النبوية على صاحبها ذكر الصلاة والتسليم الموافق التاسع عشر",
+        "end_time": 32.64,
+        "formatted_timestamp": "0:16",
+        "highlighted_content": null,
+        "id": 24281784,
+        "start_time": 16.23,
+        "url": "https://faqieh.com/ar/media/885468?t=16.23"
+      },
+      {
+        "content": "من الشهر الحادي عشر للعام الخامس عشر بعد الـ 2000 من السنة الميلادية وتحت سقف هذه الخيمة",
+        "end_time": 44.752,
+        "formatted_timestamp": "0:32",
+        "highlighted_content": null,
+        "id": 24281785,
+        "start_time": 32.64,
+        "url": "https://faqieh.com/ar/media/885468?t=32.64"
+      },
+      {
+        "content": "في محافظة الجعراء في محاضرة افتتاحية المخيم الربيعي الرابع والعشرين أشكر الله جل وعلا الذي يسر ما كان عسيرا وقرب ما كان بعيدا",
+        "end_time": 62.266,
+        "formatted_timestamp": "0:44",
+        "highlighted_content": null,
+        "id": 24281786,
+        "start_time": 44.752,
+        "url": "https://faqieh.com/ar/media/885468?t=44.752"
+      },
+      {
+        "content": "وهيأ لنا جميعا من أمورنا رشيدة، ثم أشكر الإخوة الأكارم الذين قاموا بجهد حسي ومعنوي",
+        "end_time": 80.762,
+        "formatted_timestamp": "1:02",
+        "highlighted_content": null,
+        "id": 24281787,
+        "start_time": 62.278,
+        "url": "https://faqieh.com/ar/media/885468?t=62.278"
+      },
+      {
+        "content": "علي تفعيل بل علي انشاء وتفعيل هذا المخيم كما اشكر سعاده المحافظ",
+        "end_time": 94.554,
+        "formatted_timestamp": "1:20",
+        "highlighted_content": null,
+        "id": 24281788,
+        "start_time": 80.934,
+        "url": "https://faqieh.com/ar/media/885468?t=80.934"
+      },
+      {
+        "content": "الفريق ركن متقاعد فهد الأمير محافظ الجهراء أثابه الله تعالى خيرا وأشكر مشايخ سعيد عماد وإخوانه وجميع الحاضرين",
+        "end_time": 111.418,
+        "formatted_timestamp": "1:34",
+        "highlighted_content": null,
+        "id": 24281789,
+        "start_time": 94.95,
+        "url": "https://faqieh.com/ar/media/885468?t=94.95"
+      },
+      {
+        "content": "وقبل البدء في المحاضرة، الجميع شكر مسعده المحافظ، وأنا أشكره وأشتكي له،",
+        "end_time": 123.226,
+        "formatted_timestamp": "1:51",
+        "highlighted_content": null,
+        "id": 24281790,
+        "start_time": 111.974,
+        "url": "https://faqieh.com/ar/media/885468?t=111.974"
+      },
+      {
+        "content": "فأنا ضيف وقد قيدني أصحابي فلا أستطيع أن أشرب ولا أستطيع أن آخذ مناديل فأنصف لي من أصحابك تبارك الله",
+        "end_time": 139.034,
+        "formatted_timestamp": "2:04",
+        "highlighted_content": null,
+        "id": 24281791,
+        "start_time": 124.07,
+        "url": "https://faqieh.com/ar/media/885468?t=124.07"
+      },
+      {
+        "content": "هذه المحاضرة سبقني - ما شاء الله تبارك الله - مقدم فصيح، وقارئ موفق، وشيخ مسدد.",
+        "end_time": 154.842,
+        "formatted_timestamp": "2:19",
+        "highlighted_content": null,
+        "id": 24281792,
+        "start_time": 139.238,
+        "url": "https://faqieh.com/ar/media/885468?t=139.238"
+      },
+      {
+        "content": "وكذلك شيخ مبارك فتكلموا وأجادوا وأفادوا سأتكلم في هذه المحاضرة مع أنني عتب على الشيخ فرحان أتابه الله لما قال بأبن حارثة، وأنا أقوله حقا وأقسم لا تواضعا بأن هذا الوصف لست كفءا له",
+        "end_time": 180.88,
+        "formatted_timestamp": "2:35",
+        "highlighted_content": null,
+        "id": 24281793,
+        "start_time": 155.27,
+        "url": "https://faqieh.com/ar/media/885468?t=155.27"
+      },
+      {
+        "content": "ولم أبلغ منزلتي وإنما طالب علم أو طبيب علم يستفيد من إخوانه ويحاول أن يفيدهم مسألته هذه المحاضرة كما قال المقدم أثابه الله تعالى خيرا",
+        "end_time": 199.29,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 24281794,
+        "start_time": 180.88,
+        "url": "https://faqieh.com/ar/media/885468?t=180.88"
+      },
+      {
+        "content": "سنن قل العمل بها قلّ عملها عند كثير من الناس وهذه السنن ليست واجبة",
+        "end_time": 214.714,
+        "formatted_timestamp": "3:19",
+        "highlighted_content": null,
+        "id": 24281795,
+        "start_time": 199.814,
+        "url": "https://faqieh.com/ar/media/885468?t=199.814"
+      },
+      {
+        "content": "بمعنى لو تركها الإنسان لا يأتي لكن إحياءها والعمل بها وتعليم الناس هذه السنن",
+        "end_time": 228.25,
+        "formatted_timestamp": "3:35",
+        "highlighted_content": null,
+        "id": 24281796,
+        "start_time": 215.014,
+        "url": "https://faqieh.com/ar/media/885468?t=215.014"
+      },
+      {
+        "content": "فيه ثمار وآثار كبيرة، من تلك الثمار ألا يبقى شيء من السنة مهجورًا.",
+        "end_time": 237.978,
+        "formatted_timestamp": "3:48",
+        "highlighted_content": null,
+        "id": 24281797,
+        "start_time": 228.39,
+        "url": "https://faqieh.com/ar/media/885468?t=228.39"
+      },
+      {
+        "content": "وأيضا أن الإنسان إذا علم نفسه وعلم غيره سنة قل عملها يتلذذ بالعبادة تلذذ يختلف عما تعود عليه",
+        "end_time": 255.77,
+        "formatted_timestamp": "3:58",
+        "highlighted_content": null,
+        "id": 24281798,
+        "start_time": 238.438,
+        "url": "https://faqieh.com/ar/media/885468?t=238.438"
+      },
+      {
+        "content": "ثالثا السنة التي قلّ عملها إذا عمل الإنسان يزداد قلبه تيقظا",
+        "end_time": 266.16,
+        "formatted_timestamp": "4:15",
+        "highlighted_content": null,
+        "id": 24281799,
+        "start_time": 255.814,
+        "url": "https://faqieh.com/ar/media/885468?t=255.814"
+      },
+      {
+        "content": "وثمرة رابعة: تتسع دائرة الأجر لمن علمها بحسب من علمها وعمل بها. من دل على خير فله مثل أجر فائدة.",
+        "end_time": 281.152,
+        "formatted_timestamp": "4:26",
+        "highlighted_content": null,
+        "id": 24281800,
+        "start_time": 266.16,
+        "url": "https://faqieh.com/ar/media/885468?t=266.16"
+      },
+      {
+        "content": "وأيضا إحياء هذه السنن خامسا المهجورة من حفظك لأمر الله ومن حفظ أمر الله حفظه الله ذكر ابن رجب في شرحه لحديث وصية أرسل بن عباس أن حفظ الله العبد على نوعين",
+        "end_time": 300.954,
+        "formatted_timestamp": "4:41",
+        "highlighted_content": null,
+        "id": 24281801,
+        "start_time": 281.152,
+        "url": "https://faqieh.com/ar/media/885468?t=281.152"
+      },
+      {
+        "content": "حفظ الأمور دينه أولاده حفظ لأولاده ولماله ولبيته والحفظ الثاني حفظ لدينه فيعينه على طاعته يعينه على أداء فرائده فإحياء السنن أيضا من حفظ أمره",
+        "end_time": 318.618,
+        "formatted_timestamp": "5:00",
+        "highlighted_content": null,
+        "id": 24281802,
+        "start_time": 300.998,
+        "url": "https://faqieh.com/ar/media/885468?t=300.998"
+      },
+      {
+        "content": "بعد هذا حتى لا أطيق، كان سلف ولم يحرصون حرصا عظيما على احياء تلك السنه يقول الامام احمد رحمه الله ما كتبت حديثا الا عنيت به حتى كتبت ان النبي عليه الصلاه والسلام احتجم واعطى الحجام ابا طيبه دينار فاحتجمت واعطيت الحجام دينار",
+        "end_time": 344.72,
+        "formatted_timestamp": "5:18",
+        "highlighted_content": null,
+        "id": 24281803,
+        "start_time": 318.886,
+        "url": "https://faqieh.com/ar/media/885468?t=318.886"
+      },
+      {
+        "content": "ولما زار الناس الامام احمد في مرضه دخل احد الناس وقد خضب بالحنه فلما راه احمد هش له غش وقال رحمك الله لقد احييت ميتا ومسلم في اليسار يقول الله يريد ارسل في نعلي وخلعه",
+        "end_time": 364.24,
+        "formatted_timestamp": "5:44",
+        "highlighted_content": null,
+        "id": 24281804,
+        "start_time": 344.72,
+        "url": "https://faqieh.com/ar/media/885468?t=344.72"
+      },
+      {
+        "content": "ما أحب إلي ما أريد بالصلاة فيهما إلا السجود السنن التي قبل العمل بها كثيرة، سأذكر قليلا واكتفي بها، ولن أذكر أدلة، وأتمنى من الشيخ فرحان أن يكلف أحد تلاميذ المخيم بجمع الأدلة لما سأذكره.",
+        "end_time": 391.2,
+        "formatted_timestamp": "6:04",
+        "highlighted_content": null,
+        "id": 24281805,
+        "start_time": 364.24,
+        "url": "https://faqieh.com/ar/media/885468?t=364.24"
+      },
+      {
+        "content": "انا ساذكرها كروس اخرى فيقوم النشاط بتفعيل هذا المخيم البحث العلمي تركت انا عنده قراءه هذا الشيء يقوم بعض الفضلاء الشباب الفضلاء ببحث الادله وكتابه الادله تحت تلك السنن كشواهد",
+        "end_time": 410.928,
+        "formatted_timestamp": "6:31",
+        "highlighted_content": null,
+        "id": 24281806,
+        "start_time": 391.2,
+        "url": "https://faqieh.com/ar/media/885468?t=391.2"
+      },
+      {
+        "content": "أو كأدلة عليه. السنة الأولى تنوع صفات الورو أكثر الناس مستمر على صفة الورو واحدة مع أنه قد ورد عن المسبب أربع صفات",
+        "end_time": 430,
+        "formatted_timestamp": "6:50",
+        "highlighted_content": null,
+        "id": 24281807,
+        "start_time": 410.928,
+        "url": "https://faqieh.com/ar/media/885468?t=410.928"
+      },
+      {
+        "content": "لكن بعض اكثر الناس يستمر على صفه واحده وعلى خير لكن اذا غلي ونوع كان القوام توضا النبي عليه السلام وغسل كل عضو مره عن يوسف وتوضا مره وغسل كل عضو مره",
+        "end_time": 449.648,
+        "formatted_timestamp": "7:10",
+        "highlighted_content": null,
+        "id": 24281808,
+        "start_time": 430,
+        "url": "https://faqieh.com/ar/media/885468?t=430.0"
+      },
+      {
+        "content": "مرتين، وتوضأ مرة ثالثة، وغسل كل عضو ثلاثة ثلاثة. أول مخالف صحيح باب الوضوء مرة مرة باب الوضوء مرتين مرتين باب الوضوء ثلاثة ثلاثة والرابعة المشاكلة غسل بعض الأعضاء مرة وبعضها مرتين إلا الرأس في جميع الأصيبات على الصحيح مرة واحدة",
+        "end_time": 478.032,
+        "formatted_timestamp": "7:29",
+        "highlighted_content": null,
+        "id": 24281809,
+        "start_time": 449.648,
+        "url": "https://faqieh.com/ar/media/885468?t=449.648"
+      },
+      {
+        "content": "اذا مره توضع واصبر كل عام مره ومره مرتين ومرة ثلاثه ومرة الشهر. السنه الثانيه ذكر يقال بعد الوضوء يجده كثير من الناس جاء في حديث",
+        "end_time": 497.306,
+        "formatted_timestamp": "7:58",
+        "highlighted_content": null,
+        "id": 24281810,
+        "start_time": 478.032,
+        "url": "https://faqieh.com/ar/media/885468?t=478.032"
+      },
+      {
+        "content": "أن النبي صلى الله عليه وسلم كان يقول ذكرا واحدا يقول في ثلاث مواقف وبوب النساء النسائي باب في معنى التبويب ما كان يقوله بعد مجلسه وبعد وروعه وبعد",
+        "end_time": 517.616,
+        "formatted_timestamp": "8:17",
+        "highlighted_content": null,
+        "id": 24281811,
+        "start_time": 497.862,
+        "url": "https://faqieh.com/ar/media/885468?t=497.862"
+      },
+      {
+        "content": "حديث كفارة المجلس تقول أمنا عائشة كان صلى الله عليه وسلم يقول سبحانك اللهم وبحمدك أشهد أن لا إله إلا أنت أستغيث وأتوب إليك",
+        "end_time": 531.392,
+        "formatted_timestamp": "8:37",
+        "highlighted_content": null,
+        "id": 24281812,
+        "start_time": 517.616,
+        "url": "https://faqieh.com/ar/media/885468?t=517.616"
+      },
+      {
+        "content": "كان يقوله بعد قيامه من المجلس، وبعد فراغه من الوضوء، وبعد فراغه من التلاوة.",
+        "end_time": 542.33,
+        "formatted_timestamp": "8:51",
+        "highlighted_content": null,
+        "id": 24281813,
+        "start_time": 531.392,
+        "url": "https://faqieh.com/ar/media/885468?t=531.392"
+      },
+      {
+        "content": "ويا ريت ان القراء يستبدلون هذه صدق الله العظيم بهذه السنه التي جهلها الكثير. اذا كفاره المجلس لها مواقف ثلاث اذا قمت في المجلس اذا توضات اذا فرغت من التلاوة",
+        "end_time": 562.906,
+        "formatted_timestamp": "9:02",
+        "highlighted_content": null,
+        "id": 24281814,
+        "start_time": 542.918,
+        "url": "https://faqieh.com/ar/media/885468?t=542.918"
+      },
+      {
+        "content": "السنة الثالثة متابعة المقيم في إقامته يحرص أكثر الناس على متابعة المؤذن إلى أذنه جاء في الحديث إذا سمعتم المؤذن فقولوا كثر ما يقول",
+        "end_time": 582.048,
+        "formatted_timestamp": "9:24",
+        "highlighted_content": null,
+        "id": 24281815,
+        "start_time": 564.422,
+        "url": "https://faqieh.com/ar/media/885468?t=564.422"
+      },
+      {
+        "content": "الأذان أذانان، أذان أكبر الإعلان لدخول الوقت وأذان أصغر الإعلان لإقامة الصلاة",
+        "end_time": 590.864,
+        "formatted_timestamp": "9:42",
+        "highlighted_content": null,
+        "id": 24281816,
+        "start_time": 582.048,
+        "url": "https://faqieh.com/ar/media/885468?t=582.048"
+      },
+      {
+        "content": "فتلك تسمى اذان والاقامه تسمى اذان. والسنه ان تتابع المقيم في اقامته كما تتابع المؤذن في اذانه وبهذا يمكن سماحه الشيخ ابن باز رحمه الله تعالى. وللفائده حديث اقامه الله ادامها فيه كلام",
+        "end_time": 610.608,
+        "formatted_timestamp": "9:50",
+        "highlighted_content": null,
+        "id": 24281817,
+        "start_time": 590.864,
+        "url": "https://faqieh.com/ar/media/885468?t=590.864"
+      },
+      {
+        "content": "لا يرى في اسناده بعض عند اهله. السنه الرابعه او حتى لا اخفي في الترقيم سنن قل عنها في الصلاه. السنه الاولى",
+        "end_time": 630.234,
+        "formatted_timestamp": "10:10",
+        "highlighted_content": null,
+        "id": 24281818,
+        "start_time": 610.608,
+        "url": "https://faqieh.com/ar/media/885468?t=610.608"
+      },
+      {
+        "content": "رفع اليدين مع التكبير ورد العصيان. أنه كان يرفع يده يديه مع التكبير الله أكبر سنة أخرى كان يرفع يديه قبل التكبير يرفع يديه ثم يقول الله أكبر",
+        "end_time": 649.626,
+        "formatted_timestamp": "10:30",
+        "highlighted_content": null,
+        "id": 24281819,
+        "start_time": 630.342,
+        "url": "https://faqieh.com/ar/media/885468?t=630.342"
+      },
+      {
+        "content": "السنة الثالثة، كان يرفع إليه بعد التكبير. الله أكبر ثم يرفع، وبكل خير. اعمل بهذا تارة وبهذا تاب.",
+        "end_time": 663.168,
+        "formatted_timestamp": "10:49",
+        "highlighted_content": null,
+        "id": 24281820,
+        "start_time": 649.702,
+        "url": "https://faqieh.com/ar/media/885468?t=649.702"
+      },
+      {
+        "content": "السنه الثانيه دعاء الاستفتاء بعض الناس منذ ان صلى حتى الان على دعاء واحد سبحانك اللهم ارحمك وتبارك اسمك وتعالى جدك ولا اله الا هو حديث صحيح لا غبار عليه لكن تعود",
+        "end_time": 682.8,
+        "formatted_timestamp": "11:03",
+        "highlighted_content": null,
+        "id": 24281821,
+        "start_time": 663.168,
+        "url": "https://faqieh.com/ar/media/885468?t=663.168"
+      },
+      {
+        "content": "الذكر باستمرار يجعل الإنسان يكون كعادة لا يستشهد طعم العبادة، وهنا أشبه هذا مثل بعض الأئمة الذين يشاهدون بعضهم بعضاً",
+        "end_time": 695.68,
+        "formatted_timestamp": "11:22",
+        "highlighted_content": null,
+        "id": 24281822,
+        "start_time": 682.8,
+        "url": "https://faqieh.com/ar/media/885468?t=682.8"
+      },
+      {
+        "content": "قراءاته محدودة، يعني مقال من القرآن الكريم، خمس مقاطع أو ستة، يكررها في كل صلاة.",
+        "end_time": 703.376,
+        "formatted_timestamp": "11:35",
+        "highlighted_content": null,
+        "id": 24281823,
+        "start_time": 695.68,
+        "url": "https://faqieh.com/ar/media/885468?t=695.68"
+      },
+      {
+        "content": "لكن لو قرأ بمقطع جديد تشعر ان المصلين يستشعرون للصلاه اثرا اكثر من الاول كذلك انت هناك استفتاح اللهم باع بيني وبين خطايعي الى اخره هناك استفتاح اللهم ربني باع بك عيد بعضهم خصص من قيام الليل",
+        "end_time": 722.96,
+        "formatted_timestamp": "11:43",
+        "highlighted_content": null,
+        "id": 24281824,
+        "start_time": 703.376,
+        "url": "https://faqieh.com/ar/media/885468?t=703.376"
+      },
+      {
+        "content": "وهناك استفتاح اذا كبرت قل الله اكبر وكبيرا ثلاث مرات الحمد لله كبيرا ثلاث مرات سبحان الله ثلاث مرات المهم كتب الصلاه النبويه فيها اكثر من دعاء فحاول ان تنوع استفتاحك",
+        "end_time": 741.626,
+        "formatted_timestamp": "12:02",
+        "highlighted_content": null,
+        "id": 24281825,
+        "start_time": 722.96,
+        "url": "https://faqieh.com/ar/media/885468?t=722.96"
+      },
+      {
+        "content": "أيضاً فيما يتعلق بدعاء الركوع تعظيم دعاء الركوع بعض الناس مستمع سبحان ربي العظيم لا مانع هذه ثابته واجبه مره واحده لكن لو قلت مره سبحان ربي العظيم وبحمده ومره مع التسبيح سبوح قدوس",
+        "end_time": 765.472,
+        "formatted_timestamp": "12:23",
+        "highlighted_content": null,
+        "id": 24281826,
+        "start_time": 743.27,
+        "url": "https://faqieh.com/ar/media/885468?t=743.27"
+      },
+      {
+        "content": "ربنا يثمرنا ومرة في الركوع تقول اللهم لا تركات وبك من المهم هناك ادعيه في الركوع وثناء على الله عز وجل قلما يعملها كثير من الناس ايضا سنه اخرى مهجوره",
+        "end_time": 784.154,
+        "formatted_timestamp": "12:45",
+        "highlighted_content": null,
+        "id": 24281827,
+        "start_time": 765.472,
+        "url": "https://faqieh.com/ar/media/885468?t=765.472"
+      },
+      {
+        "content": "إذا فرغ الإمام إذا فرغ المصلي من التشهد الأول والإمام ما زال جالسا إما نسيانا أو تعبنا بعض الناس يسقط حتى يقوم الإمام هنا السنة المجهولة إذا فرغت من التشهد الأول",
+        "end_time": 805.248,
+        "formatted_timestamp": "13:05",
+        "highlighted_content": null,
+        "id": 24281828,
+        "start_time": 785.414,
+        "url": "https://faqieh.com/ar/media/885468?t=785.414"
+      },
+      {
+        "content": "والإمام لا يزال جالسا أو أنت تصلي منفردا أو أنت الإمام فقد جاء في الحديث السنة أن المصلي إذا فرغ يدعو بما شاء",
+        "end_time": 816.976,
+        "formatted_timestamp": "13:25",
+        "highlighted_content": null,
+        "id": 24281829,
+        "start_time": 805.248,
+        "url": "https://faqieh.com/ar/media/885468?t=805.248"
+      },
+      {
+        "content": "يتخير الادباء اجله فإذا فرغت من الشاهد الاول والامام ما زال جالسا ادرك بما فتح الله عليك من خير الدنيا من خير الدين والدنيا والاخره",
+        "end_time": 830.106,
+        "formatted_timestamp": "13:36",
+        "highlighted_content": null,
+        "id": 24281830,
+        "start_time": 816.976,
+        "url": "https://faqieh.com/ar/media/885468?t=816.976"
+      },
+      {
+        "content": "أيضاً سنة أخرى وهي النظر في الصلاة إلى موضع السجود",
+        "end_time": 839.696,
+        "formatted_timestamp": "13:51",
+        "highlighted_content": null,
+        "id": 24281831,
+        "start_time": 831.462,
+        "url": "https://faqieh.com/ar/media/885468?t=831.462"
+      },
+      {
+        "content": "الا في التشهد، هنا السنة الماجورة. أنت مخير، إما أن تنظر إلى وضع السجود أو تنظر إلى السبابة. قال الصحابي وأشار عليه الصلاة والسلام بسبابته ورمى ببصره إليها فإذا كنت تشهد",
+        "end_time": 859.328,
+        "formatted_timestamp": "13:59",
+        "highlighted_content": null,
+        "id": 24281832,
+        "start_time": 839.696,
+        "url": "https://faqieh.com/ar/media/885468?t=839.696"
+      },
+      {
+        "content": "في صلاة انظر إلى وضع السجود وفي صلاة أخرى انظر إلى وضع التشهد حتى لا يبقى شيء من السنة مفجورة. أيضا من السنن التي قلل عنها صيغ السلام في الصلاة",
+        "end_time": 877.082,
+        "formatted_timestamp": "14:19",
+        "highlighted_content": null,
+        "id": 24281833,
+        "start_time": 859.328,
+        "url": "https://faqieh.com/ar/media/885468?t=859.328"
+      },
+      {
+        "content": "الدارج عندنا السلام عليكم ورحمة الله عن يمين ومثلها عن الشعر حديث مسلم فضلنا عن السماء",
+        "end_time": 889.114,
+        "formatted_timestamp": "14:37",
+        "highlighted_content": null,
+        "id": 24281834,
+        "start_time": 877.542,
+        "url": "https://faqieh.com/ar/media/885468?t=877.542"
+      },
+      {
+        "content": "جاءت صيغ كثيرة، أعمل بها في صلاة النافلة، لكني أنصح من كان إماما إذا أراد أن يأتي بسنة لا يعرفها الناس أن يخبر الناس بها قبل العملية",
+        "end_time": 905.018,
+        "formatted_timestamp": "14:49",
+        "highlighted_content": null,
+        "id": 24281835,
+        "start_time": 889.126,
+        "url": "https://faqieh.com/ar/media/885468?t=889.126"
+      },
+      {
+        "content": "يعني مثلا بعض الائمه في رمضان لما صلى الشفع ويذل ثلاث ركعات في سنه واحده بعض الناس التبس عليه فسبح قال سبحان الله لكن لو اخبر الامام مستقبلا يخبر الجماعه سهولاك في السنه",
+        "end_time": 925.36,
+        "formatted_timestamp": "15:05",
+        "highlighted_content": null,
+        "id": 24281836,
+        "start_time": 905.606,
+        "url": "https://faqieh.com/ar/media/885468?t=905.606"
+      },
+      {
+        "content": "وهي كذا وكذا وكذا حتى لا يستنكرون ولا يتم سير الصلاة. من صيغ السلام في الصلاة السلام عليكم ورحمة الله وبركاته عن اليمين وعن الشمال",
+        "end_time": 940.154,
+        "formatted_timestamp": "15:25",
+        "highlighted_content": null,
+        "id": 24281837,
+        "start_time": 925.36,
+        "url": "https://faqieh.com/ar/media/885468?t=925.36"
+      },
+      {
+        "content": "صيغه ثالثه وبركاته على اليمين ورحمه الله على الشيخ. صيغه رابعه ورحمه الله على اليمين السلام عليكم على الشيخ وهناك صيغه اخرى وموجوده في كتب سيره الصلاه للنبي صلى الله عليه وسلم.",
+        "end_time": 960.73,
+        "formatted_timestamp": "15:41",
+        "highlighted_content": null,
+        "id": 24281838,
+        "start_time": 941.35,
+        "url": "https://faqieh.com/ar/media/885468?t=941.35"
+      },
+      {
+        "content": "بعد الصلاة من السنن التي قل عنها رفع صوت الذكر لعل بعضكم يذكر",
+        "end_time": 971.802,
+        "formatted_timestamp": "16:01",
+        "highlighted_content": null,
+        "id": 24281839,
+        "start_time": 961.51,
+        "url": "https://faqieh.com/ar/media/885468?t=961.51"
+      },
+      {
+        "content": "لما كنا صغار أذكر أني أسمع صوت... أعرف انقضاء صلاة الجماعة بدوية تسويق التغيير",
+        "end_time": 989.722,
+        "formatted_timestamp": "16:14",
+        "highlighted_content": null,
+        "id": 24281840,
+        "start_time": 974.662,
+        "url": "https://faqieh.com/ar/media/885468?t=974.662"
+      },
+      {
+        "content": "دون أو ما حد يكفر صوتك هذا صدود دون مكافر صوتك",
+        "end_time": 995.418,
+        "formatted_timestamp": "16:29",
+        "highlighted_content": null,
+        "id": 24281841,
+        "start_time": 989.83,
+        "url": "https://faqieh.com/ar/media/885468?t=989.83"
+      },
+      {
+        "content": "أظن أني كبير السن، يمكن 30 سنة أو 40 سنة، كنت أسمع أو أسمع أصوات الجماعة في الاستقرار قبل دخول المسجد، الآن لا.",
+        "end_time": 1011.674,
+        "formatted_timestamp": "16:36",
+        "highlighted_content": null,
+        "id": 24281842,
+        "start_time": 996.646,
+        "url": "https://faqieh.com/ar/media/885468?t=996.646"
+      },
+      {
+        "content": "فأنت كما قال ابن عباس رضي الله عنهما كنا نعلم قراءة صلى الله عليه وسلم بالتكبير وقال أيضا كان رفع الصوت للذكر بعد المكتوبة على عهد النبي صلى الله عليه وسلم",
+        "end_time": 1024.784,
+        "formatted_timestamp": "16:51",
+        "highlighted_content": null,
+        "id": 24281843,
+        "start_time": 1011.718,
+        "url": "https://faqieh.com/ar/media/885468?t=1011.718"
+      },
+      {
+        "content": "ايضا بعد الصلاه سنه مهجوره التسبيح الدارج المشهور سبحان الله 33 والحمد لله 33 مثلها سبحان الله 33 والحمد لله 33 والله اكبر 33 وتنويم لا اله الا الله ولا شريك له منكم",
+        "end_time": 1044.368,
+        "formatted_timestamp": "17:04",
+        "highlighted_content": null,
+        "id": 24281844,
+        "start_time": 1024.784,
+        "url": "https://faqieh.com/ar/media/885468?t=1024.784"
+      },
+      {
+        "content": "ورد صيغ اخر سبحان الله عشر مرات والحمد لله عشر مرات والله عشر مرات ورد سبحان الله 25 والحمد لله 25 ولا اله الا الله",
+        "end_time": 1063.888,
+        "formatted_timestamp": "17:24",
+        "highlighted_content": null,
+        "id": 24281845,
+        "start_time": 1044.368,
+        "url": "https://faqieh.com/ar/media/885468?t=1044.368"
+      },
+      {
+        "content": "25 والله أرقى 25 ورد كأذكار النوم التسبيح 3 30 والتحميم 3 3 والتكبير 4 3 وهناك صيغ أخرى المهم",
+        "end_time": 1080.352,
+        "formatted_timestamp": "17:43",
+        "highlighted_content": null,
+        "id": 24281846,
+        "start_time": 1063.888,
+        "url": "https://faqieh.com/ar/media/885468?t=1063.888"
+      },
+      {
+        "content": "احرص افعل هذا تاره وهذا تاره واذا اردت تزود كما قلت لك فارجع الي كتب الاذكار وكتب الصلاه النبويه",
+        "end_time": 1090.938,
+        "formatted_timestamp": "18:00",
+        "highlighted_content": null,
+        "id": 24281847,
+        "start_time": 1080.352,
+        "url": "https://faqieh.com/ar/media/885468?t=1080.352"
+      },
+      {
+        "content": "أيضا من السنن التي قل العمل بها الصلاة في النحال صلوا في الليل تو الله واحد قال عليه الصلاة والسلام صلوا في نحركم خالق اليوم",
+        "end_time": 1106.48,
+        "formatted_timestamp": "18:12",
+        "highlighted_content": null,
+        "id": 24281848,
+        "start_time": 1092.582,
+        "url": "https://faqieh.com/ar/media/885468?t=1092.582"
+      },
+      {
+        "content": "صلي في بيتك إذا كنت في البر في المخيم هذا يتصلون على أرض ترابية صلي عادي أو ضعها بين قدميك أو عن شمالك إن لم تقع اليسارين عن يمينك",
+        "end_time": 1121.37,
+        "formatted_timestamp": "18:26",
+        "highlighted_content": null,
+        "id": 24281849,
+        "start_time": 1106.48,
+        "url": "https://faqieh.com/ar/media/885468?t=1106.48"
+      },
+      {
+        "content": "ومن أيسر الأمور أن تصلي في بيتك النوافل، إحياء هذه هي السنة، أيضا سنة أخرى أجرها جزيل وعاملها يسير.",
+        "end_time": 1137.21,
+        "formatted_timestamp": "18:41",
+        "highlighted_content": null,
+        "id": 24281850,
+        "start_time": 1121.734,
+        "url": "https://faqieh.com/ar/media/885468?t=1121.734"
+      },
+      {
+        "content": "مع ان النبي عليه الصلاه والسلام حافظ عليها حتى قال فيما اذكر بعض الشراح كانت عاده دائمه للنبي صلى الله عليه وسلم ما هي؟ صلاه النوافل في البيوت يعني صليت الظهر اجعل الصلاه في البيت في المكتب",
+        "end_time": 1157.248,
+        "formatted_timestamp": "18:57",
+        "highlighted_content": null,
+        "id": 24281851,
+        "start_time": 1137.35,
+        "url": "https://faqieh.com/ar/media/885468?t=1137.35"
+      },
+      {
+        "content": "اذا كانت وظيفه انت يسر ما يسر صلى المسجد قال عليه الصلاه والسلام افضل صلاه الرجل في بيته ابن المكتب ومن اعجب الاشياء ان صلاه المراه النافله بعيدا عن الناس تضاعف قال عليه الصلاه والسلام صلاه",
+        "end_time": 1176.912,
+        "formatted_timestamp": "19:17",
+        "highlighted_content": null,
+        "id": 24281852,
+        "start_time": 1157.248,
+        "url": "https://faqieh.com/ar/media/885468?t=1157.248"
+      },
+      {
+        "content": "المرء نافله حيث لا يراه الناس تحصل على صلاه حيث يراه الناس ب 25 درجه وقال عليه الصلاه والسلام لا تجعلوا بيوتكم ظلوا",
+        "end_time": 1196.442,
+        "formatted_timestamp": "19:36",
+        "highlighted_content": null,
+        "id": 24281853,
+        "start_time": 1176.912,
+        "url": "https://faqieh.com/ar/media/885468?t=1176.912"
+      },
+      {
+        "content": "سنة أخرى يتجنبها كثير، أحيانا يدخل شخص المسجد ونحن في الصلاة فنسلم بصوت القاتل ويقول السلام عليكم، بعض المصريين يعافينا",
+        "end_time": 1216.154,
+        "formatted_timestamp": "19:57",
+        "highlighted_content": null,
+        "id": 24281854,
+        "start_time": 1197.286,
+        "url": "https://faqieh.com/ar/media/885468?t=1197.286"
+      },
+      {
+        "content": "لماذا تسلم علينا الصلاة؟ تسلم بصوت يسمعه من حولك كان رد السلام في اول الاسلام قبل الهجره بالصوت يدخل الداخل فيقول السلام عليكم فيقول وصلي وعليكم السلام ورحمه الله وبركاته قولا يخطئ لكن بعد الهجره نهاهم النبي عليه السلام عن الكلام وامر برد",
+        "end_time": 1243.728,
+        "formatted_timestamp": "20:16",
+        "highlighted_content": null,
+        "id": 24281855,
+        "start_time": 1216.262,
+        "url": "https://faqieh.com/ar/media/885468?t=1216.262"
+      },
+      {
+        "content": "السلام بالإشاعة يعني قبل الهجرة بالقول نسخ وبعد الهجرة بالفعل",
+        "end_time": 1253.146,
+        "formatted_timestamp": "20:43",
+        "highlighted_content": null,
+        "id": 24281856,
+        "start_time": 1243.728,
+        "url": "https://faqieh.com/ar/media/885468?t=1243.728"
+      },
+      {
+        "content": "كيف الإشارة بالسلام؟ ابن عمر بن حصي رضي الله عنهما سأل عن كيفية رد رسول الله بالصلاة السلام في الصلاة قال يشير بكفي هكذا أن تصلي فأحد قال السلام عليكم وهكذا",
+        "end_time": 1272.154,
+        "formatted_timestamp": "20:54",
+        "highlighted_content": null,
+        "id": 24281857,
+        "start_time": 1254.118,
+        "url": "https://faqieh.com/ar/media/885468?t=1254.118"
+      },
+      {
+        "content": "جعل بطن كفه الى الارض وجعل ظهرها الى السماء من السنن ايضا المهجورة انه لا يسلم احد منا من تلبيس ابليس عليه في صلاته واشغال الشيطان الموصلي",
+        "end_time": 1292.826,
+        "formatted_timestamp": "21:12",
+        "highlighted_content": null,
+        "id": 24281858,
+        "start_time": 1272.998,
+        "url": "https://faqieh.com/ar/media/885468?t=1272.998"
+      },
+      {
+        "content": "هناك بنسم لغوي، دواء لغوي، إذا فعلته فعلته أبداً معتقدين بإذن الله أنه يطرد وسائل الشيطان بإذن الله سيذهب الشيطان عن الشاي جاء صحابي",
+        "end_time": 1313.53,
+        "formatted_timestamp": "21:32",
+        "highlighted_content": null,
+        "id": 24281859,
+        "start_time": 1292.87,
+        "url": "https://faqieh.com/ar/media/885468?t=1292.87"
+      },
+      {
+        "content": "أظنه عثمان بن أبي العاص فقال يا رسول الله إن الشيطان يعني ألبس علي صلاتي وقراءتي أشغلني فقال عليه الصلاة والسلام ذاك شيطان",
+        "end_time": 1331.088,
+        "formatted_timestamp": "21:53",
+        "highlighted_content": null,
+        "id": 24281860,
+        "start_time": 1313.958,
+        "url": "https://faqieh.com/ar/media/885468?t=1313.958"
+      },
+      {
+        "content": "يقال له الخنزر وقال بعض الخنزر خاء ونون وزاي وباء خنزر او خنزر فإذا أحسسته فتعوذ بالله منه ثم انفض عن يسارك تماما وان تصلي شعرت بإسم الشيطان",
+        "end_time": 1350.832,
+        "formatted_timestamp": "22:11",
+        "highlighted_content": null,
+        "id": 24281861,
+        "start_time": 1331.088,
+        "url": "https://faqieh.com/ar/media/885468?t=1331.088"
+      },
+      {
+        "content": "قلت صوت الخافق أعوذ بالله من تنزل ثم تنفذ عن يسارك ثلاث مرات قال عثمان ففعلته فأذهب الله عني يعني ما همني أو ما ألبسه",
+        "end_time": 1367.002,
+        "formatted_timestamp": "22:30",
+        "highlighted_content": null,
+        "id": 24281862,
+        "start_time": 1350.832,
+        "url": "https://faqieh.com/ar/media/885468?t=1350.832"
+      },
+      {
+        "content": "أيضا سنة خاصة بالأيمن أو بما صلى الفجر منفردا، قراءة سورة الزلزلة في الركعتين",
+        "end_time": 1381.274,
+        "formatted_timestamp": "22:47",
+        "highlighted_content": null,
+        "id": 24281863,
+        "start_time": 1367.398,
+        "url": "https://faqieh.com/ar/media/885468?t=1367.398"
+      },
+      {
+        "content": "الفائدة الأصل في صلى الله عليه وسلم الطول في الفجر والقصر لماذا؟ في المغرب والتوسط في العشاء الجهري لكن في حالات قليلة",
+        "end_time": 1401.114,
+        "formatted_timestamp": "23:01",
+        "highlighted_content": null,
+        "id": 24281864,
+        "start_time": 1381.702,
+        "url": "https://faqieh.com/ar/media/885468?t=1381.702"
+      },
+      {
+        "content": "قصّر قراءة الفجر، وأعطانا المغرب، وهذا من فقر الإيمان جلاله صلى الله عليه وسلم قرا الفجر مره عززت الركعتين قال الراوي لا اعلم الصحابي هل تعمد او نسي الصوت تعمد لو نسي لجاء الواحد التنبيه ومره قرا في الركعه الاولى بسوره الفلق وفي الثانيه بسوره الناس وانا",
+        "end_time": 1429.616,
+        "formatted_timestamp": "23:21",
+        "highlighted_content": null,
+        "id": 24281865,
+        "start_time": 1401.126,
+        "url": "https://faqieh.com/ar/media/885468?t=1401.126"
+      },
+      {
+        "content": "أقول الأئمة وبالأخص الأئمة اللي على الطرق أو من كان يصلي إماما في مسجد مستشفى",
+        "end_time": 1440.89,
+        "formatted_timestamp": "23:49",
+        "highlighted_content": null,
+        "id": 24281866,
+        "start_time": 1429.616,
+        "url": "https://faqieh.com/ar/media/885468?t=1429.616"
+      },
+      {
+        "content": "أو في المطار، أصلي بجماعة المطار، يقول بعض أهل العلم: على إمام السوق، على إمام السوق أن يعجل، يعجل بإقامة.",
+        "end_time": 1453.728,
+        "formatted_timestamp": "24:01",
+        "highlighted_content": null,
+        "id": 24281867,
+        "start_time": 1441.062,
+        "url": "https://faqieh.com/ar/media/885468?t=1441.062"
+      },
+      {
+        "content": "ولا يعطي الاستمارة طولاً قاحشاً ولا ينقرها لكن يخففها تخفيفاً لا يقل بأركانها",
+        "end_time": 1463.024,
+        "formatted_timestamp": "24:13",
+        "highlighted_content": null,
+        "id": 24281868,
+        "start_time": 1453.728,
+        "url": "https://faqieh.com/ar/media/885468?t=1453.728"
+      },
+      {
+        "content": "ف شخص في مطعم والناس راه فاذا تقدمت تصلي الفجر مرت الى الصلاه الناس خلو مشغول بالرحلات فاقرا قراءه قصيره واعطي الركعه حظها من السجود من السجود الركود اذا كنت",
+        "end_time": 1482.704,
+        "formatted_timestamp": "24:23",
+        "highlighted_content": null,
+        "id": 24281869,
+        "start_time": 1463.024,
+        "url": "https://faqieh.com/ar/media/885468?t=1463.024"
+      },
+      {
+        "content": "إمام في مستشفى على الطوارئ إمام في نشرة السوق كلهم الناس كلهم معلقة بالتسوق لا تطيع ف مرة أخرى الناس ما يصلون معها أو ما يصلون يذكروا الصلاة حتى يرجعوا تصلي بهذا الوقت وخذت القراءة",
+        "end_time": 1502.352,
+        "formatted_timestamp": "24:42",
+        "highlighted_content": null,
+        "id": 24281870,
+        "start_time": 1482.704,
+        "url": "https://faqieh.com/ar/media/885468?t=1482.704"
+      },
+      {
+        "content": "وأن تلقوا الصلاة بحيث أن الناس يحبون الصلاة فكرت بها ولم تطلع فيها القراءة",
+        "end_time": 1510.528,
+        "formatted_timestamp": "25:02",
+        "highlighted_content": null,
+        "id": 24281871,
+        "start_time": 1502.352,
+        "url": "https://faqieh.com/ar/media/885468?t=1502.352"
+      },
+      {
+        "content": "فالإمام يقرأ الزلزلة أحيانا والمعوذتين ويخبر الجماعة إما بعد الصلاة إذا كانت جماعته أو قبل الصلاة",
+        "end_time": 1523.034,
+        "formatted_timestamp": "25:10",
+        "highlighted_content": null,
+        "id": 24281872,
+        "start_time": 1510.528,
+        "url": "https://faqieh.com/ar/media/885468?t=1510.528"
+      },
+      {
+        "content": "أيضا قبل أن أختم نحن على موسم الأمطار وخير وبركة إن شاء الله تعالى هناك سنن المطر كان عليها الصلاة سنة الأن",
+        "end_time": 1542.554,
+        "formatted_timestamp": "25:25",
+        "highlighted_content": null,
+        "id": 24281873,
+        "start_time": 1525.702,
+        "url": "https://faqieh.com/ar/media/885468?t=1525.702"
+      },
+      {
+        "content": "ويكتب جهلها كثير من الناس، سنن قولية وسنن فعلية، السنن القولية كان النبي عليه الصلاة والسلام في درعا المطر قال: اللهم صيب النافعة، اللهم صيب الهنيئة، مطرنا بفضل الله ورحمته",
+        "end_time": 1570.394,
+        "formatted_timestamp": "25:43",
+        "highlighted_content": null,
+        "id": 24281874,
+        "start_time": 1543.75,
+        "url": "https://faqieh.com/ar/media/885468?t=1543.75"
+      },
+      {
+        "content": "أدعية فيها جوامع الكلم، فيها خير عظيم، وإذا خشي الضرر قال: اللهم حوالينا ولنا ولعلينا.",
+        "end_time": 1584.602,
+        "formatted_timestamp": "26:10",
+        "highlighted_content": null,
+        "id": 24281875,
+        "start_time": 1570.822,
+        "url": "https://faqieh.com/ar/media/885468?t=1570.822"
+      },
+      {
+        "content": "وأما السنن الفعلية فكان عليه الصلاة والسلام إذا نزل المطر كشف عن رأسه حتى يصيبه المطر ويقول إنه حديث عهد لأمر",
+        "end_time": 1599.034,
+        "formatted_timestamp": "26:25",
+        "highlighted_content": null,
+        "id": 24281876,
+        "start_time": 1585.158,
+        "url": "https://faqieh.com/ar/media/885468?t=1585.158"
+      },
+      {
+        "content": "وسنة هذه يستحق بعض أهل العلم أن يدعو ويرفع إليه بحديث موطنان لا ولد فيهما الدعاء عند نزول الغيث وعند التهاب السطوح",
+        "end_time": 1616.634,
+        "formatted_timestamp": "26:39",
+        "highlighted_content": null,
+        "id": 24281877,
+        "start_time": 1599.238,
+        "url": "https://faqieh.com/ar/media/885468?t=1599.238"
+      },
+      {
+        "content": "أيضا سنة تتعلق بالأكل، قد يسقط شيء منك وتأكل على الصحن أو على الصحن، الصحن أمامك فيه خير كثير.",
+        "end_time": 1635.77,
+        "formatted_timestamp": "26:57",
+        "highlighted_content": null,
+        "id": 24281878,
+        "start_time": 1617.862,
+        "url": "https://faqieh.com/ar/media/885468?t=1617.862"
+      },
+      {
+        "content": "هذا الذي سقط الدببة نبي عليه السلام وجهل هذا أدب كثير قال عليه السلام عليه الصلاة والسلام إذا وقعت لقمة أحدكم فليرفعها",
+        "end_time": 1651.322,
+        "formatted_timestamp": "27:15",
+        "highlighted_content": null,
+        "id": 24281879,
+        "start_time": 1635.942,
+        "url": "https://faqieh.com/ar/media/885468?t=1635.942"
+      },
+      {
+        "content": "وليموت ما به الأذى، وليأكلها ولا يدعها للشيخ إذا أكلت ما سقط فيه أول محاكاة للرسول عليه الصلاة والسلام",
+        "end_time": 1669.6,
+        "formatted_timestamp": "27:31",
+        "highlighted_content": null,
+        "id": 24281880,
+        "start_time": 1651.846,
+        "url": "https://faqieh.com/ar/media/885468?t=1651.846"
+      },
+      {
+        "content": "وفيه أيضاً هضم الكلب، وفيه تقدير قيمة النحل، وفيه داح الشيطان",
+        "end_time": 1679.984,
+        "formatted_timestamp": "27:49",
+        "highlighted_content": null,
+        "id": 24281881,
+        "start_time": 1669.6,
+        "url": "https://faqieh.com/ar/media/885468?t=1669.6"
+      },
+      {
+        "content": "لأن الشيطان يرفع في مواضع ويتغير في مواضع يتغير عند سجود التلاوة يتغير إذا تعوزت بالله منه يتغير إذا رفعت ما وقعت من اللقمة وكل أمر فيه طاعة بمن الشيطان",
+        "end_time": 1699.834,
+        "formatted_timestamp": "27:59",
+        "highlighted_content": null,
+        "id": 24281882,
+        "start_time": 1679.984,
+        "url": "https://faqieh.com/ar/media/885468?t=1679.984"
+      },
+      {
+        "content": "إذن أرفع ما سقطت من لقمة وكله، وسنة أخرى بعض الناس يأنف وهي نعطي الأصابع بعد الأكل.",
+        "end_time": 1718.362,
+        "formatted_timestamp": "28:19",
+        "highlighted_content": null,
+        "id": 24281883,
+        "start_time": 1699.878,
+        "url": "https://faqieh.com/ar/media/885468?t=1699.878"
+      },
+      {
+        "content": "في برنامج يذاع في إذاعة لندن القديمة اسمه طبيب العافية أو بهذا الأنواع، في الصباح طبيب يقدم نصائح",
+        "end_time": 1735.226,
+        "formatted_timestamp": "28:39",
+        "highlighted_content": null,
+        "id": 24281884,
+        "start_time": 1719.846,
+        "url": "https://faqieh.com/ar/media/885468?t=1719.846"
+      },
+      {
+        "content": "الناس، كم منهم ما قدم، قال: إذا أكل أو أكلتم شيئاً",
+        "end_time": 1745.722,
+        "formatted_timestamp": "28:55",
+        "highlighted_content": null,
+        "id": 24281885,
+        "start_time": 1735.59,
+        "url": "https://faqieh.com/ar/media/885468?t=1735.59"
+      },
+      {
+        "content": "في دسم كلحم او ما شابه فقبل مسح اليد او غسلها العقوها العقوا الانامل فقد ثبت طبيا لدينا بان الانامل تفرز ماده لزجه لعابيه مركزه تعين المعده على النطاق",
+        "end_time": 1765.968,
+        "formatted_timestamp": "29:06",
+        "highlighted_content": null,
+        "id": 24281886,
+        "start_time": 1746.214,
+        "url": "https://faqieh.com/ar/media/885468?t=1746.214"
+      },
+      {
+        "content": "وعندنا في الإسلام أنا أقول لكم قوله عليه الصلاة والسلام إذا أكل أحدكم طعاما فلا يمسح يده بيديه حتى يلعقها أو يلحقها ذكر الشراح",
+        "end_time": 1783.418,
+        "formatted_timestamp": "29:25",
+        "highlighted_content": null,
+        "id": 24281887,
+        "start_time": 1765.968,
+        "url": "https://faqieh.com/ar/media/885468?t=1765.968"
+      },
+      {
+        "content": "يلعقها بنفسه، إن يلعقها امرأة أو دار، أذكر أني كنت في مجلس في هجرة أصحاب ابن الغني فذكرت هذا الحديث",
+        "end_time": 1801.402,
+        "formatted_timestamp": "29:43",
+        "highlighted_content": null,
+        "id": 24281888,
+        "start_time": 1783.91,
+        "url": "https://faqieh.com/ar/media/885468?t=1783.91"
+      },
+      {
+        "content": "فأحدهم قال يلعقها قافلة وتنقص منها لكن يلعقها قد قال بعض الشراح في مأتي الكهلناوي يضعها في فم امرأته أو فم دابته",
+        "end_time": 1819.552,
+        "formatted_timestamp": "30:02",
+        "highlighted_content": null,
+        "id": 24281889,
+        "start_time": 1802.406,
+        "url": "https://faqieh.com/ar/media/885468?t=1802.406"
+      },
+      {
+        "content": "أكثر من غد لا فيده خلقه خير ولا لا؟ قال أعطيت بيد النادي فنان قال قاضي ما هو تاكلي طيب بقي ثلاث سنين",
+        "end_time": 1838.554,
+        "formatted_timestamp": "30:19",
+        "highlighted_content": null,
+        "id": 24281890,
+        "start_time": 1819.552,
+        "url": "https://faqieh.com/ar/media/885468?t=1819.552"
+      },
+      {
+        "content": "أخي محمود سند نحتاجها في حياتنا ولو فعل الإنسان اعتقادا بأنها إن شاء الله حق وشفاء بإذن الله يرى راحته النفسية ويغني",
+        "end_time": 1859.6,
+        "formatted_timestamp": "30:38",
+        "highlighted_content": null,
+        "id": 24281891,
+        "start_time": 1838.694,
+        "url": "https://faqieh.com/ar/media/885468?t=1838.694"
+      },
+      {
+        "content": "الغربان قد يشتم نفسه، يطلق امرأته، يفقد أصحابه بسبب أو شرط.",
+        "end_time": 1873.178,
+        "formatted_timestamp": "30:59",
+        "highlighted_content": null,
+        "id": 24281892,
+        "start_time": 1859.6,
+        "url": "https://faqieh.com/ar/media/885468?t=1859.6"
+      },
+      {
+        "content": "هناك سنة جاء علاج الغضب أنا أذكرها سريعا والأدلة كما قلت إن شاء الله من بحثكم في الكتب سيجد هناك ست أدوية غضب",
+        "end_time": 1890.33,
+        "formatted_timestamp": "31:14",
+        "highlighted_content": null,
+        "id": 24281893,
+        "start_time": 1874.15,
+        "url": "https://faqieh.com/ar/media/885468?t=1874.15"
+      },
+      {
+        "content": "الأول الاستعاذة بالله من الشيطان الرجيم قد جاء ذلك من خالق. الثانية لا تتكلم أصدقائك إذا كنت تعرف من نفسك الانفعال أصدقائك. أكثر الأسئلة في الطلاق أكثر أسباب الطلاق الغضب إذا غضبت",
+        "end_time": 1917.146,
+        "formatted_timestamp": "31:30",
+        "highlighted_content": null,
+        "id": 24281894,
+        "start_time": 1890.374,
+        "url": "https://faqieh.com/ar/media/885468?t=1890.374"
+      },
+      {
+        "content": "على أهلك أو كذا فإذا مصر وبخاصة إذا كنت تعرف من نفسك الانتهاء قد تقول ما أستطيع نخدم يقال لا تستطيع الأخلاق فيها كسبي يجبني",
+        "end_time": 1935.616,
+        "formatted_timestamp": "31:57",
+        "highlighted_content": null,
+        "id": 24281895,
+        "start_time": 1917.382,
+        "url": "https://faqieh.com/ar/media/885468?t=1917.382"
+      },
+      {
+        "content": "الحوار المفترس إذا ربي يكون أليفا. وأنت مسلم عاقل تعرف الثواب والعقاب والمنازل بينهم أو المنازل لهم فعود نفسك إذا الاستعاذة بالشيطان الرجيم ثم الصبر إذا عدت وأنت جالس أو أنت قائد اجلس اجلس",
+        "end_time": 1960.538,
+        "formatted_timestamp": "32:15",
+        "highlighted_content": null,
+        "id": 24281896,
+        "start_time": 1935.616,
+        "url": "https://faqieh.com/ar/media/885468?t=1935.616"
+      },
+      {
+        "content": "ثبت طبيا أن الغضبان إذا جلس لا تجلس فإذا كنت إذا كان مرض شديدا أو كنت جالس وغلط اضطجي قال عليه الصلاة والسلام إذا غضب عنك فإذا كان طائرا فليجلس",
+        "end_time": 1979.546,
+        "formatted_timestamp": "32:41",
+        "highlighted_content": null,
+        "id": 24281897,
+        "start_time": 1961.158,
+        "url": "https://faqieh.com/ar/media/885468?t=1961.158"
+      },
+      {
+        "content": "فإن ذهب عنهم شر وغيث فإن لم يرتجل، إذا هذا أعظم استعادة وصمت",
+        "end_time": 1988.912,
+        "formatted_timestamp": "32:59",
+        "highlighted_content": null,
+        "id": 24281898,
+        "start_time": 1979.782,
+        "url": "https://faqieh.com/ar/media/885468?t=1979.782"
+      },
+      {
+        "content": "وجلوس بعد قيام واضطجاع بعد الجلوس والرابعه الخامسه عفوا الوضوء قال صلى الله عليه وسلم الوضوء جوره من نار الغضب عفوا الغضب جوره من نار فاطفئها منه والعلاج السادس صلاه ركعتين",
+        "end_time": 2008.608,
+        "formatted_timestamp": "33:08",
+        "highlighted_content": null,
+        "id": 24281899,
+        "start_time": 1988.912,
+        "url": "https://faqieh.com/ar/media/885468?t=1988.912"
+      },
+      {
+        "content": "قال عليه الصلاة والسلام: تكثير كل لحاء لحاء المغالطة والمخاصمة، تكثير كل لحاء ركعتها.",
+        "end_time": 2019.322,
+        "formatted_timestamp": "33:28",
+        "highlighted_content": null,
+        "id": 24281900,
+        "start_time": 2008.608,
+        "url": "https://faqieh.com/ar/media/885468?t=2008.608"
+      },
+      {
+        "content": "فاذا شعرت بالغضب فطبق هذه الست سترى من الله ما يشرح صدرك ويطول قلبك وتقر بعلمك وتفرح وتحمد الله تحمد الله لانك تعرف من نفسك ماذا يكون بعد الغضب او في اثناء الغضب",
+        "end_time": 2042.192,
+        "formatted_timestamp": "33:42",
+        "highlighted_content": null,
+        "id": 24281901,
+        "start_time": 2022.438,
+        "url": "https://faqieh.com/ar/media/885468?t=2022.438"
+      },
+      {
+        "content": "أتان الصنعاني يقول في مأذنة السبل لو رأى الغضبان نفسه في مرآن لاستحال",
+        "end_time": 2053.072,
+        "formatted_timestamp": "34:02",
+        "highlighted_content": null,
+        "id": 24281902,
+        "start_time": 2042.192,
+        "url": "https://faqieh.com/ar/media/885468?t=2042.192"
+      },
+      {
+        "content": "والانسان تاتي حالات يعني اذكر واحد يخبرني يقول عندنا جار اشتكت امرأه علينا من تصرفاته في استعمال مخدرات اغلى وغيره نصحته امرأه بكت عنده كلم بعض الجيران لكن",
+        "end_time": 2072.72,
+        "formatted_timestamp": "34:13",
+        "highlighted_content": null,
+        "id": 24281903,
+        "start_time": 2053.072,
+        "url": "https://faqieh.com/ar/media/885468?t=2053.072"
+      },
+      {
+        "content": "بينما من الليالي كلمت امرأة تحجرها ترى فلان طلع من البيت وحالته حال طلع الجار هذا وشافه بملابس شبه عالية حالته حال فصوره بالجوال",
+        "end_time": 2090.554,
+        "formatted_timestamp": "34:32",
+        "highlighted_content": null,
+        "id": 24281904,
+        "start_time": 2072.72,
+        "url": "https://faqieh.com/ar/media/885468?t=2072.72"
+      },
+      {
+        "content": "تصوير في البيت وضع الجوال في جيبه ثم أخذ جاره وأدخل بيته فلما أفاق أتى هجر وقال يا أخي إذا لم تستحي من الله استحي من الناس",
+        "end_time": 2108.218,
+        "formatted_timestamp": "34:50",
+        "highlighted_content": null,
+        "id": 24281905,
+        "start_time": 2090.854,
+        "url": "https://faqieh.com/ar/media/885468?t=2090.854"
+      },
+      {
+        "content": "فقال أنه ابتلاء فأخذ الجواب قال تفضل هذه نقطة لك واحدة وسبقها أشياء ما صورها تفضل فلما رأى شحنه وهيئته وتصرفاته فزع فزع",
+        "end_time": 2127.296,
+        "formatted_timestamp": "35:08",
+        "highlighted_content": null,
+        "id": 24281906,
+        "start_time": 2108.998,
+        "url": "https://faqieh.com/ar/media/885468?t=2108.998"
+      },
+      {
+        "content": "وكانت بعد فضل الله من أسباب إخلاقي فالغربان من أشعار الغضب تذكر العلاج النبوي الست مراحل سيرى من الله تعالى ما يشرك",
+        "end_time": 2141.754,
+        "formatted_timestamp": "35:27",
+        "highlighted_content": null,
+        "id": 24281907,
+        "start_time": 2127.296,
+        "url": "https://faqieh.com/ar/media/885468?t=2127.296"
+      },
+      {
+        "content": "أيضا من السنن المهجورة التي ترتب على هجرها وجهلها قلق وساوس فيما يتعلق بالمنامات",
+        "end_time": 2155.194,
+        "formatted_timestamp": "35:42",
+        "highlighted_content": null,
+        "id": 24281908,
+        "start_time": 2142.118,
+        "url": "https://faqieh.com/ar/media/885468?t=2142.118"
+      },
+      {
+        "content": "الآن أسأل كثيرة عن موضوع المنامات حتى أنني قرأت في كتاب",
+        "end_time": 2169.722,
+        "formatted_timestamp": "35:56",
+        "highlighted_content": null,
+        "id": 24281909,
+        "start_time": 2156.838,
+        "url": "https://faqieh.com/ar/media/885468?t=2156.838"
+      },
+      {
+        "content": "مآثر السنين للشيخ القاضي ترجمة الشيخ السناري رحمه الله تعالى وكان معبرا برؤيه يقول يأتي الناس عند مسجدهم كل عنده رؤيه ويقول لو سأل هؤلاء عن دينهم لكانوا فقهاء الآن قنوات ومعبرون",
+        "end_time": 2189.562,
+        "formatted_timestamp": "36:09",
+        "highlighted_content": null,
+        "id": 24281910,
+        "start_time": 2169.958,
+        "url": "https://faqieh.com/ar/media/885468?t=2169.958"
+      },
+      {
+        "content": "أصبح أكثر أسئلتي وكثير أسئلتهم رأيت الميرة النائم رأيت الميرة النائم في عهد الصحابة كان المعبرون يعدون أصابع تابعوا قاعدة تابعي وأما الآن يعني",
+        "end_time": 2208.762,
+        "formatted_timestamp": "36:30",
+        "highlighted_content": null,
+        "id": 24281911,
+        "start_time": 2190.534,
+        "url": "https://faqieh.com/ar/media/885468?t=2190.534"
+      },
+      {
+        "content": "أصبحوا بالعشرات من البيع وليس كل من تصدر التعبير يكون معبرا",
+        "end_time": 2217.786,
+        "formatted_timestamp": "36:48",
+        "highlighted_content": null,
+        "id": 24281912,
+        "start_time": 2208.838,
+        "url": "https://faqieh.com/ar/media/885468?t=2208.838"
+      },
+      {
+        "content": "بعضهم نعم عنده علم، بعضهم قد يكون شهرة أو يسترزق، لكن الشأن في أصحاب الرأي مرة، إذا رأيت شيئا يسرك فهناك سمعة. أذكر لك بعضها.",
+        "end_time": 2234.842,
+        "formatted_timestamp": "36:58",
+        "highlighted_content": null,
+        "id": 24281913,
+        "start_time": 2218.182,
+        "url": "https://faqieh.com/ar/media/885468?t=2218.182"
+      },
+      {
+        "content": "فاعمل بها سترى من الله الطريق إذا رأيت ما يخيبك",
+        "end_time": 2241.136,
+        "formatted_timestamp": "37:15",
+        "highlighted_content": null,
+        "id": 24281914,
+        "start_time": 2235.782,
+        "url": "https://faqieh.com/ar/media/885468?t=2235.782"
+      },
+      {
+        "content": "علما بانه ليس كل ما اراه من ناحيه يعتبر مخطئ. فعل مصطلح الفرق بين اضغاث الاحلام يعني ترى في منامك اما حديث نفس او اضغاث احلام او غيرها. ما حديث النفس؟ قالوا حديث النفس ان ترى",
+        "end_time": 2260.784,
+        "formatted_timestamp": "37:21",
+        "highlighted_content": null,
+        "id": 24281915,
+        "start_time": 2241.136,
+        "url": "https://faqieh.com/ar/media/885468?t=2241.136"
+      },
+      {
+        "content": "ما نمت عليه شخص مصاب بحرارة فيرى شمساً وجمراً وناراً أو مصاب ببرد فارج فيرى ثلجاً وأشياء باردة في الغالب هذه عادي نفسي",
+        "end_time": 2276.192,
+        "formatted_timestamp": "37:40",
+        "highlighted_content": null,
+        "id": 24281916,
+        "start_time": 2260.784,
+        "url": "https://faqieh.com/ar/media/885468?t=2260.784"
+      },
+      {
+        "content": "أغلاط الأحلام أن ترى متناقضات أشياء ليس لها زمان ولا خطأ لا تشغل بالك ولا غيرك بها أما الرؤى فلا ما خليت منها عينك",
+        "end_time": 2291.898,
+        "formatted_timestamp": "37:56",
+        "highlighted_content": null,
+        "id": 24281917,
+        "start_time": 2276.192,
+        "url": "https://faqieh.com/ar/media/885468?t=2276.192"
+      },
+      {
+        "content": "فإذا رأيت ما تفرح ما أمسحك هناك فمن الآداب والسنن المهجورة استعذ بالله من الشيطان الرجيم هذا أداب سنة أخرى استعذ بالله من شرب الرؤيا",
+        "end_time": 2312.41,
+        "formatted_timestamp": "38:12",
+        "highlighted_content": null,
+        "id": 24281918,
+        "start_time": 2292.454,
+        "url": "https://faqieh.com/ar/media/885468?t=2292.454"
+      },
+      {
+        "content": "3- لا تحدث أحدا، تعلم ماذا؟ من أسباب عدم التحديث أنه قد تحدث إلى شخص فيخيفك",
+        "end_time": 2330.81,
+        "formatted_timestamp": "38:33",
+        "highlighted_content": null,
+        "id": 24281919,
+        "start_time": 2313.19,
+        "url": "https://faqieh.com/ar/media/885468?t=2313.19"
+      },
+      {
+        "content": "يتفاعل من شر شعر أو يعبرها بتعبير غزل فيزيدك وهنا إلى وهنا لا تبحث عن أحد أعتقد بإذن الله أنها تضرك",
+        "end_time": 2344.73,
+        "formatted_timestamp": "38:51",
+        "highlighted_content": null,
+        "id": 24281920,
+        "start_time": 2331.014,
+        "url": "https://faqieh.com/ar/media/885468?t=2331.014"
+      },
+      {
+        "content": "إذا قلت الملعب فزعت فامسك عن يسارك ثلاثة أيضاً واذهب وتوضأ",
+        "end_time": 2352.538,
+        "formatted_timestamp": "39:05",
+        "highlighted_content": null,
+        "id": 24281921,
+        "start_time": 2345.062,
+        "url": "https://faqieh.com/ar/media/885468?t=2345.062"
+      },
+      {
+        "content": "صلي ركعتك، يوم رجعتك يا ابراهيم فغير الجنب الذي كنت عليه. هذه اهداف ثمانية سبعة او اكثر واقل. لماذا نشن انفسنا ونقلق انفسنا في امور ترهات. رايت ما يخيفك؟ افعل هذا وثق بالله. تذكر الله لطيف بعبادك.",
+        "end_time": 2372.752,
+        "formatted_timestamp": "39:12",
+        "highlighted_content": null,
+        "id": 24281922,
+        "start_time": 2352.87,
+        "url": "https://faqieh.com/ar/media/885468?t=2352.87"
+      },
+      {
+        "content": "وتذكر قوله تعالى: آمنوا بنا إذا رأيت ما تحب هناك عداء احمد الله تفاءل خيرا حدث من تحب ان تكره لا تحدث بالرؤيه الطيبه كل احد تعلم لماذا؟ لان بعض الناس يا رب بالله يحسد حتى على المال ولهذا يعقوب عليه السلام من فقهه وحسن تنبيه",
+        "end_time": 2404.496,
+        "formatted_timestamp": "39:32",
+        "highlighted_content": null,
+        "id": 24281923,
+        "start_time": 2372.752,
+        "url": "https://faqieh.com/ar/media/885468?t=2372.752"
+      },
+      {
+        "content": "فكرة وكراسة وذكاء لما قصر سهول عليه قال يا بني لا تقصص أولاك على بني على يخوتك لماذا فيكيد لك كيده احمد الله",
+        "end_time": 2420.304,
+        "formatted_timestamp": "40:04",
+        "highlighted_content": null,
+        "id": 24281924,
+        "start_time": 2404.496,
+        "url": "https://faqieh.com/ar/media/885468?t=2404.496"
+      },
+      {
+        "content": "تفعل خيرا حد من تحب وإياك العشق افتخر لا كما قال الإمام أحمد الرؤيا تسر المؤمن ولا تغره وكما ذكر العلم أن الرؤيا يتفاعل بها لكن ماذا؟ أن تكون مدخل عشق للإنسان",
+        "end_time": 2438.842,
+        "formatted_timestamp": "40:20",
+        "highlighted_content": null,
+        "id": 24281925,
+        "start_time": 2420.304,
+        "url": "https://faqieh.com/ar/media/885468?t=2420.304"
+      },
+      {
+        "content": "أبتدي بهذا حتى لا أطيل وقد أطلت ولكن صدوركم واسعه شكرا لكم جميعا شكرا لسعاده المحافظ شكرا لمن كان السبب في انشاء هذا المخيم واعتذر مره اخرى بالاطاله والسلام عليكم والحمد لله الذي بلعبة المسلمين",
+        "end_time": 2459.056,
+        "formatted_timestamp": "40:39",
+        "highlighted_content": null,
+        "id": 24281926,
+        "start_time": 2439.302,
+        "url": "https://faqieh.com/ar/media/885468?t=2439.302"
+      },
+      {
+        "content": "صالحات السلام عليكم ورحمه الله وبركاته",
+        "end_time": 2461.849,
+        "formatted_timestamp": "40:59",
+        "highlighted_content": null,
+        "id": 24281927,
+        "start_time": 2459.056,
+        "url": "https://faqieh.com/ar/media/885468?t=2459.056"
+      }
+    ],
+    "segments_count": 145,
+    "url": "https://faqieh.com/ar/media/885468"
+  }
+}

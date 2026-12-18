@@ -1,0 +1,674 @@
+# سؤال وجواب | الشيخ علاء البوهي |ح37
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/631505/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/631505/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/631505/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 631505,
+    "segments": [
+      {
+        "content": "السلام عليكم ورحمه الله وبركاته، الحمد لله رب العالمين والصلاه والسلام على اشراف المرسلين نبينا محمد وعلى اله وصحبه اجمعين وبعد. مرحبا بكم ايها الاخوه والاخوات في لقاءاتنا المتجدده",
+        "end_time": 23.024,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 25524964,
+        "start_time": 3.686,
+        "url": "https://faqieh.com/ar/media/631505?t=3.686"
+      },
+      {
+        "content": "حول فتاوى الندى سؤال وجواب عسى الله أن ينفع بنا وعسى الله ألا يخرج منا إلا ما يرضيه عنا",
+        "end_time": 32.122,
+        "formatted_timestamp": "0:23",
+        "highlighted_content": null,
+        "id": 25524965,
+        "start_time": 23.024,
+        "url": "https://faqieh.com/ar/media/631505?t=23.024"
+      },
+      {
+        "content": "نسأل الله تبارك وتعالى العلم النافع والعمل الصالح اللهم آمين وإلى الإجابة عن بعض الأسئلة الواردة إلينا سائلا الله التوفيق والسداد يقول السائل ما حكم الرجوع للمعاصي",
+        "end_time": 47.504,
+        "formatted_timestamp": "0:32",
+        "highlighted_content": null,
+        "id": 25524966,
+        "start_time": 32.23,
+        "url": "https://faqieh.com/ar/media/631505?t=32.23"
+      },
+      {
+        "content": "والمنكرات بعد أداء فريضة الحج. أقول بالله التوفيق بعد الرجوع من أداء فريضة الحج كما قال النبي صلى الله عليه وسلم من حج فلم يرفث ولم يفسق رجع من حجه كيوم ولدته أمه أي مغفور ذنوبه مرفوع درجاته لكن هو قد تاب توبة صادقة نصوحا",
+        "end_time": 74.458,
+        "formatted_timestamp": "0:47",
+        "highlighted_content": null,
+        "id": 25524967,
+        "start_time": 47.504,
+        "url": "https://faqieh.com/ar/media/631505?t=47.504"
+      },
+      {
+        "content": "فعليه أن يصبر عن البعد عن المعاصي، وليس من شرط الحج الصحيح ألا يعود إلى المعاصي، ولكن",
+        "end_time": 86.522,
+        "formatted_timestamp": "1:15",
+        "highlighted_content": null,
+        "id": 25524968,
+        "start_time": 75.334,
+        "url": "https://faqieh.com/ar/media/631505?t=75.334"
+      },
+      {
+        "content": "فالعصمة دفنت يوم دفن النبي صلى الله عليه وسلم فليس من شروط الحج الصحيح ألا يعود الرجل بعد حجه لمعصية فهذا أمر",
+        "end_time": 101.882,
+        "formatted_timestamp": "1:26",
+        "highlighted_content": null,
+        "id": 25524969,
+        "start_time": 86.918,
+        "url": "https://faqieh.com/ar/media/631505?t=86.918"
+      },
+      {
+        "content": "كما قال النبي صلى الله عليه وسلم في الحديث القدسي قال: لولا أنكم تذنبون لذهب الله بكم",
+        "end_time": 111.712,
+        "formatted_timestamp": "1:42",
+        "highlighted_content": null,
+        "id": 25524970,
+        "start_time": 102.086,
+        "url": "https://faqieh.com/ar/media/631505?t=102.086"
+      },
+      {
+        "content": "ولا أتى بقوم يذنبون فيستغفرون الله فيغفر لهم. وليس فيها تجرؤ على المعاصي، بل التوبة من شروطها ومن شروط",
+        "end_time": 123.328,
+        "formatted_timestamp": "1:51",
+        "highlighted_content": null,
+        "id": 25524971,
+        "start_time": 111.712,
+        "url": "https://faqieh.com/ar/media/631505?t=111.712"
+      },
+      {
+        "content": "الحج المبرور أن يعزم ألا يعود للمعاصي وأن يكره المعاصي وينوي في نفسه ألا يعود للمعاصي لكن إن ذلت قدمه في معصية فعليه أن يبادر بالاستغفار والتوبة",
+        "end_time": 140.346,
+        "formatted_timestamp": "2:03",
+        "highlighted_content": null,
+        "id": 25524972,
+        "start_time": 123.328,
+        "url": "https://faqieh.com/ar/media/631505?t=123.328"
+      },
+      {
+        "content": "فالله يحب التوابين ويحب المتطهرين، وقال صلى الله عليه وسلم: \"أذنب عبد ذنبا فعلم أن له ربا،",
+        "end_time": 155.13,
+        "formatted_timestamp": "2:20",
+        "highlighted_content": null,
+        "id": 25524973,
+        "start_time": 140.742,
+        "url": "https://faqieh.com/ar/media/631505?t=140.742"
+      },
+      {
+        "content": "يغفر الذنب ويأخذ به. قد غفرت له. ثم أذنب ذنبا. فعلم أن له ربا يغفر الذنب ويأخذ به. أي فاستغفر غفرت له. ثم أذنب ذنبا",
+        "end_time": 173.786,
+        "formatted_timestamp": "2:35",
+        "highlighted_content": null,
+        "id": 25524974,
+        "start_time": 155.654,
+        "url": "https://faqieh.com/ar/media/631505?t=155.654"
+      },
+      {
+        "content": "كل ذلك يدل على ضعفه، الإنسان ضعيف، ثم أذنب ذنبا،",
+        "end_time": 179.68,
+        "formatted_timestamp": "2:54",
+        "highlighted_content": null,
+        "id": 25524975,
+        "start_time": 174.246,
+        "url": "https://faqieh.com/ar/media/631505?t=174.246"
+      },
+      {
+        "content": "فعلم أن له ربا يغفر الذنب ويأخذ به أشهدكم يا ملائكتي أني قد غفرت له فليفعل عبدي ما شاء مثل هذه الأحاديث الكريمة لا تفتح أبواب الجرأة على المعاصي إنما تفتح باب الطمع والرجاء في رحمة الله",
+        "end_time": 199.674,
+        "formatted_timestamp": "2:59",
+        "highlighted_content": null,
+        "id": 25524976,
+        "start_time": 179.68,
+        "url": "https://faqieh.com/ar/media/631505?t=179.68"
+      },
+      {
+        "content": "والتوبة وعدم اليأس ولا القنوط من رحمة الله. فعلى كل من عصى الله وزلت قدمه في معصية أن يتوب إلى الله وأن يستغفره سيجد الله غفورا رحيما.",
+        "end_time": 216.538,
+        "formatted_timestamp": "3:20",
+        "highlighted_content": null,
+        "id": 25524977,
+        "start_time": 200.07,
+        "url": "https://faqieh.com/ar/media/631505?t=200.07"
+      },
+      {
+        "content": "يقول: امرأة مطلقة تزوجت من رجل آخر فأنجبت منه بنات، فهل زوجها الأول محرم لبناتها من زوجها الثاني؟ أقول بالله التوفيق: نعم.",
+        "end_time": 235.706,
+        "formatted_timestamp": "3:37",
+        "highlighted_content": null,
+        "id": 25524978,
+        "start_time": 217.126,
+        "url": "https://faqieh.com/ar/media/631505?t=217.126"
+      },
+      {
+        "content": "بنات المرأة المدخول بها محرمات على زوجها الذي دخل بأمهم أو بأمهن.",
+        "end_time": 247.962,
+        "formatted_timestamp": "3:56",
+        "highlighted_content": null,
+        "id": 25524979,
+        "start_time": 236.358,
+        "url": "https://faqieh.com/ar/media/631505?t=236.358"
+      },
+      {
+        "content": "لقول الله تبارك وتعالى: «وربائبكم اللاتي في حجوركم من نسائكم اللاتي دخلتم بهن فإن لم تكونوا دخلتم بهن فلا جناح عليكم» فكل بنات المرأة التي دخل بها الرجل",
+        "end_time": 267.034,
+        "formatted_timestamp": "4:08",
+        "highlighted_content": null,
+        "id": 25524980,
+        "start_time": 248.518,
+        "url": "https://faqieh.com/ar/media/631505?t=248.518"
+      },
+      {
+        "content": "محرمات على ذلك الرجل سواء كان كن في حجره أو لم يكن في حجره سواء كن صغيرات أم كبيرات سواء ولدن قبل زواج الرجل بأمهن أو ولدن بعد",
+        "end_time": 286.01,
+        "formatted_timestamp": "4:27",
+        "highlighted_content": null,
+        "id": 25524981,
+        "start_time": 267.782,
+        "url": "https://faqieh.com/ar/media/631505?t=267.782"
+      },
+      {
+        "content": "زواج الرجل بأمهن فعلى كل حال بنات المرأة المدخول بها محرمة أو يحرمن على الرجل الذي دخل بأمهن هذا مذهب الأئمة الأربعة وجماهير أهل العلم",
+        "end_time": 304.986,
+        "formatted_timestamp": "4:46",
+        "highlighted_content": null,
+        "id": 25524982,
+        "start_time": 286.022,
+        "url": "https://faqieh.com/ar/media/631505?t=286.022"
+      },
+      {
+        "content": "يقول ما حكم عبارة الموت واحد والأسباب كثيرة هذه عبارة لا بأس بها وهي عبارة صحيحة تدل على أنك مهما فعلت وذهبت فالموت واحد",
+        "end_time": 324.442,
+        "formatted_timestamp": "5:05",
+        "highlighted_content": null,
+        "id": 25524983,
+        "start_time": 305.094,
+        "url": "https://faqieh.com/ar/media/631505?t=305.094"
+      },
+      {
+        "content": "لكن أسبابه كثيرة متفرقة أينما تكون يدرككم الموت ولو كنتم في بروج مشيدة فالعبارة \"لا\"",
+        "end_time": 336.506,
+        "formatted_timestamp": "5:25",
+        "highlighted_content": null,
+        "id": 25524984,
+        "start_time": 325.222,
+        "url": "https://faqieh.com/ar/media/631505?t=325.222"
+      },
+      {
+        "content": "بأس بها أو لا حرج فيها، يقول: ماذا يفعل من ترك الصلاة فترة ثم تاب؟ أقول وبالله التوفيق: ترك الصلاة كبيرة من أعظم الكبائر.",
+        "end_time": 352.41,
+        "formatted_timestamp": "5:36",
+        "highlighted_content": null,
+        "id": 25524985,
+        "start_time": 336.614,
+        "url": "https://faqieh.com/ar/media/631505?t=336.614"
+      },
+      {
+        "content": "بل قال النبي صلى الله عليه وسلم فيها: من ترك الصلاة فقد كفر. العهد الذي بيننا وبينهم الصلاة فمن تركها فقد كفر. فيرى جماهير أهل العلم أن تارك الصلاة كسلا وعصيانا",
+        "end_time": 371.76,
+        "formatted_timestamp": "5:52",
+        "highlighted_content": null,
+        "id": 25524986,
+        "start_time": 352.966,
+        "url": "https://faqieh.com/ar/media/631505?t=352.966"
+      },
+      {
+        "content": "فاسق من أعظم الفساق ومجرم من أكبر المجرمين تارك الصلاة ماذا يفعل لمن تاب عليه أن يعيد الصلوات الفائتة ما استطاع إلى ذلك سبيلا",
+        "end_time": 390.074,
+        "formatted_timestamp": "6:11",
+        "highlighted_content": null,
+        "id": 25524987,
+        "start_time": 371.76,
+        "url": "https://faqieh.com/ar/media/631505?t=371.76"
+      },
+      {
+        "content": "وذلك لأن دين الله أحق أن يقضى، إذا كان عليك دين لإنسان هل يجب عليك أن تؤديه؟ نعم فكذلك دين الله.",
+        "end_time": 405.498,
+        "formatted_timestamp": "6:30",
+        "highlighted_content": null,
+        "id": 25524988,
+        "start_time": 390.438,
+        "url": "https://faqieh.com/ar/media/631505?t=390.438"
+      },
+      {
+        "content": "فيقال لهذا الذي ما كان لا يصلي نقول له: إن استطعت أن تصلي ما فاتك في خلال هذه الأيام والسنوات والشهور افعل.",
+        "end_time": 421.018,
+        "formatted_timestamp": "6:46",
+        "highlighted_content": null,
+        "id": 25524989,
+        "start_time": 406.086,
+        "url": "https://faqieh.com/ar/media/631505?t=406.086"
+      },
+      {
+        "content": "فممكن يصلي ما استطاع يصلي بالليل ما استطاع من فرائض فائتة فيكثر من الفرائض الفائتة أكثر من النوافل يعني إذا أراد أن يصلي نافلة لا فليجعلها قضاء لفريضة فائتة هذا هو الأولى",
+        "end_time": 441.626,
+        "formatted_timestamp": "7:01",
+        "highlighted_content": null,
+        "id": 25524990,
+        "start_time": 421.638,
+        "url": "https://faqieh.com/ar/media/631505?t=421.638"
+      },
+      {
+        "content": "هذا هو الأولى، فيرى جمهور أهل العلم، الأئمة الأربعة وغيرهم، أن من ترك الصلاة فعليه أن يقضي تلك الصلوات",
+        "end_time": 457.626,
+        "formatted_timestamp": "7:21",
+        "highlighted_content": null,
+        "id": 25524991,
+        "start_time": 441.798,
+        "url": "https://faqieh.com/ar/media/631505?t=441.798"
+      },
+      {
+        "content": "وهذا هو الأحوط له في دينه. يقول: هل يجوز التسمي بالأسماء التي تعتبر من صفات الله عز وجل؟ فإن بعض الناس يتسمى برحمة",
+        "end_time": 473.082,
+        "formatted_timestamp": "7:39",
+        "highlighted_content": null,
+        "id": 25524992,
+        "start_time": 459.046,
+        "url": "https://faqieh.com/ar/media/631505?t=459.046"
+      },
+      {
+        "content": "أقول ولله التوفيق لا حرج في ذلك فلم يرد نص أن هذه الصفات أو أو حتى الأسماء ممكن رجل يسمى عزيز قالوا يا أيها العزيز مسنا وأهلنا الضر",
+        "end_time": 493.504,
+        "formatted_timestamp": "7:55",
+        "highlighted_content": null,
+        "id": 25524993,
+        "start_time": 475.078,
+        "url": "https://faqieh.com/ar/media/631505?t=475.078"
+      },
+      {
+        "content": "الرسول ربنا تبارك وتعالى وصف الرسول محمد صلى الله عليه وسلم قال بالمؤمنين رؤوف رحيم فوصف النبي صلى الله عليه وسلم بانه رؤوف وبانه رحيم فلا حرج ابدا ان يسمى انسان بمثل هذه الاسماء ما لم",
+        "end_time": 512.378,
+        "formatted_timestamp": "8:13",
+        "highlighted_content": null,
+        "id": 25524994,
+        "start_time": 493.504,
+        "url": "https://faqieh.com/ar/media/631505?t=493.504"
+      },
+      {
+        "content": "تكن بالألف واللام المطلقة فلا يقال العزيز الحكيم لا فبالالف واللام التي تدل على الكمال المطلق هذا لله تبارك وتعالى لكن ممكن واحد يسمى مؤمن يسمى عزيز هذا لا حرج لكن بالالف واللام فلا",
+        "end_time": 536.058,
+        "formatted_timestamp": "8:32",
+        "highlighted_content": null,
+        "id": 25524995,
+        "start_time": 512.518,
+        "url": "https://faqieh.com/ar/media/631505?t=512.518"
+      },
+      {
+        "content": "يقول: هل للزوجة أن تطيع زوجها في قطيعة أهلها؟ كأمها وأبيها وأخواتها وأقاربها؟ وعلى من يكون الاسم هنا؟ أقول وبالله التوفيق.",
+        "end_time": 553.178,
+        "formatted_timestamp": "8:57",
+        "highlighted_content": null,
+        "id": 25524996,
+        "start_time": 537.158,
+        "url": "https://faqieh.com/ar/media/631505?t=537.158"
+      },
+      {
+        "content": "لا يجوز للرجل أن يأمر امرأته بقطيعة الرحم، نعم يجوز له أن يقول لزوجتي لا تذهبي لأهلك هذا الأسبوع، هذا اليوم،",
+        "end_time": 566.016,
+        "formatted_timestamp": "9:13",
+        "highlighted_content": null,
+        "id": 25524997,
+        "start_time": 553.894,
+        "url": "https://faqieh.com/ar/media/631505?t=553.894"
+      },
+      {
+        "content": "لا حرج في ذلك وعلى المراه ان تطيع زوجها لكن اقطعي صلتك يا فلانه باهلك لماذا؟ هل تطيعك انت ام تطيع رب العالمين؟ اذ نهى عن قطيعه الرحم فهل عسيتم ان توليتم ان تفسدوا في الارض وتقطعوا",
+        "end_time": 585.744,
+        "formatted_timestamp": "9:26",
+        "highlighted_content": null,
+        "id": 25524998,
+        "start_time": 566.016,
+        "url": "https://faqieh.com/ar/media/631505?t=566.016"
+      },
+      {
+        "content": "أرحامكم؟ أولئك الذين لعنهم الله. فهل المرأة تتعرض للعنات الله لأجل زوجها؟ فلا طاعة في معصية الله، فلا يجوز للزوج.",
+        "end_time": 600.538,
+        "formatted_timestamp": "9:45",
+        "highlighted_content": null,
+        "id": 25524999,
+        "start_time": 585.744,
+        "url": "https://faqieh.com/ar/media/631505?t=585.744"
+      },
+      {
+        "content": "أن يأمر زوجته بقطيعة الرحم تمامًا، لكن يجوز له أن يمنعها من الذهاب هذا اليوم أو هذا الأسبوع من زيارة أهلها، أو",
+        "end_time": 612.474,
+        "formatted_timestamp": "10:00",
+        "highlighted_content": null,
+        "id": 25525000,
+        "start_time": 600.614,
+        "url": "https://faqieh.com/ar/media/631505?t=600.614"
+      },
+      {
+        "content": "لا تذهبي بيت أختك إن وجد ريبة معينة، وجدت مثلا أن أختها غير ملتزمة بالأحكام الدينية فقد تدخل الرجال واختلاط وغير ذلك، وهو لا يرضى لزوجته هذا الأمر.",
+        "end_time": 627.568,
+        "formatted_timestamp": "10:12",
+        "highlighted_content": null,
+        "id": 25525001,
+        "start_time": 612.486,
+        "url": "https://faqieh.com/ar/media/631505?t=612.486"
+      },
+      {
+        "content": "فله أن يمنعها لهذا الغرض الشرعي، لهذا الغرض الشرعي، أما أن يمنعها من صلة أرحامها مطلقا هكذا فلا يجوز له ذلك، نعم، وعليها أن تصل أقاربها سواء بعلمها أو بدون علمها.",
+        "end_time": 646.426,
+        "formatted_timestamp": "10:27",
+        "highlighted_content": null,
+        "id": 25525002,
+        "start_time": 627.568,
+        "url": "https://faqieh.com/ar/media/631505?t=627.568"
+      },
+      {
+        "content": "ما استطعت إلى ذلك لأن صلة الرحم لا تقتصر على الزيارة. إنما قد تكون صلة الرحم بالهاتف. قد يكون صلة الرحم برسالة ترسلها. كل ذلك فيه صلة. يقول",
+        "end_time": 664.602,
+        "formatted_timestamp": "10:46",
+        "highlighted_content": null,
+        "id": 25525003,
+        "start_time": 646.79,
+        "url": "https://faqieh.com/ar/media/631505?t=646.79"
+      },
+      {
+        "content": "ما حكم التصفيق للرجال في المناسبات والاحتفالات؟ في الحقيقة هذا الأمر لم يعهد ولم ينقل أن الرجال كانت تصفق في المناسبات.",
+        "end_time": 680.73,
+        "formatted_timestamp": "11:05",
+        "highlighted_content": null,
+        "id": 25525004,
+        "start_time": 665.766,
+        "url": "https://faqieh.com/ar/media/631505?t=665.766"
+      },
+      {
+        "content": "اللهم إلا التصفيق في الأسواق يعني الرجل يصفق حتى يأتي المشترون لسلعته كما يقول أبو هريرة إن إخواني المهاجرين شغلهم الصفق في الأسواق الصفق في الأسواق كان إيه يصفق حتى يعني يلم الناس",
+        "end_time": 700.448,
+        "formatted_timestamp": "11:20",
+        "highlighted_content": null,
+        "id": 25525005,
+        "start_time": 680.87,
+        "url": "https://faqieh.com/ar/media/631505?t=680.87"
+      },
+      {
+        "content": "ويجمع الناس على السلعة أما في مناسبات أو في ندوة علمية أو غير ذلك إذا قال أحدهم قولا طيبا أو انتهى من كلمته صفق الناس الرجال فهذا الأمر لم يعهد هذا الأمر لم يعهد",
+        "end_time": 718.618,
+        "formatted_timestamp": "11:40",
+        "highlighted_content": null,
+        "id": 25525006,
+        "start_time": 700.448,
+        "url": "https://faqieh.com/ar/media/631505?t=700.448"
+      },
+      {
+        "content": "بل قال الرسول صلى الله عليه وسلم من رابه شيء في صلاته فليسبح انما التصفيق للنساء انما التصفيق للنساء وهذا في الصلاه طيب ماذا نفعل في المناسبات والاحتفالات؟ نقول احسنت يا فلان يعني مثلا اذا قال كلمه طيبه او خطب خطبه بليغه او قال قولا سديدا نقول له جزاك الله",
+        "end_time": 742.48,
+        "formatted_timestamp": "11:58",
+        "highlighted_content": null,
+        "id": 25525007,
+        "start_time": 718.726,
+        "url": "https://faqieh.com/ar/media/631505?t=718.726"
+      },
+      {
+        "content": "الله خير احسنت لكن ما هذا التصفيق يعني هذا تصفيق للرجال في المناسبات غريب وكأنه دخيل علي تعاليمنا",
+        "end_time": 756.186,
+        "formatted_timestamp": "12:22",
+        "highlighted_content": null,
+        "id": 25525008,
+        "start_time": 742.48,
+        "url": "https://faqieh.com/ar/media/631505?t=742.48"
+      },
+      {
+        "content": "وعلى سنة نبينا وسنة السلف الصالح عموما، لا نعرف موضوع التصفيق للرجال، يقول السائل:",
+        "end_time": 769.242,
+        "formatted_timestamp": "12:36",
+        "highlighted_content": null,
+        "id": 25525009,
+        "start_time": 756.454,
+        "url": "https://faqieh.com/ar/media/631505?t=756.454"
+      },
+      {
+        "content": "هل شراء بعض اللوازم البيتية بالتقسيط يعتبر ربا؟ أقول بالله التوفيق لا يعتبر ربا طالما أن البائع هو مالك السلعة، طالما أنك تشتري السلعة بالتقسيط من مالكها فهذا لا حرج فيه.",
+        "end_time": 789.754,
+        "formatted_timestamp": "12:49",
+        "highlighted_content": null,
+        "id": 25525010,
+        "start_time": 769.766,
+        "url": "https://faqieh.com/ar/media/631505?t=769.766"
+      },
+      {
+        "content": "أما أن يتدخل طرف ثالث بالإقراض فهذا لا يجوز. أن يتدخل طرف ثالث ليس بائعا ولا مالكا للسلعة، يتدخل ويدفع الفلوس ثم يقسط له المشتري.",
+        "end_time": 809.914,
+        "formatted_timestamp": "13:10",
+        "highlighted_content": null,
+        "id": 25525011,
+        "start_time": 790.246,
+        "url": "https://faqieh.com/ar/media/631505?t=790.246"
+      },
+      {
+        "content": "فنقول: إن هذا الطرف الثالث الذي دخل ودفع إنما هو مقرض بالزيادة.",
+        "end_time": 817.274,
+        "formatted_timestamp": "13:30",
+        "highlighted_content": null,
+        "id": 25525012,
+        "start_time": 810.118,
+        "url": "https://faqieh.com/ar/media/631505?t=810.118"
+      },
+      {
+        "content": "فليس هذا بيع بالتقسيط، إنما هو قرض بالربا، لكن البيع بالتقسيط الحلال هو أن يبيع المالك مالك السلعة الحقيقي أن يبيعها للمشتري بالآجل أو بالتقسيط، هذا لا حرج فيه، نعم.",
+        "end_time": 835.546,
+        "formatted_timestamp": "13:37",
+        "highlighted_content": null,
+        "id": 25525013,
+        "start_time": 817.67,
+        "url": "https://faqieh.com/ar/media/631505?t=817.67"
+      },
+      {
+        "content": "يقول عندما يتوفى للزوجه قريب عندنا في في بلدنا عندما يتوفى للزوجه قريب من ابن او اخ او اب تمتنع المراه عن فراش زوجها فتره طويله قد تصل الى سنه كامله فهل يحق لها ذلك وهل هناك فتره لل",
+        "end_time": 855.536,
+        "formatted_timestamp": "13:55",
+        "highlighted_content": null,
+        "id": 25525014,
+        "start_time": 835.782,
+        "url": "https://faqieh.com/ar/media/631505?t=835.782"
+      },
+      {
+        "content": "حزن وإذا اتفق الزوج وزوجته على أن يحزنا على ابنهما فترة كسنة هل هناك من حرج؟ أقول بالله التوفيق بل هذا منهي عنه لأن النبي صلى الله عليه وسلم قال: لا يحل لامرأة تؤمن بالله واليوم الآخر",
+        "end_time": 873.946,
+        "formatted_timestamp": "14:15",
+        "highlighted_content": null,
+        "id": 25525015,
+        "start_time": 855.536,
+        "url": "https://faqieh.com/ar/media/631505?t=855.536"
+      },
+      {
+        "content": "أن تحد على رجل أكثر من ثلاثة أيام إلا على زوجها أربعة أشهر وعشرة. فالحداد وهو ترك الزينة وترك التزين من الطيب",
+        "end_time": 893.338,
+        "formatted_timestamp": "14:34",
+        "highlighted_content": null,
+        "id": 25525016,
+        "start_time": 874.214,
+        "url": "https://faqieh.com/ar/media/631505?t=874.214"
+      },
+      {
+        "content": "ولبس الزينه لزوجها والتزين وغير ذلك اكثر من ثلاثه ايام حرام ويقع في هذا الامر كثير من النساء يموت ابنها او يموت ابوها او يموت اخوها",
+        "end_time": 913.05,
+        "formatted_timestamp": "14:53",
+        "highlighted_content": null,
+        "id": 25525017,
+        "start_time": 893.382,
+        "url": "https://faqieh.com/ar/media/631505?t=893.382"
+      },
+      {
+        "content": "ثم تجلس شهراً أو شهرين أو ثلاثة لبساً لبس الأسود لا تتزين أبدا في بيتها ولا تحرم على نفسها الطيب والعتر والكحل وغير ذلك تحرم على نفسها يقول لا ابني ميت أخويا ميت أبويا ميت هذا حرام",
+        "end_time": 935.002,
+        "formatted_timestamp": "15:13",
+        "highlighted_content": null,
+        "id": 25525018,
+        "start_time": 913.19,
+        "url": "https://faqieh.com/ar/media/631505?t=913.19"
+      },
+      {
+        "content": "حرام، ليس مجرد مكروها بل هو حرام، قال الرسول صلى الله عليه وسلم: لا يحل لامرأة تؤمن بالله واليوم الآخر أن تحد على رجل أكثر من ثلاثة أيام إلا على زوجها.",
+        "end_time": 952.538,
+        "formatted_timestamp": "15:35",
+        "highlighted_content": null,
+        "id": 25525019,
+        "start_time": 935.366,
+        "url": "https://faqieh.com/ar/media/631505?t=935.366"
+      },
+      {
+        "content": "أربعة أشهر وعشرة، فقول الرسول لا يحل لامرأة تؤمن بالله واليوم الآخر",
+        "end_time": 959.328,
+        "formatted_timestamp": "15:52",
+        "highlighted_content": null,
+        "id": 25525020,
+        "start_time": 952.742,
+        "url": "https://faqieh.com/ar/media/631505?t=952.742"
+      },
+      {
+        "content": "فالمسألة شديدة والمسألة خطيرة فهي تمتنع عن فراش زوجها سنة كاملة لماذا هذا كل أين نحن من أم سليم تلكم المرأة الكريمة الفاضلة التي مات ولدها وزوجها مسافر أول ما أتى زوجها",
+        "end_time": 977.882,
+        "formatted_timestamp": "15:59",
+        "highlighted_content": null,
+        "id": 25525021,
+        "start_time": 959.328,
+        "url": "https://faqieh.com/ar/media/631505?t=959.328"
+      },
+      {
+        "content": "تزينت وأتى ووطئها ثم قال: أين ابننا؟ فأخبرته بالخبر فغضب يعني قال: تركتني أفعل وأفعل وابني ميت",
+        "end_time": 993.946,
+        "formatted_timestamp": "16:18",
+        "highlighted_content": null,
+        "id": 25525022,
+        "start_time": 978.374,
+        "url": "https://faqieh.com/ar/media/631505?t=978.374"
+      },
+      {
+        "content": "فذهب للرسول صلى الله عليه وسلم يشتكي فقال: بارك الله لكما في ليلتكما. فالمسألة لا تحد المرأة على رجل أكثر من ثلاثة أيام إلا على زوجها.",
+        "end_time": 1008.538,
+        "formatted_timestamp": "16:34",
+        "highlighted_content": null,
+        "id": 25525023,
+        "start_time": 994.246,
+        "url": "https://faqieh.com/ar/media/631505?t=994.246"
+      },
+      {
+        "content": "بل تقطع هذا الحداد بطيب تضعه، أو بلبس مزين في بيتها تلبسه، أو كحل أو غير ذلك بحيث تقطع الحداد، تقطع",
+        "end_time": 1023.392,
+        "formatted_timestamp": "16:49",
+        "highlighted_content": null,
+        "id": 25525024,
+        "start_time": 1009.478,
+        "url": "https://faqieh.com/ar/media/631505?t=1009.478"
+      },
+      {
+        "content": "الحداد، نعم، وليس لهما أن يحزنا على ابنهما هذا الحزن، يقول لمدة سنة نحزن على ابننا، الحزن في القلب، لكن الحداد لا يجوز أن تحرم المرأة ما أحل الله لها.",
+        "end_time": 1038.938,
+        "formatted_timestamp": "17:03",
+        "highlighted_content": null,
+        "id": 25525025,
+        "start_time": 1023.392,
+        "url": "https://faqieh.com/ar/media/631505?t=1023.392"
+      },
+      {
+        "content": "أو أن تمتنع عن فراش زوجها، فقد قال النبي صلى الله عليه وسلم: أيما امرأة دعاها زوجها إلى فراشه فأبت",
+        "end_time": 1050.202,
+        "formatted_timestamp": "17:19",
+        "highlighted_content": null,
+        "id": 25525026,
+        "start_time": 1039.078,
+        "url": "https://faqieh.com/ar/media/631505?t=1039.078"
+      },
+      {
+        "content": "باتت والملائكة تلعنها، يقول: مريضة سكر، قال لها الطبيب: ممنوع وضع الماء على رجلك،",
+        "end_time": 1065.818,
+        "formatted_timestamp": "17:30",
+        "highlighted_content": null,
+        "id": 25525027,
+        "start_time": 1050.726,
+        "url": "https://faqieh.com/ar/media/631505?t=1050.726"
+      },
+      {
+        "content": "فكيف تتوضأ هذه المريضة؟ فأقول وبالله التوفيق قال تعالى: فاتقوا الله ما استطعتم فتتوضأ وضوءها عادي للصلاة وتأتي عند الرجل لها أن تمسح عليه تمسح على رجلها قياسا على الجبيرة والعذر.",
+        "end_time": 1088.538,
+        "formatted_timestamp": "17:45",
+        "highlighted_content": null,
+        "id": 25525028,
+        "start_time": 1065.99,
+        "url": "https://faqieh.com/ar/media/631505?t=1065.99"
+      },
+      {
+        "content": "من قال: تضم مع الوضوء التيمم، ولا أرى كبير دليل على ذلك، لا أرى كبير دليل على ذلك، لكن عليها أن تتوضأ وضوءها من غسل الوجه واليدين ومسح الرأس،",
+        "end_time": 1105.936,
+        "formatted_timestamp": "18:08",
+        "highlighted_content": null,
+        "id": 25525029,
+        "start_time": 1088.902,
+        "url": "https://faqieh.com/ar/media/631505?t=1088.902"
+      },
+      {
+        "content": "وعند القدم إذا كان ممنوع غسل الرجلين فهنا لها أن تمسح عليهما مسحا خفيفا إن كان يصح ذلك طبيا ولا شيء عليها ووضوءها صحيح.",
+        "end_time": 1121.434,
+        "formatted_timestamp": "18:25",
+        "highlighted_content": null,
+        "id": 25525030,
+        "start_time": 1105.936,
+        "url": "https://faqieh.com/ar/media/631505?t=1105.936"
+      },
+      {
+        "content": "يقول نحن في محافظات أخرى غير القاهرة لكن المؤذن يؤذن على أذان القاهرة ونصوم ونفطر على أذان القاهرة فهل هذا صحيح؟ أقول وبالله التوفيق",
+        "end_time": 1137.53,
+        "formatted_timestamp": "18:42",
+        "highlighted_content": null,
+        "id": 25525031,
+        "start_time": 1122.246,
+        "url": "https://faqieh.com/ar/media/631505?t=1122.246"
+      },
+      {
+        "content": "ان كان الفرق التوقيت فرقا يسيرا كثواني 30 ثانيه و20 ثانيه ودقيقه فهذا امر يسير. وهذا هذه الدقه المتناهيه لم تكن معروفه يعني الرسول صلى الله عليه وسلم يقول نحن امه امية لكن اذا كان الفرق كبيرا خمس دقائق",
+        "end_time": 1157.68,
+        "formatted_timestamp": "18:57",
+        "highlighted_content": null,
+        "id": 25525032,
+        "start_time": 1137.926,
+        "url": "https://faqieh.com/ar/media/631505?t=1137.926"
+      },
+      {
+        "content": "ست دقائق وسبع دقائق لا هنا يجب الالتزام بتوقيت البلد الذي انا فيه اذا كان الفرق كبيرا فيجب الالتزام",
+        "end_time": 1172.96,
+        "formatted_timestamp": "19:17",
+        "highlighted_content": null,
+        "id": 25525033,
+        "start_time": 1157.68,
+        "url": "https://faqieh.com/ar/media/631505?t=1157.68"
+      },
+      {
+        "content": "بتوقيت البلد الذي نحن، أما الثواني القليلة وغير ذلك فهذا أمر يسير لا عبرة به، هذا",
+        "end_time": 1184.122,
+        "formatted_timestamp": "19:32",
+        "highlighted_content": null,
+        "id": 25525034,
+        "start_time": 1172.96,
+        "url": "https://faqieh.com/ar/media/631505?t=1172.96"
+      },
+      {
+        "content": "وأسأل الله سبحانه وتعالى في ختام هذه الحلقة أن يفقهنا وإياكم في الدين وأن يعلمنا كتابه وسنة رسوله الأمين نسأل الله تبارك وتعالى أن يغفر لنا ذنوبنا كلها جلها ودقها سرها وعلانيتها",
+        "end_time": 1200.89,
+        "formatted_timestamp": "19:44",
+        "highlighted_content": null,
+        "id": 25525035,
+        "start_time": 1184.358,
+        "url": "https://faqieh.com/ar/media/631505?t=1184.358"
+      },
+      {
+        "content": "نسأله التوفيق والسداد في القول والعمل. اللهم آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار. وصلى اللهم على نبينا محمد وعلى آله والسلام عليكم ورحمة الله وبركاته.",
+        "end_time": 1220.688,
+        "formatted_timestamp": "20:00",
+        "highlighted_content": null,
+        "id": 25525036,
+        "start_time": 1200.934,
+        "url": "https://faqieh.com/ar/media/631505?t=1200.934"
+      }
+    ],
+    "segments_count": 73,
+    "url": "https://faqieh.com/ar/media/631505"
+  }
+}

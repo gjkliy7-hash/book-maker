@@ -1,0 +1,1808 @@
+# شرح روضة الناظر لفضيلة الشيخ سعد بن شايم الحضيري" بثًا مباشرًا
+
+{
+"data": {
+"download_urls": {
+"pdf": "https://faqieh. com/api/v1/media/902296/transcripts/ar/download. pdf"،
+"srt": "https://faqieh. com/api/v1/media/902296/transcripts/ar/download. srt"،
+"txt": "https://faqieh. com/api/v1/media/902296/transcripts/ar/download. txt"
+}،
+"language": "ar"،
+"medium_id": 902296،
+"segments": [
+{
+"content": "بسم الله الرحمن الرحيم الحمد لله والصلاة والسلام على رسول الله وعلى آله وصحبه ومن والاه"،
+"end_time": 11. 264،
+"formatted_timestamp": "0: 00"،
+"highlighted_content": null،
+"id": 23392689،
+"start_time": 0. 326،
+"url": "https://faqieh. com/ar/media/902296؟ t=0. 326"
+}،
+{
+"content": "اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علما يا كريم اللهم لا حول لنا ولا قوة إلا بك فأعنا وسددنا وألهم رشدنا وتول أمرنا وأغفر لنا ذنوبنا وتوفنا مسلمين وبعد أيها الإخوة"،
+"end_time": 29. 424،
+"formatted_timestamp": "0: 11"،
+"highlighted_content": null،
+"id": 23392690،
+"start_time": 11. 264،
+"url": "https://faqieh. com/ar/media/902296؟ t=11. 264"
+}،
+{
+"content": "في روضة الناظر درسنا اليوم في أول ما يتعلق بالأصل الثالث من أصول الفقه وهو الإجماع أصول الاستنباط الإجماع انتهينا"،
+"end_time": 48. 026،
+"formatted_timestamp": "0: 29"،
+"highlighted_content": null،
+"id": 23392691،
+"start_time": 29. 424،
+"url": "https://faqieh. com/ar/media/902296؟ t=29. 424"
+}،
+{
+"content": "الأول وهو ما يتعلق بالقرآن، والأصل الثاني وهو السنة، وما يتبع ذلك. درس اليوم في الإجماع وتحقيقه"،
+"end_time": 66. 682،
+"formatted_timestamp": "0: 48"،
+"highlighted_content": null،
+"id": 23392692،
+"start_time": 48. 486،
+"url": "https://faqieh. com/ar/media/902296؟ t=48. 486"
+}،
+{
+"content": "المصنف -رحمه الله- تعريف الإجماع ووجوده وإمكانية وجوده وحجيته وما يتبع ذلك من المباحث"،
+"end_time": 85. 402،
+"formatted_timestamp": "1: 06"،
+"highlighted_content": null،
+"id": 23392693،
+"start_time": 66. 694،
+"url": "https://faqieh. com/ar/media/902296؟ t=66. 694"
+}،
+{
+"content": "بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاه والسلام على اشرف الانبياء والمرسلين نبينا محمد عليه وعلى اله وصحبه اجمعين وبعد اللهم اغفر لنا ولشيخنا ولوالدينا ولجميع المسلمين امين قال المصنف رحمه الله"،
+"end_time": 105. 776،
+"formatted_timestamp": "1: 26"،
+"highlighted_content": null،
+"id": 23392694،
+"start_time": 86. 022،
+"url": "https://faqieh. com/ar/media/902296؟ t=86. 022"
+}،
+{
+"content": "الاصل الثالث الاجماع ومعنى الاجماع في اللغه الاتفاق يقال اجمعت الجماعه على كذا إذا اتفقوا عليه ويطلق بازاء تصميم العزم يقال اجمع فلان رايه"،
+"end_time": 125. 296،
+"formatted_timestamp": "1: 45"،
+"highlighted_content": null،
+"id": 23392695،
+"start_time": 105. 776،
+"url": "https://faqieh. com/ar/media/902296؟ t=105. 776"
+}،
+{
+"content": "على كذا إذا عزم عليه... إذا... إذا عزم عليه... ما فيه عندكم صمم... ما فيه؟ ها؟ صمم... ولا فيه حاجة..."،
+"end_time": 142. 33،
+"formatted_timestamp": "2: 05"،
+"highlighted_content": null،
+"id": 23392696،
+"start_time": 125. 296،
+"url": "https://faqieh. com/ar/media/902296؟ t=125. 296"
+}،
+{
+"content": "إذا صمم عزمه عليه. إذا صمم عزمه عليه. ما في حاشية عندك؟ لا يا شيخ. وأنت وش نسختك؟ طبعة المكية. أي القديمة. وأنت وش طبعتك؟ ثراء المتون. ولا ذكروا حاشية ولا شيء؟ لا. ماشي."،
+"end_time": 161. 946،
+"formatted_timestamp": "2: 22"،
+"highlighted_content": null،
+"id": 23392697،
+"start_time": 142. 438،
+"url": "https://faqieh. com/ar/media/902296؟ t=142. 438"
+}،
+{
+"content": "قال الله تعالى: فأجمعوا أمركم وشركائكم ومعنى الإجماع ومعنى الإجماع في الشرع اتفاق علماء العصر من أمة محمد صلى الله عليه وسلم على أمر من أمور الدين. هذا بالنسبة لتاريخ الإجماع، الإجماع"،
+"end_time": 182. 842،
+"formatted_timestamp": "2: 42"،
+"highlighted_content": null،
+"id": 23392698،
+"start_time": 162. 854،
+"url": "https://faqieh. com/ar/media/902296؟ t=162. 854"
+}،
+{
+"content": "أو الدليل الثالث من أدلة الفقه ولذلك المصنف رحمه الله ذكر الأدلة الأول القرآن ثم السنة ثم الإجماع ثم الأصل البراءة الأصلية ثم بعد مباحث ختم بالقياس"،
+"end_time": 213. 488،
+"formatted_timestamp": "3: 03"،
+"highlighted_content": null،
+"id": 23392699،
+"start_time": 183. 462،
+"url": "https://faqieh. com/ar/media/902296؟ t=183. 462"
+}،
+{
+"content": "لأنه فرع عن هذه الأصول، ويتساهل بعض العلماء ويتجوز ويجعل القياس دليلا رابعا، وهو في الحقيقة في معنى الدليل."،
+"end_time": 230. 33،
+"formatted_timestamp": "3: 33"،
+"highlighted_content": null،
+"id": 23392700،
+"start_time": 213. 488،
+"url": "https://faqieh. com/ar/media/902296؟ t=213. 488"
+}،
+{
+"content": "لأنه استنباط من هذه الأدلة مما دل عليه هذه الأدلة فمن سماه دليلا هو في أنه في معنى الأصل بمعنى الدليل ومن قد جعله لم يجعله دليلا وإنما جعله"،
+"end_time": 250. 064،
+"formatted_timestamp": "3: 50"،
+"highlighted_content": null،
+"id": 23392701،
+"start_time": 230. 342،
+"url": "https://faqieh. com/ar/media/902296؟ t=230. 342"
+}،
+{
+"content": " وسيلة للأصل، أو دليل على وجود الأصل، وهو الإلحاق، على كل هذا هو الأصل الثالث الإجماع، ثم عرفه بالتعريف اللغوي ثم التعريف الاصطلاحي."،
+"end_time": 272. 25،
+"formatted_timestamp": "4: 10"،
+"highlighted_content": null،
+"id": 23392702،
+"start_time": 250. 064،
+"url": "https://faqieh. com/ar/media/902296؟ t=250. 064"
+}،
+{
+"content": "الإتفاق اللغوي حده بأنه قال معنى الإجماع في اللغة الإتفاق، والمقصود بالإتفاق هو التوافق على الشيء وعدم الإختلاف فيه ما يضاد الإختلاف."،
+"end_time": 293. 21،
+"formatted_timestamp": "4: 33"،
+"highlighted_content": null،
+"id": 23392703،
+"start_time": 273. 702،
+"url": "https://faqieh. com/ar/media/902296؟ t=273. 702"
+}،
+{
+"content": "لأن الاتفاق يطلق على المصادفة، يقال قابله اتفاقا هكذا يعني دون موعد ويطلق على ما هو ضد"،
+"end_time": 315. 642،
+"formatted_timestamp": "4: 55"،
+"highlighted_content": null،
+"id": 23392704،
+"start_time": 295. 91،
+"url": "https://faqieh. com/ar/media/902296؟ t=295. 91"
+}،
+{
+"content": "الاختلاف كما هو مشهور ومعروف عند الناس ثم اورد قال يقال اجمعت الجماعه على كذا إذا اتفقوا عليه فهذا الاجماع في اصل اللغه وهذا هو الذي"،
+"end_time": 334. 608،
+"formatted_timestamp": "5: 15"،
+"highlighted_content": null،
+"id": 23392705،
+"start_time": 315. 974،
+"url": "https://faqieh. com/ar/media/902296؟ t=315. 974"
+}،
+{
+"content": "يوافق الأصل مع التعريف الشرعي، لأنه توافق العلماء واتفاق كلمتهم على الحكم."،
+"end_time": 349. 024،
+"formatted_timestamp": "5: 34"،
+"highlighted_content": null،
+"id": 23392706،
+"start_time": 334. 608،
+"url": "https://faqieh. com/ar/media/902296؟ t=334. 608"
+}،
+{
+"content": "ثم قال ويطلق يعني أيضا يأتي في اللغة بمعنى العزم يأتي في اللغة بمعنى العزم على الشيء قال ويطلق بإزاء أي بمقابلة تصميم العزم تصميم العزم"،
+"end_time": 367. 994،
+"formatted_timestamp": "5: 49"،
+"highlighted_content": null،
+"id": 23392707،
+"start_time": 349. 024،
+"url": "https://faqieh. com/ar/media/902296؟ t=349. 024"
+}،
+{
+"content": "يقال: أجمع فلان رأيه على كذا إذا صمم عزمه عليه. أجمع أمره."،
+"end_time": 378. 01،
+"formatted_timestamp": "6: 08"،
+"highlighted_content": null،
+"id": 23392708،
+"start_time": 368. 23،
+"url": "https://faqieh. com/ar/media/902296؟ t=368. 23"
+}،
+{
+"content": "ثم استدل بقوله تعالى: فأجمعوا شركائكم فأجمعوا أمركم وشركائكم ثم لا يكن عليكم ثم لا يكن أمركم عليكم غمة ثم اقضوا إلى ولا تنظرون على لسان نوح عليه السلام أجمعوا"،
+"end_time": 397. 776،
+"formatted_timestamp": "6: 18"،
+"highlighted_content": null،
+"id": 23392709،
+"start_time": 378. 022،
+"url": "https://faqieh. com/ar/media/902296؟ t=378. 022"
+}،
+{
+"content": "اجمعوا أمركم أي اعزموا أمركم على أمركم اعزموا على أمركم وكأنه والله أعلم هنا فيه حذف مضاف أي اجمعوا من الجمع"،
+"end_time": 417. 146،
+"formatted_timestamp": "6: 37"،
+"highlighted_content": null،
+"id": 23392710،
+"start_time": 397. 776،
+"url": "https://faqieh. com/ar/media/902296؟ t=397. 776"
+}،
+{
+"content": "ويكون: اجتمعوا في أمركم أنتم وشركائكم. ثم لا يكن أمركم عليكم غمة عند لا تختلفوا."،
+"end_time": 431. 952،
+"formatted_timestamp": "6: 58"،
+"highlighted_content": null،
+"id": 23392711،
+"start_time": 418. 918،
+"url": "https://faqieh. com/ar/media/902296؟ t=418. 918"
+}،
+{
+"content": "ويختفي عليكم الأمر ثم أطلوا إلى بما عزمتم عليه ولا تنذرون يعني أني توكلت على الله هذا المعنى المهم أنه يأتي بمعنى العزم كما في الحديث"،
+"end_time": 447. 706،
+"formatted_timestamp": "7: 11"،
+"highlighted_content": null،
+"id": 23392712،
+"start_time": 431. 952،
+"url": "https://faqieh. com/ar/media/902296؟ t=431. 952"
+}،
+{
+"content": "كما في الحديث لا صيام لمن لم يجمع الصيام من الذي يجمع يعزم عليه رواه حديث عائشه وحديث أيضاً حفصه لكن هذا اللفظ من حديث عائشه في المسند وعند النسائي فيكون بمعنى العزم ياتي لكن"،
+"end_time": 467. 504،
+"formatted_timestamp": "7: 27"،
+"highlighted_content": null،
+"id": 23392713،
+"start_time": 447. 75،
+"url": "https://faqieh. com/ar/media/902296؟ t=447. 75"
+}،
+{
+"content": "هل إطلاقه على العزم وعلى الاتفاق من باب المشترك اللفظي أو من باب الحقيقة والمجاز؟ هذا محل خلاف بين العلماء"،
+"end_time": 487. 45،
+"formatted_timestamp": "7: 47"،
+"highlighted_content": null،
+"id": 23392714،
+"start_time": 467. 504،
+"url": "https://faqieh. com/ar/media/902296؟ t=467. 504"
+}،
+{
+"content": "وذهب بعض العلماء إلى ان العزم مثل ما ذكرنا لكم ان العزم ايش يرجع إلى الاتفاق إذا عزم الامر جمع امره فكانت القضيه راجعه إلى اجتماع الشيء اجتماع الراي اجتماع إذا كانوا جماعه إذا كان شخصا عزم على شيء جمع امره عليه ولم"،
+"end_time": 511. 12،
+"formatted_timestamp": "8: 08"،
+"highlighted_content": null،
+"id": 23392715،
+"start_time": 488. 23،
+"url": "https://faqieh. com/ar/media/902296؟ t=488. 23"
+}،
+{
+"content": "يتشتت فهو في الحقيقة العزم راجع إلى الاتفاق كما قال الباقلاني وغيره هذا من حيث"،
+"end_time": 523. 034،
+"formatted_timestamp": "8: 31"،
+"highlighted_content": null،
+"id": 23392716،
+"start_time": 511. 12،
+"url": "https://faqieh. com/ar/media/902296؟ t=511. 12"
+}،
+{
+"content": "أو الحد اللغوي أما الحد الشرعي أو الاصطلاحي فيقول المصنف ومعنى الإجماع في الشرع اتفاق علماء العصر من أمة محمد صلى الله عليه وسلم على أمر من أمور الدين فذكر ألفاظ"،
+"end_time": 542. 8،
+"formatted_timestamp": "8: 43"،
+"highlighted_content": null،
+"id": 23392717،
+"start_time": 523. 046،
+"url": "https://faqieh. com/ar/media/902296؟ t=523. 046"
+}،
+{
+"content": "فيها محترزات تخرج ما سواه في المفهوم في مفهوم المخالفة، فقوله اتفاق يخرج الاختلاف، بمعنى الاتحاد وعدم الاختلاف."،
+"end_time": 559. 066،
+"formatted_timestamp": "9: 02"،
+"highlighted_content": null،
+"id": 23392718،
+"start_time": 542. 8،
+"url": "https://faqieh. com/ar/media/902296؟ t=542. 8"
+}،
+{
+"content": "علماء العصر المقصود بعلماء العصر العلماء المجتهدين لان المصنف سياتي ويقول فان الذين يعتبر قولهم في الاجماع هم العلماء المجتهدون هذا مراده لان هناك علماء لا يكونون"،
+"end_time": 578. 992،
+"formatted_timestamp": "9: 19"،
+"highlighted_content": null،
+"id": 23392719،
+"start_time": 559. 238،
+"url": "https://faqieh. com/ar/media/902296؟ t=559. 238"
+}،
+{
+"content": "المجتهدين يعني يسمون علماء مجازا وإن كان كلام المصنف من حيث المعنى الصحيح ليس عليه استدراك يعني لا يقال لماذا ما قال العلماء المجتهدين لأن لفظة العلماء كافية"،
+"end_time": 600. 634،
+"formatted_timestamp": "9: 38"،
+"highlighted_content": null،
+"id": 23392720،
+"start_time": 578. 992،
+"url": "https://faqieh. com/ar/media/902296؟ t=578. 992"
+}،
+{
+"content": "لأنه كما قال بن عبد البر، أجمع العلماء على أن المقلد ليس بعالم، فمعناه أن العالم هو المجتهد."،
+"end_time": 613. 402،
+"formatted_timestamp": "10: 01"،
+"highlighted_content": null،
+"id": 23392721،
+"start_time": 601. 35،
+"url": "https://faqieh. com/ar/media/902296؟ t=601. 35"
+}،
+{
+"content": "فإذن، وهذا حكاها ابن عبد البر إجماعا، كما في بيان العلم، وحكاها عن ابن القيم،"،
+"end_time": 621. 626،
+"formatted_timestamp": "10: 13"،
+"highlighted_content": null،
+"id": 23392722،
+"start_time": 613. 67،
+"url": "https://faqieh. com/ar/media/902296؟ t=613. 67"
+}،
+{
+"content": "فإذن قول المصنف اتفاق علماء العصر يعني بالعلماء المجتهدين وليس في لفظه قصور وقد بينهم فيما يأتي"،
+"end_time": 634. 618،
+"formatted_timestamp": "10: 21"،
+"highlighted_content": null،
+"id": 23392723،
+"start_time": 621. 798،
+"url": "https://faqieh. com/ar/media/902296؟ t=621. 798"
+}،
+{
+"content": "والمراد بالعلماء هنا علماء الشرع وليس علماء اللغة أو علماء الصنائع أو علماء..."،
+"end_time": 648. 826،
+"formatted_timestamp": "10: 34"،
+"highlighted_content": null،
+"id": 23392724،
+"start_time": 634. 726،
+"url": "https://faqieh. com/ar/media/902296؟ t=634. 726"
+}،
+{
+"content": "أو علماء الكلام، فهؤلاء ليس لهم في بيان الأحكام الشرعية قدرة،"،
+"end_time": 661. 178،
+"formatted_timestamp": "10: 49"،
+"highlighted_content": null،
+"id": 23392725،
+"start_time": 649. 222،
+"url": "https://faqieh. com/ar/media/902296؟ t=649. 222"
+}،
+{
+"content": "لو أتيت بعالم في علوم الكلام مثلا وليس عالما بالشرع لا يمكن أن يستنبط حكما شرعيا من الكتاب والسنة لا يستطيع إلا إذا كان عالما في الشرع كذلك لو أتيت بعالم في النحو متخصص لا يستطيع"،
+"end_time": 682. 138،
+"formatted_timestamp": "11: 02"،
+"highlighted_content": null،
+"id": 23392726،
+"start_time": 662. 15،
+"url": "https://faqieh. com/ar/media/902296؟ t=662. 15"
+}،
+{
+"content": "استنباط الأحكام الشرعية لأنه لابد أن يكون فيه من القدرة على الاجتهاد الشرعي بآلته، وهذه لا يستطيعها إلا علماء الشرع."،
+"end_time": 697. 376،
+"formatted_timestamp": "11: 22"،
+"highlighted_content": null،
+"id": 23392727،
+"start_time": 682. 214،
+"url": "https://faqieh. com/ar/media/902296؟ t=682. 214"
+}،
+{
+"content": "الذين جمعوا شروط المجتهدين الذي يبحثها الأصوليون في آخر ما يتعلق بصفة المجتهد."،
+"end_time": 711. 568،
+"formatted_timestamp": "11: 37"،
+"highlighted_content": null،
+"id": 23392728،
+"start_time": 697. 376،
+"url": "https://faqieh. com/ar/media/902296؟ t=697. 376"
+}،
+{
+"content": "لذلك يذكرون صفة المجتهد والمقلد والمفتي إلى آخره.. اتفاق علماء العصر هنا قال علماء العصر \"ليخرج\""،
+"end_time": 730. 426،
+"formatted_timestamp": "11: 51"،
+"highlighted_content": null،
+"id": 23392729،
+"start_time": 711. 568،
+"url": "https://faqieh. com/ar/media/902296؟ t=711. 568"
+}،
+{
+"content": "ليخرج من ليس بتلك الحالة من العلماء ولو كان عالما في ثاني حال."،
+"end_time": 742. 362،
+"formatted_timestamp": "12: 10"،
+"highlighted_content": null،
+"id": 23392730،
+"start_time": 730. 79،
+"url": "https://faqieh. com/ar/media/902296؟ t=730. 79"
+}،
+{
+"content": "يعني طالب العلم إذا لم يبلغ رتبة الاجتهاد وكان موجودا وقت نزول النازلة وقت نزول المسألة ليس له رأي لأنه لم يبلغ رتبة الاجتهاد"،
+"end_time": 760. 922،
+"formatted_timestamp": "12: 22"،
+"highlighted_content": null،
+"id": 23392731،
+"start_time": 742. 502،
+"url": "https://faqieh. com/ar/media/902296؟ t=742. 502"
+}،
+{
+"content": "فاتفقوا العلماء، ثم إنه بعد مضي زمن بلغ رتبة الاجتهاد."،
+"end_time": 770. 458،
+"formatted_timestamp": "12: 40"،
+"highlighted_content": null،
+"id": 23392732،
+"start_time": 760. 966،
+"url": "https://faqieh. com/ar/media/902296؟ t=760. 966"
+}،
+{
+"content": "وهو علماء أكبر منه أبلغ في العلم لا زالوا أحياء وأدرك الرتبة"،
+"end_time": 786. 394،
+"formatted_timestamp": "12: 51"،
+"highlighted_content": null،
+"id": 23392733،
+"start_time": 771. 526،
+"url": "https://faqieh. com/ar/media/902296؟ t=771. 526"
+}،
+{
+"content": "وبعد اتفاقهم على تلك المسألة. هذه جمهور العلماء على أنه لا عبرة بحاله"،
+"end_time": 804. 544،
+"formatted_timestamp": "13: 07"،
+"highlighted_content": null،
+"id": 23392734،
+"start_time": 787. 686،
+"url": "https://faqieh. com/ar/media/902296؟ t=787. 686"
+}،
+{
+"content": "لأن الإجماع قد انعقد قبل بلوغه رتبة الاجتهاد وانتهى فلو جاء وقال إني أخالف في هذه المسألة والعلماء موجودون"،
+"end_time": 824. 506،
+"formatted_timestamp": "13: 24"،
+"highlighted_content": null،
+"id": 23392735،
+"start_time": 804. 544،
+"url": "https://faqieh. com/ar/media/902296؟ t=804. 544"
+}،
+{
+"content": "فهل يعتبر قوله؟ الجمهور يقول لا خلافا للحنابلة. الحنابلة يشترطون في انعقادهم انقراض الجيل، يعني لو فرض أن علماء العصر عشرة أشخاص"،
+"end_time": 843. 322،
+"formatted_timestamp": "13: 45"،
+"highlighted_content": null،
+"id": 23392736،
+"start_time": 825. 478،
+"url": "https://faqieh. com/ar/media/902296؟ t=825. 478"
+}،
+{
+"content": "ثم نزلت نازلة فاجتمعوا لها واتفقوا على أن حكمها كذا وكذا الحل مثلا أنها حلال"،
+"end_time": 859. 44،
+"formatted_timestamp": "14: 04"،
+"highlighted_content": null،
+"id": 23392737،
+"start_time": 844. 038،
+"url": "https://faqieh. com/ar/media/902296؟ t=844. 038"
+}،
+{
+"content": "وليس طبعا اتفاقهم اعتباطا له بالأدلة والاجتهاد، نظروا فيها وكذا."،
+"end_time": 868. 208،
+"formatted_timestamp": "14: 19"،
+"highlighted_content": null،
+"id": 23392738،
+"start_time": 859. 44،
+"url": "https://faqieh. com/ar/media/902296؟ t=859. 44"
+}،
+{
+"content": "الجمهور يقولون لحظة اتفاقهم وانفصالهم على هذا الحكم انعقد الإجماع لأن الله لا يجمع الأمة على ضلالة وهذا هو الصحيح الحنابلة يقولون لا"،
+"end_time": 886. 458،
+"formatted_timestamp": "14: 28"،
+"highlighted_content": null،
+"id": 23392739،
+"start_time": 868. 208،
+"url": "https://faqieh. com/ar/media/902296؟ t=868. 208"
+}،
+{
+"content": "لا يستقر حتى يموت هؤلاء، يموت وقد يعني لم يرجع أحد منهم عن رأيه،"،
+"end_time": 900. 4،
+"formatted_timestamp": "14: 47"،
+"highlighted_content": null،
+"id": 23392740،
+"start_time": 887. 046،
+"url": "https://faqieh. com/ar/media/902296؟ t=887. 046"
+}،
+{
+"content": "بمعنى لو أن شخصاً منهم بعد مدة بعد سنة سنتين غير رأيه يكون انتقض الإجماع أو بمعنى آخر يكون لم يستقر وهذا قول مرجوح لماذا لأنه يفضي إلى أنه"،
+"end_time": 920. 314،
+"formatted_timestamp": "15: 00"،
+"highlighted_content": null،
+"id": 23392741،
+"start_time": 900. 4،
+"url": "https://faqieh. com/ar/media/902296؟ t=900. 4"
+}،
+{
+"content": "اجتمعت الأمة فترة من الزمان على ضلالة يفضي إلى هذا، وهذا غير صحيح، فإذن يكون قوله علماء العصر"،
+"end_time": 936. 186،
+"formatted_timestamp": "15: 20"،
+"highlighted_content": null،
+"id": 23392742،
+"start_time": 920. 422،
+"url": "https://faqieh. com/ar/media/902296؟ t=920. 422"
+}،
+{
+"content": "على المذهب يُحمل على شرطهم وهو أن يبقوا على قولهم حتى ينقرض ذلك."،
+"end_time": 948. 09،
+"formatted_timestamp": "15: 36"،
+"highlighted_content": null،
+"id": 23392743،
+"start_time": 936. 55،
+"url": "https://faqieh. com/ar/media/902296؟ t=936. 55"
+}،
+{
+"content": "ومما استدركوا عليهم، قالوا: إنه يلزم لو أن هؤلاء العلماء بقي منهم مات،"،
+"end_time": 959. 616،
+"formatted_timestamp": "15: 49"،
+"highlighted_content": null،
+"id": 23392744،
+"start_time": 949. 67،
+"url": "https://faqieh. com/ar/media/902296؟ t=949. 67"
+}،
+{
+"content": "أكثرهم وبقي شخص طال عمره 50 سنة بعد ذلك الاجتماع الإجماع ها سيبقى الأمر معلقا ها مدة هذه المدة"،
+"end_time": 973. 536،
+"formatted_timestamp": "15: 59"،
+"highlighted_content": null،
+"id": 23392745،
+"start_time": 959. 616،
+"url": "https://faqieh. com/ar/media/902296؟ t=959. 616"
+}،
+{
+"content": "فلو رجع عن رأيه انتقض الإجماع أو بمعنى آخر تبين أنه لم يستقر فلو أن أحدا من أهل العلم اللاحقين بلغ رتبة الاجتهاد سيدخل في"،
+"end_time": 991. 77،
+"formatted_timestamp": "16: 13"،
+"highlighted_content": null،
+"id": 23392746،
+"start_time": 973. 536،
+"url": "https://faqieh. com/ar/media/902296؟ t=973. 536"
+}،
+{
+"content": "في هذه المسألة يقال له ما تقول فيجوز له ان يخالف لماذا؟ لان أهل القرن أو أهل الاجماع بقي منهم باقي لم يستقر فيخالفهم صورت الصوره؟ أي"،
+"end_time": 1011. 04،
+"formatted_timestamp": "16: 32"،
+"highlighted_content": null،
+"id": 23392747،
+"start_time": 992. 006،
+"url": "https://faqieh. com/ar/media/902296؟ t=992. 006"
+}،
+{
+"content": "فيخالف فعند ذلك لا ينعقد الإجماع ثم ننتظر حتى يخا.. يعني لو وافقهم أيضا لو فرض أنه هذا"،
+"end_time": 1026. 96،
+"formatted_timestamp": "16: 51"،
+"highlighted_content": null،
+"id": 23392748،
+"start_time": 1011. 04،
+"url": "https://faqieh. com/ar/media/902296؟ t=1011. 04"
+}،
+{
+"content": "النابغ الجديد وافق الإجماع وعاش 100 سنة يعني كمل بعد ال50 50 فظهر آخر ووافق الإجماع نقول لا زال لم يستقر"،
+"end_time": 1046. 618،
+"formatted_timestamp": "17: 06"،
+"highlighted_content": null،
+"id": 23392749،
+"start_time": 1026. 96،
+"url": "https://faqieh. com/ar/media/902296؟ t=1026. 96"
+}،
+{
+"content": "حتى ولو فرض يتوافقون ويلزم من هذا أن الإجماعات الموجودة ما دام العلماء لا يخلو لا يخلي الله الأرض من قائم الله بحجة كل ما يأتي عالم يوافق من قبله ويبقى إيش؟"،
+"end_time": 1063. 36،
+"formatted_timestamp": "17: 26"،
+"highlighted_content": null،
+"id": 23392750،
+"start_time": 1046. 822،
+"url": "https://faqieh. com/ar/media/902296؟ t=1046. 822"
+}،
+{
+"content": "إلى الآن لم يستقر الإجماع. هذا مما علقوه على هذا القول."،
+"end_time": 1072. 058،
+"formatted_timestamp": "17: 43"،
+"highlighted_content": null،
+"id": 23392751،
+"start_time": 1063. 36،
+"url": "https://faqieh. com/ar/media/902296؟ t=1063. 36"
+}،
+{
+"content": "على كل الراجح وقول الجمهور أنه لحظه وقوع الاجماع وانفضاض المجلس لانه عاملوه معامله ايش؟ خيار المجلس لانه قد يكون وهو في المجلس لا زال يغير رايه يجتهد لانه يلزمهم ان"،
+"end_time": 1093. 808،
+"formatted_timestamp": "17: 54"،
+"highlighted_content": null،
+"id": 23392752،
+"start_time": 1074. 054،
+"url": "https://faqieh. com/ar/media/902296؟ t=1074. 054"
+}،
+{
+"content": "ان كانوا مجتمعين ترى بالمناسبه ليست القضيه بالضروره يكونوا مجتمعين في مجلس واحد لا نادر جدا ان يكون الاجماعات تكون بهذه الطريقه وهي الحقيقه ان جماعات ان تنزل النازله فيفتي فيها هذا ويفتي فيها هذا ويجتهد بمفرده ثم"،
+"end_time": 1113. 328،
+"formatted_timestamp": "18: 13"،
+"highlighted_content": null،
+"id": 23392753،
+"start_time": 1093. 808،
+"url": "https://faqieh. com/ar/media/902296؟ t=1093. 808"
+}،
+{
+"content": "ثم يعرف أنهم توافقوا فيقال أجمعوا واضح؟ فإذا تبين لنا أنهم توافقوا خلاص لا يشترط أن ينقرض ذلك الجيل أو العصر"،
+"end_time": 1131. 962،
+"formatted_timestamp": "18: 33"،
+"highlighted_content": null،
+"id": 23392754،
+"start_time": 1113. 328،
+"url": "https://faqieh. com/ar/media/902296؟ t=1113. 328"
+}،
+{
+"content": "علماء العصر ماذا قال من أمة محمد صلى الله عليه وسلم يخرج إجماع غير هذه الأمة لأن الإجماع من خصائص هذه الأمة الإجماع من خصائص هذه الأمة"،
+"end_time": 1149. 744،
+"formatted_timestamp": "18: 52"،
+"highlighted_content": null،
+"id": 23392755،
+"start_time": 1132. 518،
+"url": "https://faqieh. com/ar/media/902296؟ t=1132. 518"
+}،
+{
+"content": "وليس الأمم السابقة ليس لها إجماع لا عبرة بإجماعها لأن النصارى أجمعوا أن عيسى ابن الله بعدما انقرض الجيل الأول من الحواريين وأتباعهم بقي طائفة تقول هذا نقول أن هذا إجماع هذا مو بإجماع"،
+"end_time": 1169. 626،
+"formatted_timestamp": "19: 09"،
+"highlighted_content": null،
+"id": 23392756،
+"start_time": 1149. 744،
+"url": "https://faqieh. com/ar/media/902296؟ t=1149. 744"
+}،
+{
+"content": "وهذه تنبني على مسألة وهي الاتفاق بعد الاختلاف. إذا اختلف العلماء على قولين ثم بعد ذلك بعد زمان انقرض القائل بالقول الأول وبقي القائل بالقول الثاني وبقي هذا القول والثاني هجر."،
+"end_time": 1194. 682،
+"formatted_timestamp": "19: 29"،
+"highlighted_content": null،
+"id": 23392757،
+"start_time": 1169. 926،
+"url": "https://faqieh. com/ar/media/902296؟ t=1169. 926"
+}،
+{
+"content": "فهذا هل يعد الثاني إجماعاً؟ هذه تبقى مسألة. الجمهور على أنه لا يكون إجماعاً لأن الخلاف كان، لكن تظهر الحجة ورجحان الحجية، بالمناسبة ترى غير الإجماع."،
+"end_time": 1212. 176،
+"formatted_timestamp": "19: 55"،
+"highlighted_content": null،
+"id": 23392758،
+"start_time": 1195. 558،
+"url": "https://faqieh. com/ar/media/902296؟ t=1195. 558"
+}،
+{
+"content": "قد يكون الأغلب والجمهور حجة ولا يكون إجماعاً وتكون الحجة أحياناً بالإجماع السكوتي ولا يعده كثير من العلماء إجماعاً"،
+"end_time": 1225. 882،
+"formatted_timestamp": "20: 12"،
+"highlighted_content": null،
+"id": 23392759،
+"start_time": 1212. 176،
+"url": "https://faqieh. com/ar/media/902296؟ t=1212. 176"
+}،
+{
+"content": "وقد يكون الحجة بالقياس ولا يكون إجماعا إلى آخره المهم أنه قد يكون حجة إذا انقرض القائل بذلك القول الأول يكون هجره ها"،
+"end_time": 1244. 922،
+"formatted_timestamp": "20: 26"،
+"highlighted_content": null،
+"id": 23392760،
+"start_time": 1226. 438،
+"url": "https://faqieh. com/ar/media/902296؟ t=1226. 438"
+}،
+{
+"content": "لأنه لن يكون حجة باعتبار أن الله لا يخلي الأرض من قائم لله بحجة. هذه مسألة أخرى، لكن الإجماع لابد أن يكون من أمة محمد صلى الله عليه وسلم."،
+"end_time": 1263. 738،
+"formatted_timestamp": "20: 45"،
+"highlighted_content": null،
+"id": 23392761،
+"start_time": 1245. 19،
+"url": "https://faqieh. com/ar/media/902296؟ t=1245. 19"
+}،
+{
+"content": "فلو فرض أنه ما بقي إلا عالم واحد مجتهد، ونزلت نازلة وأفتى بها، فهذا إجماع."،
+"end_time": 1280. 442،
+"formatted_timestamp": "21: 04"،
+"highlighted_content": null،
+"id": 23392762،
+"start_time": 1264. 326،
+"url": "https://faqieh. com/ar/media/902296؟ t=1264. 326"
+}،
+{
+"content": "إجماع لأن الله سماه القائم به حجة في قوله عز وجل: إن إبراهيم كان أمة قانتا للا أمة فهو كالأمة الرجل الإمام الأمة بمعنى أنه يؤتم به"،
+"end_time": 1298. 714،
+"formatted_timestamp": "21: 21"،
+"highlighted_content": null،
+"id": 23392763،
+"start_time": 1281. 222،
+"url": "https://faqieh. com/ar/media/902296؟ t=1281. 222"
+}،
+{
+"content": "على كلٍّ، اعتبار الإجماع دليلاً شرعياً فهو من خصائص هذه الأمة، وهو بالحقيقة"،
+"end_time": 1317. 338،
+"formatted_timestamp": "21: 40"،
+"highlighted_content": null،
+"id": 23392764،
+"start_time": 1300. 55،
+"url": "https://faqieh. com/ar/media/902296؟ t=1300. 55"
+}،
+{
+"content": "دليل كما سيأتي بيانه، ولا يكون دليلا إلا على أصل، إما بنص قرآني أو بنص حديثي،"،
+"end_time": 1331. 546،
+"formatted_timestamp": "21: 57"،
+"highlighted_content": null،
+"id": 23392765،
+"start_time": 1317. 606،
+"url": "https://faqieh. com/ar/media/902296؟ t=1317. 606"
+}،
+{
+"content": "أو بمعنى أصح عبارة إما بنقل قرآني أو بنقل حديثي لأن دلالة القرآن والسنة إما بالنص وإما بالظاهر من حيث الدلالة"،
+"end_time": 1347. 93،
+"formatted_timestamp": "22: 12"،
+"highlighted_content": null،
+"id": 23392766،
+"start_time": 1332. 358،
+"url": "https://faqieh. com/ar/media/902296؟ t=1332. 358"
+}،
+{
+"content": "وإما معنى عام في الشريعة، دخل تحت عام بما أنه كان شيء طيب لا خبث فيه فيدخل تحت عموم ويحل لهم طيباته فهو ايش؟ طيب."،
+"end_time": 1367. 514،
+"formatted_timestamp": "22: 28"،
+"highlighted_content": null،
+"id": 23392767،
+"start_time": 1348. 742،
+"url": "https://faqieh. com/ar/media/902296؟ t=1348. 742"
+}،
+{
+"content": "فيكون وأجمع العلماء على حله لدخوله تحت هذا المعنى فهو إجماع فهو داخل في أصل وهذا وأيضا قد يكون على قياس"،
+"end_time": 1383. 386،
+"formatted_timestamp": "22: 48"،
+"highlighted_content": null،
+"id": 23392768،
+"start_time": 1368. 582،
+"url": "https://faqieh. com/ar/media/902296؟ t=1368. 582"
+}،
+{
+"content": "ومن الغلط أن يظن ظان أن العلماء ممكن أن يجمعوا على شيء ليس له دليل من النقل أو ما يلحق بالنقل من القياس هذا غلط لأن لا يمكن أن يجتمعوا اعتباطا لابد أن يكون لهم أصل إما دليل من القرآن"،
+"end_time": 1404. 928،
+"formatted_timestamp": "23: 05"،
+"highlighted_content": null،
+"id": 23392769،
+"start_time": 1385. 03،
+"url": "https://faqieh. com/ar/media/902296؟ t=1385. 03"
+}،
+{
+"content": "سواء بنص أو ظاهر أو عموم أو اطلاق أو بنص من السنه أو ظاهر أو عموم أو اطلاق أو بالحاق بهما من القياس على الاصل أو بالبراءه الاصليه لان البراءه الاصليه دل عليها القرآن دل عليها"،
+"end_time": 1424. 592،
+"formatted_timestamp": "23: 24"،
+"highlighted_content": null،
+"id": 23392770،
+"start_time": 1404. 928،
+"url": "https://faqieh. com/ar/media/902296؟ t=1404. 928"
+}،
+{
+"content": "القرآن والسنه. السنه من القرآن قول الله عز وجل لا تسالوا عن اشياء تبدو لكم تسوءكم عفى الله عنها. عفى سكت العفو ولذلك قال النبي صلى الله عليه وسلم وما سكت الله عنه فهو عفو فاقبلوا من الله عافيته."،
+"end_time": 1443. 968،
+"formatted_timestamp": "23: 44"،
+"highlighted_content": null،
+"id": 23392771،
+"start_time": 1424. 592،
+"url": "https://faqieh. com/ar/media/902296؟ t=1424. 592"
+}،
+{
+"content": "المسكوت عنه عفو قوله عز وجل هو الذي خلق لكم ما في الارض جميعا خلقها لكم يدل على ايش؟ الاباحه اللام هذه لكم لام الاباحه قوله قل من حرم زينه الله التي أخرج لعباده والطيبات من أخرج لعباده"،
+"end_time": 1463. 866،
+"formatted_timestamp": "24: 03"،
+"highlighted_content": null،
+"id": 23392772،
+"start_time": 1443. 968،
+"url": "https://faqieh. com/ar/media/902296؟ t=1443. 968"
+}،
+{
+"content": "لاحظت؟ \"والطيبات من الرزق الطيب، قل هي للذين آمنوا في الحياة الدنيا لله المباحة لهم\""،
+"end_time": 1475. 162،
+"formatted_timestamp": "24: 24"،
+"highlighted_content": null،
+"id": 23392773،
+"start_time": 1464. 806،
+"url": "https://faqieh. com/ar/media/902296؟ t=1464. 806"
+}،
+{
+"content": "وفي الحديث عن النبي صلى الله عليه وسلم قال الله تعالى: «أيما مال نحلته عبدي فهو له حلال»"،
+"end_time": 1485. 402،
+"formatted_timestamp": "24: 35"،
+"highlighted_content": null،
+"id": 23392774،
+"start_time": 1475. 366،
+"url": "https://faqieh. com/ar/media/902296؟ t=1475. 366"
+}،
+{
+"content": "لكن أي نحله بأنواع النحلات إما بالبيع والشراء وأحل الله البيع وإما بالإرث وإما بالهبة وإما بالزكاة إن كان من أهلها إلى غير ذلك مما هي أنواع الإباحة التمليك"،
+"end_time": 1506. 842،
+"formatted_timestamp": "24: 47"،
+"highlighted_content": null،
+"id": 23392775،
+"start_time": 1487. 59،
+"url": "https://faqieh. com/ar/media/902296؟ t=1487. 59"
+}،
+{
+"content": "فهذه أصل، فتجدهم يجمعون على شيء تريد أن تبحث عن نص خاص به، فإذا به داخل تحته قاعدة شرعية. هذه لابد أن تعرفها."،
+"end_time": 1522. 202،
+"formatted_timestamp": "25: 08"،
+"highlighted_content": null،
+"id": 23392776،
+"start_time": 1508. 038،
+"url": "https://faqieh. com/ar/media/902296؟ t=1508. 038"
+}،
+{
+"content": "والادله سيذكرها المصنف رحمه الله لكن مقصودنا الآن هو العنايه بالتعريف قال على أمر من أمور الدين هذا هو الاجماع لكن على أمر من أمور غير الدين لا بمعنى أنهم لو اجمعوا على طبعا أمور الدين ما يتعلق ب"،
+"end_time": 1543. 856،
+"formatted_timestamp": "25: 24"،
+"highlighted_content": null،
+"id": 23392777،
+"start_time": 1524. 102،
+"url": "https://faqieh. com/ar/media/902296؟ t=1524. 102"
+}،
+{
+"content": "العقائد ما يتعلق بالحل والحرمه الوجوب، الشرائع، العبادات، المعاملات إلخ. مما هو يتعلق به حكم شرعي من حيث الأحكام التكليفية أو الأحكام الوضعية."،
+"end_time": 1565. 306،
+"formatted_timestamp": "25: 43"،
+"highlighted_content": null،
+"id": 23392778،
+"start_time": 1543. 856،
+"url": "https://faqieh. com/ar/media/902296؟ t=1543. 856"
+}،
+{
+"content": "من حيث الأحكام التكليفية تعرفونها الخمسة الوجوب والاستحباب والتحريم والكراهة والإباحة الذي ينقل العلماء الحكم فيه يقول هذا مباح هذا حرام هذا كذا هذه أحكام تكليفية ألست عليكم السلام ورحمة الله"،
+"end_time": 1585. 584،
+"formatted_timestamp": "26: 05"،
+"highlighted_content": null،
+"id": 23392779،
+"start_time": 1565. 798،
+"url": "https://faqieh. com/ar/media/902296؟ t=1565. 798"
+}،
+{
+"content": "الأحكام الوضعية هي ما وضعها الشارع أسباباً أو شروطاً أو موانع للأحكام التكليفية"،
+"end_time": 1596. 442،
+"formatted_timestamp": "26: 25"،
+"highlighted_content": null،
+"id": 23392780،
+"start_time": 1585. 584،
+"url": "https://faqieh. com/ar/media/902296؟ t=1585. 584"
+}،
+{
+"content": "جعل دخول الوقت سببا لوجوب الصلاة، أقم الصلاة لدلوك الشمس فمن شهد منكم الشهر فليصوم، ها؟ وهكذا"،
+"end_time": 1609. 424،
+"formatted_timestamp": "26: 36"،
+"highlighted_content": null،
+"id": 23392781،
+"start_time": 1596. 902،
+"url": "https://faqieh. com/ar/media/902296؟ t=1596. 902"
+}،
+{
+"content": "هذه أسباب الشروط كذا لا يقبل وصلاه احدكم إذا احدث حتى يتوضا إذا قمت أنا والصلاه فاغسلوا وجوهكم إلى اخره فهذه الاحكام والصحه والفساد هذا بيع فاسد هذا بيع صحيح هذه صلاه فاسده هذه صلاه صحيحه من"،
+"end_time": 1629. 168،
+"formatted_timestamp": "26: 49"،
+"highlighted_content": null،
+"id": 23392782،
+"start_time": 1609. 424،
+"url": "https://faqieh. com/ar/media/902296؟ t=1609. 424"
+}،
+{
+"content": "من أدلة بضوابطها وقواعدها فهذه هذه ما يتعلق وما يتعلق بالاعتقادات ما يتعلق بالاعتقادات هذه أمور الدين"،
+"end_time": 1647. 546،
+"formatted_timestamp": "27: 09"،
+"highlighted_content": null،
+"id": 23392783،
+"start_time": 1629. 168،
+"url": "https://faqieh. com/ar/media/902296؟ t=1629. 168"
+}،
+{
+"content": "ومنها ما يتعلق بما يقول هذا سنه وهذا بدعه. كيف تعرف أنها سنه وبدعه إلا من الشريعه. بقي ما يخرج عنها مما ليس هو من أمور الدين مثل ايش؟ الاحكام النحويه. هذه ليست"،
+"end_time": 1667. 424،
+"formatted_timestamp": "27: 28"،
+"highlighted_content": null،
+"id": 23392784،
+"start_time": 1648. 294،
+"url": "https://faqieh. com/ar/media/902296؟ t=1648. 294"
+}،
+{
+"content": "يقول أجمع عليه العلماء وكذا هذا إجماع كذلك الحساب هذه أمور يتصرف بها المسلم وغير المسلم"،
+"end_time": 1682. 81،
+"formatted_timestamp": "27: 47"،
+"highlighted_content": null،
+"id": 23392785،
+"start_time": 1667. 424،
+"url": "https://faqieh. com/ar/media/902296؟ t=1667. 424"
+}،
+{
+"content": "المسلم وغير المسلم. الأحكام العقلية، الأحكام الكلامية... الخ فلذلك تجد هذه لا يشترط فيها الإجماع ولا يقال أنه ما دام أنه خالف شخص عالم فيها واجتهد لا يقال خالف الإجماع، واضح؟"،
+"end_time": 1708. 154،
+"formatted_timestamp": "28: 02"،
+"highlighted_content": null،
+"id": 23392786،
+"start_time": 1682. 886،
+"url": "https://faqieh. com/ar/media/902296؟ t=1682. 886"
+}،
+{
+"content": "فإذا هذه هذا شرط هذا التعريف وهذا هو ما يدخل فيه من محترزات لكن هنا كلمه ما قالها المصنف يدخلها العلماء ويذكرونها يقولون هي بعد وفاته صلى الله عليه وسلم"،
+"end_time": 1728. 208،
+"formatted_timestamp": "28: 28"،
+"highlighted_content": null،
+"id": 23392787،
+"start_time": 1708. 422،
+"url": "https://faqieh. com/ar/media/902296؟ t=1708. 422"
+}،
+{
+"content": "لا يجمع في حياته الشرع لا زال ينزل والنبي صلى الله عليه وسلم المبين لأحكام الشرع موجود فكيف يجمع الناس على حكم قد يكون في آخر أمره ينزل ما يغيره"،
+"end_time": 1746. 522،
+"formatted_timestamp": "28: 48"،
+"highlighted_content": null،
+"id": 23392788،
+"start_time": 1728. 208،
+"url": "https://faqieh. com/ar/media/902296؟ t=1728. 208"
+}،
+{
+"content": "واضح ما يتعلق بالنسخ ما يتعلق بالاحكام وهكذا فاذا لابد ان يضاف في التعريف بعد وفاته صلى الله عليه وسلم ولا شك أنه مقصود في بقصد المصنف لان هذا متفق عليه أنه لا اجماع"،
+"end_time": 1769. 104،
+"formatted_timestamp": "29: 06"،
+"highlighted_content": null،
+"id": 23392789،
+"start_time": 1746. 822،
+"url": "https://faqieh. com/ar/media/902296؟ t=1746. 822"
+}،
+{
+"content": "ايش؟ إلا بعد وفاته صلى الله عليه وسلم لان في حياته لم ياذن الله بشيء إلا بالرد إلى النبي صلى الله عليه وسلم والى وما اختلفتم فيه من شيء فردوه إلى الله والرسول ان كنتم تؤمنون بالله واليوم الاخر وهذا سياتينا"،
+"end_time": 1788. 624،
+"formatted_timestamp": "29: 29"،
+"highlighted_content": null،
+"id": 23392790،
+"start_time": 1769. 104،
+"url": "https://faqieh. com/ar/media/902296؟ t=1769. 104"
+}،
+{
+"content": "أيضا هو أنه دليل من أدلة الإجماع، نعم الآن سيتكلم على هل الإجماع يوجد موجود أو لا؟ كم باقي من الوقت؟ إذا في بركة"،
+"end_time": 1806. 362،
+"formatted_timestamp": "29: 48"،
+"highlighted_content": null،
+"id": 23392791،
+"start_time": 1788. 624،
+"url": "https://faqieh. com/ar/media/902296؟ t=1788. 624"
+}،
+{
+"content": "قال رحمه الله ووجوده متصور فإن الأمة مجمعة على جواب الصلاة على وجوب الصلوات الخمس وسائر أركان الإسلام وكيف يمتنع وكيف يمتنع تصوره والأمة كلها متعبدة بالنصوص"،
+"end_time": 1830. 8،
+"formatted_timestamp": "30: 07"،
+"highlighted_content": null،
+"id": 23392792،
+"start_time": 1807. 142،
+"url": "https://faqieh. com/ar/media/902296؟ t=1807. 142"
+}،
+{
+"content": "والأدلة القواطع ومعرضون للعقاب بمخالفتها وكما لا يمتنع اتفاقهم على الأكل والشرب لا يمتنع اتفاقهم على أمر من أمور الدين وإذا جاز اتفاق اليهود مع كثرتهم"،
+"end_time": 1850. 464،
+"formatted_timestamp": "30: 30"،
+"highlighted_content": null،
+"id": 23392793،
+"start_time": 1830. 8،
+"url": "https://faqieh. com/ar/media/902296؟ t=1830. 8"
+}،
+{
+"content": "على باطل فلما لا يجوز اتفاق أهل الحق عليه ويع طيب الآن هذا امكانيه الوجود لماذا يتكلم عنها الشيخ؟ لان هناك من قال لا يمكن ان يعرف الاجماع ما"،
+"end_time": 1870. 128،
+"formatted_timestamp": "30: 50"،
+"highlighted_content": null،
+"id": 23392794،
+"start_time": 1850. 464،
+"url": "https://faqieh. com/ar/media/902296؟ t=1850. 464"
+}،
+{
+"content": "يمكن وجوده تحصيله الدليل القرآن موجود ممكن تحصيله المصحف موجود دليل السنة ممكن تحصيله السنة موجودة القياس ممكن تحصيله لأنهم أمور عقلية محدودة لكن يقول لك الإجماع كيف العلماء متفرقون"،
+"end_time": 1889. 882،
+"formatted_timestamp": "31: 10"،
+"highlighted_content": null،
+"id": 23392795،
+"start_time": 1870. 128،
+"url": "https://faqieh. com/ar/media/902296؟ t=1870. 128"
+}،
+{
+"content": "فكيف يوجد؟ يقول الشيخ: هذا قول جمهور العلماء أن وجود الإجماع متصور فيه أشياء واقعية وموجودة يدل عليها الواقع"،
+"end_time": 1904. 944،
+"formatted_timestamp": "31: 30"،
+"highlighted_content": null،
+"id": 23392796،
+"start_time": 1890. 566،
+"url": "https://faqieh. com/ar/media/902296؟ t=1890. 566"
+}،
+{
+"content": "الواقع بأمور بينة ذكرها الشيخ والواقع بأمور شرعية موجودة يعني مثلا يقول فإن الأمة مجمعة على وجوب الصلوات الخمس"،
+"end_time": 1919. 45،
+"formatted_timestamp": "31: 44"،
+"highlighted_content": null،
+"id": 23392797،
+"start_time": 1904. 944،
+"url": "https://faqieh. com/ar/media/902296؟ t=1904. 944"
+}،
+{
+"content": "هل أحد يخالف من أم كبارها وصغارها على جميع أنواع الملل الذين ينتسبون للقبلة ولذلك يسمون أهل القبلة لأنهم كلهم يصلون وأنها خمس صلوات في اليوم والليل هذا إجماع"،
+"end_time": 1935. 674،
+"formatted_timestamp": "31: 59"،
+"highlighted_content": null،
+"id": 23392798،
+"start_time": 1919. 494،
+"url": "https://faqieh. com/ar/media/902296؟ t=1919. 494"
+}،
+{
+"content": "أحد خالف فيه؟ أحد ممكن يخالف كعالم مثلا؟ إذا موجود. إذا الإجماع موجود. كيف تقول: لا يمكن"،
+"end_time": 1948. 816،
+"formatted_timestamp": "32: 16"،
+"highlighted_content": null،
+"id": 23392799،
+"start_time": 1936. 294،
+"url": "https://faqieh. com/ar/media/902296؟ t=1936. 294"
+}،
+{
+"content": "بقيه اركان الإسلام قال وسائر أي باقي سائر هنا بمعنى باقي وسائر اركان الإسلام الحج متفقون على وجوب الحج لمن استطاع ليس به الزكاه موجوده مع أنها منصوص عليها في القرآن لكن يعني الاجماع موجود ما في أحد خالف قال لا ما في زكاه"،
+"end_time": 1968. 634،
+"formatted_timestamp": "32: 28"،
+"highlighted_content": null،
+"id": 23392800،
+"start_time": 1948. 816،
+"url": "https://faqieh. com/ar/media/902296؟ t=1948. 816"
+}،
+{
+"content": "وذلك الصحابة لما شلت المرتدة من ارتدوا عن الزكاة قاتلوهم لأنهم خالفوا الإجماع"،
+"end_time": 1979. 93،
+"formatted_timestamp": "32: 48"،
+"highlighted_content": null،
+"id": 23392801،
+"start_time": 1968. 71،
+"url": "https://faqieh. com/ar/media/902296؟ t=1968. 71"
+}،
+{
+"content": "منهم قالوا هذا خاص بالنبي صلى الله عليه وسلم نعطيها ما نعطيها لأبي بكر فقاتلوهم لأنهم كفروا وخالفوا الإجماع فردوا أصل من أصول الشريعة منصوص في القرآن فإذا يقول لك الصيام مجمعون"،
+"end_time": 1998. 618،
+"formatted_timestamp": "33: 00"،
+"highlighted_content": null،
+"id": 23392802،
+"start_time": 1980. 102،
+"url": "https://faqieh. com/ar/media/902296؟ t=1980. 102"
+}،
+{
+"content": "طيب إذا كانت هذه الاركان موجوده عفوا الاجماع عليها موجود إذا تصور وجود الاجماع موجود لا يمكن ينكر أحد يقول لا ما في اجماع ما يحصل ما يتصور لا ثم قال دليل آخر هذا الدليل الاول على قضيه وجود قضايا"،
+"end_time": 2019. 184،
+"formatted_timestamp": "33: 19"،
+"highlighted_content": null،
+"id": 23392803،
+"start_time": 1999. 43،
+"url": "https://faqieh. com/ar/media/902296؟ t=1999. 43"
+}،
+{
+"content": "هي شرعيه مجمع عليها هذه اللي يسميها العلماء معلوم من الدين بالضروره لان الاجماع نوعان اجماع عامه واجماع خاصه كما يسميه الشافعي وغيره. اجماع العامه بمعنى الذي يعلمه العامه وليس اعتبار اتفاق العامه أو مخالفته مثل وجود"،
+"end_time": 2038. 704،
+"formatted_timestamp": "33: 39"،
+"highlighted_content": null،
+"id": 23392804،
+"start_time": 2019. 184،
+"url": "https://faqieh. com/ar/media/902296؟ t=2019. 184"
+}،
+{
+"content": "ألوب الصلاة والصيام والزكاة والحج هذه عامة الناس من علماء وعوام يعرفونها أنه محل إجماع أو أنه من ضرورات الدين"،
+"end_time": 2051. 418،
+"formatted_timestamp": "33: 58"،
+"highlighted_content": null،
+"id": 23392805،
+"start_time": 2038. 704،
+"url": "https://faqieh. com/ar/media/902296؟ t=2038. 704"
+}،
+{
+"content": "وهناك أمور خاصة ما يعرفها إلا العلماء، ما يعرفها إلا العلماء،"،
+"end_time": 2060. 474،
+"formatted_timestamp": "34: 11"،
+"highlighted_content": null،
+"id": 23392806،
+"start_time": 2051. 718،
+"url": "https://faqieh. com/ar/media/902296؟ t=2051. 718"
+}،
+{
+"content": "مثل شرط أنه لابد من الطواف بالبيت للحج ركن من أركان الحج مثلا وجوب كذا من واجبات الحج"،
+"end_time": 2077. 274،
+"formatted_timestamp": "34: 20"،
+"highlighted_content": null،
+"id": 23392807،
+"start_time": 2060. 518،
+"url": "https://faqieh. com/ar/media/902296؟ t=2060. 518"
+}،
+{
+"content": "وجوب رمي الجبار في بعض الجزئيات لا يعرفها بعض العامة وهي محل مجمع عليها كثير فهذا يسمونه ايش؟ علم الخاصة"،
+"end_time": 2091. 034،
+"formatted_timestamp": "34: 37"،
+"highlighted_content": null،
+"id": 23392808،
+"start_time": 2077. 446،
+"url": "https://faqieh. com/ar/media/902296؟ t=2077. 446"
+}،
+{
+"content": "هذا الشيخ ضرب امثله بما هو مشهور معروف للجميع والا هي كثيره وموجوده ويثبتها كثير من ينازع فيها العلماء فكلها تدل على ان الاجماع موجود وذلك صنفت كتب الاجماع"،
+"end_time": 2111. 664،
+"formatted_timestamp": "34: 51"،
+"highlighted_content": null،
+"id": 23392809،
+"start_time": 2091. 91،
+"url": "https://faqieh. com/ar/media/902296؟ t=2091. 91"
+}،
+{
+"content": "صنفت كتب الإجماع وكتب الإجماع صنفت على نوعين من حيث منهم من صنف على الحكاية بصيغة الإيجاب"،
+"end_time": 2125. 824،
+"formatted_timestamp": "35: 11"،
+"highlighted_content": null،
+"id": 23392810،
+"start_time": 2111. 664،
+"url": "https://faqieh. com/ar/media/902296؟ t=2111. 664"
+}،
+{
+"content": "ويقول لك: أجمعوا على كذا، أجمعوا على كذا، أجمعوا على كذا، يحكي لك الصورة واضحة، وهذا أكثر كتب الإجماع ككتب ابن المنذر وغيره، ومنهم من يحكيها على"،
+"end_time": 2140. 314،
+"formatted_timestamp": "35: 25"،
+"highlighted_content": null،
+"id": 23392811،
+"start_time": 2125. 824،
+"url": "https://faqieh. com/ar/media/902296؟ t=2125. 824"
+}،
+{
+"content": "كطريقة ابن حزم لذلك صعبة طريقة ابن حزم في كتاب الإجماع مراتب الإجماع يقول أجمعوا على إذا لم يكن كذا ولم يكن كذا ولم يكن كذا ولم يكن كذا أنه يجب كذا تذهب تسلب لم يكن كذا السلبيات هذه لأنها فيها خلاف"،
+"end_time": 2160. 128،
+"formatted_timestamp": "35: 40"،
+"highlighted_content": null،
+"id": 23392812،
+"start_time": 2140. 358،
+"url": "https://faqieh. com/ar/media/902296؟ t=2140. 358"
+}،
+{
+"content": "هذه الجزئية فيها خلاف وهذه الجزئية فيها وهذا الشرط فيها فيخلص لك الأمر بهذه الطريقة"،
+"end_time": 2167. 456،
+"formatted_timestamp": "36: 00"،
+"highlighted_content": null،
+"id": 23392813،
+"start_time": 2160. 128،
+"url": "https://faqieh. com/ar/media/902296؟ t=2160. 128"
+}،
+{
+"content": "لذلك إجماعات ابن حزم لا تعرف إلا بمعرفة ما سلبه ما أعطاه بصيغة السلب، تذهب إلى هذه الجزئية لماذا حكاها هذا الاستثناء يعني لماذا حكاها؟ لأن فيه من شذ فيه"،
+"end_time": 2185. 594،
+"formatted_timestamp": "36: 07"،
+"highlighted_content": null،
+"id": 23392814،
+"start_time": 2167. 456،
+"url": "https://faqieh. com/ar/media/902296؟ t=2167. 456"
+}،
+{
+"content": "الدليل الثاني قال وكيف يمتنع تصوره والامة كلها متعبدة بالنصوص والادلة القواطع ومعرضون للعقاب بمخالفتها هل أحد ينازع في هذا يعني ايش؟"،
+"end_time": 2207. 184،
+"formatted_timestamp": "36: 27"،
+"highlighted_content": null،
+"id": 23392815،
+"start_time": 2187. 27،
+"url": "https://faqieh. com/ar/media/902296؟ t=2187. 27"
+}،
+{
+"content": "أن الأمة كلها بعلمائها وعوامها يعتقدون أنهم يجب عليهم اتباع الأدلة والنصوص والأدلة القطعية يجب عليهم أن يتعبدوا لله بالنصوص"،
+"end_time": 2227. 066،
+"formatted_timestamp": "36: 47"،
+"highlighted_content": null،
+"id": 23392816،
+"start_time": 2207. 184،
+"url": "https://faqieh. com/ar/media/902296؟ t=2207. 184"
+}،
+{
+"content": "أن يأخذوا من القرآن والسنة وأنه الأدلة القطعية يعملون بها فهذا إجماع هذا إجماع على أصل من أصول أيش التشريع فدل على أنه أيش الإجماع موجود ها"،
+"end_time": 2242. 778،
+"formatted_timestamp": "37: 07"،
+"highlighted_content": null،
+"id": 23392817،
+"start_time": 2227. 142،
+"url": "https://faqieh. com/ar/media/902296؟ t=2227. 142"
+}،
+{
+"content": "فالأمة متعبدون باتباع النصوص الشرعية فإذا كانوا كذلك هم متفقون على أنهم يجب عليهم اتباع النصوص الشرعية إذا هم حصل الإجماع وهو اعتناء اعتقادهم واقتناعهم أنه يجب عليهم أن يتبعوا القرآن"،
+"end_time": 2262. 848،
+"formatted_timestamp": "37: 23"،
+"highlighted_content": null،
+"id": 23392818،
+"start_time": 2243. 078،
+"url": "https://faqieh. com/ar/media/902296؟ t=2243. 078"
+}،
+{
+"content": "وان يتبعوا السنه القطعيه المتواتره لانه لو ارثنا بالاجماع على طريقه ابن حزم نقول ايش؟ إذا ثبت الحديث ولم يكن احادا ها ولم يكن فيه عله ولم يكن فيه شذوذ وجب الع"،
+"end_time": 2282. 384،
+"formatted_timestamp": "37: 42"،
+"highlighted_content": null،
+"id": 23392819،
+"start_time": 2262. 848،
+"url": "https://faqieh. com/ar/media/902296؟ t=2262. 848"
+}،
+{
+"content": "هذه طريقته كمثال لها يعني باعتبار حكاية من خالف في الآحاد، من خالف فيما فيه علة أو شذوذ إلى آخره."،
+"end_time": 2298. 17،
+"formatted_timestamp": "38: 02"،
+"highlighted_content": null،
+"id": 23392820،
+"start_time": 2282. 384،
+"url": "https://faqieh. com/ar/media/902296؟ t=2282. 384"
+}،
+{
+"content": "المهم قال وأنهم معرضون ومعرضون للعقاب بمخالفتها هم متفقون على ذلك"،
+"end_time": 2306. 416،
+"formatted_timestamp": "38: 18"،
+"highlighted_content": null،
+"id": 23392821،
+"start_time": 2298. 374،
+"url": "https://faqieh. com/ar/media/902296؟ t=2298. 374"
+}،
+{
+"content": "كل أحد لو اتيت إلى العامي تقول الانسان الذي يخالف القرآن ويخالف أمر الرسول صلى الله عليه وسلم ما حكمه؟ يقول هذا على خطر وما يجوز هم متفقون هكذا ثم ذكر دليلا ثالثا وقال وكان"،
+"end_time": 2326. 032،
+"formatted_timestamp": "38: 26"،
+"highlighted_content": null،
+"id": 23392822،
+"start_time": 2306. 416،
+"url": "https://faqieh. com/ar/media/902296؟ t=2306. 416"
+}،
+{
+"content": "ما لا يمتنع اتفاقهم على الاكل والشرب لا يمتنع اتفاقهم على أمر من أمور الدين الناس كلهم متفقون على ايش؟ على الاكل والشرب جواز الاكل والشرب المباحات هذه التي هي معروفه بينهم في أحد يخالف بالاكل والشرب"،
+"end_time": 2345. 552،
+"formatted_timestamp": "38: 46"،
+"highlighted_content": null،
+"id": 23392823،
+"start_time": 2326. 032،
+"url": "https://faqieh. com/ar/media/902296؟ t=2326. 032"
+}،
+{
+"content": "يقول ما يجوز الأكل ولا يجوز الشرب عموم الأكل بغض النظر عن أفراد الأشياء لأن فيها ما هو حلال وفيها ما هو حرام يقول إذا كان هذا موجود هذا ايش دليل على الوجود الواقعي فهو دليل على ما يتعلق بالدين"،
+"end_time": 2365. 306،
+"formatted_timestamp": "39: 05"،
+"highlighted_content": null،
+"id": 23392824،
+"start_time": 2345. 552،
+"url": "https://faqieh. com/ar/media/902296؟ t=2345. 552"
+}،
+{
+"content": "ما يتعلق بالدين هذا مقصوده ثم قال دليلا ذاكر دليلا رابعا وإذا جاز اتفاق اليهود مع كثرتهم على باطل هذا واقع اليهود"،
+"end_time": 2379. 456،
+"formatted_timestamp": "39: 25"،
+"highlighted_content": null،
+"id": 23392825،
+"start_time": 2365. 318،
+"url": "https://faqieh. com/ar/media/902296؟ t=2365. 318"
+}،
+{
+"content": "على كثرتهم متفقون على عقائدهم الباطله. متفقون على عقائدهم الباطله في الجمله بغض النظر عن ايش؟ بعض الجزئيات، بعض الجزئيات يكون فيها خلاف لكن في الجمله الاصول التي هي عندهم يقول"،
+"end_time": 2399. 088،
+"formatted_timestamp": "39: 39"،
+"highlighted_content": null،
+"id": 23392826،
+"start_time": 2379. 456،
+"url": "https://faqieh. com/ar/media/902296؟ t=2379. 456"
+}،
+{
+"content": "مع كثرتهم متفقون وهو باطل عقائد الباطلة قال فلم لا يجوز اتفاق أهل الحق عليه من باب أولى أن أهل الحق"،
+"end_time": 2413. 136،
+"formatted_timestamp": "39: 59"،
+"highlighted_content": null،
+"id": 23392827،
+"start_time": 2399. 088،
+"url": "https://faqieh. com/ar/media/902296؟ t=2399. 088"
+}،
+{
+"content": "يصح اتفاقهم فاذا هو متصور هو أراد فقط ان يناقش الاشياء العقليه كما في العقليه هذه سواء واقعيه أو كذا لرد حجج المانعين من جهه العقل والا"،
+"end_time": 2432. 88،
+"formatted_timestamp": "40: 13"،
+"highlighted_content": null،
+"id": 23392828،
+"start_time": 2413. 136،
+"url": "https://faqieh. com/ar/media/902296؟ t=2413. 136"
+}،
+{
+"content": "فوجوده بالكتاب والسنه موجود كيف يعرف الاجماع الآن سيتكلم كيف نعرف الاجماع نعم"،
+"end_time": 2443. 066،
+"formatted_timestamp": "40: 32"،
+"highlighted_content": null،
+"id": 23392829،
+"start_time": 2432. 88،
+"url": "https://faqieh. com/ar/media/902296؟ t=2432. 88"
+}،
+{
+"content": "قال رحمه الله ويعرف الاجماع بالاخبار والمشافهه هذه نوعان أما بالاخبار النقليه واما بالمشافهه بلا واسطه ايوه فان الذين يعتبرون فان الذين يعتبر قولهم في الاجماع"،
+"end_time": 2463. 44،
+"formatted_timestamp": "40: 43"،
+"highlighted_content": null،
+"id": 23392830،
+"start_time": 2443. 686،
+"url": "https://faqieh. com/ar/media/902296؟ t=2443. 686"
+}،
+{
+"content": "هم العلماء المجتهدون هذا مثل ما تقدم المقصود العلماء المجتهدون نعم وهم مشهورون معروفون فيمكن تعرف فيمكن تعرف اقوالهم من الافاق هذا الكلام يقول اردفها كيف يعرف لأ"،
+"end_time": 2482. 96،
+"formatted_timestamp": "41: 03"،
+"highlighted_content": null،
+"id": 23392831،
+"start_time": 2463. 44،
+"url": "https://faqieh. com/ar/media/902296؟ t=2463. 44"
+}،
+{
+"content": "ان الذين يقولون وان كانوا قله شذاذ يقولون لا يتصور وجود الاجماع يقولون كيف يمكن الوصول اليه؟ فاجاب الشيخ علي قال يمكن يعرف هذا الذي تقولون أنه مستحيل لا غير مستحيل يعرف باحدى"،
+"end_time": 2502. 48،
+"formatted_timestamp": "41: 22"،
+"highlighted_content": null،
+"id": 23392832،
+"start_time": 2482. 96،
+"url": "https://faqieh. com/ar/media/902296؟ t=2482. 96"
+}،
+{
+"content": "طريقتين إما بالأخبار المنقولة كما نعرف الآن ننقل أخبار فتاوي ابن عباس الصحابة فتاوي التابعين فتاوي أخبار حرص العلماء على تتبعها كما حرصوا على تتبع السنة نقلها لأنها لها عبرة في بيان الأحكام"،
+"end_time": 2524. 634،
+"formatted_timestamp": "41: 42"،
+"highlighted_content": null،
+"id": 23392833،
+"start_time": 2502. 48،
+"url": "https://faqieh. com/ar/media/902296؟ t=2502. 48"
+}،
+{
+"content": "وعبرة في بيان الإجماع والاختلاف فيها عبرة يعتبرونها ويأخذون منها الأحكام فلذلك ينقلونها ويتتبعونها فلذلك يقول بالأخبار"،
+"end_time": 2539. 936،
+"formatted_timestamp": "42: 05"،
+"highlighted_content": null،
+"id": 23392834،
+"start_time": 2525. 126،
+"url": "https://faqieh. com/ar/media/902296؟ t=2525. 126"
+}،
+{
+"content": "فالتابعون أو بالمشافهه أو الطريقه الثانيه المشافهه فالتابعون مثلا منهم من ادرك الصحابه فيذهب وياخذ من هنا ويسمع منهم ومنهم من لم يدرك بعض الصحابه كمتقدميهم فيتتبع اخبارهم ولذلك سعيد بن المسيب"،
+"end_time": 2559. 632،
+"formatted_timestamp": "42: 19"،
+"highlighted_content": null،
+"id": 23392835،
+"start_time": 2539. 936،
+"url": "https://faqieh. com/ar/media/902296؟ t=2539. 936"
+}،
+{
+"content": "أعلم الناس بأقضية عمر حرص على تتبعها من الصحابة ممن أدرك زمن عمر"،
+"end_time": 2570. 688،
+"formatted_timestamp": "42: 39"،
+"highlighted_content": null،
+"id": 23392836،
+"start_time": 2559. 632،
+"url": "https://faqieh. com/ar/media/902296؟ t=2559. 632"
+}،
+{
+"content": "هذا مثال هذا أما بالاخبار أو بالمشافهه ثم قال فان هذا تعليل الذين يعتبر قولهم في الاجماع هم العلماء المجتهدون والعلماء المجتهدون كثير ام قليل في الازمنه المتاخره قليل"،
+"end_time": 2590. 336،
+"formatted_timestamp": "42: 50"،
+"highlighted_content": null،
+"id": 23392837،
+"start_time": 2570. 688،
+"url": "https://faqieh. com/ar/media/902296؟ t=2570. 688"
+}،
+{
+"content": "لا، في أزمة الصحابة قل كثير؛ لكثرة المجتهدين في الصحابة، وفي التابعين كذلك؛ لكن فيما بعدهم، لأن العسر يأتي في الأزمة المتأخرة."،
+"end_time": 2602. 394،
+"formatted_timestamp": "43: 10"،
+"highlighted_content": null،
+"id": 23392838،
+"start_time": 2590. 336،
+"url": "https://faqieh. com/ar/media/902296؟ t=2590. 336"
+}،
+{
+"content": "لذلك بعض العلماء قال الإجماع المعتبر هو إجماع الصحابة لأنه يمكن إيش؟ إحصاءه كقول الظاهرية وإن كان ابن حزم لأ لم يوافق الظاهرية في هذا بل يقول أنه يمكن"،
+"end_time": 2620. 826،
+"formatted_timestamp": "43: 22"،
+"highlighted_content": null،
+"id": 23392839،
+"start_time": 2602. 662،
+"url": "https://faqieh. com/ar/media/902296؟ t=2602. 662"
+}،
+{
+"content": "ومن العلماء من قال الاجماع المعتبر هو القرون الثلاثه الصحابه والتابعون ثم اتباع التابعين ثم بعدهم تفرقت الامه وهذا ما ذكر شيخ الإسلام في الواسطيه وفي يقول هذا هو الاجماع لانه ما بعده تفرقت في صعوبه"،
+"end_time": 2641. 242،
+"formatted_timestamp": "43: 41"،
+"highlighted_content": null،
+"id": 23392840،
+"start_time": 2621. 254،
+"url": "https://faqieh. com/ar/media/902296؟ t=2621. 254"
+}،
+{
+"content": "فيصبح ما بعده مظنونا، أما إذا حكى الإنسان العالم قال: أجمع التابعون على كذا،"،
+"end_time": 2654. 938،
+"formatted_timestamp": "44: 01"،
+"highlighted_content": null،
+"id": 23392841،
+"start_time": 2641. 478،
+"url": "https://faqieh. com/ar/media/902296؟ t=2641. 478"
+}،
+{
+"content": "فهو ممكن لأن التابعين مشاهير العلماء معروفين، لذلك الشيخ ماذا يقول؟ وهم مشهورون معروفون ليسوا أغمارًا، المغمور لم يبلغ رتبة"،
+"end_time": 2673. 018،
+"formatted_timestamp": "44: 15"،
+"highlighted_content": null،
+"id": 23392842،
+"start_time": 2655. 622،
+"url": "https://faqieh. com/ar/media/902296؟ t=2655. 622"
+}،
+{
+"content": "لأنه لو كان مجتهدا عرف، وحتى لو فرض أنه أخفى نفسه،"،
+"end_time": 2689. 338،
+"formatted_timestamp": "44: 34"،
+"highlighted_content": null،
+"id": 23392843،
+"start_time": 2674. 566،
+"url": "https://faqieh. com/ar/media/902296؟ t=2674. 566"
+}،
+{
+"content": "لم يظهر نفسه للناس، فهذا لا يعتبر بالإجماع لسببين. لو فرض وجد عالم متقن للعلم رتبة الاجتهاد، ولا يعرفه الناس،"،
+"end_time": 2707. 162،
+"formatted_timestamp": "44: 49"،
+"highlighted_content": null،
+"id": 23392844،
+"start_time": 2689. 734،
+"url": "https://faqieh. com/ar/media/902296؟ t=2689. 734"
+}،
+{
+"content": "في قرية من القرى بعيد فهذا لا يلتفت إليه لسببين السبب الأول أنه مفرط ولم يقم بواجب الحجة عليه وهذه قدحه"،
+"end_time": 2721. 37،
+"formatted_timestamp": "45: 07"،
+"highlighted_content": null،
+"id": 23392845،
+"start_time": 2707. 366،
+"url": "https://faqieh. com/ar/media/902296؟ t=2707. 366"
+}،
+{
+"content": "الثاني أنه ظاهر أنه لم يمارس الفتوى الذي لا يعرفه العامة هو لم يمارس العلم فهو يعسر عليه"،
+"end_time": 2738. 138،
+"formatted_timestamp": "45: 22"،
+"highlighted_content": null،
+"id": 23392846،
+"start_time": 2722. 342،
+"url": "https://faqieh. com/ar/media/902296؟ t=2722. 342"
+}،
+{
+"content": "استنباط العلم لأنه لم يمارسه؟ فهي صورة أنه يوجد عالم خفي خيالية"،
+"end_time": 2747. 418،
+"formatted_timestamp": "45: 38"،
+"highlighted_content": null،
+"id": 23392847،
+"start_time": 2738. 31،
+"url": "https://faqieh. com/ar/media/902296؟ t=2738. 31"
+}،
+{
+"content": "تصورت هذا الشيء؟ خيالية لأن بعض الناس يقول أيش؟ قد يوجد عالم في أصقاع الأرض بعيد لا يعرفه أحد. يقول هذه خيالية"،
+"end_time": 2759. 61،
+"formatted_timestamp": "45: 48"،
+"highlighted_content": null،
+"id": 23392848،
+"start_time": 2748. 71،
+"url": "https://faqieh. com/ar/media/902296؟ t=2748. 71"
+}،
+{
+"content": "يوجد غير بلغ رتبة الاجتهاد، صح يوجد، أما من بلغ رتبة الاجتهاد مثل الإمام مالك، الإمام أحمد"،
+"end_time": 2769. 85،
+"formatted_timestamp": "45: 59"،
+"highlighted_content": null،
+"id": 23392849،
+"start_time": 2759. 686،
+"url": "https://faqieh. com/ar/media/902296؟ t=2759. 686"
+}،
+{
+"content": "ويكون خفيا هذا نعم إما أنه لم يقم بحق العلم وهذه قدحة وإما أن يكون أيش لم يمارس الفتوى"،
+"end_time": 2781. 882،
+"formatted_timestamp": "46: 09"،
+"highlighted_content": null،
+"id": 23392850،
+"start_time": 2769. 926،
+"url": "https://faqieh. com/ar/media/902296؟ t=2769. 926"
+}،
+{
+"content": "من الذي لم يرسل فتوى ما يستطيع أن يستنبط وكم من فقيه حافظ ذكر في بعض العلماء أنه يحفظ المدونة الكبيرة هذه التي يعسر حفظها ولما صدر للفتوى ما استطاع أن يفتي"،
+"end_time": 2798. 586،
+"formatted_timestamp": "46: 22"،
+"highlighted_content": null،
+"id": 23392851،
+"start_time": 2782. 63،
+"url": "https://faqieh. com/ar/media/902296؟ t=2782. 63"
+}،
+{
+"content": "لماذا؟ لم يمارسها حتى مضى عليه زمان وعرف كيف ينزل الفتاوي وكيف تعجب، تنزل عليه فتوى تأتيه فتوى وهو يحفظها فيقول له بعض أليس قال في المدونة كذا يقول بلى"،
+"end_time": 2816. 672،
+"formatted_timestamp": "46: 38"،
+"highlighted_content": null،
+"id": 23392852،
+"start_time": 2798. 886،
+"url": "https://faqieh. com/ar/media/902296؟ t=2798. 886"
+}،
+{
+"content": "بعد مدة انطلق هذا وجد على كل فلذلك المصنف يقول الذين يعتبر قولهم في الاجماع هم العلماء المجتهدون هذه الرتبه العليا افراد وهم مشهورون ما يخفى قولهم فهو أما ان يكون قال قولا واما ان يكون سكت"،
+"end_time": 2841. 648،
+"formatted_timestamp": "46: 56"،
+"highlighted_content": null،
+"id": 23392853،
+"start_time": 2816. 672،
+"url": "https://faqieh. com/ar/media/902296؟ t=2816. 672"
+}،
+{
+"content": "فإذا قال قولا عرفناه بالموافقة أو بالمخالفة لابد أن ينقل لأنه مشهور وإما أن يكون سكت وسكوته هذا"،
+"end_time": 2855. 808،
+"formatted_timestamp": "47: 21"،
+"highlighted_content": null،
+"id": 23392854،
+"start_time": 2841. 648،
+"url": "https://faqieh. com/ar/media/902296؟ t=2841. 648"
+}،
+{
+"content": "إما على أحد أمرين، إما أن يكون إخفاء للعلم، هذا لا يحل، تقدح في الاجتهاد المجتهد، وإما أن يكون... موافق... موافق، وله الإجماع السكوتي."،
+"end_time": 2869. 658،
+"formatted_timestamp": "47: 35"،
+"highlighted_content": null،
+"id": 23392855،
+"start_time": 2855. 808،
+"url": "https://faqieh. com/ar/media/902296؟ t=2855. 808"
+}،
+{
+"content": "فإذن إيش؟ يقول: وَهُمْ مَشْهُورُونَ مَعْرُوفُونَ، فيمكن تحرُّف أقوالهم من الآفاق"،
+"end_time": 2879. 322،
+"formatted_timestamp": "47: 49"،
+"highlighted_content": null،
+"id": 23392856،
+"start_time": 2869. 958،
+"url": "https://faqieh. com/ar/media/902296؟ t=2869. 958"
+}،
+{
+"content": "أهل مكة يعرفون قول مالك وهو في المدينة وقول الثوري وهو في العراق وقول أبي حنيفة وقول ابن أبي ليلى وقول فلان وقول الأوزاعي وهو في الشام وقول فلان يعرفونها ويتتبعونها لأنهم معدودين"،
+"end_time": 2897. 338،
+"formatted_timestamp": "47: 59"،
+"highlighted_content": null،
+"id": 23392857،
+"start_time": 2879. 398،
+"url": "https://faqieh. com/ar/media/902296؟ t=2879. 398"
+}،
+{
+"content": "وكانوا يحرصون تنزل الفتيا في الأندلس فيرحلون إلى مالك في المدينة ويرسلونه"،
+"end_time": 2905. 946،
+"formatted_timestamp": "48: 17"،
+"highlighted_content": null،
+"id": 23392858،
+"start_time": 2897. 35،
+"url": "https://faqieh. com/ar/media/902296؟ t=2897. 35"
+}،
+{
+"content": "فإذا هم فيها حرص لا يظن أنها مجرد لا يعتنون لا يعتنون يرحلون هذه المدونه التي جاء ذكرها رحل سحنون أو عفوا اسد بن موسى رحل"،
+"end_time": 2926. 128،
+"formatted_timestamp": "48: 26"،
+"highlighted_content": null،
+"id": 23392859،
+"start_time": 2906. 374،
+"url": "https://faqieh. com/ar/media/902296؟ t=2906. 374"
+}،
+{
+"content": "إلى مالك، وعرض عليه دقائق المسائل فقال مالك: أنت تريد كثير وكذا اذهب إلى العراق. فذهب إلى العراق ودرس وعرض هذه المسائل والجزئيات على أصحاب أبي حنيفة ثم جاء إلى مالك وقد مات."،
+"end_time": 2948. 634،
+"formatted_timestamp": "48: 46"،
+"highlighted_content": null،
+"id": 23392860،
+"start_time": 2926. 128،
+"url": "https://faqieh. com/ar/media/902296؟ t=2926. 128"
+}،
+{
+"content": "فرحل إلى ابن القاسم، نقل بن القاسم انتقل إلى مصر، عبد الرحمن بن القاسم، تلميذ الإمام مالك، 17 سنة أو أكثر وهو عنده."،
+"end_time": 2963. 312،
+"formatted_timestamp": "49: 08"،
+"highlighted_content": null،
+"id": 23392861،
+"start_time": 2948. 998،
+"url": "https://faqieh. com/ar/media/902296؟ t=2948. 998"
+}،
+{
+"content": "ثم رحل إليه وعرض عليه هذه المسائل وأجابه عفوا أسد بن الفرات أي أسد بن الفرات عرضها على ابن القاسم وعلى ابن عرضها على ابن وهب فاعتذر ابن وهب ابن وهب كان متوجها إلى"،
+"end_time": 2983. 162،
+"formatted_timestamp": "49: 23"،
+"highlighted_content": null،
+"id": 23392862،
+"start_time": 2963. 312،
+"url": "https://faqieh. com/ar/media/902296؟ t=2963. 312"
+}،
+{
+"content": "إلى الحديث، مع أنه من تلاميذ مالك، ثم إنه عرضها كلها على ابن القاسم،"،
+"end_time": 2997. 69،
+"formatted_timestamp": "49: 43"،
+"highlighted_content": null،
+"id": 23392863،
+"start_time": 2983. 366،
+"url": "https://faqieh. com/ar/media/902296؟ t=2983. 366"
+}،
+{
+"content": "وساله عن كل مساله فيقول ابن القاسم قال مالك كذا وقال كذا أو ولم اسمع من مالك كذا ولكنه قال في كذا مثلها شبيه يلحقها به ثم رحل بها إلى القيروان ثم جاء"،
+"end_time": 3019. 312،
+"formatted_timestamp": "49: 59"،
+"highlighted_content": null،
+"id": 23392864،
+"start_time": 2999. 558،
+"url": "https://faqieh. com/ar/media/902296؟ t=2999. 558"
+}،
+{
+"content": "بعده سحنون بن سعيد وقد حملها وعرضها على ابن القاسم مرة أخرى ثم عرضها على بن وهب فانظر إلى هذه الرحلة في أقوال رجل واحد مالك"،
+"end_time": 3038. 56،
+"formatted_timestamp": "50: 19"،
+"highlighted_content": null،
+"id": 23392865،
+"start_time": 3019. 312،
+"url": "https://faqieh. com/ar/media/902296؟ t=3019. 312"
+}،
+{
+"content": "أحمد كم نقلوا عنه المسائل؟ كثير جدا الذين كانوا عندهم مسائل الإمام أحمد حتى إن إسحاق بن منصور رحمه الله لما عرض مسائل"،
+"end_time": 3056. 304،
+"formatted_timestamp": "50: 38"،
+"highlighted_content": null،
+"id": 23392866،
+"start_time": 3038. 56،
+"url": "https://faqieh. com/ar/media/902296؟ t=3038. 56"
+}،
+{
+"content": "المسائل على احمد ثم عرضها رحل إلى اسحاق بن راهويه وعرضها على اسحاق ولذلك تجدها يقول سالت احمد كذا وكذا سالت اسحاق فقال مثله أو قال كذا إلى اخره ها فلما بلغه احمد بلغه ان ابن منصور"،
+"end_time": 3075. 888،
+"formatted_timestamp": "50: 56"،
+"highlighted_content": null،
+"id": 23392867،
+"start_time": 3056. 304،
+"url": "https://faqieh. com/ar/media/902296؟ t=3056. 304"
+}،
+{
+"content": "كوسج يحدث بها كتاب يحدث به يرويه الناس عنه فغضب وقال أبلغوه أني رجعت عن ذلك فلما"،
+"end_time": 3091. 098،
+"formatted_timestamp": "51: 15"،
+"highlighted_content": null،
+"id": 23392868،
+"start_time": 3075. 888،
+"url": "https://faqieh. com/ar/media/902296؟ t=3075. 888"
+}،
+{
+"content": "سمعه بلغه الخبر حملها على ظهره ورحل إلى بغداد من هناك من مرو رجع إلى بغداد ثم عرضها على أحمد مرة أخرى"،
+"end_time": 3104. 858،
+"formatted_timestamp": "51: 31"،
+"highlighted_content": null،
+"id": 23392869،
+"start_time": 3091. 462،
+"url": "https://faqieh. com/ar/media/902296؟ t=3091. 462"
+}،
+{
+"content": "رواية صالح، رواية أحمد عبد الله، رواية حرب الكرماني، مسائل أيضاً عرضها على أحمد وإسحاق معروف منها جزء طبعاً. رواية حتى البخاري له مسائل عن أحمد وابن أبي حاتم أو الرازي أبوه أبو حاتم."،
+"end_time": 3125. 968،
+"formatted_timestamp": "51: 46"،
+"highlighted_content": null،
+"id": 23392870،
+"start_time": 3106. 15،
+"url": "https://faqieh. com/ar/media/902296؟ t=3106. 15"
+}،
+{
+"content": "وابو داوود هذه موجوده وابن ابي هانئ والاثرم كثير ها ومهنا كثير اصحابه إنسان فاذا كانوا يتتبعون رجلا واحدا فكيف بغيره يتبعون لاقضيه الصحابه يجمعون نروي هذه الكتب"،
+"end_time": 3145. 552،
+"formatted_timestamp": "52: 05"،
+"highlighted_content": null،
+"id": 23392871،
+"start_time": 3125. 968،
+"url": "https://faqieh. com/ar/media/902296؟ t=3125. 968"
+}،
+{
+"content": "المصنفات مصنفات هذي عبد الرزاق بن ابي شيبه وسعيد بن منصور ومن بعدهم البيهقي وغيرها هذه المصنفات هذي اكثرها اثار الصحابه والتابعين"،
+"end_time": 3157. 584،
+"formatted_timestamp": "52: 25"،
+"highlighted_content": null،
+"id": 23392872،
+"start_time": 3145. 552،
+"url": "https://faqieh. com/ar/media/902296؟ t=3145. 552"
+}،
+{
+"content": "فمثل ما قال معروفون يمكن تعرف اقوالهم من الافق أما بالروايه وهي الاخبار واما بالمشافهه مثل ما ذكرنا لكم رحله هؤلاء إلى مالك والى ابي حنيفه والى فلان والى احمد والى الشافعي لما رحل بن وعره إلى مصر وجاء"،
+"end_time": 3177. 2،
+"formatted_timestamp": "52: 37"،
+"highlighted_content": null،
+"id": 23392873،
+"start_time": 3157. 584،
+"url": "https://faqieh. com/ar/media/902296؟ t=3157. 584"
+}،
+{
+"content": "من مصر إلى أحمد فقال له أحمد كتبت كتب الشافعي قال لا قال ذهبت رحلتك تراك ما كتب الشافعي ولذلك كانوا يرحلون إلى مصر ينقلون كتب الشافعي كتب الشافعي عندهم"،
+"end_time": 3196. 08،
+"formatted_timestamp": "52: 57"،
+"highlighted_content": null،
+"id": 23392874،
+"start_time": 3177. 2،
+"url": "https://faqieh. com/ar/media/902296؟ t=3177. 2"
+}،
+{
+"content": "ابو عبيد على جلالته عنده كتب الشافعي يراجعها احمد بل اكبر من ذلك وكيع بن الجراح عفوا عبد الرحمن بن مهدي كتب إلى الشافعي وهو في العراق ان اكتب لي باصول هذا العلم فكتب له الرساله"،
+"end_time": 3215. 728،
+"formatted_timestamp": "53: 16"،
+"highlighted_content": null،
+"id": 23392875،
+"start_time": 3196. 08،
+"url": "https://faqieh. com/ar/media/902296؟ t=3196. 08"
+}،
+{
+"content": "وأرسلها مع أصحابه، وعرف بعد ذلك بالنقال، لأنه نقل الرسالة من الشافعي في بغداد لما كان في بغداد إلى الكوفة."،
+"end_time": 3227. 296،
+"formatted_timestamp": "53: 35"،
+"highlighted_content": null،
+"id": 23392876،
+"start_time": 3215. 728،
+"url": "https://faqieh. com/ar/media/902296؟ t=3215. 728"
+}،
+{
+"content": "إلى عبد الرحمن ابن مهدي وكان يقول لا زلت ادعو له في صلاتي كتاب الرساله المقصود ان العلماء كانوا ايش أما بالمسافهه واما بالنقد واما بالرحله اليها وهكذا وكان في زمن الصحابه أيضاً مثل هذا الشيخ الرجل"،
+"end_time": 3247. 194،
+"formatted_timestamp": "53: 47"،
+"highlighted_content": null،
+"id": 23392877،
+"start_time": 3227. 296،
+"url": "https://faqieh. com/ar/media/902296؟ t=3227. 296"
+}،
+{
+"content": "يضحك ولذلك من أصحاب ابن مسعود رحلوا إلى المدينة يسمعون من عمر ومن علي ومن كذا ومن الصحابة ولذلك وجدوا رحلوا في العلم"،
+"end_time": 3268. 218،
+"formatted_timestamp": "54: 07"،
+"highlighted_content": null،
+"id": 23392878،
+"start_time": 3247. 27،
+"url": "https://faqieh. com/ar/media/902296؟ t=3247. 27"
+}،
+{
+"content": "طيب، كم بقي؟ هنا مسألة قضية... ما روي عن الامام احمد والشافعي ان من ادعى الاجماع فقد كذب، هذه الحقيقه صار فيها اشكال، الصواب ان مراد الامام احمد والشافعي هو الرد على الذين يردون السنن بحكايات الاجماع، هذه خلاصه ما ذكره ابن القيم، لذلك"،
+"end_time": 3297. 392،
+"formatted_timestamp": "54: 29"،
+"highlighted_content": null،
+"id": 23392879،
+"start_time": 3269. 862،
+"url": "https://faqieh. com/ar/media/902296؟ t=3269. 862"
+}،
+{
+"content": "الامام احمد لما روى عنه روي عنه من ادعى الاجماع فقد كذب قال هذه دعوى بشر المريسي والاصم هؤلاء ائمه الضلاله يردون ما ثبت من مسائل الاعتقاد بادله الاعتقاد بزعمهم الاجماع على كذا وان المراد بكذا كذا"،
+"end_time": 3317. 104،
+"formatted_timestamp": "54: 57"،
+"highlighted_content": null،
+"id": 23392880،
+"start_time": 3297. 392،
+"url": "https://faqieh. com/ar/media/902296؟ t=3297. 392"
+}،
+{
+"content": "وبعض العلماء قال إن مراد الإمام أحمد الورع لذلك ايش؟ المرعودي روى عن الإمام أحمد أنه قال: كيف يجوز للرجل أن يقول أجمعوا؟ وأبو طالب روى عن الإمام أحمد أنه قال: من ادعى الإجماع فقد كذب، ولكن يقول: لا أعلم فيه خلافا."،
+"end_time": 3342. 97،
+"formatted_timestamp": "55: 17"،
+"highlighted_content": null،
+"id": 23392881،
+"start_time": 3317. 104،
+"url": "https://faqieh. com/ar/media/902296؟ t=3317. 104"
+}،
+{
+"content": "لماذا؟ لأن هذا الاجماع اللي احاط به صعبة وجاء عن الامام احمد أنه قرأ كما ذكر في المغني قوله عز وجل واذا قرئ القرآن فاستمعوا له وانصتوا قال الامام احمد في رواية ابي داوود عنه اجمع اجمعوا على ان اجمع الناس كذا"،
+"end_time": 3363. 232،
+"formatted_timestamp": "55: 43"،
+"highlighted_content": null،
+"id": 23392882،
+"start_time": 3343. 462،
+"url": "https://faqieh. com/ar/media/902296؟ t=3343. 462"
+}،
+{
+"content": "أن المراد به في الصلاة، وهذا محكي عن الزهري وعن غيره، لكن الإمام أحمد ذكر في الإجماع"،
+"end_time": 3372. 186،
+"formatted_timestamp": "56: 03"،
+"highlighted_content": null،
+"id": 23392883،
+"start_time": 3363. 232،
+"url": "https://faqieh. com/ar/media/902296؟ t=3363. 232"
+}،
+{
+"content": "ولذلك يكون يفهم منه أن المراد بقوله من ادعى الإجماع فقد كذب، يعني المراد بالإمام أحمد دعوى الإجماع الذي يعسر"،
+"end_time": 3385. 818،
+"formatted_timestamp": "56: 12"،
+"highlighted_content": null،
+"id": 23392884،
+"start_time": 3372. 294،
+"url": "https://faqieh. com/ar/media/902296؟ t=3372. 294"
+}،
+{
+"content": "من المسائل بالذات في الازمنه المتاخره ولذلك ذكر ابن القيم ان مراد الامام احمد والشافعي هو ايش دعاوى الذين يعارضون ما ثبت من السنن الصحيحه بدعوه الاجماع ولذلك قال في اعلان الموقوعين فهذا الذي"،
+"end_time": 3405. 648،
+"formatted_timestamp": "56: 25"،
+"highlighted_content": null،
+"id": 23392885،
+"start_time": 3385. 894،
+"url": "https://faqieh. com/ar/media/902296؟ t=3385. 894"
+}،
+{
+"content": "انكره الامام احمد والشافعي من دعوى الاجماع ايش يعني بما يعارض السنه الصحيحه لا ما يظنه بعض الناس أنه استبعاد لوجود الاجماع لا ما هذا مراد الامام احمد ولا الشافعي"،
+"end_time": 3425. 168،
+"formatted_timestamp": "56: 45"،
+"highlighted_content": null،
+"id": 23392886،
+"start_time": 3405. 648،
+"url": "https://faqieh. com/ar/media/902296؟ t=3405. 648"
+}،
+{
+"content": "نقف عند هذا ان حان الاذان ويبقى قضيه الاستدلال على حجيه الاجماع وهي الحمد لله مجمع عليها لكنها نبقى ندرسها فيما ياتي وبالله التوفيق والله أعلم وصلى الله وسلم وبارك على نبينا محمد واله وصحبه اجمعين والسلام عليكم ورحمه الله وبركاته."،
+"end_time": 3444. 922،
+"formatted_timestamp": "57: 05"،
+"highlighted_content": null،
+"id": 23392887،
+"start_time": 3425. 168،
+"url": "https://faqieh. com/ar/media/902296؟ t=3425. 168"
+}
+]،
+"segments_count": 199،
+"url": "https://faqieh. com/ar/media/902296"
+}
+}

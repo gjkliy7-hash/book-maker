@@ -1,0 +1,98 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ ح121
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/880113/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/880113/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/880113/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 880113,
+    "segments": [
+      {
+        "content": "فتاوى مختارة فتاوى مختارة. مع سماحة المفتي. سؤال وجه لسماحة المفتي يقول فيه السائل ما معنى التغني بالقرآن؟ وما نصيحتكم للصائمين في العناية بالقرآن في شهر رمضان المبارك فاجاب سماحته",
+        "end_time": 34.65,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 17756300,
+        "start_time": 3.25,
+        "url": "https://faqieh.com/ar/media/880113?t=3.25"
+      },
+      {
+        "content": "بسم الله الرحمن الرحيم. الحمد لله رب العالمين. اللهم صلي وسلم وبارك على اشرف الانبياء واشرف المرسلين. نبي محمد وعلى اله وعلى صحابته اجمعين. وعلى التابعين وتابعيهم باحسان الى يوم الدين. فان تحسين",
+        "end_time": 55.15,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 17756301,
+        "start_time": 35.15,
+        "url": "https://faqieh.com/ar/media/880113?t=35.15"
+      },
+      {
+        "content": "الصوت بالقرآن يجعل اثرا في نفسك. فاذا قرأته بصوت انت متأن فيه مرتلا له محسنا صوتك به. ادى الى خشوعك انت وخشوع من يستمع اليك. فالمتغني بالقرآن المحسن فيه صوته المترنن به. الذي يقرأه بتدبر",
+        "end_time": 75.15,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 17756302,
+        "start_time": 55.15,
+        "url": "https://faqieh.com/ar/media/880113?t=55.15"
+      },
+      {
+        "content": "وتعقل وحسن اداء هذا يترك القرآن اثرا عليه في نفسه واثر صالح على من سمع قراءته. واما قول ابي موسى لو علمت انك لان النبي سمع قراءة ابي موسى مارا بالطريق وانتظر حتى انتهى. فاخبره فقال لو علمت انك من قراءتي",
+        "end_time": 95.15,
+        "formatted_timestamp": "1:15",
+        "highlighted_content": null,
+        "id": 17756303,
+        "start_time": 75.15,
+        "url": "https://faqieh.com/ar/media/880113?t=75.15"
+      },
+      {
+        "content": "لك تحبيرا اي حسنت تحسينا. فابو موزج حسن الصوت صوته لا حلاوة كان عمر رضي الله عنه اذا حضر ابو موسى امره ان يقرأ عليهم وهم جالسون فيتأثرون بقراءته مما يدل على حسن اداءه وتلاوته رضي الله عنه وارضاه. ولهذا قال لو علي تحبرته لك تحبيرا",
+        "end_time": 115.15,
+        "formatted_timestamp": "1:35",
+        "highlighted_content": null,
+        "id": 17756304,
+        "start_time": 95.15,
+        "url": "https://faqieh.com/ar/media/880113?t=95.15"
+      },
+      {
+        "content": "اي بالغت في تحسين القراءة والترنن بها فاقره النبي صلى الله عليه وسلم على ذلك ولم ينكر عليه. فدل على ان تحسين القرآن مع الاخلاص لله جل وعلا في ذلك. والا يكون الامر رياء وسمعة وشهرة لا يكون لله وفي سبيل الله",
+        "end_time": 135.15,
+        "formatted_timestamp": "1:55",
+        "highlighted_content": null,
+        "id": 17756305,
+        "start_time": 115.15,
+        "url": "https://faqieh.com/ar/media/880113?t=115.15"
+      },
+      {
+        "content": "واما العناد بالقرآن فينبغي للصائم ان يهتم بالقرآن لان الله يقول شهر رمضان الذي انزل فيه القرآن هدى للناس وبينات اتي من الهدى والفرقان ونبينا صلى الله عليه وسلم كان يلقى جبريل فيدارسه القرآن وفي اخر رمضان من رمضاناته صلى الله عليه وسلم",
+        "end_time": 155.15,
+        "formatted_timestamp": "2:15",
+        "highlighted_content": null,
+        "id": 17756306,
+        "start_time": 135.15,
+        "url": "https://faqieh.com/ar/media/880113?t=135.15"
+      },
+      {
+        "content": "عارضة واجيب لي مرتين مما يدل على اهمية تدارس القرآن والعناية به واشغال رمضان به فكان السلف الصالح في وبالعلم ويقولون انما هو قراءة القرآن والتسبيح والتكبير والتحميد فتاوى مختارة",
+        "end_time": 181.95,
+        "formatted_timestamp": "2:35",
+        "highlighted_content": null,
+        "id": 17756307,
+        "start_time": 155.15,
+        "url": "https://faqieh.com/ar/media/880113?t=155.15"
+      },
+      {
+        "content": "تتاوى مختارة مع سماحة المفتي",
+        "end_time": 191,
+        "formatted_timestamp": "3:01",
+        "highlighted_content": null,
+        "id": 17756308,
+        "start_time": 181.95,
+        "url": "https://faqieh.com/ar/media/880113?t=181.95"
+      }
+    ],
+    "segments_count": 9,
+    "url": "https://faqieh.com/ar/media/880113"
+  }
+}

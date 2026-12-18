@@ -1,0 +1,80 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ ح117
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/880110/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/880110/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/880110/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 880110,
+    "segments": [
+      {
+        "content": "فتاوى مختارة فتاوى مختارة مع سماحة المفتي سؤال وجه لسماحة المفتي يقول فيه السائل ما فضائل العشر الاواخر من شهر رمضان المبارك؟ فاجاب سماحته بسم الله الرحمن الرحيم. الحمد لله رب العالمين. وصلى الله وسلم وبارك على عبد الله ورسوله محمد",
+        "end_time": 41.75,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 17756273,
+        "start_time": 3.2,
+        "url": "https://faqieh.com/ar/media/880110?t=3.2"
+      },
+      {
+        "content": "اشرف الانبياء والمرسلين وعلى اله وصحابته اجمعين وعلى من تبعهم باحسان الى يوم الدين وبعد جاء في عزة ابن فارس رضي الله عنه في رمضان هو شهر اوله رحمة واوسطوا مغفرة واخره عتق من النار",
+        "end_time": 65.25,
+        "formatted_timestamp": "0:41",
+        "highlighted_content": null,
+        "id": 17756274,
+        "start_time": 41.75,
+        "url": "https://faqieh.com/ar/media/880110?t=41.75"
+      },
+      {
+        "content": "فاخر هذا الشهر العتق من النار. يعني من فضائل اخر الشهر ان ايام يرجى من الله ان يعتق عبيده الصائم من النار فاذا كانت هذه الايام في هذه المثابرة شرع لنا ان نضاعف الاعمال الصالحة فيها. وان نكثر منها ولهذا",
+        "end_time": 87.25,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 17756275,
+        "start_time": 65.35,
+        "url": "https://faqieh.com/ar/media/880110?t=65.35"
+      },
+      {
+        "content": "صلى الله عليه وسلم العشر شد مئزره وايقظ اهله واحيا ليله عشرين فاذا كان العشر شد المئزر واحيا ليله وايقظ اهله اذن العشر خصائص من هذا القبيل وهي ايام شرع فيها الاعتكاف ولزوم المسجد ايام طاعة الله جل وعلا",
+        "end_time": 114.15,
+        "formatted_timestamp": "1:27",
+        "highlighted_content": null,
+        "id": 17756276,
+        "start_time": 87.25,
+        "url": "https://faqieh.com/ar/media/880110?t=87.25"
+      },
+      {
+        "content": "على من اول الى اخرها لزوم المسجد والبقاء فيه لتلاوة القرآن والصلاة والاذكار والصد عن الاختلاط بالناس يسبب القيل والقال والاشياء السيئة والاقوال الذميمة. فالعشر الاخيرة اعتكاف فيها لان ترجى فيها ليلة القدر التي من قامها ايمانا واحتسابا غفر الله له ما تقدم من ذنبه. فعلينا ان نحرص عليها",
+        "end_time": 144.15,
+        "formatted_timestamp": "1:54",
+        "highlighted_content": null,
+        "id": 17756277,
+        "start_time": 114.15,
+        "url": "https://faqieh.com/ar/media/880110?t=114.15"
+      },
+      {
+        "content": "ولهذا الاعتكاف مشرف فيها لاجل التماس فضلها. وقيام لياليها مشروع لاجل انتظار ليلة القدر في احد لياليه نرجو الله ان يوفقنا واياكم لذلك. فتاوى مختارة. فاسألوا اهل فتاوى مختارة مع",
+        "end_time": 174.15,
+        "formatted_timestamp": "2:24",
+        "highlighted_content": null,
+        "id": 17756278,
+        "start_time": 144.15,
+        "url": "https://faqieh.com/ar/media/880110?t=144.15"
+      },
+      {
+        "content": "ساحة المفتي",
+        "end_time": 177.35,
+        "formatted_timestamp": "2:54",
+        "highlighted_content": null,
+        "id": 17756279,
+        "start_time": 174.15,
+        "url": "https://faqieh.com/ar/media/880110?t=174.15"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/880110"
+  }
+}

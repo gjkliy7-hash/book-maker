@@ -1,0 +1,71 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ  ح148
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/880135/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/880135/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/880135/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 880135,
+    "segments": [
+      {
+        "content": "فتاوى مختارة  فتاوى مختارة. مع سماحة المفتي سؤال وجه لسماحة المفتي يقول فيه السائل هل يجوز التيمم بالتراب مع وجود الماء خشية البرد؟ وما ضابط الخشية فاجاب سماحته الله جل وعلا لما شرع الوضوء قال وان كنتم مرضى او على سفر او جاء احد منكم من الغائط او لامستم النساء فلم",
+        "end_time": 43.8,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 18009273,
+        "start_time": 3.2,
+        "url": "https://faqieh.com/ar/media/880135?t=3.2"
+      },
+      {
+        "content": "تجدوا ماءه فلم تجدوا ماء فتيمموا طيبا فجعل شرط التيمم عدم الماء فاذا وجد الماء وجب استعمال الماء واذا عدم الماء جاز استعمال التراب لكن جاء في السنة ما دل على ان شدة البرد وخوف الهلكة من برد مبيحة للتيمم ولو",
+        "end_time": 69.05,
+        "formatted_timestamp": "0:43",
+        "highlighted_content": null,
+        "id": 18009274,
+        "start_time": 43.8,
+        "url": "https://faqieh.com/ar/media/880135?t=43.8"
+      },
+      {
+        "content": "فان عمرو بن العاص رضي الله عنه بعثه النبي صلى الله عليه وسلم في غزوة سلاسل. وكان يؤم ابن من معه ميسريا احتلم يوما تيمم وصلى بهم قال صلي بنا وانت على غير طهارة قال اني سمعت الله يقول ولا تقتلوا",
+        "end_time": 90.85,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 18009275,
+        "start_time": 69.05,
+        "url": "https://faqieh.com/ar/media/880135?t=69.05"
+      },
+      {
+        "content": "ان الله كان بكم رحيما فخفت ان اغتسلت عن اهلك ولا اتحمل الماء البارد فلما رجعوا من غزوهم اخبروا النبي صلى الله عليه وسلم بدأ عمرا وقال يا عمرو صليت باصحابك وانت جنب قال اني سمعت الله يقول ولا تقتلوا انفسكم",
+        "end_time": 114.7,
+        "formatted_timestamp": "1:30",
+        "highlighted_content": null,
+        "id": 18009276,
+        "start_time": 90.85,
+        "url": "https://faqieh.com/ar/media/880135?t=90.85"
+      },
+      {
+        "content": "فخشيت ان اغتسلت ان اموت فضحك النبي فدل ذلك على ان التيمم يباع عند عدم الماء او عند عدم قدرة على استعمالك البرد او خوفا من الا يبرأ الجرح اذا غسل بالماء فكل هذه مبيحة",
+        "end_time": 135,
+        "formatted_timestamp": "1:54",
+        "highlighted_content": null,
+        "id": 18009277,
+        "start_time": 114.7,
+        "url": "https://faqieh.com/ar/media/880135?t=114.7"
+      },
+      {
+        "content": "فتاوى مختارة  فتاوى مختارة. مع سماحة المفتي",
+        "end_time": 153.7,
+        "formatted_timestamp": "2:15",
+        "highlighted_content": null,
+        "id": 18009278,
+        "start_time": 135.35,
+        "url": "https://faqieh.com/ar/media/880135?t=135.35"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/880135"
+  }
+}

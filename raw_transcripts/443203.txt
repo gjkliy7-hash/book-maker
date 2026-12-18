@@ -1,0 +1,71 @@
+# من أفضل : محمد صلى الله عليه وسلم أو جبريل ؟ || للشيخ خالد الفليج
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/443203/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/443203/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/443203/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 443203,
+    "segments": [
+      {
+        "content": "يقول افضل المخلوقات على الاطلاق هو محمد صلى الله عليه وسلم افضل من جبريل وقفوا باسرافيل وافضى بميكائيل وافضل من جميع الملائكة لذلك عندما جاء في الحديث ابن احمد وان كان باسناده شيء وهو انه",
+        "end_time": 20.05,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 5823753,
+        "start_time": 0.05,
+        "url": "https://faqieh.com/ar/media/443203?t=0.05"
+      },
+      {
+        "content": "لما لما آآ عرج بمحمد صلى الله عليه وسلم وانتهى يصعده جبريل الى ان وصل مكان يقول رأيتك الحلس الباني فقال تقدم اني لا اتجاوز هذا. فتقدم محمد صلى الله عليه وسلم ودخل على الله عز وجل وجبريل تأخر. هذا يرد عليه اي شيء على تفظيل محمد",
+        "end_time": 40.05,
+        "formatted_timestamp": "0:20",
+        "highlighted_content": null,
+        "id": 5823754,
+        "start_time": 20.05,
+        "url": "https://faqieh.com/ar/media/443203?t=20.05"
+      },
+      {
+        "content": "بلغ منزله ما بلغ احد من الرسل. يعني محررة في المقام المحمود. يأتي عند ربه ويسجد بين يديه. ما بلغها لا ابراهيم ولا موسى ولا عيسى. كذلك عندما اعرج به صلى الله عليه وسلم عليه الصلوات الخمس. وصل مقام لم يصله احد قبله",
+        "end_time": 60.05,
+        "formatted_timestamp": "0:40",
+        "highlighted_content": null,
+        "id": 5823755,
+        "start_time": 40.05,
+        "url": "https://faqieh.com/ar/media/443203?t=40.05"
+      },
+      {
+        "content": "لم يصاحبهم قبل لاجئ حتى حتى جبريل ما وصل هذا المكان. فتقدم حتى وصل فرض الله عليه خمسين صلاة ثم رجع القصة في الصحيح وهي مشهورة هي واضحة فهذا يدل على ان محمد هو افضل المخلوقات واكرم المخلوقات على الله عز وجل",
+        "end_time": 80.05,
+        "formatted_timestamp": "1:00",
+        "highlighted_content": null,
+        "id": 5823756,
+        "start_time": 60.05,
+        "url": "https://faqieh.com/ar/media/443203?t=60.05"
+      },
+      {
+        "content": "والمسألة الثانوية الذي يعني الذي يهمنا في هذه المسألة ان نعتقد ان محمد افضل الرسل. واذا كان افضل الرسل من باب اولى افضل البشر لان افضل البشر من؟ الرسل فاذا كان المؤمن افضل الرسل فهو افضل وسيد بني ادم كما قال انا سيد ولد ادم ولا فخر",
+        "end_time": 100.05,
+        "formatted_timestamp": "1:20",
+        "highlighted_content": null,
+        "id": 5823757,
+        "start_time": 80.05,
+        "url": "https://faqieh.com/ar/media/443203?t=80.05"
+      },
+      {
+        "content": "وما ارسلنا من قبلك الا رجالا نوحين اليهم فاسألوا اهل الذكر ان كنتم لا تعلمون. قناة فتاوى الشيخ خالد الفليج",
+        "end_time": 118.8,
+        "formatted_timestamp": "1:40",
+        "highlighted_content": null,
+        "id": 5823758,
+        "start_time": 100.05,
+        "url": "https://faqieh.com/ar/media/443203?t=100.05"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/443203"
+  }
+}

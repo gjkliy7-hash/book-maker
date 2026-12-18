@@ -1,0 +1,89 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ ح101
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/880064/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/880064/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/880064/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 880064,
+    "segments": [
+      {
+        "content": "فتاوى مختارة تتاوى مختارة مع سماحة المفتي سؤال وجه لسماحة المفتي حول معنى التقوى في الصيام فاجاب سماحته يقول الله جل وعلا يا ايها الذين امنوا كتب عليكم الصيام كما كتب على الذين من قبلكم لعل",
+        "end_time": 38.6,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 17756189,
+        "start_time": 3.3,
+        "url": "https://faqieh.com/ar/media/880064?t=3.3"
+      },
+      {
+        "content": "انكم تتقون. لما اخبر الله جل وعلا انه ترى الصيام علينا كما افترضه على من قبلنا. لسنا بدعة من الامم فالصوم عبادة تعبد الله بها من قبلنا كما تعبدنا به. وان كنا لا نعرف كيف صيامهم مقدار ايامه ونوعه",
+        "end_time": 58.6,
+        "formatted_timestamp": "0:38",
+        "highlighted_content": null,
+        "id": 17756190,
+        "start_time": 38.6,
+        "url": "https://faqieh.com/ar/media/880064?t=38.6"
+      },
+      {
+        "content": "نعلم انهم طولوا بالصيام عبادة لله. ونحن كتب علينا كما كتب على من قبلنا. لكن لهذه الامة مزيد خصائص صيام رمضان فان اعمالهم مضاعفة كلها بفضل الله ورحمته. ثمان الله جل وعلا بين حكمته من من فرض الصيام فقال",
+        "end_time": 78.6,
+        "formatted_timestamp": "0:58",
+        "highlighted_content": null,
+        "id": 17756191,
+        "start_time": 58.6,
+        "url": "https://faqieh.com/ar/media/880064?t=58.6"
+      },
+      {
+        "content": "لعلكم تتقون. لعلكم بالصيام تكونوا متقين. لانكم اذا اتقيتم الله امتدت الاوامر واجتنبتم النواهي واخذتم باسباب الخير وابتعدتم عن اسباب الشر. فان التقوى ان تجعل بينك وبين عذاب الله وقاية",
+        "end_time": 98.6,
+        "formatted_timestamp": "1:18",
+        "highlighted_content": null,
+        "id": 17756192,
+        "start_time": 78.6,
+        "url": "https://faqieh.com/ar/media/880064?t=78.6"
+      },
+      {
+        "content": "بامتثالك اوامره واجتنابك نواهيه والوقوف عند حدوده والتعدد ما ادبك الله به. فالصوم يحقق التقوى ذلك ان الصائم اذا خلا بطعامه وشرابه وامرأته بامكاني الاكل ان يأكل ويشرب ويأتي امرأته",
+        "end_time": 118.6,
+        "formatted_timestamp": "1:38",
+        "highlighted_content": null,
+        "id": 17756193,
+        "start_time": 98.6,
+        "url": "https://faqieh.com/ar/media/880064?t=98.6"
+      },
+      {
+        "content": "لكن يمنعوا من ذلك اليقين بان الله يراه ويعلم سره وعلانيته وان الله امره بالصيام وفتن الله عليه بمن يخجل من ربه ويستحي من ربه ان يخالف امره ويرتكب نهيه مع علمي واطلاعي عليه هذا يحمله على",
+        "end_time": 138.6,
+        "formatted_timestamp": "1:58",
+        "highlighted_content": null,
+        "id": 17756194,
+        "start_time": 118.6,
+        "url": "https://faqieh.com/ar/media/880064?t=118.6"
+      },
+      {
+        "content": "لله والتقرب لصالح العمل والاخلاص لله والقيام بهذه المهمة العظيمة فان هذه على التقوى. وذكر التقوى من الصوم ايضا لان الصوم فيه تعبد بترك الشهوات التي يغلب محبتها دائم تناولها فجاء الصوم ليكفه عن هذه",
+        "end_time": 158.6,
+        "formatted_timestamp": "2:18",
+        "highlighted_content": null,
+        "id": 17756195,
+        "start_time": 138.6,
+        "url": "https://faqieh.com/ar/media/880064?t=138.6"
+      },
+      {
+        "content": "فالكف والبعد عنها من حقيقة التقوى التي امر الله بها. فتاوى مختارة فاسألوا اهل الذكر ان كنتم لا تعلمون. فتاوى مع سماحة المفتي",
+        "end_time": 184.05,
+        "formatted_timestamp": "2:38",
+        "highlighted_content": null,
+        "id": 17756196,
+        "start_time": 158.6,
+        "url": "https://faqieh.com/ar/media/880064?t=158.6"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/880064"
+  }
+}

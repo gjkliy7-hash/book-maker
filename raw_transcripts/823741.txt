@@ -1,0 +1,1421 @@
+# الدروس العلمية لفضيلة الشيخ أ.د. عبدالله بن محمد الأمين - تفسير البغوي
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/823741/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/823741/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/823741/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 823741,
+    "segments": [
+      {
+        "content": "بسم الله الرحمن الرحيم لقد سمع الله قول الذين قالوا إن الله فقير ونحن أغنياء",
+        "end_time": 29.312,
+        "formatted_timestamp": "0:07",
+        "highlighted_content": null,
+        "id": 25335787,
+        "start_time": 7.27,
+        "url": "https://faqieh.com/ar/media/823741?t=7.27"
+      },
+      {
+        "content": "سنكتب ما قالوا وقتلهم الأنبياء بغير حق ونقول ذوقوا عذاب الحريق",
+        "end_time": 43.546,
+        "formatted_timestamp": "0:29",
+        "highlighted_content": null,
+        "id": 25335788,
+        "start_time": 29.312,
+        "url": "https://faqieh.com/ar/media/823741?t=29.312"
+      },
+      {
+        "content": "ذلك بما قدمت أيديكم وأن الله ليس بظلام للعبيد",
+        "end_time": 55.642,
+        "formatted_timestamp": "0:44",
+        "highlighted_content": null,
+        "id": 25335789,
+        "start_time": 44.038,
+        "url": "https://faqieh.com/ar/media/823741?t=44.038"
+      },
+      {
+        "content": "الذين قالوا إن الله عهد إلينا ألا نؤمن برسول",
+        "end_time": 69.114,
+        "formatted_timestamp": "0:56",
+        "highlighted_content": null,
+        "id": 25335790,
+        "start_time": 56.422,
+        "url": "https://faqieh.com/ar/media/823741?t=56.422"
+      },
+      {
+        "content": "ألا نؤمن لرسول حتى يأتينا بقربان تأكله النار قل قد جاءكم رسل من قبلي بالبينات وبالذي قلتم",
+        "end_time": 92.57,
+        "formatted_timestamp": "1:09",
+        "highlighted_content": null,
+        "id": 25335791,
+        "start_time": 69.606,
+        "url": "https://faqieh.com/ar/media/823741?t=69.606"
+      },
+      {
+        "content": "بالبينات وبالذي قلتم فلم قتلتموهم إن كنتم صادقين فإن كذبوك فقد كذب رسل من قبلك جاءوا بالبينات",
+        "end_time": 118.522,
+        "formatted_timestamp": "1:33",
+        "highlighted_content": null,
+        "id": 25335792,
+        "start_time": 93.19,
+        "url": "https://faqieh.com/ar/media/823741?t=93.19"
+      },
+      {
+        "content": "جاءوا بالبينات والزبر والكتاب المنير كل نفس ذائقة الموت",
+        "end_time": 135.802,
+        "formatted_timestamp": "1:59",
+        "highlighted_content": null,
+        "id": 25335793,
+        "start_time": 119.27,
+        "url": "https://faqieh.com/ar/media/823741?t=119.27"
+      },
+      {
+        "content": "وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ فمن زحزح عن النار وأدخل الجنة فقد فاز وما الحياة الدنيا إلا متاع الغرور",
+        "end_time": 162.97,
+        "formatted_timestamp": "2:15",
+        "highlighted_content": null,
+        "id": 25335794,
+        "start_time": 135.974,
+        "url": "https://faqieh.com/ar/media/823741?t=135.974"
+      },
+      {
+        "content": "الحمد لله الذي أرسل إلينا أفضل الرسل وأنزل عليه أشمل كتاب وجعلنا خير أمة أخرجت للناس فله الحمد وله الشكر على هذه النعم العظيمة والآلاء الجسيمة والصلاة والسلام على خير خلق الله",
+        "end_time": 188.314,
+        "formatted_timestamp": "2:44",
+        "highlighted_content": null,
+        "id": 25335795,
+        "start_time": 164.87,
+        "url": "https://faqieh.com/ar/media/823741?t=164.87"
+      },
+      {
+        "content": "وعلى آله وأصحابه ومن اهتدى بهداه أما بعد فإن الله جل وعلا يقول \"لقد سمع الله قول الذين قالوا إن الله فقير ونحن أغنياء\"",
+        "end_time": 204.218,
+        "formatted_timestamp": "3:08",
+        "highlighted_content": null,
+        "id": 25335796,
+        "start_time": 188.422,
+        "url": "https://faqieh.com/ar/media/823741?t=188.422"
+      },
+      {
+        "content": "الله تعالى لا تخفى عليه خافيه ومن تكلم علنا او سرا او في الليل او في النهار قال جل وعلا سواء منكم من اسر القول ومن جهر به",
+        "end_time": 226.042,
+        "formatted_timestamp": "3:26",
+        "highlighted_content": null,
+        "id": 25335797,
+        "start_time": 206.854,
+        "url": "https://faqieh.com/ar/media/823741?t=206.854"
+      },
+      {
+        "content": "ومن هو مستخف بالليل وسارب بالنهار وهذا فيه تهديد وتخويف، لقد سمع الله قول الذين قالوا إذا، سمع ماذا؟ سمع الكفر والضلال وهو جل وعلا يعاقب من عصاه ومن كفر به،",
+        "end_time": 249.338,
+        "formatted_timestamp": "3:46",
+        "highlighted_content": null,
+        "id": 25335798,
+        "start_time": 226.054,
+        "url": "https://faqieh.com/ar/media/823741?t=226.054"
+      },
+      {
+        "content": "ولذلك هذه الأساليب تتكرر في الشريعة ليفهم الناس ويبقى كل واحد على بصيرة من أمره ليحيا من حي عن بينة نعم",
+        "end_time": 271.066,
+        "formatted_timestamp": "4:11",
+        "highlighted_content": null,
+        "id": 25335799,
+        "start_time": 251.398,
+        "url": "https://faqieh.com/ar/media/823741?t=251.398"
+      },
+      {
+        "content": "لا يبقى لبس. والله لقد سمع الله قل الذين قالوا إن الله فقير. وهذا بهتان وكفر وجريمة. الله تعالى غني.",
+        "end_time": 287.418,
+        "formatted_timestamp": "4:31",
+        "highlighted_content": null,
+        "id": 25335800,
+        "start_time": 271.078,
+        "url": "https://faqieh.com/ar/media/823741?t=271.078"
+      },
+      {
+        "content": "يده ملآسحة، لو يعطي كل الناس ما تحتاجه ما نقص ذلك من ملكه شيء ولكن اليهود",
+        "end_time": 302.202,
+        "formatted_timestamp": "4:47",
+        "highlighted_content": null,
+        "id": 25335801,
+        "start_time": 287.43,
+        "url": "https://faqieh.com/ar/media/823741?t=287.43"
+      },
+      {
+        "content": "\"عليهم من الله ما يستحقون\" قالوا \"هناك يد الله مغلولة غلة أيديهم\" ولعنوا بما قالوا \"بل يداه مبسوطتان ينفق كيف يشاء\"",
+        "end_time": 318.202,
+        "formatted_timestamp": "5:03",
+        "highlighted_content": null,
+        "id": 25335802,
+        "start_time": 303.11,
+        "url": "https://faqieh.com/ar/media/823741?t=303.11"
+      },
+      {
+        "content": "ونحن أغنياء، يعني الله يطلبنا أن نستقرضه، من الذي يقرض الله قرضاً حسناً؟",
+        "end_time": 335.482,
+        "formatted_timestamp": "5:25",
+        "highlighted_content": null,
+        "id": 25335803,
+        "start_time": 325.67,
+        "url": "https://faqieh.com/ar/media/823741?t=325.67"
+      },
+      {
+        "content": "هلا تقريب للأذهان وتفهيم للناس، لأن الذي يبذل المال لإرضاء الله تعالى وامتثال أمره، الله تعالى يرحمه ويعوضه ويزيد ماله.",
+        "end_time": 354.266,
+        "formatted_timestamp": "5:36",
+        "highlighted_content": null,
+        "id": 25335804,
+        "start_time": 336.39,
+        "url": "https://faqieh.com/ar/media/823741?t=336.39"
+      },
+      {
+        "content": "ما نقص مال من صدقة لا توكي فيوكي الله عليك كل ما بذل المسلم كل ما زاد ماله لكن الناس عندها تشبث بالمال",
+        "end_time": 370.298,
+        "formatted_timestamp": "5:54",
+        "highlighted_content": null,
+        "id": 25335805,
+        "start_time": 354.854,
+        "url": "https://faqieh.com/ar/media/823741?t=354.854"
+      },
+      {
+        "content": "من أراد الغنى فليبذل لكن لا يبذل لأجل يزيد المال إذا بذل لأجل يزيد المال ما يجد الأجر عند الله يبذل ابتغاء مرضات الله لأن الله قال انفقوا مما رزقناكم",
+        "end_time": 387.834,
+        "formatted_timestamp": "6:10",
+        "highlighted_content": null,
+        "id": 25335806,
+        "start_time": 370.566,
+        "url": "https://faqieh.com/ar/media/823741?t=370.566"
+      },
+      {
+        "content": "ويقول: والله تعالى يسمع سمع لائق بجلاله وكماله، نستعمل فيه ثلاثة أسس: التنزيه، والتصديق، وقطع الفكر عن إدراك الكيفية.",
+        "end_time": 410.042,
+        "formatted_timestamp": "6:30",
+        "highlighted_content": null,
+        "id": 25335807,
+        "start_time": 390.598,
+        "url": "https://faqieh.com/ar/media/823741?t=390.598"
+      },
+      {
+        "content": "\"التنزيه؛ لأن الله تعالى يقول: \"ليس كمثله شيء\". والتصديق لأن الله يقول ومن أصدق من الله قيلا وقطع الفكر عن إدراك الكيفية لأن الله يقول ولا يحيطون به علما لا تدركه الأبصار هل تعلم له سميا",
+        "end_time": 433.088,
+        "formatted_timestamp": "6:51",
+        "highlighted_content": null,
+        "id": 25335808,
+        "start_time": 411.686,
+        "url": "https://faqieh.com/ar/media/823741?t=411.686"
+      },
+      {
+        "content": "وقد أشرنا في هذه الدروس المباركة أن كثيرا من الناس",
+        "end_time": 440.122,
+        "formatted_timestamp": "7:13",
+        "highlighted_content": null,
+        "id": 25335809,
+        "start_time": 433.088,
+        "url": "https://faqieh.com/ar/media/823741?t=433.088"
+      },
+      {
+        "content": "وقعوا في أخطاء كبيرة بسبب استعمال العقول في أماكن لا يصلح فيها إلا النصوص. مشكلة المسلمين",
+        "end_time": 453.85,
+        "formatted_timestamp": "7:20",
+        "highlighted_content": null,
+        "id": 25335810,
+        "start_time": 440.166,
+        "url": "https://faqieh.com/ar/media/823741?t=440.166"
+      },
+      {
+        "content": "أنهم استعملوا عقولهم في أماكن لا يصلح فيها إلا النص الماتوريدية والأشاعرة والمعتزلة والجهمية والمعطلة والمشبهة",
+        "end_time": 472.538,
+        "formatted_timestamp": "7:34",
+        "highlighted_content": null,
+        "id": 25335811,
+        "start_time": 454.31,
+        "url": "https://faqieh.com/ar/media/823741?t=454.31"
+      },
+      {
+        "content": "كل هؤلاء الفرق الذين وقعوا في أخطاء جسيمه سببها استعمال العقل في أماكن لا يصلح فيها إلا إلا النصوص الله تعالى لا يقاس بالخلق",
+        "end_time": 491.162,
+        "formatted_timestamp": "7:52",
+        "highlighted_content": null,
+        "id": 25335812,
+        "start_time": 472.838,
+        "url": "https://faqieh.com/ar/media/823741?t=472.838"
+      },
+      {
+        "content": "هو مستوٍ على عرشه وينزل كل ليله حين يكون ثلث الليل الاخير يقول هل من داعٍ فاستجيب له هل من سائل فاعطيه طيب كيف ينزل كيف مجهول",
+        "end_time": 506.426,
+        "formatted_timestamp": "8:11",
+        "highlighted_content": null,
+        "id": 25335813,
+        "start_time": 491.91,
+        "url": "https://faqieh.com/ar/media/823741?t=491.91"
+      },
+      {
+        "content": "ومالك لما قال له الرجل كيف استوى؟ قالوا الاستواء معلوم والكيف مجهول والإيمان به واجب والسؤال عنه بكيف بدعة اخرجوه عني يشوش على الناس",
+        "end_time": 523.354,
+        "formatted_timestamp": "8:27",
+        "highlighted_content": null,
+        "id": 25335814,
+        "start_time": 507.11,
+        "url": "https://faqieh.com/ar/media/823741?t=507.11"
+      },
+      {
+        "content": "اما الذين يقولون نحن لا نعرف يد الله كيد المخلوق واذا اثبتنا اليد لله شبهناه بخلقه والله قال ليس كثير شيء اذا يقول اليد هي القدره طيب كل شيء له قدره يقول القدره منزهه قل يا مولانا",
+        "end_time": 544.272,
+        "formatted_timestamp": "8:44",
+        "highlighted_content": null,
+        "id": 25335815,
+        "start_time": 524.518,
+        "url": "https://faqieh.com/ar/media/823741?t=524.518"
+      },
+      {
+        "content": "غفل قل اليد منزهة الامر واضح الله خالق وله صفات الخالق والمخلوق مخلوق وله صفات المخلوق وبين الصفه والصفه كما بين الخالق والمخلوق ولذلك العرب الاقحاح ما كانت عندهم مشكله لانهم يفهمون كلمه الخالق",
+        "end_time": 569.072,
+        "formatted_timestamp": "9:04",
+        "highlighted_content": null,
+        "id": 25335816,
+        "start_time": 544.272,
+        "url": "https://faqieh.com/ar/media/823741?t=544.272"
+      },
+      {
+        "content": "فإذا نسبت صفة لله تعاومت وأصبحت جليلة ورفيعة وإذا نسبت للمخلوق تحاقرت وأصبحت زائلة وضعيفة.",
+        "end_time": 584.154,
+        "formatted_timestamp": "9:29",
+        "highlighted_content": null,
+        "id": 25335817,
+        "start_time": 569.072,
+        "url": "https://faqieh.com/ar/media/823741?t=569.072"
+      },
+      {
+        "content": "ذلك لا يقع لبس في هذا وهذا ضل فيه خلق لا يعلمه إلا الله نرجو الله السلامة والعافية و...",
+        "end_time": 597.178,
+        "formatted_timestamp": "9:44",
+        "highlighted_content": null,
+        "id": 25335818,
+        "start_time": 584.582,
+        "url": "https://faqieh.com/ar/media/823741?t=584.582"
+      },
+      {
+        "content": "من أحسن من تكلم في هذا الباب الشيخ بن تيمية -رحمة الله عليه- في الرسالة التدمورية وبن عبد البر في حديث النزول في التمهيد",
+        "end_time": 615.258,
+        "formatted_timestamp": "9:57",
+        "highlighted_content": null,
+        "id": 25335819,
+        "start_time": 597.83,
+        "url": "https://faqieh.com/ar/media/823741?t=597.83"
+      },
+      {
+        "content": "وهو الذي استفاد منه ابن القيم وكذلك الوالد في مناظره بين سلفي وخلفي في الكتاب الذي كتبه بكليه الدعوه في الجامعه حينما قرروا ماده المنطق مسماه باسم البحث والمناظره",
+        "end_time": 639.568,
+        "formatted_timestamp": "10:16",
+        "highlighted_content": null,
+        "id": 25335820,
+        "start_time": 616.678,
+        "url": "https://faqieh.com/ar/media/823741?t=616.678"
+      },
+      {
+        "content": "ففي آخره جعل مقارنة بين مذهب السلف ومذهب الخلف في تمثيل على على البحث والمناظرة في المناظرة بحث بين سلفي وخلفي هذا أيضا موضع مفيد جدا و",
+        "end_time": 659.706,
+        "formatted_timestamp": "10:39",
+        "highlighted_content": null,
+        "id": 25335821,
+        "start_time": 639.568,
+        "url": "https://faqieh.com/ar/media/823741?t=639.568"
+      },
+      {
+        "content": "كل من كان يؤول الصفات ويقع فيما لا ينبغي إذا كبير وشاخ يرجع إلى مذهب السلف.",
+        "end_time": 672.282,
+        "formatted_timestamp": "11:00",
+        "highlighted_content": null,
+        "id": 25335822,
+        "start_time": 660.134,
+        "url": "https://faqieh.com/ar/media/823741?t=660.134"
+      },
+      {
+        "content": "الشهرستاني، وأبو الحسن الأشعري، والماتوريدي، والجويني، والباقلاني، أغلب هؤلاء.. لما والغزالي لما كبروا يقول قال اموت على دين العجائز اما كيف والكيف كفاك من عرفانه الفؤاد ليات قبل ظهر الفساد",
+        "end_time": 707.386,
+        "formatted_timestamp": "11:12",
+        "highlighted_content": null,
+        "id": 25335823,
+        "start_time": 672.774,
+        "url": "https://faqieh.com/ar/media/823741?t=672.774"
+      },
+      {
+        "content": "الله الذي خلقكم ثم رزقكم ثم يميتكم ثم يحييكم هل من شركائكم من يفعل مما لكم من شيء سبحانه وتعالى عما يشركون؟",
+        "end_time": 722.682,
+        "formatted_timestamp": "11:48",
+        "highlighted_content": null,
+        "id": 25335824,
+        "start_time": 708.134,
+        "url": "https://faqieh.com/ar/media/823741?t=708.134"
+      },
+      {
+        "content": "والعجز عن إدراكه إدراك والخوض في إدراكه إشراك جل وعلا فما قاله الله نقوله وما نفاه ننفيه وما سكت عنه الوحي نسكت.",
+        "end_time": 739.834,
+        "formatted_timestamp": "12:03",
+        "highlighted_content": null,
+        "id": 25335825,
+        "start_time": 723.206,
+        "url": "https://faqieh.com/ar/media/823741?t=723.206"
+      },
+      {
+        "content": "هذا هو المذهب الذي ينبغي أن نسلكه وأن نعلم أن هذا هو الذي النبي صلى الله عليه وسلم قال للجارية أين الله؟ قالت في السماء",
+        "end_time": 752.762,
+        "formatted_timestamp": "12:20",
+        "highlighted_content": null,
+        "id": 25335826,
+        "start_time": 740.582,
+        "url": "https://faqieh.com/ar/media/823741?t=740.582"
+      },
+      {
+        "content": "هذا عند الاشاعره والماتريديه والمعتزله جريمه. الله قال في السماء، اما منكم من في السماء اليه يصعد الكليم الطيب. ينزل ربنا الى سماء الدنيا الحديث. لكن الله لا يقاس بالخلق، ليس كمثله شيء.",
+        "end_time": 773.306,
+        "formatted_timestamp": "12:33",
+        "highlighted_content": null,
+        "id": 25335827,
+        "start_time": 753.318,
+        "url": "https://faqieh.com/ar/media/823741?t=753.318"
+      },
+      {
+        "content": "لما تقول ينزل ربنا لاحوا أنه ليس كنزله شيء ولذلك قال وهو السميع البصير اثبت له سمعه وبصره على اساس ليس كمثله شيء نرجو الله السلامه والعافيه والتوفيق يقول سمع الله سمعا لائقا بجلاله وكماله قول الذين قالوا ان الله",
+        "end_time": 799.12,
+        "formatted_timestamp": "12:53",
+        "highlighted_content": null,
+        "id": 25335828,
+        "start_time": 773.798,
+        "url": "https://faqieh.com/ar/media/823741?t=773.798"
+      },
+      {
+        "content": "هؤلاء اليهود قوم به كل ما أكرمهم الله قابلوا الإكرام بالكفر",
+        "end_time": 808.89,
+        "formatted_timestamp": "13:19",
+        "highlighted_content": null,
+        "id": 25335829,
+        "start_time": 799.12,
+        "url": "https://faqieh.com/ar/media/823741?t=799.12"
+      },
+      {
+        "content": "ادخلوا الباب سجدا فجلسوا يزحفون على أستاذه قالوا قولوا حط قالوا حبة في شعره ولذلك ربنا",
+        "end_time": 826.618,
+        "formatted_timestamp": "13:29",
+        "highlighted_content": null,
+        "id": 25335830,
+        "start_time": 809.35,
+        "url": "https://faqieh.com/ar/media/823741?t=809.35"
+      },
+      {
+        "content": "عمل لهم أعمالا تبقى معهم إلى قيام الساعة عقوبة على إجرامهم وكفرهم أول شيء فرقهم",
+        "end_time": 837.626,
+        "formatted_timestamp": "13:47",
+        "highlighted_content": null,
+        "id": 25335831,
+        "start_time": 827.59,
+        "url": "https://faqieh.com/ar/media/823741?t=827.59"
+      },
+      {
+        "content": "وقطعناهم في الأرض. يهود الفلاشي، يهود اليمن، يهود المغرب، يهود السوفيت، يهود نيويورك. مقطعون في الأرض. ثاني شيء،",
+        "end_time": 852.736,
+        "formatted_timestamp": "13:58",
+        "highlighted_content": null,
+        "id": 25335832,
+        "start_time": 838.79,
+        "url": "https://faqieh.com/ar/media/823741?t=838.79"
+      },
+      {
+        "content": "سلط عليهم من يسومهم سوء العذاب إلى قيام الساعة بخت نصر الآشوريون البابليون بعدين سيد البشر محمد صلى الله عليه وسلم وقريب هتلر",
+        "end_time": 870.074,
+        "formatted_timestamp": "14:12",
+        "highlighted_content": null,
+        "id": 25335833,
+        "start_time": 852.736,
+        "url": "https://faqieh.com/ar/media/823741?t=852.736"
+      },
+      {
+        "content": "لابد يسلط عليهم من يوقع بهم ثانيا لا يقومون بأنفسهم لابد من مساعدة من غيرهم كما قال تعالى إلا بحبل من الله وحبل من الناس ثانيا من طبيعتهم نقض العهود كلما عاهدوا عهدا",
+        "end_time": 893.626,
+        "formatted_timestamp": "14:30",
+        "highlighted_content": null,
+        "id": 25335834,
+        "start_time": 870.918,
+        "url": "https://faqieh.com/ar/media/823741?t=870.918"
+      },
+      {
+        "content": "نبذه فريق منهم لما قال لهم اسجدوا لم يسجدوا أخذ جبريل الجبل ونتقوا جعلوا زي الوتد ورفعوا وإذ نتقنا الجبل فوقهم كأنه ظلتهم وظنوا أنه واقع بهم",
+        "end_time": 911.93,
+        "formatted_timestamp": "14:54",
+        "highlighted_content": null,
+        "id": 25335835,
+        "start_time": 894.246,
+        "url": "https://faqieh.com/ar/media/823741?t=894.246"
+      },
+      {
+        "content": "وقلنا لهم خذوا ما اتيناكم بقوه فصاروا يسجدون على كذا وينظروا هل الجبل يسقط عليهم سجودهم كذا لان الجبل كان يسقط عليهم ونحن اذا اتبعنا ديننا لا نقاوم",
+        "end_time": 930.394,
+        "formatted_timestamp": "15:12",
+        "highlighted_content": null,
+        "id": 25335836,
+        "start_time": 912.454,
+        "url": "https://faqieh.com/ar/media/823741?t=912.454"
+      },
+      {
+        "content": "المسلمون ينتصرون بالاستقامة على الدين لابد أن نعلم هذا الله يقول كم من فئة قليلة ويقول ولقد نصركم الله ببدر وانتم الجملة حالية في حال ذلكم فذلك الذي يزعج الأعداء ويخوفهم",
+        "end_time": 958.352,
+        "formatted_timestamp": "15:31",
+        "highlighted_content": null,
+        "id": 25335837,
+        "start_time": 931.334,
+        "url": "https://faqieh.com/ar/media/823741?t=931.334"
+      },
+      {
+        "content": "أن نستقيم على الدين، هذا الذي لا يريده أعداؤنا فلا يريدون ان نتحد لا يريدون ان نشتري العقول لا يريدون ان نوطن العلم لا يريدون ان ان نشيد المصانع لا يريدون ان يكون بينا تكافل",
+        "end_time": 981.146,
+        "formatted_timestamp": "15:58",
+        "highlighted_content": null,
+        "id": 25335838,
+        "start_time": 958.352,
+        "url": "https://faqieh.com/ar/media/823741?t=958.352"
+      },
+      {
+        "content": "لا يريدنا أن نحل مشاكلنا بالصلح لأننا إذا عملنا هذا قوينا فإذا قوينا لا يستطيعوا أن يقاومونا",
+        "end_time": 993.402,
+        "formatted_timestamp": "16:22",
+        "highlighted_content": null,
+        "id": 25335839,
+        "start_time": 982.214,
+        "url": "https://faqieh.com/ar/media/823741?t=982.214"
+      },
+      {
+        "content": "المسلمون إذا استقاموا لا يقاومون أبداً لأن من يريد الموت ما هو مثل من يريد الحياة",
+        "end_time": 1003.386,
+        "formatted_timestamp": "16:35",
+        "highlighted_content": null,
+        "id": 25335840,
+        "start_time": 995.334,
+        "url": "https://faqieh.com/ar/media/823741?t=995.334"
+      },
+      {
+        "content": "واحد يتمنى ان ينال الشهاده وواحد يتمنى ان ينال الحياه، اذا التقوا لا يمكن ان يقاوموا ابدا. ولذلك لما استنجد ملك الفرس بملك الصين ايام الفتح قال له اعطيني صفات هؤلاء القوم.",
+        "end_time": 1023.706,
+        "formatted_timestamp": "16:43",
+        "highlighted_content": null,
+        "id": 25335841,
+        "start_time": 1003.718,
+        "url": "https://faqieh.com/ar/media/823741?t=1003.718"
+      },
+      {
+        "content": "قال: هؤلاء في الليل رهبان، وفي النهار فرسان، ولا تفرق بين الرئيس والمرؤوس، وإذا فتحوا بلدا قسموا المال على الفقراء، وكل واحد منهم أمنيته أن يموت،",
+        "end_time": 1042.49,
+        "formatted_timestamp": "17:03",
+        "highlighted_content": null,
+        "id": 25335842,
+        "start_time": 1023.846,
+        "url": "https://faqieh.com/ar/media/823741?t=1023.846"
+      },
+      {
+        "content": "فقال ملك الفرس ملك الصين لملك الفرس: أعطهم ما سألوك، هؤلاء لا طاقة لأحد من أهل الأرض بهم.",
+        "end_time": 1053.85,
+        "formatted_timestamp": "17:23",
+        "highlighted_content": null,
+        "id": 25335843,
+        "start_time": 1043.334,
+        "url": "https://faqieh.com/ar/media/823741?t=1043.334"
+      },
+      {
+        "content": "هؤلاء اعطيهم ما سالوه اصطلح معهم هؤلاء لا يمكن ان يقاوموا لكن اعداءنا لا يريدنا ان نتحد",
+        "end_time": 1065.37,
+        "formatted_timestamp": "17:34",
+        "highlighted_content": null,
+        "id": 25335844,
+        "start_time": 1054.95,
+        "url": "https://faqieh.com/ar/media/823741?t=1054.95"
+      },
+      {
+        "content": "أعداءنا لا يريدون أن نوطن العلم. أعداءنا لا يريدون أن نشتري العقول. فهم أخذوا بأسباب القوة فقووا.",
+        "end_time": 1085.952,
+        "formatted_timestamp": "17:47",
+        "highlighted_content": null,
+        "id": 25335845,
+        "start_time": 1067.302,
+        "url": "https://faqieh.com/ar/media/823741?t=1067.302"
+      },
+      {
+        "content": "اتحدوا واشتروا العقول ووطنوا العلم وحلوا مشاكلهم بالصلح فأصبحوا أقوياء ونحن عملنا بعكس ذلك فأصبحنا ضعاف هذه حقائق لابد أن تعلم",
+        "end_time": 1104.09,
+        "formatted_timestamp": "18:05",
+        "highlighted_content": null,
+        "id": 25335846,
+        "start_time": 1085.952,
+        "url": "https://faqieh.com/ar/media/823741?t=1085.952"
+      },
+      {
+        "content": "لابد ان تعلم الامه المسلمه انها اذا لم تقم باسباب القوه لا تقوي لابد ان نقم باسباب القوه نتحد ونشتري العقول",
+        "end_time": 1120.272,
+        "formatted_timestamp": "18:25",
+        "highlighted_content": null,
+        "id": 25335847,
+        "start_time": 1105.766,
+        "url": "https://faqieh.com/ar/media/823741?t=1105.766"
+      },
+      {
+        "content": "ونوطن العلم ونحل المشاكل بالصلح ونقول للكفار لا بيننا وبينكم مصالح تعطونا حقنا ونعطيكم حقكم او الميدان كما قال جل وعلا لقد",
+        "end_time": 1139.984,
+        "formatted_timestamp": "18:40",
+        "highlighted_content": null,
+        "id": 25335848,
+        "start_time": 1120.272,
+        "url": "https://faqieh.com/ar/media/823741?t=1120.272"
+      },
+      {
+        "content": "قد أرسلنا رسلنا بالبينات وأنزلنا معهم الكتاب والميزان ليقوم الناس بالقسط الحجج والبراهين والأدلة ليقوم العقلاء بالعدل فإن لم تنفع",
+        "end_time": 1155.29,
+        "formatted_timestamp": "18:59",
+        "highlighted_content": null,
+        "id": 25335849,
+        "start_time": 1139.984,
+        "url": "https://faqieh.com/ar/media/823741?t=1139.984"
+      },
+      {
+        "content": "الكتب والبراهين والأدلة في الكتائب العلاج قال تعالى: وأنزلنا الحديد في بأس شديد إن لم يردع بالكتب وبالأدلة والبراهين",
+        "end_time": 1171.194,
+        "formatted_timestamp": "19:15",
+        "highlighted_content": null,
+        "id": 25335850,
+        "start_time": 1155.334,
+        "url": "https://faqieh.com/ar/media/823741?t=1155.334"
+      },
+      {
+        "content": "يردع بالكتائب وقال إنك تأتي عدوك من المشركين فادعهم إلى ثلاث خصال أن يؤمنوا بالله فإن لم يؤمنوا يلعنوا يدفعوا الجزية",
+        "end_time": 1188.608,
+        "formatted_timestamp": "19:31",
+        "highlighted_content": null,
+        "id": 25335851,
+        "start_time": 1171.718,
+        "url": "https://faqieh.com/ar/media/823741?t=1171.718"
+      },
+      {
+        "content": "فإن لم يفعلوا، فبيننا وبينهم الميدان - القتال -، ولذلك هم ينزعجون من كلمة الجهاد.",
+        "end_time": 1200.09,
+        "formatted_timestamp": "19:48",
+        "highlighted_content": null,
+        "id": 25335852,
+        "start_time": 1188.608,
+        "url": "https://faqieh.com/ar/media/823741?t=1188.608"
+      },
+      {
+        "content": "هم ينزعجون من كلمة الوحدة. هم ينزعجون من شراء العقول. هم ينزعجون من توطين العلم. فلابد أن نتحابب.",
+        "end_time": 1217.242,
+        "formatted_timestamp": "20:00",
+        "highlighted_content": null,
+        "id": 25335853,
+        "start_time": 1200.614,
+        "url": "https://faqieh.com/ar/media/823741?t=1200.614"
+      },
+      {
+        "content": "وأن نتآلف وأن نتكافل وأن نكون في المكان اللائق بنا أمة الإسلام ملياران بأي حق تكون في الخالف بأي معنى",
+        "end_time": 1235.61,
+        "formatted_timestamp": "20:17",
+        "highlighted_content": null,
+        "id": 25335854,
+        "start_time": 1217.542,
+        "url": "https://faqieh.com/ar/media/823741?t=1217.542"
+      },
+      {
+        "content": "والله تعالى أخبر أن اليهود والنصارى لن يرضوا عنا إلا إذا اتبعناهم قال: ولن ترضى عنك اليهود ولا النصارى لن ترضى.",
+        "end_time": 1255.098,
+        "formatted_timestamp": "20:37",
+        "highlighted_content": null,
+        "id": 25335855,
+        "start_time": 1237.67,
+        "url": "https://faqieh.com/ar/media/823741?t=1237.67"
+      },
+      {
+        "content": "اذا لا يمكن يرضوا عنا الا اذا تخلينا عن ديننا واتبعناهم. لا تتخذوا اليهود والنصارى اولياء بعضهم اولياء بعض ومن يتولاهم منكم هذا كلام من؟ هذا كلام الله",
+        "end_time": 1274.042,
+        "formatted_timestamp": "20:55",
+        "highlighted_content": null,
+        "id": 25335856,
+        "start_time": 1255.494,
+        "url": "https://faqieh.com/ar/media/823741?t=1255.494"
+      },
+      {
+        "content": "وقال هناك في آخر الأنفال: «وَالَّذِينَ كَفَرُوا بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ»",
+        "end_time": 1281.082,
+        "formatted_timestamp": "21:14",
+        "highlighted_content": null,
+        "id": 25335857,
+        "start_time": 1274.758,
+        "url": "https://faqieh.com/ar/media/823741?t=1274.758"
+      },
+      {
+        "content": "كل الكفار أولياء علينا من جميع الأصناف فما نحن نحن المسلمين يكون بعضنا أولياء لبعض الكفار أولياء لبعض المسلمون ينبغي أن يكونوا أولياء لبعض",
+        "end_time": 1297.818,
+        "formatted_timestamp": "21:21",
+        "highlighted_content": null,
+        "id": 25335858,
+        "start_time": 1281.254,
+        "url": "https://faqieh.com/ar/media/823741?t=1281.254"
+      },
+      {
+        "content": "وأن يتكاتفوا وأن يتعاضدوا بعدين الله قال إلا تفعلوه إلا تعملوه بمقتضى هذه الآية يكن ما هو واقع الآن فتنة في الأرض وفساد كبير لابد أن نتحابب",
+        "end_time": 1318.394,
+        "formatted_timestamp": "21:38",
+        "highlighted_content": null,
+        "id": 25335859,
+        "start_time": 1298.406,
+        "url": "https://faqieh.com/ar/media/823741?t=1298.406"
+      },
+      {
+        "content": "وأن نتزاور وأن نتحاور وأن نتعاضد وأن نحل مشاكلنا بالصلح وأن نعد العدة وأن نعلم أن الله تعالى بيّن لنا الطريقة التي تعزنا.",
+        "end_time": 1334.554,
+        "formatted_timestamp": "21:58",
+        "highlighted_content": null,
+        "id": 25335860,
+        "start_time": 1318.534,
+        "url": "https://faqieh.com/ar/media/823741?t=1318.534"
+      },
+      {
+        "content": "وبين لنا الطريق التي تذلنا وتركنا على المحجة البيضاء ليلها كان هاريا لا يزيغ عنها إلا هالك سنكتب ما قالوا ما قالوا سيكتب",
+        "end_time": 1354.426,
+        "formatted_timestamp": "22:14",
+        "highlighted_content": null,
+        "id": 25335861,
+        "start_time": 1334.886,
+        "url": "https://faqieh.com/ar/media/823741?t=1334.886"
+      },
+      {
+        "content": "هؤلاء الذين قالوا إن الله فقير يكتب يكتب لما لا؟ ليحاسب عليه كتاب لا يغادر صغيرة ولا كبير إلا أحصاها ويقال يوم القيامة اقرأ كتابك",
+        "end_time": 1372.416,
+        "formatted_timestamp": "22:34",
+        "highlighted_content": null,
+        "id": 25335862,
+        "start_time": 1354.95,
+        "url": "https://faqieh.com/ar/media/823741?t=1354.95"
+      },
+      {
+        "content": "سنكتب ما قالوا هذا القول الشنيع سنسجله عليهم ونحاسبهم عليه",
+        "end_time": 1379.802,
+        "formatted_timestamp": "22:52",
+        "highlighted_content": null,
+        "id": 25335863,
+        "start_time": 1372.416,
+        "url": "https://faqieh.com/ar/media/823741?t=1372.416"
+      },
+      {
+        "content": "وسنحاسب آبائهم وأجدادهم الذين قتلوا الأنبياء ورضوا بذلك وقتلهم الأنبياء بغير بغير يعني موجب يقتلونهم قال العلماء",
+        "end_time": 1398.048,
+        "formatted_timestamp": "22:59",
+        "highlighted_content": null,
+        "id": 25335864,
+        "start_time": 1379.974,
+        "url": "https://faqieh.com/ar/media/823741?t=1379.974"
+      },
+      {
+        "content": "هم رضوا بما فعل آباؤهم فكأنهم فعلوا ذلك ونقول ونقول لهم: يوم القيامة تجرعوا ذوقوا عذاب الحريق، عذاب جهنم التي تحرق، وكلما احترقت الجلدة التي فيها الألم،",
+        "end_time": 1425.69,
+        "formatted_timestamp": "23:18",
+        "highlighted_content": null,
+        "id": 25335865,
+        "start_time": 1398.048,
+        "url": "https://faqieh.com/ar/media/823741?t=1398.048"
+      },
+      {
+        "content": "تبدل، كلما نضجت جلودهم بدلناها، اللهم أجرنا من النار، لأن الألم في في في في الجلود،",
+        "end_time": 1439.578,
+        "formatted_timestamp": "23:45",
+        "highlighted_content": null,
+        "id": 25335866,
+        "start_time": 1425.734,
+        "url": "https://faqieh.com/ar/media/823741?t=1425.734"
+      },
+      {
+        "content": "فإذا احترق يزول الألم يبدل الجلد حتى يبقى الألم. كلما خبت زدناه مسعيرة. العاقل يخطط لينقذ نفسه من النار.",
+        "end_time": 1455.546,
+        "formatted_timestamp": "23:59",
+        "highlighted_content": null,
+        "id": 25335867,
+        "start_time": 1439.686,
+        "url": "https://faqieh.com/ar/media/823741?t=1439.686"
+      },
+      {
+        "content": "العاقل يخطط لينجو من النار. نعم. ونقول لهم ونقول لهم ذوقوا عذاب الحريق النار ذلك بما قدمت أيديكم.",
+        "end_time": 1474.192,
+        "formatted_timestamp": "24:15",
+        "highlighted_content": null,
+        "id": 25335868,
+        "start_time": 1455.782,
+        "url": "https://faqieh.com/ar/media/823741?t=1455.782"
+      },
+      {
+        "content": "أفعالهم الكفر، الطغيان، الظلم، المعاصي، الإغراق في المتع والشهوات، وترك شرع الله،",
+        "end_time": 1487.898,
+        "formatted_timestamp": "24:34",
+        "highlighted_content": null,
+        "id": 25335869,
+        "start_time": 1474.192,
+        "url": "https://faqieh.com/ar/media/823741?t=1474.192"
+      },
+      {
+        "content": "ولذلك الله يخبر أن الكفار كالأنعام إنهم إلا كالأنعام وأخبر أن الكافر لابد أن يعيش معيشة ضنك",
+        "end_time": 1504.794,
+        "formatted_timestamp": "24:48",
+        "highlighted_content": null,
+        "id": 25335870,
+        "start_time": 1488.71,
+        "url": "https://faqieh.com/ar/media/823741?t=1488.71"
+      },
+      {
+        "content": "قال: ونحشره يوم القيامة أعمى، ومن أعرض عن ذكري فإن له معيشة ضنك، لما تذهب إلى أوروبا وأمريكا وأستراليا تجد الوقت ضيق",
+        "end_time": 1521.786,
+        "formatted_timestamp": "25:06",
+        "highlighted_content": null,
+        "id": 25335871,
+        "start_time": 1506.022,
+        "url": "https://faqieh.com/ar/media/823741?t=1506.022"
+      },
+      {
+        "content": "والواحد شاحب ولا يرى أهله إلا يومين في الأسبوع يوم السبت والأحد وهو عنده عمل وهي عندها عمل والمال مكدس",
+        "end_time": 1537.53,
+        "formatted_timestamp": "25:22",
+        "highlighted_content": null,
+        "id": 25335872,
+        "start_time": 1522.886,
+        "url": "https://faqieh.com/ar/media/823741?t=1522.886"
+      },
+      {
+        "content": "بعدين عندهم نوع من الضيق في الوقت ومن الكآبة ومن.. سببه لأن النفس",
+        "end_time": 1547.802,
+        "formatted_timestamp": "25:38",
+        "highlighted_content": null,
+        "id": 25335873,
+        "start_time": 1538.15,
+        "url": "https://faqieh.com/ar/media/823741?t=1538.15"
+      },
+      {
+        "content": "عندها تعلق بالخالق فإذا لم يعبد العبد الخالق يبقى شوعان لأن هذه النفس خلقها الله فإذا لم تتعلق بالعباده تبقى دائما حزينة وتعبانة",
+        "end_time": 1562.234,
+        "formatted_timestamp": "25:47",
+        "highlighted_content": null,
+        "id": 25335874,
+        "start_time": 1547.942,
+        "url": "https://faqieh.com/ar/media/823741?t=1547.942"
+      },
+      {
+        "content": "فلا يجد من المتع إلا وقت اقترافه للجريمة وبعدين يجد يعني الكآبة والحزن وكثير منهم الله أغدق عليه في الدنيا وينتحر",
+        "end_time": 1577.978,
+        "formatted_timestamp": "26:02",
+        "highlighted_content": null,
+        "id": 25335875,
+        "start_time": 1562.79,
+        "url": "https://faqieh.com/ar/media/823741?t=1562.79"
+      },
+      {
+        "content": "عياذا بالله، أما المسلم فهو في سعادة، إن كان غنيا يشكر الله، وإن كان فقيرا يشكر الله،",
+        "end_time": 1589.466,
+        "formatted_timestamp": "26:18",
+        "highlighted_content": null,
+        "id": 25335876,
+        "start_time": 1578.726,
+        "url": "https://faqieh.com/ar/media/823741?t=1578.726"
+      },
+      {
+        "content": "يصبر ويحتسب ولذلك ورد عنه صلى الله عليه وسلم في الحديث الثابت عجبا للمؤمن إن أمر المؤمن كله خير",
+        "end_time": 1601.53,
+        "formatted_timestamp": "26:29",
+        "highlighted_content": null,
+        "id": 25335877,
+        "start_time": 1589.542,
+        "url": "https://faqieh.com/ar/media/823741?t=1589.542"
+      },
+      {
+        "content": "ان اصابته سرا شكرا فكان خيرا له وان اصابته سرا صبرا فكان خيرا له وليس ذلك ان اصابته ضرا",
+        "end_time": 1614.32,
+        "formatted_timestamp": "26:41",
+        "highlighted_content": null,
+        "id": 25335878,
+        "start_time": 1601.99,
+        "url": "https://faqieh.com/ar/media/823741?t=1601.99"
+      },
+      {
+        "content": "صبر فكان خيرا له وليس ذلك لغير المسلم هذا لا يكون الا للمسلم نعم وان الله ليس",
+        "end_time": 1626.202,
+        "formatted_timestamp": "26:54",
+        "highlighted_content": null,
+        "id": 25335879,
+        "start_time": 1614.32,
+        "url": "https://faqieh.com/ar/media/823741?t=1614.32"
+      },
+      {
+        "content": "ونقول ذوقوا عذاب الحريق ونقول لهم يوم القيامة تجرعوا عذاب النار ذلك بسبب ما قدمت أيديهم بسبب أفعالهم وبسبب أن الله تعالى",
+        "end_time": 1642.064,
+        "formatted_timestamp": "27:06",
+        "highlighted_content": null,
+        "id": 25335880,
+        "start_time": 1626.534,
+        "url": "https://faqieh.com/ar/media/823741?t=1626.534"
+      },
+      {
+        "content": "لا يظلم الناس شيئا إن الله لا يظلم الناس شيئا أبدا لا يعذب أحدا إلا بعد قيام الحجة",
+        "end_time": 1653.978,
+        "formatted_timestamp": "27:22",
+        "highlighted_content": null,
+        "id": 25335881,
+        "start_time": 1642.064,
+        "url": "https://faqieh.com/ar/media/823741?t=1642.064"
+      },
+      {
+        "content": "وبعد الإعلان والإنار وبعد وضوح الأدلة ما يعذب أحد ما جاءته الرسل ولا جاءته أتباع الرسل ولا يعذب أحد لا عقل له ولا يعذب أحد لم يبلغ ولا يعذب المجنون",
+        "end_time": 1672.314,
+        "formatted_timestamp": "27:34",
+        "highlighted_content": null,
+        "id": 25335882,
+        "start_time": 1654.022,
+        "url": "https://faqieh.com/ar/media/823741?t=1654.022"
+      },
+      {
+        "content": "ولا النائم ولا المعتوه لابد ان يكون عاقلا بالغا اتته الرسل وبينت له وابى اتباعهم وترك العمل والايمان عمدا تكبرا وطغيانا",
+        "end_time": 1691.93,
+        "formatted_timestamp": "27:52",
+        "highlighted_content": null,
+        "id": 25335883,
+        "start_time": 1672.518,
+        "url": "https://faqieh.com/ar/media/823741?t=1672.518"
+      },
+      {
+        "content": "فينبغي لنا أن نعد العدة ولا نضيع أعمارنا في الأخطاء فإذا مات الإنسان يندم في وقت لا ينفع الندم",
+        "end_time": 1708.954,
+        "formatted_timestamp": "28:13",
+        "highlighted_content": null,
+        "id": 25335884,
+        "start_time": 1693.99,
+        "url": "https://faqieh.com/ar/media/823741?t=1693.99"
+      },
+      {
+        "content": "أيوة الشهوات والشبهات الواحد يغرق في الشهوات والشبهات ما عنده استعداد يسمع",
+        "end_time": 1721.37,
+        "formatted_timestamp": "28:30",
+        "highlighted_content": null,
+        "id": 25335885,
+        "start_time": 1710.982,
+        "url": "https://faqieh.com/ar/media/823741?t=1710.982"
+      },
+      {
+        "content": "فَبَشِّرْ عِبَادِي الَّذِينَ يَسْتَمِعُونَ، عِبَادِي لا عِبَادِ الدِّرْهَمْ وَلَا الْجِنَارْ وَلَا الزَّوْجَةِ وَلَا الْمَنْصِبِ، عِبَادِي",
+        "end_time": 1736.73,
+        "formatted_timestamp": "28:43",
+        "highlighted_content": null,
+        "id": 25335886,
+        "start_time": 1723.078,
+        "url": "https://faqieh.com/ar/media/823741?t=1723.078"
+      },
+      {
+        "content": "الذين يستمعون بعض الناس ما عنده استعداد لسماع درس ولا محاضرة ولا خطبة ما عنده استعداد ليسمع طيب والوحي انقطع من أين تأتيه الهداية؟",
+        "end_time": 1753.05,
+        "formatted_timestamp": "28:58",
+        "highlighted_content": null,
+        "id": 25335887,
+        "start_time": 1738.15,
+        "url": "https://faqieh.com/ar/media/823741?t=1738.15"
+      },
+      {
+        "content": "فيتبعون احسن ما يسمعون. لان الوحي فيه حسن وفيه احسن. كون انك واحد يؤذيك تنتقم منه هذا حسن وكون انك تعفو هذا احسن. وان تعفو",
+        "end_time": 1772.72,
+        "formatted_timestamp": "29:14",
+        "highlighted_content": null,
+        "id": 25335888,
+        "start_time": 1754.054,
+        "url": "https://faqieh.com/ar/media/823741?t=1754.054"
+      },
+      {
+        "content": "أقرب للتقوى أولئك الذين هداهم الله وأولئك هم أولو الألباب يقول تعالى وَالَّذِينَ قَالُوا إِنَّ اللَّهَ هَدَيْنَا",
+        "end_time": 1789.562,
+        "formatted_timestamp": "29:32",
+        "highlighted_content": null,
+        "id": 25335889,
+        "start_time": 1772.72,
+        "url": "https://faqieh.com/ar/media/823741?t=1772.72"
+      },
+      {
+        "content": "وأن الله ليس ظلا من العبيد الذين قالوا إن الله عهد إلينا أن لا نؤمن لرسول حتى يأتينا بقربان تأكله النار",
+        "end_time": 1809.402,
+        "formatted_timestamp": "29:51",
+        "highlighted_content": null,
+        "id": 25335890,
+        "start_time": 1791.878,
+        "url": "https://faqieh.com/ar/media/823741?t=1791.878"
+      },
+      {
+        "content": "الذين هؤلاء اليهود قالوا إن الله عهد إلينا أن لا نؤمن لرسول أي نصدق لأجله ولأجل ما جاءنا به حتى يأتينا بقربان يعني ب",
+        "end_time": 1829.05,
+        "formatted_timestamp": "30:11",
+        "highlighted_content": null,
+        "id": 25335891,
+        "start_time": 1811.014,
+        "url": "https://faqieh.com/ar/media/823741?t=1811.014"
+      },
+      {
+        "content": "شيء من الغنيمة أو بشيء من المال ثم تنزل عليه نار من السماء وتحرقه تأكله النار قل قد جاءكم",
+        "end_time": 1846.426,
+        "formatted_timestamp": "30:29",
+        "highlighted_content": null,
+        "id": 25335892,
+        "start_time": 1829.51,
+        "url": "https://faqieh.com/ar/media/823741?t=1829.51"
+      },
+      {
+        "content": "اذا هما يريدوا ان يحاجوا النبي صلى الله عليه وسلم بهذا فاجابهم الله بقوله قل قد جاءكم قل قد جاءكم رسل من قبلكم من قبلي بالبينات قل قل قد جاءكم رسل من قبلي بالبينات وبال",
+        "end_time": 1866.544,
+        "formatted_timestamp": "30:46",
+        "highlighted_content": null,
+        "id": 25335893,
+        "start_time": 1846.79,
+        "url": "https://faqieh.com/ar/media/823741?t=1846.79"
+      },
+      {
+        "content": "الذي قلته، إذن أنتم كذبة، وهذا الذي تقولون عين الافتراء، جاءت رسل لآبائكم وأجدادكم، وجاءت",
+        "end_time": 1884.096,
+        "formatted_timestamp": "31:06",
+        "highlighted_content": null,
+        "id": 25335894,
+        "start_time": 1866.544,
+        "url": "https://faqieh.com/ar/media/823741?t=1866.544"
+      },
+      {
+        "content": "ب... ب... بالغنائم وأحرقتها النار وأنتم كذبة ولم قتل آباؤكم وأجدادكم الأنبياء؟",
+        "end_time": 1897.37,
+        "formatted_timestamp": "31:24",
+        "highlighted_content": null,
+        "id": 25335895,
+        "start_time": 1884.096,
+        "url": "https://faqieh.com/ar/media/823741?t=1884.096"
+      },
+      {
+        "content": "فلما قتلتموهم إن كنتم صادقين فيما تقولون فلما حصل منكم ما حصل فإن كذبوك إذا هذه",
+        "end_time": 1915.376,
+        "formatted_timestamp": "31:37",
+        "highlighted_content": null,
+        "id": 25335896,
+        "start_time": 1897.542,
+        "url": "https://faqieh.com/ar/media/823741?t=1897.542"
+      },
+      {
+        "content": "أدلة وحجج وبراهين قاطعة حجة ملجمة أنتم جاءت لآبائكم الرسل وبينت لهم",
+        "end_time": 1929.552,
+        "formatted_timestamp": "31:55",
+        "highlighted_content": null,
+        "id": 25335897,
+        "start_time": 1915.376,
+        "url": "https://faqieh.com/ar/media/823741?t=1915.376"
+      },
+      {
+        "content": "وانتم كفرتم بهم وقتلتموهم واكبر دليل انكم لو كنتم صادقين ما قتلتم الرسل فان كذبوك فقد كذب رسل منكم هذا تسليه للنبي صلى الله عليه وسلم و",
+        "end_time": 1947.994,
+        "formatted_timestamp": "32:09",
+        "highlighted_content": null,
+        "id": 25335898,
+        "start_time": 1929.552,
+        "url": "https://faqieh.com/ar/media/823741?t=1929.552"
+      },
+      {
+        "content": "طمأنة له، وإخبار له ان ما حصل من قومه حصل لكل الرسل فلا تحزن ولا تقع في الم وتعب فان كذبوك فقد كذب رسل من قبلك رسل كثير ها",
+        "end_time": 1972.954,
+        "formatted_timestamp": "32:28",
+        "highlighted_content": null,
+        "id": 25335899,
+        "start_time": 1948.582,
+        "url": "https://faqieh.com/ar/media/823741?t=1948.582"
+      },
+      {
+        "content": "تسلية للنبي صلى الله عليه وسلم وطمأنة له جاءتهم رسلهم بالبينات بالأدلة والبراهين ولذلك الرسل لابد أن تأتي بالمعجزات",
+        "end_time": 1991.866,
+        "formatted_timestamp": "32:55",
+        "highlighted_content": null,
+        "id": 25335900,
+        "start_time": 1975.014,
+        "url": "https://faqieh.com/ar/media/823741?t=1975.014"
+      },
+      {
+        "content": "المعجزة أمر خارق للعادة، جانب للسعادة، مقرون بالتحدي. والفرق بين المعجزة، وبين",
+        "end_time": 2007.802,
+        "formatted_timestamp": "33:12",
+        "highlighted_content": null,
+        "id": 25335901,
+        "start_time": 1992.422,
+        "url": "https://faqieh.com/ar/media/823741?t=1992.422"
+      },
+      {
+        "content": "ما ياتوا به الدجاجيل ان المعجزه دائما تكون بالتحدي اما الكرامه ما تكون فيها تحدي كرامه الولي حق ووهر منها كثير كرساله عمر لنيل مصر وسماع ساريه",
+        "end_time": 2028.464,
+        "formatted_timestamp": "33:28",
+        "highlighted_content": null,
+        "id": 25335902,
+        "start_time": 2008.486,
+        "url": "https://faqieh.com/ar/media/823741?t=2008.486"
+      },
+      {
+        "content": "منه الكلام في البلاد النائية آثار ماهي فيها ضعف لكن هذا وارد في السير فالمعجزة",
+        "end_time": 2039.45,
+        "formatted_timestamp": "33:48",
+        "highlighted_content": null,
+        "id": 25335903,
+        "start_time": 2028.464,
+        "url": "https://faqieh.com/ar/media/823741?t=2028.464"
+      },
+      {
+        "content": "لابد أن تكون خارقة للعادة ولابد أن تكون جالبة للسعادة ولابد أن تكون مقرونة بالتحدي القرآن الإيمان به يدخل الجنة",
+        "end_time": 2054.362,
+        "formatted_timestamp": "33:59",
+        "highlighted_content": null,
+        "id": 25335904,
+        "start_time": 2039.718,
+        "url": "https://faqieh.com/ar/media/823741?t=2039.718"
+      },
+      {
+        "content": "وقال لهم: فأتوا بسورة من مثله. وقال: قل لئن اجتمعت الإنس والجن على أن يأتوا بمثل هذا القرآن لا يأتون بمثله. صالح جاءهم بناقة خرجت من صخرة.",
+        "end_time": 2070.106,
+        "formatted_timestamp": "34:14",
+        "highlighted_content": null,
+        "id": 25335905,
+        "start_time": 2054.534,
+        "url": "https://faqieh.com/ar/media/823741?t=2054.534"
+      },
+      {
+        "content": "وتحلب الحليب وتشرب وادي كله من الماء نعم هود تحدى أمه وهو فر",
+        "end_time": 2086.842,
+        "formatted_timestamp": "34:30",
+        "highlighted_content": null,
+        "id": 25335906,
+        "start_time": 2070.246,
+        "url": "https://faqieh.com/ar/media/823741?t=2070.246"
+      },
+      {
+        "content": "الأمة كلها قال لهم: قتلوني إن استطعتم توكلت على الله فما استطاعوا أن يصلوا إلي موسى جاءهم بالعصا",
+        "end_time": 2103.418,
+        "formatted_timestamp": "34:49",
+        "highlighted_content": null,
+        "id": 25335907,
+        "start_time": 2089.702,
+        "url": "https://faqieh.com/ar/media/823741?t=2089.702"
+      },
+      {
+        "content": "لأن في زمنه كان الرائج السحر فجاء بعصا تبتلع الحيات وتبتلع الناس ووقع لهم شيء عجيب حتى السحرة",
+        "end_time": 2118.042,
+        "formatted_timestamp": "35:04",
+        "highlighted_content": null,
+        "id": 25335908,
+        "start_time": 2104.87,
+        "url": "https://faqieh.com/ar/media/823741?t=2104.87"
+      },
+      {
+        "content": "أرغمهم الإيمان على السجود قال تعالى فألقي السحرة ما قال فسجد السحرة الإيمان أرغمهم على السجود وأصبح من يخاف منه كل الناس",
+        "end_time": 2135.578,
+        "formatted_timestamp": "35:19",
+        "highlighted_content": null,
+        "id": 25335909,
+        "start_time": 2119.398,
+        "url": "https://faqieh.com/ar/media/823741?t=2119.398"
+      },
+      {
+        "content": "لا يهمهم قال: لو قطعن أيديكم وأرجلكم من خلاف ولأصلبنكم أجمعين قالوا لا ضير ما يهمنا وقال هناك في",
+        "end_time": 2154.618,
+        "formatted_timestamp": "35:40",
+        "highlighted_content": null,
+        "id": 25335910,
+        "start_time": 2140.486,
+        "url": "https://faqieh.com/ar/media/823741?t=2140.486"
+      },
+      {
+        "content": "في طه ولأصلبنكم في جذوع النخل ولتعلمن أينا أشد عذابا وأبقى",
+        "end_time": 2163.872,
+        "formatted_timestamp": "35:55",
+        "highlighted_content": null,
+        "id": 25335911,
+        "start_time": 2155.366,
+        "url": "https://faqieh.com/ar/media/823741?t=2155.366"
+      },
+      {
+        "content": "قالوا لن نؤثرك على ما جاءنا من البينات والذي فطرنا فاقض ما انت قاض انما تقضي هذه الحياه الدنيا انا امنا بربنا ليغفر لنا خطايانا وما اكرهتنا عليه من السحر والله خير وابقى",
+        "end_time": 2183.568,
+        "formatted_timestamp": "36:03",
+        "highlighted_content": null,
+        "id": 25335912,
+        "start_time": 2163.872,
+        "url": "https://faqieh.com/ar/media/823741?t=2163.872"
+      },
+      {
+        "content": "انه من ياتي ربه مجرما فان له جهنم لا يموت فيها ولا يحيا ومن ياته مؤمنا قد عمل الصالحات فاولئك لهم الدرجات اصبحوا قمه في الايمان وفي الدعوه",
+        "end_time": 2200.57,
+        "formatted_timestamp": "36:23",
+        "highlighted_content": null,
+        "id": 25335913,
+        "start_time": 2183.568,
+        "url": "https://faqieh.com/ar/media/823741?t=2183.568"
+      },
+      {
+        "content": "وعيسى لما كان في زمنه الطب اصبح يبرئ الاكمه والابرص ويحيي الموتى باذن الله فهذه المعجزات خارقه للعاده جالبه للسعاده مقرونه بالتحدي",
+        "end_time": 2220.57,
+        "formatted_timestamp": "36:40",
+        "highlighted_content": null,
+        "id": 25335914,
+        "start_time": 2200.998,
+        "url": "https://faqieh.com/ar/media/823741?t=2200.998"
+      },
+      {
+        "content": "افعلوا ان استطعتم هذا، اما الدشاشين فكل واحد منهم يجري على الناس، يعمل اصباغ، ويعمل حركات، ويا..",
+        "end_time": 2235.61,
+        "formatted_timestamp": "37:00",
+        "highlighted_content": null,
+        "id": 25335915,
+        "start_time": 2220.582,
+        "url": "https://faqieh.com/ar/media/823741?t=2220.582"
+      },
+      {
+        "content": "يكذب على الناس وأحيانا يكون مستدرج وأحيانا يكون بدعي لأن الرجل إذا كان تظهر على يديه الخوارق وهو فاسق",
+        "end_time": 2254.97,
+        "formatted_timestamp": "37:15",
+        "highlighted_content": null,
+        "id": 25335916,
+        "start_time": 2235.878,
+        "url": "https://faqieh.com/ar/media/823741?t=2235.878"
+      },
+      {
+        "content": "فهذا يسمى استدراج ولذلك كان الصحابه يخافون من النعم ويقول ان شاء الله ما يكون معمول لنا استدراج وعمر يسال حذيفه ابل الله عليك قال لك رسول الله اني منافق يقول لا والله لا ازيدك",
+        "end_time": 2274.928,
+        "formatted_timestamp": "37:35",
+        "highlighted_content": null,
+        "id": 25335917,
+        "start_time": 2255.174,
+        "url": "https://faqieh.com/ar/media/823741?t=2255.174"
+      },
+      {
+        "content": "لأنه كان أمين سر رسول الله صلى الله عليه وسلم قال كان الناس يسألون رسول الله عن الخير وكنت أسأله عن الشر مخافة أن يدركني فقال له يوم الفتنة يا حذيفة",
+        "end_time": 2292.538,
+        "formatted_timestamp": "37:54",
+        "highlighted_content": null,
+        "id": 25335918,
+        "start_time": 2274.928,
+        "url": "https://faqieh.com/ar/media/823741?t=2274.928"
+      },
+      {
+        "content": "قال الفتنه بينك التي فتنه الرجل في بيته مع ومع زوجه وجاره تكفرها الصلاه قالوا لا الفتنه التي تموج موجه قال له يا امير المؤمنين بينك وبينها باب",
+        "end_time": 2311.866,
+        "formatted_timestamp": "38:12",
+        "highlighted_content": null,
+        "id": 25335919,
+        "start_time": 2292.678,
+        "url": "https://faqieh.com/ar/media/823741?t=2292.678"
+      },
+      {
+        "content": "قال له: أيكسر أم يفتح؟ قال: يكسر، قال إذا لا يقفل، فلما ذهبوا راحوا سألوا حذيفة من الباب؟ قال: عمر.",
+        "end_time": 2325.594,
+        "formatted_timestamp": "38:32",
+        "highlighted_content": null,
+        "id": 25335920,
+        "start_time": 2312.966,
+        "url": "https://faqieh.com/ar/media/823741?t=2312.966"
+      },
+      {
+        "content": "كان يخاف من النفاق قال له ألم يعدك رسول الله بالجنة قال لعله على شر",
+        "end_time": 2336.73,
+        "formatted_timestamp": "38:49",
+        "highlighted_content": null,
+        "id": 25335921,
+        "start_time": 2329.382,
+        "url": "https://faqieh.com/ar/media/823741?t=2329.382"
+      },
+      {
+        "content": "فالحقيقة نحن ينبغي لنا أن ننتبه لأنفسنا وأن نعمل أن العزة والرفعة والنجاة والسلامة والكرامة في ديننا",
+        "end_time": 2352.016,
+        "formatted_timestamp": "38:58",
+        "highlighted_content": null,
+        "id": 25335922,
+        "start_time": 2338.63,
+        "url": "https://faqieh.com/ar/media/823741?t=2338.63"
+      },
+      {
+        "content": "فنتمثله وننفذ ما طلبنا به ونجتنب ما نهينا عنه يقول تعالى \"كل نفس ذائقة الموت \"",
+        "end_time": 2367.642,
+        "formatted_timestamp": "39:12",
+        "highlighted_content": null,
+        "id": 25335923,
+        "start_time": 2352.016,
+        "url": "https://faqieh.com/ar/media/823741?t=2352.016"
+      },
+      {
+        "content": "\"والموت أشد حادث مما يمر على الجبلة.\" \"قل إن الموت الذي تفرون منه فإنه ملاقيكم.\" إذا الموت لازم منها.",
+        "end_time": 2387.482,
+        "formatted_timestamp": "39:28",
+        "highlighted_content": null,
+        "id": 25335924,
+        "start_time": 2368.358,
+        "url": "https://faqieh.com/ar/media/823741?t=2368.358"
+      },
+      {
+        "content": "وما لها علاج إلا الاستقامة. الموت لابد منها ولا علاج لها إلا الاستقامة. المال، الأولاد، الزوجة، الأصدقاء، المزارع.",
+        "end_time": 2405.658,
+        "formatted_timestamp": "39:47",
+        "highlighted_content": null,
+        "id": 25335925,
+        "start_time": 2387.686,
+        "url": "https://faqieh.com/ar/media/823741?t=2387.686"
+      },
+      {
+        "content": "الفسحة، التمشية، الأنس، هذا لا يشغلك عن أن تعلم أن الله تعالى كتب عليك الموت.",
+        "end_time": 2421.114,
+        "formatted_timestamp": "40:09",
+        "highlighted_content": null,
+        "id": 25335926,
+        "start_time": 2409.958,
+        "url": "https://faqieh.com/ar/media/823741?t=2409.958"
+      },
+      {
+        "content": "بعدين قال وانما توفون اجوركم يوم القيامه الاجر الكامل لا ياخذه الا يوم القيامه اجره كل ما تعمل واحد",
+        "end_time": 2440.442,
+        "formatted_timestamp": "40:23",
+        "highlighted_content": null,
+        "id": 25335927,
+        "start_time": 2423.142,
+        "url": "https://faqieh.com/ar/media/823741?t=2423.142"
+      },
+      {
+        "content": "يعمل عمل قليل ولكن يخلص فيه يدخله الجنة. قيل لأحد الناس مات ورآه صديق له في النوم وقال له",
+        "end_time": 2461.306,
+        "formatted_timestamp": "40:41",
+        "highlighted_content": null,
+        "id": 25335928,
+        "start_time": 2441.99,
+        "url": "https://faqieh.com/ar/media/823741?t=2441.99"
+      },
+      {
+        "content": "فقال له: ماذا فعل بك ربك؟ قال: رحمني. قال له: بالصدقة؟ قال: لا لا بالصدقة لا لا، لا لا لا لا، قال له: بما رحمك؟ قال: يوما، قال:",
+        "end_time": 2477.338,
+        "formatted_timestamp": "41:01",
+        "highlighted_content": null,
+        "id": 25335929,
+        "start_time": 2461.926,
+        "url": "https://faqieh.com/ar/media/823741?t=2461.926"
+      },
+      {
+        "content": "كنت ذاهبا في الطريق ووجدت حجرا في الطريق فرفعته عن الطريق فرحمني ربي بهذا الحجر. هذا الحجر ما كان حول الناس ولا كان في قلبه",
+        "end_time": 2497.018,
+        "formatted_timestamp": "41:17",
+        "highlighted_content": null,
+        "id": 25335930,
+        "start_time": 2477.702,
+        "url": "https://faqieh.com/ar/media/823741?t=2477.702"
+      },
+      {
+        "content": "إلا الله في هذا الوقت فأخلص في هذا العمل فرحمه ربه به أما ونعم وفلان ابن فلان",
+        "end_time": 2516.186,
+        "formatted_timestamp": "41:37",
+        "highlighted_content": null,
+        "id": 25335931,
+        "start_time": 2497.606,
+        "url": "https://faqieh.com/ar/media/823741?t=2497.606"
+      },
+      {
+        "content": "هذه مشكلة، بعدين يقال في الدنيا وبعدين ما يبقى لك شيء في الآخرة. لذلك ينبغي لكل واحد أن يأخذ شيء من الأعمال يخليه",
+        "end_time": 2533.632,
+        "formatted_timestamp": "41:56",
+        "highlighted_content": null,
+        "id": 25335932,
+        "start_time": 2516.326,
+        "url": "https://faqieh.com/ar/media/823741?t=2516.326"
+      },
+      {
+        "content": "لا يطلع عليه إلا الله ينجو به يوم القيامة ذكر استغفار صدقة أشياء كذا يعملها والله يضاعفها له",
+        "end_time": 2546.49,
+        "formatted_timestamp": "42:13",
+        "highlighted_content": null,
+        "id": 25335933,
+        "start_time": 2533.632,
+        "url": "https://faqieh.com/ar/media/823741?t=2533.632"
+      },
+      {
+        "content": "ولا يترك العمل خوف من الرياء لان هذا مشكله ولا يعمل للناس فالرياء مصيبه والعمل للناس شرك فالواحد يسال الله لاخلاص ويعمل ويحاول",
+        "end_time": 2567.898,
+        "formatted_timestamp": "42:28",
+        "highlighted_content": null,
+        "id": 25335934,
+        "start_time": 2548.294,
+        "url": "https://faqieh.com/ar/media/823741?t=2548.294"
+      },
+      {
+        "content": "أن يخفي بعض أعماله ليكون سببا في نجاته يوم العرض. الوضع غاية في الخطورة، أول من تسعر بهم النار القمم، أول.",
+        "end_time": 2586.074,
+        "formatted_timestamp": "42:48",
+        "highlighted_content": null,
+        "id": 25335935,
+        "start_time": 2568.006,
+        "url": "https://faqieh.com/ar/media/823741?t=2568.006"
+      },
+      {
+        "content": "هؤلاء هم أول من توقد بهم النار عالم تعلم ليقال عالم وقد قيل شجاع تشجع ليقال شجاع وقد قيل متصدق تصدق ليقال جواد وقد قيل اذهبوا بهم إلى النار",
+        "end_time": 2607.962,
+        "formatted_timestamp": "43:06",
+        "highlighted_content": null,
+        "id": 25335936,
+        "start_time": 2586.918,
+        "url": "https://faqieh.com/ar/media/823741?t=2586.918"
+      },
+      {
+        "content": "إذن ما الحل؟ الصدق الصدق، الإخلاص الإخلاص، المتابعة المتابعة، ويتعين علينا أن نتعلم فروض العين ونعلم المواصفات التي شرعها الله بها هذا خطر تركنا تركنا لتعليم",
+        "end_time": 2641.984,
+        "formatted_timestamp": "43:30",
+        "highlighted_content": null,
+        "id": 25335937,
+        "start_time": 2610.534,
+        "url": "https://faqieh.com/ar/media/823741?t=2610.534"
+      },
+      {
+        "content": "فروض العين، هذه جريمته. تركنا لتعليم فروض العين جريمته. وضياع وخطر لأن العبادة لا تقبل إلا إذا أديت على الطريق التي شرعها الله فإن كنت لا تعلم كيف تؤديها إذا",
+        "end_time": 2669.018,
+        "formatted_timestamp": "44:01",
+        "highlighted_content": null,
+        "id": 25335938,
+        "start_time": 2641.984,
+        "url": "https://faqieh.com/ar/media/823741?t=2641.984"
+      },
+      {
+        "content": "فمن زعزع عن النار وأدخل الجنة فقد فاز قال الفوز هو أن تدرك ما ترغب فيه وتأمن مما تخاف منه اللهم اجعلنا من الفائزين اللهم اجعلنا من أهل الجنة اللهم أرنا الحق حقا وارزقنا اتباعه",
+        "end_time": 2692.48,
+        "formatted_timestamp": "44:29",
+        "highlighted_content": null,
+        "id": 25335939,
+        "start_time": 2669.254,
+        "url": "https://faqieh.com/ar/media/823741?t=2669.254"
+      },
+      {
+        "content": "وارنا الباطل باطلا وارزقنا اجتنابه اللهم انا نسالك ان تحفظ هذه البلاد للاسلام والمسلمين وان تبارك في حكامها وفي سكانها وان تكفيها شر اعدائها",
+        "end_time": 2707.936,
+        "formatted_timestamp": "44:52",
+        "highlighted_content": null,
+        "id": 25335940,
+        "start_time": 2692.48,
+        "url": "https://faqieh.com/ar/media/823741?t=2692.48"
+      },
+      {
+        "content": "وان تبارك للمسلمين في كل البلاد وان توحد صفوفهم وتقوي شوكتهم وان ترحم ضعفنا وتتجاوز عن سيئاتنا انك خير مسؤول والقادر على ذلك صلى الله وسلم وبارك على نبينا محمد وعلى اله وصحبه",
+        "end_time": 2727.536,
+        "formatted_timestamp": "45:07",
+        "highlighted_content": null,
+        "id": 25335941,
+        "start_time": 2707.936,
+        "url": "https://faqieh.com/ar/media/823741?t=2707.936"
+      },
+      {
+        "content": "والسلام عليكم ورحمة الله وبركاته",
+        "end_time": 2731.45,
+        "formatted_timestamp": "45:27",
+        "highlighted_content": null,
+        "id": 25335942,
+        "start_time": 2727.536,
+        "url": "https://faqieh.com/ar/media/823741?t=2727.536"
+      }
+    ],
+    "segments_count": 156,
+    "url": "https://faqieh.com/ar/media/823741"
+  }
+}

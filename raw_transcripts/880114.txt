@@ -1,0 +1,80 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ ح120
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/880114/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/880114/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/880114/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 880114,
+    "segments": [
+      {
+        "content": "فتاوى مختارة تتاوى مختارة مع سماحة المفتي سؤال وجه لسماحة المفتي يطلب فيه السائل توجيه كلمة حول فضائل ليلة القدر. فاجاب سماحته. ليلة القدر حق قال الله جل لو على انا انزلناه في ليلة القدر وما ادراك ما ليلة القدر ليلة القدر خير من الف شهر. وقال",
+        "end_time": 43.3,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 17756293,
+        "start_time": 3.3,
+        "url": "https://faqieh.com/ar/media/880114?t=3.3"
+      },
+      {
+        "content": "والكتاب المبين. انا انزلناه في ليلة مباركة انا كنا منذرين. فيها يفهم كل امر حكيم امر من عندنا كنا مرسلين في ابي رمضان الاخيرة من رمضان في اشفاع الوتر في اشفاع العشر واوتاره اما بتارك الحادي والعشرين",
+        "end_time": 65.75,
+        "formatted_timestamp": "0:43",
+        "highlighted_content": null,
+        "id": 17756294,
+        "start_time": 43.3,
+        "url": "https://faqieh.com/ar/media/880114?t=43.3"
+      },
+      {
+        "content": "والسابع والعشرين والتاسع والعشرين او في الاشفاع والاوتار حيث تحروها في العشر الاخير من رمضان لكن الاوتار اكد الاوتار وثلاث غيرها وخمس وعشرون وسبع وعشرون اواخر ليلة والله جل وعلا اخفى",
+        "end_time": 85.75,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 17756295,
+        "start_time": 65.75,
+        "url": "https://faqieh.com/ar/media/880114?t=65.75"
+      },
+      {
+        "content": "نبينا صلى الله عليه وسلم حثنا على القيام من رمضان وتحري هذه الليلة ولكن لم يأت صحيح صريح بتعيين ليلة معينة لاجل ان يجتهد الناس واجتهادهم ورغبة في الخير والا",
+        "end_time": 105.75,
+        "formatted_timestamp": "1:25",
+        "highlighted_content": null,
+        "id": 17756296,
+        "start_time": 85.75,
+        "url": "https://faqieh.com/ar/media/880114?t=85.75"
+      },
+      {
+        "content": "والعبادة فانه لو عينة معينة لا يهتموا بتلك الليلة وعطلوا ما سواها وهذا كله امر غير لائق. بل لابد ان يشتري العشر الاخير من رمضان قل لي يا اشجاع واوتاريا نرجو من الله لعل الله يفتح على قلوبنا وليس لها علامة محددة الا ما قيل ان",
+        "end_time": 125.75,
+        "formatted_timestamp": "1:45",
+        "highlighted_content": null,
+        "id": 17756297,
+        "start_time": 105.75,
+        "url": "https://faqieh.com/ar/media/880114?t=105.75"
+      },
+      {
+        "content": "هذه ولكن لم يأتي نص صحيح صريح علامات خاص لا معينة هي كسائر الليالي لكن الله خص بان جعل قيامها ايمانا واحتسابا سبب لمغفرة ما مضى من الذنوب فتاوى مختارة",
+        "end_time": 154.4,
+        "formatted_timestamp": "2:05",
+        "highlighted_content": null,
+        "id": 17756298,
+        "start_time": 125.75,
+        "url": "https://faqieh.com/ar/media/880114?t=125.75"
+      },
+      {
+        "content": "فتاوى مختارة. مع سماحة المفتي",
+        "end_time": 163.35,
+        "formatted_timestamp": "2:34",
+        "highlighted_content": null,
+        "id": 17756299,
+        "start_time": 154.4,
+        "url": "https://faqieh.com/ar/media/880114?t=154.4"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/880114"
+  }
+}

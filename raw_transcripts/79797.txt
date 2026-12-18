@@ -1,0 +1,170 @@
+# تنبيهات الحويني هامه
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/79797/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/79797/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/79797/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 79797,
+    "segments": [
+      {
+        "content": "سبحان الله وبحمده سبحان الله العظيم  فيها تلات فوايد الفائدة الاولى انها احب الكلام الى الله قال النبي صلى الله عليه وسلم كلمتان خفيفتان على اللسان ثقيلتان في الميزان حبيبتان الى",
+        "end_time": 26.85,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 2558977,
+        "start_time": 1.05,
+        "url": "https://faqieh.com/ar/media/79797?t=1.05"
+      },
+      {
+        "content": "الرحمن سبحان الله وبحمده سبحان الله العظيم  ادي اول حاجة تاني حاجة من قال والحديث في الصحيحين سبحان الله وبحمده مائة مرة كانت كعدل عتق عشر رقاب من ولد اسماعيل",
+        "end_time": 53.75,
+        "formatted_timestamp": "0:26",
+        "highlighted_content": null,
+        "id": 2558978,
+        "start_time": 26.85,
+        "url": "https://faqieh.com/ar/media/79797?t=26.85"
+      },
+      {
+        "content": "وكتبت له مائة حسنة وحطت عنه مائة سيئة وكانت حرزا له من الشيطان في يومه هذا مين فينا بقى بيقول سبحان الله وبحمده مائة مرة في اليوم عشان تعرفوا كم نحن يعني نقصر في اسهل شيء واخف شيء وشف الاجر الجزيل",
+        "end_time": 89.3,
+        "formatted_timestamp": "0:53",
+        "highlighted_content": null,
+        "id": 2558979,
+        "start_time": 53.9,
+        "url": "https://faqieh.com/ar/media/79797?t=53.9"
+      },
+      {
+        "content": "ولكن قبل ان يعني ابدأ في الكلام اريد ان انبه على شيئين او على خطأين وقعت فيهما في المرات الماضية. في اول محاضرة لي في هذه القاعة كنت ذكرت حديث النبي صلى الله عليه وسلم عن فضل من قال سبحان الله وبحمده",
+        "end_time": 120.9,
+        "formatted_timestamp": "1:29",
+        "highlighted_content": null,
+        "id": 2558980,
+        "start_time": 89.3,
+        "url": "https://faqieh.com/ar/media/79797?t=89.3"
+      },
+      {
+        "content": "وقلت انذاك من قالها في يوم مائة مرة كانت له كعدل اعتاق عشر في رقاب وكتبت له مائة حسنة وحطت عنه مائة سيئة وكانت حرزا له من الشيطان في يومه هذا. الحقيقة",
+        "end_time": 140.9,
+        "formatted_timestamp": "2:00",
+        "highlighted_content": null,
+        "id": 2558981,
+        "start_time": 120.9,
+        "url": "https://faqieh.com/ar/media/79797?t=120.9"
+      },
+      {
+        "content": "آآ انني سبق لساني في هذا والصحيح ان النبي صلى الله عليه وسلم قال من قال له لا اله الا الله وحده لا شريك له له الملك وله الحمد وهو على كل شيء قدير. كانت له كعدل عشر رقاب",
+        "end_time": 160.9,
+        "formatted_timestamp": "2:20",
+        "highlighted_content": null,
+        "id": 2558982,
+        "start_time": 140.9,
+        "url": "https://faqieh.com/ar/media/79797?t=140.9"
+      },
+      {
+        "content": "وكتبت له مائة حسنة وحطت عنه مائة سيئة الى اخر الحديث. وفي اخر هذا الحديث قال ومن قال سبحان الله وبحمده غفرت له وذنوبه وان كانت مثل زبد البحر. من قال سبحان الله وبحمده مائة مرة. ده الكلام ده في اول",
+        "end_time": 180.9,
+        "formatted_timestamp": "2:40",
+        "highlighted_content": null,
+        "id": 2558983,
+        "start_time": 160.9,
+        "url": "https://faqieh.com/ar/media/79797?t=160.9"
+      },
+      {
+        "content": "كل محاضرة في اخر محاضرة قبل سفري كنت ذكرت آآ عند قوله عند قول قومي آآ قاص له لا تفرح ان الله لا يحب الفرحين. ذكرت اية يونس. قل بفضل الله وبرحمته فبذلك",
+        "end_time": 200.9,
+        "formatted_timestamp": "3:00",
+        "highlighted_content": null,
+        "id": 2558984,
+        "start_time": 180.9,
+        "url": "https://faqieh.com/ar/media/79797?t=180.9"
+      },
+      {
+        "content": "افرحوا هو خير مما يجمعون. فسقطت مني كلمة فبذلك. السبب في هذا هو سيلان الذهن لانني في الحقيقة عندما يعني اريد ان القي محاضرة لا يعني احضر لها كما يحضر غيري",
+        "end_time": 220.9,
+        "formatted_timestamp": "3:20",
+        "highlighted_content": null,
+        "id": 2558985,
+        "start_time": 200.9,
+        "url": "https://faqieh.com/ar/media/79797?t=200.9"
+      },
+      {
+        "content": "اننا ابحث عن كل كلمة اقولها لا بل انني اضع عناصر الموضوع محاور الكلام فقط ثم اترك لذهني العنان في ان هو يحشو بقية هذه العناصر وهذه ثمرة القراءة اربعين سنة. لانني في حياتي دائم القراءة لا هم لي ولا عمل لي الا ان",
+        "end_time": 250.9,
+        "formatted_timestamp": "3:40",
+        "highlighted_content": null,
+        "id": 2558986,
+        "start_time": 220.9,
+        "url": "https://faqieh.com/ar/media/79797?t=220.9"
+      },
+      {
+        "content": "اقرأ في كل الفنون ليس في فن واحد. وعلمت نفسي ووطنتها في اول طلبي للعلم انني اذا مللت في بسبب القراءة في فن انتقل الى فن اخر. فان مللت في هذا انتقل الى فن",
+        "end_time": 270.9,
+        "formatted_timestamp": "4:10",
+        "highlighted_content": null,
+        "id": 2558987,
+        "start_time": 250.9,
+        "url": "https://faqieh.com/ar/media/79797?t=250.9"
+      },
+      {
+        "content": "اخر فانتقلوا من الحديث الى الفقه الى التفسير الى اللغة الى الاشعار الى كلام العرب الى الملح والنوادر. لكن لا اضيع شيئا من وقتي واخرج مثلا آآ مع اقراني نعقد مجالس ونتفسح والكلام ده",
+        "end_time": 290.9,
+        "formatted_timestamp": "4:30",
+        "highlighted_content": null,
+        "id": 2558988,
+        "start_time": 270.9,
+        "url": "https://faqieh.com/ar/media/79797?t=270.9"
+      },
+      {
+        "content": "هذا شيء لم اعرفه في حياتي. انما انتقل كما قلت لكم من فن الى فن. فحصل بذلك بسبب ذلك ان فيه يعني قراءات كثيرة جدا. سقطت في قاع الذاكرة. بحيث انني اذا اردت ان اتكلم عن موضوع ما",
+        "end_time": 310.9,
+        "formatted_timestamp": "4:50",
+        "highlighted_content": null,
+        "id": 2558989,
+        "start_time": 290.9,
+        "url": "https://faqieh.com/ar/media/79797?t=290.9"
+      },
+      {
+        "content": "اجد ان نظائر هذا الموضوع تخرج من قاع الذاكرة على لسانه. بدون ان يكون لي اي ترتيب فيها اطلاقا يعني. والذي يعني يراقب محاضراتي. اذا شرحت حديثا ما. ثم اعدت",
+        "end_time": 330.9,
+        "formatted_timestamp": "5:10",
+        "highlighted_content": null,
+        "id": 2558990,
+        "start_time": 310.9,
+        "url": "https://faqieh.com/ar/media/79797?t=310.9"
+      },
+      {
+        "content": "شرحه مرة اخرى لا يجد الكلام هو هو كما في المرة الاولى. بل يجب الاختلاف بنسبة اربعين بالمائة او خمسين بالمائة الهيكل بتاع الموضوع واحد. اي الحديث الذي اشرحه واحد ولكن فوائد الحديث تجده",
+        "end_time": 350.9,
+        "formatted_timestamp": "5:30",
+        "highlighted_content": null,
+        "id": 2558991,
+        "start_time": 330.9,
+        "url": "https://faqieh.com/ar/media/79797?t=330.9"
+      },
+      {
+        "content": "سهى مختلفة بنسبة احيانا تكون كبيرة واحيانا تكون اقل من ذلك. فبسبب سيلان الذهن تقع لي مثل هذا الانتقال. من حديث الى حديث او من موضوع الى موضوع. فمن وجد انني انتقل ذهني في",
+        "end_time": 370.9,
+        "formatted_timestamp": "5:50",
+        "highlighted_content": null,
+        "id": 2558992,
+        "start_time": 350.9,
+        "url": "https://faqieh.com/ar/media/79797?t=350.9"
+      },
+      {
+        "content": "في آآ حديث ما او في موضوع ما ارجو ان ينبهني الى مثل هذا",
+        "end_time": 377.986,
+        "formatted_timestamp": "6:10",
+        "highlighted_content": null,
+        "id": 2558993,
+        "start_time": 370.9,
+        "url": "https://faqieh.com/ar/media/79797?t=370.9"
+      }
+    ],
+    "segments_count": 17,
+    "url": "https://faqieh.com/ar/media/79797"
+  }
+}

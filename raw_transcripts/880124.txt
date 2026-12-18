@@ -1,0 +1,71 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ ح138
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/880124/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/880124/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/880124/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 880124,
+    "segments": [
+      {
+        "content": "فتاوى مختارة  فتاوى مختارة. مع سماحة المفتي  سؤال وجه لسماحة المفتي يقول فيه السائل من كان يريد كفالة يتيم هل يلزمه ان يأخذه ويربيه في بيته حتى ينطبق عليه حديث النبي صلى الله عليه وسلم",
+        "end_time": 36.05,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 18005736,
+        "start_time": 3.5,
+        "url": "https://faqieh.com/ar/media/880124?t=3.5"
+      },
+      {
+        "content": "انا وكافل اليتيم كهاتين في الجنة لم يكتفي بكفالته المالية وهو في بلده ولا شك من كفالة اليتيم بالقرب منه والاشراف عليه ورعاية اخلاقه وسلوكه على كسوته وطعامه وتعليمه لا شك ان هذا اعلى المراتب لمن قدر عليها",
+        "end_time": 60.75,
+        "formatted_timestamp": "0:36",
+        "highlighted_content": null,
+        "id": 18005737,
+        "start_time": 36.1,
+        "url": "https://faqieh.com/ar/media/880124?t=36.1"
+      },
+      {
+        "content": "هذا اعلى المراتب واسماها ان يكون لذيك وفي بيتك ترعى مصالحه تؤدبه تهذب اخلاقه تنشئ النفس الطيبة هذا لا شك انه من اكمل الاشياء لكن اذا لم تهيأ ذلك ولا يمكن للانسان ان يتحمل ذلك فكفله ماديا بشرط ان يكون ما قيل حقا",
+        "end_time": 83.2,
+        "formatted_timestamp": "1:01",
+        "highlighted_content": null,
+        "id": 18005738,
+        "start_time": 61.1,
+        "url": "https://faqieh.com/ar/media/880124?t=61.1"
+      },
+      {
+        "content": "قد نسمع كب الايتام ولا نرى لها نتيجة. لكن اذا تأكدت ان هناك ايتاما حقا مستحقين لهذه الكفالة. وان القائم عليهم ذو دين وامانة. وبذلت المال المطلوب وثقت بالله ثم بهؤلاء فانت اجعل خير. لكن ينبغي التأكيد وان هذا اليتيم يأتي مسلم فقير لا يستطيع",
+        "end_time": 108.65,
+        "formatted_timestamp": "1:23",
+        "highlighted_content": null,
+        "id": 18005739,
+        "start_time": 83.3,
+        "url": "https://faqieh.com/ar/media/880124?t=83.3"
+      },
+      {
+        "content": "بواجبه وان هذا المتكفل امين. لهذا مسؤول امين. يعرف سلوكه الحسن. وهناك من يلاحظ سلوكه واعماله ويفتش عليه فاذا ثبت ذلك فانت على خير وان بعد امور امانة نسمع كثير يجب على من تحمل هذه",
+        "end_time": 128.65,
+        "formatted_timestamp": "1:48",
+        "highlighted_content": null,
+        "id": 18005740,
+        "start_time": 108.65,
+        "url": "https://faqieh.com/ar/media/880124?t=108.65"
+      },
+      {
+        "content": "واخذ اموال الناس ان يتقي الله ويصدق فيما يقول. اما ان يطلب تبرع الايتام ويأخذها هنا وهناك. ومن لا يعرف وقد تستغل في الشر فلا فتاوى مختارة  فتاوى مختارة. مع سماحة المفتي",
+        "end_time": 159.65,
+        "formatted_timestamp": "2:08",
+        "highlighted_content": null,
+        "id": 18005741,
+        "start_time": 128.65,
+        "url": "https://faqieh.com/ar/media/880124?t=128.65"
+      }
+    ],
+    "segments_count": 6,
+    "url": "https://faqieh.com/ar/media/880124"
+  }
+}

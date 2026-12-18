@@ -1,0 +1,89 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ ح97
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/880050/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/880050/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/880050/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 880050,
+    "segments": [
+      {
+        "content": "اتاو مختارة فتاوى مختارة. مع سماحة المفتي. سؤال وجه لسماحة المفتي يقول فيه السائل كيف يكون شهر رمضان صورة من صور التوحيد لله فاجاب سماحته بسم الله الرحمن الرحيم الحمد لله رب العالمين",
+        "end_time": 37.55,
+        "formatted_timestamp": "0:01",
+        "highlighted_content": null,
+        "id": 17756173,
+        "start_time": 1.95,
+        "url": "https://faqieh.com/ar/media/880050?t=1.95"
+      },
+      {
+        "content": "اللهم صلي وسلم وبارك على عبدك ورسولك محمد اشرف الانبياء واشرف المرسلين. وعلى اله وصحابته اجمعين. وعلى من تبع باحسان الى يوم الدين وبعد لا شك ان صيام رمضان عبادة",
+        "end_time": 56.35,
+        "formatted_timestamp": "0:37",
+        "highlighted_content": null,
+        "id": 17756174,
+        "start_time": 37.75,
+        "url": "https://faqieh.com/ar/media/880050?t=37.75"
+      },
+      {
+        "content": "والعبادة التي قال الله فيها وما خلقت الجن والانس الا ليعبدون. نعبد الله بتوحيدنا له واخلاص الدعاء له. واخلاص كل انزل من صلاة وصوم وغير ذلك. يعني توحيد لله افراده بالعبادة وافراده بالطاعة لاوامره نواهيه",
+        "end_time": 76.45,
+        "formatted_timestamp": "0:56",
+        "highlighted_content": null,
+        "id": 17756175,
+        "start_time": 56.45,
+        "url": "https://faqieh.com/ar/media/880050?t=56.45"
+      },
+      {
+        "content": "اذا صيام رمضان وابع اركان الاسلام فصيامه طاعة لله لان وحدنا الله جل وعلا واعتقدنا ان الاحد الفرد الصمد الواجب ان يعود الواحد دون من سواه ومن لازم ذلك ان تذر اوامره ونشر نواهيه فصيامنا لرمضان",
+        "end_time": 96.45,
+        "formatted_timestamp": "1:16",
+        "highlighted_content": null,
+        "id": 17756176,
+        "start_time": 76.45,
+        "url": "https://faqieh.com/ar/media/880050?t=76.45"
+      },
+      {
+        "content": "لله وما خلقت الجن والانس الا ليعبدون. فالصائم عابد لله. ومتقرب لما يرضيه. الصائم انتظروا الثواب العاجل. الله قال في اهل الايمان الف لام ميم. ذلك الكتاب لا ريب فيه. هدى للمتقين",
+        "end_time": 116.45,
+        "formatted_timestamp": "1:36",
+        "highlighted_content": null,
+        "id": 17756177,
+        "start_time": 96.45,
+        "url": "https://faqieh.com/ar/media/880050?t=96.45"
+      },
+      {
+        "content": "الذين يؤمنون بالغيب ويقيمون الصلاة ومما رزقناهم ينفقون. فهذا الصائم كله وان الله امر والله موطى عليه وعالم سره وعلانيته لو اخفاه عن الناس كلهم علم الله ذلك منه ومن توحيده",
+        "end_time": 136.45,
+        "formatted_timestamp": "1:56",
+        "highlighted_content": null,
+        "id": 17756178,
+        "start_time": 116.45,
+        "url": "https://faqieh.com/ar/media/880050?t=116.45"
+      },
+      {
+        "content": "وعبادي لله ان حقق هذا الصيام طاعة لله واخلاصا لله وطلب ما عند الله من الثواب العظيم لانه مؤمن بيوم القيامة بالجزاء والحساب والجنة والنار. فهو يرجو رحمة الله وفضله. ويخاف عقابه وكل هذا من توحيد",
+        "end_time": 156.45,
+        "formatted_timestamp": "2:16",
+        "highlighted_content": null,
+        "id": 17756179,
+        "start_time": 136.45,
+        "url": "https://faqieh.com/ar/media/880050?t=136.45"
+      },
+      {
+        "content": "وعبادة الله وحده لا شريك له. فتاوى مختارة. فاسألوا اهل الذكر فتاوى مختارة. مع سماحة المفتي",
+        "end_time": 179.05,
+        "formatted_timestamp": "2:36",
+        "highlighted_content": null,
+        "id": 17756180,
+        "start_time": 156.45,
+        "url": "https://faqieh.com/ar/media/880050?t=156.45"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/880050"
+  }
+}

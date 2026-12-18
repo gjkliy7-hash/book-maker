@@ -1,0 +1,80 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ ح16
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/879720/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/879720/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/879720/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 879720,
+    "segments": [
+      {
+        "content": "فتاوى مختارة  مع سماحة المفتي سماحة الشيخ نرجو منكم بيان التفسير في قوله تعالى يا ايها النبي اذا طلقتم النساء فطلقوهن لعدتهن واحصوا العدة. واتقوا الله ربكم. الاية نرجو شرح هذه الاية وبيان مدة العدة",
+        "end_time": 40.05,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 17975361,
+        "start_time": 3.6,
+        "url": "https://faqieh.com/ar/media/879720?t=3.6"
+      },
+      {
+        "content": "الله جل وعلا يخاطب نبيه والخطاب للامة جماعة يا ايها النبي اذا طلقتم النساء. اذا اردتم تطليق النساء. فالوقت فطلقوهن لعدتهن. اي باقبال العدة بان تطلقوهن طاهرات لم تمسوهن او صدقوهن حاملات قد استبان حملهن",
+        "end_time": 65.2,
+        "formatted_timestamp": "0:40",
+        "highlighted_content": null,
+        "id": 17975362,
+        "start_time": 40.5,
+        "url": "https://faqieh.com/ar/media/879720?t=40.5"
+      },
+      {
+        "content": "واحصل عدة حتى لا يقع النسيان. واتقوا الله ربكم في امور كلها. لا تخرجوهن من بيوتهن. اي مطلقات الطلاق الرجعي الاولى او الثانية ان المطلق انتهت. لماذا رجعة والا ان يأتينا بفاحش بينة كصوت سيء وفعل قبيح",
+        "end_time": 87.6,
+        "formatted_timestamp": "1:05",
+        "highlighted_content": null,
+        "id": 17975363,
+        "start_time": 65.45,
+        "url": "https://faqieh.com/ar/media/879720?t=65.45"
+      },
+      {
+        "content": "وتلك حدود الله ومن يتعدى حدود الله هذه اوامره ونواهيه فقد ظلم نفسه لا تدري لعل الله يحدث بعد ذلك امرا اي بقاء المطلق رجعية في بيت زوجها لعل الله ان يعجز بعد هذا البغضاء مودة وبعد تلك القطيعة صلة فتعود",
+        "end_time": 112.5,
+        "formatted_timestamp": "1:27",
+        "highlighted_content": null,
+        "id": 17975364,
+        "start_time": 87.75,
+        "url": "https://faqieh.com/ar/media/879720?t=87.75"
+      },
+      {
+        "content": "الى مجاريها فالعدة على اقسام عدة المرأة التي لا تحيظ بكبر سنها او ما اصلنا عدتها ثلاث اشهر قال جل وعلا واللائي يئسن من المحيض من نسائكم فعدتهن ثلاثة اشهر واللائي لم يحضن. كالصغيرة التي لم تحضن",
+        "end_time": 138.2,
+        "formatted_timestamp": "1:52",
+        "highlighted_content": null,
+        "id": 17975365,
+        "start_time": 112.5,
+        "url": "https://faqieh.com/ar/media/879720?t=112.5"
+      },
+      {
+        "content": "وعدة التي تحيض ثلاث حيض اذا طهرت من الحيرة الثالثة انقضت عدتها اما من لم تحض في كبرها او صغرها فعدتها ثلاث اشهر واما تلك فعدتها ثلاث قرون  الا ان كانت حاملا فان عدة بوضع الحمل سواء عدة الطلاق او عدة وفاة لقوله جل وعلا وولاة الاحمال",
+        "end_time": 166.35,
+        "formatted_timestamp": "2:18",
+        "highlighted_content": null,
+        "id": 17975366,
+        "start_time": 138.35,
+        "url": "https://faqieh.com/ar/media/879720?t=138.35"
+      },
+      {
+        "content": "اجلهن ان يضعن حملهن فتاوى مختارة  فتاوى مختارة. مع سماحة المفتي",
+        "end_time": 189.4,
+        "formatted_timestamp": "2:46",
+        "highlighted_content": null,
+        "id": 17975367,
+        "start_time": 166.35,
+        "url": "https://faqieh.com/ar/media/879720?t=166.35"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/879720"
+  }
+}

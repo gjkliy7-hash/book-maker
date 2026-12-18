@@ -1,0 +1,89 @@
+# ٢٣ | آثاره ومصنفاته
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/265773/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/265773/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/265773/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 265773,
+    "segments": [
+      {
+        "content": "آثاره ومصنفاته. كان رحمه الله محبًا للعلماء، شديد الحب لشيخ الإسلام ابن تيمية وتلميذه ابن القيم وسماحة الشيخ محمد ابراهيم رحمه الله، بارًا بهم وفيًا لهم.",
+        "end_time": 16,
+        "formatted_timestamp": "0:00",
+        "highlighted_content": null,
+        "id": 25480735,
+        "start_time": 0.358,
+        "url": "https://faqieh.com/ar/media/265773?t=0.358"
+      },
+      {
+        "content": "فقضى عمره في إخراج علمهم للمسلمين، ويظهر ذلك فيما يأتي. مجموع فتاوى شيخ الإسلام ابن تيمية، جمعها مع والده في خمسة وثلاثين مجلدًا، وفهرس مجموع فتاوى شيخ الإسلام ابن تيمية في مجلدين، والمستدرك",
+        "end_time": 35.632,
+        "formatted_timestamp": "0:16",
+        "highlighted_content": null,
+        "id": 25480736,
+        "start_time": 16,
+        "url": "https://faqieh.com/ar/media/265773?t=16.0"
+      },
+      {
+        "content": "على مجموع فتاوى شيخ الإسلام ابن تيمية في خمسة مجلدات، وبيان تلبيس الجهمية في تأسيس بدعهم الكلامية لشيخ الإسلام ابن تيمية تصحيح وتكميل وتعليق في مجلدين، وآل رسول الله صلى الله عليه وسلم وأوليائه",
+        "end_time": 55.152,
+        "formatted_timestamp": "0:35",
+        "highlighted_content": null,
+        "id": 25480737,
+        "start_time": 35.632,
+        "url": "https://faqieh.com/ar/media/265773?t=35.632"
+      },
+      {
+        "content": "(الصحابة رضي الله عنهم) انتقاهم من منهاج السنة النبوية لشيخ الإسلام ابن تيمية، وأبو بكر الصديق رضي الله عنه أفضل الصحابة وأحقهم بالخلافة، انتقاهم من منهاج السنة النبوية لشيخ الإسلام ابن تيمية.",
+        "end_time": 71.664,
+        "formatted_timestamp": "0:55",
+        "highlighted_content": null,
+        "id": 25480738,
+        "start_time": 55.152,
+        "url": "https://faqieh.com/ar/media/265773?t=55.152"
+      },
+      {
+        "content": "وموضوعات صالحة للخطب والوعظ منتقاة من كتب ابن القيم، وفتاوى ورسائل سماحة الشيخ محمد بن إبراهيم رحمه الله في ثلاثة عشر مجلدا، وفهرس تفصيلي لفتاوى ورسائل سماحة الشيخ محمد بن إبراهيم رحمه الله.",
+        "end_time": 91.376,
+        "formatted_timestamp": "1:11",
+        "highlighted_content": null,
+        "id": 25480739,
+        "start_time": 71.664,
+        "url": "https://faqieh.com/ar/media/265773?t=71.664"
+      },
+      {
+        "content": "في مجلد وشرح العقيدة الواسطية لسماحة الشيخ محمد إبراهيم آل الشيخ وشرح كشف الشبهات لسماحة الشيخ محمد إبراهيم آل الشيخ وشرح ثلاثة الأصول لسماحة الشيخ محمد إبراهيم رحمه الله وشرح كتاب",
+        "end_time": 110.896,
+        "formatted_timestamp": "1:31",
+        "highlighted_content": null,
+        "id": 25480740,
+        "start_time": 91.376,
+        "url": "https://faqieh.com/ar/media/265773?t=91.376"
+      },
+      {
+        "content": "كتاب التوحيد لسماحة الشيخ محمد بن إبراهيم في ثلاثة مجلدات، وشرح الحموية لسماحة الشيخ محمد بن إبراهيم رحمه الله في ثلاثة مجلدات، وشرح الأربعين النووية لسماحة الشيخ محمد بن إبراهيم رحمه الله، وشرح شروط الصلاة وأركانها وواجبها.",
+        "end_time": 130.416,
+        "formatted_timestamp": "1:50",
+        "highlighted_content": null,
+        "id": 25480741,
+        "start_time": 110.896,
+        "url": "https://faqieh.com/ar/media/265773?t=110.896"
+      },
+      {
+        "content": "اتها لسماحة الشيخ محمد إبراهيم رحمه الله وشرح آداب المشي إلى الصلاة لسماحة الشيخ محمد إبراهيم رحمه الله وشرح الروض المربع لسماحة الشيخ محمد إبراهيم رحمه الله يزيد على عشرين مجلدا وغيرها من شروح سماحته رحمه الله.",
+        "end_time": 149.936,
+        "formatted_timestamp": "2:10",
+        "highlighted_content": null,
+        "id": 25480742,
+        "start_time": 130.416,
+        "url": "https://faqieh.com/ar/media/265773?t=130.416"
+      }
+    ],
+    "segments_count": 8,
+    "url": "https://faqieh.com/ar/media/265773"
+  }
+}

@@ -1,0 +1,80 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ ح50
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/879859/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/879859/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/879859/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 879859,
+    "segments": [
+      {
+        "content": "فتاوى مختارة  مع سماحة المفتي  سؤال طرح على سماحة المفتي يقول فيه السائل ما الفرق بين الشرك الاصغر والشرك الاكبر فاجاب سماحته بينهما بول واسع فرق عظيم الشرك الاكبر لا يغفره الله لصاحبه",
+        "end_time": 38.45,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 17971964,
+        "start_time": 3.6,
+        "url": "https://faqieh.com/ar/media/879859?t=3.6"
+      },
+      {
+        "content": "اذا لقي الله به غير تائب منه فان الله لا يغفره. يقول الله جل وعلا ان الله لا يغفر ان يشرك به. ويغفر ما دون ذلك لمن يشاء ومن يشرك بالله فقد افترى اثما عظيما. ويقول ان الله لا يغفر الاشرك به. ويغفر ما دون ذلك لمن يشاء",
+        "end_time": 61.15,
+        "formatted_timestamp": "0:38",
+        "highlighted_content": null,
+        "id": 17971965,
+        "start_time": 38.85,
+        "url": "https://faqieh.com/ar/media/879859?t=38.85"
+      },
+      {
+        "content": "ومن يشرك بالله فقد ضل ضلالا بعيدا يقال انه من يشرك بالله فقد حرم الله عليه الجنة ومأواه النار وما للظالمين من انصار. وفي الحديث من لقي الله لا يشرك به شيئا دخل الجنة. ومن لقيه يشرك به شيئا دخل النار",
+        "end_time": 81.85,
+        "formatted_timestamp": "1:01",
+        "highlighted_content": null,
+        "id": 17971966,
+        "start_time": 61.15,
+        "url": "https://faqieh.com/ar/media/879859?t=61.15"
+      },
+      {
+        "content": "الشرك الاكبر الذي حقيقته عبادة الله وعبادة غير الله مع الله بان يدعى غير الله يدعو غير الله ويرجو غير الله ويستغيث بغير الله ويذبح لغير الله وينذر لغير الله او",
+        "end_time": 99.3,
+        "formatted_timestamp": "1:22",
+        "highlighted_content": null,
+        "id": 17971967,
+        "start_time": 82.05,
+        "url": "https://faqieh.com/ar/media/879859?t=82.05"
+      },
+      {
+        "content": "يعتقد ان الاولياء سروا بالكون ويدعوهم ويؤمن فيهم وينسى الرب جل وعلا ويكون قلبه معلقا بضرائح الاموات وبالاولاد الاولياء والصالحين يدعوهم ويرجوهم ويذبح لهم وينذر لهم هذا شرك اكبر لا يغفره الله",
+        "end_time": 116.8,
+        "formatted_timestamp": "1:39",
+        "highlighted_content": null,
+        "id": 17971968,
+        "start_time": 99.3,
+        "url": "https://faqieh.com/ar/media/879859?t=99.3"
+      },
+      {
+        "content": "يعظم بعض الاولياء ويعتقد العصمة في بعضهم. وان هؤلاء معصومون والى اخر ذلك هذا كله من الضلال. اما الشرك الاصغر يسير الرياء بان يعمل عمل يرائي به الناس. ومن الحلف بغير الله هذا شرك اصغر. هذا الشرك لا يمحى الا بتوبة",
+        "end_time": 136.85,
+        "formatted_timestamp": "1:56",
+        "highlighted_content": null,
+        "id": 17971969,
+        "start_time": 116.85,
+        "url": "https://faqieh.com/ar/media/879859?t=116.85"
+      },
+      {
+        "content": "لكن صاحبه لا يخلد في النار فتاوى مختارة  فتاوى مختارة. مع سماحة المفتي",
+        "end_time": 158.45,
+        "formatted_timestamp": "2:16",
+        "highlighted_content": null,
+        "id": 17971970,
+        "start_time": 136.85,
+        "url": "https://faqieh.com/ar/media/879859?t=136.85"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/879859"
+  }
+}

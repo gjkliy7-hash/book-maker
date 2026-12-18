@@ -1,0 +1,80 @@
+# فتاوى مختارة مع سماحة مفتي المملكة عبدالعزيز بن عبدالله ال الشيخ ح102
+
+{
+  "data": {
+    "download_urls": {
+      "pdf": "https://faqieh.com/api/v1/media/880069/transcripts/ar/download.pdf",
+      "srt": "https://faqieh.com/api/v1/media/880069/transcripts/ar/download.srt",
+      "txt": "https://faqieh.com/api/v1/media/880069/transcripts/ar/download.txt"
+    },
+    "language": "ar",
+    "medium_id": 880069,
+    "segments": [
+      {
+        "content": "فتاوى مختارة تتاوى مع سماحة المفتي سؤال وجه لسماحة يقول فيه السائل هل يصح صيام من لا يصلي الا في رمضان فاجاب سماحته. يا اخواني الصلوات الخمس ركن الاسلام الثاني عمود الاسلام. من ترك فرضا متعمدا كان كمن لم يمس مطلقا",
+        "end_time": 40.95,
+        "formatted_timestamp": "0:03",
+        "highlighted_content": null,
+        "id": 17756197,
+        "start_time": 3.25,
+        "url": "https://faqieh.com/ar/media/880069?t=3.25"
+      },
+      {
+        "content": "فالذي لا يصوم غير رمضان مثل مسلم. من مر على اشهر وهو صحيح معافى لا يصلي لله ركعة هذا ليس فيه اسلام. حتى وان صام رمضان لان صوم رمضان ما يكفر الى صغائر الذنوب. اما الموبقات العظيمة كذلك الصلاة لا يكفرها الا التوبة الى الله ولا يعود اليها. فمن كان في اشهر غير",
+        "end_time": 61,
+        "formatted_timestamp": "0:41",
+        "highlighted_content": null,
+        "id": 17756198,
+        "start_time": 41,
+        "url": "https://faqieh.com/ar/media/880069?t=41.0"
+      },
+      {
+        "content": "تاركا للصلاة مضيعا لها فليعلم ان صومه لا ينفعه لابد من التوبة الى الله واقلاعه من هذا الخطأ واعتناء بالصلوات ومحافظة عليها وملازمتها والله يقول والذين هم على صلاتهم دائمون ويقول والذين",
+        "end_time": 81,
+        "formatted_timestamp": "1:01",
+        "highlighted_content": null,
+        "id": 17756199,
+        "start_time": 61,
+        "url": "https://faqieh.com/ar/media/880069?t=61.0"
+      },
+      {
+        "content": "على صلواتهم يحافظون. فلا ينفعك صوم ولا زكاة ولا حج اذا ضيعت الصلاة فالصلاة اساس عظيم ركن ثاني من اركان الاسلام مبرهنة على ما في القلب من ايمان وعمل صالح. اتل ما اوحي اليك من الكتاب واقم الصلاة",
+        "end_time": 101,
+        "formatted_timestamp": "1:21",
+        "highlighted_content": null,
+        "id": 17756200,
+        "start_time": 81,
+        "url": "https://faqieh.com/ar/media/880069?t=81.0"
+      },
+      {
+        "content": "الصلاة تنهى عن الفحشاء والمنكر. ولذكر الله اكبر والله يعلم ما تصنعون. فيا اخواني الله الله على الصلاة لا تضيعوا ويظن ان زال لا لا صيام الا بصلاة. لا زكاة الا بصلاة. لا حج الا بصلاة. لا صوم الا بصلاة",
+        "end_time": 121,
+        "formatted_timestamp": "1:41",
+        "highlighted_content": null,
+        "id": 17756201,
+        "start_time": 101,
+        "url": "https://faqieh.com/ar/media/880069?t=101.0"
+      },
+      {
+        "content": "من ضيع الصلاة ضاعت كل احواله كما قال صلى الله عليه وسلم من حفظها وحافظ عليها كان محرم على من سواها ومن ضيعها ضيع ما سواها. فمن حافظ على الصلوات حافظ على بقية اركانه. ومن ضيع الصلوات الخمس ضيع كل الاركان",
+        "end_time": 141,
+        "formatted_timestamp": "2:01",
+        "highlighted_content": null,
+        "id": 17756202,
+        "start_time": 121,
+        "url": "https://faqieh.com/ar/media/880069?t=121.0"
+      },
+      {
+        "content": "نسأل الله السلامة والعافية فتاوى مختارة فتاوى مختارة مع سماحة المفتي",
+        "end_time": 163.9,
+        "formatted_timestamp": "2:21",
+        "highlighted_content": null,
+        "id": 17756203,
+        "start_time": 141,
+        "url": "https://faqieh.com/ar/media/880069?t=141.0"
+      }
+    ],
+    "segments_count": 7,
+    "url": "https://faqieh.com/ar/media/880069"
+  }
+}
