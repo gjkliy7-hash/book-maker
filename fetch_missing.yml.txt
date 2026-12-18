@@ -1,0 +1,44 @@
+name: Fetch Missing Playlist Lessons
+
+on:
+  workflow_dispatch:
+    inputs:
+      playlist_ids:
+        description: "أرقام قوائم تشغيل محددة مفصولة بمسافة (اتركه فارغًا لفحص جميع القوائم)"
+        required: false
+        default: ""
+      max_new:
+        description: "أقصى عدد حلقات جديدة في هذه الجولة (0 = بلا حد)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch missing playlist transcripts
+        run: |
+          if [ -n "${{ github.event.inputs.playlist_ids }}" ]; then
+            python fetch_missing_playlists.py --playlist-ids ${{ github.event.inputs.playlist_ids }} --max-new "${{ github.event.inputs.max_new || '0' }}"
+          else
+            python fetch_missing_playlists.py --max-new "${{ github.event.inputs.max_new || '0' }}"
+          fi
+
+      - name: Commit newly fetched transcripts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add raw_transcripts "تقارير/تقرير_سحب_النواقص.json"
+          git diff --quiet && git diff --staged --quiet || git commit -m "Fetch missing playlist transcripts"
+          git push
