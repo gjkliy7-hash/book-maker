@@ -1,25 +1,36 @@
-name: Fetch Missing Lessons
+name: Smart Sync All Playlists
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: smart-sync-playlists
+  cancel-in-progress: false
+
 jobs:
-  fetch:
+  smart-sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Fetch official speakers, playlists & missing lessons
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Smart Fast Fetch, Organize & Export Non-Transcribed
         run: |
           python3 - << 'PY'
-          import html as html_lib, json, re, time, urllib.request
+          import csv, html as html_lib, json, re, subprocess, time, urllib.request
           from concurrent.futures import ThreadPoolExecutor, as_completed
           from pathlib import Path
 
@@ -28,118 +39,260 @@ jobs:
           REP = Path("تقارير")
           RAW.mkdir(exist_ok=True)
           REP.mkdir(exist_ok=True)
-          MAP_PATH = REP / "sheikhs_playlists_map.json"
-          HDR = {"User-Agent": "Mozilla/5.0"}
 
-          def get(url, timeout=25):
-              for i in range(3):
+          MAP_PATH = REP / "sheikhs_playlists_map.json"
+          PL_CACHE = REP / "playlists_cache.json"
+          CHECKED_PATH = REP / "checked_media_ids.json"
+          NON_TRANS_CSV = REP / "غير_مفرغة_للتفريغ.csv"
+          NON_TRANS_JSON = REP / "غير_مفرغة_للتفريغ.json"
+          MASTER_INDEX = REP / "الفهرس_الشامل_المرتب.json"
+
+          HDR = {"User-Agent": "Mozilla/5.0"}
+          START_TS = time.time()
+          TIME_BUDGET = 290 * 60  # stop cleanly at 4h50m and save everything
+
+          def out_of_time():
+              return (time.time() - START_TS) >= TIME_BUDGET
+
+          def git_save(msg):
+              subprocess.run(["git", "add", "raw_transcripts", "تقارير"], check=False)
+              diff = subprocess.run(["git", "diff", "--cached", "--quiet"])
+              if diff.returncode != 0:
+                  subprocess.run(["git", "commit", "-m", msg], check=False)
+                  subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=False)
+                  subprocess.run(["git", "push"], check=False)
+                  print(f"[تم الحفظ في GitHub] {msg}", flush=True)
+
+          def get(url, timeout=20, retries=2):
+              for i in range(retries):
                   try:
                       req = urllib.request.Request(url, headers=HDR)
                       with urllib.request.urlopen(req, timeout=timeout) as r:
                           return r.read().decode("utf-8", errors="ignore")
                   except Exception:
-                      time.sleep(1.0 * (i + 1))
+                      time.sleep(0.6 * (i + 1))
               return ""
 
           def clean_txt(s):
               s = re.sub(r"<svg.*?</svg>|<[^>]+>", " ", s, flags=re.S | re.I)
               return re.sub(r"\s+", " ", html_lib.unescape(s)).strip()
 
-          have = sorted({p.stem for p in RAW.glob("*.txt") if p.stem.isdigit()}, key=int)
-          print(f"الموجود حاليًا: {len(have)}", flush=True)
-
-          meta_map = json.loads(MAP_PATH.read_text(encoding="utf-8")) if MAP_PATH.exists() else {}
-          to_scan = [m for m in have if m not in meta_map]
-          print(f"دروس تحتاج فحص الشيخ والقائمة: {len(to_scan)}", flush=True)
-
-          def scan_media(mid):
-              page = get(f"{BASE}/ar/media/{mid}", timeout=25)
-              if not page:
-                  return mid, None
-              speakers = []
-              for jm in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S | re.I):
+          def load_json(p, default):
+              if p.exists():
                   try:
-                      obj = json.loads(jm.group(1))
-                      for item in (obj if isinstance(obj, list) else [obj]):
-                          if isinstance(item, dict) and "creator" in item:
-                              crs = item["creator"] if isinstance(item["creator"], list) else [item["creator"]]
-                              for c in crs:
-                                  if isinstance(c, dict) and c.get("name"):
-                                      nm = c["name"].strip()
-                                      if nm and nm not in speakers:
-                                          speakers.append(nm)
+                      return json.loads(p.read_text(encoding="utf-8"))
                   except Exception:
                       pass
-              playlists = []
-              seen_p = set()
-              for pm in re.finditer(r'<a[^>]+href="/ar/playlists/(\d+)"[^>]*>(.*?)</a>', page, re.S | re.I):
-                  pid, name = pm.group(1), clean_txt(pm.group(2))
-                  if pid not in seen_p and name:
-                      seen_p.add(pid)
-                      playlists.append({"id": pid, "name": name})
-              return mid, {"speakers": speakers, "playlists": playlists}
+              return default
 
-          done = 0
-          with ThreadPoolExecutor(max_workers=8) as ex:
-              for mid, info in [f.result() for f in [ex.submit(scan_media, m) for m in to_scan]]:
-                  if info:
-                      meta_map[mid] = info
-                  done += 1
-                  if done % 500 == 0:
-                      print(f"  تم فحص {done}/{len(to_scan)}", flush=True)
+          def save_json(p, obj):
+              p.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
-          MAP_PATH.write_text(json.dumps(meta_map, ensure_ascii=False, indent=2), encoding="utf-8")
-          all_pids = sorted({p["id"] for v in meta_map.values() for p in v.get("playlists", [])}, key=int)
-          print(f"إجمالي قوائم التشغيل الرسمية المكتشفة: {len(all_pids)}", flush=True)
+          have = sorted({p.stem for p in RAW.glob("*.txt") if p.stem.isdigit()}, key=int)
+          have_set = set(have)
+          print(f"الدروس المفرّغة الموجودة حاليًا: {len(have)}", flush=True)
 
-          seen_ids = set(have)
-          missing = []
-          def scan_pl(pid):
-              found = []
-              for pg in range(1, 40):
-                  h = get(f"{BASE}/ar/playlists/{pid}" + (f"?page={pg}" if pg > 1 else ""), timeout=25)
-                  if not h:
-                      break
-                  ids = list(dict.fromkeys(re.findall(r"/ar/media/(\d+)", h)))
-                  found.extend(ids)
-                  if not re.search(rf"page={pg + 1}\b", h):
-                      break
-              return pid, list(dict.fromkeys(found))
+          # ===== المرحلة 1: فحص أسماء المشايخ وقوائم التشغيل الرسمية =====
+          meta_map = load_json(MAP_PATH, {})
+          to_scan = [m for m in have if m not in meta_map]
+          if to_scan and not out_of_time():
+              print(f"[المرحلة 1] فحص الشيخ وقائمة التشغيل لـ {len(to_scan)} درسًا...", flush=True)
+              def scan_media(mid):
+                  page = get(f"{BASE}/ar/media/{mid}")
+                  if not page:
+                      return mid, None
+                  speakers = []
+                  for jm in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S | re.I):
+                      try:
+                          obj = json.loads(jm.group(1))
+                          for item in (obj if isinstance(obj, list) else [obj]):
+                              if isinstance(item, dict) and "creator" in item:
+                                  crs = item["creator"] if isinstance(item["creator"], list) else [item["creator"]]
+                                  for c in crs:
+                                      if isinstance(c, dict) and c.get("name"):
+                                          nm = c["name"].strip()
+                                          if nm and nm not in speakers:
+                                              speakers.append(nm)
+                      except Exception:
+                          pass
+                  playlists = []
+                  seen_p = set()
+                  for pm in re.finditer(r'<a[^>]+href="/ar/playlists/(\d+)"[^>]*>(.*?)</a>', page, re.S | re.I):
+                      pid, name = pm.group(1), clean_txt(pm.group(2))
+                      if pid not in seen_p and name:
+                          seen_p.add(pid)
+                          playlists.append({"id": pid, "name": name})
+                  return mid, {"speakers": speakers, "playlists": playlists}
 
-          with ThreadPoolExecutor(max_workers=6) as ex:
-              for pid, ids in [f.result() for f in [ex.submit(scan_pl, p) for p in all_pids]]:
-                  for mid in ids:
-                      if mid not in seen_ids:
-                          seen_ids.add(mid)
-                          missing.append((pid, mid))
+              done = 0
+              with ThreadPoolExecutor(max_workers=20) as ex:
+                  futs = [ex.submit(scan_media, m) for m in to_scan]
+                  for f in as_completed(futs):
+                      mid, info = f.result()
+                      if info:
+                          meta_map[mid] = info
+                      done += 1
+                      if done % 1000 == 0 or done == len(to_scan):
+                          print(f"  فحص المشايخ والقوائم: {done}/{len(to_scan)}", flush=True)
+                          save_json(MAP_PATH, meta_map)
+                      if out_of_time():
+                          break
+              save_json(MAP_PATH, meta_map)
+              git_save(f"Checkpoint 1: speakers & playlists map ({len(meta_map)} lessons)")
 
-          print(f"إجمالي الحلقات الناقصة المكتشفة للتحميل: {len(missing)}", flush=True)
+          # ترتيب قوائم التشغيل: الأهم أولًا (الأكثر دروسًا عندنا)
+          pl_counts = {}
+          pl_names = {}
+          pl_sheikhs = {}
+          for mid, info in meta_map.items():
+              sp = " / ".join(info.get("speakers", [])) or "غير محدد"
+              for p in info.get("playlists", []):
+                  pid = p["id"]
+                  pl_counts[pid] = pl_counts.get(pid, 0) + 1
+                  pl_names[pid] = p["name"]
+                  if pid not in pl_sheikhs:
+                      pl_sheikhs[pid] = sp
 
-          def dl_one(pair):
+          sorted_pids = sorted(pl_counts.keys(), key=lambda x: (-pl_counts[x], int(x)))
+          print(f"إجمالي قوائم التشغيل المكتشفة: {len(sorted_pids)}", flush=True)
+
+          # ===== المرحلة 2: اكتشاف جميع الحلقات داخل كل قائمة تشغيل =====
+          pl_cache = load_json(PL_CACHE, {})
+          pls_to_scan = [pid for pid in sorted_pids if pid not in pl_cache]
+          if pls_to_scan and not out_of_time():
+              print(f"[المرحلة 2] جرد حلقات {len(pls_to_scan)} قائمة تشغيل (الأهم أولًا)...", flush=True)
+              def scan_pl(pid):
+                  found = []
+                  for pg in range(1, 50):
+                      h = get(f"{BASE}/ar/playlists/{pid}" + (f"?page={pg}" if pg > 1 else ""))
+                      if not h:
+                          break
+                      ids = list(dict.fromkeys(re.findall(r"/ar/media/(\d+)", h)))
+                      found.extend(ids)
+                      if not re.search(rf"page={pg + 1}\b", h):
+                          break
+                  return pid, list(dict.fromkeys(found))
+
+              pdone = 0
+              with ThreadPoolExecutor(max_workers=16) as ex:
+                  futs = [ex.submit(scan_pl, p) for p in pls_to_scan]
+                  for f in as_completed(futs):
+                      pid, ids = f.result()
+                      pl_cache[pid] = ids
+                      pdone += 1
+                      if pdone % 400 == 0 or pdone == len(pls_to_scan):
+                          print(f"  جرد القوائم: {pdone}/{len(pls_to_scan)}", flush=True)
+                          save_json(PL_CACHE, pl_cache)
+                      if out_of_time():
+                          break
+              save_json(PL_CACHE, pl_cache)
+              git_save(f"Checkpoint 2: playlists cache ({len(pl_cache)} playlists)")
+
+          # ===== المرحلة 3: الفحص السريع بـ API + تحميل المفرّغ + عزل غير المفرّغ =====
+          checked_set = set(load_json(CHECKED_PATH, []))
+          non_trans = load_json(NON_TRANS_JSON, [])
+          non_trans_ids = {str(x["media_id"]) for x in non_trans}
+
+          queue = []
+          seen_q = set(have_set) | checked_set
+          for pid in sorted_pids:
+              for mid in pl_cache.get(pid, []):
+                  if mid not in seen_q:
+                      seen_q.add(mid)
+                      queue.append((pid, mid))
+
+          print(f"[المرحلة 3] المتبقي للفحص والتحميل (بعد تخطي المفحوص مسبقًا): {len(queue)}", flush=True)
+
+          def process_one(pair):
               pid, mid = pair
-              txt = html_lib.unescape(get(f"{BASE}/api/v1/media/{mid}/transcripts/ar/download.txt", timeout=25)).strip()
-              if len(txt) >= 200:
-                  (RAW / f"{mid}.txt").write_text(txt, encoding="utf-8")
-                  return mid, True
-              return mid, False
+              raw_api = get(f"{BASE}/api/v1/media/{mid}", timeout=18, retries=2)
+              if not raw_api:
+                  return ("retry", pid, mid, None)
+              try:
+                  d = json.loads(raw_api)
+              except Exception:
+                  return ("retry", pid, mid, None)
 
-          saved = 0
-          with ThreadPoolExecutor(max_workers=8) as ex:
-              futs = [ex.submit(dl_one, pair) for pair in missing]
-              for idx, fut in enumerate(as_completed(futs), 1):
-                  mid, ok = fut.result()
-                  if ok:
-                      saved += 1
-                  if idx % 200 == 0 or idx == len(missing):
-                      print(f"  التحميل: {idx}/{len(missing)} | تم حفظ جديد: {saved}", flush=True)
+              title = str(d.get("title", "")).strip()
+              has_tr = bool(d.get("has_transcript"))
+              src_url = str(d.get("source_url", "")).strip()
+              aud_url = str(d.get("audio_url", "")).strip()
+              dur = str(d.get("duration_label", "")).strip()
+              if has_tr:
+                  txt = html_lib.unescape(get(f"{BASE}/api/v1/media/{mid}/transcripts/ar/download.txt", timeout=22, retries=2)).strip()
+                  if len(txt) >= 200:
+                      (RAW / f"{mid}.txt").write_text(txt, encoding="utf-8")
+                      return ("saved", pid, mid, title)
+              return ("no_transcript", pid, mid, {
+                  "media_id": mid,
+                  "sheikh": pl_sheikhs.get(pid, "غير محدد"),
+                  "playlist_id": pid,
+                  "playlist": pl_names.get(pid, ""),
+                  "title": title,
+                  "duration": dur,
+                  "youtube_url": src_url,
+                  "audio_url": aud_url,
+                  "faqieh_url": f"{BASE}/ar/media/{mid}",
+              })
 
-          print(f"انتهى! إجمالي الحلقات الجديدة المحفوظة: {saved}", flush=True)
+          def flush_exports():
+              save_json(CHECKED_PATH, sorted(checked_set, key=int))
+              save_json(NON_TRANS_JSON, non_trans)
+              with NON_TRANS_CSV.open("w", encoding="utf-8-sig", newline="") as f:
+                  w = csv.DictWriter(f, fieldnames=["media_id", "sheikh", "playlist_id", "playlist", "title", "duration", "youtube_url", "audio_url", "faqieh_url"])
+                  w.writeheader()
+                  for row in non_trans:
+                      w.writerow(row)
+
+          saved_new = 0
+          no_tr_new = 0
+          processed = 0
+          last_push = time.time()
+
+          with ThreadPoolExecutor(max_workers=20) as ex:
+              futs = [ex.submit(process_one, pair) for pair in queue]
+              for f in as_completed(futs):
+                  status, pid, mid, payload = f.result()
+                  processed += 1
+                  if status == "saved":
+                      saved_new += 1
+                      have_set.add(mid)
+                      checked_set.add(mid)
+                  elif status == "no_transcript":
+                      checked_set.add(mid)
+                      if mid not in non_trans_ids:
+                          non_trans_ids.add(mid)
+                          non_trans.append(payload)
+                          no_tr_new += 1
+
+                  if processed % 500 == 0 or (time.time() - last_push) >= 1200 or out_of_time():
+                      print(f"  التقدم: {processed}/{len(queue)} | محفوظ جديد: {saved_new} | غير مفرّغ مسجل: {no_tr_new}", flush=True)
+                      flush_exports()
+                      git_save(f"Auto-save: +{saved_new} transcripts, {len(non_trans)} non-transcribed logged")
+                      last_push = time.time()
+                      if out_of_time():
+                          print("تم الوصول لحد الوقت الآمن — سيتم الاستئناف تلقائيًا في الجولة القادمة.", flush=True)
+                          break
+
+          flush_exports()
+
+          # ===== المرحلة 4: تحديث الفهرس الشامل المرتب بالمشايخ وقوائم التشغيل =====
+          index_tree = {}
+          for pid in sorted_pids:
+              sh = pl_sheikhs.get(pid, "غير محدد")
+              pname = pl_names.get(pid, f"قائمة {pid}")
+              ids = pl_cache.get(pid, [])
+              m_have = [x for x in ids if x in have_set]
+              m_notr = [x for x in ids if x in non_trans_ids]
+              m_miss = [x for x in ids if x not in have_set and x not in non_trans_ids]
+              index_tree.setdefault(sh, {})[pname] = {
+                  "playlist_id": pid,
+                  "total": len(ids),
+                  "transcribed_saved": len(m_have),
+                  "needs_transcription": len(m_notr),
+                  "remaining_to_check": len(m_miss),
+              }
+          save_json(MASTER_INDEX, index_tree)
+          git_save(f"Final checkpoint: {len(have_set)} saved, {len(non_trans)} non-transcribed, index updated")
+          print(f"انتهت الجولة بنجاح! المفرّغ: {len(have_set)} | غير المفرّغ: {len(non_trans)}", flush=True)
           PY
-
-      - name: Save everything to GitHub
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add raw_transcripts "تقارير/sheikhs_playlists_map.json"
-          git diff --quiet && git diff --staged --quiet || git commit -m "Fetch official sheikhs, playlists, and missing lessons"
-          git push
