@@ -1,0 +1,145 @@
+name: Fetch Missing Lessons
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch official speakers, playlists & missing lessons
+        run: |
+          python3 - << 'PY'
+          import html as html_lib, json, re, time, urllib.request
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          from pathlib import Path
+
+          BASE = "https://faqieh.com"
+          RAW = Path("raw_transcripts")
+          REP = Path("تقارير")
+          RAW.mkdir(exist_ok=True)
+          REP.mkdir(exist_ok=True)
+          MAP_PATH = REP / "sheikhs_playlists_map.json"
+          HDR = {"User-Agent": "Mozilla/5.0"}
+
+          def get(url, timeout=25):
+              for i in range(3):
+                  try:
+                      req = urllib.request.Request(url, headers=HDR)
+                      with urllib.request.urlopen(req, timeout=timeout) as r:
+                          return r.read().decode("utf-8", errors="ignore")
+                  except Exception:
+                      time.sleep(1.0 * (i + 1))
+              return ""
+
+          def clean_txt(s):
+              s = re.sub(r"<svg.*?</svg>|<[^>]+>", " ", s, flags=re.S | re.I)
+              return re.sub(r"\s+", " ", html_lib.unescape(s)).strip()
+
+          have = sorted({p.stem for p in RAW.glob("*.txt") if p.stem.isdigit()}, key=int)
+          print(f"الموجود حاليًا: {len(have)}", flush=True)
+
+          meta_map = json.loads(MAP_PATH.read_text(encoding="utf-8")) if MAP_PATH.exists() else {}
+          to_scan = [m for m in have if m not in meta_map]
+          print(f"دروس تحتاج فحص الشيخ والقائمة: {len(to_scan)}", flush=True)
+
+          def scan_media(mid):
+              page = get(f"{BASE}/ar/media/{mid}", timeout=25)
+              if not page:
+                  return mid, None
+              speakers = []
+              for jm in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S | re.I):
+                  try:
+                      obj = json.loads(jm.group(1))
+                      for item in (obj if isinstance(obj, list) else [obj]):
+                          if isinstance(item, dict) and "creator" in item:
+                              crs = item["creator"] if isinstance(item["creator"], list) else [item["creator"]]
+                              for c in crs:
+                                  if isinstance(c, dict) and c.get("name"):
+                                      nm = c["name"].strip()
+                                      if nm and nm not in speakers:
+                                          speakers.append(nm)
+                  except Exception:
+                      pass
+              playlists = []
+              seen_p = set()
+              for pm in re.finditer(r'<a[^>]+href="/ar/playlists/(\d+)"[^>]*>(.*?)</a>', page, re.S | re.I):
+                  pid, name = pm.group(1), clean_txt(pm.group(2))
+                  if pid not in seen_p and name:
+                      seen_p.add(pid)
+                      playlists.append({"id": pid, "name": name})
+              return mid, {"speakers": speakers, "playlists": playlists}
+
+          done = 0
+          with ThreadPoolExecutor(max_workers=8) as ex:
+              for mid, info in [f.result() for f in [ex.submit(scan_media, m) for m in to_scan]]:
+                  if info:
+                      meta_map[mid] = info
+                  done += 1
+                  if done % 500 == 0:
+                      print(f"  تم فحص {done}/{len(to_scan)}", flush=True)
+
+          MAP_PATH.write_text(json.dumps(meta_map, ensure_ascii=False, indent=2), encoding="utf-8")
+          all_pids = sorted({p["id"] for v in meta_map.values() for p in v.get("playlists", [])}, key=int)
+          print(f"إجمالي قوائم التشغيل الرسمية المكتشفة: {len(all_pids)}", flush=True)
+
+          seen_ids = set(have)
+          missing = []
+          def scan_pl(pid):
+              found = []
+              for pg in range(1, 40):
+                  h = get(f"{BASE}/ar/playlists/{pid}" + (f"?page={pg}" if pg > 1 else ""), timeout=25)
+                  if not h:
+                      break
+                  ids = list(dict.fromkeys(re.findall(r"/ar/media/(\d+)", h)))
+                  found.extend(ids)
+                  if not re.search(rf"page={pg + 1}\b", h):
+                      break
+              return pid, list(dict.fromkeys(found))
+
+          with ThreadPoolExecutor(max_workers=6) as ex:
+              for pid, ids in [f.result() for f in [ex.submit(scan_pl, p) for p in all_pids]]:
+                  for mid in ids:
+                      if mid not in seen_ids:
+                          seen_ids.add(mid)
+                          missing.append((pid, mid))
+
+          print(f"إجمالي الحلقات الناقصة المكتشفة للتحميل: {len(missing)}", flush=True)
+
+          def dl_one(pair):
+              pid, mid = pair
+              txt = html_lib.unescape(get(f"{BASE}/api/v1/media/{mid}/transcripts/ar/download.txt", timeout=25)).strip()
+              if len(txt) >= 200:
+                  (RAW / f"{mid}.txt").write_text(txt, encoding="utf-8")
+                  return mid, True
+              return mid, False
+
+          saved = 0
+          with ThreadPoolExecutor(max_workers=8) as ex:
+              futs = [ex.submit(dl_one, pair) for pair in missing]
+              for idx, fut in enumerate(as_completed(futs), 1):
+                  mid, ok = fut.result()
+                  if ok:
+                      saved += 1
+                  if idx % 200 == 0 or idx == len(missing):
+                      print(f"  التحميل: {idx}/{len(missing)} | تم حفظ جديد: {saved}", flush=True)
+
+          print(f"انتهى! إجمالي الحلقات الجديدة المحفوظة: {saved}", flush=True)
+          PY
+
+      - name: Save everything to GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add raw_transcripts "تقارير/sheikhs_playlists_map.json"
+          git diff --quiet && git diff --staged --quiet || git commit -m "Fetch official sheikhs, playlists, and missing lessons"
+          git push
